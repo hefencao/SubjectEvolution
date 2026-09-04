@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
+    "ASSESS_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
   ],
   "experiments": [
     {
@@ -35410,12 +35410,12 @@
     {
       "id": "EXECUTE_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
       "type": "RAW_EXECUTION",
-      "status": "PENDING_SINGLE_USE_FRESH_RAW_EXECUTION",
+      "status": "COMPLETE_SINGLE_USE_RAW_32_OF_32_1676_OF_1676_ASSESSMENT_NEXT",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Execute the frozen 423xxx zero-Simulation ecological input-operation source-health panel exactly once without scientific assessment.",
       "parent_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
-      "source_doc": "docs/迭代/v0.565_generic_subject_vm_input_binding_operation_ecological_source_health预注册.md",
+      "source_doc": "docs/迭代/v0.566_generic_subject_vm_input_binding_operation_ecological_source_health_raw执行.md",
       "stop_conditions": [
         "Run only after v0.565 clean canonical prereg commit.",
         "Verify target identity and result-root absence immediately before invocation.",
@@ -35432,13 +35432,17 @@
         "target_canonical_sha256": "57c8d666e5d4dbece09db7d55d2b47382479fc36119d3558e0f9fcd8d3e80f0c",
         "assessment_in_raw_unit": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "raw_canonical_sha256": "801e440090cda8b59b125890e7a501b5174bd7663525d8517a0eac98fb9d408a",
+        "raw_file_sha256": "9b1c64db6b249c108b5d799f9935753163497c442c37542dcfd0aa07dae8eee9",
+        "raw_complete": true
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-PREREGISTRATION"
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-PREREGISTRATION",
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-RAW-EXECUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending single-use raw execution.",
+      "result_summary": "Single-use frozen raw completed mechanically: 32/32 sources, exact 1676 births, target/canonical identity exact, assessment absent. Scientific support values were not read in raw closeout.",
       "development_seeds": [],
       "next_experiment_ids": [
         "ASSESS_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
@@ -35447,12 +35451,12 @@
     {
       "id": "ASSESS_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
       "type": "ASSESSMENT",
-      "status": "BLOCKED_UNTIL_RAW_CANONICAL_CLOSEOUT",
+      "status": "PENDING_SINGLE_USE_ASSESSMENT_AFTER_RAW_CANONICAL_CLOSEOUT",
       "evidence_class": "FORMAL_ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Independently assess frozen 423xxx ecological input-operation source-health after raw closeout.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
-      "source_doc": "docs/迭代/v0.565_generic_subject_vm_input_binding_operation_ecological_source_health预注册.md",
+      "source_doc": "docs/迭代/v0.566_generic_subject_vm_input_binding_operation_ecological_source_health_raw执行.md",
       "stop_conditions": [
         "Do not invoke before raw execution is canonicalized.",
         "Invoke frozen assessor exactly once.",
@@ -35468,7 +35472,8 @@
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-PREREGISTRATION"
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-PREREGISTRATION",
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-RAW-EXECUTION"
       ],
       "formal_evidence": true,
       "result_summary": "Blocked until raw closeout.",

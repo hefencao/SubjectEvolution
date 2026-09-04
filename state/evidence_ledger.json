@@ -17857,6 +17857,40 @@
         "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-SOURCE-HEALTH-BUDGET-REVIEW"
       ],
       "claim_boundary": "Fresh preregistration evidence only. No source-health outcome has been read; task benefit, Selection and V7 remain unqualified."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-RAW-EXECUTION",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
+      "evidence_class": "RAW_EXECUTION",
+      "status": "RAW_COMPLETE_32_OF_32_1676_OF_1676_ASSESSMENT_ABSENT",
+      "source_doc": "docs/迭代/v0.566_generic_subject_vm_input_binding_operation_ecological_source_health_raw执行.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "source_count": 32,
+        "birth_count": 1676,
+        "source_budget_53_count": 12,
+        "source_budget_52_count": 20,
+        "raw_canonical_sha256": "801e440090cda8b59b125890e7a501b5174bd7663525d8517a0eac98fb9d408a",
+        "raw_file_sha256": "9b1c64db6b249c108b5d799f9935753163497c442c37542dcfd0aa07dae8eee9",
+        "target_identity_exact": true,
+        "all_sources_executed": true,
+        "all_opportunities_executed": true,
+        "scientific_assessment_performed": false,
+        "assessment_exists": false,
+        "next_component": "ASSESS_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
+      },
+      "artifacts": [
+        "docs/迭代/v0.566_generic_subject_vm_input_binding_operation_ecological_source_health_raw执行.md",
+        "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_input_binding_operation_ecological_source_health_v1/raw.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-PREREGISTRATION"
+      ],
+      "claim_boundary": "Raw execution completeness evidence only. It does not classify generic operation support or interpret task-adjacent motifs.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_input_binding_operation_ecological_source_health_v1",
+      "report_sha256": "9b1c64db6b249c108b5d799f9935753163497c442c37542dcfd0aa07dae8eee9"
     }
   ]
 }
