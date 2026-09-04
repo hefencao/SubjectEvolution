@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FULL24_POSTHOC_TRANSFER_PRESENT_LITERAL_DIAGONAL_ESTIMAND_CHART_BOUND_ASSAY_PREFLIGHT_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_BASIS_INVARIANT_TRANSFER_ASSAY_QUALIFIED_INFORMATION_VALUE_REVIEW_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2704,8 +2704,8 @@
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "LITERAL_DIAGONAL_ESTIMAND_IDENTIFIED_AS_CHART_BOUND_BASIS_INVARIANT_ASSAY_NEXT",
-          "statement": "The formal diagonal estimand is a valid literal-chart measurement but not a representation-invariant general-transfer criterion. Full-token support/rank is the next mechanically qualified estimand family.",
+          "status": "BASIS_INVARIANT_FULL_TOKEN_TRANSFER_ESTIMAND_MECHANICALLY_QUALIFIED",
+          "statement": "General input→trace transfer is now measurable by full-token causal-trajectory support/rank without fixing a literal trace chart. Next decide whether fresh formal replication is decision-relevant.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2769,15 +2769,16 @@
             "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-COMPOSITION-REVIEW",
             "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-PIPELINE-PREFLIGHT",
             "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT",
-            "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-ATTRIBUTION"
+            "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-ATTRIBUTION",
+            "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-INPUT-TRANSFER-ASSAY-PREFLIGHT"
           ],
           "next_experiment_ids": [
-            "PREFLIGHT_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_INPUT_TRANSFER_ASSAY"
+            "REVIEW_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_TRANSFER_FRESH_AUDIT_DESIGN_SOURCE_FIRST"
           ]
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_INPUT_TRANSFER_ASSAY"
+        "REVIEW_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_TRANSFER_FRESH_AUDIT_DESIGN_SOURCE_FIRST"
       ],
       "note": "v0.517 mechanically qualifies expected replay config equality on the real formal config/checkpoint surface with wrong-horizon and model-drift fail-closed controls; 414xxx remains consumed and scientifically unassessed. Next is a new fresh replacement preregistration v2 with unchanged D_mix/dose/cost/horizon/gates; Selection/V7 HOLD."
     },

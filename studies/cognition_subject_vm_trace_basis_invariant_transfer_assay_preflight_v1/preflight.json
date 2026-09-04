@@ -1,0 +1,72 @@
+{
+  "V7_authorized": false,
+  "basis_transform_contract": "same invertible 24x24 transform applied independently at every tick",
+  "canonical_sha256": "916374a9959f1f70cb83d09a0e70b9a4b82efd08198b84e86df5b30c27fa6046",
+  "causal_carrier_shape": [
+    4,
+    192
+  ],
+  "classification": "TRACE_BASIS_INVARIANT_CAUSAL_TRAJECTORY_SUPPORT_AND_RANK_ASSAY_MECHANICALLY_QUALIFIED_FRESH_DESIGN_REVIEW_NEXT",
+  "estimand": {
+    "discriminable_dimension": "matrix_rank",
+    "full_trace_surface_observed": true,
+    "literal_output_coordinate_matching_required": false,
+    "primary_support": "rank(causal_trajectory_matrix)>=1"
+  },
+  "evidence_class": "MECHANICAL_TRACE_BASIS_INVARIANT_CAUSAL_TRANSFER_ASSAY_PREFLIGHT",
+  "fixture_ranks": {
+    "cross_delay0": 1,
+    "cross_delay1": 1,
+    "rank2": 2,
+    "same_node": 1,
+    "zero": 0
+  },
+  "fresh_execution_authorized": false,
+  "fresh_scientific_runs": 0,
+  "horizon_ticks": 8,
+  "input_slot_count": 4,
+  "invariance": {
+    "cross_delay0": {
+      "all_exact": true,
+      "base_rank": 1,
+      "input_slot_permutation_rank": 1,
+      "invertible_basis_rank": 1,
+      "trace_permutation_rank": 1
+    },
+    "cross_delay1": {
+      "all_exact": true,
+      "base_rank": 1,
+      "input_slot_permutation_rank": 1,
+      "invertible_basis_rank": 1,
+      "trace_permutation_rank": 1
+    },
+    "rank2": {
+      "all_exact": true,
+      "base_rank": 2,
+      "input_slot_permutation_rank": 2,
+      "invertible_basis_rank": 2,
+      "trace_permutation_rank": 2
+    },
+    "same_node": {
+      "all_exact": true,
+      "base_rank": 1,
+      "input_slot_permutation_rank": 1,
+      "invertible_basis_rank": 1,
+      "trace_permutation_rank": 1
+    }
+  },
+  "next_p0": "REVIEW_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_TRANSFER_FRESH_AUDIT_DESIGN_SOURCE_FIRST",
+  "schema": "se-cognition-subject-vm-trace-basis-invariant-input-transfer-assay-preflight-v1",
+  "selection_qualification": false,
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_identity": {
+    "docs/迭代/v0.582_generic_subject_vm_trace_basis_invariant_transfer_attribution_source-first审查.md": "4d998379c73429af86b301b739e976b90b4ba9661436644f14fac70e54df5f3c",
+    "src/se/subject_vm/activation.py": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1",
+    "src/se/subject_vm/config.py": "9444b5700d199bb8fe91a8ce2151a878e1b783d0538bb938f489c6b430634d78",
+    "src/se/subject_vm/trace.py": "933d300d97c0fd431a7806e714fad6401ee9db50316c108be271b6f3a10bcb75"
+  },
+  "trace_token_width": 24,
+  "wrong_input_exact_zero": true
+}

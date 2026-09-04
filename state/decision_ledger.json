@@ -6288,6 +6288,18 @@
         "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-ATTRIBUTION"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_INPUT_TRANSFER_ASSAY"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-TRACE-BASIS-INVARIANT-INPUT-TRANSFER-ASSAY-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_INPUT_TRANSFER_ASSAY",
+      "status": "ADMIT_TRACE_BASIS_INVARIANT_ASSAY_INFORMATION_VALUE_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.583_generic_subject_vm_trace_basis_invariant_input_transfer_assay机械预检.md",
+      "decision": "Admit full-token causal-trajectory support/rank as the mechanically qualified representation-invariant assay. Before consuming another fresh family, review whether corrected formal replication would change the scientific decision or merely repeat post-hoc evidence.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-ATTRIBUTION",
+        "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-INPUT-TRANSFER-ASSAY-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_TRANSFER_FRESH_AUDIT_DESIGN_SOURCE_FIRST"
     }
   ]
 }

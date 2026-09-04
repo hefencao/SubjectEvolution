@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_COORDINATE_ALIGNMENT_ATTRIBUTION_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_INPUT_TRANSFER_ASSAY",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_INPUT_TRANSFER_ASSAY"
+    "REVIEW_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_TRANSFER_FRESH_AUDIT_DESIGN_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -36234,12 +36234,12 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_INPUT_TRANSFER_ASSAY",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_NONFRESH_TRACE_BASIS_INVARIANT_CAUSAL_TRANSFER_ASSAY_PREFLIGHT",
+      "status": "COMPLETE_TRACE_BASIS_INVARIANT_CAUSAL_TRAJECTORY_SUPPORT_RANK_ASSAY_MECHANICALLY_QUALIFIED_FRESH_DESIGN_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically qualify a path-agnostic full-token input→trace causal-map assay whose transfer-support/rank conclusions are invariant to trace-coordinate relabeling and invertible output-basis changes, before any fresh re-test.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_COORDINATE_ALIGNMENT_ATTRIBUTION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.582_generic_subject_vm_trace_basis_invariant_transfer_attribution_source-first审查.md",
+      "source_doc": "docs/迭代/v0.583_generic_subject_vm_trace_basis_invariant_input_transfer_assay机械预检.md",
       "stop_conditions": [
         "Nonfresh/zero-Simulation only.",
         "Use production execute_activation and full trace token surface; no literal matching-coordinate gate.",
@@ -36255,13 +36255,65 @@
         "shared_runtime_change": false,
         "future_fresh_family_selected": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "preflight_canonical_sha256": "916374a9959f1f70cb83d09a0e70b9a4b82efd08198b84e86df5b30c27fa6046",
+        "preflight_file_sha256": "eaf90f392daa951472729a83774bd12fe7380bf3c544c90a65a143cda042ec1f",
+        "trace_token_width": 24,
+        "horizon_ticks": 8,
+        "causal_carrier_shape": [
+          4,
+          192
+        ],
+        "literal_coordinate_matching_required": false,
+        "fixture_ranks": {
+          "cross_delay0": 1,
+          "cross_delay1": 1,
+          "rank2": 2,
+          "same_node": 1,
+          "zero": 0
+        }
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-ATTRIBUTION",
+        "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-INPUT-TRANSFER-ASSAY-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Full-token causal-trajectory support/rank assay is mechanically qualified: zero rank0, same/cross-node and delayed rank1, independent two-input fixture rank2; rank is invariant under trace permutations, invertible24D output-basis transforms and input-slot permutations.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_TRANSFER_FRESH_AUDIT_DESIGN_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_TRANSFER_FRESH_AUDIT_DESIGN_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_BASIS_INVARIANT_FRESH_AUDIT_INFORMATION_VALUE_REVIEW",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Decide prospectively whether a corrected fresh basis-invariant transfer audit adds enough information to justify another fresh family, freeze its estimand/budget if warranted, or return directly to downstream natural-use/learning work if it would be redundant.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_INPUT_TRANSFER_ASSAY",
+      "source_doc": "docs/迭代/v0.583_generic_subject_vm_trace_basis_invariant_input_transfer_assay机械预检.md",
+      "stop_conditions": [
+        "Zero-Simulation/source-first only; do not select a fresh family yet.",
+        "Use the already-qualified full-token trajectory-rank assay; do not restore literal diagonal matching.",
+        "Treat fresh425 full24 prevalence as post-hoc effect-size information only, not formal evidence.",
+        "Prefer no new fresh audit if it would not change the next scientific decision.",
+        "No mutation/rate/schema changes, Selection or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "future_fresh_family_selected": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-ATTRIBUTION"
+        "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-INPUT-TRANSFER-ASSAY-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending basis-invariant functional assay mechanical preflight.",
+      "result_summary": "Pending information-value review for one corrected fresh basis-invariant audit versus direct downstream continuation.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
