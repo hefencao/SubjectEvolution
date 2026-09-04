@@ -6420,6 +6420,18 @@
         "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-OBSERVER-PREFLIGHT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC_DESIGN_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-DESIGN-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC_DESIGN_SOURCE_FIRST",
+      "status": "ACCEPT_32X256_GENERIC_COACTIVATION_DESIGN_RECORDER_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.594_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic_design_source-first审查.md",
+      "decision": "Admit a generic candidate-time coactivation diagnostic design with32 sources×256 world steps, source support primary and no pass threshold. Preserve all consumer families and the structural→execution→contribution→exact-one→coexpression→candidate stage order. Do not select fresh identity until a bounded streaming recorder is mechanically qualified.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-DESIGN-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC_RECORDER"
     }
   ]
 }

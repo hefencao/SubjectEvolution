@@ -1,0 +1,128 @@
+{
+  "candidate_budget": {
+    "budget_not_selected_from_positive_threshold": true,
+    "ecological_owner_probability": 0.01,
+    "fresh426_external_reference_first_hit_max": 116,
+    "fresh426_move_candidate_first_hit_max": 1,
+    "fresh426_reference_world_steps": 32768,
+    "horizon_margin_over_latest_relevant_first_hit": 140,
+    "horizon_reduced_for_same_activation_diagnostic": true,
+    "maximum_world_steps": 8192,
+    "relative_world_step_cost": 0.25,
+    "source_count": 32,
+    "source_count_preserved_for_structural_heterogeneity": true,
+    "standing_generations": 3,
+    "standing_owner_probability": 0.75,
+    "world_steps_per_source": 256
+  },
+  "canonical_sha256": "1496c9d28d64da81c8906b8c30b52998c99309176ce8b92e42e1d1b9bb33c5c5",
+  "claim_boundary": "Zero-Simulation design only. Frozen426 first-hit data are used only to bound an exploratory same-activation observation window, not to set a success threshold. No fresh family is selected and no mechanism/rate/standing change is admitted. Recorder mechanics must be preflighted before any fresh execution; Selection/V7 HOLD.",
+  "classification": "FIXED_32X256_GENERIC_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC_ESTIMAND_ADMITTED_RECORDER_PREFLIGHT_NEXT",
+  "classification_rule": {
+    "do_not_pool_semantically_distinct_consumer_families": true,
+    "families_reported_separately": true,
+    "kind": "earliest_identifiable_loss_by_source_support",
+    "tie_break": "earliest stage",
+    "zero_is_complete_result": true
+  },
+  "decision_value": {
+    "dedicated_diagnostic_information_value_positive": true,
+    "if_candidate_emits_but_world_binding_fails": "return to existing binder/currentness chain",
+    "if_exact_one_loss": "review consumer ambiguity/sparsity geometry",
+    "if_execution_loss": "review phase/operator/edge dynamic coactivation geometry",
+    "if_sign_or_cancellation_loss": "review generic gate/sign/coactivation dynamics, not port sampler",
+    "if_structural_projection_loss": "review generic standing structural diversity/entry geometry; no task-specific repair",
+    "same_next_action_for_all_results": false
+  },
+  "diagnostic_stage_order": [
+    "structural_projection_present",
+    "projecting_host_executed",
+    "nonzero_token_contribution",
+    "aggregate_token_positive",
+    "consumer_group_exact_one",
+    "cross_group_coexpression",
+    "candidate_consumer_emitted"
+  ],
+  "estimand": {
+    "fresh426_move_social_slice_secondary_only": true,
+    "metrics": {
+      "candidate_outcome": [
+        "candidate_emitted",
+        "silent_action",
+        "ambiguous_action",
+        "ambiguous_argument",
+        "entity_zero",
+        "entity_single",
+        "entity_multi"
+      ],
+      "coexpression": [
+        "action_and_entity",
+        "action_and_argument",
+        "action_and_relation",
+        "action_and_objective_item",
+        "action_entity_argument"
+      ],
+      "consumer_groups": [
+        "action_positive_count",
+        "entity_positive_count",
+        "relation_positive_count",
+        "objective_item_positive_count",
+        "argument_positive_count",
+        "query_positive_count"
+      ],
+      "contribution": [
+        "positive_part_count",
+        "negative_part_count",
+        "zero_part_count",
+        "aggregate_positive",
+        "aggregate_zero",
+        "aggregate_negative",
+        "same_port_cancellation"
+      ],
+      "execution": [
+        "projecting_hosts_total",
+        "projecting_hosts_executed",
+        "projecting_hosts_not_executed"
+      ],
+      "provenance": [
+        "world_tick",
+        "cognition_ordinal",
+        "world_row",
+        "stable_subject_hash_only"
+      ],
+      "structural_projection": [
+        "family_present",
+        "coordinate_present",
+        "active_trace_host_count"
+      ]
+    },
+    "no_pass_fail_threshold": true,
+    "no_run_until_positive": true,
+    "primary_scope": "all configured operation-token consumer families and all emitted/silent rows; no MOVE_SOCIAL-specific weighting",
+    "row_totals_secondary_to_source_support": true,
+    "source_balanced_reporting": true,
+    "unit": "candidate-time runtime.activate row × cognition ordinal"
+  },
+  "evidence_class": "SOURCE_FIRST_DIAGNOSTIC_DESIGN",
+  "fresh_scientific_runs": 0,
+  "future_fresh_family_selected": false,
+  "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC_RECORDER",
+  "observer_authority": {
+    "paired_world_state_exact": true,
+    "preflight_canonical_sha256": "6c38df8c9b67cf47b70ba1b4c59304bf804881cb20703bd5bd1146f9d1f5a972",
+    "preflight_file_sha256": "38950a1d9ce762ada839ca04f1c17f3c80bf56d1d35d69d5ef3f5552962d8543",
+    "token_reconstruction_exact": true
+  },
+  "raw_contract": {
+    "bounded_debug_rows_per_source": 0,
+    "do_not_persist_full_node_tape_for_all_rows": true,
+    "observer_does_not_change_execution": true,
+    "scientific_assessment_separate": true,
+    "stable_raw_ids_not_required": true,
+    "stream_aggregate_counts_only_by_default": true
+  },
+  "schema": "se-cognition-subject-vm-operation-token-candidate-time-coactivation-diagnostic-design-review-v1",
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0
+}
