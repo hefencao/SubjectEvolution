@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC",
+  "active_experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC",
   "next_experiment_ids": [
-    "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
+    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -33835,12 +33835,12 @@
     {
       "id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC",
       "type": "FORMAL_ASSESSMENT",
-      "status": "PENDING_SINGLE_USE_INDEPENDENT_RAW_ONLY_ASSESSMENT",
+      "status": "COMPLETE_DIAGNOSTIC_DOMINANT_SOURCE_SUPPORT_LOSS_MOVE_SOCIAL_CANDIDATE_TO_TARGET_BOUND_TARGET_REFERENCE_ATTRIBUTION_NEXT_SELECTION_HOLD",
       "evidence_class": "FORMAL_ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Independently assess the immutable fresh421 raw request-formation upstream funnel and apply only the preregistered source-balanced dominant-loss rule plus descriptive secondary accounting.",
       "parent_experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC",
-      "source_doc": "docs/迭代/v0.540_current-observed_entity_targeted_move_social_request_formation_funnel_diagnostic_raw_execution.md",
+      "source_doc": "docs/迭代/v0.541_current-observed_entity_targeted_move_social_request_formation_funnel_diagnostic正式评估.md",
       "stop_conditions": [
         "Consume only the existing complete 421xxx raw root; never rerun or modify a source.",
         "Invoke the frozen independent assessor exactly once after verifying raw target/record identities and assessment artifact absence.",
@@ -33855,16 +33855,116 @@
         "source_count": 32,
         "single_use": true,
         "raw_record_identity_manifest_sha256": "04476ac3774e3e1e55be7a6b160dc10f26c40c84ce0ebec4af4d1d7b60dd7acd",
-        "scientific_assessment_performed": false,
+        "scientific_assessment_performed": true,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "assessment_canonical_sha256": "f40048342bff4c753d6137cf6310c69b03aedc301887ba32aefbf0f659d5b7d3",
+        "assessment_file_sha256": "5ff98e07ca97f33779bf5464b3c0d69a8560fedbb9fa9c39e73b1ef197c87bc4",
+        "artifact_manifest_canonical_sha256": "87e9ba83b918490b767ea357dc91f17dc8ff3c6d867f3249dae4b14c8360771c",
+        "artifact_manifest_file_sha256": "61255d8e0936acc4616979f8af3de9f514d02489c6dba936d40478a6d539a715",
+        "artifact_count": 33,
+        "source_support_counts": {
+          "all_sources": 32,
+          "operation_emitted": 32,
+          "candidate_emitted_any": 32,
+          "move_social_candidate": 30,
+          "move_social_target_bound_candidate": 12,
+          "ordinary_move_social_match": 12,
+          "candidate_route_target_bound": 12,
+          "requested": 12
+        },
+        "dominant_source_support_loss_transition": {
+          "from": "move_social_candidate",
+          "to": "move_social_target_bound_candidate",
+          "source_count_before": 30,
+          "source_count_after": 12,
+          "source_loss": 18
+        },
+        "row_totals": {
+          "operation_emitted": 2011980,
+          "candidate_emitted_any": 827318,
+          "move_social_candidate": 112319,
+          "move_social_target_bound_candidate": 31469,
+          "ordinary_move_social_match": 2189,
+          "candidate_route_target_bound": 2189,
+          "requested": 2189
+        },
+        "candidate_route_accounting_totals": {
+          "rows_seen": 2011980,
+          "emitted_candidates": 827318,
+          "silent_rows": 636435,
+          "ambiguous_action_rows": 496629,
+          "ambiguous_argument_rows": 51598,
+          "objective_item_continuation_rows": 0,
+          "objective_item_continuation_drops": 0,
+          "objective_item_target_conflicts": 0
+        },
+        "bearing_cut_totals": {
+          "requested_rows": 2189,
+          "current_observed_rows": 119,
+          "valid_target_rows": 119,
+          "would_be_applied_rows": 119,
+          "steering_changed_rows": 119,
+          "restored_direction_rows": 119,
+          "invalid_target_rows": 2070
+        },
+        "contact_effect_requalification": false,
+        "policy_or_parameter_repair_authorized": false,
+        "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-PREREGISTRATION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RAW-EXECUTION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Independent fresh421 assessment complete: source support 32→32→32→30→12→12→12→12, dominant loss=18 at MOVE_SOCIAL candidate→target-bound candidate. Row-level exact-match and downstream current-validity remain separate frequency/lifetime bottlenecks; no repair, Selection or V7 is authorized.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION",
+      "evidence_class": "FROZEN_RESULT_SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Use frozen421 assessment/raw schema plus current source to distinguish stable target-reference acquisition/binding breadth, reference retention/lifetime/current-validity and ordinary Action exact-match row-frequency before admitting any mechanism change.",
+      "parent_experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC",
+      "source_doc": "docs/results/SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVEMENT_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC.md",
+      "stop_conditions": [
+        "Zero Simulation/world steps and no 421 rerun/reassessment; consume only frozen assessment/raw artifacts and source code.",
+        "Treat the formal source-primary 30→12 target-bound loss separately from row-level 31,469→2,189 ordinary Action match and 2,189→119 current-validity losses.",
+        "Trace existing entity-reference acquisition/binding/retention/current-world validation owners before assigning a missing-owner or lifetime cause.",
+        "Do not add target/mate selector, relax exact-match, change policy bias/exploration, locality, movement/reproduction or population parameters during attribution.",
+        "Stable target identity is not target value/correctness; structural class/genotype/fitness remain observer-only. Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_request_formation_funnel_diagnostic_v1",
+        "assessment_canonical_sha256": "f40048342bff4c753d6137cf6310c69b03aedc301887ba32aefbf0f659d5b7d3",
+        "dominant_source_support_loss_transition": "move_social_candidate->move_social_target_bound_candidate",
+        "dominant_source_support_loss_count": 18,
+        "move_social_candidate_source_count": 30,
+        "target_bound_source_count": 12,
+        "requested_source_count": 12,
+        "requested_row_count": 2189,
+        "valid_target_row_count": 119,
+        "invalid_target_row_count": 2070,
+        "parameter_changes_authorized": false,
+        "new_mechanism_admission_authorized": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-PREREGISTRATION",
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RAW-EXECUTION"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RAW-EXECUTION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending independent raw-only assessment; no upstream scientific direction has yet been read or classified in machine state.",
+      "result_summary": "Pending zero-Simulation source-first attribution. Fresh421 identifies target-reference binding breadth as the formal source-coverage bottleneck while exact-match and current-validity remain distinct row-frequency/lifetime losses; no repair is admitted yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

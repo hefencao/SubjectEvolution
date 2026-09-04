@@ -2286,14 +2286,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_REQUEST_FORMATION_FRESH_421_RAW_COMPLETE_ASSESSMENT_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_TARGET_REFERENCE_SOURCE_COVERAGE_BOTTLENECK_IDENTIFIED_LIFETIME_ATTRIBUTION_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "FRESH_421_UPSTREAM_RAW_COMPLETE_ASSESSMENT_NEXT",
-          "statement": "Fresh421 upstream raw execution is mechanically complete but its source/row direction remains intentionally unassessed. Independent assessment must apply the preregistered source-balanced rule before assigning any request-formation exposure bottleneck.",
+          "status": "SUPPORTED_TARGET_REFERENCE_SOURCE_COVERAGE_LOSS_EXACT_MATCH_AND_CURRENT_VALIDITY_DUTY_CYCLE_SECONDARY",
+          "statement": "Fresh421 localizes the dominant source-support exposure loss to MOVE_SOCIAL candidate→stable target-bound candidate (30→12). Exact-match does not reduce source support further but compresses rows 31,469→2,189; current-validity compresses requested rows 2,189→119. These are distinct breadth versus duty-cycle/lifetime effects.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2339,17 +2339,18 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RECORDER-PREFLIGHT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-PREREGISTRATION",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RAW-EXECUTION"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RAW-EXECUTION",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT"
           ],
           "next_experiment_ids": [
-            "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
+            "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "DOWNSTREAM_OWNER_SUPPORTED_FRESH_UPSTREAM_RAW_UNASSESSED_NO_SHARED_REPAIR",
-          "statement": "Downstream owners and upstream observer mechanics remain supported; fresh421 raw is complete but cannot yet assign candidate generation, target binding or exact-match as the limiting owner before independent assessment.",
+          "status": "TARGET_REFERENCE_ACQUISITION_RETENTION_CURRENT_VALIDITY_OWNER_ATTRIBUTION_OPEN_NO_SELECTOR_ADMISSION",
+          "statement": "Downstream movement and route owners remain supported, but target-bound candidate breadth and action-time target validity are now the open owner/lifecycle questions. Stable identity can come from existing working-set/reference owners; no missing mate/target selector is established before source review.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2466,10 +2467,11 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RECORDER-PREFLIGHT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-PREREGISTRATION",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RAW-EXECUTION"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RAW-EXECUTION",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT"
           ],
           "next_experiment_ids": [
-            "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
+            "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST"
           ]
         },
         {
@@ -2517,8 +2519,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_UNQUALIFIED_FRESH_421_ASSESSMENT_FIRST",
-          "statement": "Selection remains unqualified. The fresh421 raw panel is recording-only and scientifically unread in this execution unit; assessment precedes any mechanism interpretation.",
+          "status": "SELECTION_UNQUALIFIED_TARGET_REFERENCE_LIFETIME_ATTRIBUTION_FIRST",
+          "statement": "Selection remains unqualified. Fresh421 is a recording-only exposure diagnosis and provides no qualifying contact/reproduction/fitness effect; target-reference lifecycle attribution must precede any repair or Selection retest.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2628,17 +2630,18 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RECORDER-PREFLIGHT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-PREREGISTRATION",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RAW-EXECUTION"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RAW-EXECUTION",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT"
           ],
           "next_experiment_ids": [
-            "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
+            "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST"
           ]
         },
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "UPSTREAM_SUBFUNNEL_FRESH_421_RAW_COMPLETE_ASSESSMENT_NEXT",
-          "statement": "The prospective fresh421 upstream artifact is now complete and identity-validated. The next legal step is single-use independent assessment; no source rerun or observer repair is required.",
+          "status": "UPSTREAM_FUNNEL_IDENTIFIED_TARGET_REFERENCE_ACQUISITION_VS_LIFETIME_SEMANTICS_OPEN",
+          "statement": "Fresh421 closes upstream funnel identifiability at source/row level. The remaining ambiguity is semantic/lifecycle: target-bound candidate means a stable sidecar exists, while 94.56% of requested rows are invalid at movement validation; source code must distinguish acquisition, retention and current-world liveness before mechanism attribution.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2682,15 +2685,16 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RECORDER-PREFLIGHT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-PREREGISTRATION",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RAW-EXECUTION"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RAW-EXECUTION",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT"
           ],
           "next_experiment_ids": [
-            "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
+            "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST"
           ]
         }
       ],
       "next_experiment_ids": [
-        "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
+        "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST"
       ],
       "note": "v0.517 mechanically qualifies expected replay config equality on the real formal config/checkpoint surface with wrong-horizon and model-drift fail-closed controls; 414xxx remains consumed and scientifically unassessed. Next is a new fresh replacement preregistration v2 with unchanged D_mix/dose/cost/horizon/gates; Selection/V7 HOLD."
     },
@@ -6077,7 +6081,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
+    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST"
   ],
   "note": "414xxx is consumed by a single formal execution halt caused by frozen runner branch/common run.ticks comparison. No scientific assessment exists. Next is source-first runner repair; Selection/V7 HOLD."
 }

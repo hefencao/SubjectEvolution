@@ -5784,6 +5784,18 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RAW-EXECUTION"
       ],
       "next_p0": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT",
+      "experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC",
+      "status": "ACCEPT_TARGET_REFERENCE_SOURCE_COVERAGE_DIAGNOSIS_SOURCE_FIRST_LIFETIME_ATTRIBUTION_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.541_current-observed_entity_targeted_move_social_request_formation_funnel_diagnostic正式评估.md",
+      "decision": "Accept the fresh421 formal diagnosis: operation and generic candidate source coverage are 32/32, MOVE_SOCIAL candidate coverage 30/32, and the dominant loss is stable target-bound MOVE_SOCIAL coverage 30→12. Preserve row-level target-bound→ordinary-match 31,469→2,189 and requested→valid/current 2,189→119 as separate frequency/lifetime facts rather than redefining the source-primary. Route next to zero-Simulation target-reference acquisition/retention/current-validity and exact-match source review; do not add selectors or tune policy/parameters. Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RAW-EXECUTION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT"
+      ],
+      "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST"
     }
   ]
 }

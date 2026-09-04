@@ -16404,6 +16404,96 @@
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_request_formation_funnel_diagnostic_v1",
       "execution_file_sha256": "c63897697abf51d4fdfcb9e3433f286857a84d2763330eb061b5b1699421fc3a",
       "raw_record_identity_manifest_sha256": "04476ac3774e3e1e55be7a6b160dc10f26c40c84ce0ebec4af4d1d7b60dd7acd"
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-ASSESSMENT",
+      "experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "status": "DIAGNOSTIC_COMPLETE_DOMINANT_REQUEST_FORMATION_SOURCE_SUPPORT_LOSS_MOVE_SOCIAL_CANDIDATE_TO_MOVE_SOCIAL_TARGET_BOUND_CANDIDATE",
+      "source_doc": "docs/results/SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVEMENT_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "target_canonical_sha256": "30f8ec2f78db7e0e9d48e782815b156fec770f7f73b892609310e6dfbed1924e",
+        "assessment_canonical_sha256": "f40048342bff4c753d6137cf6310c69b03aedc301887ba32aefbf0f659d5b7d3",
+        "assessment_file_sha256": "5ff98e07ca97f33779bf5464b3c0d69a8560fedbb9fa9c39e73b1ef197c87bc4",
+        "artifact_manifest_canonical_sha256": "87e9ba83b918490b767ea357dc91f17dc8ff3c6d867f3249dae4b14c8360771c",
+        "artifact_manifest_file_sha256": "61255d8e0936acc4616979f8af3de9f514d02489c6dba936d40478a6d539a715",
+        "artifact_count": 33,
+        "artifact_integrity_verified": true,
+        "source_support_counts": {
+          "all_sources": 32,
+          "operation_emitted": 32,
+          "candidate_emitted_any": 32,
+          "move_social_candidate": 30,
+          "move_social_target_bound_candidate": 12,
+          "ordinary_move_social_match": 12,
+          "candidate_route_target_bound": 12,
+          "requested": 12
+        },
+        "dominant_source_support_loss_transition": {
+          "from": "move_social_candidate",
+          "to": "move_social_target_bound_candidate",
+          "source_count_before": 30,
+          "source_count_after": 12,
+          "source_loss": 18
+        },
+        "row_totals": {
+          "operation_emitted": 2011980,
+          "candidate_emitted_any": 827318,
+          "move_social_candidate": 112319,
+          "move_social_target_bound_candidate": 31469,
+          "ordinary_move_social_match": 2189,
+          "candidate_route_target_bound": 2189,
+          "requested": 2189
+        },
+        "candidate_route_accounting_totals": {
+          "rows_seen": 2011980,
+          "emitted_candidates": 827318,
+          "silent_rows": 636435,
+          "ambiguous_action_rows": 496629,
+          "ambiguous_argument_rows": 51598,
+          "objective_item_continuation_rows": 0,
+          "objective_item_continuation_drops": 0,
+          "objective_item_target_conflicts": 0
+        },
+        "candidate_route_any_rows_total": 94409,
+        "bearing_cut_calls_total": 32768,
+        "bearing_cut_totals": {
+          "requested_rows": 2189,
+          "current_observed_rows": 119,
+          "valid_target_rows": 119,
+          "would_be_applied_rows": 119,
+          "steering_changed_rows": 119,
+          "restored_direction_rows": 119,
+          "invalid_target_rows": 2070
+        },
+        "target_bound_to_ordinary_match_row_fraction": 0.06956051987670406,
+        "requested_to_valid_row_fraction": 0.054362722704431245,
+        "invalid_requested_row_fraction": 0.9456372772955688,
+        "requested_capable_source_count": 12,
+        "requested_capable_sources_with_zero_valid_target_descriptive": 3,
+        "secondary_can_redefine_primary": false,
+        "mechanical_5380001_is_scientific_evidence": false,
+        "contact_effect_requalification": false,
+        "policy_or_parameter_repair_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_SUPPLY_LIFETIME_ATTRIBUTION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_request_formation_funnel_diagnostic_v1/assessment.json",
+        "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_request_formation_funnel_diagnostic_v1/artifact_manifest.json",
+        "docs/results/SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVEMENT_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RAW-EXECUTION"
+      ],
+      "claim_boundary": "Formal recording-only diagnostic. It localizes the largest source-support loss to MOVE_SOCIAL candidate→stable target-bound candidate and separately reports row-frequency exact-match/current-validity losses. It does not establish target correctness/value/mate semantics, authorize exact-match relaxation or a target selector, requalify contact, or qualify Selection/V7.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_request_formation_funnel_diagnostic_v1",
+      "assessment_file_sha256": "5ff98e07ca97f33779bf5464b3c0d69a8560fedbb9fa9c39e73b1ef197c87bc4",
+      "artifact_manifest_file_sha256": "61255d8e0936acc4616979f8af3de9f514d02489c6dba936d40478a6d539a715"
     }
   ]
 }
