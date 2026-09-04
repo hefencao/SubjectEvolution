@@ -6147,7 +6147,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_TO_TRACE_CAUSAL_TRANSFER_ASSAY"
+    "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT_DESIGN_SOURCE_FIRST"
   ],
   "note": "414xxx is consumed by a single formal execution halt caused by frozen runner branch/common run.ticks comparison. No scientific assessment exists. Next is source-first runner repair; Selection/V7 HOLD."
 }

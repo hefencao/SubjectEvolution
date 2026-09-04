@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_ADDRESS_TRACE_LINEAGE_ASSEMBLY_GEOMETRY_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_TO_TRACE_CAUSAL_TRANSFER_ASSAY",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_TO_TRACE_CAUSAL_TRANSFER_ASSAY"
+    "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT_DESIGN_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -35532,12 +35532,12 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_TO_TRACE_CAUSAL_TRANSFER_ASSAY",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_ZERO_SIMULATION_FUNCTIONAL_CAUSAL_TRANSFER_ASSAY_PREFLIGHT",
+      "status": "COMPLETE_FUNCTIONAL_CAUSAL_TRANSFER_ASSAY_MECHANICALLY_QUALIFIED_EVOLVED_STRUCTURE_AUDIT_DESIGN_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically qualify a generic SubjectVM input-to-trace causal-transfer assay that recognizes any legal graph path rather than a direct same-host motif.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_ADDRESS_TRACE_LINEAGE_ASSEMBLY_GEOMETRY_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.568_generic_subject_vm_input_binding_address_trace_lineage_assembly_source-first审查.md",
+      "source_doc": "docs/迭代/v0.569_generic_subject_vm_input_to_trace_causal_transfer_assay机械预检.md",
       "stop_conditions": [
         "Zero-Simulation/nonfresh only; no fresh structures or world execution.",
         "Assay must detect same-node direct transfer, delay0 cross-node transfer and delayed cross-tick transfer.",
@@ -35555,13 +35555,56 @@
         "slot_permutation_control_required": true,
         "delayed_path_required": true,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "preflight_canonical_sha256": "58fb34628524490bff9fb89e97c93ca73de53ce96aaa0cb05efc362b348f61ff",
+        "preflight_file_sha256": "35c81175682bafb5632d80a2143ca92b0b79eba1ca159b678527edd565f9dbd4",
+        "contract_tests_passed": 6,
+        "fresh423_structure_replay_available": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-TRACE-LINEAGE-ASSEMBLY-REVIEW",
+        "EVID-SUBJECT-NN-INPUT-TRACE-CAUSAL-TRANSFER-ASSAY-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Functional input→trace assay mechanically qualifies same-node, delay0 cross-node and delayed cross-tick paths with exact wrong-input and slot-permutation controls. Frozen423 raw lacks structural snapshots, so replay is not available and rerun is forbidden.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT_DESIGN_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT_DESIGN_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_EVOLVED_STRUCTURE_CAUSAL_TRANSFER_AUDIT_DESIGN_REVIEW",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Design a minimal replayable evolved-structure input→trace causal-transfer audit after the functional assay is mechanically qualified and frozen423 raw is known not to persist structure.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_TO_TRACE_CAUSAL_TRANSFER_ASSAY",
+      "source_doc": "docs/迭代/v0.569_generic_subject_vm_input_to_trace_causal_transfer_assay机械预检.md",
+      "stop_conditions": [
+        "Zero-Simulation/source-first only.",
+        "Do not rerun or resume fresh423 to add structural snapshots.",
+        "Minimize persisted structure while preserving exact functional replay identity.",
+        "Recorder must remain study-local observation, not a new shared runtime owner.",
+        "Do not use direct same-node matching as a qualification gate.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "frozen423_rerun_authorized": false,
+        "snapshot_schema_selected": false,
+        "future_fresh_family_selected": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-INPUT-TRACE-LINEAGE-ASSEMBLY-REVIEW"
+        "EVID-SUBJECT-NN-INPUT-TRACE-CAUSAL-TRANSFER-ASSAY-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending study-local mechanical causal-transfer assay preflight.",
+      "result_summary": "Pending source-first design of minimal replayable evolved-structure functional audit; no fresh run or recorder implementation authorized yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

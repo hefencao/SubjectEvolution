@@ -6120,6 +6120,18 @@
         "EVID-SUBJECT-NN-INPUT-TRACE-LINEAGE-ASSEMBLY-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_TO_TRACE_CAUSAL_TRANSFER_ASSAY"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-INPUT-TRACE-CAUSAL-TRANSFER-ASSAY-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_TO_TRACE_CAUSAL_TRANSFER_ASSAY",
+      "status": "ACCEPT_FUNCTIONAL_ASSAY_REVIEW_MINIMAL_REPLAYABLE_STRUCTURE_AUDIT_DESIGN_NEXT",
+      "source_doc": "docs/迭代/v0.569_generic_subject_vm_input_to_trace_causal_transfer_assay机械预检.md",
+      "decision": "Accept the path-agnostic functional input→trace causal-transfer assay. Do not infer a fresh functional negative from direct-motif zeros. Frozen423 cannot be structurally replayed because raw did not persist structure; do not rerun it. Next design a minimal study-local replay snapshot contract before any future evolved-structure audit.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-TRACE-LINEAGE-ASSEMBLY-REVIEW",
+        "EVID-SUBJECT-NN-INPUT-TRACE-CAUSAL-TRANSFER-ASSAY-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT_DESIGN_SOURCE_FIRST"
     }
   ]
 }

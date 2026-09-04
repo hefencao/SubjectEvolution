@@ -17967,6 +17967,37 @@
         "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-ASSESSMENT"
       ],
       "claim_boundary": "Zero-Simulation source architecture review. It rejects a narrow direct-motif gate and authorizes only mechanical qualification of a functional causal-transfer assay; no fresh functional prevalence or task benefit is established."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-INPUT-TRACE-CAUSAL-TRANSFER-ASSAY-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_TO_TRACE_CAUSAL_TRANSFER_ASSAY",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "FUNCTIONAL_CAUSAL_TRANSFER_ASSAY_MECHANICALLY_QUALIFIED",
+      "source_doc": "docs/迭代/v0.569_generic_subject_vm_input_to_trace_causal_transfer_assay机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "same_node_target_delta": 1.0,
+        "cross_node_zero_delay_target_delta": 1.0,
+        "delay_one_same_tick_target_delta": 0.0,
+        "delay_one_next_tick_target_delta": 1.0,
+        "wrong_input_target_delta": 0.0,
+        "slot_permutation_equivariant": true,
+        "off_target_exact_zero": true,
+        "preflight_canonical_sha256": "58fb34628524490bff9fb89e97c93ca73de53ce96aaa0cb05efc362b348f61ff",
+        "preflight_file_sha256": "35c81175682bafb5632d80a2143ca92b0b79eba1ca159b678527edd565f9dbd4",
+        "frozen423_raw_has_structural_snapshots": false,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT_DESIGN_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.569_generic_subject_vm_input_to_trace_causal_transfer_assay机械预检.md",
+        "studies/cognition_subject_vm_input_trace_causal_transfer_assay_preflight_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-TRACE-LINEAGE-ASSEMBLY-REVIEW"
+      ],
+      "claim_boundary": "Nonfresh mechanical assay qualification only. It establishes functional identifiability across legal graph paths, not natural evolved-structure prevalence, task benefit, Selection or V7."
     }
   ]
 }

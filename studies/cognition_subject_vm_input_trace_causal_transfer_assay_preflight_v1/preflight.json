@@ -1,0 +1,88 @@
+{
+  "V7_authorized": false,
+  "assay_semantics": {
+    "arbitrary_legal_graph_path_allowed": true,
+    "classification_uses_functional_token_delta_not_structural_colocation": true,
+    "delayed_cross_tick_path_allowed": true,
+    "same_node_not_required": true,
+    "slot_permutation_control_required": true,
+    "task_reward_fitness_or_selection_read": false,
+    "wrong_input_control_required": true
+  },
+  "canonical_sha256": "58fb34628524490bff9fb89e97c93ca73de53ce96aaa0cb05efc362b348f61ff",
+  "classification": "FUNCTIONAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_ASSAY_MECHANICALLY_QUALIFIED_EVOLVED_STRUCTURE_AUDIT_DESIGN_NEXT",
+  "contract": {
+    "cross_node_zero_delay_transfer": true,
+    "delay_one_has_next_tick_transfer": true,
+    "delay_one_has_no_same_tick_target_effect": true,
+    "same_node_transfer": true,
+    "slot_permutation_equivariant": true,
+    "wrong_input_exact_zero": true
+  },
+  "evidence_class": "MECHANICAL_CAUSAL_TRANSFER_ASSAY_PREFLIGHT",
+  "fixtures": {
+    "cross_node_delay_one_tick0": {
+      "nonzero_target": false,
+      "off_target_exact_zero": true,
+      "off_target_l1": 0.0,
+      "target_delta": 0.0,
+      "target_port": 1
+    },
+    "cross_node_delay_one_tick1": {
+      "nonzero_target": true,
+      "off_target_exact_zero": true,
+      "off_target_l1": 0.0,
+      "target_delta": 1.0,
+      "target_port": 1
+    },
+    "cross_node_zero_delay": {
+      "nonzero_target": true,
+      "off_target_exact_zero": true,
+      "off_target_l1": 0.0,
+      "target_delta": 1.0,
+      "target_port": 1
+    },
+    "permutation_slot_a": {
+      "nonzero_target": true,
+      "off_target_exact_zero": true,
+      "off_target_l1": 0.0,
+      "target_delta": 1.0,
+      "target_port": 1
+    },
+    "permutation_slot_b": {
+      "nonzero_target": true,
+      "off_target_exact_zero": true,
+      "off_target_l1": 0.0,
+      "target_delta": 1.0,
+      "target_port": 2
+    },
+    "same_node": {
+      "nonzero_target": true,
+      "off_target_exact_zero": true,
+      "off_target_l1": 0.0,
+      "target_delta": 1.0,
+      "target_port": 1
+    },
+    "wrong_input": {
+      "nonzero_target": false,
+      "off_target_exact_zero": true,
+      "off_target_l1": 0.0,
+      "target_delta": 0.0,
+      "target_port": 1
+    }
+  },
+  "fresh_scientific_runs": 0,
+  "next_p0": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT_DESIGN_SOURCE_FIRST",
+  "schema": "se-cognition-subject-vm-input-trace-causal-transfer-assay-preflight-v1",
+  "selection_qualification": false,
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_identity": {
+    "docs/迭代/v0.568_generic_subject_vm_input_binding_address_trace_lineage_assembly_source-first审查.md": "0cb76ea389c5dbd0d200cd8b1601cf5af65c4244a825b997dfa510dfe9c5d126",
+    "src/se/subject_vm/activation.py": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1",
+    "src/se/subject_vm/ports.py": "56b2e21f5532c3e2569ae3db489befaec475bfec962fbfe1543a79fe01d88f58",
+    "src/se/subject_vm/recombination.py": "dfdc6afabbb49b41d51f109ee17d5dec0fa0fae8e3f9f55bc2b84da124f6cba3",
+    "src/se/subject_vm/storage.py": "1f7d720e3f319febe3b643beb89eb690386dff55aa8f8dc8ee0f583b8d4f8dda"
+  }
+}
