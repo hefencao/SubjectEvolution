@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC",
+  "active_experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC",
   "next_experiment_ids": [
-    "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC"
+    "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC"
   ],
   "experiments": [
     {
@@ -33438,12 +33438,12 @@
     {
       "id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC",
       "type": "RAW_EXECUTION",
-      "status": "PENDING_SINGLE_USE_FRESH_420XXX_RECORDING_ONLY_FUNNEL_RAW_EXECUTION",
+      "status": "COMPLETE_RAW_32_OF_32_ASSESSMENT_NOT_RUN",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Execute exactly once the immutable fresh 420101..420132 recording-only 1024-step natural activation funnel target and record raw per-source funnel artifacts without assessment.",
       "parent_experiment_id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC",
-      "source_doc": "docs/迭代/v0.534_current-observed_entity_targeted_move_social_natural_activation_funnel_diagnostic预注册.md",
+      "source_doc": "docs/迭代/v0.535_current-observed_entity_targeted_move_social_natural_activation_funnel_diagnostic_raw_execution.md",
       "stop_conditions": [
         "Verify immutable target/source identities and absent result/log roots before launch.",
         "Use only frozen 420101..420132, fixed 1024 steps/source and frozen roots; no replacement, window extension or run-until-hit.",
@@ -33463,13 +33463,75 @@
         "single_use": true,
         "scientific_assessment_performed": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "formal_panel_invocation_count": 1,
+        "requested_max_workers": 16,
+        "resolved_max_workers": 16,
+        "completed_source_count": 32,
+        "partial_source_count": 0,
+        "world_steps_observed": 32768,
+        "world_step_budget": 32768,
+        "world_steps_min_per_source": 1024,
+        "world_steps_max_per_source": 1024,
+        "execution_file_sha256": "87d38ba2fd804a24ceb775802f83fee74a5a63456227b1e7c482e1fe411ac94f",
+        "raw_record_identity_manifest_sha256": "7eca14314f31c93c3f73c09ba127aea980491e76344cd05b735e69f16a7003b6",
+        "all_record_target_and_canonical_checksums_valid": true,
+        "stdout_log_count": 32,
+        "stderr_log_count": 32,
+        "nonempty_stderr_log_count": 0,
+        "assessment_json_exists": false,
+        "artifact_manifest_exists": false,
+        "automatic_rerun_resume_overwrite": false,
+        "scientific_funnel_read_for_execution_decision": false,
+        "next_p0": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-PREREGISTRATION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-RAW-EXECUTION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Single-use 420xxx raw execution completed mechanically: 32/32 final, 0 partial, exact 32,768/32,768 world steps, all record/target checksums exact, zero nonempty stderr, assessment=false. Funnel stage support/dominant-loss direction remains intentionally unread; route only to the independent raw-only assessor.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC"
+      ]
+    },
+    {
+      "id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC",
+      "type": "FORMAL_ASSESSMENT",
+      "status": "PENDING_SINGLE_USE_INDEPENDENT_RAW_ONLY_ASSESSMENT",
+      "evidence_class": "FRESH_RECORDING_ONLY_FUNNEL_ASSESSMENT",
+      "new_mechanism": false,
+      "purpose": "Run the frozen independent assessor exactly once over the completed 420xxx recording-only funnel raw root without rerunning or mutating any source.",
+      "parent_experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC",
+      "source_doc": "docs/迭代/v0.535_current-observed_entity_targeted_move_social_natural_activation_funnel_diagnostic_raw_execution.md",
+      "stop_conditions": [
+        "Consume only the existing completed 420xxx result root and exact frozen target; never rerun or mutate any 420xxx seed source.",
+        "Require 32/32 records, zero partials, exact target/record identities, execution SHA/raw digest and assessment/artifact absence before launch.",
+        "Invoke only the frozen independent_assessment.py exactly once; no source execution, seed replacement, window extension or parameter change.",
+        "Interpret only the preregistered source-balanced activation funnel and deterministic dominant-loss rule; structural strata remain observer-only.",
+        "Do not requalify v0.531 contact persistence, infer target/mate correctness or authorize Selection/V7 from this diagnostic."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "8bd035b31ece5435c1b06dc1e01afc147bab5e28a60c16d6d302889417e25d68",
+        "target_file_sha256": "5c0f0821c08378efe5d550d794b972b6cb26f2df10fe68578f1491e7ec3316c5",
+        "source_count": 32,
+        "exposure_window_steps": 1024,
+        "maximum_total_world_steps": 32768,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_natural_activation_funnel_diagnostic_v1",
+        "execution_file_sha256": "87d38ba2fd804a24ceb775802f83fee74a5a63456227b1e7c482e1fe411ac94f",
+        "raw_record_identity_manifest_sha256": "7eca14314f31c93c3f73c09ba127aea980491e76344cd05b735e69f16a7003b6",
+        "assessment_single_use": true,
+        "source_rerun_authorized": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-PREREGISTRATION"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-PREREGISTRATION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-RAW-EXECUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending single-use raw execution only; no 420 source has run and no assessment is authorized in this preregistration unit.",
+      "result_summary": "Pending independent single-use raw-only assessment. Raw 420xxx diagnostic is mechanically complete; no funnel stage support/dominant-loss result has been read into machine state.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

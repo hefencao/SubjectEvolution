@@ -5,38 +5,34 @@
 
 ## 1. 当前主任务
 
-active experiment：`PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC`，状态为 **immutable fresh420 recording-only target frozen / raw execution next**。
+active experiment：`EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC`，状态为 **raw complete 32/32 / assessment not run**。
 
-v0.534 在任何420 scientific execution前选择首个clean family=`420101..420132`。target canonical=`8bd035b3…25d68`，file SHA=`5c0f0821…316c5`，52个source identities；future result/log roots均仍不存在。
+v0.535 已收口 v0.534 冻结的 fresh `420101..420132` recording-only single-use raw execution：32/32 final、0 partial、32 stdout/32 stderr、non-empty stderr=0；420xxx永久 consumed，不允许 rerun/resume/overwrite/replace。
 
-## 2. frozen diagnostic contract
+## 2. raw identity 与预算
 
-每source在与419 support search相同的 enabled ecology + bearing-cut common world中固定执行 **1024 steps**；即使early steering hit也不停止。raw recorder持久化 requested/current-observed/valid-target/would-be-applied/steering-changed/invalid 的 cumulative count、first-hit/no-hit、stable owner→target pairs与observer-only structural strata。
+frozen target canonical=`8bd035b3…25d68`，file SHA=`5c0f0821…316c5`，52个 source identities继续 exact。32份 `seed_result.json` 的 seed/target/canonical checksum、1024-step budget、assessment=false、Selection=false、V7=false机械校验全部通过。
 
-主诊断链=`all_sources → requested → current_observed → valid_target → would_be_applied → steering_changed`。independent assessor后续只按 source-with-any-hit count 的相邻最大下降定位 dominant loss transition；并列取更早transition。它不是capability PASS gate。
+raw world steps=`32,768 / 32,768`，每source exact1024；execution SHA=`87d38ba2…ac94f`，raw-record mechanical identity digest=`7eca1431…003b6`。`assessment.json` 与 `artifact_manifest.json` 均 absent。
 
-每source exact 1024 steps，panel总预算exact=`32,768`。419 steering support=`8/32`只作descriptive prior，不构成420 gate。
+## 3. scientific separation
 
-## 3. prereg validation boundary
-
-freshness audit：Git path/content与bounded external scope均0 collision，seed selection期间Simulation/supply reads=`0`。非fresh mechanical seed5340001已走真实runner config/graph/recorder 2 steps；target freeze后 contract=`5/5 PASS`。
-
-没有 shared runtime/config change，没有contact effect requalification，没有structural/mate selector。
+本 raw unit与执行监控没有读取/解释 requested/current-observed/valid-target/would-be-applied/steering-changed 的 source support、row totals、first-hit tick、dominant loss transition或 structural strata。raw completion只说明冻结 recording apparatus 已完整、identity-exact、budget-exact 地执行结束，不构成 natural activation stage attribution、contact requalification、reproduction/fitness、Selection或V7证据。
 
 ## 4. 下一唯一 P0
 
-`EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC`。
+`ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC`。
 
-raw panel只能 single-use运行一次，推荐 `--max-workers 16`；任何 child/runtime/identity/partial failure立即HALT，不自动rerun/resume/overwrite。raw unit不得运行independent assessor或解释dominant funnel loss；不得替换seed、延长1024 window、调movement/locality/reproduction参数。
+只允许 frozen independent assessor single-use消费现有420xxx raw root；启动前必须再次验证32/32、0 partial、target/record identity、execution SHA/raw digest、assessment/artifact manifest absent。不得重跑或修改任一420xxx source，不得调window、seed、movement/locality/reproduction参数。assessment必须另立 commit。
 
-## 5. 科学边界
+## 5. frozen diagnostic contract
 
-v0.531 formal `D_contact256` negative保持不变。该 diagnostic只定位 natural activation supply/identifiability；它不能证明target价值、mate correctness、heterotypic contact、reproduction/fitness benefit，也不授权Selection/V7。
+固定 stage chain=`all_sources → requested → current_observed → valid_target → would_be_applied → steering_changed`；dominant source-support loss定义为相邻 source-with-any-hit count最大下降，包含 `32→requested`，并列取更早transition。该规则只作 exposure/identifiability diagnosis，不是 capability PASS gate；structural strata只能observer-side。v0.531 `D_contact256` formal negative保持冻结。
 
 ## 6. 类型化任务进度树
 
-- **[MAIN-EXP] complete**：v0.532 frozen-raw attribution；v0.533 recorder preflight；v0.534 fresh420 prereg/target freeze。
-- **[MAIN-EXP] next**：single-use 420xxx raw recording-only execution；assessment后续独立unit。
+- **[MAIN-EXP] complete**：v0.532 attribution；v0.533 recorder preflight；v0.534 fresh420 prereg；v0.535 fresh420 raw execution。
+- **[MAIN-EXP] next**：single-use independent raw-only funnel assessment；source execution永久关闭。
 - **[ENGINEERING] no new shared change**；**[DOC-GOV] active**：G016持续生效。
 - **[EVOLVE-SUBJECT] no new implementation**；**[EVOLVE-ENV] none active**；**[BRANCH-EXP] none active**；**[PARAM-EXP] none active**；Selection/V7 HOLD。
 
@@ -46,4 +42,4 @@ v0.531 formal `D_contact256` negative保持不变。该 diagnostic只定位 natu
 
 ## 8. Git 收口
 
-本单元固定标题：`[MAIN-EXP] cognition: preregister entity-targeted movement natural activation funnel diagnostic`。验证后只允许 `ff-only` 推进 canonical `main`；420 raw execution必须另开独立unit。
+本单元固定标题：`[MAIN-EXP] cognition: record entity-targeted movement natural activation funnel raw execution`。验证后只允许 `ff-only` 推进 canonical `main`；assessment必须另开独立unit。
