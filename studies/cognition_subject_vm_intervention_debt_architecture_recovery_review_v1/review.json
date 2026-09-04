@@ -1,0 +1,168 @@
+{
+  "schema": "se-cognition-subject-vm-intervention-debt-architecture-recovery-review-v1",
+  "classification": "FIXED_STANDING_SCAFFOLD_CONDITIONAL_DIAGNOSTIC_ROUTE_DRIFT_CONFIRMED_COMPONENT_SIGN_FRESH_SKIPPED_UNASSISTED_COMPOSITIONAL_ARCHITECTURE_RECOVERY_NEXT",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "fresh_family_selected": false,
+  "shared_runtime_change": false,
+  "frozen428_result_preserved": true,
+  "frozen428_reclassified_as": "VALID_FIXED_STANDING_SCAFFOLD_CONDITIONAL_DIAGNOSTIC_NOT_UNASSISTED_ARCHITECTURE_DIAGNOSIS",
+  "component_sign_fresh_information_value": "LOW_FOR_NEXT_ARCHITECTURE_DECISION_SKIP_FRESH429",
+  "unassisted_authority_recovered_from_v0550": true,
+  "route_drift": {
+    "authority": "v0.550 forbids promotion of the fixed mixing scaffold and requires NGLK off for an unassisted baseline",
+    "reentry": "v0.565 reuses fixed neutral eight-node/eight-edge carrier plus NGLK for source health; v0.576 then composes standing entry, and fresh428 inherits that conditional substrate",
+    "assessment": "LOCAL_BOUNDARIES_WERE_RECORDED_BUT_ROUTE_LEVEL_EXTERNAL_VALIDITY_WAS_NOT_PROPAGATED_TO_THE_ACTIVE_ROOT_CAUSE_CLAIM"
+  },
+  "input_abi": {
+    "total_width": 462,
+    "base_width": 16,
+    "entity_reference_width": 30,
+    "relation_reference_width": 12,
+    "objective_item_width": 404,
+    "objective_item_fraction": 0.8744588744588745,
+    "candidate_context_width": 320,
+    "candidate_context_fraction": 0.6926406926406926,
+    "standing_scaffold_expressed_nodes": 8,
+    "standing_scaffold_expressed_edges": 8,
+    "trace_width": 24
+  },
+  "interventions": [
+    {
+      "id": "FIXED_ROLE_FREE_MIXING_BOOTSTRAP",
+      "risk": "HIGH",
+      "finding": "Fresh428 begins from the study-only eight-node/eight-edge recurrent scaffold, not an unassisted production-empty founder.",
+      "route_effect": "Pre-installs recurrent carrier geometry and one positive-gated Action output per Action before standing evolution.",
+      "disposition": "CONTROL_OR_CONDITIONAL_DIAGNOSTIC_ONLY"
+    },
+    {
+      "id": "CARRIER_PRESERVING_TOPOLOGY_FREEZE",
+      "risk": "HIGH",
+      "finding": "Standing/ecological F1 topology keeps node expression, edge expression and Action output mutation disabled with max eight expressed nodes/edges.",
+      "route_effect": "Evolution can retune the scaffold but cannot grow/shrink compute morphology or reinvent the Action readout topology in this route.",
+      "disposition": "DO_NOT_USE_AS_GENERAL_ARCHITECTURE_BASELINE"
+    },
+    {
+      "id": "NGLK_SHARED_NODE_HOST_COVARIANCE",
+      "risk": "MEDIUM_HIGH",
+      "finding": "Production F1 opts into node-local mutation linkage after the original unassisted authority required NGLK off.",
+      "route_effect": "Designer-chosen covariance co-locates otherwise independent node-local mutation families and changes structural assembly statistics.",
+      "disposition": "ABLATION_OR_OPTIONAL_EVOLVABILITY_MECHANISM_NOT_BASELINE"
+    },
+    {
+      "id": "SCHEMA_FACTORIZED_INPUT_MUTATION_PRIOR",
+      "risk": "MEDIUM",
+      "finding": "The accepted input-address sampler traverses a designer-authored semantic descriptor tree with sibling-uniform branch choices.",
+      "route_effect": "It removes flat-width dilution but replaces it with a hierarchy-dependent hereditary prior; proposal mass depends on semantic tree shape.",
+      "disposition": "KEEP_AS_CANDIDATE_MECHANISM_REQUIRE_UNASSISTED_ABLATION"
+    },
+    {
+      "id": "ENGINEERED_462D_INTERMEDIATE_INGRESS",
+      "risk": "HIGH",
+      "finding": "ObjectiveItem occupies 404/462 ingress coordinates and candidate context alone occupies 320/462.",
+      "route_effect": "Most neural ingress is an engineered intermediate representation rather than raw/body/environment state; representation design therefore dominates graph search geometry.",
+      "disposition": "REVIEW_AS_ARCHITECTURE_DEBT_NOT_MORE_PORTS"
+    },
+    {
+      "id": "EXACT_POSITIVE_OPERATION_TOKEN_DECODER",
+      "risk": "MEDIUM_HIGH",
+      "finding": "Candidate emission requires exactly one positive Action token and at most one positive argument token from fixed semantic port groups.",
+      "route_effect": "A continuous recurrent graph must produce a sparse same-activation discrete codeword; negative/multi-positive superposition is discarded as silence/ambiguity.",
+      "disposition": "BOUNDARY_DECODER_REVIEW_BEFORE_MORE_SIGN_DIAGNOSTICS"
+    }
+  ],
+  "missing_capabilities": [
+    {
+      "priority": 1,
+      "capability": "UNASSISTED_EVOLVABLE_COMPUTE_MORPHOLOGY",
+      "reason": "The active diagnostic route freezes expressed-node/edge and Action-readout morphology even though v0.551 already proved de-novo generic genesis is mechanically available."
+    },
+    {
+      "priority": 2,
+      "capability": "GRAPH_INTERNAL_COMPOSITIONAL_REPRESENTATION",
+      "reason": "The system increasingly externalizes entity/relation/item/candidate structure into large fixed ABIs instead of letting recurrent latent state form reusable relation/action representations."
+    },
+    {
+      "priority": 3,
+      "capability": "EVOLVABLE_STRUCTURAL_MODULE_OR_GENE_UNIT",
+      "reason": "NGLK repairs independent-field assembly by externally forcing host covariance; the more general missing unit is a heritable structural module whose useful local fields/connectivity remain associated and can duplicate/retarget without a task-aware binder."
+    },
+    {
+      "priority": 4,
+      "capability": "DECODER_ROBUST_TO_DISTRIBUTED_CONTINUOUS_CODES",
+      "reason": "Exact-one-positive token decoding turns distributed activation into fragile categorical validity; architecture review must separate necessary actuator addressing from avoidable internal semantic one-hot contracts."
+    }
+  ],
+  "decision": {
+    "fresh_sign_decomposition": "SKIP",
+    "trace_gate_or_bias_tuning": "REJECT_AS_ROUTE_RECOVERY",
+    "new_semantic_ports": "REJECT_AS_ROUTE_RECOVERY",
+    "mutation_rate_or_standing_generation_rescue": "REJECT",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_UNASSISTED_COMPOSITIONAL_ARCHITECTURE_RECOVERY_SOURCE_FIRST",
+    "next_review_question": "What is the minimum production-generic architecture that restores empty-founder morphology evolution, removes mandatory NGLK/scaffold assistance, and distinguishes necessary sensor/actuator ABI from graph-internal compositional representation?"
+  },
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/profiles.py",
+      "sha256": "d0f2298789bd003c597b8a70f588dde8d32b2486ed6b6d987790c3ddf7b18ba3"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "9444b5700d199bb8fe91a8ce2151a878e1b783d0538bb938f489c6b430634d78"
+    },
+    {
+      "path": "src/se/subject_vm/ports.py",
+      "sha256": "56b2e21f5532c3e2569ae3db489befaec475bfec962fbfe1543a79fe01d88f58"
+    },
+    {
+      "path": "src/se/subject_vm/input_address_mutation.py",
+      "sha256": "c61fd5135cf63017fb18261469b692eb0908c83106ccedd529f0c55c8679fc6c"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "f70453e2405a0a4432ba74c713d4a4f28f5715fd716d399109a70137f0215c18"
+    },
+    {
+      "path": "src/se/subject_vm/action_candidate.py",
+      "sha256": "d99a09e6537473bc9cc1a3f7219c1ba66226aca44f0650a68c51a226832227b5"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+      "sha256": "56a7d2665b7d44bdf04786542aeccb28f541fe5d65119de70ea16758ef27c417"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_feedback_mixing_standing_variation.py",
+      "sha256": "c251e11da99e4622d83311724700ecc4a78bde9a8ab1ec91ba7fff35e152c386"
+    },
+    {
+      "path": "studies/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_v1/pipeline.py",
+      "sha256": "1dd97c9b72ccbecfdadd34b1a527638f2a6855ccc83ecc55a79d7ef26ac5e159"
+    },
+    {
+      "path": "docs/迭代/v0.550_current-observed_entity_targeted_move_social_unassisted_founder_topology_source-first审查.md",
+      "sha256": "bcaa75191ae3d5666713b835cad3bcf97b1d8e1b87e50a6c1efeb28e0bc083c2"
+    },
+    {
+      "path": "docs/迭代/v0.551_current-observed_entity_targeted_move_social_unassisted_unified_topology_genesis机械预检.md",
+      "sha256": "e8b703b727e5e09402c58e8878fecdd26c884eb5380f17ec34b515a90d89fa7e"
+    },
+    {
+      "path": "docs/迭代/v0.565_generic_subject_vm_input_binding_operation_ecological_source_health预注册.md",
+      "sha256": "af8a571cedd61672e831a8ca61ccba4b1ddac5906cbcbb80ff619fca67029514"
+    },
+    {
+      "path": "docs/迭代/v0.576_generic_subject_vm_standing_ecological_functional_supply_composition_source-first审查.md",
+      "sha256": "700a872e9ef945e16d95756d89ebcf513cad8acdf3f0fb7b63e2a1502da0d87c"
+    },
+    {
+      "path": "docs/迭代/v0.600_generic_subject_vm_operation_token_candidate_time_sign_coexpression_attribution_source-first审查.md",
+      "sha256": "e6d47bea949cc4a93e40062767a092cfe2f61ab64be30e5b0250d1adb8e44039"
+    },
+    {
+      "path": "docs/迭代/v0.601_generic_subject_vm_operation_token_candidate_time_sign_decomposition_observer机械预检.md",
+      "sha256": "6116af6873b03e2c92391f42cb368504d32168a82a0493fd1e136859b28f6213"
+    }
+  ],
+  "canonical_sha256": "bb04ede2fcc771306c4b5293d30a61cac64522e9061d270757a11b45bed89b63"
+}

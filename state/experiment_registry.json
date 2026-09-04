@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_DECOMPOSITION_OBSERVER",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_DECOMPOSITION_FRESH_INFORMATION_VALUE_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_DECOMPOSITION_FRESH_INFORMATION_VALUE_SOURCE_FIRST"
+    "REVIEW_GENERIC_SUBJECT_VM_UNASSISTED_COMPOSITIONAL_ARCHITECTURE_RECOVERY_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -37248,17 +37248,65 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_DECOMPOSITION_FRESH_INFORMATION_VALUE_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_COMPONENT_SIGN_FRESH_INFORMATION_VALUE_AND_MINIMUM_BUDGET_REVIEW",
+      "status": "COMPLETE_FIXED_STANDING_SCAFFOLD_CONDITIONAL_ROUTE_DRIFT_CONFIRMED_FRESH_SIGN_SKIPPED_ARCHITECTURE_RECOVERY_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Decide whether a new fresh component-sign diagnostic would change the next generic mechanism decision and, if so, freeze the minimum informative source/horizon budget before selecting identity.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_DECOMPOSITION_OBSERVER",
-      "source_doc": "docs/迭代/v0.601_generic_subject_vm_operation_token_candidate_time_sign_decomposition_observer机械预检.md",
+      "source_doc": "docs/迭代/v0.602_generic_subject_vm_intervention_debt_architecture_recovery_source-first审查.md",
       "stop_conditions": [
         "Zero-Simulation/source-first only; no fresh identity selection.",
         "Compare plausible budgets against fresh428 observed source/row heterogeneity and the component-owner decision branches, not run-until-positive.",
         "If all outcomes imply the same next action, skip fresh diagnostic.",
         "No trace sampler/rate/generation/selector/binder changes. Selection/V7 HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "future_fresh_family_selected": false,
+        "fresh428_result_preserved": true,
+        "fresh428_external_validity": "FIXED_STANDING_SCAFFOLD_CONDITIONAL",
+        "v0550_unassisted_authority_recovered": true,
+        "component_sign_fresh_skipped": true,
+        "input_width": 462,
+        "objective_item_input_width": 404,
+        "candidate_context_input_width": 320,
+        "standing_scaffold_expressed_nodes": 8,
+        "standing_scaffold_expressed_edges": 8,
+        "trace_width": 24,
+        "review_canonical_sha256": "bb04ede2fcc771306c4b5293d30a61cac64522e9061d270757a11b45bed89b63",
+        "review_file_sha256": "fe70480c5ce036229bad9411731118c2fba155cbc9ce71e2c2dbf0d370e7313c",
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-SIGN-DECOMPOSITION-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-NN-INTERVENTION-DEBT-ARCHITECTURE-RECOVERY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Fresh428 remains valid only as a fixed-standing-scaffold conditional diagnostic. v0.550/v0.551 already established an unassisted empty-founder/NGLK-off authority; later source-health/standing composition reintroduced fixed8+NGLK and route-level external-validity propagation drifted. Another component-sign fresh panel would not change the first architecture decision, so it is skipped.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_UNASSISTED_COMPOSITIONAL_ARCHITECTURE_RECOVERY_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_UNASSISTED_COMPOSITIONAL_ARCHITECTURE_RECOVERY_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_UNASSISTED_COMPOSITIONAL_ARCHITECTURE_RECOVERY_REVIEW",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Identify the minimum production-generic architecture recovery that restores empty-founder morphology evolution, separates necessary world/actuator ABI from graph-internal representation, and replaces mandatory scaffold/NGLK assistance with evolvable structural composition.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_DECOMPOSITION_FRESH_INFORMATION_VALUE_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.602_generic_subject_vm_intervention_debt_architecture_recovery_source-first审查.md",
+      "stop_conditions": [
+        "Zero-Simulation/source-first only; no fresh identity or shared runtime change.",
+        "Use production empty founder plus existing generic de-novo topology authority as the unassisted baseline; fixed8 scaffold is control only and NGLK is off in baseline.",
+        "Separate necessary sensor/actuator/provenance boundaries from engineered intermediate semantic ingress and exact-positive cognition decoding.",
+        "Compare whole-node/local-subgraph heredity, NGLK and structural-module/gene-unit candidates without task-aware selectors or result-tuned rates.",
+        "No new semantic ports, sign forcing, mutation-rate/generation rescue, Selection or V7."
       ],
       "protocol": {
         "simulation_runs": 0,
@@ -37269,10 +37317,10 @@
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-SIGN-DECOMPOSITION-OBSERVER-PREFLIGHT"
+        "EVID-SUBJECT-NN-INTERVENTION-DEBT-ARCHITECTURE-RECOVERY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending fresh information-value/minimum-budget review.",
+      "result_summary": "Pending unassisted compositional architecture recovery source-first review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

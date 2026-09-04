@@ -19245,6 +19245,59 @@
         "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-SIGN-COEXPRESSION-ATTRIBUTION"
       ],
       "claim_boundary": "Nonfresh mechanical observer qualification only. Mechanical signs are not scientific evidence and no new fresh/mechanism/Selection claim is authorized."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-INTERVENTION-DEBT-ARCHITECTURE-RECOVERY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_DECOMPOSITION_FRESH_INFORMATION_VALUE_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "FIXED_STANDING_SCAFFOLD_ROUTE_DRIFT_CONFIRMED_ARCHITECTURE_RECOVERY_REQUIRED",
+      "source_doc": "docs/迭代/v0.602_generic_subject_vm_intervention_debt_architecture_recovery_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "FIXED_STANDING_SCAFFOLD_CONDITIONAL_DIAGNOSTIC_ROUTE_DRIFT_CONFIRMED_COMPONENT_SIGN_FRESH_SKIPPED_UNASSISTED_COMPOSITIONAL_ARCHITECTURE_RECOVERY_NEXT",
+        "fresh428_result_preserved": true,
+        "fresh428_reclassified_as": "VALID_FIXED_STANDING_SCAFFOLD_CONDITIONAL_DIAGNOSTIC_NOT_UNASSISTED_ARCHITECTURE_DIAGNOSIS",
+        "v0550_unassisted_authority_recovered": true,
+        "component_sign_fresh_skipped": true,
+        "input_abi": {
+          "total_width": 462,
+          "objective_item_width": 404,
+          "candidate_context_width": 320,
+          "standing_scaffold_expressed_nodes": 8,
+          "standing_scaffold_expressed_edges": 8,
+          "trace_width": 24
+        },
+        "high_risk_interventions": [
+          "FIXED_ROLE_FREE_MIXING_BOOTSTRAP",
+          "CARRIER_PRESERVING_TOPOLOGY_FREEZE",
+          "ENGINEERED_462D_INTERMEDIATE_INGRESS"
+        ],
+        "medium_high_risk_interventions": [
+          "NGLK_SHARED_NODE_HOST_COVARIANCE",
+          "EXACT_POSITIVE_OPERATION_TOKEN_DECODER"
+        ],
+        "missing_capabilities": [
+          "UNASSISTED_EVOLVABLE_COMPUTE_MORPHOLOGY",
+          "GRAPH_INTERNAL_COMPOSITIONAL_REPRESENTATION",
+          "EVOLVABLE_STRUCTURAL_MODULE_OR_GENE_UNIT",
+          "DECODER_ROBUST_TO_DISTRIBUTED_CONTINUOUS_CODES"
+        ],
+        "review_canonical_sha256": "bb04ede2fcc771306c4b5293d30a61cac64522e9061d270757a11b45bed89b63",
+        "review_file_sha256": "fe70480c5ce036229bad9411731118c2fba155cbc9ce71e2c2dbf0d370e7313c",
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_UNASSISTED_COMPOSITIONAL_ARCHITECTURE_RECOVERY_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.602_generic_subject_vm_intervention_debt_architecture_recovery_source-first审查.md",
+        "studies/cognition_subject_vm_intervention_debt_architecture_recovery_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-SIGN-DECOMPOSITION-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-FOUNDER-TOPOLOGY-REVIEW",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-UNIFIED-TOPOLOGY-GENESIS-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation route/architecture review. Fresh428 is preserved as scaffold-conditional evidence; this does not prove NGLK/schema factorization are harmful or qualify a replacement architecture, Selection or V7."
     }
   ]
 }

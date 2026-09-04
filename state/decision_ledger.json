@@ -6516,6 +6516,18 @@
         "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-SIGN-DECOMPOSITION-OBSERVER-PREFLIGHT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_DECOMPOSITION_FRESH_INFORMATION_VALUE_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-INTERVENTION-DEBT-ARCHITECTURE-RECOVERY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_SIGN_DECOMPOSITION_FRESH_INFORMATION_VALUE_SOURCE_FIRST",
+      "status": "ACCEPT_ROUTE_RECOVERY_SKIP_COMPONENT_SIGN_FRESH",
+      "source_doc": "docs/迭代/v0.602_generic_subject_vm_intervention_debt_architecture_recovery_source-first审查.md",
+      "decision": "Preserve fresh428 as a fixed-standing-scaffold conditional diagnostic, restore the v0.550/v0.551 unassisted empty-founder/NGLK-off authority, and stop the component-sign fresh branch because every plausible sign decomposition leads to the same first architecture action. Next review unassisted morphology, graph-internal compositional representation, structural heredity units and operation decoding before any shared repair.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-SIGN-DECOMPOSITION-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-NN-INTERVENTION-DEBT-ARCHITECTURE-RECOVERY-REVIEW"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_UNASSISTED_COMPOSITIONAL_ARCHITECTURE_RECOVERY_SOURCE_FIRST"
     }
   ]
 }
