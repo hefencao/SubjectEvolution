@@ -18879,6 +18879,36 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-FIXED-ABI-ADDRESS-EMISSION-ATTRIBUTION"
       ],
       "claim_boundary": "Zero-Simulation/source review only. It rejects immediate trace-family factorization/rate rescue and does not identify a candidate-time genotype cause. Only a study-local observer mechanical preflight is admitted; no fresh science, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_OBSERVER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "CANDIDATE_TIME_TOKEN_COACTIVATION_OBSERVER_MECHANICALLY_QUALIFIED",
+      "source_doc": "docs/迭代/v0.593_generic_subject_vm_operation_token_candidate_time_coactivation_observer机械预检.md",
+      "simulation_runs": 3,
+      "simulation_step_calls": 4,
+      "formal": false,
+      "findings": {
+        "classification": "CANDIDATE_TIME_OPERATION_TOKEN_COACTIVATION_OBSERVER_MECHANICALLY_QUALIFIED_SOURCE_FIRST_DIAGNOSTIC_DESIGN_NEXT",
+        "mechanical_seed": 5930001,
+        "observer_activation_calls": 6,
+        "observer_row_records": 144,
+        "synthetic_token_reconstruction_exact": true,
+        "paired_world_state_exact_every_step": true,
+        "shared_runtime_change": false,
+        "preflight_canonical_sha256": "6c38df8c9b67cf47b70ba1b4c59304bf804881cb20703bd5bd1146f9d1f5a972",
+        "preflight_file_sha256": "38950a1d9ce762ada839ca04f1c17f3c80bf56d1d35d69d5ef3f5552962d8543",
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC_DESIGN_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.593_generic_subject_vm_operation_token_candidate_time_coactivation_observer机械预检.md",
+        "studies/cognition_subject_vm_operation_token_candidate_time_coactivation_observer_preflight_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-TRACE-PROJECTION-SEARCH-GEOMETRY-REVIEW"
+      ],
+      "claim_boundary": "Nonfresh mechanical observer qualification only; synthetic/mechanical token values are not scientific evidence and do not authorize fresh execution or mechanism change."
     }
   ]
 }
