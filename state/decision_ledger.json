@@ -5676,6 +5676,18 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT"
       ],
       "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-CONTACT-ATTRIBUTION",
+      "experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION_SOURCE_FIRST",
+      "status": "ACCEPT_SPARSE_ACTIVATION_AND_ARTIFACT_IDENTIFIABILITY_GAP_RECORDER_PREFLIGHT_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.532_current-observed_entity_targeted_move_social_natural_activation_contact_attribution_source-first审查.md",
+      "decision": "Accept the zero-Simulation frozen-raw attribution. Basic target-bearing expression is not the leading failure: exposed arms show more aggregate contact/detection/repeated steering. The leading all-source limitation is sparse steering-effective activation (8/32), but the 24 no-exposure raw records did not persist cumulative requested/current/valid/applied counters, so the exact upstream loss layer cannot be recovered without an impermissible rerun. All 8 landmark pairs are same-structural-class, and production movement target is intentionally not bound to role-neutral joint reproduction partner selection; landmark pair joint realization=0 is not a global joint-transaction failure because other two-parent births occur in the same runs. Route next only to a study-local cumulative funnel-recorder mechanical preflight; do not change windows, gates, parameters or add hidden mate/target semantics.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-CONTACT-ATTRIBUTION"
+      ],
+      "next_p0": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_RECORDER"
     }
   ]
 }

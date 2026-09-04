@@ -2286,14 +2286,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_ENTITY_TARGETED_MOVEMENT_CONTACT_EFFECT_NOT_QUALIFIED_SPARSE_NATURAL_ACTIVATION_ATTRIBUTION_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_ENTITY_TARGETED_MOVEMENT_SPARSE_ACTIVATION_FUNNEL_IDENTIFIABILITY_PREFLIGHT_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "NATURAL_ENTITY_TARGETED_STEERING_EXPOSURE_SPARSE_8_OF_32_ATTRIBUTION_NEXT",
-          "statement": "General entity-local graph/recall/transport substrate exists, while the fresh 419xxx causal panel now directly shows steering-effective current-observed entity-targeted movement exposure in only 8/32 sources. For this active line, signal/activation breadth is therefore a supported bottleneck candidate. This does not resolve the separate open question of unified evolved structured-knowledge flow.",
+          "status": "SUPPORTED_SPARSE_NATURAL_ENTITY_TARGETED_STEERING_BREADTH_SUBFUNNEL_UNRESOLVED",
+          "statement": "Fresh 419xxx evidence directly supports sparse steering-effective natural activation at 8/32 sources. Frozen attribution cannot localize the 24 no-exposure sources below that stage because cumulative requested/current/valid/applied counters were not persisted; a study-local recorder preflight is required before choosing an exposure repair.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2330,17 +2330,18 @@
             "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW",
             "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-CONTACT-ATTRIBUTION"
           ],
           "next_experiment_ids": [
-            "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION_SOURCE_FIRST"
+            "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_RECORDER"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "ENTITY_TARGET_MOVEMENT_OWNER_EXPRESSES_ALL_SOURCE_CONTACT_EFFECT_NOT_QUALIFIED_ACTIVATION_ATTRIBUTION_NEXT",
-          "statement": "The 0.280.0 current-observed entity-targeted movement owner, intent propagation and same-enabled bearing-only causal cut remain supported. Formal assessment fails the all-source positive contact-persistence gate because activation is sparse; exposed-only 7/8 positive is descriptive evidence that the physical expression owner itself can alter local target trajectories when reached. The unresolved owner question is upstream natural activation and downstream conversion, not basic bearing execution.",
+          "status": "BASIC_MOVEMENT_EXPRESSION_OWNER_SUPPORTED_TARGET_TO_REPRODUCTION_BINDING_NOT_OWNED_NO_MECHANISM_ADMISSION",
+          "statement": "Basic current-observed target-bearing expression is supported: exposed treatment arms increase aggregate contact/detection/repeated steering. Movement target and role-neutral reproduction partner are intentionally independent owners; zero landmark joint realization is therefore not evidence of a broken transaction owner and does not yet justify a new mate/partner selector.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2449,10 +2450,11 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BEARING-EXPRESSION-CUT-PREFLIGHT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-CONTACT-ATTRIBUTION"
           ],
           "next_experiment_ids": [
-            "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION_SOURCE_FIRST"
+            "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_RECORDER"
           ]
         },
         {
@@ -2500,7 +2502,7 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_UNQUALIFIED_ENTITY_TARGETED_MOVEMENT_ACTIVATION_CONTACT_ATTRIBUTION_FIRST",
+          "status": "SELECTION_UNQUALIFIED_SPARSE_ACTIVATION_IDENTIFIABILITY_FIRST",
           "statement": "Selection remains unqualified. The fresh movement panel does not qualify an all-source positive contact-persistence effect and provides no qualifying reproduction/fitness consequence. Frozen-raw activation/contact attribution must precede any Selection interpretation or retest.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2602,17 +2604,18 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BEARING-EXPRESSION-CUT-PREFLIGHT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-CONTACT-ATTRIBUTION"
           ],
           "next_experiment_ids": [
-            "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION_SOURCE_FIRST"
+            "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_RECORDER"
           ]
         },
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "SOURCE_RECALL_EQUALITY_DIAGNOSTIC_ONLY_EMERGENT_RELATION_BINDING_OPEN",
-          "statement": "The exact source-recall equality input remains useful for causal identifiability but precomputes a relation the network might otherwise need to learn. It is therefore an L1 explicit-equality control, not an unassisted cognition requirement; future natural baselines should compare match-off emergent binding against this upper-bound rather than optimize toward the bit.",
+          "status": "SUPPORTED_FORMAL_ARTIFACT_GAP_NO_EXPOSURE_SUBFUNNEL_AND_DOWNSTREAM_CONJUNCTION_NOT_PERSISTED",
+          "statement": "The 419xxx formal artifacts preserve final steering exposure and exposed follow-up summaries but omit cumulative no-exposure requested/current/valid/applied counters and per-tick contact/proposal/pairing/capacity conjunction. This blocks finer source-first attribution without rerun; fix the study-local recorder first, not the runtime science mechanism.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2647,15 +2650,16 @@
             "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ECOLOGICAL-BRIDGE-OPPORTUNITY-RESULT",
             "EVID-SUBJECT-NN-PRODUCTION-F1-INTERVENTION-DEBT-SUBSTRATE-GRADIENT-SCALE-REVIEW",
             "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
-            "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW"
+            "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-CONTACT-ATTRIBUTION"
           ],
           "next_experiment_ids": [
-            "REVIEW_LOCAL_RECIPROCAL_REPRODUCTION_RUNTIME_INTEGRATION_ADMISSION_AFTER_MIXED_PARENTAGE"
+            "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_RECORDER"
           ]
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION_SOURCE_FIRST"
+        "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_RECORDER"
       ],
       "note": "v0.517 mechanically qualifies expected replay config equality on the real formal config/checkpoint surface with wrong-horizon and model-drift fail-closed controls; 414xxx remains consumed and scientifically unassessed. Next is a new fresh replacement preregistration v2 with unchanged D_mix/dose/cost/horizon/gates; Selection/V7 HOLD."
     },
@@ -6042,7 +6046,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION_SOURCE_FIRST"
+    "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_RECORDER"
   ],
   "note": "414xxx is consumed by a single formal execution halt caused by frozen runner branch/common run.ticks comparison. No scientific assessment exists. Next is source-first runner repair; Selection/V7 HOLD."
 }

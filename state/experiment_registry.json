@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION_SOURCE_FIRST"
+    "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_RECORDER"
   ],
   "experiments": [
     {
@@ -33230,12 +33230,12 @@
     {
       "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_FROZEN_RAW_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION",
+      "status": "COMPLETE_SPARSE_NATURAL_STEERING_EXPOSED_CONTACT_RESPONSE_NO_EXPOSURE_SUBFUNNEL_NOT_IDENTIFIABLE_RECORDER_PREFLIGHT_NEXT_SELECTION_HOLD",
       "evidence_class": "FROZEN_RAW_SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Use only frozen 419xxx raw/assessment artifacts to locate where natural current-observed entity-targeted MOVE_SOCIAL activation becomes sparse and where contact persistence fails to convert into reproduction, before considering any new owner or parameter change.",
       "parent_experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
-      "source_doc": "docs/results/SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVEMENT_COMMON_PREHISTORY_CAUSAL_PANEL.md",
+      "source_doc": "docs/迭代/v0.532_current-observed_entity_targeted_move_social_natural_activation_contact_attribution_source-first审查.md",
       "stop_conditions": [
         "Zero Simulation/world steps and no source rerun, resume, reassessment or mutation of frozen 419xxx artifacts.",
         "Do not extend the 1024 search/follow-up windows, replace seeds, change support/direction gates, or redefine the primary as exposed-only.",
@@ -33265,13 +33265,61 @@
         "parameter_changes_authorized": false,
         "new_mechanism_admission_authorized": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "no_exposure_cumulative_subfunnel_persisted": false,
+        "downstream_per_tick_conjunction_persisted": false,
+        "structurally_different_landmark_pair_count": 0,
+        "treatment_contact_pair_ticks_total": 1266,
+        "control_contact_pair_ticks_total": 1019,
+        "treatment_landmark_joint_realizations_total": 0,
+        "control_landmark_joint_realizations_total": 0,
+        "next_p0": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_RECORDER"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-CONTACT-ATTRIBUTION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation frozen-raw attribution complete. Steering-effective activation is sparse (8/32). Exposed treatment arms show more aggregate target-pair contact/detection/repeated steering, while all 8 landmark targets are same-structural-class and no landmark pair becomes a joint reproduction pair. The 24 no-exposure sources lack persisted cumulative funnel counters, and downstream per-tick contact/proposal/pairing/capacity conjunction is also absent, so finer attribution cannot be recovered from 419xxx without rerun. Next is recorder preflight only.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_RECORDER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_RECORDER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_STUDY_LOCAL_CUMULATIVE_NATURAL_ACTIVATION_FUNNEL_RECORDER_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically qualify a study-local cumulative recorder that preserves natural entity-targeted movement funnel counts even when no steering-effective anchor occurs, without changing production runtime semantics or executing fresh science.",
+      "parent_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.532_current-observed_entity_targeted_move_social_natural_activation_contact_attribution_source-first审查.md",
+      "stop_conditions": [
+        "Use only nonfresh/mechanical fixtures; no 420xxx/future fresh scientific seed and no formal panel execution.",
+        "Do not edit shared runtime/config or the frozen 419xxx study/target/results.",
+        "Accumulate requested/current-observed/valid-target/would-be-applied/steering-changed/invalid-target counts across every scout tick, including no-anchor completion.",
+        "Persist first-hit tick and explicit zero/no-hit identity so a future no-exposure source remains stage-identifiable.",
+        "Any structural-class target stratum is observer-only and must not affect target, anchor, continuation, seed or treatment selection.",
+        "Prove recorder neutrality for Action, movement, RNG/checkpoint/branch semantics and preserve the 1024-window contract.",
+        "No movement/reproduction/mate mechanism admission, Selection or V7 qualification follows from preflight."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "frozen_419_rerun_authorized": false,
+        "scientific_window_change_authorized": false,
+        "parameter_changes_authorized": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-CONTACT-ATTRIBUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation frozen-raw attribution. Formal assessment shows sparse steering-effective natural activation (8/32), an exposed-only positive descriptive tendency (7/8), but no qualified all-source contact-persistence effect and no qualifying reproduction/fitness consequence.",
+      "result_summary": "Pending study-local mechanical recorder preflight. No fresh science is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

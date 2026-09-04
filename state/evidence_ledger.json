@@ -15795,6 +15795,73 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION"
       ],
       "claim_boundary": "Formal assessment rejects development-grade positive qualification for the preregistered all-source D_contact256 effect: natural steering-effective support is only 8/32 and all-source direction is 7 positive / 24 zero / 1 negative with median 0. Exposed-only 7/8 positive is descriptive mediator evidence only and cannot replace the primary. The result does not qualify heterotypic contact, reproduction, fitness, Selection/V7 or justify parameter/window/seed rescue."
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-CONTACT-ATTRIBUTION",
+      "experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION_SOURCE_FIRST",
+      "evidence_class": "FROZEN_RAW_SOURCE_FIRST_REVIEW",
+      "status": "SPARSE_NATURAL_STEERING_CONFIRMED_EXPOSED_CONTACT_RESPONSE_PRESENT_FROZEN_NO_EXPOSURE_SUBFUNNEL_NOT_IDENTIFIABLE_TARGET_TO_JOINT_BINDING_NOT_OWNED",
+      "source_doc": "docs/迭代/v0.532_current-observed_entity_targeted_move_social_natural_activation_contact_attribution_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "frozen_source_count": 32,
+        "effective_steering_source_count": 8,
+        "no_exposure_source_count": 24,
+        "exposed_source_ids": [
+          419104,
+          419108,
+          419110,
+          419111,
+          419112,
+          419116,
+          419119,
+          419125
+        ],
+        "exposed_landmark_pair_count": 8,
+        "exposed_primary_positive_count": 7,
+        "exposed_primary_negative_count": 1,
+        "exposed_primary_median_descriptive": 0.068359375,
+        "treatment_contact_pair_ticks_total": 1266,
+        "control_contact_pair_ticks_total": 1019,
+        "treatment_detected_pair_ticks_total": 365,
+        "control_detected_pair_ticks_total": 304,
+        "treatment_repeated_target_steering_total": 80,
+        "control_repeated_target_steering_total": 43,
+        "structurally_different_landmark_pair_count": 0,
+        "same_structural_landmark_pair_count": 8,
+        "treatment_coeligible_pair_ticks_total": 6002,
+        "control_coeligible_pair_ticks_total": 6069,
+        "treatment_both_reproduce_proposal_pair_ticks_total": 179,
+        "control_both_reproduce_proposal_pair_ticks_total": 158,
+        "treatment_accepted_both_pair_ticks_total": 0,
+        "control_accepted_both_pair_ticks_total": 0,
+        "treatment_landmark_joint_realizations_total": 0,
+        "control_landmark_joint_realizations_total": 0,
+        "treatment_global_two_parent_births_exposed_followup_total": 10,
+        "control_global_two_parent_births_exposed_followup_total": 10,
+        "treatment_global_cross_structural_two_parent_births_exposed_followup_total": 0,
+        "control_global_cross_structural_two_parent_births_exposed_followup_total": 1,
+        "no_exposure_cumulative_subfunnel_persisted": false,
+        "no_exposure_subfunnel_identifiable_from_frozen_raw": false,
+        "downstream_contact_proposal_pairing_capacity_conjunction_persisted": false,
+        "joint_transaction_global_absence_supported": false,
+        "movement_target_is_reproduction_partner_contract": false,
+        "hidden_structure_used_for_target_selection": false,
+        "parameter_changes_authorized": false,
+        "new_mechanism_admission_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_RECORDER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.532_current-observed_entity_targeted_move_social_natural_activation_contact_attribution_source-first审查.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT"
+      ],
+      "claim_boundary": "Zero-Simulation frozen-raw attribution only. It supports sparse natural steering breadth and an exposed local-contact response, while identifying a formal artifact-persistence gap that prevents localization of the 24 no-exposure sources. It also shows the natural movement targets were all same-structural-class and never became landmark joint pairs, but does not identify locality/pairing/capacity as the downstream cause because per-tick conjunction was not persisted. It does not authorize rerun, parameter rescue, hidden mate selection, Selection or V7."
     }
   ]
 }

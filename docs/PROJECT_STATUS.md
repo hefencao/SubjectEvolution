@@ -5,37 +5,39 @@
 
 ## 1. 当前主任务
 
-active experiment：`ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL`，状态为 **formal assessment complete / positive all-source contact-persistence effect not qualified**。
+active experiment：`REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION_SOURCE_FIRST`，状态为 **zero-Simulation frozen-raw attribution complete / recorder preflight next**。
 
-v0.531 已 single-use 评估 v0.530 的 frozen419 raw root；没有重跑任何source。assessment canonical=`57bed990…bbe9`，file SHA=`d15caa56…cabb`；artifact-manifest canonical=`6378853e…8e19`，file SHA=`e409cd7d…219b`。
+v0.532 只读 v0.531 frozen419 raw/assessment与既有 production source；Simulation/world steps=`0`，没有 rerun/reassess 419xxx。
 
-## 2. formal primary
+## 2. 上游 attribution
 
-natural steering-effective exposure=`8/32`，恰好达到 support floor=`8/32`，其余24 source按冻结 all-source-zero rule记0。primary `D_contact256`=`7 positive / 24 zero / 1 negative`，median=`0`、mean=`+0.0301513671875`，未达到 `>=24/32 positive + median>0`。
+formal steering-effective exposure仍只有`8/32`。关键新结论不是某个子stage已失败，而是 frozen no-exposure artifact **无法继续分层**：24个 no-anchor source的 `seed_result.json` 只保存1024步内无 steering-change，runner没有累计持久化 requested/current-observed/valid/would-be-applied/invalid counters；stdout/result tree也没有这些字段。
 
-classification=`COMMON_EXPOSURE_SUPPORTED_POSITIVE_ENTITY_TARGETED_MOVEMENT_CONTACT_PERSISTENCE_EFFECT_NOT_QUALIFIED`。
+因此当前只能资格化 **natural activation breadth稀疏**，不能合法说稀疏具体来自candidate、current observation、validity或direction-change。419永久 consumed，不为补计数重跑。
 
-8个exposed source中 `7/8` positive、descriptive median=`+0.068359375`，只作为 attribution 线索，不能替代 formal all-source primary 或结果后救门。
+## 3. exposed / downstream attribution
 
-## 3. downstream boundary
+8个exposed source中，T/C target-pair contact ticks=`1266/1019`、detected ticks=`365/304`、repeat targeted steering=`80/43`；这与exposed-only 7/8 positive一致，说明 basic bearing expression到达后有可见local interaction作用，但formal all-source effect仍未资格化。
 
-exposed secondary 的 detected-contact delta mean=`+0.02978515625`、repeated targeted steering mean=`+4.625`；但 joint pair realization delta为0，cross-structural two-parent birth delta mean=`-0.125`、median=0，final alive delta=0。secondary不能救primary，也不资格化 heterotypic contact、reproduction、fitness、Selection或V7。
+8/8 landmark target pair都是同 SubjectVM structural class。landmark pair coeligible ticks=`6002/6069`、both-REPRODUCE proposal ticks=`179/158`，但 accepted-both与joint realization均`0/0`；同一follow-up全局two-parent births仍为T/C=`10/10`。因此不能把0 landmark joint写成transaction owner失效：production joint planner面向全部local REPRODUCE candidates做role-neutral greedy pairing/capacity，和MOVE_SOCIAL target没有专用绑定。
+
+现有raw又没有逐tick `contact ∩ proposal ∩ pairing ∩ capacity` conjunction，所以不继续猜 locality/competition/capacity哪一层负责。
 
 ## 4. 下一唯一 P0
 
-`REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION_SOURCE_FIRST`。
+`PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_RECORDER`。
 
-只允许 zero-Simulation 读取 frozen419 raw/assessment，把 `candidate → sampled MOVE_SOCIAL → current/live target → would-be applied → steering-changed → repeated steering → contact → reproduction` 漏斗拆开。不得 rerun/reassess、延长1024 window、换seed、改support/direction gate、调movement/locality/reproduction参数或引入hidden target/mate oracle。
+只允许 study-local mechanical preflight：累计并持久化每个scout tick的 requested/current/valid/would-be-applied/steering-changed/invalid，以及first-hit/no-hit；observer-only可记录target structural strata。不得改shared runtime/config、不得跑fresh science、不得延长1024 window、改support/direction gate、调movement/locality/reproduction参数或新增hidden target/mate oracle。
 
-## 5. 科学解释
+## 5. 科学边界
 
-当前最直接的瓶颈从“有没有可执行target-bearing movement owner”推进到 **natural activation breadth**：只有8/32 source形成 steering-effective anchor。exposed-only方向偏正说明不能把 formal negative简化为“bearing expression无效”，但仍没有资格宣称通用正向 contact effect。
+当前最优解释是 **A exposure + E identifiability**：natural steering breadth确实稀疏，而formal artifact不足以定位其子漏斗。basic movement-expression owner不支持“缺失”解释；C value与D selection仍未测/未资格。下一步先让现有机制可辨识，再决定是否真的存在新的通用owner缺口。
 
 ## 6. 类型化任务进度树
 
 - **[ENGINEERING] accepted**：0.280.0 entity-targeted movement intent propagation repair，FULL 63/63 complete/passed。
-- **[MAIN-EXP] complete**：v0.527 activation review；v0.528 bearing-cut preflight；v0.529 prereg；v0.530 raw execution；v0.531 formal assessment。
-- **[MAIN-EXP] next**：zero-Simulation frozen-raw natural-activation/contact attribution；419 source execution与assessor均永久关闭。
+- **[MAIN-EXP] complete**：v0.527–v0.531 movement activation/cut/prereg/raw/formal；v0.532 frozen-raw source-first attribution。
+- **[MAIN-EXP] next**：study-local natural-activation funnel recorder mechanical preflight；419 source与assessor永久关闭。
 - **[DOC-GOV] active**：G016 line-budget治理持续生效。
 - **[EVOLVE-SUBJECT] no new implementation**；**[EVOLVE-ENV] none active**；**[BRANCH-EXP] none active**；**[PARAM-EXP] none active**；Selection/V7 HOLD。
 
@@ -45,4 +47,4 @@ exposed secondary 的 detected-contact delta mean=`+0.02978515625`、repeated ta
 
 ## 8. Git 收口
 
-本单元固定标题：`[MAIN-EXP] cognition: assess entity-targeted movement common-prehistory panel`。验证后只允许 `ff-only` 推进 canonical `main`；下一 source-first review必须另开独立unit。
+本单元固定标题：`[MAIN-EXP] cognition: attribute entity-targeted movement natural activation bottleneck`。验证后只允许 `ff-only` 推进 canonical `main`；recorder preflight必须另开独立unit。
