@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION"
+    "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_ENGINEERING_ADMISSION"
   ],
   "experiments": [
     {
@@ -35073,12 +35073,12 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_STUDY_LOCAL_ZERO_SIMULATION_OPERATION_COMPOSITION_PREFLIGHT",
+      "status": "COMPLETE_FLAT_STATE_ATOMIC_COMPOSITION_MECHANICALLY_QUALIFIED_ENGINEERING_ADMISSION_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically qualify flat-state input presence-toggle and schema-tree address-retarget operation composition before any shared engineering.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION",
-      "source_doc": "docs/迭代/v0.558_generic_subject_vm_input_binding_state_address_mutation_factorization_mechanism_admission_source-first审查.md",
+      "source_doc": "docs/迭代/v0.559_generic_subject_vm_input_binding_state_address_mutation_factorization机械预检.md",
       "stop_conditions": [
         "Study-local pure mechanical preflight only; Simulation/world/fresh science remain zero.",
         "Do not modify shared runtime/config/storage/checkpoint/recombination in the preflight unit.",
@@ -35095,17 +35095,65 @@
         "simulation_step_calls": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
-        "deterministic_operation_fixtures_only": true,
+        "configured_input_width": 462,
+        "presence_priority_atomic_composition": true,
+        "address_retarget_active_only": true,
+        "address_retarget_preserves_gate": true,
+        "realized_changed_fields_max_per_host": 1,
+        "nglk_linked_host_compatible": true,
+        "production_rate_selection_authorized": false,
+        "genotype_expansion_authorized": false,
+        "shared_engineering_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "preflight_canonical_sha256": "47f8ca080900e820d75ef6547591aca47d46fcccae1d95fc14e04bc24d1ba329"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-MECHANISM-REVIEW",
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Study-local zero-Simulation preflight mechanically qualifies flat-state presence/address operation composition: presence-hit has priority, active-only address retarget preserves gate, suppressed/same/unbound/invalid proposals are not realized changes, NGLK linked host is exact, and each host has at most one realized input structural change per birth. No production rate, genotype expansion or shared engineering is authorized yet.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_ENGINEERING_ADMISSION"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_ENGINEERING_ADMISSION",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_SHARED_ENGINEERING_ADMISSION_REVIEW",
+      "evidence_class": "SOURCE_ARCHITECTURE_MECHANISM_ADMISSION",
+      "new_mechanism": false,
+      "purpose": "Freeze the minimal shared config/random/accounting/compatibility contract for the mechanically-qualified input presence/address operation factorization before any shared implementation.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION",
+      "source_doc": "docs/迭代/v0.559_generic_subject_vm_input_binding_state_address_mutation_factorization机械预检.md",
+      "stop_conditions": [
+        "Zero-Simulation/source-first only; do not modify shared runtime/config in the review unit.",
+        "Preserve legacy-flat default behavior and historical random streams exactly.",
+        "Decide whether the v0.556 explicit global-q factorized mode remains a compatibility surface or is superseded only under a new explicit schema; do not silently change its semantics.",
+        "Freeze isolated random-stream ownership for presence operation without moving existing 90/91/92/93 or 700+ address streams.",
+        "Freeze separate presence/address accounting and changed-field cost semantics from v0.559.",
+        "Do not select production presence/address mutation rates in the engineering-admission review.",
+        "Do not add genotype fields unless v0.559 mechanical evidence is invalidated.",
+        "Fresh supply, Selection and V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "legacy_compatibility_required": true,
         "production_rate_selection_authorized": false,
         "genotype_expansion_authorized": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-MECHANISM-REVIEW"
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending study-local mechanical preflight. No shared engineering, production rate, fresh supply, genotype expansion, Selection or V7 is authorized.",
+      "result_summary": "Pending final zero-Simulation engineering-admission review; no shared implementation or production rate is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

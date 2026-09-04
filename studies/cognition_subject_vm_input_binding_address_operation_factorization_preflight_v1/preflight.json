@@ -1,0 +1,265 @@
+{
+  "accounting_contract": {
+    "invalid_proposal_is_not_realized_change": true,
+    "presence_and_address_realized_are_separate": true,
+    "same_address_is_not_realized_change": true,
+    "suppressed_address_is_not_realized_change": true,
+    "unbound_address_hit_is_not_realized_change": true
+  },
+  "atomic_contract": {
+    "address_retarget_preserves_existing_gate_exact": true,
+    "address_retarget_requires_presence_hit_false_and_prestate_present": true,
+    "binding_presence_predicate": "port>=0",
+    "canonical_absent_state": {
+      "gate": 0.0,
+      "port": -1
+    },
+    "invalid_prestate_or_proposal_fail_closed": true,
+    "presence_hit_has_priority": true,
+    "presence_off_clears_port_and_gate": true,
+    "presence_on_samples_valid_tree_address_and_initializes_nonzero_gate": true,
+    "realized_changed_fields_max_per_host": 1,
+    "same_address_proposal_is_realized_noop": true
+  },
+  "canonical_sha256": "47f8ca080900e820d75ef6547591aca47d46fcccae1d95fc14e04bc24d1ba329",
+  "cases": {
+    "absent_address": {
+      "address_realized": false,
+      "address_same_noop": false,
+      "address_suppressed_by_presence": false,
+      "address_suppressed_unbound": true,
+      "changed_fields": 0,
+      "final": {
+        "gate": 0.0,
+        "port": -1
+      },
+      "presence_realized": false,
+      "reason": "address-unbound-noop",
+      "valid_prestate": true
+    },
+    "absent_both": {
+      "address_realized": false,
+      "address_same_noop": false,
+      "address_suppressed_by_presence": true,
+      "address_suppressed_unbound": false,
+      "changed_fields": 1,
+      "final": {
+        "gate": 0.25,
+        "port": 5
+      },
+      "presence_realized": true,
+      "reason": "presence-toggle",
+      "valid_prestate": true
+    },
+    "absent_none": {
+      "address_realized": false,
+      "address_same_noop": false,
+      "address_suppressed_by_presence": false,
+      "address_suppressed_unbound": false,
+      "changed_fields": 0,
+      "final": {
+        "gate": 0.0,
+        "port": -1
+      },
+      "presence_realized": false,
+      "reason": "no-op",
+      "valid_prestate": true
+    },
+    "absent_presence": {
+      "address_realized": false,
+      "address_same_noop": false,
+      "address_suppressed_by_presence": false,
+      "address_suppressed_unbound": false,
+      "changed_fields": 1,
+      "final": {
+        "gate": 0.25,
+        "port": 5
+      },
+      "presence_realized": true,
+      "reason": "presence-toggle",
+      "valid_prestate": true
+    },
+    "invalid_absent_gate": {
+      "address_realized": false,
+      "address_same_noop": false,
+      "address_suppressed_by_presence": false,
+      "address_suppressed_unbound": false,
+      "changed_fields": 0,
+      "final": {
+        "gate": 0.5,
+        "port": -1
+      },
+      "presence_realized": false,
+      "reason": "invalid-prestate",
+      "valid_prestate": false
+    },
+    "invalid_port": {
+      "address_realized": false,
+      "address_same_noop": false,
+      "address_suppressed_by_presence": false,
+      "address_suppressed_unbound": false,
+      "changed_fields": 0,
+      "final": {
+        "gate": 0.5,
+        "port": 462
+      },
+      "presence_realized": false,
+      "reason": "invalid-prestate",
+      "valid_prestate": false
+    },
+    "present_address": {
+      "address_realized": true,
+      "address_same_noop": false,
+      "address_suppressed_by_presence": false,
+      "address_suppressed_unbound": false,
+      "changed_fields": 1,
+      "final": {
+        "gate": 0.375,
+        "port": 46
+      },
+      "presence_realized": false,
+      "reason": "address-retarget",
+      "valid_prestate": true
+    },
+    "present_address_same": {
+      "address_realized": false,
+      "address_same_noop": true,
+      "address_suppressed_by_presence": false,
+      "address_suppressed_unbound": false,
+      "changed_fields": 0,
+      "final": {
+        "gate": 0.375,
+        "port": 5
+      },
+      "presence_realized": false,
+      "reason": "address-same-noop",
+      "valid_prestate": true
+    },
+    "present_both": {
+      "address_realized": false,
+      "address_same_noop": false,
+      "address_suppressed_by_presence": true,
+      "address_suppressed_unbound": false,
+      "changed_fields": 1,
+      "final": {
+        "gate": 0.0,
+        "port": -1
+      },
+      "presence_realized": true,
+      "reason": "presence-toggle",
+      "valid_prestate": true
+    },
+    "present_none": {
+      "address_realized": false,
+      "address_same_noop": false,
+      "address_suppressed_by_presence": false,
+      "address_suppressed_unbound": false,
+      "changed_fields": 0,
+      "final": {
+        "gate": 0.375,
+        "port": 5
+      },
+      "presence_realized": false,
+      "reason": "no-op",
+      "valid_prestate": true
+    },
+    "present_presence": {
+      "address_realized": false,
+      "address_same_noop": false,
+      "address_suppressed_by_presence": false,
+      "address_suppressed_unbound": false,
+      "changed_fields": 1,
+      "final": {
+        "gate": 0.0,
+        "port": -1
+      },
+      "presence_realized": true,
+      "reason": "presence-toggle",
+      "valid_prestate": true
+    }
+  },
+  "configured_input_width": 462,
+  "decision": {
+    "V7_authorized": false,
+    "classification": "FLAT_STATE_PRESENCE_ADDRESS_ATOMIC_COMPOSITION_MECHANICALLY_QUALIFIED_ENGINEERING_ADMISSION_REVIEW_NEXT",
+    "fresh_supply_authorized": false,
+    "genotype_expansion_authorized": false,
+    "mechanical_preflight_passed": true,
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_ENGINEERING_ADMISSION",
+    "production_rate_selected": false,
+    "selection_qualification": false,
+    "shared_engineering_authorized_now": false
+  },
+  "evidence_class": "MECHANICAL_PREFLIGHT",
+  "fresh_scientific_runs": 0,
+  "legacy_boundary": {
+    "legacy_streams_or_schema_executed": false,
+    "new_genotype_bit_required": false,
+    "production_rate_selected": false,
+    "shared_source_modified": false
+  },
+  "nglk_host_fixture": {
+    "before": [
+      {
+        "gate": -0.5,
+        "port": 46
+      },
+      {
+        "gate": 0.0,
+        "port": -1
+      },
+      {
+        "gate": 0.375,
+        "port": 5
+      }
+    ],
+    "linked_after": [
+      {
+        "gate": -0.5,
+        "port": 46
+      },
+      {
+        "gate": 0.25,
+        "port": 5
+      },
+      {
+        "gate": 0.375,
+        "port": 5
+      }
+    ],
+    "linked_host": 1,
+    "unlinked_after": [
+      {
+        "gate": 0.0,
+        "port": -1
+      },
+      {
+        "gate": 0.0,
+        "port": -1
+      },
+      {
+        "gate": 0.375,
+        "port": 5
+      }
+    ],
+    "unlinked_selected_host": 0
+  },
+  "production_tree_address_fixture": {
+    "address_a": 5,
+    "address_b": 46,
+    "disable_probability_used_only_as_active_sampler_fixture": 0.0
+  },
+  "schema": "se-cognition-subject-vm-input-binding-address-operation-factorization-preflight-v1",
+  "shared_runtime_or_config_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_identity": {
+    "docs/迭代/v0.558_generic_subject_vm_input_binding_state_address_mutation_factorization_mechanism_admission_source-first审查.md": "a5ef60b46c00094662b2d0d6701de655dfe1b38af3bc22814764c94c09323f8b",
+    "src/se/subject_vm/config.py": "6b7b876df53d714791e009f906fa10b020788e9589a8f832df5a9adfa08c7af6",
+    "src/se/subject_vm/input_address_mutation.py": "c61fd5135cf63017fb18261469b692eb0908c83106ccedd529f0c55c8679fc6c",
+    "src/se/subject_vm/lifecycle.py": "8f15ec55a939e1f46244520234105def654e13d4a04297fe143042ed48f260e0",
+    "src/se/subject_vm/recombination.py": "dfdc6afabbb49b41d51f109ee17d5dec0fa0fae8e3f9f55bc2b84da124f6cba3",
+    "src/se/subject_vm/storage.py": "1f7d720e3f319febe3b643beb89eb690386dff55aa8f8dc8ee0f583b8d4f8dda",
+    "studies/cognition_subject_vm_input_binding_address_operation_factorization_review_v1/review.json": "2bc886a86f70d2ca0f7c821acbd13bb375cd69c11b22a3f0216e4943633c8847"
+  }
+}

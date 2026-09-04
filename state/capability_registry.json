@@ -688,7 +688,7 @@
     },
     {
       "id": "CAP-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
-      "status": "DEVELOPMENT_SUPPORTED_FACTORIZED_ADDRESS_ENGINEERING_ACCEPTED_PRESENCE_ADDRESS_OPERATION_FACTORIZATION_PREFLIGHT_NEXT",
+      "status": "DEVELOPMENT_SUPPORTED_INPUT_PRESENCE_ADDRESS_ATOMIC_COMPOSITION_PREFLIGHT_QUALIFIED_ENGINEERING_REVIEW_NEXT",
       "owner": "Existing ActionIntentBatch/ordinary conflict resolver plus world-owned stable-entity materialization; graph candidate provenance is attached only when canonical Action agrees with the ordinary policy proposal",
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
@@ -726,10 +726,11 @@
         "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-MECHANISM-ADMISSION",
         "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-ENGINEERING",
         "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-PRODUCTION-ACTIVATION-REVIEW",
-        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-MECHANISM-REVIEW"
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-MECHANISM-REVIEW",
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-PREFLIGHT"
       ],
-      "supports": "Schema-factorized address proposal engineering is accepted. Source review now admits the existing flat input allele to a mechanical preflight where binding presence toggle and schema-tree address retarget are separate role-neutral operations; global conditional pruning q is not required by the candidate mechanism.",
-      "does_not_support": "Shared operation-factorization engineering, a production presence/address mutation rate, genotype expansion, fresh supply, movement/contact/fitness benefit, Selection and V7 remain unqualified until the mechanical preflight and later activation authority review."
+      "supports": "The accepted schema-tree address owner plus v0.559 study-local preflight now provide a mechanically deterministic flat-state presence/address operation contract: presence priority, active-only gate-preserving retarget, fail-closed no-ops, NGLK host exactness and single realized input change per host/birth.",
+      "does_not_support": "Shared implementation, production mutation rates, genotype expansion, fresh ecological supply, movement/contact/fitness benefit, Selection and V7 remain unqualified. Next is a zero-Simulation engineering-admission review."
     },
     {
       "id": "CAP-SUBJECT-NN-PREMASK-RESOURCE-EXCHANGE-CONTROL",

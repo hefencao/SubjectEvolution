@@ -5,46 +5,37 @@
 
 ## 1. 当前主任务
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION`，状态为 **flat genotype sufficient / presence-address operation factorization admitted to mechanical preflight / shared engineering HOLD**。
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION`，状态为 **flat-state atomic operation composition mechanically qualified / engineering admission review next**。
 
-固定标题：`[MAIN-EXP] cognition: admit SubjectVM input binding/address operation factorization preflight`。
+固定标题：`[MAIN-EXP] cognition: preflight SubjectVM input binding/address operation factorization`。
 
-## 2. decisive mechanism result
+## 2. decisive mechanical result
 
-v0.557 已阻断无 authority 的 global pruning q；v0.558 进一步确认问题不要求立即扩 genotype：
+v0.559 study-local preflight固定了可实现的atomic合同：
 
-- `node_input_port=-1` 已能表达最终 absent state，active flat port表达 present+address；
-- `gate=0` 只有 forward-neutral 性质，当前 binding/update-safety liveness仍由 `port>=0` 拥有，因此不能偷换成 structural absence；
-- node-expression deletion过粗，会同时删除所有 node-local功能；
-- 最小候选是把 **binding presence toggle** 与 **schema-tree active-address retarget** 分成两个 role-neutral operation；
-- global conditional disable q 不再是该候选机制的必要参数类型；
-- SG-06A generic field-rate `0.65` 只作为后续 authority review 的现有 anchor，本轮**没有**选择 production presence rate。
+- presence hit优先拥有binding transition；same-birth address proposal被suppressed且不计realized change；
+- presence未命中时，address-retarget只对prestate bound input生效；
+- retarget保持input gate exact；
+- same-address、unbound-address、invalid-state均fail-closed/no-op；
+- NGLK linked host exact，不污染其它node；
+- 每host每birth最多1个realized input structural change。
 
-tracked review canonical：`5c7c0187a123735adebe5160dcf86b42312f2167bf5e5f58d5b6e49f2776193e`；focused `4/4 PASS`；Simulation/world/fresh science=`0`。
+configured ABI=`462`；canonical=`47f8ca080900e820d75ef6547591aca47d46fcccae1d95fc14e04bc24d1ba329`；focused=`6/6 PASS`；Simulation/world/fresh science=`0`；shared source change=`0`。
 
 ## 3. 下一唯一 P0
 
-`PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION`
+`REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_ENGINEERING_ADMISSION`
 
-只做 study-local mechanical preflight：
+只做zero-Simulation/source-first：冻结 shared config schema、legacy compatibility、presence random-stream namespace、separate accounting，以及v0.556显式q factorized mode的兼容/替代策略。这个review不选production rate、不改shared code。
 
-- absent/present × presence-only/address-only/both-hit；
-- deterministic prestate/atomic composition；
-- NGLK linked-host一致；
-- realized-change accounting / no-op fail-closed；
-- legacy-flat边界；
-- deterministic 0/1 operation fixtures，不做 rate sweep。
-
-若 flat representation不能干净满足合同，停止并回到 genotype representation review；不做窄 workaround。
+只有review明确准入后，才允许 `[EVOLVE-SUBJECT]` implementation + engineering version bump + impact-required bounded FULL。
 
 ## 4. 当前授权边界
 
-shared engineering：**HOLD**；production mutation rate：**unselected**；new genotype bit：**deferred**；fresh ecological supply / Selection / V7：**HOLD**。
+shared engineering：**HOLD**；production mutation rate：**unselected**；genotype expansion：**deferred**；fresh ecological supply / Selection / V7：**HOLD**。
 
-v0.531 contact negative、fresh422 fixed-profile formal、v0.552 low-identifiability、v0.553 width coupling、v0.554 sampler preflight、v0.555 mechanism admission、v0.556 shared engineering FULL 与 v0.557 q-authority negative均保持，不被本轮 zero-Simulation review 改写。
+v0.531 contact negative、fresh422 formal、v0.552 low-identifiability、v0.553 width coupling、v0.556 shared engineering FULL、v0.557 q-authority negative与v0.558 mechanism review均保持。
 
-## 5. 验证治理
+## 5. validation governance
 
-risk-based workflow继续生效：source-first/mechanical/result等无 shared impact单元使用一个最终 `PARAMETER` authority profile；不再机械叠加 DOCS/全 state suite。accepted shared runtime/config semantic change才触发 bounded FULL。HOLD exploration只在 `branch-exp/param-exp/` 使用 `EXPLORATION` profile，promotion时重新按真实 impact验收。
-
-中央 G016 行数预算持续生效；历史稳定索引 **SG-11G4** 与 commit `12b18282` 仅作文档治理回归锚点。
+本单元使用唯一 final `PARAMETER` profile；不机械叠加DOCS/full state suite。accepted shared runtime/config semantic change才触发bounded FULL。中央G016持续生效；稳定治理锚点 **SG-11G4** / `12b18282` 保持。
