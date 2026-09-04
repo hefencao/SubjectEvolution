@@ -95,7 +95,7 @@ A LINEAGE CHECKPOINT must preserve accepted commit SHAs with `ff-only`. It requi
 Before committing:
 
 1. confirm the fixed title was declared before substantive edits;
-2. ensure every progress commit updates `docs/PROJECT_STATUS.md` in the same commit;
+2. for accepted-lineage progress, update `docs/PROJECT_STATUS.md` in the same commit; explicit HOLD `[BRANCH-EXP]` / `[PARAM-EXP]` instead keep canonical status/state untouched and use branch-local notes/exploration record;
 3. do not create status-only catch-up commits;
 4. apply HOLD/PROMOTE/ARCHIVE and branch rules from `docs/WORKFLOW_PROFILES.md`;
 5. run the validation tier required by the changed paths;

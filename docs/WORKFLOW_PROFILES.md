@@ -8,11 +8,12 @@
 | `PROMOTE` | 重要证据、可复用机制/工具、真实修复、被选默认参数 | 从 main 新建 `promote/<scope>`，只接受选中的提交 |
 | `ARCHIVE` | 方向终止但需保存证据/历史 | 不合并；保留外部 record/patch/snapshot |
 
-`[PARAM-EXP]`、`[BRANCH-EXP]` 默认 `HOLD`。科学结果冻结与 main 晋升是两个独立动作。
+`[PARAM-EXP]`、`[BRANCH-EXP]` 默认 `HOLD`。科学结果冻结与 main 晋升是两个独立动作。HOLD 阶段允许用轻量 `EXPLORATION` validation；只有决定 PROMOTE 后才支付 accepted impact 对应的最终验证。
 
 ## 2. 验证等级
 | 等级 | 适用范围 | 必要验证 |
 |---|---|---|
+| `EXPLORATION` | 明确 HOLD 的 `branch-exp/` / `param-exp/`，尚未决定晋升 | `git diff --check` + 显式 focused tests；无可执行改动可 `--allow-no-tests` |
 | `DOCS` | 纯活动文档/治理 | 文档治理、版本一致性 |
 | `PARAMETER` | 参数、study、analysis、fixture；共享 runtime 不变 | 明确的 study/analysis tests |
 | `SCOPED` | 局部代码/CLI，影响边界清晰 | 直接 tests + 文档/版本合同 |
@@ -23,6 +24,7 @@
 标准入口：
 
 ```bash
+se-validate --profile exploration --baseline-ref <BASELINE> --test <focused_test.py>
 se-validate --profile docs --baseline-ref <BASELINE>
 se-validate --profile parameter --baseline-ref <BASELINE> --test <test.py>
 se-validate --profile scoped --baseline-ref <BASELINE> --test <test.py>
@@ -31,7 +33,19 @@ se-validate --profile full --baseline-ref <BASELINE>
 se-validate --profile release --baseline-ref <BASELINE>
 ```
 
-`se-validate` 的 impact guard 会阻止 shared-runtime 变更降级到 `SCOPED/INTEGRATION`。focused pytest 只用于快速定位，不能替代最终验证。FULL 如何分 batch、resume、complete 判定只由 `docs/TESTING.md` 定义。
+`se-validate` 的 impact guard 会阻止 **accepted/promotion** shared-runtime 变更降级到 `SCOPED/INTEGRATION`。`EXPLORATION` 是唯一例外，但它由工具强制限制在 `branch-exp/` / `param-exp/`，并拒绝 canonical `state/`、`PROJECT_STATUS`、版本和 authority 变更；它只回答“当前分支是否足以继续探索”，不回答“是否足以进入 main”。PROMOTE 时必须从 canonical `main` 重新按真实 impact 执行 `SCOPED / INTEGRATION / FULL`。
+
+### 2.1 风险驱动与禁止机械叠加
+
+一个 work unit 只选择**一个最终 authority profile**。不要机械执行 `focused pytest → governance → PARAMETER → DOCS → 203项 state tests` 这种叠加链：
+
+- focused pytest 是开发定位工具；若同一测试已包含在最终 profile 且代码没有再变化，不要求为了“仪式完整”重复跑；
+- 普通 `state/*.json` / active source 数据更新只需 `se-workspace governance check` 加该 work unit 的最终 profile；`tests/test_state_governance.py` 全量回归只在治理实现、registry schema/current-state contract 或这些测试本身改变时运行；
+- `DOCS` 只服务纯文档/治理单元，不在一个已经由 `FULL` 覆盖的 shared-engineering unit 前后机械再跑；
+- source-first review、prereg、result closeout、study-local mechanical preflight若不改 shared runtime，使用 `PARAMETER`（有可执行 apparatus 时给显式 test；纯数据可安全 `--allow-no-tests`）或纯文档时 `DOCS`，不因“准备 commit”升级验证；
+- accepted shared runtime/checkpoint/config/random/identity 仍由 `FULL` 验收；风险放宽发生在探索/checkpoint阶段，不发生在 canonical promotion 门。
+
+FULL 如何分 batch、resume、complete 判定只由 `docs/TESTING.md` 定义。
 
 ## 3. 分支与提交
 任务前缀：
@@ -47,7 +61,7 @@ se-validate --profile release --baseline-ref <BASELINE>
 | `[DOC-GOV]` | `docs/` |
 | `[RELEASE]` | `release/` |
 
-实质进度提交必须与 `docs/PROJECT_STATUS.md` 同 commit；验证器会检查 commit cohesion。
+accepted lineage 的实质进度提交必须与 `docs/PROJECT_STATUS.md` 同 commit；验证器会检查 commit cohesion。明确 HOLD 的 `[BRANCH-EXP]` / `[PARAM-EXP]` 不修改 canonical status/state，由 exploration record 承担分支历史。
 
 ### 3.0 提交类型按 primary effect 分类
 提交类型描述**本 commit 的主要效果**，不是当前分支、历史研究阶段或“正在研究 Subject”这一宽泛事实。project-local 执行清单见 `.agents/skills/subjectevolution-git/SKILL.md`。

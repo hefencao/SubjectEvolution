@@ -52,11 +52,15 @@ For long panels or many sources:
 
 Do not turn worker count into scientific identity.
 
-## 5. Use the repository validation tier
+## 5. Use one risk-appropriate repository validation tier
 
-Read `docs/TESTING.md` and use `se-validate --baseline-ref` rather than replacing the validation system with an ever-growing hand-written pytest list.
+Read `docs/TESTING.md` and use `se-validate --baseline-ref` rather than replacing the validation system with an ever-growing hand-written pytest list. **Do not stack profiles mechanically.** One work unit has one final authority profile; focused pytest is a development aid and need not be rerun if the final profile already contains the same unchanged tests.
 
-For shared runtime/config/checkpoint/random/identity/SubjectVM semantic changes, complete bounded FULL. One incomplete FULL slice (`complete=false`, `resumable=true`) is progress, not a failure and not a pass; resume the same report until `complete=true` and `passed=true`.
+For ordinary source-first/review/prereg/result/mechanical-preflight units with no shared runtime impact, use `PARAMETER` (or `DOCS` when genuinely docs-only) plus one governance check when canonical state changed. Do not additionally run the whole `tests/test_state_governance.py` suite unless governance implementation/schema/current-state contract changed.
+
+For explicit HOLD `branch-exp/` / `param-exp/`, use `EXPLORATION`: run only the focused tests needed to decide whether to continue; non-executable data-only exploration may use `--allow-no-tests`. Do not mutate canonical status/state/version merely to track the branch. If a result is promoted, validate the promoted accepted change again at its real impact tier.
+
+For **accepted** shared runtime/config/checkpoint/random/identity/SubjectVM semantic changes, complete bounded FULL. One incomplete FULL slice (`complete=false`, `resumable=true`) is progress, not a failure and not a pass; resume the same report until `complete=true` and `passed=true`.
 
 ## 6. Report results in decision language
 

@@ -11,14 +11,17 @@
 
 分类权威是 `scripts/test_tiers.py`。新增测试默认 `core`；只有明确 study/protocol-specific 或真实硬件依赖时才能移出 core。不得为了让 FULL 通过而把 shared runtime/checkpoint/config 回归降到 research。
 
-## 2. Focused pytest 的边界
+## 2. Focused pytest 与 HOLD exploration 的边界
 
-允许为定位问题运行少量明确相关的 pytest 文件。但 focused pytest：
+允许为定位问题运行少量明确相关的 pytest 文件。明确 HOLD 的 `branch-exp/` / `param-exp/` 可以通过 `se-validate --profile exploration` 只运行这些显式 tests，即使探索代码临时触碰 shared runtime；该 profile 不产生 promotion 资格。
+
+focused pytest：
 
 - 只证明这些直接回归；
 - 不能通过不断追加文件替代 FULL；
-- shared-runtime 变更最终必须经 `se-validate --profile full --baseline-ref <BASELINE>`；
-- `se-validate` impact guard 会拒绝不合法降级。
+- accepted/promotion shared-runtime 变更最终必须经 `se-validate --profile full --baseline-ref <BASELINE>`；
+- `se-validate` impact guard 会拒绝 accepted branch 的不合法降级；`exploration` 只能用于 HOLD 分支且不能改 canonical status/state/version/authority；
+- 普通 state 数据变化不要求全跑 `tests/test_state_governance.py`；该 suite 用于治理实现/schema/current-state contract 回归。
 
 ## 3. FULL core runner
 

@@ -47,7 +47,9 @@
 
 ## 3. 进度提交原子性
 
-任何 `[MAIN-EXP]`、`[BRANCH-EXP]`、`[PARAM-EXP]`、`[EVOLVE-ENV]`、`[EVOLVE-SUBJECT]`、`[ENGINEERING]`、`[DOC-GOV]` 的实质进度提交，必须在**同一 commit**同步 `docs/PROJECT_STATUS.md`。禁止之后用 status-only commit 补记。
+会进入 canonical accepted lineage 的 `[MAIN-EXP]`、`[EVOLVE-ENV]`、`[EVOLVE-SUBJECT]`、`[ENGINEERING]`、`[DOC-GOV]` 实质进度提交，必须在**同一 commit**同步 `docs/PROJECT_STATUS.md`。禁止之后用 status-only commit 补记。
+
+明确 `HOLD` 的 `[BRANCH-EXP]` / `[PARAM-EXP]` 是例外：探索期间**不得为了记录分支进度而修改 canonical `state/` 或 `docs/PROJECT_STATUS.md`**；分支事实留在 branch-local study/notes，关闭时用 exploration record。只有被选中 PROMOTE 的职责才在 promotion commit 原子更新 canonical status/state。
 
 `[DOC-GOV]` 只用于真实的文档结构、权威或治理调整，不能作为普通项目进度的补丁标签。
 
@@ -66,7 +68,7 @@
 
 - 集成处置 `HOLD / PROMOTE / ARCHIVE`、验证等级、分支前缀、promotion、探索记录、灾备与日常 patch replay：**只看 `docs/WORKFLOW_PROFILES.md`**。
 - `core / research / hardware`、bounded FULL、batch deadline、resume：**只看 `docs/TESTING.md`**。
-- shared runtime 是否必须 FULL 由 `se-validate --baseline-ref` 的 impact guard 执行；不得用不断扩大的手工 pytest 列表替代 FULL。
+- accepted shared runtime 是否必须 FULL 由 `se-validate --baseline-ref` 的 impact guard 执行；明确 HOLD 的 `branch-exp/` / `param-exp/` 可使用 branch-gated `exploration` profile 做继续探索所需的 focused validation，但该结果**不能**作为 promotion 验收；不得用不断扩大的手工 pytest 列表替代最终 promotion 所需 profile。
 
 日常本地源码同步的操作员入口固定为 `se-workspace patch replay`，具体命令只写在 `docs/WORKFLOW_PROFILES.md`，本文件不再维护第二份命令副本。
 

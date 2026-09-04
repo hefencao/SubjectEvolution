@@ -14,6 +14,7 @@ from typing import Iterable
 
 VALIDATION_PLAN_SCHEMA = "se-validation-plan-v1"
 VALIDATION_PROFILES = (
+    "exploration",
     "docs",
     "parameter",
     "scoped",
@@ -26,6 +27,18 @@ VALIDATION_PROFILES = (
 _FULL_REQUIRED_PREFIXES = (
     "src/se/runtime/",
 )
+
+_EXPLORATION_BRANCH_PREFIXES = ("branch-exp/", "param-exp/")
+_EXPLORATION_CANONICAL_PATHS = frozenset({
+    "AGENTS.md",
+    "docs/PROJECT_STATUS.md",
+    "docs/PROJECT_GOVERNANCE.md",
+    "docs/WORKFLOW_PROFILES.md",
+    "docs/TESTING.md",
+    "pyproject.toml",
+    "src/se/__init__.py",
+})
+_EXPLORATION_CANONICAL_PREFIXES = ("state/", "docs/alignment/", "docs/results/", ".agents/skills/")
 
 _FULL_REQUIRED_EXACT_PATHS = frozenset({
     "src/se/checkpointing.py",
@@ -107,8 +120,43 @@ def _full_required_changes(project: Path, baseline_ref: str) -> tuple[str, ...]:
     )
 
 
+def _current_branch(project: Path) -> str:
+    completed = subprocess.run(
+        ("git", "branch", "--show-current"),
+        cwd=project,
+        text=True,
+        capture_output=True,
+        check=False,
+    )
+    if completed.returncode != 0:
+        raise ValueError(completed.stderr.strip() or "could not inspect Git branch")
+    return completed.stdout.strip()
+
+
+def _assert_exploration_scope(project: Path, baseline_ref: str) -> None:
+    if not (project / ".git").exists():
+        raise ValueError("exploration validation requires a Git checkout")
+    branch = _current_branch(project)
+    if not any(branch.startswith(prefix) for prefix in _EXPLORATION_BRANCH_PREFIXES):
+        raise ValueError(
+            "exploration validation is HOLD-only and requires branch-exp/ or param-exp/ branch"
+        )
+    changed = _git_changed_paths(project, baseline_ref)
+    canonical = [
+        path
+        for path in changed
+        if path in _EXPLORATION_CANONICAL_PATHS
+        or any(path.startswith(prefix) for prefix in _EXPLORATION_CANONICAL_PREFIXES)
+    ]
+    if canonical:
+        raise ValueError(
+            "exploration validation must not mutate canonical status/state/version/authority; "
+            f"canonical changes found: {canonical}"
+        )
+
+
 def _assert_profile_covers_impact(project: Path, baseline_ref: str, profile: str) -> None:
-    if profile in {"full", "release"} or not (project / ".git").exists():
+    if profile in {"exploration", "full", "release"} or not (project / ".git").exists():
         return
     required = _full_required_changes(project, baseline_ref)
     if required:
@@ -150,41 +198,47 @@ def validation_plan(
     if profile not in VALIDATION_PROFILES:
         raise ValueError(f"unsupported validation profile: {profile!r}")
     explicit = _dedupe(str(Path(item)) for item in tests)
+    if profile == "exploration":
+        _assert_exploration_scope(project, baseline_ref)
     _assert_profile_covers_impact(project, baseline_ref, profile)
-    if profile in {"parameter", "scoped", "integration"} and not explicit and not allow_no_tests:
+    if profile in {"exploration", "parameter", "scoped", "integration"} and not explicit and not allow_no_tests:
         raise ValueError(
             f"{profile} validation requires at least one explicit --test or --allow-no-tests"
         )
     if allow_no_tests:
-        if profile != "parameter":
-            raise ValueError("--allow-no-tests is only valid for the parameter profile")
+        if profile not in {"exploration", "parameter"}:
+            raise ValueError("--allow-no-tests is only valid for exploration or parameter profiles")
         _assert_no_test_parameter_scope(project, baseline_ref)
 
     python = sys.executable
     steps: list[ValidationStep] = []
     if (project / ".git").exists():
         steps.append(ValidationStep("git-diff-check", ("git", "diff", "--check")))
+        if profile != "exploration":
+            steps.append(
+                ValidationStep(
+                    "progress-status-commit-cohesion",
+                    (
+                        python,
+                        "scripts/check_progress_status_commit_cohesion.py",
+                        "--project",
+                        ".",
+                        "--baseline-ref",
+                        str(baseline_ref),
+                    ),
+                )
+            )
+    if profile != "exploration":
         steps.append(
             ValidationStep(
-                "progress-status-commit-cohesion",
-                (
-                    python,
-                    "scripts/check_progress_status_commit_cohesion.py",
-                    "--project",
-                    ".",
-                    "--baseline-ref",
-                    str(baseline_ref),
-                ),
+                "version-consistency",
+                (python, "scripts/check_version_consistency.py", "--project", ".", "--baseline-ref", str(baseline_ref)),
             )
         )
-    steps.append(
-        ValidationStep(
-            "version-consistency",
-            (python, "scripts/check_version_consistency.py", "--project", ".", "--baseline-ref", str(baseline_ref)),
-        )
-    )
 
-    if profile == "docs":
+    if profile == "exploration":
+        selected = explicit
+    elif profile == "docs":
         selected = _DOC_TESTS
     elif profile == "parameter":
         selected = explicit

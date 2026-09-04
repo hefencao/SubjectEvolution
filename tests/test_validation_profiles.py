@@ -42,6 +42,46 @@ def _parameter_project(tmp_path: Path, changed: str) -> Path:
     return project
 
 
+
+def test_exploration_profile_allows_hold_branch_shared_code_with_only_explicit_tests(tmp_path: Path) -> None:
+    project = _parameter_project(tmp_path, "src/se/runtime/example.py")
+    plan = validation_plan(
+        project,
+        profile="exploration",
+        tests=("tests/test_validation_profiles.py",),
+        baseline_ref="main",
+    )
+    assert _names(plan) == ["git-diff-check", "pytest-exploration"]
+    command = plan[-1].command
+    assert "tests/test_validation_profiles.py" in command
+    assert "scripts/run_test_shards.py" not in command
+
+
+def test_exploration_profile_rejects_accepted_branch_and_canonical_state_churn(tmp_path: Path) -> None:
+    accepted = _parameter_project(tmp_path, "src/se/runtime/example.py")
+    _git(accepted, "branch", "-m", "evolve-subject/example")
+    with pytest.raises(ValueError, match="HOLD-only"):
+        validation_plan(
+            accepted,
+            profile="exploration",
+            tests=("tests/test_validation_profiles.py",),
+            baseline_ref="main",
+        )
+
+    canonical = _parameter_project(tmp_path / "canonical", "docs/PROJECT_STATUS.md")
+    with pytest.raises(ValueError, match="must not mutate canonical"):
+        validation_plan(canonical, profile="exploration", allow_no_tests=True, baseline_ref="main")
+
+
+def test_exploration_allow_no_tests_is_limited_to_non_executable_changes(tmp_path: Path) -> None:
+    data = _parameter_project(tmp_path / "data", "studies/example/parameter.json")
+    plan = validation_plan(data, profile="exploration", allow_no_tests=True, baseline_ref="main")
+    assert _names(plan) == ["git-diff-check"]
+
+    code = _parameter_project(tmp_path / "code", "src/se/runtime/example.py")
+    with pytest.raises(ValueError, match="executable changes found"):
+        validation_plan(code, profile="exploration", allow_no_tests=True, baseline_ref="main")
+
 def test_parameter_validation_requires_explicit_scope_or_safe_no_test_declaration(
     tmp_path: Path,
 ) -> None:

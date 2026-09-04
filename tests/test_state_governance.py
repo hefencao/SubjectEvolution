@@ -2858,6 +2858,17 @@ def test_external_evidence_artifact_is_checksum_bound_reference_not_live_depende
     )
 
 
+def test_ephemeral_validation_report_cannot_be_registered_as_durable_evidence(tmp_path: Path) -> None:
+    project = tmp_path / "project"
+    (project / ".validation").mkdir(parents=True)
+    (project / ".validation/FULL_TEST_REPORT.json").write_text("{}\n", encoding="utf-8")
+    evidence = {"artifacts": [".validation/FULL_TEST_REPORT.json"]}
+    errors = _evidence_artifact_errors(project, "EVID-LOCAL", evidence)
+    assert errors == [
+        "G006 EVID-LOCAL: ephemeral .validation artifact cannot be durable evidence: .validation/FULL_TEST_REPORT.json"
+    ]
+
+
 def test_repository_relative_evidence_artifact_still_must_exist(tmp_path: Path) -> None:
     project = tmp_path / "project"
     project.mkdir()

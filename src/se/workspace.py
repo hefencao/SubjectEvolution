@@ -226,6 +226,7 @@ EXPLORATION_TASK_TYPES = (
     "DOC-GOV",
 )
 EXPLORATION_VALIDATION_PROFILES = (
+    "exploration",
     "docs",
     "parameter",
     "scoped",

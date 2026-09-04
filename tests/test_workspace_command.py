@@ -111,12 +111,13 @@ def test_exploration_record_is_external_and_carries_promotion_identity(tmp_path:
         reason="no authoritative status change",
         evidence=(str(evidence),),
         recommended_commits=(head,),
-        validation_profile="parameter",
+        validation_profile="exploration",
     )
     path = Path(record["record_path"])
     assert path.is_file()
     assert project not in path.parents
     assert record["mainline_version_bump_authorized"] is False
+    assert record["promotion_validation_profile"] == "exploration"
     assert record["merge_whole_exploration_branch"] is False
     assert record["record_is_history_transport"] is False
     assert record["commit_ids_portable_without_bundle"] is False

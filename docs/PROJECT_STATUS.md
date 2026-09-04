@@ -1,5 +1,5 @@
 # SubjectEvolution 当前项目状态
-版本：**0.280.0**
+版本：**0.281.0**
 
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前执行摘要。
 
@@ -53,10 +53,13 @@ fresh422 fixed-profile formal、v0.531 contact negative、v0.551 genesis、v0.55
 - **[EVOLVE-SUBJECT] next**：default-off schema-factorized input-address mutation sampler engineering。
 - **[ENGINEERING] shared semantic implementation由EVOLVE-SUBJECT承担**；**[EVOLVE-ENV] none**；**[BRANCH-EXP] none active**；**[PARAM-EXP] none active**；**[DOC-GOV] active**：G016持续生效。
 
-## 8. 行数治理与稳定回归锚点
+## 8. 验证治理与行数治理
+
+验证流程已改为 risk-based：明确 HOLD 的 `branch-exp/param-exp/` 使用 branch-gated `EXPLORATION` profile，仅验证继续探索所需的 focused surface，禁止 canonical status/state/version churn；决定 PROMOTE 后重新按真实 impact 验收。accepted work unit 只跑一个最终 authority profile，不再机械叠加 focused + PARAMETER/DOCS + 全量 state tests；`tests/test_state_governance.py` 全量只在治理实现/schema/current-state contract 变化时触发。
+同时清理了 9 条历史 evidence 对临时 `.validation/FULL_TEST_REPORT.json` 的 durable-artifact 引用；G006 以后禁止把 `.validation/` 缓存登记成永久证据。需要长期引用 FULL 时记录外部报告路径+SHA/identity，避免新 checkout/worktree 被旧缓存文件阻断。
 
 中央 `scripts/line_budget_policy.json` + G016 + `.agents/skills/subjectevolution-size-governance/SKILL.md` 持续生效；历史稳定索引 `SG-11G4` 与 commit `12b18282` 仅作文档治理回归锚点。
 
 ## 9. Git 收口
 
-本单元固定标题：`[MAIN-EXP] cognition: admit SubjectVM schema-factorized input address mutation`。验证后只允许ff-only推进canonical main；shared implementation必须下一独立unit并完成FULL。
+当前治理单元固定标题：`[DOC-GOV] workflow: make validation risk-based for exploratory checkpoints`。它不改变v0.555科学结论或下一engineering职责；治理提交canonical后继续 `ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF`。

@@ -130,7 +130,11 @@ def _evidence_artifact_errors(
     for raw_artifact in evidence.get("artifacts", []):
         artifact = Path(str(raw_artifact)).expanduser()
         if not artifact.is_absolute():
-            if ".." in artifact.parts:
+            if artifact.parts and artifact.parts[0] == ".validation":
+                errors.append(
+                    f"G006 {evidence_id}: ephemeral .validation artifact cannot be durable evidence: {raw_artifact}"
+                )
+            elif ".." in artifact.parts:
                 errors.append(
                     f"G006 {evidence_id}: relative artifact escapes project: {raw_artifact}"
                 )

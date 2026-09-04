@@ -388,3 +388,15 @@ def test_no_core_test_uses_non_normative_iteration_navigation_as_alignment_autho
         if hits:
             offenders[test_path.relative_to(ROOT).as_posix()] = hits
     assert offenders == {}
+
+
+def test_workflow_validation_is_risk_based_and_hold_exploration_is_not_promotion() -> None:
+    workflow = (ROOT / "docs/WORKFLOW_PROFILES.md").read_text(encoding="utf-8")
+    testing = (ROOT / "docs/TESTING.md").read_text(encoding="utf-8")
+    agents = (ROOT / "AGENTS.md").read_text(encoding="utf-8")
+    skill = (ROOT / ".agents/skills/subjectevolution-experiments/SKILL.md").read_text(encoding="utf-8")
+    assert "EXPLORATION" in workflow and "branch-exp/" in workflow and "param-exp/" in workflow
+    assert "一个 work unit 只选择**一个最终 authority profile**" in workflow
+    assert "不产生 promotion 资格" in testing
+    assert "不得为了记录分支进度而修改 canonical" in agents
+    assert "Do not stack profiles mechanically" in skill

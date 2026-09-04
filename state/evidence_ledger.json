@@ -3327,8 +3327,7 @@
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
         "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
         "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
-        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
-        ".validation/FULL_TEST_REPORT.json"
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md"
       ],
       "claim_boundary": "Governance/implementation evidence only: no Goal persistence or completion, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic request/contest/transfer/reproduction operator, natural X/Y→A→B, failure recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim."
     },
@@ -3407,8 +3406,7 @@
         "docs/SCIENTIFIC_ISSUES.md",
         "tests/test_version_consistency.py",
         "pyproject.toml",
-        "src/se/__init__.py",
-        ".validation/FULL_TEST_REPORT.json"
+        "src/se/__init__.py"
       ],
       "result": "Focused addressed/lifecycle/ordered/composite/ObjectiveItem/legacy regressions pass (56 tests), compileall and governance check pass; impact-required shared-runtime core FULL passes 57/57 batches (269 core files, 3 shards, 6 files/process, 90s batch deadline; source_tree_sha256=2bb7142b671fcf65e6fc42b049d572816794e4cdb71347620074d2d04d9401f6). Natural X/Y, OA0 live rerun and lightweight report remain HOLD.",
       "claim_boundary": "Default-off shared-runtime lifecycle/consumer implementation only; no Goal persistence or completion, residual-as-value/reward, candidate comparison/ranking/priority, relation inference, generic operator, natural X/Y solving, failure recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim."
@@ -3476,8 +3474,7 @@
         "src/se/subject_vm/entity_relation_working_set.py",
         "src/se/subject_vm/__init__.py",
         "tests/test_subject_vm_objective_item_progression.py",
-        "docs/迭代/v0.251_实体ObjectiveItem父项槽绑定治理.md",
-        ".validation/FULL_TEST_REPORT.json"
+        "docs/迭代/v0.251_实体ObjectiveItem父项槽绑定治理.md"
       ],
       "result": "Focused ObjectiveItem progression/schema/builder regression passes (39 tests across the parent-binding, composite, working-set, neutral-persistence and version-consistency slices); compileall and governance validation pass; shared-runtime core bounded FULL completes 58/58 batches across 269 core files with complete=true and passed=true, source_tree_sha256=0d185938c42e075dc067146a8f7b4f17508a0ae0efb0f458b325648631cfa685. No natural X/Y, OA0 live rerun or lightweight report was resumed.",
       "claim_boundary": "Default-off neutral ancestry input exposure component only; no Goal persistence/completion, residual relevance/value, candidate comparison/priority, relation inference, generic operator, natural X/Y solving, solver/planning/Q, trajectory compression, selection, generalization or topology claim."
@@ -3511,8 +3508,7 @@
         "src/se/subject_vm/entity_relation_working_set.py",
         "src/se/subject_vm/__init__.py",
         "tests/test_subject_vm_objective_item_progression.py",
-        "docs/迭代/v0.252_实体ObjectiveItem候选上下文绑定治理.md",
-        ".validation/FULL_TEST_REPORT.json"
+        "docs/迭代/v0.252_实体ObjectiveItem候选上下文绑定治理.md"
       ],
       "result": "Focused candidate-context/ObjectiveItem progression/legacy/composite/checkpoint/clone regression passes (45 tests), compileall and governance validation pass; shared-runtime core bounded FULL completes 58/58 batches across 269 core files with complete=true and passed=true, source_tree_sha256=0c7420ef91da2395fc0d94cc8837de5c921beba89a91ea5c406c2b132184cfaf. No natural X/Y, OA0 live rerun or lightweight report was resumed; legacy schemas remain unchanged.",
       "claim_boundary": "Default-off neutral candidate-context input exposure component only; no Goal persistence/completion, residual relevance/value, candidate comparison/priority, relation inference, generic operator, natural X/Y solving, solver/planning/Q, trajectory compression, selection, generalization or topology claim."
@@ -3548,8 +3544,7 @@
         "src/se/subject_vm/runtime.py",
         "src/se/subject_vm/__init__.py",
         "tests/test_subject_vm_objective_item_relation_context.py",
-        "docs/迭代/v0.253_实体ObjectiveItem关系上下文绑定治理.md",
-        ".validation/FULL_TEST_REPORT.json"
+        "docs/迭代/v0.253_实体ObjectiveItem关系上下文绑定治理.md"
       ],
       "result": "Focused relation/ObjectiveItem/working-set/runtime regression passes (56 tests including version consistency), compileall, governance validation and version consistency pass; shared-runtime core bounded FULL completes 58/58 batches across 270 core files with complete=true and passed=true, source_tree_sha256=22eae4ede138084fbee384fffaf11bd4a089dd8444c893fa605b3fdcc7bc38f2. No natural X/Y, OA0 live rerun or lightweight report was resumed; legacy schemas remain unchanged.",
       "claim_boundary": "Default-off neutral relation-context input exposure component only; no relation inference, Goal persistence/completion, residual relevance/value, candidate comparison/priority, generic operator, natural X/Y solving, solver/planning/Q, failure recovery, trajectory compression, selection, generalization or topology claim."
@@ -3628,8 +3623,7 @@
         "tests/test_state_governance.py",
         "tests/test_version_consistency.py",
         "docs/迭代/v0.256_实体ObjectiveItem来源身份generic-carrier实现准入.md",
-        "docs/PROJECT_STATUS.md",
-        ".validation/FULL_TEST_REPORT.json"
+        "docs/PROJECT_STATUS.md"
       ],
       "result": "Source-identity focused regression passes (11 tests); the relevant SubjectVM focused slice passes (54 tests); compileall passes; governance/version/documentation validation passes (42 focused tests and STATE CHECK OK: 15 checks). The impact-required shared-runtime bounded FULL completes 59/59 batches across 271 core test files with complete=true and passed=true, 5 shards, 6 files/process, 90s batch deadline, and source_tree_sha256=350395356261babeb0064cec95887053d199360147c18dd9ac898cdf268bc316. The FULL used d3b63096 as baseline because main contains pre-existing commit-cohesion violations; no natural X/Y, OA0 live rerun or lightweight report was resumed.",
       "claim_boundary": "Default-off shared-runtime neutral provenance carrier implementation only; no source-token neural exposure, Goal persistence or completion, residual/value usefulness, candidate comparison/ranking/priority, relation inference, generic operator, natural X/Y solving, failure recovery, solver/planning/value/Q, trajectory compression, selection, generalization or topology claim."
@@ -3653,8 +3647,7 @@
         "state/experiment_registry.json",
         "state/hypothesis_ledger.json",
         "state/decision_ledger.json",
-        "state/evidence_ledger.json",
-        ".validation/FULL_TEST_REPORT.json"
+        "state/evidence_ledger.json"
       ],
       "result": "Focused audit regression covers raw coordinate order/units, global fact_clip collision, ordinary 16D no-current-fact ingress and graph-owned prediction projection; no runtime/schema change is made. The result records a P1 source gap only. The impact-required shared-runtime bounded FULL completed with complete=true and passed=true across 272 core test files and 59/59 batches (5 shards, 6 files/process, 90s batch deadline), source_tree_sha256=66c38ea3857f7646df15a762b2d69d104c5f080d9bb0164d203ff17b98604546, using baseline-ref 3aab0e74. Adapter, value/Goal owner, prediction shortcut, natural X/Y, OA0 live rerun and lightweight report remain unauthorized/HOLD.",
       "claim_boundary": "Observer-only source/exposure/identifiability audit; no Objective-Fact value, reward, Goal persistence/completion, comparison, selector, solver, failure recovery, natural X/Y, trajectory compression, selection, generalization or topology claim."
@@ -3771,8 +3764,7 @@
         "state/experiment_registry.json",
         "state/hypothesis_ledger.json",
         "state/decision_ledger.json",
-        "state/evidence_ledger.json",
-        ".validation/FULL_TEST_REPORT.json"
+        "state/evidence_ledger.json"
       ],
       "result": "The E3/E4/E5/E6/R5/version focused slice is 66 passed; compileall and the governance/version/documentation focused suite (41 passed) are green. The impact-required bounded FULL is complete=true, passed=true for 276 core test files in 60/60 batches with no failed batch; source fingerprint is e7d433f2b86c28cd4df5807e5d66c8d5ccd9ab714fa73291d30685146d04f022. The component remains default-off and COMPONENT_SUPPORTED only. Natural E6 consumption, emission learning, Goal/value, candidate comparison/selection, parameterized world intent, natural X/Y, OA0 live rerun, lightweight reports and catalytic qualification remain unauthorized/HOLD.",
       "claim_boundary": "Default-off shared-runtime neutral E6 carrier lifecycle implementation only; no natural evaluation context, natural carrier consumption, emission learning, Goal persistence/completion, residual usefulness/value/reward, candidate comparison/selection, solver/planning/Q, failure recovery, trajectory compression, lifecycle selection, generalization, topology or catalytic qualification claim."
@@ -4578,8 +4570,7 @@
         "src/se/__init__.py",
         "tests/test_subject_vm_policy_decision_eligibility.py",
         "tests/test_version_consistency.py",
-        "docs/PROJECT_STATUS.md",
-        ".validation/FULL_TEST_REPORT.json"
+        "docs/PROJECT_STATUS.md"
       ],
       "result": "Focused/integration carrier slice 42 passed; governance/version focused validation passed; bounded core FULL completed 60/60 batches across 277 core test files with complete=true, passed=true, source_tree_sha256=1bff82ea86d3bc83e086827f1cc677bf42b7e72f0b5eadc21362fee2822654bf. Two architecture guards discovered during convergence were fixed rather than relaxed: runtime/sim.py remains below the module-size limit, and SubjectVM does not import the legacy se.subjects controller domain.",
       "claim_boundary": "Engineering provenance component only; no consequence interpretation, delayed evidence consumer, learned write, E6/Learning rescue, Goal/value, Selection, fitness or catalytic claim."
@@ -5982,7 +5973,8 @@
       "v0346_identified_pair_reuse_authorized": false,
       "balanced_all_pair_design_admitted": true,
       "correlated_mutation_implementation_authorized": false,
-      "selection_qualification": false
+      "selection_qualification": false,
+      "artifacts": []
     },
     {
       "id": "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PREREGISTRATION",
@@ -10554,7 +10546,8 @@
         "fresh_mutation_supply_reads": 0,
         "selection_qualification": false,
         "V7_authorized": false
-      }
+      },
+      "artifacts": []
     },
     {
       "id": "EVID-SUBJECT-NN-MODERN-F1-CARRIER-PRESERVING-STANDING-BOOTSTRAP-SUPPLY-RESULT",
@@ -10591,7 +10584,8 @@
         "standing_joint_supply_observed": false,
         "selection_qualification": false,
         "V7_authorized": false
-      }
+      },
+      "artifacts": []
     },
     {
       "id": "EVID-SUBJECT-NN-MODERN-F1-STANDING-ZERO-JOINT-COLOCATION-ENTRY-IDENTIFIABILITY-REVIEW",
@@ -10666,7 +10660,8 @@
         "fresh_mutation_supply_reads": 0,
         "selection_qualification": false,
         "V7_authorized": false
-      }
+      },
+      "artifacts": []
     },
     {
       "id": "EVID-SUBJECT-NN-EXACT-F1V16-MATCHED-MODERN-STANDING-ENTRY-SUPPLY-RESULT",
@@ -10868,7 +10863,8 @@
         "exact_179xxx_mechanics_valid_but_config_study_local": true,
         "production_import_of_study_rejected": true,
         "fresh_supply_or_selection_blocked": true
-      }
+      },
+      "artifacts": []
     },
     {
       "id": "EVID-SUBJECT-NN-PRODUCTION-F1-UNIFIED-SUBJECT-VM-PROFILE-INTEGRATION",
@@ -10950,7 +10946,8 @@
         "fresh_mutation_supply_reads": 0,
         "selection_qualification": false,
         "V7_authorized": false
-      }
+      },
+      "artifacts": []
     },
     {
       "id": "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-RESULT",

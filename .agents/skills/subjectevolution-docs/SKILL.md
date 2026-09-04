@@ -51,13 +51,9 @@ Active alignment authority must remain iteration-neutral: no current version dia
 
 When a scientific decision/experiment state changes, update the relevant registry/ledger entries and manifest cross-links in the same unit. Do not change state merely because documentation wording improved.
 
-Run:
+Run one `se-workspace governance check --project .` when canonical state changes. Do not mechanically follow it with the full state-governance pytest suite: run that suite only when governance implementation, registry schema/current-state contract, or the tests themselves changed.
 
-```text
-se-workspace governance check --project .
-```
-
-and the required documentation/state tests after staging new active source files when governance requires them to be Git-tracked.
+Explicit HOLD `[BRANCH-EXP]` / `[PARAM-EXP]` should not change canonical state merely to log exploration progress; use branch-local material and the exploration record until promotion.
 
 ## 6. Keep governance regressions iteration-neutral
 
