@@ -6168,6 +6168,18 @@
         "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-PREREGISTRATION"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-RAW",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+      "status": "ACCEPT_RAW_COMPLETENESS_INDEPENDENT_ASSESSMENT_NEXT",
+      "source_doc": "docs/迭代/v0.573_generic_subject_vm_evolved_structure_input_to_trace_causal_transfer_raw执行.md",
+      "decision": "Accept only fresh424 raw completeness and endpoint snapshot integrity. Do not inspect functional direction in raw closeout. Next invoke the frozen independent assessor once.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-PREREGISTRATION",
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-RAW"
+      ],
+      "next_p0": "ASSESS_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
     }
   ]
 }

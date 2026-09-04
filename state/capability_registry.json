@@ -688,7 +688,7 @@
     },
     {
       "id": "CAP-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
-      "status": "DEVELOPMENT_SUPPORTED_FRESH_424_FUNCTIONAL_AUDIT_TARGET_FROZEN_RAW_NEXT",
+      "status": "DEVELOPMENT_SUPPORTED_FRESH_424_RAW_ENDPOINT_SNAPSHOTS_COMPLETE_ASSESSMENT_NEXT",
       "owner": "Existing ActionIntentBatch/ordinary conflict resolver plus world-owned stable-entity materialization; graph candidate provenance is attached only when canonical Action agrees with the ordinary policy proposal",
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
@@ -740,10 +740,11 @@
         "EVID-SUBJECT-NN-INPUT-TRACE-CAUSAL-TRANSFER-ASSAY-PREFLIGHT",
         "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-CAUSAL-TRANSFER-AUDIT-DESIGN-REVIEW",
         "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-REPLAY-RECORDER-PREFLIGHT",
-        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-PREREGISTRATION"
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-PREREGISTRATION",
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-RAW"
       ],
-      "supports": "A fresh realistic-birth endpoint functional-audit target is prospectively frozen with all endpoint structural recording and independent replay assessment.",
-      "does_not_support": "No fresh424 raw or functional result exists yet; movement/contact/fitness benefit, Selection and V7 remain unqualified."
+      "supports": "Fresh424 raw endpoint structural supply is complete and identity-exact under the frozen realistic-birth budget.",
+      "does_not_support": "Functional transfer direction is intentionally unread until independent assessment; natural use/task/fitness/Selection/V7 remain unqualified."
     },
     {
       "id": "CAP-SUBJECT-NN-PREMASK-RESOURCE-EXCHANGE-CONTROL",

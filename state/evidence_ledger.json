@@ -18103,6 +18103,38 @@
         "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-REPLAY-RECORDER-PREFLIGHT"
       ],
       "claim_boundary": "Fresh preregistration only; no 424 birth or functional outcome has been read. Target freezes raw endpoint snapshots and independent zero-state functional replay without natural-use/fitness claims."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-RAW",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+      "evidence_class": "RAW_EXECUTION",
+      "status": "RAW_COMPLETE_32_SOURCES_1676_BIRTHS_768_ENDPOINTS",
+      "source_doc": "docs/迭代/v0.573_generic_subject_vm_evolved_structure_input_to_trace_causal_transfer_raw执行.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "source_count": 32,
+        "fixed_births": 1676,
+        "snapshot_files": 32,
+        "endpoint_count": 768,
+        "snapshot_total_bytes": 262746,
+        "raw_canonical_sha256": "8cfe59a5cb51ade8dfecd45e95cfc81e3f4d3ef62faf7e86ee24deb42f3a782b",
+        "raw_file_sha256": "b1365bf7b7ad2e59b5abe3dcbb09346ef9c1d464588b59ed3ba1e75e889225dd",
+        "scientific_assessment_performed": false,
+        "next_component": "ASSESS_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+      },
+      "artifacts": [
+        "docs/迭代/v0.573_generic_subject_vm_evolved_structure_input_to_trace_causal_transfer_raw执行.md",
+        "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_evolved_structure_input_trace_causal_transfer_v1/raw.json",
+        "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_evolved_structure_input_trace_causal_transfer_v1/snapshots"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-PREREGISTRATION"
+      ],
+      "claim_boundary": "Raw completeness/identity evidence only. No functional matrix was computed or interpreted; no natural-use/task/fitness/Selection/V7 claim.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_evolved_structure_input_trace_causal_transfer_v1",
+      "report_sha256": "b1365bf7b7ad2e59b5abe3dcbb09346ef9c1d464588b59ed3ba1e75e889225dd"
     }
   ]
 }
