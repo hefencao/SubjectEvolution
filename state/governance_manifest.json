@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "EXECUTE_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
-    "status": "COMPLETE_SINGLE_USE_RAW_32_OF_32_1676_OF_1676_ASSESSMENT_NEXT",
-    "purpose": "Record single-use fresh source-health raw completeness without assessment.",
-    "next_p0": "ASSESS_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
+    "id": "ASSESS_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
+    "status": "COMPLETE_GENERIC_INPUT_OPERATION_SOURCE_HEALTH_WITHIN_PROFILE_REFERENCE_LINEAGE_ASSEMBLY_REVIEW_NEXT",
+    "purpose": "Freeze formal fresh423 ecological input-operation source-health assessment.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_ADDRESS_TRACE_LINEAGE_ASSEMBLY_GEOMETRY_SOURCE_FIRST"
   },
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
+  "active_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
   "next_experiment_ids": [
-    "ASSESS_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
+    "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_ADDRESS_TRACE_LINEAGE_ASSEMBLY_GEOMETRY_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.566_generic_subject_vm_input_binding_operation_ecological_source_health_raw执行.md",
+  "active_iteration_source": "docs/迭代/v0.567_generic_subject_vm_input_binding_operation_ecological_source_health正式评估.md",
   "hard_blocks": [
     "TOPO-T0"
   ],

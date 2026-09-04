@@ -5,19 +5,21 @@
 
 ## 1. 当前主任务
 
-active experiment：`EXECUTE_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH`，状态为 **single-use raw complete / independent assessment next**。
+active experiment：`ASSESS_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH`，状态为 **generic ecological input-operation source health qualified / lineage assembly review next**。
 
-固定标题：`[MAIN-EXP] cognition: record SubjectVM input binding operation ecological source-health raw execution`。
+固定标题：`[MAIN-EXP] cognition: assess SubjectVM input binding operation ecological source-health`。
 
-## 2. raw completeness
+## 2. formal result
 
-fresh423 frozen runner单次完成：32/32 source，12×53 + 20×52，exact **1676/1676** direct-runtime births。raw canonical=`801e440090cda8b59b125890e7a501b5174bd7663525d8517a0eac98fb9d408a`；raw SHA=`9b1c64db6b249c108b5d799f9935753163497c442c37542dcfd0aa07dae8eee9`；assessment仍absent。
+fresh423：source support=`13/32`，预注册reference expected≈11.83、5% floor=7，classification=`GENERIC_INPUT_OPERATION_SOURCE_HEALTH_WITHIN_OR_ABOVE_PROFILE_REFERENCE`。1676 births中operation-gate-hit=19、realized input mutations=18（presence=15，address=3，suppressed=10，unbound noop=1）。
 
-本单元未读取source-support、presence/address或task-motif方向。
+external-current/matching-trace均0，但两者prereg明确non-gating且optimistic expected counts仅0.363/0.00944，不构成机制negative。
+
+assessment canonical=`c8cf45ca233bb69e0d5268cf0aef024160e6a7c8f850eb178a3339eab4e70df5`；assessment SHA=`3a238290ad1713ef85ede88ca4dee8baad4855bfcf83bc41fa789b4f75eabe03`。
 
 ## 3. 类型化任务进度树
 
-- `[MAIN-EXP]`：v0.566 raw complete；independent assessor next。
+- `[MAIN-EXP]`：v0.567 formal complete；lineage assembly source-first review next。
 - `[BRANCH-EXP]`：无HOLD探索。
 - `[PARAM-EXP]`：无活动参数实验。
 - `[EVOLVE-ENV]`：无活动环境工程。
@@ -27,14 +29,14 @@ fresh423 frozen runner单次完成：32/32 source，12×53 + 20×52，exact **16
 
 ## 4. 下一唯一 P0
 
-`ASSESS_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH`
+`REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_ADDRESS_TRACE_LINEAGE_ASSEMBLY_GEOMETRY_SOURCE_FIRST`
 
-只有raw closeout canonical后才允许 frozen assessor单次调用；按target冻结的0 / 1..6 / 7..32 source-support分类，task-adjacent motif不参与primary。
+zero-Simulation审查2/3代lineage、same-host input+trace assembly与whole-node recombination；不重复fresh supply、不按rare motif扩池或调rate。
 
 ## 5. 科学边界
 
-尚无assessed fresh result。movement/contact/fitness benefit、Selection/V7继续HOLD。
+generic operation source health已资格化；target-address/matching-trace自然供给、movement/contact/fitness benefit、Selection/V7仍未资格化。
 
 ## 6. validation governance
 
-raw closeout只做governance + lightweight PARAMETER metadata validation，不重复scientific run或大suite。稳定治理锚点 **SG-11G4** / `12b18282` 保持。
+formal assessment closeout只做governance + lightweight PARAMETER metadata validation，不重跑assessor或大suite。稳定治理锚点 **SG-11G4** / `12b18282` 保持。

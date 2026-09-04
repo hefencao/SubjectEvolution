@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
+  "active_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
   "next_experiment_ids": [
-    "ASSESS_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
+    "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_ADDRESS_TRACE_LINEAGE_ASSEMBLY_GEOMETRY_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -35451,12 +35451,12 @@
     {
       "id": "ASSESS_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
       "type": "ASSESSMENT",
-      "status": "PENDING_SINGLE_USE_ASSESSMENT_AFTER_RAW_CANONICAL_CLOSEOUT",
+      "status": "COMPLETE_GENERIC_INPUT_OPERATION_SOURCE_HEALTH_WITHIN_PROFILE_REFERENCE_LINEAGE_ASSEMBLY_REVIEW_NEXT",
       "evidence_class": "FORMAL_ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Independently assess frozen 423xxx ecological input-operation source-health after raw closeout.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
-      "source_doc": "docs/迭代/v0.566_generic_subject_vm_input_binding_operation_ecological_source_health_raw执行.md",
+      "source_doc": "docs/迭代/v0.567_generic_subject_vm_input_binding_operation_ecological_source_health正式评估.md",
       "stop_conditions": [
         "Do not invoke before raw execution is canonicalized.",
         "Invoke frozen assessor exactly once.",
@@ -35469,14 +35469,54 @@
         "target_canonical_sha256": "57c8d666e5d4dbece09db7d55d2b47382479fc36119d3558e0f9fcd8d3e80f0c",
         "rare_motif_primary_gate": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "assessment_canonical_sha256": "c8cf45ca233bb69e0d5268cf0aef024160e6a7c8f850eb178a3339eab4e70df5",
+        "assessment_file_sha256": "3a238290ad1713ef85ede88ca4dee8baad4855bfcf83bc41fa789b4f75eabe03",
+        "source_support_count": 13,
+        "classification": "GENERIC_INPUT_OPERATION_SOURCE_HEALTH_WITHIN_OR_ABOVE_PROFILE_REFERENCE"
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-PREREGISTRATION",
-        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-RAW-EXECUTION"
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-RAW-EXECUTION",
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-ASSESSMENT"
       ],
       "formal_evidence": true,
-      "result_summary": "Blocked until raw closeout.",
+      "result_summary": "Fresh423 formal assessment: 13/32 source support (preregistered reference expected ~11.83; 5% floor=7), 19 gate-hit births, 18 realized input mutations. External-current/matching-trace remained zero but were preregistered non-gating with <<1 expected count. Generic operation source health is qualified; lineage assembly geometry is next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_ADDRESS_TRACE_LINEAGE_ASSEMBLY_GEOMETRY_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_ADDRESS_TRACE_LINEAGE_ASSEMBLY_GEOMETRY_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_LINEAGE_ASSEMBLY_GEOMETRY_REVIEW",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review lineage-depth, same-host input+trace assembly and whole-node recombination geometry after generic ecological input-operation source health qualified.",
+      "parent_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
+      "source_doc": "docs/迭代/v0.567_generic_subject_vm_input_binding_operation_ecological_source_health正式评估.md",
+      "stop_conditions": [
+        "Zero-Simulation/source-first only.",
+        "Do not widen fresh birth budget or tune task-specific rates.",
+        "Quantify 2/3-generation neutral lineage assembly and compare with realistic lineage-depth authority before new experiments.",
+        "Audit whether whole-node recombination can combine or only preserve co-located input/trace motifs.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "task_specific_rate_tuning": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-ASSESSMENT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation lineage assembly geometry review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

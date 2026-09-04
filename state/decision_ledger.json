@@ -6096,6 +6096,18 @@
         "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-RAW-EXECUTION"
       ],
       "next_p0": "ASSESS_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-ASSESSMENT",
+      "experiment_id": "ASSESS_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
+      "status": "ACCEPT_GENERIC_INPUT_OPERATION_SOURCE_HEALTH_LINEAGE_ASSEMBLY_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.567_generic_subject_vm_input_binding_operation_ecological_source_health正式评估.md",
+      "decision": "Accept generic ecological input-operation source health at the realistic birth opportunity mass. Do not treat zero external-current/matching-trace sidecars as a failure because they were preregistered non-gating and had <<1 expected count. Next review lineage-depth and whole-node assembly geometry instead of widening the birth pool or tuning task-specific rates.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-RAW-EXECUTION",
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-ASSESSMENT"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_ADDRESS_TRACE_LINEAGE_ASSEMBLY_GEOMETRY_SOURCE_FIRST"
     }
   ]
 }

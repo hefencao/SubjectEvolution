@@ -17891,6 +17891,47 @@
       "claim_boundary": "Raw execution completeness evidence only. It does not classify generic operation support or interpret task-adjacent motifs.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_input_binding_operation_ecological_source_health_v1",
       "report_sha256": "9b1c64db6b249c108b5d799f9935753163497c442c37542dcfd0aa07dae8eee9"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-ASSESSMENT",
+      "experiment_id": "ASSESS_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "status": "GENERIC_INPUT_OPERATION_SOURCE_HEALTH_WITHIN_PROFILE_REFERENCE",
+      "source_doc": "docs/迭代/v0.567_generic_subject_vm_input_binding_operation_ecological_source_health正式评估.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "classification": "GENERIC_INPUT_OPERATION_SOURCE_HEALTH_WITHIN_OR_ABOVE_PROFILE_REFERENCE",
+        "source_support_count": 13,
+        "source_count": 32,
+        "profile_reference_expected_source_support": 11.8314180191023,
+        "profile_reference_5pct_floor": 7,
+        "operation_gate_hit_births": 19,
+        "node_input_mutations": 18,
+        "node_input_presence_mutations": 15,
+        "node_input_address_mutations": 3,
+        "node_input_address_suppressed_by_presence": 10,
+        "node_input_address_unbound_noops": 1,
+        "external_current_input_change": 0,
+        "matching_trace_motif_after_birth": 0,
+        "direct_same_birth_matching_trace": 0,
+        "rare_task_motifs_used_for_classification": false,
+        "assessment_canonical_sha256": "c8cf45ca233bb69e0d5268cf0aef024160e6a7c8f850eb178a3339eab4e70df5",
+        "assessment_file_sha256": "3a238290ad1713ef85ede88ca4dee8baad4855bfcf83bc41fa789b4f75eabe03",
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_ADDRESS_TRACE_LINEAGE_ASSEMBLY_GEOMETRY_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.567_generic_subject_vm_input_binding_operation_ecological_source_health正式评估.md",
+        "docs/results/SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH.md",
+        "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_input_binding_operation_ecological_source_health_v1/assessment.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-RAW-EXECUTION"
+      ],
+      "claim_boundary": "Fresh generic ecological input-operation source-health only. Zero task-adjacent motif counts are non-gating and do not qualify movement/contact/fitness benefit, Selection or V7.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_input_binding_operation_ecological_source_health_v1",
+      "report_sha256": "3a238290ad1713ef85ede88ca4dee8baad4855bfcf83bc41fa789b4f75eabe03"
     }
   ]
 }
