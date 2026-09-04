@@ -36606,7 +36606,7 @@
     {
       "id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC",
       "type": "FORMAL_ASSESSMENT",
-      "status": "COMPLETE_GRAPH_EXTERNAL_SELECTION_BREADTH_SCARCER_THAN_REFERENCE_SUPPLY_BASIS_INVARIANT_TRANSFER_PRESENT_ATTRIBUTION_NEXT",
+      "status": "COMPLETE_GRAPH_EXTERNAL_SELECTION_ZERO_ENTITY_TOKEN_EMISSION_ZERO_BASIS_INVARIANT_TRANSFER_PRESENT_ADDRESS_EMISSION_ATTRIBUTION_NEXT",
       "evidence_class": "FORMAL_ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Independently assess the frozen fresh426 world-diagnostic raw once, applying the preregistered movement breadth/currentness rules and basis-invariant full-token trajectory-rank sidecar without changing raw execution.",
@@ -36644,14 +36644,21 @@
           "1": 25
         },
         "basis_invariant_max_rank": 1,
-        "basis_carrier_digest": "2bea1a3cd5c5effa74b08488a6a22a3afd6d80a00262bb5327718997c1abe98f"
+        "basis_carrier_digest": "2bea1a3cd5c5effa74b08488a6a22a3afd6d80a00262bb5327718997c1abe98f",
+        "classification": "DIAGNOSTIC_COMPLETE_GRAPH_EXTERNAL_SELECTION_SUPPORT_BREADTH_SCARCER_THAN_EXTERNAL_REFERENCE_SUPPLY",
+        "candidate_rows": 17503,
+        "candidate_entity_token_zero_rows": 17503,
+        "candidate_entity_token_single_rows": 0,
+        "candidate_entity_token_multi_rows": 0,
+        "external_current_observed_source_support": 0,
+        "basis_invariant_carrier_digest": "2bea1a3cd5c5effa74b08488a6a22a3afd6d80a00262bb5327718997c1abe98f"
       },
       "evidence_ids": [
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-RAW",
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-ASSESSMENT"
       ],
       "formal_evidence": true,
-      "result_summary": "Fresh426 formal assessment: graph external selection is the direct breadth bottleneck (MOVE_SOCIAL4/32, external-reference supply4/32, graph external selection0/32); no external request/currentness follows. Basis-invariant latent transfer is present in7/32 sources and25/768 endpoints, all rank1.",
+      "result_summary": "Fresh426 formal: MOVE_SOCIAL candidate breadth4/32 and external-reference supply4/32, but graph exact-one external selection0/32 because all17503 candidate rows emitted zero entity-reference token; no binding/request/currentness stage was reached. Prospectively included basis-invariant sidecar observes latent transfer in7/32 sources and25/768 endpoints, all rank1.",
       "development_seeds": [],
       "next_experiment_ids": [
         "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_ATTRIBUTION_SOURCE_FIRST"
