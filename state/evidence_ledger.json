@@ -18534,6 +18534,45 @@
         "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-INPUT-TRANSFER-ASSAY-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation information-value/governance decision. It does not upgrade fresh425 post-hoc prevalence to formal qualification and does not authorize world execution yet."
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-DESIGN-REVIEW",
+      "experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_DESIGN_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "CURRENT_UNIFIED_ONE_ARM_WORLD_DIAGNOSTIC_DESIGN_ADMITTED_OBSERVER_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.585_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic_design_source-first审查.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 3,
+      "formal": false,
+      "findings": {
+        "classification": "CURRENT_UNIFIED_STANDING_ECOLOGICAL_WORLD_DIAGNOSTIC_ONE_ARM_DESIGN_ADMITTED_OLD_BEARING_OBSERVER_COMPATIBILITY_PREFLIGHT_REQUIRED",
+        "fresh_scientific_runs": 0,
+        "development_simulation_instances": 2,
+        "development_attempted_step_calls": 4,
+        "development_completed_step_calls": 3,
+        "input_width": 462,
+        "trace_width": 24,
+        "config_diff_from_fresh422": 35,
+        "outside_subject_vm_diff": 0,
+        "standing_owner_probability": 0.75,
+        "ecological_owner_probability": 0.01,
+        "one_arm_recording_only": true,
+        "old_bearing_observer_optional_target_defect": true,
+        "shared_mediator_defect_supported": false,
+        "basis_invariant_sidecar_required": true,
+        "sidecar_max_final_alive_per_source": 24,
+        "review_canonical_sha256": "1a52291433e95f850d3f6ddcda0b0c8ae6d7b252aed76f0e43d83d8d7a724c7f",
+        "review_file_sha256": "37ef6ce05f68a8981c86c6b85ee6aa27698c854b1f9cdb46a8b20c5658b84414",
+        "next_component": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_PIPELINE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.585_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic_design_source-first审查.md",
+        "studies/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_design_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-INFORMATION-VALUE-REVIEW"
+      ],
+      "claim_boundary": "Source-first design plus nonfresh development smoke only. It does not authorize fresh world execution, claim movement benefit, or qualify Selection/V7."
     }
   ]
 }

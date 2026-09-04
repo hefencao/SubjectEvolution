@@ -6312,6 +6312,18 @@
         "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-INFORMATION-VALUE-REVIEW"
       ],
       "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_DESIGN_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-DESIGN-REVIEW",
+      "experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_DESIGN_SOURCE_FIRST",
+      "status": "ADMIT_ONE_ARM_CURRENT_UNIFIED_WORLD_DIAGNOSTIC_MECHANICAL_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.585_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic_design_source-first审查.md",
+      "decision": "Use the current462D unified capability with only production topology/NGLK, outcome-free standing entry and ecological world evolution. Reuse fresh422 breadth/currentness diagnostics and add a result-blind basis-invariant sidecar. Do not double world cost for a cross-family pseudo-control; first mechanically qualify observer compatibility and world-entry neutrality.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-INFORMATION-VALUE-REVIEW",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-DESIGN-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_PIPELINE"
     }
   ]
 }

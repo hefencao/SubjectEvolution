@@ -4,25 +4,25 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件仅保留当前执行摘要。
 
 ## 1. 当前主任务
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_TRANSFER_FRESH_AUDIT_DESIGN_SOURCE_FIRST`，状态为 **dedicated corrected fresh transfer replication skipped as decision-redundant；world diagnostic design next**。
+active experiment：`REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_DESIGN_SOURCE_FIRST`，状态为 **current unified one-arm world diagnostic design admitted；mechanical world-entry/observer preflight next**。
 
 ## 2. 当前结论
-v0.583 basis-invariant full-token assay已机械资格；fresh425 post-hoc transfer为19/32 sources。单独再跑一个neutral fresh structural panel无论positive或zero都不会改变下一架构动作，因此不消费fresh426。下一world diagnostic将prospectively同时记录basis-invariant transfer与movement request/currentness。
+v0.585 已冻结下一高信息量 world diagnostic：current unified input ABI=462、trace=24；相对fresh422 full config共35项diff且35/35都在`subject_vm.*`。standing=0.75仅作3代outcome-free entry，ordinary world topology owner=0.01，真实topology physical cost保留。movement primary复用fresh422 breadth/currentness规则，另对结果盲final-alive≤24/source做basis-invariant `4×192` causal-rank sidecar。两次nonfresh development Simulation smoke确认462维主链可运行，fresh422 recorder alignment全0；唯一compatibility seam是旧study-local bearing cut没有处理合法的`target_entity_id=None`。
 
 ## 3. 类型化任务进度树
-- `[MAIN-EXP]`：v0.584 information-value review complete；current-observed world diagnostic design next。
+- `[MAIN-EXP]`：v0.585 source-first design complete；v0.586 mechanical world-entry preflight next。
 - `[BRANCH-EXP]`：无HOLD探索。
 - `[PARAM-EXP]`：无活动参数实验。
 - `[EVOLVE-ENV]`：无活动环境工程。
-- `[EVOLVE-SUBJECT]`：v0.561 FULL accepted。
-- `[ENGINEERING]`：无新机制准入。
-- `[DOC-GOV]`：risk-based validation已用于跳过不改变决策的重复fresh panel。
+- `[EVOLVE-SUBJECT]`：v0.561 FULL accepted；本轮无shared runtime change。
+- `[ENGINEERING]`：不准入新owner；旧bearing问题限定为study-local observer compatibility。
+- `[DOC-GOV]`：继续risk-based validation；不为跨family pseudo-control把world成本翻倍。
 
 ## 4. 下一唯一 P0
-`REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_DESIGN_SOURCE_FIRST`
+`PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_PIPELINE`
 
 ## 5. 科学边界
-不把fresh425 post-hoc升级成formal；只是判断专门复制不值得。world execution仍未授权，必须先做source-first composition和mechanical preflight。Selection/V7继续HOLD。
+fresh426仍未消费，fresh world execution尚未授权。fresh422只作历史描述，不是因果control；basis-invariant sidecar不能改写movement breadth/currentness primary。Selection/V7继续HOLD。
 
 ## 6. validation governance
-本review只需governance + PARAMETER；稳定治理锚点 **SG-11G4** / `12b18282`。
+source-first review最终只需governance + PARAMETER focused contract；mechanical preflight通过前不得preregister fresh family。稳定治理锚点 **SG-11G4** / `12b18282`。

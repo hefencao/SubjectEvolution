@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_TRANSFER_FRESH_AUDIT_DESIGN_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_DESIGN_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_DESIGN_SOURCE_FIRST"
+    "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_PIPELINE"
   ],
   "experiments": [
     {
@@ -36328,35 +36328,86 @@
     {
       "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_DESIGN_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_CURRENT_OBSERVED_WORLD_DIAGNOSTIC_DESIGN_WITH_BASIS_INVARIANT_SIDECAR",
+      "status": "COMPLETE_CURRENT_UNIFIED_STANDING_ECOLOGICAL_ONE_ARM_WORLD_DIAGNOSTIC_DESIGN_ADMITTED_OBSERVER_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Design the next fresh current-observed entity-targeted MOVE_SOCIAL world diagnostic using the current unified standing+ecological topology profile and prospectively include the qualified basis-invariant full-token transfer sidecar, without a redundant dedicated structural replication.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_TRACE_BASIS_INVARIANT_TRANSFER_FRESH_AUDIT_DESIGN_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.584_generic_subject_vm_trace_basis_invariant_transfer_information_value_source-first审查.md",
+      "source_doc": "docs/迭代/v0.585_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic_design_source-first审查.md",
       "stop_conditions": [
-        "Zero-Simulation/source-first only; do not select fresh identity yet.",
-        "Reuse fresh422 request/currentness recorder semantics prospectively but update topology profile to current operation-factorized standing+ecological authority.",
-        "Standing variation remains outcome-free entry only; ordinary world uses ecological owner rate.",
-        "Preserve world/movement/reproduction semantics and account for topology physical cost/common prehistory prospectively.",
-        "Include basis-invariant full-token trajectory rank/support as a non-task-specific prospective sidecar; do not restore diagonal matching.",
-        "No rate/slot weighting/selector changes; Selection/V7 remain HOLD."
+        "Source-first design complete; no fresh family selected or world formal executed.",
+        "Use current unified462D capability plus production topology/NGLK only; do not wholesale import F1 feedback/plasticity/reception.",
+        "Standing0.75 is outcome-free three-generation entry only; ordinary world topology owner remains ecological0.01.",
+        "Reuse fresh422 breadth/currentness rules prospectively; historical422 is descriptive only, not a causal control.",
+        "Prospectively include basis-invariant full-token rank/support on result-blind final-alive samples; sidecar cannot redefine movement primary.",
+        "Mechanical preflight must repair only study-local bearing observer compatibility and prove world-state neutrality before fresh preregistration.",
+        "No rate/slot/selector changes; Selection/V7 remain HOLD."
       ],
       "protocol": {
-        "simulation_runs": 0,
-        "simulation_step_calls": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
         "future_fresh_family_selected": false,
+        "development_simulation_instances": 2,
+        "development_attempted_step_calls": 4,
+        "development_completed_step_calls": 3,
+        "input_width": 462,
+        "trace_width": 24,
+        "full_config_diff_from_fresh422_count": 35,
+        "outside_subject_vm_diff_count": 0,
+        "standing_generations": 3,
+        "standing_owner_probability": 0.75,
+        "ecological_owner_probability": 0.01,
+        "world_steps_per_source": 1024,
+        "arm_count": 1,
+        "recording_only": true,
         "basis_invariant_sidecar_required": true,
+        "sidecar_max_final_alive_per_source": 24,
+        "review_canonical_sha256": "1a52291433e95f850d3f6ddcda0b0c8ae6d7b252aed76f0e43d83d8d7a724c7f",
+        "review_file_sha256": "37ef6ce05f68a8981c86c6b85ee6aa27698c854b1f9cdb46a8b20c5658b84414",
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-INFORMATION-VALUE-REVIEW"
+        "EVID-SUBJECT-NN-TRACE-BASIS-INVARIANT-TRANSFER-INFORMATION-VALUE-REVIEW",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-DESIGN-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first composition of the next high-information world diagnostic.",
+      "result_summary": "Admit a one-arm recording-only current-unified standing→ecological world diagnostic design. The only remaining blocker is study-local bearing-observer compatibility/mechanical world-entry qualification; no fresh execution is authorized.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_PIPELINE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_PIPELINE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_NONFRESH_CURRENT_UNIFIED_WORLD_ENTRY_OBSERVER_AND_BASIS_INVARIANT_SIDECAR_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically qualify the complete current-unified standing→ecological movement diagnostic pipeline, including repaired study-local bearing observation and representation-invariant final-structure replay, before any fresh family is selected.",
+      "parent_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_DESIGN_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.585_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic_design_source-first审查.md",
+      "stop_conditions": [
+        "Nonfresh mechanical identities only; no formal/fresh family.",
+        "Use462D minimal unified topology/NGLK profile with real topology physical cost.",
+        "Prove standing structural copy leaves dynamic state fresh and ordinary world uses ecological0.01.",
+        "Repair bearing observation study-locally only; production mediator must remain untouched.",
+        "Target-reference recorder alignment must remain exact.",
+        "Final-alive structural sampling must be deterministic and result-blind; basis-invariant sidecar cannot affect world execution.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "future_fresh_family_selected": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-DESIGN-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending nonfresh mechanical world-entry pipeline preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

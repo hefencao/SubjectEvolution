@@ -1,0 +1,258 @@
+{
+  "basis_invariant_sidecar": {
+    "causal_carrier_shape": [
+      4,
+      192
+    ],
+    "conditioned_on_request_motif_or_fitness": false,
+    "literal_diagonal_matching_used": false,
+    "prospective": true,
+    "rank_reported": true,
+    "replay": "fresh-zero dynamic state, four external observed-current impulses, eight ticks, full24 trace trajectory",
+    "sampling": "up to 24 final-alive subjects per source ranked by sha256(source_seed|stable_entity_id); all if fewer",
+    "scientific_role": "substrate-availability sidecar; cannot redefine movement breadth/currentness primary",
+    "snapshot": "all structural arrays plus owner identity",
+    "support": "rank>=1",
+    "timing": "after fixed 1024-step world window"
+  },
+  "canonical_sha256": "1a52291433e95f850d3f6ddcda0b0c8ae6d7b252aed76f0e43d83d8d7a724c7f",
+  "classification": "CURRENT_UNIFIED_STANDING_ECOLOGICAL_WORLD_DIAGNOSTIC_ONE_ARM_DESIGN_ADMITTED_OLD_BEARING_OBSERVER_COMPATIBILITY_PREFLIGHT_REQUIRED",
+  "decision": {
+    "V7_authorized": false,
+    "fresh_execution_authorized": false,
+    "mechanical_world_entry_preflight_next": true,
+    "next_p0": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_PIPELINE",
+    "one_arm_recording_only_selected": true,
+    "selection_qualification": false,
+    "two_arm_world_causal_panel_rejected_as_not_required_for_current_diagnostic_question": true
+  },
+  "development_mechanical_smoke": {
+    "attempted_step_calls": 4,
+    "completed_step_calls": 3,
+    "first_smoke_old58_minimal_graft_failed_on_old_bearing_observer_none_target": true,
+    "fresh_identity_used": false,
+    "second_smoke_current462_minimal_profile_completed": true,
+    "second_smoke_recorder_alignment_all_zero": true,
+    "simulation_instances": 2
+  },
+  "evidence_class": "SOURCE_FIRST_WORLD_DIAGNOSTIC_DESIGN_REVIEW",
+  "fresh_scientific_runs": 0,
+  "minimal_current_profile": {
+    "diff": {
+      "subject_vm.activation.input_port_schema": [
+        "'objective-entity-relation-working-set-input-ports-v1'",
+        "'objective-entity-relation-objective-item-context-feedback-source-recall-match-input-ports-v1'"
+      ],
+      "subject_vm.activation.objective_item_capacity": [
+        "0",
+        "4"
+      ],
+      "subject_vm.activation.objective_item_reference_token_ports": [
+        "()",
+        "(6, 7, 19, 21)"
+      ],
+      "subject_vm.node_local_mutation_linkage.enabled": [
+        "False",
+        "True"
+      ],
+      "subject_vm.node_local_mutation_linkage.schema": [
+        "'disabled'",
+        "'generic-node-local-birth-mutation-host-linkage-v1'"
+      ],
+      "subject_vm.thought_event.recall.multi_evidence_max_results": [
+        "0",
+        "2"
+      ],
+      "subject_vm.thought_event.recall.schema": [
+        "'bounded-multi-coordinate-latent-token-query-prior-thought-event-recall-v1'",
+        "'bounded-multi-evidence-token-block-prior-thought-event-recall-v1'"
+      ],
+      "subject_vm.topology_evolution.bandwidth_max": [
+        "0.0",
+        "2.0"
+      ],
+      "subject_vm.topology_evolution.bandwidth_min": [
+        "0.0",
+        "0.25"
+      ],
+      "subject_vm.topology_evolution.bandwidth_mutation_std": [
+        "0.0",
+        "0.25"
+      ],
+      "subject_vm.topology_evolution.birth_mutation_base_cost_units": [
+        "0",
+        "2"
+      ],
+      "subject_vm.topology_evolution.birth_mutation_per_field_cost_units": [
+        "0",
+        "1"
+      ],
+      "subject_vm.topology_evolution.edge_parameter_probability": [
+        "0.0",
+        "0.65"
+      ],
+      "subject_vm.topology_evolution.edge_routing_probability": [
+        "0.0",
+        "0.65"
+      ],
+      "subject_vm.topology_evolution.enabled": [
+        "False",
+        "True"
+      ],
+      "subject_vm.topology_evolution.gate_max": [
+        "0.0",
+        "1.5"
+      ],
+      "subject_vm.topology_evolution.gate_min": [
+        "0.0",
+        "-1.5"
+      ],
+      "subject_vm.topology_evolution.gate_mutation_std": [
+        "0.0",
+        "0.25"
+      ],
+      "subject_vm.topology_evolution.max_activation_phase": [
+        "0",
+        "3"
+      ],
+      "subject_vm.topology_evolution.max_expressed_edges": [
+        "0",
+        "8"
+      ],
+      "subject_vm.topology_evolution.max_expressed_nodes": [
+        "0",
+        "8"
+      ],
+      "subject_vm.topology_evolution.mutation_probability": [
+        "0.0",
+        "0.01"
+      ],
+      "subject_vm.topology_evolution.node_input_address_mutation_schema": [
+        "'legacy-flat-v1'",
+        "'schema-factorized-operations-v1'"
+      ],
+      "subject_vm.topology_evolution.node_input_presence_probability": [
+        "0.0",
+        "0.65"
+      ],
+      "subject_vm.topology_evolution.node_input_probability": [
+        "0.0",
+        "0.65"
+      ],
+      "subject_vm.topology_evolution.node_modulation_probability": [
+        "0.0",
+        "0.65"
+      ],
+      "subject_vm.topology_evolution.node_operator_probability": [
+        "0.0",
+        "0.65"
+      ],
+      "subject_vm.topology_evolution.node_phase_probability": [
+        "0.0",
+        "0.65"
+      ],
+      "subject_vm.topology_evolution.node_trace_probability": [
+        "0.0",
+        "0.65"
+      ],
+      "subject_vm.topology_evolution.physical_cost.active_edge_cost_units": [
+        "0",
+        "3"
+      ],
+      "subject_vm.topology_evolution.physical_cost.active_node_cost_units": [
+        "0",
+        "2"
+      ],
+      "subject_vm.topology_evolution.physical_cost.enabled": [
+        "False",
+        "True"
+      ],
+      "subject_vm.topology_evolution.physical_cost.energy_per_cost_unit": [
+        "0.0",
+        "7.8125e-06"
+      ],
+      "subject_vm.topology_evolution.physical_cost.schema": [
+        "'disabled'",
+        "'graph-structure-physical-energy-v1'"
+      ],
+      "subject_vm.topology_evolution.schema": [
+        "'disabled'",
+        "'bounded-heritable-graph-structure-v1'"
+      ]
+    },
+    "ecological_owner_probability": 0.01,
+    "full_config_diff_from_fresh422_count": 35,
+    "input_address_schema": "schema-factorized-operations-v1",
+    "input_presence_probability": 0.65,
+    "input_width": 462,
+    "nglk_enabled": true,
+    "node_trace_probability": 0.65,
+    "outside_subject_vm_diff_count": 0,
+    "standing_owner_probability": 0.75,
+    "trace_width": 24,
+    "wholesale_f1_feedback_ingress_evolution_imported": false,
+    "wholesale_f1_plasticity_evolution_imported": false
+  },
+  "observer_compatibility": {
+    "fresh422_recorder_current462_smoke_alignment_exact": true,
+    "fresh422_target_reference_recorder_reused": true,
+    "old_bearing_cut_has_optional_target_observer_defect": true,
+    "repair_must_match_old_cut_when_target_array_present": true,
+    "repair_must_treat_none_target_as_zero_for_changed-record-only_logging": true,
+    "shared_mediator_defect_supported": false,
+    "study_local_fail_closed_bearing_observer_repair_required": true
+  },
+  "primary_estimand": {
+    "breadth_metrics": {
+      "direct_external_bound": "move_social_direct_external_bound",
+      "external_bound_all_routes": "move_social_external_bound",
+      "external_reference_supply": "move_social_external_reference_any",
+      "graph_external_selection": "move_social_single_external_selection",
+      "move_social_candidate": "move_social_candidate",
+      "same_record_external_selection_present": "move_social_single_external_selected_present"
+    },
+    "currentness_metrics": {
+      "external_bound_current_prebind": "move_social_external_bound_current",
+      "external_bound_retained_prebind": "move_social_external_bound_retained_only",
+      "external_current_observed": "movement_current_observed_external",
+      "external_requested": "movement_requested_external",
+      "external_valid": "movement_valid_external"
+    },
+    "dominant_bottleneck_diagnostic_not_pass_fail": true,
+    "historical422_breadth_classification_descriptive_only": "GRAPH_EXTERNAL_SELECTION_SUPPORT_BREADTH_SCARCER_THAN_EXTERNAL_REFERENCE_SUPPLY",
+    "historical422_support_descriptive_only": {
+      "direct_external_bound": 12,
+      "external_bound_all_routes": 12,
+      "external_reference_supply": 26,
+      "graph_external_selection": 20,
+      "move_social_candidate": 29,
+      "same_record_external_selection_present": 12
+    },
+    "no_improvement_threshold_vs422": true,
+    "reuse_fresh422_breadth_rule_exact": "Among sources with any MOVE_SOCIAL candidate, compare source support for same-record external working-set reference supply vs graph exact-one external-slot selection. Lower support is the scarcer breadth dimension; equal support is a tie.",
+    "reuse_fresh422_breadth_scope_exact": "Supply-vs-selection primary compares the direct entity-reference-port factors only; ObjectiveItem continuation and other external binding routes are reported separately and cannot redefine or rescue the breadth classification."
+  },
+  "schema": "se-cognition-entity-targeted-movement-basis-invariant-world-diagnostic-design-review-v1",
+  "shared_runtime_change": false,
+  "standing_entry": {
+    "copy_only_structural_arrays_to_physical_founders": true,
+    "dynamic_state_remains_fresh": true,
+    "generations": 3,
+    "role": "outcome-free initial structural variation only",
+    "temporary_runtime_uses_same_unified_capability_as_world": true,
+    "temporary_runtime_uses_standing_topology_only": true,
+    "uses_production_role_free_bootstrap": true
+  },
+  "world_contract": {
+    "arm_count": 1,
+    "bearing_expression_restored_to_ordinary_direction": true,
+    "causal_comparison_to_fresh422": false,
+    "historical422_descriptive_only": true,
+    "movement_effect_or_fitness_primary": false,
+    "recording_only_capability_diagnostic": true,
+    "reuse_world_movement_reproduction_natal_information_semantics": true,
+    "topology_physical_cost_enabled": true,
+    "world_birth_topology_owner_probability": 0.01,
+    "world_steps_per_source": 1024
+  }
+}
