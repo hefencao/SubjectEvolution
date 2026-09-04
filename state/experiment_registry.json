@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION"
   ],
   "experiments": [
     {
@@ -35027,12 +35027,12 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_REVIEW",
+      "status": "COMPLETE_FLAT_GENOTYPE_SUFFICIENT_PRESENCE_ADDRESS_OPERATION_FACTORIZATION_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_MECHANISM_ADMISSION",
       "new_mechanism": false,
       "purpose": "Review generic mutation-operation factorization between input binding presence and address retargeting, preferring the existing flat genotype and requiring task-neutral owner/parameter authority before any further shared engineering or parameter activation.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.557_generic_subject_vm_schema_factorized_input_address_production_activation_pruning_authority_source-first审查.md",
+      "source_doc": "docs/迭代/v0.558_generic_subject_vm_input_binding_state_address_mutation_factorization_mechanism_admission_source-first审查.md",
       "stop_conditions": [
         "Zero-Simulation/source-first only; no fresh/source-health/ecological execution.",
         "Do not choose operation weights from MOVE_SOCIAL/currentness/address/contact/fitness or other task-positive outcomes.",
@@ -35049,14 +35049,63 @@
         "shared_runtime_change": false,
         "task_outcome_weighting_allowed": false,
         "production_disable_probability_selected": false,
+        "global_conditional_disable_q_required": false,
+        "new_numeric_presence_rate_selected": false,
+        "flat_genotype_sufficient_for_preflight": true,
+        "new_genotype_bit_authorized": false,
+        "mechanical_preflight_authorized": true,
+        "shared_engineering_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "review_canonical_sha256": "5c7c0187a123735adebe5160dcf86b42312f2167bf5e5f58d5b6e49f2776193e"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-PRODUCTION-ACTIVATION-REVIEW",
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-MECHANISM-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation mechanism review admits the existing flat node_input_port representation to a mechanical preflight with binding-presence toggle and active-address retarget as separate role-neutral operations. gate=0 cannot be silently redefined as structural absence, node-expression is too coarse, global q remains blocked, no new numeric presence rate is selected, and shared engineering/genotype expansion remain unauthorized.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_STUDY_LOCAL_ZERO_SIMULATION_OPERATION_COMPOSITION_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically qualify flat-state input presence-toggle and schema-tree address-retarget operation composition before any shared engineering.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION",
+      "source_doc": "docs/迭代/v0.558_generic_subject_vm_input_binding_state_address_mutation_factorization_mechanism_admission_source-first审查.md",
+      "stop_conditions": [
+        "Study-local pure mechanical preflight only; Simulation/world/fresh science remain zero.",
+        "Do not modify shared runtime/config/storage/checkpoint/recombination in the preflight unit.",
+        "Cover absent/present, presence-only, address-only and same-birth both-hit composition with deterministic fixtures.",
+        "Freeze an explicit prestate/atomic composition rule; fail closed on invalid address or inconsistent binding state.",
+        "Verify NGLK linked-host compatibility and realized-change accounting without task/outcome input.",
+        "Use deterministic 0/1 operation fixtures only; do not select production presence/address rates.",
+        "Legacy-flat behavior and genotype expansion remain untouched/HOLD.",
+        "If flat representation cannot satisfy the contract, stop and return to representation review; no narrow workaround.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "deterministic_operation_fixtures_only": true,
+        "production_rate_selection_authorized": false,
+        "genotype_expansion_authorized": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-PRODUCTION-ACTIVATION-REVIEW"
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-MECHANISM-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation mechanism review; no numeric q, parameter sweep, shared engineering, fresh supply or Selection is authorized.",
+      "result_summary": "Pending study-local mechanical preflight. No shared engineering, production rate, fresh supply, genotype expansion, Selection or V7 is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

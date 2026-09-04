@@ -688,7 +688,7 @@
     },
     {
       "id": "CAP-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
-      "status": "DEVELOPMENT_SUPPORTED_FACTORIZED_ADDRESS_ENGINEERING_ACCEPTED_INPUT_PRUNING_Q_AUTHORITY_BLOCKED_OPERATION_FACTORIZATION_REVIEW_NEXT",
+      "status": "DEVELOPMENT_SUPPORTED_FACTORIZED_ADDRESS_ENGINEERING_ACCEPTED_PRESENCE_ADDRESS_OPERATION_FACTORIZATION_PREFLIGHT_NEXT",
       "owner": "Existing ActionIntentBatch/ordinary conflict resolver plus world-owned stable-entity materialization; graph candidate provenance is attached only when canonical Action agrees with the ordinary policy proposal",
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
@@ -725,10 +725,11 @@
         "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-PREFLIGHT",
         "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-MECHANISM-ADMISSION",
         "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-ENGINEERING",
-        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-PRODUCTION-ACTIVATION-REVIEW"
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-PRODUCTION-ACTIVATION-REVIEW",
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-MECHANISM-REVIEW"
       ],
-      "supports": "Schema-factorized address proposal engineering is accepted and width-decoupled. Independent disable/pruning is a valid owner-local contract pattern, but no transferable numeric input-binding q authority exists in current project evidence.",
-      "does_not_support": "No production input-pruning q, outcome-guided q sweep, fresh supply, local-retarget/genotype expansion, Selection or V7 is qualified. Next is a zero-Simulation binding-state/address mutation-operation factorization review."
+      "supports": "Schema-factorized address proposal engineering is accepted. Source review now admits the existing flat input allele to a mechanical preflight where binding presence toggle and schema-tree address retarget are separate role-neutral operations; global conditional pruning q is not required by the candidate mechanism.",
+      "does_not_support": "Shared operation-factorization engineering, a production presence/address mutation rate, genotype expansion, fresh supply, movement/contact/fitness benefit, Selection and V7 remain unqualified until the mechanical preflight and later activation authority review."
     },
     {
       "id": "CAP-SUBJECT-NN-PREMASK-RESOURCE-EXCHANGE-CONTROL",

@@ -17517,6 +17517,51 @@
         "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-ENGINEERING"
       ],
       "claim_boundary": "Zero-Simulation source/parameter-authority review only. It blocks arbitrary production q selection and outcome-guided sweeps; it does not show that factorized input mutation is ineffective, select a pruning rate, require genotype expansion, qualify natural supply, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-MECHANISM-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION",
+      "evidence_class": "SOURCE_ARCHITECTURE_MECHANISM_ADMISSION",
+      "status": "FLAT_GENOTYPE_SUFFICIENT_PRESENCE_ADDRESS_OPERATION_FACTORIZATION_ADMITTED_TO_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.558_generic_subject_vm_input_binding_state_address_mutation_factorization_mechanism_admission_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "flat_port_and_gate_heritable": true,
+        "minus_one_encodes_absence": true,
+        "zero_gate_forward_neutral": true,
+        "structural_binding_liveness_port_based": true,
+        "gate_zero_direct_presence_reuse_rejected": true,
+        "node_expression_only_presence_owner_rejected": true,
+        "flat_genotype_sufficient_for_mechanical_preflight": true,
+        "presence_toggle_candidate_admitted": true,
+        "active_address_retarget_candidate_admitted": true,
+        "global_conditional_disable_q_required": false,
+        "new_numeric_presence_rate_selected": false,
+        "sg06a_generic_field_gate_anchor": 0.65,
+        "sg06a_owner_birth_anchor": 0.75,
+        "new_genotype_bit_authorized": false,
+        "shared_engineering_authorized": false,
+        "review_canonical_sha256": "5c7c0187a123735adebe5160dcf86b42312f2167bf5e5f58d5b6e49f2776193e",
+        "review_file_sha256": "2bc886a86f70d2ca0f7c821acbd13bb375cd69c11b22a3f0216e4943633c8847",
+        "fresh_scientific_runs": 0,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.558_generic_subject_vm_input_binding_state_address_mutation_factorization_mechanism_admission_source-first审查.md",
+        "studies/cognition_subject_vm_input_binding_address_operation_factorization_review_v1/README.md",
+        "studies/cognition_subject_vm_input_binding_address_operation_factorization_review_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/cognition_subject_vm_input_binding_address_operation_factorization_review_v1/review.py",
+        "studies/cognition_subject_vm_input_binding_address_operation_factorization_review_v1/test_contract.py",
+        "studies/cognition_subject_vm_input_binding_address_operation_factorization_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-PRODUCTION-ACTIVATION-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation source/mechanism admission only. It admits a flat-state presence/address operation factorization candidate to mechanical preflight; it does not authorize shared implementation, select a production mutation rate, require genotype expansion, qualify fresh supply, Selection or V7."
     }
   ]
 }

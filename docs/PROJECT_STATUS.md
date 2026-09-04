@@ -5,48 +5,46 @@
 
 ## 1. 当前主任务
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_PRODUCTION_ACTIVATION_SOURCE_FIRST`，状态为 **production input-pruning numeric authority not identified / global q selection blocked**。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION`，状态为 **flat genotype sufficient / presence-address operation factorization admitted to mechanical preflight / shared engineering HOLD**。
 
-固定标题：`[MAIN-EXP] cognition: review SubjectVM input binding pruning authority`。
+固定标题：`[MAIN-EXP] cognition: admit SubjectVM input binding/address operation factorization preflight`。
 
-## 2. decisive source result
+## 2. decisive mechanism result
 
-- SG-06A 原始 Stage-2 width=16，旧 `1/17` disable hazard只是 hard-coded `17-way` categorical 副产品；其 prereg 明确冻结0.75/0.65等参数，却没有 q；
-- fresh422 width=58 → `1/59`、current width=462 → `1/463` 同样只是 ABI snapshot；58→462又把 pruning hazard稀释7.847×；
-- eligibility owner 的显式 `disable_probability=0.05` 证明独立 disable 合同可行，但该数值属于另一 hereditary field family，不能直接移植；
-- factorized q=0 只适合作default/control；在 node-expression-off fixed carrier中，input owner自身无法把active binding变回`-1`。
+v0.557 已阻断无 authority 的 global pruning q；v0.558 进一步确认问题不要求立即扩 genotype：
 
-因此没有合法 production numeric q authority，也不允许 outcome-guided q sweep。剩余一般债务是 **binding presence edit 与 address retarget mutation operation 尚未得到通用factorization**。
+- `node_input_port=-1` 已能表达最终 absent state，active flat port表达 present+address；
+- `gate=0` 只有 forward-neutral 性质，当前 binding/update-safety liveness仍由 `port>=0` 拥有，因此不能偷换成 structural absence；
+- node-expression deletion过粗，会同时删除所有 node-local功能；
+- 最小候选是把 **binding presence toggle** 与 **schema-tree active-address retarget** 分成两个 role-neutral operation；
+- global conditional disable q 不再是该候选机制的必要参数类型；
+- SG-06A generic field-rate `0.65` 只作为后续 authority review 的现有 anchor，本轮**没有**选择 production presence rate。
 
-## 3. 当前唯一 P0
+tracked review canonical：`5c7c0187a123735adebe5160dcf86b42312f2167bf5e5f58d5b6e49f2776193e`；focused `4/4 PASS`；Simulation/world/fresh science=`0`。
 
-`REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION`
+## 3. 下一唯一 P0
 
-zero-Simulation/source-first mechanism review：优先在现有 flat genotype 上分解 role-neutral binding-state edit 与 address-retarget owner；只有 source 证明 flat representation不足才考虑 genotype扩展。fresh supply、Selection/V7继续HOLD。
+`PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION`
+
+只做 study-local mechanical preflight：
+
+- absent/present × presence-only/address-only/both-hit；
+- deterministic prestate/atomic composition；
+- NGLK linked-host一致；
+- realized-change accounting / no-op fail-closed；
+- legacy-flat边界；
+- deterministic 0/1 operation fixtures，不做 rate sweep。
+
+若 flat representation不能干净满足合同，停止并回到 genotype representation review；不做窄 workaround。
+
+## 4. 当前授权边界
+
+shared engineering：**HOLD**；production mutation rate：**unselected**；new genotype bit：**deferred**；fresh ecological supply / Selection / V7：**HOLD**。
+
+v0.531 contact negative、fresh422 fixed-profile formal、v0.552 low-identifiability、v0.553 width coupling、v0.554 sampler preflight、v0.555 mechanism admission、v0.556 shared engineering FULL 与 v0.557 q-authority negative均保持，不被本轮 zero-Simulation review 改写。
 
 ## 5. 验证治理
 
-workflow 已切换为 risk-based：accepted work unit 只跑一个最终 authority profile，不再机械叠加 focused + PARAMETER/DOCS + 全量 state tests；`tests/test_state_governance.py` 全量只在治理实现/schema/current-state contract 改变时触发。
+risk-based workflow继续生效：source-first/mechanical/result等无 shared impact单元使用一个最终 `PARAMETER` authority profile；不再机械叠加 DOCS/全 state suite。accepted shared runtime/config semantic change才触发 bounded FULL。HOLD exploration只在 `branch-exp/param-exp/` 使用 `EXPLORATION` profile，promotion时重新按真实 impact验收。
 
-明确 HOLD 的 `branch-exp/param-exp/` 可使用 branch-gated `EXPLORATION` profile，仅验证继续探索所需 surface；promotion 时重新按真实 impact 验收。G006 也已禁止把 `.validation/` 临时缓存登记为 durable evidence。
-
-## 6. frozen science boundary
-
-本轮 scientific Simulation/fresh supply=`0`。v0.531 contact negative、fresh422 fixed-profile formal、v0.552 low-identifiability、v0.553 width coupling、v0.554 sampler preflight 与 v0.555 mechanism admission均保持。factorized sampler尚未被 production science 激活；Selection/V7继续HOLD。
-
-## 7. 类型化任务进度树
-
-- **[EVOLVE-SUBJECT] complete**：v0.556 default-off schema-factorized input-address mutation sampler，FULL accepted。
-- **[MAIN-EXP] complete**：v0.553 width coupling、v0.554 candidate preflight、v0.555 mechanism admission。
-- **[MAIN-EXP] complete**：v0.557 production activation/pruning authority review；numeric q authority未识别。
-- **[MAIN-EXP] next**：`REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION`；仍是 zero-Simulation mechanism review。
-- **[DOC-GOV] complete**：`4d430a49` risk-based validation workflow。
-- **[ENGINEERING] no separate semantic-preserving unit**；**[EVOLVE-ENV] none**；**[BRANCH-EXP] none active**；**[PARAM-EXP] none active**。
-
-## 8. 行数治理与稳定回归锚点
-
-中央 `scripts/line_budget_policy.json` + G016 + `.agents/skills/subjectevolution-size-governance/SKILL.md` 持续生效；历史稳定索引 `SG-11G4` 与 commit `12b18282` 仅作文档治理回归锚点。
-
-## 9. Git 收口
-
-本单元无 shared/runtime/test 变化，不跑 FULL/203-state suite。按 risk-based workflow 只做 canonical governance check + PARAMETER no-test validation，随后按固定标题提交并 ff-only main。
+中央 G016 行数预算持续生效；历史稳定索引 **SG-11G4** 与 commit `12b18282` 仅作文档治理回归锚点。

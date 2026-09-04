@@ -5988,6 +5988,18 @@
         "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-PRODUCTION-ACTIVATION-REVIEW"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-MECHANISM-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION",
+      "status": "ADMIT_FLAT_STATE_PRESENCE_ADDRESS_OPERATION_FACTORIZATION_TO_MECHANICAL_PREFLIGHT_ENGINEERING_HOLD",
+      "source_doc": "docs/迭代/v0.558_generic_subject_vm_input_binding_state_address_mutation_factorization_mechanism_admission_source-first审查.md",
+      "decision": "Admit a role-neutral operation factorization candidate for mechanical preflight: binding presence toggles absent/present state while schema-tree address retarget changes active address without owning pruning. Keep current flat port/gate genotype for the preflight; reject gate-zero aliasing and node-expression-only pruning, keep global q and new rate selection blocked, and defer genotype expansion. Shared engineering requires a separate successful mechanical preflight.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-PRODUCTION-ACTIVATION-REVIEW",
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-MECHANISM-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION"
     }
   ]
 }
