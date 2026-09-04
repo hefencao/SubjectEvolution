@@ -5940,6 +5940,18 @@
         "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER",
+      "status": "ACCEPT_SCHEMA_TREE_CANDIDATE_CLASS_MECHANICAL_INVARIANTS_MECHANISM_ADMISSION_NEXT_ENGINEERING_HOLD",
+      "source_doc": "docs/迭代/v0.554_generic_subject_vm_schema_factorized_input_address_sampler机械预检.md",
+      "decision": "Accept full schema-tree factorization as the only mechanically qualified candidate class: it preserves all-coordinate reachability, repeated-slot symmetry, unrelated top-family and nested-sibling width locality, explicit disable independence and exact resolution to the existing flat runtime port. Reject legacy flat and shallow family-member as scalable repairs. Do not engineer the naive uniform-child tree because it introduces ~682.67x active-leaf structural-prior skew; review the production probability authority and disable/local-vs-global proposal contract first. No task weighting, fresh supply, Selection or V7.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW",
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_SAMPLER_MECHANISM_ADMISSION"
     }
   ]
 }

@@ -1,0 +1,163 @@
+{
+  "candidate_results": {
+    "legacy-flat": {
+      "all_current_coordinates_reachable": true,
+      "current_active_leaf_probability_ratio_max_to_min": 1.0,
+      "current_leaf_count": 462,
+      "current_legacy_disable_probability": 0.0021598272138228943,
+      "disable_contract": "width-coupled-single-category",
+      "disable_width_invariant": false,
+      "expanded_leaf_count": 718,
+      "expanded_legacy_disable_probability": 0.0013908205841446453,
+      "max_current_active_leaf_probability": 0.0021598272138228943,
+      "mechanical_invariants_pass": false,
+      "min_current_active_leaf_probability": 0.0021598272138228943,
+      "nested_sibling_width_expansion_invariant": false,
+      "objective_source_recall_mass_after_candidate_argument_expansion": 0.022253129346314324,
+      "objective_source_recall_mass_before": 0.03455723542116631,
+      "q_probes": [],
+      "resolved_current_names_to_flat_ports_exact": true,
+      "slot_symmetry": {
+        "candidate_argument_slots_same_coordinate_equal": true,
+        "entity_slots_same_feature_equal": true,
+        "objective_item_slots_same_feature_equal": true
+      },
+      "unrelated_top_family_mass_after_nested_expansion": {
+        "base": 0.022253129346314324,
+        "entity-reference": 0.041724617524339355,
+        "relation-reference": 0.016689847009735744
+      },
+      "unrelated_top_family_mass_before": {
+        "base": 0.03455723542116631,
+        "entity-reference": 0.06479481641468683,
+        "relation-reference": 0.02591792656587473
+      },
+      "unrelated_top_family_width_expansion_invariant": false
+    },
+    "schema-tree": {
+      "all_current_coordinates_reachable": true,
+      "current_active_leaf_probability_ratio_max_to_min": 682.6666666666666,
+      "current_leaf_count": 462,
+      "current_legacy_disable_probability": null,
+      "disable_contract": "independent-q",
+      "disable_width_invariant": true,
+      "expanded_leaf_count": 718,
+      "expanded_legacy_disable_probability": null,
+      "max_current_active_leaf_probability": 0.041666666666666664,
+      "mechanical_invariants_pass": true,
+      "min_current_active_leaf_probability": 6.103515625e-05,
+      "nested_sibling_width_expansion_invariant": true,
+      "objective_source_recall_mass_after_candidate_argument_expansion": 0.03125,
+      "objective_source_recall_mass_before": 0.03125,
+      "q_probes": [
+        0.05,
+        0.2
+      ],
+      "resolved_current_names_to_flat_ports_exact": true,
+      "slot_symmetry": {
+        "candidate_argument_slots_same_coordinate_equal": true,
+        "entity_slots_same_feature_equal": true,
+        "objective_item_slots_same_feature_equal": true
+      },
+      "unrelated_top_family_mass_after_nested_expansion": {
+        "base": 0.25,
+        "entity-reference": 0.25,
+        "relation-reference": 0.25
+      },
+      "unrelated_top_family_mass_before": {
+        "base": 0.25,
+        "entity-reference": 0.25,
+        "relation-reference": 0.25
+      },
+      "unrelated_top_family_width_expansion_invariant": true
+    },
+    "shallow-family-member": {
+      "all_current_coordinates_reachable": true,
+      "current_active_leaf_probability_ratio_max_to_min": 33.666666666666664,
+      "current_leaf_count": 462,
+      "current_legacy_disable_probability": null,
+      "disable_contract": "independent-q",
+      "disable_width_invariant": true,
+      "expanded_leaf_count": 718,
+      "expanded_legacy_disable_probability": null,
+      "max_current_active_leaf_probability": 0.020833333333333332,
+      "mechanical_invariants_pass": false,
+      "min_current_active_leaf_probability": 0.0006188118811881188,
+      "nested_sibling_width_expansion_invariant": false,
+      "objective_source_recall_mass_after_candidate_argument_expansion": 0.006060606060606061,
+      "objective_source_recall_mass_before": 0.009900990099009901,
+      "q_probes": [
+        0.05,
+        0.2
+      ],
+      "resolved_current_names_to_flat_ports_exact": true,
+      "slot_symmetry": {
+        "candidate_argument_slots_same_coordinate_equal": true,
+        "entity_slots_same_feature_equal": true,
+        "objective_item_slots_same_feature_equal": true
+      },
+      "unrelated_top_family_mass_after_nested_expansion": {
+        "base": 0.25,
+        "entity-reference": 0.25,
+        "relation-reference": 0.25
+      },
+      "unrelated_top_family_mass_before": {
+        "base": 0.25,
+        "entity-reference": 0.25,
+        "relation-reference": 0.25
+      },
+      "unrelated_top_family_width_expansion_invariant": true
+    }
+  },
+  "canonical_sha256": "d4f632e22410c413b78b5ac47dfc3b973ef2bcd8065e308fa61a697e47179508",
+  "decision": {
+    "V7_authorized": false,
+    "fresh_supply_authorized": false,
+    "legacy_flat_width_invariant": false,
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_SAMPLER_MECHANISM_ADMISSION",
+    "schema_tree_candidate_class_mechanically_qualified": true,
+    "selection_qualification": false,
+    "shallow_factorization_sufficient": false,
+    "shared_engineering_authorized": false
+  },
+  "evidence_class": "MECHANICAL_PREFLIGHT",
+  "fresh_scientific_runs": 0,
+  "mechanical_identity": {
+    "current_schema_leaf_count": 462,
+    "production_disable_probability_selected": false,
+    "q_probes": [
+      0.05,
+      0.2
+    ],
+    "synthetic_added_candidate_argument_coordinates_per_argument_slot": 8,
+    "synthetic_expanded_schema_leaf_count": 718,
+    "synthetic_expansion_reads_task_outcome": false
+  },
+  "primary": {
+    "address_feature_importance_weights_used": false,
+    "at_least_one_candidate_qualified": true,
+    "only_schema_tree_qualified": true,
+    "production_sampler_probability_selected": false,
+    "task_positive_motif_used_for_qualification": false
+  },
+  "qualified_candidates": [
+    "schema-tree"
+  ],
+  "schema": "se-cognition-subject-vm-schema-factorized-input-address-sampler-preflight-v1",
+  "schema_tree_residual_debt": {
+    "current_active_leaf_probability_ratio_max_to_min": 682.6666666666666,
+    "mechanism_admission_review_required_before_engineering": true,
+    "reason": "Mechanical invariants can qualify the schema-tree candidate class, but uniform-child traversal creates a non-flat structural prior; whether that prior and an explicit disable parameter are acceptable production genetics is a separate design/admission question.",
+    "structural_prior_is_uniform_over_schema_children_not_flat_leaves": true
+  },
+  "shared_runtime_changes": 0,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_identity": {
+    "docs/迭代/v0.553_generic_subject_vm_input_address_encoding_evolvability_search_geometry_source-first审查.md": "f6db8e1e0919c9a6f0c827e59786dac0105dedc85735fdf96327292f1c9872f0",
+    "src/se/subject_vm/config.py": "24d66e6885aa0f4aa33233620e23534a0358801e878a4ce1e0ed145fb5225773",
+    "src/se/subject_vm/lifecycle.py": "4482abf3864ce7656363f44610bae6dcb34fdb9e18d00dc84dfcd3c6ea29872f",
+    "src/se/subject_vm/ports.py": "56b2e21f5532c3e2569ae3db489befaec475bfec962fbfe1543a79fe01d88f58",
+    "src/se/subject_vm/profiles.py": "d0f2298789bd003c597b8a70f588dde8d32b2486ed6b6d987790c3ddf7b18ba3"
+  }
+}

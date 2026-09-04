@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_ADDRESS_ENCODING_EVOLVABILITY_SEARCH_GEOMETRY_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER"
+    "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_SAMPLER_MECHANISM_ADMISSION"
   ],
   "experiments": [
     {
@@ -34797,12 +34797,12 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_ZERO_SIMULATION_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_PREFLIGHT",
+      "status": "COMPLETE_SCHEMA_TREE_CANDIDATE_CLASS_MECHANICALLY_QUALIFIED_STRUCTURAL_PRIOR_SKEW_MECHANISM_ADMISSION_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically compare legacy flat input-address mutation with fully schema-derived factorized proposal candidates and test ABI-width locality, slot symmetry, disable independence, all-coordinate reachability and flat-runtime resolution before any shared mechanism admission.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_ADDRESS_ENCODING_EVOLVABILITY_SEARCH_GEOMETRY_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.553_generic_subject_vm_input_address_encoding_evolvability_search_geometry_source-first审查.md",
+      "source_doc": "docs/迭代/v0.554_generic_subject_vm_schema_factorized_input_address_sampler机械预检.md",
       "stop_conditions": [
         "Nonfresh deterministic mechanical identities only; Simulation/world/fresh science remain zero.",
         "Candidates may inspect configured input schema/address structure only, never live input values, outcomes, fitness, Action correctness, MOVE_SOCIAL/currentness or assessor labels.",
@@ -34822,13 +34822,67 @@
         "task_semantic_weighting_allowed": false,
         "mechanism_engineering_authorized": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "production_sampler_probability_selected": false,
+        "production_disable_probability_selected": false,
+        "candidate_classes": [
+          "legacy-flat",
+          "shallow-family-member",
+          "schema-tree"
+        ],
+        "qualified_candidates": [
+          "schema-tree"
+        ],
+        "current_schema_leaf_count": 462,
+        "synthetic_expanded_schema_leaf_count": 718,
+        "schema_tree_active_leaf_probability_max_min_ratio": 682.6666666666666,
+        "preflight_canonical_sha256": "d4f632e22410c413b78b5ac47dfc3b973ef2bcd8065e308fa61a697e47179508",
+        "preflight_file_sha256": "2ff62180d41a0bf4440be83137396338e58d6ddb269607777abf00c83a4adb00"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW",
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation mechanical preflight qualifies only the full schema-tree candidate class: legacy flat fails top/nested/disable width invariance and shallow family-member still fails nested sibling invariance. Schema-tree preserves reachability, repeated-slot symmetry, top/nested width locality, explicit disable independence and exact flat-port resolution, but naive uniform-child traversal creates ~682.67x active-leaf proposal skew. No production probability/q, shared engineering, fresh supply, Selection or V7 is authorized.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_SAMPLER_MECHANISM_ADMISSION"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_SAMPLER_MECHANISM_ADMISSION",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_SCHEMA_FACTORIZED_SAMPLER_STRUCTURAL_PRIOR_MECHANISM_ADMISSION",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Decide whether a schema-factorized SubjectVM input-address mutation sampler can have a stable role-neutral production probability measure that preserves width locality without introducing an unacceptable structural prior, before any shared engineering or fresh supply.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER",
+      "source_doc": "docs/迭代/v0.554_generic_subject_vm_schema_factorized_input_address_sampler机械预检.md",
+      "stop_conditions": [
+        "Zero Simulation/world/fresh science; do not select a fresh family.",
+        "Do not read live input values, outcomes, fitness, Action correctness, MOVE_SOCIAL/currentness or assessor labels when defining proposal probabilities.",
+        "Treat schema-tree as a mechanically qualified candidate class only; do not assume uniform-child traversal is acceptable.",
+        "Compare schema-generic probability authorities for width locality, repeated-slot symmetry, leaf-prior skew, disable/pruning and local-retarget/global-resample behavior.",
+        "Do not choose production q or mutation rates from task-positive prevalence.",
+        "No shared runtime/storage/checkpoint engineering until a separate mechanism admission decision; Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "fresh_identity_family_selected": false,
+        "shared_runtime_change_authorized": false,
+        "mechanism_engineering_authorized": false,
+        "production_sampler_probability_selected": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW"
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending nonfresh zero-Simulation mechanical design preflight. No sampler implementation, shared runtime change, fresh supply, Selection or V7 is authorized yet.",
+      "result_summary": "Pending zero-Simulation mechanism-admission review of schema-factorized sampler probability geometry; no implementation or fresh supply authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
