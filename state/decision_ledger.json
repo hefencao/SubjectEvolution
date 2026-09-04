@@ -5760,6 +5760,18 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RECORDER-PREFLIGHT"
       ],
       "next_p0": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC",
+      "status": "ACCEPT_FRESH_REQUEST_FORMATION_UPSTREAM_FUNNEL_TARGET_RAW_EXECUTION_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.539_current-observed_entity_targeted_move_social_request_formation_funnel_diagnostic预注册.md",
+      "decision": "Accept the immutable fresh 421101..421132 recording-only upstream funnel target. Freeze the fresh420 production config and bearing cut, exact 1024 steps/source / 32,768 total budget, source-balanced operation/candidate/MOVE_SOCIAL/target-bound/same-row ordinary Action match/route/requested funnel, and secondary fail-closed accounting. Route only to single-use raw execution; do not assess in the same unit, replace seeds, extend the window, tune policy/exact-match/target/locality/movement/reproduction or use mechanical 5380001/5390001 as science. Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RECORDER-PREFLIGHT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-PREREGISTRATION"
+      ],
+      "next_p0": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
     }
   ]
 }

@@ -5,41 +5,49 @@
 
 ## 1. 当前主任务
 
-active experiment：`PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_RECORDER`，状态为 **mechanical PASS / fresh upstream diagnostic preregistration next**。
+active experiment：`PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC`，状态为 **immutable fresh421 recording-only upstream target frozen / raw execution next**。
 
-v0.538 已资格化 study-local post-step request-formation recorder，不改 shared runtime/config，不运行 fresh science，不重跑420。它能分开：`operation → candidate → MOVE_SOCIAL candidate → target-bound → same-row ordinary MOVE_SOCIAL match → candidate-route target-bound → requested`，并累计既有 candidate-route fail-closed accounting。
+v0.539 在任何421 scientific execution前完成 prospective freshness audit，首个 clean family=`421101..421132`。target canonical=`30f8ec2f…1924e`，file SHA=`ad48567e…3c857`，66个 source identities；future result/log roots在freeze时均不存在。
 
-## 2. mechanical qualification
+## 2. frozen upstream diagnostic contract
 
-synthetic matched / Action-mismatch / unbound-target / non-MOVE / ambiguous-action / no-operation 路径均按合同分离，focused **5/5 PASS**；matched→no-operation 不会残留上tick accounting。
+每source复用 fresh420 的 production config 与同一 frozen bearing-expression cut，固定运行 **1024 steps**；v0.538 post-step recorder只读 current-tick runtime surface，不patch/rank/select/write-back。
 
-nonfresh seed=`5380001`：**3 Simulation / 4 mechanical world steps**。observer/no-observer 两branch使用同一 frozen bearing cut，两步 full state、intents、resolutions 与 bearing-cut audit exact。preflight canonical=`302f68a7…d5cc`，file SHA=`28505a1b…9135`，重复执行 byte-exact。fresh science=`0`，420 rerun=`0`。
+主 source-balanced funnel：`all_sources → operation_emitted → candidate_emitted_any → move_social_candidate → move_social_target_bound_candidate → ordinary_move_social_match → candidate_route_target_bound → requested`。dominant transition=相邻 source-with-any-hit count 最大下降，并列取更早transition；这是diagnostic，不是capability PASS gate。
 
-机械两步的 `48→23→9→2→0` 仅为 wiring sanity，**不是 scientific natural-supply evidence**。
+secondary只报告row totals、first-hit与existing candidate-route fail-closed accounting，不能重选source或重定义primary。每source还强制 upstream requested rows exact 等于 frozen bearing-cut requested rows。
 
-## 3. frozen science boundary
+每source exact 1024 steps，panel总预算 exact=`32,768`。
 
-v0.536 formal 仍为 source=`32→7 requested→5 current→5 valid→5 applied→5 changed`，row=`2112→125→125→125→125`。它只说明 request source coverage 是主瓶颈、current-observation duty cycle 是次级问题；v0.537 已确认 frozen420 没有 upstream subfunnel，因此不能把 `32→7` 事后归因到 candidate generation、target binding 或 exact-match。
+## 3. prereg validation boundary
 
-v0.531 `D_contact256` negative保持冻结。任何 mechanical preflight 结果都不得重写这些 formal science。
+freshness audit：Git path/content与bounded external scope均0 collision；seed selection期间 Simulation/supply/outcome reads=`0`。非fresh mechanical seed=`5390001` 已走真实 config/graph/same-cut/recorder 2 steps并通过 requested alignment；其机械 `48→17→3→0` 不属于 scientific evidence。
+
+target freeze后 contract=`5/5 PASS`。没有 shared runtime/config change，没有 contact-effect requalification，没有 policy/exact-match/target/locality/movement/reproduction repair。
 
 ## 4. 下一唯一 P0
 
-`PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC`。
+`EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC`。
 
-下一单元才做 prospective freshness audit、fresh family选择与 target freeze；目前**未选择任何 future fresh seed family**。future panel保持 recording-only，固定 prospective window/source contract后才能执行；不得根据结果换seed、延窗、调policy/exact-match/target/locality/movement/reproduction参数或加入hidden mate/structural selector。
+raw panel只能 single-use运行一次，使用 frozen `421101..421132`、1024 steps/source与固定roots；推荐 `--max-workers 16`。任何 child/runtime/identity/partial/requested-alignment failure立即 HALT，不自动 rerun/resume/overwrite。raw unit不得调用 assessor 或读取/解释 dominant upstream loss。
 
-## 5. 类型化任务进度树
+## 5. frozen science boundary
 
-- **[MAIN-EXP] complete**：v0.536 formal assessment；v0.537 source-first attribution；v0.538 upstream recorder preflight。
-- **[MAIN-EXP] next**：fresh request-formation upstream diagnostic preregistration。
+v0.536 formal 仍为 source=`32→7 requested→5 current→5 valid→5 applied→5 changed`，row=`2112→125→125→125→125`；v0.531 `D_contact256` negative保持冻结。fresh421只分解 request formation 上游，不重新评价 contact/reproduction/fitness。
+
+不授权 policy bias/exploration、exact-match放宽、target oracle、locality/movement/reproduction参数 rescue、hidden structural/mate selector。Selection/V7继续HOLD。
+
+## 6. 类型化任务进度树
+
+- **[MAIN-EXP] complete**：v0.537 source-first attribution；v0.538 upstream recorder preflight；v0.539 fresh421 prereg/target freeze。
+- **[MAIN-EXP] next**：single-use 421xxx raw recording-only execution；assessment后续独立unit。
 - **[ENGINEERING] no shared change**；**[DOC-GOV] active**：G016持续生效。
 - **[EVOLVE-SUBJECT] no new implementation**；**[EVOLVE-ENV] none active**；**[BRANCH-EXP] none active**；**[PARAM-EXP] none active**；Selection/V7 HOLD。
 
-## 6. 行数治理与稳定回归锚点
+## 7. 行数治理与稳定回归锚点
 
 中央 `scripts/line_budget_policy.json` + G016 + `.agents/skills/subjectevolution-size-governance/SKILL.md` 持续生效；历史稳定索引 `SG-11G4` 与 commit `12b18282` 仅作文档治理回归锚点。
 
-## 7. Git 收口
+## 8. Git 收口
 
-本单元固定标题：`[MAIN-EXP] cognition: preflight entity-targeted movement request formation funnel recorder`。验证后只允许 `ff-only` 推进 canonical `main`；fresh preregistration必须是下一独立unit。
+本单元固定标题：`[MAIN-EXP] cognition: preregister entity-targeted movement request formation funnel diagnostic`。验证后只允许 `ff-only` 推进 canonical `main`；421 raw execution必须另开独立unit。

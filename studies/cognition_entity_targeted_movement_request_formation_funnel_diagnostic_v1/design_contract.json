@@ -1,0 +1,22 @@
+{
+  "schema": "subjectevolution-entity-targeted-movement-request-formation-funnel-design-v1",
+  "recording_only": true,
+  "source_count": 32,
+  "exposure_window_steps": 1024,
+  "world_steps_per_source": 1024,
+  "maximum_total_world_steps": 32768,
+  "stage_order": ["all_sources", "operation_emitted", "candidate_emitted_any", "move_social_candidate", "move_social_target_bound_candidate", "ordinary_move_social_match", "candidate_route_target_bound", "requested"],
+  "diagnostic_rule": "dominant source-support loss transition is the largest adjacent source-count drop; ties resolve to the earliest transition",
+  "row_stage_counts_reported": true,
+  "first_hit_ticks_reported": true,
+  "candidate_route_fail_closed_accounting_reported": true,
+  "same_production_config_and_bearing_cut_as_fresh420": true,
+  "mechanical_5380001_not_scientific_evidence": true,
+  "contact_effect_requalification": false,
+  "source_replacement": false,
+  "window_extension": false,
+  "run_until_hit": false,
+  "parameter_changes": false,
+  "selection_qualification": false,
+  "V7_authorized": false
+}
