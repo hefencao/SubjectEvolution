@@ -5652,6 +5652,18 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION"
       ],
       "next_p0": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION",
+      "experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+      "status": "ACCEPT_COMPLETE_RAW_EXECUTION_INDEPENDENT_ASSESSMENT_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.530_current-observed_entity_targeted_move_social_common-prehistory_causal_panel_raw_execution.md",
+      "decision": "Accept the single-use 419xxx raw execution as mechanically complete without scientific interpretation: 32/32 final sources, zero partials, 41,642/98,368 world steps, exact frozen target/record checksums, zero nonempty stderr, and runner assessment=false. Do not rerun, resume, replace or change the frozen contract. Route only to the preregistered independent raw-only assessor; record its result separately. Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION"
+      ],
+      "next_p0": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
     }
   ]
 }

@@ -15690,6 +15690,56 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BEARING-EXPRESSION-CUT-PREFLIGHT"
       ],
       "claim_boundary": "Prospective preregistration evidence only. It freezes a fresh single-use 419xxx target and causal/assessment contract before execution; it contains no 419 scientific run, no contact/reproduction/fitness effect, and no Selection/V7 qualification."
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION",
+      "experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+      "evidence_class": "FORMAL_RAW_EXECUTION",
+      "status": "COMPLETE_RAW_32_OF_32_ASSESSMENT_NOT_RUN",
+      "source_doc": "docs/迭代/v0.530_current-observed_entity_targeted_move_social_common-prehistory_causal_panel_raw_execution.md",
+      "simulation_runs": 32,
+      "simulation_step_calls": 41642,
+      "formal": true,
+      "findings": {
+        "target_canonical_sha256": "cd0b83f98227afdeef4098f8845a65943f4d20168504be7c459f9ece1389ce65",
+        "target_file_sha256": "91281de8f11f61a4e6e86c9a60545dfb18d734368bedd7346c6dc8153eabed4e",
+        "target_source_identity_count": 38,
+        "source_count": 32,
+        "completed_source_count": 32,
+        "partial_source_count": 0,
+        "requested_max_workers": 16,
+        "resolved_max_workers": 16,
+        "total_world_steps": 41642,
+        "maximum_total_world_steps": 98368,
+        "budget_respected": true,
+        "world_steps_min_per_source": 1024,
+        "world_steps_max_per_source": 2166,
+        "execution_file_sha256": "d2599f50bf3bf18dca27962de7e958064ad59324d6543737997f40ec885bf9de",
+        "raw_record_identity_manifest_sha256": "6521f632f7d17ccf63e1ad3d708cbda8003136bc257d00c0bc2cc89d0e327f19",
+        "all_record_target_and_canonical_checksums_valid": true,
+        "stdout_log_count": 32,
+        "stderr_log_count": 32,
+        "nonempty_stderr_log_count": 0,
+        "scientific_assessment_performed": false,
+        "assessment_json_absent": true,
+        "artifact_manifest_absent": true,
+        "automatic_rerun_resume_overwrite": false,
+        "scientific_sign_read_for_execution_decision": false,
+        "formal_panel_invocation_count": 1,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+      },
+      "artifacts": [
+        "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/execution.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION"
+      ],
+      "claim_boundary": "Mechanical formal execution evidence only. It establishes 32/32 completeness, frozen identity and budget compliance but deliberately does not report effective steering support, D_contact256 values/direction/median or any secondary effect qualification. Independent assessment remains separate; Selection/V7 remain unqualified.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1",
+      "execution_file_sha256": "d2599f50bf3bf18dca27962de7e958064ad59324d6543737997f40ec885bf9de",
+      "raw_record_identity_manifest_sha256": "6521f632f7d17ccf63e1ad3d708cbda8003136bc257d00c0bc2cc89d0e327f19"
     }
   ]
 }

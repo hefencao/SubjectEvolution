@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+  "active_experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+    "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
   ],
   "experiments": [
     {
@@ -33109,12 +33109,12 @@
     {
       "id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
       "type": "RAW_EXECUTION",
-      "status": "PENDING_SINGLE_USE_RAW_EXECUTION",
+      "status": "COMPLETE_RAW_32_OF_32_ASSESSMENT_NOT_RUN",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Execute the immutable v0.529 419101..419132 common-prehistory target exactly once, producing raw seed records/execution metadata only; do not assess scientific direction in the same unit.",
       "parent_experiment_id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
-      "source_doc": "docs/迭代/v0.529_current-observed_entity_targeted_move_social_common-prehistory_causal_panel预注册.md",
+      "source_doc": "docs/迭代/v0.530_current-observed_entity_targeted_move_social_common-prehistory_causal_panel_raw_execution.md",
       "stop_conditions": [
         "Verify immutable target/source identities and absent result/log roots before invocation.",
         "Use only frozen seeds 419101..419132 and frozen target/result/log roots; no replacement or window extension.",
@@ -33134,13 +33134,76 @@
         "scientific_assessment_performed": false,
         "single_use": true,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "formal_panel_invocation_count": 1,
+        "requested_max_workers": 16,
+        "resolved_max_workers": 16,
+        "completed_source_count": 32,
+        "partial_source_count": 0,
+        "world_steps_observed": 41642,
+        "world_step_budget": 98368,
+        "world_steps_min_per_source": 1024,
+        "world_steps_max_per_source": 2166,
+        "execution_file_sha256": "d2599f50bf3bf18dca27962de7e958064ad59324d6543737997f40ec885bf9de",
+        "raw_record_identity_manifest_sha256": "6521f632f7d17ccf63e1ad3d708cbda8003136bc257d00c0bc2cc89d0e327f19",
+        "all_record_target_and_canonical_checksums_valid": true,
+        "stdout_log_count": 32,
+        "stderr_log_count": 32,
+        "nonempty_stderr_log_count": 0,
+        "assessment_json_exists": false,
+        "artifact_manifest_exists": false,
+        "automatic_rerun_resume_overwrite": false,
+        "scientific_sign_read_for_execution_decision": false,
+        "next_p0": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Single-use 419xxx raw execution completed mechanically: 32/32 final, 0 partial, 41,642/98,368 world steps, all record/target checksums exact, zero nonempty stderr, assessment=false. Effective steering support, D_contact256 and all secondary directions remain intentionally unread; route only to the independent raw-only assessor.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL"
+      ]
+    },
+    {
+      "id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+      "type": "FORMAL_ASSESSMENT",
+      "status": "PENDING_SINGLE_USE_INDEPENDENT_RAW_ONLY_ASSESSMENT",
+      "evidence_class": "FRESH_CAUSAL_PANEL_ASSESSMENT",
+      "new_mechanism": false,
+      "purpose": "Run the preregistered independent raw-only assessor exactly once over the completed 419xxx current-observed entity-targeted movement common-prehistory raw root without rerunning or mutating any source.",
+      "parent_experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_COMMON_PREHISTORY_CAUSAL_PANEL",
+      "source_doc": "docs/迭代/v0.530_current-observed_entity_targeted_move_social_common-prehistory_causal_panel_raw_execution.md",
+      "stop_conditions": [
+        "Consume only the existing completed 419xxx result root and exact frozen target; never rerun, resume, overwrite or mutate any 419xxx seed source.",
+        "Require 32/32 records, zero partials, exact record/target identities, frozen execution SHA/raw identity digest, and execution assessment=false before launch.",
+        "Require assessment.json and artifact_manifest.json absent before the single assessor invocation.",
+        "Run the frozen independent_assessment.py exactly once and apply only preregistered support/D_contact256 rules; do not retune, censor or replace sources based on support or outcome.",
+        "Record assessment result in a separate commit; Selection/V7 are never auto-authorized."
+      ],
+      "protocol": {
+        "target_path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/target.json",
+        "target_canonical_sha256": "cd0b83f98227afdeef4098f8845a65943f4d20168504be7c459f9ece1389ce65",
+        "target_file_sha256": "91281de8f11f61a4e6e86c9a60545dfb18d734368bedd7346c6dc8153eabed4e",
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1",
+        "required_source_count": 32,
+        "required_partial_count": 0,
+        "required_raw_world_steps_at_most": 98368,
+        "execution_file_sha256": "d2599f50bf3bf18dca27962de7e958064ad59324d6543737997f40ec885bf9de",
+        "raw_record_identity_manifest_sha256": "6521f632f7d17ccf63e1ad3d708cbda8003136bc257d00c0bc2cc89d0e327f19",
+        "assessment_single_use": true,
+        "source_rerun_authorized": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-PREREGISTRATION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-RAW-EXECUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending single-use raw execution only. No 419xxx source has run and no assessment is authorized in this preregistration unit.",
+      "result_summary": "Pending independent single-use raw-only assessment. The 419xxx raw panel is mechanically complete; no steering-support, D_contact256 or secondary scientific qualification has been computed in machine state.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
