@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC",
+  "active_experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC",
   "next_experiment_ids": [
-    "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC"
+    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_ATTRIBUTION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -33499,12 +33499,12 @@
     {
       "id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC",
       "type": "FORMAL_ASSESSMENT",
-      "status": "PENDING_SINGLE_USE_INDEPENDENT_RAW_ONLY_ASSESSMENT",
+      "status": "COMPLETE_DIAGNOSTIC_DOMINANT_SOURCE_SUPPORT_LOSS_ALL_SOURCES_TO_REQUESTED_REQUEST_FORMATION_ATTRIBUTION_NEXT_SELECTION_HOLD",
       "evidence_class": "FRESH_RECORDING_ONLY_FUNNEL_ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Run the frozen independent assessor exactly once over the completed 420xxx recording-only funnel raw root without rerunning or mutating any source.",
       "parent_experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC",
-      "source_doc": "docs/迭代/v0.535_current-observed_entity_targeted_move_social_natural_activation_funnel_diagnostic_raw_execution.md",
+      "source_doc": "docs/results/SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVEMENT_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC.md",
       "stop_conditions": [
         "Consume only the existing completed 420xxx result root and exact frozen target; never rerun or mutate any 420xxx seed source.",
         "Require 32/32 records, zero partials, exact target/record identities, execution SHA/raw digest and assessment/artifact absence before launch.",
@@ -33524,14 +33524,84 @@
         "assessment_single_use": true,
         "source_rerun_authorized": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "assessment_canonical_sha256": "8bb26117e543407bea2fffe9ed760be6424ac1ecedba1bef5ff1b4b4e652ad54",
+        "assessment_file_sha256": "287d7a959dee12c8f89d3220bc05adfaa391376c040a1f493f4193d324c6cd5e",
+        "artifact_manifest_canonical_sha256": "94349b9f269efcdf1520caf87c7db39f3df8ee1d97cd2ff7d0795d4733e71da5",
+        "artifact_manifest_file_sha256": "ce02949029b9bdab93032511acb87787f3ddbd26fbd3979fa755da810f2798c2",
+        "source_support_counts": {
+          "all_sources": 32,
+          "requested": 7,
+          "current_observed": 5,
+          "valid_target": 5,
+          "would_be_applied": 5,
+          "steering_changed": 5
+        },
+        "dominant_source_support_loss_transition": "all_sources->requested",
+        "dominant_source_support_loss_count": 25,
+        "row_totals": {
+          "requested": 2112,
+          "current_observed": 125,
+          "valid_target": 125,
+          "would_be_applied": 125,
+          "steering_changed": 125
+        },
+        "requested_unique_pair_count_sum": 27,
+        "current_and_downstream_unique_pair_count_sum": 18,
+        "contact_effect_requalification": false,
+        "structural_strata_can_select_target": false,
+        "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_ATTRIBUTION_SOURCE_FIRST"
       },
       "evidence_ids": [
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-PREREGISTRATION",
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-RAW-EXECUTION"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-RAW-EXECUTION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-ASSESSMENT"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Independent assessment complete. Source support is 32 all -> 7 requested -> 5 current -> 5 valid -> 5 applied -> 5 steering-changed, so the preregistered dominant source loss is all_sources->requested (25 sources). Row totals are 2112 requested -> 125 current/valid/applied/changed, separating sparse request source coverage from low current-observation duty cycle. No contact requalification; Selection/V7 HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_ATTRIBUTION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_ATTRIBUTION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_REQUEST_FORMATION_ATTRIBUTION",
+      "evidence_class": "FROZEN_RESULT_SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Use the frozen 420xxx assessment/raw schema plus current source to decompose the dominant all_sources-to-requested loss into parameterized candidate creation, entity-reference/target materialization and ordinary Action exact-match/candidate-route owners, while treating requested-to-current observation duty cycle separately.",
+      "parent_experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC",
+      "source_doc": "docs/results/SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVEMENT_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC.md",
+      "stop_conditions": [
+        "Zero Simulation/world steps and no 420 source rerun/reassessment; consume only frozen assessment/raw schema and source code.",
+        "Do not change policy bias, candidate matching, sensing/locality, movement, reproduction, population or seed/window parameters.",
+        "Decompose requested formation into the actual existing owner chain before assigning a mechanism cause; do not infer a missing graph/policy/target owner from the aggregate 32->7 loss alone.",
+        "Treat requested->current_observed row attrition as a separate current-channel availability/duty-cycle question, not as evidence that the bearing mediator is broken.",
+        "If frozen artifacts cannot identify the upstream subfunnel, route only to a study-local recorder mechanical preflight before any fresh diagnostic.",
+        "Structural class/genotype/lineage/fitness remain observer-only and cannot select target or repair; Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_natural_activation_funnel_diagnostic_v1",
+        "assessment_canonical_sha256": "8bb26117e543407bea2fffe9ed760be6424ac1ecedba1bef5ff1b4b4e652ad54",
+        "assessment_file_sha256": "287d7a959dee12c8f89d3220bc05adfaa391376c040a1f493f4193d324c6cd5e",
+        "dominant_source_support_loss_transition": "all_sources->requested",
+        "dominant_source_support_loss_count": 25,
+        "requested_source_count": 7,
+        "current_observed_source_count": 5,
+        "parameter_changes_authorized": false,
+        "new_mechanism_admission_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending independent single-use raw-only assessment. Raw 420xxx diagnostic is mechanically complete; no funnel stage support/dominant-loss result has been read into machine state.",
+      "result_summary": "Pending zero-Simulation source-first attribution. Formal 420 diagnostic identifies request formation as the dominant source-coverage loss and current observation as a secondary duty-cycle loss; the aggregate result does not identify which upstream request owner is causal.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

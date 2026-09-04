@@ -16065,6 +16065,71 @@
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_natural_activation_funnel_diagnostic_v1",
       "execution_file_sha256": "87d38ba2fd804a24ceb775802f83fee74a5a63456227b1e7c482e1fe411ac94f",
       "raw_record_identity_manifest_sha256": "7eca14314f31c93c3f73c09ba127aea980491e76344cd05b735e69f16a7003b6"
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-ASSESSMENT",
+      "experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "status": "DIAGNOSTIC_COMPLETE_DOMINANT_SOURCE_SUPPORT_LOSS_ALL_SOURCES_TO_REQUESTED",
+      "source_doc": "docs/results/SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVEMENT_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_natural_activation_funnel_diagnostic_v1",
+      "assessment_file_sha256": "287d7a959dee12c8f89d3220bc05adfaa391376c040a1f493f4193d324c6cd5e",
+      "artifact_manifest_file_sha256": "ce02949029b9bdab93032511acb87787f3ddbd26fbd3979fa755da810f2798c2",
+      "findings": {
+        "assessment_canonical_sha256": "8bb26117e543407bea2fffe9ed760be6424ac1ecedba1bef5ff1b4b4e652ad54",
+        "artifact_manifest_canonical_sha256": "94349b9f269efcdf1520caf87c7db39f3df8ee1d97cd2ff7d0795d4733e71da5",
+        "source_count": 32,
+        "source_support_counts": {
+          "all_sources": 32,
+          "requested": 7,
+          "current_observed": 5,
+          "valid_target": 5,
+          "would_be_applied": 5,
+          "steering_changed": 5
+        },
+        "source_support_losses": [
+          25,
+          2,
+          0,
+          0,
+          0
+        ],
+        "dominant_source_support_loss_transition": "all_sources->requested",
+        "dominant_source_support_loss_count": 25,
+        "row_totals": {
+          "requested": 2112,
+          "current_observed": 125,
+          "valid_target": 125,
+          "would_be_applied": 125,
+          "steering_changed": 125
+        },
+        "requested_source_fraction": 0.21875,
+        "current_observed_source_fraction": 0.15625,
+        "current_observed_rows_per_requested_rows": 0.059185606060606064,
+        "requested_unique_pair_count_sum": 27,
+        "current_and_downstream_unique_pair_count_sum": 18,
+        "requested_structural_same_rows": 2062,
+        "requested_structural_different_rows": 50,
+        "current_structural_same_rows": 123,
+        "current_structural_different_rows": 2,
+        "historical_419_steering_source_count_descriptive_only": 8,
+        "contact_effect_requalification": false,
+        "structural_strata_can_select_target": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_ATTRIBUTION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_natural_activation_funnel_diagnostic_v1/assessment.json",
+        "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_natural_activation_funnel_diagnostic_v1/artifact_manifest.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-RAW-EXECUTION"
+      ],
+      "claim_boundary": "Formal recording-only funnel assessment identifies all_sources->requested as the dominant source-support loss and requested->current observation as a secondary duty-cycle loss. It does not identify which upstream candidate/policy/target sub-owner causes request sparsity, requalify contact persistence, establish target/mate semantics or fitness benefit, or qualify Selection/V7."
     }
   ]
 }

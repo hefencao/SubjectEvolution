@@ -5724,6 +5724,18 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-RAW-EXECUTION"
       ],
       "next_p0": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-ASSESSMENT",
+      "experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC",
+      "status": "ACCEPT_REQUEST_FORMATION_DOMINANT_SOURCE_COVERAGE_LOSS_SOURCE_FIRST_ATTRIBUTION_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/results/SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVEMENT_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC.md",
+      "decision": "Accept the fresh 420xxx formal diagnostic. Source support drops 32->7 at requested and only 7->5 at current_observed, with no further source or row loss through valid/applied/steering; row totals 2112->125 show a separate current-observation duty-cycle issue. Route next only to zero-Simulation source-first request-formation attribution. Do not tune policy/locality/movement/reproduction, add structural/mate selectors or requalify v0.531 contact persistence. Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-RAW-EXECUTION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-ASSESSMENT"
+      ],
+      "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_ATTRIBUTION_SOURCE_FIRST"
     }
   ]
 }
