@@ -1,0 +1,246 @@
+{
+  "V7_authorized": false,
+  "budget_authority": {
+    "inverse_positive_budget_expansion": false,
+    "source": "frozen422 accepted births through exactly logged tick1000",
+    "tail_1000_to_1024_inferred": false,
+    "total": 1676,
+    "zero_result_expansion": false
+  },
+  "canonical_sha256": "57c8d666e5d4dbece09db7d55d2b47382479fc36119d3558e0f9fcd8d3e80f0c",
+  "claim_boundary": "Fresh generic ecological input-operation source-health only. External-current/matching-trace motifs are secondary non-gating; no movement/contact/fitness benefit, Selection, V7, rate tuning or budget widening is authorized.",
+  "evidence_class": "PREREGISTRATION",
+  "execution_contract": {
+    "fresh_execution_before_clean_prereg_commit": 0,
+    "raw_and_assessment_separate": true,
+    "result_root_absent_at_freeze": true,
+    "run_only_after_clean_prereg_commit": true,
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_input_binding_operation_ecological_source_health_v1"
+  },
+  "fresh_identity_audit": {
+    "audit_head": "964d2e81",
+    "descendant_entity_id_range": [
+      423600001,
+      423601676
+    ],
+    "descendant_identity_count_each": 1676,
+    "descendant_subject_id_range": [
+      423700001,
+      423701676
+    ],
+    "founder_descendant_external_independent_token_hits": 0,
+    "founder_descendant_git_independent_token_hits": 0,
+    "founder_entity_id_range": [
+      423400001,
+      423400768
+    ],
+    "founder_identity_count_each": 768,
+    "founder_subject_id_range": [
+      423500001,
+      423500768
+    ],
+    "fresh_source_health_read_during_audit": false,
+    "future_family_search_after_first_clean_family": false,
+    "schema": "se-fresh-identity-audit-v1",
+    "search_surfaces": [
+      "Git-tracked HEAD path/content",
+      "/home/unkloser/projects/SubjectEvolution-results path/text depth<=6 text<=2MiB"
+    ],
+    "selected_source_family": "423xxx",
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "source_external_independent_token_hits": 0,
+    "source_external_path_hits": 0,
+    "source_git_independent_token_hits": 0,
+    "source_seed_count": 32,
+    "source_seed_range": [
+      423101,
+      423132
+    ],
+    "token_rule": "independent integer token with negative/positive alphanumeric boundaries; SHA/long-identifier substrings do not count"
+  },
+  "lineage_contract": {
+    "all_opportunities_execute": true,
+    "child_replaces_parent_within_same_lineage": true,
+    "neutral_fixed_carrier": "v0.563 eight-node/eight-edge carrier",
+    "only_structural_state_carried_between_births": true,
+    "run_until_positive": false,
+    "world_or_fitness_outcome_used": false
+  },
+  "lineages_per_source": 24,
+  "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET",
+  "primary_estimand": {
+    "classification": {
+      "0": "NO_OBSERVED_GENERIC_INPUT_OPERATION_SOURCE_SUPPORT",
+      "1..6": "GENERIC_INPUT_OPERATION_SOURCE_SUPPORT_BELOW_PROFILE_REFERENCE_5PCT_TAIL",
+      "7..32": "GENERIC_INPUT_OPERATION_SOURCE_HEALTH_WITHIN_OR_ABOVE_PROFILE_REFERENCE"
+    },
+    "classification_is_profile_consistency_not_fitness_or_task_pass": true,
+    "definition": "source has >=1 birth whose production accounting records presence mutation, address mutation, presence-suppressed address, unbound-address noop, or same-address noop",
+    "name": "source_support_for_any_input_operation_gate_activity",
+    "profile_reference_5pct_lower_quantile_source_count": 7,
+    "profile_reference_expected_source_support": 11.8314180191023
+  },
+  "profile": {
+    "NGLK_enabled": true,
+    "address_field_probability": 0.65,
+    "presence_field_probability": 0.65,
+    "schema": "schema-factorized-operations-v1",
+    "topology_owner_probability": 0.01
+  },
+  "question": "At the exact realistic ordinary-birth opportunity mass, does the accepted ecological operation-factorized SubjectVM input owner show fresh generic source support without using task-motif positives as a gate?",
+  "schema": "se-subject-vm-input-binding-operation-ecological-source-health-target-v1",
+  "secondary_estimands": {
+    "all_task_adjacent_motifs_non_gating": true,
+    "direct_same_birth_matching_trace": true,
+    "external_current_input_change": true,
+    "matching_trace_motif_after_birth": true,
+    "realized_presence_address_suppressed_noop_accounting": true
+  },
+  "selection_qualification": false,
+  "source_budget_52_count": 20,
+  "source_budget_53_count": 12,
+  "source_budgets": [
+    53,
+    53,
+    53,
+    53,
+    53,
+    53,
+    53,
+    53,
+    53,
+    53,
+    53,
+    53,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52
+  ],
+  "source_count": 32,
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.565_generic_subject_vm_input_binding_operation_ecological_source_health预注册.md",
+      "sha256": "af8a571cedd61672e831a8ca61ccba4b1ddac5906cbcbb80ff619fca67029514"
+    },
+    {
+      "path": "studies/cognition_subject_vm_input_binding_operation_ecological_source_health_v1/README.md",
+      "sha256": "444a1549f7e72802c92439ae281f76d86e2cae6372d4c7b732776854eff66c2b"
+    },
+    {
+      "path": "studies/cognition_subject_vm_input_binding_operation_ecological_source_health_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "4e705ae439779f4d4df6c6876bf7e9f19f708117683c0bca070a256c48087dfa"
+    },
+    {
+      "path": "studies/cognition_subject_vm_input_binding_operation_ecological_source_health_v1/fresh_identity_audit.json",
+      "sha256": "ae8a6c78f2463843d4893409c9a68d3d0649242a3b99b54c2b771a75bfbc0842"
+    },
+    {
+      "path": "studies/cognition_subject_vm_input_binding_operation_ecological_source_health_v1/contract.py",
+      "sha256": "8657ad40ed540aaa4b134303bc567aebfbd0935c5539309dca1722df3ab3c13c"
+    },
+    {
+      "path": "studies/cognition_subject_vm_input_binding_operation_ecological_source_health_v1/run_panel.py",
+      "sha256": "1327b01f6b4a72ae93972c1709bc2cb3ee19d1af24244b56cd6b66ba32ab834f"
+    },
+    {
+      "path": "studies/cognition_subject_vm_input_binding_operation_ecological_source_health_v1/assessor.py",
+      "sha256": "c64884ede3eb8741c7dea542a1ff02bd0b249e3265dfc8734208778cdc4b5003"
+    },
+    {
+      "path": "studies/cognition_subject_vm_input_binding_operation_ecological_source_health_v1/test_contract.py",
+      "sha256": "90a4a772b929c16a409270861c882264220442652d84effc316e8104c1ddb9d7"
+    },
+    {
+      "path": "docs/迭代/v0.564_generic_subject_vm_input_binding_operation_source_health_estimand_budget_source-first审查.md",
+      "sha256": "7cf51d217265b4da4b538a3e5b4fdd6af20e5435ed1fb6c4468fd134dffd70d9"
+    },
+    {
+      "path": "studies/cognition_subject_vm_input_binding_source_health_budget_review_v1/review.json",
+      "sha256": "7e9b3615ecb4b34b2d38a4ffcc1f70e8deb99088e82ec91f0a3966c9b13a9a4a"
+    },
+    {
+      "path": "studies/cognition_subject_vm_input_binding_production_profile_preflight_v1/preflight.json",
+      "sha256": "df2cb6a3de05cacb442444607a6764f1ef08ee2509754ca6f3d128f90e5190c2"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "f70453e2405a0a4432ba74c713d4a4f28f5715fd716d399109a70137f0215c18"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "9444b5700d199bb8fe91a8ce2151a878e1b783d0538bb938f489c6b430634d78"
+    },
+    {
+      "path": "src/se/subject_vm/topology_evolution.py",
+      "sha256": "f27898824cc59807e63f57119462e0a1e6748c42ff01fff8016af6703465e21f"
+    },
+    {
+      "path": "src/se/subject_vm/input_address_mutation.py",
+      "sha256": "c61fd5135cf63017fb18261469b692eb0908c83106ccedd529f0c55c8679fc6c"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+      "sha256": "56a7d2665b7d44bdf04786542aeccb28f541fe5d65119de70ea16758ef27c417"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "6750bac5c24106c12feac8147e771b0eeb8997e8804d8456c85c08c3a4af6554"
+    }
+  ],
+  "source_seeds": [
+    423101,
+    423102,
+    423103,
+    423104,
+    423105,
+    423106,
+    423107,
+    423108,
+    423109,
+    423110,
+    423111,
+    423112,
+    423113,
+    423114,
+    423115,
+    423116,
+    423117,
+    423118,
+    423119,
+    423120,
+    423121,
+    423122,
+    423123,
+    423124,
+    423125,
+    423126,
+    423127,
+    423128,
+    423129,
+    423130,
+    423131,
+    423132
+  ],
+  "study_id": "SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-V1",
+  "total_fixed_births": 1676
+}

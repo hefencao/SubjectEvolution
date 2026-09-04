@@ -1,0 +1,27 @@
+{
+  "schema": "se-fresh-identity-audit-v1",
+  "audit_head": "964d2e81",
+  "search_surfaces": [
+    "Git-tracked HEAD path/content",
+    "/home/unkloser/projects/SubjectEvolution-results path/text depth<=6 text<=2MiB"
+  ],
+  "token_rule": "independent integer token with negative/positive alphanumeric boundaries; SHA/long-identifier substrings do not count",
+  "selected_source_family": "423xxx",
+  "source_seed_range": [423101, 423132],
+  "source_seed_count": 32,
+  "source_git_independent_token_hits": 0,
+  "source_external_path_hits": 0,
+  "source_external_independent_token_hits": 0,
+  "founder_entity_id_range": [423400001, 423400768],
+  "founder_subject_id_range": [423500001, 423500768],
+  "founder_identity_count_each": 768,
+  "descendant_entity_id_range": [423600001, 423601676],
+  "descendant_subject_id_range": [423700001, 423701676],
+  "descendant_identity_count_each": 1676,
+  "founder_descendant_git_independent_token_hits": 0,
+  "founder_descendant_external_independent_token_hits": 0,
+  "fresh_source_health_read_during_audit": false,
+  "future_family_search_after_first_clean_family": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0
+}

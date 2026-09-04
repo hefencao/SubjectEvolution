@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET",
+  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
   "next_experiment_ids": [
-    "PREREGISTER_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
+    "EXECUTE_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
   ],
   "experiments": [
     {
@@ -35358,12 +35358,12 @@
     {
       "id": "PREREGISTER_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
       "type": "PREREGISTRATION",
-      "status": "PENDING_PROSPECTIVE_FRESH_SOURCE_HEALTH_PREREGISTRATION",
+      "status": "COMPLETE_TARGET_FROZEN_FRESH_423XXX_SINGLE_USE_RAW_EXECUTION_NEXT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Prospectively freeze a fresh zero-Simulation direct-runtime ecological input-operation source-health audit at the realistic 1676-opportunity mass.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET",
-      "source_doc": "docs/迭代/v0.564_generic_subject_vm_input_binding_operation_source_health_estimand_budget_source-first审查.md",
+      "source_doc": "docs/迭代/v0.565_generic_subject_vm_input_binding_operation_ecological_source_health预注册.md",
       "stop_conditions": [
         "Preregistration only until target/fresh identity family is frozen; do not execute source-health births in the prereg unit.",
         "Use exactly 1676 opportunities source-balanced as 20 sources×52 plus 12 sources×53; do not expand for zero/rare positives.",
@@ -35376,7 +35376,7 @@
         "simulation_runs": 0,
         "simulation_step_calls": 0,
         "fresh_scientific_runs": 0,
-        "future_seed_family_selected": false,
+        "future_seed_family_selected": true,
         "birth_opportunity_budget": 1676,
         "source_count": 32,
         "source_budget_52_count": 20,
@@ -35386,13 +35386,92 @@
         "rare_motif_primary_gate": false,
         "budget_expansion_authorized": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "fresh_seed_range": [
+          423101,
+          423132
+        ],
+        "target_canonical_sha256": "57c8d666e5d4dbece09db7d55d2b47382479fc36119d3558e0f9fcd8d3e80f0c",
+        "target_file_sha256": "766cf23f32401d68777341cf6932fac795876236d2d09b28dab901eb8430576d",
+        "target_source_identity_count": 17,
+        "raw_execution_authorized_after_clean_prereg_commit": true
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-SOURCE-HEALTH-BUDGET-REVIEW",
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Fresh 423101..423132 preregistration frozen: 32 sources, 24 neutral lineages/source, exact 1676 births, generic operation source-support primary, task-adjacent motifs secondary non-gating. Target canonical 57c8d666e5d4dbece09db7d55d2b47382479fc36119d3558e0f9fcd8d3e80f0c. No fresh execution yet.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
+      ]
+    },
+    {
+      "id": "EXECUTE_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
+      "type": "RAW_EXECUTION",
+      "status": "PENDING_SINGLE_USE_FRESH_RAW_EXECUTION",
+      "evidence_class": "RAW_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Execute the frozen 423xxx zero-Simulation ecological input-operation source-health panel exactly once without scientific assessment.",
+      "parent_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
+      "source_doc": "docs/迭代/v0.565_generic_subject_vm_input_binding_operation_ecological_source_health预注册.md",
+      "stop_conditions": [
+        "Run only after v0.565 clean canonical prereg commit.",
+        "Verify target identity and result-root absence immediately before invocation.",
+        "Invoke frozen run_panel.py exactly once; no rerun, pool widening, rate tuning or result-directed branching.",
+        "Raw closeout must not classify source support; assessment is a separate unit."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 1,
+        "single_use": true,
+        "fixed_births": 1676,
+        "source_count": 32,
+        "target_canonical_sha256": "57c8d666e5d4dbece09db7d55d2b47382479fc36119d3558e0f9fcd8d3e80f0c",
+        "assessment_in_raw_unit": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-SOURCE-HEALTH-BUDGET-REVIEW"
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending prospective preregistration; no fresh family selected or executed.",
+      "result_summary": "Pending single-use raw execution.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ASSESS_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
+      ]
+    },
+    {
+      "id": "ASSESS_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
+      "type": "ASSESSMENT",
+      "status": "BLOCKED_UNTIL_RAW_CANONICAL_CLOSEOUT",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "new_mechanism": false,
+      "purpose": "Independently assess frozen 423xxx ecological input-operation source-health after raw closeout.",
+      "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
+      "source_doc": "docs/迭代/v0.565_generic_subject_vm_input_binding_operation_ecological_source_health预注册.md",
+      "stop_conditions": [
+        "Do not invoke before raw execution is canonicalized.",
+        "Invoke frozen assessor exactly once.",
+        "Use only preregistered source-support classification; rare task motifs remain non-gating."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "single_use": true,
+        "target_canonical_sha256": "57c8d666e5d4dbece09db7d55d2b47382479fc36119d3558e0f9fcd8d3e80f0c",
+        "rare_motif_primary_gate": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-PREREGISTRATION"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Blocked until raw closeout.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

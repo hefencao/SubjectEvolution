@@ -1,0 +1,6 @@
+```bash
+source "$HOME/anaconda3/etc/profile.d/conda.sh"
+conda activate se
+python studies/cognition_subject_vm_input_binding_operation_ecological_source_health_v1/run_panel.py --target studies/cognition_subject_vm_input_binding_operation_ecological_source_health_v1/target.json
+python studies/cognition_subject_vm_input_binding_operation_ecological_source_health_v1/assessor.py --target studies/cognition_subject_vm_input_binding_operation_ecological_source_health_v1/target.json
+```

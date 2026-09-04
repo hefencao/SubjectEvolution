@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET",
-    "status": "COMPLETE_GENERIC_INPUT_OPERATION_SOURCE_HEALTH_IDENTIFIABLE_REALISTIC_BIRTH_MASS_PREREGISTRATION_NEXT",
-    "purpose": "Freeze realistic source-health estimand/budget before fresh preregistration.",
-    "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
+    "id": "PREREGISTER_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
+    "status": "COMPLETE_TARGET_FROZEN_FRESH_423XXX_SINGLE_USE_RAW_EXECUTION_NEXT",
+    "purpose": "Freeze fresh 423xxx ecological input-operation source-health target.",
+    "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET",
+  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
   "next_experiment_ids": [
-    "PREREGISTER_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
+    "EXECUTE_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
   ],
-  "active_iteration_source": "docs/迭代/v0.564_generic_subject_vm_input_binding_operation_source_health_estimand_budget_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.565_generic_subject_vm_input_binding_operation_ecological_source_health预注册.md",
   "hard_blocks": [
     "TOPO-T0"
   ],

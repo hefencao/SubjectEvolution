@@ -17819,6 +17819,44 @@
         "EVID-SUBJECT-NN-INPUT-BINDING-PRODUCTION-PROFILE-PREFLIGHT"
       ],
       "claim_boundary": "Source-first identifiability evidence only. It authorizes a preregistration of generic operation source-health at realistic birth mass; task-specific address/trace motifs, Selection and V7 remain unqualified."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FRESH_423XXX_TARGET_FROZEN_RAW_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.565_generic_subject_vm_input_binding_operation_ecological_source_health预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "fresh_seed_range": [
+          423101,
+          423132
+        ],
+        "source_count": 32,
+        "lineages_per_source": 24,
+        "fixed_births": 1676,
+        "source_budget_53_count": 12,
+        "source_budget_52_count": 20,
+        "target_canonical_sha256": "57c8d666e5d4dbece09db7d55d2b47382479fc36119d3558e0f9fcd8d3e80f0c",
+        "target_file_sha256": "766cf23f32401d68777341cf6932fac795876236d2d09b28dab901eb8430576d",
+        "target_source_identity_count": 17,
+        "result_root_absent_at_freeze": true,
+        "fresh_execution_before_clean_prereg_commit": 0,
+        "primary_estimand": "source_support_for_any_input_operation_gate_activity",
+        "profile_reference_5pct_floor": 7,
+        "rare_task_motifs_non_gating": true,
+        "next_component": "EXECUTE_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH"
+      },
+      "artifacts": [
+        "docs/迭代/v0.565_generic_subject_vm_input_binding_operation_ecological_source_health预注册.md",
+        "studies/cognition_subject_vm_input_binding_operation_ecological_source_health_v1/target.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-SOURCE-HEALTH-BUDGET-REVIEW"
+      ],
+      "claim_boundary": "Fresh preregistration evidence only. No source-health outcome has been read; task benefit, Selection and V7 remain unqualified."
     }
   ]
 }
