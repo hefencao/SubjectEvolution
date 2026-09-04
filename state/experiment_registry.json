@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_UNASSISTED_COMPOSITIONAL_ARCHITECTURE_RECOVERY_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INTERNAL_COMPOSITIONAL_REPRESENTATION_BOUNDARY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_INTERNAL_COMPOSITIONAL_REPRESENTATION_BOUNDARY_SOURCE_FIRST"
+    "REVIEW_UNIFIED_SUBJECT_INFORMATION_REPRESENTATION_BOUNDARY_MIGRATION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -37349,18 +37349,70 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_INTERNAL_COMPOSITIONAL_REPRESENTATION_BOUNDARY_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_INTERNAL_COMPOSITIONAL_REPRESENTATION_BOUNDARY_REVIEW",
+      "status": "COMPLETE_SEMANTIC_INGRESS_CAPACITY_DRIFT_CONFIRMED_ARGUMENT_ABI_MOSTLY_UNREACHABLE_KNOWLEDGE_REENTRY_REORDERED_REPRESENTATION_MIGRATION_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Decompose the current 462D cognition ingress and exact-positive operation decoder into necessary physical/memory boundaries versus derived intermediate semantic buses, then determine what existing 24D latent token, retained-state, ThoughtEvent and recall owners can internalize without new semantic coordinates.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_UNASSISTED_COMPOSITIONAL_ARCHITECTURE_RECOVERY_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.603_generic_subject_vm_unassisted_architecture_authority_source-first审查.md",
+      "source_doc": "docs/迭代/v0.604_generic_subject_vm_semantic_ingress_capacity_and_horizontal_knowledge_realign_source-first审查.md",
       "stop_conditions": [
         "Zero-Simulation/source-first only; no fresh identity or shared runtime change.",
         "Classify each input family by provenance and owner before proposing removal/replacement.",
         "Preserve necessary sensor/actuator/stable-identity/physical-settlement boundaries.",
         "Do not add semantic coordinates, binders/selectors, sign forcing, rate/generation rescue, new genome mechanisms, Selection or V7.",
         "Reuse existing latent token/retained-state/ThoughtEvent/recall authority before admitting any new representation owner."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "future_fresh_family_selected": false,
+        "input_width": 462,
+        "objective_item_width": 404,
+        "derived_objective_item_echo_width": 376,
+        "candidate_argument_declared_width": 288,
+        "candidate_argument_potentially_nonzero_width": 16,
+        "candidate_argument_structurally_unreachable_width": 272,
+        "candidate_argument_structurally_unreachable_fraction": 0.9444444444444444,
+        "candidate_argument_graph_coordinate_count": 3,
+        "ordinary_share_coordinate_count": 5,
+        "trace_width": 24,
+        "trace_fixed_consumer_port_count": 22,
+        "knowledge_response_carrier_width_per_copy": 45,
+        "legacy_knowledge_transfer_reuses_signal_event_transport": false,
+        "representation_review_canonical_sha256": "a3b0d5fda68a8d6f121611e9ce4908092252dc9d3720d3d290a4a4d99c135328",
+        "representation_review_file_sha256": "30198e223c98c4be23c9d55a10af041635907e836b688a0614050ff9e940200b",
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-UNASSISTED-ARCHITECTURE-AUTHORITY-RECOVERY",
+        "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "The current 462D ingress is not equivalent to effective cognition capacity. Candidate argument declares 288 neural dimensions but the ordinary graph producer can make only 16 of them nonzero under the current exact-one/3-coordinate route; 272/288 are structurally unreachable, while the world SHARE actuator accepts five coordinates and graph emission exposes only three. The 24D trace sampler is role-neutral but 22/24 coordinates have fixed consumer meanings. After rereading all alignment owners and v0.466, horizontal structured knowledge returns to near-term emergence priority only after a unified information-representation migration boundary is frozen; legacy knowledge transport/residual/45D-per-copy response remain controls/components rather than the natural route.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_UNIFIED_SUBJECT_INFORMATION_REPRESENTATION_BOUNDARY_MIGRATION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_UNIFIED_SUBJECT_INFORMATION_REPRESENTATION_BOUNDARY_MIGRATION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_UNIFIED_INFORMATION_REPRESENTATION_BOUNDARY_MIGRATION_REVIEW",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Freeze the minimum unified information interface and a compatibility/retirement migration plan so producer, declared neural ABI, consumer and actuator capacities agree without replacing graph-internal composition with fixed semantic echo buses.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INTERNAL_COMPOSITIONAL_REPRESENTATION_BOUNDARY_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.604_generic_subject_vm_semantic_ingress_capacity_and_horizontal_knowledge_realign_source-first审查.md",
+      "stop_conditions": [
+        "Zero-Simulation/source-first only; no fresh identity or shared runtime/config change.",
+        "Separate physical/objective evidence from stable identity/provenance sidecars and graph-derived intermediate content before proposing any schema migration.",
+        "Require producer/declared/consumer/actuator capacity coherence, including complete ordinary Action argument reachability.",
+        "Define frozen checkpoint/config/target compatibility and explicit control/retirement treatment for legacy 462D and fixed operation codebooks before engineering.",
+        "Do not add semantic embeddings, binders, selectors, second cognition networks, reward/value channels, new heredity mechanisms, Selection or V7.",
+        "Keep REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION as the next architecture axis after this boundary is frozen; do not directly activate the legacy 45D-per-copy knowledge-response bus."
       ],
       "protocol": {
         "simulation_runs": 0,
@@ -37371,10 +37423,10 @@
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-UNASSISTED-ARCHITECTURE-AUTHORITY-RECOVERY"
+        "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending internal compositional representation boundary source-first review.",
+      "result_summary": "Pending unified information representation boundary/compatibility migration review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

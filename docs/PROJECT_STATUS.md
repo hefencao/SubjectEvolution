@@ -4,25 +4,27 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件仅保留当前执行摘要。
 
 ## 1. 当前主任务
-v0.603 unassisted architecture authority recovery已完成：v0.465/v0.550/v0.551重新成为长期U0 authority；existing whole-node/whole-edge heredity足够作为baseline，不准入新structural gene。下一唯一任务是internal compositional representation boundary review。
+v0.604 semantic-ingress capacity / horizontal-knowledge realignment审查已完成：`288D argument`被确认主要是declared ABI debt而非effective cognition capacity；下一唯一任务是统一information representation boundary / compatibility migration review。
 
 ## 2. 当前结论
-当前不是缺generic graph genesis或whole-node gene。U0 empty-founder + NGLK OFF在current unified 462D/24D ABI上早已机械资格化，whole-node/whole-edge allele与fixed-locus two-parent recombination substrate也已存在。真正优先缺口收紧为：graph-internal compositional representation、稳定ordinary ecological selection gradient、在前两者成立后的practical unassisted composition search geometry，以及防止A1 assisted diagnostics静默覆盖U0的external-validity non-regression governance。
+current 462D中ObjectiveItem占404D，其中target/parent/candidate/relation/source-match等derived echo surface共376D。candidate argument声明288D，但current graph producer每candidate最多1个argument且只有3个coordinate，因此只有16D在4个item上可能非零，272/288=94.44%结构性不可达；ordinary SHARE实际有5个合法coordinate，graph又只能表达3/5。24D trace的mutation sampler虽role-neutral，但22/24 coordinate被consumer固定解释为entity/relation/item/Action/argument/query。完整重读alignment与v0.466后，方向改为：先恢复统一representation boundary，再恢复structured knowledge horizontal reuse，再重审ecological gradient，最后才判断是否还缺新的heredity/ownership机制。
 
 ## 3. 类型化任务进度树
-- `[MAIN-EXP]`：v0.603 U0 authority recovery complete；internal representation boundary review next。
+- `[MAIN-EXP]`：v0.604 representation debt confirmed；compatibility-safe information-boundary migration review next。
 - `[BRANCH-EXP]`：无HOLD探索。
 - `[PARAM-EXP]`：无活动参数实验。
-- `[EVOLVE-ENV]`：selection-gradient stability保留为后续独立问题，本轮不改环境。
-- `[EVOLVE-SUBJECT]`：无shared change；不新增whole-node gene/variable-length genome。
-- `[ENGINEERING]`：fixed8/NGLK/schema-factorized继续只作A1 treatment/control；existing fixed-locus heredity保留。
-- `[DOC-GOV]`：U0/A1 non-regression已写入Subject Graph ownership architecture authority。
+- `[EVOLVE-ENV]`：不先调环境；legitimate horizontal knowledge之后再重审selection-gradient stability。
+- `[EVOLVE-SUBJECT]`：无shared change；不直接缩462D、不新增semantic binder/embedding、不新增genome/ownership机制。
+- `[ENGINEERING]`：legacy 462D/fixed operation codebook、legacy knowledge transport/action residual、45D-per-copy knowledge response继续作为兼容/component/control审查对象，不升格natural route。
+- `[DOC-GOV]`：unified capability authority新增representation non-regression：producer/declared/consumer/actuator capacity必须一致；proposal neutrality与consumer neutrality分开证明。
 
 ## 4. 下一唯一 P0
-`REVIEW_GENERIC_SUBJECT_VM_INTERNAL_COMPOSITIONAL_REPRESENTATION_BOUNDARY_SOURCE_FIRST`
+`REVIEW_UNIFIED_SUBJECT_INFORMATION_REPRESENTATION_BOUNDARY_MIGRATION_SOURCE_FIRST`
+
+其后恢复 v0.466 已登记但长期未闭合的：`REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION`。
 
 ## 5. 科学边界
-下一review逐family拆462D ingress与exact-positive operation decoder，只区分necessary physical/memory boundary和derived intermediate semantic bus；优先复用24D latent token、retained state、ThoughtEvent、Shared Recall，不新增semantic coordinate/binder/selector，不跑fresh，不改shared runtime。Selection/V7 HOLD。
+下一review仍是zero-Simulation/source-first：冻结physical/objective evidence、stable provenance sidecar与graph-internal latent composition的最小边界，并设计旧schema/checkpoint/frozen-target compatibility与退役路径；同时补齐graph producer↔ordinary actuator参数容量。不得因审计结论直接删除462D、启用45D/copy knowledge bus、复活legacy knowledge→Action router、加semantic coordinate/binder或启动fresh。Selection/V7 HOLD。
 
 ## 6. validation governance
 本轮source/authority review只需focused contract + governance + PARAMETER；无shared runtime/config diff，不触发FULL。稳定治理锚点 **SG-11G4** / `12b18282`。

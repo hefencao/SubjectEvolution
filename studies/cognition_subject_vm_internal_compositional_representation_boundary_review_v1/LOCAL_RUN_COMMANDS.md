@@ -1,0 +1,5 @@
+```bash
+conda activate se
+python studies/cognition_subject_vm_internal_compositional_representation_boundary_review_v1/review.py
+pytest -q studies/cognition_subject_vm_internal_compositional_representation_boundary_review_v1/test_contract.py
+```

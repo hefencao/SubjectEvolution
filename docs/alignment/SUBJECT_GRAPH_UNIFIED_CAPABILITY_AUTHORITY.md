@@ -48,6 +48,17 @@ ordinary observation / body state
 - cognition emission order 是因果顺序，不是 priority scalar。operation 没有隐含的 `continue/stop`、Goal、winner 或 completion 语义；adapter 不得用 `argmax`、latest、top-k 或 selector 代替主体能力。
 - response knowledge、candidate、residual 和 carrier 可以作为中性结构/事实接口，但它们不能自动成为 Goal、value、teacher 或 selection pressure。
 
+### 3.1 Representation boundary non-regression
+
+关闭一个 identifiability seam 不等于允许把所有 structural sidecar 展开成长期 neural vocabulary。任何 graph-visible representation extension 都必须同时满足：
+
+- **producer / declared / consumer / actuator capacity 一致**：声明给 graph 的容量必须能由 ordinary producer 实际产生，并能由 downstream actuator / consumer 完整解释；纯兼容保留的 dormant 容量不得进入 birth mutation 或自然选择面；
+- **identity 与 content 分离**：stable entity/event/item/source identity继续由 sidecar证明；若 exact reference需要进入 graph，只暴露完成计算所需的最小中性关系，不把 raw identity、slot编号或 observer label变成 semantic embedding；
+- **graph-derived intermediate 不做无界 echo**：candidate、parent、relation、source-match 等若本来就是 graph operation / ThoughtEvent 的派生结构，不能因为 downstream 需要再次读取就默认按固定 one-hot 大规模回灌。优先让 unresolved composition 保持在 graph state / ThoughtEvent / recall 中；fixed structural codebook 只能作为明确 treatment/control，不能自动代表自然认知表示；
+- **proposal neutrality 与 consumer neutrality 分开证明**：mutation sampler 对 coordinate 置换对称，只能证明 proposal prior 不读语义；若 consumer 把 coordinate固定解释为 Action/entity/query 等角色，整个 representation 仍然包含设计者 codebook，必须单独计入 representation debt。
+
+结构化知识也服从同一边界。长期 natural route 应复用一个 physical information transport owner 和一个 Subject Graph cognition owner；legacy knowledge copy/verification/storage 可以作为内容与成本 substrate，但独立 knowledge→Action residual、第二 latent router 或绕过 physical SignalEvent 的平行 transport 只能保留为 baseline/control，不能与统一图共同成为生产 cognition authority。
+
 ## 4. 学习与内生价值
 
 项目禁止的是 designer-defined scalar reward，而不是普通客观后果对 graph 的作用。最低可接受的 reinforcement-like learning 闭环是：

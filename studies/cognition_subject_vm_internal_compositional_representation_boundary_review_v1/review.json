@@ -1,0 +1,253 @@
+{
+  "schema": "se-cognition-subject-vm-internal-compositional-representation-boundary-review-v1",
+  "classification": "SEMANTIC_INGRESS_CAPACITY_DRIFT_CONFIRMED_ARGUMENT_ABI_MOSTLY_UNREACHABLE_TRACE_CONSUMER_FIXED_SEMANTIC_SATURATION_CONFIRMED_LEGACY_KNOWLEDGE_SHORTCUTS_NOT_ADMISSIBLE_UNIFIED_INFORMATION_BOUNDARY_MIGRATION_NEXT",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "fresh_family_selected": false,
+  "current_ingress": {
+    "total_width": 462,
+    "base_width": 16,
+    "entity_reference_width": 30,
+    "relation_reference_width": 12,
+    "objective_item_total_width": 404,
+    "objective_item_base_width": 16,
+    "objective_item_feedback_width": 12,
+    "objective_item_target_address_width": 20,
+    "objective_item_parent_address_width": 16,
+    "objective_item_action_width": 32,
+    "objective_item_argument_width": 288,
+    "objective_item_relation_address_width": 4,
+    "objective_item_source_recall_match_width": 16,
+    "derived_objective_item_echo_width": 376,
+    "derived_objective_item_echo_fraction": 0.8138528138528138
+  },
+  "candidate_argument_capacity_audit": {
+    "objective_item_capacity": 4,
+    "declared_argument_slots_per_item": 8,
+    "declared_coordinate_width_per_slot": 8,
+    "declared_argument_features_per_slot": 9,
+    "declared_neural_argument_width": 288,
+    "current_graph_emission_argument_coordinates": 3,
+    "current_graph_emission_max_arguments_per_candidate": 1,
+    "ordinary_share_valid_argument_coordinates": 5,
+    "ordinary_share_unreachable_from_graph_coordinates": [
+      3,
+      4
+    ],
+    "storage_argument_slots": 8,
+    "potentially_nonzero_neural_argument_dimensions": 16,
+    "structurally_unreachable_neural_argument_dimensions": 272,
+    "structurally_unreachable_fraction": 0.9444444444444444,
+    "legacy_flat_unreachable_argument_proposal_mass": 0.5874730021598272,
+    "schema_factorized_tree": {
+      "candidate_argument_leaf_count": 288,
+      "reachable_candidate_argument_leaf_count": 16,
+      "unreachable_candidate_argument_leaf_count": 272,
+      "candidate_argument_mass": 0.03125,
+      "reachable_candidate_argument_mass": 0.002685546875,
+      "unreachable_candidate_argument_mass": 0.028564453125
+    },
+    "capacity_contract_violation_class": "PRODUCER_DECLARED_NEURAL_ABI_AND_ACTUATOR_CAPACITY_MISMATCH"
+  },
+  "trace_consumer_audit": {
+    "continuous_trace_width": 24,
+    "fixed_consumer_semantic_port_count": 22,
+    "fixed_consumer_fraction": 0.9166666666666666,
+    "fixed_consumer_ports": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "spare_ports": [
+      22,
+      23
+    ],
+    "mutation_sampler_semantic_blind": true,
+    "consumer_interpretation_semantic_blind": false,
+    "reclassification": "CONTINUOUS_CARRIER_WITH_FIXED_OPERATION_CODEBOOK_NOT_GENERAL_SEMANTIC_FREE_LATENT"
+  },
+  "knowledge_reentry_audit": {
+    "legacy_knowledge_storage_content_verification_cost_plane_exists": true,
+    "role_neutral_signal_event_transport_exists": true,
+    "legacy_knowledge_transfer_reuses_signal_event_transport": false,
+    "legacy_knowledge_transfer_has_own_channel_loss_and_corruption": true,
+    "subject_vm_knowledge_response_carrier_width_per_copy": 45,
+    "knowledge_response_context_bits": 32,
+    "knowledge_response_action_onehot_width": 8,
+    "knowledge_response_outcome_width": 5,
+    "knowledge_response_requires_all_physically_possible_copies": true,
+    "legacy_knowledge_action_residual_forbidden_with_active_subject_vm": true,
+    "legacy_latent_router_is_not_admitted_as_second_cognition_owner": true,
+    "existing_knowledge_response_ingress_admitted_as_natural_unified_route": false
+  },
+  "route_drift_chain": [
+    "REAL_IDENTIFIABILITY_SEAM",
+    "FIXED_STRUCTURAL_ONEHOT_NEURAL_ABI",
+    "INPUT_WIDTH_AND_SPARSE_SEARCH_GEOMETRY_EXPANSION",
+    "SCHEMA_FACTORIZED_MUTATION_PRIOR",
+    "ASSISTED_HOST_LINKAGE_AND_FIXED_SCAFFOLD_DIAGNOSTICS"
+  ],
+  "alignment_conclusions": {
+    "stable_identity_and_provenance_remain_sidecars": true,
+    "graph_generated_intermediate_state_should_prefer_graph_state_thought_event_latent": true,
+    "more_sidecar_exposure_is_not_deeper_cognition": true,
+    "declared_capacity_must_match_executed_capacity": true,
+    "do_not_add_new_semantic_coordinate_or_second_cognition_network": true
+  },
+  "direction_reorder": [
+    {
+      "priority": 0,
+      "id": "REVIEW_UNIFIED_SUBJECT_INFORMATION_REPRESENTATION_BOUNDARY_MIGRATION_SOURCE_FIRST",
+      "purpose": "Freeze a minimal unified information interface and compatibility/migration plan: physical/objective evidence may cross owner boundaries; stable identities stay sidecars; graph-derived candidate/parent/relation/source-match composition must not be reflexively re-expanded as fixed neural code; actuator parameter capacity must be complete."
+    },
+    {
+      "priority": 1,
+      "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION",
+      "purpose": "Re-enter v0.466 structured knowledge as a near-term emergence axis after the representation boundary is frozen. Reuse knowledge content/storage/verification/cost, physical SignalEvent transport, and Subject Graph/ThoughtEvent cognition; legacy knowledge transport and knowledge-to-action residual remain controls, not the natural unified route."
+    },
+    {
+      "priority": 2,
+      "id": "REVIEW_ORDINARY_ECOLOGICAL_SELECTION_GRADIENT_WITH_HORIZONTAL_INFORMATION_EXTERNALITIES",
+      "purpose": "Re-evaluate ecological consequence/selection gradients after a legitimate horizontal information path exists, because useful partial cognition may benefit other entities and need not have stable isolated-individual fitness sign."
+    },
+    {
+      "priority": 3,
+      "id": "REVIEW_REMAINING_HEREDITARY_COMPOSITION_OR_OWNERSHIP_BOTTLENECK_AFTER_INFORMATION_RECOVERY",
+      "purpose": "Use existing two-parent/recombination substrate as an optional treatment; admit no new linkage/duplication/ownership mechanism unless U0 representation, horizontal knowledge and ordinary gradients still leave a hereditary composition bottleneck."
+    }
+  ],
+  "mechanism_dispositions": {
+    "shrink_288d_immediately": "DEFER_TO_COMPATIBILITY_MIGRATION_REVIEW_NOT_DIRECT_PATCH",
+    "new_semantic_binder_or_coordinate": "REJECT",
+    "legacy_knowledge_policy_residual": "CONTROL_ONLY_SECOND_ACTION_OWNER_FORBIDDEN",
+    "legacy_knowledge_latent_router": "REPRESENTATION_REFERENCE_OR_CONTROL_ONLY_NOT_SECOND_COGNITION_OWNER",
+    "legacy_knowledge_transfer_channel": "CONTROL_ONLY_DO_NOT_PROMOTE_OVER_SIGNAL_EVENT_TRANSPORT",
+    "knowledge_response_45d_per_copy_bus": "COMPONENT_EXISTS_BUT_NOT_NATURAL_UNIFIED_ROUTE",
+    "two_parent_fixed_locus_recombination": "EXISTING_OPTIONAL_SUBSTRATE_NO_NEW_HEREDITY_ENGINEERING_PRIORITY",
+    "birth_compiled_ownership": "LONG_TERM_HYPOTHESIS_DEFER"
+  },
+  "decision": {
+    "fresh_science_authorized": false,
+    "shared_runtime_repair_authorized": false,
+    "selection_qualification": false,
+    "V7_authorized": false,
+    "next_p0": "REVIEW_UNIFIED_SUBJECT_INFORMATION_REPRESENTATION_BOUNDARY_MIGRATION_SOURCE_FIRST",
+    "knowledge_reentry_after_representation_boundary": "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION"
+  },
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "9444b5700d199bb8fe91a8ce2151a878e1b783d0538bb938f489c6b430634d78"
+    },
+    {
+      "path": "src/se/subject_vm/ports.py",
+      "sha256": "56b2e21f5532c3e2569ae3db489befaec475bfec962fbfe1543a79fe01d88f58"
+    },
+    {
+      "path": "src/se/subject_vm/entity_relation_working_set.py",
+      "sha256": "16ae77281f36c5f9ec565e6f06ef61885183ce2774f10529ebd9f08a64ae3011"
+    },
+    {
+      "path": "src/se/subject_vm/action_candidate.py",
+      "sha256": "d99a09e6537473bc9cc1a3f7219c1ba66226aca44f0650a68c51a226832227b5"
+    },
+    {
+      "path": "src/se/runtime/subject_vm_activation.py",
+      "sha256": "7731e94c749157eec068f9457af2df92a1cce6545d2aa61c20930cb473ddb860"
+    },
+    {
+      "path": "src/se/execution.py",
+      "sha256": "6e2dff1a697efefa44ed94b04f8a322bd63d67ad833fec26ecf6e3f9715d652c"
+    },
+    {
+      "path": "src/se/subject_vm/input_address_mutation.py",
+      "sha256": "c61fd5135cf63017fb18261469b692eb0908c83106ccedd529f0c55c8679fc6c"
+    },
+    {
+      "path": "src/se/subject_vm/profiles.py",
+      "sha256": "d0f2298789bd003c597b8a70f588dde8d32b2486ed6b6d987790c3ddf7b18ba3"
+    },
+    {
+      "path": "src/se/cfg.py",
+      "sha256": "5a2d00fdb28615da1236d41d753a6871bc91ffb78d24342f71047f0bf5cf81a8"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_ingress.py",
+      "sha256": "f96943861585fe8b91bcc65e6f1d7c3b6bb8c9c2ed866ebdef2699d1e7e6874b"
+    },
+    {
+      "path": "src/se/subject_vm/ownership.py",
+      "sha256": "7f010d4604e02df983a9ecff3b3978758142baaf8f551b7dc50fe3645227bd71"
+    },
+    {
+      "path": "src/se/knowledge/system.py",
+      "sha256": "a9a73419565ce2522cbb1b33ec7ef2dbd1f82c3e488007f704d0aec12a3051b6"
+    },
+    {
+      "path": "src/se/information.py",
+      "sha256": "b60082af56d74faf78623d46d0c0a2fe77fd58f5c9c2975d8368907130e6d086"
+    },
+    {
+      "path": "docs/PROJECT_GOVERNANCE.md",
+      "sha256": "334c56e9fb4a4582428da37e6c21d63665862a9646a2eb76763b8679cb511f8b"
+    },
+    {
+      "path": "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+      "sha256": "f164b6b6a4494dc1620ec10c29f67e8b49ed2166f50625e1f8858acc684f6fba"
+    },
+    {
+      "path": "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
+      "sha256": "18238d585fbc9ca977c3a149e8241e1c3739fe48e7e59a4329c11caec9922996"
+    },
+    {
+      "path": "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+      "sha256": "bc067f84121ad4ab1cce8a9f1280854c7f315d45f93ea85ab3e7eb4e496738db"
+    },
+    {
+      "path": "docs/迭代/v0.252_实体ObjectiveItem候选上下文绑定治理.md",
+      "sha256": "a0200fcc2631f47027e944d9306a784e4d4cc3b0b266a5e5eeb1eb7805ec909a"
+    },
+    {
+      "path": "docs/迭代/v0.553_generic_subject_vm_input_address_encoding_evolvability_search_geometry_source-first审查.md",
+      "sha256": "f6db8e1e0919c9a6f0c827e59786dac0105dedc85735fdf96327292f1c9872f0"
+    },
+    {
+      "path": "docs/迭代/v0.554_generic_subject_vm_schema_factorized_input_address_sampler机械预检.md",
+      "sha256": "7db03381426d870530f2aad70b0bdc4798e920c4ed3618218c4d0f6417ef892c"
+    },
+    {
+      "path": "docs/迭代/v0.565_generic_subject_vm_input_binding_operation_ecological_source_health预注册.md",
+      "sha256": "af8a571cedd61672e831a8ca61ccba4b1ddac5906cbcbb80ff619fca67029514"
+    },
+    {
+      "path": "docs/迭代/v0.592_generic_subject_vm_operation_token_trace_projection_search_geometry_source-first审查.md",
+      "sha256": "189dda63e0418e3e4e32a6aada5487f42b6f74253e12fb9524733904545edeca"
+    },
+    {
+      "path": "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md",
+      "sha256": "7cc23f3e2c9f98295eb0a5c60855259265a1c16021c6a14bf1b53e353dbfe5c0"
+    }
+  ],
+  "canonical_sha256": "a3b0d5fda68a8d6f121611e9ce4908092252dc9d3720d3d290a4a4d99c135328"
+}
