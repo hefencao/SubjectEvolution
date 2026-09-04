@@ -18735,6 +18735,59 @@
       "claim_boundary": "Raw completeness/identity evidence only. No breadth/currentness direction or basis-invariant rank was computed or interpreted; no movement-benefit, fitness, Selection or V7 claim.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_v1",
       "report_sha256": "bbbb0415aecf92beb160b0ab9bafd7e68d8b7531fd808e14ce6c7aef373969a6"
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-ASSESSMENT",
+      "experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "status": "GRAPH_EXTERNAL_SELECTION_BREADTH_SCARCER_REFERENCE_SUPPLY_LATENT_TRANSFER_PRESENT",
+      "source_doc": "docs/迭代/v0.590_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic正式评估.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "classification": "DIAGNOSTIC_COMPLETE_GRAPH_EXTERNAL_SELECTION_SUPPORT_BREADTH_SCARCER_THAN_EXTERNAL_REFERENCE_SUPPLY",
+        "breadth_factor_source_support": {
+          "move_social_candidate": 4,
+          "external_reference_supply": 4,
+          "graph_external_selection": 0,
+          "same_record_external_selection_present": 0,
+          "direct_external_bound": 0,
+          "external_bound_all_routes": 0
+        },
+        "movement_currentness_source_support": {
+          "external_requested": 0,
+          "external_current_observed": 0,
+          "external_valid": 0
+        },
+        "row_totals": {
+          "move_social_candidate": 17503,
+          "external_reference_supply": 3832,
+          "graph_external_selection": 0
+        },
+        "basis_invariant_source_support": 7,
+        "basis_invariant_endpoint_support": 25,
+        "basis_invariant_rank_distribution": {
+          "0": 743,
+          "1": 25
+        },
+        "basis_invariant_max_rank": 1,
+        "basis_carrier_digest": "2bea1a3cd5c5effa74b08488a6a22a3afd6d80a00262bb5327718997c1abe98f",
+        "assessment_canonical_sha256": "9058c1c441edb166b4ef41d1a949aa95c910e9699f18f8fa0ddf5cf209d3c2c6",
+        "assessment_file_sha256": "7d92a954026c81e2ec535acff73047778eef2c8723e550466910a502571ed077",
+        "next_component": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_ATTRIBUTION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.590_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic正式评估.md",
+        "docs/results/SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVEMENT_BASIS_INVARIANT_WORLD_DIAGNOSTIC.md",
+        "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_v1/assessment.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-RAW"
+      ],
+      "claim_boundary": "Formal fresh426 one-arm world-diagnostic assessment. It identifies graph external selection as the direct breadth bottleneck and prospectively reports basis-invariant latent transfer; it does not establish cross-family causal effects, movement benefit, fitness, Selection or V7.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_v1",
+      "report_sha256": "7d92a954026c81e2ec535acff73047778eef2c8723e550466910a502571ed077"
     }
   ]
 }

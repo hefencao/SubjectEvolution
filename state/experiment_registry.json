@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC",
+  "active_experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC",
   "next_experiment_ids": [
-    "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC"
+    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_ATTRIBUTION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -36606,12 +36606,12 @@
     {
       "id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC",
       "type": "FORMAL_ASSESSMENT",
-      "status": "PENDING_SINGLE_USE_FRESH_426XXX_INDEPENDENT_ASSESSMENT",
+      "status": "COMPLETE_GRAPH_EXTERNAL_SELECTION_BREADTH_SCARCER_THAN_REFERENCE_SUPPLY_BASIS_INVARIANT_TRANSFER_PRESENT_ATTRIBUTION_NEXT",
       "evidence_class": "FORMAL_ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Independently assess the frozen fresh426 world-diagnostic raw once, applying the preregistered movement breadth/currentness rules and basis-invariant full-token trajectory-rank sidecar without changing raw execution.",
       "parent_experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC",
-      "source_doc": "docs/迭代/v0.589_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic_raw执行.md",
+      "source_doc": "docs/迭代/v0.590_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic正式评估.md",
       "stop_conditions": [
         "Only after v0.589 raw completeness is canonical on main.",
         "Verify target/raw canonical identity, all32 seed record checksums and32 snapshot SHAs before assessment.",
@@ -36626,15 +36626,69 @@
         "sampled_endpoint_count": 768,
         "raw_canonical_sha256": "fbc17d0be2cbcf36ceef4187c8f87dd8d2e8a7b82750e9a16a10b5eb50ec04d1",
         "raw_file_sha256": "bbbb0415aecf92beb160b0ab9bafd7e68d8b7531fd808e14ce6c7aef373969a6",
-        "assessment_invocations": 0,
+        "assessment_invocations": 1,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "assessment_canonical_sha256": "9058c1c441edb166b4ef41d1a949aa95c910e9699f18f8fa0ddf5cf209d3c2c6",
+        "assessment_file_sha256": "7d92a954026c81e2ec535acff73047778eef2c8723e550466910a502571ed077",
+        "breadth_classification": "GRAPH_EXTERNAL_SELECTION_SUPPORT_BREADTH_SCARCER_THAN_EXTERNAL_REFERENCE_SUPPLY",
+        "move_social_candidate_source_support": 4,
+        "external_reference_supply_source_support": 4,
+        "graph_external_selection_source_support": 0,
+        "same_record_external_selection_present_source_support": 0,
+        "external_requested_source_support": 0,
+        "basis_invariant_source_support": 7,
+        "basis_invariant_endpoint_support": 25,
+        "basis_invariant_rank_distribution": {
+          "0": 743,
+          "1": 25
+        },
+        "basis_invariant_max_rank": 1,
+        "basis_carrier_digest": "2bea1a3cd5c5effa74b08488a6a22a3afd6d80a00262bb5327718997c1abe98f"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-RAW",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-ASSESSMENT"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Fresh426 formal assessment: graph external selection is the direct breadth bottleneck (MOVE_SOCIAL4/32, external-reference supply4/32, graph external selection0/32); no external request/currentness follows. Basis-invariant latent transfer is present in7/32 sources and25/768 endpoints, all rank1.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_ATTRIBUTION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_ATTRIBUTION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_FROZEN_RAW_MOVEMENT_BREADTH_AND_LATENT_TRANSFER_ATTRIBUTION",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Attribute fresh426 movement-source breadth concentration and zero graph external selection using frozen raw/snapshots, while relating them to the prospective basis-invariant transfer sidecar before any new mechanism or fresh execution.",
+      "parent_experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC",
+      "source_doc": "docs/迭代/v0.590_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic正式评估.md",
+      "stop_conditions": [
+        "Frozen raw/snapshot source-first only; no fresh Simulation or assessor rerun.",
+        "Preserve formal breadth classification and do not use fresh422 as a causal control.",
+        "Separate MOVE_SOCIAL candidate formation breadth from external-reference supply and exact-one graph external selection.",
+        "Measure overlap with basis-invariant transfer sources without treating transfer as movement success.",
+        "Do not add slot weighting, selector, rate changes or literal trace-coordinate matching. Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "fresh426_raw_rerun": false,
+        "fresh426_assessor_rerun": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-RAW"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-RAW",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending unique independent assessment of frozen fresh426 raw.",
+      "result_summary": "Pending frozen-source attribution of candidate-source concentration versus exact-one external selection zero.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
