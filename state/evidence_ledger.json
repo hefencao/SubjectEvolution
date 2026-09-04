@@ -18941,6 +18941,40 @@
         "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-OBSERVER-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation design only. Frozen426 first-hit timing only bounds an exploratory same-activation observation window; no success threshold or fresh identity exists. Recorder preflight required before science."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-RECORDER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_DIAGNOSTIC_RECORDER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "GENERIC_CANDIDATE_TIME_COACTIVATION_STREAMING_RECORDER_QUALIFIED",
+      "source_doc": "docs/迭代/v0.595_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic_recorder机械预检.md",
+      "simulation_runs": 3,
+      "simulation_step_calls": 4,
+      "formal": false,
+      "findings": {
+        "classification": "GENERIC_CANDIDATE_TIME_COACTIVATION_STREAMING_RECORDER_MECHANICALLY_QUALIFIED_INFORMATION_VALUE_REVIEW_NEXT",
+        "mechanical_seed": 5950001,
+        "accumulator_activation_calls": 6,
+        "accumulator_rows": 144,
+        "bounded_key_count": 63,
+        "payload_json_bytes_after_steps": [
+          1229,
+          1241
+        ],
+        "full_node_tapes_persisted": false,
+        "paired_world_state_exact_every_step": true,
+        "preflight_canonical_sha256": "d92ad327ee0226ff209d94edd52f14ce0e329ecbcadab659f748613b64791d43",
+        "preflight_file_sha256": "0860ecddf79e9744178f0df33b7d19f014582f876cd09a637420d917b2987ac9",
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_FRESH_DIAGNOSTIC_INFORMATION_VALUE_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.595_generic_subject_vm_operation_token_candidate_time_coactivation_diagnostic_recorder机械预检.md",
+        "studies/cognition_subject_vm_operation_token_candidate_time_coactivation_diagnostic_recorder_preflight_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-DESIGN-REVIEW"
+      ],
+      "claim_boundary": "Nonfresh mechanical recorder qualification only. Mechanical stage counts are not scientific evidence and no fresh execution/mechanism is authorized."
     }
   ]
 }

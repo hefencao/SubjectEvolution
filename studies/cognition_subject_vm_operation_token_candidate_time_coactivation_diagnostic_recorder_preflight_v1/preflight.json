@@ -1,0 +1,1077 @@
+{
+  "canonical_sha256": "d92ad327ee0226ff209d94edd52f14ce0e329ecbcadab659f748613b64791d43",
+  "claim_boundary": "Nonfresh mechanical recorder qualification only. Mechanical count values are not scientific evidence. No fresh family, shared runtime change, trace sampler/rate change, Selection or V7 is authorized.",
+  "classification": "GENERIC_CANDIDATE_TIME_COACTIVATION_STREAMING_RECORDER_MECHANICALLY_QUALIFIED_INFORMATION_VALUE_REVIEW_NEXT",
+  "evidence_class": "MECHANICAL_PREFLIGHT",
+  "fresh_scientific_runs": 0,
+  "mechanical_seed": 5950001,
+  "next_p0": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_CANDIDATE_TIME_COACTIVATION_FRESH_DIAGNOSTIC_INFORMATION_VALUE_SOURCE_FIRST",
+  "recorder_contract": {
+    "aggregate_counts_only": true,
+    "candidate_time_stable_ids_required": false,
+    "first_hit_extension_allowed_future": true,
+    "full_node_tapes_persisted": false,
+    "generic_families": [
+      "entity",
+      "relation",
+      "item",
+      "action",
+      "argument",
+      "query"
+    ],
+    "observer_changes_runtime_state": false,
+    "source_row_lists_persisted": false,
+    "uses_v0593_exact_token_reconstruction": true
+  },
+  "schema": "se-cognition-subject-vm-operation-token-candidate-time-coactivation-diagnostic-recorder-preflight-v1",
+  "shared_runtime_change": false,
+  "synthetic": {
+    "all_stage_classes_exercised": true,
+    "cases": [
+      {
+        "name": "absent",
+        "payload": {
+          "bounded_keys": 61,
+          "calls": 1,
+          "candidate": {
+            "action_multi": 0,
+            "action_zero": 1,
+            "argument_multi": 0,
+            "emitted": 0,
+            "entity_multi": 0,
+            "entity_single": 0,
+            "entity_zero": 1
+          },
+          "coexpression": {
+            "action_argument": 0,
+            "action_entity": 0,
+            "action_entity_argument": 0,
+            "action_item": 0,
+            "action_relation": 0
+          },
+          "families": {
+            "action": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "argument": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "entity": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "item": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "query": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "relation": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            }
+          },
+          "ordinals": {
+            "1": 1
+          },
+          "rows": 1
+        },
+        "tokens": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "structural-not-executed",
+        "payload": {
+          "bounded_keys": 61,
+          "calls": 1,
+          "candidate": {
+            "action_multi": 0,
+            "action_zero": 1,
+            "argument_multi": 0,
+            "emitted": 0,
+            "entity_multi": 0,
+            "entity_single": 0,
+            "entity_zero": 1
+          },
+          "coexpression": {
+            "action_argument": 0,
+            "action_entity": 0,
+            "action_entity_argument": 0,
+            "action_item": 0,
+            "action_relation": 0
+          },
+          "families": {
+            "action": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 1
+            },
+            "argument": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "entity": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "item": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "query": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "relation": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            }
+          },
+          "ordinals": {
+            "1": 1
+          },
+          "rows": 1
+        },
+        "tokens": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "positive",
+        "payload": {
+          "bounded_keys": 61,
+          "calls": 1,
+          "candidate": {
+            "action_multi": 0,
+            "action_zero": 0,
+            "argument_multi": 0,
+            "emitted": 0,
+            "entity_multi": 0,
+            "entity_single": 0,
+            "entity_zero": 1
+          },
+          "coexpression": {
+            "action_argument": 0,
+            "action_entity": 0,
+            "action_entity_argument": 0,
+            "action_item": 0,
+            "action_relation": 0
+          },
+          "families": {
+            "action": {
+              "cancellation": 0,
+              "exact_one": 1,
+              "executed": 1,
+              "multi_positive": 0,
+              "nonzero": 1,
+              "positive": 1,
+              "rows": 1,
+              "structural": 1
+            },
+            "argument": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "entity": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "item": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "query": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "relation": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            }
+          },
+          "ordinals": {
+            "1": 1
+          },
+          "rows": 1
+        },
+        "tokens": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "negative",
+        "payload": {
+          "bounded_keys": 61,
+          "calls": 1,
+          "candidate": {
+            "action_multi": 0,
+            "action_zero": 1,
+            "argument_multi": 0,
+            "emitted": 0,
+            "entity_multi": 0,
+            "entity_single": 0,
+            "entity_zero": 1
+          },
+          "coexpression": {
+            "action_argument": 0,
+            "action_entity": 0,
+            "action_entity_argument": 0,
+            "action_item": 0,
+            "action_relation": 0
+          },
+          "families": {
+            "action": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 1,
+              "multi_positive": 0,
+              "nonzero": 1,
+              "positive": 0,
+              "rows": 1,
+              "structural": 1
+            },
+            "argument": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "entity": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "item": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "query": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "relation": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            }
+          },
+          "ordinals": {
+            "1": 1
+          },
+          "rows": 1
+        },
+        "tokens": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "cancel",
+        "payload": {
+          "bounded_keys": 61,
+          "calls": 1,
+          "candidate": {
+            "action_multi": 0,
+            "action_zero": 1,
+            "argument_multi": 0,
+            "emitted": 0,
+            "entity_multi": 0,
+            "entity_single": 0,
+            "entity_zero": 1
+          },
+          "coexpression": {
+            "action_argument": 0,
+            "action_entity": 0,
+            "action_entity_argument": 0,
+            "action_item": 0,
+            "action_relation": 0
+          },
+          "families": {
+            "action": {
+              "cancellation": 1,
+              "exact_one": 0,
+              "executed": 1,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 1
+            },
+            "argument": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "entity": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "item": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "query": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "relation": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            }
+          },
+          "ordinals": {
+            "1": 1
+          },
+          "rows": 1
+        },
+        "tokens": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "action-multi",
+        "payload": {
+          "bounded_keys": 61,
+          "calls": 1,
+          "candidate": {
+            "action_multi": 1,
+            "action_zero": 0,
+            "argument_multi": 0,
+            "emitted": 0,
+            "entity_multi": 0,
+            "entity_single": 0,
+            "entity_zero": 1
+          },
+          "coexpression": {
+            "action_argument": 0,
+            "action_entity": 0,
+            "action_entity_argument": 0,
+            "action_item": 0,
+            "action_relation": 0
+          },
+          "families": {
+            "action": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 1,
+              "multi_positive": 1,
+              "nonzero": 1,
+              "positive": 1,
+              "rows": 1,
+              "structural": 1
+            },
+            "argument": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "entity": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "item": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "query": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "relation": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            }
+          },
+          "ordinals": {
+            "1": 1
+          },
+          "rows": 1
+        },
+        "tokens": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "action-entity",
+        "payload": {
+          "bounded_keys": 61,
+          "calls": 1,
+          "candidate": {
+            "action_multi": 0,
+            "action_zero": 0,
+            "argument_multi": 0,
+            "emitted": 0,
+            "entity_multi": 0,
+            "entity_single": 1,
+            "entity_zero": 0
+          },
+          "coexpression": {
+            "action_argument": 0,
+            "action_entity": 1,
+            "action_entity_argument": 0,
+            "action_item": 0,
+            "action_relation": 0
+          },
+          "families": {
+            "action": {
+              "cancellation": 0,
+              "exact_one": 1,
+              "executed": 1,
+              "multi_positive": 0,
+              "nonzero": 1,
+              "positive": 1,
+              "rows": 1,
+              "structural": 1
+            },
+            "argument": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "entity": {
+              "cancellation": 0,
+              "exact_one": 1,
+              "executed": 1,
+              "multi_positive": 0,
+              "nonzero": 1,
+              "positive": 1,
+              "rows": 1,
+              "structural": 1
+            },
+            "item": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "query": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            },
+            "relation": {
+              "cancellation": 0,
+              "exact_one": 0,
+              "executed": 0,
+              "multi_positive": 0,
+              "nonzero": 0,
+              "positive": 0,
+              "rows": 1,
+              "structural": 0
+            }
+          },
+          "ordinals": {
+            "1": 1
+          },
+          "rows": 1
+        },
+        "tokens": [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "world": {
+    "accumulator_calls": 6,
+    "accumulator_rows": 144,
+    "bounded_aggregate_payload": true,
+    "full_node_tapes_persisted": false,
+    "mechanical_simulation_instances": 3,
+    "mechanical_world_step_calls": 4,
+    "paired_world_state_exact_every_step": true,
+    "payload": {
+      "bounded_keys": 63,
+      "calls": 6,
+      "candidate": {
+        "action_multi": 0,
+        "action_zero": 144,
+        "argument_multi": 0,
+        "emitted": 0,
+        "entity_multi": 0,
+        "entity_single": 0,
+        "entity_zero": 144
+      },
+      "coexpression": {
+        "action_argument": 0,
+        "action_entity": 0,
+        "action_entity_argument": 0,
+        "action_item": 0,
+        "action_relation": 0
+      },
+      "families": {
+        "action": {
+          "cancellation": 0,
+          "exact_one": 0,
+          "executed": 36,
+          "multi_positive": 0,
+          "nonzero": 0,
+          "positive": 0,
+          "rows": 144,
+          "structural": 36
+        },
+        "argument": {
+          "cancellation": 0,
+          "exact_one": 7,
+          "executed": 42,
+          "multi_positive": 0,
+          "nonzero": 10,
+          "positive": 7,
+          "rows": 144,
+          "structural": 42
+        },
+        "entity": {
+          "cancellation": 0,
+          "exact_one": 0,
+          "executed": 30,
+          "multi_positive": 0,
+          "nonzero": 3,
+          "positive": 0,
+          "rows": 144,
+          "structural": 30
+        },
+        "item": {
+          "cancellation": 0,
+          "exact_one": 6,
+          "executed": 30,
+          "multi_positive": 0,
+          "nonzero": 6,
+          "positive": 6,
+          "rows": 144,
+          "structural": 30
+        },
+        "query": {
+          "cancellation": 0,
+          "exact_one": 0,
+          "executed": 6,
+          "multi_positive": 0,
+          "nonzero": 0,
+          "positive": 0,
+          "rows": 144,
+          "structural": 6
+        },
+        "relation": {
+          "cancellation": 0,
+          "exact_one": 0,
+          "executed": 12,
+          "multi_positive": 0,
+          "nonzero": 6,
+          "positive": 0,
+          "rows": 144,
+          "structural": 12
+        }
+      },
+      "ordinals": {
+        "1": 48,
+        "2": 48,
+        "3": 48
+      },
+      "rows": 144
+    },
+    "payload_growth_bytes": 12,
+    "payload_json_bytes_after_each_step": [
+      1229,
+      1241
+    ],
+    "standing": {
+      "bootstrap_schema": "role-free-behavior-neutral-eight-node-mixing-cycle-v1",
+      "dynamic_state_zero_after_copy": true,
+      "generation_deltas": [
+        {
+          "birth_mutation_cost_units": 128,
+          "edge_expression_mutations": 0,
+          "edge_parameter_mutations": 11,
+          "edge_routing_mutations": 8,
+          "expressed_edge_ticks": 0,
+          "expressed_node_ticks": 0,
+          "inherited_births": 24,
+          "maintenance_batches": 0,
+          "maintenance_cost_units": 0,
+          "maintenance_rows": 0,
+          "mutated_births": 18,
+          "neutralized_edges": 0,
+          "neutralized_excess_edges": 0,
+          "neutralized_excess_nodes": 0,
+          "neutralized_nodes": 0,
+          "node_bias_mutations": 0,
+          "node_expression_mutations": 0,
+          "node_input_address_mutations": 0,
+          "node_input_address_same_noops": 0,
+          "node_input_address_suppressed_by_presence": 4,
+          "node_input_address_unbound_noops": 7,
+          "node_input_mutations": 8,
+          "node_input_presence_mutations": 8,
+          "node_modulation_mutations": 14,
+          "node_operator_mutations": 15,
+          "node_output_mutations": 0,
+          "node_period_mutations": 0,
+          "node_phase_mutations": 11,
+          "node_retention_mutations": 0,
+          "node_trace_mutations": 14
+        },
+        {
+          "birth_mutation_cost_units": 158,
+          "edge_expression_mutations": 0,
+          "edge_parameter_mutations": 14,
+          "edge_routing_mutations": 16,
+          "expressed_edge_ticks": 0,
+          "expressed_node_ticks": 0,
+          "inherited_births": 24,
+          "maintenance_batches": 0,
+          "maintenance_cost_units": 0,
+          "maintenance_rows": 0,
+          "mutated_births": 21,
+          "neutralized_edges": 0,
+          "neutralized_excess_edges": 0,
+          "neutralized_excess_nodes": 0,
+          "neutralized_nodes": 0,
+          "node_bias_mutations": 0,
+          "node_expression_mutations": 0,
+          "node_input_address_mutations": 0,
+          "node_input_address_same_noops": 0,
+          "node_input_address_suppressed_by_presence": 8,
+          "node_input_address_unbound_noops": 2,
+          "node_input_mutations": 16,
+          "node_input_presence_mutations": 16,
+          "node_modulation_mutations": 17,
+          "node_operator_mutations": 14,
+          "node_output_mutations": 0,
+          "node_period_mutations": 0,
+          "node_phase_mutations": 15,
+          "node_retention_mutations": 0,
+          "node_trace_mutations": 10
+        },
+        {
+          "birth_mutation_cost_units": 115,
+          "edge_expression_mutations": 0,
+          "edge_parameter_mutations": 9,
+          "edge_routing_mutations": 11,
+          "expressed_edge_ticks": 0,
+          "expressed_node_ticks": 0,
+          "inherited_births": 24,
+          "maintenance_batches": 0,
+          "maintenance_cost_units": 0,
+          "maintenance_rows": 0,
+          "mutated_births": 16,
+          "neutralized_edges": 0,
+          "neutralized_excess_edges": 0,
+          "neutralized_excess_nodes": 0,
+          "neutralized_nodes": 0,
+          "node_bias_mutations": 0,
+          "node_expression_mutations": 0,
+          "node_input_address_mutations": 0,
+          "node_input_address_same_noops": 0,
+          "node_input_address_suppressed_by_presence": 7,
+          "node_input_address_unbound_noops": 4,
+          "node_input_mutations": 10,
+          "node_input_presence_mutations": 10,
+          "node_modulation_mutations": 13,
+          "node_operator_mutations": 10,
+          "node_output_mutations": 0,
+          "node_period_mutations": 0,
+          "node_phase_mutations": 9,
+          "node_retention_mutations": 0,
+          "node_trace_mutations": 12
+        }
+      ],
+      "generations": 3,
+      "structural_array_count": 38,
+      "topology_accounting": {
+        "birth_mutation_cost_units": 401,
+        "edge_expression_mutations": 0,
+        "edge_parameter_mutations": 34,
+        "edge_routing_mutations": 35,
+        "expressed_edge_ticks": 0,
+        "expressed_node_ticks": 0,
+        "inherited_births": 72,
+        "maintenance_batches": 0,
+        "maintenance_cost_units": 0,
+        "maintenance_rows": 0,
+        "mutated_births": 55,
+        "neutralized_edges": 0,
+        "neutralized_excess_edges": 0,
+        "neutralized_excess_nodes": 0,
+        "neutralized_nodes": 0,
+        "node_bias_mutations": 0,
+        "node_expression_mutations": 0,
+        "node_input_address_mutations": 0,
+        "node_input_address_same_noops": 0,
+        "node_input_address_suppressed_by_presence": 19,
+        "node_input_address_unbound_noops": 13,
+        "node_input_mutations": 34,
+        "node_input_presence_mutations": 34,
+        "node_modulation_mutations": 44,
+        "node_operator_mutations": 39,
+        "node_output_mutations": 0,
+        "node_period_mutations": 0,
+        "node_phase_mutations": 35,
+        "node_retention_mutations": 0,
+        "node_trace_mutations": 36,
+        "physical_energy": 0.0
+      }
+    }
+  }
+}
