@@ -5856,6 +5856,18 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-ASSESSMENT"
       ],
       "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-EXTERNAL-REFERENCE-SELECTION-CURRENTNESS-ATTRIBUTION",
+      "experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST",
+      "status": "ACCEPT_FIXED_RANDOM_BOOTSTRAP_ADDRESS_SCARCITY_CURRENTNESS_CONTRACT_COHERENT_UNIFIED_PROFILE_COMPOSITION_REVIEW_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.547_current-observed_entity_targeted_move_social_external_reference_selection_currentness_attribution_source-first审查.md",
+      "decision": "Accept fresh422 graph external-selection breadth scarcity only within its frozen fixed/random-bootstrap profile. Source review shows stable working-set slots, slot-local currentness features and same-tick movement validation are already coherent; age=1 retained dominance is previous-tick address persistence, not slot churn or a validator defect. The formal runner disables generic topology/input/trace birth evolution, while existing generic topology/trace evolvability and the production unified SubjectVM profile are already implemented. Do not add a target/currentness selector or tune retention/movement. Review owner-by-owner profile composition before any fresh evolvability preregistration; Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-ASSESSMENT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-EXTERNAL-REFERENCE-SELECTION-CURRENTNESS-ATTRIBUTION"
+      ],
+      "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST"
     }
   ]
 }

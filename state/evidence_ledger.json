@@ -16781,6 +16781,88 @@
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1",
       "assessment_file_sha256": "b9501cd9e0cced9000ce388fc5ea3d667d73817839d06a3fa334fe6cfaafecb5",
       "artifact_manifest_file_sha256": "984dc751747da92cef5b738c96ca126e8d6126305a296ee6a19d5f326e2a8095"
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-EXTERNAL-REFERENCE-SELECTION-CURRENTNESS-ATTRIBUTION",
+      "experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_ATTRIBUTION",
+      "status": "GRAPH_EXTERNAL_SELECTION_BREADTH_SCARCITY_CONFIRMED_FIXED_RANDOM_BOOTSTRAP_TOPOLOGY_EVOLVABILITY_DISABLED_CURRENTNESS_CONTRACT_COHERENT_PROFILE_COMPOSITION_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.547_current-observed_entity_targeted_move_social_external_reference_selection_currentness_attribution_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "formal_classification_preserved": "DIAGNOSTIC_COMPLETE_GRAPH_EXTERNAL_SELECTION_SUPPORT_BREADTH_SCARCER_THAN_EXTERNAL_REFERENCE_SUPPLY",
+        "move_social_source_support": 29,
+        "external_reference_supply_source_support": 26,
+        "graph_external_selection_source_support": 20,
+        "direct_joint_source_support": 12,
+        "external_selection_rows": 96672,
+        "external_selection_empty_rows": 52001,
+        "external_bound_rows": 44671,
+        "external_bound_age1_rows": 42071,
+        "external_requested_rows": 1714,
+        "external_requested_age1_rows": 1638,
+        "prebind_current_external_valid_rows": 63,
+        "prebind_retained_external_invalid_rows": 1651,
+        "working_set_external_slot_count": 4,
+        "working_set_slot_zero_is_self": true,
+        "working_set_existing_reference_preserves_slot": true,
+        "new_reference_prefers_lowest_empty_slot": true,
+        "full_capacity_eviction_rule": "oldest-last-seen",
+        "reference_retention_ticks": 24,
+        "entity_reference_feature_names": [
+          "present",
+          "observed-current",
+          "objective-fact-present",
+          "energy-ratio",
+          "retained-reference",
+          "staleness-fraction"
+        ],
+        "subject_vm_input_width": 58,
+        "entity_reference_token_ports": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "same_tick_prebind_and_movement_information_observation": true,
+        "movement_currentness_owner_contract_coherent": true,
+        "frozen_runner_topology_evolution_enabled": false,
+        "frozen_runner_recall_structure_evolution_enabled": false,
+        "frozen_runner_node_input_probability": 0.0,
+        "frozen_runner_node_trace_probability": 0.0,
+        "random_bootstrap_input_port_width": 58,
+        "random_bootstrap_trace_width": 24,
+        "random_bootstrap_semantic_bias": false,
+        "lifetime_plasticity_can_rewire_input_or_trace_ports": false,
+        "generic_topology_evolvability_owner_exists": true,
+        "generic_trace_projection_birth_evolvability_exists": true,
+        "production_unified_subject_vm_profile_exists": true,
+        "shared_runtime_repair_required": false,
+        "parameter_changes_authorized": false,
+        "new_mechanism_admission_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.547_current-observed_entity_targeted_move_social_external_reference_selection_currentness_attribution_source-first审查.md",
+        "docs/results/SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVEMENT_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC.md",
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/ports.py",
+        "src/se/subject_vm/activation.py",
+        "src/se/subject_vm/lifecycle.py",
+        "src/se/subject_vm/profiles.py",
+        "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+        "studies/heredity_joint_reproduction_descendant_ancestry_fitness_v2/runner_core.py",
+        "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1/run_panel.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-ASSESSMENT"
+      ],
+      "claim_boundary": "Zero-Simulation frozen-result/source attribution only. It preserves the fresh422 formal breadth classification while showing that slot/currentness owners are present and coherent and that the frozen diagnostic used a role-neutral random standing graph with generic topology/input/trace birth evolution disabled. It does not prove an evolvable unified graph can or cannot acquire current-slot addressing, does not authorize a mutation rate or profile, and does not authorize retention/movement/selector changes, Selection or V7."
     }
   ]
 }

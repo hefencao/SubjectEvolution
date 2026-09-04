@@ -2286,14 +2286,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_GRAPH_EXTERNAL_SELECTION_BREADTH_BOTTLENECK_AGE1_CURRENTNESS_ATTRIBUTION_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_FIXED_RANDOM_BOOTSTRAP_GRAPH_ADDRESS_SCARCITY_UNIFIED_TOPOLOGY_PROFILE_COMPOSITION_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "SUPPORTED_GRAPH_EXTERNAL_SELECTION_BREADTH_SCARCER_THAN_REFERENCE_SUPPLY_AGE1_CURRENTNESS_SECONDARY",
-          "statement": "Fresh422 source support is 29 MOVE_SOCIAL, 26 external-reference supply, 20 graph external-slot selection and 12 direct joint/bind. The preregistered primary therefore supports graph address-selection breadth as scarcer than supply; empty-slot and age=1 retained/currentness remain secondary attribution questions.",
+          "status": "SUPPORTED_FIXED_RANDOM_BOOTSTRAP_GRAPH_SELECTION_BREADTH_SCARCITY_PROFILE_EXTERNAL_VALIDITY_REVIEW_NEXT",
+          "statement": "Fresh422 still supports graph external-slot selection breadth as scarcer than external-reference supply in its frozen profile (20 vs 26 of 29 MOVE_SOCIAL-capable sources). Source review shows the profile is a role-neutral random standing bootstrap with generic topology/input/trace birth evolution disabled, so the result cannot be extrapolated to a fully evolvable unified Subject Graph before profile composition is reviewed.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2345,17 +2345,18 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RECORDER-PREFLIGHT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-PREREGISTRATION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RAW-EXECUTION",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-ASSESSMENT"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-ASSESSMENT",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-EXTERNAL-REFERENCE-SELECTION-CURRENTNESS-ATTRIBUTION"
           ],
           "next_experiment_ids": [
-            "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST"
+            "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_OWNERS_PRESENT_GRAPH_SELECTION_SLOT_CURRENTNESS_CONTRACT_ATTRIBUTION_OPEN_NO_REPAIR",
-          "statement": "Working-set, binding, candidate and movement owners are present. The unresolved question is whether empty-slot selection and age=1 retained-address/current-observed mismatch arise from graph feature use, slot lifecycle/coincidence or an owner-contract mismatch; no missing selector is established.",
+          "status": "EXISTING_WORKING_SET_CURRENTNESS_MOVEMENT_AND_GENERIC_TOPOLOGY_OWNERS_PRESENT_PROFILE_COMPOSITION_NEXT",
+          "statement": "Working-set slot lifecycle is stable; present/observed-current/retained/staleness are already slot-local neural inputs; movement uses the same-tick observation and preserves 63/63 prebind-current external requests. Existing generic topology/trace evolvability also exists. No missing current-target selector or movement owner is established; the remaining question is configuration/profile composition and evolvability exposure.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2478,10 +2479,11 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RECORDER-PREFLIGHT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-PREREGISTRATION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RAW-EXECUTION",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-ASSESSMENT"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-ASSESSMENT",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-EXTERNAL-REFERENCE-SELECTION-CURRENTNESS-ATTRIBUTION"
           ],
           "next_experiment_ids": [
-            "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST"
+            "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST"
           ]
         },
         {
@@ -2529,8 +2531,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_UNQUALIFIED_TARGET_REFERENCE_DIAGNOSTIC_ONLY_SOURCE_REVIEW_NEXT",
-          "statement": "Selection remains unqualified. Fresh422 diagnoses address exposure/currentness only and contains no qualifying contact/reproduction/fitness effect.",
+          "status": "SELECTION_UNQUALIFIED_FIXED_PROFILE_ADDRESS_DIAGNOSTIC_UNIFIED_PROFILE_COMPOSITION_NEXT",
+          "statement": "Selection remains unqualified. Fresh422 is a fixed/random-bootstrap address/currentness diagnostic and does not test whether generic topology evolvability under ordinary standing/ecological births produces or selects better address coordination.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2646,17 +2648,18 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RECORDER-PREFLIGHT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-PREREGISTRATION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RAW-EXECUTION",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-ASSESSMENT"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-ASSESSMENT",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-EXTERNAL-REFERENCE-SELECTION-CURRENTNESS-ATTRIBUTION"
           ],
           "next_experiment_ids": [
-            "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST"
+            "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST"
           ]
         },
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "RESOLVED_FRESH_422_PREBIND_SELECTION_BINDING_CURRENTNESS_DIAGNOSTIC_SOURCE_SEMANTICS_NEXT",
-          "statement": "Fresh422 closes the artifact-identifiability gap: supply, graph selection, selected-present/empty, binding route and currentness/age are now observed under one frozen panel. Remaining work is source-semantic attribution, not missing measurement.",
+          "status": "RESOLVED_SOURCE_SEMANTICS_FIXED_PROFILE_EXTERNAL_VALIDITY_BOUNDARY_IDENTIFIED",
+          "statement": "Fresh422 plus source attribution now distinguishes stable slot lifecycle, graph address emission, currentness features and movement validation. The remaining uncertainty is not missing measurement but whether the historical fixed/random diagnostic profile can be legally composed with the production unified topology-evolvability owner before a new prospective test.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2706,15 +2709,16 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RECORDER-PREFLIGHT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-PREREGISTRATION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RAW-EXECUTION",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-ASSESSMENT"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-ASSESSMENT",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-EXTERNAL-REFERENCE-SELECTION-CURRENTNESS-ATTRIBUTION"
           ],
           "next_experiment_ids": [
-            "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST"
+            "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST"
           ]
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST"
+        "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST"
       ],
       "note": "v0.517 mechanically qualifies expected replay config equality on the real formal config/checkpoint surface with wrong-horizon and model-drift fail-closed controls; 414xxx remains consumed and scientifically unassessed. Next is a new fresh replacement preregistration v2 with unchanged D_mix/dose/cost/horizon/gates; Selection/V7 HOLD."
     },
@@ -6101,7 +6105,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST"
+    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST"
   ],
   "note": "414xxx is consumed by a single formal execution halt caused by frozen runner branch/common run.ticks comparison. No scientific assessment exists. Next is source-first runner repair; Selection/V7 HOLD."
 }

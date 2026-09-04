@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
+  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST"
+    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -34254,12 +34254,12 @@
     {
       "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_EXTERNAL_SLOT_SELECTION_EMPTY_SLOT_AND_AGE1_CURRENTNESS_ATTRIBUTION",
+      "status": "COMPLETE_FIXED_RANDOM_BOOTSTRAP_GRAPH_ADDRESS_SCARCITY_CURRENTNESS_CONTRACT_COHERENT_UNIFIED_PROFILE_COMPOSITION_REVIEW_NEXT_SELECTION_HOLD",
       "evidence_class": "FROZEN_RESULT_SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Use frozen fresh422 assessment/raw plus source to attribute graph external-slot selection breadth, empty-slot coincidence and age=1 retained-address/current-observed mismatch before admitting any mechanism or parameter change.",
       "parent_experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
-      "source_doc": "docs/迭代/v0.546_current-observed_entity_targeted_move_social_target_reference_binding_currentness_diagnostic正式评估.md",
+      "source_doc": "docs/迭代/v0.547_current-observed_entity_targeted_move_social_external_reference_selection_currentness_attribution_source-first审查.md",
       "stop_conditions": [
         "Zero Simulation/world steps and no 422 rerun/reassessment; consume only frozen artifacts and source code.",
         "Keep the formal primary intact: graph external-selection source breadth is scarcer than external-reference supply breadth under the preregistered rule.",
@@ -34288,14 +34288,85 @@
         "parameter_changes_authorized": false,
         "new_mechanism_admission_authorized": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "formal_classification_preserved": true,
+        "frozen_profile_topology_evolution_enabled": false,
+        "frozen_profile_recall_structure_evolution_enabled": false,
+        "frozen_profile_node_input_probability": 0.0,
+        "frozen_profile_node_trace_probability": 0.0,
+        "frozen_profile_entity_reference_capacity": 5,
+        "frozen_profile_subject_vm_input_width": 58,
+        "frozen_profile_entity_reference_token_ports": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "working_set_slot_stable_until_eviction_or_expiry": true,
+        "working_set_currentness_is_slot_local_neural_input": true,
+        "movement_uses_same_tick_information_observation": true,
+        "prebind_current_external_requests_preserved_valid": "63/63",
+        "external_selection_empty_rows": 52001,
+        "generic_topology_evolvability_owner_exists": true,
+        "production_unified_subject_vm_profile_exists": true,
+        "shared_runtime_repair_required": false,
+        "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST"
       },
       "evidence_ids": [
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RAW-EXECUTION",
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-ASSESSMENT"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-ASSESSMENT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-EXTERNAL-REFERENCE-SELECTION-CURRENTNESS-ATTRIBUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation source-first attribution of graph external-slot selection/coincidence and age=1 retained/currentness semantics.",
+      "result_summary": "Zero-Simulation source attribution preserves the fresh422 formal result but narrows its external-validity boundary: working-set slots are stable, currentness/present/staleness are already slot-local neural inputs, and the movement gate uses the same-tick observation so 63/63 prebind-current external requests remain valid. The dominant age=1/empty-slot pattern therefore reflects graph address-emission/occupancy-currentness coordination on a historical random standing bootstrap. That frozen profile has topology and recall-structure evolution disabled; lifetime plasticity cannot rewire input/trace ports. Existing generic topology/trace evolvability and the production unified SubjectVM profile already exist, so no task-specific owner is admitted; next is a zero-Simulation profile-composition review.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_UNIFIED_TOPOLOGY_EVOLVABILITY_PROFILE_COMPOSITION_REVIEW",
+      "evidence_class": "SOURCE_CONFIG_INTEGRATION_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Compare the frozen entity-targeted movement diagnostic profile with the production-owned unified SubjectVM standing/ecological topology-evolvability profiles and determine whether generic address-wiring variation can be composed without changing world, movement, reproduction, working-set or bearing semantics.",
+      "parent_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.547_current-observed_entity_targeted_move_social_external_reference_selection_currentness_attribution_source-first审查.md",
+      "stop_conditions": [
+        "Zero Simulation/world steps and no fresh family, 422 rerun or reassessment.",
+        "Preserve fresh422 formal classification as evidence about its frozen fixed/random-bootstrap profile; do not reinterpret it as an evolved-topology negative.",
+        "Compare owner-by-owner config/source identity: SubjectVM capability/evolution fields versus world, working-set, movement, reproduction, natal-dispersal and frozen bearing-cut semantics.",
+        "Use only existing semantic-blind generic topology/input/trace evolvability owners; do not introduce MOVE_SOCIAL/entity/currentness-specific mutation, selector, reward or oracle.",
+        "Do not choose new mutation rates from fresh422 outcome. Existing qualified standing/ecological owner rates may be reused only if source authority and composition identity are explicit.",
+        "Do not preregister or run a fresh evolvability panel until this composition review closes; Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "frozen_assessment_canonical_sha256": "37e121083be4f886d646fd747554281615415eb8ffa5c59d926ca2d3cbed9d97",
+        "frozen_diagnostic_runner": "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1/run_panel.py",
+        "frozen_config_authority_chain": [
+          "studies/heredity_joint_reproduction_descendant_ancestry_fitness_v2/runner_core.py",
+          "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py"
+        ],
+        "frozen_topology_evolution_enabled": false,
+        "frozen_node_input_probability": 0.0,
+        "frozen_node_trace_probability": 0.0,
+        "production_unified_profile": "src/se/subject_vm/profiles.py::unified_subject_vm_capability_config",
+        "existing_generic_trace_birth_evolvability": true,
+        "parameter_changes_authorized": false,
+        "new_mechanism_admission_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-EXTERNAL-REFERENCE-SELECTION-CURRENTNESS-ATTRIBUTION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation owner-by-owner composition review; no fresh profile or experiment is yet admitted.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
