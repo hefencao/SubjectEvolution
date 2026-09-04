@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_RECORDER",
-    "status": "COMPLETE_STUDY_LOCAL_TARGET_REFERENCE_BINDING_CURRENTNESS_RECORDER_MECHANICALLY_QUALIFIED_FRESH_PREREGISTRATION_NEXT",
-    "purpose": "Own the nonfresh exact-neutral target-reference pre-bind/currentness recorder qualification and route only to a separate fresh recording-only diagnostic preregistration.",
-    "next_p0": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
+    "id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
+    "status": "COMPLETE_TARGET_FROZEN_FRESH_422XXX_RECORDING_ONLY_TARGET_REFERENCE_BINDING_CURRENTNESS_RAW_EXECUTION_NEXT",
+    "purpose": "Own the immutable fresh422 target-reference binding/currentness recording-only preregistration and route next only to single-use raw execution.",
+    "next_p0": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
   },
-  "active_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_RECORDER",
+  "active_experiment_id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
   "next_experiment_ids": [
-    "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
+    "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
   ],
-  "active_iteration_source": "docs/迭代/v0.543_current-observed_entity_targeted_move_social_target_reference_binding_currentness_recorder机械预检.md",
+  "active_iteration_source": "docs/迭代/v0.544_current-observed_entity_targeted_move_social_target_reference_binding_currentness_diagnostic预注册.md",
   "hard_blocks": [
     "TOPO-T0"
   ],

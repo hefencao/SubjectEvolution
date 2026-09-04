@@ -16612,6 +16612,51 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-SUPPLY-LIFETIME-ATTRIBUTION"
       ],
       "claim_boundary": "Mechanical study-apparatus evidence only. It proves the study-local wrapper can distinguish pre-bind working-set supply, graph entity-port selection and selected-reference currentness/age while remaining exact-neutral. It contains no fresh natural-supply result and does not authorize retention/channel/locality/policy changes, target/mate selection, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
+      "evidence_class": "PREREGISTRATION",
+      "status": "TARGET_FROZEN_FRESH_422XXX_RECORDING_ONLY_RAW_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.544_current-observed_entity_targeted_move_social_target_reference_binding_currentness_diagnostic预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "fresh_seed_family": "422xxx",
+        "seed_first": 422101,
+        "seed_last": 422132,
+        "source_count": 32,
+        "exposure_window_steps": 1024,
+        "maximum_total_world_steps": 32768,
+        "freshness_git_hits": 0,
+        "freshness_external_bounded_hits": 0,
+        "candidate_outcome_data_read_for_selection": false,
+        "target_canonical_sha256": "10480a3bb95da41e16a51fbc9ceddda953e31a9919e5ee18571362c27f090713",
+        "target_file_sha256": "0131a7d319a29ff17ad25dbab75b1807e4253088de31a91458f482b262a14b4f",
+        "source_identity_count": 87,
+        "streaming_preexec_canonical_sha256": "abc870db1347bcaf43bc08ee3f9184f20f4b2c3d7f2861818e2e04605f19f219",
+        "streaming_preexec_file_sha256": "4e1c14215e200abbfd616c84b346b5dafea5f7fb239288134c8411f6f9dcb460",
+        "fresh_scientific_runs": 0,
+        "fresh_scientific_world_steps": 0,
+        "formal_roots_absent_at_freeze": true,
+        "primary_breadth_rule": "compare source support external-reference supply vs graph exact-one external-slot selection; lower support scarcer; explicit tie",
+        "alternate_binding_routes_reported_separately": true,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
+      },
+      "artifacts": [
+        "docs/迭代/v0.544_current-observed_entity_targeted_move_social_target_reference_binding_currentness_diagnostic预注册.md",
+        "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1/target.json",
+        "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1/fresh_seed_audit.json",
+        "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1/design_contract.json",
+        "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1/preexec_integration.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RECORDER-PREFLIGHT"
+      ],
+      "claim_boundary": "Preregistration evidence only. It freezes fresh422 identities, observer/assessment rules and exact execution budget before fresh science. It contains no 422 outcome, does not authorize retention/channel/locality/policy changes, target/mate selector, contact requalification, Selection or V7."
     }
   ]
 }

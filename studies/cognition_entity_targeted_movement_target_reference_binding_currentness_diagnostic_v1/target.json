@@ -1,0 +1,429 @@
+{
+  "schema": "subjectevolution-target-reference-binding-currentness-target-v1",
+  "study_id": "COGNITION_ENTITY_TARGETED_MOVEMENT_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC_V1",
+  "seeds": [
+    422101,
+    422102,
+    422103,
+    422104,
+    422105,
+    422106,
+    422107,
+    422108,
+    422109,
+    422110,
+    422111,
+    422112,
+    422113,
+    422114,
+    422115,
+    422116,
+    422117,
+    422118,
+    422119,
+    422120,
+    422121,
+    422122,
+    422123,
+    422124,
+    422125,
+    422126,
+    422127,
+    422128,
+    422129,
+    422130,
+    422131,
+    422132
+  ],
+  "source_count": 32,
+  "exposure_window_steps": 1024,
+  "world_steps_per_source": 1024,
+  "maximum_total_world_steps": 32768,
+  "recording_only": true,
+  "same_production_config_and_bearing_cut_as_fresh421": true,
+  "breadth_metrics": {
+    "move_social_candidate": "move_social_candidate",
+    "external_reference_supply": "move_social_external_reference_any",
+    "graph_external_selection": "move_social_single_external_selection",
+    "same_record_external_selection_present": "move_social_single_external_selected_present",
+    "direct_external_bound": "move_social_direct_external_bound",
+    "external_bound_all_routes": "move_social_external_bound"
+  },
+  "breadth_factor_rule": "Among sources with any MOVE_SOCIAL candidate, compare source support for same-record external working-set reference supply vs graph exact-one external-slot selection. Lower support is the scarcer breadth dimension; equal support is a tie.",
+  "breadth_tie_rule": "explicit tie; no arbitrary winner",
+  "breadth_factor_scope": "Supply-vs-selection primary compares the direct entity-reference-port factors only; ObjectiveItem continuation and other external binding routes are reported separately and cannot redefine or rescue the breadth classification.",
+  "alternate_binding_routes_reported_separately": true,
+  "joint_alignment_metric": "same_record_external_selection_present",
+  "currentness_metrics": {
+    "external_bound_current_prebind": "move_social_external_bound_current",
+    "external_bound_retained_prebind": "move_social_external_bound_retained_only",
+    "external_requested": "movement_requested_external",
+    "external_current_observed": "movement_current_observed_external",
+    "external_valid": "movement_valid_external"
+  },
+  "reference_age_bucket_count": 24,
+  "self_reference_reported_separately": true,
+  "historical_421_assessment_descriptive_only": true,
+  "mechanical_5430001_is_scientific_evidence": false,
+  "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1",
+  "log_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1_logs",
+  "source_replacement": false,
+  "window_extension": false,
+  "run_until_positive": false,
+  "parameter_changes": false,
+  "contact_effect_requalification": false,
+  "scientific_assessment_performed": false,
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "source_identity": [
+    {
+      "path": "configs/mvp_small.json",
+      "sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0"
+    },
+    {
+      "path": "docs/results/SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVEMENT_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC.md",
+      "sha256": "57a3c9e69e8131cb66d306e649c1c691dfa6ba29b1b0540706fffdf68073f77a"
+    },
+    {
+      "path": "docs/迭代/v0.527_current-observed_entity_targeted_move_social_activation_estimand_v2_source-first审查.md",
+      "sha256": "42d07954e26cb6a7b4445b4d6e8efcc51308661061138a80d7ff5cfc9df2f0a2"
+    },
+    {
+      "path": "docs/迭代/v0.528_current-observed_entity_targeted_move_social_bearing-expression-cut_common-prehistory机械预检.md",
+      "sha256": "5f1c3e59ac1d02ade5646e0cae8971ea17b187169a5a07145f3b9c1abb02c9cc"
+    },
+    {
+      "path": "docs/迭代/v0.529_current-observed_entity_targeted_move_social_common-prehistory_causal_panel预注册.md",
+      "sha256": "757a60dbbb759a4ab985070efd13361463276d4a5dbc7d4783ce67b8494c4d5d"
+    },
+    {
+      "path": "docs/迭代/v0.532_current-observed_entity_targeted_move_social_natural_activation_contact_attribution_source-first审查.md",
+      "sha256": "67b9d9b27ab33810effc298aa42f6a2d9d1a9a6545c19a652fb3a40cc3910800"
+    },
+    {
+      "path": "docs/迭代/v0.533_current-observed_entity_targeted_move_social_natural_activation_funnel_recorder机械预检.md",
+      "sha256": "c5b91239dd301f6e0a104c23617520adf986256d50380cf70f2d048c24a31bdb"
+    },
+    {
+      "path": "docs/迭代/v0.534_current-observed_entity_targeted_move_social_natural_activation_funnel_diagnostic预注册.md",
+      "sha256": "b6d144793f7faf833c131bc31b2689ccd156dc5ab83fb8240b9b0f6ee8083afc"
+    },
+    {
+      "path": "docs/迭代/v0.537_current-observed_entity_targeted_move_social_request_formation_attribution_source-first审查.md",
+      "sha256": "7c27c4c068483d382b98d435c5b1a1c94c04c2a158ba22f7fc3229970e2661b6"
+    },
+    {
+      "path": "docs/迭代/v0.538_current-observed_entity_targeted_move_social_request_formation_funnel_recorder机械预检.md",
+      "sha256": "800cdfb0addb73cf3bcef1c8e817dc3ff3d447e0aaf9c99a3c1321cf304f7684"
+    },
+    {
+      "path": "docs/迭代/v0.539_current-observed_entity_targeted_move_social_request_formation_funnel_diagnostic预注册.md",
+      "sha256": "27941777af3f7ea089b73fee7f8d0ee4c46dad8a52da4ad66921739a7954bd48"
+    },
+    {
+      "path": "docs/迭代/v0.542_current-observed_entity_targeted_move_social_target_reference_supply_lifetime_attribution_source-first审查.md",
+      "sha256": "149a10285e1d3d6ef2e3c4a2bd23c4336deac9530bd8fab42ed808e7467a8836"
+    },
+    {
+      "path": "docs/迭代/v0.543_current-observed_entity_targeted_move_social_target_reference_binding_currentness_recorder机械预检.md",
+      "sha256": "935fa74791959e953c8f58a3e0d641847dfa177658225c1c6c41da92b92b7eb8"
+    },
+    {
+      "path": "docs/迭代/v0.544_current-observed_entity_targeted_move_social_target_reference_binding_currentness_diagnostic预注册.md",
+      "sha256": "74af62a72b7b6d6bf2499d6f7e361f5156d31eb7bc5a84e5911c2490a4fa875c"
+    },
+    {
+      "path": "src/se/cfg.py",
+      "sha256": "5a2d00fdb28615da1236d41d753a6871bc91ffb78d24342f71047f0bf5cf81a8"
+    },
+    {
+      "path": "src/se/checkpointing.py",
+      "sha256": "0060077e9d7d0c1b562ac18f971a2666efc78fbe044e6092a98c8417139e7393"
+    },
+    {
+      "path": "src/se/config_identity.py",
+      "sha256": "9df4bc5bebd1d1719032977b8acbe58685eecfde6be7fdef88de2636a9f0f5e8"
+    },
+    {
+      "path": "src/se/execution.py",
+      "sha256": "6e2dff1a697efefa44ed94b04f8a322bd63d67ad833fec26ecf6e3f9715d652c"
+    },
+    {
+      "path": "src/se/intents.py",
+      "sha256": "8db61890cac3f04c37b835cb79569d7a3480a54c416aca398461929121dbfdfc"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "18044dd34f8433a16474557578929eaf17e8865f867d6e2b5c07d36f77e71b8c"
+    },
+    {
+      "path": "src/se/random_api.py",
+      "sha256": "e62525a7a2201707bd30a6edc6e8aa7c0a37aba269c8520e81a32521eef391ba"
+    },
+    {
+      "path": "src/se/runtime/birth_runtime.py",
+      "sha256": "759f9a4db252745dcbd7a7ee029ca6aaaf25ed6d935a55bfd1bfc978cad01954"
+    },
+    {
+      "path": "src/se/runtime/entity_targeted_movement.py",
+      "sha256": "812ea7867c3cefb2b93cc1a83f0493f82191fea65ab3987a78375cd896fca834"
+    },
+    {
+      "path": "src/se/runtime/natal_dispersal.py",
+      "sha256": "0363d7f3b3dd3eaa64d48b1c686c9d36039ef396e3a7bb90b0c36495e5f47cd8"
+    },
+    {
+      "path": "src/se/runtime/reproduction.py",
+      "sha256": "34f69982ed0fba347e2b4a8b4d9c9bd34ff0915daa72429cee632ff6b539d16e"
+    },
+    {
+      "path": "src/se/runtime/reproduction_pairing.py",
+      "sha256": "b8fbc1d6d19d945c51de244a9e8b6b9f8fac23058bcd9ff7bfb4023f4b470300"
+    },
+    {
+      "path": "src/se/runtime/reproduction_transaction.py",
+      "sha256": "5b6321db9946c22b3aebc520d4d9ae5c2b5ecb3de6ceadc6054b16222012e464"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "89618d6a44b26d7ebafbce3710fb37bf40eb802e047ded2d6d52d6045b28e626"
+    },
+    {
+      "path": "src/se/runtime/state.py",
+      "sha256": "a7cd5322e5ee85298ac036008e3cad7ff9719c97247273639cf230f728387e59"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "1f7d720e3f319febe3b643beb89eb690386dff55aa8f8dc8ee0f583b8d4f8dda"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_activation_estimand_review_v2/review.json",
+      "sha256": "5dbd0c535b1970e2fd4253ab9e39e0b58703b37b0a1b4ea6bf1d45c905caa6ba"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_bearing_expression_cut_preflight_v1/preflight.json",
+      "sha256": "4a6d040bd34213ab5324d0355c625a2883e92b2563c7aea74fb4f98ca652358c"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "279602ac4c1e4732ac78330635bb0ffdc266e4d305355f9eb258c43ac9bad2d5"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/README.md",
+      "sha256": "fd7477b9d7d6b925a4f08ed58934a1c3c7aa2462b848dc287ce775b3b14af5e0"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/contract.py",
+      "sha256": "6fbb4ff77398693333e3210a56c40e591d1066f609944de98705029682f3de57"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/cut.py",
+      "sha256": "05a9731b4bb1c638d6dfaccc3121b9e2851524f03277c3cc91ba278ef776df9b"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/design_contract.json",
+      "sha256": "561aa0562add1d77db38c1a097a0c85351a6a5d22ed93520ec71336bb71ee4ba"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/fresh_seed_audit.json",
+      "sha256": "f41ed252df258e75a3b452441e3e250b2fcebe06bf02562cd15929646672db94"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/independent_assessment.py",
+      "sha256": "eacd3e282909e6b3ff338e230332ca2bc380fb0fdad82a48978951cabb6fb47b"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/observer.py",
+      "sha256": "6b8909d8fc461158c57a68c0bb6250cf4dd64a02be2fbff58340d33a5ae7587f"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/preexec_integration.json",
+      "sha256": "821d11142ed9598654be2a12fe162d0f4fb3b5fcace4acc196ab5f6aa0fa591a"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/preexec_integration.py",
+      "sha256": "c53be1a2babe22618c39d57daadb657a17d9d30ccd63aac786f0fabfc4cb531b"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/run_panel.py",
+      "sha256": "aa24fec64ed03968d97d738b321dc505280d7b243742a3bf17c23f5f28af2f36"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/study.json",
+      "sha256": "98f18bef3f1b53c86afd2ea860708ed836174cf88fb8624b78d02b1d0e8a08a2"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/test_contract.py",
+      "sha256": "d8fd7d6d9d4fde93176f817427fc37d4e40d627edb5fc1aafdd5a74f94d0d90f"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_natural_activation_funnel_diagnostic_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "4c5fb5948d8fc7ea9faa890db89946918e5171ee683ae09b384351583f6c3263"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_natural_activation_funnel_diagnostic_v1/README.md",
+      "sha256": "3fd1ac60979f26e4b63384b5abd00ec3621ecf4317dc85177f94767836ca80f2"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_natural_activation_funnel_diagnostic_v1/contract.py",
+      "sha256": "900593ce190beb8b4a21411fead9dd9529f5d0f8781c86315f845071453031ee"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_natural_activation_funnel_diagnostic_v1/design_contract.json",
+      "sha256": "e5575190249ee1ee8319ad008925a753dfcd5a3d2d355324435c963d7d1129d4"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_natural_activation_funnel_diagnostic_v1/fresh_seed_audit.json",
+      "sha256": "67ff26c2d349eee955c48fc5d5a67854400131af3b704ee79ecbd7c373cef95b"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_natural_activation_funnel_diagnostic_v1/independent_assessment.py",
+      "sha256": "88d687f15f57370081a7c4baded28e9abe6c81654269cc7734d5765f8b341ec3"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_natural_activation_funnel_diagnostic_v1/recorder.py",
+      "sha256": "f52169c788e66b8975e1548c85a416cc04ab526564d6143a27afa5617c3a7a1e"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_natural_activation_funnel_diagnostic_v1/run_panel.py",
+      "sha256": "3d244a6755e187f939546814bec7e636d5a377600e5c0f0db442094f7a31c400"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_natural_activation_funnel_diagnostic_v1/study.json",
+      "sha256": "21caebf4237b9ace0bb7e5bf2d8e45f61a97c0a71e018e02b7bdefee95b84594"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_natural_activation_funnel_diagnostic_v1/test_contract.py",
+      "sha256": "1eebba6b69c022199bb95e0188c3d93e842df1071e01dd6ab1325e33a93946ff"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_natural_activation_funnel_recorder_preflight_v1/preflight.json",
+      "sha256": "169e9ee6aadbeb6a7558fdf72eb04100b80d49a80182d955d914c87c3d79914b"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_request_formation_funnel_diagnostic_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "89be464d320bcfa6ba5ab305ac81bf70b7f5e6397a5f07638e13250bf9d770cb"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_request_formation_funnel_diagnostic_v1/README.md",
+      "sha256": "3caf839a8ae9704951bb2d753eb3cfcf4b14892d31808d9527f17a287e6a66da"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_request_formation_funnel_diagnostic_v1/contract.py",
+      "sha256": "50e6232f5d175369fde5d5ff6b6014b3f1bad2f2209ce78ad1464072edd4e331"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_request_formation_funnel_diagnostic_v1/design_contract.json",
+      "sha256": "53a1aa987e2ad32e966dbe8930edc9096b28d29f9f3cb7036a8938215414035e"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_request_formation_funnel_diagnostic_v1/fresh_seed_audit.json",
+      "sha256": "61feb3feead359d9504819a475e09a82d40f9ccdd64dcc0dbc205890676e191c"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_request_formation_funnel_diagnostic_v1/independent_assessment.py",
+      "sha256": "cc7f068a6493383ce9a6bc4843cac2487333ef1741fe57ef07a9065f2204e449"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_request_formation_funnel_diagnostic_v1/recorder.py",
+      "sha256": "201aa78d4f32ee52614958b3d24148bb43ab12eb66c42f9cd9061edcab1d5aa9"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_request_formation_funnel_diagnostic_v1/run_panel.py",
+      "sha256": "ab2ccedf4c3e76b3f0ed3db4aa322a47ac5bed8c634d42a4f3e777b0a271a7d0"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_request_formation_funnel_diagnostic_v1/study.json",
+      "sha256": "5c3aa3418f3f3752be990cabd79cc71a8188706865089973f27c255b53d24e0f"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_request_formation_funnel_diagnostic_v1/test_contract.py",
+      "sha256": "59b111c2e2a23225bfa0788cc60bed8595bc18602c6a04d9153cf8dd2687d78b"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_request_formation_funnel_recorder_preflight_v1/preflight.json",
+      "sha256": "28505a1b5bec8c0d9fd27c4f7dea5ef9a5a4e1a806d33a6fcaaf081f76c69135"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "c00f4ce0debef3ff82f39918299b1cc9ccd5482f49981fdf47a2446672d88575"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1/README.md",
+      "sha256": "d4e31403bf96ea7dd9f4f94cabd004666f5f5723af38e775426cd7859c99751c"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1/contract.py",
+      "sha256": "4479edf63b33b9208ad5db993bf3914c2843b7f616d6d288290d62db0ebe9c37"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1/design_contract.json",
+      "sha256": "6fefe1864f86482d8eda0cb055ca64133f46af0b1c20c2b980dbbd603ef452b0"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1/fresh_seed_audit.json",
+      "sha256": "326f6a62795762815a8fa792a40968c43010abd0a18c850c6ea2d345286d23ac"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1/independent_assessment.py",
+      "sha256": "614a702bb7699e918f755556f4bef39942fb4880a95d9b56a3a896a021bbe47b"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1/preexec_integration.json",
+      "sha256": "4e1c14215e200abbfd616c84b346b5dafea5f7fb239288134c8411f6f9dcb460"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1/preexec_integration.py",
+      "sha256": "1ebdf568bd1bc43a1701b524c136188692047476481ac5ddd961c8c06dcc6140"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1/recorder.py",
+      "sha256": "1d9307f485557b971c88309e28510c98bc7eee7826dcb43fb62c50389ff8ca5b"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1/run_panel.py",
+      "sha256": "e1b3663807cd081a3405d08b4180ea376c43f1c4e771b56f104765cd58337c04"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1/study.json",
+      "sha256": "47f6032296bab421bce0dc570193858ab768a1eab72baae3eae2f8c3ff4e2b3d"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1/test_contract.py",
+      "sha256": "2831394c271d04867e34e6ab8f8cbd7d0a0753b81e82484d28abe142907c24f2"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_recorder_preflight_v1/README.md",
+      "sha256": "defb7ffb13e8b20455f953001960db8cf02f0c7096cea13c83eeba54201f316c"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_recorder_preflight_v1/preflight.json",
+      "sha256": "24776c2939b8ac50e2d0d002d4a38ee1535ffe7a38ab9922f964bf4cc36b8640"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_recorder_preflight_v1/recorder.py",
+      "sha256": "717d018f1fc8af29cd3e0cf27b07e9fb27c8a776b06384045c4826351502cb45"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_recorder_preflight_v1/run_preflight.py",
+      "sha256": "c261e510402aa7b9f0aa35f629d4739bde49e282899bdee85a32c3f2d57fd841"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_recorder_preflight_v1/test_contract.py",
+      "sha256": "5443d1b448d3407322b023dadcd8a4a1cbf89b12e5122ad8753e1fad447c38ce"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_descendant_ancestry_fitness_v2/runner_core.py",
+      "sha256": "a83aa9908fb8ec5dc9558d7c602ffb79778c7b3cd4326caaa5c3265a060fce26"
+    },
+    {
+      "path": "studies/heredity_natal_dispersal_common_prehistory_causal_panel_v1/observer.py",
+      "sha256": "65e716db583d1445d0e30b9a5437dac6d518ccbd8114849c94f6ca631e34169c"
+    }
+  ],
+  "canonical_sha256": "10480a3bb95da41e16a51fbc9ceddda953e31a9919e5ee18571362c27f090713"
+}
