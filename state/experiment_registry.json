@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_ATTRIBUTION_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_RECORDER",
   "next_experiment_ids": [
-    "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_RECORDER"
+    "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
   ],
   "experiments": [
     {
@@ -33615,12 +33615,12 @@
     {
       "id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_RECORDER",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_STUDY_LOCAL_REQUEST_FORMATION_FUNNEL_RECORDER_PREFLIGHT",
+      "status": "COMPLETE_STUDY_LOCAL_REQUEST_FORMATION_FUNNEL_RECORDER_MECHANICALLY_QUALIFIED_FRESH_DIAGNOSTIC_PREREGISTRATION_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Qualify a study-local post-step upstream request-formation recorder that decomposes candidate production, MOVE_SOCIAL identity, stable-target binding, ordinary Action exact-match, candidate-route admission and requested without changing shared runtime or scientific parameters.",
       "parent_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_ATTRIBUTION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.537_current-observed_entity_targeted_move_social_request_formation_attribution_source-first审查.md",
+      "source_doc": "docs/迭代/v0.538_current-observed_entity_targeted_move_social_request_formation_funnel_recorder机械预检.md",
       "stop_conditions": [
         "Use only nonfresh mechanical fixtures; no fresh seed family selection or scientific panel execution.",
         "Do not modify src/, production config or policy/movement/reproduction semantics; recorder is study-local observer only.",
@@ -33636,14 +33636,85 @@
         "shared_runtime_change_authorized": false,
         "future_seed_family_selected": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "mechanical_seed": 5380001,
+        "mechanical_simulation_instances": 3,
+        "mechanical_world_step_calls": 4,
+        "fresh_scientific_world_steps": 0,
+        "frozen_420_source_rerun": false,
+        "shared_runtime_change": false,
+        "same_frozen_bearing_cut_both_branches": true,
+        "checkpoint_prestate_exact": true,
+        "two_step_state_exact": true,
+        "intent_exact": true,
+        "resolution_exact": true,
+        "bearing_cut_audit_exact": true,
+        "preflight_canonical_sha256": "302f68a7dd3773ac884126ab54c67c26752a90c5b2812abd304001b5bf53d5cc",
+        "preflight_file_sha256": "28505a1b5bec8c0d9fd27c4f7dea5ef9a5a4e1a806d33a6fcaaf081f76c69135",
+        "recorder_file_sha256": "201aa78d4f32ee52614958b3d24148bb43ab12eb66c42f9cd9061edcab1d5aa9",
+        "preflight_runner_file_sha256": "2351f0d2e1fcd3a0b5ba4419132d2269caa2f97958077714e82daa858ff2f4c9",
+        "byte_exact_repeated_preflight": true,
+        "next_p0": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
       },
       "evidence_ids": [
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-ASSESSMENT",
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RECORDER-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending mechanical preflight; no new science or shared implementation is authorized.",
+      "result_summary": "Mechanical preflight PASS: study-local post-step recorder separates operation/candidate/MOVE_SOCIAL/target-bound/same-row ordinary Action match/route/requested and existing fail-closed accounting. Synthetic six-path contract plus real same-bearing-cut observer/no-observer two-step state/intent/resolution parity pass. Fresh science=0, 420 rerun=0, shared runtime/config change=0. Next is separate prospective fresh upstream diagnostic preregistration.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
+      ]
+    },
+    {
+      "id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_PROSPECTIVE_FRESH_REQUEST_FORMATION_UPSTREAM_FUNNEL_DIAGNOSTIC_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Prospectively freeze a fresh recording-only request-formation upstream funnel diagnostic using the mechanically qualified post-step recorder, to separate operation/candidate/MOVE_SOCIAL/target binding/ordinary Action exact-match/route/requested source support without changing production semantics.",
+      "parent_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_RECORDER",
+      "source_doc": "docs/迭代/v0.538_current-observed_entity_targeted_move_social_request_formation_funnel_recorder机械预检.md",
+      "stop_conditions": [
+        "Select and freeze a fresh source family before any scientific execution; do not inspect candidate outcomes while choosing seeds.",
+        "Use the same production config and frozen bearing-expression cut lineage as the preceding natural-activation diagnostic unless the preregistration source explicitly proves an identity-preserving change.",
+        "Persist the upstream request-formation funnel and existing candidate-route fail-closed accounting for every source; no observer field may feed policy/world.",
+        "Keep recording-only semantics: do not change policy bias/exploration, candidate exact-match, target binding, sensing/locality, movement/reproduction or mate semantics.",
+        "Freeze source count, window, target, roots and independent assessment rule before execution; no replacement, extension or run-until-positive after result.",
+        "Mechanical seed 5380001 and frozen420 results are not eligibility/scientific evidence for fresh source selection; Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "recording_only": true,
+        "source_count_planned": 32,
+        "exposure_window_steps_planned": 1024,
+        "fresh_seed_family_frozen": false,
+        "future_seed_family_selected": false,
+        "source_replacement_authorized": false,
+        "window_extension_authorized": false,
+        "parameter_changes_authorized": false,
+        "shared_runtime_change": false,
+        "stage_order": [
+          "all_sources",
+          "operation_emitted",
+          "candidate_emitted_any",
+          "move_social_candidate",
+          "move_social_target_bound_candidate",
+          "ordinary_move_social_match",
+          "candidate_route_target_bound",
+          "requested"
+        ],
+        "candidate_route_accounting_persisted": true,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RECORDER-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending prospective fresh upstream request-formation diagnostic preregistration; no fresh family has been selected and no fresh science is authorized yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

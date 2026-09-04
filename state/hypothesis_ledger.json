@@ -2286,14 +2286,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_REQUEST_FORMATION_UPSTREAM_ARTIFACT_IDENTIFIABILITY_PREFLIGHT_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_REQUEST_FORMATION_UPSTREAM_RECORDER_QUALIFIED_FRESH_DIAGNOSTIC_PREREGISTRATION_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "REQUEST_FORMATION_DOMINANT_SOURCE_LOSS_UPSTREAM_COMPONENT_UNRESOLVED_RECORDER_NEXT",
-          "statement": "Fresh420 proves request formation is the dominant source-coverage loss, but requested conflates graph candidate production, target binding and ordinary Action exact-match. Existing runtime exposes these surfaces transiently while frozen420 does not persist them, so a study-local recorder is required before assigning the exposure bottleneck to a specific upstream owner.",
+          "status": "REQUEST_FORMATION_UPSTREAM_RECORDER_QUALIFIED_FRESH_DIAGNOSTIC_NEXT",
+          "statement": "Fresh420 proves request formation is the dominant source-coverage loss, while v0.538 now mechanically separates operation/candidate/MOVE_SOCIAL/target-bound/same-row ordinary Action match/route/requested with existing runtime surfaces. The actual fresh upstream loss distribution remains unmeasured and requires prospective preregistration before assigning an exposure bottleneck.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2336,17 +2336,18 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-PREREGISTRATION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-RAW-EXECUTION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-ASSESSMENT",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RECORDER-PREFLIGHT"
           ],
           "next_experiment_ids": [
-            "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_RECORDER"
+            "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "DOWNSTREAM_OWNER_SUPPORTED_SHARED_UPSTREAM_OBSERVER_SUFFICIENT_NO_SHARED_REPAIR",
-          "statement": "Current-observed validation/application/bearing remains supported, and source review finds no missing shared observer API upstream: candidate accounting, candidate batch and intent route/action/target provenance already exist and clear per tick. The open issue is scientific/artifact attribution, not a proven shared owner defect.",
+          "status": "DOWNSTREAM_OWNER_SUPPORTED_UPSTREAM_OBSERVER_MECHANICALLY_QUALIFIED_NO_SHARED_REPAIR",
+          "statement": "Current-observed validation/application/bearing remains supported, and v0.538 proves a study-local recorder can read existing candidate/accounting/intent surfaces exactly neutrally under the same bearing cut. No missing shared observer owner is supported; which upstream scientific owner limits fresh request formation remains open.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2460,10 +2461,11 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-RECORDER-PREFLIGHT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-PREREGISTRATION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-ASSESSMENT",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RECORDER-PREFLIGHT"
           ],
           "next_experiment_ids": [
-            "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_RECORDER"
+            "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
           ]
         },
         {
@@ -2511,8 +2513,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_UNQUALIFIED_UPSTREAM_REQUEST_RECORDER_FIRST",
-          "statement": "Selection remains unqualified. The request bottleneck is upstream of contact/reproduction and not yet attributed to a specific owner; mechanical recorder qualification must precede any fresh diagnostic or mechanism decision.",
+          "status": "SELECTION_UNQUALIFIED_FRESH_REQUEST_FORMATION_DIAGNOSTIC_PREREGISTRATION_FIRST",
+          "statement": "Selection remains unqualified. The upstream request-formation recorder is mechanically ready but no fresh scientific upstream funnel has been measured; prospective preregistration and independent result assessment must precede any mechanism or Selection interpretation.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2619,17 +2621,18 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-PREREGISTRATION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-RAW-EXECUTION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-ASSESSMENT",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RECORDER-PREFLIGHT"
           ],
           "next_experiment_ids": [
-            "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_RECORDER"
+            "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
           ]
         },
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "SUPPORTED_UPSTREAM_SUBFUNNEL_ARTIFACT_GAP_SHARED_OBSERVER_SURFACE_PRESENT",
-          "statement": "420 closes requested-and-downstream identifiability but omits pre-request candidate/merge provenance. Source inspection confirms the runtime already owns a clean same-tick observer surface and clears it when no operation occurs, so the next gap is a study-local persistence/recorder contract rather than shared runtime instrumentation.",
+          "status": "UPSTREAM_SUBFUNNEL_RECORDER_MECHANICALLY_QUALIFIED_FRESH_DIAGNOSTIC_NEXT",
+          "statement": "The frozen420 upstream artifact gap is mechanically repairable without shared runtime changes: v0.538 separates the required candidate/target/Action-match stages, rejects stale no-operation carryover and is exact-neutral on real Simulation branches using the same bearing cut. Fresh scientific identifiability now requires a prospective recording-only diagnostic.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2670,15 +2673,16 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-PREREGISTRATION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-RAW-EXECUTION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-ASSESSMENT",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION",
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RECORDER-PREFLIGHT"
           ],
           "next_experiment_ids": [
-            "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_RECORDER"
+            "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
           ]
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_RECORDER"
+        "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
       ],
       "note": "v0.517 mechanically qualifies expected replay config equality on the real formal config/checkpoint surface with wrong-horizon and model-drift fail-closed controls; 414xxx remains consumed and scientifically unassessed. Next is a new fresh replacement preregistration v2 with unchanged D_mix/dose/cost/horizon/gates; Selection/V7 HOLD."
     },
@@ -6065,7 +6069,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_RECORDER"
+    "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
   ],
   "note": "414xxx is consumed by a single formal execution halt caused by frozen runner branch/common run.ticks comparison. No scientific assessment exists. Next is source-first runner repair; Selection/V7 HOLD."
 }

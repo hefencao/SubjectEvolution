@@ -5748,6 +5748,18 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION"
       ],
       "next_p0": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_RECORDER"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RECORDER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_RECORDER",
+      "status": "ACCEPT_MECHANICAL_REQUEST_FORMATION_FUNNEL_RECORDER_FRESH_DIAGNOSTIC_PREREGISTRATION_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.538_current-observed_entity_targeted_move_social_request_formation_funnel_recorder机械预检.md",
+      "decision": "Accept the study-local request-formation upstream recorder after synthetic matched/mismatch/unbound/non-MOVE/ambiguous/no-operation separation and real same-bearing-cut observer/no-observer exact parity over two world steps. The mechanical 5380001 stage counts are wiring sanity only, not natural-supply evidence. Route next only to a separate prospective fresh recording-only preregistration; do not alter policy exact-match, target binding, sensing/locality, movement/reproduction or mate semantics. Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RECORDER-PREFLIGHT"
+      ],
+      "next_p0": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
     }
   ]
 }

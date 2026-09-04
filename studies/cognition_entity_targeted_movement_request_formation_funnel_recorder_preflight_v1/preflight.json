@@ -1,0 +1,449 @@
+{
+  "schema": "subjectevolution-request-formation-funnel-recorder-preflight-v1",
+  "status": "PASS",
+  "mechanical_seed": 5380001,
+  "mechanical_seed_is_420_panel_seed": false,
+  "fresh_scientific_runs": 0,
+  "fresh_scientific_world_steps": 0,
+  "frozen_420_source_rerun": false,
+  "shared_runtime_or_config_change": false,
+  "future_seed_family_selected": false,
+  "scientific_assessment_performed": false,
+  "synthetic_contract": {
+    "matched": {
+      "stage_counts": {
+        "operation_emitted": 1,
+        "candidate_emitted_any": 1,
+        "move_social_candidate": 1,
+        "move_social_target_bound_candidate": 1,
+        "ordinary_move_social_match": 1,
+        "candidate_route_target_bound": 1,
+        "requested": 1
+      },
+      "payload": {
+        "calls": 1,
+        "stage_counts": {
+          "operation_emitted": 1,
+          "candidate_emitted_any": 1,
+          "move_social_candidate": 1,
+          "move_social_target_bound_candidate": 1,
+          "ordinary_move_social_match": 1,
+          "candidate_route_target_bound": 1,
+          "requested": 1
+        },
+        "first_hit_tick": {
+          "operation_emitted": 7,
+          "candidate_emitted_any": 7,
+          "move_social_candidate": 7,
+          "move_social_target_bound_candidate": 7,
+          "ordinary_move_social_match": 7,
+          "candidate_route_target_bound": 7,
+          "requested": 7
+        },
+        "accounting_totals": {
+          "rows_seen": 1,
+          "emitted_candidates": 1,
+          "silent_rows": 0,
+          "ambiguous_action_rows": 0,
+          "ambiguous_argument_rows": 0,
+          "objective_item_continuation_rows": 0,
+          "objective_item_continuation_drops": 0,
+          "objective_item_target_conflicts": 0
+        },
+        "candidate_route_any_rows": 1
+      }
+    },
+    "action_mismatch": {
+      "stage_counts": {
+        "operation_emitted": 1,
+        "candidate_emitted_any": 1,
+        "move_social_candidate": 1,
+        "move_social_target_bound_candidate": 1,
+        "ordinary_move_social_match": 0,
+        "candidate_route_target_bound": 0,
+        "requested": 0
+      },
+      "payload": {
+        "calls": 1,
+        "stage_counts": {
+          "operation_emitted": 1,
+          "candidate_emitted_any": 1,
+          "move_social_candidate": 1,
+          "move_social_target_bound_candidate": 1,
+          "ordinary_move_social_match": 0,
+          "candidate_route_target_bound": 0,
+          "requested": 0
+        },
+        "first_hit_tick": {
+          "operation_emitted": 7,
+          "candidate_emitted_any": 7,
+          "move_social_candidate": 7,
+          "move_social_target_bound_candidate": 7,
+          "ordinary_move_social_match": null,
+          "candidate_route_target_bound": null,
+          "requested": null
+        },
+        "accounting_totals": {
+          "rows_seen": 1,
+          "emitted_candidates": 1,
+          "silent_rows": 0,
+          "ambiguous_action_rows": 0,
+          "ambiguous_argument_rows": 0,
+          "objective_item_continuation_rows": 0,
+          "objective_item_continuation_drops": 0,
+          "objective_item_target_conflicts": 0
+        },
+        "candidate_route_any_rows": 0
+      }
+    },
+    "unbound_target": {
+      "stage_counts": {
+        "operation_emitted": 1,
+        "candidate_emitted_any": 1,
+        "move_social_candidate": 1,
+        "move_social_target_bound_candidate": 0,
+        "ordinary_move_social_match": 0,
+        "candidate_route_target_bound": 0,
+        "requested": 0
+      },
+      "payload": {
+        "calls": 1,
+        "stage_counts": {
+          "operation_emitted": 1,
+          "candidate_emitted_any": 1,
+          "move_social_candidate": 1,
+          "move_social_target_bound_candidate": 0,
+          "ordinary_move_social_match": 0,
+          "candidate_route_target_bound": 0,
+          "requested": 0
+        },
+        "first_hit_tick": {
+          "operation_emitted": 7,
+          "candidate_emitted_any": 7,
+          "move_social_candidate": 7,
+          "move_social_target_bound_candidate": null,
+          "ordinary_move_social_match": null,
+          "candidate_route_target_bound": null,
+          "requested": null
+        },
+        "accounting_totals": {
+          "rows_seen": 1,
+          "emitted_candidates": 1,
+          "silent_rows": 0,
+          "ambiguous_action_rows": 0,
+          "ambiguous_argument_rows": 0,
+          "objective_item_continuation_rows": 0,
+          "objective_item_continuation_drops": 0,
+          "objective_item_target_conflicts": 0
+        },
+        "candidate_route_any_rows": 1
+      }
+    },
+    "non_move_candidate": {
+      "stage_counts": {
+        "operation_emitted": 1,
+        "candidate_emitted_any": 1,
+        "move_social_candidate": 0,
+        "move_social_target_bound_candidate": 0,
+        "ordinary_move_social_match": 0,
+        "candidate_route_target_bound": 0,
+        "requested": 0
+      },
+      "payload": {
+        "calls": 1,
+        "stage_counts": {
+          "operation_emitted": 1,
+          "candidate_emitted_any": 1,
+          "move_social_candidate": 0,
+          "move_social_target_bound_candidate": 0,
+          "ordinary_move_social_match": 0,
+          "candidate_route_target_bound": 0,
+          "requested": 0
+        },
+        "first_hit_tick": {
+          "operation_emitted": 7,
+          "candidate_emitted_any": 7,
+          "move_social_candidate": null,
+          "move_social_target_bound_candidate": null,
+          "ordinary_move_social_match": null,
+          "candidate_route_target_bound": null,
+          "requested": null
+        },
+        "accounting_totals": {
+          "rows_seen": 1,
+          "emitted_candidates": 1,
+          "silent_rows": 0,
+          "ambiguous_action_rows": 0,
+          "ambiguous_argument_rows": 0,
+          "objective_item_continuation_rows": 0,
+          "objective_item_continuation_drops": 0,
+          "objective_item_target_conflicts": 0
+        },
+        "candidate_route_any_rows": 1
+      }
+    },
+    "ambiguous_action": {
+      "stage_counts": {
+        "operation_emitted": 1,
+        "candidate_emitted_any": 0,
+        "move_social_candidate": 0,
+        "move_social_target_bound_candidate": 0,
+        "ordinary_move_social_match": 0,
+        "candidate_route_target_bound": 0,
+        "requested": 0
+      },
+      "payload": {
+        "calls": 1,
+        "stage_counts": {
+          "operation_emitted": 1,
+          "candidate_emitted_any": 0,
+          "move_social_candidate": 0,
+          "move_social_target_bound_candidate": 0,
+          "ordinary_move_social_match": 0,
+          "candidate_route_target_bound": 0,
+          "requested": 0
+        },
+        "first_hit_tick": {
+          "operation_emitted": 7,
+          "candidate_emitted_any": null,
+          "move_social_candidate": null,
+          "move_social_target_bound_candidate": null,
+          "ordinary_move_social_match": null,
+          "candidate_route_target_bound": null,
+          "requested": null
+        },
+        "accounting_totals": {
+          "rows_seen": 1,
+          "emitted_candidates": 0,
+          "silent_rows": 0,
+          "ambiguous_action_rows": 1,
+          "ambiguous_argument_rows": 0,
+          "objective_item_continuation_rows": 0,
+          "objective_item_continuation_drops": 0,
+          "objective_item_target_conflicts": 0
+        },
+        "candidate_route_any_rows": 0
+      }
+    },
+    "no_operation": {
+      "stage_counts": {
+        "operation_emitted": 0,
+        "candidate_emitted_any": 0,
+        "move_social_candidate": 0,
+        "move_social_target_bound_candidate": 0,
+        "ordinary_move_social_match": 0,
+        "candidate_route_target_bound": 0,
+        "requested": 0
+      },
+      "payload": {
+        "calls": 1,
+        "stage_counts": {
+          "operation_emitted": 0,
+          "candidate_emitted_any": 0,
+          "move_social_candidate": 0,
+          "move_social_target_bound_candidate": 0,
+          "ordinary_move_social_match": 0,
+          "candidate_route_target_bound": 0,
+          "requested": 0
+        },
+        "first_hit_tick": {
+          "operation_emitted": null,
+          "candidate_emitted_any": null,
+          "move_social_candidate": null,
+          "move_social_target_bound_candidate": null,
+          "ordinary_move_social_match": null,
+          "candidate_route_target_bound": null,
+          "requested": null
+        },
+        "accounting_totals": {
+          "rows_seen": 0,
+          "emitted_candidates": 0,
+          "silent_rows": 0,
+          "ambiguous_action_rows": 0,
+          "ambiguous_argument_rows": 0,
+          "objective_item_continuation_rows": 0,
+          "objective_item_continuation_drops": 0,
+          "objective_item_target_conflicts": 0
+        },
+        "candidate_route_any_rows": 0
+      }
+    },
+    "matched_then_no_operation": {
+      "before": {
+        "calls": 1,
+        "stage_counts": {
+          "operation_emitted": 1,
+          "candidate_emitted_any": 1,
+          "move_social_candidate": 1,
+          "move_social_target_bound_candidate": 1,
+          "ordinary_move_social_match": 1,
+          "candidate_route_target_bound": 1,
+          "requested": 1
+        },
+        "first_hit_tick": {
+          "operation_emitted": 7,
+          "candidate_emitted_any": 7,
+          "move_social_candidate": 7,
+          "move_social_target_bound_candidate": 7,
+          "ordinary_move_social_match": 7,
+          "candidate_route_target_bound": 7,
+          "requested": 7
+        },
+        "accounting_totals": {
+          "rows_seen": 1,
+          "emitted_candidates": 1,
+          "silent_rows": 0,
+          "ambiguous_action_rows": 0,
+          "ambiguous_argument_rows": 0,
+          "objective_item_continuation_rows": 0,
+          "objective_item_continuation_drops": 0,
+          "objective_item_target_conflicts": 0
+        },
+        "candidate_route_any_rows": 1
+      },
+      "after": {
+        "calls": 2,
+        "stage_counts": {
+          "operation_emitted": 1,
+          "candidate_emitted_any": 1,
+          "move_social_candidate": 1,
+          "move_social_target_bound_candidate": 1,
+          "ordinary_move_social_match": 1,
+          "candidate_route_target_bound": 1,
+          "requested": 1
+        },
+        "first_hit_tick": {
+          "operation_emitted": 7,
+          "candidate_emitted_any": 7,
+          "move_social_candidate": 7,
+          "move_social_target_bound_candidate": 7,
+          "ordinary_move_social_match": 7,
+          "candidate_route_target_bound": 7,
+          "requested": 7
+        },
+        "accounting_totals": {
+          "rows_seen": 1,
+          "emitted_candidates": 1,
+          "silent_rows": 0,
+          "ambiguous_action_rows": 0,
+          "ambiguous_argument_rows": 0,
+          "objective_item_continuation_rows": 0,
+          "objective_item_continuation_drops": 0,
+          "objective_item_target_conflicts": 0
+        },
+        "candidate_route_any_rows": 1
+      }
+    }
+  },
+  "integration": {
+    "graph_initializer_sha256": "06272a6dc27667966703d45b08a1b8cc3f5785c6064b2cef268babd8535dceb2",
+    "checkpoint_prestate_exact": true,
+    "prestate_semantic_leaf_count": 6105,
+    "same_frozen_bearing_cut_both_branches": true,
+    "two_step_state_exact": true,
+    "step_reports": [
+      {
+        "tick": 0,
+        "observed": {
+          "operation_emitted": 24,
+          "candidate_emitted_any": 11,
+          "move_social_candidate": 4,
+          "move_social_target_bound_candidate": 1,
+          "ordinary_move_social_match": 0,
+          "candidate_route_target_bound": 0,
+          "requested": 0
+        },
+        "bearing_cut_audit_exact": true,
+        "state_semantic_leaf_count": 6222,
+        "intent_exact": true,
+        "resolution_exact": true
+      },
+      {
+        "tick": 1,
+        "observed": {
+          "operation_emitted": 24,
+          "candidate_emitted_any": 12,
+          "move_social_candidate": 5,
+          "move_social_target_bound_candidate": 1,
+          "ordinary_move_social_match": 0,
+          "candidate_route_target_bound": 0,
+          "requested": 0
+        },
+        "bearing_cut_audit_exact": true,
+        "state_semantic_leaf_count": 6222,
+        "intent_exact": true,
+        "resolution_exact": true
+      }
+    ],
+    "recorder_payload": {
+      "calls": 2,
+      "stage_counts": {
+        "operation_emitted": 48,
+        "candidate_emitted_any": 23,
+        "move_social_candidate": 9,
+        "move_social_target_bound_candidate": 2,
+        "ordinary_move_social_match": 0,
+        "candidate_route_target_bound": 0,
+        "requested": 0
+      },
+      "first_hit_tick": {
+        "operation_emitted": 0,
+        "candidate_emitted_any": 0,
+        "move_social_candidate": 0,
+        "move_social_target_bound_candidate": 0,
+        "ordinary_move_social_match": null,
+        "candidate_route_target_bound": null,
+        "requested": null
+      },
+      "accounting_totals": {
+        "rows_seen": 48,
+        "emitted_candidates": 23,
+        "silent_rows": 16,
+        "ambiguous_action_rows": 9,
+        "ambiguous_argument_rows": 0,
+        "objective_item_continuation_rows": 0,
+        "objective_item_continuation_drops": 0,
+        "objective_item_target_conflicts": 0
+      },
+      "candidate_route_any_rows": 1
+    },
+    "mechanical_simulation_instances": 3,
+    "mechanical_world_step_calls": 4
+  },
+  "source_identities": [
+    {
+      "path": "src/se/intents.py",
+      "sha256": "8db61890cac3f04c37b835cb79569d7a3480a54c416aca398461929121dbfdfc"
+    },
+    {
+      "path": "src/se/subject_vm/action_candidate.py",
+      "sha256": "d99a09e6537473bc9cc1a3f7219c1ba66226aca44f0650a68c51a226832227b5"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "159d6c5813fdcbb40327d2e5d72fc6820f263a0a8a2014ad0f29f669552d2777"
+    },
+    {
+      "path": "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py",
+      "sha256": "ee9843e8b19ab3e0a28a9e82edc5cb68b8e5a409f0d0310496b0ce3c39fe4b20"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_common_prehistory_causal_panel_v1/cut.py",
+      "sha256": "05a9731b4bb1c638d6dfaccc3121b9e2851524f03277c3cc91ba278ef776df9b"
+    },
+    {
+      "path": "docs/迭代/v0.537_current-observed_entity_targeted_move_social_request_formation_attribution_source-first审查.md",
+      "sha256": "7c27c4c068483d382b98d435c5b1a1c94c04c2a158ba22f7fc3229970e2661b6"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_request_formation_funnel_recorder_preflight_v1/recorder.py",
+      "sha256": "201aa78d4f32ee52614958b3d24148bb43ab12eb66c42f9cd9061edcab1d5aa9"
+    },
+    {
+      "path": "studies/cognition_entity_targeted_movement_request_formation_funnel_recorder_preflight_v1/run_preflight.py",
+      "sha256": "2351f0d2e1fcd3a0b5ba4419132d2269caa2f97958077714e82daa858ff2f4c9"
+    }
+  ],
+  "claim_boundary": "Nonfresh mechanical observer qualification only. It proves the study-local post-step recorder can separate operation/candidate/MOVE_SOCIAL/target-bound/ordinary-Action-match/route/requested stages and read existing fail-closed accounting without changing runtime state. It does not measure fresh natural request supply, choose a seed family, alter policy/locality/movement/reproduction, requalify contact, or authorize Selection/V7.",
+  "canonical_sha256": "302f68a7dd3773ac884126ab54c67c26752a90c5b2812abd304001b5bf53d5cc"
+}

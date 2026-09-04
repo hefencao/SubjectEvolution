@@ -16182,6 +16182,79 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-ASSESSMENT"
       ],
       "claim_boundary": "Zero-Simulation source attribution only. It establishes that requested conflates multiple existing owners, that current runtime exposes enough transient observer state to separate them, and that frozen420 did not persist that subfunnel. It does not identify a causal upstream owner, alter policy/movement/locality/reproduction, requalify contact, or qualify Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-FUNNEL-RECORDER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_RECORDER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "PASS_STUDY_LOCAL_REQUEST_FORMATION_FUNNEL_RECORDER_NEUTRAL_FRESH_DIAGNOSTIC_PREREGISTRATION_NEXT",
+      "source_doc": "docs/迭代/v0.538_current-observed_entity_targeted_move_social_request_formation_funnel_recorder机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "mechanical_seed": 5380001,
+        "mechanical_simulation_instances": 3,
+        "mechanical_world_step_calls": 4,
+        "fresh_scientific_runs": 0,
+        "fresh_scientific_world_steps": 0,
+        "frozen_420_source_rerun": false,
+        "shared_runtime_or_config_change": false,
+        "future_seed_family_selected": false,
+        "preflight_canonical_sha256": "302f68a7dd3773ac884126ab54c67c26752a90c5b2812abd304001b5bf53d5cc",
+        "preflight_file_sha256": "28505a1b5bec8c0d9fd27c4f7dea5ef9a5a4e1a806d33a6fcaaf081f76c69135",
+        "recorder_file_sha256": "201aa78d4f32ee52614958b3d24148bb43ab12eb66c42f9cd9061edcab1d5aa9",
+        "preflight_runner_file_sha256": "2351f0d2e1fcd3a0b5ba4419132d2269caa2f97958077714e82daa858ff2f4c9",
+        "stage_order": [
+          "operation_emitted",
+          "candidate_emitted_any",
+          "move_social_candidate",
+          "move_social_target_bound_candidate",
+          "ordinary_move_social_match",
+          "candidate_route_target_bound",
+          "requested"
+        ],
+        "synthetic_matched_pass": true,
+        "synthetic_action_mismatch_pass": true,
+        "synthetic_unbound_target_pass": true,
+        "synthetic_non_move_candidate_pass": true,
+        "synthetic_ambiguous_action_pass": true,
+        "synthetic_no_operation_pass": true,
+        "matched_then_no_operation_stale_carryover_absent": true,
+        "same_frozen_bearing_cut_both_branches": true,
+        "checkpoint_prestate_exact": true,
+        "two_step_state_exact": true,
+        "intent_exact": true,
+        "resolution_exact": true,
+        "bearing_cut_audit_exact": true,
+        "mechanical_wiring_stage_totals": {
+          "operation_emitted": 48,
+          "candidate_emitted_any": 23,
+          "move_social_candidate": 9,
+          "move_social_target_bound_candidate": 2,
+          "ordinary_move_social_match": 0,
+          "candidate_route_target_bound": 0,
+          "requested": 0
+        },
+        "mechanical_wiring_is_scientific_evidence": false,
+        "focused_tests_passed": 5,
+        "byte_exact_repeated_preflight": true,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_DIAGNOSTIC"
+      },
+      "artifacts": [
+        "docs/迭代/v0.538_current-observed_entity_targeted_move_social_request_formation_funnel_recorder机械预检.md",
+        "studies/cognition_entity_targeted_movement_request_formation_funnel_recorder_preflight_v1/README.md",
+        "studies/cognition_entity_targeted_movement_request_formation_funnel_recorder_preflight_v1/recorder.py",
+        "studies/cognition_entity_targeted_movement_request_formation_funnel_recorder_preflight_v1/run_preflight.py",
+        "studies/cognition_entity_targeted_movement_request_formation_funnel_recorder_preflight_v1/preflight.json",
+        "studies/cognition_entity_targeted_movement_request_formation_funnel_recorder_preflight_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION"
+      ],
+      "claim_boundary": "Nonfresh mechanical observer qualification only. It proves the study-local post-step recorder can separate request-formation upstream stages and read existing fail-closed accounting without changing runtime state under the same frozen bearing cut. The 5380001 wiring counts are mechanical only; this evidence does not identify the fresh natural bottleneck, change policy/locality/movement/reproduction, requalify contact, or authorize Selection/V7."
     }
   ]
 }
