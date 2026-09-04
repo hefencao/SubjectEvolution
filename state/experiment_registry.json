@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC",
+  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_ATTRIBUTION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_ATTRIBUTION_SOURCE_FIRST"
+    "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_RECORDER"
   ],
   "experiments": [
     {
@@ -33567,12 +33567,12 @@
     {
       "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_ATTRIBUTION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_REQUEST_FORMATION_ATTRIBUTION",
+      "status": "COMPLETE_REQUEST_FORMATION_UPSTREAM_SUBFUNNEL_NOT_PERSISTED_SHARED_OBSERVER_SURFACE_SUFFICIENT_RECORDER_PREFLIGHT_NEXT_SELECTION_HOLD",
       "evidence_class": "FROZEN_RESULT_SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Use the frozen 420xxx assessment/raw schema plus current source to decompose the dominant all_sources-to-requested loss into parameterized candidate creation, entity-reference/target materialization and ordinary Action exact-match/candidate-route owners, while treating requested-to-current observation duty cycle separately.",
       "parent_experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC",
-      "source_doc": "docs/results/SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVEMENT_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC.md",
+      "source_doc": "docs/迭代/v0.537_current-observed_entity_targeted_move_social_request_formation_attribution_source-first审查.md",
       "stop_conditions": [
         "Zero Simulation/world steps and no 420 source rerun/reassessment; consume only frozen assessment/raw schema and source code.",
         "Do not change policy bias, candidate matching, sensing/locality, movement, reproduction, population or seed/window parameters.",
@@ -33595,13 +33595,55 @@
         "parameter_changes_authorized": false,
         "new_mechanism_admission_authorized": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "shared_runtime_observer_surface_sufficient": true,
+        "frozen_420_upstream_subfunnel_persisted": false,
+        "shared_runtime_change_required": false,
+        "next_p0": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_RECORDER"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-ASSESSMENT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation source review complete. requested is a composite of graph operation/candidate derivation, stable target binding, ordinary sampled Action exact-match and candidate-route admission. Current runtime already exposes same-tick candidate accounting/batch and post-merge intent provenance, but frozen420 artifacts persist none of these upstream fields. No specific upstream owner can be blamed from 32->7; route next only to a study-local mechanical recorder preflight.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_RECORDER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_RECORDER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_STUDY_LOCAL_REQUEST_FORMATION_FUNNEL_RECORDER_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Qualify a study-local post-step upstream request-formation recorder that decomposes candidate production, MOVE_SOCIAL identity, stable-target binding, ordinary Action exact-match, candidate-route admission and requested without changing shared runtime or scientific parameters.",
+      "parent_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_ATTRIBUTION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.537_current-observed_entity_targeted_move_social_request_formation_attribution_source-first审查.md",
+      "stop_conditions": [
+        "Use only nonfresh mechanical fixtures; no fresh seed family selection or scientific panel execution.",
+        "Do not modify src/, production config or policy/movement/reproduction semantics; recorder is study-local observer only.",
+        "Record current-tick operation/candidate accounting plus pre-merge candidate batch and post-merge intent provenance; no-operation/no-candidate tick must not reuse stale state.",
+        "Separate MOVE_SOCIAL candidate existence, stable-target binding and same-row ordinary Action exact-match before candidate_route/requested.",
+        "Observer presence/absence must preserve checkpoint/world/RNG/intents/resolutions exact; no observer data may feed policy or world.",
+        "420xxx remains consumed and must not rerun; Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": "NONFRESH_MECHANICAL_ONLY",
+        "fresh_scientific_runs": 0,
+        "frozen_420_rerun_authorized": false,
+        "shared_runtime_change_authorized": false,
+        "future_seed_family_selected": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-ASSESSMENT"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-ASSESSMENT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation source-first attribution. Formal 420 diagnostic identifies request formation as the dominant source-coverage loss and current observation as a secondary duty-cycle loss; the aggregate result does not identify which upstream request owner is causal.",
+      "result_summary": "Pending mechanical preflight; no new science or shared implementation is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

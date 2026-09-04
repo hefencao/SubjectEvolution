@@ -16130,6 +16130,58 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-RAW-EXECUTION"
       ],
       "claim_boundary": "Formal recording-only funnel assessment identifies all_sources->requested as the dominant source-support loss and requested->current observation as a secondary duty-cycle loss. It does not identify which upstream candidate/policy/target sub-owner causes request sparsity, requalify contact persistence, establish target/mate semantics or fitness benefit, or qualify Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION",
+      "experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_ATTRIBUTION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_ATTRIBUTION",
+      "status": "REQUEST_FORMATION_DOMINANT_LOSS_UPSTREAM_SUBFUNNEL_NOT_PERSISTED_SHARED_OBSERVER_SURFACE_SUFFICIENT_RECORDER_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.537_current-observed_entity_targeted_move_social_request_formation_attribution_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "formal_source_support_all": 32,
+        "formal_requested_source_count": 7,
+        "formal_current_source_count": 5,
+        "requested_is_composite_stage": true,
+        "candidate_route_requires_exact_ordinary_action_match": true,
+        "requested_requires_candidate_route_move_social_nonzero_target": true,
+        "candidate_route_accounting_fields": [
+          "rows_seen",
+          "emitted_candidates",
+          "silent_rows",
+          "ambiguous_action_rows",
+          "ambiguous_argument_rows",
+          "objective_item_continuation_rows",
+          "objective_item_continuation_drops",
+          "objective_item_target_conflicts"
+        ],
+        "same_tick_candidate_batch_available": true,
+        "same_tick_candidate_action_id_available": true,
+        "same_tick_candidate_route_available": true,
+        "no_operation_clears_candidate_state": true,
+        "historical_observer_read_only_precedent": true,
+        "frozen_420_upstream_artifact_hits": 0,
+        "shared_runtime_observer_change_required": false,
+        "fresh_science_executed": false,
+        "frozen_420_rerun": false,
+        "next_component": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_RECORDER",
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.537_current-observed_entity_targeted_move_social_request_formation_attribution_source-first审查.md",
+        "docs/results/SUBJECT_GRAPH_CURRENT_OBSERVED_ENTITY_TARGETED_MOVEMENT_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC.md",
+        "src/se/intents.py",
+        "src/se/subject_vm/action_candidate.py",
+        "src/se/subject_vm/runtime.py",
+        "studies/d1z_subject_vm_natural_trajectory_observation_v1/run_observation.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-ASSESSMENT"
+      ],
+      "claim_boundary": "Zero-Simulation source attribution only. It establishes that requested conflates multiple existing owners, that current runtime exposes enough transient observer state to separate them, and that frozen420 did not persist that subfunnel. It does not identify a causal upstream owner, alter policy/movement/locality/reproduction, requalify contact, or qualify Selection/V7."
     }
   ]
 }

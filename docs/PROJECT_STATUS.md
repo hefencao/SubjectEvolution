@@ -5,41 +5,48 @@
 
 ## 1. 当前主任务
 
-active experiment：`ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC`，状态为 **formal assessment complete / request-formation attribution next**。
+active experiment：`REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_ATTRIBUTION_SOURCE_FIRST`，状态为 **source-first complete / upstream recorder preflight next**。
 
-v0.536 已对 fresh `420101..420132` recording-only funnel raw 唯一调用 independent assessor。classification=`DIAGNOSTIC_COMPLETE_DOMINANT_SOURCE_SUPPORT_LOSS_ALL_SOURCES_TO_REQUESTED`。
+v0.537 zero-Simulation source review 已把 v0.536 的 dominant `all_sources→requested` loss拆回真实production owner链。结论不是立即改graph/policy，而是：**requested本身是 candidate production + stable target binding + ordinary sampled Action exact-match + candidate-route 的组合stage；frozen420没有持久化这些上游子stage。**
 
-## 2. decisive funnel result
+## 2. 已确认的 source owner chain
 
-source-with-any-hit：`32 all → 7 requested → 5 current-observed → 5 valid-target → 5 would-be-applied → 5 steering-changed`。预注册 dominant source-support loss=`all_sources→requested`，loss=25。
+production顺序：SubjectVM emitted cognition operation → reference binding → `derive_action_candidates()` → ordinary policy sampled Action → `merge_parameterized_candidates()` exact Action match / slot-id fail-closed → movement `requested = candidate_route & MOVE_SOCIAL & target_id!=0`。
 
-row totals：`2112 requested → 125 current/valid/applied/changed`。因此当前要分开看两个尺度：主 source-coverage 瓶颈在 request formation；已请求轨迹中 current-observation duty cycle仍很低（125/2112≈5.92%）；但一旦 current-observed，mediator validation/application/bearing 不再丢 source 或 row。
+runtime已有同tick observer surface：`last_candidate_route_accounting`、`last_emitted_action_candidates`、`last_intents.candidate_action_id/candidate_route/action/target_entity_id`。无operation tick会显式清空candidate accounting/batch；旧 natural trajectory observer 已证明这些字段可post-step只读记录。因此**没有shared-runtime observer缺口**。
 
-structural observer rows：requested same/different=`2062/50`，current及后续=`123/2`；只作描述，不能成为 target/mate selector。
+## 3. frozen420 identifiability boundary
 
-## 3. frozen identities
+420 external artifacts 对 `candidate_route_accounting / emitted_candidates / candidate_action_id / last_emitted_action_candidates` 搜索均无持久化记录。故 formal `32→7 requested` 能定位到 request formation，却不能合法区分：
 
-420 raw：32/32 final、0 partial、`32,768 / 32,768` world steps；execution SHA=`87d38ba2…ac94f`，raw digest=`7eca1431…003b6`。
+- operation/candidate未产生；
+- silent/ambiguous Action/argument或ObjectiveItem continuation drop；
+- candidate Action不是MOVE_SOCIAL；
+- MOVE_SOCIAL candidate没有stable target；
+- candidate MOVE_SOCIAL与ordinary sampled Action不匹配；
+- slot/id contract fail-closed。
 
-assessment canonical=`8bb26117…ad54`，file SHA=`287d7a95…cd5e`；artifact-manifest canonical=`94349b9f…1da5`，file SHA=`ce029490…8c2`，33/33 artifact SHA复核通过。
+结果后不能挑其中任一项当根因。
 
-## 4. mechanism boundary
+## 4. 下一唯一 P0
 
-`requested` 已经是组合 stage：它依赖 parameterized candidate/target identity 与 ordinary sampled `MOVE_SOCIAL` 合流。420没有持久化 requested 之前的 candidate creation、Action exact-match/candidate-route、target materialization子漏斗，所以不能把25-source loss直接归因到 graph、policy、target address或 exact-match gate中的任一项。
+`PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_RECORDER`。
 
-v0.531 `D_contact256` formal negative保持冻结；420不重新评价contact effect，也不证明target价值、mate correctness、reproduction/fitness benefit。
+只允许 nonfresh/mechanical、study-local、post-step read-only recorder，至少拆：`operation_seen → candidate_emitted_any → move_social_candidate → move_social_target_bound_candidate → ordinary_move_social_match → candidate_route_target_bound → requested`，并保存既有 candidate-route fail-closed accounting。必须证明observer对world/checkpoint/RNG/intents/resolutions exact-neutral；fresh science=0，420 rerun=0。
 
-## 5. 下一唯一 P0
+preflight前不选fresh family；通过后也必须另立prospective preregistration。
 
-`REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_ATTRIBUTION_SOURCE_FIRST`。
+## 5. frozen science boundary
 
-zero-Simulation，只读 frozen420 result/raw schema与当前 source，拆 `all_sources→requested` 的 candidate/target/ordinary Action exact-match owners，并把 `requested→current_observed` 作为独立 availability/duty-cycle问题。若 frozen artifact不可识别，下一步只能先做 study-local upstream recorder preflight；不得直接调policy bias、locality、movement/reproduction参数或引入mate selector。
+v0.536仍是：source=`32→7→5→5→5→5`，row=`2112→125→125→125→125`；request source coverage是主瓶颈，current-observation duty cycle是次级问题，mediator downstream无新增漏损。v0.531 `D_contact256` formal negative保持冻结。
+
+不授权policy bias/exploration、exact-match放宽、locality、movement/reproduction参数或hidden structural/mate selector。Selection/V7继续HOLD。
 
 ## 6. 类型化任务进度树
 
-- **[MAIN-EXP] complete**：v0.534 fresh420 prereg；v0.535 raw execution；v0.536 formal funnel assessment。
-- **[MAIN-EXP] next**：zero-Simulation request-formation source-first attribution。
-- **[ENGINEERING] no new shared change**；**[DOC-GOV] active**：G016持续生效。
+- **[MAIN-EXP] complete**：v0.536 fresh420 assessment；v0.537 request-formation source-first attribution。
+- **[MAIN-EXP] next**：study-local upstream request-formation recorder mechanical preflight。
+- **[ENGINEERING] no shared change admitted**；**[DOC-GOV] active**：G016持续生效。
 - **[EVOLVE-SUBJECT] no new implementation**；**[EVOLVE-ENV] none active**；**[BRANCH-EXP] none active**；**[PARAM-EXP] none active**；Selection/V7 HOLD。
 
 ## 7. 行数治理与稳定回归锚点
@@ -48,4 +55,4 @@ zero-Simulation，只读 frozen420 result/raw schema与当前 source，拆 `all_
 
 ## 8. Git 收口
 
-本单元固定标题：`[MAIN-EXP] cognition: assess entity-targeted movement natural activation funnel diagnostic`。验证后只允许 `ff-only` 推进 canonical `main`；下一 source-first review必须另开独立unit。
+本单元固定标题：`[MAIN-EXP] cognition: attribute entity-targeted movement request formation bottleneck`。验证后只允许 `ff-only` 推进 canonical `main`；recorder preflight必须另开独立unit。

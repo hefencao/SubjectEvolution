@@ -5736,6 +5736,18 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-ASSESSMENT"
       ],
       "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_ATTRIBUTION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION",
+      "experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_ATTRIBUTION_SOURCE_FIRST",
+      "status": "ACCEPT_ARTIFACT_IDENTIFIABILITY_GAP_SHARED_OBSERVER_SUFFICIENT_RECORDER_PREFLIGHT_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.537_current-observed_entity_targeted_move_social_request_formation_attribution_source-first审查.md",
+      "decision": "Accept the zero-Simulation attribution: requested is a composite candidate/target/ordinary-Action-match route, frozen420 does not persist the upstream subfunnel, and shared runtime already exposes sufficient same-tick read-only accounting/candidate/intent provenance. Do not assign the 32->7 loss to graph, policy, target binding or exact-match yet. Route only to a study-local nonfresh recorder preflight; no fresh family, parameter tuning or mate semantics. Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-ASSESSMENT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION"
+      ],
+      "next_p0": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_REQUEST_FORMATION_FUNNEL_RECORDER"
     }
   ]
 }

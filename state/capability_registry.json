@@ -688,7 +688,7 @@
     },
     {
       "id": "CAP-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
-      "status": "DEVELOPMENT_SUPPORTED_ENTITY_TARGETED_MOVEMENT_DOWNSTREAM_EXPRESSION_VALIDATED_REQUEST_FORMATION_SOURCE_COVERAGE_BOTTLENECK_OPEN",
+      "status": "DEVELOPMENT_SUPPORTED_ENTITY_TARGETED_MOVEMENT_DOWNSTREAM_EXPRESSION_VALIDATED_REQUEST_FORMATION_UPSTREAM_ARTIFACT_GAP_RECORDER_PREFLIGHT_NEXT",
       "owner": "Existing ActionIntentBatch/ordinary conflict resolver plus world-owned stable-entity materialization; graph candidate provenance is attached only when canonical Action agrees with the ordinary policy proposal",
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
@@ -704,10 +704,11 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-RECORDER-PREFLIGHT",
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-PREREGISTRATION",
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-RAW-EXECUTION",
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-ASSESSMENT"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-ASSESSMENT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-REQUEST-FORMATION-ATTRIBUTION"
       ],
-      "supports": "Stable-target transport and downstream current-observed target-bearing expression remain supported. Fresh420 shows 5/5 current-observed sources and all 125 current-observed rows pass valid-target, would-be-applied and steering-changed without further loss.",
-      "does_not_support": "Natural request formation is sparse (7/32 sources) and the aggregate funnel does not identify whether candidate creation, entity reference/target materialization, ordinary Action exact-match or another upstream owner is limiting. Current-observation duty cycle is also low at 125/2112 requested rows. No contact requalification, target/mate correctness, reproduction/fitness benefit, Selection or V7 qualification follows."
+      "supports": "Stable-target transport and downstream current-observed target-bearing expression remain supported. Source review shows existing runtime already exposes same-tick graph-candidate accounting, candidate identity and post-merge ordinary intent provenance sufficient for a study-local request-formation recorder.",
+      "does_not_support": "Frozen420 did not persist the upstream request subfunnel, so the 32->7 source loss cannot yet be assigned to candidate generation, MOVE_SOCIAL identity, stable target binding or ordinary Action exact-match. No shared runtime repair, policy/locality change, contact requalification, target/mate correctness, Selection or V7 is supported."
     },
     {
       "id": "CAP-SUBJECT-NN-PREMASK-RESOURCE-EXCHANGE-CONTROL",
