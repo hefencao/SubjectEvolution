@@ -5,37 +5,39 @@
 
 ## 1. 当前主任务
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION`，状态为 **flat-state atomic operation composition mechanically qualified / engineering admission review next**。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_ENGINEERING_ADMISSION`，状态为 **default-off shared engineering contract admitted / implementation next**。
 
-固定标题：`[MAIN-EXP] cognition: preflight SubjectVM input binding/address operation factorization`。
+固定标题：`[MAIN-EXP] cognition: admit SubjectVM input binding/address operation engineering`。
 
-## 2. decisive mechanical result
+## 2. engineering contract 已冻结
 
-v0.559 study-local preflight固定了可实现的atomic合同：
+v0.560 不改写任何已验收模式，而是准入第三模式：`schema-factorized-operations-v1`。
 
-- presence hit优先拥有binding transition；same-birth address proposal被suppressed且不计realized change；
-- presence未命中时，address-retarget只对prestate bound input生效；
-- retarget保持input gate exact；
-- same-address、unbound-address、invalid-state均fail-closed/no-op；
-- NGLK linked host exact，不污染其它node；
-- 每host每birth最多1个realized input structural change。
+- `legacy-flat-v1`：行为与streams `90/91/92/93`保持exact；
+- v0.556 `schema-factorized-tree-v1 + q`：显式q语义保持；
+- 新 operations mode：新增default-zero `node_input_presence_probability`，并强制旧 `node_input_disable_probability=0`；
+- address field gate=`90`、host=`91`、bind gate init=`93`、tree address=`700+`；新 presence field gate=`800`；
+- NGLK仍覆盖host选择；
+- 保留 aggregate `node_input_mutations`，新增presence/address/suppressed/unbound-noop/same-noop additive accounting；只对realized structural change计changed-field与cost；
+- flat storage/checkpoint/recombination genotype不变；
+- production rate仍未选择。
 
-configured ABI=`462`；canonical=`47f8ca080900e820d75ef6547591aca47d46fcccae1d95fc14e04bc24d1ba329`；focused=`6/6 PASS`；Simulation/world/fresh science=`0`；shared source change=`0`。
+review canonical=`97ff43d609d55f5f27ff0887f2f3e0ea339cb0f393da1db6d172ea14782ebd6d`；focused=`5/5 PASS`；Simulation/world/fresh science=`0`。
 
 ## 3. 下一唯一 P0
 
-`REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_ENGINEERING_ADMISSION`
+`ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF`
 
-只做zero-Simulation/source-first：冻结 shared config schema、legacy compatibility、presence random-stream namespace、separate accounting，以及v0.556显式q factorized mode的兼容/替代策略。这个review不选production rate、不改shared code。
+这是 `[EVOLVE-SUBJECT]` shared semantic implementation：baseline `0.282.0` → engineering epoch `0.283.0`。实现必须保持旧两模式兼容、实现v0.559 atomic contract与additive accounting，且不选择production rate。
 
-只有review明确准入后，才允许 `[EVOLVE-SUBJECT]` implementation + engineering version bump + impact-required bounded FULL。
+最终 accepted authority profile 是 impact-required bounded FULL；FULL complete+passed前不得把工程状态写成 accepted。
 
-## 4. 当前授权边界
+## 4. 科学边界
 
-shared engineering：**HOLD**；production mutation rate：**unselected**；genotype expansion：**deferred**；fresh ecological supply / Selection / V7：**HOLD**。
+本轮无新 scientific execution。v0.531 contact negative、fresh422 fixed-profile formal、v0.552 low-identifiability、v0.553 width coupling、v0.556 factorized engineering FULL、v0.557 q-authority negative、v0.558 mechanism review与v0.559 mechanical preflight均保持。
 
-v0.531 contact negative、fresh422 formal、v0.552 low-identifiability、v0.553 width coupling、v0.556 shared engineering FULL、v0.557 q-authority negative与v0.558 mechanism review均保持。
+fresh ecological supply / production rate / genotype expansion / Selection / V7：**HOLD**。
 
 ## 5. validation governance
 
-本单元使用唯一 final `PARAMETER` profile；不机械叠加DOCS/full state suite。accepted shared runtime/config semantic change才触发bounded FULL。中央G016持续生效；稳定治理锚点 **SG-11G4** / `12b18282` 保持。
+source-first review只跑一个最终 `PARAMETER` authority profile；不叠加DOCS或全state suite。下一 shared engineering因修改config/lifecycle/accounting，accepted前必须bounded FULL。中央G016持续生效；稳定治理锚点 **SG-11G4** / `12b18282` 保持。

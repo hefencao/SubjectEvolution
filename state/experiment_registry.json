@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_ENGINEERING_ADMISSION",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_ENGINEERING_ADMISSION"
+    "ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF"
   ],
   "experiments": [
     {
@@ -35122,12 +35122,12 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_ENGINEERING_ADMISSION",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_SHARED_ENGINEERING_ADMISSION_REVIEW",
+      "status": "COMPLETE_OPERATION_FACTORIZED_INPUT_BINDING_ENGINEERING_CONTRACT_ADMITTED_DEFAULT_OFF_IMPLEMENTATION_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_MECHANISM_ADMISSION",
       "new_mechanism": false,
       "purpose": "Freeze the minimal shared config/random/accounting/compatibility contract for the mechanically-qualified input presence/address operation factorization before any shared implementation.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION",
-      "source_doc": "docs/迭代/v0.559_generic_subject_vm_input_binding_state_address_mutation_factorization机械预检.md",
+      "source_doc": "docs/迭代/v0.560_generic_subject_vm_input_binding_state_address_mutation_factorization_engineering_admission_source-first审查.md",
       "stop_conditions": [
         "Zero-Simulation/source-first only; do not modify shared runtime/config in the review unit.",
         "Preserve legacy-flat default behavior and historical random streams exactly.",
@@ -35143,19 +35143,95 @@
         "simulation_step_calls": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
+        "legacy_flat_preserve_exact": true,
+        "tree_q_mode_preserve_v0556_semantics": true,
+        "new_schema": "schema-factorized-operations-v1",
+        "new_presence_probability_field": "node_input_presence_probability",
+        "new_fields_default_off": true,
+        "presence_field_gate_stream": 800,
+        "address_field_gate_stream": 90,
+        "input_host_stream": 91,
+        "legacy_coordinate_stream": 92,
+        "bind_gate_initialization_stream": 93,
+        "schema_tree_address_stream_base": 700,
+        "node_input_mutations_aggregate_preserved": true,
+        "separate_presence_address_accounting_required": true,
+        "new_genotype_bit": false,
+        "production_rate_selected": false,
+        "shared_engineering_authorized": true,
+        "engineering_baseline_version": "0.282.0",
+        "engineering_version": "0.283.0",
+        "full_required": true,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "review_canonical_sha256": "97ff43d609d55f5f27ff0887f2f3e0ea339cb0f393da1db6d172ea14782ebd6d"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-PREFLIGHT",
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING-ADMISSION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation engineering-admission review authorizes a new default-off schema-factorized-operations-v1 shared implementation while preserving legacy-flat-v1 and v0.556 schema-factorized-tree-v1+q semantics. Presence gets isolated stream800 and a new default-zero field; old streams 90/91/92/93 and tree 700+ remain. Accounting is additive and only realized changes cost. No production mutation rate or genotype expansion is selected.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF"
+      ]
+    },
+    {
+      "id": "ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF",
+      "type": "ENGINEERING",
+      "status": "PENDING_DEFAULT_OFF_SHARED_IMPLEMENTATION",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "new_mechanism": true,
+      "purpose": "Implement the admitted default-off SubjectVM input binding-presence/address-retarget operation factorization under a new explicit schema while preserving legacy flat and v0.556 tree+q compatibility.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_ENGINEERING_ADMISSION",
+      "source_doc": "docs/迭代/v0.560_generic_subject_vm_input_binding_state_address_mutation_factorization_engineering_admission_source-first审查.md",
+      "stop_conditions": [
+        "Shared implementation only; scientific Simulation/fresh supply remain zero.",
+        "Bump engineering version from 0.282.0 to 0.283.0.",
+        "Add schema-factorized-operations-v1 and default-zero node_input_presence_probability without changing existing legacy-flat-v1 or schema-factorized-tree-v1 semantics.",
+        "Keep legacy streams 90/91/92/93 and schema-tree address streams 700+ exact; use isolated presence field gate stream800.",
+        "Implement v0.559 presence-priority atomic composition and active-only gate-preserving address retarget.",
+        "Preserve flat node_input_port/node_input_gate storage/checkpoint/recombination genotype; no new genotype bit.",
+        "Preserve node_input_mutations aggregate and add separate presence/address/suppressed/no-op accounting with realized-change-only cost semantics.",
+        "Do not choose production presence/address mutation rates in this engineering unit; new mode/field remain default-off.",
+        "Complete impact-required bounded FULL before engineering acceptance.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "shared_runtime_change": true,
+        "config_change": true,
+        "accounting_change": true,
+        "version_bump_required": true,
+        "baseline_engineering_version": "0.282.0",
+        "engineering_version": "0.283.0",
+        "full_required": true,
+        "scientific_simulation_runs": 0,
+        "scientific_execution_authorized": false,
+        "new_schema": "schema-factorized-operations-v1",
+        "production_rate_selected": false,
+        "new_genotype_bit": false,
         "legacy_compatibility_required": true,
-        "production_rate_selection_authorized": false,
-        "genotype_expansion_authorized": false,
+        "tree_q_compatibility_required": true,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-PREFLIGHT"
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING-ADMISSION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending final zero-Simulation engineering-admission review; no shared implementation or production rate is authorized.",
+      "result_summary": "Pending admitted default-off shared engineering. No production rate, fresh supply, Selection or V7 is authorized.",
       "development_seeds": [],
-      "next_experiment_ids": []
+      "next_experiment_ids": [],
+      "mechanism_admission": {
+        "mechanism_kind": "generic-subject-vm-input-binding-presence-address-mutation-operation-factorization",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-PRODUCTION-ACTIVATION-REVIEW",
+          "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-PREFLIGHT",
+          "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING-ADMISSION"
+        ],
+        "existing_mechanisms_inadequate_reason": "legacy-flat-v1 couples active address and pruning to total ABI width; schema-factorized-tree-v1 repairs address geometry but still requires a global conditional disable q for binding-state turnover, and v0.557 found no transferable task-neutral numeric q authority. v0.559 mechanically qualified a flat-state presence-toggle plus active-address-retarget operation factorization that removes global q as a required mechanism parameter without genotype expansion; v0.560 froze a backward-compatible new-schema engineering contract."
+      }
     }
   ]
 }

@@ -6012,6 +6012,18 @@
         "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-PREFLIGHT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_ENGINEERING_ADMISSION"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING-ADMISSION",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_ENGINEERING_ADMISSION",
+      "status": "ADMIT_DEFAULT_OFF_OPERATION_FACTORIZED_INPUT_BINDING_SHARED_ENGINEERING_FULL_REQUIRED",
+      "source_doc": "docs/迭代/v0.560_generic_subject_vm_input_binding_state_address_mutation_factorization_engineering_admission_source-first审查.md",
+      "decision": "Authorize default-off shared engineering under a new schema-factorized-operations-v1 mode. Preserve legacy-flat-v1 and v0.556 tree+q semantics, old streams 90/91/92/93 and address 700+, add isolated presence stream800 and additive realized-change accounting, keep flat genotype, and do not select production rates. Engineering must advance to 0.283.0 and pass impact-required bounded FULL before acceptance.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-PREFLIGHT",
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING-ADMISSION"
+      ],
+      "next_p0": "ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF"
     }
   ]
 }

@@ -2286,14 +2286,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_INPUT_PRESENCE_ADDRESS_ATOMIC_COMPOSITION_PREFLIGHT_QUALIFIED_ENGINEERING_REVIEW_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_INPUT_PRESENCE_ADDRESS_SHARED_ENGINEERING_ADMITTED_DEFAULT_OFF_FULL_REQUIRED_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "SUPPORTED_ADDRESS_WIDTH_REPAIR_OPERATION_COMPOSITION_MECHANICALLY_QUALIFIED_ENGINEERING_REVIEW_NEXT",
-          "statement": "Address proposal width coupling is repaired and the flat-state presence/address operation composition is now mechanically qualified. Production activation rates and natural exposure remain untested.",
+          "status": "SUPPORTED_ADDRESS_WIDTH_REPAIR_OPERATION_ENGINEERING_ADMITTED_ACTIVATION_RATE_UNTESTED",
+          "statement": "The address proposal width repair and flat-state operation composition are mechanically qualified; a backward-compatible default-off shared implementation is now admitted. Production activation rates and natural exposure remain untested.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2356,17 +2356,18 @@
             "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-ENGINEERING",
             "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-PRODUCTION-ACTIVATION-REVIEW",
             "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-MECHANISM-REVIEW",
-            "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-PREFLIGHT"
+            "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-PREFLIGHT",
+            "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING-ADMISSION"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_ENGINEERING_ADMISSION"
+            "ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "GENERIC_PRESENCE_ADDRESS_OPERATION_OWNER_MECHANICALLY_QUALIFIED_SHARED_ENGINEERING_NOT_YET_ADMITTED",
-          "statement": "A deterministic owner-level operation contract now exists mechanically without genotype expansion: presence priority plus active-only address retarget. Shared config/random/accounting compatibility still requires one source-first engineering-admission review.",
+          "status": "GENERIC_PRESENCE_ADDRESS_OPERATION_OWNER_ENGINEERING_ADMITTED_DEFAULT_OFF_FULL_REQUIRED",
+          "statement": "The generic owner contract is now sufficient for shared engineering without genotype expansion: explicit operation schema, isolated presence stream, presence-priority atomic composition and additive accounting. Acceptance still requires FULL.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2500,10 +2501,11 @@
             "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-ENGINEERING",
             "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-PRODUCTION-ACTIVATION-REVIEW",
             "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-MECHANISM-REVIEW",
-            "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-PREFLIGHT"
+            "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-PREFLIGHT",
+            "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING-ADMISSION"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_ENGINEERING_ADMISSION"
+            "ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF"
           ]
         },
         {

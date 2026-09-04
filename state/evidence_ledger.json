@@ -17606,6 +17606,55 @@
         "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-MECHANISM-REVIEW"
       ],
       "claim_boundary": "Zero-Simulation mechanical operation-contract evidence only. It qualifies deterministic flat-state atomic composition and NGLK/accounting semantics; it does not authorize shared implementation, choose production rates, expand genotype, qualify fresh supply, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING-ADMISSION",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_ENGINEERING_ADMISSION",
+      "evidence_class": "SOURCE_ARCHITECTURE_MECHANISM_ADMISSION",
+      "status": "OPERATION_FACTORIZED_INPUT_BINDING_ENGINEERING_CONTRACT_ADMITTED_DEFAULT_OFF",
+      "source_doc": "docs/迭代/v0.560_generic_subject_vm_input_binding_state_address_mutation_factorization_engineering_admission_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "legacy_flat_preserved": true,
+        "tree_q_v0556_mode_preserved": true,
+        "new_schema": "schema-factorized-operations-v1",
+        "new_presence_probability_field": "node_input_presence_probability",
+        "presence_field_default": 0.0,
+        "presence_field_gate_stream": 800,
+        "address_field_gate_stream": 90,
+        "input_host_stream": 91,
+        "legacy_coordinate_stream": 92,
+        "bind_gate_initialization_stream": 93,
+        "tree_address_stream_base": 700,
+        "separate_presence_address_accounting": true,
+        "aggregate_node_input_mutations_preserved": true,
+        "realized_change_only_cost": true,
+        "new_genotype_bit": false,
+        "production_rate_selected": false,
+        "engineering_baseline_version": "0.282.0",
+        "engineering_version": "0.283.0",
+        "full_required": true,
+        "review_canonical_sha256": "97ff43d609d55f5f27ff0887f2f3e0ea339cb0f393da1db6d172ea14782ebd6d",
+        "review_file_sha256": "6328d9f171af5bbbe75afe58ebe2066f0075da94b6f96f5ed0c8cc3947f2ae89",
+        "fresh_scientific_runs": 0,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF"
+      },
+      "artifacts": [
+        "docs/迭代/v0.560_generic_subject_vm_input_binding_state_address_mutation_factorization_engineering_admission_source-first审查.md",
+        "studies/cognition_subject_vm_input_binding_address_engineering_admission_review_v1/README.md",
+        "studies/cognition_subject_vm_input_binding_address_engineering_admission_review_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/cognition_subject_vm_input_binding_address_engineering_admission_review_v1/review.py",
+        "studies/cognition_subject_vm_input_binding_address_engineering_admission_review_v1/test_contract.py",
+        "studies/cognition_subject_vm_input_binding_address_engineering_admission_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation engineering-admission evidence only. It authorizes a default-off shared implementation contract with backward-compatible schemas/random/accounting; it does not select production rates, qualify fresh supply or effect, expand genotype, Selection or V7."
     }
   ]
 }

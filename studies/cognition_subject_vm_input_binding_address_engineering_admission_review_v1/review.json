@@ -1,0 +1,117 @@
+{
+  "accounting_contract": {
+    "additive_counters": [
+      "node_input_presence_mutations",
+      "node_input_address_mutations",
+      "node_input_address_suppressed_by_presence",
+      "node_input_address_unbound_noops",
+      "node_input_address_same_noops"
+    ],
+    "aggregate_increments_only_on_realized_input_structural_change": true,
+    "changed_fields_increments_only_on_realized_change": true,
+    "old_snapshot_missing_new_counters_restores_defaults": true,
+    "preserve_aggregate_counter": "node_input_mutations",
+    "suppressed_or_noop_proposals_do_not_add_mutation_cost": true
+  },
+  "canonical_sha256": "97ff43d609d55f5f27ff0887f2f3e0ea339cb0f393da1db6d172ea14782ebd6d",
+  "compatibility_contract": {
+    "legacy-flat-v1": {
+      "disable_probability_must_equal": 0.0,
+      "presence_probability_must_equal": 0.0,
+      "streams": [
+        90,
+        91,
+        92,
+        93
+      ],
+      "verdict": "PRESERVE_EXACT"
+    },
+    "schema-factorized-operations-v1": {
+      "address_probability_field": "node_input_probability",
+      "disable_probability_must_equal": 0.0,
+      "presence_probability_field": "node_input_presence_probability",
+      "presence_probability_range": [
+        0.0,
+        1.0
+      ],
+      "verdict": "ADMIT_NEW_DEFAULT_OFF_SCHEMA"
+    },
+    "schema-factorized-tree-v1": {
+      "address_stream_base": 700,
+      "disable_probability_range": [
+        0.0,
+        1.0
+      ],
+      "presence_probability_must_equal": 0.0,
+      "verdict": "PRESERVE_V0556_EXPLICIT_Q_COMPATIBILITY"
+    }
+  },
+  "decision": {
+    "V7_authorized": false,
+    "classification": "OPERATION_FACTORIZED_INPUT_BINDING_ENGINEERING_CONTRACT_ADMITTED_NEW_SCHEMA_TREE_Q_AND_LEGACY_COMPAT_PRESERVED",
+    "fresh_supply_authorized": false,
+    "next_p0": "ENGINEER_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_DEFAULT_OFF",
+    "production_rate_selected": false,
+    "selection_qualification": false,
+    "shared_engineering_authorized": true
+  },
+  "engineering_contract": {
+    "V7_authorized": false,
+    "address_retarget_preserves_gate": true,
+    "baseline_version": "0.282.0",
+    "engineering_version": "0.283.0",
+    "fresh_supply_authorized": false,
+    "legacy_flat_semantics_preserved": true,
+    "new_fields_default_off": true,
+    "new_genotype_bit": false,
+    "new_presence_probability_field": "node_input_presence_probability",
+    "new_schema": "schema-factorized-operations-v1",
+    "old_tree_q_mode_semantics_preserved": true,
+    "presence_priority_atomic_contract_from_v559_required": true,
+    "production_rate_selected": false,
+    "scientific_simulation_runs": 0,
+    "selection_qualification": false,
+    "shared_engineering_authorized": true,
+    "shared_implementation_requires_full_validation": true
+  },
+  "evidence_class": "SOURCE_ARCHITECTURE_MECHANISM_ADMISSION",
+  "fresh_scientific_runs": 0,
+  "random_stream_contract": {
+    "address_field_gate_stream": 90,
+    "identity_draws_are_stateless_no_stream_consumption_shift": true,
+    "legacy_flat_coordinate_stream": 92,
+    "legacy_stream_semantics_must_not_move": true,
+    "nglk_linked_host_overrides_stream_91_host_selection": true,
+    "presence_field_gate_stream": 800,
+    "presence_on_gate_initialization_stream": 93,
+    "schema_tree_address_stream_base": 700,
+    "shared_input_host_stream": 91
+  },
+  "schema": "se-cognition-subject-vm-input-binding-address-engineering-admission-review-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_facts": {
+    "descriptor_max_depth_current": 6,
+    "legacy_input_coordinate_stream": true,
+    "legacy_input_gate_stream": true,
+    "legacy_input_gate_value_stream": true,
+    "legacy_input_host_stream": true,
+    "legacy_schema_exists": true,
+    "presence_stream_800_currently_free": true,
+    "topology_accounting_is_dataclass_restored_by_keyword_payload": true,
+    "tree_address_stream_base": true,
+    "tree_q_field_exists": true,
+    "tree_q_schema_exists": true,
+    "v559_max_realized_input_changes_per_host": 1,
+    "v559_mechanical_preflight_passed": true
+  },
+  "source_identity": {
+    "docs/迭代/v0.559_generic_subject_vm_input_binding_state_address_mutation_factorization机械预检.md": "e6c7c20e4f5e582bcc10fba3ed6faf15c423081746915437ec8faa9fc81f50e6",
+    "src/se/subject_vm/config.py": "6b7b876df53d714791e009f906fa10b020788e9589a8f832df5a9adfa08c7af6",
+    "src/se/subject_vm/input_address_mutation.py": "c61fd5135cf63017fb18261469b692eb0908c83106ccedd529f0c55c8679fc6c",
+    "src/se/subject_vm/lifecycle.py": "8f15ec55a939e1f46244520234105def654e13d4a04297fe143042ed48f260e0",
+    "src/se/subject_vm/runtime.py": "159d6c5813fdcbb40327d2e5d72fc6820f263a0a8a2014ad0f29f669552d2777",
+    "src/se/subject_vm/topology_evolution.py": "d0f51474f6cfc09a5528e9971d1ec5694efb1aee011aa8fd03bf92021a29f268",
+    "studies/cognition_subject_vm_input_binding_address_operation_factorization_preflight_v1/preflight.json": "43fb787ad41ff97f69f6f26835e98709e8e3ce0914e6ad1649dc2265c37106b2"
+  }
+}
