@@ -17747,6 +17747,45 @@
         "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING"
       ],
       "claim_boundary": "Zero-Simulation rate/profile authority review only. It authorizes existing generic anchors for mechanical profile preflight, not fresh supply, natural prevalence, task benefit, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-INPUT-BINDING-PRODUCTION-PROFILE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_PRODUCTION_PROFILE_COMPOSITION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "PRODUCTION_PROFILE_COMPOSITION_MECHANICALLY_QUALIFIED",
+      "source_doc": "docs/迭代/v0.563_generic_subject_vm_input_binding_presence_address_production_profile机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "identity_count": 4096,
+        "runtime_birth_executions": 8192,
+        "standing_owner_hits": 3059,
+        "standing_realized_input_changes": 2320,
+        "ecological_owner_hits": 39,
+        "ecological_realized_input_changes": 34,
+        "ecological_presence_mutations": 33,
+        "ecological_address_mutations": 1,
+        "ecological_address_suppressed_by_presence": 19,
+        "ecological_owner_hits_subset_of_standing": true,
+        "ecological_subset_topology_identity_exact": true,
+        "ecological_subset_accounting_identity_exact": true,
+        "nglk_host_violations": 0,
+        "max_realized_input_changes_per_birth": 1,
+        "preflight_canonical_sha256": "a93ad0659ca47a7b8eda1426a74c33e9533031e444e1462fc24ae077b22179a9",
+        "preflight_file_sha256": "df2cb6a3de05cacb442444607a6764f1ef08ee2509754ca6f3d128f90e5190c2",
+        "byte_exact_rerun": true,
+        "fresh_scientific_runs": 0,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET"
+      },
+      "artifacts": [
+        "docs/迭代/v0.563_generic_subject_vm_input_binding_presence_address_production_profile机械预检.md",
+        "studies/cognition_subject_vm_input_binding_production_profile_preflight_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-PRODUCTION-RATE-AUTHORITY-REVIEW"
+      ],
+      "claim_boundary": "Nonfresh mechanical profile-composition evidence only. Counts are fixed-identity mechanics, not natural population prevalence; fresh supply, task benefit, Selection and V7 remain unqualified."
     }
   ]
 }

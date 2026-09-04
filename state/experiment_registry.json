@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_OPERATION_PRODUCTION_RATE_AUTHORITY_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_PRODUCTION_PROFILE_COMPOSITION",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_PRODUCTION_PROFILE_COMPOSITION"
+    "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET"
   ],
   "experiments": [
     {
@@ -35277,12 +35277,12 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_PRODUCTION_PROFILE_COMPOSITION",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_NONFRESH_ZERO_SIMULATION_PRODUCTION_PROFILE_COMPOSITION_PREFLIGHT",
+      "status": "COMPLETE_PRODUCTION_PROFILE_COMPOSITION_MECHANICALLY_QUALIFIED_SOURCE_HEALTH_DESIGN_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically qualify standing/ecological production profile composition for FULL-accepted input presence/address operations using fixed nonfresh identities before any fresh supply run.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_OPERATION_PRODUCTION_RATE_AUTHORITY_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.562_generic_subject_vm_input_binding_operation_rate_authority_source-first审查.md",
+      "source_doc": "docs/迭代/v0.563_generic_subject_vm_input_binding_presence_address_production_profile机械预检.md",
       "stop_conditions": [
         "Zero-Simulation/nonfresh only; no scientific world execution.",
         "Use existing anchors exactly: presence/address=0.65, standing owner=0.75, ecological owner=0.01.",
@@ -35304,10 +35304,47 @@
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-PRODUCTION-RATE-AUTHORITY-REVIEW"
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-PRODUCTION-RATE-AUTHORITY-REVIEW",
+        "EVID-SUBJECT-NN-INPUT-BINDING-PRODUCTION-PROFILE-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending fixed-identity nonfresh mechanical production-profile composition preflight.",
+      "result_summary": "4096 fixed paired identities mechanically qualify standing/ecological production profile composition: owner hits 3059/39, ecological hits are an exact standing subset, topology/accounting match on all 39 ecological hits, NGLK host violations=0, max one realized input change per birth, and cost/accounting are exact. Fresh supply remains HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_SOURCE_HEALTH_ESTIMAND_BUDGET_REVIEW",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Design an informative source-health estimand and fixed budget for operation-factorized input supply using real-world ordinary birth opportunity and schema-tree proposal mass before any fresh execution.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_BINDING_PRESENCE_ADDRESS_PRODUCTION_PROFILE_COMPOSITION",
+      "source_doc": "docs/迭代/v0.563_generic_subject_vm_input_binding_presence_address_production_profile机械预检.md",
+      "stop_conditions": [
+        "Zero-Simulation/source-first only; no fresh identities or scientific execution.",
+        "Use existing ordinary accepted-birth opportunity evidence and exact schema-tree proposal geometry.",
+        "Do not choose budget by inverting a rare positive target or run-until-positive logic.",
+        "Separate generic operation supply from task-specific address+trace motif supply.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "future_seed_family_selected": false,
+        "shared_runtime_change": false,
+        "budget_selected": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-PRODUCTION-PROFILE-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation source-health estimand/budget review; no fresh budget or seed family selected.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

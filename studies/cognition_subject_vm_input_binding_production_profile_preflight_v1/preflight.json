@@ -1,0 +1,112 @@
+{
+  "V7_authorized": false,
+  "canonical_sha256": "a93ad0659ca47a7b8eda1426a74c33e9533031e444e1462fc24ae077b22179a9",
+  "classification": "PRODUCTION_STANDING_ECOLOGICAL_INPUT_OPERATION_PROFILE_COMPOSITION_MECHANICALLY_QUALIFIED_SOURCE_HEALTH_DESIGN_REVIEW_NEXT",
+  "compatibility": {
+    "legacy_presence_probability": 0.0,
+    "legacy_production_base_schema": "legacy-flat-v1",
+    "tree_q_fixture": 0.2,
+    "tree_q_mode_still_valid": true
+  },
+  "ecological": {
+    "address_field_probability": 0.65,
+    "aggregate": {
+      "birth_mutation_cost_units": 300,
+      "max_realized_input_changes_per_birth": 1,
+      "mutated_births": 39,
+      "nglk_host_violations": 0,
+      "node_input_address_mutations": 1,
+      "node_input_address_same_noops": 0,
+      "node_input_address_suppressed_by_presence": 19,
+      "node_input_address_unbound_noops": 0,
+      "node_input_mutations": 34,
+      "node_input_presence_mutations": 33,
+      "owner_hits": 39
+    },
+    "config_diff_from_current_production": {
+      "topology_evolution.node_input_address_mutation_schema": [
+        "legacy-flat-v1",
+        "schema-factorized-operations-v1"
+      ],
+      "topology_evolution.node_input_presence_probability": [
+        0.0,
+        0.65
+      ]
+    },
+    "nglk_enabled": true,
+    "owner_probability": 0.01,
+    "presence_field_probability": 0.65,
+    "profile": "ecological",
+    "record_digest": "68cc535499f6f10644ae3c7a2d7f17909504939a7e02a9d97bbddd9785d3dabf"
+  },
+  "evidence_class": "MECHANICAL_PRODUCTION_PROFILE_PREFLIGHT",
+  "fresh_scientific_runs": 0,
+  "fresh_supply_authorized": false,
+  "future_seed_family_selected": false,
+  "mechanical_identity": {
+    "budget_fixed_before_execution": true,
+    "child_entity_range": [
+      5630000,
+      5634095
+    ],
+    "child_subject_range": [
+      6630000,
+      6634095
+    ],
+    "count": 4096,
+    "run_until_positive": false
+  },
+  "next_p0": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET",
+  "paired_identity": {
+    "accounting_identity_exact_on_ecological_owner_hit_subset": true,
+    "accounting_mismatches": 0,
+    "ecological_hits_subset_of_standing": true,
+    "ecological_owner_hits": 39,
+    "subset_violations": 0,
+    "topology_identity_exact_on_ecological_owner_hit_subset": true,
+    "topology_mismatches": 0
+  },
+  "runtime_birth_executions": 8192,
+  "schema": "se-cognition-subject-vm-input-binding-production-profile-preflight-v1",
+  "selection_qualification": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_identity": {
+    "docs/迭代/v0.562_generic_subject_vm_input_binding_operation_rate_authority_source-first审查.md": "32a553260a6cdb97c509b3c536591fdcdb4a9034815ca7953683f77625f65676",
+    "src/se/experiments/catalytic_feedback_network_incubation_f1.py": "56a7d2665b7d44bdf04786542aeccb28f541fe5d65119de70ea16758ef27c417",
+    "src/se/subject_vm/config.py": "9444b5700d199bb8fe91a8ce2151a878e1b783d0538bb938f489c6b430634d78",
+    "src/se/subject_vm/lifecycle.py": "f70453e2405a0a4432ba74c713d4a4f28f5715fd716d399109a70137f0215c18",
+    "src/se/subject_vm/topology_evolution.py": "f27898824cc59807e63f57119462e0a1e6748c42ff01fff8016af6703465e21f"
+  },
+  "standing": {
+    "address_field_probability": 0.65,
+    "aggregate": {
+      "birth_mutation_cost_units": 22424,
+      "max_realized_input_changes_per_birth": 1,
+      "mutated_births": 3054,
+      "nglk_host_violations": 0,
+      "node_input_address_mutations": 354,
+      "node_input_address_same_noops": 9,
+      "node_input_address_suppressed_by_presence": 1265,
+      "node_input_address_unbound_noops": 354,
+      "node_input_mutations": 2320,
+      "node_input_presence_mutations": 1966,
+      "owner_hits": 3059
+    },
+    "config_diff_from_current_production": {
+      "topology_evolution.node_input_address_mutation_schema": [
+        "legacy-flat-v1",
+        "schema-factorized-operations-v1"
+      ],
+      "topology_evolution.node_input_presence_probability": [
+        0.0,
+        0.65
+      ]
+    },
+    "nglk_enabled": true,
+    "owner_probability": 0.75,
+    "presence_field_probability": 0.65,
+    "profile": "standing",
+    "record_digest": "188f435d2b35aefad68548d93e7ac37aeff05cf4f129c1094e025980df208721"
+  }
+}
