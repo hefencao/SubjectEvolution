@@ -6192,6 +6192,18 @@
         "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-ZERO-ATTRIBUTION",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST",
+      "status": "STOP_ECOLOGICAL_ONLY_REPAIR_REVIEW_STANDING_ECOLOGICAL_COMPOSITION_NEXT",
+      "source_doc": "docs/迭代/v0.575_generic_subject_vm_evolved_structure_functional_zero_attribution_source-first审查.md",
+      "decision": "Accept coordinate-supply absence as the first explanatory layer for the frozen fresh424 functional zero. Do not attribute the zero to graph reachability or add a repair because generic owner activity/coassembly are observed and required input/trace endpoints are absent. Next review existing production standing-entry plus ecological continuation authority before any fresh execution.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT",
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-ZERO-ATTRIBUTION"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST"
     }
   ]
 }

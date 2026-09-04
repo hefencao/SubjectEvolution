@@ -18172,6 +18172,41 @@
       "claim_boundary": "Fresh neutral fixed-budget zero-state evolved-structure functional-potential assessment only. It does not establish impossibility, natural use, MOVE_SOCIAL/contact/fitness, Selection or V7.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_evolved_structure_input_trace_causal_transfer_v1",
       "report_sha256": "9845f3e5528f075d2f63913197f61e3ca516ce65967603723fd1e991679eb446"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-ZERO-ATTRIBUTION",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "status": "ECOLOGICAL_ONLY_FUNCTIONAL_ZERO_ATTRIBUTED_REQUIRED_COORDINATE_SUPPLY_ABSENCE",
+      "source_doc": "docs/迭代/v0.575_generic_subject_vm_evolved_structure_functional_zero_attribution_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "ECOLOGICAL_ONLY_FUNCTIONAL_ZERO_ATTRIBUTED_TO_REQUIRED_COORDINATE_SUPPLY_ABSENCE_REACHABILITY_NOT_IDENTIFIABLE",
+        "endpoint_count": 768,
+        "external_current_input_endpoints": 0,
+        "entity_reference_trace_endpoints": 0,
+        "active_input_bindings_total": 3075,
+        "active_trace_bindings_total": 6,
+        "operation_gate_hit_births": 9,
+        "node_input_mutations": 5,
+        "node_trace_mutations": 6,
+        "same_birth_input_operation_plus_trace_births": 5,
+        "graph_reachability_identifiable": false,
+        "standing_variation_entry_included": false,
+        "review_canonical_sha256": "f97eb5e637a21427473f5f69f8a0a276dc71a547620b4de07dd5357974ee64ea",
+        "review_file_sha256": "f0f2d46eaf6f5105cd85ef824ab98beca310d8e10d9e00ec874d0ab0c25d87f6",
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.575_generic_subject_vm_evolved_structure_functional_zero_attribution_source-first审查.md",
+        "studies/cognition_subject_vm_evolved_structure_functional_zero_attribution_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT"
+      ],
+      "claim_boundary": "Read-only attribution of the frozen fresh424 ecological-only fixed-carrier panel. It identifies required coordinate supply absence before reachability; it does not qualify full standing+ecological production evolvability, task benefit, Selection or V7."
     }
   ]
 }

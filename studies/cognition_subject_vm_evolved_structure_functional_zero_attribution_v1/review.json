@@ -1,0 +1,94 @@
+{
+  "assessor_rerun_authorized": false,
+  "attribution": {
+    "coordinate_level_supply_is_current_first_explanatory_layer": true,
+    "generic_owner_activity_present": true,
+    "generic_same_birth_input_trace_coassembly_present": true,
+    "graph_reachability_identifiable": false,
+    "graph_reachability_reason": "required input and trace endpoint coordinates are both absent, so path viability is vacuous on frozen endpoints",
+    "input_endpoint_supply_absent": true,
+    "trace_endpoint_supply_absent": true
+  },
+  "birth_supply": {
+    "address_mutations": 0,
+    "node_input_mutations": 5,
+    "operation_gate_hit_births": 9,
+    "presence_mutations": 5,
+    "presence_off_inferred": 1,
+    "presence_on_inferred": 4,
+    "same_birth_input_operation_plus_trace_births": 5,
+    "same_birth_input_operation_plus_trace_source_support": 5,
+    "trace_mutations": 6
+  },
+  "canonical_sha256": "f97eb5e637a21427473f5f69f8a0a276dc71a547620b4de07dd5357974ee64ea",
+  "decision": {
+    "classification": "ECOLOGICAL_ONLY_FUNCTIONAL_ZERO_ATTRIBUTED_TO_REQUIRED_COORDINATE_SUPPLY_ABSENCE_REACHABILITY_NOT_IDENTIFIABLE",
+    "fresh_execution_authorized": false,
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST"
+  },
+  "endpoint_supply": {
+    "active_input_bindings_total": 3075,
+    "active_trace_bindings_total": 6,
+    "both_any_endpoints": 0,
+    "both_source_support": 0,
+    "endpoint_count": 768,
+    "entity_reference_trace_endpoints": 0,
+    "entity_reference_trace_ports": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "entity_reference_trace_source_support": 0,
+    "external_current_flat_ports": {
+      "1": 23,
+      "2": 29,
+      "3": 35,
+      "4": 41
+    },
+    "external_current_input_endpoints": 0,
+    "external_current_source_support": 0,
+    "final_nonbootstrap_input_port_histogram": {
+      "34": 1,
+      "357": 1,
+      "46": 1,
+      "47": 1
+    },
+    "final_trace_port_histogram": {
+      "10": 2,
+      "12": 1,
+      "16": 2,
+      "22": 1
+    },
+    "matching_slot_supply_endpoints": 0,
+    "matching_source_support": 0
+  },
+  "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+  "fresh_scientific_runs": 0,
+  "frozen424_rerun_authorized": false,
+  "frozen_identity": {
+    "assessment_canonical_sha256": "36f522a68943e46f39bafd29445546ee465ac8ae5748a9ad72892e0f17fc646b",
+    "assessment_file_sha256": "9845f3e5528f075d2f63913197f61e3ca516ce65967603723fd1e991679eb446",
+    "raw_file_sha256": "b1365bf7b7ad2e59b5abe3dcbb09346ef9c1d464588b59ed3ba1e75e889225dd"
+  },
+  "reference_geometry": {
+    "probabilities_are_reference_geometry_not_posthoc_pass_thresholds": true,
+    "probability_no_entity_reference_trace_given_six_trace_mutations": 0.35129803161599993,
+    "probability_no_external_current_given_four_presence_on": 0.8731864197530864,
+    "schema_tree_external_current_mass_per_presence_on": 0.03333333333333333,
+    "trace_entity_reference_mass_per_trace_mutation": 0.16
+  },
+  "schema": "se-cognition-subject-vm-evolved-structure-functional-zero-attribution-v1",
+  "scope_boundary": {
+    "V7_authorized": false,
+    "panel_profile": "fixed neutral carrier + ecological topology owner only",
+    "production_full_evolvability_negative_supported": false,
+    "rate_or_budget_widening_authorized": false,
+    "selection_qualification": false,
+    "standing_variation_entry_included": false,
+    "task_specific_repair_authorized": false
+  },
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0
+}

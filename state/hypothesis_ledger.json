@@ -2286,14 +2286,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_INPUT_OPERATION_PROFILE_MECHANICALLY_QUALIFIED_SOURCE_HEALTH_ESTIMAND_REVIEW_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_ECOLOGICAL_ONLY_FUNCTIONAL_ZERO_COORDINATE_SUPPLY_ATTRIBUTED_STANDING_COMPOSITION_REVIEW_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "SUPPORTED_ADDRESS_AND_PRESENCE_OPERATION_IMPLEMENTATION_RATE_AUTHORITY_OPEN",
-          "statement": "The address proposal width repair and flat-state operation composition are mechanically qualified; a backward-compatible default-off shared implementation is now admitted. Production activation rates and natural exposure remain untested.",
+          "status": "SUPPORTED_ECOLOGICAL_ONLY_REQUIRED_COORDINATE_SUPPLY_ABSENT_STANDING_COMPOSITION_REVIEW_NEXT",
+          "statement": "Fresh424 shows generic mutation activity but zero required external-current input and entity-reference trace endpoint coordinates under ecological-only realistic supply; standing-entry composition remains to be reviewed.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2360,7 +2360,8 @@
             "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING-ADMISSION",
             "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING",
             "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-PRODUCTION-RATE-AUTHORITY-REVIEW",
-            "EVID-SUBJECT-NN-INPUT-BINDING-PRODUCTION-PROFILE-PREFLIGHT"
+            "EVID-SUBJECT-NN-INPUT-BINDING-PRODUCTION-PROFILE-PREFLIGHT",
+            "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-ZERO-ATTRIBUTION"
           ],
           "next_experiment_ids": [
             "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET"
@@ -2369,8 +2370,8 @@
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "GENERIC_ADDRESS_AND_PRESENCE_OPERATION_OWNER_FULL_SUPPORTED_RATE_AUTHORITY_OPEN",
-          "statement": "The generic owner contract is now sufficient for shared engineering without genotype expansion: explicit operation schema, isolated presence stream, presence-priority atomic composition and additive accounting. Acceptance still requires FULL.",
+          "status": "GENERIC_OWNER_ACTIVE_NEW_OWNER_NOT_SUPPORTED",
+          "statement": "Generic owner activity is observed (9 input-operation hits, 5 realized input mutations, 6 trace mutations, 5 same-birth input+trace co-mutations); fresh424 does not support adding a new owner.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2508,7 +2509,8 @@
             "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING-ADMISSION",
             "EVID-SUBJECT-NN-INPUT-BINDING-ADDRESS-MUTATION-FACTORIZATION-ENGINEERING",
             "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-PRODUCTION-RATE-AUTHORITY-REVIEW",
-            "EVID-SUBJECT-NN-INPUT-BINDING-PRODUCTION-PROFILE-PREFLIGHT"
+            "EVID-SUBJECT-NN-INPUT-BINDING-PRODUCTION-PROFILE-PREFLIGHT",
+            "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-ZERO-ATTRIBUTION"
           ],
           "next_experiment_ids": [
             "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_SOURCE_HEALTH_ESTIMAND_BUDGET"
@@ -2561,7 +2563,7 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_UNQUALIFIED_BINDING_OPERATION_AUTHORITY_MUST_PRECEDE_FRESH_SUPPLY",
+          "status": "NOT_TESTED_SELECTION_REMAINS_HOLD",
           "statement": "Selection remains downstream; shared FULL and a separate activation review must precede fresh ecological supply.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2694,8 +2696,8 @@
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "RESOLVED_NUMERIC_Q_AUTHORITY_ABSENT_OPERATION_FACTORIZATION_DISCRIMINATOR_NEXT",
-          "statement": "Focused tests identify the implementation seam as legacy-compatible/default-off; bounded FULL is the remaining engineering identifiability gate.",
+          "status": "FUNCTIONAL_ZERO_LOCALIZED_TO_COORDINATE_SUPPLY_REACHABILITY_NOT_IDENTIFIABLE",
+          "statement": "The functional zero is identifiable upstream at absent required endpoint coordinate supply; graph reachability cannot be tested on endpoints lacking both sides.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2754,14 +2756,17 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-ECOLOGICAL-TOPOLOGY-SUPPLY-BUDGET-REVIEW",
             "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW",
             "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-ENGINEERING",
-            "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-PRODUCTION-ACTIVATION-REVIEW"
+            "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-PRODUCTION-ACTIVATION-REVIEW",
+            "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-ZERO-ATTRIBUTION"
           ],
           "next_experiment_ids": [
             "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_STATE_ADDRESS_MUTATION_FACTORIZATION_MECHANISM_ADMISSION"
           ]
         }
       ],
-      "next_experiment_ids": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST"
+      ],
       "note": "v0.517 mechanically qualifies expected replay config equality on the real formal config/checkpoint surface with wrong-horizon and model-drift fail-closed controls; 414xxx remains consumed and scientifically unassessed. Next is a new fresh replacement preregistration v2 with unchanged D_mix/dose/cost/horizon/gates; Selection/V7 HOLD."
     },
     {
@@ -6147,7 +6152,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST"
+    "REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST"
   ],
   "note": "414xxx is consumed by a single formal execution halt caused by frozen runner branch/common run.ticks comparison. No scientific assessment exists. Next is source-first runner repair; Selection/V7 HOLD."
 }

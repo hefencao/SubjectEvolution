@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "ASSESS_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
-    "status": "COMPLETE_FUNCTIONAL_INPUT_TRACE_TRANSFER_NOT_OBSERVED_FIXED_REALISTIC_BUDGET_ATTRIBUTION_NEXT",
-    "purpose": "Freeze the preregistered all-zero functional replay result before frozen-snapshot attribution.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST",
+    "status": "COMPLETE_ECOLOGICAL_ONLY_REQUIRED_COORDINATE_SUPPLY_ABSENT_REACHABILITY_NOT_IDENTIFIABLE_STANDING_COMPOSITION_REVIEW_NEXT",
+    "purpose": "Freeze frozen424 ecological-only functional-zero attribution at required coordinate supply absence before graph reachability.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST"
   },
-  "active_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST"
+    "REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.574_generic_subject_vm_evolved_structure_input_to_trace_causal_transfer正式评估.md",
+  "active_iteration_source": "docs/迭代/v0.575_generic_subject_vm_evolved_structure_functional_zero_attribution_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],

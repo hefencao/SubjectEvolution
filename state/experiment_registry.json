@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST"
+    "REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -35827,12 +35827,12 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_FROZEN_ENDPOINT_FUNCTIONAL_ZERO_ATTRIBUTION",
+      "status": "COMPLETE_ECOLOGICAL_ONLY_REQUIRED_COORDINATE_SUPPLY_ABSENT_REACHABILITY_NOT_IDENTIFIABLE_STANDING_COMPOSITION_REVIEW_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Attribute the frozen fresh424 all-zero functional matrices by auditing external-current input supply, entity-reference trace supply, then graph reachability/path viability before any new experiment or repair.",
       "parent_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
-      "source_doc": "docs/迭代/v0.574_generic_subject_vm_evolved_structure_input_to_trace_causal_transfer正式评估.md",
+      "source_doc": "docs/迭代/v0.575_generic_subject_vm_evolved_structure_functional_zero_attribution_source-first审查.md",
       "stop_conditions": [
         "Zero-Simulation/read-only frozen endpoint snapshots only.",
         "Do not rerun raw or assessor.",
@@ -35850,13 +35850,64 @@
         "assessor_rerun_authorized": false,
         "task_specific_tuning": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "review_canonical_sha256": "f97eb5e637a21427473f5f69f8a0a276dc71a547620b4de07dd5357974ee64ea",
+        "external_current_endpoint_count": 0,
+        "entity_reference_trace_endpoint_count": 0,
+        "active_input_bindings_total": 3075,
+        "active_trace_bindings_total": 6,
+        "input_operation_gate_hit_births": 9,
+        "node_input_mutations": 5,
+        "node_trace_mutations": 6,
+        "same_birth_input_trace_births": 5,
+        "standing_variation_entry_included": false,
+        "graph_reachability_identifiable": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT",
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-ZERO-ATTRIBUTION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Frozen424 endpoint functional zero is attributed upstream to absent required external-current input and entity-reference trace coordinate supply. Generic owner activity and same-birth input+trace co-mutation are present; reachability is not identifiable because both endpoints are absent.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_STANDING_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_REVIEW",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review existing production F1 outcome-free standing-variation entry plus ordinary ecological continuation as the complete generic structural supply composition after the ecological-only functional zero was attributed to required coordinate supply absence.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.575_generic_subject_vm_evolved_structure_functional_zero_attribution_source-first审查.md",
+      "stop_conditions": [
+        "Zero-Simulation/source-first only; do not select or execute a fresh family.",
+        "Audit existing standing-entry authority and evidence before designing a new panel.",
+        "Keep standing owner incidence=0.75 as outcome-free standing/source-health owner; do not use it as world ecological mutation rate.",
+        "Do not tune input/trace coordinate weights or task-specific rates.",
+        "Do not rerun fresh424 raw/assessor.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "future_fresh_family_selected": false,
+        "standing_owner_incidence_role": "outcome-free standing/source-health entry",
+        "ecological_owner_incidence_role": "ordinary lifecycle continuation",
+        "task_specific_tuning": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT"
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-ZERO-ATTRIBUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending frozen endpoint structural attribution of the all-zero functional replay result.",
+      "result_summary": "Pending review of whether existing standing-entry evidence/profile composition already closes the supply omission before any new fresh functional audit.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
