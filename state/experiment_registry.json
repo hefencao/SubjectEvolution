@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_FUNCTIONAL_REPLAY_RECORDER",
+  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
   "next_experiment_ids": [
-    "PREREGISTER_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+    "EXECUTE_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
   ],
   "experiments": [
     {
@@ -35673,12 +35673,12 @@
     {
       "id": "PREREGISTER_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
       "type": "PREREGISTRATION",
-      "status": "PENDING_FRESH_IDENTITY_AUDIT_AND_TARGET_FREEZE",
+      "status": "COMPLETE_TARGET_FROZEN_FRESH_424XXX_RAW_EXECUTION_NEXT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Prospectively freeze a fresh realistic-birth evolved-structure functional input→trace audit using all endpoint structural snapshots and independent 8-tick 4x4 assessment.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_FUNCTIONAL_REPLAY_RECORDER",
-      "source_doc": "docs/迭代/v0.571_generic_subject_vm_evolved_structure_functional_replay_recorder机械预检.md",
+      "source_doc": "docs/迭代/v0.572_generic_subject_vm_evolved_structure_input_to_trace_causal_transfer预注册.md",
       "stop_conditions": [
         "Select the first clean fresh 32-source family prospectively before writing seed tokens into the study.",
         "Reuse the v0.564 realistic 1676-birth source-balanced budget and 24 lineages/source exactly.",
@@ -35691,8 +35691,8 @@
         "simulation_runs": 0,
         "simulation_step_calls": 0,
         "fresh_scientific_runs": 0,
-        "future_seed_family_selected": false,
-        "target_frozen": false,
+        "future_seed_family_selected": true,
+        "target_frozen": true,
         "fixed_births": 1676,
         "source_count": 32,
         "lineages_per_source": 24,
@@ -35704,13 +35704,64 @@
         ],
         "minimum_positive_required": 0,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "fresh_seed_range": [
+          424101,
+          424132
+        ],
+        "target_canonical_sha256": "7d7be27552d7afb03f8a26896948c6d2af54d1afe2bb53d9dfcbf0a860aaedc1",
+        "target_file_sha256": "1ef33ca9bd1d6f5024b800ed3996aaa48e5e4ccbf2146fd04514e294d31ed791",
+        "source_identity_count": 19,
+        "result_root_absent_at_freeze": true
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-REPLAY-RECORDER-PREFLIGHT",
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Fresh424 target frozen: 32 sources, 1676 fixed neutral ecological births, 768 all-endpoint structural snapshots, raw/independent functional assessment separation, 8-tick 4x4 replay, minimum positive=0.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+      ]
+    },
+    {
+      "id": "EXECUTE_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+      "type": "FORMAL_EXECUTION",
+      "status": "PENDING_SINGLE_USE_RAW_EXECUTION",
+      "evidence_class": "RAW_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Execute the frozen fresh424 realistic-birth panel exactly once and persist raw birth records plus all endpoint deterministic structural snapshots without functional assessment.",
+      "parent_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+      "source_doc": "docs/迭代/v0.572_generic_subject_vm_evolved_structure_input_to_trace_causal_transfer预注册.md",
+      "stop_conditions": [
+        "Run only after prereg target is canonical on main.",
+        "Invoke frozen runner exactly once; no resume/rerun/overwrite if result root becomes consumed.",
+        "Execute all 1676 births and persist 32 endpoint NPZ files covering all 768 endpoints.",
+        "Do not compute functional matrices or inspect direction in raw closeout.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "single_use": true,
+        "source_count": 32,
+        "fresh_seed_range": [
+          424101,
+          424132
+        ],
+        "fixed_births": 1676,
+        "endpoint_count": 768,
+        "snapshot_files": 32,
+        "functional_assessment_in_raw": false,
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-REPLAY-RECORDER-PREFLIGHT"
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending prospective fresh identity audit and immutable target freeze.",
+      "result_summary": "Pending unique frozen raw execution.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

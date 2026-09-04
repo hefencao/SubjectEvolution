@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_FUNCTIONAL_REPLAY_RECORDER",
-    "status": "COMPLETE_ENDPOINT_SNAPSHOT_ROUNDTRIP_FUNCTIONAL_REPLAY_RECORDER_MECHANICALLY_QUALIFIED_FRESH_PREREGISTRATION_NEXT",
-    "purpose": "Record mechanical qualification of deterministic endpoint snapshot/restore and functional replay before fresh preregistration.",
-    "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+    "id": "PREREGISTER_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+    "status": "COMPLETE_TARGET_FROZEN_FRESH_424XXX_RAW_EXECUTION_NEXT",
+    "purpose": "Record frozen fresh424 endpoint functional-audit target before unique raw execution.",
+    "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
   },
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_FUNCTIONAL_REPLAY_RECORDER",
+  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
   "next_experiment_ids": [
-    "PREREGISTER_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+    "EXECUTE_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
   ],
-  "active_iteration_source": "docs/迭代/v0.571_generic_subject_vm_evolved_structure_functional_replay_recorder机械预检.md",
+  "active_iteration_source": "docs/迭代/v0.572_generic_subject_vm_evolved_structure_input_to_trace_causal_transfer预注册.md",
   "hard_blocks": [
     "TOPO-T0"
   ],

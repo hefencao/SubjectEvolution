@@ -1,0 +1,263 @@
+{
+  "V7_authorized": false,
+  "assessment_contract": {
+    "classification": {
+      "0": "FUNCTIONAL_INPUT_TO_TRACE_TRANSFER_NOT_OBSERVED_IN_FIXED_REALISTIC_BUDGET",
+      "1..32": "FUNCTIONAL_INPUT_TO_TRACE_TRANSFER_OBSERVED_IN_FIXED_REALISTIC_BUDGET"
+    },
+    "diagonal_is_matching_transfer": true,
+    "external_input_slots": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "independent_assessor_only": true,
+    "input_intervention": "binary tick0 impulse 0→1",
+    "learning_writes": false,
+    "matching_trace_ports": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "matrix_entry": "max abs treatment-control trace delta over 8 ticks",
+    "matrix_shape": [
+      4,
+      4
+    ],
+    "minimum_positive_required": 0,
+    "off_diagonal_reported": true,
+    "primary": "source support for >=1 endpoint with >=1 exact-nonzero diagonal entry",
+    "replay_ticks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "restore_dynamic_state": "fresh-zero",
+    "zero_closes_without_widening": true
+  },
+  "canonical_sha256": "7d7be27552d7afb03f8a26896948c6d2af54d1afe2bb53d9dfcbf0a860aaedc1",
+  "claim_boundary": "Fresh neutral evolved-structure functional potential only from zero dynamic state. It does not establish natural usage, MOVE_SOCIAL/contact/fitness benefit, Selection or V7.",
+  "endpoint_count": 768,
+  "evidence_class": "PREREGISTRATION",
+  "execution_contract": {
+    "fixed_births": 1676,
+    "raw_and_assessment_separate": true,
+    "result_root_absent_at_freeze": true,
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_evolved_structure_input_trace_causal_transfer_v1"
+  },
+  "fresh_identity_audit": {
+    "descendant_entity_range": [
+      424600001,
+      424601676
+    ],
+    "descendant_subject_range": [
+      424700001,
+      424701676
+    ],
+    "external_independent_token_hits": 0,
+    "founder_entity_range": [
+      424400001,
+      424400768
+    ],
+    "founder_subject_range": [
+      424500001,
+      424500768
+    ],
+    "fresh_structure_or_functional_outcome_read_during_audit": false,
+    "git_independent_token_hits": 0,
+    "parent_seed_count": 32,
+    "parent_seed_range": [
+      424101,
+      424132
+    ],
+    "schema": "se-fresh-identity-audit-v1",
+    "search_surfaces": [
+      "Git-tracked HEAD authority",
+      "/home/unkloser/projects/SubjectEvolution-results bounded text/path scan"
+    ],
+    "selected_parent_family": "424xxx",
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "token_rule": "independent integer token; SHA/long-identifier substrings do not count"
+  },
+  "lineage_contract": {
+    "all_opportunities_execute": true,
+    "child_replaces_parent_within_lineage": true,
+    "only_structural_state_carried_between_births": true,
+    "run_until_positive": false,
+    "same_as_v0565_realistic_source_health_geometry": true,
+    "world_fitness_or_selection_used": false
+  },
+  "lineages_per_source": 24,
+  "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_FUNCTIONAL_REPLAY_RECORDER",
+  "question": "At the realistic 1676-birth neutral ecological opportunity mass, do endpoint SubjectVM structures exhibit any functional external observed-current→matching entity-reference trace causal transfer under the frozen path-agnostic replay assay?",
+  "raw_contract": {
+    "dynamic_or_learned_state_persisted": false,
+    "functional_replay_performed_in_raw": false,
+    "persist_all_endpoint_structural_snapshots": true,
+    "persist_birth_accounting_records": true,
+    "snapshot_files_per_source": 1,
+    "snapshot_format": "deterministic-compressed-npz-v1",
+    "structural_arrays": 38
+  },
+  "schema": "se-subject-vm-evolved-structure-input-trace-causal-transfer-target-v1",
+  "selection_qualification": false,
+  "source_budgets": [
+    53,
+    53,
+    53,
+    53,
+    53,
+    53,
+    53,
+    53,
+    53,
+    53,
+    53,
+    53,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52
+  ],
+  "source_count": 32,
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.572_generic_subject_vm_evolved_structure_input_to_trace_causal_transfer预注册.md",
+      "sha256": "28a8da5a19f0ed14b88483ca07023e72485087b34514cace36b11592ec977b70"
+    },
+    {
+      "path": "studies/cognition_subject_vm_evolved_structure_input_trace_causal_transfer_v1/README.md",
+      "sha256": "cb0c181358b804e2faef80a3b34041e36d8631149389b1657aa337224069a540"
+    },
+    {
+      "path": "studies/cognition_subject_vm_evolved_structure_input_trace_causal_transfer_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "bf807a736ad3fdae4d789f3b3721b0ae530a3fd0c3acfcb6eb3096021606a502"
+    },
+    {
+      "path": "studies/cognition_subject_vm_evolved_structure_input_trace_causal_transfer_v1/fresh_identity_audit.json",
+      "sha256": "a8dc99fa6a61c8ed625a8109ef3447273fad6884183f65a8a8a3991c2383a212"
+    },
+    {
+      "path": "studies/cognition_subject_vm_evolved_structure_input_trace_causal_transfer_v1/contract.py",
+      "sha256": "e8643ae24b8fc68a87b3dc9521cbf91deedb23510f8452203cff85dfae94946c"
+    },
+    {
+      "path": "studies/cognition_subject_vm_evolved_structure_input_trace_causal_transfer_v1/run_panel.py",
+      "sha256": "436a802a138195b175ec577c5b4a7394b21d8ff96e3797277224f53bf7d8e932"
+    },
+    {
+      "path": "studies/cognition_subject_vm_evolved_structure_input_trace_causal_transfer_v1/assessor.py",
+      "sha256": "0ffacacebf96a9b6233fb560e4c00e663d009c78bcf39f442b311353fc6131bb"
+    },
+    {
+      "path": "studies/cognition_subject_vm_evolved_structure_input_trace_causal_transfer_v1/test_contract.py",
+      "sha256": "b95aaf6f456dafa031dbdf4ab076a3d63841f5b1479ff85a80449204a3c06dc4"
+    },
+    {
+      "path": "docs/迭代/v0.570_generic_subject_vm_evolved_structure_causal_transfer_audit_design_source-first审查.md",
+      "sha256": "a642ce69a1bfc8830a009e4f716e9f74b351006d42414e70dc5238cedc6af22f"
+    },
+    {
+      "path": "docs/迭代/v0.571_generic_subject_vm_evolved_structure_functional_replay_recorder机械预检.md",
+      "sha256": "e24f40d22207926217a74797a6a66fbefb0a8a858121f5c15e5c142a2c3b92f5"
+    },
+    {
+      "path": "studies/cognition_subject_vm_evolved_structure_causal_transfer_audit_design_v1/review.json",
+      "sha256": "575e4295922fb12c920a7558a2fac726840c5eb6f4fa6988a0ee8f13cbcf9022"
+    },
+    {
+      "path": "studies/cognition_subject_vm_evolved_structure_functional_replay_recorder_preflight_v1/preflight.json",
+      "sha256": "992f0f8a39d02cc039bbffa09b1402a2cd976071caec0280e4340e9326bf22c8"
+    },
+    {
+      "path": "studies/cognition_subject_vm_input_binding_operation_ecological_source_health_v1/contract.py",
+      "sha256": "8657ad40ed540aaa4b134303bc567aebfbd0935c5539309dca1722df3ab3c13c"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "1f7d720e3f319febe3b643beb89eb690386dff55aa8f8dc8ee0f583b8d4f8dda"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "f70453e2405a0a4432ba74c713d4a4f28f5715fd716d399109a70137f0215c18"
+    },
+    {
+      "path": "src/se/subject_vm/input_address_mutation.py",
+      "sha256": "c61fd5135cf63017fb18261469b692eb0908c83106ccedd529f0c55c8679fc6c"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+      "sha256": "56a7d2665b7d44bdf04786542aeccb28f541fe5d65119de70ea16758ef27c417"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "6750bac5c24106c12feac8147e771b0eeb8997e8804d8456c85c08c3a4af6554"
+    }
+  ],
+  "source_seeds": [
+    424101,
+    424102,
+    424103,
+    424104,
+    424105,
+    424106,
+    424107,
+    424108,
+    424109,
+    424110,
+    424111,
+    424112,
+    424113,
+    424114,
+    424115,
+    424116,
+    424117,
+    424118,
+    424119,
+    424120,
+    424121,
+    424122,
+    424123,
+    424124,
+    424125,
+    424126,
+    424127,
+    424128,
+    424129,
+    424130,
+    424131,
+    424132
+  ],
+  "study_id": "SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-V1",
+  "total_fixed_births": 1676
+}

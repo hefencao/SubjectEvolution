@@ -1,0 +1,4 @@
+```bash
+python studies/cognition_subject_vm_evolved_structure_input_trace_causal_transfer_v1/run_panel.py
+python studies/cognition_subject_vm_evolved_structure_input_trace_causal_transfer_v1/assessor.py
+```

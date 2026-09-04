@@ -6156,6 +6156,18 @@
         "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-REPLAY-RECORDER-PREFLIGHT"
       ],
       "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+      "status": "ACCEPT_FRESH_424XXX_TARGET_SINGLE_USE_RAW_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.572_generic_subject_vm_evolved_structure_input_to_trace_causal_transfer预注册.md",
+      "decision": "Freeze fresh424 at the realistic 1676-birth/768-endpoint geometry. Raw writes all endpoint structural snapshots but no functional assessment; an independent assessor later computes 8-tick 4x4 matrices. Zero closes without widening.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-REPLAY-RECORDER-PREFLIGHT",
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-PREREGISTRATION"
+      ],
+      "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
     }
   ]
 }

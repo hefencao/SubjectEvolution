@@ -18065,6 +18065,44 @@
         "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-CAUSAL-TRANSFER-AUDIT-DESIGN-REVIEW"
       ],
       "claim_boundary": "Nonfresh mechanical snapshot/functional replay evidence only; no natural evolved-structure prevalence or task benefit."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+      "evidence_class": "PREREGISTRATION",
+      "status": "TARGET_FROZEN_FRESH_424XXX",
+      "source_doc": "docs/迭代/v0.572_generic_subject_vm_evolved_structure_input_to_trace_causal_transfer预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "fresh_seed_range": [
+          424101,
+          424132
+        ],
+        "source_count": 32,
+        "fixed_births": 1676,
+        "endpoint_count": 768,
+        "snapshot_files": 32,
+        "replay_horizon_ticks": 8,
+        "causal_matrix_shape": [
+          4,
+          4
+        ],
+        "minimum_positive_required": 0,
+        "target_canonical_sha256": "7d7be27552d7afb03f8a26896948c6d2af54d1afe2bb53d9dfcbf0a860aaedc1",
+        "target_file_sha256": "1ef33ca9bd1d6f5024b800ed3996aaa48e5e4ccbf2146fd04514e294d31ed791",
+        "source_identity_count": 19,
+        "next_component": "EXECUTE_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+      },
+      "artifacts": [
+        "docs/迭代/v0.572_generic_subject_vm_evolved_structure_input_to_trace_causal_transfer预注册.md",
+        "studies/cognition_subject_vm_evolved_structure_input_trace_causal_transfer_v1/target.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-REPLAY-RECORDER-PREFLIGHT"
+      ],
+      "claim_boundary": "Fresh preregistration only; no 424 birth or functional outcome has been read. Target freezes raw endpoint snapshots and independent zero-state functional replay without natural-use/fitness claims."
     }
   ]
 }

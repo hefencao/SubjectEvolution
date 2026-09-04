@@ -1,0 +1,17 @@
+{
+  "schema": "se-fresh-identity-audit-v1",
+  "selected_parent_family": "424xxx",
+  "parent_seed_range": [424101, 424132],
+  "parent_seed_count": 32,
+  "founder_entity_range": [424400001, 424400768],
+  "founder_subject_range": [424500001, 424500768],
+  "descendant_entity_range": [424600001, 424601676],
+  "descendant_subject_range": [424700001, 424701676],
+  "git_independent_token_hits": 0,
+  "external_independent_token_hits": 0,
+  "search_surfaces": ["Git-tracked HEAD authority", "/home/unkloser/projects/SubjectEvolution-results bounded text/path scan"],
+  "token_rule": "independent integer token; SHA/long-identifier substrings do not count",
+  "fresh_structure_or_functional_outcome_read_during_audit": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0
+}
