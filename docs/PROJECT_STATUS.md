@@ -4,10 +4,10 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件仅保留当前执行摘要。
 
 ## 1. 当前主任务
-fresh426 basis-invariant current-observed world diagnostic raw 已单次执行完成：32/32 sources、32768/32768 world steps、768 result-blind final endpoints；当前唯一任务是 independent assessment。
+active experiment：`EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC`，fresh426 raw 已单次执行完成：32/32 sources、32768/32768 world steps、768 result-blind final endpoints；当前唯一任务是 independent assessment。
 
 ## 2. 当前结论
-v0.589 只接受 raw completeness：32个 seed record checksum exact，32个 snapshot SHA/size exact，每份40 fields，总压缩301494 bytes；raw canonical `fbc17d0b…04d1`。raw 未计算 basis rank，也未读取 movement breadth/currentness 方向，因此没有新的科学正负结论。
+v0.589 只接受 raw completeness：32个 seed record checksum exact，32个 snapshot SHA/size exact，每份40 fields，总压缩301494 bytes；raw canonical `fbc17d0b…04d1`，file SHA=`bbbb0415…969a6`。raw 未计算 basis rank，也未读取 movement breadth/currentness 方向，因此没有新的科学正负结论。
 
 ## 3. 类型化任务进度树
 - `[MAIN-EXP]`：v0.589 raw complete；single-use independent assessment next。

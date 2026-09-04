@@ -18713,7 +18713,16 @@
         "raw_computed_basis_rank": false,
         "scientific_assessment_performed": false,
         "automatic_resume_rerun_overwrite": false,
-        "next_component": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC"
+        "next_component": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC",
+        "partial_source_count": 0,
+        "record_files_complete": 32,
+        "record_canonical_sha_exact_count": 32,
+        "snapshot_sha_exact_count": 32,
+        "nonempty_stderr_files": 0,
+        "requested_max_workers": 16,
+        "resolved_max_workers": 16,
+        "assessment_exists": false,
+        "raw_acceptance_mechanical_reaudit_complete": true
       },
       "artifacts": [
         "docs/迭代/v0.589_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic_raw执行.md",

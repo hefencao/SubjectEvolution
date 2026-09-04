@@ -36581,7 +36581,16 @@
         "snapshot_total_bytes": 301494,
         "raw_canonical_sha256": "fbc17d0be2cbcf36ceef4187c8f87dd8d2e8a7b82750e9a16a10b5eb50ec04d1",
         "raw_file_sha256": "bbbb0415aecf92beb160b0ab9bafd7e68d8b7531fd808e14ce6c7aef373969a6",
-        "automatic_resume_rerun_overwrite": false
+        "automatic_resume_rerun_overwrite": false,
+        "partial_source_count": 0,
+        "record_files_complete": 32,
+        "record_canonical_sha_exact_count": 32,
+        "snapshot_sha_exact_count": 32,
+        "nonempty_stderr_files": 0,
+        "requested_max_workers": 16,
+        "resolved_max_workers": 16,
+        "assessment_exists": false,
+        "raw_acceptance_mechanical_reaudit_complete": true
       },
       "evidence_ids": [
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-PREREGISTRATION",
