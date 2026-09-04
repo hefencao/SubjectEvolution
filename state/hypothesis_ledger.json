@@ -2286,14 +2286,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_REALISTIC_ECOLOGICAL_OPPORTUNITY_SCALE_TOO_SMALL_FOR_ADDRESS_INPUT_IDENTIFIABILITY_FLAT_INPUT_SEARCH_GEOMETRY_REVIEW_NEXT_SELECTION_HOLD",
+      "status": "ACTIVE_FLAT_INPUT_ADDRESS_WIDTH_COUPLING_GENERAL_EVOLVABILITY_GAP_SCHEMA_FACTORIZED_SAMPLER_PREFLIGHT_NEXT_SELECTION_HOLD",
       "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "SUPPORTED_REALISTIC_ECOLOGICAL_ADDRESS_INPUT_EXPOSURE_TOO_SPARSE_UNDER_FLAT_462_COORDINATE_SEARCH",
-          "statement": "Generic graph genesis is healthy, but ordinary-scale address-relevant exposure is analytically sparse under the current flat input mutation representation. Frozen422 supplies 1,676 exactly logged accepted births through tick1000; even an optimistic every-birth-host ceiling gives only 0.094 expected external-current input hits and ~8.98% chance of any, while trace-side supply is much less diluted. A fresh supply lottery is therefore not informative; review generic input-address search geometry.",
+          "status": "SUPPORTED_FLAT_INPUT_ADDRESS_REPRESENTATION_WIDTH_COUPLES_EXPOSURE_PRIOR",
+          "statement": "Address-specific exposure scarcity is no longer just an empirical prevalence observation. The generic input mutation representation allocates proposal mass in proportion to flattened ABI coordinate count; current ObjectiveItem/candidate-context expansion therefore dilutes unrelated input exposure by construction. This is a general evolvability representation gap; exact factorized repair remains unqualified.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2351,17 +2351,18 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-ADDRESS-WIRING-EVOLVABILITY-PREFLIGHT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-FOUNDER-TOPOLOGY-REVIEW",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-UNIFIED-TOPOLOGY-GENESIS-PREFLIGHT",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-ECOLOGICAL-TOPOLOGY-SUPPLY-BUDGET-REVIEW"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-ECOLOGICAL-TOPOLOGY-SUPPLY-BUDGET-REVIEW",
+            "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_INPUT_ADDRESS_ENCODING_EVOLVABILITY_SEARCH_GEOMETRY_SOURCE_FIRST"
+            "PREFLIGHT_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_GENERIC_TOPOLOGY_OWNER_PRESENT_REPRESENTATION_SEARCH_GEOMETRY_OPEN_NO_NEW_SEMANTIC_OWNER_JUSTIFIED",
-          "statement": "No missing genesis or semantic address owner is established. Existing generic topology/trace evolution is mechanically sufficient to create graph structure; the remaining bottleneck is the search geometry of a flat 463-way input address under low ecological mutation incidence. A representation/evolvability review is warranted before any new mechanism admission.",
+          "status": "NO_NEW_SEMANTIC_OWNER_REQUIRED_GENERIC_MUTATION_PROPOSAL_GEOMETRY_GAP_SUPPORTED",
+          "statement": "The existing generic topology owner can generate graph/input bindings, so no MOVE_SOCIAL/currentness semantic owner is missing. What is missing is a scalable generic proposal geometry for structured input addresses; schema-derived factorization may address it without a new semantic cognition owner.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2490,10 +2491,11 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-ADDRESS-WIRING-EVOLVABILITY-PREFLIGHT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-FOUNDER-TOPOLOGY-REVIEW",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-UNIFIED-TOPOLOGY-GENESIS-PREFLIGHT",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-ECOLOGICAL-TOPOLOGY-SUPPLY-BUDGET-REVIEW"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-ECOLOGICAL-TOPOLOGY-SUPPLY-BUDGET-REVIEW",
+            "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_INPUT_ADDRESS_ENCODING_EVOLVABILITY_SEARCH_GEOMETRY_SOURCE_FIRST"
+            "PREFLIGHT_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER"
           ]
         },
         {
@@ -2543,8 +2545,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "SELECTION_UNQUALIFIED_ADDRESS_INPUT_SUPPLY_NOT_IDENTIFIABLE_AT_REALISTIC_ECOLOGICAL_SCALE",
-          "statement": "Selection remains unqualified because the ordinary-scale substrate does not provide an identifiable address-input supply gate: current realistic opportunity mass is far below even one expected external-current input hit under optimistic assumptions. Increasing rate/scale or running Selection would confound substrate search with fitness.",
+          "status": "SELECTION_UNQUALIFIED_REPRESENTATION_SEARCH_GEOMETRY_MUST_PRECEDE_SUPPLY_OR_FITNESS",
+          "statement": "Selection remains downstream of substrate search geometry. Increasing ecological scale or running fitness while the flat ABI prior is width-coupled would mix representation search cost with selection effect; sampler mechanics must be resolved first.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2666,17 +2668,18 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-ADDRESS-WIRING-EVOLVABILITY-PREFLIGHT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-FOUNDER-TOPOLOGY-REVIEW",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-UNIFIED-TOPOLOGY-GENESIS-PREFLIGHT",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-ECOLOGICAL-TOPOLOGY-SUPPLY-BUDGET-REVIEW"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-ECOLOGICAL-TOPOLOGY-SUPPLY-BUDGET-REVIEW",
+            "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_INPUT_ADDRESS_ENCODING_EVOLVABILITY_SEARCH_GEOMETRY_SOURCE_FIRST"
+            "PREFLIGHT_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER"
           ]
         },
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "RESOLVED_REALISTIC_BUDGET_IDENTIFIABILITY_LOW_FRESH_LOTTERY_REJECTED_REPRESENTATION_REVIEW_NEXT",
-          "statement": "The next fresh-supply experiment is itself identifiable as low-information before execution. Exact logged ordinary birth mass and frozen mutation cardinalities show a >90% optimistic chance of zero external-current input hits. Therefore consuming fresh identities would not distinguish mechanisms; the measurable next question is flat input-address representation/search geometry.",
+          "status": "RESOLVED_GENERAL_WIDTH_COUPLING_IDENTIFIED_SCHEMA_FACTORIZED_MECHANICAL_DISCRIMINATOR_NEXT",
+          "statement": "The representation debt is directly identifiable from source: flat node_input_port mutation couples every coordinate and disable probability to total ABI width. A mechanical discriminator can now test schema-derived factorized candidates using width-expansion invariance, repeated-slot symmetry, all-coordinate reachability and flat-port resolution without fresh science.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2732,15 +2735,16 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-ADDRESS-WIRING-EVOLVABILITY-PREFLIGHT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-FOUNDER-TOPOLOGY-REVIEW",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-UNIFIED-TOPOLOGY-GENESIS-PREFLIGHT",
-            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-ECOLOGICAL-TOPOLOGY-SUPPLY-BUDGET-REVIEW"
+            "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-ECOLOGICAL-TOPOLOGY-SUPPLY-BUDGET-REVIEW",
+            "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_INPUT_ADDRESS_ENCODING_EVOLVABILITY_SEARCH_GEOMETRY_SOURCE_FIRST"
+            "PREFLIGHT_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER"
           ]
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_GENERIC_SUBJECT_VM_INPUT_ADDRESS_ENCODING_EVOLVABILITY_SEARCH_GEOMETRY_SOURCE_FIRST"
+        "PREFLIGHT_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER"
       ],
       "note": "v0.517 mechanically qualifies expected replay config equality on the real formal config/checkpoint surface with wrong-horizon and model-drift fail-closed controls; 414xxx remains consumed and scientifically unassessed. Next is a new fresh replacement preregistration v2 with unchanged D_mix/dose/cost/horizon/gates; Selection/V7 HOLD."
     },
@@ -6127,7 +6131,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_INPUT_ADDRESS_ENCODING_EVOLVABILITY_SEARCH_GEOMETRY_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER"
   ],
   "note": "414xxx is consumed by a single formal execution halt caused by frozen runner branch/common run.ticks comparison. No scientific assessment exists. Next is source-first runner repair; Selection/V7 HOLD."
 }

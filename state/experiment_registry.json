@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_ECOLOGICAL_TOPOLOGY_SUPPLY_BUDGET_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_ADDRESS_ENCODING_EVOLVABILITY_SEARCH_GEOMETRY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_INPUT_ADDRESS_ENCODING_EVOLVABILITY_SEARCH_GEOMETRY_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER"
   ],
   "experiments": [
     {
@@ -34720,17 +34720,18 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_ADDRESS_ENCODING_EVOLVABILITY_SEARCH_GEOMETRY_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_GENERIC_INPUT_ADDRESS_ENCODING_SEARCH_GEOMETRY_REVIEW",
-      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "status": "COMPLETE_GENERAL_INPUT_ADDRESS_REPRESENTATION_EVOLVABILITY_GAP_SUPPORTED_FLAT_WIDTH_COUPLING_CONFIRMED_SCHEMA_FACTORIZED_SAMPLER_PREFLIGHT_NEXT",
+      "evidence_class": "SOURCE_ARCHITECTURE_EVOLVABILITY_REVIEW",
       "new_mechanism": false,
-      "purpose": "Audit whether the current flat 463-way SubjectVM input-address birth mutation representation creates a general evolvability/search-geometry bottleneck and compare schema-generic role-neutral alternatives before any mechanism admission.",
+      "purpose": "Determine whether the current flat SubjectVM node_input_port birth-mutation representation creates a general ABI-width-coupled evolvability/pruning gap, and identify the narrowest generic next design stage without encoding task importance.",
       "parent_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_ECOLOGICAL_TOPOLOGY_SUPPLY_BUDGET_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.552_current-observed_entity_targeted_move_social_unassisted_ecological_topology_supply_budget_source-first审查.md",
+      "source_doc": "docs/迭代/v0.553_generic_subject_vm_input_address_encoding_evolvability_search_geometry_source-first审查.md",
       "stop_conditions": [
-        "Zero Simulation/world/fresh supply until the representation review closes.",
-        "Do not encode MOVE_SOCIAL/currentness/external-slot correctness into mutation, fitness, parent choice or a semantic selector.",
-        "Compare flat coordinate, schema-generic family/member factorization, repeated-slot factorization, duplication/retarget and scale-only alternatives on generality and mutation-search cost.",
-        "Any shared representation change requires a separate mechanism-admission/engineering unit and FULL; this review alone may not implement it.",
+        "Zero Simulation/world/fresh supply; do not select a fresh family.",
+        "Audit current production input names/width and shared input-port mutation source; do not infer hierarchy from task outcomes.",
+        "Reject rate/scale or semantic feature weighting as direct repairs if they do not remove general ABI-width coupling.",
+        "A candidate may use only configured schema structure and must preserve repeated-slot symmetry and task/value blindness.",
+        "This review may admit a mechanical sampler preflight only; no shared runtime/config change or exact sampling probabilities are authorized.",
         "Selection/V7 remain HOLD."
       ],
       "protocol": {
@@ -34738,16 +34739,96 @@
         "simulation_step_calls": 0,
         "fresh_scientific_runs": 0,
         "fresh_identity_family_selected": false,
+        "shared_runtime_change": false,
+        "current_input_width": 462,
+        "input_choices_including_disabled": 463,
+        "top_level_widths": {
+          "base": 16,
+          "entity-reference": 30,
+          "objective-item": 404,
+          "relation-reference": 12
+        },
+        "objective_item_subfamily_widths": {
+          "candidate-action": 32,
+          "candidate-argument": 288,
+          "core-item": 16,
+          "parent-address": 16,
+          "relation-context": 4,
+          "source-recall-match": 16,
+          "target-address": 20,
+          "world-feedback": 12
+        },
+        "objective_item_fraction_of_active_width": 0.8744588744588745,
+        "candidate_argument_fraction_of_active_width": 0.6233766233766234,
+        "candidate_context_fraction_of_active_width": 0.6926406926406926,
+        "historical_frozen422_input_width": 58,
+        "per_coordinate_dilution_factor": 7.8474576271186445,
+        "current_per_coordinate_relative_to_historical": 0.12742980561555076,
+        "input_disabled_conditional_probability": 0.0021598272138228943,
+        "trace_disabled_conditional_probability": 0.04,
+        "trace_to_input_disable_ratio": 18.52,
+        "field_probability_needed_for_rate_only_restore": 5.100847457627119,
+        "field_probability_rate_only_restore_valid": false,
+        "scale_only_repair_authorized": false,
+        "task_importance_weighting_authorized": false,
+        "nglk_coordinate_repair": false,
+        "duplication_only_sufficient": false,
+        "general_representation_evolvability_gap_supported": true,
+        "schema_factorized_exact_sampler_engineering_authorized": false,
         "shared_runtime_change_authorized": false,
-        "mechanism_admission_authorized": false,
+        "fresh_supply_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "review_canonical_sha256": "4f2395f0b928773bb87e0a7e2246845a10d2c4524b7bfa9a9475f01ac268cdd6",
+        "review_file_sha256": "f30b4b86ac9a89e67e39d5c78fd70a6c52b464a9c65b6fb74d9b84057946da2f",
+        "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-ECOLOGICAL-TOPOLOGY-SUPPLY-BUDGET-REVIEW",
+        "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Current unified input ABI decomposes as base16/entity30/relation12/ObjectiveItem404, with candidate-argument alone 288/462. Generic node_input mutation nevertheless samples one flat coordinate from 463 states including disabled. Relative to the same 58-wide rule, every old coordinate gets only 12.74% of prior proposal exposure; rate-only field compensation would require probability 5.10 and is impossible. Disabled/pruning also falls to 1/463. This supports a general representation/evolvability gap. No exact sampler is admitted; only a zero-Simulation schema-factorized mutation-sampler mechanical preflight may proceed.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_ZERO_SIMULATION_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically compare legacy flat input-address mutation with fully schema-derived factorized proposal candidates and test ABI-width locality, slot symmetry, disable independence, all-coordinate reachability and flat-runtime resolution before any shared mechanism admission.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_ADDRESS_ENCODING_EVOLVABILITY_SEARCH_GEOMETRY_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.553_generic_subject_vm_input_address_encoding_evolvability_search_geometry_source-first审查.md",
+      "stop_conditions": [
+        "Nonfresh deterministic mechanical identities only; Simulation/world/fresh science remain zero.",
+        "Candidates may inspect configured input schema/address structure only, never live input values, outcomes, fitness, Action correctness, MOVE_SOCIAL/currentness or assessor labels.",
+        "Freeze candidate algorithms and any abstract sampler parameters before reading mechanical result summaries; do not tune to address-positive counts.",
+        "Require all configured current coordinates reachable, repeated-slot permutation symmetry, unrelated-family width-expansion invariance and width-independent explicit disable behavior.",
+        "Resolve candidate addresses back to existing flat runtime ports; do not change shared storage/checkpoint in preflight.",
+        "If no candidate meets all invariants, stop before engineering. Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "future_seed_family_selected": false,
+        "shared_runtime_change_authorized": false,
+        "legacy_flat_baseline_required": true,
+        "schema_derived_only": true,
+        "task_semantic_weighting_allowed": false,
+        "mechanism_engineering_authorized": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-ECOLOGICAL-TOPOLOGY-SUPPLY-BUDGET-REVIEW"
+        "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first input-address representation/search-geometry review; no implementation or fresh supply authorized yet.",
+      "result_summary": "Pending nonfresh zero-Simulation mechanical design preflight. No sampler implementation, shared runtime change, fresh supply, Selection or V7 is authorized yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

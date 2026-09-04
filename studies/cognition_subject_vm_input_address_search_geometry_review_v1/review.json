@@ -1,0 +1,131 @@
+{
+  "candidate_assessment": {
+    "duplication_or_retarget_only": {
+      "reason": "Can preserve an existing binding while another carrier explores, but the new binding still pays the same flat coordinate-selection dilution.",
+      "verdict": "SECONDARY_NOT_SUFFICIENT"
+    },
+    "legacy_flat_uniform": {
+      "all_current_coordinates_reachable": true,
+      "disable_probability_width_invariant": false,
+      "preserves_flat_runtime_port": true,
+      "task_semantic_blind": true,
+      "unrelated_module_width_expansion_invariant": false,
+      "verdict": "BASELINE_ONLY"
+    },
+    "nglk_host_linkage": {
+      "reason": "NGLK coordinates node host identity only; it does not change the 463-way input coordinate draw and v1 also requires node-expression mutation off.",
+      "verdict": "NOT_A_COORDINATE_REPAIR"
+    },
+    "scale_or_rate_only": {
+      "reason": "Restoring only the old per-coordinate exposure would require about 7.85x opportunity/owner mass; field probability alone would need >1. Increasing owner/rate changes all topology mutation and preservation/exploration timescales without fixing width coupling.",
+      "verdict": "REJECT_AS_DIRECT_REPAIR"
+    },
+    "schema_factorized_address_proposal": {
+      "reason": "The ABI already has role-neutral structural axes (family/slot/feature/subslot). A mutation proposal may derive those axes from the configured schema, mutate address components without reading values/outcomes, and resolve back to the same flat runtime port. Exact family/axis/disable sampling policy is not yet qualified and must not be engineered from this review alone.",
+      "required_invariants": [
+        "all configured flat coordinates remain reachable",
+        "no world value, outcome, Action correctness, MOVE_SOCIAL or currentness importance is read",
+        "repeated slots are permutation symmetric",
+        "adding members inside one ABI family does not change proposal mass for unrelated families",
+        "disable/pruning behavior is not an accidental 1/(total_width+1) consequence",
+        "resolved runtime/checkpoint representation remains the existing flat node_input_port unless a later engineering review proves otherwise",
+        "legacy flat sampler remains default/off-path compatible until a shared mechanism is separately admitted"
+      ],
+      "verdict": "ADMIT_MECHANICAL_PREFLIGHT_ONLY"
+    },
+    "task_or_feature_importance_weighting": {
+      "reason": "Would encode designer knowledge of useful features such as MOVE_SOCIAL/currentness into mutation prior.",
+      "verdict": "REJECT"
+    }
+  },
+  "canonical_sha256": "4f2395f0b928773bb87e0a7e2246845a10d2c4524b7bfa9a9475f01ac268cdd6",
+  "current_abi": {
+    "candidate_argument_fraction_of_active_width": 0.6233766233766234,
+    "candidate_context_fraction_of_active_width": 0.6926406926406926,
+    "candidate_context_width": 320,
+    "choices_including_disabled": 463,
+    "disabled_conditional_probability": 0.0021598272138228943,
+    "input_width": 462,
+    "objective_item_fraction_of_active_width": 0.8744588744588745,
+    "objective_item_subfamily_flat_proposal_mass": {
+      "candidate-action": 0.06911447084233262,
+      "candidate-argument": 0.6220302375809935,
+      "core-item": 0.03455723542116631,
+      "parent-address": 0.03455723542116631,
+      "relation-context": 0.008639308855291577,
+      "source-recall-match": 0.03455723542116631,
+      "target-address": 0.04319654427645788,
+      "world-feedback": 0.02591792656587473
+    },
+    "objective_item_subfamily_widths": {
+      "candidate-action": 32,
+      "candidate-argument": 288,
+      "core-item": 16,
+      "parent-address": 16,
+      "relation-context": 4,
+      "source-recall-match": 16,
+      "target-address": 20,
+      "world-feedback": 12
+    },
+    "top_level_flat_proposal_mass": {
+      "base": 0.03455723542116631,
+      "entity-reference": 0.06479481641468683,
+      "objective-item": 0.8725701943844493,
+      "relation-reference": 0.02591792656587473
+    },
+    "top_level_widths": {
+      "base": 16,
+      "entity-reference": 30,
+      "objective-item": 404,
+      "relation-reference": 12
+    }
+  },
+  "evidence_class": "SOURCE_ARCHITECTURE_EVOLVABILITY_REVIEW",
+  "flat_sampler_coupling": {
+    "current_per_coordinate_conditional_probability": 0.0021598272138228943,
+    "current_per_coordinate_relative_to_historical": 0.12742980561555076,
+    "current_to_historical_choice_ratio": 7.8474576271186445,
+    "ecological_external_current_birth_probability": 5.6155507559395257e-05,
+    "ecological_per_coordinate_birth_probability": 1.4038876889848814e-05,
+    "external_current_four_coordinate_conditional_probability": 0.008639308855291577,
+    "field_probability_needed_to_restore_historical_per_coordinate_exposure_if_owner_fixed": 5.100847457627119,
+    "field_probability_restore_is_valid_probability": false,
+    "finding": "Flat categorical mutation couples unrelated module representation width to every coordinate proposal probability and to deletion/pruning probability.",
+    "historical_choices_including_disabled": 59,
+    "historical_frozen422_input_width": 58,
+    "historical_same_rule_four_coordinate_conditional_probability": 0.06779661016949153,
+    "historical_same_rule_per_coordinate_conditional_probability": 0.01694915254237288,
+    "input_disabled_conditional_probability": 0.0021598272138228943,
+    "opportunities_to_restore_historical_per_coordinate_exposure_at_realistic_mass": 13152.338983050848,
+    "opportunities_to_restore_historical_per_coordinate_exposure_factor": 7.8474576271186445,
+    "output_disabled_conditional_probability_at_width8": 0.1111111111111111,
+    "owner_probability_needed_to_restore_historical_per_coordinate_exposure_if_field_fixed": 0.07847457627118645,
+    "realistic_birth_mass": 1676,
+    "realistic_expected_external_current_hits": 0.09411663066954645,
+    "trace_disabled_conditional_probability_at_width24": 0.04,
+    "trace_to_input_disable_probability_ratio": 18.52
+  },
+  "fresh_scientific_runs": 0,
+  "mechanism_verdict": {
+    "V7_authorized": false,
+    "exact_sampler_engineering_authorized": false,
+    "fresh_supply_authorized": false,
+    "gap": "The mutation owner treats a structured extensible neural ABI as one flat categorical allele. Schema growth in any module silently changes mutation prior and pruning for every other module.",
+    "general_representation_evolvability_gap_supported": true,
+    "new_semantic_owner_required": false,
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER",
+    "selection_qualification": false,
+    "shared_runtime_change_authorized": false
+  },
+  "schema": "se-cognition-subject-vm-input-address-search-geometry-review-v1",
+  "shared_runtime_changes": 0,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_identity": {
+    "docs/迭代/v0.552_current-observed_entity_targeted_move_social_unassisted_ecological_topology_supply_budget_source-first审查.md": "95fda9fd104ae55ce843f08bf635caa61efb0d052f607d08f8c2bfb71cd7635a",
+    "src/se/subject_vm/config.py": "24d66e6885aa0f4aa33233620e23534a0358801e878a4ce1e0ed145fb5225773",
+    "src/se/subject_vm/lifecycle.py": "4482abf3864ce7656363f44610bae6dcb34fdb9e18d00dc84dfcd3c6ea29872f",
+    "src/se/subject_vm/ports.py": "56b2e21f5532c3e2569ae3db489befaec475bfec962fbfe1543a79fe01d88f58",
+    "src/se/subject_vm/profiles.py": "d0f2298789bd003c597b8a70f588dde8d32b2486ed6b6d987790c3ddf7b18ba3"
+  }
+}

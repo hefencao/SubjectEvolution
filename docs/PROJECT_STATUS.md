@@ -5,71 +5,82 @@
 
 ## 1. 当前主任务
 
-active experiment：`REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_UNASSISTED_ECOLOGICAL_TOPOLOGY_SUPPLY_BUDGET_SOURCE_FIRST`，状态为 **realistic ordinary-birth scale identifiability too low / fresh ecological supply not authorized / generic input-address search-geometry review next**。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_INPUT_ADDRESS_ENCODING_EVOLVABILITY_SEARCH_GEOMETRY_SOURCE_FIRST`，状态为 **general flat input-address width-coupling evolvability gap supported / schema-factorized sampler mechanical preflight next**。
 
-v0.552严格 `Simulation=0 / world step=0 / fresh science=0`，没有选择fresh family，也没有执行ecological inheritance。
+v0.553严格 `Simulation=0 / world step=0 / fresh science=0`，没有shared runtime/config修改，没有选择fresh family。
 
-## 2. decisive budget / identifiability result
+## 2. decisive source result
 
-fresh422 32个frozen common source的 `evolution_progress.jsonl` 只在tick500/1000记录scheduled birth windows。可精确审计的accepted births截至tick1000为：
+current unified input ABI=`462`，但不是462个同质坐标：
 
-- aggregate=`1,676`；
-- per-source min/max=`45/65`；mean=`52.375`；
-- 1000→1024的24 ticks/source没有scheduled checkpoint，因此**不推断、不重跑、不外推**。
+- base=`16`；entity-reference=`30`；relation-reference=`12`；ObjectiveItem=`404`；
+- ObjectiveItem candidate-argument单独=`288/462=62.34%`；candidate context=`320/462=69.26%`。
 
-若只借这个aggregate做outcome-blind schedule，source-balanced只能是12个source×53 +20个×52；每source从24个production-empty lineage开始round-robin，最多3次sequential births/lineage。但本轮没有授权执行。
+shared generic `node_input_port` birth mutation却把它们全部压成 `462 active + 1 disabled` 的flat categorical draw。于是representation width直接成为mutation prior：ObjectiveItem占flat proposal mass约87.26%，candidate-argument约62.20%。
 
-## 3. 为什么不再开 fresh ecological lottery
+## 3. general evolvability coupling
 
-current ecological owner=`0.01`、generic field=`0.65`、input coordinate choices=`463`、trace choices=`25`、external slots=`4`、NGLK OFF。
+相同flat规则下，historical frozen422 width58到current462：
 
-即使作一个**比真实empty-founder baseline更乐观**的假设——每birth已有eligible expressed host：
+- 每个旧coordinate conditional proposal `1/59 → 1/463`；
+- current exposure只剩historical的`12.74%`，即稀释约 **7.847×**；
+- 4个external-current coordinates也同样被稀释7.847×；
+- 若owner固定0.01，仅靠field probability恢复旧per-coordinate exposure需要 `0.65→5.10`，数学上不合法；
+- 若field固定0.65，owner需约`0.07847`，会同时改变全部topology mutation timescale。
 
-- topology owner expected mutations=`16.76`；
-- external-current input：`5.61555e-5/birth`，1,676 births expected=`0.0941`，`P(any)=8.98%`；
-- external entity trace expected=`1.743`；
-- direct same-host matching motif：`1.46004e-6/birth`，expected=`0.002447`，`P(any)=0.244%`。
+因此这不是MOVE_SOCIAL特例，而是**任何模块扩展ABI都会静默降低其它模块evolvability**。
 
-真实baseline还要先从empty graph生成host，因此实际address-input可见性只会更低。v0.551已经独立证明generic genesis机制健康，所以fresh 1,676-birth panel大概率只会重新观察已知的463-way coordinate dilution，不能有效区分owner/机制解释。
+## 4. pruning也被ABI width偷偷控制
 
-**结论：不授权fresh ecological supply preregistration，也不按inverse motif概率扩大到17k/百万birth。**
+flat sampler把disabled当唯一一个额外category：
 
-## 4. 当前最小瓶颈
+- input disabled=`1/463=0.216%`；
+- trace width24 disabled=`1/25=4%`；
+- output width8 disabled=`1/9=11.11%`。
 
-瓶颈已从“能不能生成graph”收紧为：**current SubjectVM input address采用flat 463-way categorical mutation时，在ordinary ecological机会尺度上，对小型但一般有用的input family形成严重search dilution；trace侧25-way明显较轻。**
+input binding deletion/pruning因ABI变宽而越来越少；representation size同时改变graph sparsity/stickiness。这进一步确认是一般遗传表示债务，不只是供给规模问题。
 
-这不是MOVE_SOCIAL/currentness专用mutation的准入证据，也不是0.01 rate错误的证据。下一步只审通用representation/evolvability search geometry：flat coordinate、schema-generic family→member factorization、重复slot的slot×feature factorization、duplication/retarget与scale-only方案。
+## 5. 候选处置
 
-## 5. tracked review identity
+- legacy flat uniform：保留为baseline，不再视为ABI扩展不变的generic prior；
+- scale/rate only：拒绝作为直接修复；
+- task/feature importance weighting：拒绝；
+- NGLK：只改host，不改463-way coordinate，非修复；
+- duplication/retarget only：可改善保留/探索，但仍支付flat coordinate cost，单独不足；
+- **schema-factorized address proposal：只准入 mechanical preflight**。
 
-`studies/cognition_entity_targeted_movement_unassisted_ecological_topology_supply_budget_review_v1/review.json`
+候选只能使用ABI自身 `family→slot→feature/subslot` 结构，不读取input value/outcome/fitness/correct Action/MOVE_SOCIAL/currentness；最终仍resolve回existing flat runtime port。exact family/axis/disable采样概率本轮没有资格化。
 
-- canonical=`32886aaa95046352aaa867f41f40fa7ecd71d3261a43e3fb9f67ac9d61c1d93b`；
-- file SHA=`cedb4ceff4695072e3b9b660c672880a458744142aab37b5019d345ff3c879de`；
-- focused=`3/3 PASS`。
+## 6. tracked review identity
 
-## 6. 下一唯一 P0
+`studies/cognition_subject_vm_input_address_search_geometry_review_v1/review.json`
 
-`REVIEW_GENERIC_SUBJECT_VM_INPUT_ADDRESS_ENCODING_EVOLVABILITY_SEARCH_GEOMETRY_SOURCE_FIRST`
+- canonical=`4f2395f0b928773bb87e0a7e2246845a10d2c4524b7bfa9a9475f01ac268cdd6`；
+- file SHA=`f30b4b86ac9a89e67e39d5c78fd70a6c52b464a9c65b6fb74d9b84057946da2f`；
+- focused=`4/4 PASS`。
 
-zero-Simulation/source-first：审查flat input-port遗传表示、ABI schema分组、role-neutral factorization候选、mutation entropy/coverage、遗传稳定性与对其它input family的偏置风险。只有识别到一般representation/evolvability gap后，才允许独立mechanism-admission/engineering；review本身不改shared runtime。
+## 7. 下一唯一 P0
 
-review关闭前不选fresh family、不运行ecological supply、不调rate。
+`PREFLIGHT_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER`
 
-## 7. frozen science boundary
+zero-Simulation / nonfresh / study-local：比较legacy flat与完全schema-derived候选，冻结并检查 all-coordinate reachability、repeated-slot permutation symmetry、unrelated-family width-expansion invariance、明确的width-independent disable contract与flat-runtime resolution。若没有candidate同时满足，停止，不进入engineering。
 
-fresh422 fixed-profile formal、v0.531 contact negative、v0.551 generic genesis mechanical qualification均保持。v0.552只做budget/identifiability source review，不证明ecological supply数学上为0，不证明factorized address正确，也不证明movement/contact/reproduction/fitness benefit。Selection/V7继续HOLD。
+review关闭前不改shared runtime，不选fresh family，不跑ecological supply，不调rate。
 
-## 8. 类型化任务进度树
+## 8. frozen science boundary
 
-- **[MAIN-EXP] complete**：v0.544–v0.546 fresh422；v0.547–v0.551 attribution/profile/founder/genesis chain；v0.552 ecological opportunity-budget identifiability review。
-- **[MAIN-EXP] next**：generic SubjectVM input-address encoding/evolvability search-geometry source-first review。
-- **[ENGINEERING] no shared change**；**[EVOLVE-SUBJECT] no new mechanism admitted**；**[EVOLVE-ENV] none**；**[BRANCH-EXP] none active**；**[PARAM-EXP] none active**；**[DOC-GOV] active**：G016持续生效。
+fresh422 fixed-profile formal、v0.531 contact negative、v0.551 generic genesis、v0.552 low-identifiability budget review均保持。v0.553不证明某个factorized sampler正确，也不授权family importance weight、new genotype storage、Selection或V7。
 
-## 9. 行数治理与稳定回归锚点
+## 9. 类型化任务进度树
+
+- **[MAIN-EXP] complete**：v0.544–v0.552 fresh422→attribution→unassisted genesis→realistic budget chain；v0.553 generic input-address search-geometry review。
+- **[MAIN-EXP] next**：schema-factorized input-address mutation sampler mechanical preflight。
+- **[ENGINEERING] no shared change**；**[EVOLVE-SUBJECT] no mechanism implementation admitted**；**[EVOLVE-ENV] none**；**[BRANCH-EXP] none active**；**[PARAM-EXP] none active**；**[DOC-GOV] active**：G016持续生效。
+
+## 10. 行数治理与稳定回归锚点
 
 中央 `scripts/line_budget_policy.json` + G016 + `.agents/skills/subjectevolution-size-governance/SKILL.md` 持续生效；历史稳定索引 `SG-11G4` 与 commit `12b18282` 仅作文档治理回归锚点。
 
-## 10. Git 收口
+## 11. Git 收口
 
-本单元固定标题：`[MAIN-EXP] cognition: review entity-targeted movement ecological topology supply budget`。验证后只允许ff-only推进canonical main；input-address search-geometry review必须是下一独立unit。
+本单元固定标题：`[MAIN-EXP] cognition: review SubjectVM input address search geometry`。验证后只允许ff-only推进canonical main；sampler preflight必须是下一独立unit。

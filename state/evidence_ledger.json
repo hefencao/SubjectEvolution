@@ -17233,6 +17233,79 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-UNIFIED-TOPOLOGY-GENESIS-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation budget/identifiability review only. It shows that at the exactly logged ordinary-world opportunity mass, optimistic flat-coordinate address-input and direct-motif hit probabilities are too low for a fresh supply panel to distinguish mechanisms. It does not prove ecological supply is mathematically zero, that 0.01 is wrong, or that factorized addressing is already qualified; no fresh identity, world, Selection or V7 is authorized."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_ADDRESS_ENCODING_EVOLVABILITY_SEARCH_GEOMETRY_SOURCE_FIRST",
+      "evidence_class": "SOURCE_ARCHITECTURE_EVOLVABILITY_REVIEW",
+      "status": "GENERAL_INPUT_ADDRESS_REPRESENTATION_EVOLVABILITY_GAP_SUPPORTED_FLAT_WIDTH_COUPLING_CONFIRMED",
+      "source_doc": "docs/迭代/v0.553_generic_subject_vm_input_address_encoding_evolvability_search_geometry_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "current_input_width": 462,
+        "current_choices_including_disabled": 463,
+        "top_level_widths": {
+          "base": 16,
+          "entity-reference": 30,
+          "objective-item": 404,
+          "relation-reference": 12
+        },
+        "objective_item_subfamily_widths": {
+          "candidate-action": 32,
+          "candidate-argument": 288,
+          "core-item": 16,
+          "parent-address": 16,
+          "relation-context": 4,
+          "source-recall-match": 16,
+          "target-address": 20,
+          "world-feedback": 12
+        },
+        "objective_item_fraction_of_active_width": 0.8744588744588745,
+        "candidate_argument_fraction_of_active_width": 0.6233766233766234,
+        "candidate_context_fraction_of_active_width": 0.6926406926406926,
+        "flat_sampler_whole_address_resample": true,
+        "flat_sampler_schema_hierarchy_aware": false,
+        "historical_frozen422_width": 58,
+        "current_to_historical_choice_ratio": 7.8474576271186445,
+        "current_per_coordinate_relative_to_historical": 0.12742980561555076,
+        "rate_only_field_probability_required": 5.100847457627119,
+        "rate_only_field_probability_valid": false,
+        "owner_probability_required_if_field_fixed": 0.07847457627118645,
+        "input_disabled_probability": 0.0021598272138228943,
+        "trace_disabled_probability": 0.04,
+        "output_disabled_probability": 0.1111111111111111,
+        "trace_to_input_disable_ratio": 18.52,
+        "scale_or_rate_only_direct_repair_rejected": true,
+        "task_feature_importance_weighting_rejected": true,
+        "nglk_coordinate_repair_rejected": true,
+        "duplication_only_sufficient": false,
+        "schema_factorized_candidate_mechanical_preflight_admitted": true,
+        "exact_sampler_engineering_authorized": false,
+        "fresh_supply_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER",
+        "review_canonical_sha256": "4f2395f0b928773bb87e0a7e2246845a10d2c4524b7bfa9a9475f01ac268cdd6",
+        "review_file_sha256": "f30b4b86ac9a89e67e39d5c78fd70a6c52b464a9c65b6fb74d9b84057946da2f"
+      },
+      "artifacts": [
+        "docs/迭代/v0.553_generic_subject_vm_input_address_encoding_evolvability_search_geometry_source-first审查.md",
+        "studies/cognition_subject_vm_input_address_search_geometry_review_v1/README.md",
+        "studies/cognition_subject_vm_input_address_search_geometry_review_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/cognition_subject_vm_input_address_search_geometry_review_v1/review.py",
+        "studies/cognition_subject_vm_input_address_search_geometry_review_v1/test_contract.py",
+        "studies/cognition_subject_vm_input_address_search_geometry_review_v1/review.json",
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/ports.py",
+        "src/se/subject_vm/lifecycle.py",
+        "src/se/subject_vm/profiles.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-ECOLOGICAL-TOPOLOGY-SUPPLY-BUDGET-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation source architecture review. It proves a general coupling between ABI representation width and generic flat input-address mutation/pruning prior; it does not prove a particular factorized sampler is correct, authorize family importance weights, shared engineering, rate/scale changes, fresh supply, Selection or V7."
     }
   ]
 }
