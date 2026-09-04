@@ -27,6 +27,52 @@
 
 ---
 
+## 0.1 Unassisted baseline non-regression authority
+
+本架构线长期区分 **自然/无辅助 baseline** 与 **搜索辅助/因果夹具**。这不是实验命名差异，而是 scientific external-validity authority：
+
+### U0：unassisted architecture baseline
+
+若实验要把观察解释为一般 Subject Graph 的形成/表示/遗传瓶颈，baseline 必须满足：
+
+- 从真实 `SubjectVMRuntime.initialize()` empty graph开始；
+- graph morphology 只由 generic node/edge expression、operator/phase/input/trace/output/modulation、edge routing/parameter 等既有结构 owner 形成；
+- `NGLK OFF`；
+- 不调用 fixed/random founder scaffold，不做 standing high-rate bootstrap 后 structural copy；
+- 不做 inherited strategy neutralization 或其它 genotype surgery 来替 SubjectVM 清场；
+- task/joint classifier 不进入 fitness、parent choice、mutation target 或 founder selection；
+- fixed semantic intermediate ABI 可以作为待审边界继续存在，但其存在必须显式计入 representation debt，不能把它当作“网络已经自己形成该语义”。
+
+v0.551 已机械证明 current unified 462D / 24D ABI 上，既有 generic owner 在 U0 条件下可以从 empty graph 形成 node/edge/input/trace/Action-output structure；因此 fixed scaffold 不再拥有“graph genesis prerequisite”地位。
+
+### A1：assisted search/source-health control
+
+以下机制可以继续用于机械 reachability、source-health、因果隔离或搜索几何对照，但必须标为 assisted：
+
+- fixed 8-node/8-edge recurrent carrier；
+- `0.75 × 3 generations` standing bootstrap；
+- NGLK ON；
+- schema-factorized input-address prior；
+- matched donor→mate structural copy；
+- inherited strategy neutralization；
+- 任何为某个 diagnostic conjunction 预先保证 host/readout/port supply 的 fixture。
+
+A1 结果本身可以完全有效，但 claim 只能是 **conditional on assisted substrate**。
+
+### Non-regression rule
+
+一旦 U0 对某个更上游能力已经机械资格化，后续 A1/Causal-fixture 上的 negative **不得静默覆盖 U0 authority**。A1 发现只有在满足至少一项时，才可升级为一般架构 root cause：
+
+1. 同一 failure 在 U0 上独立复现；或
+2. source-first 证明该 failure 对 assistance choice 不变；或
+3. 明确把 claim 写成 assisted-substrate conditional，并把下一一般架构动作重新落回 U0。
+
+因此，固定 carrier上的 sign/coexpression、joint supply、address motif 等都不能单独授权 sign forcing、semantic binder、更多固定 port、提高 mutation rate/代数或把 NGLK 升为自然默认。
+
+该 non-regression rule 是长期 authority；iteration 文档不能通过“production profile”“role-free scaffold”“mechanically qualified”之类措辞隐式降级它。
+
+---
+
 ## 1. Stable graph identity 与 owner interpretation 必须分离
 
 ### 1.1 Stable identity 是第一身份层

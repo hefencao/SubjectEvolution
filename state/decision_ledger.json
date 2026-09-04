@@ -6528,6 +6528,18 @@
         "EVID-SUBJECT-NN-INTERVENTION-DEBT-ARCHITECTURE-RECOVERY-REVIEW"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_UNASSISTED_COMPOSITIONAL_ARCHITECTURE_RECOVERY_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-UNASSISTED-ARCHITECTURE-AUTHORITY-RECOVERY",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_UNASSISTED_COMPOSITIONAL_ARCHITECTURE_RECOVERY_SOURCE_FIRST",
+      "status": "ACCEPT_U0_NONREGRESSION_AUTHORITY_REJECT_REDUNDANT_STRUCTURAL_GENE_REVIEW_INTERNAL_REPRESENTATION_NEXT",
+      "source_doc": "docs/迭代/v0.603_generic_subject_vm_unassisted_architecture_authority_source-first审查.md",
+      "decision": "Recover v0.465/v0.550/v0.551 as durable U0 authority: empty founder, generic morphology, NGLK off, no fixed scaffold. Assisted A1 diagnostics remain valid only conditionally and cannot silently replace U0 root-cause authority. Existing whole-node/whole-edge hereditary loci and fixed-locus recombination make a new whole-node gene redundant. Review internal compositional representation boundary next before any shared repair.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INTERVENTION-DEBT-ARCHITECTURE-RECOVERY-REVIEW",
+        "EVID-SUBJECT-NN-UNASSISTED-ARCHITECTURE-AUTHORITY-RECOVERY"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_INTERNAL_COMPOSITIONAL_REPRESENTATION_BOUNDARY_SOURCE_FIRST"
     }
   ]
 }

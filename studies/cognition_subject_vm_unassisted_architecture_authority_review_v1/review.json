@@ -1,0 +1,118 @@
+{
+  "schema": "se-cognition-subject-vm-unassisted-architecture-authority-review-v1",
+  "classification": "EXISTING_EMPTY_FOUNDER_MORPHOLOGY_AND_WHOLE_LOCUS_HEREDITY_SUFFICIENT_FOR_RECOVERY_BASELINE_NEW_STRUCTURAL_GENE_NOT_ADMITTED_INTERNAL_COMPOSITIONAL_REPRESENTATION_BOUNDARY_NEXT",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "fresh_family_selected": false,
+  "historical_authority_recovery": {
+    "v0465_intervention_debt_review_already_existed": true,
+    "v0550_unassisted_founder_boundary_already_existed": true,
+    "v0551_current_unified_empty_founder_genesis_already_mechanically_qualified": true,
+    "route_level_authority_propagation_failed_later": true
+  },
+  "not_missing": [
+    "GENERIC_EMPTY_FOUNDER_GRAPH_GENESIS_OWNER",
+    "WHOLE_NODE_HEREDITARY_ALLELE",
+    "WHOLE_EDGE_HEREDITARY_ALLELE",
+    "FIXED_LOCUS_TWO_PARENT_RECOMBINATION_SUBSTRATE",
+    "COMPONENT_SIGN_OBSERVABILITY"
+  ],
+  "existing_fixed_capacity_baseline": {
+    "physical_node_capacity": 16,
+    "physical_edge_capacity": 16,
+    "founder_expressed_nodes": 0,
+    "founder_expressed_edges": 0,
+    "input_width": 462,
+    "trace_width": 24,
+    "NGLK": false,
+    "fixed_scaffold": false,
+    "generic_morphology_owner_available": true,
+    "node_and_edge_expression_evolvable": true,
+    "action_output_morphology_evolvable": true,
+    "whole_node_inheritance": true,
+    "whole_edge_inheritance": true,
+    "variable_length_genome_required_now": false
+  },
+  "refined_missing_capabilities": [
+    {
+      "priority": 1,
+      "id": "GRAPH_INTERNAL_COMPOSITIONAL_REPRESENTATION",
+      "reason": "Current route externalizes most cognition state into engineered intermediate ports and exact-positive token groups; the graph needs reusable latent binding/composition rather than more semantic coordinates."
+    },
+    {
+      "priority": 2,
+      "id": "STABLE_ORDINARY_ECOLOGICAL_SELECTION_GRADIENT_FOR_COMPOSITE_COGNITION",
+      "reason": "v0.465 already showed strong source/world sign instability; without a stable ordinary consequence gradient, more expressive morphology only enlarges neutral/deleterious search."
+    },
+    {
+      "priority": 3,
+      "id": "PRACTICAL_UNASSISTED_COMPOSITION_SEARCH_GEOMETRY",
+      "reason": "Only after U0 partial capabilities and a stable gradient coexist should coordinated mutation, NGLK, recombination, linkage or duplication be compared as evolvability treatments."
+    },
+    {
+      "priority": 4,
+      "id": "EXTERNAL_VALIDITY_NON_REGRESSION_GOVERNANCE",
+      "reason": "v0.465/v0.550/v0.551 boundaries were correct but later assisted diagnostics regained root-cause authority; this must be a durable architecture rule."
+    }
+  ],
+  "mechanism_dispositions": {
+    "new_whole_node_gene": "REJECT_REDUNDANT_EXISTING_WHOLE_NODE_ALLELE",
+    "variable_length_genome_or_gene_duplication": "DEFER_NOT_NEEDED_FOR_BASELINE_RECOVERY",
+    "NGLK": "ASSISTED_EVOLVABILITY_TREATMENT_ONLY",
+    "fixed8_scaffold": "SOURCE_HEALTH_OR_CAUSAL_CONTROL_ONLY",
+    "schema_factorized_address_mutation": "OPTIONAL_EVOLVABILITY_TREATMENT_REPRESENTATION_PRIOR_EXPLICIT",
+    "two_parent_fixed_locus_recombination": "EXISTING_OPTIONAL_SUBSTRATE_NOT_AUTOMATIC_BASELINE"
+  },
+  "decision": {
+    "architecture_recovery_requires_shared_runtime_change": false,
+    "reuse_v0551_U0_as_baseline_authority": true,
+    "do_not_repeat_v0551_mechanical_genesis": true,
+    "do_not_run_fresh": true,
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_INTERNAL_COMPOSITIONAL_REPRESENTATION_BOUNDARY_SOURCE_FIRST"
+  },
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "1f7d720e3f319febe3b643beb89eb690386dff55aa8f8dc8ee0f583b8d4f8dda"
+    },
+    {
+      "path": "src/se/subject_vm/recombination.py",
+      "sha256": "dfdc6afabbb49b41d51f109ee17d5dec0fa0fae8e3f9f55bc2b84da124f6cba3"
+    },
+    {
+      "path": "src/se/subject_vm/profiles.py",
+      "sha256": "d0f2298789bd003c597b8a70f588dde8d32b2486ed6b6d987790c3ddf7b18ba3"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_topology_evolution_sg06a_source_health.py",
+      "sha256": "df376f0d8eae76ecd2ba5990db423cd92234de3eda667839655c038977a3ab49"
+    },
+    {
+      "path": "docs/迭代/v0.455_generic_structural_gene_linkage_recombination_evolvability设计审查.md",
+      "sha256": "4d070f9a2c822813dc70dde4d7c7db12b2dc45fe214bade71eb198221af20569"
+    },
+    {
+      "path": "docs/迭代/v0.465_production_f1_intervention_debt_substrate_gradient_scale_source-first审查.md",
+      "sha256": "15c3e7e44e61131b1d35e3f073e4f38c51b0957028f364b271597a79e845d831"
+    },
+    {
+      "path": "docs/迭代/v0.550_current-observed_entity_targeted_move_social_unassisted_founder_topology_source-first审查.md",
+      "sha256": "bcaa75191ae3d5666713b835cad3bcf97b1d8e1b87e50a6c1efeb28e0bc083c2"
+    },
+    {
+      "path": "docs/迭代/v0.551_current-observed_entity_targeted_move_social_unassisted_unified_topology_genesis机械预检.md",
+      "sha256": "e8b703b727e5e09402c58e8878fecdd26c884eb5380f17ec34b515a90d89fa7e"
+    },
+    {
+      "path": "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+      "sha256": "bc067f84121ad4ab1cce8a9f1280854c7f315d45f93ea85ab3e7eb4e496738db"
+    },
+    {
+      "path": "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
+      "sha256": "65c2a950b2f4b06cfc5310d4ac8962b79ea15a32c11fa4b2533795e409b7930a"
+    }
+  ],
+  "canonical_sha256": "4893ea6ac74422997a817bdcbc3b3b1f319ba852c0a36816623739d22fa199b7"
+}
