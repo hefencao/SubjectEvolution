@@ -6204,6 +6204,18 @@
         "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-ZERO-ATTRIBUTION"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-COMPOSITION-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST",
+      "status": "ADMIT_COMBINED_PIPELINE_MECHANICAL_PREFLIGHT_NO_FRESH_EXECUTION",
+      "source_doc": "docs/迭代/v0.576_generic_subject_vm_standing_ecological_functional_supply_composition_source-first审查.md",
+      "decision": "Reuse existing outcome-free standing-entry/NGLK/trace authority and current operation-factorized standing/ecological mechanics. Do not reuse historical legacy-flat input-coordinate prevalence. Next mechanically preflight the full standing→ecological→snapshot→functional-replay pipeline before any fresh audit.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-ZERO-ATTRIBUTION",
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-COMPOSITION-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_PIPELINE"
     }
   ]
 }

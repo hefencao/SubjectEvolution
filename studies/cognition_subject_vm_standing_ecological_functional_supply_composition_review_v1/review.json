@@ -1,0 +1,74 @@
+{
+  "canonical_sha256": "4c51c70bdaf39fb2166d8c2e98db18be3f3591bf404be3ca0e33c331f660c450",
+  "classification": "EXISTING_STANDING_AUTHORITY_AND_CURRENT_OPERATIONS_MECHANICS_SUFFICIENT_COMBINED_PIPELINE_PREFLIGHT_NEXT_HISTORICAL_INPUT_COORDINATE_PREVALENCE_NOT_PORTABLE",
+  "composition_decision": {
+    "ecological_rate_role": "ordinary lifecycle continuation",
+    "fresh_functional_panel_authorized": false,
+    "mechanical_combined_pipeline_preflight_required": true,
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_PIPELINE",
+    "no_pool_widening": true,
+    "no_task_weighting": true,
+    "pipeline": "outcome-free standing entry for 3 generations -> ordinary ecological continuation -> all endpoint snapshots -> frozen 8-tick 4x4 functional replay",
+    "standing_rate_role": "standing/source-health entry only, never world ecological rate"
+  },
+  "current_candidate": {
+    "ecological_owner_probability": 0.01,
+    "input_address_probability": 0.65,
+    "input_presence_probability": 0.65,
+    "input_width": 462,
+    "nglk_enabled": true,
+    "operations_schema": "schema-factorized-operations-v1",
+    "overlay_changes_only_schema_and_presence": true,
+    "production_base_presence_probability": 0.0,
+    "production_base_schema": "legacy-flat-v1",
+    "standing_owner_probability": 0.75,
+    "study_local_overlay_required": true,
+    "trace_probability": 0.65,
+    "trace_width": 24
+  },
+  "current_operations_mechanics": {
+    "ecological_is_standing_subset": true,
+    "ecological_owner_hits": 39,
+    "nglk_host_violations_standing": 0,
+    "paired_identity_count": 4096,
+    "paired_topology_mismatches": 0,
+    "standing_address_mutations": 354,
+    "standing_owner_hits": 3059,
+    "standing_presence_mutations": 1966,
+    "standing_realized_input_mutations": 2320
+  },
+  "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+  "fresh_scientific_runs": 0,
+  "future_fresh_family_selected": false,
+  "historical_production_standing": {
+    "commit": "a9df8a27",
+    "final_downstream_positive": 9,
+    "final_joint_positive": 0,
+    "final_query_positive": 94,
+    "final_structures": 2048,
+    "fixed_births": 6144,
+    "input_sampler": "legacy flat categorical width+1",
+    "nglk_causal_downstream_evidence_source_doc": "docs/迭代/v0.461_production_f1_nglk_zero_joint_source-first审查.md",
+    "node_input_mutations": 3033,
+    "node_trace_mutations": 3012,
+    "trace_sampler_continuity_with_current": true
+  },
+  "portability": {
+    "generic_trace_sampler_and_trace_supply_evidence_reusable": true,
+    "historical_input_coordinate_prevalence_reusable": false,
+    "historical_task_specific_query_downstream_counts_used_as_new_gate": false,
+    "nglk_host_linkage_evidence_reusable": true,
+    "reason_historical_input_not_reusable": "historical production standing used legacy flat input mutation; accepted current candidate uses schema-factorized operations with independent presence/address operations",
+    "standing_owner_incidence_authority_reusable": true,
+    "three_generation_outcome_free_standing_geometry_reusable": true
+  },
+  "schema": "se-cognition-subject-vm-standing-ecological-functional-supply-composition-review-v1",
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_identity": {
+    "current_lifecycle_sha256": "f70453e2405a0a4432ba74c713d4a4f28f5715fd716d399109a70137f0215c18",
+    "v460_sha256": "29497404f94c16dd1ffeb9937ece112c60ebedf3f40ced2d9f92cc1669ae6431",
+    "v563_sha256": "df2cb6a3de05cacb442444607a6764f1ef08ee2509754ca6f3d128f90e5190c2"
+  }
+}

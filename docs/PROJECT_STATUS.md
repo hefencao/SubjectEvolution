@@ -5,19 +5,19 @@
 
 ## 1. 当前主任务
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST`，状态为 **ecological-only functional zero 已归因到 required coordinate supply absence；standing+ecological composition review next**。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST`，状态为 **standing authority可复用 + current operations mechanics已资格化；combined pipeline preflight next**。
 
-固定标题：`[MAIN-EXP] cognition: attribute SubjectVM evolved-structure functional zero`。
+固定标题：`[MAIN-EXP] cognition: review SubjectVM standing plus ecological functional supply composition`。
 
 ## 2. 当前结论
 
-fresh424 的768 endpoints中 external-current input 与 entity-reference trace供给均为 **0**，但全局仍有3075 active input bindings、6 active trace bindings；birth侧有9次input-operation hit、5次realized input mutation、6次trace mutation、5次同birth input+trace co-mutation。generic owner在工作，缺的是所需coordinate供给；因此graph reachability当前不可识别。
+fresh424 ecological-only zero不能外推到完整production supply。历史production standing已在同一462维ABI/24 trace width下完成6144 births并观察到generic trace/downstream supply，NGLK same-identity cut也有因果证据；但历史input sampler是legacy flat，因此具体input-coordinate prevalence不可迁移。
 
-v0.572/574只覆盖 fixed neutral carrier + ecological owner=0.01，没有包含 production outcome-free standing entry；不能外推为完整production evolvability negative。
+v0.563已在current operations schema下机械证明standing/ecological owner composition、NGLK host与input operations exact。缺的是 standing 3代→ecological continuation→snapshot→functional replay 的整链机械保真。
 
 ## 3. 类型化任务进度树
 
-- `[MAIN-EXP]`：v0.575 frozen-snapshot attribution complete；standing+ecological source-first review next。
+- `[MAIN-EXP]`：v0.576 source-first review complete；combined pipeline preflight next。
 - `[BRANCH-EXP]`：无HOLD探索。
 - `[PARAM-EXP]`：无活动参数实验。
 - `[EVOLVE-ENV]`：无活动环境工程。
@@ -27,13 +27,13 @@ v0.572/574只覆盖 fixed neutral carrier + ecological owner=0.01，没有包含
 
 ## 4. 下一唯一 P0
 
-`REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST`
+`PREFLIGHT_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_PIPELINE`
 
-zero-Simulation审查既有 production standing-entry authority/evidence 与 ecological continuation composition；fresh family不选择，不调rate，不把standing=0.75偷换成world mutation rate。
+nonfresh zero-Simulation mechanical preflight：固定identity完成standing 3代→ecological continuation→全endpoint snapshot→8-tick 4×4 replay；standing=0.75不得作为world ecological rate。
 
 ## 5. 科学边界
 
-ecological-only coordinate supply negative已定位；full standing+ecological functional potential、自然使用、movement/contact/fitness、Selection/V7仍未资格化。
+旧standing trace/NGLK authority可复用；旧legacy-flat input coordinate prevalence不可复用。current standing+ecological functional potential、自然使用、fitness、Selection/V7仍未资格化。
 
 ## 6. validation governance
 

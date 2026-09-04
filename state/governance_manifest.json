@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST",
-    "status": "COMPLETE_ECOLOGICAL_ONLY_REQUIRED_COORDINATE_SUPPLY_ABSENT_REACHABILITY_NOT_IDENTIFIABLE_STANDING_COMPOSITION_REVIEW_NEXT",
-    "purpose": "Freeze frozen424 ecological-only functional-zero attribution at required coordinate supply absence before graph reachability.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST",
+    "status": "COMPLETE_STANDING_AUTHORITY_REUSABLE_CURRENT_OPERATIONS_MECHANICS_QUALIFIED_COMBINED_PIPELINE_PREFLIGHT_NEXT",
+    "purpose": "Review existing standing-entry authority and current operations mechanics before composing a full functional-supply pipeline.",
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_PIPELINE"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TRACE_FUNCTIONAL_ZERO_ATTRIBUTION_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_PIPELINE"
   ],
-  "active_iteration_source": "docs/迭代/v0.575_generic_subject_vm_evolved_structure_functional_zero_attribution_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.576_generic_subject_vm_standing_ecological_functional_supply_composition_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0"
   ],

@@ -18207,6 +18207,47 @@
         "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-INPUT-TRACE-CAUSAL-TRANSFER-ASSESSMENT"
       ],
       "claim_boundary": "Read-only attribution of the frozen fresh424 ecological-only fixed-carrier panel. It identifies required coordinate supply absence before reachability; it does not qualify full standing+ecological production evolvability, task benefit, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-COMPOSITION-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_COMPOSITION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "status": "STANDING_AUTHORITY_REUSABLE_CURRENT_OPERATIONS_MECHANICS_QUALIFIED_COMBINED_PIPELINE_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.576_generic_subject_vm_standing_ecological_functional_supply_composition_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "EXISTING_STANDING_AUTHORITY_AND_CURRENT_OPERATIONS_MECHANICS_SUFFICIENT_COMBINED_PIPELINE_PREFLIGHT_NEXT_HISTORICAL_INPUT_COORDINATE_PREVALENCE_NOT_PORTABLE",
+        "current_input_width": 462,
+        "current_trace_width": 24,
+        "historical_standing_births": 6144,
+        "historical_final_structures": 2048,
+        "historical_node_trace_mutations": 3012,
+        "historical_input_sampler": "legacy flat width+1",
+        "historical_trace_sampler_continuous_with_current": true,
+        "current_operations_standing_owner_hits": 3059,
+        "current_operations_standing_realized_input_mutations": 2320,
+        "historical_input_coordinate_prevalence_reusable": false,
+        "combined_pipeline_preflight_next": true,
+        "review_canonical_sha256": "4c51c70bdaf39fb2166d8c2e98db18be3f3591bf404be3ca0e33c331f660c450",
+        "review_file_sha256": "1e366b7c9c01609045cf54a3296d17e4b83d64ffb06225a070c0dc1d3603ffe7",
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_PIPELINE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.576_generic_subject_vm_standing_ecological_functional_supply_composition_source-first审查.md",
+        "studies/cognition_subject_vm_standing_ecological_functional_supply_composition_review_v1/review.json",
+        "docs/迭代/v0.460_exact_f1v16_production_unified_nglk_matched_standing_entry_supply结果.md",
+        "docs/迭代/v0.461_production_f1_nglk_zero_joint_source-first审查.md",
+        "studies/cognition_subject_vm_input_binding_production_profile_preflight_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-ZERO-ATTRIBUTION",
+        "EVID-SUBJECT-NN-EXACT-F1V16-PRODUCTION-UNIFIED-NGLK-MATCHED-STANDING-ENTRY-SUPPLY-RESULT",
+        "EVID-SUBJECT-NN-PRODUCTION-F1-NGLK-ZERO-JOINT-SOURCE-FIRST-REVIEW",
+        "EVID-SUBJECT-NN-INPUT-BINDING-PRODUCTION-PROFILE-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation source composition review. It reuses standing/NGLK/trace authority and current operations mechanics but does not claim current standing+ecological functional prevalence or authorize fresh execution, task weighting, Selection or V7."
     }
   ]
 }
