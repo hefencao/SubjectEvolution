@@ -18288,6 +18288,38 @@
         "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-FUNCTIONAL-REPLAY-RECORDER-PREFLIGHT"
       ],
       "claim_boundary": "Nonfresh zero-Simulation pipeline mechanics only. Functional counts on mechanical identities are non-scientific and cannot qualify prevalence, task benefit, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-AUDIT-ESTIMAND-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "status": "FULL_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_FIXED_BUDGET_ESTIMAND_QUALIFIED",
+      "source_doc": "docs/迭代/v0.578_generic_subject_vm_standing_ecological_functional_audit_estimand_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "FULL_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_AND_FIXED_BUDGET_QUALIFIED_FRESH_PREREGISTRATION_NEXT",
+        "source_count": 32,
+        "lineages_per_source": 24,
+        "standing_births_total": 2304,
+        "ecological_births_total": 1676,
+        "endpoint_count": 768,
+        "minimum_positive_required": 0,
+        "fresh424_used_as_causal_control": false,
+        "raw_assessment_separate": true,
+        "review_canonical_sha256": "7e7d04faaebd683e099193b5ee73bc8ab26dc780cbaa8e3409504a7fec044c42",
+        "review_file_sha256": "c305242e77b314381bc0734e6546c94239827336b4f4bdc2e9ffa8b6203bc77c",
+        "next_component": "PREREGISTER_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+      },
+      "artifacts": [
+        "docs/迭代/v0.578_generic_subject_vm_standing_ecological_functional_audit_estimand_source-first审查.md",
+        "studies/cognition_subject_vm_standing_ecological_functional_audit_estimand_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-PIPELINE-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation preregistration design review only. No fresh identity or functional result exists; no standing causal effect, natural use, fitness, Selection or V7 claim."
     }
   ]
 }

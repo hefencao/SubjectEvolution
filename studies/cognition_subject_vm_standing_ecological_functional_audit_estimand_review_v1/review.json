@@ -1,0 +1,142 @@
+{
+  "assessment_contract": {
+    "causal_matrix_shape": [
+      4,
+      4
+    ],
+    "classification": {
+      "0": "FUNCTIONAL_INPUT_TO_TRACE_TRANSFER_NOT_OBSERVED_IN_FULL_STANDING_ECOLOGICAL_FIXED_BUDGET",
+      "1..32": "FUNCTIONAL_INPUT_TO_TRACE_TRANSFER_OBSERVED_IN_FULL_STANDING_ECOLOGICAL_FIXED_BUDGET"
+    },
+    "diagonal_and_offdiagonal_counts_reported": true,
+    "direct_same_node_motif_gate": false,
+    "endpoint_support_reported": true,
+    "functional_replay_horizon_ticks": 8,
+    "input_slots": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "max_effect_reported": true,
+    "minimum_positive_required": 0,
+    "primary_estimand": "source support for >=1 endpoint with >=1 exact-nonzero diagonal causal influence",
+    "restore_dynamic_state": "fresh zero",
+    "single_use_independent": true,
+    "structural_supply_sidecars": {
+      "both_and_matching_coordinate_supply": true,
+      "entity_reference_trace_endpoint_and_source_support": true,
+      "external_current_input_endpoint_and_source_support": true
+    },
+    "trace_ports": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "authority": {
+    "ecological_budget_target_sha256": "1ef33ca9bd1d6f5024b800ed3996aaa48e5e4ccbf2146fd04514e294d31ed791",
+    "pipeline_preflight_canonical": "c141b7ac6f7c3e665a5e3c786111ac12e30d878d5ef015507c31086a27edc0b5",
+    "pipeline_preflight_sha256": "582ebae864bb8fce4528c2720cce6e4f2a646e6407d7e68e68c72d4aebf71084"
+  },
+  "canonical_sha256": "7e7d04faaebd683e099193b5ee73bc8ab26dc780cbaa8e3409504a7fec044c42",
+  "classification": "FULL_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_AND_FIXED_BUDGET_QUALIFIED_FRESH_PREREGISTRATION_NEXT",
+  "decision": {
+    "fresh_execution_authorized": false,
+    "fresh_preregistration_authorized": true,
+    "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+  },
+  "evidence_class": "SOURCE_FIRST_PREREGISTRATION_DESIGN_REVIEW",
+  "fresh_scientific_runs": 0,
+  "future_fresh_family_selected": false,
+  "governance": {
+    "fresh_family_selected_only_after_this_review_canonical": true,
+    "no_source_replacement_after_outcome": true,
+    "prospective_identity_audit_required": true,
+    "raw_and_assessment_separate_canonical_units": true
+  },
+  "interpretation": {
+    "V7_authorized": false,
+    "fresh424_ecological_only_used_as_causal_control": false,
+    "fresh424_may_be_background_only": true,
+    "natural_world_use_or_fitness_claim": false,
+    "positive_result_does_not_identify_standing_causal_effect": true,
+    "selection_qualification": false,
+    "zero_result_does_not_authorize_pool_or_rate_widening": true
+  },
+  "panel_geometry": {
+    "all_endpoint_snapshots": true,
+    "ecological_births_total": 1676,
+    "ecological_source_budgets": [
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52,
+      52
+    ],
+    "endpoint_count": 768,
+    "lineages_per_source": 24,
+    "production_role_free_bootstrap_per_source": true,
+    "source_count": 32,
+    "standing_births_per_source": 72,
+    "standing_births_total": 2304,
+    "standing_generations": 3,
+    "total_mutation_births": 3980
+  },
+  "profile": {
+    "address_field_probability": 0.65,
+    "ecological_owner_probability": 0.01,
+    "ecological_role": "ordinary continuation only",
+    "input_schema": "schema-factorized-operations-v1",
+    "nglk_enabled": true,
+    "presence_field_probability": 0.65,
+    "standing_owner_probability": 0.75,
+    "standing_role": "outcome-free source-health/entry only",
+    "task_specific_weighting": false,
+    "trace_probability": 0.65
+  },
+  "raw_contract": {
+    "all_birth_opportunities_execute": true,
+    "endpoint_count": 768,
+    "functional_matrix_computed_in_raw": false,
+    "persists_one_full_endpoint_npz_per_source": true,
+    "records_ecological_birth_accounting": true,
+    "records_standing_generation_accounting": true,
+    "run_until_positive": false,
+    "scientific_direction_read_in_raw_closeout": false,
+    "single_use": true,
+    "snapshot_count": 32
+  },
+  "schema": "se-cognition-subject-vm-standing-ecological-functional-audit-estimand-review-v1",
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0
+}

@@ -5,19 +5,19 @@
 
 ## 1. 当前主任务
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_PIPELINE`，状态为 **standing→ecological→snapshot→functional replay 整链机械资格化；fresh estimand review next**。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_SOURCE_FIRST`，状态为 **full standing+ecological fresh audit estimand/fixed budget qualified；fresh prereg next**。
 
-固定标题：`[MAIN-EXP] cognition: preflight SubjectVM standing ecological functional supply pipeline`。
+固定标题：`[MAIN-EXP] cognition: review SubjectVM standing ecological functional audit estimand`。
 
 ## 2. 当前结论
 
-8个nonfresh mechanical sources完成576 standing births +420 ecological births +192 endpoints。production role-free bootstrap、3代standing、ecological结构切换、全endpoint snapshot/restore与8-tick 4×4 replay全部exact；standing有288 input/288 trace mutations，ecological也非静默。
+fresh science合同冻结：32 sources×24 lineages；3代standing共2304 births，随后realistic ecological continuation1676 births，最终768 endpoints。raw只记录birth/accounting与endpoint snapshots；independent assessor固定8-tick 4×4 replay。primary为source support exact count，minimum-positive=0。
 
-mechanical functional-positive endpoints=0只是non-scientific sidecar，不改变资格结论，也不允许扩机械预算。
+fresh424只作ecological-only背景，不能作为standing causal control。
 
 ## 3. 类型化任务进度树
 
-- `[MAIN-EXP]`：v0.577 combined pipeline preflight complete；fresh estimand/prereg review next。
+- `[MAIN-EXP]`：v0.578 estimand review complete；prospective fresh prereg next。
 - `[BRANCH-EXP]`：无HOLD探索。
 - `[PARAM-EXP]`：无活动参数实验。
 - `[EVOLVE-ENV]`：无活动环境工程。
@@ -27,14 +27,14 @@ mechanical functional-positive endpoints=0只是non-scientific sidecar，不改�
 
 ## 4. 下一唯一 P0
 
-`REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_SOURCE_FIRST`
+`PREREGISTER_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT`
 
-zero-Simulation冻结fresh standing+ecological functional audit的source-balanced estimand、3代standing entry、1676 ecological continuation、all-endpoint snapshot与独立assessor合同；fresh family仍未选择。
+canonical后prospective审首个fresh family并冻结immutable target；target前不执行birth，family clean后停止搜索后续family。
 
 ## 5. 科学边界
 
-整链mechanics已资格化；fresh full-profile functional prevalence、自然使用、fitness、Selection/V7仍未资格化。
+full-profile estimand已资格化但尚无fresh result；自然使用、fitness、Selection/V7仍未资格化。
 
 ## 6. validation governance
 
-mechanical preflight只跑一个最终 `PARAMETER` authority profile；测试只构建一次完整pipeline并同时验证persisted canonical，不重复执行同一mechanical panel。稳定治理锚点 **SG-11G4** / `12b18282` 保持。
+source-first review只跑一个最终 `PARAMETER` profile；不叠加DOCS/全state suite。稳定治理锚点 **SG-11G4** / `12b18282` 保持。

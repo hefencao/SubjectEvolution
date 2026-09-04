@@ -6228,6 +6228,18 @@
         "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-PIPELINE-PREFLIGHT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-AUDIT-ESTIMAND-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_SOURCE_FIRST",
+      "status": "ADMIT_PROSPECTIVE_FRESH_PREREGISTRATION_FIXED_FULL_PROFILE_BUDGET",
+      "source_doc": "docs/迭代/v0.578_generic_subject_vm_standing_ecological_functional_audit_estimand_source-first审查.md",
+      "decision": "Freeze the full-profile fresh audit geometry at 2304 standing-entry births +1676 ecological continuation births across32×24 endpoints, with source-balanced functional support and minimum-positive=0. Next prospectively select the first clean fresh family; do not use fresh424 as a causal control.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-PIPELINE-PREFLIGHT",
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-AUDIT-ESTIMAND-REVIEW"
+      ],
+      "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
     }
   ]
 }

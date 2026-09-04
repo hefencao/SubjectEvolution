@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_PIPELINE",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_SOURCE_FIRST"
+    "PREREGISTER_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
   ],
   "experiments": [
     {
@@ -35975,12 +35975,12 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_REVIEW",
+      "status": "COMPLETE_FULL_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_FIXED_BUDGET_QUALIFIED_FRESH_PREREGISTRATION_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Freeze the fresh standing+ecological functional-audit estimand, exact standing-entry and ecological continuation geometry, source-support interpretation, snapshot/raw identity and independent assessment boundary after combined mechanics qualified.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STANDING_PLUS_ECOLOGICAL_FUNCTIONAL_SUPPLY_PIPELINE",
-      "source_doc": "docs/迭代/v0.577_generic_subject_vm_standing_ecological_functional_supply_pipeline机械预检.md",
+      "source_doc": "docs/迭代/v0.578_generic_subject_vm_standing_ecological_functional_audit_estimand_source-first审查.md",
       "stop_conditions": [
         "Zero-Simulation/source-first only; do not select a fresh family yet.",
         "Use production role-free standing bootstrap and exactly three standing generations; standing rate remains entry-only.",
@@ -36006,13 +36006,65 @@
         ],
         "minimum_positive_required": 0,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "review_canonical_sha256": "7e7d04faaebd683e099193b5ee73bc8ab26dc780cbaa8e3409504a7fec044c42",
+        "source_count": 32,
+        "lineages_per_source": 24,
+        "standing_births_total": 2304,
+        "ecological_births_total": 1676,
+        "endpoint_count": 768,
+        "raw_assessment_separate": true,
+        "fresh424_causal_control": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-PIPELINE-PREFLIGHT",
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-AUDIT-ESTIMAND-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Fresh full-profile structural functional audit is frozen at 32 sources, 24 lineages/source, 2304 standing-entry births, 1676 realistic ecological continuation births and 768 final endpoints. Raw and independent assessment remain separate; primary source support has no positive floor.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT"
+      ]
+    },
+    {
+      "id": "PREREGISTER_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_PROSPECTIVE_FRESH_FAMILY_AUDIT_AND_TARGET_FREEZE",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Prospectively select the first clean fresh family and freeze the exact full standing+ecological structural functional audit target without executing any fresh birth.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STANDING_ECOLOGICAL_FUNCTIONAL_AUDIT_ESTIMAND_PREREGISTRATION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.578_generic_subject_vm_standing_ecological_functional_audit_estimand_source-first审查.md",
+      "stop_conditions": [
+        "Only after this source-first review is canonical on main.",
+        "Audit one candidate family at a time prospectively; stop at first clean family and do not search later families.",
+        "Freeze exactly 32 sources,24 lineages,2304 standing births,1676 ecological births and768 endpoints.",
+        "No fresh birth executes before immutable target freeze and canonical prereg commit.",
+        "Raw and assessment remain separate single-use units.",
+        "No rate/schema/slot weighting changes; Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "future_fresh_family_selected": false,
+        "source_count": 32,
+        "lineages_per_source": 24,
+        "standing_generations": 3,
+        "standing_births_total": 2304,
+        "ecological_births_total": 1676,
+        "endpoint_count": 768,
+        "minimum_positive_required": 0,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-SUPPLY-PIPELINE-PREFLIGHT"
+        "EVID-SUBJECT-NN-STANDING-ECOLOGICAL-FUNCTIONAL-AUDIT-ESTIMAND-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first freeze of the fresh standing+ecological functional audit contract.",
+      "result_summary": "Pending prospective freshness audit and immutable target freeze.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
