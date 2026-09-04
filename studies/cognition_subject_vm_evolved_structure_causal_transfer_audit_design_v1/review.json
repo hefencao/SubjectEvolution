@@ -1,0 +1,142 @@
+{
+  "canonical_sha256": "e29a44cb59152494594ed83a1f886f2688db76905b14141a810e811c2cbedfed",
+  "classification": "ENDPOINT_FULL_STRUCTURAL_SNAPSHOT_AND_8_TICK_4X4_CAUSAL_MATRIX_DESIGN_QUALIFIED_RECORDER_PREFLIGHT_NEXT",
+  "decision": {
+    "V7_authorized": false,
+    "fresh_execution_authorized": false,
+    "mechanical_snapshot_replay_preflight_next": true,
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_FUNCTIONAL_REPLAY_RECORDER",
+    "recorder_shared_runtime_change_authorized": false,
+    "selection_qualification": false,
+    "snapshot_design_selected": true
+  },
+  "estimand_design": {
+    "direct_same_node_motif_not_used": true,
+    "endpoint_prevalence_reported": true,
+    "full_4x4_matrix_summary_reported": true,
+    "minimum_positive_required": 0,
+    "no_pool_widening_from_zero": true,
+    "no_run_until_positive": true,
+    "off_diagonal_coupling_reported": true,
+    "primary_future_estimand": "source support for >=1 endpoint with >=1 exact-nonzero diagonal causal influence"
+  },
+  "evidence_class": "SOURCE_FIRST_FUNCTIONAL_AUDIT_DESIGN_REVIEW",
+  "fresh_scientific_runs": 0,
+  "frozen423": {
+    "assessment_sha256": "3a238290ad1713ef85ede88ca4dee8baad4855bfcf83bc41fa789b4f75eabe03",
+    "endpoint_count": 768,
+    "endpoint_generation_counts": {
+      "2": 628,
+      "3": 140
+    },
+    "lineages_per_source": 24,
+    "raw_has_structural_snapshots": false,
+    "raw_sha256": "9b1c64db6b249c108b5d799f9935753163497c442c37542dcfd0aa07dae8eee9",
+    "source_count": 32
+  },
+  "frozen423_rerun_authorized": false,
+  "replay_contract": {
+    "control": "all four audited external observed-current inputs remain zero",
+    "cross_address_entries": "off-diagonal",
+    "dynamic_state": "fresh zero initialized",
+    "exact_nonzero_is_descriptive_not_a_pass_threshold": true,
+    "external_input_slots": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "horizon_authority": {
+      "carrier_node_period": 1,
+      "max_edge_delay_ticks": 1,
+      "max_expressed_nodes": 8,
+      "max_simple_edges": 7,
+      "node_period_mutation_enabled": false
+    },
+    "horizon_ticks": 8,
+    "input_intervention": "binary impulse 0→1 at tick0 only",
+    "learning_writes": false,
+    "matching_entries": "diagonal",
+    "matching_trace_ports": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "matrix_entry": "max absolute treatment-minus-control trace delta over frozen 8-tick horizon",
+    "per_endpoint_matrix_shape": [
+      4,
+      4
+    ],
+    "recall_feedback_inputs": "zero/absent",
+    "slot_names_used_symmetrically": true,
+    "ticks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "schema": "se-cognition-subject-vm-evolved-structure-causal-transfer-audit-design-review-v1",
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "snapshot_contract": {
+    "all_endpoints_persisted": true,
+    "conditioned_on_mutation_or_motif": false,
+    "dynamic_or_learned_state_persisted": false,
+    "endpoint_count": 768,
+    "intermediate_birth_snapshots_persisted": false,
+    "owner_entity_subject_identity_persisted": true,
+    "raw_uncompressed_bytes_all_sources": 1314816,
+    "raw_uncompressed_bytes_per_source": 41088,
+    "raw_uncompressed_mib_all_sources": 1.25390625,
+    "storage_format": "one compressed NPZ per source plus JSON identity manifest",
+    "structural_array_count": 38,
+    "structural_array_names": [
+      "node_expressed",
+      "node_region",
+      "node_operator_id",
+      "node_activation_period",
+      "node_activation_phase",
+      "node_bias",
+      "node_retention",
+      "node_input_port",
+      "node_input_gate",
+      "node_output_port",
+      "node_output_gate",
+      "node_modulation_gate",
+      "node_trace_port",
+      "node_trace_gate",
+      "node_signal_port",
+      "node_signal_gate",
+      "node_target_port",
+      "node_target_gate",
+      "node_prediction_port",
+      "node_prediction_gate",
+      "node_recall_port",
+      "node_recall_gate",
+      "node_feedback_port",
+      "node_feedback_gate",
+      "node_eligibility_gate",
+      "node_eligibility_temporal_mix",
+      "node_plasticity_flags",
+      "edge_expressed",
+      "edge_region",
+      "edge_source",
+      "edge_target",
+      "edge_forward_gate",
+      "edge_delay",
+      "edge_bandwidth",
+      "edge_phase_mask",
+      "edge_eligibility_gate",
+      "edge_eligibility_temporal_mix",
+      "plasticity_flags"
+    ],
+    "timing": "after final scheduled birth of every lineage"
+  }
+}

@@ -688,7 +688,7 @@
     },
     {
       "id": "CAP-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
-      "status": "DEVELOPMENT_SUPPORTED_FUNCTIONAL_INPUT_TRACE_ASSAY_MECHANICALLY_QUALIFIED_EVOLVED_STRUCTURE_AUDIT_DESIGN_NEXT",
+      "status": "DEVELOPMENT_SUPPORTED_FUNCTIONAL_ASSAY_AND_ENDPOINT_REPLAY_DESIGN_QUALIFIED_RECORDER_PREFLIGHT_NEXT",
       "owner": "Existing ActionIntentBatch/ordinary conflict resolver plus world-owned stable-entity materialization; graph candidate provenance is attached only when canonical Action agrees with the ordinary policy proposal",
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
@@ -737,10 +737,11 @@
         "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-RAW-EXECUTION",
         "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-ASSESSMENT",
         "EVID-SUBJECT-NN-INPUT-TRACE-LINEAGE-ASSEMBLY-REVIEW",
-        "EVID-SUBJECT-NN-INPUT-TRACE-CAUSAL-TRANSFER-ASSAY-PREFLIGHT"
+        "EVID-SUBJECT-NN-INPUT-TRACE-CAUSAL-TRANSFER-ASSAY-PREFLIGHT",
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-CAUSAL-TRANSFER-AUDIT-DESIGN-REVIEW"
       ],
-      "supports": "Fresh ecological generic input-operation supply and generic same-host input+trace assembly are observed; a path-agnostic functional input→trace causal-transfer assay is mechanically qualified across same-node, cross-node and cross-tick paths.",
-      "does_not_support": "Frozen423 raw lacks structural snapshots, so natural evolved-structure functional transfer has not been replayed or qualified; movement/contact/fitness benefit, Selection and V7 remain unqualified."
+      "supports": "Functional input→trace assay mechanics and a lossless all-endpoint 8-tick 4x4 evolved-structure replay design are qualified without mutation/motif filtering.",
+      "does_not_support": "No fresh endpoint structures have yet been recorded under this replay contract; natural functional prevalence, task benefit, Selection and V7 remain unqualified."
     },
     {
       "id": "CAP-SUBJECT-NN-PREMASK-RESOURCE-EXCHANGE-CONTROL",

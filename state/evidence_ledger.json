@@ -17998,6 +17998,40 @@
         "EVID-SUBJECT-NN-INPUT-TRACE-LINEAGE-ASSEMBLY-REVIEW"
       ],
       "claim_boundary": "Nonfresh mechanical assay qualification only. It establishes functional identifiability across legal graph paths, not natural evolved-structure prevalence, task benefit, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-CAUSAL-TRANSFER-AUDIT-DESIGN-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT_DESIGN_SOURCE_FIRST",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "status": "ENDPOINT_SNAPSHOT_AND_FUNCTIONAL_MATRIX_DESIGN_QUALIFIED",
+      "source_doc": "docs/迭代/v0.570_generic_subject_vm_evolved_structure_causal_transfer_audit_design_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "endpoint_count": 768,
+        "endpoint_generation2_count": 628,
+        "endpoint_generation3_count": 140,
+        "structural_array_count": 38,
+        "raw_snapshot_bytes_all_sources": 1314816,
+        "replay_horizon_ticks": 8,
+        "causal_matrix_shape": [
+          4,
+          4
+        ],
+        "minimum_positive_required": 0,
+        "review_canonical_sha256": "e29a44cb59152494594ed83a1f886f2688db76905b14141a810e811c2cbedfed",
+        "review_file_sha256": "575e4295922fb12c920a7558a2fac726840c5eb6f4fa6988a0ee8f13cbcf9022",
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_FUNCTIONAL_REPLAY_RECORDER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.570_generic_subject_vm_evolved_structure_causal_transfer_audit_design_source-first审查.md",
+        "studies/cognition_subject_vm_evolved_structure_causal_transfer_audit_design_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-TRACE-CAUSAL-TRANSFER-ASSAY-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation audit design only. It freezes endpoint snapshot/replay geometry and estimands but provides no fresh evolved-structure functional prevalence or task benefit."
     }
   ]
 }

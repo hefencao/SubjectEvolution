@@ -6132,6 +6132,18 @@
         "EVID-SUBJECT-NN-INPUT-TRACE-CAUSAL-TRANSFER-ASSAY-PREFLIGHT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT_DESIGN_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-EVOLVED-STRUCTURE-CAUSAL-TRANSFER-AUDIT-DESIGN-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_INPUT_TO_TRACE_CAUSAL_TRANSFER_AUDIT_DESIGN_SOURCE_FIRST",
+      "status": "ACCEPT_ENDPOINT_FULL_SNAPSHOT_AND_FUNCTIONAL_MATRIX_DESIGN_PREFLIGHT_RECORDER_NEXT",
+      "source_doc": "docs/迭代/v0.570_generic_subject_vm_evolved_structure_causal_transfer_audit_design_source-first审查.md",
+      "decision": "Persist every endpoint full structural ABI rather than filtered intermediates. Replay each endpoint from zero dynamic state for 8 ticks under four symmetric external-slot impulses and record the full 4x4 trace causal matrix. No positive threshold or direct same-node motif gate is allowed. Next mechanically qualify snapshot/restore/replay.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-TRACE-CAUSAL-TRANSFER-ASSAY-PREFLIGHT",
+        "EVID-SUBJECT-NN-EVOLVED-STRUCTURE-CAUSAL-TRANSFER-AUDIT-DESIGN-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_EVOLVED_STRUCTURE_FUNCTIONAL_REPLAY_RECORDER"
     }
   ]
 }
