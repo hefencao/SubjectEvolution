@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
+  "active_experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
   "next_experiment_ids": [
-    "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
+    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -34167,12 +34167,12 @@
     {
       "id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
       "type": "FORMAL_ASSESSMENT",
-      "status": "PENDING_SINGLE_USE_FRESH_422XXX_INDEPENDENT_ASSESSMENT",
+      "status": "COMPLETE_GRAPH_EXTERNAL_SELECTION_BREADTH_SCARCER_THAN_REFERENCE_SUPPLY_CURRENTNESS_SOURCE_REVIEW_NEXT_SELECTION_HOLD",
       "evidence_class": "FORMAL_ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Independently assess the immutable complete fresh422 raw root using only the preregistered source-support supply-vs-selection breadth rule plus secondary binding-route/currentness accounting.",
       "parent_experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
-      "source_doc": "docs/迭代/v0.545_current-observed_entity_targeted_move_social_target_reference_binding_currentness_diagnostic_raw_execution.md",
+      "source_doc": "docs/迭代/v0.546_current-observed_entity_targeted_move_social_target_reference_binding_currentness_diagnostic正式评估.md",
       "stop_conditions": [
         "Consume only the existing complete 422xxx raw root; never rerun or modify a source.",
         "Verify frozen target/record identities and assessment/artifact-manifest absence before invoking the assessor exactly once.",
@@ -34187,16 +34187,115 @@
         "source_count": 32,
         "single_use": true,
         "raw_record_identity_manifest_sha256": "0ac10e1fd4fa028147e35ea6cc439d3e495bd8c3b626c881543cebd44747603a",
-        "scientific_assessment_performed": false,
+        "scientific_assessment_performed": true,
+        "assessment_canonical_sha256": "37e121083be4f886d646fd747554281615415eb8ffa5c59d926ca2d3cbed9d97",
+        "assessment_file_sha256": "b9501cd9e0cced9000ce388fc5ea3d667d73817839d06a3fa334fe6cfaafecb5",
+        "artifact_manifest_canonical_sha256": "17eb8920a30a5a9559216ca81327b2e30399cc19289b37eec511015d06845f4f",
+        "artifact_manifest_file_sha256": "984dc751747da92cef5b738c96ca126e8d6126305a296ee6a19d5f326e2a8095",
+        "artifact_count": 33,
+        "classification": "DIAGNOSTIC_COMPLETE_GRAPH_EXTERNAL_SELECTION_SUPPORT_BREADTH_SCARCER_THAN_EXTERNAL_REFERENCE_SUPPLY",
+        "breadth_factor_source_support": {
+          "move_social_candidate": 29,
+          "external_reference_supply": 26,
+          "graph_external_selection": 20,
+          "same_record_external_selection_present": 12,
+          "direct_external_bound": 12,
+          "external_bound_all_routes": 12
+        },
+        "breadth_losses_from_move_social_source_support": {
+          "external_reference_supply_loss": 3,
+          "graph_external_selection_loss": 9
+        },
+        "joint_alignment_gap_source_count": 8,
+        "row_totals": {
+          "move_social_candidate": 254034,
+          "external_reference_supply": 140286,
+          "graph_external_selection": 96672,
+          "same_record_external_selection_present": 44671,
+          "selected_external_empty": 52001
+        },
+        "currentness_row_totals": {
+          "external_bound_current_prebind": 2066,
+          "external_bound_retained_prebind": 42605,
+          "external_requested": 1714,
+          "external_current_observed": 63,
+          "external_valid": 63
+        },
+        "prebind_to_movement_currentness_cross": {
+          "current_and_current": 63,
+          "current_but_not_current": 0,
+          "retained_and_current": 0,
+          "retained_and_not_current": 1651
+        },
+        "external_binding_routes": {
+          "direct_entity_port_rows": 44671,
+          "objective_item_continuation_rows": 0,
+          "other_rows": 0
+        },
+        "contact_effect_requalification": false,
+        "policy_or_parameter_repair_authorized": false,
+        "target_or_mate_selector_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-PREREGISTRATION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RAW-EXECUTION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-ASSESSMENT"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Independent fresh422 assessment complete: among 29 MOVE_SOCIAL-capable sources, external-reference supply support=26 while graph exact-one external-slot selection support=20, so graph external-selection breadth is the preregistered scarcer factor; direct joint/bind support=12. Row-level selected external slots are empty 52,001/96,672 times, and 42,605/44,671 external-bound rows are retained-only, overwhelmingly age=1. External prebind-current requests remain action-current/valid 63/63, while retained requests are action-not-current 1,651/1,651. No repair, Selection or V7 authorized.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_EXTERNAL_SLOT_SELECTION_EMPTY_SLOT_AND_AGE1_CURRENTNESS_ATTRIBUTION",
+      "evidence_class": "FROZEN_RESULT_SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Use frozen fresh422 assessment/raw plus source to attribute graph external-slot selection breadth, empty-slot coincidence and age=1 retained-address/current-observed mismatch before admitting any mechanism or parameter change.",
+      "parent_experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
+      "source_doc": "docs/迭代/v0.546_current-observed_entity_targeted_move_social_target_reference_binding_currentness_diagnostic正式评估.md",
+      "stop_conditions": [
+        "Zero Simulation/world steps and no 422 rerun/reassessment; consume only frozen artifacts and source code.",
+        "Keep the formal primary intact: graph external-selection source breadth is scarcer than external-reference supply breadth under the preregistered rule.",
+        "Distinguish slot refresh/insertion/stability, graph entity-reference feature availability/selection semantics, empty-slot coincidence and age=1 retained/current-observed timing before assigning an owner defect.",
+        "Do not tune retention, channel loss, partner samples, slot capacity/order, exact-match, locality or movement/reproduction during attribution.",
+        "Do not add target/mate selector or use structural/genotype/fitness oracle; Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1",
+        "assessment_canonical_sha256": "37e121083be4f886d646fd747554281615415eb8ffa5c59d926ca2d3cbed9d97",
+        "formal_breadth_classification": "GRAPH_EXTERNAL_SELECTION_SUPPORT_BREADTH_SCARCER_THAN_EXTERNAL_REFERENCE_SUPPLY",
+        "move_social_source_support": 29,
+        "external_reference_supply_source_support": 26,
+        "graph_external_selection_source_support": 20,
+        "direct_joint_source_support": 12,
+        "selected_external_rows": 96672,
+        "selected_external_empty_rows": 52001,
+        "external_bound_rows": 44671,
+        "external_bound_age1_rows": 42071,
+        "external_requested_rows": 1714,
+        "external_requested_age1_rows": 1638,
+        "external_current_valid_rows": 63,
+        "parameter_changes_authorized": false,
+        "new_mechanism_admission_authorized": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-PREREGISTRATION",
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RAW-EXECUTION"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RAW-EXECUTION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending independent fresh422 assessment; raw root is complete and immutable.",
+      "result_summary": "Pending zero-Simulation source-first attribution of graph external-slot selection/coincidence and age=1 retained/currentness semantics.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

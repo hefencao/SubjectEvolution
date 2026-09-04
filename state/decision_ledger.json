@@ -5844,6 +5844,18 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RAW-EXECUTION"
       ],
       "next_p0": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
+    },
+    {
+      "id": "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-ASSESSMENT",
+      "experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
+      "status": "ACCEPT_GRAPH_EXTERNAL_SELECTION_BREADTH_SCARCER_SOURCE_FIRST_CURRENTNESS_REVIEW_NEXT_SELECTION_HOLD",
+      "source_doc": "docs/迭代/v0.546_current-observed_entity_targeted_move_social_target_reference_binding_currentness_diagnostic正式评估.md",
+      "decision": "Accept the fresh422 formal classification that graph exact-one external-slot selection has scarcer source breadth than external-reference supply (20 vs 26 among 29 MOVE_SOCIAL-capable sources), while direct joint/bind support is 12. Preserve row-level empty-slot and age/currentness results as secondary: 52,001/96,672 external selections hit empty slots; 42,605/44,671 external binds are retained-only and 42,071 are age=1; all 63 prebind-current external requests remain action-current/valid while 1,651 retained requests remain not-current. Route only to zero-Simulation source-first attribution before any repair. Selection/V7 remain HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-RAW-EXECUTION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-TARGET-REFERENCE-BINDING-CURRENTNESS-ASSESSMENT"
+      ],
+      "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST"
     }
   ]
 }

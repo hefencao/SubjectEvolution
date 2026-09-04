@@ -68,16 +68,16 @@
   ],
   "active_research_line": "SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-REDESIGN-REVIEW",
   "active_task": {
-    "id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
-    "status": "COMPLETE_RAW_32_OF_32_ASSESSMENT_NOT_RUN",
-    "purpose": "Own the complete immutable fresh422 raw execution while preserving the no-interpretation boundary and route next only to independent assessment.",
-    "next_p0": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
+    "id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
+    "status": "COMPLETE_GRAPH_EXTERNAL_SELECTION_BREADTH_SCARCER_THAN_REFERENCE_SUPPLY_CURRENTNESS_SOURCE_REVIEW_NEXT_SELECTION_HOLD",
+    "purpose": "Own the completed fresh422 formal target-reference breadth/currentness assessment and preserve primary-vs-secondary claim boundaries.",
+    "next_p0": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST"
   },
-  "active_experiment_id": "EXECUTE_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
+  "active_experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC",
   "next_experiment_ids": [
-    "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_TARGET_REFERENCE_BINDING_CURRENTNESS_DIAGNOSTIC"
+    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_EXTERNAL_REFERENCE_SELECTION_CURRENTNESS_ATTRIBUTION_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.545_current-observed_entity_targeted_move_social_target_reference_binding_currentness_diagnostic_raw_execution.md",
+  "active_iteration_source": "docs/迭代/v0.546_current-observed_entity_targeted_move_social_target_reference_binding_currentness_diagnostic正式评估.md",
   "hard_blocks": [
     "TOPO-T0"
   ],
