@@ -1,0 +1,106 @@
+{
+  "alternatives": {
+    "active-address-local-retarget": {
+      "reason": "may improve neighborhood search/destructive-resample tradeoff but adds a second proposal-mode contract not needed to close current width-coupling defect",
+      "verdict": "DEFER_SECONDARY_EXTENSION"
+    },
+    "fixed-family-or-feature-weights": {
+      "reason": "requires new designer probability weights without a role-neutral source authority and can become hidden task importance",
+      "verdict": "REJECT"
+    },
+    "latent-factorized-address-genotype-plus-enable-bit": {
+      "reason": "would expand storage/checkpoint/recombination genotype; current evidence only requires a proposal-geometry repair and flat runtime allele can remain compatible",
+      "verdict": "DEFER_AS_UNNECESSARILY_INVASIVE"
+    },
+    "legacy-flat-global-resample": {
+      "reason": "global leaf uniformity couples every old coordinate and pruning probability to total ABI width",
+      "verdict": "REJECT_AS_SCALABLE_GENERIC_REPAIR"
+    },
+    "rate-or-opportunity-scale-rescue": {
+      "reason": "does not remove width coupling and changes broader topology exploration timescale",
+      "verdict": "REJECT_AS_REPAIR"
+    },
+    "reserved-global-mass-or-max-capacity-universe": {
+      "reason": "moves the arbitrary prior into reserve size/capacity ownership and creates invalid/no-op mass without evidence that such a universe is needed",
+      "verdict": "REJECT_AS_CURRENT_MINIMUM"
+    },
+    "tree-local-sibling-symmetric-global-resample": {
+      "reason": "parameter-free at each canonical schema choice point, preserves unrelated subtree mass, repeated-slot symmetry and flat runtime resolution",
+      "verdict": "ADMIT_DEFAULT_OFF_ENGINEERING_CONTRACT"
+    }
+  },
+  "canonical_sha256": "5cec45d32e8be4c080f497202ca205908d07737a791174362dcbf94933b9f1b9",
+  "decision": {
+    "V7_authorized": false,
+    "classification": "SCHEMA_TREE_LOCAL_MAX_ENTROPY_PROPOSAL_MECHANISM_ADMITTED_DEFAULT_OFF_CANONICAL_DESCRIPTOR_REQUIRED",
+    "engineering_must_be_default_off": true,
+    "fresh_supply_authorized": false,
+    "next_p0": "ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF",
+    "selection_qualification": false,
+    "shared_engineering_authorized": true
+  },
+  "engineering_contract": {
+    "canonical_factorized_descriptor_required": true,
+    "descriptor_must_be_bijective_with_existing_flat_port": true,
+    "descriptor_must_be_derived_from_configured_ABI": true,
+    "descriptor_must_not_parse_live_input_values_or_outcomes": true,
+    "disable_pruning_must_be_independent_explicit_probability": true,
+    "latent_factorized_genotype_admitted_now": false,
+    "legacy_flat_sampler_must_remain_default_compatible": true,
+    "local_retarget_mode_admitted_now": false,
+    "mechanism_admitted": true,
+    "new_sampler_must_be_default_off": true,
+    "production_disable_probability_selected": false,
+    "repeated_slots_must_be_permutation_symmetric": true,
+    "runtime_storage_checkpoint_flat_port_may_remain_unchanged": true,
+    "scope": "generic SubjectVM input-address birth-mutation proposal only",
+    "shared_implementation_requires_full_validation": true,
+    "task_semantic_weights_allowed": false,
+    "tree_probability_rule": "uniform over structurally exchangeable children at each canonical descriptor node",
+    "unrelated_subtree_extension_must_preserve_sibling_mass": true
+  },
+  "evidence_class": "SOURCE_ARCHITECTURE_MECHANISM_ADMISSION",
+  "fresh_scientific_runs": 0,
+  "input_leaf_count": 462,
+  "normalized_extension_impossibility": {
+    "admitted_replacement_invariant": "subtree-local mass preservation under extension",
+    "can_preserve_all_old_absolute_leaf_probabilities": false,
+    "old_distribution_mass": 1.0,
+    "proof": "sum(old probabilities)=1; preserving all old absolute probabilities already consumes total mass 1, so any positive new-leaf mass would exceed normalization",
+    "requires_new_leaf_positive_mass": true
+  },
+  "production_ownership": {
+    "disabled_and_no_address_collapsed_to_minus_one": true,
+    "flat_input_port_is_structural_allele": true,
+    "legacy_input_mutation_is_flat_width_plus_disabled": true,
+    "production_factorized_descriptor_api_exists": false,
+    "production_flat_name_api_exists": true,
+    "runtime_flat_port_representation_can_remain_unchanged": true,
+    "two_parent_recombination_copies_whole_node_structural_locus": true
+  },
+  "schema": "se-cognition-subject-vm-schema-factorized-input-address-sampler-mechanism-review-v1",
+  "schema_tree_structural_prior": {
+    "active_leaf_probability_max_min_ratio": 682.6666666666666,
+    "disable_independent_q_mechanical": true,
+    "flat_resolution_exact": true,
+    "interpretation": "leaf skew is induced by the number of schema choices along a path; it is a structural-specificity prior, not a task-importance weight",
+    "leaf_uniformity_required": false,
+    "mechanically_qualified_candidate_class": true,
+    "nested_sibling_width_local": true,
+    "slot_permutation_symmetric": true,
+    "top_family_width_local": true,
+    "uniform_child_rule_is_label_permutation_invariant": true,
+    "uniform_child_rule_is_unique_sibling_symmetric_max_entropy_measure": true
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_identity": {
+    "docs/迭代/v0.554_generic_subject_vm_schema_factorized_input_address_sampler机械预检.md": "7db03381426d870530f2aad70b0bdc4798e920c4ed3618218c4d0f6417ef892c",
+    "src/se/subject_vm/config.py": "24d66e6885aa0f4aa33233620e23534a0358801e878a4ce1e0ed145fb5225773",
+    "src/se/subject_vm/lifecycle.py": "4482abf3864ce7656363f44610bae6dcb34fdb9e18d00dc84dfcd3c6ea29872f",
+    "src/se/subject_vm/ports.py": "56b2e21f5532c3e2569ae3db489befaec475bfec962fbfe1543a79fe01d88f58",
+    "src/se/subject_vm/recombination.py": "dfdc6afabbb49b41d51f109ee17d5dec0fa0fae8e3f9f55bc2b84da124f6cba3",
+    "src/se/subject_vm/storage.py": "1f7d720e3f319febe3b643beb89eb690386dff55aa8f8dc8ee0f583b8d4f8dda",
+    "studies/cognition_subject_vm_schema_factorized_input_address_sampler_preflight_v1/preflight.json": "2ff62180d41a0bf4440be83137396338e58d6ddb269607777abf00c83a4adb00"
+  }
+}

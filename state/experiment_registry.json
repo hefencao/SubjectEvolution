@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_SAMPLER_MECHANISM_ADMISSION",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_SAMPLER_MECHANISM_ADMISSION"
+    "ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF"
   ],
   "experiments": [
     {
@@ -34853,12 +34853,12 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_SAMPLER_MECHANISM_ADMISSION",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_SCHEMA_FACTORIZED_SAMPLER_STRUCTURAL_PRIOR_MECHANISM_ADMISSION",
+      "status": "COMPLETE_TREE_LOCAL_MAX_ENTROPY_PROPOSAL_MECHANISM_ADMITTED_DEFAULT_OFF_CANONICAL_DESCRIPTOR_ENGINEERING_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Decide whether a schema-factorized SubjectVM input-address mutation sampler can have a stable role-neutral production probability measure that preserves width locality without introducing an unacceptable structural prior, before any shared engineering or fresh supply.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER",
-      "source_doc": "docs/迭代/v0.554_generic_subject_vm_schema_factorized_input_address_sampler机械预检.md",
+      "source_doc": "docs/迭代/v0.555_generic_subject_vm_schema_factorized_input_address_sampler_mechanism_admission_source-first审查.md",
       "stop_conditions": [
         "Zero Simulation/world/fresh science; do not select a fresh family.",
         "Do not read live input values, outcomes, fitness, Action correctness, MOVE_SOCIAL/currentness or assessor labels when defining proposal probabilities.",
@@ -34876,15 +34876,77 @@
         "mechanism_engineering_authorized": false,
         "production_sampler_probability_selected": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "mechanism_admission_authorized": true,
+        "shared_engineering_next_authorized": true,
+        "production_disable_probability_selected": false,
+        "local_retarget_admitted": false,
+        "latent_factorized_genotype_admitted": false,
+        "review_canonical_sha256": "5cec45d32e8be4c080f497202ca205908d07737a791174362dcbf94933b9f1b9",
+        "review_file_sha256": "89f7e0f196430b310c6a6c7bbbc04155d9d1f937a380ce213f8a5556aeb7fd3c"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-PREFLIGHT",
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-MECHANISM-ADMISSION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation mechanism review admits a default-off generic production mechanism: a canonical config-derived factorized input-address descriptor, bijective with existing flat ports, plus sibling-symmetric tree-local maximum-entropy global proposals and an independent explicit disable contract. The 682.67x leaf skew is treated as structural path specificity rather than task weighting; fixed semantic weights, local-retarget, latent factorized genotype and production q remain unadmitted. Shared engineering requires version bump and FULL; fresh supply/Selection/V7 remain HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF"
+      ]
+    },
+    {
+      "id": "ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF",
+      "type": "ENGINEERING",
+      "status": "PENDING_DEFAULT_OFF_SHARED_SUBJECTVM_INPUT_ADDRESS_SAMPLER_ENGINEERING_FULL_REQUIRED",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "new_mechanism": true,
+      "purpose": "Implement the admitted default-off generic SubjectVM schema-factorized input-address birth-mutation proposal while preserving legacy flat behavior, runtime/checkpoint flat-port ABI and semantic neutrality.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_SAMPLER_MECHANISM_ADMISSION",
+      "source_doc": "docs/迭代/v0.555_generic_subject_vm_schema_factorized_input_address_sampler_mechanism_admission_source-first审查.md",
+      "stop_conditions": [
+        "Shared implementation only; scientific Simulation/fresh supply remain zero.",
+        "Add a production-owned configured-ABI factorized descriptor with exact bijection to current flat input ports; do not parse live input values/outcomes/fitness.",
+        "Keep legacy flat sampler exact and default; new schema-factorized sampler must be explicit/default-off.",
+        "Tree sampler uses sibling-symmetric equal-child choice only; no task/feature importance weights.",
+        "Disable/pruning is an independent explicit config probability; do not choose a production activation value from movement/address outcomes.",
+        "Do not add active local-retarget mode or latent factorized genotype in this implementation.",
+        "Preserve existing storage/checkpoint/recombination flat node_input_port representation.",
+        "Bump engineering version and complete impact-required bounded FULL before acceptance.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "shared_runtime_change": true,
+        "config_change": true,
+        "version_bump_required": true,
+        "baseline_engineering_version": "0.280.0",
+        "full_required": true,
+        "scientific_simulation_runs": 0,
+        "scientific_execution_authorized": false,
+        "legacy_flat_default_required": true,
+        "schema_factorized_default_off_required": true,
+        "production_disable_probability_selected": false,
+        "local_retarget_authorized": false,
+        "latent_factorized_genotype_authorized": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-PREFLIGHT"
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-MECHANISM-ADMISSION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation mechanism-admission review of schema-factorized sampler probability geometry; no implementation or fresh supply authorized.",
+      "result_summary": "Pending admitted default-off shared implementation; no scientific activation or fresh supply authorized.",
       "development_seeds": [],
-      "next_experiment_ids": []
+      "next_experiment_ids": [],
+      "mechanism_admission": {
+        "mechanism_kind": "generic-subject-vm-input-address-mutation-proposal-geometry",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW",
+          "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-PREFLIGHT"
+        ],
+        "existing_mechanisms_inadequate_reason": "The legacy flat node_input_port sampler makes every coordinate and pruning probability depend on total ABI width; shallow top-family factorization still couples nested sibling exposure to internal subtree width. Rate/scale rescue and NGLK do not change coordinate proposal geometry, while task/feature weighting would introduce semantic bias. Full schema-tree factorization is the only mechanically qualified generic candidate class."
+      }
     }
   ]
 }

@@ -5952,6 +5952,18 @@
         "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-PREFLIGHT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_SAMPLER_MECHANISM_ADMISSION"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-MECHANISM-ADMISSION",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_SAMPLER_MECHANISM_ADMISSION",
+      "status": "ADMIT_DEFAULT_OFF_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_ENGINEERING_LEGACY_COMPAT_FULL_REQUIRED",
+      "source_doc": "docs/迭代/v0.555_generic_subject_vm_schema_factorized_input_address_sampler_mechanism_admission_source-first审查.md",
+      "decision": "Admit a default-off generic SubjectVM input-address mutation mechanism: production must own a canonical configured-ABI factorized descriptor bijective with existing flat ports; factorized global proposals use equal probability among structurally exchangeable siblings at each descriptor node, giving subtree-local mass preservation without task importance weights; disable/pruning is independent and explicit. Preserve legacy flat as exact default and keep runtime/checkpoint/recombination flat port representation. Defer local retarget, latent factorized genotype and production q. Proceed to EVOLVE-SUBJECT implementation with version bump and bounded FULL; no fresh supply, Selection or V7.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-PREFLIGHT",
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-MECHANISM-ADMISSION"
+      ],
+      "next_p0": "ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF"
     }
   ]
 }

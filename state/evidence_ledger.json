@@ -17366,6 +17366,56 @@
         "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW"
       ],
       "claim_boundary": "Nonfresh zero-Simulation mechanical proposal-geometry evidence only. It qualifies the schema-tree candidate class against frozen reachability/symmetry/width-locality/disable/flat-resolution invariants, but does not qualify uniform-child production probabilities, production disable q, shared engineering, natural ecological supply, movement/contact/fitness benefit, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-MECHANISM-ADMISSION",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_SAMPLER_MECHANISM_ADMISSION",
+      "evidence_class": "SOURCE_ARCHITECTURE_MECHANISM_ADMISSION",
+      "status": "TREE_LOCAL_MAX_ENTROPY_INPUT_ADDRESS_PROPOSAL_MECHANISM_ADMITTED_DEFAULT_OFF_ENGINEERING_NEXT",
+      "source_doc": "docs/迭代/v0.555_generic_subject_vm_schema_factorized_input_address_sampler_mechanism_admission_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "normalized_positive_extension_can_preserve_all_old_absolute_leaf_probabilities": false,
+        "admitted_extension_invariant": "subtree-local mass preservation",
+        "flat_input_port_is_structural_allele": true,
+        "production_factorized_descriptor_api_present": false,
+        "runtime_flat_port_representation_can_remain": true,
+        "schema_tree_candidate_mechanically_qualified": true,
+        "schema_tree_active_leaf_probability_max_min_ratio": 682.6666666666666,
+        "sibling_uniform_is_permutation_symmetric": true,
+        "sibling_uniform_is_local_max_entropy": true,
+        "fixed_semantic_family_weights_rejected": true,
+        "local_retarget_deferred": true,
+        "latent_factorized_genotype_deferred": true,
+        "production_disable_probability_selected": false,
+        "mechanism_admitted": true,
+        "engineering_default_off_required": true,
+        "full_required": true,
+        "fresh_scientific_runs": 0,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "review_canonical_sha256": "5cec45d32e8be4c080f497202ca205908d07737a791174362dcbf94933b9f1b9",
+        "review_file_sha256": "89f7e0f196430b310c6a6c7bbbc04155d9d1f937a380ce213f8a5556aeb7fd3c",
+        "next_component": "ENGINEER_GENERIC_SUBJECT_VM_SCHEMA_FACTORIZED_INPUT_ADDRESS_MUTATION_SAMPLER_DEFAULT_OFF"
+      },
+      "artifacts": [
+        "docs/迭代/v0.555_generic_subject_vm_schema_factorized_input_address_sampler_mechanism_admission_source-first审查.md",
+        "studies/cognition_subject_vm_schema_factorized_input_address_sampler_mechanism_review_v1/README.md",
+        "studies/cognition_subject_vm_schema_factorized_input_address_sampler_mechanism_review_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/cognition_subject_vm_schema_factorized_input_address_sampler_mechanism_review_v1/review.py",
+        "studies/cognition_subject_vm_schema_factorized_input_address_sampler_mechanism_review_v1/test_contract.py",
+        "studies/cognition_subject_vm_schema_factorized_input_address_sampler_mechanism_review_v1/review.json",
+        "src/se/subject_vm/ports.py",
+        "src/se/subject_vm/storage.py",
+        "src/se/subject_vm/lifecycle.py",
+        "src/se/subject_vm/recombination.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SCHEMA-FACTORIZED-INPUT-ADDRESS-SAMPLER-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation source/mechanism admission only. It authorizes default-off shared engineering of a canonical factorized descriptor plus sibling-symmetric tree-local global proposal and independent disable contract. It does not select production q, authorize local retarget or factorized genotype storage, qualify natural supply/world benefit, Selection or V7."
     }
   ]
 }
