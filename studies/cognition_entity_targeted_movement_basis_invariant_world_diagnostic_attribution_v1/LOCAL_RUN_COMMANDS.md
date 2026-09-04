@@ -1,0 +1,1 @@
+`python review.py` performs the one read-only frozen-snapshot replay and writes `review.json`; `python -m pytest -q test_contract.py` only validates the persisted review and does not rebuild the 768-endpoint replay. No Simulation, fresh execution, raw rerun, or assessor rerun is authorized.

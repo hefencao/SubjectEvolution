@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC",
+  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_ATTRIBUTION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_ATTRIBUTION_SOURCE_FIRST"
+    "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_TRACE_PROJECTION_SEARCH_GEOMETRY_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -36667,12 +36667,12 @@
     {
       "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_ATTRIBUTION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_FROZEN_RAW_MOVEMENT_BREADTH_AND_LATENT_TRANSFER_ATTRIBUTION",
+      "status": "COMPLETE_FIXED_ABI_STRUCTURAL_SUPPLY_PRESENT_FINAL_CAUSAL_COAFFORDANCE_SPARSE_SEARCH_GEOMETRY_REVIEW_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Attribute fresh426 movement-source breadth concentration and zero graph external selection using frozen raw/snapshots, while relating them to the prospective basis-invariant transfer sidecar before any new mechanism or fresh execution.",
       "parent_experiment_id": "ASSESS_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC",
-      "source_doc": "docs/迭代/v0.590_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic正式评估.md",
+      "source_doc": "docs/迭代/v0.591_current-observed_entity_targeted_move_social_fixed-ABI_address_emission_attribution_source-first审查.md",
       "stop_conditions": [
         "Frozen raw/snapshot source-first only; no fresh Simulation or assessor rerun.",
         "Preserve formal breadth classification and do not use fresh422 as a causal control.",
@@ -36688,14 +36688,78 @@
         "fresh426_raw_rerun": false,
         "fresh426_assessor_rerun": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "review_canonical_sha256": "ff0563445711c99c072f2858bf3b861ad53fbf998150435f853ae65c33130f2d",
+        "review_file_sha256": "8698ed1e48df5656df62edba717d77d84bbd876a8d48e596b3bde16b3449e2cb",
+        "rows_seen_source_support": 32,
+        "emitted_candidate_source_support": 25,
+        "move_social_candidate_source_support": 4,
+        "external_reference_supply_source_support": 4,
+        "graph_external_selection_source_support": 0,
+        "move_social_candidate_rows": 17503,
+        "move_social_entity_token_zero_rows": 17503,
+        "final_endpoint_count": 768,
+        "final_trace_any_endpoints": 656,
+        "final_trace_ge2_endpoints": 310,
+        "final_any_action_token_endpoints": 291,
+        "final_move_social_token_endpoints": 25,
+        "final_external_entity_token_endpoints": 174,
+        "final_move_and_external_structural_endpoints": 8,
+        "final_rank_support_endpoints": 25,
+        "final_any_action_causal_endpoints": 15,
+        "final_move_social_causal_endpoints": 0,
+        "final_external_entity_causal_endpoints": 4,
+        "final_action_and_external_causal_endpoints": 0,
+        "candidate_time_operation_token_magnitudes_persisted": false,
+        "candidate_time_structural_snapshots_persisted": false,
+        "standing_scaffold_specific_cause_identified": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-RAW",
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-ASSESSMENT"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-ASSESSMENT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-FIXED-ABI-ADDRESS-EMISSION-ATTRIBUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending frozen-source attribution of candidate-source concentration versus exact-one external selection zero.",
+      "result_summary": "Frozen426 attribution preserves the formal zero external selection while showing fixed consumer-ABI structural supply is not absent: final sampled endpoints contain291 Action-family,25 MOVE_SOCIAL-port and174 external-entity-port projections, with8 MOVE_SOCIAL+external structural co-occurrences. Final causal replay has25 rank-positive endpoints,15 reaching some Action token,4 reaching external entity tokens, but0 reaching MOVE_SOCIAL port10 and0 Action+external causal co-affordance. Candidate-time structure/token magnitudes were not persisted, so no specific historical scaffold/mutation cause is identified.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_TRACE_PROJECTION_SEARCH_GEOMETRY_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_TRACE_PROJECTION_SEARCH_GEOMETRY_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_GENERIC_OPERATION_TOKEN_TRACE_PROJECTION_SEARCH_GEOMETRY_REVIEW",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review the generic24D cognition-operation trace-projection search geometry against the fixed consumer ABI families (entity/relation/objective-item/Action/argument/query) and determine whether the current uniform semantic-blind trace-coordinate sampler creates a general evolvability/search-dilution problem before admitting any factorized sampler or other mechanism.",
+      "parent_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_ATTRIBUTION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.591_current-observed_entity_targeted_move_social_fixed-ABI_address_emission_attribution_source-first审查.md",
+      "stop_conditions": [
+        "Zero-Simulation/source-first only; no fresh family or world/assessor rerun.",
+        "Quantify the entire24D consumer-ABI family geometry, not only MOVE_SOCIAL or entity-reference ports.",
+        "Preserve role-neutrality: consumer family structure may be reviewed as ABI geometry, but no task/correct-target/fitness weighting is allowed.",
+        "Separate structural supply, causal co-affordance and candidate-time identifiability; do not infer candidate-time genotype from final snapshots.",
+        "Compare alternatives before mechanism admission; no sampler implementation or rate change in this review.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "consumer_trace_width": 24,
+        "current_trace_sampler": "uniform coordinate plus disabled, semantic-blind",
+        "mechanism_admission_in_this_review": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-ASSESSMENT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-FIXED-ABI-ADDRESS-EMISSION-ATTRIBUTION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending generic operation-token trace projection search-geometry review; no mechanism is admitted yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

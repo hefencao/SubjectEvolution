@@ -1,0 +1,223 @@
+{
+  "basis_overlap": {
+    "move_sources": [
+      426108,
+      426109,
+      426115,
+      426119
+    ],
+    "overlap_sources": [
+      426108,
+      426115
+    ],
+    "transfer_source_support": 7,
+    "transfer_sources": [
+      426101,
+      426108,
+      426113,
+      426115,
+      426121,
+      426123,
+      426124
+    ]
+  },
+  "candidate_funnel": {
+    "emitted_candidate_source_support": 25,
+    "external_reference_supply_source_support": 4,
+    "graph_external_selection_source_support": 0,
+    "move_social_candidate_source_support": 4,
+    "move_social_entity_token_multi_rows_total": 0,
+    "move_social_entity_token_single_rows_total": 0,
+    "move_social_entity_token_zero_rows_total": 17503,
+    "move_social_rows_total": 17503,
+    "move_sources": [
+      {
+        "entity_token_multi_rows": 0,
+        "entity_token_single_rows": 0,
+        "entity_token_zero_rows": 10257,
+        "external_reference_supply_rows": 3141,
+        "move_social_candidate_rows": 10257,
+        "seed": 426108
+      },
+      {
+        "entity_token_multi_rows": 0,
+        "entity_token_single_rows": 0,
+        "entity_token_zero_rows": 491,
+        "external_reference_supply_rows": 168,
+        "move_social_candidate_rows": 491,
+        "seed": 426109
+      },
+      {
+        "entity_token_multi_rows": 0,
+        "entity_token_single_rows": 0,
+        "entity_token_zero_rows": 906,
+        "external_reference_supply_rows": 165,
+        "move_social_candidate_rows": 906,
+        "seed": 426115
+      },
+      {
+        "entity_token_multi_rows": 0,
+        "entity_token_single_rows": 0,
+        "entity_token_zero_rows": 5849,
+        "external_reference_supply_rows": 358,
+        "move_social_candidate_rows": 5849,
+        "seed": 426119
+      }
+    ],
+    "rows_seen_source_support": 32
+  },
+  "candidate_source_final_snapshot_sidecar": [
+    {
+      "action_and_external_causal": 0,
+      "endpoint_count": 24,
+      "external_entity_causal": 0,
+      "has_external_entity": 2,
+      "has_move_action": 1,
+      "has_move_and_external": 0,
+      "move_action_causal": 0,
+      "rank_support": 9,
+      "seed": 426108
+    },
+    {
+      "action_and_external_causal": 0,
+      "endpoint_count": 24,
+      "external_entity_causal": 0,
+      "has_external_entity": 2,
+      "has_move_action": 0,
+      "has_move_and_external": 0,
+      "move_action_causal": 0,
+      "rank_support": 0,
+      "seed": 426109
+    },
+    {
+      "action_and_external_causal": 0,
+      "endpoint_count": 24,
+      "external_entity_causal": 0,
+      "has_external_entity": 10,
+      "has_move_action": 0,
+      "has_move_and_external": 0,
+      "move_action_causal": 0,
+      "rank_support": 1,
+      "seed": 426115
+    },
+    {
+      "action_and_external_causal": 0,
+      "endpoint_count": 24,
+      "external_entity_causal": 0,
+      "has_external_entity": 3,
+      "has_move_action": 0,
+      "has_move_and_external": 0,
+      "move_action_causal": 0,
+      "rank_support": 0,
+      "seed": 426119
+    }
+  ],
+  "canonical_sha256": "ff0563445711c99c072f2858bf3b861ad53fbf998150435f853ae65c33130f2d",
+  "claim_boundary": "Frozen fresh426 raw/assessment/final-snapshot and current-source attribution only. The formal breadth result is preserved. Final snapshots show fixed-ABI structural supply and sparse fixed-ABI causal affordance, but they are not candidate-time genotype snapshots, so this review does not identify a specific historical mutation/scaffold as the cause. It does not use fresh422 as a causal control and does not authorize a factorized sampler, MOVE_SOCIAL-specific selector, rate tuning, fresh rerun, Selection or V7.",
+  "classification": "ENTITY_ADDRESS_TOKEN_EXPRESSION_ZERO_WITH_FIXED_ABI_STRUCTURAL_SUPPLY_PRESENT_FINAL_CAUSAL_COAFFORDANCE_SPARSE_OPERATION_TOKEN_SEARCH_GEOMETRY_REVIEW_NEXT",
+  "evidence_class": "FROZEN_RAW_SOURCE_ARCHITECTURE_ATTRIBUTION",
+  "external_input_causal_fixed_abi_sidecar": {
+    "any_action": 15,
+    "any_action_and_external": 0,
+    "external_entity": 4,
+    "move_action": 0,
+    "rank_support": 25
+  },
+  "final_snapshot_trace_geometry": {
+    "active_trace_node_count": 1012,
+    "endpoint_count": 768,
+    "has_any_action": 291,
+    "has_external_entity": 174,
+    "has_move_action": 25,
+    "has_move_and_external": 8,
+    "independent_marginal_expected_move_and_external": 5.6640625,
+    "mean_active_trace_nodes": 1.3177083333333333,
+    "observed_to_independent_expected_ratio": 1.4124137931034482,
+    "trace_any": 656,
+    "trace_ge2": 310,
+    "trace_node_count_histogram": {
+      "0": 112,
+      "1": 346,
+      "2": 264,
+      "3": 46
+    }
+  },
+  "fixed_consumer_abi": {
+    "binder_positive_rule": "operation token > 0; exact-one entity-reference token required",
+    "candidate_action_token_ports": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "entity_reference_token_ports": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "external_entity_reference_token_ports": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "move_social_action_id": 2,
+    "move_social_operation_token_port": 10,
+    "trace_width": 24
+  },
+  "formal_identity": {
+    "assessment_canonical_sha256": "9058c1c441edb166b4ef41d1a949aa95c910e9699f18f8fa0ddf5cf209d3c2c6",
+    "assessment_file_sha256": "7d92a954026c81e2ec535acff73047778eef2c8723e550466910a502571ed077",
+    "raw_canonical_sha256": "fbc17d0be2cbcf36ceef4187c8f87dd8d2e8a7b82750e9a16a10b5eb50ec04d1"
+  },
+  "formal_result_preserved": "DIAGNOSTIC_COMPLETE_GRAPH_EXTERNAL_SELECTION_SUPPORT_BREADTH_SCARCER_THAN_EXTERNAL_REFERENCE_SUPPLY",
+  "fresh_scientific_runs": 0,
+  "identifiability_boundary": {
+    "candidate_time_operation_token_magnitudes_persisted": false,
+    "candidate_time_structural_snapshots_persisted": false,
+    "currentness_zero_is_downstream_vacuous": true,
+    "final_snapshot_sidecars_can_identify_candidate_time_genotype_cause": false,
+    "final_snapshots_are_result_blind_endpoints_not_candidate_producers": true
+  },
+  "next_p0": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_TOKEN_TRACE_PROJECTION_SEARCH_GEOMETRY_SOURCE_FIRST",
+  "schema": "se-cognition-entity-targeted-movement-basis-invariant-world-diagnostic-attribution-v1",
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_facts": {
+    "standing_bootstrap_initializes_trace_surface_without_semantic_roles": true,
+    "standing_bootstrap_is_role_free": true,
+    "standing_scaffold_cause_is_identified_by_fresh426": false,
+    "trace_mutation_chooses_one_of_trace_width_plus_disabled": true,
+    "trace_mutation_is_consumer_semantic_blind": true
+  },
+  "source_identity": {
+    "docs/迭代/v0.590_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic正式评估.md": "5ed62cfac64937244d747ac237fa7c5ed9363eba63c3b771623fe62525d84dfb",
+    "src/se/experiments/subject_vm_feedback_mixing_standing_variation.py": "c251e11da99e4622d83311724700ecc4a78bde9a8ab1ec91ba7fff35e152c386",
+    "src/se/subject_vm/activation.py": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1",
+    "src/se/subject_vm/entity_relation_working_set.py": "16ae77281f36c5f9ec565e6f06ef61885183ce2774f10529ebd9f08a64ae3011",
+    "src/se/subject_vm/lifecycle.py": "f70453e2405a0a4432ba74c713d4a4f28f5715fd716d399109a70137f0215c18",
+    "src/se/subject_vm/profiles.py": "d0f2298789bd003c597b8a70f588dde8d32b2486ed6b6d987790c3ddf7b18ba3",
+    "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1/recorder.py": "1d9307f485557b971c88309e28510c98bc7eee7826dcb43fb62c50389ff8ca5b"
+  },
+  "standing_vs_ecological_topology": {
+    "ecological_world": {
+      "inherited_births": 1644,
+      "mutated_births": 20,
+      "node_input_mutations": 11,
+      "node_trace_mutations": 12
+    },
+    "standing": {
+      "inherited_births": 2304,
+      "mutated_births": 1707,
+      "node_input_mutations": 1097,
+      "node_trace_mutations": 1108
+    }
+  }
+}
