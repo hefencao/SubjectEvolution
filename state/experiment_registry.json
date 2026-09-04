@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_PIPELINE",
+  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_WORLD_DIAGNOSTIC_PREREGISTRATION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_WORLD_DIAGNOSTIC_PREREGISTRATION_SOURCE_FIRST"
+    "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC"
   ],
   "experiments": [
     {
@@ -36436,32 +36436,88 @@
     {
       "id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_WORLD_DIAGNOSTIC_PREREGISTRATION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_FRESH_WORLD_DIAGNOSTIC_PREREGISTRATION_DESIGN_NO_IDENTITY_SELECTED",
+      "status": "COMPLETE_FIXED_32X1024_ONE_ARM_WORLD_DIAGNOSTIC_ESTIMAND_BASIS_INVARIANT_SIDECAR_FRESH_PREREGISTRATION_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Freeze the prospective fresh one-arm current-observed world diagnostic estimand, fixed budget, result-blind basis-invariant sidecar, raw/assessment separation and single-use governance before selecting any fresh family.",
       "parent_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC_PIPELINE",
-      "source_doc": "docs/迭代/v0.586_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic_pipeline机械预检.md",
+      "source_doc": "docs/迭代/v0.587_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic_preregistration_source-first审查.md",
       "stop_conditions": [
-        "Source-first only; do not select fresh identity in this review.",
-        "Reuse fresh422 breadth/currentness primary without improvement threshold.",
-        "Freeze 1024 world steps/source unless a pre-existing authority requires otherwise; do not tune from mechanical rank counts.",
-        "Prospectively freeze result-blind final-alive≤24/source basis-invariant sidecar.",
-        "Raw execution and independent assessment remain separate single-use units.",
+        "Source-first review complete; no fresh identity selected here.",
+        "Freeze exactly32 sources×1024 world steps; no window extension/source replacement/run-until-positive.",
+        "Reuse fresh422 breadth rule without improvement threshold; currentness/sidecar cannot redefine primary.",
+        "Final-alive basis-invariant sidecar sample is result-blind first24/source and has no pass threshold.",
+        "Raw must not compute rank or inspect scientific direction; assessment remains independent single-use.",
+        "Standing0.75 only outcome-free entry; world ecological0.01 with real topology cost.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "future_fresh_family_selected": false,
+        "source_count": 32,
+        "world_steps_per_source": 1024,
+        "maximum_total_world_steps": 32768,
+        "standing_generations": 3,
+        "standing_owner_probability": 0.75,
+        "ecological_owner_probability": 0.01,
+        "sidecar_max_endpoints_per_source": 24,
+        "sidecar_max_panel_endpoints": 768,
+        "basis_invariant_carrier_shape": [
+          4,
+          192
+        ],
+        "raw_assessment_separate": true,
+        "review_canonical_sha256": "540ea59a28ffe2aebd6170bd3961133c749e05579fbad383a77342d184767102",
+        "review_file_sha256": "85c87c08522564243ba1fc3bbd6308846a0fc286c523ae75ae9e5bc3afac01f5",
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-PIPELINE-PREFLIGHT",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-PREREGISTRATION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Freeze a32×1024 one-arm fresh world-diagnostic contract with the historical breadth/currentness primary and a prospective result-blind full-token basis-invariant sidecar; no fresh identity is selected yet.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC"
+      ]
+    },
+    {
+      "id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_PROSPECTIVE_FRESH_FAMILY_AUDIT_AND_IMMUTABLE_TARGET_FREEZE",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Prospectively select the first clean fresh family and freeze the immutable32×1024 current-unified one-arm world diagnostic target, including result-blind final snapshot sidecar, without executing fresh world steps.",
+      "parent_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_WORLD_DIAGNOSTIC_PREREGISTRATION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.587_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic_preregistration_source-first审查.md",
+      "stop_conditions": [
+        "Only after v0.587 is canonical on main.",
+        "Audit one candidate family prospectively and stop at first clean family.",
+        "Freeze32 sources×1024 steps, current462D standing→ecological profile and final-alive≤24/source snapshots.",
+        "No fresh world step before immutable target freeze and canonical prereg commit.",
+        "Raw/assessment remain separate single-use units.",
         "No rate/slot/selector changes; Selection/V7 HOLD."
       ],
       "protocol": {
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
         "future_fresh_family_selected": false,
+        "source_count": 32,
+        "world_steps_per_source": 1024,
+        "maximum_total_world_steps": 32768,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-PIPELINE-PREFLIGHT"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-PREREGISTRATION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first preregistration design; no fresh identity selected.",
+      "result_summary": "Pending prospective fresh family audit and immutable target freeze.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

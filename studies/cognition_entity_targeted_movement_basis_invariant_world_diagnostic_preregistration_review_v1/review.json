@@ -1,0 +1,101 @@
+{
+  "basis_invariant_sidecar": {
+    "cannot_redefine_primary": true,
+    "carrier_shape": [
+      4,
+      192
+    ],
+    "max_endpoints_per_source": 24,
+    "maximum_panel_endpoints": 768,
+    "mechanical_v586_rank_counts_ignored_for_budget": true,
+    "pass_fail_threshold": null,
+    "prospective": true,
+    "rank_distribution_reported": true,
+    "replay": "fresh-zero state; 4 external observed-current impulses; 8 ticks; full24 trace trajectory",
+    "sampling": "final-alive subjects sorted by sha256(source_seed|stable_entity_id), first24; all if fewer",
+    "snapshot": "all structural arrays plus owner identity",
+    "support": "rank>=1"
+  },
+  "budget_authority": {
+    "maximum_total_world_steps": 32768,
+    "selected_from_v586_mechanical_rank": false,
+    "source": "fresh422 same breadth/currentness estimand",
+    "source_count": 32,
+    "source_replacement_authorized": false,
+    "window_extension_authorized": false,
+    "world_steps_per_source": 1024
+  },
+  "canonical_sha256": "540ea59a28ffe2aebd6170bd3961133c749e05579fbad383a77342d184767102",
+  "classification": "FIXED_32X1024_ONE_ARM_WORLD_DIAGNOSTIC_ESTIMAND_AND_BASIS_INVARIANT_SIDECAR_PREREGISTRATION_CONTRACT_QUALIFIED_FRESH_PREREGISTRATION_NEXT",
+  "currentness_secondary": {
+    "cannot_redefine_primary": true,
+    "metrics": {
+      "external_bound_current_prebind": "move_social_external_bound_current",
+      "external_bound_retained_prebind": "move_social_external_bound_retained_only",
+      "external_current_observed": "movement_current_observed_external",
+      "external_requested": "movement_requested_external",
+      "external_valid": "movement_valid_external"
+    },
+    "reference_age_bucket_count": 24
+  },
+  "decision": {
+    "fresh_family_selected_in_this_review": false,
+    "fresh_preregistration_authorized_after_review_canonical": true,
+    "next_p0": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC"
+  },
+  "evidence_class": "SOURCE_FIRST_WORLD_DIAGNOSTIC_PREREGISTRATION_REVIEW",
+  "execution_governance": {
+    "V7_authorized": false,
+    "contact_effect_requalification": false,
+    "independent_assessor_single_use": true,
+    "max_workers_allowed": [
+      0,
+      16
+    ],
+    "parameter_changes": false,
+    "preferred_max_workers": 16,
+    "raw_assessment_separate": true,
+    "raw_closeout_must_not_read_scientific_direction": true,
+    "raw_must_not_compute_basis_rank": true,
+    "run_until_positive": false,
+    "runner_single_use": true,
+    "selection_qualification": false
+  },
+  "fresh_scientific_runs": 0,
+  "future_fresh_family_selected": false,
+  "primary": {
+    "direct_external_bound": "move_social_direct_external_bound",
+    "external_reference_supply": "move_social_external_reference_any",
+    "graph_external_selection": "move_social_single_external_selection",
+    "historical422_classification_descriptive_only": "GRAPH_EXTERNAL_SELECTION_SUPPORT_BREADTH_SCARCER_THAN_EXTERNAL_REFERENCE_SUPPLY",
+    "historical422_not_causal_control": true,
+    "move_social_candidate": "move_social_candidate",
+    "pass_fail_threshold": null,
+    "rule": "Among sources with any MOVE_SOCIAL candidate, compare source support for same-record external working-set reference supply vs graph exact-one external-slot selection. Lower support is the scarcer breadth dimension; equal support is a tie.",
+    "same_record_external_selection_present": "move_social_single_external_selected_present",
+    "scope": "Supply-vs-selection primary compares the direct entity-reference-port factors only; ObjectiveItem continuation and other external binding routes are reported separately and cannot redefine or rescue the breadth classification.",
+    "tie_rule": "explicit tie; no arbitrary winner",
+    "type": "source-support breadth diagnostic"
+  },
+  "schema": "se-cognition-entity-targeted-movement-basis-invariant-world-diagnostic-preregistration-review-v1",
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_identity": {
+    "studies/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_pipeline_preflight_v1/preflight.json": "1248d5883a19969e272eb5f4cfdded9d5d129470a8d789ae828f81299602665e",
+    "studies/cognition_entity_targeted_movement_target_reference_binding_currentness_diagnostic_v1/target.json": "0131a7d319a29ff17ad25dbab75b1807e4253088de31a91458f482b262a14b4f",
+    "studies/cognition_subject_vm_trace_basis_invariant_transfer_assay_preflight_v1/preflight.json": "eaf90f392daa951472729a83774bd12fe7380bf3c544c90a65a143cda042ec1f"
+  },
+  "world_profile": {
+    "arm_count": 1,
+    "bearing_expression_cut": true,
+    "ecological_owner_probability": 0.01,
+    "input_width": 462,
+    "movement_effect_or_fitness_primary": false,
+    "standing_generations": 3,
+    "standing_owner_probability": 0.75,
+    "standing_role": "outcome-free entry only",
+    "topology_physical_cost_enabled": true,
+    "trace_width": 24
+  }
+}

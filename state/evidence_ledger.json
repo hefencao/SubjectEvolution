@@ -18613,6 +18613,43 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-DESIGN-REVIEW"
       ],
       "claim_boundary": "Nonfresh mechanical world-entry/observer qualification only. Mechanical rank values are not scientific evidence and do not authorize fresh execution or Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-PREREGISTRATION-REVIEW",
+      "experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_WORLD_DIAGNOSTIC_PREREGISTRATION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "FIXED_32X1024_WORLD_DIAGNOSTIC_PREREGISTRATION_CONTRACT_QUALIFIED",
+      "source_doc": "docs/迭代/v0.587_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic_preregistration_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "FIXED_32X1024_ONE_ARM_WORLD_DIAGNOSTIC_ESTIMAND_AND_BASIS_INVARIANT_SIDECAR_PREREGISTRATION_CONTRACT_QUALIFIED_FRESH_PREREGISTRATION_NEXT",
+        "source_count": 32,
+        "world_steps_per_source": 1024,
+        "maximum_total_world_steps": 32768,
+        "budget_selected_from_mechanical_rank": false,
+        "primary_pass_fail_threshold": null,
+        "historical422_not_causal_control": true,
+        "sidecar_max_panel_endpoints": 768,
+        "sidecar_carrier_shape": [
+          4,
+          192
+        ],
+        "sidecar_pass_fail_threshold": null,
+        "raw_assessment_separate": true,
+        "review_canonical_sha256": "540ea59a28ffe2aebd6170bd3961133c749e05579fbad383a77342d184767102",
+        "review_file_sha256": "85c87c08522564243ba1fc3bbd6308846a0fc286c523ae75ae9e5bc3afac01f5",
+        "next_component": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_BASIS_INVARIANT_EVOLVED_TOPOLOGY_WORLD_DIAGNOSTIC"
+      },
+      "artifacts": [
+        "docs/迭代/v0.587_current-observed_entity_targeted_move_social_basis_invariant_world_diagnostic_preregistration_source-first审查.md",
+        "studies/cognition_entity_targeted_movement_basis_invariant_world_diagnostic_preregistration_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-PIPELINE-PREFLIGHT"
+      ],
+      "claim_boundary": "Source-first preregistration design only; no fresh identity or world step is consumed."
     }
   ]
 }
