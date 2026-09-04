@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_RECORDER",
   "next_experiment_ids": [
-    "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_RECORDER"
+    "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC"
   ],
   "experiments": [
     {
@@ -33289,12 +33289,12 @@
     {
       "id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_RECORDER",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_STUDY_LOCAL_CUMULATIVE_NATURAL_ACTIVATION_FUNNEL_RECORDER_PREFLIGHT",
+      "status": "COMPLETE_STUDY_LOCAL_CUMULATIVE_NATURAL_ACTIVATION_FUNNEL_RECORDER_MECHANICALLY_QUALIFIED_FRESH_PREREGISTRATION_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically qualify a study-local cumulative recorder that preserves natural entity-targeted movement funnel counts even when no steering-effective anchor occurs, without changing production runtime semantics or executing fresh science.",
       "parent_experiment_id": "REVIEW_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_CONTACT_PERSISTENCE_ATTRIBUTION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.532_current-observed_entity_targeted_move_social_natural_activation_contact_attribution_source-first审查.md",
+      "source_doc": "docs/迭代/v0.533_current-observed_entity_targeted_move_social_natural_activation_funnel_recorder机械预检.md",
       "stop_conditions": [
         "Use only nonfresh/mechanical fixtures; no 420xxx/future fresh scientific seed and no formal panel execution.",
         "Do not edit shared runtime/config or the frozen 419xxx study/target/results.",
@@ -33313,13 +33313,65 @@
         "scientific_window_change_authorized": false,
         "parameter_changes_authorized": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "mechanical_seed": 5330001,
+        "mechanical_simulation_instances": 3,
+        "mechanical_world_step_calls": 2,
+        "fresh_scientific_world_steps": 0,
+        "preflight_canonical_sha256": "e2716b0317541a84089c3762809baa53ea7aed3068cd77c5710400b1c41098f4",
+        "preflight_file_sha256": "169e9ee6aadbeb6a7558fdf72eb04100b80d49a80182d955d914c87c3d79914b",
+        "recorder_file_sha256": "f52169c788e66b8975e1548c85a416cc04ab526564d6143a27afa5617c3a7a1e",
+        "checkpoint_authoritative_state_exact": true,
+        "checkpoint_authoritative_semantic_leaf_count": 6222,
+        "no_hit_1024_persists_full_stage_counts": true,
+        "byte_exact_repeated_preflight": true,
+        "next_p0": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-CONTACT-ATTRIBUTION",
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-RECORDER-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Mechanical recorder preflight PASS: 1024-call no-hit preserves the full requested/current/valid/applied/changed/invalid funnel and first-hit/no-hit identity; real old-cut/new-recorder Simulation states are exact across 6,222 checkpoint-authoritative semantic leaves. Fresh science=0, 419 rerun=0, shared runtime/config change=0. Next is separate fresh recording-only preregistration.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC"
+      ]
+    },
+    {
+      "id": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_PROSPECTIVE_FRESH_NATURAL_ACTIVATION_FUNNEL_RECORDING_ONLY_DIAGNOSTIC_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Prospectively freeze a fresh recording-only natural current-observed entity-targeted MOVE_SOCIAL activation-funnel panel using the mechanically qualified cumulative recorder, to distinguish requested/current/valid/applied/steering loss without changing the production mechanism.",
+      "parent_experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_RECORDER",
+      "source_doc": "docs/迭代/v0.533_current-observed_entity_targeted_move_social_natural_activation_funnel_recorder机械预检.md",
+      "stop_conditions": [
+        "Select and freeze a fresh source family before any scientific execution; do not inspect candidate outcomes while choosing seeds.",
+        "Keep the natural search window exactly 1024 steps; no extension, replacement, run-until-hit or post-result gate change.",
+        "Use the study-local recorder only; do not modify shared runtime/config, movement/locality/reproduction parameters or the frozen 419 study.",
+        "Persist cumulative requested/current-observed/valid-target/would-be-applied/steering-changed/invalid counts, first-hit/no-hit and stable target-pair identity for every source.",
+        "Structural strata may be observer-only and must not control target, source, stopping or interpretation gates.",
+        "The diagnostic is recording-only: no contact-effect requalification, no exposed-only rescue, no mate/partner mechanism admission, Selection or V7."
+      ],
+      "protocol": {
+        "exposure_window_steps": 1024,
+        "recording_only": true,
+        "source_count_planned": 32,
+        "fresh_seed_family_frozen": false,
+        "source_replacement_authorized": false,
+        "window_extension_authorized": false,
+        "parameter_changes_authorized": false,
+        "shared_runtime_change": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-CONTACT-ATTRIBUTION"
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-RECORDER-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending study-local mechanical recorder preflight. No fresh science is authorized.",
+      "result_summary": "Pending prospective fresh recording-only funnel preregistration; no source family has been selected and no fresh science is authorized yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

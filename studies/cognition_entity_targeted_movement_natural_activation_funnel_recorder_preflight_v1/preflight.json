@@ -1,0 +1,209 @@
+{
+  "schema": "subjectevolution-entity-targeted-movement-natural-activation-funnel-recorder-preflight-v1",
+  "status": "PASS",
+  "mechanical_seed": 5330001,
+  "mechanical_seed_is_419_panel_seed": false,
+  "fresh_scientific_runs": 0,
+  "fresh_scientific_world_steps": 0,
+  "frozen_419_source_rerun": false,
+  "scientific_assessment_performed": false,
+  "shared_runtime_or_config_change": false,
+  "exposure_window_steps": 1024,
+  "no_hit_1024_persists_full_stage_counts": true,
+  "no_hit_first_hit_semantics_exact": true,
+  "no_hit_payload": {
+    "calls": 1024,
+    "stage_counts": {
+      "requested": 1024,
+      "current_observed": 0,
+      "valid_target": 0,
+      "would_be_applied": 0,
+      "steering_changed": 0,
+      "invalid_target": 1024
+    },
+    "first_hit_tick": {
+      "requested": 0,
+      "current_observed": null,
+      "valid_target": null,
+      "would_be_applied": null,
+      "steering_changed": null,
+      "invalid_target": 0
+    },
+    "unique_pair_count": {
+      "requested": 1,
+      "current_observed": 0,
+      "valid_target": 0,
+      "would_be_applied": 0,
+      "steering_changed": 0,
+      "invalid_target": 1
+    },
+    "unique_pairs": {
+      "requested": [
+        [
+          101,
+          202
+        ]
+      ],
+      "current_observed": [],
+      "valid_target": [],
+      "would_be_applied": [],
+      "steering_changed": [],
+      "invalid_target": [
+        [
+          101,
+          202
+        ]
+      ]
+    },
+    "structural_observations": {
+      "requested": {
+        "same": 0,
+        "different": 0,
+        "unknown": 0
+      },
+      "current_observed": {
+        "same": 0,
+        "different": 0,
+        "unknown": 0
+      },
+      "valid_target": {
+        "same": 0,
+        "different": 0,
+        "unknown": 0
+      },
+      "would_be_applied": {
+        "same": 0,
+        "different": 0,
+        "unknown": 0
+      },
+      "steering_changed": {
+        "same": 0,
+        "different": 0,
+        "unknown": 0
+      },
+      "invalid_target": {
+        "same": 0,
+        "different": 0,
+        "unknown": 0
+      }
+    },
+    "restored_direction_rows": 0,
+    "steering_effective": false
+  },
+  "integration": {
+    "checkpoint_authoritative_state_exact": true,
+    "semantic_leaf_count": 6222,
+    "intent_exact": true,
+    "resolution_exact": true,
+    "bearing_cut_restore_exact": true,
+    "stable_target_pair_exact": true,
+    "structural_stratum_observer_only": true,
+    "recorder_payload": {
+      "calls": 1,
+      "stage_counts": {
+        "requested": 1,
+        "current_observed": 1,
+        "valid_target": 1,
+        "would_be_applied": 1,
+        "steering_changed": 1,
+        "invalid_target": 0
+      },
+      "first_hit_tick": {
+        "requested": 0,
+        "current_observed": 0,
+        "valid_target": 0,
+        "would_be_applied": 0,
+        "steering_changed": 0,
+        "invalid_target": null
+      },
+      "unique_pair_count": {
+        "requested": 1,
+        "current_observed": 1,
+        "valid_target": 1,
+        "would_be_applied": 1,
+        "steering_changed": 1,
+        "invalid_target": 0
+      },
+      "unique_pairs": {
+        "requested": [
+          [
+            1,
+            2
+          ]
+        ],
+        "current_observed": [
+          [
+            1,
+            2
+          ]
+        ],
+        "valid_target": [
+          [
+            1,
+            2
+          ]
+        ],
+        "would_be_applied": [
+          [
+            1,
+            2
+          ]
+        ],
+        "steering_changed": [
+          [
+            1,
+            2
+          ]
+        ],
+        "invalid_target": []
+      },
+      "structural_observations": {
+        "requested": {
+          "same": 1,
+          "different": 0,
+          "unknown": 0
+        },
+        "current_observed": {
+          "same": 1,
+          "different": 0,
+          "unknown": 0
+        },
+        "valid_target": {
+          "same": 1,
+          "different": 0,
+          "unknown": 0
+        },
+        "would_be_applied": {
+          "same": 1,
+          "different": 0,
+          "unknown": 0
+        },
+        "steering_changed": {
+          "same": 1,
+          "different": 0,
+          "unknown": 0
+        },
+        "invalid_target": {
+          "same": 0,
+          "different": 0,
+          "unknown": 0
+        }
+      },
+      "restored_direction_rows": 1,
+      "steering_effective": true
+    },
+    "mechanical_simulation_instances": 3,
+    "mechanical_world_step_calls": 2
+  },
+  "future_primary_changed": false,
+  "future_gate_changed": false,
+  "future_seed_family_selected": false,
+  "source_sha256": {
+    "frozen_cut.py": "05a9731b4bb1c638d6dfaccc3121b9e2851524f03277c3cc91ba278ef776df9b",
+    "frozen_run_panel.py": "aa24fec64ed03968d97d738b321dc505280d7b243742a3bf17c23f5f28af2f36",
+    "recorder.py": "f52169c788e66b8975e1548c85a416cc04ab526564d6143a27afa5617c3a7a1e",
+    "run_preflight.py": "ab6ad62ba52eeab66fe52cee82e9ae7fae50c071c446ebcc9cfe937a5981ad7e"
+  },
+  "claim_boundary": "Study-local mechanical recorder qualification only. It proves cumulative no-hit funnel persistence and observer neutrality against the frozen bearing cut on a nonfresh fixture. It does not measure natural 419/any fresh supply, change the 1024 window, qualify a movement/reproduction/mate mechanism, or authorize Selection/V7.",
+  "canonical_sha256": "e2716b0317541a84089c3762809baa53ea7aed3068cd77c5710400b1c41098f4"
+}

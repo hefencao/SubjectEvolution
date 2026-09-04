@@ -15862,6 +15862,66 @@
         "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-COMMON-PREHISTORY-CAUSAL-ASSESSMENT"
       ],
       "claim_boundary": "Zero-Simulation frozen-raw attribution only. It supports sparse natural steering breadth and an exposed local-contact response, while identifying a formal artifact-persistence gap that prevents localization of the 24 no-exposure sources. It also shows the natural movement targets were all same-structural-class and never became landmark joint pairs, but does not identify locality/pairing/capacity as the downstream cause because per-tick conjunction was not persisted. It does not authorize rerun, parameter rescue, hidden mate selection, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-FUNNEL-RECORDER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_RECORDER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "PASS_STUDY_LOCAL_CUMULATIVE_NATURAL_ACTIVATION_FUNNEL_RECORDER_NEUTRAL_FRESH_DIAGNOSTIC_PREREGISTRATION_NEXT",
+      "source_doc": "docs/迭代/v0.533_current-observed_entity_targeted_move_social_natural_activation_funnel_recorder机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "e2716b0317541a84089c3762809baa53ea7aed3068cd77c5710400b1c41098f4",
+        "preflight_file_sha256": "169e9ee6aadbeb6a7558fdf72eb04100b80d49a80182d955d914c87c3d79914b",
+        "recorder_file_sha256": "f52169c788e66b8975e1548c85a416cc04ab526564d6143a27afa5617c3a7a1e",
+        "preflight_runner_file_sha256": "ab6ad62ba52eeab66fe52cee82e9ae7fae50c071c446ebcc9cfe937a5981ad7e",
+        "mechanical_seed": 5330001,
+        "mechanical_simulation_instances": 3,
+        "mechanical_world_step_calls": 2,
+        "fresh_scientific_runs": 0,
+        "fresh_scientific_world_steps": 0,
+        "frozen_419_source_rerun": false,
+        "shared_runtime_or_config_change": false,
+        "exposure_window_steps": 1024,
+        "no_hit_calls": 1024,
+        "no_hit_stage_counts": {
+          "requested": 1024,
+          "current_observed": 0,
+          "valid_target": 0,
+          "would_be_applied": 0,
+          "steering_changed": 0,
+          "invalid_target": 1024
+        },
+        "no_hit_requested_first_hit_tick": 0,
+        "no_hit_steering_first_hit_tick": null,
+        "checkpoint_authoritative_semantic_leaf_count": 6222,
+        "checkpoint_authoritative_state_exact": true,
+        "intent_exact": true,
+        "resolution_exact": true,
+        "bearing_cut_restore_exact": true,
+        "stable_target_pair_exact": true,
+        "structural_stratum_observer_only": true,
+        "byte_exact_repeated_preflight": true,
+        "focused_tests_passed": 4,
+        "future_seed_family_selected": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "PREREGISTER_CURRENT_OBSERVED_ENTITY_TARGETED_MOVE_SOCIAL_NATURAL_ACTIVATION_FUNNEL_DIAGNOSTIC"
+      },
+      "artifacts": [
+        "docs/迭代/v0.533_current-observed_entity_targeted_move_social_natural_activation_funnel_recorder机械预检.md",
+        "studies/cognition_entity_targeted_movement_natural_activation_funnel_recorder_preflight_v1/README.md",
+        "studies/cognition_entity_targeted_movement_natural_activation_funnel_recorder_preflight_v1/recorder.py",
+        "studies/cognition_entity_targeted_movement_natural_activation_funnel_recorder_preflight_v1/run_preflight.py",
+        "studies/cognition_entity_targeted_movement_natural_activation_funnel_recorder_preflight_v1/preflight.json",
+        "studies/cognition_entity_targeted_movement_natural_activation_funnel_recorder_preflight_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-NATURAL-ACTIVATION-CONTACT-ATTRIBUTION"
+      ],
+      "claim_boundary": "Mechanical study-apparatus evidence only. It proves cumulative no-hit funnel persistence and exact runtime neutrality against the frozen bearing cut on a nonfresh fixture. It contains no fresh natural-supply measurement and does not change or qualify the scientific contact primary, movement/reproduction parameters, partner semantics, Selection or V7."
     }
   ]
 }
