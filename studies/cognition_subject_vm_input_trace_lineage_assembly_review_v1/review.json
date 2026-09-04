@@ -1,0 +1,143 @@
+{
+  "canonical_sha256": "cda44a30f6122fcf6e9e5d7dc576b137e6d3afce3057387124eaf92013d724e4",
+  "carrier_boundary": {
+    "do_not_infer_natural_functional_prevalence_from_carrier_connectivity": true,
+    "production_f1_eight_node_scaffold_is_study_standing_variation_not_unassisted_natural_founder": true,
+    "v0565_eight_node_carrier_is_a_neutral_study_fixture": true
+  },
+  "classification": "DIRECT_MATCHING_MOTIF_NOT_FUNCTIONALLY_REQUIRED_GENERIC_SAME_HOST_ASSEMBLY_OBSERVED_CAUSAL_TRANSFER_ASSAY_PREFLIGHT_NEXT",
+  "decision": {
+    "V7_authorized": false,
+    "assay_must_accept_any_legal_graph_path": true,
+    "assay_must_distinguish_same_tick_delay0_and_cross_tick_delayed_paths": true,
+    "assay_must_include_wrong_input_and_slot_permutation_controls": true,
+    "direct_same_host_matching_motif_as_primary_gate": false,
+    "functional_input_to_trace_causal_transfer_assay_preflight_authorized": true,
+    "lineage_depth_expansion_to_obtain_direct_motif": false,
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_TO_TRACE_CAUSAL_TRANSFER_ASSAY",
+    "repeat_fresh_generic_supply_panel": false,
+    "selection_qualification": false
+  },
+  "evidence_class": "SOURCE_FIRST_ARCHITECTURE_REVIEW",
+  "fresh_scientific_runs": 0,
+  "frozen423_sidecar": {
+    "by_generation": {
+      "1": {
+        "births": 768,
+        "input_operation_births": 8,
+        "same_birth_input_plus_trace": 4,
+        "trace_mutation_births": 4
+      },
+      "2": {
+        "births": 768,
+        "input_operation_births": 11,
+        "same_birth_input_plus_trace": 8,
+        "trace_mutation_births": 9
+      },
+      "3": {
+        "births": 140,
+        "input_operation_births": 0,
+        "same_birth_input_plus_trace": 0,
+        "trace_mutation_births": 0
+      }
+    },
+    "input_operation_births": 19,
+    "input_operation_source_support": 13,
+    "interpretation": "NGLK guarantees same-birth node-local mutations use one linked host, so generic input+trace host colocation is already observed and is not the missing owner.",
+    "raw_sha256": "9b1c64db6b249c108b5d799f9935753163497c442c37542dcfd0aa07dae8eee9",
+    "same_birth_input_plus_trace_births": 12,
+    "same_birth_input_plus_trace_source_support": 9,
+    "same_birth_input_plus_trace_support_seeds": [
+      423102,
+      423103,
+      423110,
+      423116,
+      423117,
+      423121,
+      423124,
+      423127,
+      423130
+    ],
+    "trace_mutation_births": 13,
+    "trace_source_support": 10
+  },
+  "functional_graph_contract": {
+    "delay_zero_uses_current_source_state": true,
+    "incoming_edges_add_source_state_to_target_accumulator": true,
+    "node_input_enters_local_accumulator": true,
+    "node_state_persists_across_activations": true,
+    "positive_delay_uses_previous_source_state": true,
+    "same_node_input_trace_required": false,
+    "therefore_cross_node_and_cross_tick_input_to_trace_paths_are_valid": true,
+    "trace_projects_final_current_node_state": true
+  },
+  "heredity_geometry": {
+    "already_colocated_input_trace_node_can_be_preserved_by_recombination": true,
+    "input_and_trace_cannot_be_recombined_from_different_parents_within_one_node": true,
+    "node_recombination_origin_mask_is_per_node": true,
+    "whole_node_structural_arrays_share_one_parent_origin_per_node": true
+  },
+  "lineage_geometry": {
+    "lineages_per_source": 24,
+    "maximum_birth_depth": 3,
+    "nglk_host_is_selected_per_child_birth_not_persistent_across_generations": true,
+    "sources": 32,
+    "three_birth_lineages": 140,
+    "total_lineages": 768,
+    "two_birth_lineages": 628
+  },
+  "schema": "se-subject-vm-input-trace-lineage-assembly-source-review-v1",
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_contracts": {
+    "activation": {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "92f4e72ecac819bfaf7a72888420f2512fee648c4bc34358dc5952d1173d73e1",
+      "snippets_verified": [
+        "input_contribution = input_gate * input_value",
+        "storage.edge_target[row] == node",
+        "source_value = (",
+        "current[source] if delay == 0 else previous[source]",
+        "tokens[batch_index, port] += np.float32(",
+        "storage.node_state[row, expressed, 0] = current[expressed].astype(np.float32)"
+      ]
+    },
+    "f1_scaffold": {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+      "sha256": "56a7d2665b7d44bdf04786542aeccb28f541fe5d65119de70ea16758ef27c417",
+      "snippets_verified": [
+        "A role-neutral eight-node/eight-edge scaffold is reused only as study standing",
+        "Before ecological selection, each founder lineage undergoes three"
+      ]
+    },
+    "nglk": {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "f70453e2405a0a4432ba74c713d4a4f28f5715fd716d399109a70137f0215c18",
+      "snippets_verified": [
+        "Select one role-neutral expressed-node host for this child birth.",
+        "linked_node_host=linked_host"
+      ]
+    },
+    "recombination": {
+      "path": "src/se/subject_vm/recombination.py",
+      "sha256": "dfdc6afabbb49b41d51f109ee17d5dec0fa0fae8e3f9f55bc2b84da124f6cba3",
+      "snippets_verified": [
+        "node_origins = fixed_locus_origin_mask(",
+        "names=child_storage.node_structural_array_names()",
+        "origins=node_origins"
+      ]
+    },
+    "storage": {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "1f7d720e3f319febe3b643beb89eb690386dff55aa8f8dc8ee0f583b8d4f8dda",
+      "snippets_verified": [
+        "\"node_input_port\"",
+        "\"node_input_gate\"",
+        "\"node_trace_port\"",
+        "\"node_trace_gate\"",
+        "\"\"\"Heritable whole-node allele fields in stable locus order.\"\"\""
+      ]
+    }
+  }
+}

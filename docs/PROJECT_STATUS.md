@@ -5,21 +5,19 @@
 
 ## 1. 当前主任务
 
-active experiment：`ASSESS_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH`，状态为 **generic ecological input-operation source health qualified / lineage assembly review next**。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_ADDRESS_TRACE_LINEAGE_ASSEMBLY_GEOMETRY_SOURCE_FIRST`，状态为 **direct matching motif rejected as functional gate / causal-transfer assay preflight next**。
 
-固定标题：`[MAIN-EXP] cognition: assess SubjectVM input binding operation ecological source-health`。
+固定标题：`[MAIN-EXP] cognition: review SubjectVM input binding address-trace lineage assembly`。
 
-## 2. formal result
+## 2. 当前结论
 
-fresh423：source support=`13/32`，预注册reference expected≈11.83、5% floor=7，classification=`GENERIC_INPUT_OPERATION_SOURCE_HEALTH_WITHIN_OR_ABOVE_PROFILE_REFERENCE`。1676 births中operation-gate-hit=19、realized input mutations=18（presence=15，address=3，suppressed=10，unbound noop=1）。
+fresh423 frozen raw中 trace mutation births=13，input-operation births=19，其中 **12** 次同birth共现、覆盖 **9/32 source**；NGLK保证这些node-local mutation共享host，因此generic same-host assembly已存在。
 
-external-current/matching-trace均0，但两者prereg明确non-gating且optimistic expected counts仅0.363/0.00944，不构成机制negative。
-
-assessment canonical=`c8cf45ca233bb69e0d5268cf0aef024160e6a7c8f850eb178a3339eab4e70df5`；assessment SHA=`3a238290ad1713ef85ede88ca4dee8baad4855bfcf83bc41fa789b4f75eabe03`。
+recombination按per-node origin复制整个whole-node structural locus，不能把两个parent的input/trace在同node混合；但activation允许input经incoming edge传播到其它trace node，delay还允许跨tick路径。因此direct same-host matching只是窄sufficient motif，不是必要功能合同。
 
 ## 3. 类型化任务进度树
 
-- `[MAIN-EXP]`：v0.567 formal complete；lineage assembly source-first review next。
+- `[MAIN-EXP]`：v0.568 source-first review complete；functional assay preflight next。
 - `[BRANCH-EXP]`：无HOLD探索。
 - `[PARAM-EXP]`：无活动参数实验。
 - `[EVOLVE-ENV]`：无活动环境工程。
@@ -29,14 +27,14 @@ assessment canonical=`c8cf45ca233bb69e0d5268cf0aef024160e6a7c8f850eb178a3339eab4
 
 ## 4. 下一唯一 P0
 
-`REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_ADDRESS_TRACE_LINEAGE_ASSEMBLY_GEOMETRY_SOURCE_FIRST`
+`PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_TO_TRACE_CAUSAL_TRANSFER_ASSAY`
 
-zero-Simulation审查2/3代lineage、same-host input+trace assembly与whole-node recombination；不重复fresh supply、不按rare motif扩池或调rate。
+study-local zero-Simulation mechanical preflight：必须覆盖same-node、delay0 cross-node、delayed cross-tick、wrong-input与slot permutation controls；不修改shared runtime，不读fresh science。
 
 ## 5. 科学边界
 
-generic operation source health已资格化；target-address/matching-trace自然供给、movement/contact/fitness benefit、Selection/V7仍未资格化。
+generic operation与generic same-host input+trace supply已有证据；自然functional transfer prevalence、movement/contact/fitness benefit、Selection/V7仍未资格化。
 
 ## 6. validation governance
 
-formal assessment closeout只做governance + lightweight PARAMETER metadata validation，不重跑assessor或大suite。稳定治理锚点 **SG-11G4** / `12b18282` 保持。
+source-first review只跑一个最终 `PARAMETER` authority profile；不叠加DOCS/全state suite。稳定治理锚点 **SG-11G4** / `12b18282` 保持。

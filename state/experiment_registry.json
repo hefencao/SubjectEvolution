@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_ADDRESS_TRACE_LINEAGE_ASSEMBLY_GEOMETRY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_ADDRESS_TRACE_LINEAGE_ASSEMBLY_GEOMETRY_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_TO_TRACE_CAUSAL_TRANSFER_ASSAY"
   ],
   "experiments": [
     {
@@ -35490,12 +35490,12 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_ADDRESS_TRACE_LINEAGE_ASSEMBLY_GEOMETRY_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_LINEAGE_ASSEMBLY_GEOMETRY_REVIEW",
+      "status": "COMPLETE_DIRECT_MATCHING_NOT_REQUIRED_GENERIC_SAME_HOST_ASSEMBLY_OBSERVED_FUNCTIONAL_ASSAY_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Review lineage-depth, same-host input+trace assembly and whole-node recombination geometry after generic ecological input-operation source health qualified.",
       "parent_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_INPUT_BINDING_OPERATION_ECOLOGICAL_SOURCE_HEALTH",
-      "source_doc": "docs/迭代/v0.567_generic_subject_vm_input_binding_operation_ecological_source_health正式评估.md",
+      "source_doc": "docs/迭代/v0.568_generic_subject_vm_input_binding_address_trace_lineage_assembly_source-first审查.md",
       "stop_conditions": [
         "Zero-Simulation/source-first only.",
         "Do not widen fresh birth budget or tune task-specific rates.",
@@ -35510,13 +35510,58 @@
         "shared_runtime_change": false,
         "task_specific_rate_tuning": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "frozen423_same_birth_input_trace_count": 12,
+        "frozen423_same_birth_input_trace_source_support": 9,
+        "direct_same_host_matching_primary_gate": false,
+        "lineage_depth_expansion_authorized": false,
+        "functional_assay_preflight_authorized": true,
+        "review_canonical_sha256": "cda44a30f6122fcf6e9e5d7dc576b137e6d3afce3057387124eaf92013d724e4"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-ASSESSMENT",
+        "EVID-SUBJECT-NN-INPUT-TRACE-LINEAGE-ASSEMBLY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Frozen423 shows 12 same-birth generic input+trace co-mutations across 9 sources under NGLK, so generic same-host assembly is present. Runtime allows cross-node/cross-tick input→trace causality; direct same-host matching is only a narrow sufficient motif. Whole-node recombination preserves but cannot cross-parent assemble node fields. Functional causal-transfer assay preflight is next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_TO_TRACE_CAUSAL_TRANSFER_ASSAY"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_TO_TRACE_CAUSAL_TRANSFER_ASSAY",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_ZERO_SIMULATION_FUNCTIONAL_CAUSAL_TRANSFER_ASSAY_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically qualify a generic SubjectVM input-to-trace causal-transfer assay that recognizes any legal graph path rather than a direct same-host motif.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_ADDRESS_TRACE_LINEAGE_ASSEMBLY_GEOMETRY_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.568_generic_subject_vm_input_binding_address_trace_lineage_assembly_source-first审查.md",
+      "stop_conditions": [
+        "Zero-Simulation/nonfresh only; no fresh structures or world execution.",
+        "Assay must detect same-node direct transfer, delay0 cross-node transfer and delayed cross-tick transfer.",
+        "Assay must fail wrong-input controls and preserve slot-permutation equivariance.",
+        "Do not modify shared runtime or select task-specific rates.",
+        "Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "same_node_only_assay": false,
+        "wrong_input_control_required": true,
+        "slot_permutation_control_required": true,
+        "delayed_path_required": true,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-ASSESSMENT"
+        "EVID-SUBJECT-NN-INPUT-TRACE-LINEAGE-ASSEMBLY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation lineage assembly geometry review.",
+      "result_summary": "Pending study-local mechanical causal-transfer assay preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

@@ -17932,6 +17932,41 @@
       "claim_boundary": "Fresh generic ecological input-operation source-health only. Zero task-adjacent motif counts are non-gating and do not qualify movement/contact/fitness benefit, Selection or V7.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_subject_vm_input_binding_operation_ecological_source_health_v1",
       "report_sha256": "3a238290ad1713ef85ede88ca4dee8baad4855bfcf83bc41fa789b4f75eabe03"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-INPUT-TRACE-LINEAGE-ASSEMBLY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_ADDRESS_TRACE_LINEAGE_ASSEMBLY_GEOMETRY_SOURCE_FIRST",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "status": "DIRECT_MATCHING_NOT_FUNCTIONALLY_REQUIRED_FUNCTIONAL_ASSAY_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.568_generic_subject_vm_input_binding_address_trace_lineage_assembly_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "frozen423_trace_mutation_births": 13,
+        "frozen423_input_operation_births": 19,
+        "same_birth_input_plus_trace_births": 12,
+        "same_birth_input_plus_trace_source_support": 9,
+        "two_birth_lineages": 628,
+        "three_birth_lineages": 140,
+        "NGLK_host_persistent_across_generations": false,
+        "whole_node_recombination_origin_mask": true,
+        "cross_parent_within_node_input_trace_assembly": false,
+        "cross_node_input_to_trace_functional_path_valid": true,
+        "cross_tick_delayed_path_valid": true,
+        "direct_same_host_matching_required": false,
+        "review_canonical_sha256": "cda44a30f6122fcf6e9e5d7dc576b137e6d3afce3057387124eaf92013d724e4",
+        "review_file_sha256": "d09eef664bc5d46f45eb5fd9c98dc1a717f90e835b39f106c792774dd626970b",
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_TO_TRACE_CAUSAL_TRANSFER_ASSAY"
+      },
+      "artifacts": [
+        "docs/迭代/v0.568_generic_subject_vm_input_binding_address_trace_lineage_assembly_source-first审查.md",
+        "studies/cognition_subject_vm_input_trace_lineage_assembly_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-ASSESSMENT"
+      ],
+      "claim_boundary": "Zero-Simulation source architecture review. It rejects a narrow direct-motif gate and authorizes only mechanical qualification of a functional causal-transfer assay; no fresh functional prevalence or task benefit is established."
     }
   ]
 }

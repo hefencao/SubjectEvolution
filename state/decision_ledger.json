@@ -6108,6 +6108,18 @@
         "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-ASSESSMENT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_ADDRESS_TRACE_LINEAGE_ASSEMBLY_GEOMETRY_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-INPUT-TRACE-LINEAGE-ASSEMBLY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INPUT_BINDING_ADDRESS_TRACE_LINEAGE_ASSEMBLY_GEOMETRY_SOURCE_FIRST",
+      "status": "STOP_DIRECT_MOTIF_LINEAGE_EXPANSION_PREFLIGHT_FUNCTIONAL_CAUSAL_TRANSFER_ASSAY_NEXT",
+      "source_doc": "docs/迭代/v0.568_generic_subject_vm_input_binding_address_trace_lineage_assembly_source-first审查.md",
+      "decision": "Do not widen lineage depth or birth pool to obtain a direct same-host matching motif. Generic same-host input+trace assembly is already observed, while runtime supports cross-node and delayed functional paths. Next qualify a path-agnostic functional input→trace causal-transfer assay with wrong-input and slot-permutation controls.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-ASSESSMENT",
+        "EVID-SUBJECT-NN-INPUT-TRACE-LINEAGE-ASSEMBLY-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_INPUT_TO_TRACE_CAUSAL_TRANSFER_ASSAY"
     }
   ]
 }
