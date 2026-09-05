@@ -26,15 +26,18 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-SHARED-IMPLEMENTATION",
+  "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-QUALIFICATION",
   "active_task": {
-    "id": "IMPLEMENT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
-    "status": "COMPLETE_0_287_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY_FULL_VALIDATED_ACCEPTED",
-    "purpose": "Accepted0.287.0 descriptor-only epistemic heredity addressability; choose the next immediate packet causal qualification unit separately."
+    "id": "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_QUALIFICATION_SOURCE_FIRST",
+    "status": "COMPLETE_IMMEDIATE_PACKET_CAUSAL_DESIGN_PIPELINE_PREFLIGHT_NEXT",
+    "purpose": "Freeze the immediate packet causal estimand after0.287 addressability acceptance; zero-Simulation pipeline preflight is next.",
+    "next_p0": "PREFLIGHT_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE"
   },
-  "active_experiment_id": "IMPLEMENT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
-  "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.626_post_86d_epistemic_heritable_input_addressability工程实现.md",
+  "active_experiment_id": "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_QUALIFICATION_SOURCE_FIRST",
+  "next_experiment_ids": [
+    "PREFLIGHT_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE"
+  ],
+  "active_iteration_source": "docs/迭代/v0.627_post_86d_immediate_epistemic_packet_causal_qualification_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -106,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING-ACCEPTANCE"
+    "DEC-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-QUALIFICATION-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -162,13 +165,14 @@
       "DESIGN_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
       "PREFLIGHT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
       "REVIEW_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY_SHARED_IMPLEMENTATION_ADMISSION",
-      "IMPLEMENT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY"
+      "IMPLEMENT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
+      "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_QUALIFICATION_SOURCE_FIRST"
     ],
     "context_docs": [
+      "docs/迭代/v0.627_post_86d_immediate_epistemic_packet_causal_qualification_source-first审查.md",
       "docs/迭代/v0.626_post_86d_epistemic_heritable_input_addressability工程实现.md",
-      "docs/迭代/v0.625_post_86d_epistemic_addressability_shared_implementation_admission_source-first审查.md",
-      "docs/迭代/v0.624_post_86d_epistemic_heritable_input_addressability机械预检.md",
-      "docs/迭代/v0.623_post_86d_epistemic_input_addressability_source-first设计.md"
+      "docs/迭代/v0.617_knowledge_thought_token_packet_shared_implementation_admission_source-first审查.md",
+      "docs/results/COMMUNICATION_CAUSAL_C4B.md"
     ],
     "paused_nodes": [
       {

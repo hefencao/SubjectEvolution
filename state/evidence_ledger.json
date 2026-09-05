@@ -20481,6 +20481,49 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-PREFLIGHT"
       ],
       "claim_boundary": "Shared engineering acceptance only. It qualifies ordinary schema-tree heredity reachability of the existing25D epistemic evidence suffix. It does not qualify immediate packet causal usefulness, stored-copy reservoir readback, integrated Knowledge-ON evolution, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-QUALIFICATION-REVIEW",
+      "experiment_id": "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_QUALIFICATION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "status": "CAUSAL_DESIGN_REVIEW_COMPLETE_PIPELINE_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.627_post_86d_immediate_epistemic_packet_causal_qualification_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "engineering_version": "0.287.0",
+        "source_facts_passed": 9,
+        "source_facts_total": 9,
+        "design_contracts_passed": 12,
+        "design_contracts_total": 12,
+        "primary_post_receipt_ingress_cut": true,
+        "outcome_free_receiver_supply": true,
+        "receiver_strata": [
+          "presence-address",
+          "thought-token-coordinate-address"
+        ],
+        "primary_downstream_graph_readout": true,
+        "sign_opposite_content_support": true,
+        "transport_support": true,
+        "action_gate_required": false,
+        "reservoir_readback_in_scope": false,
+        "study_review_sha256": "5da2a177ee6cb6d8843d09c96cca0cdd37c15cb08d31619eecb6f8efd412c69d",
+        "study_source_sha256": "4329d9413374709b70de560fc5e36df621e3a1dbabbb9e97ca3dc327a98526b3",
+        "study_test_sha256": "26492984335bfa3001dc0e2e885483efe9917b791c6c791b667dc6aec82e7840",
+        "source_doc_sha256": "d032503a3fa2dd9f5cefb8307344409404675a40a06952a9b58754587048df25"
+      },
+      "artifacts": [
+        "docs/迭代/v0.627_post_86d_immediate_epistemic_packet_causal_qualification_source-first审查.md",
+        "studies/knowledge_post_86d_immediate_packet_causal_qualification_review_v1/review.json",
+        "studies/knowledge_post_86d_immediate_packet_causal_qualification_review_v1/review.py",
+        "studies/knowledge_post_86d_immediate_packet_causal_qualification_review_v1/test_review.py",
+        "studies/knowledge_post_86d_immediate_packet_causal_qualification_review_v1/README.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING"
+      ],
+      "claim_boundary": "Design evidence only. It selects a controlled immediate graph-causal estimand; it does not show packet usefulness, reservoir readback, ecological benefit, Selection or V7."
     }
   ]
 }

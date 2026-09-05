@@ -1,0 +1,71 @@
+{
+  "schema": "se-knowledge-post-86d-immediate-packet-causal-qualification-review-v1",
+  "classification": "POST_86D_IMMEDIATE_PACKET_CAUSAL_QUALIFICATION_PRIMARY_POST_RECEIPT_INGRESS_CUT_OUTCOME_FREE_STRUCTURAL_PANEL_TOKEN_CONTENT_SUPPORT_PIPELINE_PREFLIGHT_NEXT",
+  "next_p0": "PREFLIGHT_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "new_mechanism": false,
+  "source_facts": {
+    "addressability_is_full_accepted_on_unchanged_source": true,
+    "sender_packet_uses_exact_subjectvm_owned_signal_and_current_thought_token": true,
+    "physical_receipt_precedes_epistemic_commit_and_policy_activation": true,
+    "receiver_commit_owns_energy_storage_and_immediate_ingress_before_graph": true,
+    "subjectvm_consumes_epistemic_suffix_in_same_activation": true,
+    "contribution_trace_exposes_input_and_downstream_node_value": true,
+    "ordinary_operations_birth_mutation_uses_factorized_sampler": true,
+    "persistent_payload_has_no_long_term_readback_yet": true,
+    "prior_communication_causal_work_separates_controlled_chain_from_ecology_claim": true
+  },
+  "source_fact_passed": 9,
+  "source_fact_total": 9,
+  "contracts": {
+    "receiver_panel_supply_is_outcome_free": true,
+    "receiver_panel_uses_ordinary_operations_schema_birth_mutation": true,
+    "panel_stratifies_presence_and_token_coordinate_addresses": true,
+    "same_frozen_receiver_structure_is_reused_across_all_arms": true,
+    "primary_snapshot_is_after_packet_receive_commit_before_subjectvm_activation": true,
+    "primary_live_vs_ingress_cut_preserves_transport_storage_energy_and_event_identity": true,
+    "primary_readout_is_downstream_node_or_trace_change_not_input_multiplication_alone": true,
+    "token_stratum_uses_balanced_opposite_content_support_with_presence_preserved": true,
+    "transport_cut_is_support_not_primary": true,
+    "action_or_logit_change_is_support_not_required_gate": true,
+    "no_reward_fitness_correctness_or_semantic_selector": true,
+    "reservoir_selection_and_v7_remain_out_of_scope": true
+  },
+  "contract_passed": 12,
+  "contract_total": 12,
+  "causal_design": {
+    "candidate_supply": "fixed-seed ordinary schema-factorized-operations birth mutation; admit a receiver only from genotype/structure if it has >=1 expressed nonzero-gate epistemic input address; never inspect packet outcome while selecting",
+    "strata": [
+      "presence-address",
+      "thought-token-coordinate-address"
+    ],
+    "controlled_sender_content": "one role-neutral 24D all-nonzero ThoughtToken frozen by the production exact-owned SIGNAL packet path; token stratum additionally uses the exact sign-opposite vector as content support",
+    "primary_pair": {
+      "common_state": "receiver state after physical receipt + packet admission/storage/energy charge and before SubjectVM activation",
+      "live": "normal immediate EpistemicIngressBatch",
+      "cut": "same cloned state with only the current EpistemicIngressBatch replaced by empty(tick)",
+      "primary": "source-level nonzero downstream SubjectVM node/trace state delta",
+      "direct_input_contribution": "audit/support only, not sufficient scientific endpoint"
+    },
+    "support": {
+      "content": "same physical/event/budget contract with sign-opposite ThoughtToken; require token-addressed internal response to change while presence remains present",
+      "transport": "ordinary direct SignalEvent retained but epistemic sidecar absent; packet admission/ingress must disappear",
+      "action": "receiver logits/categorical Action delta reported if present but not required for substrate causal qualification"
+    },
+    "claim_boundary": "A positive panel qualifies immediate graph causal penetration of received epistemic evidence in structurally supplied receivers. It does not qualify ecological benefit, learned semantics, long-term reservoir readback, Selection or V7."
+  },
+  "source_sha256": {
+    "src/se/runtime/signalling.py": "6c0483567a3114bd8f6cfb7888050514ce0f02a5d2359aa0b9c65921e291d07e",
+    "src/se/knowledge/epistemic.py": "491e8868c4037bb79f6c7415414d800fc00091e1c677fac87466eb2add262290",
+    "src/se/runtime/sim.py": "fd97e72ee350e0a63402e9b7a4010265fe46e243f489eb4cfc621ef4f79763f3",
+    "src/se/runtime/subject_vm_activation.py": "5b55ec7ff87ff75f234fe7fd028bcb390ce634863489c556d00ea22ad2f3cb4b",
+    "src/se/subject_vm/activation.py": "0ab35fd523f201bccd8946066612d2b417bb8f655a1140108d56b9c8c8450183",
+    "src/se/subject_vm/lifecycle.py": "f70453e2405a0a4432ba74c713d4a4f28f5715fd716d399109a70137f0215c18",
+    "src/se/subject_vm/input_address_mutation.py": "5db1cd9484f4e41a014bc8bf56b9f59ef9c3ad757c117c8bc7f1e43c45abe190",
+    "docs/迭代/v0.626_post_86d_epistemic_heritable_input_addressability工程实现.md": "85d5935d7cd87c5eb16f1d1efea00433226c643af59c8a2c88dcc239cfbcb97d",
+    "docs/results/COMMUNICATION_CAUSAL_C4B.md": "2a9a4a8f90b8b44c93b7babcb63b25fce52713f7191afd58f90760bb74dcb5f7"
+  }
+}

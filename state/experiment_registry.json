@@ -1,7 +1,9 @@
 {
   "format_version": 1,
-  "active_experiment_id": "IMPLEMENT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
-  "next_experiment_ids": [],
+  "active_experiment_id": "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_QUALIFICATION_SOURCE_FIRST",
+  "next_experiment_ids": [
+    "PREFLIGHT_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -39071,6 +39073,96 @@
       ],
       "formal_evidence": false,
       "result_summary": "Engineering0.287.0 descriptor-only implementation is FULL-validated and accepted. Existing schema-tree heredity now reaches the accepted25D epistemic evidence suffix; enabled111D descriptor and real operations-birth reachability pass focused regression, and one unchanged-source bounded FULL completed63/63 core batches over296 files/5 shards with complete=true and passed=true on fingerprint 9bf6efcf323a0c0bb59d3d099cc11b946d2207786027b4908b19881d05643448. Runtime-v29, flat node_input_port genotype, packet transport/storage and checkpoint schema are unchanged. Reservoir readback and Knowledge-ON usefulness remain unqualified.",
+      "development_seeds": [],
+      "next_experiment_ids": []
+    },
+    {
+      "id": "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_QUALIFICATION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_CAUSAL_QUALIFICATION_REVIEW",
+      "status": "COMPLETE_IMMEDIATE_PACKET_CAUSAL_DESIGN_PIPELINE_PREFLIGHT_NEXT",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Freeze the first post-addressability causal estimand for immediate received epistemic evidence using an outcome-free structural receiver panel and post-receipt ingress cut, without claiming ecology or reservoir behavior.",
+      "parent_experiment_id": "IMPLEMENT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
+      "source_doc": "docs/迭代/v0.627_post_86d_immediate_epistemic_packet_causal_qualification_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.627_post_86d_immediate_epistemic_packet_causal_qualification_source-first审查.md",
+        "docs/迭代/v0.626_post_86d_epistemic_heritable_input_addressability工程实现.md",
+        "docs/迭代/v0.617_knowledge_thought_token_packet_shared_implementation_admission_source-first审查.md",
+        "docs/results/COMMUNICATION_CAUSAL_C4B.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation/source-first only; no fresh causal execution in this review.",
+        "Receiver panel admission must depend only on ordinary schema-factorized-operations genotype/structure, never packet or outcome response.",
+        "Primary contrast must branch after physical receipt, packet admission/storage and receiver energy charge; only current EpistemicIngressBatch may differ.",
+        "Direct input_contribution is attribution support, not the sufficient scientific endpoint; primary reads downstream SubjectVM node/trace delta.",
+        "Content and transport cuts are support; Action/logit change is reported but not required.",
+        "Do not implement reservoir readback or infer ecological benefit, Selection or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "new_mechanism": false,
+        "source_facts_passed": 9,
+        "source_facts_total": 9,
+        "design_contracts_passed": 12,
+        "design_contracts_total": 12,
+        "engineering_version": "0.287.0",
+        "reservoir_readback_in_scope": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "review_json_sha256": "5da2a177ee6cb6d8843d09c96cca0cdd37c15cb08d31619eecb6f8efd412c69d",
+        "source_doc_sha256": "d032503a3fa2dd9f5cefb8307344409404675a40a06952a9b58754587048df25"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-QUALIFICATION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Source-first review passes9/9 source facts and12/12 causal design contracts. The first causal qualification should use outcome-free ordinary-mutation receiver structures and a post-receipt LIVE vs ingress-cut primary so transport/storage/energy/event identity are paired. Primary asks for downstream SubjectVM node/trace causal penetration; direct input multiplication, Action/logit, transport and sign-opposite content are attribution/support only. Pipeline preflight is next; reservoir/ecology/Selection/V7 remain unqualified.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically qualify the immediate packet causal panel pipeline: outcome-free receiver structural supply, production packet freeze/physical receipt, post-receipt common-state clone, ingress/content/transport cuts, trace readout and exact replay, before any fresh causal panel.",
+      "parent_experiment_id": "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_QUALIFICATION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.627_post_86d_immediate_epistemic_packet_causal_qualification_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.627_post_86d_immediate_epistemic_packet_causal_qualification_source-first审查.md",
+        "docs/迭代/v0.626_post_86d_epistemic_heritable_input_addressability工程实现.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Study-local/zero fresh science only; do not run the formal causal panel.",
+        "Panel supply must be fixed-seed and outcome-free; stratify presence-address versus token-coordinate-address receivers.",
+        "Use production sender packet freeze, InformationSystem physical delivery and KnowledgeSystem receiver commit owners.",
+        "Prove LIVE/INGRESS-CUT branch from one post-receipt clone differs only in immediate ingress.",
+        "Prove sign-opposite content and no-sidecar transport supports preserve their declared non-target owners.",
+        "No reservoir readback, reward/fitness selector, Selection or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "new_mechanism": false,
+        "review_evidence_id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-QUALIFICATION-REVIEW",
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-QUALIFICATION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation mechanical preflight of the v0.627 immediate packet causal qualification pipeline.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
