@@ -26,15 +26,18 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-SHARED-IMPLEMENTATION",
+  "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY",
   "active_task": {
-    "id": "IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN",
-    "status": "COMPLETE_FRESH_0_286_86D_ITEM_SOURCE_FIVE_ARGUMENT_SHARED_IMPLEMENTATION_FULL_VALIDATED_ACCEPTED",
-    "purpose": "Accepted fresh-from-main 0.286.0 86D fact/item-source exact recall migration; choose the next post-86D Knowledge or Knowledge-OFF unit separately."
+    "id": "DESIGN_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
+    "status": "COMPLETE_POST_86D_EPISTEMIC_EVIDENCE_DESCRIPTOR_DESIGNED_MECHANICAL_PREFLIGHT_NEXT",
+    "purpose": "Freeze a width-local role-neutral epistemic evidence descriptor on the accepted 86D ABI; mechanical preflight is the only next P0.",
+    "next_p0": "PREFLIGHT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY"
   },
-  "active_experiment_id": "IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN",
-  "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.622_post_packet_fact_only_item_source_migration工程实现.md",
+  "active_experiment_id": "DESIGN_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
+  "next_experiment_ids": [
+    "PREFLIGHT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY"
+  ],
+  "active_iteration_source": "docs/迭代/v0.623_post_86d_epistemic_input_addressability_source-first设计.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -106,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-ENGINEERING-ACCEPTANCE"
+    "DEC-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-DESIGN"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -158,13 +161,15 @@
       "REVIEW_POST_PACKET_KNOWLEDGE_INTEGRATION_ORDER_SOURCE_FIRST",
       "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION",
       "REVIEW_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION",
-      "IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN"
+      "IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN",
+      "DESIGN_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY"
     ],
     "context_docs": [
+      "docs/迭代/v0.623_post_86d_epistemic_input_addressability_source-first设计.md",
+      "docs/迭代/v0.619_post_packet_integration_order_and_epistemic_addressability_source-first审查.md",
       "docs/迭代/v0.622_post_packet_fact_only_item_source_migration工程实现.md",
-      "docs/迭代/v0.621_post_packet_fact_only_migration_shared_implementation_admission_source-first审查.md",
-      "docs/迭代/v0.620_post_packet_fact_only_item_source_migration_composition机械预检.md",
-      "docs/迭代/v0.618_thought_token_packet_epistemic_substrate工程实现.md"
+      "docs/迭代/v0.555_generic_subject_vm_schema_factorized_input_address_sampler_mechanism_admission_source-first审查.md",
+      "docs/KNOWLEDGE_ARCHITECTURE.md"
     ],
     "paused_nodes": [
       {

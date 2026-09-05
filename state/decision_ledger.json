@@ -6762,6 +6762,17 @@
         "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-ENGINEERING"
       ],
       "next_p0": null
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-DESIGN",
+      "experiment_id": "DESIGN_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
+      "status": "ACCEPT_STRUCTURED_EPISTEMIC_EVIDENCE_DESCRIPTOR_FOR_MECHANICAL_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.623_post_86d_epistemic_input_addressability_source-first设计.md",
+      "decision": "Select epistemic/evidence/{presence, thought-token/coordinate} as the only v0.623 candidate for mechanical preflight. This extends the already-admitted configured-ABI sibling-symmetric schema-tree mechanism rather than adding a new probability mechanism. Reject a flat25 epistemic subtree because token-width expansion changes presence exposure. Preserve a generic evidence namespace rather than a packet-only heredity label so future stored-copy readback may reuse the same graph-visible block. Do not change shared runtime or infer Knowledge usefulness.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-DESIGN"
+      ],
+      "next_p0": "PREFLIGHT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY"
     }
   ]
 }

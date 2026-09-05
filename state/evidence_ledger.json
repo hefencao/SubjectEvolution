@@ -20295,6 +20295,63 @@
         "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-COMPOSITION-PREFLIGHT"
       ],
       "claim_boundary": "Engineering acceptance only. Fresh bounded FULL validates the 0.286.0 86D/five-argument/exact-item-source/runtime-v29 shared migration and project-source Python execution compatibility. It does not qualify epistemic suffix heritable addressability, long-term stored-packet readback, useful Knowledge-ON behavior, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-DESIGN",
+      "experiment_id": "DESIGN_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
+      "evidence_class": "SOURCE_ARCHITECTURE_DESIGN",
+      "status": "DESIGN_COMPLETE_MECHANICAL_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.623_post_86d_epistemic_input_addressability_source-first设计.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "engineering_version": "0.286.0",
+        "production_fact_width": 86,
+        "epistemic_suffix_width": 25,
+        "active_total_width": 111,
+        "current_descriptor_failure": "unclassified SubjectVM input port: epistemic-packet-present",
+        "new_mechanism": false,
+        "source_facts_passed": 7,
+        "mechanical_design_checks_passed": 9,
+        "flat_candidate_verdict": "REJECT_WIDTH_COUPLED_INTERNAL_FLATNESS",
+        "structured_candidate_verdict": "ADMIT_MECHANICAL_PREFLIGHT",
+        "selected_presence_path": [
+          "epistemic",
+          "evidence",
+          "presence"
+        ],
+        "selected_thought_token_path": [
+          "epistemic",
+          "evidence",
+          "thought-token",
+          "coordinate-N"
+        ],
+        "root_family_mass": 0.2,
+        "presence_total_mass": 0.1,
+        "thought_token_branch_total_mass": 0.1,
+        "token_coordinate_mass_24d": 0.004166666666666667,
+        "token_coordinate_mass_48d": 0.0020833333333333333,
+        "old_86_common_root_ratio": 0.8,
+        "shared_runtime_change": false,
+        "reservoir_readback_added": false,
+        "study_review_sha256": "17180e97c8e0daf651740e6c1024ceb29a781823d34f5b351b7c4ba03c8b3be1",
+        "study_source_sha256": "c521430d6a08a7708da28c16c61e176c8ebdd5377485a3e7987312dda89088cf",
+        "study_test_sha256": "41c3dd3ce4ac2febcd7d85b9861a8a21fb510342396cf9c16a9a0e7645f0c061",
+        "source_doc_sha256": "b19344febaebda73ef94bf07ec44b7dda998b76f206a9d533f785d1f61a16eaf"
+      },
+      "artifacts": [
+        "docs/迭代/v0.623_post_86d_epistemic_input_addressability_source-first设计.md",
+        "studies/knowledge_post_86d_epistemic_addressability_design_v1/review.json",
+        "studies/knowledge_post_86d_epistemic_addressability_design_v1/review.py",
+        "studies/knowledge_post_86d_epistemic_addressability_design_v1/test_review.py",
+        "studies/knowledge_post_86d_epistemic_addressability_design_v1/README.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-ENGINEERING",
+        "EVID-SUBJECT-KNOWLEDGE-POST-PACKET-INTEGRATION-ORDER-REVIEW"
+      ],
+      "claim_boundary": "Design evidence only. It qualifies one schema-derived descriptor shape for mechanical preflight; it does not implement epistemic heredity addressability, stored-copy reservoir readback, useful Knowledge-ON behavior, Selection or V7."
     }
   ]
 }

@@ -1,0 +1,92 @@
+{
+  "schema": "se-knowledge-post-86d-epistemic-addressability-design-review-v1",
+  "classification": "POST_86D_EPISTEMIC_EVIDENCE_DESCRIPTOR_DESIGNED_AS_FIFTH_ROOT_FAMILY_STRUCTURED_PRESENCE_TOKEN_SUBTREE_WIDTH_LOCAL_MECHANICAL_PREFLIGHT_NEXT",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "new_mechanism": false,
+  "source_facts": {
+    "canonical_post_86d_fact_width_is_86": true,
+    "accepted_epistemic_suffix_makes_111d": true,
+    "current_factorized_descriptor_still_fail_closes_on_epistemic": true,
+    "factorized_mechanism_already_admits_sibling_symmetric_tree_prior": true,
+    "post_packet_review_requires_independent_role_neutral_epistemic_family": true,
+    "knowledge_authority_defines_reusable_presence_plus_token_evidence_block": true,
+    "descriptor_is_configured_abi_only_not_live_outcome": true
+  },
+  "source_fact_passed": 7,
+  "source_fact_total": 7,
+  "mechanical_design_checks": {
+    "candidate_bijection_is_111_leaves": true,
+    "enabled_root_has_five_symmetric_families": true,
+    "old_four_leaf_probabilities_share_only_common_root_factor": true,
+    "structured_presence_has_stable_one_tenth_total_mass": true,
+    "structured_token_branch_has_stable_one_tenth_total_mass": true,
+    "current_24_token_coordinates_are_symmetric": true,
+    "token_width_expansion_only_redistributes_token_subtree": true,
+    "flat_internal_candidate_fails_presence_width_locality": true,
+    "disabled_descriptor_remains_exact_existing_86d": true
+  },
+  "mechanical_design_checks_passed": 9,
+  "mechanical_design_checks_total": 9,
+  "current_descriptor_error": "unclassified SubjectVM input port: epistemic-packet-present",
+  "candidates": {
+    "flat_epistemic_children": {
+      "path_shape": "epistemic/{presence,token-0..N-1}",
+      "root_mass": 0.20000000000000012,
+      "presence_probability_token24": 0.008,
+      "presence_probability_token48": 0.004081632653061225,
+      "token0_probability_token24": 0.008,
+      "token0_probability_token48": 0.004081632653061225,
+      "presence_width_local": false,
+      "verdict": "REJECT_WIDTH_COUPLED_INTERNAL_FLATNESS"
+    },
+    "structured_epistemic_evidence": {
+      "path_shape": "epistemic/evidence/{presence,thought-token/coordinate-N}",
+      "root_mass": 0.20000000000000023,
+      "presence_probability_token24": 0.1,
+      "presence_probability_token48": 0.1,
+      "thought_token_branch_mass_token24": 0.1,
+      "thought_token_branch_mass_token48": 0.1,
+      "token0_probability_token24": 0.004166666666666667,
+      "token0_probability_token48": 0.0020833333333333333,
+      "presence_width_local": true,
+      "thought_token_branch_width_local": true,
+      "verdict": "ADMIT_MECHANICAL_PREFLIGHT"
+    }
+  },
+  "selected_design": {
+    "root_family": "epistemic",
+    "generic_modality": "evidence",
+    "paths": {
+      "presence": [
+        "epistemic",
+        "evidence",
+        "presence"
+      ],
+      "thought_token": [
+        "epistemic",
+        "evidence",
+        "thought-token",
+        "coordinate-N"
+      ]
+    },
+    "why_generic_evidence_not_packet": "Heredity addresses graph-visible epistemic evidence, not the physical packet transport. Future stored-copy readback may reuse the same 25D evidence block without creating a packet-only heredity vocabulary.",
+    "probability_owner": "existing admitted schema-tree sibling symmetry; no family weight or feature importance parameter",
+    "runtime_storage_change": false,
+    "flat_port_genotype_change": false,
+    "knowledge_truth_semantics_added": false,
+    "reservoir_readback_added": false
+  },
+  "next_p0": "PREFLIGHT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
+  "source_sha256": {
+    "src/se/subject_vm/input_address_mutation.py": "c61fd5135cf63017fb18261469b692eb0908c83106ccedd529f0c55c8679fc6c",
+    "src/se/subject_vm/ports.py": "076bfafdd7d75272973f1b83cb7ea6196ea5f326d159b975b33e9e0c77becacc",
+    "src/se/subject_vm/lifecycle.py": "f70453e2405a0a4432ba74c713d4a4f28f5715fd716d399109a70137f0215c18",
+    "src/se/subject_vm/profiles.py": "f7e689f4f1b43c6096167a97f4901a68e523466cc81d88f38735745c339df3f1",
+    "docs/迭代/v0.555_generic_subject_vm_schema_factorized_input_address_sampler_mechanism_admission_source-first审查.md": "04f0606caa5319f6b2d5acd42a86799cbbf52ab0d96fcf3b5663b603c1963644",
+    "docs/迭代/v0.619_post_packet_integration_order_and_epistemic_addressability_source-first审查.md": "cfc6c42875e24602610038f985a083458daf8fa12dc4b225f65ac651d8d67db7",
+    "docs/KNOWLEDGE_ARCHITECTURE.md": "340a141fa44e815986dc6ce155e2b1d11d2aa85311d0c7e808d1e85d35441955"
+  }
+}

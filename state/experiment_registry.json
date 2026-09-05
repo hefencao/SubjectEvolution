@@ -1,7 +1,9 @@
 {
   "format_version": 1,
-  "active_experiment_id": "IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN",
-  "next_experiment_ids": [],
+  "active_experiment_id": "DESIGN_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
+  "next_experiment_ids": [
+    "PREFLIGHT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -38785,6 +38787,127 @@
       ],
       "formal_evidence": false,
       "result_summary": "Engineering 0.286.0 fresh-from-main migration is accepted after a fresh bounded FULL completed 63/63 core batches across 296 files/5 shards with complete=true and passed=true on source fingerprint 70297691fb82cf4b4a964a6355495a203e2f7ca6d90831cd99ebb51dd61248c5. Production unified fact input is 86D, active packet composition remains 111D, SHARE exposes five argument coordinates, exact ObjectiveItem source-event recall bypasses similarity/fallback, and runtime-v29 carries exact addresses with v28 compatibility. The first two FULL attempts exposed and repaired project Python execution/worktree drift and missing active decision authority; neither report is part of acceptance. Epistemic heredity addressability, stored-copy reservoir readback, Knowledge-ON science, Selection and V7 remain unqualified.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "DESIGN_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY"
+      ]
+    },
+    {
+      "id": "DESIGN_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
+      "type": "ARCHITECTURE_DESIGN_REVIEW",
+      "status": "COMPLETE_POST_86D_EPISTEMIC_EVIDENCE_DESCRIPTOR_DESIGNED_MECHANICAL_PREFLIGHT_NEXT",
+      "evidence_class": "SOURCE_ARCHITECTURE_DESIGN",
+      "new_mechanism": false,
+      "purpose": "Design a role-neutral heritable structural address for the accepted 25D epistemic evidence suffix on the stable 86D production ABI, reusing the already-admitted schema-tree sibling-symmetric proposal mechanism without adding task weights or shared runtime changes.",
+      "parent_experiment_id": "IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN",
+      "source_doc": "docs/迭代/v0.623_post_86d_epistemic_input_addressability_source-first设计.md",
+      "context_docs": [
+        "docs/迭代/v0.623_post_86d_epistemic_input_addressability_source-first设计.md",
+        "docs/迭代/v0.619_post_packet_integration_order_and_epistemic_addressability_source-first审查.md",
+        "docs/迭代/v0.622_post_packet_fact_only_item_source_migration工程实现.md",
+        "docs/迭代/v0.555_generic_subject_vm_schema_factorized_input_address_sampler_mechanism_admission_source-first审查.md",
+        "docs/KNOWLEDGE_ARCHITECTURE.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Source-first/zero-Simulation design only; no shared runtime/config/checkpoint mutation and no fresh Knowledge-ON run.",
+        "Reuse the already-admitted configured-ABI schema-tree sibling-symmetric proposal owner; do not introduce family weights, task importance or a second mutation mechanism.",
+        "Epistemic must remain a separate role-neutral evidence family, not Objective-Fact truth and not a physical packet transport genotype.",
+        "Reject internal descriptor shapes where token-width expansion changes presence mass or unrelated subtree conditional distributions.",
+        "Keep runtime/storage/checkpoint genotype as existing flat node_input_port; this unit designs descriptor paths only.",
+        "Do not implement stored-copy reservoir readback, source reputation/truth, a second Action router, Selection or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "new_mechanism": false,
+        "engineering_version": "0.286.0",
+        "production_fact_width": 86,
+        "epistemic_suffix_width": 25,
+        "active_total_width": 111,
+        "source_facts_passed": 7,
+        "source_facts_total": 7,
+        "mechanical_design_checks_passed": 9,
+        "mechanical_design_checks_total": 9,
+        "classification": "POST_86D_EPISTEMIC_EVIDENCE_DESCRIPTOR_DESIGNED_AS_FIFTH_ROOT_FAMILY_STRUCTURED_PRESENCE_TOKEN_SUBTREE_WIDTH_LOCAL_MECHANICAL_PREFLIGHT_NEXT",
+        "selected_path_presence": [
+          "epistemic",
+          "evidence",
+          "presence"
+        ],
+        "selected_path_thought_token": [
+          "epistemic",
+          "evidence",
+          "thought-token",
+          "coordinate-N"
+        ],
+        "enabled_root_family_mass": 0.2,
+        "presence_total_proposal_mass": 0.1,
+        "thought_token_branch_total_proposal_mass": 0.1,
+        "token_coordinate_total_proposal_mass_24d": 0.004166666666666667,
+        "synthetic_token_coordinate_total_proposal_mass_48d": 0.0020833333333333333,
+        "old_86_leaf_common_root_ratio": 0.8,
+        "flat_epistemic_candidate_rejected": true,
+        "flat_presence_mass_24d": 0.008,
+        "flat_presence_mass_48d": 0.004081632653061225,
+        "reservoir_readback_in_scope": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "review_json_sha256": "17180e97c8e0daf651740e6c1024ceb29a781823d34f5b351b7c4ba03c8b3be1",
+        "review_source_sha256": "c521430d6a08a7708da28c16c61e176c8ebdd5377485a3e7987312dda89088cf",
+        "test_source_sha256": "41c3dd3ce4ac2febcd7d85b9861a8a21fb510342396cf9c16a9a0e7645f0c061",
+        "source_doc_sha256": "b19344febaebda73ef94bf07ec44b7dda998b76f206a9d533f785d1f61a16eaf"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-DESIGN"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation post-86D design passes 7/7 source facts and 9/9 mechanical design checks. Flat 25-child epistemic geometry is rejected because synthetic token-width expansion changes presence mass. The selected generic evidence descriptor is epistemic/evidence/{presence, thought-token/coordinate}: it adds one fifth symmetric root family, preserves old86D subtree conditionals up to the common 4/5 root factor, keeps presence and token-branch mass width-local, and introduces no new probability parameter or runtime genotype. Shared implementation is not admitted; mechanical preflight is next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically verify the v0.623 structured epistemic evidence descriptor against the accepted 86D ABI: 111D bijection, disabled exactness, sibling symmetry, width locality, deterministic draw-depth identity and flat-port resolution, without changing shared source.",
+      "parent_experiment_id": "DESIGN_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
+      "source_doc": "docs/迭代/v0.623_post_86d_epistemic_input_addressability_source-first设计.md",
+      "context_docs": [
+        "docs/迭代/v0.623_post_86d_epistemic_input_addressability_source-first设计.md",
+        "docs/迭代/v0.555_generic_subject_vm_schema_factorized_input_address_sampler_mechanism_admission_source-first审查.md",
+        "docs/KNOWLEDGE_ARCHITECTURE.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Study-local/zero-Simulation only; do not modify src, config defaults, checkpoint schema or project version.",
+        "Epistemic-disabled descriptor/draw behavior must remain exact existing 86D.",
+        "Enabled candidate must be bijective across all111 flat ports and resolve every sampled leaf back to existing flat node_input_port.",
+        "Root siblings must be symmetric and old86D subtree conditional probabilities must remain unchanged except the common new-root factor.",
+        "Presence and thought-token branch mass must remain invariant under synthetic token-width expansion; token coordinates must remain permutation symmetric.",
+        "Draw schedule/depth must be deterministic and use only configured schema plus random draws; no payload, outcome, fitness or correctness input.",
+        "Do not implement reservoir readback, fresh Knowledge-ON, Selection or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "new_mechanism": false,
+        "design_evidence_id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-DESIGN",
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-DESIGN"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending mechanical preflight of the v0.623 structured epistemic evidence descriptor. No shared implementation is authorized by the design result alone.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

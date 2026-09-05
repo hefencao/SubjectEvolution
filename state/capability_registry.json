@@ -1493,7 +1493,7 @@
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
       "status": "SHARED_IMPLEMENTED_FULL_VALIDATED_DEFAULT_OFF_ACCEPTED",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "The 0.285.0 ThoughtToken packet/epistemic substrate remains accepted default-off, and the accepted 0.286.0 production fact migration now gives the combined runtime an 86D fact base + separate 25D epistemic suffix = 111D. The next Knowledge-ON blockers are unchanged: schema-factorized heredity cannot yet address epistemic-* ports, and persistent receiver-local packet copies still lack production long-term payload readback. Useful Knowledge-ON behavior remains unqualified.",
+      "claim": "The packet/epistemic substrate and 0.286.0 86D fact migration are shared accepted, yielding a111D runtime surface. v0.623 now designs, but does not implement, a role-neutral heritable descriptor for the25D epistemic evidence block using the existing sibling-symmetric schema-tree mechanism. The selected structure is epistemic/evidence/{presence, thought-token/coordinate}; mechanical preflight is still required. Persistent stored packet copies still lack production long-term readback and useful Knowledge-ON behavior remains unqualified.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1509,7 +1509,8 @@
         "docs/迭代/v0.619_post_packet_integration_order_and_epistemic_addressability_source-first审查.md",
         "docs/迭代/v0.620_post_packet_fact_only_item_source_migration_composition机械预检.md",
         "docs/迭代/v0.621_post_packet_fact_only_migration_shared_implementation_admission_source-first审查.md",
-        "docs/迭代/v0.622_post_packet_fact_only_item_source_migration工程实现.md"
+        "docs/迭代/v0.622_post_packet_fact_only_item_source_migration工程实现.md",
+        "docs/迭代/v0.623_post_86d_epistemic_input_addressability_source-first设计.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1525,18 +1526,19 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-PACKET-INTEGRATION-ORDER-REVIEW",
         "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-COMPOSITION-PREFLIGHT",
         "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-SHARED-IMPLEMENTATION-ADMISSION",
-        "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-ENGINEERING"
+        "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-ENGINEERING",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-DESIGN"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
         "Shared packet implementation is engineering-accepted default-off; this does not qualify useful Knowledge-ON behavior.",
         "InformationSystem remains the only physical packet delivery owner and KnowledgeArena remains logical copy/capacity owner.",
-        "The accepted 25D suffix is runtime-readable, but schema-factorized operations heredity currently fails closed on epistemic-* ports; natural heritable addressability is not yet qualified.",
         "Persistent receiver-local packet copies are stored and lifecycle-managed, but no production long-term payload readback currently re-enters cognition; storage is not yet a queryable reservoir.",
         "The old dirty 86D implementation worktree remains hard-blocked; post-packet composition must be reconstructed from canonical main before a fresh shared migration epoch.",
         "After 86D acceptance, Knowledge-OFF long-horizon genetic baseline may proceed independently of Knowledge-ON addressability/reservoir work.",
         "Variable-length packets, held-copy forwarding, truth/source reputation, multi-packet external evidence scheduling, integrated Knowledge-ON ecology, Selection and V7 remain unqualified.",
-        "0.286.0 now accepts the fresh 86D production migration with exact 111D packet-enabled composition; this does not repair epistemic heritable addressability or long-term reservoir readback."
+        "0.286.0 now accepts the fresh 86D production migration with exact 111D packet-enabled composition; this does not repair epistemic heritable addressability or long-term reservoir readback.",
+        "The v0.623 descriptor shape is design-only; current shared input_address_mutation.py still fail-closes on epistemic-* ports until mechanical preflight and separate implementation admission/engineering complete."
       ]
     },
     {
