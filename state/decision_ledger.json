@@ -6584,6 +6584,17 @@
         "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT"
       ],
       "next_p0": "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP"
+    },
+    {
+      "id": "DEC-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN",
+      "experiment_id": "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP",
+      "status": "ACCEPT_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.608_role_neutral_chromosomal_linkage_and_relational_birth_ownership_source-first设计审查.md",
+      "decision": "Select two orthogonal role-neutral relation layers for the next mechanical preflight. Chromosomal co-inheritance uses homologous shared GeneRef linkage bonds and preserves exact historical fixed-locus origin when no bonds exist; birth ownership uses one gene-local organization_ref and compiles expressed connected components to opaque lifetime-immutable handles. Do not use fixed-K prototypes, chromosome=owner coupling, semantic motif linkage, fully dynamic lifetime refresh or all-pair learned partitioning. Mechanical preflight precedes any shared mechanism admission.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN"
+      ],
+      "next_p0": "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP"
     }
   ]
 }

@@ -19523,6 +19523,44 @@
       "result": "Zero-Simulation architecture re-evaluation: fixed-locus heredity is retained as a bridge but no longer treated as the final organization representation; chromosome/linkage plus birth-compiled lifetime-immutable ownership becomes the next design priority; fully dynamic ownership is parked; knowledge-OFF is retained as ablation rather than integrated-evolution prerequisite; experiment-tree navigation is separated from global authority.",
       "formal_evidence": false,
       "claim_boundary": "Architecture/governance decision only. Does not implement chromosome/linkage or ownership, does not accept paused 86D shared WIP, does not qualify knowledge propagation, Selection or V7, and does not claim a particular owner geometry improves fitness."
+    },
+    {
+      "id": "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN",
+      "experiment_id": "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "status": "HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP_DESIGN_SELECTED_FOR_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.608_role_neutral_chromosomal_linkage_and_relational_birth_ownership_source-first设计审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "SELECT_HOMOLOGOUS_LINKAGE_BOND_BLOCKS_PLUS_GENE_RELATIONAL_BIRTH_OWNERSHIP_FOR_MECHANICAL_PREFLIGHT",
+        "same_config_homology_reused": true,
+        "new_whole_node_or_edge_gene_required": false,
+        "no_bond_exact_fixed_locus_origin_required": true,
+        "shared_homologous_bonds_define_current_linkage_blocks": true,
+        "child_bond_requires_same_parent_origin_at_both_endpoints": true,
+        "organization_ref_per_gene": 1,
+        "arbitrary_partition_representable_without_fixed_k": true,
+        "birth_compile_complexity": "O(G alpha(G)) plus canonical sort",
+        "lifetime_refresh": false,
+        "fully_dynamic_owner_parked": true,
+        "chromosome_equals_owner": false,
+        "shared_runtime_admitted": false,
+        "selection_qualification": false,
+        "next_component": "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP",
+        "source_doc_sha256": "83a894e1728c51ec359f6aca1b54695fe0f70aa64981c6d9bba0faa38a45ebe4",
+        "review_canonical_sha256": "9014dd52f48e2baac838f66815c15c2d145a3d1901fe04ac3423699d166ff7f1",
+        "review_file_sha256": "47cc3ff40d6dd16a88493af7734c7994e7092eae88259890a0c099f811f9c3c7"
+      },
+      "artifacts": [
+        "docs/迭代/v0.608_role_neutral_chromosomal_linkage_and_relational_birth_ownership_source-first设计审查.md",
+        "studies/heredity_chromosomal_linkage_birth_ownership_design_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT"
+      ],
+      "claim_boundary": "Zero-Simulation source/code design review only. Selects a representation for mechanical preflight; it does not admit shared chromosome/ownership runtime, owner behavioral semantics, variable-length genome, Knowledge qualification, Selection or V7."
     }
   ]
 }

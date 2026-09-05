@@ -1,30 +1,31 @@
 # SubjectEvolution 当前项目状态
 版本：**0.283.0**
 
-当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件仅保留当前执行摘要。实验树当前路径与 branch-specific context 由 manifest `experiment_tree_navigation` 解析，不再把历史迭代文档全部视为同等 first-read authority。
+当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前执行摘要。实验树按 manifest `experiment_tree_navigation` 的 global roots / active ancestor path / branch context / exploration refs 恢复，不把历史迭代文档全部视为同等 first-read authority。
 
 ## 1. 当前主任务
-v0.606 的 86D fact-only / item-source exact recall mechanical preflight 仍有效，但对应 shared implementation **未接受且已暂停**。当前已完成 architecture priority realignment：Genome chromosome/linkage × birth-compiled lifetime-immutable Ownership 提升为下一设计主线；fully dynamic lifetime ownership PARK。
+Genome × Ownership source-first design 已完成。当前选中的**机械预检候选**不是 fixed-K latent owner，而是两条正交关系：homologous chromosome linkage bonds负责跨 gene co-inheritance；gene-local `organization_ref` 负责出生时编译 lifetime-immutable ownership domains。暂停的 86D shared migration继续 hard-blocked。
 
 ## 2. 当前结论
-- fixed-locus two-parent recombination继续作为 bridge/control；复杂跨 gene 组合不再靠 task-specific motif/NGLK 人工捆绑，下一层审查 role-neutral chromosome/linkage 与 segment/crossover geometry；
-- Owner 第一实现坚持 birth-time compile once、lifetime immutable，优先并行 worklist/mask、checkpoint/clone 与 probe identity；`K_max` 只作执行资源上界，不是 genotype 的扁平 owner 词表；
-- Knowledge 对 integrated evolution 仍很重要，可与 genetic machinery / reservoir 从早期共演化；knowledge-OFF 改为后续 ablation，不再是 knowledge-ON 的资格前置；
-- 实现依赖排序当前是 Ownership/Genome → unified Knowledge → integrated long-horizon evolution；这是工程依赖，不是单实验科学价值排序。
+- chromosome C1：第一 bridge 复用现有 same-config NodeGene/EdgeGene stable loci；两亲共同拥有的 homologous linkage bonds形成 consensus blocks。无 bond 时必须 exact回到现有 fixed-locus origins；不新增 crossover rate、semantic chromosome 或 task-specific motif；
+- ownership O1：每个 stable GeneRef 只有一个 role-neutral `organization_ref -> GeneRef|NONE`；birth compiler对 expressed induced relation做 connected-components，owner handle只是派生 dense编号。它能以 O(G) 存储表达任意 partition，不需要固定 `K_max`/prototype vocabulary；
+- chromosome adjacency **不等于** owner membership；organization relation作为 gene-local allele可被 chromosome自然共同保存，但两种关系拥有不同 authority；
+- 第一 infrastructure slice若以后准入，只允许 deterministic manifest、parallel worklist/grouping、checkpoint/clone/probe identity；owner behavioral execute/read/write consumer另行 admission，不在表示层偷加第二套学习/记忆；
+- fully dynamic lifetime ownership继续 PARK。Knowledge仍是 integrated evolution 的重要横向积累轴，knowledge-OFF只作 ablation，不是前置资格门。
 
 ## 3. 类型化任务进度树
-- `[DOC-GOV]`：实验树导航已恢复为 global roots / active ancestor path / branch context / exploration refs 四层；historical iteration docs 与 historical decisions 不再全部进入 current authority。
-- `[MAIN-EXP]`：下一 P0 只做 chromosome/linkage × birth-compiled ownership source-first design。
-- `[EVOLVE-SUBJECT]`：当前无授权 shared 实现；暂停 `IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION`，不得继续其 FULL 或把 branch-local WIP 当 canonical runtime。
-- `[EVOLVE-ENV]`：无活动环境机制变更；不得为当前 architecture design 调生态参数。
-- `[ENGINEERING]`：本轮仅治理 experiment-tree/current-state contract；无 shared runtime/version 变化。
-- `[BRANCH-EXP]` / `[PARAM-EXP]`：重要 sibling hypothesis 若需探索，应各自保留 branch-local source/study 和 exploration record/snapshot；未 promotion 前不改 canonical state。
+- `[MAIN-EXP]`：v0.608 source-first design complete；下一单元只做 study-local chromosome/ownership mechanical preflight。
+- `[DOC-GOV]`：active path 已加入本设计节点；branch context 精确指向 fixed-locus/NGLK/Knowledge 关键祖先，不恢复全历史 first-read。
+- `[EVOLVE-SUBJECT]`：当前没有授权 shared implementation；必须等 mechanical preflight + 独立 mechanism admission。
+- `[EVOLVE-ENV]`：无活动环境机制变更；不得为 owner/genome design 调 ecology。
+- `[ENGINEERING]`：无 shared runtime/version 变化；现有 fixed-locus/NGLK/checkpoint ABI只作受保护兼容面。
+- `[BRANCH-EXP]` / `[PARAM-EXP]`：无新的 competing sibling；若 preflight 暴露互斥表示方案，再分别开 branch-local exploration。
 
 ## 4. 下一唯一 P0
-`DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP`
+`PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP`
 
 ## 5. 科学边界
-下一单元不运行 fresh、不实现 fully dynamic owner、不恢复 paused 86D shared migration。需要先冻结 stable gene identity 与 linkage relation 的分离、role-neutral crossover/segment semantics、birth ownership compiler、logical-width boundary、two-parent compatibility load、parallel execution plan 与 probe/checkpoint identity。Knowledge implementation随后重入；Selection/V7仍 HOLD。
+下一单元 zero-Simulation、study-local：验证 no-bond fixed-locus exact parity、shared-bond block origin、child bond heredity、parent swap、one-ref arbitrary partition、dormant bridge exclusion、manifest determinism与 O(G) birth compile。不得改 `src/`/production config、不得恢复 paused 86D WIP、不得从 mechanical pass直接声称 Goal/fitness/Selection。
 
 ## 6. validation governance
-稳定治理锚点 **SG-11G4** / `12b18282`；本轮为 docs/current-state governance 单元，不运行 fresh 或 shared-runtime FULL。
+稳定治理锚点 **SG-11G4** / `12b18282`；当前 source-first/design unit 无 shared runtime，使用 governance + risk-appropriate PARAMETER，不运行 bounded FULL。

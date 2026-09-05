@@ -3307,7 +3307,8 @@ def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_i
     # mechanism admission.  Current implementation must remain source-first.
     active = experiments[manifest["active_experiment_id"]]
     assert active["new_mechanism"] is False
-    assert active["type"] == "SOURCE_FIRST_ARCHITECTURE_REVIEW"
+    assert active["type"] in {"SOURCE_FIRST_ARCHITECTURE_REVIEW", "ARCHITECTURE_DESIGN_REVIEW"}
+    assert manifest["active_iteration_source"] == active["source_doc"]
     assert manifest["active_iteration_source"].startswith("docs/迭代/v0.")
     assert manifest["active_iteration_source"] not in {genome, graph}
 
@@ -3315,7 +3316,7 @@ def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_i
     assert proposal["status"] == "HYPOTHESIS_ONLY"
     assert proposal["mechanism_kind"] == "owner"
     assert proposal["next_experiment_id"] == manifest["next_experiment_ids"][0]
-    assert proposal["next_experiment_id"] == "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP"
+    assert proposal["next_experiment_id"] in experiments
     assert proposal["unexplained_observation_evidence_ids"]
     assert "ARCHITECTURE_DEBT_IDENTIFIED" in proposal["existing_mechanisms_inadequate_reason"]
     assert "birth" in proposal["statement"].lower()

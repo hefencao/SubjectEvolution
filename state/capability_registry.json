@@ -1616,26 +1616,32 @@
         "Natal dispersal produces clear early parent-child decorrelation, yet frozen panel totals show cross-structural two-parent births T=3 and C=3; decorrelation-to-heterotypic-contact conversion is the next unresolved layer.",
         "Frozen 418xxx attribution shows +256 local edges fall 1367→1111 while heterotypic edges only change 108→113; later heterotypic totals are lower under treatment. Early decorrelation is therefore primarily contact dilution, not qualified heterotypic-contact creation.",
         "Joint transaction is not globally starved (two-parent events 62 vs 50), but cross-structural events remain 3 vs 3; per-tick eligibility/proposal conversion is not frozen and remains unresolved.",
-        "Independent fixed-locus parental-origin draws remain a bridge/control, not the final cross-gene organization representation; chromosome/linkage × birth-compiled ownership is the next architecture design priority."
+        "Independent fixed-locus parental-origin draws remain a bridge/control, not the final cross-gene organization representation; chromosome/linkage × birth-compiled ownership is the next architecture design priority.",
+        "Source-first chromosome design now selects homologous linkage bonds whose no-bond case must reproduce historical fixed-locus origin exactly; shared implementation remains unadmitted pending mechanical preflight."
       ]
     },
     {
       "id": "CAP-SUBJECT-GENOME-BIRTH-COMPILED-OWNERSHIP-ORGANIZATION",
-      "status": "ARCHITECTURE_PRIORITY_OPEN_NOT_IMPLEMENTED",
-      "maturity_level": "L0_DESIGN_OPEN",
-      "claim": "Project architecture now prioritizes role-neutral chromosome/linkage and deterministic birth-time ownership compilation as the missing genotype→organized-phenotype layer; runtime membership remains lifetime-immutable in the first design.",
+      "status": "DESIGN_SELECTED_MECHANICAL_PREFLIGHT_NEXT_NOT_IMPLEMENTED",
+      "maturity_level": "L0_DESIGN_SELECTED",
+      "claim": "Source-first design selects homologous linkage-bond co-inheritance plus gene-relational birth ownership as the minimal genotype→organized-phenotype representation for mechanical preflight; owner handles are derived connected-component labels and membership remains lifetime-immutable.",
       "source_docs": [
         "docs/迭代/v0.607_genome_chromosomal_linkage_birth_compiled_ownership_and_experiment_tree_realign治理.md",
         "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
-        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md"
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
+        "docs/迭代/v0.608_role_neutral_chromosomal_linkage_and_relational_birth_ownership_source-first设计审查.md"
       ],
       "evidence_ids": [
-        "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT"
+        "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT",
+        "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN"
       ],
       "limits": [
-        "No chromosome/linkage or ownership runtime implementation is qualified yet.",
-        "K_max/owner handles are execution resources, not semantic or logical genotype categories.",
-        "Fully dynamic lifetime owner refresh is parked.",
+        "Design selected only; no chromosome/linkage or ownership shared runtime implementation is qualified.",
+        "No-bond must preserve historical fixed-locus origin semantics; existing fixed-locus kernel remains bridge/control.",
+        "One organization_ref per gene must compile domains without fixed K/prototype logical vocabulary.",
+        "Chromosome linkage and ownership relation are orthogonal; chromosome adjacency is not owner membership.",
+        "First infrastructure slice may only bind parallel grouping/probe identity; owner behavioral consumer semantics require separate admission.",
+        "Fully dynamic lifetime owner refresh, owner-level persistent state, variable-length genome and cross-config homology remain parked/deferred.",
         "No task-specific motif linkage, semantic chromosome, fitness-conditioned grouping, Selection or V7 claim."
       ]
     }

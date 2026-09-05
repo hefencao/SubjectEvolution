@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_SUBJECT_GENOME_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP_REALIGNMENT",
+  "active_experiment_id": "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP",
   "next_experiment_ids": [
-    "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP"
+    "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP"
   ],
   "experiments": [
     {
@@ -37597,12 +37597,12 @@
     {
       "id": "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP",
       "type": "ARCHITECTURE_DESIGN_REVIEW",
-      "status": "PENDING_SOURCE_FIRST_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP_DESIGN",
+      "status": "COMPLETE_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP_DESIGN_PREFLIGHT_NEXT",
       "evidence_class": "DESIGN_REVIEW",
       "new_mechanism": false,
       "purpose": "Freeze the minimal role-neutral chromosome/linkage representation and birth-time lifetime-immutable ownership compiler contract before any shared implementation.",
       "parent_experiment_id": "REVIEW_SUBJECT_GENOME_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP_REALIGNMENT",
-      "source_doc": "docs/迭代/v0.607_genome_chromosomal_linkage_birth_compiled_ownership_and_experiment_tree_realign治理.md",
+      "source_doc": "docs/迭代/v0.608_role_neutral_chromosomal_linkage_and_relational_birth_ownership_source-first设计审查.md",
       "context_docs": [
         "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
         "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
@@ -37621,7 +37621,72 @@
       ],
       "formal_evidence": false,
       "evidence_ids": [
-        "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT"
+        "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT",
+        "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN"
+      ],
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP"
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "shared_runtime_change": false,
+        "stable_gene_ref": "(NODE|EDGE, stable_locus_id)",
+        "chromosome_schema_candidate": "homologous-linkage-bond-block-v1",
+        "chromosome_relation": "undirected degree<=2 acyclic path forest",
+        "meiosis_consensus": "intersection of homologous parent bonds",
+        "block_origin": "canonical-minimum-GeneRef historical fixed-locus origin",
+        "no_bond_exact_fixed_locus_origin_required": true,
+        "child_bond_retention": "parent bond retained iff both endpoints inherit from that parent",
+        "crossover_rate_parameter": false,
+        "ownership_schema_candidate": "gene-relational-birth-ownership-v1",
+        "organization_field": "one organization_ref -> GeneRef|NONE per gene",
+        "ownership_compile": "expressed induced relation union-find connected components",
+        "fixed_owner_vocabulary": false,
+        "owner_prototype_argmax": false,
+        "independent_k_max_required": false,
+        "lifetime_membership_refresh": false,
+        "owner_level_persistent_state": false,
+        "chromosome_equals_owner": false,
+        "first_shared_slice_behavior_change_authorized": false,
+        "first_shared_slice_parallel_grouping_probe_identity_only": true,
+        "variable_length_genome_authorized": false,
+        "cross_config_homology_authorized": false,
+        "source_doc_sha256": "83a894e1728c51ec359f6aca1b54695fe0f70aa64981c6d9bba0faa38a45ebe4",
+        "review_canonical_sha256": "9014dd52f48e2baac838f66815c15c2d145a3d1901fe04ac3423699d166ff7f1",
+        "review_file_sha256": "47cc3ff40d6dd16a88493af7734c7994e7092eae88259890a0c099f811f9c3c7",
+        "next_p0": "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP"
+      },
+      "result_summary": "Source/code review selects two orthogonal O(G) relation layers for mechanical preflight: homologous shared linkage bonds form co-inherited blocks over existing same-config stable NodeGene/EdgeGene loci, while one gene-local organization_ref compiles expressed connected components into lifetime-immutable owner handles. No fixed K/prototype vocabulary, semantic chromosome, chromosome=owner coupling, lifetime refresh or shared runtime is admitted."
+    },
+    {
+      "id": "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_STUDY_LOCAL_ZERO_SIM_LINKAGE_BLOCK_AND_RELATIONAL_OWNER_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically validate no-bond fixed-locus parity, homologous linkage-block inheritance, relational birth ownership compilation, deterministic manifest identity and bounded birth-only complexity before any shared mechanism admission.",
+      "parent_experiment_id": "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP",
+      "design_source_doc": "docs/迭代/v0.608_role_neutral_chromosomal_linkage_and_relational_birth_ownership_source-first设计审查.md",
+      "context_docs": [
+        "docs/迭代/v0.608_role_neutral_chromosomal_linkage_and_relational_birth_ownership_source-first设计审查.md",
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Study-local/zero-Simulation only; no src/config/checkpoint/shared runtime change.",
+        "No-bond chromosome representation must reproduce existing fixed-locus node/edge origin exactly.",
+        "Parent swap must remain exact under canonical two-parent identity.",
+        "Ownership compile must derive domains from role-neutral gene relations without fixed K/prototypes or semantic labels.",
+        "Dormant/unexpressed genes cannot become hidden bridges between active owner domains.",
+        "Same genotype/compiler must yield byte-exact manifest identity.",
+        "No world, fitness, probe answer or paused 86D WIP may enter the apparatus."
+      ],
+      "formal_evidence": false,
+      "evidence_ids": [
+        "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN"
       ],
       "development_seeds": [],
       "next_experiment_ids": []

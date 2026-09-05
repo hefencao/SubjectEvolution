@@ -1,0 +1,60 @@
+{
+  "schema": "subject-genome-chromosomal-linkage-relational-birth-ownership-design-review-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "classification": "SELECT_HOMOLOGOUS_LINKAGE_BOND_BLOCKS_PLUS_GENE_RELATIONAL_BIRTH_OWNERSHIP_FOR_MECHANICAL_PREFLIGHT",
+  "source_facts": {
+    "same_config_stable_node_loci_exist": true,
+    "same_config_stable_edge_loci_exist": true,
+    "whole_node_allele_inheritance_exists": true,
+    "whole_edge_allele_inheritance_exists": true,
+    "two_parent_caller_order_neutral_parentage_exists": true,
+    "fixed_locus_independent_origin_exists": true,
+    "post_recombination_compatibility_compiler_exists": true,
+    "nglk_scope": "same-birth node-local mutation-host covariance only"
+  },
+  "selected_chromosome_representation": {
+    "name": "homologous-linkage-bond-block-v1",
+    "stable_identity": "GeneRef(family,stable_locus_id)",
+    "map": "undirected degree<=2 acyclic path forest",
+    "current_meiosis_relation": "intersection of homologous parent bonds",
+    "block_origin": "canonical-minimum-GeneRef anchor historical fixed-locus origin",
+    "no_bond_exact_fixed_locus_origin": true,
+    "child_bond_rule": "retain parent bond iff both endpoint loci inherit from that parent",
+    "crossover_rate_parameter": false,
+    "semantic_chromosome_labels": false
+  },
+  "selected_ownership_representation": {
+    "name": "gene-relational-birth-ownership-v1",
+    "gene_local_field": "organization_ref -> GeneRef or NONE",
+    "fixed_owner_vocabulary": false,
+    "owner_prototype_argmax": false,
+    "compile_scope": "expressed structural genes induced relation",
+    "compiler": "union-find connected components + canonical component identity",
+    "k_effective": "derived component count <= expressed GeneRef count",
+    "independent_k_max_required": false,
+    "lifetime_membership_refresh": false,
+    "owner_level_persistent_state": false
+  },
+  "orthogonality": {
+    "chromosome_adjacency_equals_owner_membership": false,
+    "organization_relation_is_gene_local_allele": true,
+    "chromosome_can_preserve_organization_allele_combinations": true
+  },
+  "complexity": {
+    "chromosome_storage": "O(G)",
+    "ownership_storage": "O(G)",
+    "birth_compile": "O(G alpha(G)) plus canonical sort",
+    "lifetime_reclustering": false,
+    "all_pair_latent_affinity": false
+  },
+  "rejected_first_designs": [
+    "fixed-K owner prototypes",
+    "chromosome equals runtime owner",
+    "task-specific motif linkage",
+    "fully dynamic lifetime owner refresh",
+    "O(G^2) learned/latent partitioner"
+  ],
+  "next_component": "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP"
+}
