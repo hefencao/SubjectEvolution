@@ -29,4 +29,4 @@
 0.285.0 packet substrate与0.286.0 86D迁移均已shared accepted。0.287.0只扩canonical input descriptor parser，不新增config/ports/lifecycle/storage/checkpoint field，runtime保持v29；enabled111D descriptor、real operations-birth reachability以及最终 bounded FULL 63/63均已通过。该acceptance只证明epistemic input已经成为ordinary heredity可达的shared substrate，不证明Knowledge-ON usefulness。
 
 ## 5. 下一动作
-唯一P0是 `PREREGISTER_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL`：把v0.629已经冻结的32 receiver identity、runner/assessment SHA、LIVE/INGRESS-CUT与support arms、single-use raw contract、ROBUST/SPARSE/ASYMMETRIC/ZERO/INVALID分类和no-rescue规则写入exact target。该commit不得执行fresh panel；reservoir仍后置。
+唯一P0是 `EXECUTE_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL`：只有v0.630 prereg commit进入canonical main且worktree clean后，才允许首次且唯一调用frozen raw runner。raw只记录32-source paired measurements/control identity，不做ROBUST/SPARSE分类；任一partial/failure永久HALT且禁止resume/rerun/overwrite。raw closeout canonical后才允许独立single-use assessor；reservoir仍后置。

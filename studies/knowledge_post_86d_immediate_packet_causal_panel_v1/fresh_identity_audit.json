@@ -1,0 +1,21 @@
+{
+  "schema": "se-fresh-identity-audit-v1",
+  "review_baseline_ref": "2ecc7df3dbe8a13ceb9bc6ae3ffa187564f18114",
+  "preregistration_parent_ref": "d0682fa5742788088e3406199d0eb4aa1ffd883f",
+  "candidate_family": [629101, 629116],
+  "seed_count": 16,
+  "births_per_seed": 64,
+  "total_births": 1024,
+  "baseline_seed_collision_count": 0,
+  "selection_frozen_in_v0629_before_packet_outcome": true,
+  "selected_receiver_count": 32,
+  "selected_presence_count": 16,
+  "selected_token_count": 16,
+  "source_replacement_allowed": false,
+  "pool_extension_allowed": false,
+  "outcome_read_before_selection": false,
+  "formal_result_root_absent_at_freeze": true,
+  "formal_assessment_absent_at_freeze": true,
+  "formal_invocation_count": 0,
+  "fresh_scientific_runs": 0
+}

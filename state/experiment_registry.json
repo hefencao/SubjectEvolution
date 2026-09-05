@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL_PREREGISTRATION",
+  "active_experiment_id": "PREREGISTER_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
   "next_experiment_ids": [
-    "PREREGISTER_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL"
+    "EXECUTE_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL"
   ],
   "experiments": [
     {
@@ -39251,13 +39251,14 @@
     {
       "id": "PREREGISTER_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
       "type": "PREREGISTRATION",
-      "status": "PENDING_TARGET_FREEZE_NO_EXECUTION",
+      "status": "COMPLETE_TARGET_FROZEN_FRESH_32_SOURCE_SINGLE_USE_RAW_EXECUTION_NEXT_AFTER_CANONICAL",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze the exact32-receiver immediate epistemic packet causal panel target, runner/assessment identities, paired arms and single-use output contract before any fresh execution.",
       "parent_experiment_id": "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL_PREREGISTRATION",
-      "source_doc": "docs/迭代/v0.629_post_86d_immediate_epistemic_packet_causal_panel_preregistration_source-first审查.md",
+      "source_doc": "docs/迭代/v0.630_post_86d_immediate_epistemic_packet_causal_panel预注册.md",
       "context_docs": [
+        "docs/迭代/v0.630_post_86d_immediate_epistemic_packet_causal_panel预注册.md",
         "docs/迭代/v0.629_post_86d_immediate_epistemic_packet_causal_panel_preregistration_source-first审查.md",
         "docs/迭代/v0.628_post_86d_immediate_epistemic_packet_causal_pipeline机械预检.md"
       ],
@@ -39271,19 +39272,89 @@
       ],
       "protocol": {
         "simulation_runs": 0,
+        "simulation_step_calls": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
         "new_mechanism": false,
-        "review_evidence_id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-PREREGISTRATION-REVIEW",
+        "engineering_version": "0.287.0",
+        "source_count": 32,
+        "presence_sources": 16,
+        "token_sources": 16,
+        "target_canonical_sha256": "458aa51c7c7f0db5c1b0f47b8a22c038e722924fb01cab87dbbe1bd242832029",
+        "target_file_sha256": "cf34e2342ce13731e33ff4a27b332e112a5a0a7f0a4665cc05e72c3d4a4a044d",
+        "source_identity_count": 32,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_post_86d_immediate_epistemic_packet_causal_panel_v1",
+        "result_root_absent_at_freeze": true,
+        "formal_invocation_count": 0,
+        "raw_single_use": true,
+        "assessment_single_use": true,
+        "automatic_resume_rerun_overwrite": false,
+        "raw_execution_authorized_only_after_canonical_prereg_commit": true,
+        "scientific_assessment_performed": false,
+        "source_doc_sha256": "a9dfec15c064f1eea07c42ddaeb1a856e804e9b62c00ce27d971413230c2f606",
+        "contract_sha256": "e87b88e57b5f2573f91af799aba6ac821bce36d4854ecc43420d3457262447e5",
+        "runner_sha256": "fdee99c1dac5ddde5ea5f74d98a2594b83751ae8dede884872c6db783c10763f",
+        "assessor_sha256": "d8ae60dae5a7c06ffbd2da46230657c8e8dc3c1bd43c87201f5e891fa627dd3d",
+        "test_sha256": "67a8f3c2066554974c636a7aeb51737e93df03d71ce7d7025774da8376d87821",
+        "fresh_identity_audit_sha256": "a50eeacca626b93952e52901071eb25536f2b2a3de50be074f03fe50745f2fc3",
+        "readme_sha256": "bca1dd70aef152041628750b4282efdd8e03e4484d89263b30bada924949a07f",
+        "commands_sha256": "8fa8df380cc7065ed3cfbcb9e0388a7597dc02778e70d17a3936ffc438dde4bc",
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PIPELINE-PREFLIGHT",
-        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-PREREGISTRATION-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-PREREGISTRATION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending exact target freeze for the fresh32-source immediate packet causal panel; execution remains unauthorized.",
+      "result_summary": "Exact target frozen for32 prospectively selected receivers (16 presence +16 token),32 source-identity files, raw-only single-use runner and independent single-use assessor. Formal result root is absent and formal invocation count remains0. Raw execution is allowed only after this preregistration commit is canonical; no source replacement/pool extension/rerun or threshold tuning is allowed.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL"
+      ]
+    },
+    {
+      "id": "EXECUTE_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
+      "type": "RAW_EXECUTION",
+      "status": "PENDING_SINGLE_USE_RAW_EXECUTION_AFTER_CANONICAL_PREREGISTRATION",
+      "evidence_class": "RAW_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Execute exactly once the frozen32-source immediate epistemic packet causal raw panel without scientific classification; persist paired raw measurements and control identities only.",
+      "parent_experiment_id": "PREREGISTER_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
+      "source_doc": "docs/迭代/v0.630_post_86d_immediate_epistemic_packet_causal_panel预注册.md",
+      "context_docs": [
+        "docs/迭代/v0.630_post_86d_immediate_epistemic_packet_causal_panel预注册.md",
+        "docs/迭代/v0.629_post_86d_immediate_epistemic_packet_causal_panel_preregistration_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Do not execute until the v0.630 preregistration target is canonical main and the worktree is clean.",
+        "Before first invocation verify target/source identities exact and formal result root absent.",
+        "Invoke frozen run_panel.py --run-panel exactly once; raw runner must not perform scientific assessment.",
+        "Any exception/partial/nonzero condition leaves forensic artifacts and permanently halts this target; no resume/rerun/overwrite/source replacement/pool extension.",
+        "Do not invoke independent assessor until raw closeout is separately canonical with32/32 final and0 partial.",
+        "No reservoir readback, semantic correctness oracle, Selection or V7."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "458aa51c7c7f0db5c1b0f47b8a22c038e722924fb01cab87dbbe1bd242832029",
+        "target_file_sha256": "cf34e2342ce13731e33ff4a27b332e112a5a0a7f0a4665cc05e72c3d4a4a044d",
+        "source_count": 32,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_post_86d_immediate_epistemic_packet_causal_panel_v1",
+        "formal_invocation_count": 0,
+        "single_use": true,
+        "scientific_assessment_performed": false,
+        "automatic_resume_rerun_overwrite": false,
+        "shared_runtime_change": false,
+        "new_mechanism": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending first and only raw invocation of the frozen v0.630 target. No raw result exists yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
