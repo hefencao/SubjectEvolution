@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_PERSISTENT_READBACK_GAP_DEDICATED_24D_QUERY_EXACT_DESIGN_COMPLETE_PREFLIGHT_NEXT",
+      "status": "ACTIVE_PERSISTENT_READBACK_GAP_DEDICATED_QUERY_PREFLIGHT_PASS_IMPLEMENTATION_ADMISSION_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
+        "REVIEW_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK_SHARED_IMPLEMENTATION_ADMISSION"
       ],
-      "note": "v0.637 freezes a dedicated24D packet-basis query plus independent scalar request from the same Subject Graph. The16-node query path bound matches stored ThoughtToken producer sparsity; query is packet-codec quantized before content-level cosine ranking. Duplicate copies pay scan cost then collapse to local_content_id, same-chain exclusion is content-level without free scan reduction, and distinct exact ties fail closed. Three whole-node structural fields and staged projection/search/read costs are explicit; production later readback remains absent until preflight and shared admission."
+      "note": "v0.638 mechanically closes the v0.637 dedicated24D packet-basis query contract: real v14→planned v15 default migration, whole-node heredity, zero-RNG default-off, staged debit, paid-copy/content ranking, fail-closed ties and 86D+25D max2 scheduling all pass. Production later readback is still absent; shared implementation admission review is next."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
+    "REVIEW_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK_SHARED_IMPLEMENTATION_ADMISSION"
   ],
-  "note": "GenomeOrganization and packet/86D/addressability substrates are accepted; v0.632 ROBUST-qualifies immediate epistemic causal penetration. Persistent later readback remains absent. v0.635 blocks the aliased operation-space route; v0.636 selects the dedicated same-graph route; v0.637 freezes the24D quantized query, independent request, content-level ranking, structural heredity and staged physical-cost contract. Mechanical preflight is next. Knowledge usefulness, Selection and V7 remain unqualified."
+  "note": "GenomeOrganization and packet/86D/addressability substrates are accepted; v0.632 ROBUST-qualifies immediate epistemic causal penetration. Persistent later readback remains absent. v0.638 mechanically preflights the dedicated same-graph readback design; shared implementation admission review is next. Knowledge usefulness, Selection and V7 remain unqualified."
 }

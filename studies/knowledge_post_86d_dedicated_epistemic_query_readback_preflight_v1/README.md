@@ -1,0 +1,3 @@
+# post-86D dedicated epistemic query readback mechanical preflight v1
+
+Zero-Simulation mechanical preflight of the v0.637 exact design. It uses a study-local shadow of the three planned whole-node structural fields plus a staged readback transaction to verify real v14→planned-v15 checkpoint behavior, single/two-parent structural inheritance, clear/move/clone obligations, default-off RNG gating, paid copy scan→content collapse ranking, low-energy fail-closed stages, 86D+25D overlay identity, max2 transition gating, and the shared host activation seam. It does not modify shared runtime or qualify Knowledge-ON utility.
