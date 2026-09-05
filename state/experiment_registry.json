@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_SHARED_IMPLEMENTATION_ADMISSION",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_SHARED_IMPLEMENTATION_ADMISSION"
+    "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE"
   ],
   "experiments": [
     {
@@ -37516,7 +37516,7 @@
     {
       "id": "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
       "type": "SHARED_IMPLEMENTATION",
-      "status": "PAUSED_BEFORE_SHARED_ACCEPTANCE_KNOWLEDGE_SHARED_COMPOSITION_REVIEW_PENDING",
+      "status": "PAUSED_BEFORE_SHARED_ACCEPTANCE_PACKET_SUBSTRATE_ENGINEERING_PENDING",
       "evidence_class": "ENGINEERING_IMPLEMENTATION",
       "new_mechanism": false,
       "purpose": "Implement the mechanically qualified Phase-A migration in shared SubjectVM semantics: production unified 86D fact-only input, complete five-coordinate SHARE argument ports, and exact ObjectiveItem-source ThoughtEvent addressed recall while preserving legacy462/checkpoint compatibility.",
@@ -37542,16 +37542,16 @@
         "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Shared implementation remains unaccepted. v0.606 fact-only Objective-Fact/item-source/actuator mechanics remain reusable candidate pieces; v0.616 separately qualifies packet/epistemic mechanics. Resume only after the shared implementation admission review decides whether these become separate engineering epochs or an explicitly composed schema.",
+      "result_summary": "Shared 86D implementation remains unaccepted and excluded from the packet engineering epoch. Its fact-only Objective-Fact/item-source/5-coordinate actuator pieces remain candidate reuse only after the default-off packet substrate is accepted.",
       "development_seeds": [],
       "next_experiment_ids": [],
-      "pause_reason": "v0.616 mechanically qualifies the separate packet/epistemic boundary, but shared schema composition with the old fact-only/actuator WIP is not yet admitted. Preserve dirty WIP and decide split/adapt in the Knowledge packet shared-implementation admission review.",
+      "pause_reason": "v0.617 explicitly separates packet/epistemic substrate into its own 0.285.0 engineering epoch. Preserve the dirty 86D WIP unchanged; reconsider/split it only after the packet substrate implementation is accepted on canonical main.",
       "context_docs": [
         "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md",
         "docs/迭代/v0.616_knowledge_thought_token_packet_epistemic_ingress机械预检.md"
       ],
       "exploration_refs": [],
-      "resume_gate": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_SHARED_IMPLEMENTATION_ADMISSION"
+      "resume_gate": "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE"
     },
     {
       "id": "REVIEW_SUBJECT_GENOME_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP_REALIGNMENT",
@@ -38305,13 +38305,14 @@
     {
       "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_SHARED_IMPLEMENTATION_ADMISSION",
       "type": "SHARED_IMPLEMENTATION_ADMISSION_REVIEW",
-      "status": "PENDING_SOURCE_FIRST_SHARED_IMPLEMENTATION_ADMISSION_REVIEW",
+      "status": "COMPLETE_DEFAULT_OFF_EPISTEMIC_PACKET_SHARED_IMPLEMENTATION_ADMITTED_SEPARATE_EPOCH",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Decide whether and how the mechanically qualified v0.616 ThoughtToken packet/epistemic slice may enter default-off shared runtime, freezing config/checkpoint/device compatibility and the composition boundary with the paused fact-only 86D migration before any engineering implementation.",
       "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS",
-      "source_doc": "docs/迭代/v0.616_knowledge_thought_token_packet_epistemic_ingress机械预检.md",
+      "source_doc": "docs/迭代/v0.617_knowledge_thought_token_packet_shared_implementation_admission_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.617_knowledge_thought_token_packet_shared_implementation_admission_source-first审查.md",
         "docs/迭代/v0.616_knowledge_thought_token_packet_epistemic_ingress机械预检.md",
         "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md",
         "docs/KNOWLEDGE_ARCHITECTURE.md",
@@ -38335,17 +38336,108 @@
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
         "source_first": true,
-        "implementation_authorized": false,
+        "source_facts_passed": 17,
+        "source_facts_total": 17,
+        "admission_tests_passed": 8,
+        "classification": "ADMIT_DEFAULT_OFF_EPISTEMIC_PACKET_SHARED_SUBSTRATE_AS_SEPARATE_ENGINEERING_EPOCH_KEEP_FACT_ONLY_86D_WIP_PAUSED",
+        "implementation_authorized": true,
+        "implementation_experiment_id": "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE",
+        "engineering_version_target": "0.285.0",
+        "knowledge_schema": "dynamic-knowledge-epistemic-v1",
+        "packet_schema": "subject-thought-token-packet-v1",
+        "subjectvm_epistemic_ingress_schema": "received-thought-token-epistemic-ingress-v1",
+        "default_off": true,
+        "legacy_schema_coexecution": false,
+        "new_physical_packet_queue": false,
+        "copy_capacity_owner": "KnowledgeArena",
+        "payload_store": "receiver-local ThoughtTokenPayloadStore",
+        "model_capacity_bytes_per_copy": 64,
+        "immediate_packets_per_receiver_tick_v1": 1,
+        "multi_packet_external_evidence_scheduler_deferred": true,
+        "paused_86d_same_epoch": false,
+        "bounded_full_required": true,
+        "fresh_simulation_required_for_engineering_acceptance": false,
+        "review_sha256": "c1d512dcc462167e031567cec5837c24c60567ff3a42d1d0ad019bf1793bc8f3",
+        "review_source_sha256": "09658a7e637d1af70f5128f9bb502d54411eb5a11fbe522889ba429a7e773adf",
+        "test_source_sha256": "ceb6185adcf49ccef05f906c16fe0787fae86981dfbf17d661a38095fab0dca8",
+        "source_doc_sha256": "6f7d3c39e946b49306ed70a70c2f97f4c85b6448bf5b73a128721027ae32d113",
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-INGRESS-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-INGRESS-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-SHARED-IMPLEMENTATION-ADMISSION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first shared implementation admission review after v0.616 mechanical qualification; no engineering change executed.",
+      "result_summary": "Source-first review passes 17/17 current source facts and 8/8 admission contracts. Admit a separate 0.285.0 default-off shared engineering epoch for dynamic-knowledge-epistemic-v1: optional opaque 64-byte ThoughtToken packet sidecar rides the existing InformationSystem direct-message transaction; receiver packet processing runs after physical delivery and before policy/routing energy snapshots; KnowledgeArena remains the single copy/capacity owner with a receiver-local payload store and empty legacy KnowledgeObservationPlan; SubjectVM gets a separate 25D epistemic suffix with at most one immediate packet per receiver/tick in v1. The paused fact-only 86D WIP is explicitly excluded from this epoch.",
       "development_seeds": [],
-      "next_experiment_ids": []
+      "next_experiment_ids": [
+        "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE"
+      ]
+    },
+    {
+      "id": "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE",
+      "type": "SHARED_ENGINEERING_IMPLEMENTATION",
+      "status": "PENDING_DEFAULT_OFF_EPISTEMIC_PACKET_SHARED_IMPLEMENTATION",
+      "evidence_class": "ENGINEERING_IMPLEMENTATION",
+      "new_mechanism": true,
+      "purpose": "Implement the v0.617-admitted default-off unified ThoughtToken packet/epistemic substrate as a separate 0.285.0 engineering epoch, preserving one physical SignalEvent queue, one KnowledgeArena copy/capacity owner and a separate 25D epistemic SubjectVM suffix.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_SHARED_IMPLEMENTATION_ADMISSION",
+      "source_doc": "docs/迭代/v0.617_knowledge_thought_token_packet_shared_implementation_admission_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.617_knowledge_thought_token_packet_shared_implementation_admission_source-first审查.md",
+        "docs/迭代/v0.616_knowledge_thought_token_packet_epistemic_ingress机械预检.md",
+        "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md",
+        "docs/KNOWLEDGE_ARCHITECTURE.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Implement only the admitted default-off packet/epistemic substrate; no fresh scientific Simulation and no Knowledge-ON interpretation in this engineering unit.",
+        "Advance engineering version 0.284.0 -> 0.285.0 because shared runtime/config/checkpoint/input-width semantics change.",
+        "Do not merge/rebase/copy the paused fact-only 86D dirty WIP in this epoch.",
+        "InformationSystem.emit_direct remains the sole physical event-ID/delay/detection/event-capacity owner and no second packet queue is introduced.",
+        "Packet send failure must preserve ordinary SIGNAL; packet receive processing must occur after physical delivery and before any knowledge routing/policy energy snapshot in CPU and GPU paths.",
+        "Use dynamic-knowledge-epistemic-v1 exclusively with legacy direct transfer/learning/policy/latent/working-memory/sparse/candidate routes disabled and legacy 45D knowledge-response slots zero.",
+        "Reuse KnowledgeArena for logical copy/capacity/maintenance/forget semantics with 64 encoded bytes per copy; use receiver-local ThoughtTokenPayloadStore and never dereference sender/global content IDs.",
+        "Expose only a feature-gated 25D presence+24D token suffix; v1 immediate graph ingress is at most one canonical physically accepted packet per receiver/tick and does not alter build_objective_input_ports semantic ownership.",
+        "Old trusted checkpoints/configs with feature disabled must restore legacy semantics; historical PendingMessageBatch without packet sidecar normalizes to no-packet and missing KnowledgeSystem payload-store state restores empty.",
+        "CPU/GPU packet pending/delivery/damage/storage semantics remain host-authoritative; any packet receive energy debit must synchronize host energy to device before policy.",
+        "Focused packet/config/storage/SubjectVM/checkpoint/CPU-GPU contracts must pass before bounded FULL.",
+        "Bounded FULL is required for acceptance; do not interpret FULL as scientific evidence or start fresh Knowledge-ON science in the same unit.",
+        "Selection/V7, variable-length packets, arbitrary held-copy forwarding, source reputation/truth and multi-packet external evidence scheduler remain out of scope."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": true,
+        "engineering_version_from": "0.284.0",
+        "engineering_version_to": "0.285.0",
+        "default_off": true,
+        "knowledge_schema": "dynamic-knowledge-epistemic-v1",
+        "packet_wire_bytes": 64,
+        "epistemic_ingress_width": 25,
+        "immediate_packets_per_receiver_tick_v1": 1,
+        "new_packet_queue_allowed": false,
+        "paused_86d_same_epoch": false,
+        "bounded_full_required": true,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-SHARED-IMPLEMENTATION-ADMISSION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending admitted shared engineering implementation; no shared source has changed yet.",
+      "development_seeds": [],
+      "next_experiment_ids": [],
+      "mechanism_admission": {
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
+          "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-INGRESS-PREFLIGHT"
+        ],
+        "existing_mechanisms_inadequate_reason": "Existing components do not already provide the admitted natural route: legacy KnowledgeSystem transfer performs its own delivery/corruption and can bypass physical SignalEvent timing/detection/capacity; K3/latent routes publish competing Action residuals; the 45D/copy SubjectVM bus is a fixed semantic expansion. v0.614-0.616 show that a new default-off composition seam is required to bind current graph-produced ThoughtToken bytes to the one physical SignalEvent transaction, receiver-local KnowledgeArena storage and a separate epistemic SubjectVM suffix without reusing those legacy shortcuts."
+      }
     }
   ]
 }

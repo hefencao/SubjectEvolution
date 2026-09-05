@@ -6226,21 +6226,22 @@
     },
     {
       "id": "MECH-SUBJECT-KNOWLEDGE-PHYSICAL-PACKET-EPISTEMIC-INGRESS",
-      "status": "MECHANICALLY_QUALIFIED_SHARED_IMPLEMENTATION_ADMISSION_REVIEW_NEXT",
+      "status": "SHARED_IMPLEMENTATION_ADMITTED_PENDING_ENGINEERING",
       "mechanism_kind": "information-lifecycle",
       "statement": "Compose existing physical SignalEvent delivery and KnowledgeArena copy/lifecycle with a fixed first natural packet: exact SubjectVM-owned resolved SIGNAL snapshots the current graph-produced ThoughtToken, encodes it as an event-bound 64-byte packet, and exposes delivered content through one reusable 25D epistemic Subject Graph block. No second Action router, remote catalog dereference, runtime random held-copy selector or Objective-Fact relabeling.",
       "unexplained_observation_evidence_ids": [
         "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW"
       ],
       "existing_mechanisms_inadequate_reason": "Legacy KnowledgeSystem transfer independently owns delivery/loss/corruption and bypasses actual ReceivedSignalEvent timing/detection/capacity, while existing SubjectVM knowledge response expands all copies into a fixed 45D semantic bus and legacy latent/sparse routes directly own Action residual. Existing storage/verification and physical transport are useful but lack one packet/epistemic join.",
-      "next_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_SHARED_IMPLEMENTATION_ADMISSION",
+      "next_experiment_id": "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE",
       "evidence_ids": [
         "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-STORAGE-EPISTEMIC-INGRESS-DESIGN",
-        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-INGRESS-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-INGRESS-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-SHARED-IMPLEMENTATION-ADMISSION"
       ],
-      "priority": "P0_SHARED_IMPLEMENTATION_ADMISSION_REVIEW",
-      "note": "v0.616 passes 12/12 source facts and 12/12 mechanical contracts, including exact controller fail-close, physical-event join, fixed codec, independent damage namespace, packet cost/resource orthogonality, receipt-before-dedup, 25D ingress and delayed checkpoint/clone identity. Shared implementation remains unadmitted pending config/checkpoint/device/86D composition review."
+      "priority": "P0_SHARED_ENGINEERING_IMPLEMENTATION",
+      "note": "v0.617 source review admits a separate default-off 0.285.0 shared packet/epistemic substrate with bounded FULL acceptance and explicitly excludes the paused 86D migration and Knowledge-ON science."
     }
   ],
   "mechanism_admission_rule": {
@@ -6252,7 +6253,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_SHARED_IMPLEMENTATION_ADMISSION"
+    "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE"
   ],
   "note": "GenomeOrganization shared substrate is accepted. Unified Knowledge source audit now retains physical SignalEvent + KnowledgeArena + later verification + inherited capacities, demotes parallel/direct Action legacy routes, and sends packet/storage/epistemic ingress to source-first design. Fully dynamic ownership and paused 86D shared migration remain blocked."
 }

@@ -19925,6 +19925,50 @@
         "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-STORAGE-EPISTEMIC-INGRESS-DESIGN"
       ],
       "claim_boundary": "Study-local mechanical evidence only. It qualifies packet/source/delivery/cost/damage/storage/ingress/checkpoint mechanics for a later shared implementation admission review; it does not implement shared runtime, qualify long-term reservoir recall or useful transferred knowledge, or authorize Knowledge-ON ecology, fitness, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-SHARED-IMPLEMENTATION-ADMISSION",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_SHARED_IMPLEMENTATION_ADMISSION",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "status": "DEFAULT_OFF_EPISTEMIC_PACKET_SHARED_IMPLEMENTATION_ADMITTED_SEPARATE_EPOCH",
+      "source_doc": "docs/迭代/v0.617_knowledge_thought_token_packet_shared_implementation_admission_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "ADMIT_DEFAULT_OFF_EPISTEMIC_PACKET_SHARED_SUBSTRATE_AS_SEPARATE_ENGINEERING_EPOCH_KEEP_FACT_ONLY_86D_WIP_PAUSED",
+        "source_facts_passed": 17,
+        "source_facts_total": 17,
+        "admission_tests_passed": 8,
+        "implementation_authorized": true,
+        "engineering_version_target": "0.285.0",
+        "knowledge_schema": "dynamic-knowledge-epistemic-v1",
+        "packet_schema": "subject-thought-token-packet-v1",
+        "new_packet_queue_allowed": false,
+        "copy_capacity_owner": "KnowledgeArena",
+        "payload_store": "receiver-local ThoughtTokenPayloadStore",
+        "logical_capacity_bytes_per_copy": 64,
+        "epistemic_ingress_width": 25,
+        "immediate_packets_per_receiver_tick_v1": 1,
+        "multi_packet_scheduler_deferred": true,
+        "paused_86d_same_epoch": false,
+        "full_required": true,
+        "review_sha256": "c1d512dcc462167e031567cec5837c24c60567ff3a42d1d0ad019bf1793bc8f3",
+        "review_source_sha256": "09658a7e637d1af70f5128f9bb502d54411eb5a11fbe522889ba429a7e773adf",
+        "test_source_sha256": "ceb6185adcf49ccef05f906c16fe0787fae86981dfbf17d661a38095fab0dca8",
+        "source_doc_sha256": "6f7d3c39e946b49306ed70a70c2f97f4c85b6448bf5b73a128721027ae32d113",
+        "next_component": "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.617_knowledge_thought_token_packet_shared_implementation_admission_source-first审查.md",
+        "studies/knowledge_thought_token_packet_shared_implementation_admission_v1/review.py",
+        "studies/knowledge_thought_token_packet_shared_implementation_admission_v1/review.json",
+        "studies/knowledge_thought_token_packet_shared_implementation_admission_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-INGRESS-PREFLIGHT"
+      ],
+      "claim_boundary": "Source-first engineering admission only. It authorizes one default-off shared packet/epistemic substrate implementation with bounded FULL acceptance; it does not itself implement the substrate, qualify useful transferred knowledge or authorize Knowledge-ON ecology, the paused 86D migration, Selection or V7."
     }
   ]
 }

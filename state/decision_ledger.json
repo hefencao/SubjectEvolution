@@ -6685,6 +6685,17 @@
         "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-INGRESS-PREFLIGHT"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_SHARED_IMPLEMENTATION_ADMISSION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-SHARED-IMPLEMENTATION-ADMISSION",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_SHARED_IMPLEMENTATION_ADMISSION",
+      "status": "ADMIT_DEFAULT_OFF_EPISTEMIC_PACKET_SHARED_SUBSTRATE_SEPARATE_ENGINEERING_EPOCH",
+      "source_doc": "docs/迭代/v0.617_knowledge_thought_token_packet_shared_implementation_admission_source-first审查.md",
+      "decision": "Admit IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE as a separate 0.285.0 shared engineering epoch. Use a new exclusive dynamic-knowledge-epistemic-v1 schema; carry optional opaque packet sidecars inside the one existing physical direct-message transaction; process receiver packets before policy/routing energy snapshots; reuse KnowledgeArena logical capacity with receiver-local payload storage; add a separate feature-gated 25D SubjectVM epistemic suffix with one immediate packet per receiver/tick in v1. Require focused contracts plus bounded FULL. Keep the fact-only 86D dirty WIP paused and do not start Knowledge-ON science in this epoch.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-SHARED-IMPLEMENTATION-ADMISSION"
+      ],
+      "next_p0": "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE"
     }
   ]
 }

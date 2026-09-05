@@ -1,41 +1,31 @@
 # SubjectEvolution 当前项目状态
 版本：**0.284.0**
 
-当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前执行摘要。实验树按 manifest `experiment_tree_navigation` 恢复。
+当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前执行摘要。
 
 ## 1. 当前主任务
-v0.615 冻结了第一 natural Knowledge packet ABI；v0.616 已把它推进到 **study-local mechanical qualification**。当前没有新的科学 owner 缺口：current SubjectVM cognition、physical SignalEvent、receiver storage/copy 与epistemic graph ingress已经能形成一条机械闭环。下一唯一 P0 是 shared implementation admission review，而不是直接写 runtime。
+v0.617 已完成 packet/epistemic shared implementation admission：**17/17 source facts + 8/8 admission contracts PASS**，Simulation=0、shared source=0。下一唯一 P0 正式进入独立 `0.285.0` default-off engineering epoch，不再继续设计循环。
 
-## 2. v0.616 机械结果
-- source facts **12/12 PASS**，mechanical contracts **12/12 PASS**；canonical preflight SHA `d9ec757d22d6df04f56f7a18bbb96b9f2ce67331cda7ebb0733f1a96523ee766`；Simulation=0、shared runtime/config=0。
-- exact sender使用现有 ActionIntent controller provenance：SIGNAL、owner entity/subject exact、BODY、single contributor weight=1、无heuristic/autonomy；mixed/替换/错owner均fail-close，ordinary signal保留。
-- codec保持24D clip=8 → 48-byte int16 payload + 16-byte source provenance = **64-byte packet**；无content ID远程dereference。
-- physical delivered SignalEvent是packet到达的必要条件；packet缺physical event直接reject，packet/energy/budget failure均不删除ordinary delivered signal。
-- packet damage namespace冻结为 `Stream.KNOWLEDGE_DAMAGE(93) / phase=194 / physical event ID × payload-byte index`；相同event但不同payload得到相同damage位置，证明selector content-neutral；disabled时0 draw。
-- receiver按physical event ID canonical whole-packet admission；attention、byte budget、energy彼此独立，127-byte预算不能partial接收第二个64-byte packet。
-- dedup严格发生在receipt之后；同payload不同source可共享receiver-local payload bytes，但保留不同copy provenance。
-- epistemic ingress始终是 `N × 25D` repeated blocks，而不是 `1 × (N×25)` 扩词表。
-- existing `InformationSystem` pending queue本就由完整 Simulation checkpoint/restore/clone deepcopy，因此 packet sidecar应进入同一physical transaction；study-local delayed clone/restore保持event/source/action/receiver/tick/payload exact，且不需要source row重新lookup。
+## 2. 已准入的shared slice
+`IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE`
 
-## 3. 暂停86D WIP
-v0.606 fact-only Objective-Fact、item-source exact recall、5-coordinate actuator repair仍保留为可复用候选；v0.616只证明独立packet/epistemic机制可实现，并没有决定shared schema composition。旧dirty branch继续不动，其resume gate推进到下一 shared implementation admission review。
+冻结范围：
+- 新exclusive `dynamic-knowledge-epistemic-v1`；legacy transfer/learning/K3/latent/working-memory/sparse/candidate/45D bus不能同开。
+- `KnowledgeConfig.epistemic_packet` default-off；24D/clip=8/64-byte wire从schema与SubjectVM trace推导，不重复配置。
+- packet opaque sidecar进入**现有** `InformationSystem.emit_direct → PendingMessageBatch → _receive_direct_events` physical transaction；禁止第二packet queue。
+- sender packet cost在existing signal/target/projection cost之后，失败不回滚ordinary SIGNAL。
+- receiver helper在physical delivery之后、任何knowledge routing/policy-energy snapshot之前执行；CPU/GPU共用host authority，GPU debit后显式同步energy。
+- v1使用同一 `KnowledgeArena`作为logical copy/capacity/maintenance/forget owner；epistemic schema下`content_id`指向receiver-local `ThoughtTokenPayloadStore`，legacy `KnowledgeObservationPlan`保持empty。
+- receiver-local payload可物理dedup，但model capacity/maintenance仍按每copy **64 bytes**收费，不在本epoch引入dedup经济折扣。
+- SubjectVM新增独立feature-gated **25D presence+24D token suffix**；`build_objective_input_ports()`语义保持纯fact/structural。
+- v1每receiver每tick即时graph ingress最多1个canonical physically accepted packet；更多accepted packet可存储，但multi-packet external evidence scheduler defer。
+- KnowledgeSystem新payload store通过显式snapshot字段+missing-field empty default兼容旧checkpoint；旧PendingMessageBatch缺packet字段视为no-packet。
 
-## 4. 下一唯一 P0
-`REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_SHARED_IMPLEMENTATION_ADMISSION`
+## 3. 86D WIP继续暂停
+v0.617明确否决packet与旧86D migration同epoch。原dirty branch继续不rebase、不merge、不复制。packet substrate FULL接受后，再从新canonical main拆取fact-only Objective-Fact、item-source exact provenance和5-coordinate SHARE actuator；epistemic suffix永远不属于fact vocabulary。
 
-下一单元仍是 **zero-Simulation / source-first review**，不改shared runtime。必须冻结：
-1. default-off shared config/schema与disabled exact parity；
-2. packet sidecar并入 `InformationSystem` pending physical transaction 的ABI；
-3. damage namespace CPU/GPU exactness；
-4. receiver generic payload store ↔ `KnowledgeArena` copy join；
-5. reusable25D epistemic ingress schema/sidecars；
-6. checkpoint schema advance、legacy restore/fail-close、clone/compaction/device sync；
-7. v0.606 86D WIP是同epoch适配还是拆成独立engineering epoch；
-8. focused + bounded FULL acceptance scope；
-9. 是否正式准入shared implementation。
+## 4. 下一工程验收
+shared implementation将推进版本 `0.284.0 → 0.285.0`。先做focused config/transport/sender/receiver/storage/SubjectVM/checkpoint/CPU-GPU contracts；因为会修改shared runtime/config/checkpoint/input-width，最终必须跑一次bounded FULL。FULL只证明工程兼容，不是科学证据，不启动fresh Knowledge-ON Simulation。
 
-## 5. 仍然禁止外推
-v0.616 不等于shared implementation，更不等于有用knowledge已经自然传播。variable-length packet、held-copy direct forwarding、long-term external-evidence recall、source reputation/truth oracle、Knowledge-ON ecology、owner behavioral semantics、fitness/Selection/V7全部继续HOLD。
-
-## 6. validation governance
-本单元仅新增study-local preflight、docs与machine state；最终 authority使用 `PARAMETER` + `test_preflight.py`，canonical state变化后运行一次governance。不得跑FULL。
+## 5. 继续HOLD
+Knowledge-ON science、variable-length packet、arbitrary held-copy forwarding、多packet external evidence scheduler、source reputation/truth、86D merge、Selection/V7全部不属于当前engineering epoch。

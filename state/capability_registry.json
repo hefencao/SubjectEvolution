@@ -1490,9 +1490,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "PACKET_EPISTEMIC_MECHANICALLY_QUALIFIED_SHARED_IMPLEMENTATION_ADMISSION_REVIEW_NEXT",
-      "maturity_level": "L0_MECHANICALLY_QUALIFIED_NOT_IMPLEMENTED",
-      "claim": "The first natural unified Knowledge packet slice is now mechanically qualified study-locally: exact SubjectVM-owned SIGNAL can bind current graph-produced ThoughtToken content to the same physical event, with fixed 64-byte encoding, independent byte/cost/damage admission, receiver-local copy storage and reusable 25D epistemic ingress. Shared runtime integration and scientific usefulness remain unqualified.",
+      "status": "DEFAULT_OFF_EPISTEMIC_PACKET_SHARED_IMPLEMENTATION_ADMITTED_PENDING_ENGINEERING",
+      "maturity_level": "L0_IMPLEMENTATION_ADMITTED_NOT_IMPLEMENTED",
+      "claim": "The first unified ThoughtToken packet/epistemic route has passed source design, mechanical preflight and shared implementation admission. A separate default-off 0.285.0 shared engineering epoch is authorized, but the runtime substrate and any useful Knowledge-ON behavior remain unimplemented/unqualified.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1502,7 +1502,8 @@
         "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
         "docs/迭代/v0.614_unified_structured_knowledge_propagation_admission_source-first审查.md",
         "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md",
-        "docs/迭代/v0.616_knowledge_thought_token_packet_epistemic_ingress机械预检.md"
+        "docs/迭代/v0.616_knowledge_thought_token_packet_epistemic_ingress机械预检.md",
+        "docs/迭代/v0.617_knowledge_thought_token_packet_shared_implementation_admission_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1512,20 +1513,19 @@
         "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
         "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-STORAGE-EPISTEMIC-INGRESS-DESIGN",
-        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-INGRESS-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-INGRESS-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-SHARED-IMPLEMENTATION-ADMISSION"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
-        "Mechanics are study-local qualified but shared runtime/config/checkpoint implementation is not admitted yet.",
-        "Physical SignalEvent remains sole delivery authority; no second packet queue/delivery RNG is allowed.",
-        "Packet source is current graph-produced ThoughtToken only under exact SubjectVM-owned resolved SIGNAL provenance; arbitrary held-copy forwarding remains out of scope.",
-        "Packet is fixed 64 bytes and content/catalog IDs do not teleport payload.",
-        "Damage namespace candidate is Stream.KNOWLEDGE_DAMAGE phase194 keyed by physical event ID and payload-byte index; shared admission must preserve exact keyed semantics.",
-        "Receiver dedup happens only after physical receipt; copy provenance remains source/event-specific.",
-        "Epistemic graph ingress is reusable 25D and does not scale vocabulary width with attention slots.",
-        "Received content remains epistemic evidence, not Objective-Fact truth or source reputation/value.",
-        "Paused 86D implementation remains separate until shared composition review.",
-        "Long-term held-copy recall, Knowledge-ON ecology, Selection/V7 remain unqualified."
+        "Shared implementation is admitted but not yet implemented or FULL-accepted.",
+        "Implementation must use one physical InformationSystem queue and no second packet delivery owner.",
+        "New dynamic-knowledge-epistemic-v1 is exclusive with legacy learning/transfer/Action-router schemas in v1.",
+        "KnowledgeArena remains logical copy/capacity owner; receiver-local ThoughtToken payload storage cannot provide global/sender content teleport.",
+        "Model storage charges 64 bytes per copy even when receiver-local physical payload bytes dedup.",
+        "Epistemic input remains a separate 25D suffix with one immediate packet per receiver/tick in v1; multi-packet external evidence scheduling is deferred.",
+        "Paused 86D fact-only migration remains a separate later engineering epoch.",
+        "Knowledge-ON science, variable-length packet, held-copy forwarding, truth/source reputation, Selection/V7 remain unqualified."
       ]
     },
     {

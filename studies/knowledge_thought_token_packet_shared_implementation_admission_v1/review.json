@@ -1,0 +1,183 @@
+{
+  "schema": "se-knowledge-thought-token-packet-shared-implementation-admission-v1",
+  "classification": "ADMIT_DEFAULT_OFF_EPISTEMIC_PACKET_SHARED_SUBSTRATE_AS_SEPARATE_ENGINEERING_EPOCH_KEEP_FACT_ONLY_86D_WIP_PAUSED",
+  "simulation_runs": 0,
+  "shared_runtime_change": false,
+  "source_facts": {
+    "physical_event_id_is_generated_inside_information_emit_direct": true,
+    "direct_pending_queue_owns_stable_event_source_receiver_and_timing": true,
+    "gpu_keeps_delayed_direct_event_queue_host_authoritative": true,
+    "information_queue_is_full_checkpoint_and_clone_state": true,
+    "knowledge_state_is_explicit_dict_with_backward_get_defaults": true,
+    "knowledge_arena_capacity_and_eviction_are_payload_semantics_neutral": true,
+    "legacy_knowledge_observation_is_hard_bound_to_context_action_outcome_catalog": true,
+    "legacy_publish_is_centralized_and_can_be_schema_gated": true,
+    "current_knowledge_schema_set_has_no_epistemic_schema": true,
+    "active_subjectvm_forbids_parallel_legacy_action_routers": true,
+    "objective_input_builder_is_separate_from_runtime_activation_wrapper": true,
+    "subjectvm_input_width_is_activation_config_owned_and_extensible": true,
+    "existing_cognitive_microstep_is_recall_operation_driven_not_external_evidence_queue": true,
+    "cpu_physical_observation_precedes_legacy_knowledge_routing_and_policy": true,
+    "gpu_direct_delivery_precedes_legacy_knowledge_routing": true,
+    "signal_energy_is_charged_before_emit_direct": true,
+    "knowledge_system_always_exists_and_can_host_new_default_off_schema": true
+  },
+  "source_fact_passed": 17,
+  "source_fact_total": 17,
+  "implementation_contract": {
+    "engineering_epoch": "separate-from-paused-fact-only-86d",
+    "engineering_version_target": "0.285.0",
+    "knowledge_schema": {
+      "name": "dynamic-knowledge-epistemic-v1",
+      "default_off": true,
+      "legacy_schema_coexecution": false,
+      "requires_knowledge_enabled": true,
+      "forbids": [
+        "initial_legacy_contents",
+        "legacy_direct_knowledge_transfer",
+        "legacy_local_outcome_learning",
+        "legacy_policy_residual",
+        "latent_router",
+        "working_memory_router",
+        "sparse_selection_router",
+        "candidate_tracking",
+        "subjectvm_45d_per_copy_knowledge_response_bus"
+      ]
+    },
+    "packet_config": {
+      "owner": "KnowledgeConfig.epistemic_packet",
+      "schema": "subject-thought-token-packet-v1",
+      "enabled_default": false,
+      "fixed_wire_bytes": 64,
+      "payload_bytes": 48,
+      "token_width_derived_from_subjectvm_trace": 24,
+      "token_clip_derived_from_subjectvm_trace": 8.0,
+      "fields": [
+        "send_base_energy_cost",
+        "send_energy_per_byte",
+        "receive_energy_per_byte",
+        "receive_byte_budget_per_tick",
+        "damage_probability_per_payload_byte"
+      ]
+    },
+    "physical_transport": {
+      "new_queue_allowed": false,
+      "event_id_owner": "InformationSystem.emit_direct",
+      "sender_plan_before_event_id": true,
+      "pending_owner": "PendingMessageBatch-same-physical-transaction",
+      "opaque_sidecar": "optional raw packet bytes plus frozen source subject/action-event provenance",
+      "physical_receive_owner": "InformationSystem._receive_direct_events",
+      "damage_owner": "post-delivery knowledge receiver helper",
+      "damage_stream": 93,
+      "damage_phase": 194,
+      "damage_key": "physical-signal-event-id",
+      "damage_draw_index": "payload-byte-index"
+    },
+    "sender_order": [
+      "ordinary SIGNAL resolved",
+      "ordinary signal/target/projection energy charged",
+      "exact SubjectVM-owner and current pending ThoughtToken packet eligibility evaluated",
+      "packet send energy all-or-none charged if affordable",
+      "optional opaque packet sidecar passed into InformationSystem.emit_direct"
+    ],
+    "receiver_order": [
+      "physical direct event delivery/detection/capacity",
+      "packet event join",
+      "packet byte damage",
+      "attention/byte/receive-energy whole-packet admission",
+      "receiver-local payload dedup and KnowledgeArena copy commit",
+      "authoritative host energy update",
+      "epistemic ingress batch publish",
+      "legacy knowledge routing / policy-energy snapshots",
+      "SubjectVM activation"
+    ],
+    "storage": {
+      "copy_capacity_owner": "existing KnowledgeArena",
+      "new_payload_store": "receiver-local ThoughtTokenPayloadStore",
+      "schema_is_exclusive_so_content_kind_field_not_required_v1": true,
+      "arena_content_id_points_to": "ThoughtTokenPayloadStore under epistemic schema",
+      "arena_encoded_bytes_per_copy": 64,
+      "logical_capacity_discount_for_payload_dedup": false,
+      "physical_memory_dedup_receiver_local": true,
+      "legacy_KnowledgeObservationPlan_under_epistemic_schema": "always-empty",
+      "epistemic_copy_provenance": [
+        "source_subject_id",
+        "source_action_event_id",
+        "physical_signal_event_id",
+        "receive_tick",
+        "transport_confidence"
+      ],
+      "transport_confidence_is_truth_confidence": false
+    },
+    "subjectvm_ingress": {
+      "owner": "SubjectVMActivationConfig.epistemic_ingress",
+      "schema": "received-thought-token-epistemic-ingress-v1",
+      "default_off": true,
+      "width": 25,
+      "layout": "presence + 24D decoded ThoughtToken",
+      "objective_fact_builder_modified_semantically": false,
+      "implementation": "explicit suffix concatenation after build_objective_input_ports",
+      "immediate_packets_per_receiver_tick_v1": 1,
+      "selection": "first canonical physically accepted packet by stable physical event order",
+      "selection_reads_payload_or_source_value": false,
+      "additional_accepted_packets": "stored but not immediately graph-visible in v1",
+      "multi_packet_external_evidence_scheduler": "deferred"
+    },
+    "cpu_gpu": {
+      "packet_pending_and_delivery": "host-authoritative both backends",
+      "receiver_helper_shared": true,
+      "cpu_call_point": "immediately after InformationSystem.observe before knowledge routing",
+      "gpu_call_point": "immediately after _receive_direct_events before knowledge routing",
+      "gpu_energy_sync": "copy host energy to device whenever packet receive charge committed",
+      "new_gpu_packet_kernel_required": false
+    },
+    "checkpoint": {
+      "InformationSystem_pending_sidecar": "covered by existing deepcopy checkpoint/clone",
+      "KnowledgeSystem_payload_store": "new explicit snapshot field with missing-field empty default",
+      "old_PendingMessageBatch_without_sidecar": "normalize via getattr/default to no-packet",
+      "old_KnowledgeArena_without_epistemic_provenance": "epistemic schema cannot be enabled from such state; legacy schema restores exact",
+      "disabled_path_old_checkpoint_semantics": "preserve"
+    },
+    "paused_86d": {
+      "merge_same_epoch": false,
+      "preserve_dirty_branch": true,
+      "later_reusable_parts": [
+        "fact-only Objective-Fact base ingress",
+        "exact item-source ThoughtEvent provenance",
+        "five-coordinate SHARE actuator repair"
+      ],
+      "later_rule": "epistemic suffix remains separate from fact vocabulary"
+    },
+    "acceptance": {
+      "focused_contracts": [
+        "config/default-off exact parity",
+        "physical packet sidecar join/delay/damage",
+        "sender exact ownership and energy orthogonality",
+        "receiver attention/byte/energy/store/dedup",
+        "KnowledgeSystem snapshot/restore/clone legacy compatibility",
+        "25D epistemic suffix width and no-45D-route ownership",
+        "CPU/GPU same packet delivery and energy semantics",
+        "checkpoint delayed packet exact replay"
+      ],
+      "full_required": true,
+      "full_reason": "shared runtime/config/checkpoint/input-width change",
+      "fresh_simulation_required_for_engineering_acceptance": false,
+      "knowledge_on_science_after_engineering": true
+    }
+  },
+  "source_sha256": {
+    "src/se/runtime/signalling.py": "0445a3971fcbcfeca6cdfef6e266b31751a92d5035b80743cf442ca13fd6f8ef",
+    "src/se/information.py": "b60082af56d74faf78623d46d0c0a2fe77fd58f5c9c2975d8368907130e6d086",
+    "src/se/gpu_runtime.py": "de11d077b728a29b3c7c7622a9c6b2a945967cb803669229f0a6d5dc6c0d9b20",
+    "src/se/runtime/sim.py": "89618d6a44b26d7ebafbce3710fb37bf40eb802e047ded2d6d52d6045b28e626",
+    "src/se/runtime/checkpointing.py": "6eed08141463c7bc451fe41f0aca126b75049152a06461e4e4b526327f07f72b",
+    "src/se/knowledge/system.py": "a9a73419565ce2522cbb1b33ec7ef2dbd1f82c3e488007f704d0aec12a3051b6",
+    "src/se/knowledge/storage.py": "f5176b49c0da92b7a6491589d3d2190de1bbd57560da052113ff4e5c96c3314c",
+    "src/se/cfg.py": "5a2d00fdb28615da1236d41d753a6871bc91ffb78d24342f71047f0bf5cf81a8",
+    "src/se/subject_vm/config.py": "7712032ec3d09fbff212ba06fa18a4915973f0ce598f0f0f98541f3a8df900eb",
+    "src/se/subject_vm/ports.py": "56b2e21f5532c3e2569ae3db489befaec475bfec962fbfe1543a79fe01d88f58",
+    "src/se/runtime/subject_vm_activation.py": "7731e94c749157eec068f9457af2df92a1cce6545d2aa61c20930cb473ddb860",
+    "src/se/subject_vm/ownership.py": "7f010d4604e02df983a9ecff3b3978758142baaf8f551b7dc50fe3645227bd71"
+  },
+  "next_p0": "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE"
+}
