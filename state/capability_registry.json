@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "EPISTEMIC_HERITABLE_ADDRESSABILITY_MECHANICALLY_QUALIFIED_SHARED_IMPLEMENTATION_REVIEW_NEXT",
+      "status": "EPISTEMIC_HERITABLE_ADDRESSABILITY_SHARED_IMPLEMENTATION_ADMITTED_0_287_FULL_REQUIRED",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "The default-off ThoughtToken packet substrate remains shared accepted and the 0.286.0 fact base remains 86D. v0.624 now mechanically qualifies a role-neutral schema-tree address for the 25D epistemic evidence suffix: disabled 86D behavior is exact, enabled 111D is bijective/reachable, and width expansion is subtree-local. Shared descriptor implementation and useful Knowledge-ON behavior remain unaccepted.",
+      "claim": "The default-off packet substrate and86D fact base remain accepted. v0.625 admits the mechanically qualified epistemic descriptor for a minimal0.287.0 shared implementation in the existing input-address parser; runtime-v29/config/checkpoint owners remain unchanged. Production addressability is still unimplemented until the next engineering epoch passes bounded FULL.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1511,7 +1511,8 @@
         "docs/迭代/v0.621_post_packet_fact_only_migration_shared_implementation_admission_source-first审查.md",
         "docs/迭代/v0.622_post_packet_fact_only_item_source_migration工程实现.md",
         "docs/迭代/v0.623_post_86d_epistemic_input_addressability_source-first设计.md",
-        "docs/迭代/v0.624_post_86d_epistemic_heritable_input_addressability机械预检.md"
+        "docs/迭代/v0.624_post_86d_epistemic_heritable_input_addressability机械预检.md",
+        "docs/迭代/v0.625_post_86d_epistemic_addressability_shared_implementation_admission_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1529,7 +1530,8 @@
         "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-SHARED-IMPLEMENTATION-ADMISSION",
         "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-ENGINEERING",
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-DESIGN",
-        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-SHARED-IMPLEMENTATION-ADMISSION"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
@@ -1541,7 +1543,8 @@
         "Variable-length packets, held-copy forwarding, truth/source reputation, multi-packet external evidence scheduling, integrated Knowledge-ON ecology, Selection and V7 remain unqualified.",
         "0.286.0 now accepts the fresh 86D production migration with exact 111D packet-enabled composition; this does not repair epistemic heritable addressability or long-term reservoir readback.",
         "The v0.623 descriptor shape is design-only; current shared input_address_mutation.py still fail-closes on epistemic-* ports until mechanical preflight and separate implementation admission/engineering complete.",
-        "v0.624 mechanically qualifies the epistemic descriptor only in study-local form; production input_address_mutation still fail-closes on epistemic-* until a separate shared implementation is admitted and accepted."
+        "v0.624 mechanically qualifies the epistemic descriptor only in study-local form; production input_address_mutation still fail-closes on epistemic-* until a separate shared implementation is admitted and accepted.",
+        "v0.625 admits descriptor-only engineering but does not itself change production heredity; shared acceptance still requires0.287.0 implementation and bounded FULL."
       ]
     },
     {

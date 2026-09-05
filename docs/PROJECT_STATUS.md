@@ -4,7 +4,7 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前执行摘要。稳定治理锚点：`SG-11G4 / 12b18282`。
 
 ## 1. 当前主任务
-`PREFLIGHT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY` 已完成机械资格：v0.623选定的 `epistemic/evidence/{presence, thought-token/coordinate}` 在accepted **86D fact + 25D epistemic =111D** ABI上通过 **5/5 source facts + 14/14 mechanical contracts**。disabled 86D descriptor与256个deterministic draw结果exact，111个enabled leaf逐项可达；shared源码仍未修改。
+`REVIEW_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY_SHARED_IMPLEMENTATION_ADMISSION` 已完成：v0.624的111D descriptor资格被准入为**descriptor-only shared engineering**。review **9/9 source facts + 10/10 contracts PASS**；下一工程只改existing input-address descriptor semantics，project version将 **0.286.0→0.287.0**，runtime schema保持v29，最终必须bounded FULL。
 
 ## 2. 当前 shared capability 边界
 - `dynamic-knowledge-epistemic-v1` 复用唯一 `InformationSystem` physical delivery transaction，不建立第二 packet queue。
@@ -17,16 +17,16 @@
 - fresh Knowledge-ON science、variable-length packet、held-copy forwarding、multi-packet scheduler、source reputation/truth、Selection/V7 继续 HOLD。
 
 ## 3. 类型化任务进度树
-- `[MAIN-EXP]`：v0.623 design与v0.624 mechanical preflight均已完成；下一P0为shared implementation admission review。
+- `[MAIN-EXP]`：v0.623 design、v0.624 preflight、v0.625 implementation admission均已完成；下一P0为0.287.0 shared engineering。
 - `[BRANCH-EXP]`：无当前 promoted exploration；旧86D dirty implementation仅保留历史参考，禁止直接resume/merge。
 - `[PARAM-EXP]`：当前无参数探索。
 - `[EVOLVE-ENV]`：当前无环境语义变更。
 - `[EVOLVE-SUBJECT]`：0.286.0已接受86D fact ABI、5-coordinate SHARE与exact item-source recall。
 - `[ENGINEERING]`：SubjectVM runtime v29已实现，v28 missing exact-address fields按zero/-1兼容恢复。
-- `[DOC-GOV]`：旧dirty implementation节点继续hard block；当前active authority为v0.624 mechanical preflight。
+- `[DOC-GOV]`：旧dirty implementation节点继续hard block；当前active authority为v0.625 shared implementation admission review。
 
 ## 4. 当前验收状态
-0.285.0 packet substrate与0.286.0 86D迁移均已shared accepted。v0.624仍不改变shared capability maturity，但机械资格已关闭descriptor几何不确定性：disabled 86D exact；enabled 111D全leaf bijective/reachable；root为5个symmetric families；旧86D每leaf统一乘 **4/5**；presence与thought-token branch均稳定占 **10%**，synthetic 24→48D只把单token mass从 **1/240→1/480**。production descriptor仍未改，因此addressability尚未shared accepted。
+0.285.0 packet substrate与0.286.0 86D迁移均已shared accepted。v0.624机械资格关闭descriptor几何不确定性；v0.625进一步确认实现不需要新config、ports、lifecycle、storage或checkpoint field，只需扩 `src/se/subject_vm/input_address_mutation.py` 的canonical parser。由于enabled factorized heredity从fail-close变为可达111D，这是shared heritable semantics变更，所以工程版本必须升0.287.0并完成bounded FULL；runtime-v29不升版。
 
 ## 5. 下一动作
-唯一P0是 `REVIEW_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY_SHARED_IMPLEMENTATION_ADMISSION`：source-first冻结最小shared diff、disabled identity、版本与FULL要求。只有该review准入后才可修改production descriptor。stored packet reservoir readback、fresh Knowledge-ON、Selection/V7继续HOLD；Knowledge-OFF long-horizon baseline可独立并行。
+唯一P0是 `IMPLEMENT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY`：只实现已准入descriptor mapping，推进0.287.0，保持runtime-v29与disabled86 identity，focused后按impact guard执行bounded FULL。stored packet reservoir readback、fresh Knowledge-ON、Selection/V7继续HOLD；Knowledge-OFF long-horizon baseline可独立并行。

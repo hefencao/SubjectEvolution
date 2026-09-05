@@ -26,18 +26,18 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-PREFLIGHT",
+  "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-IMPLEMENTATION-ADMISSION",
   "active_task": {
-    "id": "PREFLIGHT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
-    "status": "COMPLETE_POST_86D_EPISTEMIC_ADDRESSABILITY_111D_BIJECTIVE_DISABLED_EXACT_WIDTH_LOCAL_SHARED_IMPLEMENTATION_REVIEW_NEXT",
-    "purpose": "Mechanically qualified post-86D epistemic heritable input addressability; shared implementation admission review is next.",
-    "next_p0": "REVIEW_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY_SHARED_IMPLEMENTATION_ADMISSION"
+    "id": "REVIEW_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY_SHARED_IMPLEMENTATION_ADMISSION",
+    "status": "COMPLETE_DESCRIPTOR_ONLY_SHARED_IMPLEMENTATION_ADMITTED_ENGINEERING_0_287_RUNTIME_V29_FULL_REQUIRED",
+    "purpose": "Descriptor-only epistemic addressability shared implementation admitted;0.287.0 engineering with bounded FULL is next.",
+    "next_p0": "IMPLEMENT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY"
   },
-  "active_experiment_id": "PREFLIGHT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
+  "active_experiment_id": "REVIEW_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY_SHARED_IMPLEMENTATION_ADMISSION",
   "next_experiment_ids": [
-    "REVIEW_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY_SHARED_IMPLEMENTATION_ADMISSION"
+    "IMPLEMENT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY"
   ],
-  "active_iteration_source": "docs/迭代/v0.624_post_86d_epistemic_heritable_input_addressability机械预检.md",
+  "active_iteration_source": "docs/迭代/v0.625_post_86d_epistemic_addressability_shared_implementation_admission_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-PREFLIGHT"
+    "DEC-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-SHARED-IMPLEMENTATION-ADMISSION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -163,12 +163,13 @@
       "REVIEW_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION",
       "IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN",
       "DESIGN_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
-      "PREFLIGHT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY"
+      "PREFLIGHT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
+      "REVIEW_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY_SHARED_IMPLEMENTATION_ADMISSION"
     ],
     "context_docs": [
+      "docs/迭代/v0.625_post_86d_epistemic_addressability_shared_implementation_admission_source-first审查.md",
       "docs/迭代/v0.624_post_86d_epistemic_heritable_input_addressability机械预检.md",
       "docs/迭代/v0.623_post_86d_epistemic_input_addressability_source-first设计.md",
-      "docs/迭代/v0.555_generic_subject_vm_schema_factorized_input_address_sampler_mechanism_admission_source-first审查.md",
       "docs/KNOWLEDGE_ARCHITECTURE.md"
     ],
     "paused_nodes": [

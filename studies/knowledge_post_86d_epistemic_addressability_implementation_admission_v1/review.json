@@ -1,0 +1,65 @@
+{
+  "schema": "se-knowledge-post-86d-epistemic-addressability-implementation-admission-v1",
+  "classification": "POST_86D_EPISTEMIC_ADDRESSABILITY_SHARED_IMPLEMENTATION_ADMITTED_DESCRIPTOR_ONLY_0_287_RUNTIME_V29_UNCHANGED_BOUNDED_FULL_REQUIRED",
+  "next_p0": "IMPLEMENT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "new_mechanism": false,
+  "source_facts": {
+    "v624_mechanical_preflight_is_complete_14_of_14": true,
+    "production_descriptor_still_fail_closes_on_epistemic": true,
+    "descriptor_parser_is_single_missing_classification_seam": true,
+    "epistemic_config_and_25d_port_names_already_exist": true,
+    "lifecycle_already_uses_same_factorized_sampler": true,
+    "flat_node_input_port_storage_is_already_persistent": true,
+    "runtime_schema_is_v29_and_no_new_runtime_payload_is_needed": true,
+    "disabled_epistemic_config_is_already_canonical_optional": true,
+    "existing_factorized_mechanism_requires_version_and_full_for_shared_semantics": true
+  },
+  "source_fact_passed": 9,
+  "source_fact_total": 9,
+  "contracts": {
+    "implementation_changes_only_descriptor_semantics": true,
+    "shared_scientific_source_target_is_input_address_mutation_only": true,
+    "no_new_config_field_or_schema": true,
+    "no_ports_lifecycle_storage_or_runtime_schema_change": true,
+    "engineering_version_advances_0_286_to_0_287": true,
+    "subject_vm_runtime_schema_remains_v29": true,
+    "disabled_config_descriptor_and_rng_behavior_must_remain_exact": true,
+    "enabled_111d_must_match_v624_paths_and_reachability": true,
+    "bounded_full_required_for_acceptance": true,
+    "fresh_science_and_reservoir_remain_out_of_scope": true
+  },
+  "contract_passed": 10,
+  "contract_total": 10,
+  "implementation_contract": {
+    "engineering_version_from": "0.286.0",
+    "engineering_version_to": "0.287.0",
+    "runtime_schema_before": "se-subject-vm-runtime-v29",
+    "runtime_schema_after": "se-subject-vm-runtime-v29",
+    "shared_scientific_source_paths": [
+      "src/se/subject_vm/input_address_mutation.py"
+    ],
+    "new_config_fields": [],
+    "new_checkpoint_fields": [],
+    "production_fact_width": 86,
+    "enabled_epistemic_total_width": 111,
+    "disabled_identity_exact_required": true,
+    "bounded_full_required": true,
+    "reservoir_readback_in_scope": false,
+    "selection_qualification": false,
+    "V7_authorized": false
+  },
+  "source_sha256": {
+    "src/se/subject_vm/input_address_mutation.py": "c61fd5135cf63017fb18261469b692eb0908c83106ccedd529f0c55c8679fc6c",
+    "src/se/subject_vm/ports.py": "076bfafdd7d75272973f1b83cb7ea6196ea5f326d159b975b33e9e0c77becacc",
+    "src/se/subject_vm/config.py": "a5243c7ef79e8440cae1699aa02048dfbe7b48918021bcacef2602f0a67b569e",
+    "src/se/subject_vm/lifecycle.py": "f70453e2405a0a4432ba74c713d4a4f28f5715fd716d399109a70137f0215c18",
+    "src/se/subject_vm/storage.py": "1f7d720e3f319febe3b643beb89eb690386dff55aa8f8dc8ee0f583b8d4f8dda",
+    "src/se/subject_vm/runtime.py": "f1f7cf87a5b0d51fa8d2a4595e5f97668ce8feec4a81c55e79e02483d4bbb788",
+    "docs/迭代/v0.624_post_86d_epistemic_heritable_input_addressability机械预检.md": "85d8c310c2a3c896b1707ca6e7467bf02de47565516214c8b5a5693b124879e8",
+    "docs/迭代/v0.555_generic_subject_vm_schema_factorized_input_address_sampler_mechanism_admission_source-first审查.md": "04f0606caa5319f6b2d5acd42a86799cbbf52ab0d96fcf3b5663b603c1963644"
+  }
+}

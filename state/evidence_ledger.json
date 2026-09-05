@@ -20396,6 +20396,45 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-DESIGN"
       ],
       "claim_boundary": "Mechanical qualification only. The structured epistemic descriptor is bijective/reachable/width-local in study-local form, but shared descriptor code remains unchanged; this does not qualify reservoir readback, useful Knowledge-ON behavior, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-SHARED-IMPLEMENTATION-ADMISSION",
+      "experiment_id": "REVIEW_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY_SHARED_IMPLEMENTATION_ADMISSION",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "status": "SHARED_IMPLEMENTATION_ADMITTED_ENGINEERING_NEXT",
+      "source_doc": "docs/迭代/v0.625_post_86d_epistemic_addressability_shared_implementation_admission_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "source_facts_passed": 9,
+        "review_contracts_passed": 10,
+        "engineering_version_from": "0.286.0",
+        "engineering_version_to": "0.287.0",
+        "runtime_schema_unchanged": "se-subject-vm-runtime-v29",
+        "shared_scientific_source_paths": [
+          "src/se/subject_vm/input_address_mutation.py"
+        ],
+        "new_config_fields": [],
+        "new_checkpoint_fields": [],
+        "bounded_full_required": true,
+        "reservoir_readback_in_scope": false,
+        "review_json_sha256": "65e13a2c79a293a0909ec04fe7a88f6fc8c2f486a5a6415484ce8454da0f5f51",
+        "review_source_sha256": "c73dbd1d6027ca5e1af67505f1aa2e3b6e838d2f95e2c5a5b2dc4a42a01a0806",
+        "test_source_sha256": "5aaecbbe00cd16bb4860252840b748488a3005ef98f5785ea4ffacd8d4af11ee",
+        "source_doc_sha256": "b26770123a644a691723beb4d40e88b7626113f676340cbfd30d491b799fa921"
+      },
+      "artifacts": [
+        "docs/迭代/v0.625_post_86d_epistemic_addressability_shared_implementation_admission_source-first审查.md",
+        "studies/knowledge_post_86d_epistemic_addressability_implementation_admission_v1/review.json",
+        "studies/knowledge_post_86d_epistemic_addressability_implementation_admission_v1/review.py",
+        "studies/knowledge_post_86d_epistemic_addressability_implementation_admission_v1/test_review.py",
+        "studies/knowledge_post_86d_epistemic_addressability_implementation_admission_v1/README.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-PREFLIGHT"
+      ],
+      "claim_boundary": "Admission evidence only. It authorizes a descriptor-only 0.287.0 shared implementation with bounded FULL; it does not itself implement addressability or qualify reservoir/usefulness/Selection/V7."
     }
   ]
 }
