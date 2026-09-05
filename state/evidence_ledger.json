@@ -20524,6 +20524,50 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING"
       ],
       "claim_boundary": "Design evidence only. It selects a controlled immediate graph-causal estimand; it does not show packet usefulness, reservoir readback, ecological benefit, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "MECHANICALLY_QUALIFIED_FRESH_CAUSAL_PANEL_PREREGISTRATION_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.628_post_86d_immediate_epistemic_packet_causal_pipeline机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "engineering_version": "0.287.0",
+        "mechanical_seed": 628001,
+        "candidate_births": 64,
+        "presence_candidate_count": 3,
+        "token_candidate_count": 4,
+        "contracts_passed": 15,
+        "contracts_total": 15,
+        "production_packet_chain": true,
+        "post_receipt_snapshot_pair_exact": true,
+        "presence_tick1_downstream_non_input_max_delta": 0.1418786644935608,
+        "token_tick1_downstream_non_input_max_delta": 0.01740412600338459,
+        "sign_opposite_content_node_state_max_delta": 0.06961661577224731,
+        "transport_cut_same_ordinary_event_id": true,
+        "fresh_causal_panel_authorized": false,
+        "reservoir_readback_in_scope": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "study_preflight_sha256": "7517eec5c55203b2406bf15abcabbfa802f276614f7dfc45b4518dd80eab67d3",
+        "study_source_sha256": "2a0b6b6b1f5d6c7aed051068a77b9ba1b62d4aeec8451e104b9183a5b84c9e97",
+        "study_test_sha256": "3f4b8261e51cf549d978f524c5f7ee826cba479e1417c06a9e5ae412121b1342",
+        "source_doc_sha256": "fede565bfb23da8f513b3246429002810e53c78632164af3dcda0239d61f4350"
+      },
+      "artifacts": [
+        "docs/迭代/v0.628_post_86d_immediate_epistemic_packet_causal_pipeline机械预检.md",
+        "studies/knowledge_post_86d_immediate_packet_causal_pipeline_preflight_v1/preflight.json",
+        "studies/knowledge_post_86d_immediate_packet_causal_pipeline_preflight_v1/preflight.py",
+        "studies/knowledge_post_86d_immediate_packet_causal_pipeline_preflight_v1/test_preflight.py",
+        "studies/knowledge_post_86d_immediate_packet_causal_pipeline_preflight_v1/README.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-QUALIFICATION-REVIEW"
+      ],
+      "claim_boundary": "Mechanical pipeline evidence only. It proves the future paired causal assay can be executed with outcome-free structural supply and production packet owners; it is not fresh evidence for usefulness, semantics, ecology, reservoir readback, Selection or V7."
     }
   ]
 }

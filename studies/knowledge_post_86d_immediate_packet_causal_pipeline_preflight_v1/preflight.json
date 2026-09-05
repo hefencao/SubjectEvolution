@@ -1,0 +1,212 @@
+{
+  "V7_authorized": false,
+  "canonical_sha256": "7517eec5c55203b2406bf15abcabbfa802f276614f7dfc45b4518dd80eab67d3",
+  "classification": "IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE_MECHANICALLY_QUALIFIED_FRESH_CAUSAL_PANEL_PREREGISTRATION_REVIEW_NEXT",
+  "content_support": {
+    "action_potential_max_delta": 0.06961661577224731,
+    "node_state_max_delta": 0.06961661577224731,
+    "nonzero": true,
+    "presence_equal": true,
+    "same_physical_event_id": true,
+    "tokens_sign_opposite": true
+  },
+  "contract_passed": 15,
+  "contract_total": 15,
+  "contracts": {
+    "action_change_is_observed_but_not_used_as_candidate_or_primary_gate": true,
+    "direct_input_contribution_is_available_only_as_audit": true,
+    "ingress_cut_changes_only_current_graph_visible_evidence": true,
+    "opposite_content_preserves_presence_event_and_resource_contract": true,
+    "ordinary_standing_birth_supply_contains_presence_and_token_strata": true,
+    "post_receipt_snapshot_restore_preserves_storage_before_ingress_cut": true,
+    "presence_structure_has_nonzero_downstream_or_trace_delta": true,
+    "production_sender_freeze_and_physical_event_chain_executes": true,
+    "receiver_commit_charges_energy_and_persists_exact64_byte_copy": true,
+    "reservoir_selection_and_v7_are_not_exercised": true,
+    "selected_candidates_are_first_structure_only_members": true,
+    "structural_supply_precedes_packet_execution_and_is_outcome_free": true,
+    "token_content_support_changes_internal_response": true,
+    "token_structure_has_nonzero_downstream_or_trace_delta": true,
+    "transport_cut_keeps_ordinary_event_identity_but_removes_packet_commit": true
+  },
+  "evidence_class": "MECHANICAL_CAUSAL_PIPELINE_PREFLIGHT",
+  "fresh_causal_panel_authorized": false,
+  "fresh_scientific_runs": 0,
+  "mechanical_seed": 628001,
+  "next_p0": "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL_PREREGISTRATION",
+  "packet_contract": {
+    "copy_provenance": [
+      {
+        "copy_id": 1,
+        "holder_subject_id": 502,
+        "local_content_id": 1,
+        "physical_signal_event_id": 15961258349059061586,
+        "receive_tick": 6,
+        "source_action_event_id": 7001,
+        "source_subject_id": 501,
+        "transport_confidence": 1.0
+      }
+    ],
+    "emit_tick": 5,
+    "physical_event_id": 15961258349059061586,
+    "receive_tick": 6,
+    "receiver_energy_after": 19.360000610351562,
+    "sender_packet_energy": 1.1400000000000001,
+    "wire_bytes": 64
+  },
+  "primary_post_receipt_pair": {
+    "cut_ingress_zero": true,
+    "live_ingress_nonzero": true,
+    "presence": {
+      "downstream_or_trace_nonzero": true,
+      "input_node": 0,
+      "input_port": 86,
+      "input_trace_nonzero_contribution": true,
+      "input_trace_record_count": 1,
+      "structural_clone_exact": true,
+      "tick0_action_potential_max_delta": 0.2837870717048645,
+      "tick0_max_node_state_delta": 0.2837870717048645,
+      "tick1_action_potential_max_delta": 0.1418786644935608,
+      "tick1_downstream_non_input_max_delta": 0.1418786644935608,
+      "tick1_trace_max_delta": 0.0
+    },
+    "receiver_energy_exact_before_cut": true,
+    "storage_exact_before_cut": true,
+    "token": {
+      "downstream_or_trace_nonzero": true,
+      "input_node": 4,
+      "input_port": 102,
+      "input_trace_nonzero_contribution": true,
+      "input_trace_record_count": 1,
+      "structural_clone_exact": true,
+      "tick0_action_potential_max_delta": 0.03480830788612366,
+      "tick0_max_node_state_delta": 0.03480830788612366,
+      "tick1_action_potential_max_delta": 0.01740412600338459,
+      "tick1_downstream_non_input_max_delta": 0.01740412600338459,
+      "tick1_trace_max_delta": 0.0
+    }
+  },
+  "schema": "se-knowledge-post-86d-immediate-packet-causal-pipeline-preflight-v1",
+  "selection_qualification": false,
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_sha256": {
+    "docs/迭代/v0.627_post_86d_immediate_epistemic_packet_causal_qualification_source-first审查.md": "d032503a3fa2dd9f5cefb8307344409404675a40a06952a9b58754587048df25",
+    "src/se/information.py": "7d60915f63c2e0994470393d735c88c28ece227cff9c0fe0bff64d259e859c47",
+    "src/se/knowledge/epistemic.py": "491e8868c4037bb79f6c7415414d800fc00091e1c677fac87466eb2add262290",
+    "src/se/runtime/signalling.py": "6c0483567a3114bd8f6cfb7888050514ce0f02a5d2359aa0b9c65921e291d07e",
+    "src/se/subject_vm/activation.py": "0ab35fd523f201bccd8946066612d2b417bb8f655a1140108d56b9c8c8450183",
+    "src/se/subject_vm/input_address_mutation.py": "5db1cd9484f4e41a014bc8bf56b9f59ef9c3ad757c117c8bc7f1e43c45abe190",
+    "src/se/subject_vm/lifecycle.py": "f70453e2405a0a4432ba74c713d4a4f28f5715fd716d399109a70137f0215c18"
+  },
+  "structural_supply": {
+    "bootstrap": {
+      "founder_generic_input_paths_total": 0,
+      "schema": "role-free-behavior-neutral-eight-node-mixing-cycle-v1",
+      "uses_lineage_performance": false,
+      "uses_outcome": false,
+      "uses_world_state": false
+    },
+    "candidate_count": 64,
+    "presence_candidate_count": 3,
+    "presence_candidates": [
+      {
+        "entity_id": 62800200011,
+        "gate": -0.2839061915874481,
+        "node": 0,
+        "port": 86,
+        "row": 74,
+        "source_index": 10,
+        "subject_id": 628001100011
+      },
+      {
+        "entity_id": 62800200013,
+        "gate": 0.0745246410369873,
+        "node": 2,
+        "port": 86,
+        "row": 76,
+        "source_index": 12,
+        "subject_id": 628001100013
+      },
+      {
+        "entity_id": 62800200064,
+        "gate": -0.45678526163101196,
+        "node": 0,
+        "port": 86,
+        "row": 127,
+        "source_index": 63,
+        "subject_id": 628001100064
+      }
+    ],
+    "seed": 628001,
+    "selected_presence": {
+      "entity_id": 62800200011,
+      "gate": -0.2839061915874481,
+      "node": 0,
+      "port": 86,
+      "row": 74,
+      "source_index": 10,
+      "subject_id": 628001100011
+    },
+    "selected_token": {
+      "entity_id": 62800200007,
+      "gate": -0.019062772393226624,
+      "node": 4,
+      "port": 102,
+      "row": 70,
+      "source_index": 6,
+      "subject_id": 628001100007,
+      "token_coordinate": 15
+    },
+    "token_candidate_count": 4,
+    "token_candidates": [
+      {
+        "entity_id": 62800200007,
+        "gate": -0.019062772393226624,
+        "node": 4,
+        "port": 102,
+        "row": 70,
+        "source_index": 6,
+        "subject_id": 628001100007,
+        "token_coordinate": 15
+      },
+      {
+        "entity_id": 62800200029,
+        "gate": -0.08480124920606613,
+        "node": 7,
+        "port": 99,
+        "row": 92,
+        "source_index": 28,
+        "subject_id": 628001100029,
+        "token_coordinate": 12
+      },
+      {
+        "entity_id": 62800200030,
+        "gate": -0.29715248942375183,
+        "node": 6,
+        "port": 92,
+        "row": 93,
+        "source_index": 29,
+        "subject_id": 628001100030,
+        "token_coordinate": 5
+      },
+      {
+        "entity_id": 62800200052,
+        "gate": 0.2358734905719757,
+        "node": 0,
+        "port": 108,
+        "row": 115,
+        "source_index": 51,
+        "subject_id": 628001100052,
+        "token_coordinate": 21
+      }
+    ]
+  },
+  "transport_support": {
+    "arena_active_count": 0,
+    "packet_committed": 0,
+    "packet_sidecar_present": false,
+    "same_ordinary_event_id": true
+  }
+}

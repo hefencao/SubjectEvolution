@@ -6828,6 +6828,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-QUALIFICATION-REVIEW"
       ],
       "next_p0": "PREFLIGHT_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE",
+      "status": "ACCEPT_MECHANICAL_PIPELINE_FOR_FRESH_CAUSAL_PANEL_PREREGISTRATION_REVIEW",
+      "source_doc": "docs/迭代/v0.628_post_86d_immediate_epistemic_packet_causal_pipeline机械预检.md",
+      "decision": "Accept the v0.627 causal pipeline mechanically: ordinary outcome-free standing births can supply both presence/token epistemic receiver strata; production packet freeze/physical receipt/receiver commit and one post-receipt snapshot support an exact LIVE vs immediate-ingress cut; downstream graph readout, sign-opposite content support and no-sidecar transport support are executable. Proceed only to source-first preregistration review; do not execute fresh science or broaden to reservoir/Selection/V7.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PIPELINE-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL_PREREGISTRATION"
     }
   ]
 }

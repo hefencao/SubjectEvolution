@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_QUALIFICATION_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE"
+    "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL_PREREGISTRATION"
   ],
   "experiments": [
     {
@@ -39130,15 +39130,17 @@
     {
       "id": "PREFLIGHT_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE_PREFLIGHT",
+      "status": "COMPLETE_15_OF_15_MECHANICAL_CONTRACTS_FRESH_CAUSAL_PANEL_PREREGISTRATION_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically qualify the immediate packet causal panel pipeline: outcome-free receiver structural supply, production packet freeze/physical receipt, post-receipt common-state clone, ingress/content/transport cuts, trace readout and exact replay, before any fresh causal panel.",
       "parent_experiment_id": "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_QUALIFICATION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.627_post_86d_immediate_epistemic_packet_causal_qualification_source-first审查.md",
+      "source_doc": "docs/迭代/v0.628_post_86d_immediate_epistemic_packet_causal_pipeline机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.628_post_86d_immediate_epistemic_packet_causal_pipeline机械预检.md",
         "docs/迭代/v0.627_post_86d_immediate_epistemic_packet_causal_qualification_source-first审查.md",
-        "docs/迭代/v0.626_post_86d_epistemic_heritable_input_addressability工程实现.md"
+        "docs/迭代/v0.626_post_86d_epistemic_heritable_input_addressability工程实现.md",
+        "docs/results/COMMUNICATION_CAUSAL_C4B.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -39151,18 +39153,76 @@
       ],
       "protocol": {
         "simulation_runs": 0,
+        "simulation_step_calls": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
         "new_mechanism": false,
-        "review_evidence_id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-QUALIFICATION-REVIEW",
+        "mechanical_seed": 628001,
+        "candidate_births": 64,
+        "presence_candidate_count": 3,
+        "token_candidate_count": 4,
+        "mechanical_contracts_passed": 15,
+        "mechanical_contracts_total": 15,
+        "post_receipt_snapshot_branching_exact": true,
+        "presence_downstream_delta": 0.1418786644935608,
+        "token_downstream_delta": 0.01740412600338459,
+        "sign_opposite_content_support": true,
+        "transport_support": true,
+        "fresh_causal_panel_authorized": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "preflight_canonical_sha256": "7517eec5c55203b2406bf15abcabbfa802f276614f7dfc45b4518dd80eab67d3",
+        "preflight_source_sha256": "2a0b6b6b1f5d6c7aed051068a77b9ba1b62d4aeec8451e104b9183a5b84c9e97",
+        "preflight_test_sha256": "3f4b8261e51cf549d978f524c5f7ee826cba479e1417c06a9e5ae412121b1342",
+        "source_doc_sha256": "fede565bfb23da8f513b3246429002810e53c78632164af3dcda0239d61f4350"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-QUALIFICATION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PIPELINE-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation mechanical pipeline preflight passes15/15 contracts. Fixed seed628001 ordinary standing births after role-free zero-ingress bootstrap supply3 presence-address and4 token-address candidates before any packet/result readout. Production sender freeze→SignalEvent→receiver commit executes; LIVE/INGRESS-CUT restore from one post-receipt snapshot with storage/provenance/cost paired. The first presence/token structures show next-tick non-input node deltas0.14187866 and0.01740413; sign-opposite content and no-sidecar transport supports are identifiable. This is mechanical qualification only, not fresh Knowledge usefulness evidence.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL_PREREGISTRATION"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL_PREREGISTRATION",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_FRESH_CAUSAL_PANEL_PREREGISTRATION_REVIEW",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Freeze the fresh single-use immediate epistemic packet causal panel target: source family/count, genotype-only admission, presence/token strata, post-receipt paired estimand, support threshold and no-rescue rules before preregistration.",
+      "parent_experiment_id": "PREFLIGHT_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE",
+      "source_doc": "docs/迭代/v0.628_post_86d_immediate_epistemic_packet_causal_pipeline机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.628_post_86d_immediate_epistemic_packet_causal_pipeline机械预检.md",
+        "docs/迭代/v0.627_post_86d_immediate_epistemic_packet_causal_qualification_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Source-first/preregistration review only; do not execute a fresh causal panel.",
+        "Fresh candidate admission must inspect genotype/structure only and must not depend on packet/activation/Action outcomes.",
+        "Freeze source family/count and presence/token strata before any fresh execution; no seed replacement, pool widening or run-until-positive.",
+        "Primary remains post-receipt LIVE vs immediate-ingress cut; transport/content/Action are support only.",
+        "Do not add reservoir readback, semantic correctness oracle, reward/fitness selector, Selection or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "new_mechanism": false,
+        "preflight_evidence_id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PIPELINE-PREFLIGHT",
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-QUALIFICATION-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-QUALIFICATION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PIPELINE-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation mechanical preflight of the v0.627 immediate packet causal qualification pipeline.",
+      "result_summary": "Pending source-first review to freeze a fresh single-use immediate packet causal panel after the mechanically qualified v0.628 pipeline.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

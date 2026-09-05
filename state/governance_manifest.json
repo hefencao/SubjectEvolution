@@ -26,18 +26,18 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-QUALIFICATION",
+  "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PIPELINE",
   "active_task": {
-    "id": "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_QUALIFICATION_SOURCE_FIRST",
-    "status": "COMPLETE_IMMEDIATE_PACKET_CAUSAL_DESIGN_PIPELINE_PREFLIGHT_NEXT",
-    "purpose": "Freeze the immediate packet causal estimand after0.287 addressability acceptance; zero-Simulation pipeline preflight is next.",
-    "next_p0": "PREFLIGHT_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE"
+    "id": "PREFLIGHT_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE",
+    "status": "COMPLETE_15_OF_15_MECHANICAL_CONTRACTS_FRESH_CAUSAL_PANEL_PREREGISTRATION_REVIEW_NEXT",
+    "purpose": "Mechanically qualify the v0.627 immediate packet causal pipeline; fresh panel preregistration review is next.",
+    "next_p0": "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL_PREREGISTRATION"
   },
-  "active_experiment_id": "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_QUALIFICATION_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE"
+    "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL_PREREGISTRATION"
   ],
-  "active_iteration_source": "docs/迭代/v0.627_post_86d_immediate_epistemic_packet_causal_qualification_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.628_post_86d_immediate_epistemic_packet_causal_pipeline机械预检.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-QUALIFICATION-REVIEW"
+    "DEC-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PIPELINE-PREFLIGHT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -166,12 +166,13 @@
       "PREFLIGHT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
       "REVIEW_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY_SHARED_IMPLEMENTATION_ADMISSION",
       "IMPLEMENT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
-      "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_QUALIFICATION_SOURCE_FIRST"
+      "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_QUALIFICATION_SOURCE_FIRST",
+      "PREFLIGHT_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE"
     ],
     "context_docs": [
+      "docs/迭代/v0.628_post_86d_immediate_epistemic_packet_causal_pipeline机械预检.md",
       "docs/迭代/v0.627_post_86d_immediate_epistemic_packet_causal_qualification_source-first审查.md",
       "docs/迭代/v0.626_post_86d_epistemic_heritable_input_addressability工程实现.md",
-      "docs/迭代/v0.617_knowledge_thought_token_packet_shared_implementation_admission_source-first审查.md",
       "docs/results/COMMUNICATION_CAUSAL_C4B.md"
     ],
     "paused_nodes": [
