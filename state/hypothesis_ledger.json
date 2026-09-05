@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_PERSISTENT_READBACK_GAP_V0634_QUERY_ALIASING_BLOCKED_NONALIASED_ARCHITECTURE_REVIEW_NEXT",
+      "status": "ACTIVE_PERSISTENT_READBACK_GAP_DEDICATED_SAME_GRAPH_QUERY_SELECTED_EXACT_DESIGN_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES"
+        "DESIGN_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
       ],
-      "note": "v0.635 keeps the persistent later-readback gap open but blocks direct v0.634 preflight: the proposed23D query is the complete non-port20 operation/address consumer codebook, a cosine1.0 query can also emit an Action candidate, port20 already carries local ThoughtEvent query content, and lowest copy_id is append-order/primacy correlated. Compare non-aliased subject-owned readback architectures next; production remains unimplemented."
+      "note": "v0.636 selects a dedicated read-only epistemic query projection produced by the same Subject Graph. It does not reuse the saturated24D operation token or3D external signal carrier and does not add a second cognition network. Retrieval identity is receiver-local deduplicated content; duplicate copies collapse before ranking and exact equal-best distinct contents fail closed. Query width/request/heredity/cost remain for exact design; production later readback is still absent."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES"
+    "DESIGN_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
   ],
-  "note": "GenomeOrganization and packet/86D/addressability substrates are accepted; v0.632 ROBUST-qualifies immediate epistemic causal penetration. Persistent later readback remains absent. v0.635 blocks the v0.634 direct associative preflight on query/actuator aliasing, port20 local/external coupling and copy-id primacy; non-aliased architecture comparison is next. Knowledge usefulness, Selection and V7 remain unqualified."
+  "note": "GenomeOrganization and packet/86D/addressability substrates are accepted; v0.632 ROBUST-qualifies immediate epistemic causal penetration. Persistent later readback remains absent. v0.635 blocks the aliased operation-space route; v0.636 selects a dedicated same-graph epistemic query projection with content-level retrieval for exact design. Knowledge usefulness, Selection and V7 remain unqualified."
 }

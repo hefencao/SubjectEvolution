@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REASSESS_POST_86D_EPISTEMIC_RESERVOIR_QUERY_BOUNDARY_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES",
   "next_experiment_ids": [
-    "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES"
+    "DESIGN_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
   ],
   "experiments": [
     {
@@ -39622,18 +39622,20 @@
     {
       "id": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES",
       "type": "ARCHITECTURE_SOURCE_REVIEW",
-      "status": "PENDING_NONALIASED_RESERVOIR_READBACK_ARCHITECTURE_COMPARISON",
+      "status": "COMPLETE_DEDICATED_SAME_GRAPH_EPISTEMIC_QUERY_PROJECTION_SELECTED_EXACT_DESIGN_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Compare the lowest-debt subject-owned later-readback architectures after v0.635 blocks direct reuse of the saturated operation codebook as an independent associative query surface.",
       "parent_experiment_id": "REASSESS_POST_86D_EPISTEMIC_RESERVOIR_QUERY_BOUNDARY_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.635_post_86d_epistemic_reservoir_query_boundary_reassessment_source-first审查.md",
+      "source_doc": "docs/迭代/v0.636_post_86d_nonaliased_reservoir_readback_architecture_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.636_post_86d_nonaliased_reservoir_readback_architecture_source-first审查.md",
         "docs/迭代/v0.635_post_86d_epistemic_reservoir_query_boundary_reassessment_source-first审查.md",
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "src/se/subject_vm/thought_event.py",
-        "src/se/runtime/subject_vm_activation.py",
-        "src/se/knowledge/epistemic.py",
+        "src/se/subject_vm/signal_projection.py",
+        "src/se/subject_vm/storage.py",
+        "src/se/knowledge/epistemic_packet.py",
         "src/se/knowledge/epistemic_storage.py"
       ],
       "exploration_refs": [],
@@ -39649,14 +39651,81 @@
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
+        "source_facts_passed": 13,
+        "source_facts_total": 13,
+        "architecture_contracts_passed": 12,
+        "architecture_contracts_total": 12,
+        "selected_architecture": "dedicated_same_graph_epistemic_query_projection",
+        "retrieval_candidate_authority": "receiver_local_content_id",
+        "duplicate_copy_ranking": "collapse_by_local_content_id",
+        "equal_best_distinct_content": "fail_closed_no_readback",
+        "direct_operation_token_reuse": false,
+        "direct_signal_carrier_reuse": false,
+        "second_cognition_network": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-QUERY-BOUNDARY-REASSESSMENT"
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-QUERY-BOUNDARY-REASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NONALIASED-RESERVOIR-READBACK-ARCHITECTURE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first comparison of non-aliased reservoir readback architectures.",
+      "result_summary": "13/13 source facts and12/12 architecture contracts select a dedicated read-only epistemic query projection produced by the same Subject Graph, without reusing the saturated24D operation token, the3D external signal carrier or a legacy second selector. ThoughtEvent exact dereference remains a short-horizon control. Retrieval identity moves from copy to receiver-local deduplicated content, duplicate copies collapse before ranking, and equal-best distinct contents fail closed.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "DESIGN_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
+      ]
+    },
+    {
+      "id": "DESIGN_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK",
+      "type": "ARCHITECTURE_DESIGN_REVIEW",
+      "status": "PENDING_DEDICATED_SAME_GRAPH_EPISTEMIC_QUERY_EXACT_DESIGN",
+      "evidence_class": "ARCHITECTURE_DESIGN",
+      "new_mechanism": true,
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "status": "PENDING-EXACT-DESIGN-ONLY",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-QUERY-BOUNDARY-REASSESSMENT",
+          "EVID-SUBJECT-KNOWLEDGE-POST-86D-NONALIASED-RESERVOIR-READBACK-ARCHITECTURE-REVIEW"
+        ],
+        "existing_mechanisms_inadequate_reason": "Production has persistent receiver-local epistemic contents but no subject-owned later readback. The24D operation token is saturated/aliased, ThoughtEvent is short-horizon and lacks a content pointer, the3D signal carrier is a physical communication surface, and the legacy knowledge router is a second selector."
+      },
+      "purpose": "Freeze the minimal exact request/query projection, heredity/lifecycle, content-level eligibility/ranking, physical cost and scheduler/ABI contract before any shared implementation.",
+      "parent_experiment_id": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES",
+      "source_doc": "docs/迭代/v0.636_post_86d_nonaliased_reservoir_readback_architecture_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.636_post_86d_nonaliased_reservoir_readback_architecture_source-first审查.md",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "src/se/subject_vm/storage.py",
+        "src/se/subject_vm/lifecycle.py",
+        "src/se/subject_vm/recombination.py",
+        "src/se/subject_vm/signal_projection.py",
+        "src/se/knowledge/epistemic_storage.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation/source-first design only; do not change shared runtime in this unit.",
+        "Do not reuse the24D operation token or3D external signal carrier as the epistemic query surface.",
+        "Do not add a second cognition network or runtime reward/truth/confidence/reputation selector.",
+        "Do not let duplicate copies increase content ranking weight; equal-best distinct contents must remain fail-closed unless a subject-owned disambiguation mechanism is independently admitted.",
+        "Do not start Knowledge-ON ecology, Selection or V7."
+      ],
+      "protocol": {
+        "source_first": true,
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "query_width_frozen": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NONALIASED-RESERVOIR-READBACK-ARCHITECTURE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending exact source-first design of the selected dedicated same-graph epistemic query projection.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

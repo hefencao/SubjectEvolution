@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "IMMEDIATE_CAUSAL_ROBUST_PERSISTENT_READBACK_GAP_OPEN_V0634_QUERY_ALIASING_BLOCKED_NONALIASED_ARCHITECTURE_REVIEW_NEXT",
+      "status": "IMMEDIATE_CAUSAL_ROBUST_PERSISTENT_READBACK_GAP_OPEN_DEDICATED_SAME_GRAPH_QUERY_SELECTED_EXACT_DESIGN_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "The default-off packet/86D/addressability substrate remains shared accepted and immediate causal penetration remains ROBUST. Persistent receiver-local copies are still not generically readable later. v0.635 reopens the v0.634 later-readback design because its proposed23D query exactly aliases the saturated non-port20 operation/address codebook, port20 couples local ThoughtEvent query content to the external gate, and lowest copy_id is append-order/primacy correlated. No replacement readback is yet admitted.",
+      "claim": "The default-off packet/86D/addressability substrate remains shared accepted and immediate causal penetration remains ROBUST. Persistent receiver-local copies are still not generically readable later. v0.635 blocks the aliased operation-space query; v0.636 selects a dedicated read-only epistemic query projection produced by the same Subject Graph, with receiver-local content-level retrieval, duplicate-copy collapse and fail-closed distinct-content ties. Query width and shared implementation remain unadmitted.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1522,7 +1522,8 @@
         "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md",
         "docs/迭代/v0.633_post_86d_epistemic_reservoir_readback_source-first审查.md",
         "docs/迭代/v0.634_post_86d_epistemic_reservoir_associative_readback_source-first设计.md",
-        "docs/迭代/v0.635_post_86d_epistemic_reservoir_query_boundary_reassessment_source-first审查.md"
+        "docs/迭代/v0.635_post_86d_epistemic_reservoir_query_boundary_reassessment_source-first审查.md",
+        "docs/迭代/v0.636_post_86d_nonaliased_reservoir_readback_architecture_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1551,7 +1552,8 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT",
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-ASSOCIATIVE-READBACK-DESIGN",
-        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-QUERY-BOUNDARY-REASSESSMENT"
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-QUERY-BOUNDARY-REASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NONALIASED-RESERVOIR-READBACK-ARCHITECTURE-REVIEW"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
@@ -1568,7 +1570,8 @@
         "ROBUST immediate causal penetration does not imply semantic correctness, long-term reservoir readback, fitness/ecological benefit, source truth/reputation, Selection or V7.",
         "Persistent receiver-local copies remain unqueryable in production. v0.633 only selects a graph-query associative readback architecture for design; request/query thresholds, physical costs, scheduler integration and implementation are not yet admitted.",
         "v0.634 fixes the first associative reservoir readback design but does not mechanically preflight or implement it.",
-        "v0.635 blocks v0.634 direct preflight as the next action: the23D query is the saturated non-port20 operation/address codebook, port20 couples local ThoughtEvent query content to the external gate, and lowest copy_id is append-order/primacy correlated. A non-aliased readback architecture review is required before implementation preflight."
+        "v0.635 blocks v0.634 direct preflight as the next action: the23D query is the saturated non-port20 operation/address codebook, port20 couples local ThoughtEvent query content to the external gate, and lowest copy_id is append-order/primacy correlated.",
+        "v0.636 selects a dedicated same-graph epistemic query projection and content-level retrieval for exact design. ThoughtEvent exact dereference is only a short-horizon control; query width, request representation, heredity/lifecycle, projection cost and shared implementation remain unqualified."
       ]
     },
     {

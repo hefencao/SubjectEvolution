@@ -1,0 +1,90 @@
+{
+  "schema": "knowledge-post-86d-nonaliased-reservoir-readback-architecture-review-v1",
+  "simulation_runs": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "source_facts": {
+    "stored_payload_width_is_24": true,
+    "immediate_ingress_exposes_local_content_id": true,
+    "pending_activation_has_no_content_or_copy_pointer": true,
+    "thought_event_has_no_content_or_copy_pointer": true,
+    "thought_event_capacity_is_64": true,
+    "thought_event_retention_is_48_ticks": true,
+    "knowledge_arena_has_no_fixed_retention_ticks_field": true,
+    "current_signal_projection_is_disabled": true,
+    "existing_signal_projection_implementation_is_three_dimensional": true,
+    "storage_has_independent_trace_and_signal_readout_fields": true,
+    "same_holder_identical_payload_is_deduplicated": true,
+    "different_holder_identical_payload_is_not_cross_holder_deduplicated": true,
+    "multiple_copy_provenance_can_share_one_local_content": true
+  },
+  "architectures": {
+    "thought_event_exact_dereference": {
+      "same_graph_choice": true,
+      "actuator_orthogonal": true,
+      "long_horizon_authority": false,
+      "requires_new_pointer_bridge": true,
+      "disposition": "SHORT_HORIZON_CONTROL_ONLY",
+      "reason": "Current ingress has local_content_id, but pending/ThoughtEvent cores do not; the local arena is bounded to64 events and48 ticks, so exact event dereference would inherit short-memory lifetime unless another persistent pointer owner is added."
+    },
+    "dedicated_same_graph_epistemic_query_projection": {
+      "same_graph_choice": true,
+      "actuator_orthogonal": true,
+      "long_horizon_authority": true,
+      "requires_new_readout_family": true,
+      "runtime_value_selector": false,
+      "disposition": "SELECT_FOR_EXACT_DESIGN",
+      "reason": "A separate read-only graph projection can preserve subject ownership without reusing the saturated operation token; existing trace/signal projection families establish the node-state-to-bounded-carrier pattern, while the new family remains epistemic-domain specific rather than reusing the3D external signal carrier."
+    },
+    "v0634_operation_space_association": {
+      "same_graph_choice": true,
+      "actuator_orthogonal": false,
+      "long_horizon_authority": true,
+      "disposition": "EXPLICIT_SIDE_EFFECT_CONTROL_ONLY",
+      "reason": "v0.635 mechanically showed operation/address aliasing and request coupling."
+    },
+    "legacy_query_key_topk_router": {
+      "same_graph_choice": false,
+      "actuator_orthogonal": true,
+      "long_horizon_authority": true,
+      "runtime_value_selector": true,
+      "disposition": "REJECT",
+      "reason": "Inherited second knowledge selector/router remains outside the unified Subject Graph ownership contract."
+    }
+  },
+  "design_direction": {
+    "selected_architecture": "dedicated_same_graph_epistemic_query_projection",
+    "query_content_basis": "receiver_local_stored_thought_token_payload_24d",
+    "request_authority": "independent_graph_produced_readback_request_surface",
+    "direct_signal_carrier_reuse": false,
+    "direct_operation_token_reuse": false,
+    "second_cognition_network": false,
+    "retrieval_candidate_authority": "receiver_local_content_id",
+    "eligibility_basis": "at_least_one_active_same_holder_copy_meets_age_and_same_tick_exclusion",
+    "duplicate_copy_effect_on_content_ranking": "collapse_same_local_content_id_before_similarity_ranking",
+    "equal_best_distinct_content_policy": "fail_closed_no_readback",
+    "confidence_reward_truth_reputation_age_rank": false,
+    "neural_readback_payload_abi": "reuse_existing_25d_epistemic_input",
+    "next_action": "DESIGN_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
+  },
+  "architecture_contracts": {
+    "thought_event_route_not_selected_as_general_long_term": true,
+    "legacy_router_rejected": true,
+    "operation_space_route_control_only": true,
+    "dedicated_same_graph_projection_selected": true,
+    "no_direct_signal_carrier_reuse": true,
+    "no_direct_operation_token_reuse": true,
+    "no_second_cognition_network": true,
+    "content_not_copy_is_ranking_identity": true,
+    "duplicate_copies_collapse_before_ranking": true,
+    "distinct_exact_tie_fails_closed": true,
+    "value_semantics_absent_from_ranking": true,
+    "existing_epistemic_neural_abi_retained": true
+  },
+  "classification": "SELECT_DEDICATED_SAME_GRAPH_EPISTEMIC_QUERY_PROJECTION_WITH_CONTENT_LEVEL_RETRIEVAL_THOUGHTEVENT_SHORT_HORIZON_CONTROL_OPERATIONSPACE_SIDE_EFFECT_CONTROL_LEGACY_ROUTER_REJECTED_EXACT_DESIGN_NEXT",
+  "source_facts_passed": 13,
+  "source_facts_total": 13,
+  "architecture_contracts_passed": 12,
+  "architecture_contracts_total": 12,
+  "canonical_sha256": "7ee0ef13326a0b7e8a33f58ccaa4f76ba5eef5d2a59e2894a9af840f9753b9f2"
+}

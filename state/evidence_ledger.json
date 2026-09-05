@@ -20887,6 +20887,46 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-ASSOCIATIVE-READBACK-DESIGN"
       ],
       "claim_boundary": "Zero-Simulation architecture reassessment only. It blocks the v0.634 direct preflight as the next action but does not implement or qualify a replacement readback route, alter the v0.632 immediate causal result, or support Knowledge-ON ecology, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-NONALIASED-RESERVOIR-READBACK-ARCHITECTURE-REVIEW",
+      "experiment_id": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "DEDICATED_SAME_GRAPH_EPISTEMIC_QUERY_PROJECTION_SELECTED_EXACT_DESIGN_NEXT",
+      "source_doc": "docs/迭代/v0.636_post_86d_nonaliased_reservoir_readback_architecture_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "SELECT_DEDICATED_SAME_GRAPH_EPISTEMIC_QUERY_PROJECTION_WITH_CONTENT_LEVEL_RETRIEVAL_THOUGHTEVENT_SHORT_HORIZON_CONTROL_OPERATIONSPACE_SIDE_EFFECT_CONTROL_LEGACY_ROUTER_REJECTED_EXACT_DESIGN_NEXT",
+        "source_facts_passed": 13,
+        "source_facts_total": 13,
+        "architecture_contracts_passed": 12,
+        "architecture_contracts_total": 12,
+        "thought_event_capacity_per_subject": 64,
+        "thought_event_retention_ticks": 48,
+        "thought_event_has_receiver_local_content_pointer": false,
+        "selected_architecture": "dedicated_same_graph_epistemic_query_projection",
+        "direct_operation_token_reuse": false,
+        "direct_signal_carrier_reuse": false,
+        "second_cognition_network": false,
+        "retrieval_candidate_authority": "receiver_local_content_id",
+        "duplicate_copy_ranking": "collapse_by_local_content_id",
+        "equal_best_distinct_content": "fail_closed_no_readback",
+        "canonical_sha256": "7ee0ef13326a0b7e8a33f58ccaa4f76ba5eef5d2a59e2894a9af840f9753b9f2",
+        "next_component": "DESIGN_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
+      },
+      "artifacts": [
+        "docs/迭代/v0.636_post_86d_nonaliased_reservoir_readback_architecture_source-first审查.md",
+        "studies/knowledge_post_86d_nonaliased_reservoir_readback_architecture_review_v1/review.py",
+        "studies/knowledge_post_86d_nonaliased_reservoir_readback_architecture_review_v1/review.json",
+        "studies/knowledge_post_86d_nonaliased_reservoir_readback_architecture_review_v1/test_review.py",
+        "studies/knowledge_post_86d_nonaliased_reservoir_readback_architecture_review_v1/README.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-QUERY-BOUNDARY-REASSESSMENT"
+      ],
+      "claim_boundary": "Zero-Simulation architecture selection only. It does not freeze query width, implement the dedicated projection, qualify retrieval usefulness or semantics, alter the v0.632 immediate causal result, or support Knowledge-ON ecology, Selection or V7."
     }
   ]
 }

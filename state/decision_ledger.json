@@ -6916,6 +6916,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-QUERY-BOUNDARY-REASSESSMENT"
       ],
       "next_p0": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-86D-NONALIASED-RESERVOIR-READBACK-ARCHITECTURE-REVIEW",
+      "experiment_id": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES",
+      "status": "SELECT_DEDICATED_SAME_GRAPH_EPISTEMIC_QUERY_PROJECTION_FOR_EXACT_DESIGN",
+      "source_doc": "docs/迭代/v0.636_post_86d_nonaliased_reservoir_readback_architecture_source-first审查.md",
+      "decision": "Select a dedicated read-only epistemic query projection produced by the same Subject Graph, rather than reusing the saturated24D operation token, the3D external signal carrier or the legacy Query-Key/Top-K knowledge router. Treat ThoughtEvent exact dereference as a short-horizon control because its64-slot/48-tick arena lacks receiver-local content pointers. Rank receiver-local deduplicated content identity rather than copies: active same-holder age-qualified copies establish content eligibility, duplicate copies collapse before similarity ranking, and equal-best distinct contents fail closed. Preserve the existing25D epistemic neural ingress ABI and defer query width/request/heredity/cost details to exact design.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NONALIASED-RESERVOIR-READBACK-ARCHITECTURE-REVIEW"
+      ],
+      "next_p0": "DESIGN_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
     }
   ]
 }
