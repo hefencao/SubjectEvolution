@@ -6718,6 +6718,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-PACKET-INTEGRATION-ORDER-REVIEW"
       ],
       "next_p0": "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION"
+    },
+    {
+      "id": "DEC-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-COMPOSITION-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION",
+      "status": "ACCEPT_POST_PACKET_86D_111D_COMPOSITION_MECHANICAL_QUALIFICATION_ADMISSION_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.620_post_packet_fact_only_item_source_migration_composition机械预检.md",
+      "decision": "Accept the zero-Simulation post-packet mechanical composition: reconstruct the v0.606 86D fact-only/item-source exact-recall/five-coordinate SHARE semantics from canonical 0.285.0 source, compose the accepted packet route as a separate 25D suffix for exact 111D active input, and keep packet/item provenance distinct. Do not resume the dirty v0.607 implementation, do not fix epistemic addressability in this unit and do not start fresh science. Run a separate shared implementation admission review next to freeze fresh-from-main scope/version/FULL requirements.",
+      "evidence_ids": [
+        "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-COMPOSITION-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION"
     }
   ]
 }

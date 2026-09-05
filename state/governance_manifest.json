@@ -26,18 +26,18 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-KNOWLEDGE-POST-PACKET-INTEGRATION-ORDER",
+  "active_research_line": "SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-COMPOSITION",
   "active_task": {
-    "id": "REVIEW_POST_PACKET_KNOWLEDGE_INTEGRATION_ORDER_SOURCE_FIRST",
-    "status": "COMPLETE_POST_PACKET_ORDER_86D_COMPOSITION_PREFLIGHT_FIRST_ADDRESSABILITY_AFTER_86D",
-    "purpose": "Freeze the lowest-cost post-packet integration order and the newly identified epistemic addressability/reservoir boundaries before any fresh science or shared implementation.",
-    "next_p0": "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION"
+    "id": "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION",
+    "status": "COMPLETE_POST_PACKET_86D_111D_COMPOSITION_MECHANICALLY_QUALIFIED_ADMISSION_REVIEW_NEXT",
+    "purpose": "Record zero-Simulation qualification that the existing 86D fact/item-source/five-coordinate candidate composes exactly with the accepted packet substrate as a separate 111D input, while keeping addressability/reservoir gaps open.",
+    "next_p0": "REVIEW_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION"
   },
-  "active_experiment_id": "REVIEW_POST_PACKET_KNOWLEDGE_INTEGRATION_ORDER_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION"
+    "REVIEW_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION"
   ],
-  "active_iteration_source": "docs/迭代/v0.619_post_packet_integration_order_and_epistemic_addressability_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.620_post_packet_fact_only_item_source_migration_composition机械预检.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-POST-PACKET-INTEGRATION-ORDER"
+    "DEC-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-COMPOSITION-PREFLIGHT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -122,7 +122,6 @@
     "minimum_han_characters": 80
   },
   "recent_decision_ids": [
-    "DEC-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-OBSERVER-PREFLIGHT",
     "DEC-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-DESIGN-REVIEW",
     "DEC-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-RECORDER-PREFLIGHT",
     "DEC-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-FRESH-INFORMATION-VALUE-REVIEW",
@@ -137,7 +136,8 @@
     "DEC-SUBJECT-GENOME-ORGANIZATION-SUBSTRATE-ADMISSION-REVIEW",
     "DEC-SUBJECT-GENOME-ORGANIZATION-RELATION-MUTATION-LIFECYCLE-PREFLIGHT",
     "DEC-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ADMISSION",
-    "DEC-SUBJECT-KNOWLEDGE-POST-PACKET-INTEGRATION-ORDER"
+    "DEC-SUBJECT-KNOWLEDGE-POST-PACKET-INTEGRATION-ORDER",
+    "DEC-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-COMPOSITION-PREFLIGHT"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -158,15 +158,14 @@
       "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS",
       "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_SHARED_IMPLEMENTATION_ADMISSION",
       "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE",
-      "REVIEW_POST_PACKET_KNOWLEDGE_INTEGRATION_ORDER_SOURCE_FIRST"
+      "REVIEW_POST_PACKET_KNOWLEDGE_INTEGRATION_ORDER_SOURCE_FIRST",
+      "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION"
     ],
     "context_docs": [
+      "docs/迭代/v0.620_post_packet_fact_only_item_source_migration_composition机械预检.md",
       "docs/迭代/v0.619_post_packet_integration_order_and_epistemic_addressability_source-first审查.md",
       "docs/迭代/v0.618_thought_token_packet_epistemic_substrate工程实现.md",
-      "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md",
-      "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md",
-      "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
-      "docs/KNOWLEDGE_ARCHITECTURE.md"
+      "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md"
     ],
     "paused_nodes": [
       {

@@ -20108,6 +20108,57 @@
         "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation source/architecture ordering evidence. It confirms a heritable addressability gap and absent long-term payload readback, and selects the next mechanical composition preflight. It does not implement 86D, admit an epistemic descriptor design, establish packet usefulness, qualify a reservoir, or authorize integrated Knowledge-ON ecology, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-COMPOSITION-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "POST_PACKET_86D_111D_COMPOSITION_MECHANICALLY_QUALIFIED",
+      "source_doc": "docs/迭代/v0.620_post_packet_fact_only_item_source_migration_composition机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "POST_PACKET_86D_FACT_ONLY_ITEM_SOURCE_FIVE_ARGUMENT_COMPOSITION_MECHANICALLY_QUALIFIED_111D_EPISTEMIC_SUFFIX_ORTHOGONAL_ADDRESSABILITY_REMAINS_OPEN_SHARED_REIMPLEMENTATION_ADMISSION_REVIEW_NEXT",
+        "preflight_tests_passed": 8,
+        "current_legacy_width": 462,
+        "fact_only_width": 86,
+        "epistemic_suffix_width": 25,
+        "fact_plus_epistemic_width": 111,
+        "objective_builder_width_with_epistemic_enabled": 86,
+        "explicit_concat_width": 111,
+        "v606_rebuilt_canonical_sha256": "785d101114bd9fb42a2136fcd46f56950ee614f801818afbf53da5ca5bba1c56",
+        "item_source_strict_prior_exact": true,
+        "item_source_fail_close_controls": true,
+        "provenance_reingest": true,
+        "five_coordinate_share_roundtrip": true,
+        "packet_cross_config_valid": true,
+        "legacy_routers_disabled": true,
+        "packet_item_provenance_distinct": true,
+        "disabled_packet_ingress_identity_stripped": true,
+        "epistemic_addressability_fixed": false,
+        "epistemic_descriptor_failure": "unclassified SubjectVM input port: epistemic-packet-present",
+        "dirty_wip_used_as_authority": false,
+        "shared_runtime_change": false,
+        "preflight_canonical_sha256": "e8bdf678bb487876ae3f94ddd48f850175478d902a7d2f42d10b6dce5db0077a",
+        "preflight_file_sha256": "42ca5292d5756278004e179ea0334d7973e38a9f2a5882fa1baa1056a76cf354",
+        "preflight_source_sha256": "fd307497db66eee35a89b04d659d83c03bd86ba2036f7525775ed1d01c0315c5",
+        "test_source_sha256": "76d10514a0264d36245fc449b620c97d6a66357ad51e7b4bd7b15ad1e71ae592",
+        "source_doc_sha256": "89c351e97278b77dc8ccf4be467ec81b111d230f32387b6f63def7f91d5159b1",
+        "next_component": "REVIEW_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.620_post_packet_fact_only_item_source_migration_composition机械预检.md",
+        "studies/cognition_post_packet_fact_only_migration_composition_preflight_v1/preflight.py",
+        "studies/cognition_post_packet_fact_only_migration_composition_preflight_v1/preflight.json",
+        "studies/cognition_post_packet_fact_only_migration_composition_preflight_v1/test_contract.py",
+        "studies/cognition_post_packet_fact_only_migration_composition_preflight_v1/README.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-PACKET-INTEGRATION-ORDER-REVIEW",
+        "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation study-local mechanical composition only. It qualifies reconstructability and 86D+25D authority composition, not shared implementation, epistemic heritable addressability, long-term reservoir readback, Knowledge usefulness, Selection or V7."
     }
   ]
 }

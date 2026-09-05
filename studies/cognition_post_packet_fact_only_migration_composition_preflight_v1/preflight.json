@@ -1,0 +1,203 @@
+{
+  "schema": "se-cognition-post-packet-fact-only-migration-composition-preflight-v1",
+  "classification": "POST_PACKET_86D_FACT_ONLY_ITEM_SOURCE_FIVE_ARGUMENT_COMPOSITION_MECHANICALLY_QUALIFIED_111D_EPISTEMIC_SUFFIX_ORTHOGONAL_ADDRESSABILITY_REMAINS_OPEN_SHARED_REIMPLEMENTATION_ADMISSION_REVIEW_NEXT",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "canonical_baseline_head": "fd9fb938",
+  "v606_reconstruction": {
+    "rebuilt_canonical_sha256": "785d101114bd9fb42a2136fcd46f56950ee614f801818afbf53da5ca5bba1c56",
+    "fact_only_width": 86,
+    "legacy_462_unchanged": true,
+    "strict_prior_selected": true,
+    "recalled_token_exact": true,
+    "all_fail_close_controls": true,
+    "provenance_reingest": {
+      "written_reference_units": 2,
+      "relation_count_before": 0,
+      "relation_event_reingested": true,
+      "target_entity_retained": true,
+      "used_existing_ingest_selected_event_tags": true
+    },
+    "argument_ports": [
+      16,
+      17,
+      18,
+      22,
+      23
+    ],
+    "coordinate_3": {
+      "coordinate": 3,
+      "trace_port": 22,
+      "candidate_coordinate": 3,
+      "candidate_value": 0.5,
+      "candidate_target_entity_id": 201,
+      "world_success": true,
+      "world_argument_coordinate": 3,
+      "world_resource_channel": 2,
+      "world_resource_amount": 0.5,
+      "snapshot_energy_unchanged": true,
+      "snapshot_store_unchanged": true
+    },
+    "coordinate_4": {
+      "coordinate": 4,
+      "trace_port": 23,
+      "candidate_coordinate": 4,
+      "candidate_value": 0.5,
+      "candidate_target_entity_id": 201,
+      "world_success": true,
+      "world_argument_coordinate": 4,
+      "world_resource_channel": 3,
+      "world_resource_amount": 0.5,
+      "snapshot_energy_unchanged": true,
+      "snapshot_store_unchanged": true
+    }
+  },
+  "input_composition": {
+    "current_legacy_width": 462,
+    "fact_only_width": 86,
+    "epistemic_suffix_width": 25,
+    "fact_plus_epistemic_width": 111,
+    "fact_prefix_exact": true,
+    "epistemic_suffix_exact": true,
+    "objective_builder_width_with_epistemic_enabled": 86,
+    "explicit_concat_width": 111,
+    "epistemic_is_separate_from_fact_builder": true,
+    "descriptor_failure_expected_open_gap": "unclassified SubjectVM input port: epistemic-packet-present",
+    "addressability_fixed_in_this_preflight": false
+  },
+  "packet_composition": {
+    "simulation_config_valid": true,
+    "knowledge_schema": "dynamic-knowledge-epistemic-v1",
+    "packet_schema": "subject-thought-token-packet-v1",
+    "packet_enabled": true,
+    "subject_vm_epistemic_ingress_enabled": true,
+    "legacy_learning_disabled": true,
+    "legacy_policy_router_disabled": true,
+    "legacy_latent_router_disabled": true,
+    "legacy_working_memory_router_disabled": true,
+    "legacy_sparse_router_disabled": true,
+    "legacy_candidate_tracking_disabled": true,
+    "legacy_45d_bus_slots": 0
+  },
+  "identity_and_authority": {
+    "current_unified_identity_repeat_exact": true,
+    "disabled_epistemic_ingress_stripped": true,
+    "disabled_epistemic_packet_stripped": true,
+    "item_source_event_identity_is_structural_sidecar": true,
+    "packet_provenance_fields": [
+      "physical_signal_event_id",
+      "receive_tick",
+      "source_action_event_id",
+      "source_subject_id",
+      "transport_confidence"
+    ],
+    "packet_remote_content_id_authority": false,
+    "packet_and_item_source_provenance_are_distinct": true,
+    "trace_width": 24,
+    "argument_ports": [
+      16,
+      17,
+      18,
+      22,
+      23
+    ],
+    "epistemic_coordinates_are_input_suffix_not_trace_ports": true
+  },
+  "dirty_wip_independence": {
+    "external_dirty_worktree_read": false,
+    "source_identity_is_repo_relative": true,
+    "shared_source_modified": false,
+    "old_dirty_implementation_resume_authorized": false
+  },
+  "decision": {
+    "preflight_passed": true,
+    "shared_reimplementation_directly_authorized": false,
+    "shared_implementation_admission_review_next": true,
+    "next": "REVIEW_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION",
+    "fresh_science_authorized": false,
+    "epistemic_addressability_remains_open": true,
+    "reservoir_readback_remains_open": true,
+    "selection_V7_authorized": false
+  },
+  "source_identity": [
+    {
+      "path": "src/se/cfg.py",
+      "sha256": "1a86ccde151383f3c1505f4ccd1d369380a86c676768e442d920912c6cf90338"
+    },
+    {
+      "path": "src/se/config_identity.py",
+      "sha256": "593ad7e61046229ceaf8951197b6f4a6b50d75000c35c00e685d66739ef81a42"
+    },
+    {
+      "path": "src/se/knowledge/epistemic.py",
+      "sha256": "491e8868c4037bb79f6c7415414d800fc00091e1c677fac87466eb2add262290"
+    },
+    {
+      "path": "src/se/knowledge/epistemic_storage.py",
+      "sha256": "78f3becc591e8b4c1a59fd11f2010ed0b57f83de2d367f9c9c8fb0ada1c50e81"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "a5243c7ef79e8440cae1699aa02048dfbe7b48918021bcacef2602f0a67b569e"
+    },
+    {
+      "path": "src/se/subject_vm/profiles.py",
+      "sha256": "d0f2298789bd003c597b8a70f588dde8d32b2486ed6b6d987790c3ddf7b18ba3"
+    },
+    {
+      "path": "src/se/subject_vm/ports.py",
+      "sha256": "076bfafdd7d75272973f1b83cb7ea6196ea5f326d159b975b33e9e0c77becacc"
+    },
+    {
+      "path": "src/se/subject_vm/input_address_mutation.py",
+      "sha256": "c61fd5135cf63017fb18261469b692eb0908c83106ccedd529f0c55c8679fc6c"
+    },
+    {
+      "path": "src/se/subject_vm/entity_relation_working_set.py",
+      "sha256": "16ae77281f36c5f9ec565e6f06ef61885183ce2774f10529ebd9f08a64ae3011"
+    },
+    {
+      "path": "src/se/subject_vm/recall_request.py",
+      "sha256": "9514e996d1446322c76dd6a50a16154072feeb9ab5fb6b81f3282871662b445c"
+    },
+    {
+      "path": "src/se/subject_vm/thought_event.py",
+      "sha256": "29f54d931425eae5fd007b33165a882f3bcf97483f7292a256218bf6d642ec32"
+    },
+    {
+      "path": "src/se/subject_vm/action_candidate.py",
+      "sha256": "d99a09e6537473bc9cc1a3f7219c1ba66226aca44f0650a68c51a226832227b5"
+    },
+    {
+      "path": "src/se/runtime/subject_vm_activation.py",
+      "sha256": "5b55ec7ff87ff75f234fe7fd028bcb390ce634863489c556d00ea22ad2f3cb4b"
+    },
+    {
+      "path": "src/se/execution.py",
+      "sha256": "6e2dff1a697efefa44ed94b04f8a322bd63d67ad833fec26ecf6e3f9715d652c"
+    },
+    {
+      "path": "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md",
+      "sha256": "87e7fde7d5c1a0afcda534478157df064ff62b9d5982d7feacb067cc667d3420"
+    },
+    {
+      "path": "studies/cognition_fact_only_item_source_addressed_recall_preflight_v1/preflight.py",
+      "sha256": "dcfdfb13b4e537ecc9a0190d8a043eb7292682718d487760b597177ec36e9aa8"
+    },
+    {
+      "path": "studies/cognition_fact_only_item_source_addressed_recall_preflight_v1/preflight.json",
+      "sha256": "9c2664da76110fbe4e9e6a4bed1a880d9286243ca3085a1b87ec609860603847"
+    },
+    {
+      "path": "docs/迭代/v0.618_thought_token_packet_epistemic_substrate工程实现.md",
+      "sha256": "38d94efff4e7170e35c7f6c626f776682fcd201a7395a872397c4601ac417a83"
+    },
+    {
+      "path": "docs/迭代/v0.619_post_packet_integration_order_and_epistemic_addressability_source-first审查.md",
+      "sha256": "cfc6c42875e24602610038f985a083458daf8fa12dc4b225f65ac651d8d67db7"
+    }
+  ],
+  "canonical_sha256": "e8bdf678bb487876ae3f94ddd48f850175478d902a7d2f42d10b6dce5db0077a"
+}

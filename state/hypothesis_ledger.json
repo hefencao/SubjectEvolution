@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_POST_PACKET_86D_COMPOSITION_PREFLIGHT_NEXT_EPISTEMIC_ADDRESSABILITY_AND_RESERVOIR_OPEN",
+      "status": "ACTIVE_POST_PACKET_86D_COMPOSITION_QUALIFIED_SHARED_REIMPLEMENTATION_ADMISSION_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION"
+        "REVIEW_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION"
       ],
-      "note": "v0.619 freezes post-packet order after 14/14 source facts and 7/7 contracts: current 25D epistemic ingress is runtime-readable but not supported by schema-factorized heritable input descriptors; persistent packet copies have no long-term payload readback. Next is a zero-Simulation post-packet reconstruction/composition preflight of the already-qualified 86D fact/item-source/5-coordinate candidate from canonical 0.285.0 main. After 86D acceptance, Knowledge-OFF genetic baseline may proceed in parallel while the Knowledge-ON lane separately qualifies epistemic addressability, immediate causal use and reservoir readback."
+      "note": "v0.620 passes 8/8 zero-Simulation contracts: v0.606 fact-only86/item-source strict-prior/5-coordinate SHARE semantics reconstruct from canonical 0.285.0 source, compose exactly with the accepted 25D packet suffix as 111D, and preserve fact/epistemic/provenance authority separation. Epistemic heritable addressability and reservoir readback remain open by design. Next is a short fresh-from-main shared implementation admission review; old dirty v0.607 implementation remains hard-blocked."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION"
+    "REVIEW_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION"
   ],
   "note": "GenomeOrganization shared substrate is accepted. Unified Knowledge source audit now retains physical SignalEvent + KnowledgeArena + later verification + inherited capacities, demotes parallel/direct Action legacy routes, and sends packet/storage/epistemic ingress to source-first design. Fully dynamic ownership and paused 86D shared migration remain blocked."
 }

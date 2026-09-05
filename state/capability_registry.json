@@ -1505,7 +1505,8 @@
         "docs/迭代/v0.616_knowledge_thought_token_packet_epistemic_ingress机械预检.md",
         "docs/迭代/v0.617_knowledge_thought_token_packet_shared_implementation_admission_source-first审查.md",
         "docs/迭代/v0.618_thought_token_packet_epistemic_substrate工程实现.md",
-        "docs/迭代/v0.619_post_packet_integration_order_and_epistemic_addressability_source-first审查.md"
+        "docs/迭代/v0.619_post_packet_integration_order_and_epistemic_addressability_source-first审查.md",
+        "docs/迭代/v0.620_post_packet_fact_only_item_source_migration_composition机械预检.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1518,7 +1519,8 @@
         "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-INGRESS-PREFLIGHT",
         "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-SHARED-IMPLEMENTATION-ADMISSION",
         "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-SUBSTRATE-ENGINEERING",
-        "EVID-SUBJECT-KNOWLEDGE-POST-PACKET-INTEGRATION-ORDER-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-POST-PACKET-INTEGRATION-ORDER-REVIEW",
+        "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-COMPOSITION-PREFLIGHT"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
@@ -1528,7 +1530,8 @@
         "Persistent receiver-local packet copies are stored and lifecycle-managed, but no production long-term payload readback currently re-enters cognition; storage is not yet a queryable reservoir.",
         "The old dirty 86D implementation worktree remains hard-blocked; post-packet composition must be reconstructed from canonical main before a fresh shared migration epoch.",
         "After 86D acceptance, Knowledge-OFF long-horizon genetic baseline may proceed independently of Knowledge-ON addressability/reservoir work.",
-        "Variable-length packets, held-copy forwarding, truth/source reputation, multi-packet external evidence scheduling, integrated Knowledge-ON ecology, Selection and V7 remain unqualified."
+        "Variable-length packets, held-copy forwarding, truth/source reputation, multi-packet external evidence scheduling, integrated Knowledge-ON ecology, Selection and V7 remain unqualified.",
+        "v0.620 mechanically qualifies exact 86D + separate 25D = 111D composition from canonical main, but shared 86D reimplementation remains pending admission/FULL and the old dirty implementation remains forbidden as an authority."
       ]
     },
     {
