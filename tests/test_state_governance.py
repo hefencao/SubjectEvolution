@@ -3285,7 +3285,7 @@ def test_v0356_sampled_policy_repeatable_B0_to_B4_review_is_frozen_and_mechanism
     assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
     assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
 
-def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_implemented() -> None:
+def test_subject_genome_and_graph_ownership_alignment_keeps_umbrella_hypothesis_only() -> None:
     manifest = _json("state/governance_manifest.json")
     hypotheses = _json("state/hypothesis_ledger.json")
     decisions = {item["id"]: item for item in _json("state/decision_ledger.json")["decisions"]}
@@ -3303,8 +3303,8 @@ def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_i
         assert relative in manifest["authority_order"]
         assert (ROOT / relative).is_file()
 
-    # Architecture may become the active design line without implying shared
-    # mechanism admission.  Current implementation must remain source-first.
+    # A narrower role-neutral GenomeOrganization substrate may be the active
+    # implementation without promoting the historical latent-owner umbrella.
     active = experiments[manifest["active_experiment_id"]]
     assert active["new_mechanism"] is False
     assert manifest["active_iteration_source"] == active["source_doc"]
@@ -3314,7 +3314,8 @@ def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_i
     proposal = next(item for item in hypotheses["mechanism_proposals"] if item["id"] == proposal_id)
     assert proposal["status"] == "HYPOTHESIS_ONLY"
     assert proposal["mechanism_kind"] == "owner"
-    assert proposal["next_experiment_id"] == manifest["next_experiment_ids"][0]
+    routed = {manifest["active_experiment_id"], *manifest["next_experiment_ids"]}
+    assert proposal["next_experiment_id"] in routed
     assert proposal["next_experiment_id"] in experiments
     assert proposal["unexplained_observation_evidence_ids"]
     assert "ARCHITECTURE_DEBT_IDENTIFIED" in proposal["existing_mechanisms_inadequate_reason"]

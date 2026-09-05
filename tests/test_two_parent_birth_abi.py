@@ -434,7 +434,7 @@ def test_simulation_birth_dispatch_reads_sidecar_without_choosing_mates() -> Non
     assert kind == "two"
     np.testing.assert_array_equal(args[0], np.asarray([1], dtype=np.int32))
     np.testing.assert_array_equal(args[1], np.asarray([2], dtype=np.int32))
-    assert kwargs == {"run_seed": 77}
+    assert kwargs == {"run_seed": 77, "tick": 5}
 
 
 def test_entity_genetic_ancestry_survives_full_checkpoint_and_clone(tmp_path: Path) -> None:
@@ -729,11 +729,11 @@ def test_subject_vm_mixed_dispatch_uses_sparse_request_rows_without_choosing_mat
     np.testing.assert_array_equal(two_args[0], np.asarray([0], dtype=np.int32))
     np.testing.assert_array_equal(two_args[1], np.asarray([2], dtype=np.int32))
     np.testing.assert_array_equal(two_args[2], np.asarray([4], dtype=np.int32))
-    assert two_kwargs == {"run_seed": 77}
+    assert two_kwargs == {"run_seed": 77, "tick": 5}
     _, single_args, single_kwargs = fake.calls[1]
     np.testing.assert_array_equal(single_args[0], np.asarray([0, 2], dtype=np.int32))
     np.testing.assert_array_equal(single_args[1], np.asarray([3, 5], dtype=np.int32))
-    assert single_kwargs == {}
+    assert single_kwargs == {"run_seed": 77, "tick": 5}
 
 
 def test_birth_ancestry_event_materializes_mixed_provenance_without_lineage_owner() -> None:

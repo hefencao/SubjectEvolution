@@ -385,9 +385,9 @@ owner                     -> access/responsibility interpretation
 - 两者没有稳定共位；
 - sampled-policy causal eligibility 是已有、更靠近实际 sampled Action 的 failure-discrimination owner。
 
-历史 sampled-policy/current-owner diagnostics 继续作为 evidence，但不再拥有“做完这些诊断后才允许讨论 ownership”的前置地位。当前 architecture priority 是先冻结 Genome chromosome/linkage 与 birth-compiled Ownership 的最小通用表示，再决定是否实现；工程验收也不以某个 Selection panel PASS 为目标。
+历史 sampled-policy/current-owner diagnostics 继续作为 evidence，但不再拥有“做完这些诊断后才允许讨论 ownership”的前置地位。Genome chromosome/linkage 与 birth-compiled Ownership 的最小 shared substrate现已 default-off实现并通过 shared-runtime FULL；其工程验收没有使用某个 Selection panel PASS作为目标。
 
-**Heritable ownership 的长期价值假设**是：演化需要一个比“独立随机字段 + independent fixed-locus recombination”更一般的组织自由度，让结构能够跨代共同保存并在出生时重新形成 execute/read/write responsibility。它仍需独立 mechanism admission 才能进入 shared runtime，但 admission 问题首先是 genotype→organized phenotype 表示是否充分，而不是只问它能否修复某个 `write→policy→fitness` negative。
+**Heritable ownership 的长期价值假设**仍未因此得到科学证明：当前实现只确认演化拥有比“独立随机字段 + independent fixed-locus recombination”更一般的 role-neutral组织自由度，并可在出生时重建 lifetime-immutable owner plan。execute/read/write responsibility的行为语义、owner-level learning以及 fitness/Selection价值仍要独立准入和实验，不能从 substrate工程通过反推。
 
 `CORRELATED-PLASTICITY-MOTIF-MUTATION` 因而可以被视为更窄的子假设/可能 phenotype：若 latent ownership以后成立，相关 motif 可能自然从 organization evolution 中产生，而不必由设计者硬编码一组字段必须一起突变。
 
@@ -645,28 +645,27 @@ SubjectEvolution 若形成类似的组织形态，应由本项目自己的遗传
 - stable entity/subject owner identity；
 - structural inheritance + newborn dynamic/learned reset；
 - generic topology / feedback ingress / eligibility等独立结构owner；
-- current runtime没有latent owner map、owner prototype或lifetime owner refresh。
+- current runtime已有 default-off `GenomeOrganization` relation genotype与 birth-compiled lifetime-immutable owner scheduling plan；没有 fixed-K latent owner prototype、owner behavioral permission/state/learning或 lifetime owner refresh。
 
 ### 当前科学动作边界
 
-当前 active architecture line 优先冻结 chromosome/linkage × birth-compiled ownership；不再先追加 fresh existing-owner causal/policy diagnostics，也不恢复被暂停的 representation shared migration。
+chromosome/linkage × birth-compiled ownership 的 shared substrate工程层已关闭；当前不继续用 owner行为语义扩张这个单元，也不恢复 fully dynamic lifetime owner。下一架构依赖回到 unified structured Knowledge，之后再依据真实 observation决定是否需要 owner execute/read/write permission或更强 organization expression。暂停的 representation shared migration继续由 active machine state决定何时复审。
 
-### 长期 graph architecture 起始实现边界（未授权实现）
+### 首个 shared substrate 已实现边界
 
-如果未来正式打开 heritable ownership，应先做：
+当前已具备：
 
-1. default-off genotype + birth compiler；
-2. lifetime immutable owner manifest；
-3. single-owner/default-off exact parity；
-4. dense-mask parallel mechanics；
-5. checkpoint/clone/probe identity；
-6. 只验证 owner organization 是否形成非平凡、可遗传、行为可辨识表型；
-7. 再问它是否改善 `persistent write → policy → fitness` 共位。
+1. default-off relation genotype + deterministic birth compiler；
+2. lifetime-immutable owner scheduling manifest/worklist，且 derived state不成为第二 checkpoint authority；
+3. disabled/no-linkage exact historical parity；
+4. role-neutral owner-bucket scheduling metadata，同时保持 canonical float execution order；
+5. checkpoint/restore/clone/death/compaction identity；
+6. single/two-parent heredity与 generic CHLK/ORGN mutation lifecycle。
 
-不要第一步就以 Selection PASS 作为工程验收目标。
+仍未授权：owner-specific execute/read/write permission、owner persistent memory/value/optimizer state、lifetime membership refresh，或以 Selection PASS反向定义组织。
 
 ---
 
 ## 20. 一句话边界
 
-> **近期：让 chromosome/linkage 与 organization genotype 在出生时一次性编译为实体一生不变的逻辑责任图；K/handle 只属于执行资源面，不能成为扁平化遗传词表，物理 node/edge identity 与并行布局保持稳定。长期 fully dynamic owner 继续 PARK，只有 birth-compiled organization 明确不足时才重新审查。**
+> **当前：chromosome/linkage 与 organization genotype 已能以 default-off shared substrate在出生时编译为实体一生不变的 owner scheduling plan；K/handle只属于执行资源面，物理 node/edge identity保持稳定。下一步先回到 unified Knowledge；owner行为语义与 fully dynamic refresh继续分离，后者只有在 birth-compiled organization出现明确不足时才重新审查。**

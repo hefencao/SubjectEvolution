@@ -1623,9 +1623,9 @@
     },
     {
       "id": "CAP-SUBJECT-GENOME-BIRTH-COMPILED-OWNERSHIP-ORGANIZATION",
-      "status": "SHARED_IMPLEMENTATION_ADMITTED_DEFAULT_OFF_ENGINEERING_NEXT",
-      "maturity_level": "L0_IMPLEMENTATION_ADMITTED_NOT_IMPLEMENTED",
-      "claim": "C1/O1 relation representation, inheritance, mutation and birth timing are mechanically closed, and source audit now admits one default-off shared GenomeOrganization implementation. The implementation must use an independent Runtime genotype sidecar, persist only relation genotype, deterministically rebuild owner manifests, extend atomic birth/checkpoint lifecycle, and prove real SubjectVM dense-vs-owner-plan exact parity while keeping behavioral owner semantics absent.",
+      "status": "SHARED_IMPLEMENTED_FULL_VALIDATED_DEFAULT_OFF_ACCEPTED",
+      "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
+      "claim": "C1/O1 shared GenomeOrganization is accepted as a default-off shared substrate at engineering 0.284.0/runtime-v28 after bounded FULL completed 63/63 core batches over 294 files/5 shards on the frozen source tree. It provides role-neutral chromosome linkage, relational birth ownership, deterministic manifest rebuild and exact owner-plan scheduling parity; it does not yet provide behavioral owner permissions/state/learning or scientific fitness benefit.",
       "source_docs": [
         "docs/迭代/v0.607_genome_chromosomal_linkage_birth_compiled_ownership_and_experiment_tree_realign治理.md",
         "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
@@ -1634,7 +1634,8 @@
         "docs/迭代/v0.609_homologous_linkage_block_and_relational_birth_ownership机械预检.md",
         "docs/迭代/v0.610_genome_organization_substrate_mechanism_admission_source-first审查.md",
         "docs/迭代/v0.611_genome_organization_relation_mutation_birth_lifecycle机械预检.md",
-        "docs/迭代/v0.612_shared_genome_organization_implementation_admission_source-first审查.md"
+        "docs/迭代/v0.612_shared_genome_organization_implementation_admission_source-first审查.md",
+        "docs/迭代/v0.613_shared_genome_organization_substrate工程实现.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT",
@@ -1642,14 +1643,15 @@
         "EVID-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT",
         "EVID-SUBJECT-GENOME-ORGANIZATION-SUBSTRATE-ADMISSION-REVIEW",
         "EVID-SUBJECT-GENOME-ORGANIZATION-RELATION-MUTATION-LIFECYCLE-PREFLIGHT",
-        "EVID-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ADMISSION"
+        "EVID-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ADMISSION",
+        "EVID-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ENGINEERING"
       ],
       "limits": [
-        "Shared implementation is admitted but not yet implemented or FULL-validated.",
-        "GenomeOrganization is an independent genotype sidecar; it is not part of SubjectVMStorage.structural_array_names().",
+        "Shared implementation is FULL-validated and accepted as default-off substrate; production activation and behavioral owner semantics remain separate admissions.",
+        "GenomeOrganization is an independent Runtime genotype sidecar; it is not part of SubjectVMStorage.structural_array_names().",
         "Relation genotype is checkpoint authority; owner manifests/handles/worklists are deterministic derived state and are not checkpointed.",
         "Chromosome linkage and ownership development remain orthogonal independently-enabled planes; chromosome adjacency is not owner membership.",
-        "Owner-plan support must preserve current canonical phase/node/incoming-edge execution order and exact dense execution semantics; no performance claim yet.",
+        "Owner-plan scheduling metadata preserves current canonical phase/node/incoming-edge/output/trace order and exact dense semantics; no parallel speedup claim.",
         "No owner behavioral execute/read/write permissions, owner memory/value/learning, persistent owner runtime state or lifetime refresh.",
         "No fixed-K/prototype vocabulary, variable-length/cross-config homology, Knowledge integration, Selection or V7."
       ]

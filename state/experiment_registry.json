@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_SUBJECT_GENOME_ORGANIZATION_SHARED_IMPLEMENTATION_ADMISSION",
+  "active_experiment_id": "IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE",
   "next_experiment_ids": [
-    "IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION"
   ],
   "experiments": [
     {
@@ -37982,12 +37982,12 @@
     {
       "id": "IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE",
       "type": "SHARED_IMPLEMENTATION",
-      "status": "PENDING_DEFAULT_OFF_SHARED_GENOME_ORGANIZATION_IMPLEMENTATION",
+      "status": "COMPLETE_SHARED_GENOME_ORGANIZATION_IMPLEMENTED_FULL_VALIDATED_DEFAULT_OFF_ACCEPTED",
       "evidence_class": "ENGINEERING_IMPLEMENTATION",
       "new_mechanism": false,
       "purpose": "Implement the admitted default-off shared GenomeOrganization genotype sidecar for C1 linkage and O1 relational birth ownership, including persistence, inheritance/recombination, generic relation mutation, deterministic birth manifest, lifecycle/checkpoint/clone/compaction and real SubjectVM dense-vs-owner-plan exact parity without behavioral owner semantics.",
       "parent_experiment_id": "REVIEW_SUBJECT_GENOME_ORGANIZATION_SHARED_IMPLEMENTATION_ADMISSION",
-      "source_doc": "docs/迭代/v0.612_shared_genome_organization_implementation_admission_source-first审查.md",
+      "source_doc": "docs/迭代/v0.613_shared_genome_organization_substrate工程实现.md",
       "context_docs": [
         "docs/迭代/v0.612_shared_genome_organization_implementation_admission_source-first审查.md",
         "docs/迭代/v0.611_genome_organization_relation_mutation_birth_lifecycle机械预检.md",
@@ -38014,19 +38014,119 @@
         "shared_runtime_change": true,
         "default_enabled": false,
         "engineering_version_from": "0.283.0",
-        "engineering_version_to": "TBD_NEXT_ENGINEERING_EPOCH",
+        "engineering_version_to": "0.284.0",
         "sidecar_schema": "se-subject-vm-genome-organization-v1",
         "runtime_schema_advance_expected": true,
         "bounded_FULL_required": true,
         "owner_behavioral_semantics": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "implementation_complete": true,
+        "focused_validation_complete": true,
+        "full_validation_pending": false,
+        "full_validation_complete": true,
+        "full_validation_passed": true,
+        "full_validation_baseline": "80d76e70",
+        "full_validation_source_tree_sha256": "bf952b1fb325885503ad8ab1e16faf1714296703d96001c06995cde2d750b962",
+        "runtime_schema_from": "se-subject-vm-runtime-v27",
+        "runtime_schema_to": "se-subject-vm-runtime-v28",
+        "module_owner": "src/se/subject_vm/genome_organization.py",
+        "independent_runtime_genotype_sidecar": true,
+        "included_in_structural_array_names": false,
+        "authoritative_relation_arrays": [
+          "link_neighbor_a",
+          "link_neighbor_b",
+          "organization_ref"
+        ],
+        "derived_manifest_checkpointed": false,
+        "derived_manifest_rebuild_required": true,
+        "linkage_ownership_planes_independent": true,
+        "enabled_empty_fixed_locus_graph_exact": true,
+        "same_birth_linkage_mutation_future_meiosis_only": true,
+        "same_birth_organization_mutation_current_manifest": true,
+        "legacy_checkpoint_feature_disabled_restore": true,
+        "legacy_checkpoint_feature_enabled_fail_closed": true,
+        "real_executor_owner_plan_consumed": true,
+        "real_executor_dense_owner_plan_exact": true,
+        "canonical_float_reduction_order_preserved": true,
+        "production_profile_enabled": false,
+        "genome_organization_contract_tests_passed": 15,
+        "heredity_focused_tests_passed": 44,
+        "checkpoint_runtime_core_focused_tests_passed": 380,
+        "research_comm_c7_version_replay_debt_nonblocking": true,
+        "research_comm_c7_in_full_core": false,
+        "source_doc_sha256": "9a045271b88e5e41e632b90641de8b285b4b60fceded86c3d726e08999c43823",
+        "source_sha256": {
+          "src/se/subject_vm/genome_organization.py": "50f57ed803980758bec6b85bc7f0399c2a98e0cad7eecb8e6dafc404ecdfd78e",
+          "src/se/subject_vm/config.py": "7712032ec3d09fbff212ba06fa18a4915973f0ce598f0f0f98541f3a8df900eb",
+          "src/se/subject_vm/recombination.py": "8e259cf127143fb98b537d8e821ac5a45b5d662a5310dd07d7e2699161907827",
+          "src/se/subject_vm/runtime.py": "062a5c5a81aca8fea8c435182f98871bd4e5c98b332aca60c4d89d3161bdb636",
+          "src/se/subject_vm/activation.py": "0ab35fd523f201bccd8946066612d2b417bb8f655a1140108d56b9c8c8450183",
+          "src/se/runtime/birth_heredity.py": "904decf0707ca47ffed4c40afc3ae9251b52c4a616bb341e5535de65a9aee650",
+          "src/se/subject_vm/__init__.py": "a754fa2c56f5885fd24de178727b15dd539ff1b6374e87bd97d7694feb054b18",
+          "src/se/__init__.py": "3ee01d478a0424964bd1a0e39a116b0c1e5f3df640dad6f8a29b538585efd9c5",
+          "pyproject.toml": "0995718975e5839ab5d0b2f59b6b63afd34dddd51fb164c1816fcde28024f182",
+          "tests/test_subject_vm_genome_organization.py": "6dc6f2e0748ea72c551e33d5ee1c08065911f96d8433b3b55949c7b8b8c16e60",
+          "tests/test_two_parent_birth_abi.py": "d5a0671eb30172eb77ba2e073ca87992243e0820a57687656e8b558a19ebdae7"
+        },
+        "focused_source_tree_sha256": "bf952b1fb325885503ad8ab1e16faf1714296703d96001c06995cde2d750b962",
+        "full_validation_core_file_count": 294,
+        "full_validation_shard_count": 5,
+        "full_validation_planned_batch_count": 63,
+        "full_validation_completed_batch_count": 63,
+        "accepted": true
       },
       "evidence_ids": [
-        "EVID-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ADMISSION"
+        "EVID-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ADMISSION",
+        "EVID-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ENGINEERING"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending shared implementation. No src/config/checkpoint change has been made by the admission review.",
+      "result_summary": "Default-off shared GenomeOrganization is implemented and accepted at engineering 0.284.0/runtime-v28 after bounded FULL against 80d76e70 completed 63/63 core batches across 294 files/5 shards with complete=true, passed=true on source tree bf952b1fb325885503ad8ab1e16faf1714296703d96001c06995cde2d750b962. C1/O1 relation genotype remains an independent Runtime sidecar; derived owner plans rebuild deterministically; real execute_activation consumes owner-plan scheduling metadata with exact dense semantics. Production profile remains disabled; behavioral owner semantics, Knowledge, Selection and V7 are not qualified.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION"
+      ]
+    },
+    {
+      "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION",
+      "type": "MECHANISM_ADMISSION_REVIEW",
+      "status": "PENDING_SOURCE_FIRST_UNIFIED_KNOWLEDGE_ADMISSION_REVIEW",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Re-enter structured knowledge after the GenomeOrganization dependency is accepted: decide the minimum unified Subject Graph knowledge transport/storage/routing/verification architecture that can co-evolve with lifetime content without a second cognition network, teacher target or Knowledge-OFF prerequisite gate.",
+      "parent_experiment_id": "IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE",
+      "source_doc": "docs/KNOWLEDGE_ARCHITECTURE.md",
+      "context_docs": [
+        "docs/KNOWLEDGE_ARCHITECTURE.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
+        "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
+        "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Source-first review only; do not modify shared runtime in the admission unit.",
+        "Reuse one physical information transport owner and the unified Subject Graph cognition owner; do not reintroduce a parallel knowledge-to-Action cognition network.",
+        "Knowledge content must arise from ordinary lifetime experience/physical communication; no correct answer, teacher target, hidden task role, fitness or probe label may enter sender/receiver/storage/routing/verification decisions.",
+        "Knowledge-OFF remains an ablation/control, not a prerequisite gate before Knowledge-ON integrated evolution.",
+        "Separate machinery evolvability from content usefulness: enabling sender/receiver/storage/routing/verification capacity does not inject useful knowledge.",
+        "Keep the paused 86D representation migration separate until this review decides whether to reuse, adapt or split that boundary.",
+        "No Selection/V7 activation follows from architecture admission alone."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "source_first": true,
+        "knowledge_off_prerequisite": false,
+        "second_cognition_network_allowed": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [],
+      "formal_evidence": false,
+      "result_summary": "Pending source-first review after accepted GenomeOrganization substrate; no implementation or fresh science executed yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

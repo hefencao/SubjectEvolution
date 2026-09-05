@@ -26,6 +26,8 @@ def inherit_subject_vm_births_from_allocation(
             newborns,
             simulation.entities.entity_id,
             simulation.entities.primary_subject_id,
+            run_seed=int(simulation.cfg.run.seed),
+            tick=int(birth_allocation.requests.tick),
         )
         return
 
@@ -57,6 +59,7 @@ def inherit_subject_vm_births_from_allocation(
         simulation.entities.entity_id,
         simulation.entities.primary_subject_id,
         run_seed=int(simulation.cfg.run.seed),
+        tick=int(birth_allocation.requests.tick),
     )
     single_mask = np.ones(birth_count, dtype=np.bool_)
     single_mask[recombinant_request_indices] = False
@@ -66,6 +69,8 @@ def inherit_subject_vm_births_from_allocation(
             child_rows[single_mask],
             simulation.entities.entity_id,
             simulation.entities.primary_subject_id,
+            run_seed=int(simulation.cfg.run.seed),
+            tick=int(birth_allocation.requests.tick),
         )
 
 

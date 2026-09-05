@@ -26,18 +26,18 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-GENOME-OWNERSHIP-SHARED-IMPLEMENTATION-ADMISSION",
+  "active_research_line": "SUBJECT-GENOME-OWNERSHIP-SHARED-SUBSTRATE-ACCEPTED",
   "active_task": {
-    "id": "REVIEW_SUBJECT_GENOME_ORGANIZATION_SHARED_IMPLEMENTATION_ADMISSION",
-    "status": "COMPLETE_DEFAULT_OFF_SHARED_GENOME_ORGANIZATION_SUBSTRATE_IMPLEMENTATION_ADMITTED",
-    "purpose": "Freeze and admit the minimum default-off shared GenomeOrganization implementation surface after representation/mutation mechanics closed.",
-    "next_p0": "IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE"
+    "id": "IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE",
+    "status": "COMPLETE_SHARED_GENOME_ORGANIZATION_IMPLEMENTED_FULL_VALIDATED_DEFAULT_OFF_ACCEPTED",
+    "purpose": "Close the admitted default-off shared GenomeOrganization substrate after exact focused contracts and bounded FULL, without promoting behavioral owner semantics.",
+    "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION"
   },
-  "active_experiment_id": "REVIEW_SUBJECT_GENOME_ORGANIZATION_SHARED_IMPLEMENTATION_ADMISSION",
+  "active_experiment_id": "IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE",
   "next_experiment_ids": [
-    "IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION"
   ],
-  "active_iteration_source": "docs/迭代/v0.612_shared_genome_organization_implementation_admission_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.613_shared_genome_organization_substrate工程实现.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ADMISSION"
+    "DEC-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ENGINEERING"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -151,12 +151,12 @@
       "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP",
       "REVIEW_SUBJECT_GENOME_LINKAGE_AND_RELATIONAL_BIRTH_OWNERSHIP_SUBSTRATE_ADMISSION",
       "PREFLIGHT_SUBJECT_GENOME_LINKAGE_AND_ORGANIZATION_RELATION_MUTATION_LIFECYCLE",
-      "REVIEW_SUBJECT_GENOME_ORGANIZATION_SHARED_IMPLEMENTATION_ADMISSION"
+      "REVIEW_SUBJECT_GENOME_ORGANIZATION_SHARED_IMPLEMENTATION_ADMISSION",
+      "IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE"
     ],
     "context_docs": [
+      "docs/迭代/v0.612_shared_genome_organization_implementation_admission_source-first审查.md",
       "docs/迭代/v0.611_genome_organization_relation_mutation_birth_lifecycle机械预检.md",
-      "docs/迭代/v0.610_genome_organization_substrate_mechanism_admission_source-first审查.md",
-      "docs/迭代/v0.609_homologous_linkage_block_and_relational_birth_ownership机械预检.md",
       "docs/KNOWLEDGE_ARCHITECTURE.md"
     ],
     "paused_nodes": [

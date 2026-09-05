@@ -483,6 +483,46 @@ def compile_recombined_subject_vm_structure(
     return SubjectVMRecombinationLoad(**counts)
 
 
+def subject_vm_fixed_locus_origin_masks(
+    *,
+    cfg: FixedLocusRecombinationConfig,
+    parentage: CanonicalTwoParentage,
+    run_seed: int,
+    child_entity_id: int,
+    child_subject_id: int,
+    node_count: int,
+    edge_count: int,
+) -> tuple[np.ndarray, np.ndarray]:
+    """Return the historical canonical-parent origin masks without composing a child."""
+    validate_fixed_locus_recombination_config(cfg)
+    if not cfg.enabled:
+        raise RuntimeError("fixed-locus SubjectVM recombination is disabled")
+    nodes = fixed_locus_origin_mask(
+        cfg=cfg, parentage=parentage, run_seed=run_seed,
+        child_entity_id=child_entity_id, child_subject_id=child_subject_id,
+        locus_count=int(node_count), namespace=_NODE_ORIGIN_NAMESPACE,
+    )
+    edges = fixed_locus_origin_mask(
+        cfg=cfg, parentage=parentage, run_seed=run_seed,
+        child_entity_id=child_entity_id, child_subject_id=child_subject_id,
+        locus_count=int(edge_count), namespace=_EDGE_ORIGIN_NAMESPACE,
+    )
+    return nodes, edges
+
+
+def _validated_origin_override(
+    value: np.ndarray | None, *, default: np.ndarray, expected_count: int, name: str
+) -> np.ndarray:
+    if value is None:
+        return default
+    result = np.asarray(value, dtype=np.uint8)
+    if result.shape != (int(expected_count),):
+        raise ValueError(f"SubjectVM {name} origin override has wrong shape")
+    if np.any(result > 1):
+        raise ValueError(f"SubjectVM {name} origin override must contain canonical parent indices")
+    return result.copy()
+
+
 def recombine_subject_vm_fixed_loci(
     *,
     cfg: FixedLocusRecombinationConfig,
@@ -495,6 +535,8 @@ def recombine_subject_vm_fixed_loci(
     child_entity_id: int,
     child_subject_id: int,
     run_seed: int,
+    node_origin_parent_index: np.ndarray | None = None,
+    edge_origin_parent_index: np.ndarray | None = None,
 ) -> SubjectVMFixedLocusRecombination:
     """Compose and mechanically compile one same-config two-parent graph child."""
     validate_fixed_locus_recombination_config(cfg)
@@ -531,23 +573,18 @@ def recombine_subject_vm_fixed_loci(
         caller[parentage.canonical_to_caller[1]],
     )
 
-    node_origins = fixed_locus_origin_mask(
-        cfg=cfg,
-        parentage=parentage,
-        run_seed=run_seed,
-        child_entity_id=child_entity_id,
-        child_subject_id=child_subject_id,
-        locus_count=child_storage.node_capacity,
-        namespace=_NODE_ORIGIN_NAMESPACE,
+    default_node_origins, default_edge_origins = subject_vm_fixed_locus_origin_masks(
+        cfg=cfg, parentage=parentage, run_seed=run_seed,
+        child_entity_id=child_entity_id, child_subject_id=child_subject_id,
+        node_count=child_storage.node_capacity, edge_count=child_storage.edge_capacity,
     )
-    edge_origins = fixed_locus_origin_mask(
-        cfg=cfg,
-        parentage=parentage,
-        run_seed=run_seed,
-        child_entity_id=child_entity_id,
-        child_subject_id=child_subject_id,
-        locus_count=child_storage.edge_capacity,
-        namespace=_EDGE_ORIGIN_NAMESPACE,
+    node_origins = _validated_origin_override(
+        node_origin_parent_index, default=default_node_origins,
+        expected_count=child_storage.node_capacity, name="node",
+    )
+    edge_origins = _validated_origin_override(
+        edge_origin_parent_index, default=default_edge_origins,
+        expected_count=child_storage.edge_capacity, name="edge",
     )
 
     child_storage.initialize_rows(
@@ -594,5 +631,6 @@ __all__ = [
     "SubjectVMRecombinationLoad",
     "SubjectVMRecombinationAccounting",
     "compile_recombined_subject_vm_structure",
+    "subject_vm_fixed_locus_origin_masks",
     "recombine_subject_vm_fixed_loci",
 ]

@@ -6640,6 +6640,18 @@
         "EVID-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ADMISSION"
       ],
       "next_p0": "IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE"
+    },
+    {
+      "id": "DEC-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ENGINEERING",
+      "experiment_id": "IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE",
+      "status": "ACCEPT_SHARED_GENOME_ORGANIZATION_DEFAULT_OFF_SUBSTRATE_FULL_VALIDATED",
+      "source_doc": "docs/迭代/v0.613_shared_genome_organization_substrate工程实现.md",
+      "decision": "Accept the default-off shared GenomeOrganization substrate at engineering 0.284.0/runtime-v28. Bounded FULL against 80d76e70 completed 63/63 core batches across 294 files/5 shards with complete=true and passed=true on source fingerprint bf952b1fb325885503ad8ab1e16faf1714296703d96001c06995cde2d750b962. Keep unified production disabled and keep owner execute/read/write permissions, owner persistent state/learning, lifetime refresh, Knowledge integration, Selection and V7 outside this acceptance. Return next to source-first unified structured Knowledge admission.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ADMISSION",
+        "EVID-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ENGINEERING"
+      ],
+      "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION"
     }
   ]
 }

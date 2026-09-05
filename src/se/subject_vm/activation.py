@@ -9,7 +9,7 @@ random numbers.
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import Any
+from typing import Any, Mapping
 
 import numpy as np
 
@@ -197,6 +197,7 @@ def execute_activation(
     enable_feedback_plasticity_writes: bool | None = None,
     emission_support_node: np.ndarray | None = None,
     emission_support_edge: np.ndarray | None = None,
+    ownership_plan_by_row: Mapping[int, Any] | None = None,
 ) -> SubjectVMActivationResult:
     """Execute bounded activation and optional graph-defined token readout."""
     eligibility_writes = (
@@ -210,6 +211,9 @@ def execute_activation(
         else bool(enable_feedback_plasticity_writes)
     )
     normalized_rows = storage._rows(rows)
+    owner_plans = {} if ownership_plan_by_row is None else dict(ownership_plan_by_row)
+    if owner_plans and set(owner_plans) != set(int(row) for row in normalized_rows.tolist()):
+        raise ValueError("subject_vm ownership plan rows must exactly match activation rows")
     inputs = np.asarray(input_values, dtype=np.float32)
     if inputs.ndim != 2 or inputs.shape[0] != normalized_rows.size:
         raise ValueError("subject_vm input batch must align with active rows")
@@ -434,6 +438,7 @@ def execute_activation(
     )
 
     for batch_index, row in enumerate(normalized_rows.tolist()):
+        owner_plan = owner_plans.get(int(row))
         capture = row in capture_row_set
         node_records: list[dict[str, Any]] = []
         edge_records: list[dict[str, Any]] = []
@@ -478,6 +483,8 @@ def execute_activation(
             phase_nodes = np.flatnonzero(
                 due & (storage.node_activation_phase[row] == phase)
             )
+            if owner_plan is not None:
+                phase_nodes = owner_plan.canonical_node_order(phase_nodes)
             for node in phase_nodes.tolist():
                 bias_value = float(
                     storage.node_bias[row, node]
@@ -529,6 +536,8 @@ def execute_activation(
                             != 0
                         )
                     )
+                    if owner_plan is not None:
+                        incoming = owner_plan.canonical_edge_order(incoming)
                     for edge in incoming.tolist():
                         source = int(storage.edge_source[row, edge])
                         delay = int(storage.edge_delay[row, edge])
@@ -677,6 +686,8 @@ def execute_activation(
 
         storage.node_state[row, expressed, 0] = current[expressed].astype(np.float32)
         output_nodes = np.flatnonzero(expressed & (storage.node_output_port[row] >= 0))
+        if owner_plan is not None:
+            output_nodes = owner_plan.canonical_node_order(output_nodes)
         for node in output_nodes.tolist():
             port = int(storage.node_output_port[row, node])
             gate = float(storage.node_output_gate[row, node])
@@ -718,6 +729,8 @@ def execute_activation(
             token_nodes = np.flatnonzero(
                 expressed & (storage.node_trace_port[row] >= 0)
             )
+            if owner_plan is not None:
+                token_nodes = owner_plan.canonical_node_order(token_nodes)
             if token_nodes.size:
                 emitted[batch_index] = True
             for node in token_nodes.tolist():

@@ -74,6 +74,7 @@ from .entity_relation_working_set import (
     bind_operation_references,
 )
 from .eligibility import SubjectVMLocalEligibilityUsage
+from .genome_organization import SubjectVMGenomeOrganization
 from .interaction_event_reception import (
     SubjectVMInteractionEventReceptionOwner,
     SubjectVMInteractionReceptionBatch,
@@ -118,11 +119,13 @@ from .lifecycle import (
 from .recombination import (
     SubjectVMRecombinationAccounting,
     recombine_subject_vm_fixed_loci,
+    subject_vm_fixed_locus_origin_masks,
 )
 from se.evolution.recombination import (
     FIXED_LOCUS_RECOMBINATION_SCHEMA,
     FixedLocusRecombinationConfig,
     canonical_parent_pair_mutation_seed,
+    canonicalize_two_parentage,
 )
 from .live_write import SubjectVMLiveWriteLedger
 from .recall_request import (
@@ -191,7 +194,8 @@ RUNTIME_SCHEMA_V23 = "se-subject-vm-runtime-v23"
 RUNTIME_SCHEMA_V24 = "se-subject-vm-runtime-v24"
 RUNTIME_SCHEMA_V25 = "se-subject-vm-runtime-v25"
 RUNTIME_SCHEMA_V26 = "se-subject-vm-runtime-v26"
-RUNTIME_SCHEMA = "se-subject-vm-runtime-v27"
+RUNTIME_SCHEMA_V27 = "se-subject-vm-runtime-v27"
+RUNTIME_SCHEMA = "se-subject-vm-runtime-v28"
 
 _EMISSION_CREDIT_SCHEDULING_ACCOUNTING_DEFAULTS = {
     "matched": 0,
@@ -720,6 +724,7 @@ class SubjectVMRuntime:
         entity_capacity: int,
         storage: SubjectVMStorage | None = None,
         *,
+        genome_organization: SubjectVMGenomeOrganization | None = None,
         trace_storage: SubjectVMTraceStorage | None = None,
         thought_event_arena: SubjectVMThoughtEventArena | None = None,
         live_write_ledger: SubjectVMLiveWriteLedger | None = None,
@@ -757,6 +762,7 @@ class SubjectVMRuntime:
         self.cfg = cfg
         self.entity_capacity = int(entity_capacity)
         self.storage = storage
+        self.genome_organization = genome_organization
         self.trace_storage = trace_storage
         self.thought_event_arena = thought_event_arena
         self.live_write_ledger = live_write_ledger
@@ -891,6 +897,12 @@ class SubjectVMRuntime:
         ) = None
         if cfg.enabled != (storage is not None):
             raise ValueError("subject_vm runtime enabled/storage state disagrees")
+        if cfg.genome_organization.enabled != (genome_organization is not None):
+            raise ValueError("subject_vm genome organization configuration/sidecar disagrees")
+        if genome_organization is not None:
+            if storage is None:
+                raise ValueError("subject_vm genome organization requires graph storage")
+            genome_organization.validate_against_storage(storage)
         if cfg.trace_enabled != (trace_storage is not None):
             raise ValueError("subject_vm runtime trace configuration/storage disagrees")
         if cfg.thought_event_enabled != (thought_event_arena is not None):
@@ -927,6 +939,16 @@ class SubjectVMRuntime:
         storage = SubjectVMStorage(cfg, entity_capacity)
         rows = np.asarray(active_rows, dtype=np.int32)
         storage.initialize_rows(rows, entity_ids[rows], subject_ids[rows])
+        genome_organization = (
+            SubjectVMGenomeOrganization(
+                cfg.genome_organization, entity_capacity=entity_capacity,
+                node_capacity=storage.node_capacity, edge_capacity=storage.edge_capacity,
+            )
+            if cfg.genome_organization.enabled
+            else None
+        )
+        if genome_organization is not None:
+            genome_organization.initialize_rows(rows, storage)
         trace_storage = (
             SubjectVMTraceStorage(cfg, entity_capacity) if cfg.trace_enabled else None
         )
@@ -1006,6 +1028,7 @@ class SubjectVMRuntime:
             cfg,
             entity_capacity,
             storage,
+            genome_organization=genome_organization,
             trace_storage=trace_storage,
             thought_event_arena=thought_event_arena,
             live_write_ledger=live_write_ledger,
@@ -2967,6 +2990,11 @@ class SubjectVMRuntime:
                 entity_relation_working_set=working_set_view,
                 selected_event_ids=selected_event_ids,
             )
+        ownership_plan_by_row = (
+            None
+            if self.genome_organization is None or not self.cfg.genome_organization.ownership.enabled
+            else {int(row): self.genome_organization.plan_for_row(int(row)) for row in np.asarray(rows, dtype=np.int32).tolist()}
+        )
         result = execute_activation(
             self.storage,
             rows=rows,
@@ -3018,6 +3046,7 @@ class SubjectVMRuntime:
             cognition_ordinal=int(cognition_ordinal),
             emission_support_node=emission_support_node,
             emission_support_edge=emission_support_edge,
+            ownership_plan_by_row=ownership_plan_by_row,
         )
         if working_set_view is not None:
             operation = result.emitted_cognition_operation
@@ -4123,9 +4152,20 @@ class SubjectVMRuntime:
         child_rows: np.ndarray,
         entity_ids: np.ndarray,
         subject_ids: np.ndarray,
+        *,
+        run_seed: int | None = None,
+        tick: int | None = None,
     ) -> None:
         if self.storage is None or np.asarray(child_rows).size == 0:
             return
+        if self.genome_organization is not None:
+            self.genome_organization.validate_against_storage(self.storage)
+            relation_mutation_enabled = (
+                self.cfg.genome_organization.linkage.mutation.enabled
+                or self.cfg.genome_organization.ownership.mutation.enabled
+            )
+            if relation_mutation_enabled and (run_seed is None or tick is None):
+                raise ValueError("GenomeOrganization relation mutation requires birth run_seed and tick")
         if not self.cfg.inherit_structure_on_birth:
             self.storage.initialize_rows(
                 child_rows, entity_ids[child_rows], subject_ids[child_rows]
@@ -4145,6 +4185,22 @@ class SubjectVMRuntime:
                 signal_projection_accounting=self.signal_projection_accounting,
                 signal_target_projection_accounting=self.signal_target_projection_accounting,
             )
+        if self.genome_organization is not None:
+            children = np.asarray(child_rows, dtype=np.int32)
+            parents = np.asarray(parent_rows, dtype=np.int32)
+            self.genome_organization.inherit_single_parent(parents, children)
+            relation_mutation_enabled = (
+                self.cfg.genome_organization.linkage.mutation.enabled
+                or self.cfg.genome_organization.ownership.mutation.enabled
+            )
+            if relation_mutation_enabled:
+                assert run_seed is not None and tick is not None
+                self.genome_organization.mutate_birth_rows(
+                    children, run_seed=int(run_seed), tick=int(tick),
+                    entity_ids=entity_ids, subject_ids=subject_ids,
+                )
+            self.genome_organization.rebuild_plans(children, self.storage)
+            self.genome_organization.validate_against_storage(self.storage)
         self._initialize_birth_runtime_owners(child_rows, entity_ids, subject_ids)
 
     def inherit_recombined_births(
@@ -4156,6 +4212,7 @@ class SubjectVMRuntime:
         subject_ids: np.ndarray,
         *,
         run_seed: int,
+        tick: int | None = None,
     ) -> None:
         """Install optional two-parent structural heredity after BODY IDs exist.
 
@@ -4178,6 +4235,13 @@ class SubjectVMRuntime:
         child_subjects = np.asarray(subject_ids[children], dtype=np.uint64)
         if np.any(child_entities == 0) or np.any(child_subjects == 0):
             raise ValueError("SubjectVM recombinant births require stable child identities")
+        if self.genome_organization is not None:
+            self.genome_organization.validate_against_storage(self.storage)
+            if (
+                self.cfg.genome_organization.linkage.mutation.enabled
+                or self.cfg.genome_organization.ownership.mutation.enabled
+            ) and tick is None:
+                raise ValueError("GenomeOrganization relation mutation requires birth tick")
 
         if not self.cfg.inherit_structure_on_birth:
             self.storage.initialize_rows(children, child_entities, child_subjects)
@@ -4185,6 +4249,11 @@ class SubjectVMRuntime:
             return
 
         scratch = self.storage.clone()
+        scratch_genome_organization = (
+            None
+            if self.genome_organization is None
+            else self.genome_organization.clone(storage=scratch)
+        )
         recombination_cfg = FixedLocusRecombinationConfig(
             schema=FIXED_LOCUS_RECOMBINATION_SCHEMA,
             enabled=True,
@@ -4211,18 +4280,48 @@ class SubjectVMRuntime:
                 strict=True,
             )
         ):
-            result = recombine_subject_vm_fixed_loci(
-                cfg=recombination_cfg,
-                parent_a_storage=scratch,
-                parent_a_row=int(parent_a),
-                parent_b_storage=scratch,
-                parent_b_row=int(parent_b),
-                child_storage=scratch,
-                child_row=int(child),
-                child_entity_id=int(child_entity),
-                child_subject_id=int(child_subject),
-                run_seed=int(run_seed),
-            )
+            if scratch_genome_organization is None:
+                result = recombine_subject_vm_fixed_loci(
+                    cfg=recombination_cfg,
+                    parent_a_storage=scratch, parent_a_row=int(parent_a),
+                    parent_b_storage=scratch, parent_b_row=int(parent_b),
+                    child_storage=scratch, child_row=int(child),
+                    child_entity_id=int(child_entity), child_subject_id=int(child_subject),
+                    run_seed=int(run_seed),
+                )
+            else:
+                parentage = canonicalize_two_parentage(
+                    parent_a_entity_id=int(scratch.owner_entity_id[int(parent_a)]),
+                    parent_a_subject_id=int(scratch.owner_subject_id[int(parent_a)]),
+                    parent_b_entity_id=int(scratch.owner_entity_id[int(parent_b)]),
+                    parent_b_subject_id=int(scratch.owner_subject_id[int(parent_b)]),
+                )
+                base_node_origins, base_edge_origins = subject_vm_fixed_locus_origin_masks(
+                    cfg=recombination_cfg, parentage=parentage, run_seed=int(run_seed),
+                    child_entity_id=int(child_entity), child_subject_id=int(child_subject),
+                    node_count=scratch.node_capacity, edge_count=scratch.edge_capacity,
+                )
+                origin_plan = scratch_genome_organization.linked_origin_plan(
+                    parent_a_row=int(parent_a), parent_b_row=int(parent_b), parentage=parentage,
+                    node_origin_parent_index=base_node_origins,
+                    edge_origin_parent_index=base_edge_origins,
+                )
+                result = recombine_subject_vm_fixed_loci(
+                    cfg=recombination_cfg,
+                    parent_a_storage=scratch, parent_a_row=int(parent_a),
+                    parent_b_storage=scratch, parent_b_row=int(parent_b),
+                    child_storage=scratch, child_row=int(child),
+                    child_entity_id=int(child_entity), child_subject_id=int(child_subject),
+                    run_seed=int(run_seed),
+                    node_origin_parent_index=origin_plan.node_origin_parent_index,
+                    edge_origin_parent_index=origin_plan.edge_origin_parent_index,
+                )
+                scratch_genome_organization.inherit_recombined(
+                    parent_a_row=int(parent_a), parent_b_row=int(parent_b), child_row=int(child),
+                    parentage=result.parentage,
+                    node_origin_parent_index=result.node_origin_parent_index,
+                    edge_origin_parent_index=result.edge_origin_parent_index,
+                )
             scratch_recombination_accounting.record(result.load)
             mutation_seeds[index] = np.uint64(
                 canonical_parent_pair_mutation_seed(
@@ -4250,6 +4349,20 @@ class SubjectVMRuntime:
             signal_projection_accounting=scratch_signal_projection_accounting,
             signal_target_projection_accounting=scratch_signal_target_projection_accounting,
         )
+        if scratch_genome_organization is not None:
+            relation_mutation_enabled = (
+                self.cfg.genome_organization.linkage.mutation.enabled
+                or self.cfg.genome_organization.ownership.mutation.enabled
+            )
+            if relation_mutation_enabled:
+                if tick is None:
+                    raise ValueError("GenomeOrganization relation mutation requires birth tick")
+                scratch_genome_organization.mutate_birth_rows(
+                    children, run_seed=int(run_seed), tick=int(tick),
+                    entity_ids=entity_ids, subject_ids=subject_ids,
+                )
+            scratch_genome_organization.rebuild_plans(children, scratch)
+            scratch_genome_organization.validate_against_storage(scratch)
 
         # Publish only after the whole scratch batch validates.  initialize_rows
         # resets all acquired/dynamic child state; only heritable structural
@@ -4258,6 +4371,9 @@ class SubjectVMRuntime:
         for name in self.storage.structural_array_names():
             getattr(self.storage, name)[children] = getattr(scratch, name)[children]
         self.storage.validate_internal()
+        if scratch_genome_organization is not None:
+            self.genome_organization = scratch_genome_organization
+            self.genome_organization.validate_against_storage(self.storage)
 
         for live, staged in (
             (self.recombination_accounting, scratch_recombination_accounting),
@@ -4302,6 +4418,8 @@ class SubjectVMRuntime:
             self.entity_relation_working_set_owner.clear_rows(normalized)
         if self.interaction_event_reception_owner is not None:
             self.interaction_event_reception_owner.release_subjects(subject_ids[normalized])
+        if self.genome_organization is not None:
+            self.genome_organization.clear_rows(normalized)
         release_dead_rows(
             self.storage,
             rows=normalized,
@@ -4322,6 +4440,8 @@ class SubjectVMRuntime:
             ).size:
                 self._drop_emission_carrier_lifecycle("remap")
         self.storage.move_rows(source_rows, destination_rows)
+        if self.genome_organization is not None:
+            self.genome_organization.move_rows(source_rows, destination_rows, self.storage)
         if self.trace_storage is not None:
             self.trace_storage.move_rows(source_rows, destination_rows)
         if self.thought_event_arena is not None:
@@ -4345,6 +4465,9 @@ class SubjectVMRuntime:
     ) -> None:
         if self.storage is not None:
             self.storage.validate_owners(alive, entity_ids, subject_ids)
+        if self.genome_organization is not None:
+            assert self.storage is not None
+            self.genome_organization.validate_against_storage(self.storage)
         pending = self._staged_emission_carrier_lifecycle
         if pending is not None:
             pending_rows = np.asarray(pending.snapshots.rows, dtype=np.int32)
@@ -4416,6 +4539,8 @@ class SubjectVMRuntime:
             ),
             "storage": self.storage.snapshot_state(),
         }
+        if self.genome_organization is not None:
+            payload["genome_organization"] = self.genome_organization.snapshot_state()
         recombination_accounting = asdict(self.recombination_accounting)
         if any(recombination_accounting.values()):
             payload["recombination_accounting"] = recombination_accounting
@@ -4495,6 +4620,7 @@ class SubjectVMRuntime:
         schema = payload.get("schema")
         if schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V27,
             RUNTIME_SCHEMA_V26,
             RUNTIME_SCHEMA_V25,
             RUNTIME_SCHEMA_V24,
@@ -4523,6 +4649,10 @@ class SubjectVMRuntime:
             RUNTIME_SCHEMA_V1,
         }:
             raise ValueError("unsupported subject_vm runtime checkpoint schema")
+        if cfg.genome_organization.enabled and schema != RUNTIME_SCHEMA:
+            raise ValueError(
+                "enabled subject_vm genome organization requires a checkpoint carrying hereditary relation state"
+            )
         if schema == RUNTIME_SCHEMA_V1 and cfg.activation_enabled:
             raise ValueError("active subject_vm cannot restore Stage-1 runtime state")
         compatibility_empty_trace = cfg.trace_enabled and schema == RUNTIME_SCHEMA_V2
@@ -4569,6 +4699,7 @@ class SubjectVMRuntime:
         )
         compatibility_empty_prediction = cfg.prediction.enabled and schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V27,
             RUNTIME_SCHEMA_V26,
             RUNTIME_SCHEMA_V25,
             RUNTIME_SCHEMA_V24,
@@ -4634,6 +4765,19 @@ class SubjectVMRuntime:
             cfg, entity_capacity, payload["storage"]
         )
         storage.validate_owners(alive, entity_ids, subject_ids)
+        genome_organization_payload = payload.get("genome_organization")
+        if cfg.genome_organization.enabled:
+            if not isinstance(genome_organization_payload, dict):
+                raise ValueError("enabled subject_vm checkpoint is missing genome organization state")
+            genome_organization = SubjectVMGenomeOrganization.from_snapshot(
+                cfg.genome_organization,
+                entity_capacity=entity_capacity, node_capacity=storage.node_capacity,
+                edge_capacity=storage.edge_capacity, payload=genome_organization_payload, storage=storage,
+            )
+        else:
+            if genome_organization_payload is not None:
+                raise ValueError("disabled subject_vm genome organization cannot restore relation state")
+            genome_organization = None
         accounting_raw = payload.get("activation_accounting", {})
         activation_accounting = SubjectVMActivationAccounting(
             **{
@@ -4853,6 +4997,7 @@ class SubjectVMRuntime:
         thought_event_recall_accounting = SubjectVMThoughtEventRecallAccounting()
         if cfg.thought_event_recall_enabled and schema in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V27,
             RUNTIME_SCHEMA_V26,
             RUNTIME_SCHEMA_V25,
             RUNTIME_SCHEMA_V24,
@@ -5041,6 +5186,7 @@ class SubjectVMRuntime:
             cfg,
             entity_capacity,
             storage,
+            genome_organization=genome_organization,
             trace_storage=trace_storage,
             thought_event_arena=thought_event_arena,
             live_write_ledger=live_write_ledger,
@@ -5142,6 +5288,11 @@ class SubjectVMRuntime:
             ),
             "signal_projection_accounting": asdict(self.signal_projection_accounting),
             "signal_target_projection_accounting": asdict(self.signal_target_projection_accounting),
+            "genome_organization": (
+                None
+                if self.genome_organization is None
+                else self.genome_organization.diagnostics()
+            ),
             "trace_storage": (
                 None if self.trace_storage is None else self.trace_storage.diagnostics()
             ),
@@ -5170,10 +5321,17 @@ class SubjectVMRuntime:
             or self._pending_policy_causal_trace is not None
         ):
             raise RuntimeError("subject_vm cannot clone a partial activation phase")
+        cloned_storage = None if self.storage is None else self.storage.clone()
+        cloned_genome_organization = (
+            None
+            if self.genome_organization is None
+            else self.genome_organization.clone(storage=cloned_storage)
+        )
         return type(self)(
             self.cfg,
             self.entity_capacity,
-            None if self.storage is None else self.storage.clone(),
+            cloned_storage,
+            genome_organization=cloned_genome_organization,
             trace_storage=(
                 None if self.trace_storage is None else self.trace_storage.clone()
             ),

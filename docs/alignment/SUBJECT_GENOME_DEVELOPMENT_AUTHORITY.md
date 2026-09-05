@@ -373,7 +373,7 @@ natal placement 读取 transmitted/recombined **pre-mutation** allele：保留�
 
 ## 11. 当前治理状态
 
-- Genome / developmental ownership：整体长期架构仍为 **ARCHITECTURE HYPOTHESIS / PARTIALLY IMPLEMENTED**；same-config fixed-locus two-parent recombination、sparse mixed-parent Birth ABI、即时 parentage/bounded ancestry、default-off one-slot/two-acting-parent joint transaction 与 default-off inherited energy-costed isotropic natal-dispersal owner均已完成 shared-runtime substrate/FULL。但 independent fixed-locus origin 只保留为 bridge/control；继续扩 heredity 前优先设计 role-neutral chromosome/linkage 与 birth-time ownership development，避免高阶 gene combination 债务继续累积。
-- birth-time ownership：提升为当前 architecture priority，但仍是 **DESIGN PRIORITY / NOT IMPLEMENTED**；要求一次性 compile、lifetime immutable、parallel/probe/checkpoint 绑定，并避免固定 K 变成逻辑 owner 词表；
+- Genome / developmental ownership：role-neutral chromosome/linkage × relational birth ownership 的首个 shared substrate已经以 **default-off / FULL-validated** 形态实现；same-config fixed-locus origin继续作为无-linkage exact bridge/control，而 linkage relation开始拥有跨-locus parental-origin covariance。该 substrate只提供可遗传组织与出生编译，不证明行为/fitness收益。
+- birth-time ownership：首个实现已经采用 **relation genotype → deterministic birth compiler → lifetime-immutable owner plan**；relation genotype是 checkpoint authority，derived manifest/worklist可确定性重建，固定 K 仍只允许作为执行资源边界而不是 genotype逻辑词表。owner execute/read/write permission、owner state/learning仍需独立准入；
 - fully dynamic lifetime ownership：在 graph alignment 中保留长期设计，因 runtime recompilation、delayed-credit、state migration、并行与检测成本，**当前 PARK / 不实现**；
 - Selection 的近期 scientific next action 只由 active machine state 与 fresh evidence 决定；本架构文件不能替代实验准入、结果或下一实验决策。

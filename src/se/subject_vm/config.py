@@ -198,6 +198,8 @@ SUBJECT_VM_INPUT_ADDRESS_MUTATION_SCHEMA_TREE_SCHEMA = "schema-factorized-tree-v
 SUBJECT_VM_INPUT_ADDRESS_MUTATION_OPERATIONS_SCHEMA = "schema-factorized-operations-v1"
 SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_SCHEMA = "generic-node-local-birth-mutation-host-linkage-v1"
+SUBJECT_VM_GENOME_ORGANIZATION_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_GENOME_ORGANIZATION_SCHEMA = "role-neutral-genome-organization-v1"
 SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_SCHEMA = "graph-structure-physical-energy-v1"
 SUBJECT_VM_THOUGHT_EVENT_RECALL_CONTENT_MODES = (
@@ -1272,6 +1274,32 @@ class SubjectVMNodeLocalMutationLinkageConfig:
 
 
 @dataclass(frozen=True)
+class SubjectVMGenomeOrganizationMutationConfig:
+    """One role-neutral birth relation-mutation gate."""
+
+    enabled: bool = False
+    mutation_probability: float = 0.0
+
+
+@dataclass(frozen=True)
+class SubjectVMGenomeOrganizationPlaneConfig:
+    """Independent C1/O1 enable plane with optional birth mutation."""
+
+    enabled: bool = False
+    mutation: SubjectVMGenomeOrganizationMutationConfig = SubjectVMGenomeOrganizationMutationConfig()
+
+
+@dataclass(frozen=True)
+class SubjectVMGenomeOrganizationConfig:
+    """Default-off genotype-sidecar organization for stable SubjectVM loci."""
+
+    schema: str = SUBJECT_VM_GENOME_ORGANIZATION_DISABLED_SCHEMA
+    enabled: bool = False
+    linkage: SubjectVMGenomeOrganizationPlaneConfig = SubjectVMGenomeOrganizationPlaneConfig()
+    ownership: SubjectVMGenomeOrganizationPlaneConfig = SubjectVMGenomeOrganizationPlaneConfig()
+
+
+@dataclass(frozen=True)
 class SubjectVMConfig:
     """Disabled-by-default partitioned graph capacity contract."""
 
@@ -1293,6 +1321,7 @@ class SubjectVMConfig:
     thought_event: SubjectVMThoughtEventConfig = SubjectVMThoughtEventConfig()
     topology_evolution: SubjectVMTopologyEvolutionConfig = SubjectVMTopologyEvolutionConfig()
     node_local_mutation_linkage: SubjectVMNodeLocalMutationLinkageConfig = SubjectVMNodeLocalMutationLinkageConfig()
+    genome_organization: SubjectVMGenomeOrganizationConfig = SubjectVMGenomeOrganizationConfig()
     feedback_ingress: SubjectVMFeedbackIngressConfig = SubjectVMFeedbackIngressConfig()
     feedback_plasticity: SubjectVMFeedbackPlasticityConfig = SubjectVMFeedbackPlasticityConfig()
     interaction_event_reception: SubjectVMInteractionEventReceptionConfig = SubjectVMInteractionEventReceptionConfig()
@@ -2478,6 +2507,53 @@ def _load_node_local_mutation_linkage_config(raw: Any) -> SubjectVMNodeLocalMuta
     )
 
 
+def _load_genome_organization_mutation_config(raw: Any) -> SubjectVMGenomeOrganizationMutationConfig:
+    if raw is None:
+        return SubjectVMGenomeOrganizationMutationConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm genome_organization mutation must be an object")
+    allowed = {"enabled", "mutation_probability"}
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm genome_organization mutation fields: {unknown}")
+    return SubjectVMGenomeOrganizationMutationConfig(
+        enabled=bool(raw.get("enabled", False)),
+        mutation_probability=float(raw.get("mutation_probability", 0.0)),
+    )
+
+
+def _load_genome_organization_plane_config(raw: Any) -> SubjectVMGenomeOrganizationPlaneConfig:
+    if raw is None:
+        return SubjectVMGenomeOrganizationPlaneConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm genome_organization plane must be an object")
+    allowed = {"enabled", "mutation"}
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm genome_organization plane fields: {unknown}")
+    return SubjectVMGenomeOrganizationPlaneConfig(
+        enabled=bool(raw.get("enabled", False)),
+        mutation=_load_genome_organization_mutation_config(raw.get("mutation")),
+    )
+
+
+def _load_genome_organization_config(raw: Any) -> SubjectVMGenomeOrganizationConfig:
+    if raw is None:
+        return SubjectVMGenomeOrganizationConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.genome_organization must be an object")
+    allowed = {"schema", "enabled", "linkage", "ownership"}
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm.genome_organization fields: {unknown}")
+    return SubjectVMGenomeOrganizationConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_GENOME_ORGANIZATION_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        linkage=_load_genome_organization_plane_config(raw.get("linkage")),
+        ownership=_load_genome_organization_plane_config(raw.get("ownership")),
+    )
+
+
 def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
     """Parse an optional Subject VM section without inventing legacy fields."""
     if raw is None:
@@ -2502,6 +2578,7 @@ def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
         "thought_event",
         "topology_evolution",
         "node_local_mutation_linkage",
+        "genome_organization",
         "feedback_ingress",
         "feedback_plasticity",
         "interaction_event_reception",
@@ -2557,6 +2634,7 @@ def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
         thought_event=_load_thought_event_config(raw.get("thought_event")),
         topology_evolution=_load_topology_evolution_config(raw.get("topology_evolution")),
         node_local_mutation_linkage=_load_node_local_mutation_linkage_config(raw.get("node_local_mutation_linkage")),
+        genome_organization=_load_genome_organization_config(raw.get("genome_organization")),
         feedback_ingress=_load_feedback_ingress_config(raw.get("feedback_ingress")),
         feedback_plasticity=_load_feedback_plasticity_config(raw.get("feedback_plasticity")),
         interaction_event_reception=_load_interaction_event_reception_config(raw.get("interaction_event_reception")),
@@ -3635,6 +3713,47 @@ def _validate_disabled_node_local_mutation_linkage(
         raise ValueError("disabled subject_vm node-local mutation linkage requires exact defaults")
 
 
+def _validate_genome_organization_mutation(
+    cfg: SubjectVMGenomeOrganizationMutationConfig, *, plane_name: str
+) -> None:
+    probability = float(cfg.mutation_probability)
+    if cfg.enabled:
+        if not 0.0 <= probability <= 1.0:
+            raise ValueError(f"subject_vm genome_organization {plane_name} mutation_probability must be in [0, 1]")
+    elif cfg != SubjectVMGenomeOrganizationMutationConfig():
+        raise ValueError(f"disabled subject_vm genome_organization {plane_name} mutation requires exact defaults")
+
+
+def _validate_genome_organization_plane(
+    cfg: SubjectVMGenomeOrganizationPlaneConfig, *, plane_name: str
+) -> None:
+    if not cfg.enabled:
+        if cfg != SubjectVMGenomeOrganizationPlaneConfig():
+            raise ValueError(f"disabled subject_vm genome_organization {plane_name} plane requires exact defaults")
+        return
+    _validate_genome_organization_mutation(cfg.mutation, plane_name=plane_name)
+
+
+def _validate_genome_organization(
+    cfg: SubjectVMGenomeOrganizationConfig, *, subject_vm: SubjectVMConfig
+) -> None:
+    if cfg.schema != SUBJECT_VM_GENOME_ORGANIZATION_SCHEMA or not cfg.enabled:
+        raise ValueError("enabled subject_vm genome_organization requires the approved schema")
+    if not subject_vm.inherit_structure_on_birth:
+        raise ValueError("subject_vm genome_organization requires structural inheritance on birth")
+    if not subject_vm.activation_enabled:
+        raise ValueError("subject_vm genome_organization requires active graph execution")
+    if not (cfg.linkage.enabled or cfg.ownership.enabled):
+        raise ValueError("subject_vm genome_organization requires linkage or ownership plane")
+    _validate_genome_organization_plane(cfg.linkage, plane_name="linkage")
+    _validate_genome_organization_plane(cfg.ownership, plane_name="ownership")
+
+
+def _validate_disabled_genome_organization(cfg: SubjectVMGenomeOrganizationConfig) -> None:
+    if cfg != SubjectVMGenomeOrganizationConfig():
+        raise ValueError("disabled subject_vm genome_organization requires exact defaults")
+
+
 def _validate_feedback_ingress(cfg: SubjectVMFeedbackIngressConfig) -> None:
     if cfg.schema != SUBJECT_VM_FEEDBACK_INGRESS_SCHEMA or not cfg.enabled:
         raise ValueError("enabled subject_vm feedback ingress requires the approved schema")
@@ -3945,6 +4064,10 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
             _validate_disabled_node_local_mutation_linkage(
                 cfg.node_local_mutation_linkage
             )
+        if cfg.genome_organization.enabled:
+            _validate_genome_organization(cfg.genome_organization, subject_vm=cfg)
+        else:
+            _validate_disabled_genome_organization(cfg.genome_organization)
         if cfg.feedback_ingress.enabled:
             _validate_feedback_ingress(cfg.feedback_ingress)
             if not cfg.activation_enabled:
@@ -4183,6 +4306,7 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
     _validate_disabled_thought_event(cfg.thought_event)
     _validate_disabled_topology_evolution(cfg.topology_evolution)
     _validate_disabled_node_local_mutation_linkage(cfg.node_local_mutation_linkage)
+    _validate_disabled_genome_organization(cfg.genome_organization)
     _validate_disabled_feedback_ingress(cfg.feedback_ingress)
     _validate_disabled_feedback_plasticity(cfg.feedback_plasticity)
     _validate_disabled_interaction_event_reception(cfg.interaction_event_reception)
@@ -4587,6 +4711,38 @@ def _disabled_node_local_mutation_linkage_payload(value: Any) -> bool:
         isinstance(value, Mapping)
         and value.get("schema") == SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_DISABLED_SCHEMA
         and value.get("enabled") is False
+    )
+
+
+def _disabled_genome_organization_mutation_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    return (
+        isinstance(value, Mapping)
+        and value.get("enabled") is False
+        and float(value.get("mutation_probability", 0.0)) == 0.0
+    )
+
+
+def _disabled_genome_organization_plane_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    return (
+        isinstance(value, Mapping)
+        and value.get("enabled") is False
+        and _disabled_genome_organization_mutation_payload(value.get("mutation"))
+    )
+
+
+def _disabled_genome_organization_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    return (
+        isinstance(value, Mapping)
+        and value.get("schema") == SUBJECT_VM_GENOME_ORGANIZATION_DISABLED_SCHEMA
+        and value.get("enabled") is False
+        and _disabled_genome_organization_plane_payload(value.get("linkage"))
+        and _disabled_genome_organization_plane_payload(value.get("ownership"))
     )
 
 
@@ -5019,6 +5175,10 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
         section.get("node_local_mutation_linkage")
     ):
         section.pop("node_local_mutation_linkage", None)
+    if isinstance(section, dict) and _disabled_genome_organization_payload(
+        section.get("genome_organization")
+    ):
+        section.pop("genome_organization", None)
     if isinstance(section, dict):
         feedback_section = section.get("feedback_ingress")
         if isinstance(feedback_section, dict):
@@ -5141,6 +5301,8 @@ __all__ = [
     "SUBJECT_VM_INPUT_ADDRESS_MUTATION_OPERATIONS_SCHEMA",
     "SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_DISABLED_SCHEMA",
     "SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_SCHEMA",
+    "SUBJECT_VM_GENOME_ORGANIZATION_DISABLED_SCHEMA",
+    "SUBJECT_VM_GENOME_ORGANIZATION_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_DISABLED_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_SCHEMA",
     "SubjectVMTopologyEvolutionConfig",
@@ -5266,6 +5428,9 @@ __all__ = [
     "SubjectVMAssociationConfig",
     "SubjectVMAssociationFactReadPhysicalCostConfig",
     "SubjectVMConfig",
+    "SubjectVMGenomeOrganizationConfig",
+    "SubjectVMGenomeOrganizationPlaneConfig",
+    "SubjectVMGenomeOrganizationMutationConfig",
     "SubjectVMPredictionConfig",
     "SubjectVMModulationConfig",
     "SubjectVMEligibilityConfig",

@@ -1,35 +1,47 @@
 # SubjectEvolution 当前项目状态
-版本：**0.283.0**
+版本：**0.284.0**
 
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前执行摘要。实验树按 manifest `experiment_tree_navigation` 恢复，不从最近聊天或整个历史迭代目录反推 current authority。
 
 ## 1. 当前主任务
-C1/O1 的表示、inheritance、generic relation mutation 与 birth lifecycle 已在 v0.611 机械闭合；v0.612 source audit 进一步**正式准入一个 default-off shared `GenomeOrganization` substrate implementation**。该实现尚未开始/未 FULL；下一 P0 是 `[EVOLVE-SUBJECT]` 工程实现。
+v0.613 已完成并接受 default-off shared `GenomeOrganization` substrate。bounded FULL 以 baseline `80d76e70` 在冻结 source fingerprint `bf952b1fb325885503ad8ab1e16faf1714296703d96001c06995cde2d750b962` 上完成 **63/63 core batches、294 files、5 shards，`complete=true && passed=true`**。当前唯一 P0 回到 unified structured Knowledge 的 source-first admission review。
 
-## 2. 当前结论
-- v0.611 已证明两个 relation plane 的 mutation/lifecycle mechanics 可独立存在：disabled plane **0 draw**，`L0O0/L0O1/L1O0/L1O1` draw footprint分别为 `(0,0)/(0,3)/(4,0)/(4,3)`，另一 plane 的启用不会改变本 plane结果；
-- C1 linkage mutation 使用独立 `CHLK` namespace，`FORM/BREAK` invalid proposal只记一次 no-op reason，禁止 retry-until-valid；same-birth C1 mutation不回写当前 child origins，只改变 future meiosis linkage map；
-- O1 `organization_ref` 跟随对应 structural GeneRef parental origin继承，使用独立 `ORGN` namespace做 same-birth mutation，再编译 current newborn manifest；dormant target不形成 hidden bridge，非法 GeneRef fail-closed；
-- caller parent swap 后 relation inheritance + mutation + accounting exact；batch order不改变 child state；`CHLK/ORGN` 与现有 `NGLK/FPLA` namespace均无碰撞；
-- C1/O1 可共享一个 `GenomeOrganization` persistence/birth/checkpoint transaction，但 linkage 与 ownership是两个独立 plane，必须可分别 enable/disable/account，`chromosome != owner`；
-- v0.612 已冻结第一 shared slice：独立 Runtime genotype sidecar持久化 C1/O1 relation genotype；`SubjectVMStorage.structural_array_names()`保持 graph phenotype owner，不混入 organization genotype；derived manifest/worklist不 checkpoint，birth/restore/clone/compaction后从 relation genotype + final expressed phenotype deterministic rebuild；
-- two-parent C1 只在现有 whole-locus copy前改变 parental-origin covariance；O1按 final structural origin继承。既有 structural birth mutation保持原 owner/order，随后才执行 CHLK/ORGN relation mutation并编译 current manifest；
-- 第一 owner-plan只准入 scheduling metadata：真实 `execute_activation()` 必须保持 phase/node/incoming-edge canonical order并与 dense path **exact parity**，不允许 tolerance-only 或借 owner reorder改变浮点归约；
-- 旧 `MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY` umbrella仍 `HYPOTHESIS_ONLY`；被准入到下一机械层的是更具体的 C1/O1 relation candidates，不代表 fixed-K prototype或 fully dynamic ownership被接受。
+## 2. 已接受的 GenomeOrganization 工程事实
+- 工程版本 `0.284.0`；SubjectVM runtime checkpoint schema 为 `v28`。
+- `GenomeOrganization` 是 `SubjectVMRuntime` 独立 genotype sidecar，不进入 `SubjectVMStorage.structural_array_names()`；authoritative relation只有 `link_neighbor_a/link_neighbor_b/organization_ref`。
+- derived owner manifest/handle/worklist不 checkpoint；initialize、birth、restore、clone/compaction后由 relation genotype + final expressed phenotype deterministic rebuild。
+- C1 linkage只改变 two-parent parental-origin covariance；无 shared bond时与历史 fixed-locus origin exact。same-birth CHLK mutation只影响 future meiosis。
+- O1 `organization_ref` 跟随对应 structural locus最终 parental origin继承；existing structural mutation后执行 ORGN mutation，因此可改变 current newborn manifest。
+- single/two-parent birth都把 relation sidecar纳入 fail-closed lifecycle；two-parent graph + relation genotype共同 scratch/validate/publish。
+- v28 disabled mode不分配sidecar、不写payload；legacy checkpoint + disabled feature兼容，legacy checkpoint + enabled feature fail-closed。
+- real `execute_activation()` 已消费 owner-plan scheduling metadata，但仍保持 canonical phase/node/incoming-edge/output/trace order；dense-vs-owner-plan exact parity已验证。
+- unified production profile仍保持 `GenomeOrganization` disabled；旧 `MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY` umbrella继续 `HYPOTHESIS_ONLY`。
 
-## 3. 类型化任务进度树
-- `[MAIN-EXP]`：v0.612 shared implementation admission complete；default-off `GenomeOrganization` engineering已准入。
-- `[EVOLVE-SUBJECT]`：下一 P0 正式实现 shared GenomeOrganization sidecar/compiler/lifecycle/checkpoint/real-executor parity；必须推进工程版本/schema并完成 bounded FULL 后才可接受。
-- `[ENGINEERING]`：未来第一 implementation若准入，C1/O1可同一 ABI work unit实现，但四种 enable组合必须互不偷启，且需要真实 shared impact validation。
-- `[DOC-GOV]`：active path推进到 admission；历史 fixed-locus/NGLK/latent-owner negatives继续只作 ancestor/context，不反向锁 current proposal status。
+## 3. 验证
+- dedicated GenomeOrganization contracts：**15/15 PASS**；
+- GenomeOrganization + fixed-locus + two-parent focused：**44/44 PASS**；
+- FULL-owned SubjectVM checkpoint/runtime focused：**380/380 PASS**；
+- current-state governance：**170/170 PASS**；governance：**16/16 PASS**；
+- bounded FULL：**63/63 batches、294 core files、5 shards、0 failure/timeout，complete+passed**；
+- G016 line-budget：PASS，核心 relation/compiler owner独立在 `src/se/subject_vm/genome_organization.py`，未提高中央阈值。
+
+这些结果只证明 shared hereditary-organization mechanics、compatibility与exact executor parity；不证明 owner organization改善行为、fitness或Selection。
+
+## 4. 类型化任务进度树
+- `[MAIN-EXP]`：v0.612 implementation admission complete；下一 P0 是 `REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION`。
+- `[EVOLVE-SUBJECT]`：v0.613 shared GenomeOrganization **implemented + FULL validated + default-off accepted**；提交标题固定为 `[EVOLVE-SUBJECT] heredity: implement shared genome organization substrate`。
+- `[ENGINEERING]`：本轮无独立 semantic-preserving repair；historical COMM-C7 replay version drift继续作为 research-tier历史债务，不混入本提交。
+- `[DOC-GOV]`：active state已从 FULL-pending推进为 accepted；下一 knowledge node只登记为 pending，不在本提交内执行。
 - `[EVOLVE-ENV]`：无活动环境变更。
-- `[BRANCH-EXP]` / `[PARAM-EXP]`：当前无需要拆出的 competing representation sibling。
+- `[BRANCH-EXP]` / `[PARAM-EXP]`：当前无 competing representation sibling。
 
-## 4. 下一唯一 P0
-`IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE`
+## 5. 下一唯一 P0
+`REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION`
 
-## 5. 科学边界
-下一单元是 accepted shared `[EVOLVE-SUBJECT]` implementation：实现 config + independent `GenomeOrganization` sidecar + single/two-parent relation heredity/mutation + deterministic manifest rebuild + checkpoint/restore/clone/death/compaction + real SubjectVM owner-plan exact parity。仍禁止 owner execute/read/write权限、owner memory/value/learning、lifetime refresh、Knowledge integration与暂停的86D WIP。
+下一单元从新的 canonical main建立 `[MAIN-EXP] knowledge:` source-first review：复核 legacy transfer、physical SignalEvent、storage/verification、Subject Graph ingress 与 GenomeOrganization recipient substrate，冻结一个 unified knowledge owner边界。Knowledge-OFF是后续 ablation/control，不是 Knowledge-ON integrated evolution 的资格前置。
 
-## 6. validation governance
-稳定治理锚点 **SG-11G4** / `12b18282`；当前 v0.612 admission review无 shared runtime，使用 governance + PARAMETER；下一 shared implementation涉及 config/runtime/checkpoint/identity，必须推进工程版本并使用 bounded FULL，同一 report逐 batch resume至 complete+passed。
+## 6. 仍然禁止外推
+当前 acceptance不自动准入：owner execute/read/write权限、owner activation、owner memory/value/learning、lifetime membership refresh、fixed-K prototype vocabulary、variable-length genome、Knowledge shared implementation、暂停的86D migration、Goal/solver、fitness/Selection或V7。
+
+## 7. validation governance
+稳定治理锚点保持 **SG-11G4** / `12b18282`。本 shared-runtime单元最终 authority为 bounded FULL，已在 baseline `80d76e70` 完成；research suite不属于该 FULL。下一 knowledge source-first review若不改 shared runtime，应按其真实 impact使用 PARAMETER/DOCS，而不能因本轮刚做过 FULL机械继承验证等级。
