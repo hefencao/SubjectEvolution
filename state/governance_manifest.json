@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-QUALIFICATION",
   "active_task": {
-    "id": "PREREGISTER_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
-    "status": "COMPLETE_TARGET_FROZEN_FRESH_32_SOURCE_SINGLE_USE_RAW_EXECUTION_NEXT_AFTER_CANONICAL",
-    "purpose": "Freeze exact32-receiver causal panel target and execution/assessment identities without fresh execution.",
-    "next_p0": "EXECUTE_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL"
+    "id": "EXECUTE_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
+    "status": "COMPLETE_RAW_32_OF_32_SINGLE_USE_CONSUMED_ASSESSMENT_NOT_RUN",
+    "purpose": "Record immutable32/32 raw completeness without reading scientific direction; independent assessment is next.",
+    "next_p0": "ASSESS_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL"
   },
-  "active_experiment_id": "PREREGISTER_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
+  "active_experiment_id": "EXECUTE_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL"
+    "ASSESS_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL"
   ],
-  "active_iteration_source": "docs/迭代/v0.630_post_86d_immediate_epistemic_packet_causal_panel预注册.md",
+  "active_iteration_source": "docs/迭代/v0.631_post_86d_immediate_epistemic_packet_causal_panel_raw执行.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-PREREGISTRATION"
+    "DEC-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-RAW-CLOSEOUT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -169,12 +169,12 @@
       "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_QUALIFICATION_SOURCE_FIRST",
       "PREFLIGHT_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE",
       "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL_PREREGISTRATION",
-      "PREREGISTER_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL"
+      "PREREGISTER_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
+      "EXECUTE_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL"
     ],
     "context_docs": [
-      "docs/迭代/v0.630_post_86d_immediate_epistemic_packet_causal_panel预注册.md",
-      "docs/迭代/v0.629_post_86d_immediate_epistemic_packet_causal_panel_preregistration_source-first审查.md",
-      "docs/迭代/v0.628_post_86d_immediate_epistemic_packet_causal_pipeline机械预检.md"
+      "docs/迭代/v0.631_post_86d_immediate_epistemic_packet_causal_panel_raw执行.md",
+      "docs/迭代/v0.630_post_86d_immediate_epistemic_packet_causal_panel预注册.md"
     ],
     "paused_nodes": [
       {

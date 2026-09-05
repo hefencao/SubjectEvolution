@@ -20676,6 +20676,41 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-PREREGISTRATION-REVIEW"
       ],
       "claim_boundary": "Preregistration/identity evidence only. No fresh causal outcome exists; packet usefulness, reservoir readback, ecology, Selection and V7 remain unqualified."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-RAW-EXECUTION",
+      "experiment_id": "EXECUTE_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
+      "evidence_class": "RAW_EXECUTION",
+      "status": "RAW_COMPLETE_32_OF_32_SINGLE_USE_CONSUMED_ASSESSMENT_NOT_RUN",
+      "source_doc": "docs/迭代/v0.631_post_86d_immediate_epistemic_packet_causal_panel_raw执行.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "target_sha256": "458aa51c7c7f0db5c1b0f47b8a22c038e722924fb01cab87dbbe1bd242832029",
+        "source_count": 32,
+        "final_count": 32,
+        "partial_count": 0,
+        "execution_canonical_sha256": "308f0ebdf856315c6990a54d2b32cc412102c5e163870d41d18b5e9ac368a038",
+        "execution_file_sha256": "6100e8b2053c77d730e7421c4e238019c8c59a2f4f13f37309a124dfa7255fda",
+        "raw_tree_digest": "aed03eac5279bd96696e98a64b41e9cc3c905cdd117ecb34091ef2416ae9c2ef",
+        "artifact_file_count": 65,
+        "assessment_exists": false,
+        "stderr_bytes": 0,
+        "formal_invocation_count": 1,
+        "scientific_assessment_performed": false,
+        "automatic_resume_rerun_overwrite": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.631_post_86d_immediate_epistemic_packet_causal_panel_raw执行.md",
+        "/home/unkloser/projects/SubjectEvolution-results/knowledge_post_86d_immediate_epistemic_packet_causal_panel_v1/execution.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-PREREGISTRATION"
+      ],
+      "claim_boundary": "Raw completeness/identity only. No source delta/support-rate/classification has been assessed; packet usefulness and reservoir/ecology claims remain unqualified.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_post_86d_immediate_epistemic_packet_causal_panel_v1",
+      "report_sha256": "6100e8b2053c77d730e7421c4e238019c8c59a2f4f13f37309a124dfa7255fda"
     }
   ]
 }

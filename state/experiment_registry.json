@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
+  "active_experiment_id": "EXECUTE_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL"
+    "ASSESS_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL"
   ],
   "experiments": [
     {
@@ -39317,15 +39317,15 @@
     {
       "id": "EXECUTE_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
       "type": "RAW_EXECUTION",
-      "status": "PENDING_SINGLE_USE_RAW_EXECUTION_AFTER_CANONICAL_PREREGISTRATION",
+      "status": "COMPLETE_RAW_32_OF_32_SINGLE_USE_CONSUMED_ASSESSMENT_NOT_RUN",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Execute exactly once the frozen32-source immediate epistemic packet causal raw panel without scientific classification; persist paired raw measurements and control identities only.",
       "parent_experiment_id": "PREREGISTER_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
-      "source_doc": "docs/迭代/v0.630_post_86d_immediate_epistemic_packet_causal_panel预注册.md",
+      "source_doc": "docs/迭代/v0.631_post_86d_immediate_epistemic_packet_causal_panel_raw执行.md",
       "context_docs": [
-        "docs/迭代/v0.630_post_86d_immediate_epistemic_packet_causal_panel预注册.md",
-        "docs/迭代/v0.629_post_86d_immediate_epistemic_packet_causal_panel_preregistration_source-first审查.md"
+        "docs/迭代/v0.631_post_86d_immediate_epistemic_packet_causal_panel_raw执行.md",
+        "docs/迭代/v0.630_post_86d_immediate_epistemic_packet_causal_panel预注册.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -39341,20 +39341,72 @@
         "target_file_sha256": "cf34e2342ce13731e33ff4a27b332e112a5a0a7f0a4665cc05e72c3d4a4a044d",
         "source_count": 32,
         "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_post_86d_immediate_epistemic_packet_causal_panel_v1",
-        "formal_invocation_count": 0,
+        "formal_invocation_count": 1,
         "single_use": true,
         "scientific_assessment_performed": false,
         "automatic_resume_rerun_overwrite": false,
         "shared_runtime_change": false,
         "new_mechanism": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "target_sha256": "458aa51c7c7f0db5c1b0f47b8a22c038e722924fb01cab87dbbe1bd242832029",
+        "final_count": 32,
+        "partial_count": 0,
+        "execution_canonical_sha256": "308f0ebdf856315c6990a54d2b32cc412102c5e163870d41d18b5e9ac368a038",
+        "execution_file_sha256": "6100e8b2053c77d730e7421c4e238019c8c59a2f4f13f37309a124dfa7255fda",
+        "raw_tree_digest": "aed03eac5279bd96696e98a64b41e9cc3c905cdd117ecb34091ef2416ae9c2ef",
+        "artifact_file_count": 65,
+        "assessment_exists": false,
+        "stderr_bytes": 0
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-PREREGISTRATION",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-RAW-EXECUTION"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Frozen v0.630 runner invoked exactly once and completed32/32 final with0 partial, zero stderr and no assessment. Raw tree is immutable/consumed. This closeout does not read or classify scientific direction; independent single-use assessment is next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ASSESS_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL"
+      ]
+    },
+    {
+      "id": "ASSESS_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
+      "type": "FORMAL_ASSESSMENT",
+      "status": "PENDING_SINGLE_USE_INDEPENDENT_ASSESSMENT_AFTER_RAW_CANONICAL",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "new_mechanism": false,
+      "purpose": "Consume the frozen32/32 raw root exactly once and apply the preregistered presence/token/content support counts, medians and ROBUST/SPARSE/ASYMMETRIC/ZERO/INVALID classification without rerunning raw.",
+      "parent_experiment_id": "EXECUTE_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
+      "source_doc": "docs/迭代/v0.631_post_86d_immediate_epistemic_packet_causal_panel_raw执行.md",
+      "context_docs": [
+        "docs/迭代/v0.631_post_86d_immediate_epistemic_packet_causal_panel_raw执行.md",
+        "docs/迭代/v0.630_post_86d_immediate_epistemic_packet_causal_panel预注册.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Do not assess until v0.631 raw closeout is canonical main and raw identity remains exact.",
+        "Require32/32 final,0 partial,target SHA exact and assessment.json absent.",
+        "Invoke frozen assessor.py exactly once; never rerun raw or adjust classification thresholds.",
+        "Any assessment validity failure is INVALID, not a reason to replace sources or rerun.",
+        "Do not infer reservoir readback, semantic correctness, ecology, Selection or V7."
+      ],
+      "protocol": {
+        "target_sha256": "458aa51c7c7f0db5c1b0f47b8a22c038e722924fb01cab87dbbe1bd242832029",
+        "execution_file_sha256": "6100e8b2053c77d730e7421c4e238019c8c59a2f4f13f37309a124dfa7255fda",
+        "raw_tree_digest": "aed03eac5279bd96696e98a64b41e9cc3c905cdd117ecb34091ef2416ae9c2ef",
+        "source_count": 32,
+        "formal_assessment_invocation_count": 0,
+        "single_use": true,
+        "raw_rerun_allowed": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-PREREGISTRATION"
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-RAW-EXECUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending first and only raw invocation of the frozen v0.630 target. No raw result exists yet.",
+      "result_summary": "Pending first and only independent assessment of the frozen existing raw root.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
