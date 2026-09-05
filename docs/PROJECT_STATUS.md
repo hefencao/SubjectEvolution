@@ -29,4 +29,4 @@
 0.285.0 packet substrate与0.286.0 86D迁移均已shared accepted。0.287.0只扩canonical input descriptor parser，不新增config/ports/lifecycle/storage/checkpoint field，runtime保持v29；enabled111D descriptor、real operations-birth reachability以及最终 bounded FULL 63/63均已通过。该acceptance只证明epistemic input已经成为ordinary heredity可达的shared substrate，不证明Knowledge-ON usefulness。
 
 ## 5. 下一动作
-唯一P0是 `ASSESS_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL`：只有v0.631 raw closeout进入canonical main后才允许首次且唯一调用frozen independent assessor，消费现有32/32 raw root并按预注册阈值产生ROBUST/SPARSE/ASYMMETRIC/ZERO/INVALID。禁止重跑raw、替换source、扩pool或改阈值；reservoir仍后置。
+唯一P0是 `REVIEW_POST_86D_EPISTEMIC_RESERVOIR_READBACK_SOURCE_FIRST`：immediate received evidence已ROBUST因果资格，不再扩当前panel。下一步只审persistent stored copy如何由Subject自己在later tick选择/readback并复用同一25D epistemic evidence block；禁止runtime随机挑memory、第二semantic bus或直接启动Knowledge-ON ecology。

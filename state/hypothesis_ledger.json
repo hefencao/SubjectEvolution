@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_RAW_COMPLETE_ASSESSMENT_NEXT",
+      "status": "ACTIVE_ROBUST_IMMEDIATE_EPISTEMIC_CAUSAL_QUALIFIED_RESERVOIR_READBACK_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "ASSESS_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL"
+        "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_READBACK_SOURCE_FIRST"
       ],
-      "note": "v0.631 records the frozen immediate epistemic causal panel raw execution as32/32 final,0 partial and permanently consumed. Scientific direction remains unread in raw closeout; independent single-use assessment is next. Reservoir readback remains separate."
+      "note": "v0.632 independently assesses the frozen32-source panel as ROBUST: presence15/16, token16/16, token content16/16, positive medians and valid controls. Immediate received evidence causally penetrates the graph; the next explicit missing owner is later readback of persistent stored copies. Ecology/Selection remain unqualified."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "ASSESS_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL"
+    "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_READBACK_SOURCE_FIRST"
   ],
   "note": "GenomeOrganization and packet/86D/addressability substrates are accepted. v0.629 freezes a fresh32-receiver immediate packet causal panel design on seeds629101..629116 without execution; exact preregistration is next. Reservoir readback, Knowledge usefulness, Selection and V7 remain unqualified."
 }

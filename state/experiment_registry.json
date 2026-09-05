@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
+  "active_experiment_id": "ASSESS_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
   "next_experiment_ids": [
-    "ASSESS_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL"
+    "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_READBACK_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -39373,13 +39373,14 @@
     {
       "id": "ASSESS_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
       "type": "FORMAL_ASSESSMENT",
-      "status": "PENDING_SINGLE_USE_INDEPENDENT_ASSESSMENT_AFTER_RAW_CANONICAL",
+      "status": "COMPLETE_ROBUST_IMMEDIATE_EPISTEMIC_GRAPH_CAUSAL_PENETRATION_RESERVOIR_READBACK_REVIEW_NEXT",
       "evidence_class": "FORMAL_ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Consume the frozen32/32 raw root exactly once and apply the preregistered presence/token/content support counts, medians and ROBUST/SPARSE/ASYMMETRIC/ZERO/INVALID classification without rerunning raw.",
       "parent_experiment_id": "EXECUTE_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
-      "source_doc": "docs/迭代/v0.631_post_86d_immediate_epistemic_packet_causal_panel_raw执行.md",
+      "source_doc": "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md",
       "context_docs": [
+        "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md",
         "docs/迭代/v0.631_post_86d_immediate_epistemic_packet_causal_panel_raw执行.md",
         "docs/迭代/v0.630_post_86d_immediate_epistemic_packet_causal_panel预注册.md"
       ],
@@ -39396,17 +39397,70 @@
         "execution_file_sha256": "6100e8b2053c77d730e7421c4e238019c8c59a2f4f13f37309a124dfa7255fda",
         "raw_tree_digest": "aed03eac5279bd96696e98a64b41e9cc3c905cdd117ecb34091ef2416ae9c2ef",
         "source_count": 32,
-        "formal_assessment_invocation_count": 0,
+        "formal_assessment_invocation_count": 1,
         "single_use": true,
         "raw_rerun_allowed": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "classification": "ROBUST",
+        "validity": true,
+        "presence_support": 15,
+        "token_support": 16,
+        "token_content_support": 16,
+        "presence_primary_max_delta_median": 0.07961559668183327,
+        "token_primary_max_delta_median": 0.1835925281047821,
+        "execution_sha256": "6100e8b2053c77d730e7421c4e238019c8c59a2f4f13f37309a124dfa7255fda",
+        "assessment_canonical_sha256": "2f1bcd4419793ecdb068b607756d72df21be0b6a6958bc8cef37b339e958deb2",
+        "assessment_file_sha256": "14c0918b25f136864a9c529c3f6dc939587582c3e9d0976e01d44e2927242229"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-RAW-EXECUTION",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Independent frozen assessor invoked exactly once on the immutable32/32 raw root. Classification is ROBUST: presence15/16, token16/16, token sign-opposite content16/16, both primary medians positive, validity=true. This qualifies immediate received epistemic evidence causal penetration in outcome-free structurally supplied receivers only; reservoir/ecology/Selection remain unqualified.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_READBACK_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_READBACK_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_POST_IMMEDIATE_ROBUST_RESERVOIR_READBACK_ARCHITECTURE_REVIEW",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "After ROBUST immediate epistemic causal qualification, identify the minimum subject-owned long-term stored-copy readback architecture that reuses the existing KnowledgeArena/payload store and25D epistemic evidence block without a runtime random memory selector or second semantic bus.",
+      "parent_experiment_id": "ASSESS_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
+      "source_doc": "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md",
+      "context_docs": [
+        "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md",
+        "docs/KNOWLEDGE_ARCHITECTURE.md",
+        "docs/迭代/v0.617_knowledge_thought_token_packet_shared_implementation_admission_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Source-first only; do not implement stored-copy readback or run fresh Knowledge-ON ecology in this review.",
+        "Do not let runtime randomly choose a held copy and call that subject memory selection.",
+        "Reuse existing persistent copy/payload/provenance owners and the same25D epistemic evidence block; do not create a second knowledge Action router or semantic bus.",
+        "Separate query/selection authority, readback compute/bandwidth cost, scheduling and checkpoint/probe identity before implementation admission.",
+        "Do not infer semantic correctness, fitness benefit, Selection or V7 from the ROBUST immediate causal result."
+      ],
+      "protocol": {
+        "source_first": true,
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "immediate_causal_classification": "ROBUST",
+        "reservoir_readback_currently_implemented": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-RAW-EXECUTION"
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending first and only independent assessment of the frozen existing raw root.",
+      "result_summary": "Pending source-first reservoir readback architecture review after ROBUST immediate graph causal qualification.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

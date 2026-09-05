@@ -20711,6 +20711,43 @@
       "claim_boundary": "Raw completeness/identity only. No source delta/support-rate/classification has been assessed; packet usefulness and reservoir/ecology claims remain unqualified.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_post_86d_immediate_epistemic_packet_causal_panel_v1",
       "report_sha256": "6100e8b2053c77d730e7421c4e238019c8c59a2f4f13f37309a124dfa7255fda"
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT",
+      "experiment_id": "ASSESS_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "status": "ROBUST_IMMEDIATE_EPISTEMIC_GRAPH_CAUSAL_PENETRATION_QUALIFIED",
+      "source_doc": "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "classification": "ROBUST",
+        "validity": true,
+        "source_count": 32,
+        "presence_support": 15,
+        "token_support": 16,
+        "token_content_support": 16,
+        "presence_primary_max_delta_median": 0.07961559668183327,
+        "token_primary_max_delta_median": 0.1835925281047821,
+        "target_sha256": "458aa51c7c7f0db5c1b0f47b8a22c038e722924fb01cab87dbbe1bd242832029",
+        "execution_sha256": "6100e8b2053c77d730e7421c4e238019c8c59a2f4f13f37309a124dfa7255fda",
+        "assessment_canonical_sha256": "2f1bcd4419793ecdb068b607756d72df21be0b6a6958bc8cef37b339e958deb2",
+        "assessment_file_sha256": "14c0918b25f136864a9c529c3f6dc939587582c3e9d0976e01d44e2927242229",
+        "formal_assessment_invocation_count": 1,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md",
+        "/home/unkloser/projects/SubjectEvolution-results/knowledge_post_86d_immediate_epistemic_packet_causal_panel_v1/assessment.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-RAW-EXECUTION"
+      ],
+      "claim_boundary": "ROBUST controlled immediate graph causal penetration only. No semantic correctness, long-term reservoir readback, ecological benefit, Selection or V7 claim.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_post_86d_immediate_epistemic_packet_causal_panel_v1",
+      "report_sha256": "14c0918b25f136864a9c529c3f6dc939587582c3e9d0976e01d44e2927242229"
     }
   ]
 }
