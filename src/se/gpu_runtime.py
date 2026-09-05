@@ -20,6 +20,7 @@ from .backend import Backend, resolve_backend
 from .gpu_memory import GpuMemoryPoolController
 from .cfg import (
     DIRECT_MESSAGE_INGRESS_SUBJECT_VM_ROLE_NEUTRAL_SCHEMA,
+    KNOWLEDGE_EPISTEMIC_SCHEMA,
     SimulationConfig,
 )
 from .device_state import EntityDeviceCommitPlan
@@ -925,6 +926,33 @@ class HybridGpuRuntime:
             run_seed,
             tick,
         )
+        if knowledge is not None and knowledge.kcfg.schema == KNOWLEDGE_EPISTEMIC_SCHEMA:
+            knowledge.receive_epistemic_packets(
+                direct_events,
+                active_rows=active_host,
+                entity_ids=entity.entity_id,
+                alive=entity.alive,
+                primary_subject_ids=entity.primary_subject_id,
+                energy=entity.energy,
+                attention_capacities=entity.knowledge_attention_capacity,
+                knowledge_capacities=entity.knowledge_capacity_bytes,
+                run_seed=run_seed,
+                tick=tick,
+            )
+            changed_rows = np.asarray(knowledge.epistemic_ingress.rows, dtype=np.int32)
+            if changed_rows.size:
+                active_position = {int(row): index for index, row in enumerate(active_host.tolist())}
+                positions = np.asarray(
+                    [active_position[int(row)] for row in changed_rows.tolist()],
+                    dtype=np.int32,
+                )
+                energy[active[positions]] = xp.asarray(
+                    entity.energy[changed_rows], dtype=xp.float32
+                )
+                if self._measure_transfers:
+                    self._host_to_device_bytes += int(
+                        changed_rows.size * np.dtype(np.float32).itemsize
+                    )
         direct = (
             information._role_neutral_direct_message_plan(direct_events)
             if (

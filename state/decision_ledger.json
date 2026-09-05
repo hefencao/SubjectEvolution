@@ -6696,6 +6696,17 @@
         "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-SHARED-IMPLEMENTATION-ADMISSION"
       ],
       "next_p0": "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-SUBSTRATE-ENGINEERING",
+      "experiment_id": "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE",
+      "status": "ACCEPT_DEFAULT_OFF_EPISTEMIC_PACKET_SHARED_SUBSTRATE_FULL_VALIDATED",
+      "source_doc": "docs/迭代/v0.618_thought_token_packet_epistemic_substrate工程实现.md",
+      "decision": "Accept the engineering 0.285.0 default-off ThoughtToken packet/epistemic substrate after bounded FULL completed 63/63 batches over 295 core files/5 shards on source fingerprint 341ff4c556fd2c32eeb604b9dc56c1fab45f2247bf55aec23f1c4859147f27e9. Keep the one physical SignalEvent transport owner, KnowledgeArena logical copy/capacity owner, receiver-local payload storage and separate 25D epistemic suffix. Do not interpret engineering acceptance as Knowledge usefulness or automatically resume the paused 86D branch; choose the next integration order in a separate source-first review.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-SUBSTRATE-ENGINEERING"
+      ],
+      "next_p0": null
     }
   ]
 }

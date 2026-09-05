@@ -315,6 +315,11 @@ def _filter_pending_messages(
                     confidences=batch.confidences[keep].copy(),
                     emit_tick=int(batch.emit_tick),
                     receive_tick=int(batch.receive_tick),
+                    epistemic_packets=(
+                        None
+                        if getattr(batch, "epistemic_packets", None) is None
+                        else batch.epistemic_packets.subset(keep)
+                    ),
                 )
             )
     return result

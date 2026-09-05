@@ -5,6 +5,14 @@ from typing import Any
 
 import numpy as np
 
+from ..cfg import KNOWLEDGE_EPISTEMIC_SCHEMA
+from ..policy import Action
+from ..knowledge.epistemic_packet import (
+    EpistemicPacketSidecarBatch, WIRE_BYTES, quantize_thought_token,
+)
+from ..subject_vm.canonical_decision_ancestry import exact_body_owned_intent_mask
+from ..subjects.control import ControllerKind
+
 from se.cfg import (
     SIGNAL_ACTION_EMISSION_ROLE_NEUTRAL_DIRECT_ONLY_SCHEMA,
     SIGNAL_TARGET_SELECTION_SUBJECT_VM_SCHEMA,
@@ -48,9 +56,13 @@ def record_signal_step_stats(
     signal_energy: float,
     signal_projection: SubjectVMSignalProjectionBatch | None,
 ) -> None:
-    delta = float(
-        signal_energy - actors.size * float(simulation.cfg.entities.signal_cost)
+    packet_energy = float(
+        getattr(simulation.knowledge, "last_epistemic_sender_energy", 0.0)
     )
+    delta = float(
+        signal_energy - actors.size * float(simulation.cfg.entities.signal_cost) - packet_energy
+    )
+    stats.knowledge.sender_energy += packet_energy
     stats.functional_module_signal_energy = 0.0 if abs(delta) < 1.0e-12 else delta
     simulation.total_functional_module_signal_energy_delta += (
         stats.functional_module_signal_energy
@@ -72,6 +84,90 @@ def resolved_signal_transfer_targets(
     )
 
 
+def _freeze_epistemic_signal_packets(
+    simulation: Any,
+    *,
+    actors: np.ndarray,
+    valid_target: np.ndarray,
+    intents: Any | None,
+    intent_positions: np.ndarray | None,
+    signal_energy: np.ndarray,
+) -> EpistemicPacketSidecarBatch | None:
+    """Freeze affordable current ThoughtTokens without changing ordinary SIGNAL."""
+    kcfg = simulation.cfg.knowledge
+    simulation.knowledge.last_epistemic_sender_energy = 0.0
+    packet_cfg = getattr(kcfg, "epistemic_packet", None)
+    if (
+        kcfg.schema != KNOWLEDGE_EPISTEMIC_SCHEMA
+        or packet_cfg is None
+        or not packet_cfg.enabled
+    ):
+        return None
+    count = int(np.asarray(actors).size)
+    sidecar = EpistemicPacketSidecarBatch.empty(count)
+    if count == 0 or intents is None or intent_positions is None:
+        return sidecar
+    positions = np.asarray(intent_positions, dtype=np.int32)
+    if positions.shape != (count,):
+        raise ValueError("epistemic packet intent positions must align with signal actors")
+    owner_mask = exact_body_owned_intent_mask(
+        intents, body_controller_kind=int(ControllerKind.BODY)
+    )
+    if np.any((positions < 0) | (positions >= owner_mask.size)):
+        raise ValueError("epistemic packet intent positions are outside the Action batch")
+    pending, tokens = simulation.subject_vm.pending_thought_token_values(actors)
+    if tokens.shape != (count, 24):
+        raise RuntimeError("epistemic packet requires production 24D ThoughtToken")
+    proposer = np.asarray(intents.proposer_subject_id, dtype=np.uint64)
+    actor_entity_ids = np.asarray(simulation.entities.entity_id[actors], dtype=np.uint64)
+    storage = simulation.subject_vm.storage
+    if storage is None:
+        return sidecar
+    graph_owned = (
+        np.asarray(storage.owner_entity_id[actors], dtype=np.uint64) == actor_entity_ids
+    ) & (
+        np.asarray(storage.owner_subject_id[actors], dtype=np.uint64) == proposer[positions]
+    )
+    final_actions = np.asarray(intents.action, dtype=np.int16)
+    eligible = (
+        np.asarray(valid_target, dtype=bool)
+        & owner_mask[positions]
+        & (final_actions[positions] == int(Action.SIGNAL))
+        & pending
+        & graph_owned
+    )
+    cost = float(packet_cfg.send_base_energy_cost) + (
+        float(packet_cfg.send_energy_per_byte) * WIRE_BYTES
+    )
+    if not np.isfinite(cost) or cost < 0.0:
+        raise RuntimeError("epistemic packet sender cost is invalid")
+    present = np.zeros(count, dtype=bool)
+    source_subject_ids = np.zeros(count, dtype=np.uint64)
+    source_action_event_ids = np.zeros(count, dtype=np.uint64)
+    payload_q = np.zeros((count, 24), dtype=np.int16)
+    for local in np.flatnonzero(eligible).tolist():
+        actor = int(actors[local])
+        if float(simulation.entities.energy[actor]) + 1e-12 < cost:
+            continue
+        simulation.entities.energy[actor] = np.float32(
+            float(simulation.entities.energy[actor]) - cost
+        )
+        signal_energy[local] += cost
+        present[local] = True
+        source_subject_ids[local] = proposer[positions[local]]
+        source_action_event_ids[local] = np.asarray(
+            intents.intent_id, dtype=np.uint64
+        )[positions[local]]
+        payload_q[local] = quantize_thought_token(tokens[local])
+        simulation.knowledge.last_epistemic_sender_energy += cost
+    return EpistemicPacketSidecarBatch(
+        present=present,
+        source_subject_ids=source_subject_ids,
+        source_action_event_ids=source_action_event_ids,
+        payload_q=payload_q,
+    ).normalized(count)
+
+
 def emit_actor_signals(
     simulation: Any,
     actors: np.ndarray,
@@ -80,6 +176,8 @@ def emit_actor_signals(
     target_indices: np.ndarray,
     strength_multiplier: np.ndarray | None = None,
     candidate_targets: np.ndarray | None = None,
+    intent_batch: Any | None = None,
+    intent_positions: np.ndarray | None = None,
 ) -> tuple[SignalEmissionPlan, int, float, SubjectVMSignalProjectionBatch | None]:
     if actors.size == 0:
         return SignalEmissionPlan(()), 0, 0.0, None
@@ -202,6 +300,10 @@ def emit_actor_signals(
         signal_energy[projected_indices] += projection_energy
     if role_neutral_direct_only and not simulation.subject_vm.signal_projection_enabled:
         raise RuntimeError("role-neutral direct-only signalling requires Subject-VM signal projection")
+    epistemic_packets = _freeze_epistemic_signal_packets(
+        simulation, actors=actors, valid_target=valid_target, intents=intent_batch,
+        intent_positions=intent_positions, signal_energy=signal_energy,
+    )
     payloads = (direct_carriers * transport[:, None]).astype(np.float32)
     direct_messages = 0
     if simulation.direct_messages_enabled:
@@ -212,6 +314,7 @@ def emit_actor_signals(
             transport,
             simulation.cfg.run.seed,
             simulation.tick,
+            epistemic_packets=epistemic_packets,
         )
     return (
         plan,

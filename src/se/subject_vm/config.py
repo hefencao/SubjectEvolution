@@ -26,6 +26,9 @@ SUBJECT_VM_STAGE3C5_SCHEMA = "partitioned-subject-graph-vm-stage3c5-objective-ev
 SUBJECT_VM_ACTIVATION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_ACTIVATION_SCHEMA = "bounded-phased-forward-routing-v1"
 SUBJECT_VM_INPUT_PORT_SCHEMA = "objective-entity-input-ports-v1"
+SUBJECT_VM_EPISTEMIC_INGRESS_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_EPISTEMIC_INGRESS_SCHEMA = "received-thought-token-epistemic-ingress-v1"
+SUBJECT_VM_EPISTEMIC_INGRESS_WIDTH = 25
 SUBJECT_VM_ENTITY_RELATION_WORKING_SET_INPUT_PORT_SCHEMA = (
     "objective-entity-relation-working-set-input-ports-v1"
 )
@@ -295,6 +298,14 @@ class SubjectVMRegionConfig:
 
 
 @dataclass(frozen=True)
+class SubjectVMEpistemicIngressConfig:
+    """Default-off reusable external-evidence suffix for one received token."""
+
+    schema: str = SUBJECT_VM_EPISTEMIC_INGRESS_DISABLED_SCHEMA
+    enabled: bool = False
+
+
+@dataclass(frozen=True)
 class SubjectVMActivationConfig:
     """Stage-2 bounded forward-routing contract."""
 
@@ -303,6 +314,7 @@ class SubjectVMActivationConfig:
     output_port_schema: str = SUBJECT_VM_ACTIVATION_DISABLED_SCHEMA
     activation_clip: float = 0.0
     output_clip: float = 0.0
+    epistemic_ingress: SubjectVMEpistemicIngressConfig = SubjectVMEpistemicIngressConfig()
     entity_reference_capacity: int = 0
     relation_reference_capacity: int = 0
     reference_retention_ticks: int = 0
@@ -453,8 +465,16 @@ def subject_vm_objective_item_source_recall_match_input_enabled(
     )
 
 
-def subject_vm_input_port_width(cfg: SubjectVMActivationConfig) -> int:
-    """Return the exact graph-visible input width for one activation schema."""
+def subject_vm_epistemic_ingress_enabled(
+    cfg: SubjectVMActivationConfig | None,
+) -> bool:
+    """Treat pre-epistemic/duck activation configs as exact disabled."""
+    ingress = getattr(cfg, "epistemic_ingress", None)
+    return bool(getattr(ingress, "enabled", False))
+
+
+def subject_vm_base_input_port_width(cfg: SubjectVMActivationConfig) -> int:
+    """Return objective/structural width without optional epistemic evidence."""
 
     if not subject_vm_entity_relation_working_set_enabled(cfg):
         return SUBJECT_VM_BASE_INPUT_PORT_WIDTH
@@ -513,6 +533,15 @@ def subject_vm_input_port_width(cfg: SubjectVMActivationConfig) -> int:
             if subject_vm_objective_item_input_enabled(cfg)
             else 0
         )
+    )
+
+
+def subject_vm_input_port_width(cfg: SubjectVMActivationConfig) -> int:
+    """Return total graph-visible width including feature-gated evidence suffixes."""
+    return subject_vm_base_input_port_width(cfg) + (
+        SUBJECT_VM_EPISTEMIC_INGRESS_WIDTH
+        if subject_vm_epistemic_ingress_enabled(cfg)
+        else 0
     )
 
 
@@ -1479,6 +1508,20 @@ def _scan_forbidden_keys(value: Any, path: str = "subject_vm") -> None:
             _scan_forbidden_keys(child, f"{path}[{index}]")
 
 
+def _load_epistemic_ingress_config(raw: Any) -> SubjectVMEpistemicIngressConfig:
+    if raw is None:
+        return SubjectVMEpistemicIngressConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.activation.epistemic_ingress must be an object")
+    unknown = sorted(set(raw) - {"schema", "enabled"})
+    if unknown:
+        raise ValueError(f"unknown subject_vm.activation.epistemic_ingress fields: {unknown}")
+    return SubjectVMEpistemicIngressConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_EPISTEMIC_INGRESS_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+    )
+
+
 def _load_activation_config(raw: Any) -> SubjectVMActivationConfig:
     if raw is None:
         return SubjectVMActivationConfig()
@@ -1490,6 +1533,7 @@ def _load_activation_config(raw: Any) -> SubjectVMActivationConfig:
         "output_port_schema",
         "activation_clip",
         "output_clip",
+        "epistemic_ingress",
         "entity_reference_capacity",
         "relation_reference_capacity",
         "reference_retention_ticks",
@@ -1516,6 +1560,7 @@ def _load_activation_config(raw: Any) -> SubjectVMActivationConfig:
         ),
         activation_clip=float(raw.get("activation_clip", 0.0)),
         output_clip=float(raw.get("output_clip", 0.0)),
+        epistemic_ingress=_load_epistemic_ingress_config(raw.get("epistemic_ingress")),
         entity_reference_capacity=int(raw.get("entity_reference_capacity", 0)),
         relation_reference_capacity=int(raw.get("relation_reference_capacity", 0)),
         reference_retention_ticks=int(raw.get("reference_retention_ticks", 0)),
@@ -3219,6 +3264,11 @@ def _validate_activation(cfg: SubjectVMActivationConfig) -> None:
         raise ValueError("subject_vm activation_clip must be in (0, 64]")
     if not 0.0 < cfg.output_clip <= 64.0:
         raise ValueError("subject_vm output_clip must be in (0, 64]")
+    if cfg.epistemic_ingress.enabled:
+        if cfg.epistemic_ingress.schema != SUBJECT_VM_EPISTEMIC_INGRESS_SCHEMA:
+            raise ValueError("enabled SubjectVM epistemic ingress requires approved schema")
+    elif cfg.epistemic_ingress != SubjectVMEpistemicIngressConfig():
+        raise ValueError("disabled SubjectVM epistemic ingress requires exact defaults")
     if cfg.input_port_schema == SUBJECT_VM_INPUT_PORT_SCHEMA:
         if (
             int(cfg.entity_reference_capacity) != 0
@@ -4983,6 +5033,16 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
         return payload
     if isinstance(section, dict):
         activation_section = section.get("activation")
+        if isinstance(activation_section, dict):
+            epistemic_section = activation_section.get("epistemic_ingress")
+            if (
+                isinstance(epistemic_section, Mapping)
+                and epistemic_section.get(
+                    "schema", SUBJECT_VM_EPISTEMIC_INGRESS_DISABLED_SCHEMA
+                ) == SUBJECT_VM_EPISTEMIC_INGRESS_DISABLED_SCHEMA
+                and epistemic_section.get("enabled", False) is False
+            ):
+                activation_section.pop("epistemic_ingress", None)
         if (
             isinstance(activation_section, dict)
             and activation_section.get(
@@ -5351,6 +5411,9 @@ __all__ = [
     "SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CONTEXT_FEEDBACK_INPUT_PORT_SCHEMA",
     "SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CONTEXT_FEEDBACK_SOURCE_RECALL_MATCH_INPUT_PORT_SCHEMA",
     "SUBJECT_VM_INPUT_PORT_SCHEMA",
+    "SUBJECT_VM_EPISTEMIC_INGRESS_DISABLED_SCHEMA",
+    "SUBJECT_VM_EPISTEMIC_INGRESS_SCHEMA",
+    "SUBJECT_VM_EPISTEMIC_INGRESS_WIDTH",
     "SUBJECT_VM_MODULATION_DISABLED_SCHEMA",
     "SUBJECT_VM_MODULATION_FACT_WIDTH",
     "SUBJECT_VM_MODULATION_SCHEMA",
@@ -5424,6 +5487,7 @@ __all__ = [
     "SUBJECT_VM_PREDICTION_DISABLED_SCHEMA",
     "SUBJECT_VM_PREDICTION_SCHEMA",
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_CONTENT_MODES",
+    "SubjectVMEpistemicIngressConfig",
     "SubjectVMActivationConfig",
     "SubjectVMAssociationConfig",
     "SubjectVMAssociationFactReadPhysicalCostConfig",
@@ -5449,6 +5513,8 @@ __all__ = [
     "subject_vm_objective_item_target_address_input_enabled",
     "subject_vm_objective_item_parent_address_input_enabled",
     "subject_vm_objective_item_candidate_context_input_enabled",
+    "subject_vm_base_input_port_width",
+    "subject_vm_epistemic_ingress_enabled",
     "subject_vm_input_port_width",
     "subject_vm_recall_input_width",
     "subject_vm_prediction_error_feedback_start",

@@ -25,7 +25,10 @@ from .config import (
     subject_vm_objective_item_source_recall_match_input_enabled,
     subject_vm_objective_item_target_address_input_enabled,
     subject_vm_entity_relation_working_set_enabled,
+    subject_vm_base_input_port_width,
+    subject_vm_epistemic_ingress_enabled,
     subject_vm_input_port_width,
+    SUBJECT_VM_EPISTEMIC_INGRESS_WIDTH,
 )
 
 if TYPE_CHECKING:
@@ -50,6 +53,10 @@ SUBJECT_VM_INPUT_PORTS = (
     "retained-policy-state-3",
 )
 SUBJECT_VM_OUTPUT_PORTS = tuple(f"action-potential-{index}" for index in range(8))
+SUBJECT_VM_EPISTEMIC_INPUT_PORT_NAMES = (
+    "epistemic-packet-present",
+    *tuple(f"epistemic-thought-token-{index}" for index in range(SUBJECT_VM_EPISTEMIC_INGRESS_WIDTH - 1)),
+)
 SUBJECT_VM_ENTITY_REFERENCE_FEATURE_NAMES = (
     "present",
     "observed-current",
@@ -98,7 +105,12 @@ def subject_vm_input_port_names(
     """Return stable names for one configured objective ingress schema."""
 
     if not subject_vm_entity_relation_working_set_enabled(cfg):
-        return SUBJECT_VM_INPUT_PORTS
+        result = SUBJECT_VM_INPUT_PORTS
+        if subject_vm_epistemic_ingress_enabled(cfg):
+            result += SUBJECT_VM_EPISTEMIC_INPUT_PORT_NAMES
+        if len(result) != subject_vm_input_port_width(cfg):
+            raise RuntimeError("subject_vm dynamic input port names drifted")
+        return result
     if (
         len(SUBJECT_VM_ENTITY_REFERENCE_FEATURE_NAMES)
         != SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH
@@ -194,6 +206,8 @@ def subject_vm_input_port_names(
             ):
                 raise RuntimeError("subject_vm objective item feedback feature names drifted")
     result = SUBJECT_VM_INPUT_PORTS + entity_names + tuple(relation_names) + candidate_result_names + objective_item_names
+    if subject_vm_epistemic_ingress_enabled(cfg):
+        result += SUBJECT_VM_EPISTEMIC_INPUT_PORT_NAMES
     if len(result) != subject_vm_input_port_width(cfg):
         raise RuntimeError("subject_vm dynamic input port names drifted")
     return result
@@ -271,7 +285,7 @@ def build_objective_input_ports(
             ),
             dtype=np.float32,
         )
-        expected_width = subject_vm_input_port_width(activation_config) - len(
+        expected_width = subject_vm_base_input_port_width(activation_config) - len(
             SUBJECT_VM_INPUT_PORTS
         )
         if subject_vm_objective_item_input_enabled(activation_config):
@@ -418,6 +432,23 @@ def build_objective_input_ports(
     return result
 
 
+def build_epistemic_input_ports(
+    *, present: np.ndarray, thought_tokens: np.ndarray
+) -> np.ndarray:
+    """Build one reusable presence+token block without identity/value semantics."""
+    mask = np.asarray(present, dtype=bool)
+    tokens = np.asarray(thought_tokens, dtype=np.float32)
+    if mask.ndim != 1 or tokens.shape != (mask.size, SUBJECT_VM_EPISTEMIC_INGRESS_WIDTH - 1):
+        raise ValueError("subject_vm epistemic ingress requires one 24D token per row")
+    if np.any(~np.isfinite(tokens)):
+        raise ValueError("subject_vm epistemic ingress tokens must be finite")
+    result = np.zeros((mask.size, SUBJECT_VM_EPISTEMIC_INGRESS_WIDTH), dtype=np.float32)
+    result[:, 0] = mask.astype(np.float32)
+    if np.any(mask):
+        result[mask, 1:] = tokens[mask]
+    return result
+
+
 def build_objective_item_source_recall_match_values(
     entity_relation_working_set: "SubjectVMEntityRelationWorkingSetView",
     selected_event_ids: np.ndarray,
@@ -506,7 +537,9 @@ __all__ = [
     "SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ACTION_FEATURE_NAMES",
     "SUBJECT_VM_OBJECTIVE_ITEM_CANDIDATE_ARGUMENT_FEATURE_NAMES",
     "SUBJECT_VM_OUTPUT_PORTS",
+    "SUBJECT_VM_EPISTEMIC_INPUT_PORT_NAMES",
     "build_objective_input_ports",
+    "build_epistemic_input_ports",
     "build_objective_item_source_recall_match_values",
     "overlay_objective_item_source_recall_match_input",
     "subject_vm_input_port_names",

@@ -1900,6 +1900,38 @@ class SubjectVMRuntime:
     def has_pending_thought_tokens(self) -> bool:
         return self._pending_thought_tokens is not None
 
+    def pending_thought_token_values(
+        self, rows: np.ndarray
+    ) -> tuple[np.ndarray, np.ndarray]:
+        """Return current pending ThoughtToken emission/value aligned to world rows.
+
+        This is a read-only same-activation snapshot for physical side effects
+        such as an already-resolved SIGNAL.  Missing rows fail closed and no
+        historical token is substituted.
+        """
+        requested = np.asarray(rows, dtype=np.int32)
+        width = int(self.cfg.trace.token_width)
+        emitted = np.zeros(requested.size, dtype=bool)
+        values = np.zeros((requested.size, width), dtype=np.float32)
+        pending = self._pending_thought_tokens
+        if pending is None or requested.size == 0:
+            return emitted, values
+        pending_rows = np.asarray(pending.rows, dtype=np.int32)
+        if np.unique(pending_rows).size != pending_rows.size:
+            raise RuntimeError("subject_vm pending ThoughtToken rows are duplicated")
+        position = {int(row): i for i, row in enumerate(pending_rows.tolist())}
+        pending_emitted = np.asarray(pending.emitted, dtype=bool)
+        pending_values = np.asarray(pending.tokens, dtype=np.float32)
+        if pending_values.shape != (pending_rows.size, width):
+            raise RuntimeError("subject_vm pending ThoughtToken width drifted")
+        for out, row in enumerate(requested.tolist()):
+            source = position.get(int(row))
+            if source is None or not bool(pending_emitted[source]):
+                continue
+            emitted[out] = True
+            values[out] = pending_values[source]
+        return emitted, values
+
     @property
     def target_binding_enabled(self) -> bool:
         return self.cfg.target_binding_enabled

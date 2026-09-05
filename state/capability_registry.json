@@ -1490,9 +1490,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "DEFAULT_OFF_EPISTEMIC_PACKET_SHARED_IMPLEMENTATION_ADMITTED_PENDING_ENGINEERING",
-      "maturity_level": "L0_IMPLEMENTATION_ADMITTED_NOT_IMPLEMENTED",
-      "claim": "The first unified ThoughtToken packet/epistemic route has passed source design, mechanical preflight and shared implementation admission. A separate default-off 0.285.0 shared engineering epoch is authorized, but the runtime substrate and any useful Knowledge-ON behavior remain unimplemented/unqualified.",
+      "status": "SHARED_IMPLEMENTED_FULL_VALIDATED_DEFAULT_OFF_ACCEPTED",
+      "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
+      "claim": "The first unified ThoughtToken packet/epistemic route is accepted as a default-off shared substrate at engineering 0.285.0 after bounded FULL 63/63 batches over 295 core files/5 shards. It uses one physical SignalEvent queue, receiver-local payload storage, KnowledgeArena copy accounting, a separate 25D SubjectVM epistemic suffix and real CPU/GPU step parity. Useful Knowledge-ON behavior remains unqualified.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1503,7 +1503,8 @@
         "docs/迭代/v0.614_unified_structured_knowledge_propagation_admission_source-first审查.md",
         "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md",
         "docs/迭代/v0.616_knowledge_thought_token_packet_epistemic_ingress机械预检.md",
-        "docs/迭代/v0.617_knowledge_thought_token_packet_shared_implementation_admission_source-first审查.md"
+        "docs/迭代/v0.617_knowledge_thought_token_packet_shared_implementation_admission_source-first审查.md",
+        "docs/迭代/v0.618_thought_token_packet_epistemic_substrate工程实现.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1514,11 +1515,12 @@
         "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-STORAGE-EPISTEMIC-INGRESS-DESIGN",
         "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-INGRESS-PREFLIGHT",
-        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-SHARED-IMPLEMENTATION-ADMISSION"
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-SHARED-IMPLEMENTATION-ADMISSION",
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-SUBSTRATE-ENGINEERING"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
-        "Shared implementation is admitted but not yet implemented or FULL-accepted.",
+        "Shared implementation is engineering-accepted default-off; this does not qualify useful Knowledge-ON behavior.",
         "Implementation must use one physical InformationSystem queue and no second packet delivery owner.",
         "New dynamic-knowledge-epistemic-v1 is exclusive with legacy learning/transfer/Action-router schemas in v1.",
         "KnowledgeArena remains logical copy/capacity owner; receiver-local ThoughtToken payload storage cannot provide global/sender content teleport.",

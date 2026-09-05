@@ -24,6 +24,8 @@ from ..subject_vm import (
     capture_canonical_decision_causal_ancestry,
     SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_ADDRESSED_OPERATION_SCHEMA,
     build_objective_input_ports,
+    build_epistemic_input_ports,
+    subject_vm_epistemic_ingress_enabled,
     subject_vm_candidate_result_input_enabled,
     subject_vm_objective_item_input_enabled,
     subject_vm_candidate_residual_ingress_enabled,
@@ -169,6 +171,7 @@ def subject_vm_action_potentials(
             world_subject_ids=simulation.entities.primary_subject_id,
             tick=int(simulation.tick),
         )
+    activation_config = getattr(runtime.cfg, "activation", None)
     inputs = build_objective_input_ports(
         energy=energy,
         max_energy=simulation.cfg.entities.max_energy,
@@ -183,9 +186,23 @@ def subject_vm_action_potentials(
         ),
         uncertainty=information.uncertainty,
         retained_policy_state=simulation.entities.memory[active],
-        activation_config=getattr(runtime.cfg, "activation", None),
+        activation_config=activation_config,
         entity_relation_working_set=entity_relation_working_set,
     )
+    if subject_vm_epistemic_ingress_enabled(activation_config):
+        ingress = simulation.knowledge.epistemic_ingress
+        if ingress is None:
+            raise RuntimeError("SubjectVM epistemic ingress requires Knowledge packet state")
+        present, external_tokens = ingress.values_for_rows(active)
+        inputs = np.concatenate(
+            (
+                inputs,
+                build_epistemic_input_ports(
+                    present=present, thought_tokens=external_tokens
+                ),
+            ),
+            axis=1,
+        )
     carried_recall_request = runtime.consume_carried_recall_request(
         rows=np.asarray(active, dtype=np.int32),
         entity_ids=simulation.entities.entity_id,

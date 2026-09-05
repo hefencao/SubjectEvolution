@@ -12,6 +12,7 @@ import numpy as np
 
 from ..backend import backend_from_array
 from ..cfg import KnowledgeConfig, SimulationConfig
+from .epistemic import KnowledgeEpistemicMixin
 from .subjects import KnowledgeCandidateTracker
 from ..random_api import RandomContext, Stream, bernoulli, uniform01
 from .storage import KnowledgeArena, KnowledgeCatalog
@@ -32,7 +33,7 @@ from .logging import KnowledgeLoggingMixin
 from .outcomes import KnowledgeOutcomeMixin
 
 
-class KnowledgeSystem(KnowledgeOutcomeMixin, KnowledgeLoggingMixin, KnowledgeDiagnosticsMixin):
+class KnowledgeSystem(KnowledgeEpistemicMixin, KnowledgeOutcomeMixin, KnowledgeLoggingMixin, KnowledgeDiagnosticsMixin):
     """K1/K2 knowledge lifecycle, local learning, costs, and metrics."""
 
     def __init__(
@@ -55,6 +56,7 @@ class KnowledgeSystem(KnowledgeOutcomeMixin, KnowledgeLoggingMixin, KnowledgeDia
             else None
         )
         self.arena = KnowledgeArena()
+        self._initialize_epistemic_state(0)
         self.last_transfer_plan = KnowledgeTransferPlan.empty(0)
         self.last_transfer_commit_audit = KnowledgeTransferCommitAudit.empty(0)
         self.last_verification_credit_audit = KnowledgeVerificationCreditAudit.empty(0)
@@ -203,7 +205,7 @@ class KnowledgeSystem(KnowledgeOutcomeMixin, KnowledgeLoggingMixin, KnowledgeDia
                 initial_knowledge_capacities,
             )
             self.candidates.ensure_catalog(self.catalog)
-            self.observation = self.arena.publish(self.catalog, tick=0)
+            self.observation = self._publish_knowledge_observation(tick=0)
 
     def _encoded_bytes_for_new_content(
         self,
@@ -294,7 +296,7 @@ class KnowledgeSystem(KnowledgeOutcomeMixin, KnowledgeLoggingMixin, KnowledgeDia
 
     def snapshot_state(self) -> dict[str, Any]:
         """Return all semantic knowledge state without open output handles."""
-        return {
+        state = {
             "catalog": copy.deepcopy(self.catalog),
             "latent_store": copy.deepcopy(self.latent_store),
             "arena": copy.deepcopy(self.arena),
@@ -313,12 +315,20 @@ class KnowledgeSystem(KnowledgeOutcomeMixin, KnowledgeLoggingMixin, KnowledgeDia
             ),
             "candidates": self.candidates.snapshot_state(),
         }
+        epistemic = self._snapshot_epistemic_state()
+        if epistemic is not None:
+            state["epistemic"] = epistemic
+        return state
 
     def restore_state(self, state: dict[str, Any]) -> None:
         """Restore semantic state while retaining this run's output writers."""
         self.catalog = copy.deepcopy(state["catalog"])
         self.latent_store = copy.deepcopy(state.get("latent_store"))
         self.arena = copy.deepcopy(state["arena"])
+        self._restore_epistemic_state(
+            state.get("epistemic"),
+            tick=int(getattr(state.get("observation"), "tick", 0)),
+        )
         self.last_transfer_plan = copy.deepcopy(state["last_transfer_plan"])
         self.last_transfer_commit_audit = KnowledgeTransferCommitAudit.empty(
             int(self.last_transfer_plan.tick)
@@ -354,6 +364,10 @@ class KnowledgeSystem(KnowledgeOutcomeMixin, KnowledgeLoggingMixin, KnowledgeDia
         result.catalog = copy.deepcopy(self.catalog)
         result.latent_store = copy.deepcopy(self.latent_store)
         result.arena = copy.deepcopy(self.arena)
+        result._restore_epistemic_state(
+            self._snapshot_epistemic_state(),
+            tick=int(getattr(self.observation, "tick", 0)),
+        )
         result.last_transfer_plan = copy.deepcopy(self.last_transfer_plan)
         result.last_transfer_commit_audit = copy.deepcopy(
             self.last_transfer_commit_audit
@@ -556,7 +570,9 @@ class KnowledgeSystem(KnowledgeOutcomeMixin, KnowledgeLoggingMixin, KnowledgeDia
             excess = self.arena.holder_bytes(holder_id) - int(capacities[entity_index])
             if excess > 0:
                 evicted += self.arena.evict_oldest(holder_id, excess)
-        self.observation = self.arena.publish(self.catalog, tick=self.observation.tick)
+        self.observation = self._publish_knowledge_observation(
+            tick=self.observation.tick
+        )
         return int(evicted)
 
     def charge_maintenance(
@@ -636,6 +652,7 @@ class KnowledgeSystem(KnowledgeOutcomeMixin, KnowledgeLoggingMixin, KnowledgeDia
                         charged=charged,
                         tick=tick,
                     )
+        self._reconcile_epistemic_payload_store()
         return stats
 
     def plan_transfers(
@@ -1116,7 +1133,9 @@ class KnowledgeSystem(KnowledgeOutcomeMixin, KnowledgeLoggingMixin, KnowledgeDia
             for row in rows
             if int(self.arena.holder_subject_id[row]) not in living_subjects
         ]
-        return self.arena.deactivate(remove)
+        removed = self.arena.deactivate(remove)
+        self._reconcile_epistemic_payload_store()
+        return removed
 
 
 
@@ -1124,7 +1143,7 @@ class KnowledgeSystem(KnowledgeOutcomeMixin, KnowledgeLoggingMixin, KnowledgeDia
     def publish(self, tick: int) -> KnowledgeObservationPlan:
         if self.latent_store is not None:
             self.latent_store.ensure_catalog(self.catalog)
-        self.observation = self.arena.publish(self.catalog, tick)
+        self.observation = self._publish_knowledge_observation(tick)
         return self.observation
 
     def update_candidates(

@@ -7,6 +7,7 @@ from pathlib import Path
 from typing import Any
 
 from .subject_vm.config import (
+    SUBJECT_VM_EPISTEMIC_INGRESS_WIDTH,
     SubjectVMConfig,
     load_subject_vm_config,
     validate_subject_vm_config,
@@ -572,6 +573,28 @@ class InformationConfig:
     signal_flush_periods: tuple[int, ...] = (1, 1, 1)
 
 
+KNOWLEDGE_EPISTEMIC_SCHEMA = "dynamic-knowledge-epistemic-v1"
+EPISTEMIC_PACKET_DISABLED_SCHEMA = "disabled"
+EPISTEMIC_PACKET_SCHEMA = "subject-thought-token-packet-v1"
+
+
+@dataclass(frozen=True)
+class EpistemicPacketConfig:
+    """Default-off fixed packet physical/resource contract.
+
+    Token width, quantization clip and wire width are frozen by the packet
+    schema and therefore intentionally are not configurable here.
+    """
+
+    schema: str = EPISTEMIC_PACKET_DISABLED_SCHEMA
+    enabled: bool = False
+    send_base_energy_cost: float = 0.0
+    send_energy_per_byte: float = 0.0
+    receive_energy_per_byte: float = 0.0
+    receive_byte_budget_per_tick: int = 0
+    damage_probability_per_payload_byte: float = 0.0
+
+
 @dataclass(frozen=True)
 class KnowledgeConfig:
     """Dynamic knowledge-copy settings for K1/K2/K3/K4.
@@ -583,6 +606,7 @@ class KnowledgeConfig:
 
     enabled: bool = False
     schema: str = "dynamic-knowledge-k1-v1"
+    epistemic_packet: EpistemicPacketConfig = EpistemicPacketConfig()
     initial_content_count: int = 0
     initial_holders_fraction: float = 0.0
     holder_capacity_bytes: int = 0
@@ -1551,6 +1575,9 @@ def load_config(path: str | Path) -> SimulationConfig:
         knowledge=KnowledgeConfig(
             **{
                 **raw.get("knowledge", {}),
+                "epistemic_packet": EpistemicPacketConfig(
+                    **raw.get("knowledge", {}).get("epistemic_packet", {})
+                ),
                 "policy_outcome_scales": tuple(
                     raw.get("knowledge", {}).get(
                         "policy_outcome_scales", (1.0, 1.0, 1.0, 1.0, 1.0)
@@ -1637,6 +1664,28 @@ def validate_config(cfg: SimulationConfig) -> None:
             sparse_selection_router_enabled=cfg.knowledge.sparse_selection_enabled,
         )
     )
+    epistemic_schema = cfg.knowledge.schema == KNOWLEDGE_EPISTEMIC_SCHEMA
+    epistemic_ingress = bool(cfg.subject_vm.activation.epistemic_ingress.enabled)
+    if epistemic_schema:
+        if not epistemic_ingress:
+            raise ValueError("epistemic knowledge requires SubjectVM epistemic ingress")
+        if not cfg.subject_vm.activation_enabled or not cfg.subject_vm.trace_enabled:
+            raise ValueError("epistemic knowledge requires active SubjectVM trace production")
+        if (
+            int(cfg.subject_vm.trace.token_width) != SUBJECT_VM_EPISTEMIC_INGRESS_WIDTH - 1
+            or float(cfg.subject_vm.trace.token_clip) != 8.0
+        ):
+            raise ValueError("epistemic packet v1 requires the production 24D clip-8 ThoughtToken")
+        if int(cfg.information.direct_message_capacity) <= 0:
+            raise ValueError("epistemic packet requires direct physical message capacity")
+        if int(cfg.knowledge.holder_capacity_bytes) < 64:
+            raise ValueError("epistemic packet requires at least one 64-byte holder slot")
+        if int(cfg.knowledge.attention_slots_per_tick) <= 0:
+            raise ValueError("epistemic packet requires positive receiver attention capacity")
+        if int(cfg.knowledge.epistemic_packet.receive_byte_budget_per_tick) < 64:
+            raise ValueError("epistemic packet receive budget must admit one whole 64-byte packet")
+    elif epistemic_ingress:
+        raise ValueError("SubjectVM epistemic ingress requires dynamic-knowledge-epistemic-v1")
     if cfg.world.initial_entities <= 0:
         raise ValueError("initial_entities must be positive")
     if cfg.world.max_entities < cfg.world.initial_entities:
@@ -3458,11 +3507,13 @@ def validate_config(cfg: SimulationConfig) -> None:
         "dynamic-knowledge-k3-v1",
         "dynamic-knowledge-k4-v1",
         "dynamic-knowledge-latent-v1",
+        KNOWLEDGE_EPISTEMIC_SCHEMA,
     }:
         raise ValueError(
             "knowledge.schema must be one of: 'dynamic-knowledge-k1-v1', "
             "'dynamic-knowledge-k2-v1', 'dynamic-knowledge-k3-v1', "
-            "'dynamic-knowledge-k4-v1', 'dynamic-knowledge-latent-v1'"
+            "'dynamic-knowledge-k4-v1', 'dynamic-knowledge-latent-v1', "
+            f"{KNOWLEDGE_EPISTEMIC_SCHEMA!r}"
         )
     if cfg.knowledge.initial_content_count < 0:
         raise ValueError("knowledge.initial_content_count cannot be negative")
@@ -3556,6 +3607,49 @@ def validate_config(cfg: SimulationConfig) -> None:
             raise ValueError(
                 "subject_vm knowledge response ingress must expose all physically possible holder copies"
             )
+    packet = cfg.knowledge.epistemic_packet
+    if not isinstance(packet.enabled, bool):
+        raise ValueError("knowledge.epistemic_packet.enabled must be a boolean")
+    if packet.enabled:
+        if packet.schema != EPISTEMIC_PACKET_SCHEMA:
+            raise ValueError("enabled epistemic packet requires subject-thought-token-packet-v1")
+        for name, value in (
+            ("send_base_energy_cost", packet.send_base_energy_cost),
+            ("send_energy_per_byte", packet.send_energy_per_byte),
+            ("receive_energy_per_byte", packet.receive_energy_per_byte),
+        ):
+            if not math.isfinite(value) or value < 0.0:
+                raise ValueError(f"knowledge.epistemic_packet.{name} must be finite and non-negative")
+        if packet.receive_byte_budget_per_tick <= 0:
+            raise ValueError("enabled epistemic packet requires positive receive byte budget")
+        _probability(
+            "knowledge.epistemic_packet.damage_probability_per_payload_byte",
+            packet.damage_probability_per_payload_byte,
+        )
+    elif packet != EpistemicPacketConfig():
+        raise ValueError("disabled epistemic packet requires exact disabled defaults")
+
+    epistemic_schema = cfg.knowledge.schema == KNOWLEDGE_EPISTEMIC_SCHEMA
+    if epistemic_schema:
+        if not cfg.knowledge.enabled or not packet.enabled:
+            raise ValueError("epistemic knowledge schema requires enabled knowledge and packet")
+        if cfg.knowledge.initial_content_count != 0 or cfg.knowledge.initial_holders_fraction != 0.0:
+            raise ValueError("epistemic knowledge forbids legacy seeded content")
+        if cfg.knowledge.transfer_probability != 0.0:
+            raise ValueError("epistemic knowledge forbids legacy KnowledgeSystem transfer")
+        if cfg.knowledge.learning_enabled:
+            raise ValueError("epistemic knowledge forbids legacy context/action/outcome learning")
+        if cfg.knowledge.policy_influence_enabled or cfg.knowledge.latent_policy_enabled:
+            raise ValueError("epistemic knowledge forbids legacy Action-residual routers")
+        if cfg.knowledge.working_memory_enabled or cfg.knowledge.sparse_selection_enabled:
+            raise ValueError("epistemic knowledge forbids legacy knowledge router auxiliaries")
+        if cfg.knowledge.candidate_tracking_enabled:
+            raise ValueError("epistemic knowledge forbids legacy candidate tracking")
+        if int(cfg.subject_vm.feedback_ingress.knowledge_response_slots) != 0:
+            raise ValueError("epistemic knowledge forbids the legacy fixed knowledge-response bus")
+    elif packet.enabled:
+        raise ValueError("epistemic packet is only admitted under dynamic-knowledge-epistemic-v1")
+
     if not isinstance(cfg.knowledge.policy_influence_enabled, bool):
         raise ValueError("knowledge.policy_influence_enabled must be a boolean")
     if cfg.knowledge.policy_residual_schema not in {
@@ -3824,8 +3918,18 @@ def validate_config(cfg: SimulationConfig) -> None:
     if any((not math.isfinite(value) or value < 0.0) for value in d1_costs):
         raise ValueError("differentiation capacity costs must be finite and non-negative")
     if dcfg.enabled:
-        if not cfg.knowledge.enabled or not cfg.knowledge.working_memory_enabled:
-            raise ValueError("D1 requires enabled knowledge and working memory")
+        if not cfg.knowledge.enabled:
+            raise ValueError("D1 requires enabled knowledge")
+        if not cfg.knowledge.working_memory_enabled:
+            if (
+                dcfg.working_memory_min_dimensions != 0
+                or dcfg.working_memory_max_dimensions != 0
+                or dcfg.maintenance_energy_per_working_memory_dimension != 0.0
+                or dcfg.development_energy_per_working_memory_dimension != 0.0
+            ):
+                raise ValueError(
+                    "D1 without working-memory runtime requires zero working-memory capacity and costs"
+                )
         if cfg.entities.relation_slots <= 0:
             raise ValueError("D1 requires positive physical relation capacity")
         if dcfg.working_memory_max_dimensions > cfg.knowledge.working_memory_width:

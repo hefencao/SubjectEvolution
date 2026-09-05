@@ -114,6 +114,29 @@ def strip_inactive_signal_target_selection(payload: dict[str, Any]) -> dict[str,
 
 
 
+
+
+def strip_inactive_epistemic_packet(payload: dict[str, Any]) -> dict[str, Any]:
+    """Remove only the exact disabled ThoughtToken packet extension."""
+    knowledge = payload.get("knowledge", {})
+    if not isinstance(knowledge, dict):
+        return payload
+    packet = knowledge.get("epistemic_packet")
+    if not isinstance(packet, dict):
+        return payload
+    if (
+        packet.get("schema", "disabled") == "disabled"
+        and packet.get("enabled", False) is False
+        and float(packet.get("send_base_energy_cost", 0.0)) == 0.0
+        and float(packet.get("send_energy_per_byte", 0.0)) == 0.0
+        and float(packet.get("receive_energy_per_byte", 0.0)) == 0.0
+        and int(packet.get("receive_byte_budget_per_tick", 0)) == 0
+        and float(packet.get("damage_probability_per_payload_byte", 0.0)) == 0.0
+    ):
+        knowledge.pop("epistemic_packet", None)
+    return payload
+
+
 def strip_inactive_natal_dispersal(payload: dict[str, Any]) -> dict[str, Any]:
     """Remove only the exact disabled natal-dispersal compatibility extension."""
     entities = payload.get("entities", {})
@@ -138,6 +161,7 @@ def strip_checkpoint_inactive_extensions(payload: dict[str, Any]) -> dict[str, A
     defaults that were already part of it.
     """
     strip_inactive_natal_dispersal(payload)
+    strip_inactive_epistemic_packet(payload)
     entities = payload.get("entities", {})
     if (
         isinstance(entities, dict)
@@ -290,6 +314,7 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
     """Return a copy with exact inert compatibility extensions removed."""
     result = deepcopy(payload)
     strip_inactive_natal_dispersal(result)
+    strip_inactive_epistemic_packet(result)
 
     entities = result.get("entities", {})
     if entities.get("reproduction_genetic_exchange_schema", "disabled") == "disabled":
@@ -703,4 +728,4 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
     return result
 
 
-__all__ = ["strip_inactive_extensions", "strip_inactive_natal_dispersal", "strip_inactive_signal_target_selection"]
+__all__ = ["strip_checkpoint_inactive_extensions", "strip_inactive_epistemic_packet", "strip_inactive_extensions", "strip_inactive_natal_dispersal", "strip_inactive_signal_target_selection"]

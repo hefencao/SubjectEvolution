@@ -589,7 +589,9 @@ class KnowledgeDiagnosticsMixin:
         if active.size:
             if np.unique(self.arena.copy_id[active]).size != active.size:
                 raise AssertionError("active knowledge copy IDs must be unique")
-            if np.any(self.arena.content_id[active] > self.catalog.size):
+            if self._epistemic_enabled():
+                self._validate_epistemic_payload_store(active)
+            elif np.any(self.arena.content_id[active] > self.catalog.size):
                 raise AssertionError("knowledge copy references missing content")
             living_subjects = set(int(value) for value in primary_subject_ids[alive])
             if any(

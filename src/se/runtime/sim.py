@@ -7,7 +7,7 @@ import numpy as np
 from .. import __version__
 from ..backend import BackendUnavailableError, resolve_backend
 from ..checkpointing import read_checkpoint_bundle, write_checkpoint_bundle
-from ..cfg import SimulationConfig
+from ..cfg import KNOWLEDGE_EPISTEMIC_SCHEMA, SimulationConfig
 from se.subjects.control import (AutonomyRecoveryArbiter, ControlArbiter, ControllerKind, HeuristicSocialGuidanceArbiter, SingleProposalControlArbiter,
     autonomy_recovery_control_proposal, body_control_proposal, social_guidance_control_proposal)
 from ..device_state import EntityDeviceCommitPlan, build_entity_device_commit_plan
@@ -620,6 +620,25 @@ class Simulation(SimulationStepSupportMixin, SubjectObjectCustodyActionMixin, Su
                 run_seed=cfg.run.seed,
                 tick=self.tick,
             )
+            if cfg.knowledge.schema == KNOWLEDGE_EPISTEMIC_SCHEMA:
+                packet_stats = self.knowledge.receive_epistemic_packets(
+                    info.received_signal_events,
+                    active_rows=active,
+                    entity_ids=ent.entity_id,
+                    alive=ent.alive,
+                    primary_subject_ids=ent.primary_subject_id,
+                    energy=ent.energy,
+                    attention_capacities=ent.knowledge_attention_capacity,
+                    knowledge_capacities=ent.knowledge_capacity_bytes,
+                    run_seed=cfg.run.seed,
+                    tick=self.tick,
+                )
+                for field_name in KnowledgeStepStats.__dataclass_fields__:
+                    setattr(
+                        knowledge_stats, field_name,
+                        getattr(knowledge_stats, field_name)
+                        + getattr(packet_stats, field_name),
+                    )
             effective_danger_evidence_q = (
                 (
                     np.full(
@@ -899,6 +918,14 @@ class Simulation(SimulationStepSupportMixin, SubjectObjectCustodyActionMixin, Su
                     else None
                 ),
             )
+            if cfg.knowledge.schema == KNOWLEDGE_EPISTEMIC_SCHEMA:
+                packet_stats = self.knowledge.last_epistemic_reception_stats
+                for field_name in KnowledgeStepStats.__dataclass_fields__:
+                    setattr(
+                        knowledge_stats, field_name,
+                        getattr(knowledge_stats, field_name)
+                        + getattr(packet_stats, field_name),
+                    )
             active = prepared.active
             if active.size == 0:
                 if not self._defer_gpu_field_sync:
@@ -1423,6 +1450,8 @@ class Simulation(SimulationStepSupportMixin, SubjectObjectCustodyActionMixin, Su
                 intents.target_index[signal_rows],
                 signal_strength_multiplier[signal_actors],
                 candidate_targets=partners[signal_observation_rows],
+                intent_batch=intents,
+                intent_positions=signal_rows,
             )
             record_signal_step_stats(
                 self, stats, signal_actors, signal_energy, signal_projection

@@ -10,6 +10,7 @@ from .cfg import (
     SimulationConfig,
 )
 from .env.signal import propagate_signal_field
+from .knowledge.epistemic_packet import EpistemicPacketSidecarBatch
 from .random_api import RandomContext, Stream, bernoulli, normal, uniform01
 from .reductions import stable_segmented_sum, validate_cell_ids
 
@@ -74,11 +75,16 @@ class ReceivedSignalEventBatch:
     transport_confidences: np.ndarray
     reception_confidences: np.ndarray
     receiver_quality: np.ndarray
+    epistemic_packets: EpistemicPacketSidecarBatch | None = None
 
     def __post_init__(self) -> None:
         if self.schema != SIGNAL_RECEIVER_EVENT_SCHEMA:
             raise ValueError("unsupported signal receiver event schema")
         count = int(np.asarray(self.event_ids).size)
+        if self.epistemic_packets is not None:
+            object.__setattr__(
+                self, "epistemic_packets", self.epistemic_packets.normalized(count)
+            )
         vectors = (
             self.receiver_rows,
             self.receiver_ids,
@@ -313,6 +319,7 @@ class PendingMessageBatch:
     confidences: np.ndarray
     emit_tick: int
     receive_tick: int
+    epistemic_packets: EpistemicPacketSidecarBatch | None = None
 
 
 @dataclass(frozen=True)
@@ -523,6 +530,7 @@ class InformationSystem:
         confidences: np.ndarray,
         run_seed: int,
         tick: int,
+        epistemic_packets: EpistemicPacketSidecarBatch | None = None,
     ) -> int:
         """Queue point-to-point messages with keyed source noise and delay.
 
@@ -531,6 +539,11 @@ class InformationSystem:
         the next observation boundary, while retaining a channel delay of zero
         in the event data.
         """
+        packet_sidecar = (
+            None
+            if epistemic_packets is None
+            else epistemic_packets.normalized(int(np.asarray(source_ids).size))
+        )
         if self.cfg.information.direct_message_capacity <= 0 or source_ids.size == 0:
             return 0
         valid = (source_ids != 0) & (receiver_ids != 0) & (source_ids != receiver_ids)
@@ -538,6 +551,8 @@ class InformationSystem:
             return 0
         source_ids = np.asarray(source_ids[valid], dtype=np.uint64)
         receiver_ids = np.asarray(receiver_ids[valid], dtype=np.uint64)
+        if packet_sidecar is not None:
+            packet_sidecar = packet_sidecar.subset(valid)
         event_ids = _signal_event_ids(run_seed, tick, source_ids, receiver_ids)
         values = np.asarray(payloads[valid], dtype=np.float64).copy()
         confidence = np.clip(np.asarray(confidences[valid], dtype=np.float64), 0.0, 1.0)
@@ -571,6 +586,9 @@ class InformationSystem:
                     confidences=confidence[selected],
                     emit_tick=tick,
                     receive_tick=tick + int(delay),
+                    epistemic_packets=(
+                        None if packet_sidecar is None else packet_sidecar.subset(selected)
+                    ),
                 )
             )
         return int(source_ids.size)
@@ -618,6 +636,21 @@ class InformationSystem:
         )
         payloads = np.concatenate([batch.payloads for batch in due])
         confidences = np.concatenate([batch.confidences for batch in due])
+        packet_sidecar = None
+        if any(getattr(batch, "epistemic_packets", None) is not None for batch in due):
+            packet_parts = [
+                (
+                    getattr(batch, "epistemic_packets", None)
+                    or EpistemicPacketSidecarBatch.empty(int(batch.source_ids.size))
+                ).normalized(int(batch.source_ids.size))
+                for batch in due
+            ]
+            packet_sidecar = EpistemicPacketSidecarBatch(
+                present=np.concatenate([part.present for part in packet_parts]),
+                source_subject_ids=np.concatenate([part.source_subject_ids for part in packet_parts]),
+                source_action_event_ids=np.concatenate([part.source_action_event_ids for part in packet_parts]),
+                payload_q=np.concatenate([part.payload_q for part in packet_parts], axis=0),
+            ).normalized(int(event_ids.size))
         # Preserve the historical attention ordering exactly.  Signal event
         # identity is metadata and must not become a new arbitration owner.
         order = np.lexsort((emit_ticks, source_ids, receiver_ids))
@@ -628,6 +661,8 @@ class InformationSystem:
         scheduled_receive_ticks = scheduled_receive_ticks[order]
         payloads = payloads[order]
         confidences = confidences[order]
+        if packet_sidecar is not None:
+            packet_sidecar = packet_sidecar.subset(order)
 
         active_ids = stable_ids[active].astype(np.uint64, copy=False)
         id_order = np.argsort(active_ids, kind="stable")
@@ -647,6 +682,8 @@ class InformationSystem:
         scheduled_receive_ticks = scheduled_receive_ticks[valid]
         payloads = payloads[valid]
         confidences = confidences[valid]
+        if packet_sidecar is not None:
+            packet_sidecar = packet_sidecar.subset(valid)
         quality = np.clip(sensor_quality[active[rows]], 0.05, 2.0).astype(np.float64)
         decode_ctx = RandomContext(run_seed, tick, phase=43, stream=Stream.SIGNAL_DECODING)
 
@@ -685,6 +722,8 @@ class InformationSystem:
         scheduled_receive_ticks = scheduled_receive_ticks[accepted]
         payloads = payloads[accepted]
         confidences = confidences[accepted]
+        if packet_sidecar is not None:
+            packet_sidecar = packet_sidecar.subset(accepted)
         quality = quality[accepted]
 
         carriers = payloads.copy()
@@ -723,6 +762,9 @@ class InformationSystem:
             transport_confidences=confidences[canonical].astype(np.float32, copy=False),
             reception_confidences=reception_confidence[canonical],
             receiver_quality=quality[canonical].astype(np.float32, copy=False),
+            epistemic_packets=(
+                None if packet_sidecar is None else packet_sidecar.subset(canonical)
+            ),
         )
 
     def _legacy_direct_message_plan(

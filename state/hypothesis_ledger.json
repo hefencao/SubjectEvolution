@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_UNIFIED_KNOWLEDGE_PACKET_EPISTEMIC_INGRESS_DESIGN_NEXT",
+      "status": "ACTIVE_PACKET_SUBSTRATE_ACCEPTED_POST_PACKET_INTEGRATION_ORDER_REVIEW_REQUIRED",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2803,9 +2803,7 @@
           ]
         }
       ],
-      "next_experiment_ids": [
-        "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS"
-      ],
+      "next_experiment_ids": [],
       "note": "v0.606 mechanically qualifies the narrow migration without Simulation/shared changes: 86D exact, item→source event strict-prior exact recall, fail-close controls, provenance re-ingest and SHARE coordinates3/4 world validation all pass while legacy462 remains exact. Next is shared implementation with bounded FULL; knowledge-OFF genetic baseline and knowledge admission remain later parallel science lines."
     },
     {
@@ -6124,7 +6122,7 @@
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
         "EVID-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT"
       ],
-      "note": "Historical umbrella remains HYPOTHESIS_ONLY. The narrower concrete C1/O1 hereditary-organization substrate is implemented and focused-valid but FULL-pending; fixed-K prototype, behavioral owner semantics and fully dynamic lifetime variants remain unadmitted/PARKED.",
+      "note": "Historical latent-owner umbrella remains HYPOTHESIS_ONLY. The narrower concrete C1/O1 hereditary-organization substrate completed bounded FULL and is accepted default-off; behavioral latent-owner semantics and fully dynamic lifetime variants remain unadmitted/PARKED. Its completed experiment link is historical branch context, not a claim that the proposal belongs to the current Knowledge packet route.",
       "priority": "P0_ARCHITECTURE_CO_DESIGN"
     },
     {
@@ -6226,7 +6224,7 @@
     },
     {
       "id": "MECH-SUBJECT-KNOWLEDGE-PHYSICAL-PACKET-EPISTEMIC-INGRESS",
-      "status": "SHARED_IMPLEMENTATION_ADMITTED_PENDING_ENGINEERING",
+      "status": "SHARED_IMPLEMENTATION_FULL_VALIDATED_DEFAULT_OFF_ACCEPTED",
       "mechanism_kind": "information-lifecycle",
       "statement": "Compose existing physical SignalEvent delivery and KnowledgeArena copy/lifecycle with a fixed first natural packet: exact SubjectVM-owned resolved SIGNAL snapshots the current graph-produced ThoughtToken, encodes it as an event-bound 64-byte packet, and exposes delivered content through one reusable 25D epistemic Subject Graph block. No second Action router, remote catalog dereference, runtime random held-copy selector or Objective-Fact relabeling.",
       "unexplained_observation_evidence_ids": [
@@ -6238,10 +6236,11 @@
         "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-STORAGE-EPISTEMIC-INGRESS-DESIGN",
         "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-INGRESS-PREFLIGHT",
-        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-SHARED-IMPLEMENTATION-ADMISSION"
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-SHARED-IMPLEMENTATION-ADMISSION",
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-SUBSTRATE-ENGINEERING"
       ],
-      "priority": "P0_SHARED_ENGINEERING_IMPLEMENTATION",
-      "note": "v0.617 source review admits a separate default-off 0.285.0 shared packet/epistemic substrate with bounded FULL acceptance and explicitly excludes the paused 86D migration and Knowledge-ON science."
+      "priority": "P0_POST_PACKET_INTEGRATION_ORDER_REVIEW",
+      "note": "v0.618 implements and bounded-FULL accepts the separate default-off 0.285.0 packet/epistemic substrate. The implementation node remains the completed concrete target; next scientific/engineering order must be reassessed separately among packet causal qualification, 86D fact/source/actuator splitting, long-term recall/reservoir and integrated Knowledge-ON evolution."
     }
   ],
   "mechanism_admission_rule": {
@@ -6252,8 +6251,6 @@
     ],
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
-  "next_experiment_ids": [
-    "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE"
-  ],
+  "next_experiment_ids": [],
   "note": "GenomeOrganization shared substrate is accepted. Unified Knowledge source audit now retains physical SignalEvent + KnowledgeArena + later verification + inherited capacities, demotes parallel/direct Action legacy routes, and sends packet/storage/epistemic ingress to source-first design. Fully dynamic ownership and paused 86D shared migration remain blocked."
 }

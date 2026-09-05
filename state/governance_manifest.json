@@ -26,18 +26,15 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-SHARED-IMPLEMENTATION-ADMISSION",
+  "active_research_line": "SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-SHARED-IMPLEMENTATION",
   "active_task": {
-    "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_SHARED_IMPLEMENTATION_ADMISSION",
-    "status": "COMPLETE_DEFAULT_OFF_EPISTEMIC_PACKET_SHARED_IMPLEMENTATION_ADMITTED_SEPARATE_EPOCH",
-    "purpose": "Freeze and admit the minimum default-off shared packet/epistemic implementation as its own engineering epoch while keeping the 86D WIP separate.",
-    "next_p0": "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE"
+    "id": "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE",
+    "status": "COMPLETE_SHARED_IMPLEMENTATION_FULL_VALIDATED_DEFAULT_OFF_ACCEPTED",
+    "purpose": "Record engineering acceptance of the 0.285.0 default-off ThoughtToken packet/epistemic substrate after bounded FULL without starting Knowledge-ON science."
   },
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_SHARED_IMPLEMENTATION_ADMISSION",
-  "next_experiment_ids": [
-    "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE"
-  ],
-  "active_iteration_source": "docs/迭代/v0.617_knowledge_thought_token_packet_shared_implementation_admission_source-first审查.md",
+  "active_experiment_id": "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE",
+  "next_experiment_ids": [],
+  "active_iteration_source": "docs/迭代/v0.618_thought_token_packet_epistemic_substrate工程实现.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +106,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-SHARED-IMPLEMENTATION-ADMISSION"
+    "DEC-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-SUBSTRATE-ENGINEERING"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -156,20 +153,21 @@
       "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION",
       "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS",
       "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS",
-      "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_SHARED_IMPLEMENTATION_ADMISSION"
+      "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_SHARED_IMPLEMENTATION_ADMISSION",
+      "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE"
     ],
     "context_docs": [
+      "docs/迭代/v0.618_thought_token_packet_epistemic_substrate工程实现.md",
       "docs/迭代/v0.617_knowledge_thought_token_packet_shared_implementation_admission_source-first审查.md",
       "docs/迭代/v0.616_knowledge_thought_token_packet_epistemic_ingress机械预检.md",
-      "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md",
       "docs/KNOWLEDGE_ARCHITECTURE.md"
     ],
     "paused_nodes": [
       {
         "id": "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
-        "status": "PAUSED_BEFORE_SHARED_ACCEPTANCE_PACKET_SUBSTRATE_ENGINEERING_PENDING",
-        "resume_gate": "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE",
-        "reason": "v0.617 excludes the fact-only 86D dirty WIP from the admitted 0.285.0 packet engineering epoch. Preserve it unchanged until packet substrate acceptance, then split/adapt from new canonical main."
+        "status": "PAUSED_AFTER_PACKET_SUBSTRATE_ACCEPTANCE_PENDING_POST_PACKET_REVIEW",
+        "resume_gate": "POST_PACKET_SOURCE_FIRST_INTEGRATION_ORDER_DECISION",
+        "reason": "The packet substrate gate is now satisfied, but the old dirty 86D WIP must not auto-resume. Keep it hard-blocked until a new source-first post-packet review decides whether and how to split fact-only Objective-Fact, exact item-source provenance and the five-coordinate SHARE actuator from canonical main."
       }
     ],
     "exploration_refs": [],

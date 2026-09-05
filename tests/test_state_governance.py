@@ -3315,8 +3315,13 @@ def test_subject_genome_and_graph_ownership_alignment_keeps_umbrella_hypothesis_
     assert proposal["status"] == "HYPOTHESIS_ONLY"
     assert proposal["mechanism_kind"] == "owner"
     routed = {manifest["active_experiment_id"], *manifest["next_experiment_ids"]}
-    assert proposal["next_experiment_id"] in routed
-    assert proposal["next_experiment_id"] in experiments
+    proposal_target_id = proposal["next_experiment_id"]
+    assert proposal_target_id in experiments
+    proposal_target = experiments[proposal_target_id]
+    if proposal_target_id not in routed:
+        # A parked/historical hypothesis may retain its own completed concrete
+        # branch target without hijacking unrelated current-tree navigation.
+        assert str(proposal_target["status"]).startswith("COMPLETE_")
     assert proposal["unexplained_observation_evidence_ids"]
     assert "ARCHITECTURE_DEBT_IDENTIFIED" in proposal["existing_mechanisms_inadequate_reason"]
     assert "birth" in proposal["statement"].lower()
