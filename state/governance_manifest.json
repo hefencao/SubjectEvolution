@@ -26,18 +26,18 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-DESIGN",
+  "active_research_line": "SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-MECHANICAL-PREFLIGHT",
   "active_task": {
-    "id": "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS",
-    "status": "COMPLETE_THOUGHT_TOKEN_PACKET_STORAGE_EPISTEMIC_INGRESS_DESIGNED_MECHANICAL_PREFLIGHT_NEXT",
-    "purpose": "Freeze the first natural unified Knowledge packet/storage/epistemic ABI around current SubjectVM cognition without changing shared runtime.",
-    "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS"
+    "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS",
+    "status": "COMPLETE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS_MECHANICALLY_QUALIFIED_SHARED_IMPLEMENTATION_ADMISSION_REVIEW_NEXT",
+    "purpose": "Mechanically qualify the frozen ThoughtToken packet/source/delivery/storage/epistemic ABI without changing shared runtime.",
+    "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_SHARED_IMPLEMENTATION_ADMISSION"
   },
-  "active_experiment_id": "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS",
+  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS",
   "next_experiment_ids": [
-    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_SHARED_IMPLEMENTATION_ADMISSION"
   ],
-  "active_iteration_source": "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md",
+  "active_iteration_source": "docs/迭代/v0.616_knowledge_thought_token_packet_epistemic_ingress机械预检.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-STORAGE-EPISTEMIC-INGRESS-DESIGN"
+    "DEC-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-INGRESS-PREFLIGHT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -154,21 +154,21 @@
       "REVIEW_SUBJECT_GENOME_ORGANIZATION_SHARED_IMPLEMENTATION_ADMISSION",
       "IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE",
       "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION",
-      "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS"
+      "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS",
+      "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS"
     ],
     "context_docs": [
+      "docs/迭代/v0.616_knowledge_thought_token_packet_epistemic_ingress机械预检.md",
       "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md",
-      "docs/迭代/v0.614_unified_structured_knowledge_propagation_admission_source-first审查.md",
       "docs/KNOWLEDGE_ARCHITECTURE.md",
-      "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
       "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md"
     ],
     "paused_nodes": [
       {
         "id": "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
-        "status": "PAUSED_BEFORE_SHARED_ACCEPTANCE_KNOWLEDGE_REPRESENTATION_SPLIT_PENDING",
-        "resume_gate": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS",
-        "reason": "v0.615 freezes fact-only Objective-Fact and epistemic ThoughtToken evidence as separate representation authorities. Preserve the branch WIP; resume only after packet/ingress mechanics are preflighted and the old implementation is explicitly split/adapted."
+        "status": "PAUSED_BEFORE_SHARED_ACCEPTANCE_KNOWLEDGE_SHARED_COMPOSITION_REVIEW_PENDING",
+        "resume_gate": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_SHARED_IMPLEMENTATION_ADMISSION",
+        "reason": "v0.616 mechanically qualifies packet/epistemic mechanics separately. Preserve the 86D dirty WIP until the shared implementation admission review explicitly chooses split/adapt composition."
       }
     ],
     "exploration_refs": [],

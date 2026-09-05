@@ -4,36 +4,38 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前执行摘要。实验树按 manifest `experiment_tree_navigation` 恢复。
 
 ## 1. 当前主任务
-v0.614 已完成 unified Knowledge owner audit；v0.615 进一步把三个开放 seam 收敛成一个可机械实现的第一 natural slice：**SubjectVM 自己产生当前 cognition content，physical SignalEvent 唯一负责 delivery，KnowledgeArena 负责 receiver copy/lifecycle，Subject Graph 只接收 epistemic token evidence。** 当前唯一 P0 是 study-local packet/ingress mechanical preflight。
+v0.615 冻结了第一 natural Knowledge packet ABI；v0.616 已把它推进到 **study-local mechanical qualification**。当前没有新的科学 owner 缺口：current SubjectVM cognition、physical SignalEvent、receiver storage/copy 与epistemic graph ingress已经能形成一条机械闭环。下一唯一 P0 是 shared implementation admission review，而不是直接写 runtime。
 
-## 2. v0.615 决定了什么
-- study-local source facts **7/7**、design tests **5/5 PASS**；canonical design SHA `38acbf824aafd3086bda9de1f1bae751367856233ae31b3905a6915f0d9c57de`；Simulation=0、shared runtime/config=0。
-- 第一 natural sender 不再由 runtime 从 held copies 随机挑内容：只有 exact SubjectVM-owned、最终 resolved SIGNAL 且 current ThoughtToken `emitted=true` 时，冻结同一 row 的 current graph-produced ThoughtToken。
-- canonical Action event ID 与最终 committed ThoughtEvent event ID 是同一身份，因此 packet provenance 可在 action seam 冻结，不需要事后相似度/最近事件选择。
-- production ThoughtToken 为 **24D、clip=8**；v1 采用 deterministic int16 symmetric quantization，payload 48 bytes，加 `source_subject_id:uint64 + source_action_event_id:uint64` 16-byte header，固定 **64-byte wire packet**。`content_id` 不上 wire。
-- `SignalEvent` 唯一拥有 sender/receiver/event/delay/detection/event-capacity；packet只拥有 encoded payload、wire bytes、payload damage、source thought provenance。packet失败不得取消 ordinary signal，physical event缺失则packet不可能到达。
-- receiver继续复用 `KnowledgeArena` copy/capacity/maintenance/eviction；generic payload在真实receipt之后才能建立receiver-local content/dedup，sender/global catalog ID不能远程dereference。
-- Subject Graph ingress固定为一个可重复使用的 **25D = presence + 24D ThoughtToken** block，宽度不乘 `knowledge_attention_slots`；多packet以后按bounded cognition/evidence steps重复使用同一block。
-- received token是 epistemic evidence，不是 Objective-Fact truth；transport confidence也不是truth/value。legacy exact-context verifier仅继续服务legacy local-outcome knowledge。
+## 2. v0.616 机械结果
+- source facts **12/12 PASS**，mechanical contracts **12/12 PASS**；canonical preflight SHA `d9ec757d22d6df04f56f7a18bbb96b9f2ce67331cda7ebb0733f1a96523ee766`；Simulation=0、shared runtime/config=0。
+- exact sender使用现有 ActionIntent controller provenance：SIGNAL、owner entity/subject exact、BODY、single contributor weight=1、无heuristic/autonomy；mixed/替换/错owner均fail-close，ordinary signal保留。
+- codec保持24D clip=8 → 48-byte int16 payload + 16-byte source provenance = **64-byte packet**；无content ID远程dereference。
+- physical delivered SignalEvent是packet到达的必要条件；packet缺physical event直接reject，packet/energy/budget failure均不删除ordinary delivered signal。
+- packet damage namespace冻结为 `Stream.KNOWLEDGE_DAMAGE(93) / phase=194 / physical event ID × payload-byte index`；相同event但不同payload得到相同damage位置，证明selector content-neutral；disabled时0 draw。
+- receiver按physical event ID canonical whole-packet admission；attention、byte budget、energy彼此独立，127-byte预算不能partial接收第二个64-byte packet。
+- dedup严格发生在receipt之后；同payload不同source可共享receiver-local payload bytes，但保留不同copy provenance。
+- epistemic ingress始终是 `N × 25D` repeated blocks，而不是 `1 × (N×25)` 扩词表。
+- existing `InformationSystem` pending queue本就由完整 Simulation checkpoint/restore/clone deepcopy，因此 packet sidecar应进入同一physical transaction；study-local delayed clone/restore保持event/source/action/receiver/tick/payload exact，且不需要source row重新lookup。
 
-## 3. 暂停86D WIP的新边界
-v0.606 的 fact-only Objective-Fact ingress、exact item-source provenance和5-coordinate SHARE actuator repair仍可复用；但 transferred KnowledgeEvidence 必须走独立 feature-gated epistemic block。旧dirty implementation保持暂停，不能整体accept。其新 resume gate 是 packet/ingress mechanical preflight完成后再决定 split/adapt。
+## 3. 暂停86D WIP
+v0.606 fact-only Objective-Fact、item-source exact recall、5-coordinate actuator repair仍保留为可复用候选；v0.616只证明独立packet/epistemic机制可实现，并没有决定shared schema composition。旧dirty branch继续不动，其resume gate推进到下一 shared implementation admission review。
 
 ## 4. 下一唯一 P0
-`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS`
+`REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_SHARED_IMPLEMENTATION_ADMISSION`
 
-仍是 **zero-Simulation / study-local mechanical preflight**，不改 shared runtime。必须验证：
-1. exact SubjectVM-owned SIGNAL ↔ pending ThoughtToken source snapshot 与 mixed-owner fail-close；
-2. 24D float↔int16 codec误差界、固定64-byte whole-packet accounting；
-3. physical event missing ⇒ packet impossible，packet damage不改变delivery identity；
-4. sender/receiver byte budget、energy cost、attention admission与ordinary signal语义正交；
-5. receipt-before-dedup、no remote catalog teleport；
-6. 25D ingress宽度对attention slot数不扩张；
-7. delayed packet checkpoint/clone/source-death/remap identity；
-8. disabled path zero packet state/draw/cost。
+下一单元仍是 **zero-Simulation / source-first review**，不改shared runtime。必须冻结：
+1. default-off shared config/schema与disabled exact parity；
+2. packet sidecar并入 `InformationSystem` pending physical transaction 的ABI；
+3. damage namespace CPU/GPU exactness；
+4. receiver generic payload store ↔ `KnowledgeArena` copy join；
+5. reusable25D epistemic ingress schema/sidecars；
+6. checkpoint schema advance、legacy restore/fail-close、clone/compaction/device sync；
+7. v0.606 86D WIP是同epoch适配还是拆成独立engineering epoch；
+8. focused + bounded FULL acceptance scope；
+9. 是否正式准入shared implementation。
 
 ## 5. 仍然禁止外推
-v0.615 不授权 shared implementation、variable-length packet、arbitrary held-copy forwarding、source reputation/truth oracle、Knowledge-ON ecology、long-term external-evidence recall、owner behavioral semantics、fitness/Selection或V7。Knowledge-OFF继续只作后续ablation，不是Knowledge-ON资格前置。
+v0.616 不等于shared implementation，更不等于有用knowledge已经自然传播。variable-length packet、held-copy direct forwarding、long-term external-evidence recall、source reputation/truth oracle、Knowledge-ON ecology、owner behavioral semantics、fitness/Selection/V7全部继续HOLD。
 
 ## 6. validation governance
-本单元不改 shared runtime；最终 authority 使用 `PARAMETER` + study-local design tests，并在 canonical state变化后运行一次 governance check。不得机械重复上一工程单元的 FULL。
+本单元仅新增study-local preflight、docs与machine state；最终 authority使用 `PARAMETER` + `test_preflight.py`，canonical state变化后运行一次governance。不得跑FULL。

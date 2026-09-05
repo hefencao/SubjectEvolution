@@ -1490,9 +1490,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "PACKET_STORAGE_EPISTEMIC_DESIGN_COMPLETE_MECHANICAL_PREFLIGHT_NEXT",
-      "maturity_level": "L0_DESIGN_FROZEN_NOT_IMPLEMENTED",
-      "claim": "A source-first v1 design is now frozen for unified structured Knowledge without a second cognition network: exact SubjectVM-owned resolved SIGNAL communicates the current graph-produced 24D ThoughtToken through a 64-byte event-bound physical packet; receiver copy/lifecycle reuses KnowledgeArena and local payload storage; Subject Graph sees one reusable 25D epistemic presence+token block. Shared mechanics and useful transferred knowledge remain unimplemented/unqualified.",
+      "status": "PACKET_EPISTEMIC_MECHANICALLY_QUALIFIED_SHARED_IMPLEMENTATION_ADMISSION_REVIEW_NEXT",
+      "maturity_level": "L0_MECHANICALLY_QUALIFIED_NOT_IMPLEMENTED",
+      "claim": "The first natural unified Knowledge packet slice is now mechanically qualified study-locally: exact SubjectVM-owned SIGNAL can bind current graph-produced ThoughtToken content to the same physical event, with fixed 64-byte encoding, independent byte/cost/damage admission, receiver-local copy storage and reusable 25D epistemic ingress. Shared runtime integration and scientific usefulness remain unqualified.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1501,7 +1501,8 @@
         "docs/迭代/v0.604_generic_subject_vm_semantic_ingress_capacity_and_horizontal_knowledge_realign_source-first审查.md",
         "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
         "docs/迭代/v0.614_unified_structured_knowledge_propagation_admission_source-first审查.md",
-        "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md"
+        "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md",
+        "docs/迭代/v0.616_knowledge_thought_token_packet_epistemic_ingress机械预检.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1510,20 +1511,21 @@
         "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
         "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
         "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
-        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-STORAGE-EPISTEMIC-INGRESS-DESIGN"
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-STORAGE-EPISTEMIC-INGRESS-DESIGN",
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-INGRESS-PREFLIGHT"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
-        "Unified natural Knowledge flow is designed but not implemented or scientifically qualified.",
-        "Physical SignalEvent remains the sole delivery authority; no parallel Knowledge delivery RNG/path is admitted.",
-        "First natural packet source is the current graph-produced ThoughtToken for an exact SubjectVM-owned resolved SIGNAL; runtime random held-copy forwarding remains control-only.",
-        "Production v1 packet is fixed 64 bytes (16-byte provenance header + 24D int16 payload); content/catalog IDs do not teleport payload.",
-        "Receiver graph ingress is one reusable 25D presence+token block independent of attention-slot count; provenance stays structural sidecar.",
-        "Received token is epistemic evidence, not Objective-Fact truth, teacher target, source-authority trust or designer value.",
-        "KnowledgeArena copy/lifecycle/capacity and inherited capacity/attention are reused; generic payload storage is local and dedup occurs only after receipt.",
-        "Legacy sparse/latent Action routes, fixed 45D/copy bus and direct KnowledgeSystem transport remain control/reference.",
-        "Knowledge-OFF remains ablation/control, not an integrated Knowledge-ON prerequisite.",
-        "Selection/V7, long-term held-copy recall and variable-length packet semantics remain unqualified."
+        "Mechanics are study-local qualified but shared runtime/config/checkpoint implementation is not admitted yet.",
+        "Physical SignalEvent remains sole delivery authority; no second packet queue/delivery RNG is allowed.",
+        "Packet source is current graph-produced ThoughtToken only under exact SubjectVM-owned resolved SIGNAL provenance; arbitrary held-copy forwarding remains out of scope.",
+        "Packet is fixed 64 bytes and content/catalog IDs do not teleport payload.",
+        "Damage namespace candidate is Stream.KNOWLEDGE_DAMAGE phase194 keyed by physical event ID and payload-byte index; shared admission must preserve exact keyed semantics.",
+        "Receiver dedup happens only after physical receipt; copy provenance remains source/event-specific.",
+        "Epistemic graph ingress is reusable 25D and does not scale vocabulary width with attention slots.",
+        "Received content remains epistemic evidence, not Objective-Fact truth or source reputation/value.",
+        "Paused 86D implementation remains separate until shared composition review.",
+        "Long-term held-copy recall, Knowledge-ON ecology, Selection/V7 remain unqualified."
       ]
     },
     {
