@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
+  "active_experiment_id": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_READBACK_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_READBACK_SOURCE_FIRST"
+    "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
   ],
   "experiments": [
     {
@@ -39427,13 +39427,14 @@
     {
       "id": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_READBACK_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_POST_IMMEDIATE_ROBUST_RESERVOIR_READBACK_ARCHITECTURE_REVIEW",
+      "status": "COMPLETE_GRAPH_QUERY_ASSOCIATIVE_RESERVOIR_READBACK_ARCHITECTURE_SELECTED_DESIGN_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "After ROBUST immediate epistemic causal qualification, identify the minimum subject-owned long-term stored-copy readback architecture that reuses the existing KnowledgeArena/payload store and25D epistemic evidence block without a runtime random memory selector or second semantic bus.",
       "parent_experiment_id": "ASSESS_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
-      "source_doc": "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md",
+      "source_doc": "docs/迭代/v0.633_post_86d_epistemic_reservoir_readback_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.633_post_86d_epistemic_reservoir_readback_source-first审查.md",
         "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md",
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/迭代/v0.617_knowledge_thought_token_packet_shared_implementation_admission_source-first审查.md"
@@ -39453,14 +39454,60 @@
         "shared_runtime_change": false,
         "immediate_causal_classification": "ROBUST",
         "reservoir_readback_currently_implemented": false,
+        "selected_architecture": "graph-query-23d-associative-readback",
+        "request_coordinate": 20,
+        "query_coordinates": 23,
+        "persistent_cursor": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first reservoir readback architecture review after ROBUST immediate graph causal qualification.",
+      "result_summary": "Source audit rejects runtime-selected/latest memory, fixed-slot first slice and one-coordinate associative ranking. It selects a graph-requested holder-local associative readback for design: existing query coordinate controls request, the remaining23D current cognition forms the content query, deterministic cosine ranks active older copies, cost scales with scanned copies, and selected content reuses the same25D epistemic ingress. Shared readback remains unimplemented.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
+      ]
+    },
+    {
+      "id": "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK",
+      "type": "ARCHITECTURE_DESIGN_REVIEW",
+      "status": "PENDING_GRAPH_QUERY_ASSOCIATIVE_RESERVOIR_READBACK_DESIGN",
+      "evidence_class": "ARCHITECTURE_DESIGN",
+      "new_mechanism": false,
+      "purpose": "Freeze the exact subject-requested associative reservoir readback contract: request gate,23D query mask, holder-local eligibility/tie-break, O(N) search/read/ingress physical cost, bounded scheduler insertion, provenance and compatibility before mechanical preflight.",
+      "parent_experiment_id": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_READBACK_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.633_post_86d_epistemic_reservoir_readback_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.633_post_86d_epistemic_reservoir_readback_source-first审查.md",
+        "docs/KNOWLEDGE_ARCHITECTURE.md",
+        "src/se/subject_vm/association.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation/source-first only; do not implement reservoir readback in the design unit.",
+        "Do not introduce runtime random/latest/value/confidence/reward/truth/source-reputation ranking.",
+        "Do not add a second semantic bus, second cognition scheduler or Objective-Fact relabeling.",
+        "Do not expand ThoughtToken width or fixed reservoir slot vocabulary in the first design without a new source-first disposition.",
+        "Do not start Knowledge-ON ecology, Selection or V7."
+      ],
+      "protocol": {
+        "source_first": true,
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "selected_candidate": "graph-query-23d-associative-readback",
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending exact architecture design after v0.633 source review selected graph-query associative readback.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

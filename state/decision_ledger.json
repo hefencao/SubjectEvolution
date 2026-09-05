@@ -6883,6 +6883,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
       ],
       "next_p0": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_READBACK_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK-REVIEW",
+      "experiment_id": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_READBACK_SOURCE_FIRST",
+      "status": "SELECT_GRAPH_QUERY_ASSOCIATIVE_RESERVOIR_READBACK_FOR_DESIGN",
+      "source_doc": "docs/迭代/v0.633_post_86d_epistemic_reservoir_readback_source-first审查.md",
+      "decision": "Reject runtime random/latest/value-ranked copy choice, fixed reservoir slots as the first slice, and port20-only content ranking. Design a subject-requested holder-local associative readback using existing query coordinate20 as request authority and the remaining23D current cognition as content query; deterministic value-neutral cosine ranks all active older holder copies, search/read cost is explicit, one copy max is returned per existing cognition operation into the same25D epistemic ingress, with provenance remaining structural sidecar and no persistent cursor/second scheduler.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK-REVIEW"
+      ],
+      "next_p0": "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
     }
   ]
 }

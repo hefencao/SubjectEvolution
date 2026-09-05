@@ -1,0 +1,163 @@
+{
+  "candidates": {
+    "fixed_reservoir_slot_reference": {
+      "decision": "REJECT_FIRST_SLICE",
+      "reason": "all24 token coordinates already have durable owners; exact slots require width expansion or role reallocation and introduce a fixed-slot prior"
+    },
+    "graph_query_23d_associative_readback": {
+      "candidate_universe": "all active KnowledgeArena copies owned by the same holder subject and older than the current tick",
+      "content_query": "current24D operation token excluding request coordinate20",
+      "cost": "charge search proportional to active holder copy count plus fixed24-coordinate read/ingress cost; no free reservoir index",
+      "decision": "SELECT_FOR_DESIGN",
+      "ingress": "decode selected receiver-local payload into the existing presence+24D epistemic evidence block for the next internal activation",
+      "provenance": "copy_id/local_content/source subject/action/physical event/receive tick/confidence remain non-neural sidecar",
+      "ranking": "existing value-neutral cosine math; no confidence/reward/truth/source reputation weighting",
+      "request_gate": "existing query coordinate20; design must freeze a symmetric/value-neutral gate and threshold",
+      "scheduler": "at most one reservoir copy per already-existing cognition operation; existing max2 microstep budget is the outer bound",
+      "tie_break": "deterministic stable metadata only"
+    },
+    "port20_only_associative_query": {
+      "decision": "REJECT",
+      "mechanical_counterexample": {
+        "content_ranked_ids": [
+          1001,
+          1002
+        ],
+        "content_similarities": [
+          1.0,
+          -1.0
+        ],
+        "one_dim_ranked_ids": [
+          1002,
+          1001
+        ],
+        "one_dim_similarities": [
+          1.0,
+          1.0
+        ]
+      },
+      "reason": "one-dimensional cosine cannot distinguish candidates that agree on port20; deterministic tie-break becomes the effective selector"
+    },
+    "runtime_random_or_latest_copy": {
+      "decision": "REJECT",
+      "reason": "runtime would own semantic memory choice rather than the Subject graph"
+    }
+  },
+  "canonical_sha256": "e25fd9d4daedc67ea572d399b292be9b1641271397ca1b14c201fa4ad96d1046",
+  "claim_boundary": "Source-first architecture selection only. No reservoir readback implementation, no fresh Knowledge-ON ecology, no semantic correctness/fitness/Selection/V7 claim.",
+  "classification": "GRAPH_QUERY_ASSOCIATIVE_EPISTEMIC_RESERVOIR_READBACK_SELECTED_DESIGN_NEXT",
+  "contract_passed": 17,
+  "contract_total": 17,
+  "contracts": {
+    "all_active_holder_copies_are_scanned_and_search_cost_scales_linearly": true,
+    "already_selected_copy_is_excluded_within_same_bounded_microstep_chain": true,
+    "confidence_reward_truth_and_source_reputation_do_not_enter_ranking": true,
+    "copy_provenance_remains_structural_sidecar": true,
+    "no_persistent_cursor_or_second_scheduler_is_required": true,
+    "one_copy_max_per_existing_cognition_operation": true,
+    "reject_fixed_slot_selector_without_token_width_or_role_reallocation": true,
+    "reject_reusing_only_port20_as_content_similarity_query": true,
+    "reject_runtime_random_or_value_ranked_copy_selection": true,
+    "remaining_23d_current_operation_token_is_the_content_query": true,
+    "request_authority_reuses_existing_query_coordinate_without_new_neural_width": true,
+    "request_coordinate_is_excluded_from_reservoir_content_similarity": true,
+    "reservoir_readback_is_not_semantic_truth_or_fitness_qualification": true,
+    "same_tick_received_copy_is_not_eligible_for_later_readback": true,
+    "selected_payload_reuses_existing_25d_epistemic_ingress": true,
+    "selection_is_holder_local_active_copy_cosine_only": true,
+    "thought_event_recall_behavior_remains_independent_and_unchanged": true
+  },
+  "fresh_scientific_runs": 0,
+  "new_mechanism": false,
+  "next_p0": "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK",
+  "schema": "se-knowledge-post-86d-epistemic-reservoir-readback-source-review-v1",
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_fact_passed": 8,
+  "source_fact_total": 8,
+  "source_facts": {
+    "bounded_cognition_scheduler_is_two_microsteps": true,
+    "current_24d_operation_token_has_no_unowned_port": true,
+    "current_thought_event_query_mask_is_one_coordinate": true,
+    "generic_value_neutral_cosine_ranker_already_exists": true,
+    "immediate_causal_qualification_is_robust": true,
+    "ordered_cognition_ordinal_is_explicitly_nonsemantic": true,
+    "payload_store_has_stable_copy_provenance_and_payload_api": true,
+    "production_has_no_generic_later_payload_readback_caller": true
+  },
+  "source_sha256": {
+    "knowledge_epistemic_storage": "78f3becc591e8b4c1a59fd11f2010ed0b57f83de2d367f9c9c8fb0ada1c50e81",
+    "runtime_subject_vm_activation": "5b55ec7ff87ff75f234fe7fd028bcb390ce634863489c556d00ea22ad2f3cb4b",
+    "subject_vm_association": "c54c5d377a531a2c82d1db6da759595e8177b00751b43489e085683948c9c9cb",
+    "subject_vm_profiles": "f7e689f4f1b43c6096167a97f4901a68e523466cc81d88f38735745c339df3f1",
+    "subject_vm_recall_request": "c9751df90c8c55de2120d160dd99d061bfccd07565cb276b134f950c415b99be",
+    "v0632_assessment": "4c1c1915835605d6ca10101a1914e640c39cb19196d396c676e5cdd919d69ac9"
+  },
+  "token_port_ownership": {
+    "candidate_action": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "candidate_argument": [
+      16,
+      17,
+      18,
+      22,
+      23
+    ],
+    "entity_reference": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "objective_item_reference": [
+      6,
+      7,
+      19,
+      21
+    ],
+    "owned_ports": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "relation_reference": [
+      5
+    ],
+    "thought_event_query": [
+      20
+    ],
+    "token_width": 24,
+    "unowned_ports": []
+  }
+}

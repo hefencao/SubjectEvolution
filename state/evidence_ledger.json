@@ -20748,6 +20748,59 @@
       "claim_boundary": "ROBUST controlled immediate graph causal penetration only. No semantic correctness, long-term reservoir readback, ecological benefit, Selection or V7 claim.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_post_86d_immediate_epistemic_packet_causal_panel_v1",
       "report_sha256": "14c0918b25f136864a9c529c3f6dc939587582c3e9d0976e01d44e2927242229"
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK-REVIEW",
+      "experiment_id": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_READBACK_SOURCE_FIRST",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "status": "GRAPH_QUERY_ASSOCIATIVE_RESERVOIR_READBACK_SELECTED_DESIGN_NEXT",
+      "source_doc": "docs/迭代/v0.633_post_86d_epistemic_reservoir_readback_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "GRAPH_QUERY_ASSOCIATIVE_EPISTEMIC_RESERVOIR_READBACK_SELECTED_DESIGN_NEXT",
+        "source_facts_passed": 8,
+        "source_facts_total": 8,
+        "architecture_contracts_passed": 17,
+        "architecture_contracts_total": 17,
+        "immediate_causal_classification": "ROBUST",
+        "production_later_readback_exists": false,
+        "token_width": 24,
+        "unowned_token_ports": [],
+        "rejected_candidates": [
+          "runtime-random/latest/value-ranked",
+          "fixed-reservoir-slot-first-slice",
+          "port20-only-associative-query"
+        ],
+        "selected_candidate": "graph-query-23d-associative-readback",
+        "request_coordinate": 20,
+        "content_query_coordinates": 23,
+        "same_holder_only": true,
+        "same_tick_excluded": true,
+        "linear_active_copy_scan_cost": true,
+        "max_selected_per_operation": 1,
+        "existing_microstep_budget": 2,
+        "persistent_cursor_required": false,
+        "same_25d_epistemic_ingress": true,
+        "review_canonical_sha256": "e25fd9d4daedc67ea572d399b292be9b1641271397ca1b14c201fa4ad96d1046",
+        "review_file_sha256": "9fc1ef557acf06d5020b421affcaed9472792b1fa81e236722f8875c31ce6d64",
+        "review_source_sha256": "c9aa091bf82279382cde1a541599d721da62e6d6e8108dad265d07106141f10d",
+        "test_source_sha256": "509e2c87345cefa91ebe07fc25b41bcf371b0c3f50650c1ade3f2a385c27e67c",
+        "source_doc_sha256": "b9cf5aa441c825cf4cfdbc5d964f8371241f276929e7d8fd96f95cc8c797364f",
+        "next_component": "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
+      },
+      "artifacts": [
+        "docs/迭代/v0.633_post_86d_epistemic_reservoir_readback_source-first审查.md",
+        "studies/knowledge_post_86d_epistemic_reservoir_readback_review_v1/review.py",
+        "studies/knowledge_post_86d_epistemic_reservoir_readback_review_v1/review.json",
+        "studies/knowledge_post_86d_epistemic_reservoir_readback_review_v1/test_review.py",
+        "studies/knowledge_post_86d_epistemic_reservoir_readback_review_v1/README.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
+      ],
+      "claim_boundary": "Zero-Simulation source/architecture selection only. It does not implement reservoir readback, prove associative retrieval quality, semantic correctness, fitness/ecology, Knowledge-ON benefit, Selection or V7."
     }
   ]
 }
