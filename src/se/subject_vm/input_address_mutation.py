@@ -39,6 +39,13 @@ def _input_port_path(name: str) -> tuple[str, ...]:
         if feature.startswith("target-slot-"):
             return prefix + ("target-slot", f"slot-{feature[len('target-slot-'):]}")
         raise ValueError(f"unclassified SubjectVM relation input port: {name}")
+    if name == "epistemic-packet-present":
+        return ("epistemic", "evidence", "presence")
+    if name.startswith("epistemic-thought-token-"):
+        coordinate = name[len("epistemic-thought-token-") :]
+        if not coordinate.isdigit():
+            raise ValueError(f"unclassified SubjectVM epistemic input port: {name}")
+        return ("epistemic", "evidence", "thought-token", f"coordinate-{coordinate}")
     if not name.startswith("objective-item-"):
         raise ValueError(f"unclassified SubjectVM input port: {name}")
     rest = name[len("objective-item-") :]

@@ -6795,6 +6795,28 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-SHARED-IMPLEMENTATION-ADMISSION"
       ],
       "next_p0": "IMPLEMENT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING-VALIDATION-PENDING",
+      "experiment_id": "IMPLEMENT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
+      "status": "SUPERSEDED_BY_FULL_VALIDATED_ACCEPTANCE",
+      "source_doc": "docs/迭代/v0.626_post_86d_epistemic_heritable_input_addressability工程实现.md",
+      "decision": "Keep the0.287.0 descriptor-only implementation as the active validation candidate, not an accepted capability. Focused production descriptor/sampler/lifecycle/packet regressions pass37/37, but shared heritable semantics require one unchanged-source bounded FULL before acceptance. Do not expand into reservoir or fresh Knowledge-ON during validation.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING"
+      ],
+      "next_p0": null
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING-ACCEPTANCE",
+      "experiment_id": "IMPLEMENT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
+      "status": "ACCEPT_DESCRIPTOR_ONLY_0_287_EPISTEMIC_HERITABLE_ADDRESSABILITY_FULL_VALIDATED",
+      "source_doc": "docs/迭代/v0.626_post_86d_epistemic_heritable_input_addressability工程实现.md",
+      "decision": "Accept the0.287.0 descriptor-only shared implementation after one unchanged-source bounded FULL completed63/63 core batches over296 files/5 shards with complete=true and passed=true on fingerprint 9bf6efcf323a0c0bb59d3d099cc11b946d2207786027b4908b19881d05643448. Existing schema-tree heredity can now reach the accepted25D epistemic evidence suffix without new family weights, config fields, checkpoint fields or runtime schema. This closes addressability only; immediate packet causal qualification and stored-copy reservoir readback remain separate next scientific/architecture units.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING"
+      ],
+      "next_p0": null
     }
   ]
 }

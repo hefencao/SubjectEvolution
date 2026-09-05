@@ -20435,6 +20435,52 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-PREFLIGHT"
       ],
       "claim_boundary": "Admission evidence only. It authorizes a descriptor-only 0.287.0 shared implementation with bounded FULL; it does not itself implement addressability or qualify reservoir/usefulness/Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
+      "experiment_id": "IMPLEMENT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
+      "evidence_class": "ENGINEERING_IMPLEMENTATION",
+      "status": "SHARED_IMPLEMENTATION_FULL_VALIDATED_ACCEPTED",
+      "source_doc": "docs/迭代/v0.626_post_86d_epistemic_heritable_input_addressability工程实现.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "engineering_version": "0.287.0",
+        "runtime_schema": "se-subject-vm-runtime-v29",
+        "shared_scientific_source_paths": [
+          "src/se/subject_vm/input_address_mutation.py"
+        ],
+        "new_config_fields": [],
+        "new_checkpoint_fields": [],
+        "production_fact_width": 86,
+        "enabled_epistemic_total_width": 111,
+        "enabled_descriptor_bijective": true,
+        "operations_birth_epistemic_reachability": true,
+        "focused_tests_passed": 37,
+        "bounded_full_complete": true,
+        "accepted": true,
+        "descriptor_source_sha256": "5db1cd9484f4e41a014bc8bf56b9f59ef9c3ad757c117c8bc7f1e43c45abe190",
+        "core_test_sha256": "41be8e778ece205dff89d2eed232348b6b813e37cb7475fb5973b1e10e5204c2",
+        "source_doc_sha256": "85d5935d7cd87c5eb16f1d1efea00433226c643af59c8a2c88dcc239cfbcb97d",
+        "bounded_full_passed": true,
+        "final_full_baseline": "6428c3f7c11acf8eb30f03520f294d3f88e8e654",
+        "final_full_source_tree_sha256": "9bf6efcf323a0c0bb59d3d099cc11b946d2207786027b4908b19881d05643448",
+        "final_full_core_file_count": 296,
+        "final_full_shard_count": 5,
+        "final_full_planned_batch_count": 63,
+        "final_full_completed_batch_count": 63
+      },
+      "artifacts": [
+        "docs/迭代/v0.626_post_86d_epistemic_heritable_input_addressability工程实现.md",
+        "src/se/subject_vm/input_address_mutation.py",
+        "tests/test_subject_vm_schema_factorized_input_address_mutation.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-SHARED-IMPLEMENTATION-ADMISSION",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-PREFLIGHT"
+      ],
+      "claim_boundary": "Shared engineering acceptance only. It qualifies ordinary schema-tree heredity reachability of the existing25D epistemic evidence suffix. It does not qualify immediate packet causal usefulness, stored-copy reservoir readback, integrated Knowledge-ON evolution, Selection or V7."
     }
   ]
 }

@@ -1,9 +1,7 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY_SHARED_IMPLEMENTATION_ADMISSION",
-  "next_experiment_ids": [
-    "IMPLEMENT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY"
-  ],
+  "active_experiment_id": "IMPLEMENT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
+  "next_experiment_ids": [],
   "experiments": [
     {
       "id": "SG-55",
@@ -39012,13 +39010,14 @@
     {
       "id": "IMPLEMENT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
       "type": "SHARED_ENGINEERING_IMPLEMENTATION",
-      "status": "PENDING_DESCRIPTOR_ONLY_EPISTEMIC_ADDRESSABILITY_ENGINEERING_0_287",
+      "status": "COMPLETE_0_287_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY_FULL_VALIDATED_ACCEPTED",
       "evidence_class": "ENGINEERING_IMPLEMENTATION",
       "new_mechanism": false,
       "purpose": "Implement the admitted post-86D epistemic evidence descriptor in the existing schema-tree input-address owner, advance engineering to0.287.0, preserve disabled86 identity/runtime-v29, and complete bounded FULL before acceptance.",
       "parent_experiment_id": "REVIEW_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY_SHARED_IMPLEMENTATION_ADMISSION",
-      "source_doc": "docs/迭代/v0.625_post_86d_epistemic_addressability_shared_implementation_admission_source-first审查.md",
+      "source_doc": "docs/迭代/v0.626_post_86d_epistemic_heritable_input_addressability工程实现.md",
       "context_docs": [
+        "docs/迭代/v0.626_post_86d_epistemic_heritable_input_addressability工程实现.md",
         "docs/迭代/v0.625_post_86d_epistemic_addressability_shared_implementation_admission_source-first审查.md",
         "docs/迭代/v0.624_post_86d_epistemic_heritable_input_addressability机械预检.md",
         "docs/迭代/v0.623_post_86d_epistemic_input_addressability_source-first设计.md"
@@ -39042,14 +39041,36 @@
         "reservoir_readback_in_scope": false,
         "selection_qualification": false,
         "V7_authorized": false,
-        "accepted": false
+        "accepted": true,
+        "implementation_complete": true,
+        "focused_validation_complete": true,
+        "focused_tests_passed": 37,
+        "bounded_full_complete": true,
+        "bounded_full_passed": true,
+        "shared_scientific_source_paths": [
+          "src/se/subject_vm/input_address_mutation.py"
+        ],
+        "new_config_fields": [],
+        "new_checkpoint_fields": [],
+        "production_fact_width": 86,
+        "enabled_epistemic_total_width": 111,
+        "descriptor_source_sha256": "5db1cd9484f4e41a014bc8bf56b9f59ef9c3ad757c117c8bc7f1e43c45abe190",
+        "core_test_sha256": "41be8e778ece205dff89d2eed232348b6b813e37cb7475fb5973b1e10e5204c2",
+        "source_doc_sha256": "85d5935d7cd87c5eb16f1d1efea00433226c643af59c8a2c88dcc239cfbcb97d",
+        "final_full_baseline": "6428c3f7c11acf8eb30f03520f294d3f88e8e654",
+        "final_full_source_tree_sha256": "9bf6efcf323a0c0bb59d3d099cc11b946d2207786027b4908b19881d05643448",
+        "final_full_core_file_count": 296,
+        "final_full_shard_count": 5,
+        "final_full_planned_batch_count": 63,
+        "final_full_completed_batch_count": 63
       },
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-SHARED-IMPLEMENTATION-ADMISSION",
-        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending descriptor-only shared implementation after v0.625 admission. No shared acceptance exists until bounded FULL passes.",
+      "result_summary": "Engineering0.287.0 descriptor-only implementation is FULL-validated and accepted. Existing schema-tree heredity now reaches the accepted25D epistemic evidence suffix; enabled111D descriptor and real operations-birth reachability pass focused regression, and one unchanged-source bounded FULL completed63/63 core batches over296 files/5 shards with complete=true and passed=true on fingerprint 9bf6efcf323a0c0bb59d3d099cc11b946d2207786027b4908b19881d05643448. Runtime-v29, flat node_input_port genotype, packet transport/storage and checkpoint schema are unchanged. Reservoir readback and Knowledge-ON usefulness remain unqualified.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

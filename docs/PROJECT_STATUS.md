@@ -1,15 +1,15 @@
 # SubjectEvolution 当前项目状态
-版本：**0.286.0**
+版本：**0.287.0**
 
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前执行摘要。稳定治理锚点：`SG-11G4 / 12b18282`。
 
 ## 1. 当前主任务
-`REVIEW_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY_SHARED_IMPLEMENTATION_ADMISSION` 已完成：v0.624的111D descriptor资格被准入为**descriptor-only shared engineering**。review **9/9 source facts + 10/10 contracts PASS**；下一工程只改existing input-address descriptor semantics，project version将 **0.286.0→0.287.0**，runtime schema保持v29，最终必须bounded FULL。
+`IMPLEMENT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY` 已完成并accepted：0.287.0 production descriptor把 `epistemic-packet-present` 与24个ThoughtToken坐标映射到v0.624资格化的evidence subtree；enabled descriptor exact111D，真实operations birth mutation可到达epistemic port86。focused **37/37 PASS**，最终 bounded FULL **63/63 batches、296 core files、5 shards、complete=true、passed=true**，source fingerprint `9bf6efcf323a…43448`。
 
 ## 2. 当前 shared capability 边界
 - `dynamic-knowledge-epistemic-v1` 复用唯一 `InformationSystem` physical delivery transaction，不建立第二 packet queue。
 - `KnowledgeArena` 继续拥有 logical copy/capacity/lifecycle；receiver-local `ThoughtTokenPayloadStore` 只拥有 bytes 与 provenance。
-- SubjectVM 的25D `present + 24D token` epistemic suffix在runtime上可读；v0.624已机械证明结构化descriptor在111D上bijective/reachable且width-local，但shared `input_address_mutation.py` **仍未实现该路径并继续fail-close**。
+- SubjectVM 的25D `present + 24D token` epistemic suffix在runtime上可读；0.287.0已把v0.624结构化descriptor接入shared `input_address_mutation.py`，enabled 111D现在已被existing schema-tree heredity寻址并通过bounded FULL acceptance。
 - persistent packet copy 会跨tick保存，但当前没有 production `epistemic_payload_store.payload(...)` readback caller；**persistent storage ≠ queryable long-term reservoir**。
 - production unified fact base现已切到86D；active epistemic组合仍exact **111D = 86D + 25D**。packet transport/storage/ingress实现未修改。
 - ObjectiveItem source event address只作为ID+tick structural sidecar进入existing Shared Recall；exact address命中时绕过cosine，任何miss/tick/owner/intersection错误均fail-close且不fallback。
@@ -17,16 +17,16 @@
 - fresh Knowledge-ON science、variable-length packet、held-copy forwarding、multi-packet scheduler、source reputation/truth、Selection/V7 继续 HOLD。
 
 ## 3. 类型化任务进度树
-- `[MAIN-EXP]`：v0.623 design、v0.624 preflight、v0.625 implementation admission均已完成；下一P0为0.287.0 shared engineering。
+- `[MAIN-EXP]`：v0.623 design、v0.624 preflight、v0.625 admission均已完成。
 - `[BRANCH-EXP]`：无当前 promoted exploration；旧86D dirty implementation仅保留历史参考，禁止直接resume/merge。
 - `[PARAM-EXP]`：当前无参数探索。
 - `[EVOLVE-ENV]`：当前无环境语义变更。
-- `[EVOLVE-SUBJECT]`：0.286.0已接受86D fact ABI、5-coordinate SHARE与exact item-source recall。
+- `[EVOLVE-SUBJECT]`：0.286.0的86D迁移与0.287.0 epistemic descriptor implementation均已FULL accepted。
 - `[ENGINEERING]`：SubjectVM runtime v29已实现，v28 missing exact-address fields按zero/-1兼容恢复。
-- `[DOC-GOV]`：旧dirty implementation节点继续hard block；当前active authority为v0.625 shared implementation admission review。
+- `[DOC-GOV]`：旧dirty implementation节点继续hard block；当前active authority为v0.626 engineering implementation。
 
 ## 4. 当前验收状态
-0.285.0 packet substrate与0.286.0 86D迁移均已shared accepted。v0.624机械资格关闭descriptor几何不确定性；v0.625进一步确认实现不需要新config、ports、lifecycle、storage或checkpoint field，只需扩 `src/se/subject_vm/input_address_mutation.py` 的canonical parser。由于enabled factorized heredity从fail-close变为可达111D，这是shared heritable semantics变更，所以工程版本必须升0.287.0并完成bounded FULL；runtime-v29不升版。
+0.285.0 packet substrate与0.286.0 86D迁移均已shared accepted。0.287.0只扩canonical input descriptor parser，不新增config/ports/lifecycle/storage/checkpoint field，runtime保持v29；enabled111D descriptor、real operations-birth reachability以及最终 bounded FULL 63/63均已通过。该acceptance只证明epistemic input已经成为ordinary heredity可达的shared substrate，不证明Knowledge-ON usefulness。
 
 ## 5. 下一动作
-唯一P0是 `IMPLEMENT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY`：只实现已准入descriptor mapping，推进0.287.0，保持runtime-v29与disabled86 identity，focused后按impact guard执行bounded FULL。stored packet reservoir readback、fresh Knowledge-ON、Selection/V7继续HOLD；Knowledge-OFF long-horizon baseline可独立并行。
+当前0.287.0工程单元已闭合。下一独立source-first单元应是small immediate packet causal qualification：验证自然可遗传epistemic input address在真实packet receipt下是否形成可归因graph causal effect，并保留transport/content/ingress cuts。stored-copy reservoir readback仍是之后的独立资格。

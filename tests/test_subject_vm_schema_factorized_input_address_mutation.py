@@ -11,6 +11,7 @@ from se.subject_vm import (
     SUBJECT_VM_ACTIVATION_SCHEMA,
     SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CONTEXT_FEEDBACK_SOURCE_RECALL_MATCH_INPUT_PORT_SCHEMA,
     SUBJECT_VM_INPUT_ADDRESS_MUTATION_LEGACY_FLAT_SCHEMA,
+    SUBJECT_VM_INPUT_ADDRESS_MUTATION_OPERATIONS_SCHEMA,
     SUBJECT_VM_INPUT_ADDRESS_MUTATION_SCHEMA_TREE_SCHEMA,
     SUBJECT_VM_INPUT_PORT_SCHEMA,
     SUBJECT_VM_OUTPUT_PORT_SCHEMA,
@@ -26,7 +27,12 @@ from se.subject_vm import (
     subject_vm_input_port_descriptors,
     validate_subject_vm_config,
 )
-from se.subject_vm.config import load_subject_vm_config, subject_vm_input_port_width
+from se.subject_vm.config import (
+    SUBJECT_VM_EPISTEMIC_INGRESS_SCHEMA,
+    SubjectVMEpistemicIngressConfig,
+    load_subject_vm_config,
+    subject_vm_input_port_width,
+)
 from se.subject_vm.lifecycle import _draw, _identity_seed, _nonzero_gate
 from se.subject_vm.ports import subject_vm_input_port_names
 from se.subject_vm.profiles import unified_subject_vm_capability_config
@@ -259,3 +265,86 @@ def test_factorized_birth_keeps_flat_storage_and_uses_isolated_proposal_streams(
         entity_ids=np.asarray([1], dtype=np.uint64),
         subject_ids=np.asarray([1], dtype=np.uint64),
     ).storage.node_structural_array_names()
+
+
+
+def _epistemic_activation():
+    activation = unified_subject_vm_capability_config().activation
+    return replace(
+        activation,
+        epistemic_ingress=SubjectVMEpistemicIngressConfig(
+            schema=SUBJECT_VM_EPISTEMIC_INGRESS_SCHEMA,
+            enabled=True,
+        ),
+    )
+
+
+def test_epistemic_enabled_descriptor_is_exact_111d_structural_bijection() -> None:
+    disabled = unified_subject_vm_capability_config().activation
+    enabled = _epistemic_activation()
+    old = subject_vm_input_port_descriptors(disabled)
+    descriptors = subject_vm_input_port_descriptors(enabled)
+    names = subject_vm_input_port_names(enabled)
+    assert len(old) == 86
+    assert len(descriptors) == len(names) == subject_vm_input_port_width(enabled) == 111
+    assert descriptors[:86] == old
+    assert [item.flat_port for item in descriptors] == list(range(111))
+    assert len({item.path for item in descriptors}) == 111
+    assert descriptors[86].name == "epistemic-packet-present"
+    assert descriptors[86].path == ("epistemic", "evidence", "presence")
+    assert descriptors[87].path == (
+        "epistemic", "evidence", "thought-token", "coordinate-0"
+    )
+    assert descriptors[-1].path == (
+        "epistemic", "evidence", "thought-token", "coordinate-23"
+    )
+
+
+def test_epistemic_factorized_sampler_targets_presence_and_token_without_new_weights() -> None:
+    activation = _epistemic_activation()
+    base = {700: 0.5, 701: 0.5, 702: 0.5}
+    presence = sample_schema_factorized_input_port(
+        activation,
+        disable_probability=0.0,
+        draw=lambda stream: {**base, 703: 0.25}.get(stream, 0.5),
+        stream_base=700,
+    )
+    token0 = sample_schema_factorized_input_port(
+        activation,
+        disable_probability=0.0,
+        draw=lambda stream: {**base, 703: 0.75, 704: 0.01}.get(stream, 0.5),
+        stream_base=700,
+    )
+    assert presence == 86
+    assert token0 == 87
+
+
+def test_operations_birth_mutation_can_retarget_existing_node_to_epistemic_presence(monkeypatch) -> None:
+    import se.subject_vm.lifecycle as lifecycle_module
+
+    base = unified_subject_vm_capability_config()
+    cfg = replace(
+        base,
+        activation=_epistemic_activation(),
+        topology_evolution=_topology(
+            address_schema=SUBJECT_VM_INPUT_ADDRESS_MUTATION_OPERATIONS_SCHEMA,
+            disable_probability=0.0,
+        ),
+    )
+    draws = {
+        90: 0.0,   # address mutation hit
+        91: 0.0,   # first expressed node
+        700: 0.5,  # disable gate is q=0
+        701: 0.5,  # root sibling index 2 => epistemic
+        702: 0.5,  # sole evidence child
+        703: 0.25, # presence sibling
+        800: 0.5,  # presence-mutation gate stays off
+    }
+    monkeypatch.setattr(
+        lifecycle_module,
+        "_draw",
+        lambda _seed, stream: float(draws.get(int(stream), 0.5)),
+    )
+    port, gate = _birth(cfg, child_entity=9031, child_subject=9931)
+    assert port == 86
+    assert abs(gate) >= 1.0e-7
