@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_READBACK_SOURCE_FIRST",
+  "active_experiment_id": "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK",
   "next_experiment_ids": [
-    "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
+    "PREFLIGHT_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
   ],
   "experiments": [
     {
@@ -39475,16 +39475,18 @@
     {
       "id": "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK",
       "type": "ARCHITECTURE_DESIGN_REVIEW",
-      "status": "PENDING_GRAPH_QUERY_ASSOCIATIVE_RESERVOIR_READBACK_DESIGN",
+      "status": "COMPLETE_GRAPH_QUERY_ASSOCIATIVE_RESERVOIR_READBACK_DESIGNED_MECHANICAL_PREFLIGHT_NEXT",
       "evidence_class": "ARCHITECTURE_DESIGN",
       "new_mechanism": false,
       "purpose": "Freeze the exact subject-requested associative reservoir readback contract: request gate,23D query mask, holder-local eligibility/tie-break, O(N) search/read/ingress physical cost, bounded scheduler insertion, provenance and compatibility before mechanical preflight.",
       "parent_experiment_id": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_READBACK_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.633_post_86d_epistemic_reservoir_readback_source-first审查.md",
+      "source_doc": "docs/迭代/v0.634_post_86d_epistemic_reservoir_associative_readback_source-first设计.md",
       "context_docs": [
+        "docs/迭代/v0.634_post_86d_epistemic_reservoir_associative_readback_source-first设计.md",
         "docs/迭代/v0.633_post_86d_epistemic_reservoir_readback_source-first审查.md",
         "docs/KNOWLEDGE_ARCHITECTURE.md",
-        "src/se/subject_vm/association.py"
+        "src/se/subject_vm/association.py",
+        "src/se/runtime/subject_vm_activation.py"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -39499,15 +39501,69 @@
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
-        "selected_candidate": "graph-query-23d-associative-readback",
+        "request_port": 20,
+        "request_abs_threshold": 0.5,
+        "query_width": 23,
+        "similarity_threshold": 0.8,
+        "min_age_ticks": 1,
+        "tie_break": "lowest-copy-id",
+        "max_selected_per_operation": 1,
+        "outer_microstep_budget": 2,
+        "search_per_copy_cost_units": 1,
+        "selected_fixed_read_ingress_units": 29,
+        "energy_per_cost_unit": 7.8125e-06,
+        "persistent_cursor": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-ASSOCIATIVE-READBACK-DESIGN"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending exact architecture design after v0.633 source review selected graph-query associative readback.",
+      "result_summary": "Design freezes sign-symmetric abs(port20)>=0.5 request authority,23D content query excluding port20, same-holder active older copies, cosine>=0.8 with stable lowest-copy-id tie, one selected copy per existing cognition operation, O(N) scan plus29 fixed read/ingress units at the current safe energy scale, and one-step25D overlay through the existing max2 internal scheduler. Shared implementation remains unadmitted.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_GRAPH_QUERY_ASSOCIATIVE_RESERVOIR_READBACK_MECHANICAL_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically validate the frozen v0.634 reservoir readback request/query/ranking/cost/scheduler/provenance/default-off contracts without Simulation or shared runtime changes.",
+      "parent_experiment_id": "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK",
+      "source_doc": "docs/迭代/v0.634_post_86d_epistemic_reservoir_associative_readback_source-first设计.md",
+      "context_docs": [
+        "docs/迭代/v0.634_post_86d_epistemic_reservoir_associative_readback_source-first设计.md",
+        "studies/knowledge_post_86d_epistemic_reservoir_associative_readback_design_v1/design.json",
+        "src/se/knowledge/storage.py",
+        "src/se/runtime/subject_vm_activation.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation only; do not change shared runtime in preflight.",
+        "Fail if request symmetry,23D mask, holder/min-age/exclusion, copy-id tie, debit order or111D overlay cannot be reproduced exactly.",
+        "Do not change0.5/0.8/cost thresholds based on mechanical outcome.",
+        "Do not add a second scheduler, persistent cursor, fixed-slot bus, value-ranked memory or semantic truth/reputation selector.",
+        "Do not start Knowledge-ON ecology, Selection or V7."
+      ],
+      "protocol": {
+        "source_first": false,
+        "mechanical_only": true,
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-ASSOCIATIVE-READBACK-DESIGN"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation mechanical preflight of the v0.634 exact associative reservoir readback design.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

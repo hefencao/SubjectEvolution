@@ -1,0 +1,165 @@
+{
+  "canonical_sha256": "a9b93d6eadf893466a1e57656e106b246e79886ea4197738bec7d1ec8831aaae",
+  "claim_boundary": "Architecture design only. No shared implementation, retrieval-quality qualification, long-horizon Knowledge-ON ecology, semantic correctness, Selection or V7 claim.",
+  "classification": "GRAPH_QUERY_ASSOCIATIVE_RESERVOIR_READBACK_DESIGNED_MECHANICAL_PREFLIGHT_NEXT",
+  "contract_passed": 26,
+  "contract_total": 26,
+  "contracts": {
+    "confidence_reward_truth_source_reputation_never_enter_selection": true,
+    "content_match_beats_newer_opposite_content": true,
+    "cpu_gpu_use_same_host_authoritative_readback_selection_before_subjectvm_activation": true,
+    "default_off_path_has_no_readback_config_state_draw_or_cost": true,
+    "energy_scale_reuses_current_safe_scale": true,
+    "equal_similarity_tie_uses_lowest_copy_id_not_recency": true,
+    "insufficient_post_search_read_energy_fails_closed_without_refunding_search": true,
+    "no_persistent_cursor_or_second_scheduler": true,
+    "no_request_does_not_scan_reservoir": true,
+    "read_ingress_energy_is_checked_after_selection_and_before_payload_exposure": true,
+    "readback_overlay_changes_only_selected_row_epistemic_suffix": true,
+    "readback_overlay_preserves_all86_fact_coordinates": true,
+    "request_coordinate20_is_excluded_from23d_content_query": true,
+    "request_gate_is_sign_symmetric_abs_half": true,
+    "request_with_zero23d_query_does_not_scan_reservoir": true,
+    "reservoir_readback_does_not_qualify_semantics_ecology_selection_v7": true,
+    "same_chain_exclusion_selects_next_copy_without_lowering_scan_cost": true,
+    "same_holder_only_and_same_tick_excluded": true,
+    "search_cost_is_one_unit_per_scanned_active_older_holder_copy": true,
+    "search_energy_is_checked_and_debited_before_payload_ranking": true,
+    "selected_readback_overrides_only_next_internal_activation_epistemic_suffix": true,
+    "similarity_threshold_reuses_generic_0p8_scale": true,
+    "step_local_selection_sidecar_not_immediate_ingress_identity_owner": true,
+    "successful_read_plus24d_decode_plus_ingress_cost_is29_units": true,
+    "thought_event_recall_selection_remains_independent": true,
+    "world_inputs_remain_exact_for_rows_without_selected_readback": true
+  },
+  "design": {
+    "boundedness": {
+      "max_selected_per_operation": 1,
+      "outer_cognition_microsteps": 2,
+      "persistent_cursor": false
+    },
+    "compatibility": {
+      "CPU_GPU_single_host_selector": true,
+      "SubjectVM_runtime_schema_change_expected": false,
+      "ThoughtToken_width_change": 0,
+      "default_off_identity_required": true,
+      "persistent_knowledge_state_change_expected": false
+    },
+    "content_query": {
+      "mask": "all ThoughtToken coordinates except request port20",
+      "width": 23,
+      "zero_query": "fail without reservoir scan"
+    },
+    "cost": {
+      "debit_order": [
+        "search before ranking",
+        "read+ingress after qualifying selection before payload exposure"
+      ],
+      "energy_per_cost_unit": 7.8125e-06,
+      "ingress_units": 3,
+      "read_base_units": 2,
+      "read_coordinates": 24,
+      "read_per_coordinate_units": 1,
+      "search_per_scanned_copy_units": 1,
+      "selected_fixed_units_excluding_search": 29
+    },
+    "default_off": true,
+    "eligibility": {
+      "active_only": true,
+      "holder": "same current primary subject only",
+      "min_age_ticks": 1,
+      "same_chain_copy_exclusion": true
+    },
+    "ranking": {
+      "minimum_similarity": 0.8,
+      "similarity": "cosine over23D query",
+      "tie_break": "lowest stable copy_id only",
+      "value_fields_used": []
+    },
+    "request": {
+      "gate": "abs(value) >= 0.5",
+      "sign_semantics": "none",
+      "threshold": 0.5,
+      "token_port": 20
+    },
+    "scheduler": {
+      "input_behavior": "overlay only selected row 25D epistemic suffix; preserve all other world inputs exact",
+      "insertion": "after current cognition operation emission and before the next existing internal SubjectVM activation",
+      "no_second_scheduler": true
+    },
+    "schema_candidate": "graph-query-associative-epistemic-reservoir-readback-v1",
+    "sidecar": {
+      "checkpointed": false,
+      "fields": [
+        "row",
+        "copy_id",
+        "local_content_id",
+        "source_subject_id",
+        "source_action_event_id",
+        "physical_signal_event_id",
+        "receive_tick",
+        "similarity",
+        "payload_q",
+        "search_cost_units",
+        "read_ingress_cost_units"
+      ],
+      "future_type": "EpistemicReadbackSelectionBatch",
+      "step_local_only": true
+    }
+  },
+  "fresh_scientific_runs": 0,
+  "mechanical_examples": {
+    "excluded": {
+      "read_ingress_units": 29,
+      "requested": true,
+      "scanned": 2,
+      "search_units": 2,
+      "selected": 5
+    },
+    "selected": {
+      "read_ingress_units": 29,
+      "requested": true,
+      "scanned": 2,
+      "search_units": 2,
+      "selected": 4
+    },
+    "selected_total_cost_units": 31,
+    "selected_total_energy": 0.0002421875,
+    "tied": {
+      "read_ingress_units": 29,
+      "requested": true,
+      "scanned": 2,
+      "search_units": 2,
+      "selected": 3
+    }
+  },
+  "new_mechanism": false,
+  "next_p0": "PREFLIGHT_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK",
+  "schema": "se-knowledge-post-86d-epistemic-reservoir-associative-readback-design-v1",
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_fact_passed": 10,
+  "source_fact_total": 10,
+  "source_facts": {
+    "current_safe_energy_scale_matches_accepted_standing_scale": true,
+    "existing_microstep_budget_is2": true,
+    "existing_ordered_cognition_query_port_is20": true,
+    "existing_thought_event_cost_unit_shape_is_1_2_1_3": true,
+    "generic_association_supports_value_neutral_cosine_math": true,
+    "historical_request_threshold_scale_is_half": true,
+    "knowledge_arena_has_holder_rows_copy_id_and_created_tick": true,
+    "ordered_scheduler_reuses_world_inputs_before_internal_activation": true,
+    "packet_codec_has24d_dequantization": true,
+    "token_width_is24_and_epistemic_suffix_is25": true
+  },
+  "source_sha256": {
+    "epistemic_packet_codec": "0cc123f7df27ec2ca745f4ec1f3ca9560207ba3ff5c8f67921df976183f5a131",
+    "knowledge_storage": "f5176b49c0da92b7a6491589d3d2190de1bbd57560da052113ff4e5c96c3314c",
+    "project_parameters": "56a7d2665b7d44bdf04786542aeccb28f541fe5d65119de70ea16758ef27c417",
+    "subject_vm_activation_scheduler": "5b55ec7ff87ff75f234fe7fd028bcb390ce634863489c556d00ea22ad2f3cb4b",
+    "subject_vm_association": "c54c5d377a531a2c82d1db6da759595e8177b00751b43489e085683948c9c9cb",
+    "subject_vm_profiles": "f7e689f4f1b43c6096167a97f4901a68e523466cc81d88f38735745c339df3f1",
+    "v0633_review": "9fc1ef557acf06d5020b421affcaed9472792b1fa81e236722f8875c31ce6d64"
+  }
+}

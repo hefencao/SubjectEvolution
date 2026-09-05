@@ -6894,6 +6894,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK-REVIEW"
       ],
       "next_p0": "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-ASSOCIATIVE-READBACK-DESIGN",
+      "experiment_id": "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK",
+      "status": "ACCEPT_EXACT_ASSOCIATIVE_RESERVOIR_READBACK_DESIGN_FOR_MECHANICAL_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.634_post_86d_epistemic_reservoir_associative_readback_source-first设计.md",
+      "decision": "Freeze abs(port20)>=0.5 as sign-symmetric readback request, exclude port20 from the23D content query, search all active older same-holder copies, require cosine>=0.8, tie exact scores only by lowest stable copy_id, select at most one copy per existing cognition operation, charge one search unit per scanned copy plus29 fixed read/ingress units at the current safe energy scale, and overlay only the selected row25D epistemic suffix for the next existing internal activation. Proceed only to zero-Simulation mechanical preflight; shared implementation remains unadmitted.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-ASSOCIATIVE-READBACK-DESIGN"
+      ],
+      "next_p0": "PREFLIGHT_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
     }
   ]
 }

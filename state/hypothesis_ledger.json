@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_RESERVOIR_ASSOCIATIVE_READBACK_ARCHITECTURE_SELECTED_DESIGN_NEXT",
+      "status": "ACTIVE_RESERVOIR_ASSOCIATIVE_READBACK_DESIGNED_MECHANICAL_PREFLIGHT_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
+        "PREFLIGHT_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
       ],
-      "note": "v0.632 ROBUST-qualifies immediate epistemic causal penetration. v0.633 now attributes the remaining long-term gap to absent subject-owned stored-copy readback and selects a graph-requested23D holder-local associative route for exact design. Production readback remains absent; ecology/Selection remain unqualified."
+      "note": "v0.634 freezes the graph-query associative reservoir design: abs(port20)>=0.5 request,23D content query, same-holder older active copies, cosine>=0.8, lowest-copy-id tie, O(N) scan and29-unit selected read/ingress cost under the current safe energy scale, one-copy-per-operation and existing max2 scheduler. Production remains unimplemented; mechanical preflight is next."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
+    "PREFLIGHT_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
   ],
   "note": "GenomeOrganization and packet/86D/addressability substrates are accepted. v0.629 freezes a fresh32-receiver immediate packet causal panel design on seeds629101..629116 without execution; exact preregistration is next. Reservoir readback, Knowledge usefulness, Selection and V7 remain unqualified."
 }

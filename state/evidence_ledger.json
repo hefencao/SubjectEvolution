@@ -20801,6 +20801,53 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
       ],
       "claim_boundary": "Zero-Simulation source/architecture selection only. It does not implement reservoir readback, prove associative retrieval quality, semantic correctness, fitness/ecology, Knowledge-ON benefit, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-ASSOCIATIVE-READBACK-DESIGN",
+      "experiment_id": "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK",
+      "evidence_class": "ARCHITECTURE_DESIGN",
+      "status": "GRAPH_QUERY_ASSOCIATIVE_RESERVOIR_READBACK_DESIGNED_MECHANICAL_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.634_post_86d_epistemic_reservoir_associative_readback_source-first设计.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "GRAPH_QUERY_ASSOCIATIVE_RESERVOIR_READBACK_DESIGNED_MECHANICAL_PREFLIGHT_NEXT",
+        "source_facts_passed": 10,
+        "source_facts_total": 10,
+        "design_contracts_passed": 26,
+        "design_contracts_total": 26,
+        "request_port": 20,
+        "request_abs_threshold": 0.5,
+        "content_query_width": 23,
+        "similarity_threshold": 0.8,
+        "min_age_ticks": 1,
+        "tie_break": "lowest-copy-id",
+        "search_per_copy_cost_units": 1,
+        "read_ingress_fixed_units": 29,
+        "energy_per_cost_unit": 7.8125e-06,
+        "max_selected_per_operation": 1,
+        "outer_microstep_budget": 2,
+        "persistent_cursor": false,
+        "default_off": true,
+        "design_canonical_sha256": "a9b93d6eadf893466a1e57656e106b246e79886ea4197738bec7d1ec8831aaae",
+        "design_file_sha256": "30afd3e9bdb3be1c756b36e3fc8c1b2e6c454db8d4f607ba593c733f4362a951",
+        "design_source_sha256": "b016f8d4fb8051f049fd391845ec8b3ad20b9df2e4a289a19d8a6d39154894ec",
+        "test_source_sha256": "3402878484a09141a566c415f9ebebc4d3c2ca7c047d9bbf5f9b1b1f1fe2f078",
+        "source_doc_sha256": "f7a996b6e785aee87104b0db0a2c16ebe890478401d6f9c0c37ad08b4c50a65e",
+        "next_component": "PREFLIGHT_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
+      },
+      "artifacts": [
+        "docs/迭代/v0.634_post_86d_epistemic_reservoir_associative_readback_source-first设计.md",
+        "studies/knowledge_post_86d_epistemic_reservoir_associative_readback_design_v1/design.py",
+        "studies/knowledge_post_86d_epistemic_reservoir_associative_readback_design_v1/design.json",
+        "studies/knowledge_post_86d_epistemic_reservoir_associative_readback_design_v1/test_design.py",
+        "studies/knowledge_post_86d_epistemic_reservoir_associative_readback_design_v1/README.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation architecture design only. No shared reservoir readback implementation, retrieval-quality evidence, semantic correctness, long-horizon Knowledge-ON benefit, Selection or V7 claim."
     }
   ]
 }

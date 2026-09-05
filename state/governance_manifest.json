@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_READBACK_SOURCE_FIRST",
-    "status": "COMPLETE_GRAPH_QUERY_ASSOCIATIVE_RESERVOIR_READBACK_ARCHITECTURE_SELECTED_DESIGN_NEXT",
-    "purpose": "Select the minimum subject-owned long-term stored-copy readback architecture after ROBUST immediate causal qualification; exact design is next.",
-    "next_p0": "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
+    "id": "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK",
+    "status": "COMPLETE_GRAPH_QUERY_ASSOCIATIVE_RESERVOIR_READBACK_DESIGNED_MECHANICAL_PREFLIGHT_NEXT",
+    "purpose": "Freeze the exact subject-requested associative reservoir readback gate/query/ranking/cost/scheduler contract before any shared implementation.",
+    "next_p0": "PREFLIGHT_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
   },
-  "active_experiment_id": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_READBACK_SOURCE_FIRST",
+  "active_experiment_id": "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK",
   "next_experiment_ids": [
-    "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
+    "PREFLIGHT_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
   ],
-  "active_iteration_source": "docs/迭代/v0.633_post_86d_epistemic_reservoir_readback_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.634_post_86d_epistemic_reservoir_associative_readback_source-first设计.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK-REVIEW"
+    "DEC-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-ASSOCIATIVE-READBACK-DESIGN"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -172,13 +172,15 @@
       "PREREGISTER_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
       "EXECUTE_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
       "ASSESS_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
-      "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_READBACK_SOURCE_FIRST"
+      "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_READBACK_SOURCE_FIRST",
+      "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
     ],
     "context_docs": [
+      "docs/迭代/v0.634_post_86d_epistemic_reservoir_associative_readback_source-first设计.md",
       "docs/迭代/v0.633_post_86d_epistemic_reservoir_readback_source-first审查.md",
       "docs/KNOWLEDGE_ARCHITECTURE.md",
-      "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md",
-      "src/se/subject_vm/association.py"
+      "src/se/subject_vm/association.py",
+      "src/se/runtime/subject_vm_activation.py"
     ],
     "paused_nodes": [
       {
