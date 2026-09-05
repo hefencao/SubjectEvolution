@@ -2804,7 +2804,7 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY"
+        "REVIEW_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY_SHARED_IMPLEMENTATION_ADMISSION"
       ],
       "note": "v0.622 implements the admitted 0.286.0 migration fresh from canonical main: production 86D fact base, five SHARE argument ports, exact ObjectiveItem source-event structural recall and runtime-v29 carry/checkpoint compatibility. Focused 47/47 and widened successor 122/122 pass; scoped/bounded FULL remain required and no Knowledge-ON interpretation is allowed yet."
     },
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY"
+    "REVIEW_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY_SHARED_IMPLEMENTATION_ADMISSION"
   ],
   "note": "GenomeOrganization shared substrate is accepted. Unified Knowledge source audit now retains physical SignalEvent + KnowledgeArena + later verification + inherited capacities, demotes parallel/direct Action legacy routes, and sends packet/storage/epistemic ingress to source-first design. Fully dynamic ownership and paused 86D shared migration remain blocked."
 }

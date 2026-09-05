@@ -1,0 +1,65 @@
+{
+  "schema": "se-knowledge-post-86d-epistemic-addressability-preflight-v1",
+  "classification": "POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY_MECHANICALLY_QUALIFIED_111D_BIJECTIVE_DISABLED_86D_EXACT_WIDTH_LOCAL_SHARED_IMPLEMENTATION_ADMISSION_REVIEW_NEXT",
+  "next_p0": "REVIEW_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY_SHARED_IMPLEMENTATION_ADMISSION",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "new_mechanism": false,
+  "source_facts": {
+    "accepted_base_is_86d_and_epistemic_total_is_111d": true,
+    "shared_descriptor_still_rejects_epistemic_before_engineering": true,
+    "design_selected_structured_evidence_paths": true,
+    "shared_runtime_source_unchanged_by_preflight": true,
+    "knowledge_reservoir_readback_remains_out_of_scope": true
+  },
+  "source_fact_passed": 5,
+  "source_fact_total": 5,
+  "contracts": {
+    "disabled_descriptor_exact_86d": true,
+    "disabled_draw_behavior_exact_256_samples": true,
+    "enabled_candidate_bijective_111d": true,
+    "every_111d_leaf_target_draw_resolves_exact_flat_port": true,
+    "draw_stream_schedule_exact_by_descriptor_depth": true,
+    "enabled_root_has_five_symmetric_families": true,
+    "old_86_leaf_probability_common_ratio_four_fifths": true,
+    "presence_mass_is_one_tenth": true,
+    "thought_token_branch_mass_is_one_tenth": true,
+    "token24_coordinates_permutation_symmetric": true,
+    "synthetic_token48_preserves_presence_and_branch_mass": true,
+    "synthetic_token48_only_redistributes_token_subtree": true,
+    "candidate_paths_are_configured_schema_only": true,
+    "flat_runtime_resolution_preserved": true
+  },
+  "contract_passed": 14,
+  "contract_total": 14,
+  "geometry": {
+    "disabled_width": 86,
+    "enabled_width": 111,
+    "root_children": [
+      "base",
+      "entity-reference",
+      "epistemic",
+      "objective-item",
+      "relation-reference"
+    ],
+    "presence_mass": 0.1,
+    "thought_token_branch_mass": 0.1,
+    "token_coordinate_mass_24d": 0.004166666666666667,
+    "presence_mass_synthetic_48d": 0.1,
+    "thought_token_branch_mass_synthetic_48d": 0.1,
+    "token_coordinate_mass_48d": 0.0020833333333333333,
+    "old_leaf_common_ratio": 0.8,
+    "presence_draw_depth": 3,
+    "thought_token_draw_depth": 4
+  },
+  "source_sha256": {
+    "src/se/subject_vm/input_address_mutation.py": "c61fd5135cf63017fb18261469b692eb0908c83106ccedd529f0c55c8679fc6c",
+    "src/se/subject_vm/ports.py": "076bfafdd7d75272973f1b83cb7ea6196ea5f326d159b975b33e9e0c77becacc",
+    "src/se/subject_vm/profiles.py": "f7e689f4f1b43c6096167a97f4901a68e523466cc81d88f38735745c339df3f1",
+    "docs/迭代/v0.623_post_86d_epistemic_input_addressability_source-first设计.md": "b19344febaebda73ef94bf07ec44b7dda998b76f206a9d533f785d1f61a16eaf",
+    "docs/迭代/v0.555_generic_subject_vm_schema_factorized_input_address_sampler_mechanism_admission_source-first审查.md": "04f0606caa5319f6b2d5acd42a86799cbbf52ab0d96fcf3b5663b603c1963644",
+    "docs/KNOWLEDGE_ARCHITECTURE.md": "340a141fa44e815986dc6ce155e2b1d11d2aa85311d0c7e808d1e85d35441955"
+  }
+}

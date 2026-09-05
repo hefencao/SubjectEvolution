@@ -20352,6 +20352,50 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-PACKET-INTEGRATION-ORDER-REVIEW"
       ],
       "claim_boundary": "Design evidence only. It qualifies one schema-derived descriptor shape for mechanical preflight; it does not implement epistemic heredity addressability, stored-copy reservoir readback, useful Knowledge-ON behavior, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "MECHANICALLY_QUALIFIED_SHARED_IMPLEMENTATION_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.624_post_86d_epistemic_heritable_input_addressability机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "engineering_version": "0.286.0",
+        "production_fact_width": 86,
+        "epistemic_suffix_width": 25,
+        "active_total_width": 111,
+        "source_facts_passed": 5,
+        "mechanical_contracts_passed": 14,
+        "disabled_draw_samples_exact": 256,
+        "enabled_111d_bijective": true,
+        "all_111_leaves_target_draw_reachable": true,
+        "presence_mass": 0.1,
+        "thought_token_branch_mass": 0.1,
+        "token_coordinate_mass_24d": 0.004166666666666667,
+        "synthetic_token_coordinate_mass_48d": 0.0020833333333333333,
+        "old_86_common_root_ratio": 0.8,
+        "shared_runtime_change": false,
+        "shared_descriptor_still_fail_closed": true,
+        "reservoir_readback_added": false,
+        "preflight_json_sha256": "b75057dc21e1deb44254f9ed7bf8a8e209671fc0100c3dd512f5838fb08aedf0",
+        "preflight_source_sha256": "12cefbd1c21fc5bb74d3bc6209b9b6bdbb27f506e604ebc0fd86563e05bf8d35",
+        "test_source_sha256": "9049ee61344ed16b40d5e75ccc06596933b2e5b4cd250fe4cb101db4099b063c",
+        "source_doc_sha256": "85d8c310c2a3c896b1707ca6e7467bf02de47565516214c8b5a5693b124879e8"
+      },
+      "artifacts": [
+        "docs/迭代/v0.624_post_86d_epistemic_heritable_input_addressability机械预检.md",
+        "studies/knowledge_post_86d_epistemic_addressability_preflight_v1/preflight.json",
+        "studies/knowledge_post_86d_epistemic_addressability_preflight_v1/preflight.py",
+        "studies/knowledge_post_86d_epistemic_addressability_preflight_v1/test_preflight.py",
+        "studies/knowledge_post_86d_epistemic_addressability_preflight_v1/README.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-DESIGN"
+      ],
+      "claim_boundary": "Mechanical qualification only. The structured epistemic descriptor is bijective/reachable/width-local in study-local form, but shared descriptor code remains unchanged; this does not qualify reservoir readback, useful Knowledge-ON behavior, Selection or V7."
     }
   ]
 }

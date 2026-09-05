@@ -6773,6 +6773,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-DESIGN"
       ],
       "next_p0": "PREFLIGHT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY",
+      "status": "ACCEPT_MECHANICAL_QUALIFICATION_FOR_SHARED_IMPLEMENTATION_REVIEW",
+      "source_doc": "docs/迭代/v0.624_post_86d_epistemic_heritable_input_addressability机械预检.md",
+      "decision": "Accept the v0.623 structured epistemic evidence descriptor as mechanically qualified after disabled 86D descriptor/draw exactness, full111 leaf reachability, deterministic draw-depth identity, five-root sibling symmetry, old86 conditional preservation and 24→48 token width locality all pass. Advance only to a source-first shared implementation admission review. Do not modify shared descriptor code or infer Knowledge usefulness in this preflight.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_86D_EPISTEMIC_HERITABLE_INPUT_ADDRESSABILITY_SHARED_IMPLEMENTATION_ADMISSION"
     }
   ]
 }
