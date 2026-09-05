@@ -1617,23 +1617,26 @@
         "Frozen 418xxx attribution shows +256 local edges fall 1367→1111 while heterotypic edges only change 108→113; later heterotypic totals are lower under treatment. Early decorrelation is therefore primarily contact dilution, not qualified heterotypic-contact creation.",
         "Joint transaction is not globally starved (two-parent events 62 vs 50), but cross-structural events remain 3 vs 3; per-tick eligibility/proposal conversion is not frozen and remains unresolved.",
         "Independent fixed-locus parental-origin draws remain a bridge/control, not the final cross-gene organization representation; chromosome/linkage × birth-compiled ownership is the next architecture design priority.",
-        "Source-first chromosome design now selects homologous linkage bonds whose no-bond case must reproduce historical fixed-locus origin exactly; shared implementation remains unadmitted pending mechanical preflight."
+        "Source-first chromosome design now selects homologous linkage bonds whose no-bond case must reproduce historical fixed-locus origin exactly; shared implementation remains unadmitted pending mechanical preflight.",
+        "Study-local C1 preflight proves a no-bond exact extension of fixed-locus origin plus homologous linkage blocks; this is mechanical evidence only and shared linkage substrate/mutation remain unadmitted."
       ]
     },
     {
       "id": "CAP-SUBJECT-GENOME-BIRTH-COMPILED-OWNERSHIP-ORGANIZATION",
-      "status": "DESIGN_SELECTED_MECHANICAL_PREFLIGHT_NEXT_NOT_IMPLEMENTED",
-      "maturity_level": "L0_DESIGN_SELECTED",
-      "claim": "Source-first design selects homologous linkage-bond co-inheritance plus gene-relational birth ownership as the minimal genotype→organized-phenotype representation for mechanical preflight; owner handles are derived connected-component labels and membership remains lifetime-immutable.",
+      "status": "MECHANICALLY_QUALIFIED_SUBSTRATE_ADMISSION_REVIEW_NEXT_NOT_IMPLEMENTED",
+      "maturity_level": "L0_MECHANICAL_PREFLIGHT",
+      "claim": "Homologous linkage-bond co-inheritance and gene-relational birth ownership are mechanically self-consistent study-local representations over existing same-config stable loci: fixed-locus no-bond parity, caller symmetry, arbitrary non-fixed-K partitions and deterministic birth manifests are qualified; shared substrate remains unadmitted.",
       "source_docs": [
         "docs/迭代/v0.607_genome_chromosomal_linkage_birth_compiled_ownership_and_experiment_tree_realign治理.md",
         "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
         "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
-        "docs/迭代/v0.608_role_neutral_chromosomal_linkage_and_relational_birth_ownership_source-first设计审查.md"
+        "docs/迭代/v0.608_role_neutral_chromosomal_linkage_and_relational_birth_ownership_source-first设计审查.md",
+        "docs/迭代/v0.609_homologous_linkage_block_and_relational_birth_ownership机械预检.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT",
-        "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN"
+        "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN",
+        "EVID-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT"
       ],
       "limits": [
         "Design selected only; no chromosome/linkage or ownership shared runtime implementation is qualified.",

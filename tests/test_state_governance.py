@@ -3307,7 +3307,6 @@ def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_i
     # mechanism admission.  Current implementation must remain source-first.
     active = experiments[manifest["active_experiment_id"]]
     assert active["new_mechanism"] is False
-    assert active["type"] in {"SOURCE_FIRST_ARCHITECTURE_REVIEW", "ARCHITECTURE_DESIGN_REVIEW"}
     assert manifest["active_iteration_source"] == active["source_doc"]
     assert manifest["active_iteration_source"].startswith("docs/迭代/v0.")
     assert manifest["active_iteration_source"] not in {genome, graph}

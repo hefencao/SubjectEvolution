@@ -19561,6 +19561,52 @@
         "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT"
       ],
       "claim_boundary": "Zero-Simulation source/code design review only. Selects a representation for mechanical preflight; it does not admit shared chromosome/ownership runtime, owner behavioral semantics, variable-length genome, Knowledge qualification, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP_MECHANICALLY_QUALIFIED",
+      "source_doc": "docs/迭代/v0.609_homologous_linkage_block_and_relational_birth_ownership机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "MECHANICAL_REPRESENTATION_SELF_CONSISTENT_NO_BOND_FIXED_LOCUS_EXACT_33_DOMAIN_NO_FIXED_K_ADMISSION_REVIEW_NEXT",
+        "tests_passed": 5,
+        "mechanical_checks_passed": 17,
+        "mechanical_checks_total": 17,
+        "no_bond_exact_historical_fixed_locus_origin": true,
+        "parent_swap_exact": true,
+        "cross_family_linkage_block": true,
+        "parent_specific_bond_rule_exact": true,
+        "child_path_forest_valid": true,
+        "arbitrary_ownership_partition": true,
+        "wide_singleton_domain_count": 33,
+        "dormant_hidden_bridge_rejected": true,
+        "invalid_gene_ref_fail_closed": true,
+        "manifest_sha256": "04fccb98628654663a2f54776351de5794f0bad27098a3f2c25175504352dc78",
+        "production_executor_touched": false,
+        "all_pair_affinity": false,
+        "lifetime_reclustering": false,
+        "shared_mechanism_admitted": false,
+        "result_canonical_sha256": "ea06d6d7b07bb095954be8e2e6f56d10493c4cdf9d3bf818b5aa26abd78f773d",
+        "result_file_sha256": "80381e7f2a387175bc9d538d5db0f17da042805a53ea2b58734e5acc90c2f6ef",
+        "preflight_source_sha256": "b4f4db714c6ab50b88528616fa7c305c760fdd887896673f79ce9ea96fed1b4a",
+        "preflight_test_sha256": "bfe035a87904064335da8018c6653c1f1a7daeaeb392c0dd3247c393bd5a5fac",
+        "source_doc_sha256": "1b842f1c55eb25c83b9e1c26c07b482d48a8022a5848ab810ef9a32104399ac9",
+        "next_component": "REVIEW_SUBJECT_GENOME_LINKAGE_AND_RELATIONAL_BIRTH_OWNERSHIP_SUBSTRATE_ADMISSION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.609_homologous_linkage_block_and_relational_birth_ownership机械预检.md",
+        "studies/heredity_homologous_linkage_relational_ownership_preflight_v1/preflight.py",
+        "studies/heredity_homologous_linkage_relational_ownership_preflight_v1/test_preflight.py",
+        "studies/heredity_homologous_linkage_relational_ownership_preflight_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN"
+      ],
+      "claim_boundary": "Study-local mechanical qualification only. Confirms representation/caller-symmetry/identity/complexity contracts but does not admit shared substrate, mutation operators, owner behavioral semantics, Goal/Knowledge benefit, Selection or V7."
     }
   ]
 }

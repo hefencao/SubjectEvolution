@@ -6595,6 +6595,17 @@
         "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN"
       ],
       "next_p0": "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP"
+    },
+    {
+      "id": "DEC-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP",
+      "status": "ACCEPT_MECHANICAL_PREFLIGHT_SOURCE_FIRST_SUBSTRATE_ADMISSION_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.609_homologous_linkage_block_and_relational_birth_ownership机械预检.md",
+      "decision": "Accept the study-local mechanical preflight: no-bond exactly preserves current fixed-locus origin authority; homologous shared linkage bonds and parent-specific child-bond inheritance are caller-swap safe; gene-relational ownership compiles arbitrary expressed partitions without fixed K, rejects dormant hidden bridges and invalid references, with O(G) relation storage and birth-only union-find. Do not jump to implementation or behavior claims. Review whether a minimal default-off shared genotype-sidecar/compiler substrate should be mechanism-admitted, keeping mutation and owner behavioral consumers separate.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_SUBJECT_GENOME_LINKAGE_AND_RELATIONAL_BIRTH_OWNERSHIP_SUBSTRATE_ADMISSION"
     }
   ]
 }

@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_CHROMOSOMAL_LINKAGE_RELATIONAL_BIRTH_OWNERSHIP_DESIGN_COMPLETE_PREFLIGHT_NEXT",
+      "status": "ACTIVE_LINKAGE_RELATIONAL_BIRTH_OWNERSHIP_MECHANICAL_PREFLIGHT_PASSED_ADMISSION_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,7 +2804,7 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP"
+        "REVIEW_SUBJECT_GENOME_LINKAGE_AND_RELATIONAL_BIRTH_OWNERSHIP_SUBSTRATE_ADMISSION"
       ],
       "note": "v0.606 mechanically qualifies the narrow migration without Simulation/shared changes: 86D exact, item→source event strict-prior exact recall, fail-close controls, provenance re-ingest and SHARE coordinates3/4 world validation all pass while legacy462 remains exact. Next is shared implementation with bounded FULL; knowledge-OFF genetic baseline and knowledge admission remain later parallel science lines."
     },
@@ -6118,10 +6118,11 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW"
       ],
       "existing_mechanisms_inadequate_reason": "ARCHITECTURE_DEBT_IDENTIFIED, IMPLEMENTATION_NECESSITY_NOT_YET_QUALIFIED. Current two-parent SubjectVM heredity composes independent fixed node/edge loci and has no chromosome/linkage or developmental ownership layer that can preserve/reconstruct high-order organization. This is a genotype→organized-phenotype representation gap distinct from proving that any particular latent-owner geometry improves Selection.",
-      "next_experiment_id": "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP",
+      "next_experiment_id": "REVIEW_SUBJECT_GENOME_LINKAGE_AND_RELATIONAL_BIRTH_OWNERSHIP_SUBSTRATE_ADMISSION",
       "evidence_ids": [
         "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PANEL",
-        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
+        "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
+        "EVID-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT"
       ],
       "note": "Umbrella architecture hypothesis retained for historical compatibility. The selected first geometry is now gene-relational organization_ref + connected-component birth compilation, not fixed-K latent prototypes; fully dynamic owner refresh remains PARKED.",
       "priority": "P0_ARCHITECTURE_CO_DESIGN"
@@ -6191,13 +6192,14 @@
         "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW"
       ],
       "existing_mechanisms_inadequate_reason": "Current NGLK only correlates same-birth node-local mutation host choice, while fixed-locus recombination independently chooses parental origin per node/edge locus. Neither supplies evolvable cross-gene linkage that can preserve complex co-adapted organization without designer motif binding.",
-      "next_experiment_id": "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP",
+      "next_experiment_id": "REVIEW_SUBJECT_GENOME_LINKAGE_AND_RELATIONAL_BIRTH_OWNERSHIP_SUBSTRATE_ADMISSION",
       "evidence_ids": [
         "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT",
-        "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN"
+        "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN",
+        "EVID-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT"
       ],
       "priority": "P0_ARCHITECTURE_CO_DESIGN",
-      "note": "Design-selected for study-local mechanical preflight only. No bond mutation/shared runtime/semantic chromosome/variable-length genome/Selection is admitted."
+      "note": "Study-local mechanics qualified: no-bond fixed-locus exact, shared homologous block and child same-origin bond heredity all pass. Remains HYPOTHESIS_ONLY pending source-first substrate admission; no mutation/shared runtime/Selection."
     },
     {
       "id": "MECH-SUBJECT-GRAPH-GENE-RELATIONAL-BIRTH-OWNERSHIP",
@@ -6208,12 +6210,13 @@
         "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT"
       ],
       "existing_mechanisms_inadequate_reason": "Current SubjectVM has stable structural loci and fixed-locus recombination but no genotype-owned relation that can redevelop arbitrary cross-gene responsibility domains after recombination. Fixed-K prototypes risk logical-width flattening, while NGLK only correlates same-node mutation hosts.",
-      "next_experiment_id": "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP",
+      "next_experiment_id": "REVIEW_SUBJECT_GENOME_LINKAGE_AND_RELATIONAL_BIRTH_OWNERSHIP_SUBSTRATE_ADMISSION",
       "evidence_ids": [
-        "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN"
+        "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN",
+        "EVID-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT"
       ],
       "priority": "P0_MECHANICAL_PREFLIGHT",
-      "note": "Representation hypothesis only. First preflight is scheduling/probe/identity mechanics with no owner behavioral gate, owner memory, lifetime refresh, fitness input or semantic role."
+      "note": "Study-local mechanics qualified: arbitrary partition, 33 domains without fixed K, dormant bridge exclusion, invalid-ref fail-close and deterministic manifest pass. Remains HYPOTHESIS_ONLY pending substrate admission; behavioral owner consumers remain separate."
     }
   ],
   "mechanism_admission_rule": {
@@ -6225,7 +6228,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP"
+    "REVIEW_SUBJECT_GENOME_LINKAGE_AND_RELATIONAL_BIRTH_OWNERSHIP_SUBSTRATE_ADMISSION"
   ],
   "note": "Current P0 is chromosome/linkage × birth-compiled lifetime-immutable ownership architecture design. Knowledge remains integrated-science important but is not the first implementation dependency; fully dynamic ownership stays parked."
 }

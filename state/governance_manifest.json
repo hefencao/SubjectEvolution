@@ -26,18 +26,18 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-GENOME-OWNERSHIP-ORGANIZATION-DESIGN",
+  "active_research_line": "SUBJECT-GENOME-OWNERSHIP-ORGANIZATION-PREFLIGHT",
   "active_task": {
-    "id": "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP",
-    "status": "COMPLETE_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP_DESIGN_PREFLIGHT_NEXT",
-    "purpose": "Freeze the minimal role-neutral chromosome/linkage representation and birth-time lifetime-immutable ownership compiler contract before any shared implementation.",
-    "next_p0": "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP"
+    "id": "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP",
+    "status": "COMPLETE_17_OF_17_MECHANICAL_CHECKS_LINKAGE_AND_RELATIONAL_OWNERSHIP_ADMISSION_REVIEW_NEXT",
+    "purpose": "Mechanically validate homologous linkage-block heredity and relational birth-ownership compilation before any shared substrate admission.",
+    "next_p0": "REVIEW_SUBJECT_GENOME_LINKAGE_AND_RELATIONAL_BIRTH_OWNERSHIP_SUBSTRATE_ADMISSION"
   },
-  "active_experiment_id": "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP",
+  "active_experiment_id": "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP",
   "next_experiment_ids": [
-    "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP"
+    "REVIEW_SUBJECT_GENOME_LINKAGE_AND_RELATIONAL_BIRTH_OWNERSHIP_SUBSTRATE_ADMISSION"
   ],
-  "active_iteration_source": "docs/迭代/v0.608_role_neutral_chromosomal_linkage_and_relational_birth_ownership_source-first设计审查.md",
+  "active_iteration_source": "docs/迭代/v0.609_homologous_linkage_block_and_relational_birth_ownership机械预检.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN"
+    "DEC-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -134,7 +134,8 @@
     "DEC-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-SIGN-COEXPRESSION-ATTRIBUTION",
     "DEC-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-SIGN-DECOMPOSITION-OBSERVER-PREFLIGHT",
     "DEC-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT",
-    "DEC-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN"
+    "DEC-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN",
+    "DEC-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -144,12 +145,13 @@
       "REVIEW_UNIFIED_SUBJECT_INFORMATION_REPRESENTATION_BOUNDARY_MIGRATION_SOURCE_FIRST",
       "PREFLIGHT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
       "REVIEW_SUBJECT_GENOME_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP_REALIGNMENT",
-      "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP"
+      "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP",
+      "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP"
     ],
     "context_docs": [
-      "docs/迭代/v0.455_generic_structural_gene_linkage_recombination_evolvability设计审查.md",
+      "docs/迭代/v0.608_role_neutral_chromosomal_linkage_and_relational_birth_ownership_source-first设计审查.md",
       "docs/迭代/v0.468_fixed_locus_two_parent_recombination_kernel工程实现.md",
-      "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md",
+      "docs/迭代/v0.455_generic_structural_gene_linkage_recombination_evolvability设计审查.md",
       "docs/KNOWLEDGE_ARCHITECTURE.md"
     ],
     "paused_nodes": [

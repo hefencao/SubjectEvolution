@@ -1,0 +1,105 @@
+{
+  "schema": "subject-genome-homologous-linkage-relational-ownership-preflight-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "world_state_read": false,
+  "fitness_read": false,
+  "probe_answer_read": false,
+  "production_executor_touched": false,
+  "checks": {
+    "parent_swap_canonical_parentage_exact": true,
+    "parent_swap_historical_origin_exact": true,
+    "no_bond_exact_historical_fixed_locus_origin": true,
+    "shared_bond_block_origin_exact": true,
+    "cross_family_node_edge_linkage_block": true,
+    "child_bond_same_origin_rule_exact": true,
+    "parent_specific_bond_retention_and_break_exact": true,
+    "child_linkage_path_forest_valid": true,
+    "caller_swapped_child_linkage_exact": true,
+    "ownership_arbitrary_partition_exact": true,
+    "ownership_k1_exact": true,
+    "ownership_all_singleton_exact": true,
+    "ownership_33_domains_without_fixed_k": true,
+    "dormant_gene_hidden_bridge_rejected": true,
+    "invalid_organization_ref_fail_closed": true,
+    "input_permutation_manifest_exact": true,
+    "manifest_deterministic": true
+  },
+  "linkage": {
+    "gene_count": 12,
+    "shared_block_members": [
+      [
+        "edge:1",
+        "node:1",
+        "node:2"
+      ],
+      [
+        "edge:2",
+        "node:3"
+      ]
+    ],
+    "origin_override_count": 3,
+    "child_bonds": [
+      [
+        "edge:1",
+        "node:1"
+      ],
+      [
+        "edge:1",
+        "node:2"
+      ],
+      [
+        "edge:2",
+        "node:3"
+      ]
+    ],
+    "no_bond_override_count": 0
+  },
+  "ownership": {
+    "gene_count": 12,
+    "arbitrary_partition_components": [
+      [
+        "edge:1",
+        "edge:2",
+        "edge:3",
+        "node:6"
+      ],
+      [
+        "edge:4",
+        "edge:5",
+        "edge:6"
+      ],
+      [
+        "node:1",
+        "node:2",
+        "node:3"
+      ],
+      [
+        "node:4",
+        "node:5"
+      ]
+    ],
+    "component_count": 4,
+    "wide_singleton_component_count": 33,
+    "reference_visits": 12,
+    "union_attempts": 8,
+    "manifest_sha256": "04fccb98628654663a2f54776351de5794f0bad27098a3f2c25175504352dc78",
+    "dormant_bridge_components": [
+      [
+        "node:1"
+      ],
+      [
+        "node:3"
+      ]
+    ]
+  },
+  "complexity_contract": {
+    "linkage_bond_capacity": "O(G), degree<=2 path forest",
+    "organization_ref_capacity": "exactly one ref per gene => O(G)",
+    "birth_union_find": "O(G alpha(G))",
+    "all_pair_affinity": false,
+    "lifetime_reclustering": false
+  },
+  "claim_boundary": "Study-local mechanics only; no shared runtime, owner behavioral semantics, Goal, fitness, Selection or V7 claim."
+}
