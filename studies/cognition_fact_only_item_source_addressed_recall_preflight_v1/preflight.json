@@ -1,0 +1,119 @@
+{
+  "schema": "se-cognition-fact-only-item-source-addressed-recall-preflight-v1",
+  "classification": "FACT_ONLY_86D_EXACT_ITEM_SOURCE_STRICT_PRIOR_RECALL_AND_PROVENANCE_REINGEST_MECHANICALLY_QUALIFIED_FIVE_COORDINATE_SHARE_ARGUMENT_ROUNDTRIP_QUALIFIED_LEGACY_462D_UNCHANGED_SHARED_IMPLEMENTATION_NEXT",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "fact_only_input": {
+    "schema": "objective-entity-relation-objective-item-feedback-input-ports-v1",
+    "width": 86,
+    "derived_join_coordinates": 0,
+    "legacy_462_config_sha256_before": "085ed292746ca64f3df727e2b8a384935abee744670f70f5e9f2a2e53eb26941",
+    "legacy_462_config_sha256_after": "085ed292746ca64f3df727e2b8a384935abee744670f70f5e9f2a2e53eb26941",
+    "legacy_462_unchanged": true
+  },
+  "item_source_exact_recall": {
+    "item_id": 281474976710656,
+    "source_event_id": 7001,
+    "source_event_tick": 1,
+    "strict_prior_selected": true,
+    "recalled_token_exact": true,
+    "selector_accepts_query_vector": false,
+    "similarity_used": false,
+    "same_tick_fail_closed": true,
+    "missing_event_fail_closed": true,
+    "ambiguous_item_fail_closed": true,
+    "wrong_owner_fail_closed": true,
+    "expired_event_fail_closed": true
+  },
+  "provenance_reingest": {
+    "written_reference_units": 2,
+    "relation_count_before": 0,
+    "relation_event_reingested": true,
+    "target_entity_retained": true,
+    "used_existing_ingest_selected_event_tags": true
+  },
+  "five_coordinate_share": {
+    "trace_width": 24,
+    "argument_ports": [
+      16,
+      17,
+      18,
+      22,
+      23
+    ],
+    "coordinate_3": {
+      "coordinate": 3,
+      "trace_port": 22,
+      "candidate_coordinate": 3,
+      "candidate_value": 0.5,
+      "candidate_target_entity_id": 201,
+      "world_success": true,
+      "world_argument_coordinate": 3,
+      "world_resource_channel": 2,
+      "world_resource_amount": 0.5,
+      "snapshot_energy_unchanged": true,
+      "snapshot_store_unchanged": true
+    },
+    "coordinate_4": {
+      "coordinate": 4,
+      "trace_port": 23,
+      "candidate_coordinate": 4,
+      "candidate_value": 0.5,
+      "candidate_target_entity_id": 201,
+      "world_success": true,
+      "world_argument_coordinate": 4,
+      "world_resource_channel": 3,
+      "world_resource_amount": 0.5,
+      "snapshot_energy_unchanged": true,
+      "snapshot_store_unchanged": true
+    }
+  },
+  "decision": {
+    "preflight_passed": true,
+    "shared_implementation_authorized_next": true,
+    "next": "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
+    "fresh_science_authorized": false,
+    "selection_V7_authorized": false
+  },
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "9444b5700d199bb8fe91a8ce2151a878e1b783d0538bb938f489c6b430634d78"
+    },
+    {
+      "path": "src/se/subject_vm/profiles.py",
+      "sha256": "d0f2298789bd003c597b8a70f588dde8d32b2486ed6b6d987790c3ddf7b18ba3"
+    },
+    {
+      "path": "src/se/subject_vm/entity_relation_working_set.py",
+      "sha256": "16ae77281f36c5f9ec565e6f06ef61885183ce2774f10529ebd9f08a64ae3011"
+    },
+    {
+      "path": "src/se/subject_vm/recall_request.py",
+      "sha256": "9514e996d1446322c76dd6a50a16154072feeb9ab5fb6b81f3282871662b445c"
+    },
+    {
+      "path": "src/se/subject_vm/thought_event.py",
+      "sha256": "29f54d931425eae5fd007b33165a882f3bcf97483f7292a256218bf6d642ec32"
+    },
+    {
+      "path": "src/se/subject_vm/action_candidate.py",
+      "sha256": "d99a09e6537473bc9cc1a3f7219c1ba66226aca44f0650a68c51a226832227b5"
+    },
+    {
+      "path": "src/se/runtime/subject_vm_activation.py",
+      "sha256": "7731e94c749157eec068f9457af2df92a1cce6545d2aa61c20930cb473ddb860"
+    },
+    {
+      "path": "src/se/execution.py",
+      "sha256": "6e2dff1a697efefa44ed94b04f8a322bd63d67ad833fec26ecf6e3f9715d652c"
+    },
+    {
+      "path": "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
+      "sha256": "5fd4cbc051eeee7bf04f6c264b1c73cc42687e283b7c52eb4220e73003b6565c"
+    }
+  ],
+  "canonical_sha256": "1bc91ddeebd73f8563dc896a8c9ef9dbfcdf5d65d98fc1874c9ec247ced0b0f0"
+}

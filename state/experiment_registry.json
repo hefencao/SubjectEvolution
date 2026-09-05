@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_INFORMATION_REPRESENTATION_BOUNDARY_MIGRATION_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
   "next_experiment_ids": [
-    "PREFLIGHT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
+    "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
   ],
   "experiments": [
     {
@@ -37457,12 +37457,12 @@
     {
       "id": "PREFLIGHT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION_PREFLIGHT",
+      "status": "COMPLETE_FACT_ONLY_86D_ITEM_SOURCE_EXACT_RECALL_AND_FIVE_COORDINATE_SHARE_MECHANICALLY_QUALIFIED_SHARED_IMPLEMENTATION_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically qualify, without shared runtime changes, the proposed Phase-A SubjectVM migration: existing 86D fact-only input, exact ObjectiveItem→source ThoughtEvent addressed recall, and complete five-coordinate SHARE argument decoding while preserving legacy 462D compatibility.",
       "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_INFORMATION_REPRESENTATION_BOUNDARY_MIGRATION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
+      "source_doc": "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md",
       "stop_conditions": [
         "Zero-Simulation/nonfresh study-local only; no shared runtime/config/checkpoint change.",
         "Reuse the existing 86D fact-only activation schema exactly; do not invent a new input embedding or semantic coordinate.",
@@ -37477,15 +37477,72 @@
         "simulation_step_calls": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
-        "future_fresh_family_selected": false,
+        "fact_only_width": 86,
+        "derived_join_coordinates": 0,
+        "legacy_462_unchanged": true,
+        "item_source_exact_recall": true,
+        "similarity_used_for_exact_source": false,
+        "same_tick_fail_closed": true,
+        "missing_fail_closed": true,
+        "ambiguous_item_fail_closed": true,
+        "wrong_owner_fail_closed": true,
+        "expired_fail_closed": true,
+        "provenance_reingest": true,
+        "candidate_argument_ports": [
+          16,
+          17,
+          18,
+          22,
+          23
+        ],
+        "coordinate_3_world_roundtrip": true,
+        "coordinate_4_world_roundtrip": true,
+        "preflight_canonical_sha256": "1bc91ddeebd73f8563dc896a8c9ef9dbfcdf5d65d98fc1874c9ec247ced0b0f0",
+        "preflight_file_sha256": "9c2664da76110fbe4e9e6a4bed1a880d9286243ca3085a1b87ec609860603847",
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW"
+        "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
+        "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending nonfresh mechanical preflight of fact-only input + item-source exact recall + five-coordinate argument completion.",
+      "result_summary": "Study-local preflight qualifies the proposed narrow migration: existing 86D fact-only input remains exact; a graph-selected item can dereference its already-bound source ThoughtEvent by exact strict-prior identity without similarity; same-tick/missing/ambiguous/wrong-owner/expired cases fail closed; existing provenance ingest restores target/relation; candidate argument coordinates 3 and 4 round-trip through ordinary SHARE validation; legacy unified462 config remains exact.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
+      ]
+    },
+    {
+      "id": "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
+      "type": "SHARED_IMPLEMENTATION",
+      "status": "PENDING_SHARED_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION_IMPLEMENTATION",
+      "evidence_class": "ENGINEERING_IMPLEMENTATION",
+      "new_mechanism": false,
+      "purpose": "Implement the mechanically qualified Phase-A migration in shared SubjectVM semantics: production unified 86D fact-only input, complete five-coordinate SHARE argument ports, and exact ObjectiveItem-source ThoughtEvent addressed recall while preserving legacy462/checkpoint compatibility.",
+      "parent_experiment_id": "PREFLIGHT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
+      "source_doc": "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md",
+      "stop_conditions": [
+        "Implement only the preflight-qualified seam; no new memory, semantic embedding/binder, selector, reward/value owner or task-specific port.",
+        "Legacy 462D schemas and old payload/config compatibility must remain loadable and byte-semantically unchanged.",
+        "Exact source event address is structural: it must never enter neural float or similarity scoring, and exact-address requests must fail closed on same-tick/missing/stale/evicted/owner mismatch.",
+        "Production unified profile uses the existing 86D fact-only schema and five argument ports without growing trace width.",
+        "Existing non-addressed/entity/relation addressed recall behavior must remain unchanged.",
+        "Complete focused contracts plus bounded FULL before acceptance; no fresh scientific run, Selection or V7 in this unit."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "future_fresh_family_selected": false,
+        "shared_runtime_change": true,
+        "bounded_FULL_required": true,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending shared implementation; bounded FULL required before acceptance.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

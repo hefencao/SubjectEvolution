@@ -19460,6 +19460,55 @@
         "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW"
       ],
       "claim_boundary": "Zero-Simulation source/architecture review. It qualifies a migration design and independent knowledge-OFF genetic-selection authority, not the shared implementation, not the success of a long-horizon evolutionary trend, and not a unified knowledge lifecycle. No fresh science, Selection or V7 is authorized."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "FACT_ONLY_ITEM_SOURCE_EXACT_RECALL_AND_FIVE_COORDINATE_ARGUMENT_MIGRATION_MECHANICALLY_QUALIFIED",
+      "source_doc": "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "FACT_ONLY_86D_EXACT_ITEM_SOURCE_STRICT_PRIOR_RECALL_AND_PROVENANCE_REINGEST_MECHANICALLY_QUALIFIED_FIVE_COORDINATE_SHARE_ARGUMENT_ROUNDTRIP_QUALIFIED_LEGACY_462D_UNCHANGED_SHARED_IMPLEMENTATION_NEXT",
+        "fact_only_width": 86,
+        "derived_join_coordinates": 0,
+        "legacy_462_config_sha256": "085ed292746ca64f3df727e2b8a384935abee744670f70f5e9f2a2e53eb26941",
+        "source_event_id": 7001,
+        "strict_prior_selected": true,
+        "recalled_token_exact": true,
+        "similarity_used": false,
+        "same_tick_fail_closed": true,
+        "missing_event_fail_closed": true,
+        "ambiguous_item_fail_closed": true,
+        "wrong_owner_fail_closed": true,
+        "expired_event_fail_closed": true,
+        "provenance_reference_units_written": 2,
+        "relation_event_reingested": true,
+        "target_entity_retained": true,
+        "argument_ports": [
+          16,
+          17,
+          18,
+          22,
+          23
+        ],
+        "coordinate_3_world_success": true,
+        "coordinate_4_world_success": true,
+        "world_resolver_read_only": true,
+        "preflight_canonical_sha256": "1bc91ddeebd73f8563dc896a8c9ef9dbfcdf5d65d98fc1874c9ec247ced0b0f0",
+        "preflight_file_sha256": "9c2664da76110fbe4e9e6a4bed1a880d9286243ca3085a1b87ec609860603847",
+        "next_component": "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md",
+        "studies/cognition_fact_only_item_source_addressed_recall_preflight_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW"
+      ],
+      "claim_boundary": "Study-local mechanical evidence only. It qualifies the exact seam and implementation scope, not the shared implementation, behavioral improvement, knowledge flow, long-horizon genetic trend, Selection or V7."
     }
   ]
 }

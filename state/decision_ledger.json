@@ -6562,6 +6562,17 @@
         "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW"
       ],
       "next_p0": "PREFLIGHT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
+      "status": "ACCEPT_NARROW_SHARED_MIGRATION_IMPLEMENTATION_NEXT",
+      "source_doc": "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md",
+      "decision": "Accept the Phase-A migration for shared implementation exactly as mechanically preflighted: reuse existing 86D fact-only input, expand candidate argument ports to five using existing trace coordinates 22/23, propagate graph-selected ObjectiveItem source event identity/tick as structural recall address, and make exact-address recall strict-prior identity-only with existing provenance re-ingest. Preserve legacy462 and all non-exact recall behavior; do not add a second memory or semantic selector.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
+      ],
+      "next_p0": "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
     }
   ]
 }
