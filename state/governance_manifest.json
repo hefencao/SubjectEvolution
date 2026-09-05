@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES",
-    "status": "COMPLETE_DEDICATED_SAME_GRAPH_EPISTEMIC_QUERY_PROJECTION_SELECTED_EXACT_DESIGN_NEXT",
-    "purpose": "Compare non-aliased subject-owned later-readback architectures and select the lowest-debt route without reusing the saturated operation token or a legacy second selector.",
-    "next_p0": "DESIGN_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
+    "id": "DESIGN_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK",
+    "status": "COMPLETE_24D_QUANTIZED_QUERY_INDEPENDENT_SCALAR_REQUEST_CONTENT_LEVEL_READBACK_DESIGNED_MECHANICAL_PREFLIGHT_NEXT",
+    "purpose": "Freeze the exact dedicated same-graph epistemic query/request projection, structural heredity, content-level retrieval, physical cost and bounded scheduler contract before shared implementation.",
+    "next_p0": "PREFLIGHT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
   },
-  "active_experiment_id": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES",
+  "active_experiment_id": "DESIGN_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK",
   "next_experiment_ids": [
-    "DESIGN_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
+    "PREFLIGHT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
   ],
-  "active_iteration_source": "docs/迭代/v0.636_post_86d_nonaliased_reservoir_readback_architecture_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.637_post_86d_dedicated_epistemic_query_readback_source-first设计.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-POST-86D-NONALIASED-RESERVOIR-READBACK-ARCHITECTURE-REVIEW"
+    "DEC-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-DESIGN"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -175,17 +175,20 @@
       "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_READBACK_SOURCE_FIRST",
       "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK",
       "REASSESS_POST_86D_EPISTEMIC_RESERVOIR_QUERY_BOUNDARY_SOURCE_FIRST",
-      "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES"
+      "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES",
+      "DESIGN_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
     ],
     "context_docs": [
+      "docs/迭代/v0.637_post_86d_dedicated_epistemic_query_readback_source-first设计.md",
       "docs/迭代/v0.636_post_86d_nonaliased_reservoir_readback_architecture_source-first审查.md",
-      "docs/迭代/v0.635_post_86d_epistemic_reservoir_query_boundary_reassessment_source-first审查.md",
       "docs/KNOWLEDGE_ARCHITECTURE.md",
-      "src/se/knowledge/epistemic_storage.py",
       "src/se/knowledge/epistemic_packet.py",
-      "src/se/subject_vm/thought_event.py",
-      "src/se/subject_vm/signal_projection.py",
-      "src/se/subject_vm/storage.py"
+      "src/se/knowledge/epistemic_storage.py",
+      "src/se/knowledge/epistemic.py",
+      "src/se/subject_vm/activation.py",
+      "src/se/subject_vm/storage.py",
+      "src/se/subject_vm/lifecycle.py",
+      "src/se/subject_vm/recombination.py"
     ],
     "paused_nodes": [
       {

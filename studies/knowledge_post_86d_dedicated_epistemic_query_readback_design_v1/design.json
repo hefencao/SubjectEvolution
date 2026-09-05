@@ -1,0 +1,200 @@
+{
+  "schema": "se-knowledge-post-86d-dedicated-epistemic-query-readback-design-v1",
+  "simulation_runs": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "new_mechanism": true,
+  "source_facts": {
+    "packet_payload_width_is_24": true,
+    "packet_payload_clip_is_8": true,
+    "unified_graph_total_nodes_is_16": true,
+    "trace_width_matches_packet_width": true,
+    "packet_sender_reads_current_pending_thought_token": true,
+    "thought_token_readout_is_one_trace_coordinate_per_expressed_node": true,
+    "stored_token_and_query_share_same_graph_path_sparsity_bound": true,
+    "storage_has_trace_projection_family": true,
+    "storage_has_signal_projection_family": true,
+    "storage_has_scalar_modulation_readout": true,
+    "trace_and_signal_are_whole_node_structural_fields": true,
+    "default_genome_organization_remains_disabled": true,
+    "default_signal_projection_remains_disabled": true,
+    "safe_energy_scale_reused": true,
+    "request_scale_reused": true,
+    "similarity_scale_reused": true
+  },
+  "design": {
+    "schema_candidate": "dedicated-same-graph-epistemic-query-readback-v1",
+    "default_off": true,
+    "projection": {
+      "query_width": 24,
+      "query_basis": "existing epistemic packet ThoughtToken int16 payload basis",
+      "query_clip": 8.0,
+      "query_quantization": "existing quantize_thought_token codec before ranking",
+      "request_surface": "independent scalar sum of current graph-node scalar state times node_epistemic_request_gate",
+      "request_gate": "abs(request_value) >= 0.5",
+      "query_fields": [
+        "node_epistemic_query_port",
+        "node_epistemic_query_gate"
+      ],
+      "request_field": "node_epistemic_request_gate",
+      "query_port_domain": "-1 or 0..23",
+      "max_query_paths": 16,
+      "max_request_paths": 16,
+      "second_network": false,
+      "operation_token_reuse": false,
+      "signal_carrier_reuse": false
+    },
+    "heredity": {
+      "new_fields_are_whole_node_structural_alleles": true,
+      "single_parent_copy_with_node": true,
+      "two_parent_recombine_with_whole_node_allele": true,
+      "genome_organization_linkage_ownership_applies_through_node_structural_locus": true,
+      "node_disable_clear_required": true,
+      "compaction_move_required": true,
+      "checkpoint_clone_required": true,
+      "lifetime_dynamic_query_owner_refresh": false,
+      "birth_mutation_hook_required": true,
+      "default_off_mutation_exact_zero": true,
+      "knowledge_on_mutation_rates_deferred_to_separate_profile_parameter_admission": true
+    },
+    "eligibility_and_ranking": {
+      "same_holder_only": true,
+      "active_epistemic_copy_provenance_only": true,
+      "min_age_ticks": 1,
+      "same_tick_excluded": true,
+      "scan_cost_identity": "eligible copy",
+      "ranking_identity": "receiver-local local_content_id",
+      "duplicate_copy_behavior": "collapse after paid copy scan and before ranking",
+      "same_chain_exclusion_identity": "local_content_id",
+      "same_chain_exclusion_does_not_reduce_paid_scan_count": true,
+      "similarity": "float64 cosine on24D int16 query_q versus stored payload_q",
+      "minimum_similarity": 0.8,
+      "zero_query_or_zero_payload": "nonqualifying",
+      "equal_best_distinct_contents": "fail closed with no selection",
+      "value_fields_used": []
+    },
+    "cost": {
+      "projection_per_active_path_units": 2,
+      "projection_active_path_count": "query_path_count + request_path_count",
+      "search_per_scanned_copy_units": 1,
+      "read_base_units": 2,
+      "read_coordinates": 24,
+      "read_per_coordinate_units": 1,
+      "ingress_units": 3,
+      "selected_fixed_units_excluding_projection_search": 29,
+      "energy_per_cost_unit": 7.8125e-06,
+      "debit_order": [
+        "count structural projection paths and debit projection cost before exposing request/query to reservoir selector",
+        "if request qualifies and quantized query is nonzero, count eligible same-holder older copies and debit full copy-scan search cost before payload ranking",
+        "collapse duplicate local_content_id only after paid scan",
+        "after unique qualifying content selection, debit29 read+ingress units before payload decode/neural exposure"
+      ],
+      "no_refund": true
+    },
+    "scheduler": {
+      "outer_existing_cognition_microsteps": 2,
+      "selection_only_when_a_next_internal_activation_remains": true,
+      "max_selected_per_transition": 1,
+      "same_chain_selected_content_excluded_from_later_transition": true,
+      "local_thought_event_recall_remains_independent": true,
+      "selected_overlay": "replace only next internal activation25D epistemic suffix for selected row; preserve first86D exact",
+      "unselected_rows": "full111D input exact unchanged",
+      "no_second_scheduler": true,
+      "persistent_cursor": false
+    },
+    "sidecar": {
+      "future_type": "EpistemicReadbackSelectionBatch",
+      "step_local_only": true,
+      "checkpointed": false,
+      "fields": [
+        "tick",
+        "rows",
+        "selected",
+        "local_content_ids",
+        "similarities",
+        "eligible_copy_counts",
+        "payload_q",
+        "projection_cost_units",
+        "search_cost_units",
+        "read_ingress_cost_units"
+      ],
+      "copy_or_source_provenance_not_used_as_selection_identity": true,
+      "full_copy_provenance_remains_joinable_from_ThoughtTokenPayloadStore": true,
+      "not_EpistemicIngressBatch": true
+    },
+    "compatibility": {
+      "existing25D_epistemic_neural_abi_reused": true,
+      "shared_runtime_structural_schema_change_expected": true,
+      "old_checkpoint_loader_must_default_new_fields_to_disabled": true,
+      "default_off_behavior_and_rng_identity_required": true,
+      "CPU_GPU_single_host_authoritative_projection_and_selector": true,
+      "no_GPU_specific_selector": true
+    }
+  },
+  "mechanical_examples": {
+    "projection": {
+      "query_paths": 2,
+      "request_paths": 1,
+      "projection_cost_units": 6,
+      "requested": true
+    },
+    "primary": {
+      "scanned_copies": 3,
+      "eligible_contents": 2,
+      "selected": 1,
+      "similarity": 1.0
+    },
+    "same_chain_excluded": {
+      "scanned_copies": 3,
+      "eligible_contents": 2,
+      "selected": 2,
+      "similarity": 0.9838699100999074
+    },
+    "equal_best_distinct_tie": {
+      "scanned_copies": 2,
+      "eligible_contents": 2,
+      "selected": 0,
+      "similarity": 0.8944271909999159
+    },
+    "successful_total_cost_units": 38
+  },
+  "contracts": {
+    "query_is_full_existing_payload_basis_without_extra_stored_key": true,
+    "query_quantization_reuses_packet_codec": true,
+    "request_is_independent_scalar_not_query_coordinate": true,
+    "same_node_can_contribute_query_and_request": true,
+    "projection_paths_are_bounded_by_existing_node_capacity": true,
+    "query_path_bound_does_not_narrow_stored_token_producer": true,
+    "projection_cost_reuses_two_units_per_path": true,
+    "request_threshold_is_sign_symmetric_half": true,
+    "primary_selection_ranks_content_not_duplicate_copies": true,
+    "duplicate_copy_does_not_create_extra_ranked_content": true,
+    "same_chain_content_exclusion_can_reach_next_content": true,
+    "same_chain_exclusion_does_not_reduce_scan_cost": true,
+    "distinct_equal_best_contents_fail_closed": true,
+    "zero_query_does_not_scan": true,
+    "no_request_does_not_scan": true,
+    "selected_fixed_read_ingress_cost_is29": true,
+    "successful_cost_formula_includes_projection_scan_and29": true,
+    "content_value_fields_are_absent": true,
+    "thought_event_and_external_readback_do_not_share_winner_pool": true,
+    "only_remaining_internal_transition_can_read": true,
+    "no_second_scheduler_or_cursor": true,
+    "readback_sidecar_is_not_immediate_ingress": true,
+    "copy_provenance_remains_diagnostic_join_not_rank_identity": true,
+    "new_projection_fields_are_structural_not_lifetime_dynamic": true,
+    "birth_mutation_supported_but_default_off": true,
+    "runtime_schema_change_is_explicit_not_hidden": true,
+    "old_checkpoint_load_defaults_new_fields_disabled": true,
+    "cpu_gpu_share_one_host_authority": true,
+    "default_off_rng_behavior_identity_required": true
+  },
+  "classification": "DEDICATED_24D_QUANTIZED_QUERY_PLUS_INDEPENDENT_SCALAR_REQUEST_CONTENT_LEVEL_RESERVOIR_READBACK_EXACT_DESIGN_MECHANICAL_PREFLIGHT_NEXT",
+  "next_p0": "PREFLIGHT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK",
+  "claim_boundary": "Architecture design only. No shared implementation, retrieval-quality or learning qualification, Knowledge-ON ecology, semantic correctness, Selection or V7 claim.",
+  "source_fact_passed": 16,
+  "source_fact_total": 16,
+  "contract_passed": 29,
+  "contract_total": 29,
+  "canonical_sha256": "42e40606adfd1af77f72fd3ca582e071995c0daf6d46313636916c4a6ae2314d"
+}

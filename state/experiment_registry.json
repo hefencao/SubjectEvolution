@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES",
+  "active_experiment_id": "DESIGN_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK",
   "next_experiment_ids": [
-    "DESIGN_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
+    "PREFLIGHT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
   ],
   "experiments": [
     {
@@ -39679,12 +39679,12 @@
     {
       "id": "DESIGN_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK",
       "type": "ARCHITECTURE_DESIGN_REVIEW",
-      "status": "PENDING_DEDICATED_SAME_GRAPH_EPISTEMIC_QUERY_EXACT_DESIGN",
+      "status": "COMPLETE_24D_QUANTIZED_QUERY_INDEPENDENT_SCALAR_REQUEST_CONTENT_LEVEL_READBACK_DESIGNED_MECHANICAL_PREFLIGHT_NEXT",
       "evidence_class": "ARCHITECTURE_DESIGN",
       "new_mechanism": true,
       "mechanism_admission": {
         "mechanism_kind": "route",
-        "status": "PENDING-EXACT-DESIGN-ONLY",
+        "status": "DESIGNED-MECHANICAL-PREFLIGHT-REQUIRED-BEFORE-SHARED-ADMISSION",
         "unexplained_observation_evidence_ids": [
           "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-QUERY-BOUNDARY-REASSESSMENT",
           "EVID-SUBJECT-KNOWLEDGE-POST-86D-NONALIASED-RESERVOIR-READBACK-ARCHITECTURE-REVIEW"
@@ -39693,16 +39693,19 @@
       },
       "purpose": "Freeze the minimal exact request/query projection, heredity/lifecycle, content-level eligibility/ranking, physical cost and scheduler/ABI contract before any shared implementation.",
       "parent_experiment_id": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES",
-      "source_doc": "docs/迭代/v0.636_post_86d_nonaliased_reservoir_readback_architecture_source-first审查.md",
+      "source_doc": "docs/迭代/v0.637_post_86d_dedicated_epistemic_query_readback_source-first设计.md",
       "context_docs": [
+        "docs/迭代/v0.637_post_86d_dedicated_epistemic_query_readback_source-first设计.md",
         "docs/迭代/v0.636_post_86d_nonaliased_reservoir_readback_architecture_source-first审查.md",
         "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
         "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "src/se/knowledge/epistemic_packet.py",
+        "src/se/knowledge/epistemic_storage.py",
+        "src/se/knowledge/epistemic.py",
+        "src/se/subject_vm/activation.py",
         "src/se/subject_vm/storage.py",
         "src/se/subject_vm/lifecycle.py",
-        "src/se/subject_vm/recombination.py",
-        "src/se/subject_vm/signal_projection.py",
-        "src/se/knowledge/epistemic_storage.py"
+        "src/se/subject_vm/recombination.py"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -39717,15 +39720,79 @@
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
-        "query_width_frozen": false,
+        "source_facts_passed": 16,
+        "source_facts_total": 16,
+        "design_contracts_passed": 29,
+        "design_contracts_total": 29,
+        "query_width": 24,
+        "query_basis": "existing epistemic packet int16 payload basis",
+        "query_max_paths": 16,
+        "request_surface": "independent scalar node readout",
+        "request_threshold": 0.5,
+        "similarity_threshold": 0.8,
+        "projection_cost_units_per_path": 2,
+        "search_cost_units_per_copy": 1,
+        "selected_read_ingress_units": 29,
+        "energy_per_cost_unit": 7.8125e-06,
+        "ranking_identity": "receiver_local_content_id",
+        "duplicate_copy_ranking": "collapse_after_paid_scan",
+        "equal_best_distinct_content": "fail_closed_no_readback",
+        "persistent_cursor": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NONALIASED-RESERVOIR-READBACK-ARCHITECTURE-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NONALIASED-RESERVOIR-READBACK-ARCHITECTURE-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-DESIGN"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending exact source-first design of the selected dedicated same-graph epistemic query projection.",
+      "result_summary": "16/16 source facts and29/29 design contracts freeze a dedicated24D packet-basis query projection plus independent scalar request readout from the same16-node Subject Graph. Query is quantized with the existing packet codec before float64 int16 cosine ranking. Active same-holder older epistemic copies pay per-copy scan cost, then collapse to receiver-local content identity; same-chain exclusion is content-level without reducing scan cost, and exact equal-best distinct contents fail closed. Three new node structural fields are required at implementation, with default-off/checkpoint/recombination obligations explicit. Existing25D epistemic neural ABI and max2 cognition scheduler are reused.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_DEDICATED_EPISTEMIC_QUERY_READBACK_MECHANICAL_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically validate the v0.637 dedicated query/request projection, content-level eligibility/ranking, staged physical debit, structural lifecycle obligations, scheduler overlay and compatibility boundaries before shared implementation admission.",
+      "parent_experiment_id": "DESIGN_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK",
+      "source_doc": "docs/迭代/v0.637_post_86d_dedicated_epistemic_query_readback_source-first设计.md",
+      "context_docs": [
+        "docs/迭代/v0.637_post_86d_dedicated_epistemic_query_readback_source-first设计.md",
+        "studies/knowledge_post_86d_dedicated_epistemic_query_readback_design_v1/design.json",
+        "src/se/knowledge/epistemic_packet.py",
+        "src/se/knowledge/epistemic_storage.py",
+        "src/se/subject_vm/storage.py",
+        "src/se/subject_vm/lifecycle.py",
+        "src/se/subject_vm/recombination.py",
+        "src/se/runtime/subject_vm_activation.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation mechanical preflight only; do not change shared runtime in the preflight unit.",
+        "Fail if24D query/request independence, int16 ranking, content-level duplicate collapse, fail-closed ties or staged debit order cannot be reproduced exactly.",
+        "Fail if the three proposed node structural fields cannot be covered by clear/move/checkpoint/clone/single-parent/two-parent/GenomeOrganization obligations without introducing lifetime dynamic ownership.",
+        "Do not tune0.5/0.8/2-per-path/1-per-copy/29-unit cost values from mechanical outcomes.",
+        "Do not start Knowledge-ON ecology, Selection or V7."
+      ],
+      "protocol": {
+        "source_first": false,
+        "mechanical_only": true,
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-DESIGN"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation mechanical preflight of the v0.637 exact dedicated epistemic query readback design.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

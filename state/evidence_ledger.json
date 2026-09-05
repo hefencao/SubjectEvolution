@@ -20927,6 +20927,58 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-QUERY-BOUNDARY-REASSESSMENT"
       ],
       "claim_boundary": "Zero-Simulation architecture selection only. It does not freeze query width, implement the dedicated projection, qualify retrieval usefulness or semantics, alter the v0.632 immediate causal result, or support Knowledge-ON ecology, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-DESIGN",
+      "experiment_id": "DESIGN_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK",
+      "evidence_class": "ARCHITECTURE_DESIGN",
+      "status": "DEDICATED_24D_QUANTIZED_QUERY_INDEPENDENT_REQUEST_CONTENT_LEVEL_READBACK_DESIGNED_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.637_post_86d_dedicated_epistemic_query_readback_source-first设计.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "DEDICATED_24D_QUANTIZED_QUERY_PLUS_INDEPENDENT_SCALAR_REQUEST_CONTENT_LEVEL_RESERVOIR_READBACK_EXACT_DESIGN_MECHANICAL_PREFLIGHT_NEXT",
+        "source_facts_passed": 16,
+        "source_facts_total": 16,
+        "design_contracts_passed": 29,
+        "design_contracts_total": 29,
+        "query_width": 24,
+        "query_basis": "existing epistemic packet int16 payload basis",
+        "query_max_paths": 16,
+        "stored_token_producer_max_paths": 16,
+        "request_surface": "independent scalar node readout",
+        "request_threshold": 0.5,
+        "similarity_threshold": 0.8,
+        "projection_cost_units_per_path": 2,
+        "search_cost_units_per_copy": 1,
+        "selected_read_ingress_units": 29,
+        "energy_per_cost_unit": 7.8125e-06,
+        "ranking_identity": "receiver_local_content_id",
+        "duplicate_copy_ranking": "collapse_after_paid_scan",
+        "same_chain_exclusion_identity": "local_content_id",
+        "equal_best_distinct_content": "fail_closed_no_readback",
+        "new_structural_fields": [
+          "node_epistemic_query_port",
+          "node_epistemic_query_gate",
+          "node_epistemic_request_gate"
+        ],
+        "lifetime_dynamic_query_owner_refresh": false,
+        "persistent_cursor": false,
+        "canonical_sha256": "42e40606adfd1af77f72fd3ca582e071995c0daf6d46313636916c4a6ae2314d",
+        "next_component": "PREFLIGHT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
+      },
+      "artifacts": [
+        "docs/迭代/v0.637_post_86d_dedicated_epistemic_query_readback_source-first设计.md",
+        "studies/knowledge_post_86d_dedicated_epistemic_query_readback_design_v1/design.py",
+        "studies/knowledge_post_86d_dedicated_epistemic_query_readback_design_v1/design.json",
+        "studies/knowledge_post_86d_dedicated_epistemic_query_readback_design_v1/test_design.py",
+        "studies/knowledge_post_86d_dedicated_epistemic_query_readback_design_v1/README.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NONALIASED-RESERVOIR-READBACK-ARCHITECTURE-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation architecture design only. It freezes the representation/heredity/cost/scheduler contract but does not change shared runtime, qualify retrieval usefulness or learning, or support Knowledge-ON ecology, Selection or V7."
     }
   ]
 }

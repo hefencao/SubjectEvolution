@@ -6927,6 +6927,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-NONALIASED-RESERVOIR-READBACK-ARCHITECTURE-REVIEW"
       ],
       "next_p0": "DESIGN_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-DESIGN",
+      "experiment_id": "DESIGN_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK",
+      "status": "ACCEPT_EXACT_DEDICATED_EPISTEMIC_QUERY_READBACK_DESIGN_FOR_MECHANICAL_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.637_post_86d_dedicated_epistemic_query_readback_source-first设计.md",
+      "decision": "Freeze a dedicated24D epistemic query coordinate domain on the existing packet payload basis plus an independent scalar graph-owned request readout. Query output is clipped and quantized through the existing ThoughtToken packet codec before float64 int16 cosine ranking. The16-node query path bound matches the producer sparsity bound of stored ThoughtTokens and does not add a narrower logical-width bottleneck. Eligible same-holder older epistemic copies pay one scan unit each, then collapse to receiver-local local_content_id for ranking; same-chain exclusion is content-level without lowering scan cost, and exact equal-best distinct contents fail closed. Add three whole-node structural allele fields only at implementation, reuse2 units per active projection path,29 selected read/ingress units and the safe energy scale, and preserve the existing25D epistemic ABI/max2 scheduler. Proceed only to zero-Simulation mechanical preflight; shared implementation remains unadmitted.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-DESIGN"
+      ],
+      "next_p0": "PREFLIGHT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
     }
   ]
 }
