@@ -1,0 +1,58 @@
+{
+  "schema": "subject-genome-organization-substrate-admission-review-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "classification": "ADMIT_C1_O1_RELATION_MUTATION_LIFECYCLE_MECHANICAL_PREFLIGHT_SHARED_IMPLEMENTATION_NOT_ADMITTED",
+  "admission": {
+    "chromosome_linkage": "ADMITTED_FOR_MUTATION_LIFECYCLE_MECHANICAL_PREFLIGHT_SHARED_IMPLEMENTATION_NOT_ADMITTED",
+    "relational_birth_ownership": "ADMITTED_FOR_MUTATION_LIFECYCLE_MECHANICAL_PREFLIGHT_SHARED_IMPLEMENTATION_NOT_ADMITTED",
+    "fixed_k_latent_ownership_umbrella": "HYPOTHESIS_ONLY",
+    "shared_src_implementation": false,
+    "owner_behavioral_consumer": false,
+    "fully_dynamic_lifetime_ownership": false
+  },
+  "shared_abi_candidate": {
+    "owner": "GenomeOrganization sidecar",
+    "stable_gene_ref_universe": "same-config NODE/EDGE stable loci",
+    "planes": [
+      "chromosome_linkage_bonds",
+      "organization_ref_per_gene"
+    ],
+    "chromosome_equals_owner": false,
+    "independent_enable_disable_required": true,
+    "independent_accounting_required": true
+  },
+  "mutation_candidates": {
+    "linkage": {
+      "events": ["FORM", "BREAK"],
+      "stable_gene_ref_sampling": "result-blind",
+      "retry_until_valid": false,
+      "invalid_proposal": "NO_OP_WITH_REASON_ACCOUNTING",
+      "same_birth_effect": "future_meiosis_only"
+    },
+    "organization": {
+      "source_sampling": "result-blind stable GeneRef",
+      "target_sampling": "NONE plus stable GeneRef universe",
+      "retry_until_valid": false,
+      "same_birth_effect": "before current newborn ownership compile"
+    }
+  },
+  "timing": {
+    "two_parent_organization_ref_follows_structural_gene_origin": true,
+    "same_birth_linkage_mutation_retroactive_origin_change": false,
+    "same_birth_organization_mutation_can_change_current_manifest": true,
+    "lifetime_membership_refresh": false
+  },
+  "first_shared_slice_boundary": {
+    "relation_persistence": true,
+    "inheritance_recombination_mutation": true,
+    "deterministic_birth_manifest": true,
+    "checkpoint_clone_probe_identity": true,
+    "parallel_grouping_exact_parity_requirement": true,
+    "owner_execute_read_write_semantics": false,
+    "owner_memory_or_value": false,
+    "owner_specific_learning_rule": false
+  },
+  "next_component": "PREFLIGHT_SUBJECT_GENOME_LINKAGE_AND_ORGANIZATION_RELATION_MUTATION_LIFECYCLE"
+}

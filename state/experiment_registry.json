@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP",
+  "active_experiment_id": "REVIEW_SUBJECT_GENOME_LINKAGE_AND_RELATIONAL_BIRTH_OWNERSHIP_SUBSTRATE_ADMISSION",
   "next_experiment_ids": [
-    "REVIEW_SUBJECT_GENOME_LINKAGE_AND_RELATIONAL_BIRTH_OWNERSHIP_SUBSTRATE_ADMISSION"
+    "PREFLIGHT_SUBJECT_GENOME_LINKAGE_AND_ORGANIZATION_RELATION_MUTATION_LIFECYCLE"
   ],
   "experiments": [
     {
@@ -37736,7 +37736,7 @@
     {
       "id": "REVIEW_SUBJECT_GENOME_LINKAGE_AND_RELATIONAL_BIRTH_OWNERSHIP_SUBSTRATE_ADMISSION",
       "type": "MECHANISM_ADMISSION_REVIEW",
-      "status": "PENDING_SOURCE_FIRST_LINKAGE_AND_RELATIONAL_OWNERSHIP_SUBSTRATE_ADMISSION_REVIEW",
+      "status": "COMPLETE_C1_O1_MUTATION_LIFECYCLE_PREFLIGHT_ADMITTED_SHARED_IMPLEMENTATION_NOT_ADMITTED",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Decide whether the mechanically qualified C1 linkage-bond and O1 relational birth-ownership representations justify a default-off shared genotype/compile substrate, and freeze the minimum admitted implementation scope without adding mutation or behavioral owner semantics.",
@@ -37759,7 +37759,76 @@
       ],
       "formal_evidence": false,
       "evidence_ids": [
-        "EVID-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT"
+        "EVID-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT",
+        "EVID-SUBJECT-GENOME-ORGANIZATION-SUBSTRATE-ADMISSION-REVIEW"
+      ],
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_SUBJECT_GENOME_LINKAGE_AND_ORGANIZATION_RELATION_MUTATION_LIFECYCLE"
+      ],
+      "source_doc": "docs/迭代/v0.610_genome_organization_substrate_mechanism_admission_source-first审查.md",
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "shared_runtime_change": false,
+        "c1_proposal_status_after_review": "ADMITTED_FOR_MUTATION_LIFECYCLE_MECHANICAL_PREFLIGHT_SHARED_IMPLEMENTATION_NOT_ADMITTED",
+        "o1_proposal_status_after_review": "ADMITTED_FOR_MUTATION_LIFECYCLE_MECHANICAL_PREFLIGHT_SHARED_IMPLEMENTATION_NOT_ADMITTED",
+        "latent_ownership_umbrella_status": "HYPOTHESIS_ONLY",
+        "shared_genome_organization_abi_candidate": true,
+        "linkage_and_ownership_same_storage_owner_allowed": true,
+        "chromosome_equals_owner": false,
+        "independent_enable_disable_required": true,
+        "generic_relation_mutation_required_before_shared_substrate_is_complete": true,
+        "linkage_mutation_events": [
+          "FORM",
+          "BREAK"
+        ],
+        "linkage_invalid_proposal": "NO_OP_WITH_REASON_ACCOUNTING_NO_RETRY",
+        "organization_mutation_target_universe": "NONE_PLUS_STABLE_GENEREF_UNIVERSE",
+        "same_birth_linkage_mutation_retroactive_current_origin": false,
+        "same_birth_linkage_mutation_affects_future_meiosis": true,
+        "organization_ref_follows_structural_gene_parental_origin": true,
+        "same_birth_organization_mutation_before_current_owner_compile": true,
+        "owner_behavioral_consumer_admitted": false,
+        "owner_persistent_state_admitted": false,
+        "fully_dynamic_lifetime_refresh_admitted": false,
+        "shared_src_implementation_admitted": false,
+        "selection_qualification": false,
+        "source_doc_sha256": "0284b23fffa1be375581cfd476091f25818706547d09e89ceac1a692061ca8db",
+        "review_canonical_sha256": "fa910308ded69a965817a294645326a43de165dbce6e91c8503f133b94e72606",
+        "review_file_sha256": "815e6ebdfb4fd2489accbcd0189f6d38e89706dc701edcb8f103044a087f6620",
+        "next_p0": "PREFLIGHT_SUBJECT_GENOME_LINKAGE_AND_ORGANIZATION_RELATION_MUTATION_LIFECYCLE"
+      },
+      "result_summary": "Source-first admission accepts the concrete C1 homologous-linkage and O1 gene-relational ownership proposals only into a study-local mutation/lifecycle mechanical preflight. A future shared GenomeOrganization sidecar may own both relation planes because they share GeneRef/birth/checkpoint identity, but chromosome linkage and ownership remain semantically orthogonal and independently enabled. Generic role-neutral mutation is required to avoid an inert fixture-only ABI; mutation timing differs: child linkage mutation affects future meiosis only, while organization_ref mutation occurs before current newborn ownership compilation. Shared src implementation and owner behavioral semantics remain unadmitted."
+    },
+    {
+      "id": "PREFLIGHT_SUBJECT_GENOME_LINKAGE_AND_ORGANIZATION_RELATION_MUTATION_LIFECYCLE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_STUDY_LOCAL_RELATION_MUTATION_AND_BIRTH_LIFECYCLE_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically qualify role-neutral C1 linkage FORM/BREAK mutation and O1 organization_ref mutation, including disabled no-draw parity, single/two-parent inheritance timing, independent enable combinations, deterministic accounting and no-retry invariants before any shared implementation admission.",
+      "parent_experiment_id": "REVIEW_SUBJECT_GENOME_LINKAGE_AND_RELATIONAL_BIRTH_OWNERSHIP_SUBSTRATE_ADMISSION",
+      "design_source_doc": "docs/迭代/v0.610_genome_organization_substrate_mechanism_admission_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.610_genome_organization_substrate_mechanism_admission_source-first审查.md",
+        "docs/迭代/v0.609_homologous_linkage_block_and_relational_birth_ownership机械预检.md",
+        "docs/迭代/v0.608_role_neutral_chromosomal_linkage_and_relational_birth_ownership_source-first设计审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Study-local/zero-Simulation only; no src/config/checkpoint/shared runtime change.",
+        "Disabled relation mutation must perform no draw and preserve the v0.609 inherited representation exactly.",
+        "Linkage FORM/BREAK uses a dedicated namespace, result-blind stable GeneRef sampling, no retry-until-valid and deterministic no-op reason accounting.",
+        "Same-birth linkage mutation cannot retroactively alter current child origin/recombination; it only changes the child hereditary map for future meiosis.",
+        "Organization_ref follows the structural GeneRef parental origin, then role-neutral mutation occurs before current newborn ownership compilation.",
+        "Linkage and ownership enable states must be independently composable without cross-activation.",
+        "Mutation stream must be caller-swap and batch-order invariant and cannot read world/fitness/probe/semantic roles.",
+        "Production executor remains outside this preflight."
+      ],
+      "formal_evidence": false,
+      "evidence_ids": [
+        "EVID-SUBJECT-GENOME-ORGANIZATION-SUBSTRATE-ADMISSION-REVIEW"
       ],
       "development_seeds": [],
       "next_experiment_ids": []

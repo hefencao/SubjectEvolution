@@ -19607,6 +19607,43 @@
         "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN"
       ],
       "claim_boundary": "Study-local mechanical qualification only. Confirms representation/caller-symmetry/identity/complexity contracts but does not admit shared substrate, mutation operators, owner behavioral semantics, Goal/Knowledge benefit, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-GENOME-ORGANIZATION-SUBSTRATE-ADMISSION-REVIEW",
+      "experiment_id": "REVIEW_SUBJECT_GENOME_LINKAGE_AND_RELATIONAL_BIRTH_OWNERSHIP_SUBSTRATE_ADMISSION",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "status": "C1_O1_RELATION_MUTATION_LIFECYCLE_PREFLIGHT_ADMITTED_SHARED_IMPLEMENTATION_NOT_ADMITTED",
+      "source_doc": "docs/迭代/v0.610_genome_organization_substrate_mechanism_admission_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "ADMIT_CONCRETE_C1_O1_RELATION_MUTATION_LIFECYCLE_PREFLIGHT_KEEP_SHARED_AND_BEHAVIORAL_OWNER_HOLD",
+        "c1_existing_mechanisms_inadequate": true,
+        "o1_existing_mechanisms_inadequate": true,
+        "shared_abi_candidate": "GenomeOrganization sidecar with independent linkage and organization planes",
+        "chromosome_equals_owner": false,
+        "generic_relation_mutation_required": true,
+        "retry_until_valid_allowed": false,
+        "same_birth_linkage_mutation_future_meiosis_only": true,
+        "organization_ref_follows_structural_gene_origin": true,
+        "same_birth_organization_mutation_affects_current_manifest": true,
+        "owner_behavioral_consumer_admitted": false,
+        "shared_src_implementation_admitted": false,
+        "fully_dynamic_owner_admitted": false,
+        "source_doc_sha256": "0284b23fffa1be375581cfd476091f25818706547d09e89ceac1a692061ca8db",
+        "review_canonical_sha256": "fa910308ded69a965817a294645326a43de165dbce6e91c8503f133b94e72606",
+        "review_file_sha256": "815e6ebdfb4fd2489accbcd0189f6d38e89706dc701edcb8f103044a087f6620",
+        "next_component": "PREFLIGHT_SUBJECT_GENOME_LINKAGE_AND_ORGANIZATION_RELATION_MUTATION_LIFECYCLE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.610_genome_organization_substrate_mechanism_admission_source-first审查.md",
+        "studies/heredity_genome_organization_substrate_admission_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation mechanism-admission review. It admits only the concrete relation mutation/lifecycle candidates to study-local mechanical preflight. No shared GenomeOrganization implementation, behavioral owner semantics, Knowledge integration, Goal/fitness benefit, Selection or V7 is qualified."
     }
   ]
 }

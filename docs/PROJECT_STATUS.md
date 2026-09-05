@@ -1,32 +1,33 @@
 # SubjectEvolution 当前项目状态
 版本：**0.283.0**
 
-当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前执行摘要。实验树按 manifest `experiment_tree_navigation` 恢复，不从最近聊天或整个历史迭代目录重建 current authority。
+当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前执行摘要。实验树按 manifest `experiment_tree_navigation` 恢复，不从最近聊天或整个历史迭代目录反推 current authority。
 
 ## 1. 当前主任务
-C1 homologous linkage-block + O1 gene-relational birth ownership 的 study-local mechanical preflight 已完成：**5/5 tests、17/17 mechanical checks PASS**。它证明表示/identity/复杂度自洽，但 shared substrate 仍未 mechanism-admitted；下一步是 source-first admission review，而不是直接实现。
+C1 homologous chromosome linkage 与 O1 gene-relational birth ownership 已通过表示机械预检，并完成 source-first substrate admission review。两个**具体 relation proposal**现只准入下一层 mutation/lifecycle mechanical preflight；shared `src/` implementation 仍未准入。
 
 ## 2. 当前结论
-- no-bond chromosome exact保留当前 fixed-locus node/edge origin；shared homologous bonds可跨 NodeGene/EdgeGene形成 co-inheritance block，并保持 caller swap exact；
-- parent-specific 新 bond只有在两个 endpoint allele实际来自该 parent 时才能进入 child；path-forest degree/cycle invariant fail-closed；
-- one `organization_ref` / GeneRef 可构造任意 expressed partition；K=1、all-singleton以及 **33 domains** 都使用同一表示，没有固定 K/prototype logical ceiling；
-- dormant gene不作为 active-domain hidden bridge；非法 GeneRef不是 dormant，而是 fail-closed；component identity对输入遍历顺序稳定；
-- preflight明确 `production_executor_touched=false`。真实 owner-bucket parallel execution parity 只能在 shared implementation 上验证，不能用 toy reorder 冒充；
-- fully dynamic lifetime owner继续 PARK；chromosome linkage 与 owner relation继续正交；Knowledge 仍是后续 integrated evolution 的重要横向积累轴。
+- 只实现 relation storage/compiler 而没有 generic mutation source会形成 fixture-only inert ABI，因此 future shared substrate必须同时提供 role-neutral relation variation，但 mutation mechanics必须先独立预检；
+- C1/O1 可以共享一个 `GenomeOrganization` persistence/birth/checkpoint transaction，因为都基于 stable GeneRef universe；但 linkage 与 ownership是两个独立 plane，必须可分别 enable/disable/account，`chromosome != owner`；
+- linkage mutation最小候选是 result-blind `FORM/BREAK`；invalid form/break 只能 no-op + reason accounting，禁止 retry-until-valid；
+- same-birth linkage mutation**不能**改写当前 child 已完成的 parental origins，只影响该 child未来 meiosis；
+- `organization_ref` 跟随对应 structural GeneRef 的 parental origin继承，role-neutral same-birth mutation后再对 final expressed genes编译 ownership，因此可以改变当前 newborn manifest；
+- 第一 shared slice若以后准入，只允许 relation inheritance/mutation、deterministic birth manifest、parallel grouping identity、checkpoint/clone/probe与production executor exact-parity；owner execute/read/write、memory/value/learning、lifetime refresh继续分离；
+- 旧 `MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY` umbrella仍 `HYPOTHESIS_ONLY`；被准入到下一机械层的是更具体的 C1/O1 relation candidates，不代表 fixed-K prototype或 fully dynamic ownership被接受。
 
 ## 3. 类型化任务进度树
-- `[MAIN-EXP]`：v0.609 mechanical preflight complete；下一 P0 是 C1/O1 shared substrate mechanism-admission review。
-- `[EVOLVE-SUBJECT]`：尚未授权 chromosome/ownership shared runtime；不得提前增加 sidecar/config/checkpoint schema。
-- `[ENGINEERING]`：若以后 admission通过，implementation必须单独冻结 default-off parity、clone/checkpoint/probe与production executor parity并支付真实 impact 验证。
-- `[DOC-GOV]`：active path 已推进到 preflight；历史 fixed-locus/NGLK仍是 context/evidence，不重新成为 global first-read。
+- `[MAIN-EXP]`：v0.610 admission complete；下一 P0 是 relation mutation + birth lifecycle study-local mechanical preflight。
+- `[EVOLVE-SUBJECT]`：shared GenomeOrganization sidecar/compiler仍 HOLD，必须等 mutation/lifecycle preflight后再单独审查 implementation admission。
+- `[ENGINEERING]`：未来第一 implementation若准入，C1/O1可同一 ABI work unit实现，但四种 enable组合必须互不偷启，且需要真实 shared impact validation。
+- `[DOC-GOV]`：active path推进到 admission；历史 fixed-locus/NGLK/latent-owner negatives继续只作 ancestor/context，不反向锁 current proposal status。
 - `[EVOLVE-ENV]`：无活动环境变更。
-- `[BRANCH-EXP]` / `[PARAM-EXP]`：当前没有需要拆出的 competing representation sibling。
+- `[BRANCH-EXP]` / `[PARAM-EXP]`：当前无需要拆出的 competing representation sibling。
 
 ## 4. 下一唯一 P0
-`REVIEW_SUBJECT_GENOME_LINKAGE_AND_RELATIONAL_BIRTH_OWNERSHIP_SUBSTRATE_ADMISSION`
+`PREFLIGHT_SUBJECT_GENOME_LINKAGE_AND_ORGANIZATION_RELATION_MUTATION_LIFECYCLE`
 
 ## 5. 科学边界
-下一 review zero-Simulation：分别判断 C1 linkage debt 与 O1 ownership debt 是否足以准入一个 default-off shared genotype-sidecar/compiler substrate，以及两者是否应同一 ABI slice实现。不得把 linkage/organization mutation、owner behavioral gate、owner memory、lifetime refresh、Knowledge integration、Goal/fitness/Selection 一起打包进第一实现。
+下一单元 zero-Simulation/study-local：验证 disabled no-draw parity、linkage FORM/BREAK no-retry invariants、organization_ref inheritance/mutation时序、single/two-parent lifecycle、caller-swap/batch-order identity、四种 enable组合与 deterministic accounting。不得改 `src/`/production config/checkpoint，不得接 owner behavioral consumer，不得恢复 paused 86D WIP。
 
 ## 6. validation governance
-稳定治理锚点 **SG-11G4** / `12b18282`；当前 preflight 是 study-local/nonfresh，无 shared runtime，使用 governance + PARAMETER，不运行 bounded FULL。
+稳定治理锚点 **SG-11G4** / `12b18282`；当前 admission review无 shared runtime，使用 governance + PARAMETER，不运行 bounded FULL。

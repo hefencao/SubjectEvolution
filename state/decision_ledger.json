@@ -6606,6 +6606,17 @@
         "EVID-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT"
       ],
       "next_p0": "REVIEW_SUBJECT_GENOME_LINKAGE_AND_RELATIONAL_BIRTH_OWNERSHIP_SUBSTRATE_ADMISSION"
+    },
+    {
+      "id": "DEC-SUBJECT-GENOME-ORGANIZATION-SUBSTRATE-ADMISSION-REVIEW",
+      "experiment_id": "REVIEW_SUBJECT_GENOME_LINKAGE_AND_RELATIONAL_BIRTH_OWNERSHIP_SUBSTRATE_ADMISSION",
+      "status": "ACCEPT_C1_O1_MUTATION_LIFECYCLE_MECHANICAL_PREFLIGHT_SHARED_IMPLEMENTATION_HOLD",
+      "source_doc": "docs/迭代/v0.610_genome_organization_substrate_mechanism_admission_source-first审查.md",
+      "decision": "Admit the concrete homologous-linkage and gene-relational birth-ownership proposals only to a dedicated mutation/lifecycle mechanical preflight. A shared GenomeOrganization sidecar is architecturally acceptable because both planes use the same stable GeneRef/birth/checkpoint transaction, but the planes remain independently enabled and semantically orthogonal. Generic role-neutral relation mutation is required before the substrate is naturally evolvable. Child linkage mutation acts only on future meiosis; organization_ref follows its structural allele origin and may mutate before current birth ownership compilation. Keep shared implementation, owner behavioral semantics, owner state/value/learning and lifetime refresh unadmitted.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GENOME-ORGANIZATION-SUBSTRATE-ADMISSION-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_SUBJECT_GENOME_LINKAGE_AND_ORGANIZATION_RELATION_MUTATION_LIFECYCLE"
     }
   ]
 }

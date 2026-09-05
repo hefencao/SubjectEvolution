@@ -1623,29 +1623,30 @@
     },
     {
       "id": "CAP-SUBJECT-GENOME-BIRTH-COMPILED-OWNERSHIP-ORGANIZATION",
-      "status": "MECHANICALLY_QUALIFIED_SUBSTRATE_ADMISSION_REVIEW_NEXT_NOT_IMPLEMENTED",
-      "maturity_level": "L0_MECHANICAL_PREFLIGHT",
-      "claim": "Homologous linkage-bond co-inheritance and gene-relational birth ownership are mechanically self-consistent study-local representations over existing same-config stable loci: fixed-locus no-bond parity, caller symmetry, arbitrary non-fixed-K partitions and deterministic birth manifests are qualified; shared substrate remains unadmitted.",
+      "status": "CONCRETE_RELATION_MUTATION_LIFECYCLE_PREFLIGHT_ADMITTED_SHARED_NOT_IMPLEMENTED",
+      "maturity_level": "L0_MECHANISM_PREFLIGHT_ADMITTED",
+      "claim": "Mechanically qualified C1 homologous linkage and O1 gene-relational birth ownership now have source-first admission for a dedicated relation-mutation/birth-lifecycle preflight. A future shared GenomeOrganization sidecar may host both orthogonal planes, but shared runtime and behavioral owner semantics remain unadmitted.",
       "source_docs": [
         "docs/迭代/v0.607_genome_chromosomal_linkage_birth_compiled_ownership_and_experiment_tree_realign治理.md",
         "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
         "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
         "docs/迭代/v0.608_role_neutral_chromosomal_linkage_and_relational_birth_ownership_source-first设计审查.md",
-        "docs/迭代/v0.609_homologous_linkage_block_and_relational_birth_ownership机械预检.md"
+        "docs/迭代/v0.609_homologous_linkage_block_and_relational_birth_ownership机械预检.md",
+        "docs/迭代/v0.610_genome_organization_substrate_mechanism_admission_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT",
         "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN",
-        "EVID-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT"
+        "EVID-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT",
+        "EVID-SUBJECT-GENOME-ORGANIZATION-SUBSTRATE-ADMISSION-REVIEW"
       ],
       "limits": [
-        "Design selected only; no chromosome/linkage or ownership shared runtime implementation is qualified.",
-        "No-bond must preserve historical fixed-locus origin semantics; existing fixed-locus kernel remains bridge/control.",
-        "One organization_ref per gene must compile domains without fixed K/prototype logical vocabulary.",
-        "Chromosome linkage and ownership relation are orthogonal; chromosome adjacency is not owner membership.",
-        "First infrastructure slice may only bind parallel grouping/probe identity; owner behavioral consumer semantics require separate admission.",
-        "Fully dynamic lifetime owner refresh, owner-level persistent state, variable-length genome and cross-config homology remain parked/deferred.",
-        "No task-specific motif linkage, semantic chromosome, fitness-conditioned grouping, Selection or V7 claim."
+        "Admission reaches only study-local relation-mutation/lifecycle preflight; no shared src/config/checkpoint implementation yet.",
+        "Chromosome linkage and ownership development are separate independently-enabled relation planes even if one sidecar owns persistence.",
+        "Generic role-neutral relation mutation is required; no semantic/fitness/probe-conditioned target selection or retry-until-valid.",
+        "Child linkage mutation affects future meiosis only and cannot rewrite current origin; organization_ref follows structural allele origin and may mutate before current manifest compile.",
+        "No fixed-K/prototype logical vocabulary, owner behavioral execute/read/write semantics, owner memory/value/learning or lifetime refresh.",
+        "Variable-length genome/cross-config homology, Knowledge integration, Selection and V7 remain outside this admission."
       ]
     }
   ]
