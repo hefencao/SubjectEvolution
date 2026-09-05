@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION",
+  "active_experiment_id": "REVIEW_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION",
   "next_experiment_ids": [
-    "REVIEW_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION"
+    "IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN"
   ],
   "experiments": [
     {
@@ -38644,15 +38644,15 @@
     {
       "id": "REVIEW_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION",
       "type": "SHARED_IMPLEMENTATION_ADMISSION_REVIEW",
-      "status": "PENDING_POST_PACKET_FACT_ONLY_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION_REVIEW",
+      "status": "COMPLETE_SHARED_REIMPLEMENTATION_ADMITTED_ENGINEERING_0_286_RUNTIME_V29_FULL_REQUIRED",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Freeze the fresh-from-main shared implementation scope, engineering version/identity/checkpoint compatibility and bounded-FULL acceptance contract for the mechanically qualified post-packet 86D fact/item-source/five-coordinate migration, without reopening epistemic addressability or reservoir work.",
       "parent_experiment_id": "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION",
-      "source_doc": "docs/迭代/v0.620_post_packet_fact_only_item_source_migration_composition机械预检.md",
+      "source_doc": "docs/迭代/v0.621_post_packet_fact_only_migration_shared_implementation_admission_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.621_post_packet_fact_only_migration_shared_implementation_admission_source-first审查.md",
         "docs/迭代/v0.620_post_packet_fact_only_item_source_migration_composition机械预检.md",
-        "docs/迭代/v0.619_post_packet_integration_order_and_epistemic_addressability_source-first审查.md",
         "docs/迭代/v0.618_thought_token_packet_epistemic_substrate工程实现.md",
         "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md"
       ],
@@ -38668,23 +38668,95 @@
       ],
       "protocol": {
         "simulation_runs": 0,
+        "simulation_step_calls": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
-        "admission_pending": true,
-        "expected_fact_only_width": 86,
-        "expected_fact_plus_epistemic_width": 111,
+        "source_facts_passed": 16,
+        "source_facts_total": 16,
+        "review_tests_passed": 7,
+        "classification": "POST_PACKET_86D_FACT_ITEM_SOURCE_FIVE_ARGUMENT_SHARED_REIMPLEMENTATION_ADMITTED_FRESH_FROM_MAIN_ENGINEERING_0_286_RUNTIME_V29_FULL_REQUIRED",
+        "engineering_version_from": "0.285.0",
+        "engineering_version_to": "0.286.0",
+        "runtime_schema_from": "se-subject-vm-runtime-v28",
+        "runtime_schema_to": "se-subject-vm-runtime-v29",
+        "production_fact_width": 86,
+        "active_packet_combined_width": 111,
+        "production_argument_ports": [
+          16,
+          17,
+          18,
+          22,
+          23
+        ],
+        "legacy_v28_restore_required": true,
+        "legacy_462_compat_required": true,
+        "bounded_full_required": true,
         "dirty_wip_resume_allowed": false,
-        "bounded_full_expected": true,
+        "epistemic_addressability_in_scope": false,
+        "reservoir_readback_in_scope": false,
+        "review_canonical_sha256": "dc1e240e7010e0cf559cfdf946fa0c12ff563835ef439b6202b929f32066bbfd",
+        "review_file_sha256": "e9cd8554a6e4cd782a4d4a94cba6674d9eb91fefcc005ec2381f8ab32f74faec",
+        "review_source_sha256": "df44dcdfd11c328ee0ab0784b1db154e83cb6fb764d895fcd502ecac98307526",
+        "test_source_sha256": "fcda38e95afa47ea6da55b4ecd308cf32abfb34828beeccae56651212349b2ca",
+        "source_doc_sha256": "422eeb3418f2a4411d60832b3ab76768b266cfc6fdc2aaafa760dd5a3af2654a",
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-COMPOSITION-PREFLIGHT",
-        "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT",
-        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-SUBSTRATE-ENGINEERING"
+        "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-SHARED-IMPLEMENTATION-ADMISSION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first shared implementation admission review after v0.620 mechanical composition qualification; no result yet.",
+      "result_summary": "Source-first admission passes 16/16 source facts and 7/7 contracts. Fresh-from-main shared implementation is admitted at engineering 0.286.0: production unified fact ABI 462D→existing86D, candidate argument ports3→5, ObjectiveItem source ThoughtEvent id/tick carried as structural exact recall address, Shared Recall exact identity path with no similarity fallback, and carried-recall persistence under SubjectVM runtime v29 with v28 missing-field compatibility. Accepted packet code stays unchanged and composes as 111D when enabled. Epistemic heritable addressability/reservoir remain excluded. Bounded FULL is mandatory; no fresh science.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN"
+      ]
+    },
+    {
+      "id": "IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN",
+      "type": "SHARED_ENGINEERING_IMPLEMENTATION",
+      "status": "PENDING_FRESH_FROM_MAIN_ENGINEERING_0_286_IMPLEMENTATION",
+      "evidence_class": "ENGINEERING_IMPLEMENTATION",
+      "new_mechanism": false,
+      "purpose": "Implement the admitted post-packet 86D fact/item-source exact-address/five-coordinate migration fresh from canonical main at engineering 0.286.0 with SubjectVM runtime v29 and bounded FULL acceptance, without importing old dirty WIP bytes or expanding Knowledge-ON scope.",
+      "parent_experiment_id": "REVIEW_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION",
+      "source_doc": "docs/迭代/v0.621_post_packet_fact_only_migration_shared_implementation_admission_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.621_post_packet_fact_only_migration_shared_implementation_admission_source-first审查.md",
+        "docs/迭代/v0.620_post_packet_fact_only_item_source_migration_composition机械预检.md",
+        "docs/迭代/v0.618_thought_token_packet_epistemic_substrate工程实现.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Fresh implementation must start from canonical accepted main; never copy/merge/resume dirty v0.607 implementation bytes.",
+        "Advance engineering version 0.285.0→0.286.0 and SubjectVM runtime schema v28→v29.",
+        "Change production unified input to existing86D fact schema and argument ports to five; retain explicit legacy462 compatibility.",
+        "Carry item source event id/tick only as structural sidecar and exact Shared Recall address; no neural ID, similarity or fallback.",
+        "Preserve accepted packet transport/storage/25D suffix code and exact-disabled identity; active composition must remain111D.",
+        "Do not implement epistemic descriptor/addressability or reservoir readback.",
+        "Complete focused compatibility contracts and bounded FULL before acceptance.",
+        "No fresh science, Selection or V7."
+      ],
+      "protocol": {
+        "engineering_version": "0.286.0",
+        "runtime_schema": "se-subject-vm-runtime-v29",
+        "expected_fact_width": 86,
+        "expected_active_packet_width": 111,
+        "bounded_full_required": true,
+        "fresh_scientific_runs": 0,
+        "dirty_wip_resume_allowed": false,
+        "epistemic_addressability_in_scope": false,
+        "reservoir_readback_in_scope": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-SHARED-IMPLEMENTATION-ADMISSION",
+        "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-COMPOSITION-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending fresh-from-main shared implementation admitted by v0.621; no implementation result yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

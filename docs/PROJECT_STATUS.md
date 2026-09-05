@@ -4,7 +4,7 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前执行摘要。稳定治理锚点：`SG-11G4 / 12b18282`。
 
 ## 1. 当前主任务
-`PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION` 已完成 zero-Simulation mechanical preflight：**8/8 PASS**。v0.606 的86D fact-only、item→source ThoughtEvent strict-prior recall 与5-coordinate SHARE语义已从 canonical 0.285.0 source重新构造，并与accepted packet substrate组合为exact **111D = 86D fact + 25D epistemic suffix**；下一唯一P0是shared reimplementation admission review。
+`REVIEW_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION` 已完成 source-first admission：**16/16 source facts、7/7 contracts PASS**。fresh-from-main 86D shared reimplementation 已准入；工程版本冻结为 **0.286.0**，SubjectVM runtime schema **v28→v29**，最终必须 bounded FULL。旧dirty 86D WIP继续禁止resume/rebase/merge。
 
 ## 2. 当前 shared capability 边界
 - `dynamic-knowledge-epistemic-v1` 复用唯一 `InformationSystem` physical delivery transaction，不建立第二 packet queue。
@@ -16,16 +16,16 @@
 - fresh Knowledge-ON science、variable-length packet、held-copy forwarding、multi-packet scheduler、source reputation/truth、Selection/V7 继续 HOLD。
 
 ## 3. 类型化任务进度树
-- `[MAIN-EXP]`：v0.620 post-packet 86D composition preflight 已完成；下一节点是 `REVIEW_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION`。
-- `[BRANCH-EXP]`：无当前 promoted exploration；旧86D dirty implementation只保留为历史WIP，禁止直接resume/merge。
+- `[MAIN-EXP]`：v0.621 shared implementation admission 已完成；下一节点是 `IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN`。
+- `[BRANCH-EXP]`：无当前 promoted exploration；旧86D dirty implementation仅保留历史参考，禁止直接resume/merge。
 - `[PARAM-EXP]`：当前无参数探索。
 - `[EVOLVE-ENV]`：当前无环境语义变更。
-- `[EVOLVE-SUBJECT]`：0.285.0 packet/epistemic substrate 已接受；86D shared migration已机械资格化但尚未重新实现。
-- `[ENGINEERING]`：当前shared source仍未改变；下一admission review将冻结fresh-from-main implementation/version/FULL合同。
-- `[DOC-GOV]`：旧86D implementation节点继续hard block，由post-packet reimplementation path替代。
+- `[EVOLVE-SUBJECT]`：下一工程epoch将把production unified fact ABI从462D迁移到86D，并把SHARE argument ports从3补到5；packet 25D suffix保持独立。
+- `[ENGINEERING]`：工程版本将0.285.0→0.286.0；SubjectVM runtime schema将v28→v29，以显式拥有carried exact source-event address的checkpoint payload。
+- `[DOC-GOV]`：旧dirty implementation节点继续hard block；machine route只走fresh-from-main reimplementation path。
 
 ## 4. 当前验收状态
-0.285.0 packet substrate的最终 bounded FULL 保持：runtime fingerprint `341ff4c556fd2c32eeb604b9dc56c1fab45f2247bf55aec23f1c4859147f27e9`，**63/63 batches、295 core files、5 shards，complete=true、passed=true**。v0.620是在该accepted source上的study-local组合资格：**8/8 PASS**，86D base与25D suffix exact组成111D，packet cross-config合法，item-source/packet provenance与5-coordinate SHARE owner正交；shared source、version、Simulation均未改变。
+0.285.0 packet substrate的最终 bounded FULL 保持：runtime fingerprint `341ff4c556fd2c32eeb604b9dc56c1fab45f2247bf55aec23f1c4859147f27e9`，**63/63 batches、295 core files、5 shards，complete=true、passed=true**。v0.621 admission本身为zero-Simulation/source-first：**16/16 source facts、7/7 contracts PASS**；只授权fresh 0.286.0 shared implementation，不构成实现或科学结果。
 
 ## 5. 下一动作
-唯一P0：`REVIEW_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION`。只冻结fresh-from-main shared implementation范围、工程版本、legacy462/default-off packet identity、checkpoint/CPU-GPU兼容与bounded FULL合同；不在同一epoch修epistemic descriptor或reservoir。admission通过后再独立实现86D migration。86D接受后，Knowledge-OFF长程genetic baseline可独立推进；Knowledge-ON lane再依次处理epistemic heritable addressability、immediate causal qualification、stored reservoir readback与integrated evolution。
+唯一P0：`IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN`。从canonical main重新实现：production unified profile 462D→86D；SHARE argument ports 3→5；ObjectiveItem source event ID/tick沿structural sidecar进入Shared Recall exact-event strict-prior路径；carried recall checkpoint使runtime schema v28→v29，并保持旧v28 restore兼容。packet实现不改，active组合保持111D。本epoch不修epistemic factorized addressability、不做stored reservoir readback、不跑fresh Knowledge-ON science；focused/scoped通过后必须完成bounded FULL才能接受0.286.0。
