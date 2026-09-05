@@ -20211,6 +20211,90 @@
         "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-COMPOSITION-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation implementation admission only. It authorizes a bounded shared 0.286.0 reimplementation from canonical main and freezes compatibility/FULL requirements; it does not itself implement, qualify Knowledge usefulness, fix epistemic addressability/reservoir, or authorize fresh science/Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-ENGINEERING",
+      "experiment_id": "IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN",
+      "evidence_class": "ENGINEERING_IMPLEMENTATION",
+      "status": "SHARED_IMPLEMENTATION_FULL_VALIDATED_ACCEPTED",
+      "source_doc": "docs/迭代/v0.622_post_packet_fact_only_item_source_migration工程实现.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "engineering_version": "0.286.0",
+        "runtime_schema": "se-subject-vm-runtime-v29",
+        "production_fact_input_width": 86,
+        "active_packet_input_width": 111,
+        "candidate_argument_ports": [
+          16,
+          17,
+          18,
+          22,
+          23
+        ],
+        "exact_item_source_event_address": true,
+        "exact_event_similarity_bypass": true,
+        "exact_event_fallback_allowed": false,
+        "v28_missing_event_address_compatibility": true,
+        "legacy_462_descriptor_preserved": true,
+        "packet_shared_source_changed": false,
+        "focused_core_passed": 47,
+        "widened_successor_passed": 122,
+        "scoped_validation_complete": false,
+        "bounded_full_complete": true,
+        "accepted": true,
+        "source_sha256": {
+          "scripts/se-python": "0d3d2e16fcc426e0230b5ec91e093a05a2f8ae8dc49bd5f90a8df4dc4572387a",
+          "src/se/cmd/study.py": "afd7f15d0438ff6bbd99eca2f31d5e4e5b7398b675a67e1b885ea9643266d188",
+          "src/se/subject_vm/profiles.py": "f7e689f4f1b43c6096167a97f4901a68e523466cc81d88f38735745c339df3f1",
+          "src/se/subject_vm/recall_request.py": "c9751df90c8c55de2120d160dd99d061bfccd07565cb276b134f950c415b99be",
+          "src/se/subject_vm/entity_relation_working_set.py": "ed9ae82f47b6348ae54050efe67244a23d2eb5144aac0676f9a92c4e960e6368",
+          "src/se/subject_vm/thought_event.py": "69ad4853eb63b51a7eb1b9b642538aaa1ec7f309f615dba746aa97aefa2c1f00",
+          "src/se/subject_vm/runtime.py": "f1f7cf87a5b0d51fa8d2a4595e5f97668ce8feec4a81c55e79e02483d4bbb788",
+          "tests/test_project_python_runner.py": "cf80b6b51f4e891095aa3d26405fed0ef0278ca5ff117b903b676dc8487f764a",
+          "tests/test_promotion_handoff.py": "8a4a78bf0c4fd11570f3ce43b2902cf2dbc6cb0d4f62c4a7d3eb331d3c56b899",
+          "tests/test_study_command_scripts.py": "a23942fe7411c7c065e9927adb992575e0c83dd821ff6afb5ef149a191c9117d",
+          "tests/test_subject_vm_addressed_recall_consumer.py": "4462e1dcf73ee48bf9ae0ecdd133354c1379a659d0f328aa90327f55c1740e2c",
+          "tests/test_subject_vm_pred_qc0_cross_tick_query_carry.py": "f778846e5984d2e1c10818a2ac14a1d482994950b84068ba8bbc4d0c6e4ab323",
+          "tests/test_subject_vm_schema_factorized_input_address_mutation.py": "d70110b00689e7c377a616a83b41b1444886a385b6d8d9cfeb69db3473d58544",
+          "tests/test_subject_vm_f1_unified_production_profile_v0458.py": "88bed99fdd3113f1bf7ddec6abb5444eb948aeba1f3c3d2d9c6742dbfdb99130",
+          "tests/test_knowledge_epistemic_packet_substrate.py": "e9d4462dfc0fe20bba8cd52109e49043efa75d76ae3999c6bf7139d303b24c9d"
+        },
+        "scoped_validation_skipped_by_impact_guard_full_required": true,
+        "bounded_full_passed": true,
+        "final_full_baseline": "3dcee654",
+        "final_full_source_tree_sha256": "70297691fb82cf4b4a964a6355495a203e2f7ca6d90831cd99ebb51dd61248c5",
+        "final_full_core_file_count": 296,
+        "final_full_shard_count": 5,
+        "final_full_planned_batch_count": 63,
+        "final_full_completed_batch_count": 63,
+        "full_attempt_1_completed_batches": 29,
+        "full_attempt_1_failure_class": "NESTED_BARE_PYTHON_AND_CROSS_WORKTREE_SOURCE_EXECUTION_DRIFT",
+        "full_attempt_1_source_tree_sha256": "7d09c149e11efe0ff29714b427d4b3b9f060612639ee4c93b87bed7305772e5a",
+        "full_attempt_2_completed_batches": 30,
+        "full_attempt_2_failure_class": "ACTIVE_IMPLEMENTATION_SELECTED_DECISION_AUTHORITY_MISSING",
+        "full_attempt_2_source_tree_sha256": "70297691fb82cf4b4a964a6355495a203e2f7ca6d90831cd99ebb51dd61248c5",
+        "project_python_runner_rooted": true,
+        "nested_python_uses_current_interpreter": true,
+        "study_python_tokens_resolve_to_current_interpreter": true
+      },
+      "artifacts": [
+        "docs/迭代/v0.622_post_packet_fact_only_item_source_migration工程实现.md",
+        "src/se/subject_vm/profiles.py",
+        "src/se/subject_vm/recall_request.py",
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/thought_event.py",
+        "src/se/subject_vm/runtime.py",
+        "scripts/se-python",
+        "src/se/cmd/study.py",
+        "tests/test_project_python_runner.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-SHARED-IMPLEMENTATION-ADMISSION",
+        "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-COMPOSITION-PREFLIGHT"
+      ],
+      "claim_boundary": "Engineering acceptance only. Fresh bounded FULL validates the 0.286.0 86D/five-argument/exact-item-source/runtime-v29 shared migration and project-source Python execution compatibility. It does not qualify epistemic suffix heritable addressability, long-term stored-packet readback, useful Knowledge-ON behavior, Selection or V7."
     }
   ]
 }

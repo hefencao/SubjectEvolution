@@ -26,18 +26,15 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-SHARED-ADMISSION",
+  "active_research_line": "SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-SHARED-IMPLEMENTATION",
   "active_task": {
-    "id": "REVIEW_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION",
-    "status": "COMPLETE_SHARED_REIMPLEMENTATION_ADMITTED_ENGINEERING_0_286_RUNTIME_V29_FULL_REQUIRED",
-    "purpose": "Freeze the fresh-from-main 0.286.0 shared implementation, runtime-v29 compatibility and bounded-FULL contract for the v0.620-qualified 86D migration.",
-    "next_p0": "IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN"
+    "id": "IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN",
+    "status": "COMPLETE_FRESH_0_286_86D_ITEM_SOURCE_FIVE_ARGUMENT_SHARED_IMPLEMENTATION_FULL_VALIDATED_ACCEPTED",
+    "purpose": "Accepted fresh-from-main 0.286.0 86D fact/item-source exact recall migration; choose the next post-86D Knowledge or Knowledge-OFF unit separately."
   },
-  "active_experiment_id": "REVIEW_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION",
-  "next_experiment_ids": [
-    "IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN"
-  ],
-  "active_iteration_source": "docs/迭代/v0.621_post_packet_fact_only_migration_shared_implementation_admission_source-first审查.md",
+  "active_experiment_id": "IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN",
+  "next_experiment_ids": [],
+  "active_iteration_source": "docs/迭代/v0.622_post_packet_fact_only_item_source_migration工程实现.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +106,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-SHARED-IMPLEMENTATION-ADMISSION"
+    "DEC-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-ENGINEERING-ACCEPTANCE"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -160,20 +157,21 @@
       "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE",
       "REVIEW_POST_PACKET_KNOWLEDGE_INTEGRATION_ORDER_SOURCE_FIRST",
       "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION",
-      "REVIEW_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION"
+      "REVIEW_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION",
+      "IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN"
     ],
     "context_docs": [
+      "docs/迭代/v0.622_post_packet_fact_only_item_source_migration工程实现.md",
       "docs/迭代/v0.621_post_packet_fact_only_migration_shared_implementation_admission_source-first审查.md",
       "docs/迭代/v0.620_post_packet_fact_only_item_source_migration_composition机械预检.md",
-      "docs/迭代/v0.618_thought_token_packet_epistemic_substrate工程实现.md",
-      "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md"
+      "docs/迭代/v0.618_thought_token_packet_epistemic_substrate工程实现.md"
     ],
     "paused_nodes": [
       {
         "id": "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
-        "status": "SUPERSEDED_BY_POST_PACKET_REIMPLEMENTATION_PATH_DO_NOT_RESUME_DIRTY_WIP",
-        "resume_gate": "NEVER_RESUME_DIRTY_WIP_USE_POST_PACKET_REIMPLEMENTATION_PATH",
-        "reason": "v0.619 resolves the post-packet order: reuse only the qualified fact/item-source/5-coordinate semantics, reconstruct them from canonical 0.285.0 main in a new composition preflight, and never resume/rebase/merge the old dirty implementation worktree wholesale."
+        "status": "SUPERSEDED_BY_FRESH_0_286_ACCEPTED_NEVER_RESUME_DIRTY_WIP",
+        "resume_gate": "NEVER_RESUME_DIRTY_WIP_FRESH_0_286_ACCEPTED",
+        "reason": "Fresh canonical 0.286.0 implementation is FULL-validated and accepted; preserve old dirty WIP only as historical forensic material and never resume/rebase/merge it."
       }
     ],
     "exploration_refs": [],

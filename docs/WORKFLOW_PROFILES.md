@@ -33,6 +33,8 @@ se-validate --profile full --baseline-ref <BASELINE>
 se-validate --profile release --baseline-ref <BASELINE>
 ```
 
+正常 repo-source Python 执行统一经 `./scripts/se-python`；该入口显式绑定当前 Git worktree 的 `src/` 与 repo root，避免 connector 新 shell 丢失 conda 激活或 shared editable install 指向另一个 worktree。验证 editable/install 本身时必须使用 clean mode 或验证工具自己的空 `PYTHONPATH` subprocess，不能用 source binding 伪造成功。
+
 `se-validate` 的 impact guard 会阻止 **accepted/promotion** shared-runtime 变更降级到 `SCOPED/INTEGRATION`。`EXPLORATION` 是唯一例外，但它由工具强制限制在 `branch-exp/` / `param-exp/`，并拒绝 canonical `state/`、`PROJECT_STATUS`、版本和 authority 变更；它只回答“当前分支是否足以继续探索”，不回答“是否足以进入 main”。PROMOTE 时必须从 canonical `main` 重新按真实 impact 执行 `SCOPED / INTEGRATION / FULL`。
 
 ### 2.1 风险驱动与禁止机械叠加
@@ -186,7 +188,7 @@ OK: exact replay 14dd8e3 -> 1e0556a via 1 package(s)
 标准灾备打包入口：
 
 ```bash
-PYTHONPATH=src python scripts/package_disaster_recovery_archive.py \
+./scripts/se-python scripts/package_disaster_recovery_archive.py \
   --project . \
   --output <SubjectEvolution_vNNN_full_git.zip>
 ```

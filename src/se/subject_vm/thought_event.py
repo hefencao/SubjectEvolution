@@ -983,6 +983,24 @@ class SubjectVMThoughtEventArena:
                 valid &= (
                     self.event_relation_ids[row] == np.uint64(relation_address)
                 ).any(axis=1)
+            exact_event_id = int(normalized_request.address_event_ids[index])
+            if exact_event_id:
+                valid &= self.event_id[row] == np.uint64(exact_event_id)
+                valid &= self.event_tick[row] == np.int64(
+                    normalized_request.address_event_ticks[index]
+                )
+                exact_slots = np.flatnonzero(valid)
+                if exact_slots.size != 1:
+                    continue
+                slot = int(exact_slots[0])
+                selected[index] = True
+                event_ids[index] = self.event_id[row, slot]
+                event_ticks[index] = self.event_tick[row, slot]
+                raw_tokens[index] = self.token[row, slot]
+                # Exact identity lookup deliberately bypasses cosine ranking;
+                # zero here means "not scored", not low confidence.
+                similarities[index] = np.float32(0.0)
+                continue
             if not np.any(valid):
                 continue
             ranked = rank_token_similarity_candidates(
@@ -1720,6 +1738,19 @@ class SubjectVMThoughtEventArena:
                 valid &= (
                     self.event_relation_ids[row] == np.uint64(relation_address)
                 ).any(axis=1)
+            exact_event_id = int(normalized_request.address_event_ids[index])
+            if exact_event_id:
+                valid &= self.event_id[row] == np.uint64(exact_event_id)
+                valid &= self.event_tick[row] == np.int64(
+                    normalized_request.address_event_ticks[index]
+                )
+                exact_slots = np.flatnonzero(valid)
+                event_slots.append(
+                    [int(exact_slots[0])] if exact_slots.size == 1 else []
+                )
+                # Exact identity lookup is intentionally unscored.
+                similarities[index] = np.float32(0.0)
+                continue
             ranked = rank_token_similarity_candidates(
                 query_token=normalized_request.query_tokens[index],
                 historical_tokens=self.token[row],

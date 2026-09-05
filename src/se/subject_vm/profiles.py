@@ -11,7 +11,7 @@ from .config import (
     SUBJECT_VM_CANDIDATE_RESIDUAL_INGRESS_SCHEMA,
     SUBJECT_VM_COGNITIVE_MICROSTEP_ORDERED_BUDGET_SCHEMA,
     SUBJECT_VM_ELIGIBILITY_SCHEMA,
-    SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CONTEXT_FEEDBACK_SOURCE_RECALL_MATCH_INPUT_PORT_SCHEMA,
+    SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_FEEDBACK_INPUT_PORT_SCHEMA,
     SUBJECT_VM_FEEDBACK_INGRESS_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_GRAPH_OWNED_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_SCHEMA,
@@ -48,9 +48,7 @@ def unified_subject_vm_capability_config() -> SubjectVMConfig:
 
     activation = SubjectVMActivationConfig(
         schema=SUBJECT_VM_ACTIVATION_SCHEMA,
-        input_port_schema=(
-            SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CONTEXT_FEEDBACK_SOURCE_RECALL_MATCH_INPUT_PORT_SCHEMA
-        ),
+        input_port_schema=SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_FEEDBACK_INPUT_PORT_SCHEMA,
         output_port_schema=SUBJECT_VM_OUTPUT_PORT_SCHEMA,
         activation_clip=8.0,
         output_clip=8.0,
@@ -62,7 +60,7 @@ def unified_subject_vm_capability_config() -> SubjectVMConfig:
         relation_reference_token_ports=(5,),
         objective_item_reference_token_ports=(6, 7, 19, 21),
         candidate_action_token_ports=(8, 9, 10, 11, 12, 13, 14, 15),
-        candidate_argument_token_ports=(16, 17, 18),
+        candidate_argument_token_ports=(16, 17, 18, 22, 23),
         pre_mask_candidate_evaluation_enabled=True,
         emission_credit_capture_enabled=True,
         trajectory_recording_enabled=True,

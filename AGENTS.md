@@ -23,6 +23,7 @@
 - 修改 `docs/`、`state/`、authority、active source 时再读取 `.agents/skills/subjectevolution-docs/SKILL.md`；
 - 创建/继续 study、执行实验、长跑、resume、validation 时再读取 `.agents/skills/subjectevolution-experiments/SKILL.md`。
 - 扩展大型源码/活动文档、或遇到 file-length/package-architecture 门时读取 `.agents/skills/subjectevolution-size-governance/SKILL.md`；行数阈值只由中央 policy 拥有。
+- 任何 repo-local Python、pytest、study、script、validation 或 ad-hoc analysis 执行前读取 `.agents/skills/subjectevolution-python/SKILL.md`；默认入口固定为 `./scripts/se-python`，禁止依赖跨调用保留的 `conda activate`、裸 `python` 或临时 `PYTHONPATH`。
 
 若 Skill 与 `AGENTS.md`、machine registry 或其引用的唯一 authority 冲突，以后者为准，并在当前治理单元修正 Skill，不能静默选择较方便的一份。
 

@@ -195,7 +195,8 @@ RUNTIME_SCHEMA_V24 = "se-subject-vm-runtime-v24"
 RUNTIME_SCHEMA_V25 = "se-subject-vm-runtime-v25"
 RUNTIME_SCHEMA_V26 = "se-subject-vm-runtime-v26"
 RUNTIME_SCHEMA_V27 = "se-subject-vm-runtime-v27"
-RUNTIME_SCHEMA = "se-subject-vm-runtime-v28"
+RUNTIME_SCHEMA_V28 = "se-subject-vm-runtime-v28"
+RUNTIME_SCHEMA = "se-subject-vm-runtime-v29"
 
 _EMISSION_CREDIT_SCHEDULING_ACCOUNTING_DEFAULTS = {
     "matched": 0,
@@ -2267,11 +2268,17 @@ class SubjectVMRuntime:
             row_count=int(np.asarray(rows).size),
             token_width=int(np.asarray(request.query_tokens).shape[1]),
         )
+        event_addresses = np.asarray(normalized.address_event_ids, dtype=np.uint64)
+        event_ticks = np.asarray(normalized.address_event_ticks, dtype=np.int64)
         entity_addresses = np.asarray(normalized.address_entity_ids, dtype=np.uint64)
         relation_addresses = np.asarray(
             normalized.address_relation_event_ids, dtype=np.uint64
         )
-        addressed = (entity_addresses != 0) | (relation_addresses != 0)
+        addressed = (
+            (event_addresses != 0)
+            | (entity_addresses != 0)
+            | (relation_addresses != 0)
+        )
         if not bool(np.any(addressed)):
             return normalized
 
@@ -2289,7 +2296,30 @@ class SubjectVMRuntime:
         for index, row_value in enumerate(row_values.tolist()):
             if not bool(addressed[index]) or bool(invalid[index]):
                 continue
-            view_index = view_positions.get(int(row_value))
+            row = int(row_value)
+            if int(event_addresses[index]) != 0:
+                if (
+                    self.thought_event_arena is None
+                    or self.storage is None
+                    or row < 0
+                    or row >= int(self.storage.owner_entity_id.size)
+                ):
+                    invalid[index] = True
+                    continue
+                slot = self.thought_event_arena.event_slot(row, int(event_addresses[index]))
+                if (
+                    slot is None
+                    or int(self.thought_event_arena.event_tick[row, slot]) != int(event_ticks[index])
+                    or int(self.thought_event_arena.entity_id[row, slot])
+                    != int(self.storage.owner_entity_id[row])
+                    or int(self.thought_event_arena.subject_id[row, slot])
+                    != int(self.storage.owner_subject_id[row])
+                ):
+                    invalid[index] = True
+                    continue
+            if int(entity_addresses[index]) == 0 and int(relation_addresses[index]) == 0:
+                continue
+            view_index = view_positions.get(row)
             if view is None or view_index is None:
                 invalid[index] = True
                 continue
@@ -2365,6 +2395,8 @@ class SubjectVMRuntime:
         query_tokens = np.zeros((count, self.thought_event_arena.token_width), dtype=np.float32)
         query_mask = np.zeros_like(query_tokens, dtype=bool)
         excluded = np.zeros(count, dtype=np.uint64)
+        address_event_ids = np.zeros(count, dtype=np.uint64)
+        address_event_ticks = np.full(count, -1, dtype=np.int64)
         address_entity_ids = np.zeros(count, dtype=np.uint64)
         address_entity_subject_ids = np.zeros(count, dtype=np.uint64)
         address_relation_event_ids = np.zeros(count, dtype=np.uint64)
@@ -2404,6 +2436,8 @@ class SubjectVMRuntime:
             requested[target_index] = bool(normalized.request.requested[source_index])
             query_tokens[target_index] = normalized.request.query_tokens[source_index]
             query_mask[target_index] = normalized.request.query_coordinate_mask[source_index]
+            address_event_ids[target_index] = normalized.request.address_event_ids[source_index]
+            address_event_ticks[target_index] = normalized.request.address_event_ticks[source_index]
             address_entity_ids[target_index] = normalized.request.address_entity_ids[source_index]
             address_entity_subject_ids[target_index] = normalized.request.address_entity_subject_ids[source_index]
             address_relation_event_ids[target_index] = normalized.request.address_relation_event_ids[source_index]
@@ -2439,6 +2473,8 @@ class SubjectVMRuntime:
             query_coordinate_mask=query_mask,
             excluded_event_ids=excluded,
             excluded_event_id_history=history,
+            address_event_ids=address_event_ids,
+            address_event_ticks=address_event_ticks,
             address_entity_ids=address_entity_ids,
             address_entity_subject_ids=address_entity_subject_ids,
             address_relation_event_ids=address_relation_event_ids,
@@ -2527,6 +2563,8 @@ class SubjectVMRuntime:
                 query_coordinate_mask=normalized.query_coordinate_mask.copy(),
                 excluded_event_ids=np.zeros(emitted_rows.size, dtype=np.uint64),
                 excluded_event_id_history=history,
+                address_event_ids=normalized.address_event_ids.copy(),
+                address_event_ticks=normalized.address_event_ticks.copy(),
                 address_entity_ids=normalized.address_entity_ids.copy(),
                 address_entity_subject_ids=normalized.address_entity_subject_ids.copy(),
                 address_relation_event_ids=normalized.address_relation_event_ids.copy(),
@@ -4652,6 +4690,7 @@ class SubjectVMRuntime:
         schema = payload.get("schema")
         if schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V28,
             RUNTIME_SCHEMA_V27,
             RUNTIME_SCHEMA_V26,
             RUNTIME_SCHEMA_V25,
@@ -4681,7 +4720,7 @@ class SubjectVMRuntime:
             RUNTIME_SCHEMA_V1,
         }:
             raise ValueError("unsupported subject_vm runtime checkpoint schema")
-        if cfg.genome_organization.enabled and schema != RUNTIME_SCHEMA:
+        if cfg.genome_organization.enabled and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V28}:
             raise ValueError(
                 "enabled subject_vm genome organization requires a checkpoint carrying hereditary relation state"
             )
@@ -4717,6 +4756,7 @@ class SubjectVMRuntime:
             cfg.thought_event_enabled
             and schema not in {
                 RUNTIME_SCHEMA,
+                RUNTIME_SCHEMA_V28,
                 RUNTIME_SCHEMA_V26,
                 RUNTIME_SCHEMA_V25,
                 RUNTIME_SCHEMA_V24,
@@ -4731,6 +4771,7 @@ class SubjectVMRuntime:
         )
         compatibility_empty_prediction = cfg.prediction.enabled and schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V28,
             RUNTIME_SCHEMA_V27,
             RUNTIME_SCHEMA_V26,
             RUNTIME_SCHEMA_V25,
@@ -4741,7 +4782,7 @@ class SubjectVMRuntime:
         }
         compatibility_empty_entity_relation_working_set = (
             cfg.entity_relation_working_set_enabled
-            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25, RUNTIME_SCHEMA_V24, RUNTIME_SCHEMA_V23}
+            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25, RUNTIME_SCHEMA_V24, RUNTIME_SCHEMA_V23}
         )
         if schema == RUNTIME_SCHEMA_V1:
             expected_contract = STAGE1_DEVICE_CONTRACT.schema
@@ -4884,7 +4925,7 @@ class SubjectVMRuntime:
         if (
             cfg.feedback_plasticity.emission_carrier_lifecycle_schema
             == SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_SCHEMA
-            and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25, RUNTIME_SCHEMA_V24}
+            and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25, RUNTIME_SCHEMA_V24}
         ):
             pending_payload = payload.get("emission_carrier_lifecycle_pending")
             if pending_payload is not None:
@@ -4897,7 +4938,7 @@ class SubjectVMRuntime:
                 )
         staged_candidate_residuals = None
         last_staged_candidate_residuals = None
-        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25}:
+        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25}:
             for field_name in (
                 "candidate_residual_pending",
                 "candidate_residual_last_staged",
@@ -4918,7 +4959,7 @@ class SubjectVMRuntime:
         staged_emission_carriers = None
         emission_credit_scheduling_accounting = None
         emission_carrier_accounting = None
-        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V26}:
+        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26}:
             for field_name in (
                 "legacy_emission_carrier_pending",
                 "emission_credit_scheduling_accounting",
@@ -5029,6 +5070,7 @@ class SubjectVMRuntime:
         thought_event_recall_accounting = SubjectVMThoughtEventRecallAccounting()
         if cfg.thought_event_recall_enabled and schema in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V28,
             RUNTIME_SCHEMA_V27,
             RUNTIME_SCHEMA_V26,
             RUNTIME_SCHEMA_V25,

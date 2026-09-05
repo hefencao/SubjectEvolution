@@ -1,6 +1,6 @@
 .PHONY: test test-src validate-docs validate-parameter validate-scoped validate-integration validate-full validate-release parity parity-gpu conda-sync conda-check verify-dist release-check release-env release-env-info package exploration-snapshot
 
-PYTHON ?= python
+PYTHON ?= ./scripts/se-python
 PREVIOUS_WHEEL ?=
 RELEASE_ENV ?= .release-env
 PROJECT_ARCHIVE ?= se_project.zip
@@ -13,22 +13,22 @@ EXPLORATION_BASELINE ?= main
 EXPLORATION_RECORD ?=
 
 validate-docs:
-	PYTHONPATH=src $(PYTHON) -m se.cmd.validate --profile docs --project . --report $(VALIDATION_REPORT)
+	$(PYTHON) -m se.cmd.validate --profile docs --project . --report $(VALIDATION_REPORT)
 
 validate-parameter:
-	PYTHONPATH=src $(PYTHON) -m se.cmd.validate --profile parameter --project . $(foreach test,$(VALIDATION_TESTS),--test $(test)) $(if $(filter 1,$(VALIDATION_ALLOW_NO_TESTS)),--allow-no-tests,) --report $(VALIDATION_REPORT)
+	$(PYTHON) -m se.cmd.validate --profile parameter --project . $(foreach test,$(VALIDATION_TESTS),--test $(test)) $(if $(filter 1,$(VALIDATION_ALLOW_NO_TESTS)),--allow-no-tests,) --report $(VALIDATION_REPORT)
 
 validate-scoped:
-	PYTHONPATH=src $(PYTHON) -m se.cmd.validate --profile scoped --project . $(foreach test,$(VALIDATION_TESTS),--test $(test)) --report $(VALIDATION_REPORT)
+	$(PYTHON) -m se.cmd.validate --profile scoped --project . $(foreach test,$(VALIDATION_TESTS),--test $(test)) --report $(VALIDATION_REPORT)
 
 validate-integration:
-	PYTHONPATH=src $(PYTHON) -m se.cmd.validate --profile integration --project . $(foreach test,$(VALIDATION_TESTS),--test $(test)) --report $(VALIDATION_REPORT)
+	$(PYTHON) -m se.cmd.validate --profile integration --project . $(foreach test,$(VALIDATION_TESTS),--test $(test)) --report $(VALIDATION_REPORT)
 
 validate-full:
-	PYTHONPATH=src $(PYTHON) -m se.cmd.validate --profile full --project . --test-report .validation/FINAL_TEST_REPORT.json --report $(VALIDATION_REPORT)
+	$(PYTHON) -m se.cmd.validate --profile full --project . --test-report .validation/FINAL_TEST_REPORT.json --report $(VALIDATION_REPORT)
 
 validate-release:
-	PYTHONPATH=src $(PYTHON) -m se.cmd.validate --profile release --project . --test-report .validation/FINAL_TEST_REPORT.json --report $(VALIDATION_REPORT)
+	$(PYTHON) -m se.cmd.validate --profile release --project . --test-report .validation/FINAL_TEST_REPORT.json --report $(VALIDATION_REPORT)
 
 exploration-snapshot:
 	$(PYTHON) scripts/package_exploration_snapshot.py --project . --baseline-ref $(EXPLORATION_BASELINE) --output $(EXPLORATION_SNAPSHOT) $(if $(EXPLORATION_RECORD),--record $(EXPLORATION_RECORD),)
@@ -60,7 +60,7 @@ conda-sync:
 	$(PYTHON) scripts/clean_project_bytecode.py --project .
 	@test -n "$$CONDA_PREFIX" || (echo "Activate the intended conda environment first." && exit 2)
 	$(PYTHON) -m pip install --no-deps --no-build-isolation -e .
-	$(PYTHON) scripts/verify_conda_editable.py --project . --require-conda
+	SE_SOURCE_RUNNER_CLEAN=1 $(PYTHON) scripts/verify_conda_editable.py --project . --require-conda
 
 conda-check:
 	$(PYTHON) scripts/run_conda_check.py --project . --shards 5 --docs-dir .validation/conda

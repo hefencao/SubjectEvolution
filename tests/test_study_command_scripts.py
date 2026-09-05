@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+import sys
 
 import pytest
 
@@ -88,6 +89,7 @@ def test_result_bundle_path_requires_external_workspace_configuration(
     configure_result_bundle_dir(project, external)
     command, values = resolve_step(path, workflow, "pack-results")
     assert values["output"] == str((external / "example.zip").resolve())
+    assert command[0] == sys.executable
     assert command[-1] == values["output"]
 
 

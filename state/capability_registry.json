@@ -688,7 +688,7 @@
     },
     {
       "id": "CAP-SUBJECT-NN-WORLD-INTENT-MINIMAL-TRANSPORT",
-      "status": "DEVELOPMENT_SUPPORTED_EXISTING_86D_FACT_ONLY_MIGRATION_CANDIDATE_ITEM_SOURCE_RECALL_PREFLIGHT_NEXT",
+      "status": "SHARED_86D_MIGRATION_FULL_VALIDATED_ACCEPTED",
       "owner": "Existing ActionIntentBatch/ordinary conflict resolver plus world-owned stable-entity materialization; graph candidate provenance is attached only when canonical Action agrees with the ordinary policy proposal",
       "evidence_ids": [
         "EVID-SUBJECT-NN-WORLD-INTENT-OWNER-AUDIT",
@@ -773,10 +773,11 @@
         "EVID-SUBJECT-NN-INTERVENTION-DEBT-ARCHITECTURE-RECOVERY-REVIEW",
         "EVID-SUBJECT-NN-UNASSISTED-ARCHITECTURE-AUTHORITY-RECOVERY",
         "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
-        "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW"
+        "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
+        "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-ENGINEERING"
       ],
-      "supports": "The current world-intent/working-set owners already provide the stable structural sidecars needed for a lower-debt migration: an existing 86D fact-only graph input schema, exact ObjectiveItem identity/target resolution, item→committed-source ThoughtEvent binding, and a 24D operation token that can mechanically cover all five SHARE argument coordinates without width growth.",
-      "does_not_support": "The migration is implemented or scientifically superior, the fully saturated 24D fixed consumer codebook is a general semantic-free latent representation, or legacy 462D compatibility can be removed. Mechanical preflight and later shared implementation remain separate; Selection/V7 are not authorized."
+      "supports": "Accepted 0.286.0 production SubjectVM composes the existing stable world-intent/working-set owners into an 86D fact surface, five-coordinate SHARE actuator reachability and exact ObjectiveItem→source ThoughtEvent structural include-address. Exact source recall bypasses cosine and never falls back; runtime-v29 carries/checkpoints the address with v28 missing-field compatibility. Final fresh bounded FULL passed 63/63 batches over 296 core files/5 shards on source fingerprint 70297691fb82cf4b4a964a6355495a203e2f7ca6d90831cd99ebb51dd61248c5.",
+      "does_not_support": "Epistemic suffix heritable addressability, long-term packet reservoir readback, Knowledge usefulness, a new selector/memory/value owner, semantic source reputation, Selection or V7. Explicit legacy462 remains compatibility-only, and old dirty v0.607 bytes remain permanently superseded/non-authoritative."
     },
     {
       "id": "CAP-SUBJECT-NN-PREMASK-RESOURCE-EXCHANGE-CONTROL",
@@ -1492,7 +1493,7 @@
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
       "status": "SHARED_IMPLEMENTED_FULL_VALIDATED_DEFAULT_OFF_ACCEPTED",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "The 0.285.0 unified ThoughtToken packet/epistemic route remains an accepted default-off shared transport/storage/immediate-ingress substrate. Post-packet source review now distinguishes that engineering capability from two still-open cognition capabilities: schema-factorized heredity cannot yet address the 25D epistemic suffix, and persistent receiver-local packet copies have no production long-term payload readback. Useful Knowledge-ON behavior remains unqualified.",
+      "claim": "The 0.285.0 ThoughtToken packet/epistemic substrate remains accepted default-off, and the accepted 0.286.0 production fact migration now gives the combined runtime an 86D fact base + separate 25D epistemic suffix = 111D. The next Knowledge-ON blockers are unchanged: schema-factorized heredity cannot yet address epistemic-* ports, and persistent receiver-local packet copies still lack production long-term payload readback. Useful Knowledge-ON behavior remains unqualified.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1507,7 +1508,8 @@
         "docs/迭代/v0.618_thought_token_packet_epistemic_substrate工程实现.md",
         "docs/迭代/v0.619_post_packet_integration_order_and_epistemic_addressability_source-first审查.md",
         "docs/迭代/v0.620_post_packet_fact_only_item_source_migration_composition机械预检.md",
-        "docs/迭代/v0.621_post_packet_fact_only_migration_shared_implementation_admission_source-first审查.md"
+        "docs/迭代/v0.621_post_packet_fact_only_migration_shared_implementation_admission_source-first审查.md",
+        "docs/迭代/v0.622_post_packet_fact_only_item_source_migration工程实现.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1522,7 +1524,8 @@
         "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-SUBSTRATE-ENGINEERING",
         "EVID-SUBJECT-KNOWLEDGE-POST-PACKET-INTEGRATION-ORDER-REVIEW",
         "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-COMPOSITION-PREFLIGHT",
-        "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-SHARED-IMPLEMENTATION-ADMISSION"
+        "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-SHARED-IMPLEMENTATION-ADMISSION",
+        "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-ENGINEERING"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
@@ -1533,7 +1536,7 @@
         "The old dirty 86D implementation worktree remains hard-blocked; post-packet composition must be reconstructed from canonical main before a fresh shared migration epoch.",
         "After 86D acceptance, Knowledge-OFF long-horizon genetic baseline may proceed independently of Knowledge-ON addressability/reservoir work.",
         "Variable-length packets, held-copy forwarding, truth/source reputation, multi-packet external evidence scheduling, integrated Knowledge-ON ecology, Selection and V7 remain unqualified.",
-        "v0.620 mechanically qualifies exact 86D + separate 25D = 111D composition from canonical main, but shared 86D reimplementation remains pending admission/FULL and the old dirty implementation remains forbidden as an authority."
+        "0.286.0 now accepts the fresh 86D production migration with exact 111D packet-enabled composition; this does not repair epistemic heritable addressability or long-term reservoir readback."
       ]
     },
     {

@@ -6740,6 +6740,28 @@
         "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-SHARED-IMPLEMENTATION-ADMISSION"
       ],
       "next_p0": "IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN"
+    },
+    {
+      "id": "DEC-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-ENGINEERING-VALIDATION-PENDING",
+      "experiment_id": "IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN",
+      "status": "SUPERSEDED_BY_FULL_VALIDATED_ACCEPTANCE",
+      "source_doc": "docs/迭代/v0.622_post_packet_fact_only_item_source_migration工程实现.md",
+      "decision": "Keep the fresh 0.286.0 implementation as the active validation candidate, not an accepted shared capability. Focused/successor contracts pass, but bounded FULL must complete on one unchanged source fingerprint before acceptance. The first FULL attempt exposed bare-Python/worktree execution drift and the second exposed a missing active implementation decision authority; both are governance defects, not scientific support. Continue only with fresh FULL after these repairs; keep epistemic addressability, reservoir readback, Knowledge-ON science, Selection and V7 outside this epoch.",
+      "evidence_ids": [
+        "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-ENGINEERING"
+      ],
+      "next_p0": null
+    },
+    {
+      "id": "DEC-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-ENGINEERING-ACCEPTANCE",
+      "experiment_id": "IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN",
+      "status": "ACCEPT_FRESH_0_286_86D_ITEM_SOURCE_FIVE_ARGUMENT_SHARED_IMPLEMENTATION_FULL_VALIDATED",
+      "source_doc": "docs/迭代/v0.622_post_packet_fact_only_item_source_migration工程实现.md",
+      "decision": "Accept the fresh-from-main 0.286.0 SubjectVM migration after one final fresh bounded FULL completed 63/63 core batches over 296 files/5 shards with complete=true and passed=true on source fingerprint 70297691fb82cf4b4a964a6355495a203e2f7ca6d90831cd99ebb51dd61248c5. Production fact input is now 86D, packet-enabled composition is 111D, SHARE has five argument ports, ObjectiveItem source event id/tick is an exact structural Shared Recall address with no similarity fallback, and runtime-v29 checkpoints carried exact addresses while preserving v28 missing-field compatibility. Also accept the project-local Python source runner/current-interpreter governance required to keep multi-worktree validation source-consistent. Keep old dirty v0.607 permanently superseded and keep epistemic addressability/reservoir/Knowledge-ON science/Selection/V7 outside this acceptance.",
+      "evidence_ids": [
+        "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-ENGINEERING"
+      ],
+      "next_p0": null
     }
   ]
 }

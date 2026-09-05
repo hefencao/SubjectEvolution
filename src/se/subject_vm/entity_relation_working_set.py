@@ -2789,6 +2789,8 @@ def bind_operation_references(
     item_ids = np.zeros(normalized_view.row_count, dtype=np.uint64)
     item_target_ids = np.zeros(normalized_view.row_count, dtype=np.uint64)
     item_target_subjects = np.zeros(normalized_view.row_count, dtype=np.uint64)
+    item_source_event_ids = np.zeros(normalized_view.row_count, dtype=np.uint64)
+    item_source_event_ticks = np.full(normalized_view.row_count, -1, dtype=np.int64)
     item_invalid = np.zeros(normalized_view.row_count, dtype=bool)
     if item_ports.size:
         item_positive = tokens[:, item_ports] > 0.0
@@ -2835,6 +2837,12 @@ def bind_operation_references(
                 bound_rows, bound_slots
             ]
             item_target_subjects[bound_items] = normalized_view.objective_item_target_subject_ids[
+                bound_rows, bound_slots
+            ]
+            item_source_event_ids[bound_items] = normalized_view.objective_item_source_event_ids[
+                bound_rows, bound_slots
+            ]
+            item_source_event_ticks[bound_items] = normalized_view.objective_item_source_event_ticks[
                 bound_rows, bound_slots
             ]
             # A continuation target may be carried into the ordinary
@@ -2900,6 +2908,8 @@ def bind_operation_references(
         objective_item_reference_ids=item_ids,
         objective_item_target_entity_ids=item_target_ids,
         objective_item_target_subject_ids=item_target_subjects,
+        objective_item_source_event_ids=item_source_event_ids,
+        objective_item_source_event_ticks=item_source_event_ticks,
         objective_item_reference_invalid=item_invalid,
         entity_reference_invalid=entity_invalid,
         relation_reference_invalid=relation_invalid,

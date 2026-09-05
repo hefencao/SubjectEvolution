@@ -10,7 +10,8 @@
         "check_ids": [
           "G001"
         ],
-        "note": "state epoch ancestry plus Exact Patch Replay baseline guards reject unrelated/wrong bases"
+        "note": "state epoch ancestry plus Exact Patch Replay baseline guards reject unrelated/wrong bases",
+        "commands": []
       },
       "error_class": "wrong-baseline"
     },
@@ -22,7 +23,8 @@
         "check_ids": [
           "G010"
         ],
-        "note": "governance delivery-name validation rejects duplicate suffixes such as (1) and non-canonical authoritative names"
+        "note": "governance delivery-name validation rejects duplicate suffixes such as (1) and non-canonical authoritative names",
+        "commands": []
       },
       "error_class": "package-naming"
     },
@@ -34,7 +36,8 @@
         "check_ids": [
           "G011"
         ],
-        "note": "one canonical se-workspace replay entry plus concise summary output and detailed --report payload"
+        "note": "one canonical se-workspace replay entry plus concise summary output and detailed --report payload",
+        "commands": []
       },
       "error_class": "patch-replay"
     },
@@ -46,7 +49,8 @@
         "check_ids": [
           "G006"
         ],
-        "note": "registered target canonical identity must match the committed target JSON"
+        "note": "registered target canonical identity must match the committed target JSON",
+        "commands": []
       },
       "error_class": "stale-target"
     },
@@ -58,7 +62,8 @@
         "check_ids": [
           "G007"
         ],
-        "note": "registered parallel runbooks declare and are checked for required worker flags"
+        "note": "registered parallel runbooks declare and are checked for required worker flags",
+        "commands": []
       },
       "error_class": "missing-max-workers"
     },
@@ -70,7 +75,8 @@
         "check_ids": [
           "G008"
         ],
-        "note": "uncommitted generated output under repo runs/results is rejected by governance check"
+        "note": "uncommitted generated output under repo runs/results is rejected by governance check",
+        "commands": []
       },
       "error_class": "result-in-repo"
     },
@@ -82,7 +88,8 @@
         "check_ids": [
           "G006"
         ],
-        "note": "formal evidence requires preregistration identity and experiment/evidence class cross-links"
+        "note": "formal evidence requires preregistration identity and experiment/evidence class cross-links",
+        "commands": []
       },
       "error_class": "formal-development-confusion"
     },
@@ -94,7 +101,8 @@
         "check_ids": [
           "G010"
         ],
-        "note": "--handoff-path validation requires state-first registries plus SG-57 stage boundary and knowledge->generalization next-control tokens"
+        "note": "--handoff-path validation requires state-first registries plus SG-57 stage boundary and knowledge->generalization next-control tokens",
+        "commands": []
       },
       "error_class": "handoff-purpose-loss"
     },
@@ -109,7 +117,8 @@
         "check_ids": [
           "G015"
         ],
-        "note": "G015 verifies every target with a source_identity against a byte-exact target/source commit in reachable history. Study-specific verify_target remains the separate live-rerun guard and is not weakened."
+        "note": "G015 verifies every target with a source_identity against a byte-exact target/source commit in reachable history. Study-specific verify_target remains the separate live-rerun guard and is not weakened.",
+        "commands": []
       }
     },
     {
@@ -135,7 +144,7 @@
         ],
         "note": "G012 forces stable alignment into first-read authority; documentation-governance regression additionally forbids core tests from treating LEGACY NAVIGATION / NON-NORMATIVE iteration files as current alignment authority.",
         "commands": [
-          "PYTHONPATH=src pytest -q tests/test_documentation_governance.py"
+          "./scripts/se-python -m pytest -q tests/test_documentation_governance.py"
         ]
       },
       "error_class": "alignment-authority-buried-in-iteration-history"
@@ -147,7 +156,7 @@
         "status": "IMPLEMENTED",
         "check_ids": [],
         "commands": [
-          "PYTHONPATH=src python -m pytest -q tests/test_documentation_governance.py"
+          "./scripts/se-python -m pytest -q tests/test_documentation_governance.py"
         ],
         "note": "documentation-governance regression rejects versioned headings, concrete seed/panel/target identities, hashes, result-ratio diary content, current experiment/component labels and current phase labels or phase-specific plans in active alignment owners; the fourth recurrence exposed that phase labels needed an explicit guard"
       },
@@ -162,11 +171,26 @@
           "G016"
         ],
         "commands": [
-          "PYTHONPATH=src python scripts/check_line_budgets.py --project ."
+          "./scripts/se-python scripts/check_line_budgets.py --project ."
         ],
         "note": "v0.300, v0.475 and v0.524 independently drove runtime/sim.py into the historical hard-limit edge; the same audit also found knowledge/system.py, PROJECT_STATUS and SCIENTIFIC_ISSUES at hard-limit-minus-one. G016 now enforces lower working budgets with >=10% hard reserve before FULL."
       },
       "error_class": "governed-file-hard-limit-edge-recurrence"
+    },
+    {
+      "id": "ERR-REPO-PYTHON-WORKTREE-DRIFT",
+      "status": "RECURRED_AUTOMATED_SOURCE_RUNNER",
+      "summary": "Repeated repo Python failures came from two coupled causes: connector shells do not preserve conda activation, and the shared conda editable install can point at a different Git worktree. The project source runner now resolves the se interpreter and binds the active worktree src + repo root explicitly.",
+      "error_class": "repo-python-worktree-import-drift",
+      "occurrences_at_least": 3,
+      "automation": {
+        "status": "IMPLEMENTED",
+        "check_ids": [],
+        "commands": [
+          "./scripts/se-python -m pytest -q tests/test_project_python_runner.py"
+        ],
+        "note": "Normal repo-source execution must use scripts/se-python; its regression proves se/studies/tests resolve from one current worktree. Clean editable/distribution verification remains separate via SE_SOURCE_RUNNER_CLEAN=1 or tool-owned empty-PYTHONPATH subprocesses."
+      }
     }
   ]
 }

@@ -7,16 +7,20 @@ import numpy as np
 from se.experiments import subject_vm_prediction_query_emission as qe0
 from se.subject_vm import (
     SUBJECT_VM_COGNITION_OPERATION_SCHEMA,
+    SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_FINAL,
     SUBJECT_VM_THOUGHT_EVENT_RECALL_MULTI_EVIDENCE_SCHEMA,
     SubjectVMEntityRelationWorkingSetOwner,
     SubjectVMCognitionOperationBatch,
     SubjectVMThoughtEventAppendBatch,
     SubjectVMThoughtEventRecallRequest,
+    bind_operation_references,
     subject_vm_input_port_width,
 )
 from se.subject_vm.recall_request import SUBJECT_VM_RECALL_REQUEST_LATENT_TOKEN_QUERY_SCHEMA
+from se.subject_vm.profiles import unified_subject_vm_capability_config
 from se.subject_vm.thought_event import SubjectVMThoughtEventAccounting
 from tests.test_subject_vm_candidate_result_persistence import _integration_config, _integration_fixture
+from tests.test_subject_vm_objective_item_source_identity import _emit_item, _owner
 
 
 def _runtime_with_addressed_history():
@@ -194,6 +198,146 @@ def test_unresolved_address_fails_closed_in_single_and_multi_evidence_recall() -
     assert single.event_ids.tolist() == [0]
     assert multi.multi_event_ids is not None
     assert multi.multi_event_ids.tolist() == [[0, 0, 0, 0]]
+
+
+def test_exact_event_address_bypasses_similarity_and_never_falls_back() -> None:
+    runtime = _runtime_with_addressed_history()
+    arena = runtime.thought_event_arena
+    assert arena is not None
+    # Deliberately query an orthogonal coordinate: exact identity, not cosine,
+    # owns the addressed selection.
+    exact = SubjectVMThoughtEventRecallRequest(
+        query_schema=SUBJECT_VM_RECALL_REQUEST_LATENT_TOKEN_QUERY_SCHEMA,
+        request_source="exact-event-test",
+        requested=np.asarray([True], dtype=bool),
+        query_tokens=np.asarray([[0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]], dtype=np.float32),
+        query_coordinate_mask=np.asarray([[False, True, False, False, False, False, False, False]], dtype=bool),
+        address_event_ids=np.asarray([801], dtype=np.uint64),
+        address_event_ticks=np.asarray([14], dtype=np.int64),
+    )
+    selected = arena.select_latent_token_query_prior(
+        np.asarray([0], dtype=np.int32), tick=17, request=exact,
+        accounting=runtime.thought_event_recall_accounting,
+    )
+    assert selected.event_ids.tolist() == [801]
+    assert selected.similarities is not None
+    assert selected.similarities.tolist() == [0.0]
+
+    # Wrong tick and missing ID must not broaden to the otherwise identical
+    # event 802 or any similarity-ranked candidate.
+    for event_id, event_tick in ((801, 15), (999999, 14)):
+        miss = replace(
+            exact,
+            address_event_ids=np.asarray([event_id], dtype=np.uint64),
+            address_event_ticks=np.asarray([event_tick], dtype=np.int64),
+        )
+        result = arena.select_latent_token_query_prior(
+            np.asarray([0], dtype=np.int32), tick=17, request=miss,
+            accounting=runtime.thought_event_recall_accounting,
+        )
+        assert result.event_ids.tolist() == [0]
+
+    same_tick = replace(
+        exact,
+        address_event_ids=np.asarray([802], dtype=np.uint64),
+        address_event_ticks=np.asarray([15], dtype=np.int64),
+    )
+    result = arena.select_latent_token_query_prior(
+        np.asarray([0], dtype=np.int32), tick=15, request=same_tick,
+        accounting=runtime.thought_event_recall_accounting,
+    )
+    assert result.event_ids.tolist() == [0]
+
+
+def test_exact_event_address_intersects_other_structural_filters_and_multi_recall() -> None:
+    runtime = _runtime_with_addressed_history()
+    arena = runtime.thought_event_arena
+    assert arena is not None
+    matching = _request(
+        address_event_ids=np.asarray([802], dtype=np.uint64),
+        address_event_ticks=np.asarray([15], dtype=np.int64),
+        address_relation_event_ids=np.asarray([8802], dtype=np.uint64),
+    )
+    single = arena.select_latent_token_query_prior(
+        np.asarray([0], dtype=np.int32), tick=17, request=matching,
+        accounting=runtime.thought_event_recall_accounting,
+    )
+    assert single.event_ids.tolist() == [802]
+    multi_cfg = replace(
+        runtime.cfg,
+        thought_event=replace(
+            runtime.cfg.thought_event,
+            recall=replace(
+                runtime.cfg.thought_event.recall,
+                schema=SUBJECT_VM_THOUGHT_EVENT_RECALL_MULTI_EVIDENCE_SCHEMA,
+                multi_evidence_max_results=4,
+            ),
+        ),
+    )
+    runtime.cfg = multi_cfg
+    arena.cfg = multi_cfg
+    multi = arena.select_multi_evidence_latent_token_query_prior(
+        np.asarray([0], dtype=np.int32), tick=17, request=matching,
+        accounting=runtime.thought_event_recall_accounting,
+    )
+    assert multi.multi_event_ids is not None
+    assert multi.multi_event_ids[0, 0] == 802
+    assert np.count_nonzero(multi.multi_event_ids[0]) == 1
+
+    mismatch = replace(
+        matching,
+        address_event_ids=np.asarray([801], dtype=np.uint64),
+        address_event_ticks=np.asarray([14], dtype=np.int64),
+    )
+    failed = arena.select_latent_token_query_prior(
+        np.asarray([0], dtype=np.int32), tick=17, request=mismatch,
+        accounting=runtime.thought_event_recall_accounting,
+    )
+    assert failed.event_ids.tolist() == [0]
+
+
+def test_objective_item_binding_exports_exact_source_event_address() -> None:
+    owner = _owner()
+    item_id = _emit_item(owner)
+    assert owner.bind_objective_item_sources(
+        rows=np.asarray([0], dtype=np.int32),
+        item_ids=np.asarray([item_id], dtype=np.uint64),
+        event_ids=np.asarray([7001], dtype=np.uint64),
+        event_ticks=np.asarray([1], dtype=np.int64),
+        source_kinds=np.asarray([SUBJECT_VM_OBJECTIVE_ITEM_SOURCE_KIND_FINAL], dtype=np.int8),
+    ).tolist() == [True]
+    cfg = unified_subject_vm_capability_config()
+    tokens = np.zeros((1, cfg.trace.token_width), dtype=np.float32)
+    tokens[0, cfg.activation.objective_item_reference_token_ports[0]] = 1.0
+    mask = np.zeros_like(tokens, dtype=bool)
+    mask[0, cfg.thought_event.recall.request_emission.query_token_ports[0]] = True
+    operation = SubjectVMCognitionOperationBatch(
+        schema=SUBJECT_VM_COGNITION_OPERATION_SCHEMA,
+        operation_source="item-source-export-test",
+        tick=2,
+        rows=np.asarray([0], dtype=np.int32),
+        cognition_ordinals=np.asarray([1], dtype=np.uint8),
+        emitted=np.asarray([True], dtype=bool),
+        operation_tokens=tokens,
+        query_coordinate_mask=mask,
+    )
+    activation = replace(
+        cfg.activation,
+        entity_reference_capacity=3,
+        entity_reference_token_ports=(0, 1, 2),
+    )
+    bound = bind_operation_references(
+        operation,
+        owner.view(np.asarray([0], dtype=np.int32), tick=2),
+        activation_cfg=activation,
+    )
+    assert bound.objective_item_reference_ids.tolist() == [item_id]
+    assert bound.objective_item_source_event_ids.tolist() == [7001]
+    assert bound.objective_item_source_event_ticks.tolist() == [1]
+    request = bound.as_recall_request()
+    assert request.address_event_ids.tolist() == [7001]
+    assert request.address_event_ticks.tolist() == [1]
+    assert request.address_invalid.tolist() == [False]
 
 
 def test_carried_structural_addresses_are_revalidated_against_current_view() -> None:

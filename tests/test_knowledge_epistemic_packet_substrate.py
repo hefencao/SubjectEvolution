@@ -623,6 +623,36 @@ def test_expressed_subject_vm_reads_epistemic_suffix_without_mutating_objective_
     runtime.discard_pending_activation_metadata()
 
 
+def test_current_unified_profile_composes_86d_fact_with_25d_epistemic_suffix() -> None:
+    from dataclasses import replace
+    from se.subject_vm import (
+        SUBJECT_VM_EPISTEMIC_INGRESS_SCHEMA,
+        SubjectVMEpistemicIngressConfig,
+        subject_vm_input_port_names,
+        subject_vm_input_port_width,
+        validate_subject_vm_config,
+    )
+    from se.subject_vm.profiles import unified_subject_vm_capability_config
+
+    base = unified_subject_vm_capability_config()
+    assert subject_vm_input_port_width(base.activation) == 86
+    active = replace(
+        base,
+        activation=replace(
+            base.activation,
+            epistemic_ingress=SubjectVMEpistemicIngressConfig(
+                schema=SUBJECT_VM_EPISTEMIC_INGRESS_SCHEMA,
+                enabled=True,
+            ),
+        ),
+    )
+    validate_subject_vm_config(active)
+    names = subject_vm_input_port_names(active.activation)
+    assert subject_vm_input_port_width(active.activation) == len(names) == 111
+    assert names[86] == "epistemic-packet-present"
+    assert names[-1] == "epistemic-thought-token-23"
+
+
 def test_delayed_packet_sidecar_deepcopy_preserves_physical_join_identity(tmp_path) -> None:
     import copy
     from dataclasses import replace

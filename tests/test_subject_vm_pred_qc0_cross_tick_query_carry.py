@@ -14,7 +14,7 @@ from se.subject_vm import (
     load_subject_vm_config,
     validate_subject_vm_config,
 )
-from se.subject_vm.runtime import RUNTIME_SCHEMA_V21
+from se.subject_vm.runtime import RUNTIME_SCHEMA, RUNTIME_SCHEMA_V21, RUNTIME_SCHEMA_V28
 from se.subject_vm.thought_event import SubjectVMThoughtEventRecallAccounting
 
 
@@ -249,6 +249,74 @@ def test_qc0_pending_carry_survives_clone_and_checkpoint_but_old_v21_restores_em
         subject_ids=rt.storage.owner_subject_id.copy(),
     )
     assert old.carried_recall_request is None
+
+
+def test_v29_carried_exact_event_address_roundtrips_and_v28_missing_fields_restore_empty() -> None:
+    p, rt, f, _source_ids = _prepared(seed=71515)
+    assert rt.storage is not None and rt.carried_recall_request is not None
+    carried = rt.carried_recall_request
+    exact_ids = np.zeros(p.subjects, dtype=np.uint64)
+    exact_ticks = np.full(p.subjects, -1, dtype=np.int64)
+    exact_ids[0] = np.uint64(f["target_ids"][0])
+    exact_ticks[0] = np.int64(p.activation_tick - 1)
+    rt.carried_recall_request = replace(
+        carried,
+        request=replace(
+            carried.request,
+            address_event_ids=exact_ids,
+            address_event_ticks=exact_ticks,
+        ),
+    ).normalized(token_width=rt.cfg.trace.token_width)
+
+    payload = rt.snapshot_state()
+    assert payload is not None
+    assert payload["schema"] == RUNTIME_SCHEMA == "se-subject-vm-runtime-v29"
+    request_payload = payload["carried_recall_request"]["request"]
+    assert request_payload["address_event_ids"][0] == int(f["target_ids"][0])
+    assert request_payload["address_event_ticks"][0] == p.activation_tick - 1
+
+    alive = np.ones(p.subjects, dtype=bool)
+    restored = SubjectVMRuntime.restore(
+        rt.cfg,
+        entity_capacity=p.subjects,
+        payload=payload,
+        alive=alive,
+        entity_ids=rt.storage.owner_entity_id.copy(),
+        subject_ids=rt.storage.owner_subject_id.copy(),
+    )
+    assert restored.carried_recall_request is not None
+    np.testing.assert_array_equal(
+        restored.carried_recall_request.request.address_event_ids, exact_ids
+    )
+    np.testing.assert_array_equal(
+        restored.carried_recall_request.request.address_event_ticks, exact_ticks
+    )
+
+    legacy = dict(payload)
+    legacy["schema"] = RUNTIME_SCHEMA_V28
+    legacy_carry = dict(legacy["carried_recall_request"])
+    legacy_request = dict(legacy_carry["request"])
+    legacy_request.pop("address_event_ids", None)
+    legacy_request.pop("address_event_ticks", None)
+    legacy_carry["request"] = legacy_request
+    legacy["carried_recall_request"] = legacy_carry
+    old = SubjectVMRuntime.restore(
+        rt.cfg,
+        entity_capacity=p.subjects,
+        payload=legacy,
+        alive=alive,
+        entity_ids=rt.storage.owner_entity_id.copy(),
+        subject_ids=rt.storage.owner_subject_id.copy(),
+    )
+    assert old.carried_recall_request is not None
+    np.testing.assert_array_equal(
+        old.carried_recall_request.request.address_event_ids,
+        np.zeros(p.subjects, dtype=np.uint64),
+    )
+    np.testing.assert_array_equal(
+        old.carried_recall_request.request.address_event_ticks,
+        np.full(p.subjects, -1, dtype=np.int64),
+    )
 
 
 def test_qc0_simulation_adapter_consumes_carry_before_activation(monkeypatch: pytest.MonkeyPatch) -> None:

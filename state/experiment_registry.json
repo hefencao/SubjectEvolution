@@ -1,9 +1,7 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION",
-  "next_experiment_ids": [
-    "IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN"
-  ],
+  "active_experiment_id": "IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN",
+  "next_experiment_ids": [],
   "experiments": [
     {
       "id": "SG-55",
@@ -37516,7 +37514,7 @@
     {
       "id": "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
       "type": "SHARED_IMPLEMENTATION",
-      "status": "PAUSED_BEFORE_SHARED_ACCEPTANCE_PACKET_SUBSTRATE_ENGINEERING_PENDING",
+      "status": "SUPERSEDED_BY_FRESH_0_286_ACCEPTED_NEVER_RESUME_DIRTY_WIP",
       "evidence_class": "ENGINEERING_IMPLEMENTATION",
       "new_mechanism": false,
       "purpose": "Implement the mechanically qualified Phase-A migration in shared SubjectVM semantics: production unified 86D fact-only input, complete five-coordinate SHARE argument ports, and exact ObjectiveItem-source ThoughtEvent addressed recall while preserving legacy462/checkpoint compatibility.",
@@ -37542,16 +37540,16 @@
         "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Shared 86D implementation remains unaccepted and excluded from the packet engineering epoch. Its fact-only Objective-Fact/item-source/5-coordinate actuator pieces remain candidate reuse only after the default-off packet substrate is accepted.",
+      "result_summary": "Historical dirty implementation is permanently superseded by the accepted fresh-from-main 0.286.0 implementation. Its bytes remain non-authoritative and must never be resumed or merged.",
       "development_seeds": [],
       "next_experiment_ids": [],
-      "pause_reason": "v0.617 explicitly separates packet/epistemic substrate into its own 0.285.0 engineering epoch. Preserve the dirty 86D WIP unchanged; reconsider/split it only after the packet substrate implementation is accepted on canonical main.",
+      "pause_reason": "The fresh-from-canonical-main 0.286.0 reimplementation is FULL-validated and accepted. Preserve the original dirty worktree only as historical forensic material; never resume/rebase/merge it into canonical work.",
       "context_docs": [
         "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md",
         "docs/迭代/v0.616_knowledge_thought_token_packet_epistemic_ingress机械预检.md"
       ],
       "exploration_refs": [],
-      "resume_gate": "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE"
+      "resume_gate": "NEVER_RESUME_DIRTY_WIP_FRESH_0_286_ACCEPTED"
     },
     {
       "id": "REVIEW_SUBJECT_GENOME_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP_REALIGNMENT",
@@ -38716,13 +38714,14 @@
     {
       "id": "IMPLEMENT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_FRESH_FROM_MAIN",
       "type": "SHARED_ENGINEERING_IMPLEMENTATION",
-      "status": "PENDING_FRESH_FROM_MAIN_ENGINEERING_0_286_IMPLEMENTATION",
+      "status": "COMPLETE_FRESH_0_286_86D_ITEM_SOURCE_FIVE_ARGUMENT_SHARED_IMPLEMENTATION_FULL_VALIDATED_ACCEPTED",
       "evidence_class": "ENGINEERING_IMPLEMENTATION",
       "new_mechanism": false,
       "purpose": "Implement the admitted post-packet 86D fact/item-source exact-address/five-coordinate migration fresh from canonical main at engineering 0.286.0 with SubjectVM runtime v29 and bounded FULL acceptance, without importing old dirty WIP bytes or expanding Knowledge-ON scope.",
       "parent_experiment_id": "REVIEW_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_SHARED_IMPLEMENTATION_ADMISSION",
-      "source_doc": "docs/迭代/v0.621_post_packet_fact_only_migration_shared_implementation_admission_source-first审查.md",
+      "source_doc": "docs/迭代/v0.622_post_packet_fact_only_item_source_migration工程实现.md",
       "context_docs": [
+        "docs/迭代/v0.622_post_packet_fact_only_item_source_migration工程实现.md",
         "docs/迭代/v0.621_post_packet_fact_only_migration_shared_implementation_admission_source-first审查.md",
         "docs/迭代/v0.620_post_packet_fact_only_item_source_migration_composition机械预检.md",
         "docs/迭代/v0.618_thought_token_packet_epistemic_substrate工程实现.md"
@@ -38749,14 +38748,43 @@
         "epistemic_addressability_in_scope": false,
         "reservoir_readback_in_scope": false,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "implementation_complete": true,
+        "focused_core_passed": 47,
+        "widened_successor_passed": 122,
+        "scoped_validation_complete": false,
+        "bounded_full_complete": true,
+        "bounded_full_passed": true,
+        "accepted": true,
+        "runtime_schema_from": "se-subject-vm-runtime-v28",
+        "runtime_schema_to": "se-subject-vm-runtime-v29",
+        "legacy_462_descriptor_preserved": true,
+        "exact_event_similarity_fallback": false,
+        "packet_shared_source_changed": false,
+        "scoped_validation_skipped_by_impact_guard_full_required": true,
+        "final_full_baseline": "3dcee654",
+        "final_full_source_tree_sha256": "70297691fb82cf4b4a964a6355495a203e2f7ca6d90831cd99ebb51dd61248c5",
+        "final_full_core_file_count": 296,
+        "final_full_shard_count": 5,
+        "final_full_planned_batch_count": 63,
+        "final_full_completed_batch_count": 63,
+        "full_attempt_1_completed_batches": 29,
+        "full_attempt_1_failure_class": "NESTED_BARE_PYTHON_AND_CROSS_WORKTREE_SOURCE_EXECUTION_DRIFT",
+        "full_attempt_1_source_tree_sha256": "7d09c149e11efe0ff29714b427d4b3b9f060612639ee4c93b87bed7305772e5a",
+        "full_attempt_2_completed_batches": 30,
+        "full_attempt_2_failure_class": "ACTIVE_IMPLEMENTATION_SELECTED_DECISION_AUTHORITY_MISSING",
+        "full_attempt_2_source_tree_sha256": "70297691fb82cf4b4a964a6355495a203e2f7ca6d90831cd99ebb51dd61248c5",
+        "project_python_runner_rooted": true,
+        "nested_python_uses_current_interpreter": true,
+        "study_python_tokens_resolve_to_current_interpreter": true
       },
       "evidence_ids": [
         "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-SHARED-IMPLEMENTATION-ADMISSION",
-        "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-COMPOSITION-PREFLIGHT"
+        "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-COMPOSITION-PREFLIGHT",
+        "EVID-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-ENGINEERING"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending fresh-from-main shared implementation admitted by v0.621; no implementation result yet.",
+      "result_summary": "Engineering 0.286.0 fresh-from-main migration is accepted after a fresh bounded FULL completed 63/63 core batches across 296 files/5 shards with complete=true and passed=true on source fingerprint 70297691fb82cf4b4a964a6355495a203e2f7ca6d90831cd99ebb51dd61248c5. Production unified fact input is 86D, active packet composition remains 111D, SHARE exposes five argument coordinates, exact ObjectiveItem source-event recall bypasses similarity/fallback, and runtime-v29 carries exact addresses with v28 compatibility. The first two FULL attempts exposed and repaired project Python execution/worktree drift and missing active decision authority; neither report is part of acceptance. Epistemic heredity addressability, stored-copy reservoir readback, Knowledge-ON science, Selection and V7 remain unqualified.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

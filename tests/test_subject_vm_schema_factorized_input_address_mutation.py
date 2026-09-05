@@ -9,6 +9,7 @@ import pytest
 from se.config_identity import strip_inactive_extensions
 from se.subject_vm import (
     SUBJECT_VM_ACTIVATION_SCHEMA,
+    SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CONTEXT_FEEDBACK_SOURCE_RECALL_MATCH_INPUT_PORT_SCHEMA,
     SUBJECT_VM_INPUT_ADDRESS_MUTATION_LEGACY_FLAT_SCHEMA,
     SUBJECT_VM_INPUT_ADDRESS_MUTATION_SCHEMA_TREE_SCHEMA,
     SUBJECT_VM_INPUT_PORT_SCHEMA,
@@ -130,12 +131,28 @@ def test_current_unified_descriptor_is_exact_flat_bijection() -> None:
     activation = unified_subject_vm_capability_config().activation
     names = subject_vm_input_port_names(activation)
     descriptors = subject_vm_input_port_descriptors(activation)
-    assert len(descriptors) == subject_vm_input_port_width(activation) == len(names) == 462
-    assert [item.flat_port for item in descriptors] == list(range(462))
+    assert len(descriptors) == subject_vm_input_port_width(activation) == len(names) == 86
+    assert [item.flat_port for item in descriptors] == list(range(86))
     assert [item.name for item in descriptors] == list(names)
-    assert len({item.path for item in descriptors}) == 462
+    assert len({item.path for item in descriptors}) == 86
     assert descriptors[23].name == "entity-reference-1-observed-current"
     assert descriptors[23].path == ("entity-reference", "slot-1", "observed-current")
+    assert descriptors[-1].path == (
+        "objective-item", "slot-3", "world-feedback", "age-fraction"
+    )
+
+
+def test_explicit_legacy_462_descriptor_remains_available() -> None:
+    current = unified_subject_vm_capability_config().activation
+    legacy = replace(
+        current,
+        input_port_schema=(
+            SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_CONTEXT_FEEDBACK_SOURCE_RECALL_MATCH_INPUT_PORT_SCHEMA
+        ),
+    )
+    names = subject_vm_input_port_names(legacy)
+    descriptors = subject_vm_input_port_descriptors(legacy)
+    assert len(descriptors) == subject_vm_input_port_width(legacy) == len(names) == 462
     assert descriptors[-1].path == (
         "objective-item", "slot-3", "source-recall-match", "position-3", "match"
     )

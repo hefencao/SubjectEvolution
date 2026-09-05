@@ -6,6 +6,7 @@ from pathlib import Path
 
 from se.experiments import catalytic_feedback_network_incubation_f1 as F1
 from se.subject_vm import (
+    SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_FEEDBACK_INPUT_PORT_SCHEMA,
     SUBJECT_VM_NODE_LOCAL_MUTATION_LINKAGE_SCHEMA,
     SubjectVMNodeLocalMutationLinkageConfig,
     unified_subject_vm_capability_config,
@@ -23,14 +24,30 @@ def _load(name: str, relative: str):
     return module
 
 
-def test_production_unified_capability_matches_frozen_modern_owner_exactly() -> None:
+def _project_pre_migration_activation(current, historical):
+    return replace(
+        current,
+        activation=replace(
+            current.activation,
+            input_port_schema=historical.activation.input_port_schema,
+            candidate_argument_token_ports=historical.activation.candidate_argument_token_ports,
+        ),
+    )
+
+
+def test_production_unified_capability_differs_from_v0458_only_by_admitted_migration() -> None:
     frozen = _load(
         "v0458_frozen_modern_owner",
         "studies/d1z_subject_vm_source_recall_match_query_capable_static_preconditioned_mediation_v2/contract.py",
     )
-    assert asdict(unified_subject_vm_capability_config()) == asdict(
-        frozen.subject_vm_config()
+    current = unified_subject_vm_capability_config()
+    historical = frozen.subject_vm_config()
+    assert current.activation.input_port_schema == (
+        SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_FEEDBACK_INPUT_PORT_SCHEMA
     )
+    assert current.activation.candidate_argument_token_ports == (16, 17, 18, 22, 23)
+    assert historical.activation.candidate_argument_token_ports == (16, 17, 18)
+    assert asdict(_project_pre_migration_activation(current, historical)) == asdict(historical)
 
 
 def test_f1_profiles_match_reviewed_modern_composition_plus_nglk_exactly() -> None:
@@ -50,7 +67,11 @@ def test_f1_profiles_match_reviewed_modern_composition_plus_nglk_exactly() -> No
         actual = F1._subject_vm_config(
             p, plasticity_enabled=True, mutation_profile=profile
         )
-        assert asdict(actual) == asdict(expected)
+        assert actual.activation.input_port_schema == (
+            SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_FEEDBACK_INPUT_PORT_SCHEMA
+        )
+        assert actual.activation.candidate_argument_token_ports == (16, 17, 18, 22, 23)
+        assert asdict(_project_pre_migration_activation(actual, expected)) == asdict(expected)
 
 
 def test_f1_standing_and_ecological_share_capability_and_preserve_rates() -> None:

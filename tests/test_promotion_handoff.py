@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 import subprocess
+import sys
 import zipfile
 
 import pytest
@@ -542,7 +543,7 @@ def test_upgrade_v1_handoff_to_v2_and_run_extracted_restore_script(
     receiver = _project(tmp_path / "receiver-root")
     subprocess.run(
         (
-            "python",
+            sys.executable,
             str(root / "commands" / "restore_refs.py"),
             "--project",
             str(receiver),

@@ -14,7 +14,7 @@ Run `se-workspace governance check --project .` before extending a large governe
 For a compact report use:
 
 ```text
-PYTHONPATH=src python scripts/check_line_budgets.py --project .
+./scripts/se-python scripts/check_line_budgets.py --project .
 ```
 
 Do not copy numeric thresholds into ad-hoc tests, docs, or another Skill.

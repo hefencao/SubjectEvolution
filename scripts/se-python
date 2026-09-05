@@ -1,0 +1,42 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+
+# Repository-source execution must use the project's conda ``se`` interpreter.
+# Connector/automation shells are not guaranteed to preserve ``conda activate``
+# between calls, so resolve it explicitly instead of trusting bare ``python``.
+if [[ -n "${SE_PYTHON:-}" ]]; then
+  PYTHON_BIN="$SE_PYTHON"
+elif [[ -n "${CONDA_PREFIX:-}" && "$(basename "$CONDA_PREFIX")" == "se" && -x "$CONDA_PREFIX/bin/python" ]]; then
+  PYTHON_BIN="$CONDA_PREFIX/bin/python"
+elif [[ -x "$HOME/anaconda3/envs/se/bin/python" ]]; then
+  PYTHON_BIN="$HOME/anaconda3/envs/se/bin/python"
+elif command -v conda >/dev/null 2>&1; then
+  export PYTHONPATH="$ROOT/src:$ROOT${PYTHONPATH:+:$PYTHONPATH}"
+  exec conda run -n se python "$@"
+else
+  echo "se-python: cannot resolve the conda 'se' interpreter; activate it or set SE_PYTHON" >&2
+  exit 127
+fi
+
+if [[ ! -x "$PYTHON_BIN" ]]; then
+  echo "se-python: configured interpreter is not executable: $PYTHON_BIN" >&2
+  exit 127
+fi
+
+# Install/distribution verification sometimes needs to prove that the editable
+# install works without source-path assistance. That is an explicit opt-out, not
+# the normal research/agent execution path.
+if [[ "${SE_SOURCE_RUNNER_CLEAN:-0}" == "1" ]]; then
+  unset PYTHONPATH
+  exec "$PYTHON_BIN" "$@"
+fi
+
+# Agent/research work can run from a secondary Git worktree while the shared
+# conda editable install still points at the primary checkout. Bind the active
+# worktree's ``src`` and repo root explicitly so ``se`` / ``studies`` / ``tests``
+# all come from one checkout. Clean install/release verification deliberately
+# clears PYTHONPATH in its own subprocesses and remains independent of this.
+export PYTHONPATH="$ROOT/src:$ROOT${PYTHONPATH:+:$PYTHONPATH}"
+exec "$PYTHON_BIN" "$@"

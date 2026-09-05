@@ -228,6 +228,11 @@ def resolve_step(
             )
 
     rendered = [item.format_map(values) for item in command]
+    if rendered[0] in {"python", "python3"}:
+        # Workflows are durable declarative data and many historical files use
+        # a generic Python token. Resolve it at execution/render time so a
+        # fresh connector shell never depends on a system ``python`` alias.
+        rendered[0] = sys.executable
     for parameter_name, flag in step.get("boolean_flags", {}).items():
         if parameter_name not in parameter_specs:
             raise ValueError(f"step {step_name!r} references unknown boolean parameter {parameter_name!r}")
