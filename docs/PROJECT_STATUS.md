@@ -4,27 +4,27 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前执行摘要。稳定治理锚点：`SG-11G4 / 12b18282`。
 
 ## 1. 当前主任务
-`DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK` 已完成：在 v0.632 immediate causal ROBUST 之后，v0.633先选中graph-query associative route，v0.634再冻结exact contract。source facts **10/10 PASS**、design contracts **26/26 PASS**；Simulation/fresh science/shared runtime均为0。下一步只做zero-Simulation mechanical preflight。
+`REASSESS_POST_86D_EPISTEMIC_RESERVOIR_QUERY_BOUNDARY_SOURCE_FIRST` 已完成：v0.635 对 canonical v0.634 设计做实现前重审，study **10/10 source facts PASS**，Simulation/fresh science/shared runtime均为0。结论不是取消长期reservoir readback，而是阻断原23D associative方案直接进入preflight；下一步比较non-aliased readback architectures。
 
 ## 2. 当前 shared capability 边界
 - packet substrate、86D fact base、0.287.0 heritable epistemic addressability均shared FULL-accepted；immediate received evidence已ROBUST因果资格。
 - persistent `KnowledgeArena` + `ThoughtTokenPayloadStore` 真实存在，但production仍没有later readback。
-- v0.634第一候选：`abs(port20)>=0.5`作为sign-symmetric request gate；port20从similarity排除，其余23D current cognition作为query。
-- candidate只允许same-holder、active、age>=1 tick的copy；cosine>=0.8，exact tie只按stable copy_id；confidence/reward/truth/source reputation不参与ranking。
-- 每operation最多1 copy；existing max2 cognition microsteps是outer bound，不增加第二scheduler/persistent cursor。
-- readback神经层仍复用同一25D epistemic ABI，但later selection使用独立step-local provenance sidecar，不冒充immediate receipt。
-- cost固定为scan `1×N` + selected read/ingress `29` units，energy scale复用 `7.8125e-6`；先付search，再ranking，selected后再付read/ingress。
-- old dirty86D WIP永久禁止resume/rebase/merge；Knowledge-ON ecology、truth/reputation、Selection/V7继续HOLD。
+- current 24D ThoughtToken 已是 **24/24 complete fixed consumer codebook**：entity/relation/item/Action/argument + ThoughtEvent query全部占满。
+- v0.634 的23D content query exact等于所有non-port20 operation/address consumer ports；机械counterexample cosine=`1.0`时，真实candidate decoder同时产出Action candidate，因此它不是独立只读memory-query surface。
+- port20已经是local ThoughtEvent query content；把`abs(port20)>=0.5`再作为external reservoir gate，会耦合local query内容与external request authority。
+- `lowest copy_id` 是append-order单调ID，在跨tick exact tie中偏向更早copy，因此不是age-neutral tie-break。
+- v0.634中same-holder、age>=1、value/truth/reputation不参与ranking、O(N) physical search cost、复用25D epistemic ABI与existing max2 scheduler等约束仍可复用于后续候选。
+- legacy inherited Query-Key/Top-K knowledge router继续只作legacy control，不回主线；old dirty86D WIP永久禁止resume/rebase/merge；Knowledge-ON ecology、Selection/V7继续HOLD。
 
 ## 3. 类型化任务进度树
-- `[MAIN-EXP]`：v0.633 source review与v0.634 exact design已完成；下一P0为reservoir associative readback mechanical preflight。
+- `[MAIN-EXP]`：v0.635 query-boundary reassessment已完成；原v0.634 mechanical preflight已blocked/superseded为next action。
 - `[BRANCH-EXP]` / `[PARAM-EXP]` / `[EVOLVE-ENV]`：当前无active unit。
 - `[EVOLVE-SUBJECT]`：0.286.0 fact migration与0.287.0 epistemic addressability均FULL accepted；reservoir readback尚未implementation-admitted。
-- `[ENGINEERING]`：SubjectVM runtime仍v29；v0.634不增加persistent state/schema。
-- `[DOC-GOV]`：current authority为v0.634 design；machine tree下一节点为v0.635 preflight。
+- `[ENGINEERING]`：SubjectVM runtime仍v29；本轮不改shared runtime/persistent schema。
+- `[DOC-GOV]`：current authority为v0.635 reassessment；machine tree下一节点为non-aliased architecture review。
 
 ## 4. 当前验收状态
-immediate packet causal penetration已经ROBUST，因此当前高信息价值缺口是later stored-copy readback。v0.634只冻结架构与物理成本，并未实现或证明长期知识复用。
+immediate packet causal penetration仍ROBUST，long-term stored-copy readback仍是高信息价值缺口；但“缺readback”不能等价为“v0.634的23D operation-space cosine selector正确”。当前需要先分离memory query ownership与actuator/address codebook，再决定机械实现。
 
 ## 5. 下一动作
-唯一P0：`PREFLIGHT_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK`。机械验证request symmetry、23D mask、holder/age/exclusion、copy-id tie、O(N) debit order、low-energy fail-close、step-local sidecar、111D overlay、existing max2 scheduler、ThoughtEvent independence、default-off identity与CPU/GPU shared host seam。通过后才允许shared implementation admission review。
+唯一P0：`REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES`。zero-Simulation比较：ThoughtEvent-backed exact dereference、独立generic graph memory-query surface，以及v0.634 operation-space association仅作为有side-effect的control/reference。比较前不扩24D token、不决定query width、不新增persistent cursor、不运行fresh ecology。

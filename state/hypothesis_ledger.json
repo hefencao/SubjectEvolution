@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_RESERVOIR_ASSOCIATIVE_READBACK_DESIGNED_MECHANICAL_PREFLIGHT_NEXT",
+      "status": "ACTIVE_PERSISTENT_READBACK_GAP_V0634_QUERY_ALIASING_BLOCKED_NONALIASED_ARCHITECTURE_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
+        "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES"
       ],
-      "note": "v0.634 freezes the graph-query associative reservoir design: abs(port20)>=0.5 request,23D content query, same-holder older active copies, cosine>=0.8, lowest-copy-id tie, O(N) scan and29-unit selected read/ingress cost under the current safe energy scale, one-copy-per-operation and existing max2 scheduler. Production remains unimplemented; mechanical preflight is next."
+      "note": "v0.635 keeps the persistent later-readback gap open but blocks direct v0.634 preflight: the proposed23D query is the complete non-port20 operation/address consumer codebook, a cosine1.0 query can also emit an Action candidate, port20 already carries local ThoughtEvent query content, and lowest copy_id is append-order/primacy correlated. Compare non-aliased subject-owned readback architectures next; production remains unimplemented."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
+    "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES"
   ],
-  "note": "GenomeOrganization and packet/86D/addressability substrates are accepted. v0.629 freezes a fresh32-receiver immediate packet causal panel design on seeds629101..629116 without execution; exact preregistration is next. Reservoir readback, Knowledge usefulness, Selection and V7 remain unqualified."
+  "note": "GenomeOrganization and packet/86D/addressability substrates are accepted; v0.632 ROBUST-qualifies immediate epistemic causal penetration. Persistent later readback remains absent. v0.635 blocks the v0.634 direct associative preflight on query/actuator aliasing, port20 local/external coupling and copy-id primacy; non-aliased architecture comparison is next. Knowledge usefulness, Selection and V7 remain unqualified."
 }

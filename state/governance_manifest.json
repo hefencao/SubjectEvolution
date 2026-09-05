@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK",
-    "status": "COMPLETE_GRAPH_QUERY_ASSOCIATIVE_RESERVOIR_READBACK_DESIGNED_MECHANICAL_PREFLIGHT_NEXT",
-    "purpose": "Freeze the exact subject-requested associative reservoir readback gate/query/ranking/cost/scheduler contract before any shared implementation.",
-    "next_p0": "PREFLIGHT_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
+    "id": "REASSESS_POST_86D_EPISTEMIC_RESERVOIR_QUERY_BOUNDARY_SOURCE_FIRST",
+    "status": "COMPLETE_V0634_QUERY_ALIASING_CONFIRMED_DIRECT_PREFLIGHT_BLOCKED_NONALIASED_ARCHITECTURE_REVIEW_NEXT",
+    "purpose": "Reassess whether the v0.634 23D associative query, port20 request gate and copy-id tie preserve independent graph-owned memory-query semantics before mechanical preflight.",
+    "next_p0": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES"
   },
-  "active_experiment_id": "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK",
+  "active_experiment_id": "REASSESS_POST_86D_EPISTEMIC_RESERVOIR_QUERY_BOUNDARY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
+    "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES"
   ],
-  "active_iteration_source": "docs/迭代/v0.634_post_86d_epistemic_reservoir_associative_readback_source-first设计.md",
+  "active_iteration_source": "docs/迭代/v0.635_post_86d_epistemic_reservoir_query_boundary_reassessment_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-ASSOCIATIVE-READBACK-DESIGN"
+    "DEC-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-QUERY-BOUNDARY-REASSESSMENT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -173,14 +173,18 @@
       "EXECUTE_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
       "ASSESS_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
       "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_READBACK_SOURCE_FIRST",
-      "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
+      "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK",
+      "REASSESS_POST_86D_EPISTEMIC_RESERVOIR_QUERY_BOUNDARY_SOURCE_FIRST"
     ],
     "context_docs": [
+      "docs/迭代/v0.635_post_86d_epistemic_reservoir_query_boundary_reassessment_source-first审查.md",
       "docs/迭代/v0.634_post_86d_epistemic_reservoir_associative_readback_source-first设计.md",
-      "docs/迭代/v0.633_post_86d_epistemic_reservoir_readback_source-first审查.md",
+      "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
       "docs/KNOWLEDGE_ARCHITECTURE.md",
-      "src/se/subject_vm/association.py",
-      "src/se/runtime/subject_vm_activation.py"
+      "src/se/subject_vm/profiles.py",
+      "src/se/subject_vm/recall_request.py",
+      "src/se/subject_vm/action_candidate.py",
+      "src/se/knowledge/storage.py"
     ],
     "paused_nodes": [
       {

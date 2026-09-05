@@ -20848,6 +20848,45 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK-REVIEW"
       ],
       "claim_boundary": "Zero-Simulation architecture design only. No shared reservoir readback implementation, retrieval-quality evidence, semantic correctness, long-horizon Knowledge-ON benefit, Selection or V7 claim."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-QUERY-BOUNDARY-REASSESSMENT",
+      "experiment_id": "REASSESS_POST_86D_EPISTEMIC_RESERVOIR_QUERY_BOUNDARY_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REASSESSMENT",
+      "status": "V0634_QUERY_ALIASING_CONFIRMED_DIRECT_PREFLIGHT_BLOCKED_NONALIASED_ARCHITECTURE_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.635_post_86d_epistemic_reservoir_query_boundary_reassessment_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "PERSISTENT_READBACK_GAP_REMAINS_BUT_V0634_QUERY_SURFACE_ALIASES_FULL_OPERATION_CODEBOOK_PORT20_COUPLES_LOCAL_QUERY_WITH_EXTERNAL_GATE_LOWEST_COPY_ID_IS_PRIMACY_TIE_ORIGINAL_PREFLIGHT_BLOCKED_NONALIASED_ARCHITECTURE_REVIEW_NEXT",
+        "source_facts_passed": 10,
+        "source_facts_total": 10,
+        "consumer_codebook_width": 24,
+        "consumer_codebook_coverage": "24/24",
+        "v0634_query_width": 23,
+        "v0634_query_equals_all_nonquery_consumer_ports": true,
+        "query_action_counterexample_cosine": 1.0,
+        "query_action_counterexample_action_id": 0,
+        "port20_local_thought_event_query_coordinate": true,
+        "port20_external_reservoir_gate_coupling": true,
+        "lowest_copy_id_append_order_primacy": true,
+        "persistent_later_readback_gap_remains": true,
+        "original_preflight_admissible_as_next": false,
+        "canonical_sha256": "1732afd8e74906254dae7d6bfcdbd54e699aa4fe7ba8b7c6db0e07e147867216",
+        "next_component": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES"
+      },
+      "artifacts": [
+        "docs/迭代/v0.635_post_86d_epistemic_reservoir_query_boundary_reassessment_source-first审查.md",
+        "studies/knowledge_post_86d_epistemic_reservoir_query_boundary_reassessment_v1/review.py",
+        "studies/knowledge_post_86d_epistemic_reservoir_query_boundary_reassessment_v1/review.json",
+        "studies/knowledge_post_86d_epistemic_reservoir_query_boundary_reassessment_v1/test_review.py",
+        "studies/knowledge_post_86d_epistemic_reservoir_query_boundary_reassessment_v1/README.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-ASSOCIATIVE-READBACK-DESIGN"
+      ],
+      "claim_boundary": "Zero-Simulation architecture reassessment only. It blocks the v0.634 direct preflight as the next action but does not implement or qualify a replacement readback route, alter the v0.632 immediate causal result, or support Knowledge-ON ecology, Selection or V7."
     }
   ]
 }

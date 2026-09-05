@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK",
+  "active_experiment_id": "REASSESS_POST_86D_EPISTEMIC_RESERVOIR_QUERY_BOUNDARY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
+    "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES"
   ],
   "experiments": [
     {
@@ -39524,13 +39524,13 @@
       "result_summary": "Design freezes sign-symmetric abs(port20)>=0.5 request authority,23D content query excluding port20, same-holder active older copies, cosine>=0.8 with stable lowest-copy-id tie, one selected copy per existing cognition operation, O(N) scan plus29 fixed read/ingress units at the current safe energy scale, and one-step25D overlay through the existing max2 internal scheduler. Shared implementation remains unadmitted.",
       "development_seeds": [],
       "next_experiment_ids": [
-        "PREFLIGHT_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
+        "REASSESS_POST_86D_EPISTEMIC_RESERVOIR_QUERY_BOUNDARY_SOURCE_FIRST"
       ]
     },
     {
       "id": "PREFLIGHT_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_GRAPH_QUERY_ASSOCIATIVE_RESERVOIR_READBACK_MECHANICAL_PREFLIGHT",
+      "status": "BLOCKED_SUPERSEDED_BY_V0635_QUERY_BOUNDARY_REASSESSMENT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically validate the frozen v0.634 reservoir readback request/query/ranking/cost/scheduler/provenance/default-off contracts without Simulation or shared runtime changes.",
@@ -39563,7 +39563,100 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-ASSOCIATIVE-READBACK-DESIGN"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation mechanical preflight of the v0.634 exact associative reservoir readback design.",
+      "result_summary": "Blocked before execution by v0.635 source reassessment: the proposed23D query is exactly the full non-port20 operation/address consumer codebook, port20 couples local ThoughtEvent query content to external reservoir gating, and lowest copy_id is append-order/primacy correlated. No preflight was run.",
+      "development_seeds": [],
+      "next_experiment_ids": []
+    },
+    {
+      "id": "REASSESS_POST_86D_EPISTEMIC_RESERVOIR_QUERY_BOUNDARY_SOURCE_FIRST",
+      "type": "ARCHITECTURE_SOURCE_REASSESSMENT",
+      "status": "COMPLETE_V0634_QUERY_ALIASING_CONFIRMED_DIRECT_PREFLIGHT_BLOCKED_NONALIASED_ARCHITECTURE_REVIEW_NEXT",
+      "evidence_class": "SOURCE_REASSESSMENT",
+      "new_mechanism": false,
+      "purpose": "Reassess whether the v0.634 associative readback query/request/tie contract preserves an independent graph-owned memory-query boundary before spending effort on mechanical preflight.",
+      "parent_experiment_id": "DESIGN_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK",
+      "source_doc": "docs/迭代/v0.635_post_86d_epistemic_reservoir_query_boundary_reassessment_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.635_post_86d_epistemic_reservoir_query_boundary_reassessment_source-first审查.md",
+        "docs/迭代/v0.634_post_86d_epistemic_reservoir_associative_readback_source-first设计.md",
+        "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
+        "src/se/subject_vm/profiles.py",
+        "src/se/subject_vm/recall_request.py",
+        "src/se/subject_vm/action_candidate.py",
+        "src/se/knowledge/storage.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation/source-first only; do not implement any replacement readback in the reassessment unit.",
+        "Preserve v0.634 as historical design evidence; do not rewrite its original claim after the fact.",
+        "Block direct preflight if the proposed query surface aliases existing actuator/address consumers or if request domains are not independently expressible.",
+        "Do not replace lowest-copy-id with another value-, age-, truth- or reputation-ranked winner.",
+        "Do not start Knowledge-ON ecology, Selection or V7."
+      ],
+      "protocol": {
+        "source_first": true,
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "source_facts_passed": 10,
+        "source_facts_total": 10,
+        "consumer_codebook_width": 24,
+        "v0634_query_width": 23,
+        "query_action_counterexample_cosine": 1.0,
+        "query_action_counterexample_emits_candidate": true,
+        "copy_id_tie_age_neutral": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-ASSOCIATIVE-READBACK-DESIGN",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-QUERY-BOUNDARY-REASSESSMENT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "10/10 source facts confirm that the v0.63423D query exactly reuses all non-port20 fixed consumer coordinates; a cosine=1.0 query counterexample also emits an Action candidate through the production decoder; port20 is already local ThoughtEvent query content; and lowest copy_id is append-order/older correlated. The persistent readback gap remains real, but the original mechanical preflight is no longer the next high-information action.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES",
+      "type": "ARCHITECTURE_SOURCE_REVIEW",
+      "status": "PENDING_NONALIASED_RESERVOIR_READBACK_ARCHITECTURE_COMPARISON",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Compare the lowest-debt subject-owned later-readback architectures after v0.635 blocks direct reuse of the saturated operation codebook as an independent associative query surface.",
+      "parent_experiment_id": "REASSESS_POST_86D_EPISTEMIC_RESERVOIR_QUERY_BOUNDARY_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.635_post_86d_epistemic_reservoir_query_boundary_reassessment_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.635_post_86d_epistemic_reservoir_query_boundary_reassessment_source-first审查.md",
+        "docs/KNOWLEDGE_ARCHITECTURE.md",
+        "src/se/subject_vm/thought_event.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "src/se/knowledge/epistemic.py",
+        "src/se/knowledge/epistemic_storage.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation/source-first only; do not change shared runtime in the architecture comparison.",
+        "Compare ThoughtEvent-backed exact dereference, an independent generic graph memory-query surface, and v0.634 operation-space association only as an explicit control/reference.",
+        "Reject any route that makes runtime choose useful memory by reward, truth, confidence, reputation, latest/oldest or a legacy second selector.",
+        "Do not choose query width or expand the24D operation token before source ownership is resolved.",
+        "Do not start fresh ecology, Selection or V7."
+      ],
+      "protocol": {
+        "source_first": true,
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-QUERY-BOUNDARY-REASSESSMENT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending source-first comparison of non-aliased reservoir readback architectures.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

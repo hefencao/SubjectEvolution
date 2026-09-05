@@ -6905,6 +6905,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-ASSOCIATIVE-READBACK-DESIGN"
       ],
       "next_p0": "PREFLIGHT_POST_86D_EPISTEMIC_RESERVOIR_ASSOCIATIVE_READBACK"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-QUERY-BOUNDARY-REASSESSMENT",
+      "experiment_id": "REASSESS_POST_86D_EPISTEMIC_RESERVOIR_QUERY_BOUNDARY_SOURCE_FIRST",
+      "status": "BLOCK_V0634_DIRECT_PREFLIGHT_REOPEN_NONALIASED_READBACK_ARCHITECTURE_SELECTION",
+      "source_doc": "docs/迭代/v0.635_post_86d_epistemic_reservoir_query_boundary_reassessment_source-first审查.md",
+      "decision": "Preserve v0.634 as historical design evidence but withdraw its direct mechanical preflight as the next action. The current24D ThoughtToken is a complete fixed consumer codebook; the proposed23D query exactly reuses all non-port20 entity/relation/item/Action/argument ports, and a cosine1.0 query can simultaneously emit a real Action candidate. Port20 already carries local ThoughtEvent query content, so using its magnitude as the external reservoir gate couples the two memory domains. Lowest copy_id is append-order/primacy correlated rather than age-neutral. Keep the persistent later-readback gap open and compare non-aliased subject-owned architectures before any implementation preflight.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-QUERY-BOUNDARY-REASSESSMENT"
+      ],
+      "next_p0": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES"
     }
   ]
 }

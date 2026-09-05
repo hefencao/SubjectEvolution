@@ -1,0 +1,107 @@
+{
+  "schema": "knowledge-post-86d-epistemic-reservoir-query-boundary-reassessment-v1",
+  "simulation_runs": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "token_width": 24,
+  "consumer_groups": {
+    "entity": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "relation": [
+      5
+    ],
+    "objective_item": [
+      6,
+      7,
+      19,
+      21
+    ],
+    "action": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "argument": [
+      16,
+      17,
+      18,
+      22,
+      23
+    ],
+    "thought_event_query": [
+      20
+    ]
+  },
+  "v0634_content_query_ports": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22,
+    23
+  ],
+  "counterexample_cosine": 1.0,
+  "counterexample_candidate_action_id": 0,
+  "copy_id_tick_example": {
+    "first": [
+      1,
+      10
+    ],
+    "second": [
+      2,
+      20
+    ]
+  },
+  "source_facts": {
+    "trace_width_is_24": true,
+    "consumer_codebook_covers_all_24": true,
+    "consumer_ports_are_unique": true,
+    "thought_event_query_is_port20": true,
+    "v0634_23d_query_equals_all_nonquery_consumer_ports": true,
+    "query_counterexample_passes_v0634_similarity": true,
+    "same_query_counterexample_emits_action_candidate": true,
+    "copy_id_is_append_order_monotone": true,
+    "lowest_copy_id_is_older_in_increasing_tick_example": true,
+    "v0634_gate_uses_existing_local_query_coordinate": true
+  },
+  "conclusions": {
+    "later_reservoir_readback_problem_remains_real": true,
+    "v0634_content_query_is_role_neutral": false,
+    "v0634_query_is_actuator_address_orthogonal": false,
+    "v0634_external_request_is_independent_of_local_query_content": false,
+    "v0634_lowest_copy_id_tie_is_age_neutral": false,
+    "v0634_mechanical_preflight_should_remain_next": false,
+    "next_action": "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES"
+  },
+  "classification": "PERSISTENT_READBACK_GAP_REMAINS_BUT_V0634_QUERY_SURFACE_ALIASES_FULL_OPERATION_CODEBOOK_PORT20_COUPLES_LOCAL_QUERY_WITH_EXTERNAL_GATE_LOWEST_COPY_ID_IS_PRIMACY_TIE_ORIGINAL_PREFLIGHT_BLOCKED_NONALIASED_ARCHITECTURE_REVIEW_NEXT",
+  "source_facts_passed": 10,
+  "source_facts_total": 10,
+  "canonical_sha256": "1732afd8e74906254dae7d6bfcdbd54e699aa4fe7ba8b7c6db0e07e147867216"
+}
