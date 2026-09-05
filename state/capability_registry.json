@@ -1490,9 +1490,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "SOURCE_REVIEW_COMPLETE_EXISTING_OWNER_COMPOSITION_DESIGN_NEXT",
-      "maturity_level": "L0_DESIGN_ADMITTED_NOT_IMPLEMENTED",
-      "claim": "Source audit now isolates a viable existing-owner composition: real SignalEvent delivery, KnowledgeArena copy/storage, later ordinary-consequence verification and inherited capacity/attention can be reused. Legacy direct knowledge transfer, direct Action residual/latent router and fixed 45D-per-copy ingress remain control/reference. A new source-first design must close physical packet, subject-owned content selection and epistemic Subject Graph ingress before shared implementation.",
+      "status": "PACKET_STORAGE_EPISTEMIC_DESIGN_COMPLETE_MECHANICAL_PREFLIGHT_NEXT",
+      "maturity_level": "L0_DESIGN_FROZEN_NOT_IMPLEMENTED",
+      "claim": "A source-first v1 design is now frozen for unified structured Knowledge without a second cognition network: exact SubjectVM-owned resolved SIGNAL communicates the current graph-produced 24D ThoughtToken through a 64-byte event-bound physical packet; receiver copy/lifecycle reuses KnowledgeArena and local payload storage; Subject Graph sees one reusable 25D epistemic presence+token block. Shared mechanics and useful transferred knowledge remain unimplemented/unqualified.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1500,7 +1500,8 @@
         "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md",
         "docs/迭代/v0.604_generic_subject_vm_semantic_ingress_capacity_and_horizontal_knowledge_realign_source-first审查.md",
         "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
-        "docs/迭代/v0.614_unified_structured_knowledge_propagation_admission_source-first审查.md"
+        "docs/迭代/v0.614_unified_structured_knowledge_propagation_admission_source-first审查.md",
+        "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1508,19 +1509,21 @@
         "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
         "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
         "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
-        "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW"
+        "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-STORAGE-EPISTEMIC-INGRESS-DESIGN"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
-        "Unified natural knowledge flow is still not implemented or scientifically qualified.",
-        "Physical SignalEvent must be the sole delivery authority; legacy KnowledgeSystem delivery remains control-only.",
-        "A content/catalog ID cannot serve as free information teleport; packet encoded bytes, bandwidth/cost and corruption must be explicit.",
-        "Received knowledge is epistemic evidence, not Objective-Fact truth, teacher target or designer value.",
-        "Natural content selection must eventually be subject-owned; config transfer probability/random-copy can only be a fixture/control.",
-        "KnowledgeArena storage/verification and inherited capacity/attention are reusable existing owners; do not duplicate them.",
-        "Legacy sparse/latent knowledge Action routes and fixed 45D-per-copy ingress remain comparison/reference only under active SubjectVM.",
+        "Unified natural Knowledge flow is designed but not implemented or scientifically qualified.",
+        "Physical SignalEvent remains the sole delivery authority; no parallel Knowledge delivery RNG/path is admitted.",
+        "First natural packet source is the current graph-produced ThoughtToken for an exact SubjectVM-owned resolved SIGNAL; runtime random held-copy forwarding remains control-only.",
+        "Production v1 packet is fixed 64 bytes (16-byte provenance header + 24D int16 payload); content/catalog IDs do not teleport payload.",
+        "Receiver graph ingress is one reusable 25D presence+token block independent of attention-slot count; provenance stays structural sidecar.",
+        "Received token is epistemic evidence, not Objective-Fact truth, teacher target, source-authority trust or designer value.",
+        "KnowledgeArena copy/lifecycle/capacity and inherited capacity/attention are reused; generic payload storage is local and dedup occurs only after receipt.",
+        "Legacy sparse/latent Action routes, fixed 45D/copy bus and direct KnowledgeSystem transport remain control/reference.",
         "Knowledge-OFF remains ablation/control, not an integrated Knowledge-ON prerequisite.",
-        "Selection/V7 and owner behavioral semantics remain unqualified."
+        "Selection/V7, long-term held-copy recall and variable-length packet semantics remain unqualified."
       ]
     },
     {

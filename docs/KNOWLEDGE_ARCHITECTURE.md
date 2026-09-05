@@ -88,3 +88,14 @@ sample_count, created_tick, last_verified_tick, encoded_bytes
 - 知识持有者相对非持有者的物理后果，但不预设单一奖励；
 - 内部与跨利益边界的知识流、知识边界内聚；
 - 基因策略坍缩与知识策略分化是否互相替代，而不是只报告总参数方差。
+
+
+## Unified physical packet + epistemic ingress boundary
+
+当前长期 natural route 进一步冻结为：**ordinary Subject Graph cognition 产生通信内容，InformationSystem / SignalEvent 独占物理 delivery，Knowledge copy owner 只在真实 receipt 后保存payload，receiver再把它作为 epistemic evidence送回同一 Subject Graph。**
+
+第一 packet family使用 graph-produced role-neutral ThoughtToken，而不是 runtime随机选 held copy、`context/Action/outcome` 固定语义bus或sender catalog ID。`content_id` 只能是本地存储identity，不能跨网络替代实际 encoded information amount。packet byte bandwidth/cost/damage与SignalEvent event capacity分开计量，但packet不能拥有第二套receiver/delay/delivery成功语义。
+
+Transferred knowledge与Objective-Fact必须保持 epistemic authority分离：前者可能stale/corrupted/unverified，provenance/transport quality属于structural sidecar；runtime不能预先把它改写成“正确事实”。第一graph ingress使用一个可复用的`presence + role-neutral token` block，多evidence通过bounded processing重复使用同一block，不按attention slots复制固定semantic vocabulary。
+
+KnowledgeArena的holder/copy/capacity/maintenance/eviction owner可复用；legacy exact-context outcome verifier只对其原typed local-outcome schema负责，不能给任意received latent token自动授予truth confidence。长期stored-evidence recall应复用graph-produced query与同一cognition substrate，不能恢复第二Action router。Knowledge-OFF仍是后续ablation/control，不是Knowledge-ON资格前置。

@@ -1,0 +1,111 @@
+{
+  "schema": "se-knowledge-packet-storage-epistemic-ingress-design-v1",
+  "packet_schema": "subject-thought-token-packet-v1",
+  "simulation_runs": 0,
+  "shared_runtime_change": false,
+  "source_facts": {
+    "production_token_width_24": true,
+    "production_token_clip_8": true,
+    "thought_token_is_graph_produced": true,
+    "action_event_id_equals_committed_thought_event_id": true,
+    "runtime_keeps_pending_thought_tokens_before_event_commit": true,
+    "physical_received_signal_has_event_ids": true,
+    "knowledge_capacity_and_attention_are_inherited": true
+  },
+  "packet": {
+    "content_source": "current-pending-SubjectVM-ThoughtToken-for-exact-SubjectVM-owned-resolved-SIGNAL",
+    "transport_binding": "same-physical-direct-SignalEvent-event-id",
+    "payload_dtype": "int16-little-endian",
+    "quantization": "symmetric-token-clip-to-[-32767,32767]-v1",
+    "header_fields": [
+      "source_subject_id:uint64",
+      "source_action_event_id:uint64"
+    ],
+    "header_bytes": 16,
+    "production_token_width": 24,
+    "production_token_clip": 8.0,
+    "production_payload_bytes": 48,
+    "production_wire_bytes": 64,
+    "content_id_transmitted": false,
+    "sender_catalog_dereference_at_receiver": false,
+    "partial_packet_admission": false
+  },
+  "physical_owner": {
+    "signal_event_owns": [
+      "source",
+      "receiver",
+      "event_id",
+      "emit/receive tick",
+      "delay",
+      "detection",
+      "event capacity"
+    ],
+    "packet_owns": [
+      "encoded payload",
+      "wire byte count",
+      "payload damage result",
+      "source thought provenance"
+    ],
+    "sender_packet_failure_does_not_cancel_base_signal": true,
+    "receiver_packet_failure_does_not_erase_received_signal": true,
+    "payload_damage": "content-neutral-per-byte-damage-under-InformationSystem-no-retry-v1",
+    "whole_packet_byte_budget": true
+  },
+  "receiver": {
+    "storage_copy_owner": "KnowledgeArena",
+    "payload_store": "generic-local-received-payload-store-keyed-only-after-physical-receipt",
+    "dedup_before_receipt": false,
+    "dedup_after_receipt": true,
+    "attention_owner": "inherited-knowledge_attention_slots",
+    "ingress_schema": "single-reusable-epistemic-token-block-v1",
+    "ingress_width": 25,
+    "ingress_width_scales_with_attention_slots": false,
+    "neural_metadata": [
+      "presence"
+    ],
+    "structural_sidecars": [
+      "signal_event_id",
+      "source_subject_id",
+      "source_action_event_id",
+      "acquisition_tick",
+      "transport_confidence"
+    ],
+    "objective_fact_truth": false
+  },
+  "natural_selection": {
+    "runtime_random_held_copy_selector": false,
+    "current_cognition_is_payload": true,
+    "forwarding_model": "recall/integrate-old-evidence-into-current-cognition-then-SIGNAL-current-token",
+    "mixed/non-SubjectVM-SIGNAL_packet": "fail-closed-in-v1"
+  },
+  "verification": {
+    "legacy_local_outcome_verifier_reused_for_legacy_schema_only": true,
+    "generic_received_token_runtime_truth_verification": false,
+    "generic_usefulness_must_flow_through_subject_graph_and_ordinary_consequences": true
+  },
+  "implementation_slices": [
+    "A: source snapshot + event-bound packet + byte/damage/cost + receiver storage + immediate epistemic ingress",
+    "B: held-copy content-addressed epistemic recall, only after A mechanical qualification"
+  ],
+  "paused_86d_disposition": {
+    "reuse": [
+      "fact-only world/objective ingress",
+      "exact item-source structural provenance",
+      "five-coordinate actuator repair"
+    ],
+    "do_not_reuse_as_knowledge": [
+      "Objective-Fact authority for transferred evidence",
+      "fixed semantic knowledge expansion"
+    ],
+    "adaptation": "feature-gated epistemic presence+token block beside fact-only input; exact disabled path retained"
+  },
+  "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS",
+  "source_sha256": {
+    "src/se/subject_vm/profiles.py": "d0f2298789bd003c597b8a70f588dde8d32b2486ed6b6d987790c3ddf7b18ba3",
+    "src/se/subject_vm/trace.py": "933d300d97c0fd431a7806e714fad6401ee9db50316c108be271b6f3a10bcb75",
+    "src/se/subject_vm/thought_event_causal_ancestry_v2.py": "4623f9347668aec2ca40f74a35af0effadb0c4609963a04e2fbd0f46a30c771c",
+    "src/se/subject_vm/runtime.py": "062a5c5a81aca8fea8c435182f98871bd4e5c98b332aca60c4d89d3161bdb636",
+    "src/se/information.py": "b60082af56d74faf78623d46d0c0a2fe77fd58f5c9c2975d8368907130e6d086",
+    "src/se/differentiation/capacity.py": "1ca93e0fc960a43b7339bb9830ee5ed4b2162584a210e64846d02e5d3732b187"
+  }
+}

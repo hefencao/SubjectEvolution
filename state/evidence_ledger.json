@@ -19819,6 +19819,55 @@
         "EVID-KNOW-CONTROL-01-DEVELOPMENT"
       ],
       "claim_boundary": "Zero-Simulation source architecture review only. It qualifies owner decomposition and the next packet/storage/epistemic design problem; it does not implement unified Knowledge, prove useful transferred content, authorize a natural content selector, qualify owner behavioral semantics, fitness, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-STORAGE-EPISTEMIC-INGRESS-DESIGN",
+      "experiment_id": "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS",
+      "evidence_class": "SOURCE_ARCHITECTURE_DESIGN",
+      "status": "THOUGHT_TOKEN_PACKET_STORAGE_EPISTEMIC_INGRESS_DESIGN_FROZEN_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "CURRENT_GRAPH_THOUGHT_TOKEN_SELECTED_AS_NATURAL_PACKET_CONTENT_EVENT_BOUND_64_BYTE_PACKET_AND_25D_REUSABLE_EPISTEMIC_INGRESS_DESIGNED_MECHANICAL_PREFLIGHT_NEXT",
+        "source_facts_passed": 7,
+        "source_facts_total": 7,
+        "design_tests_passed": 5,
+        "production_token_width": 24,
+        "production_token_clip": 8.0,
+        "payload_dtype": "int16-little-endian",
+        "header_bytes": 16,
+        "payload_bytes": 48,
+        "wire_bytes": 64,
+        "natural_sender_content": "current-pending-SubjectVM-ThoughtToken-for-exact-SubjectVM-owned-resolved-SIGNAL",
+        "source_action_event_matches_final_thought_event_identity": true,
+        "content_id_transmitted": false,
+        "physical_signal_event_sole_delivery_owner": true,
+        "whole_packet_admission": true,
+        "knowledge_arena_copy_owner_reused": true,
+        "dedup_before_receipt": false,
+        "dedup_after_receipt": true,
+        "epistemic_ingress_width": 25,
+        "ingress_width_scales_with_attention_slots": false,
+        "received_token_is_objective_fact_truth": false,
+        "runtime_random_held_copy_selector": false,
+        "design_sha256": "38acbf824aafd3086bda9de1f1bae751367856233ae31b3905a6915f0d9c57de",
+        "design_source_sha256": "1510464c548c5022b37cee91146656b0829eb008bb384cedf41d0163f7a01819",
+        "source_doc_sha256": "91a25989a93525adf96b1d93087316127b095f5cd6da5f3f379d7b2bc08cce47",
+        "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS"
+      },
+      "artifacts": [
+        "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md",
+        "studies/knowledge_packet_storage_epistemic_ingress_design_v1/design.py",
+        "studies/knowledge_packet_storage_epistemic_ingress_design_v1/design.json",
+        "studies/knowledge_packet_storage_epistemic_ingress_design_v1/test_design.py",
+        "docs/KNOWLEDGE_ARCHITECTURE.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation source architecture design only. It freezes a mechanically testable packet/storage/epistemic ABI and narrows natural content selection to current SubjectVM cognition; it does not implement packet transport/storage/ingress, prove useful transferred knowledge, qualify long-term reservoir recall, Knowledge-ON ecology, fitness, Selection or V7."
     }
   ]
 }

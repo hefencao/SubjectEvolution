@@ -6663,6 +6663,17 @@
         "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW"
       ],
       "next_p0": "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-STORAGE-EPISTEMIC-INGRESS-DESIGN",
+      "experiment_id": "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS",
+      "status": "ACCEPT_THOUGHT_TOKEN_PACKET_STORAGE_EPISTEMIC_DESIGN_MECHANICAL_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md",
+      "decision": "Accept the first unified Knowledge design for study-local mechanical preflight: an exact SubjectVM-owned resolved SIGNAL sends the same-row current graph-produced ThoughtToken, not a runtime-selected held copy; encode production 24D clip=8 content as 48 int16 payload bytes plus two uint64 source provenance fields for a fixed 64-byte packet bound to the same physical SignalEvent; reuse KnowledgeArena copy/lifecycle with local post-receipt payload dedup; expose one reusable 25D presence+token epistemic block to Subject Graph. Keep received content distinct from Objective-Fact truth and keep all legacy parallel transport/Action routes control-only.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-STORAGE-EPISTEMIC-INGRESS-DESIGN"
+      ],
+      "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS"
     }
   ]
 }

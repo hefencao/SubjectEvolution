@@ -26,18 +26,18 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-OWNER-COMPOSITION-REVIEW",
+  "active_research_line": "SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-DESIGN",
   "active_task": {
-    "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION",
-    "status": "COMPLETE_EXISTING_OWNER_COMPOSITION_PACKET_SELECTION_EPISTEMIC_DESIGN_ADMITTED",
-    "purpose": "Close the source-first unified Knowledge owner audit and freeze the three remaining design seams without changing shared runtime.",
-    "next_p0": "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS"
+    "id": "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS",
+    "status": "COMPLETE_THOUGHT_TOKEN_PACKET_STORAGE_EPISTEMIC_INGRESS_DESIGNED_MECHANICAL_PREFLIGHT_NEXT",
+    "purpose": "Freeze the first natural unified Knowledge packet/storage/epistemic ABI around current SubjectVM cognition without changing shared runtime.",
+    "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS"
   },
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION",
+  "active_experiment_id": "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS",
   "next_experiment_ids": [
-    "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS"
   ],
-  "active_iteration_source": "docs/迭代/v0.614_unified_structured_knowledge_propagation_admission_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION"
+    "DEC-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-STORAGE-EPISTEMIC-INGRESS-DESIGN"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -153,20 +153,22 @@
       "PREFLIGHT_SUBJECT_GENOME_LINKAGE_AND_ORGANIZATION_RELATION_MUTATION_LIFECYCLE",
       "REVIEW_SUBJECT_GENOME_ORGANIZATION_SHARED_IMPLEMENTATION_ADMISSION",
       "IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE",
-      "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION"
+      "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION",
+      "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS"
     ],
     "context_docs": [
+      "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md",
       "docs/迭代/v0.614_unified_structured_knowledge_propagation_admission_source-first审查.md",
       "docs/KNOWLEDGE_ARCHITECTURE.md",
       "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
-      "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md"
+      "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md"
     ],
     "paused_nodes": [
       {
         "id": "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
         "status": "PAUSED_BEFORE_SHARED_ACCEPTANCE_KNOWLEDGE_REPRESENTATION_SPLIT_PENDING",
-        "resume_gate": "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS",
-        "reason": "GenomeOrganization dependency is now closed, but v0.614 shows transferred KnowledgeEvidence cannot be relabeled as Objective-Fact truth or re-expanded through another fixed semantic bus. Resume/adapt/split the 86D WIP only after packet/storage/epistemic ingress design freezes the representation boundary."
+        "resume_gate": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS",
+        "reason": "v0.615 freezes fact-only Objective-Fact and epistemic ThoughtToken evidence as separate representation authorities. Preserve the branch WIP; resume only after packet/ingress mechanics are preflighted and the old implementation is explicitly split/adapted."
       }
     ],
     "exploration_refs": [],

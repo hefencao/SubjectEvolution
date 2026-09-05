@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION",
+  "active_experiment_id": "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS",
   "next_experiment_ids": [
-    "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS"
   ],
   "experiments": [
     {
@@ -37516,7 +37516,7 @@
     {
       "id": "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
       "type": "SHARED_IMPLEMENTATION",
-      "status": "PAUSED_BEFORE_SHARED_ACCEPTANCE_ARCHITECTURE_REPRIORITIZED",
+      "status": "PAUSED_BEFORE_SHARED_ACCEPTANCE_KNOWLEDGE_REPRESENTATION_SPLIT_PENDING",
       "evidence_class": "ENGINEERING_IMPLEMENTATION",
       "new_mechanism": false,
       "purpose": "Implement the mechanically qualified Phase-A migration in shared SubjectVM semantics: production unified 86D fact-only input, complete five-coordinate SHARE argument ports, and exact ObjectiveItem-source ThoughtEvent addressed recall while preserving legacy462/checkpoint compatibility.",
@@ -37542,14 +37542,16 @@
         "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Shared implementation is not accepted and is paused before canonical execution/acceptance. v0.606 mechanical preflight evidence remains valid; resume requires the chromosome/linkage × birth-compiled ownership architecture design to decide whether this migration still composes cleanly.",
+      "result_summary": "Shared implementation is not accepted. v0.606 mechanical preflight evidence remains valid for fact-only Objective-Fact ingress, exact item-source provenance and five-coordinate actuator repair, but transferred KnowledgeEvidence now has a separate epistemic representation boundary. Resume only after the v0.615 packet/epistemic design is mechanically preflighted and the old WIP is explicitly split/adapted rather than wholesale accepted.",
       "development_seeds": [],
       "next_experiment_ids": [],
-      "pause_reason": "Genome/development and ownership architecture was reprioritized upstream; do not continue bounded FULL or treat branch-local WIP as canonical runtime.",
+      "pause_reason": "GenomeOrganization dependency is closed; remaining blocker is the Objective-Fact versus epistemic KnowledgeEvidence representation split. Preserve the dirty WIP and decide reuse/split after Knowledge packet/ingress preflight.",
       "context_docs": [
-        "docs/迭代/v0.607_genome_chromosomal_linkage_birth_compiled_ownership_and_experiment_tree_realign治理.md"
+        "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md",
+        "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md"
       ],
-      "exploration_refs": []
+      "exploration_refs": [],
+      "resume_gate": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS"
     },
     {
       "id": "REVIEW_SUBJECT_GENOME_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP_REALIGNMENT",
@@ -38154,13 +38156,14 @@
     {
       "id": "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS",
       "type": "ARCHITECTURE_DESIGN_REVIEW",
-      "status": "PENDING_SOURCE_FIRST_PACKET_STORAGE_EPISTEMIC_INGRESS_DESIGN",
+      "status": "COMPLETE_THOUGHT_TOKEN_PACKET_STORAGE_EPISTEMIC_INGRESS_DESIGNED_MECHANICAL_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_DESIGN",
       "new_mechanism": false,
       "purpose": "Freeze the minimum unified Knowledge packet/content-envelope, real SignalEvent delivery binding, receiver storage commit, subject-owned content-selection boundary and epistemic Subject Graph ingress without changing shared runtime or treating transferred evidence as Objective-Fact truth.",
       "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION",
-      "source_doc": "docs/迭代/v0.614_unified_structured_knowledge_propagation_admission_source-first审查.md",
+      "source_doc": "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md",
       "context_docs": [
+        "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md",
         "docs/迭代/v0.614_unified_structured_knowledge_propagation_admission_source-first审查.md",
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -38187,15 +38190,85 @@
         "design_only": true,
         "knowledge_off_prerequisite": false,
         "objective_fact_equals_transferred_knowledge": false,
-        "owner_behavioral_semantics_required": false,
+        "packet_schema": "subject-thought-token-packet-v1",
+        "production_token_width": 24,
+        "production_token_clip": 8.0,
+        "payload_dtype": "int16-little-endian",
+        "packet_header_bytes": 16,
+        "production_payload_bytes": 48,
+        "production_wire_bytes": 64,
+        "content_id_transmitted": false,
+        "physical_signal_event_sole_delivery_owner": true,
+        "natural_sender_content": "current-pending-SubjectVM-ThoughtToken-for-exact-SubjectVM-owned-resolved-SIGNAL",
+        "runtime_random_held_copy_selector": false,
+        "receiver_storage_copy_owner": "KnowledgeArena",
+        "epistemic_ingress_width": 25,
+        "ingress_width_scales_with_attention_slots": false,
+        "generic_received_token_runtime_truth_verification": false,
+        "study_source_facts_passed": 7,
+        "study_source_facts_total": 7,
+        "study_design_tests_passed": 5,
+        "design_sha256": "38acbf824aafd3086bda9de1f1bae751367856233ae31b3905a6915f0d9c57de",
+        "design_source_sha256": "1510464c548c5022b37cee91146656b0829eb008bb384cedf41d0163f7a01819",
+        "source_doc_sha256": "91a25989a93525adf96b1d93087316127b095f5cd6da5f3f379d7b2bc08cce47",
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW"
+        "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-STORAGE-EPISTEMIC-INGRESS-DESIGN"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first design after v0.614 existing-owner composition review; no implementation executed.",
+      "result_summary": "Zero-Simulation source-first design freezes the first natural unified Knowledge slice around current graph-produced ThoughtToken content: exact SubjectVM-owned resolved SIGNAL snapshots the current pending token; a 24D int16 payload plus two uint64 provenance fields forms a 64-byte packet bound to the same physical SignalEvent; receiver storage reuses KnowledgeArena plus a local generic payload store; graph ingress is one reusable 25D presence+token block independent of attention-slot count. No shared implementation or Knowledge-ON science is authorized.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_STUDY_LOCAL_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically preflight the frozen v0.615 ThoughtToken packet slice without shared runtime changes: exact SubjectVM-owned SIGNAL source binding, deterministic int16 codec, same-SignalEvent packet delivery, whole-packet byte/cost/damage admission, receiver local storage/dedup, reusable 25D epistemic ingress and checkpoint/lifecycle identity.",
+      "parent_experiment_id": "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS",
+      "source_doc": "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md",
+      "context_docs": [
+        "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md",
+        "docs/KNOWLEDGE_ARCHITECTURE.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
+        "docs/迭代/v0.614_unified_structured_knowledge_propagation_admission_source-first审查.md",
+        "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Study-local/zero-Simulation mechanical preflight only; no shared runtime/config/checkpoint change.",
+        "Source packet may exist only for exact SubjectVM-owned resolved SIGNAL with emitted current ThoughtToken and nonzero canonical Action event identity; mixed/heuristic/non-SubjectVM ownership must fail closed.",
+        "Use the frozen 24D clip=8 deterministic int16 codec and 64-byte wire accounting; content_id is never transmitted or remotely dereferenced.",
+        "Physical SignalEvent is the sole sender/receiver/event/delay/detection/event-capacity authority; missing physical event makes packet delivery impossible and packet failure cannot erase ordinary signal delivery.",
+        "Freeze content-neutral packet byte damage keyed only by physical event identity/byte position and whole-packet sender/receiver byte-cost/budget semantics; no semantic priority or partial truncate.",
+        "Receiver dedup may occur only after full physical receipt; KnowledgeArena remains copy/lifecycle/capacity owner and generic payload bytes remain local.",
+        "Epistemic ingress is one reusable presence+24D token block and must not scale neural width with attention slots or reinterpret received content as Objective-Fact truth.",
+        "Preflight delayed packet checkpoint/clone/source-death/row-remap identity and disabled-path zero state/draw/cost before any shared implementation admission.",
+        "Selection/V7, long-term held-copy recall, variable-length packets and Knowledge-ON ecology remain outside this unit."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "study_local_only": true,
+        "packet_wire_bytes": 64,
+        "epistemic_ingress_width": 25,
+        "content_id_transmitted": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-STORAGE-EPISTEMIC-INGRESS-DESIGN"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending study-local mechanical preflight after v0.615 design; no implementation executed.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

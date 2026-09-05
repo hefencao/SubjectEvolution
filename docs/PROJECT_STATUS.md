@@ -1,44 +1,39 @@
 # SubjectEvolution 当前项目状态
 版本：**0.284.0**
 
-当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前执行摘要。实验树按 manifest `experiment_tree_navigation` 恢复，不从最近聊天或整个历史迭代目录反推 current authority。
+当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前执行摘要。实验树按 manifest `experiment_tree_navigation` 恢复。
 
 ## 1. 当前主任务
-v0.613 的 default-off shared `GenomeOrganization` 已在 `main@023bfa73` FULL acceptance；v0.614 随后完成 unified structured Knowledge 的 zero-Simulation source audit。结论不是再建 `KnowledgeNetwork`，而是**保留现有 physical delivery / copy storage / later verification / inherited machinery capacity，淘汰平行 transport 与第二 Action router作为 natural authority**。当前唯一 P0 是 packet/storage/epistemic ingress 的 source-first design。
+v0.614 已完成 unified Knowledge owner audit；v0.615 进一步把三个开放 seam 收敛成一个可机械实现的第一 natural slice：**SubjectVM 自己产生当前 cognition content，physical SignalEvent 唯一负责 delivery，KnowledgeArena 负责 receiver copy/lifecycle，Subject Graph 只接收 epistemic token evidence。** 当前唯一 P0 是 study-local packet/ingress mechanical preflight。
 
-## 2. v0.614 关键结论
-- static source review **13/13 checks PASS**，canonical review SHA `e709ee3f4026ebd864e98c922c3b3c6d9dab977f600d0144e53ba103b4b4da46`；Simulation=0、shared runtime/config=0。
-- RETAIN：`InformationSystem` / `ReceivedSignalEventBatch` physical SignalEvent delivery；`KnowledgeArena` byte capacity / maintenance / oldest-copy eviction；ordinary later-consequence verification；D1 inherited knowledge byte + attention capacities。
-- legacy `KnowledgeSystem.plan_transfers()/commit_transfers()` 只复用 SIGNAL target pair，却独立拥有 transfer gate、`KNOWLEDGE_CHANNEL` loss/corruption和copy commit，会绕过真实 SignalEvent delay/detection/capacity/event identity；因此 natural route降为 control。
-- K3 sparse knowledge→Action residual、latent router/working-memory/sparse selector、all-held-copy **45D/copy** SubjectVM knowledge-response bus继续 control/reference，不得与 unified Subject Graph形成第二 cognition authority。
-- `KnowledgeCatalog` 的 `context→Action→5D outcome` 可以继续作为 typed local-consequence knowledge/control，但不是通用 structured knowledge ontology；现有 variable latent values由 fixed semantic hash/projection生成，也不是主体生成的通用 content codec。
-- 下一设计必须关闭三个 seam：**event-bound physical encoded packet、subject-owned content selection、epistemic Subject Graph ingress**。
-- `content_id` 不得成为免费 teleport：receiver在真实 physical receipt前不能仅凭 global/sender catalog ID取得payload；encoded bytes、channel bandwidth/cost、corruption/truncation必须显式。
-- received knowledge是可能 stale/corrupted/unverified 的 **KnowledgeEvidence**，不是 Objective-Fact truth。因而暂停的86D fact-only migration不能因GenomeOrganization完成就自动恢复。
+## 2. v0.615 决定了什么
+- study-local source facts **7/7**、design tests **5/5 PASS**；canonical design SHA `38acbf824aafd3086bda9de1f1bae751367856233ae31b3905a6915f0d9c57de`；Simulation=0、shared runtime/config=0。
+- 第一 natural sender 不再由 runtime 从 held copies 随机挑内容：只有 exact SubjectVM-owned、最终 resolved SIGNAL 且 current ThoughtToken `emitted=true` 时，冻结同一 row 的 current graph-produced ThoughtToken。
+- canonical Action event ID 与最终 committed ThoughtEvent event ID 是同一身份，因此 packet provenance 可在 action seam 冻结，不需要事后相似度/最近事件选择。
+- production ThoughtToken 为 **24D、clip=8**；v1 采用 deterministic int16 symmetric quantization，payload 48 bytes，加 `source_subject_id:uint64 + source_action_event_id:uint64` 16-byte header，固定 **64-byte wire packet**。`content_id` 不上 wire。
+- `SignalEvent` 唯一拥有 sender/receiver/event/delay/detection/event-capacity；packet只拥有 encoded payload、wire bytes、payload damage、source thought provenance。packet失败不得取消 ordinary signal，physical event缺失则packet不可能到达。
+- receiver继续复用 `KnowledgeArena` copy/capacity/maintenance/eviction；generic payload在真实receipt之后才能建立receiver-local content/dedup，sender/global catalog ID不能远程dereference。
+- Subject Graph ingress固定为一个可重复使用的 **25D = presence + 24D ThoughtToken** block，宽度不乘 `knowledge_attention_slots`；多packet以后按bounded cognition/evidence steps重复使用同一block。
+- received token是 epistemic evidence，不是 Objective-Fact truth；transport confidence也不是truth/value。legacy exact-context verifier仅继续服务legacy local-outcome knowledge。
 
-## 3. 类型化任务进度树
-- `[MAIN-EXP]`：v0.614 unified Knowledge owner-composition review complete；下一 P0 为 `DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS`。
-- `[EVOLVE-SUBJECT]`：v0.613 GenomeOrganization substrate accepted；当前没有新 shared implementation准入。
-- `[ENGINEERING]`：无活动语义保持修复；Knowledge设计尚未授权改 runtime/checkpoint。
-- `[DOC-GOV]`：experiment tree active path 已从 Genome implementation推进到 Knowledge review；86D paused node的 resume gate改为 knowledge representation design。
-- `[EVOLVE-ENV]`：无活动环境变更。
-- `[BRANCH-EXP]` / `[PARAM-EXP]`：当前无 competing packet/content representation sibling；若下一设计出现互斥方案再拆支线，不在主分支轮流覆盖。
+## 3. 暂停86D WIP的新边界
+v0.606 的 fact-only Objective-Fact ingress、exact item-source provenance和5-coordinate SHARE actuator repair仍可复用；但 transferred KnowledgeEvidence 必须走独立 feature-gated epistemic block。旧dirty implementation保持暂停，不能整体accept。其新 resume gate 是 packet/ingress mechanical preflight完成后再决定 split/adapt。
 
 ## 4. 下一唯一 P0
-`DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS`
+`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS`
 
-下一单元仍是 **zero-Simulation / source-first design**，不改 shared runtime。必须冻结：
-
-1. encoded packet/content envelope 与真实 SignalEvent exact join；
-2. packet byte limit、sender/receiver cost、bandwidth、loss/corruption/truncation；
-3. supplied-copy mechanical fixture 与 natural subject-owned content selection 的边界；
-4. receiver storage commit / catalog dedup规则；
-5. epistemic evidence ingress + provenance/age/confidence/verification sidecars；
-6. checkpoint/clone/lifecycle/CPU-GPU布局；
-7. v0.606可复用组件与暂停86D WIP的 split/adapt/resume方案。
+仍是 **zero-Simulation / study-local mechanical preflight**，不改 shared runtime。必须验证：
+1. exact SubjectVM-owned SIGNAL ↔ pending ThoughtToken source snapshot 与 mixed-owner fail-close；
+2. 24D float↔int16 codec误差界、固定64-byte whole-packet accounting；
+3. physical event missing ⇒ packet impossible，packet damage不改变delivery identity；
+4. sender/receiver byte budget、energy cost、attention admission与ordinary signal语义正交；
+5. receipt-before-dedup、no remote catalog teleport；
+6. 25D ingress宽度对attention slot数不扩张；
+7. delayed packet checkpoint/clone/source-death/remap identity；
+8. disabled path zero packet state/draw/cost。
 
 ## 5. 仍然禁止外推
-当前 review不授权 unified Knowledge shared implementation、natural Knowledge-ON execution、teacher/correctness oracle、source-authority trust、owner execute/read/write permission、owner memory/value/learning、fully dynamic ownership、fitness/Selection或V7。Knowledge-OFF仍是后续 adaptation/reuse/reservoir 净效用 ablation，不是 Knowledge-ON integrated evolution 的资格前置。
+v0.615 不授权 shared implementation、variable-length packet、arbitrary held-copy forwarding、source reputation/truth oracle、Knowledge-ON ecology、long-term external-evidence recall、owner behavioral semantics、fitness/Selection或V7。Knowledge-OFF继续只作后续ablation，不是Knowledge-ON资格前置。
 
 ## 6. validation governance
-稳定治理锚点保持 **SG-11G4** / `12b18282`。v0.614 不改 shared runtime，最终 authority应使用风险匹配的 PARAMETER + source-audit tests + governance；不得因为上一单元刚做过 FULL而机械继续 FULL。
+本单元不改 shared runtime；最终 authority 使用 `PARAMETER` + study-local design tests，并在 canonical state变化后运行一次 governance check。不得机械重复上一工程单元的 FULL。
