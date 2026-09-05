@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "IMMEDIATE_CAUSAL_ROBUST_PERSISTENT_READBACK_GAP_OPEN_DEDICATED_QUERY_PREFLIGHT_PASS_IMPLEMENTATION_ADMISSION_REVIEW_NEXT",
+      "status": "IMMEDIATE_CAUSAL_ROBUST_PERSISTENT_READBACK_GAP_OPEN_SHARED_IMPLEMENTATION_ADMITTED_PENDING_FULL",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "The default-off packet/86D/addressability substrate remains shared accepted and immediate causal penetration remains ROBUST. Persistent receiver-local copies are still not generically readable later. v0.638 mechanically closes the dedicated24D query/readback implementation contract, including v14→v15 migration, whole-node heredity compatibility, staged physical debit, paid-copy/content-level ranking and 86D+25D max2-scheduler overlay. Shared implementation remains unadmitted pending the next review.",
+      "claim": "The default-off packet/86D/addressability substrate remains shared accepted and immediate causal penetration remains ROBUST. v0.638 mechanically closes dedicated later-readback feasibility; v0.639 admits a default-off shared implementation with storage v15/runtime v30/project0.288.0, split structural/content/settlement ownership and bounded FULL. Production later readback still does not exist until that implementation is accepted.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1525,7 +1525,8 @@
         "docs/迭代/v0.635_post_86d_epistemic_reservoir_query_boundary_reassessment_source-first审查.md",
         "docs/迭代/v0.636_post_86d_nonaliased_reservoir_readback_architecture_source-first审查.md",
         "docs/迭代/v0.637_post_86d_dedicated_epistemic_query_readback_source-first设计.md",
-        "docs/迭代/v0.638_post_86d_dedicated_epistemic_query_readback机械预检.md"
+        "docs/迭代/v0.638_post_86d_dedicated_epistemic_query_readback机械预检.md",
+        "docs/迭代/v0.639_post_86d_dedicated_epistemic_query_readback_shared_implementation_admission_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1557,7 +1558,8 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-QUERY-BOUNDARY-REASSESSMENT",
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-NONALIASED-RESERVOIR-READBACK-ARCHITECTURE-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-DESIGN",
-        "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-IMPLEMENTATION-ADMISSION"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
@@ -1576,7 +1578,7 @@
         "v0.634 fixes the first associative reservoir readback design but does not mechanically preflight or implement it.",
         "v0.635 blocks v0.634 direct preflight as the next action: the23D query is the saturated non-port20 operation/address codebook, port20 couples local ThoughtEvent query content to the external gate, and lowest copy_id is append-order/primacy correlated.",
         "v0.636 selects a dedicated same-graph epistemic query projection and content-level retrieval for exact design. ThoughtEvent exact dereference remains only a short-horizon control.",
-        "v0.637 freezes the dedicated24D packet-basis query/readback exact design; v0.638 mechanically preflights it with19/19 source facts and27/27 contracts. Shared implementation, evolved-query usefulness, Knowledge-ON ecology, Selection and V7 remain unqualified."
+        "v0.639 authorizes only a default-off implementation; production later readback, evolved query use, retrieval utility, Knowledge-ON ecology, Selection and V7 remain unqualified until separate acceptance/science."
       ]
     },
     {

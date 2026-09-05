@@ -1,0 +1,162 @@
+{
+  "schema": "se-knowledge-post-86d-dedicated-epistemic-query-readback-implementation-admission-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "new_mechanism": false,
+  "source_facts": {
+    "v0638_preflight_complete_19_of_19_and27_of_27": true,
+    "current_storage_schema_v14": true,
+    "current_runtime_schema_v29": true,
+    "current_project_version_0_287": true,
+    "structural_arrays_are_single_parent_authority": true,
+    "node_structural_arrays_are_two_parent_locus_authority": true,
+    "genome_ownership_is_node_locus_level_not_field_semantic": true,
+    "node_disable_is_explicit_port_gate_neutralization_seam": true,
+    "birth_projection_mutation_is_feature_gated_pattern": true,
+    "runtime_checkpoint_carries_projection_accounting_pattern": true,
+    "runtime_checkpoint_restores_missing_accounting_by_defaults": true,
+    "current_recall_cost_is_staged_then_world_settled": true,
+    "internal_microsteps_do_not_publish_existing_recall_cost_batch": true,
+    "adapter_preserves_world_settlement_batches_across_microsteps": true,
+    "adapter_owns_bounded_microstep_sequence": true,
+    "adapter_uses_same_inputs_for_internal_activation": true,
+    "adapter_is_shared_backend_seam": true,
+    "active_subjectvm_rejects_legacy_latent_router": true,
+    "knowledge_routing_cost_requires_latent_router": true,
+    "epistemic_schema_requires_active_subjectvm": true,
+    "simulation_energy_settlement_is_single_authoritative_subtraction": true
+  },
+  "source_fact_passed": 21,
+  "source_fact_total": 21,
+  "ownership_contract": {
+    "query_projection_owner": "SubjectVM whole-node structural phenotype",
+    "persistent_content_owner": "KnowledgeArena + ThoughtTokenPayloadStore",
+    "selection_owner": "host-authoritative content selector over receiver-local payload store",
+    "budget_reservation_owner": "shared subject_vm_action_potentials adapter local per-row cognition budget",
+    "physical_settlement_owner": "Simulation world maintenance settlement through a dedicated ephemeral cost batch",
+    "neural_consumer": "next existing internal SubjectVM activation via existing25D epistemic suffix",
+    "persistent_cursor": false,
+    "second_scheduler": false,
+    "second_cognition_network": false,
+    "lifetime_dynamic_query_owner_refresh": false
+  },
+  "implementation_contract": {
+    "classification": "ADMIT_DEFAULT_OFF_SHARED_IMPLEMENTATION",
+    "commit_type": "EVOLVE-SUBJECT",
+    "version_from": "0.287.0",
+    "version_to": "0.288.0",
+    "storage_schema_from": "se-subject-vm-storage-v14",
+    "storage_schema_to": "se-subject-vm-storage-v15",
+    "runtime_schema_from": "se-subject-vm-runtime-v29",
+    "runtime_schema_to": "se-subject-vm-runtime-v30",
+    "storage_fields": [
+      "node_epistemic_query_port",
+      "node_epistemic_query_gate",
+      "node_epistemic_request_gate"
+    ],
+    "new_persistent_knowledge_state": false,
+    "new_ephemeral_runtime_batch": "SubjectVMEpistemicReadbackPhysicalCostBatch",
+    "new_step_local_selection_batch": "EpistemicReadbackSelectionBatch",
+    "runtime_accounting_checkpointed": true,
+    "physical_cost_batch_checkpointed": false,
+    "selection_batch_checkpointed": false,
+    "default_off_exact_behavior_rng_cost_identity": true,
+    "bounded_full_required": true,
+    "fresh_science_required_before_implementation": false
+  },
+  "energy_contract": {
+    "reservation_basis": "host energy snapshot passed to SubjectVM minus readback reservations already accepted earlier in the same bounded cognition sequence",
+    "projection_reserve_before_selector_exposure": true,
+    "search_reserve_before_payload_ranking": true,
+    "read_ingress_reserve_before_decode_and_neural_exposure": true,
+    "aggregate_across_world_to_internal1_and_internal1_to_internal2": true,
+    "settle_once_at_world_maintenance": true,
+    "do_not_reuse_world_only_thought_event_recall_batch": true,
+    "terminal_transition_zero_reservation": true,
+    "no_refund_after_committed_stage": true
+  },
+  "patch_plan": {
+    "subject_vm_config": [
+      "add default-off epistemic_readback config/evolution/physical-cost schemas",
+      "load/dump/validation and inactive-config identity stripping"
+    ],
+    "subject_vm_storage": [
+      "allocate three structural arrays",
+      "v14->v15 migration; v15 current snapshots require all three",
+      "clear/move/snapshot/clone/structural-array inclusion"
+    ],
+    "subject_vm_lifecycle": [
+      "node-disable neutralization",
+      "default-off gated birth mutation + accounting",
+      "reuse whole-node single/two-parent and GenomeOrganization paths"
+    ],
+    "subject_vm_runtime": [
+      "query projection/accounting and runtime v29->v30 compatibility",
+      "ephemeral accumulated readback physical-cost batch accessors"
+    ],
+    "knowledge": [
+      "pure receiver-local content selector over active older epistemic copies",
+      "copy-paid scan then local_content_id collapse; no new persistent index"
+    ],
+    "runtime_adapter": [
+      "local per-row readback reservation budget across at most two remaining transitions",
+      "selected25D suffix overlay only before the next existing internal activation",
+      "accumulate one ephemeral cost batch for later world settlement"
+    ],
+    "runtime_settlement": [
+      "new add_subject_vm_epistemic_readback_physical_cost helper",
+      "StepStats/reporting projection/search/read/ingress units and energy"
+    ],
+    "compatibility": [
+      "CPU/GPU same host selector and reservation seam",
+      "default-off no new RNG and exact behavior/cost identity",
+      "ThoughtEvent recall stays independent"
+    ]
+  },
+  "contracts": {
+    "preflight_is_sufficient_for_engineering_admission_not_scientific_qualification": true,
+    "ownership_layers_remain_separate": true,
+    "no_second_persistent_memory_owner": true,
+    "no_second_scheduler_or_cognition_network": true,
+    "no_lifetime_dynamic_query_owner": true,
+    "storage_v15_required": true,
+    "runtime_v30_required_for_new_checkpointed_accounting": true,
+    "project_minor_version_advances_to0_288": true,
+    "readback_cost_batch_is_ephemeral": true,
+    "selection_batch_is_step_local": true,
+    "readback_cost_does_not_piggyback_world_only_recall_batch": true,
+    "reservation_precedes_each_information_exposure_stage": true,
+    "both_internal_transitions_accumulate_before_single_settlement": true,
+    "terminal_transition_cost_is_zero": true,
+    "legacy_latent_routing_cannot_create_cpu_gpu_budget_split": true,
+    "whole_node_heredity_is_reused_not_reimplemented": true,
+    "explicit_clear_disable_mutation_schema_work_remains_in_scope": true,
+    "content_selector_stays_value_truth_reputation_free": true,
+    "existing25d_ingress_and_max2_scheduler_are_reused": true,
+    "default_off_identity_is_hard_acceptance_gate": true,
+    "accepted_shared_semantics_require_bounded_full": true,
+    "fresh_science_not_required_before_default_off_implementation": true,
+    "knowledge_on_ecology_selection_v7_remain_blocked": true
+  },
+  "contract_passed": 23,
+  "contract_total": 23,
+  "classification": "DEDICATED_EPISTEMIC_QUERY_READBACK_SHARED_IMPLEMENTATION_ADMITTED_DEFAULT_OFF_STORAGE_V15_RUNTIME_V30_VERSION_0_288_BOUNDED_FULL_REQUIRED",
+  "next_p0": "IMPLEMENT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK",
+  "claim_boundary": "Zero-Simulation shared implementation admission only. It authorizes a default-off accepted SubjectVM implementation under the frozen v0.637/v0.638 contract; it does not qualify evolved query use, retrieval utility, semantics, Knowledge-ON ecology, Selection or V7.",
+  "source_sha256": {
+    "studies/knowledge_post_86d_dedicated_epistemic_query_readback_preflight_v1/preflight.json": "8486175d8ee7a0260348afb62bb799e0e8a41d57a220d0f46e02ce2910711b73",
+    "src/se/subject_vm/storage.py": "1f7d720e3f319febe3b643beb89eb690386dff55aa8f8dc8ee0f583b8d4f8dda",
+    "src/se/subject_vm/runtime.py": "f1f7cf87a5b0d51fa8d2a4595e5f97668ce8feec4a81c55e79e02483d4bbb788",
+    "src/se/subject_vm/lifecycle.py": "f70453e2405a0a4432ba74c713d4a4f28f5715fd716d399109a70137f0215c18",
+    "src/se/subject_vm/recombination.py": "8e259cf127143fb98b537d8e821ac5a45b5d662a5310dd07d7e2699161907827",
+    "src/se/subject_vm/ownership.py": "7f010d4604e02df983a9ecff3b3978758142baaf8f551b7dc50fe3645227bd71",
+    "src/se/subject_vm/genome_organization.py": "50f57ed803980758bec6b85bc7f0399c2a98e0cad7eecb8e6dafc404ecdfd78e",
+    "src/se/runtime/subject_vm_activation.py": "5b55ec7ff87ff75f234fe7fd028bcb390ce634863489c556d00ea22ad2f3cb4b",
+    "src/se/runtime/subject_vm_recall_cost.py": "165fb09e24c117a3736dd5e28e4b1a12c7d2fbc58c963e159561df5501d890d7",
+    "src/se/runtime/sim.py": "fd97e72ee350e0a63402e9b7a4010265fe46e243f489eb4cfc621ef4f79763f3",
+    "src/se/cfg.py": "1a86ccde151383f3c1505f4ccd1d369380a86c676768e442d920912c6cf90338"
+  },
+  "canonical_sha256": "ae833c7d81b477a7714b13e5d4c5768e11ba7c056ad32436b684e3eb220513ca"
+}

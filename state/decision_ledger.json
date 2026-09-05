@@ -6949,6 +6949,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-PREFLIGHT"
       ],
       "next_p0": "REVIEW_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK_SHARED_IMPLEMENTATION_ADMISSION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-IMPLEMENTATION-ADMISSION",
+      "experiment_id": "REVIEW_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK_SHARED_IMPLEMENTATION_ADMISSION",
+      "status": "ADMIT_DEFAULT_OFF_SHARED_IMPLEMENTATION_WITH_STORAGE_V15_RUNTIME_V30_VERSION_0_288_FULL",
+      "source_doc": "docs/迭代/v0.639_post_86d_dedicated_epistemic_query_readback_shared_implementation_admission_source-first审查.md",
+      "decision": "Admit the dedicated epistemic query readback as a default-off [EVOLVE-SUBJECT] implementation. Keep query projection in SubjectVM structural phenotype, persistent content in existing KnowledgeArena/ThoughtTokenPayloadStore, and information-exposure reservation plus world energy settlement in the shared host runtime seam. Use a separate ephemeral accumulated readback cost batch rather than the world-only ThoughtEvent recall cost batch. Advance storage v14->v15, runtime v29->v30 and project0.287.0->0.288.0; require default-off RNG/behavior/cost identity and bounded FULL before acceptance.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-IMPLEMENTATION-ADMISSION"
+      ],
+      "next_p0": "IMPLEMENT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
     }
   ]
 }

@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_PERSISTENT_READBACK_GAP_DEDICATED_QUERY_PREFLIGHT_PASS_IMPLEMENTATION_ADMISSION_REVIEW_NEXT",
+      "status": "ACTIVE_PERSISTENT_READBACK_GAP_SHARED_IMPLEMENTATION_ADMITTED_PENDING_FULL",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK_SHARED_IMPLEMENTATION_ADMISSION"
+        "IMPLEMENT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
       ],
-      "note": "v0.638 mechanically closes the v0.637 dedicated24D packet-basis query contract: real v14→planned v15 default migration, whole-node heredity, zero-RNG default-off, staged debit, paid-copy/content ranking, fail-closed ties and 86D+25D max2 scheduling all pass. Production later readback is still absent; shared implementation admission review is next."
+      "note": "v0.639 admits the default-off dedicated readback implementation with storage v15/runtime v30/version0.288.0 and a separate accumulated readback-cost settlement batch. Production later readback remains absent until [EVOLVE-SUBJECT] implementation passes bounded FULL."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK_SHARED_IMPLEMENTATION_ADMISSION"
+    "IMPLEMENT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
   ],
-  "note": "GenomeOrganization and packet/86D/addressability substrates are accepted; v0.632 ROBUST-qualifies immediate epistemic causal penetration. Persistent later readback remains absent. v0.638 mechanically preflights the dedicated same-graph readback design; shared implementation admission review is next. Knowledge usefulness, Selection and V7 remain unqualified."
+  "note": "GenomeOrganization and packet/86D/addressability substrates are accepted; v0.639 admits a default-off dedicated readback shared implementation. Bounded FULL is required before production capability exists; Knowledge usefulness, Selection and V7 remain unqualified."
 }
