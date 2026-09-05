@@ -4,44 +4,41 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前执行摘要。实验树按 manifest `experiment_tree_navigation` 恢复，不从最近聊天或整个历史迭代目录反推 current authority。
 
 ## 1. 当前主任务
-v0.613 已完成并接受 default-off shared `GenomeOrganization` substrate。bounded FULL 以 baseline `80d76e70` 在冻结 source fingerprint `bf952b1fb325885503ad8ab1e16faf1714296703d96001c06995cde2d750b962` 上完成 **63/63 core batches、294 files、5 shards，`complete=true && passed=true`**。当前唯一 P0 回到 unified structured Knowledge 的 source-first admission review。
+v0.613 的 default-off shared `GenomeOrganization` 已在 `main@023bfa73` FULL acceptance；v0.614 随后完成 unified structured Knowledge 的 zero-Simulation source audit。结论不是再建 `KnowledgeNetwork`，而是**保留现有 physical delivery / copy storage / later verification / inherited machinery capacity，淘汰平行 transport 与第二 Action router作为 natural authority**。当前唯一 P0 是 packet/storage/epistemic ingress 的 source-first design。
 
-## 2. 已接受的 GenomeOrganization 工程事实
-- 工程版本 `0.284.0`；SubjectVM runtime checkpoint schema 为 `v28`。
-- `GenomeOrganization` 是 `SubjectVMRuntime` 独立 genotype sidecar，不进入 `SubjectVMStorage.structural_array_names()`；authoritative relation只有 `link_neighbor_a/link_neighbor_b/organization_ref`。
-- derived owner manifest/handle/worklist不 checkpoint；initialize、birth、restore、clone/compaction后由 relation genotype + final expressed phenotype deterministic rebuild。
-- C1 linkage只改变 two-parent parental-origin covariance；无 shared bond时与历史 fixed-locus origin exact。same-birth CHLK mutation只影响 future meiosis。
-- O1 `organization_ref` 跟随对应 structural locus最终 parental origin继承；existing structural mutation后执行 ORGN mutation，因此可改变 current newborn manifest。
-- single/two-parent birth都把 relation sidecar纳入 fail-closed lifecycle；two-parent graph + relation genotype共同 scratch/validate/publish。
-- v28 disabled mode不分配sidecar、不写payload；legacy checkpoint + disabled feature兼容，legacy checkpoint + enabled feature fail-closed。
-- real `execute_activation()` 已消费 owner-plan scheduling metadata，但仍保持 canonical phase/node/incoming-edge/output/trace order；dense-vs-owner-plan exact parity已验证。
-- unified production profile仍保持 `GenomeOrganization` disabled；旧 `MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY` umbrella继续 `HYPOTHESIS_ONLY`。
+## 2. v0.614 关键结论
+- static source review **13/13 checks PASS**，canonical review SHA `e709ee3f4026ebd864e98c922c3b3c6d9dab977f600d0144e53ba103b4b4da46`；Simulation=0、shared runtime/config=0。
+- RETAIN：`InformationSystem` / `ReceivedSignalEventBatch` physical SignalEvent delivery；`KnowledgeArena` byte capacity / maintenance / oldest-copy eviction；ordinary later-consequence verification；D1 inherited knowledge byte + attention capacities。
+- legacy `KnowledgeSystem.plan_transfers()/commit_transfers()` 只复用 SIGNAL target pair，却独立拥有 transfer gate、`KNOWLEDGE_CHANNEL` loss/corruption和copy commit，会绕过真实 SignalEvent delay/detection/capacity/event identity；因此 natural route降为 control。
+- K3 sparse knowledge→Action residual、latent router/working-memory/sparse selector、all-held-copy **45D/copy** SubjectVM knowledge-response bus继续 control/reference，不得与 unified Subject Graph形成第二 cognition authority。
+- `KnowledgeCatalog` 的 `context→Action→5D outcome` 可以继续作为 typed local-consequence knowledge/control，但不是通用 structured knowledge ontology；现有 variable latent values由 fixed semantic hash/projection生成，也不是主体生成的通用 content codec。
+- 下一设计必须关闭三个 seam：**event-bound physical encoded packet、subject-owned content selection、epistemic Subject Graph ingress**。
+- `content_id` 不得成为免费 teleport：receiver在真实 physical receipt前不能仅凭 global/sender catalog ID取得payload；encoded bytes、channel bandwidth/cost、corruption/truncation必须显式。
+- received knowledge是可能 stale/corrupted/unverified 的 **KnowledgeEvidence**，不是 Objective-Fact truth。因而暂停的86D fact-only migration不能因GenomeOrganization完成就自动恢复。
 
-## 3. 验证
-- dedicated GenomeOrganization contracts：**15/15 PASS**；
-- GenomeOrganization + fixed-locus + two-parent focused：**44/44 PASS**；
-- FULL-owned SubjectVM checkpoint/runtime focused：**380/380 PASS**；
-- current-state governance：**170/170 PASS**；governance：**16/16 PASS**；
-- bounded FULL：**63/63 batches、294 core files、5 shards、0 failure/timeout，complete+passed**；
-- G016 line-budget：PASS，核心 relation/compiler owner独立在 `src/se/subject_vm/genome_organization.py`，未提高中央阈值。
-
-这些结果只证明 shared hereditary-organization mechanics、compatibility与exact executor parity；不证明 owner organization改善行为、fitness或Selection。
-
-## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.612 implementation admission complete；下一 P0 是 `REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION`。
-- `[EVOLVE-SUBJECT]`：v0.613 shared GenomeOrganization **implemented + FULL validated + default-off accepted**；提交标题固定为 `[EVOLVE-SUBJECT] heredity: implement shared genome organization substrate`。
-- `[ENGINEERING]`：本轮无独立 semantic-preserving repair；historical COMM-C7 replay version drift继续作为 research-tier历史债务，不混入本提交。
-- `[DOC-GOV]`：active state已从 FULL-pending推进为 accepted；下一 knowledge node只登记为 pending，不在本提交内执行。
+## 3. 类型化任务进度树
+- `[MAIN-EXP]`：v0.614 unified Knowledge owner-composition review complete；下一 P0 为 `DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS`。
+- `[EVOLVE-SUBJECT]`：v0.613 GenomeOrganization substrate accepted；当前没有新 shared implementation准入。
+- `[ENGINEERING]`：无活动语义保持修复；Knowledge设计尚未授权改 runtime/checkpoint。
+- `[DOC-GOV]`：experiment tree active path 已从 Genome implementation推进到 Knowledge review；86D paused node的 resume gate改为 knowledge representation design。
 - `[EVOLVE-ENV]`：无活动环境变更。
-- `[BRANCH-EXP]` / `[PARAM-EXP]`：当前无 competing representation sibling。
+- `[BRANCH-EXP]` / `[PARAM-EXP]`：当前无 competing packet/content representation sibling；若下一设计出现互斥方案再拆支线，不在主分支轮流覆盖。
 
-## 5. 下一唯一 P0
-`REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION`
+## 4. 下一唯一 P0
+`DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS`
 
-下一单元从新的 canonical main建立 `[MAIN-EXP] knowledge:` source-first review：复核 legacy transfer、physical SignalEvent、storage/verification、Subject Graph ingress 与 GenomeOrganization recipient substrate，冻结一个 unified knowledge owner边界。Knowledge-OFF是后续 ablation/control，不是 Knowledge-ON integrated evolution 的资格前置。
+下一单元仍是 **zero-Simulation / source-first design**，不改 shared runtime。必须冻结：
 
-## 6. 仍然禁止外推
-当前 acceptance不自动准入：owner execute/read/write权限、owner activation、owner memory/value/learning、lifetime membership refresh、fixed-K prototype vocabulary、variable-length genome、Knowledge shared implementation、暂停的86D migration、Goal/solver、fitness/Selection或V7。
+1. encoded packet/content envelope 与真实 SignalEvent exact join；
+2. packet byte limit、sender/receiver cost、bandwidth、loss/corruption/truncation；
+3. supplied-copy mechanical fixture 与 natural subject-owned content selection 的边界；
+4. receiver storage commit / catalog dedup规则；
+5. epistemic evidence ingress + provenance/age/confidence/verification sidecars；
+6. checkpoint/clone/lifecycle/CPU-GPU布局；
+7. v0.606可复用组件与暂停86D WIP的 split/adapt/resume方案。
 
-## 7. validation governance
-稳定治理锚点保持 **SG-11G4** / `12b18282`。本 shared-runtime单元最终 authority为 bounded FULL，已在 baseline `80d76e70` 完成；research suite不属于该 FULL。下一 knowledge source-first review若不改 shared runtime，应按其真实 impact使用 PARAMETER/DOCS，而不能因本轮刚做过 FULL机械继承验证等级。
+## 5. 仍然禁止外推
+当前 review不授权 unified Knowledge shared implementation、natural Knowledge-ON execution、teacher/correctness oracle、source-authority trust、owner execute/read/write permission、owner memory/value/learning、fully dynamic ownership、fitness/Selection或V7。Knowledge-OFF仍是后续 adaptation/reuse/reservoir 净效用 ablation，不是 Knowledge-ON integrated evolution 的资格前置。
+
+## 6. validation governance
+稳定治理锚点保持 **SG-11G4** / `12b18282`。v0.614 不改 shared runtime，最终 authority应使用风险匹配的 PARAMETER + source-audit tests + governance；不得因为上一单元刚做过 FULL而机械继续 FULL。

@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_GENOME_ORGANIZATION_SUBSTRATE_ACCEPTED_UNIFIED_KNOWLEDGE_REVIEW_NEXT",
+      "status": "ACTIVE_UNIFIED_KNOWLEDGE_PACKET_EPISTEMIC_INGRESS_DESIGN_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,7 +2804,7 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION"
+        "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS"
       ],
       "note": "v0.606 mechanically qualifies the narrow migration without Simulation/shared changes: 86D exact, item→source event strict-prior exact recall, fail-close controls, provenance re-ingest and SHARE coordinates3/4 world validation all pass while legacy462 remains exact. Next is shared implementation with bounded FULL; knowledge-OFF genetic baseline and knowledge admission remain later parallel science lines."
     },
@@ -6223,6 +6223,22 @@
       ],
       "priority": "P0_MECHANICAL_PREFLIGHT",
       "note": "Production shared substrate is accepted default-off after bounded FULL 63/63 on the frozen implementation tree. This qualifies hereditary organization mechanics only; behavioral owner semantics, Knowledge content usefulness, Selection and V7 remain unqualified."
+    },
+    {
+      "id": "MECH-SUBJECT-KNOWLEDGE-PHYSICAL-PACKET-EPISTEMIC-INGRESS",
+      "status": "SOURCE_REVIEW_COMPLETE_DESIGN_ADMITTED_IMPLEMENTATION_NOT_AUTHORIZED",
+      "mechanism_kind": "information-lifecycle",
+      "statement": "Compose existing role-neutral physical SignalEvent delivery and KnowledgeArena storage/verification through an event-bound encoded packet sidecar, then expose received/held content to the unified Subject Graph as epistemic evidence with structural provenance/confidence sidecars. Physical delivery, storage and graph cognition remain distinct owners; no second Action router or Objective-Fact relabeling.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW"
+      ],
+      "existing_mechanisms_inadequate_reason": "Legacy KnowledgeSystem transfer independently owns delivery/loss/corruption and bypasses actual ReceivedSignalEvent timing/detection/capacity, while existing SubjectVM knowledge response expands all copies into a fixed 45D semantic bus and legacy latent/sparse routes directly own Action residual. Existing storage/verification and physical transport are useful but lack one packet/epistemic join.",
+      "next_experiment_id": "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS",
+      "evidence_ids": [
+        "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW"
+      ],
+      "priority": "P0_ARCHITECTURE_DESIGN",
+      "note": "Only the packet/storage/epistemic composition is admitted to source-first design. Shared implementation, natural content producer/selector, Knowledge-ON ecology, Selection and V7 are not admitted."
     }
   ],
   "mechanism_admission_rule": {
@@ -6234,7 +6250,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION"
+    "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS"
   ],
-  "note": "Genome chromosome/linkage × birth-compiled ownership shared substrate is accepted default-off after FULL; next P0 returns to unified structured Knowledge source-first admission. Fully dynamic ownership stays parked and the paused 86D migration remains blocked pending that architecture review."
+  "note": "GenomeOrganization shared substrate is accepted. Unified Knowledge source audit now retains physical SignalEvent + KnowledgeArena + later verification + inherited capacities, demotes parallel/direct Action legacy routes, and sends packet/storage/epistemic ingress to source-first design. Fully dynamic ownership and paused 86D shared migration remain blocked."
 }

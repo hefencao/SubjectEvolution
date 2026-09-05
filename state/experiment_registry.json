@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION"
+    "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS"
   ],
   "experiments": [
     {
@@ -38090,12 +38090,12 @@
     {
       "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION",
       "type": "MECHANISM_ADMISSION_REVIEW",
-      "status": "PENDING_SOURCE_FIRST_UNIFIED_KNOWLEDGE_ADMISSION_REVIEW",
+      "status": "COMPLETE_EXISTING_OWNER_COMPOSITION_PACKET_SELECTION_EPISTEMIC_DESIGN_ADMITTED",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Re-enter structured knowledge after the GenomeOrganization dependency is accepted: decide the minimum unified Subject Graph knowledge transport/storage/routing/verification architecture that can co-evolve with lifetime content without a second cognition network, teacher target or Knowledge-OFF prerequisite gate.",
       "parent_experiment_id": "IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE",
-      "source_doc": "docs/KNOWLEDGE_ARCHITECTURE.md",
+      "source_doc": "docs/迭代/v0.614_unified_structured_knowledge_propagation_admission_source-first审查.md",
       "context_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -38122,11 +38122,80 @@
         "knowledge_off_prerequisite": false,
         "second_cognition_network_allowed": false,
         "selection_qualification": false,
+        "V7_authorized": false,
+        "source_audit_check_count": 13,
+        "source_audit_passed": true,
+        "review_sha256": "e709ee3f4026ebd864e98c922c3b3c6d9dab977f600d0144e53ba103b4b4da46",
+        "review_source_sha256": "5ea4542f26e258ba155eb8cc0cd6d813edb185c7b16a6a45be287981b5623864",
+        "source_doc_sha256": "27b27f20c2eea2d4eed09622ace074f3074bb50080ebfe55d888feea4520d790",
+        "legacy_parallel_knowledge_transport_promoted": false,
+        "legacy_action_residual_promoted": false,
+        "fixed_45d_copy_bus_promoted": false,
+        "knowledge_arena_storage_reused": true,
+        "later_verification_reused": true,
+        "inherited_capacity_attention_reused": true,
+        "physical_signal_delivery_reused": true,
+        "physical_packet_design_required": true,
+        "subject_owned_content_selection_design_required": true,
+        "epistemic_graph_ingress_design_required": true,
+        "objective_fact_equals_transferred_knowledge": false,
+        "implementation_admitted": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation source audit confirms reusable physical SignalEvent delivery, KnowledgeArena copy/storage, later ordinary-consequence verification, and inherited knowledge capacity/attention machinery, while legacy direct knowledge transfer, direct Action residual/latent router and fixed 45D-per-copy ingress remain control/reference only. Three missing seams are frozen for design: physical encoded packet bound to actual delivered SignalEvent, subject-owned content selection, and epistemic Subject Graph ingress. No shared implementation is authorized.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS"
+      ]
+    },
+    {
+      "id": "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS",
+      "type": "ARCHITECTURE_DESIGN_REVIEW",
+      "status": "PENDING_SOURCE_FIRST_PACKET_STORAGE_EPISTEMIC_INGRESS_DESIGN",
+      "evidence_class": "SOURCE_ARCHITECTURE_DESIGN",
+      "new_mechanism": false,
+      "purpose": "Freeze the minimum unified Knowledge packet/content-envelope, real SignalEvent delivery binding, receiver storage commit, subject-owned content-selection boundary and epistemic Subject Graph ingress without changing shared runtime or treating transferred evidence as Objective-Fact truth.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION",
+      "source_doc": "docs/迭代/v0.614_unified_structured_knowledge_propagation_admission_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.614_unified_structured_knowledge_propagation_admission_source-first审查.md",
+        "docs/KNOWLEDGE_ARCHITECTURE.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
+        "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
+        "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Design only; no shared runtime/config/checkpoint implementation and no fresh Simulation.",
+        "Physical SignalEvent delivery must remain the sole sender/receiver/delay/detection/capacity authority; packet payload cannot own a second delivery RNG/path.",
+        "A global content/catalog identifier alone must never let a receiver dereference payload before real delivery; encoded information amount and byte cost/bandwidth must remain physical.",
+        "Freeze explicit packet byte budget, sender/receiver costs and loss/corruption/truncation semantics without content usefulness or semantic priority.",
+        "Separate mechanical supplied-copy selection for preflight from eventual natural subject-owned content selection; config random-copy must not become the final cognition owner.",
+        "Received knowledge is epistemic evidence with provenance/age/verification/confidence sidecars, not Objective-Fact truth or an Action residual.",
+        "Reuse KnowledgeArena storage/verification and inherited capacity/attention machinery where compatible; do not create a second knowledge storage network.",
+        "Decide which v0.606/paused 86D pieces can be reused, split or retired before that WIP can resume.",
+        "Knowledge-OFF remains later ablation/control, not a prerequisite before integrated Knowledge-ON.",
+        "Selection/V7 remain outside this design."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "design_only": true,
+        "knowledge_off_prerequisite": false,
+        "objective_fact_equals_transferred_knowledge": false,
+        "owner_behavioral_semantics_required": false,
+        "selection_qualification": false,
         "V7_authorized": false
       },
-      "evidence_ids": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW"
+      ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first review after accepted GenomeOrganization substrate; no implementation or fresh science executed yet.",
+      "result_summary": "Pending source-first design after v0.614 existing-owner composition review; no implementation executed.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

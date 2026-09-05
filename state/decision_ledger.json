@@ -6652,6 +6652,17 @@
         "EVID-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ENGINEERING"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION"
+    },
+    {
+      "id": "DEC-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION",
+      "status": "ACCEPT_EXISTING_OWNER_COMPOSITION_DESIGN_PACKET_SELECTION_EPISTEMIC_INGRESS_NEXT",
+      "source_doc": "docs/迭代/v0.614_unified_structured_knowledge_propagation_admission_source-first审查.md",
+      "decision": "Do not build a new KnowledgeNetwork and do not promote legacy parallel transfer or direct Action knowledge routes. Retain the existing physical SignalEvent delivery authority, KnowledgeArena storage/copy lifecycle, later ordinary-consequence verification and inherited knowledge capacity/attention machinery. Admit a new source-first design for an event-bound encoded packet, explicit byte bandwidth/cost/corruption, subject-owned content-selection boundary and epistemic Subject Graph ingress. A receiver may not dereference arbitrary sender/global content by ID before physical receipt; transferred knowledge is not Objective-Fact truth. Keep Knowledge-OFF as ablation/control and keep paused 86D migration blocked until the representation split is designed.",
+      "evidence_ids": [
+        "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW"
+      ],
+      "next_p0": "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS"
     }
   ]
 }

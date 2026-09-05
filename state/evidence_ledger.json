@@ -19774,6 +19774,51 @@
         "EVID-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ADMISSION"
       ],
       "claim_boundary": "Accepted engineering substrate only. Bounded FULL completed 63/63 core batches over 294 files/5 shards with complete=true and passed=true on the frozen source tree. This does not qualify owner behavioral permissions/state/learning, Knowledge content usefulness, Goal, fitness, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "status": "EXISTING_OWNER_COMPOSITION_SUPPORTED_PACKET_SELECTION_EPISTEMIC_DESIGN_NEXT",
+      "source_doc": "docs/迭代/v0.614_unified_structured_knowledge_propagation_admission_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "ADMIT_EXISTING_OWNER_COMPOSITION_DESIGN_PACKET_SELECTION_EPISTEMIC_INGRESS_NEXT",
+        "source_audit_checks_passed": 13,
+        "source_audit_checks_total": 13,
+        "physical_signal_delivery_retain": true,
+        "knowledge_arena_storage_retain": true,
+        "later_verification_retain": true,
+        "inherited_capacity_attention_retain": true,
+        "legacy_direct_knowledge_transfer_control_only": true,
+        "legacy_action_residual_control_only": true,
+        "legacy_latent_router_control_only": true,
+        "fixed_45d_copy_bus_control_only": true,
+        "physical_packet_design_required": true,
+        "subject_owned_content_selection_design_required": true,
+        "epistemic_graph_ingress_design_required": true,
+        "content_id_free_teleport_forbidden": true,
+        "objective_fact_equals_transferred_knowledge": false,
+        "knowledge_off_prerequisite": false,
+        "source_doc_sha256": "27b27f20c2eea2d4eed09622ace074f3074bb50080ebfe55d888feea4520d790",
+        "review_source_sha256": "5ea4542f26e258ba155eb8cc0cd6d813edb185c7b16a6a45be287981b5623864",
+        "review_canonical_sha256": "e709ee3f4026ebd864e98c922c3b3c6d9dab977f600d0144e53ba103b4b4da46",
+        "next_component": "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS"
+      },
+      "artifacts": [
+        "docs/迭代/v0.614_unified_structured_knowledge_propagation_admission_source-first审查.md",
+        "studies/knowledge_unified_structured_propagation_admission_v1/review.py",
+        "studies/knowledge_unified_structured_propagation_admission_v1/review.json",
+        "studies/knowledge_unified_structured_propagation_admission_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ENGINEERING",
+        "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
+        "EVID-KNOW-CONTROL-01-DEVELOPMENT"
+      ],
+      "claim_boundary": "Zero-Simulation source architecture review only. It qualifies owner decomposition and the next packet/storage/epistemic design problem; it does not implement unified Knowledge, prove useful transferred content, authorize a natural content selector, qualify owner behavioral semantics, fitness, Selection or V7."
     }
   ]
 }

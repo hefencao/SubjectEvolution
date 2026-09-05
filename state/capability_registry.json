@@ -1490,34 +1490,37 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "PARTIAL_SUBSTRATE_PRESENT_UNIFIED_EVOLVED_FLOW_NOT_QUALIFIED",
-      "maturity_level": "L0_INTEGRATION_OPEN",
-      "claim": "Legacy knowledge transfer, role-neutral communication transport, and a SubjectVM knowledge-response ingress component exist separately, but they are not yet qualified as one unified, evolvable, provenance-preserving, costed inter-entity structured-knowledge lifecycle inside the Subject Graph.",
+      "status": "SOURCE_REVIEW_COMPLETE_EXISTING_OWNER_COMPOSITION_DESIGN_NEXT",
+      "maturity_level": "L0_DESIGN_ADMITTED_NOT_IMPLEMENTED",
+      "claim": "Source audit now isolates a viable existing-owner composition: real SignalEvent delivery, KnowledgeArena copy/storage, later ordinary-consequence verification and inherited capacity/attention can be reused. Legacy direct knowledge transfer, direct Action residual/latent router and fixed 45D-per-copy ingress remain control/reference. A new source-first design must close physical packet, subject-owned content selection and epistemic Subject Graph ingress before shared implementation.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
         "docs/results/KNOW_CONTROL_01_KNOWLEDGE_PROPAGATION.md",
         "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md",
         "docs/迭代/v0.604_generic_subject_vm_semantic_ingress_capacity_and_horizontal_knowledge_realign_source-first审查.md",
-        "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md"
+        "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
+        "docs/迭代/v0.614_unified_structured_knowledge_propagation_admission_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
         "EVID-KNOW-CONTROL-01-DEVELOPMENT",
         "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW",
         "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
-        "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW"
+        "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
+        "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
-        "No current unified natural knowledge-use/verification/selection qualification",
-        "Must account for corruption/staleness/source provenance and later calibration",
-        "Must account for sender/receiver/storage/attention/routing/verification costs",
-        "Must not create a second cognition network, teacher/value owner, or correct-query shortcut",
-        "Legacy KnowledgeSystem transfer has its own delivery/corruption semantics and is not the unified physical SignalEvent transport",
-        "The existing all-held-copy SubjectVM knowledge-response component expands each copy into a fixed 45-float context/action/outcome carrier and is not automatically the natural unified representation route",
-        "Knowledge-OFF remains an ablation/control, but integrated natural evolution is not required to qualify OFF first.",
-        "Implementation ordering currently puts Genome × birth-compiled Ownership before unified Knowledge because the recipient organization substrate is upstream; this is not a claim that Knowledge has lower scientific value."
+        "Unified natural knowledge flow is still not implemented or scientifically qualified.",
+        "Physical SignalEvent must be the sole delivery authority; legacy KnowledgeSystem delivery remains control-only.",
+        "A content/catalog ID cannot serve as free information teleport; packet encoded bytes, bandwidth/cost and corruption must be explicit.",
+        "Received knowledge is epistemic evidence, not Objective-Fact truth, teacher target or designer value.",
+        "Natural content selection must eventually be subject-owned; config transfer probability/random-copy can only be a fixture/control.",
+        "KnowledgeArena storage/verification and inherited capacity/attention are reusable existing owners; do not duplicate them.",
+        "Legacy sparse/latent knowledge Action routes and fixed 45D-per-copy ingress remain comparison/reference only under active SubjectVM.",
+        "Knowledge-OFF remains ablation/control, not an integrated Knowledge-ON prerequisite.",
+        "Selection/V7 and owner behavioral semantics remain unqualified."
       ]
     },
     {

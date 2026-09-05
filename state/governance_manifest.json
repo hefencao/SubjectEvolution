@@ -26,18 +26,18 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-GENOME-OWNERSHIP-SHARED-SUBSTRATE-ACCEPTED",
+  "active_research_line": "SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-OWNER-COMPOSITION-REVIEW",
   "active_task": {
-    "id": "IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE",
-    "status": "COMPLETE_SHARED_GENOME_ORGANIZATION_IMPLEMENTED_FULL_VALIDATED_DEFAULT_OFF_ACCEPTED",
-    "purpose": "Close the admitted default-off shared GenomeOrganization substrate after exact focused contracts and bounded FULL, without promoting behavioral owner semantics.",
-    "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION"
+    "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION",
+    "status": "COMPLETE_EXISTING_OWNER_COMPOSITION_PACKET_SELECTION_EPISTEMIC_DESIGN_ADMITTED",
+    "purpose": "Close the source-first unified Knowledge owner audit and freeze the three remaining design seams without changing shared runtime.",
+    "next_p0": "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS"
   },
-  "active_experiment_id": "IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION"
+    "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS"
   ],
-  "active_iteration_source": "docs/迭代/v0.613_shared_genome_organization_substrate工程实现.md",
+  "active_iteration_source": "docs/迭代/v0.614_unified_structured_knowledge_propagation_admission_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ENGINEERING"
+    "DEC-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -152,19 +152,21 @@
       "REVIEW_SUBJECT_GENOME_LINKAGE_AND_RELATIONAL_BIRTH_OWNERSHIP_SUBSTRATE_ADMISSION",
       "PREFLIGHT_SUBJECT_GENOME_LINKAGE_AND_ORGANIZATION_RELATION_MUTATION_LIFECYCLE",
       "REVIEW_SUBJECT_GENOME_ORGANIZATION_SHARED_IMPLEMENTATION_ADMISSION",
-      "IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE"
+      "IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE",
+      "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION"
     ],
     "context_docs": [
-      "docs/迭代/v0.612_shared_genome_organization_implementation_admission_source-first审查.md",
-      "docs/迭代/v0.611_genome_organization_relation_mutation_birth_lifecycle机械预检.md",
-      "docs/KNOWLEDGE_ARCHITECTURE.md"
+      "docs/迭代/v0.614_unified_structured_knowledge_propagation_admission_source-first审查.md",
+      "docs/KNOWLEDGE_ARCHITECTURE.md",
+      "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
+      "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md"
     ],
     "paused_nodes": [
       {
         "id": "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
-        "status": "PAUSED_BEFORE_SHARED_ACCEPTANCE",
-        "resume_gate": "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP",
-        "reason": "Upstream genome/ownership architecture priority changed before shared acceptance; v0.606 mechanical preflight remains valid but is not sufficient authority to continue implementation."
+        "status": "PAUSED_BEFORE_SHARED_ACCEPTANCE_KNOWLEDGE_REPRESENTATION_SPLIT_PENDING",
+        "resume_gate": "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS",
+        "reason": "GenomeOrganization dependency is now closed, but v0.614 shows transferred KnowledgeEvidence cannot be relabeled as Objective-Fact truth or re-expanded through another fixed semantic bus. Resume/adapt/split the 86D WIP only after packet/storage/epistemic ingress design freezes the representation boundary."
       }
     ],
     "exploration_refs": [],

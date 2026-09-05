@@ -1,0 +1,64 @@
+{
+  "schema": "se-unified-structured-knowledge-propagation-source-review-v1",
+  "classification": "ADMIT_EXISTING_OWNER_COMPOSITION_DESIGN_PACKET_SELECTION_EPISTEMIC_INGRESS_NEXT",
+  "simulation_runs": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "findings": {
+    "runtime_physical_signal_precedes_legacy_knowledge_transfer": true,
+    "legacy_transfer_has_independent_gate": true,
+    "legacy_transfer_has_independent_channel_loss_corruption": true,
+    "legacy_transfer_directly_commits_copies": true,
+    "physical_transport_has_event_identity_delay_capacity_receiver_resolution": true,
+    "physical_carrier_width_is_three": true,
+    "knowledge_arena_capacity_eviction_is_content_neutral": true,
+    "later_consequence_verification_exists": true,
+    "private_experience_creation_uses_committed_local_outcome": true,
+    "storage_and_attention_have_heritable_capacity_genes": true,
+    "legacy_knowledge_response_bus_is_fixed_45d_per_copy": true,
+    "legacy_optional_knowledge_action_routes_conflict_with_subject_vm": true,
+    "latent_payload_is_fixed_semantic_hash_not_subject_generated_content": true
+  },
+  "retained_owners": {
+    "physical_delivery": "InformationSystem direct SignalEvent / ReceivedSignalEventBatch",
+    "copy_storage": "KnowledgeArena holder/copy lifecycle, byte capacity, maintenance and oldest-copy eviction",
+    "local_verification": "ordinary later context-action-outcome verification with explicit energy cost",
+    "heritable_machinery_capacity": "D1 knowledge bytes + attention-slot capacity genes"
+  },
+  "control_only_or_reference": {
+    "legacy_direct_knowledge_transfer": "parallel delivery semantics; does not use actual ReceivedSignalEvent delivery result",
+    "legacy_sparse_policy_residual": "direct Action residual; second cognition route under active SubjectVM",
+    "legacy_latent_router": "variable-length representation reference only; semantic hash payload + direct Action residual are not natural route",
+    "fixed_45d_per_copy_ingress": "existing component/control; fixed semantic expansion is not unified natural ingress authority"
+  },
+  "open_design_seams": {
+    "physical_packet": "bind opaque encoded payload bytes to one actual delivered SignalEvent; event owns sender/receiver/delay/detection/capacity, packet owns payload bytes/encoded size/corruption; receiver cannot dereference sender catalog by ID before delivery",
+    "subject_owned_content_selection": "ordinary Subject Graph communication must eventually choose whether/what to send; config transfer_probability/random-copy choice may be a mechanical fixture only",
+    "epistemic_graph_ingress": "received/held content enters Subject Graph as bounded epistemic evidence with provenance/confidence sidecars, not Objective-Fact truth, fixed Action/context codebook or Action residual"
+  },
+  "content_boundary": {
+    "legacy_local_outcome_schema": "retain as one typed content/control schema, not universal knowledge ontology",
+    "legacy_variable_latent_schema": "do not promote: values are fixed hashes/projections of legacy semantic fields",
+    "global_catalog_rule": "implementation dedup is allowed only after actual payload receipt; content_id alone cannot grant receiver information"
+  },
+  "sequencing": [
+    "design packet/content-envelope and epistemic-ingress ABI",
+    "mechanically preflight delivery binding, byte/cost/corruption and storage commit without natural usefulness claims",
+    "separately admit subject-owned content production/selection if existing graph surfaces are insufficient",
+    "only then integrate Knowledge-ON long-horizon evolution; Knowledge-OFF remains an ablation/control"
+  ],
+  "next_p0": "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS",
+  "source_sha256": {
+    "src/se/knowledge/system.py": "a9a73419565ce2522cbb1b33ec7ef2dbd1f82c3e488007f704d0aec12a3051b6",
+    "src/se/knowledge/storage.py": "f5176b49c0da92b7a6491589d3d2190de1bbd57560da052113ff4e5c96c3314c",
+    "src/se/knowledge/outcomes.py": "a0d96e4b6c169a5a6147ecce28e471e9a1e4cc6818bed98f0618eee87439c223",
+    "src/se/knowledge/latent.py": "ca4ee44171e3b3088ad6162e557664c8ef5de44c011bf4a371e377174e038733",
+    "src/se/knowledge/types.py": "e3eef16343113625c3f64ae0e6779db05a92f509b87620d0bd08de726950f82d",
+    "src/se/information.py": "b60082af56d74faf78623d46d0c0a2fe77fd58f5c9c2975d8368907130e6d086",
+    "src/se/runtime/sim.py": "89618d6a44b26d7ebafbce3710fb37bf40eb802e047ded2d6d52d6045b28e626",
+    "src/se/subject_vm/feedback_ingress.py": "f96943861585fe8b91bcc65e6f1d7c3b6bb8c9c2ed866ebdef2699d1e7e6874b",
+    "src/se/subject_vm/config.py": "7712032ec3d09fbff212ba06fa18a4915973f0ce598f0f0f98541f3a8df900eb",
+    "src/se/subject_vm/ownership.py": "7f010d4604e02df983a9ecff3b3978758142baaf8f551b7dc50fe3645227bd71",
+    "src/se/differentiation/capacity.py": "1ca93e0fc960a43b7339bb9830ee5ed4b2162584a210e64846d02e5d3732b187"
+  }
+}
