@@ -1623,9 +1623,9 @@
     },
     {
       "id": "CAP-SUBJECT-GENOME-BIRTH-COMPILED-OWNERSHIP-ORGANIZATION",
-      "status": "RELATION_MUTATION_LIFECYCLE_MECHANICALLY_QUALIFIED_SHARED_IMPLEMENTATION_REVIEW_NEXT",
-      "maturity_level": "L0_MECHANICALLY_CLOSED_PRE_IMPLEMENTATION",
-      "claim": "C1/O1 relation representation, inheritance, generic role-neutral mutation, birth timing, namespace isolation, disabled no-draw and deterministic identity are mechanically qualified study-local. The next decision is whether to admit one default-off shared GenomeOrganization implementation; no shared runtime or behavioral owner semantics exist yet.",
+      "status": "SHARED_IMPLEMENTATION_ADMITTED_DEFAULT_OFF_ENGINEERING_NEXT",
+      "maturity_level": "L0_IMPLEMENTATION_ADMITTED_NOT_IMPLEMENTED",
+      "claim": "C1/O1 relation representation, inheritance, mutation and birth timing are mechanically closed, and source audit now admits one default-off shared GenomeOrganization implementation. The implementation must use an independent Runtime genotype sidecar, persist only relation genotype, deterministically rebuild owner manifests, extend atomic birth/checkpoint lifecycle, and prove real SubjectVM dense-vs-owner-plan exact parity while keeping behavioral owner semantics absent.",
       "source_docs": [
         "docs/迭代/v0.607_genome_chromosomal_linkage_birth_compiled_ownership_and_experiment_tree_realign治理.md",
         "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
@@ -1633,22 +1633,25 @@
         "docs/迭代/v0.608_role_neutral_chromosomal_linkage_and_relational_birth_ownership_source-first设计审查.md",
         "docs/迭代/v0.609_homologous_linkage_block_and_relational_birth_ownership机械预检.md",
         "docs/迭代/v0.610_genome_organization_substrate_mechanism_admission_source-first审查.md",
-        "docs/迭代/v0.611_genome_organization_relation_mutation_birth_lifecycle机械预检.md"
+        "docs/迭代/v0.611_genome_organization_relation_mutation_birth_lifecycle机械预检.md",
+        "docs/迭代/v0.612_shared_genome_organization_implementation_admission_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT",
         "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN",
         "EVID-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT",
         "EVID-SUBJECT-GENOME-ORGANIZATION-SUBSTRATE-ADMISSION-REVIEW",
-        "EVID-SUBJECT-GENOME-ORGANIZATION-RELATION-MUTATION-LIFECYCLE-PREFLIGHT"
+        "EVID-SUBJECT-GENOME-ORGANIZATION-RELATION-MUTATION-LIFECYCLE-PREFLIGHT",
+        "EVID-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ADMISSION"
       ],
       "limits": [
-        "Admission reaches only study-local relation-mutation/lifecycle preflight; no shared src/config/checkpoint implementation yet.",
-        "Chromosome linkage and ownership development are separate independently-enabled relation planes even if one sidecar owns persistence.",
-        "Generic role-neutral relation mutation is required; no semantic/fitness/probe-conditioned target selection or retry-until-valid.",
-        "Child linkage mutation affects future meiosis only and cannot rewrite current origin; organization_ref follows structural allele origin and may mutate before current manifest compile.",
-        "No fixed-K/prototype logical vocabulary, owner behavioral execute/read/write semantics, owner memory/value/learning or lifetime refresh.",
-        "Variable-length genome/cross-config homology, Knowledge integration, Selection and V7 remain outside this admission."
+        "Shared implementation is admitted but not yet implemented or FULL-validated.",
+        "GenomeOrganization is an independent genotype sidecar; it is not part of SubjectVMStorage.structural_array_names().",
+        "Relation genotype is checkpoint authority; owner manifests/handles/worklists are deterministic derived state and are not checkpointed.",
+        "Chromosome linkage and ownership development remain orthogonal independently-enabled planes; chromosome adjacency is not owner membership.",
+        "Owner-plan support must preserve current canonical phase/node/incoming-edge execution order and exact dense execution semantics; no performance claim yet.",
+        "No owner behavioral execute/read/write permissions, owner memory/value/learning, persistent owner runtime state or lifetime refresh.",
+        "No fixed-K/prototype vocabulary, variable-length/cross-config homology, Knowledge integration, Selection or V7."
       ]
     }
   ]

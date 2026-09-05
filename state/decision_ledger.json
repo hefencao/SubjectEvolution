@@ -6628,6 +6628,18 @@
         "EVID-SUBJECT-GENOME-ORGANIZATION-RELATION-MUTATION-LIFECYCLE-PREFLIGHT"
       ],
       "next_p0": "REVIEW_SUBJECT_GENOME_ORGANIZATION_SHARED_IMPLEMENTATION_ADMISSION"
+    },
+    {
+      "id": "DEC-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ADMISSION",
+      "experiment_id": "REVIEW_SUBJECT_GENOME_ORGANIZATION_SHARED_IMPLEMENTATION_ADMISSION",
+      "status": "ACCEPT_DEFAULT_OFF_SHARED_GENOME_ORGANIZATION_IMPLEMENTATION_ENGINEERING_NEXT",
+      "source_doc": "docs/迭代/v0.612_shared_genome_organization_implementation_admission_source-first审查.md",
+      "decision": "Admit one default-off shared GenomeOrganization implementation. Keep C1 linkage and O1 ownership as orthogonal planes in a Runtime-owned genotype sidecar, not structural_array_names; persist only relation genotype and deterministically rebuild owner manifests/worklists; extend current atomic birth/recombination transactions and preserve all existing structural mutation owners. The real SubjectVM owner-plan path must retain canonical phase/node/incoming-edge execution order and exact dense parity. This admission does not authorize behavioral owner permissions/state/learning, lifetime refresh, Knowledge, Selection, V7 or the paused 86D migration.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GENOME-ORGANIZATION-RELATION-MUTATION-LIFECYCLE-PREFLIGHT",
+        "EVID-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ADMISSION"
+      ],
+      "next_p0": "IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE"
     }
   ]
 }

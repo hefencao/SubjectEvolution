@@ -26,18 +26,18 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-GENOME-OWNERSHIP-ORGANIZATION-MUTATION-PREFLIGHT",
+  "active_research_line": "SUBJECT-GENOME-OWNERSHIP-SHARED-IMPLEMENTATION-ADMISSION",
   "active_task": {
-    "id": "PREFLIGHT_SUBJECT_GENOME_LINKAGE_AND_ORGANIZATION_RELATION_MUTATION_LIFECYCLE",
-    "status": "COMPLETE_20_OF_20_RELATION_MUTATION_LIFECYCLE_CHECKS_SHARED_IMPLEMENTATION_REVIEW_NEXT",
-    "purpose": "Close relation mutation and birth lifecycle mechanics before deciding whether the substrate may enter shared production implementation.",
-    "next_p0": "REVIEW_SUBJECT_GENOME_ORGANIZATION_SHARED_IMPLEMENTATION_ADMISSION"
+    "id": "REVIEW_SUBJECT_GENOME_ORGANIZATION_SHARED_IMPLEMENTATION_ADMISSION",
+    "status": "COMPLETE_DEFAULT_OFF_SHARED_GENOME_ORGANIZATION_SUBSTRATE_IMPLEMENTATION_ADMITTED",
+    "purpose": "Freeze and admit the minimum default-off shared GenomeOrganization implementation surface after representation/mutation mechanics closed.",
+    "next_p0": "IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE"
   },
-  "active_experiment_id": "PREFLIGHT_SUBJECT_GENOME_LINKAGE_AND_ORGANIZATION_RELATION_MUTATION_LIFECYCLE",
+  "active_experiment_id": "REVIEW_SUBJECT_GENOME_ORGANIZATION_SHARED_IMPLEMENTATION_ADMISSION",
   "next_experiment_ids": [
-    "REVIEW_SUBJECT_GENOME_ORGANIZATION_SHARED_IMPLEMENTATION_ADMISSION"
+    "IMPLEMENT_SUBJECT_VM_SHARED_GENOME_ORGANIZATION_SUBSTRATE"
   ],
-  "active_iteration_source": "docs/迭代/v0.611_genome_organization_relation_mutation_birth_lifecycle机械预检.md",
+  "active_iteration_source": "docs/迭代/v0.612_shared_genome_organization_implementation_admission_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-GENOME-ORGANIZATION-RELATION-MUTATION-LIFECYCLE-PREFLIGHT"
+    "DEC-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ADMISSION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -122,7 +122,6 @@
     "minimum_han_characters": 80
   },
   "recent_decision_ids": [
-    "DEC-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-FIXED-ABI-ADDRESS-EMISSION-ATTRIBUTION",
     "DEC-SUBJECT-NN-OPERATION-TOKEN-TRACE-PROJECTION-SEARCH-GEOMETRY-REVIEW",
     "DEC-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-OBSERVER-PREFLIGHT",
     "DEC-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-DESIGN-REVIEW",
@@ -137,7 +136,8 @@
     "DEC-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN",
     "DEC-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT",
     "DEC-SUBJECT-GENOME-ORGANIZATION-SUBSTRATE-ADMISSION-REVIEW",
-    "DEC-SUBJECT-GENOME-ORGANIZATION-RELATION-MUTATION-LIFECYCLE-PREFLIGHT"
+    "DEC-SUBJECT-GENOME-ORGANIZATION-RELATION-MUTATION-LIFECYCLE-PREFLIGHT",
+    "DEC-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ADMISSION"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -150,12 +150,13 @@
       "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP",
       "PREFLIGHT_SUBJECT_GENOME_HOMOLOGOUS_LINKAGE_BLOCK_AND_RELATIONAL_BIRTH_OWNERSHIP",
       "REVIEW_SUBJECT_GENOME_LINKAGE_AND_RELATIONAL_BIRTH_OWNERSHIP_SUBSTRATE_ADMISSION",
-      "PREFLIGHT_SUBJECT_GENOME_LINKAGE_AND_ORGANIZATION_RELATION_MUTATION_LIFECYCLE"
+      "PREFLIGHT_SUBJECT_GENOME_LINKAGE_AND_ORGANIZATION_RELATION_MUTATION_LIFECYCLE",
+      "REVIEW_SUBJECT_GENOME_ORGANIZATION_SHARED_IMPLEMENTATION_ADMISSION"
     ],
     "context_docs": [
+      "docs/迭代/v0.611_genome_organization_relation_mutation_birth_lifecycle机械预检.md",
       "docs/迭代/v0.610_genome_organization_substrate_mechanism_admission_source-first审查.md",
       "docs/迭代/v0.609_homologous_linkage_block_and_relational_birth_ownership机械预检.md",
-      "docs/迭代/v0.608_role_neutral_chromosomal_linkage_and_relational_birth_ownership_source-first设计审查.md",
       "docs/KNOWLEDGE_ARCHITECTURE.md"
     ],
     "paused_nodes": [
