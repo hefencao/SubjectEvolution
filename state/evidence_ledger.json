@@ -19509,6 +19509,20 @@
         "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW"
       ],
       "claim_boundary": "Study-local mechanical evidence only. It qualifies the exact seam and implementation scope, not the shared implementation, behavioral improvement, knowledge flow, long-horizon genetic trend, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT",
+      "experiment_id": "REVIEW_SUBJECT_GENOME_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP_REALIGNMENT",
+      "class": "ARCHITECTURE_REVIEW",
+      "source_docs": [
+        "docs/迭代/v0.607_genome_chromosomal_linkage_birth_compiled_ownership_and_experiment_tree_realign治理.md",
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md"
+      ],
+      "result": "Zero-Simulation architecture re-evaluation: fixed-locus heredity is retained as a bridge but no longer treated as the final organization representation; chromosome/linkage plus birth-compiled lifetime-immutable ownership becomes the next design priority; fully dynamic ownership is parked; knowledge-OFF is retained as ablation rather than integrated-evolution prerequisite; experiment-tree navigation is separated from global authority.",
+      "formal_evidence": false,
+      "claim_boundary": "Architecture/governance decision only. Does not implement chromosome/linkage or ownership, does not accept paused 86D shared WIP, does not qualify knowledge propagation, Selection or V7, and does not claim a particular owner geometry improves fitness."
     }
   ]
 }

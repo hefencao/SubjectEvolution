@@ -236,20 +236,20 @@ legacy QE0/QC0/MS0/MR0/IT0 路径在 ordered carrier 达到以下条件前不得
 
 `AGENTS.md` 只是入口索引和少数不可绕过硬门，不再与上述 owner 共同维护第二份完整规则。
 
-### 9.1 文件行数预算必须保留维护余量
+### 9.1 实验树导航：根 authority、活动路径与探索支线必须分层
+
+实验 registry 是 parent/child 研究树，不是“最近文档列表”。全局 `authority_order` 只保留 machine registries、长期/当前 owner 与状态 owner；历史 `docs/迭代/`、旧 result、旧 decision 不得永久留在 global first-read。
+
+新的非平凡节点至少记录 `parent_experiment_id`、自己的 `source_doc`、少量 branch-specific `context_docs`；有竞争探索时再登记 `exploration_refs`，frozen result 只由 evidence/decision 回链。manifest `experiment_tree_navigation` 只保存当前 `active_path/context_docs/paused_nodes/exploration_refs`，恢复顺序固定为“global roots → active path/context → active source”，siblings 仅在比较时读取。
+
+重要竞争假设应使用独立 `branch-exp/` / `param-exp/` 与 branch-local source/study；HOLD 期间不改 canonical state，关闭后由 exploration record/snapshot 保留。具体恢复/维护步骤由 project-local docs/experiments Skill 执行，本节不复制操作清单。
+
+### 9.2 文件行数预算必须保留维护余量
 
 源码大模块、活动规范文档、入口和 project-local Skill 的行数门统一由 `scripts/line_budget_policy.json` 提供机器可读配置，并由 G016 在 `se-workspace governance check` 阶段执行。历史 hard limit 只是最后 backstop；accepted tree 必须低于更严格的 working budget，且 hard limit 与 working budget 之间至少保留 10% 空间。重复出现 `hard_limit-1` 视为治理失败信号，必须拆 owner、移除当前文档中的历史/重复内容或建立更合适的模块边界，不得提高阈值、靠压缩源码空白或等到 FULL 后期再修。具体执行步骤只写在 `.agents/skills/subjectevolution-size-governance/SKILL.md`。
 
 ## 10. 文档更新规则
 
-- 机制变化：更新对应架构/机制 owner；
-- 科学状态变化：同 commit 更新 `PROJECT_STATUS.md`；
-- 新 unresolved issue：进入 `SCIENTIFIC_ISSUES.md`；关闭后移除该 issue，证据留在 results ledger；
-- 正式结果：完整摘要只写一次到 `docs/results/`，Status 仅一行状态；
-- 执行流程变化：只改 `WORKFLOW_PROFILES.md`；
-- test runner/tier 变化：只改 `TESTING.md`；
-- 文档职责变化：只在本文件维护 authority matrix，其他文档不得复制另一张矩阵。
-- 入口文档 `README.md` 保持稳定：不写版本号与当前前沿细节；当前状态一律指向 `docs/PROJECT_STATUS.md` 与 machine registries。它只承载使命、方法论亮点、冻结成果索引与文档索引。
-- `docs/迭代/` 文档一旦开始承担“未来不读就可能改变研究方向”的职责，必须晋升到 `docs/alignment/` 并由 manifest 精确登记。若旧迭代文件已进入 frozen target `source_identity`，不得为了整理路径改动它；允许保留 byte-exact legacy source 与 active alignment copy，但只有 alignment copy 是当前 owner。
+机制变化更新对应架构 owner；科学状态变化同 commit 更新 `PROJECT_STATUS.md`；unresolved issue 只在 `SCIENTIFIC_ISSUES.md` 活动存在；正式结果全文只写 `docs/results/`；执行流程/test tier 分别只改 `WORKFLOW_PROFILES.md` / `TESTING.md`；authority matrix 只在本文件维护。`README.md` 不写版本/当前前沿，只索引使命、方法论、冻结成果和当前状态入口。
 
-中文是活动规范的权威解释语言；代码标识、CLI、协议字段、任务标签和数学符号保持原文。manifest `alignment_authority.always_read + active_read` 指向的长期对齐 owner，以及当前 active experiment 的 `source_doc`，必须存在完整中文规范正文；英文只可作为辅助镜像或技术标识，不得成为中文正文之外唯一承载关键约束的 authority。已进入 frozen target `source_identity` 的历史源文件保持 byte-exact，不因语言治理事后改写。
+`docs/迭代/` 一旦承担“未来不读会改变方向”的职责，必须晋升 `docs/alignment/` 并由 manifest 登记；已冻结 source 保持 byte-exact，可另建 active alignment copy。中文是活动规范权威语言；active alignment 与 active experiment `source_doc` 必须有完整中文正文，历史 frozen source 不为语言治理事后改写。

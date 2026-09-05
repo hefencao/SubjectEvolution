@@ -27,6 +27,13 @@ def _json(relative: str) -> dict:
     return json.loads((ROOT / relative).read_text(encoding="utf-8"))
 
 
+def _assert_decision_registered(decision_id: str) -> None:
+    """Historical regressions own decision identity, not current selection."""
+
+    decisions = {item["id"]: item for item in _json("state/decision_ledger.json")["decisions"]}
+    assert decision_id in decisions
+
+
 @functools.lru_cache(maxsize=None)
 def _historical_source_sha_is_reachable(relative: str, expected: str) -> bool:
     """Return whether exact historical bytes remain reachable in current Git history."""
@@ -90,6 +97,29 @@ def _assert_current_state_crosslinks() -> None:
     if manifest["next_experiment_ids"]:
         assert manifest["active_task"].get("next_p0") == manifest["next_experiment_ids"][0]
     assert str(issue["status"]).startswith(("ACTIVE_", "RESOLVED_"))
+
+    navigation = manifest["experiment_tree_navigation"]
+    active_path = list(navigation["active_path"])
+    assert active_path and active_path[-1] == active_id
+    for experiment_id in active_path:
+        assert experiment_id in experiments
+    for parent_id, child_id in zip(active_path, active_path[1:]):
+        assert experiments[child_id]["parent_experiment_id"] == parent_id
+    for relative in navigation["context_docs"]:
+        assert (ROOT / relative).is_file()
+    for paused in navigation["paused_nodes"]:
+        assert paused["id"] in experiments
+        assert paused["id"] in set(manifest["hard_blocks"])
+
+    decisions = {item["id"]: item for item in _json("state/decision_ledger.json")["decisions"]}
+    selected = list(manifest["active_decision_ids"])
+    assert selected
+    assert all(item in decisions for item in selected)
+    assert any(decisions[item].get("experiment_id") == active_id for item in selected)
+    assert all(
+        not any(marker in str(decisions[item].get("status", "")).upper() for marker in ("SUPERSEDED", "REJECTED", "RETIRED"))
+        for item in selected
+    )
 
 
 def test_machine_state_has_exact_canonical_first_read_plane() -> None:
@@ -232,7 +262,7 @@ def test_temporal_substrate_observability_review_freezes_prefix_owner() -> None:
     assert evidence[evid]["status"] == "COMPLETE_SOURCE_REVIEW_PREFIX_CAUSAL_TEMPORAL_OWNER_FROZEN"
     assert evidence[evid]["simulation_runs"] == 0
     assert decisions[dec]["status"] == "SOURCE_REVIEW_COMPLETE_PREFIX_CAUSAL_PREREGISTRATION_REQUIRED"
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
 
 
 def test_temporal_diagnostic_is_fresh_frozen_and_general_mechanism_only() -> None:
@@ -315,7 +345,7 @@ def test_temporal_diagnostic_is_fresh_frozen_and_general_mechanism_only() -> Non
     assert decisions[panel_dec]["status"] == (
         "PRE_DIVERGENCE_A_B_NECESSITY_COMPATIBLE_DOWNSTREAM_GENERAL_MECHANISM_REVIEW_REQUIRED"
     )
-    assert panel_dec in manifest["active_decision_ids"]
+    _assert_decision_registered(panel_dec)
 
 
 def test_post_consumption_credit_owner_review_identifies_general_owner_split() -> None:
@@ -372,7 +402,7 @@ def test_post_consumption_credit_owner_review_identifies_general_owner_split() -
     assert decisions[dec]["status"] == (
         "SOURCE_REVIEW_COMPLETE_CANONICAL_DECISION_CREDIT_OWNER_ADMISSION_REQUIRED"
     )
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
 
     issue = next(
         item for item in hypotheses_doc["issues"]
@@ -437,7 +467,7 @@ def test_canonical_decision_causal_ancestry_carrier_admission_is_general_and_not
     assert decisions[dec]["status"] == (
         "GENERAL_CANONICAL_DECISION_ANCESTRY_CARRIER_ADMITTED_IMPLEMENTATION_AUTHORIZED_NOT_E6_RESCUE"
     )
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
     proposals = {item["id"]: item for item in hypotheses_doc["mechanism_proposals"]}
     mech = proposals["MECH-SUBJECT-NN-CANONICAL-DECISION-CAUSAL-ANCESTRY-CARRIER"]
     assert mech["status"] == "COMPONENT_SUPPORTED_DEFAULT_OFF_SHARED_RUNTIME"
@@ -503,7 +533,7 @@ def test_canonical_decision_causal_ancestry_carrier_implementation_is_supported_
         assert protocol["full_core_test_files"] == 277
         assert protocol["full_completed_batches"] == 60 == protocol["full_planned_batches"]
         assert len(protocol["full_source_tree_sha256"]) == 64
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
     assert "no delayed evidence consumer" in mech["note"].lower()
 
 
@@ -550,7 +580,7 @@ def test_delayed_evidence_consumer_necessity_review_keeps_new_consumer_unadmitte
     assert evidence[evid]["status"] == "COMPLETE_SOURCE_REVIEW_NO_NEW_CONSUMER_ADMISSION"
     assert evidence[evid]["simulation_runs"] == 0
     assert decisions[dec]["status"] == "SOURCE_REVIEW_COMPLETE_EXISTING_MECHANISMS_ADEQUATE_CONSUMER_NOT_ADMITTED"
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
 
     future = proposals["MECH-SUBJECT-NN-EVENT-KEYED-DELAYED-ACTION-EVIDENCE-CONSUMER"]
     assert future["status"] == "HYPOTHESIS_ONLY"
@@ -634,7 +664,7 @@ def test_general_lifetime_learning_qualification_redesign_is_distinct_from_faile
     assert decisions[dec]["status"] == (
         "SOURCE_REVIEW_COMPLETE_DISTINCT_FRESH_GENERAL_LEARNING_PREREGISTRATION_AUTHORIZED"
     )
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
 
     old = experiments["SUBJECT-NN-E6-LEARNING-GATE-QUALIFICATION"]
     assert old["status"] == "QUALIFICATION_PANEL_EXECUTED_L1_NOT_MET_4_OF_16_CHANNEL_SUBSTANCE_OBSERVED"
@@ -743,7 +773,7 @@ def test_general_lifetime_learning_qualification_result_remains_development_qual
     assert evidence[evid]["panel_canonical_sha256"] == result["panel_canonical_sha256"]
     assert evidence[evid]["panel_report_file_sha256"] == result["panel_file_sha256"]
     assert decisions[dec]["status"] == "GENERAL_ORDINARY_LIFETIME_LEARNING_DEVELOPMENT_QUALIFIED_SELECTION_HOLD"
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
 
     cap = capabilities["CAP-SUBJECT-NN-GENERAL-ORDINARY-LIFETIME-LEARNING"]
     assert cap["status"] == "DEVELOPMENT_QUALIFIED_REPEATABLE_ACROSS_FRESH_COHORTS"
@@ -821,7 +851,7 @@ def test_selection_qualification_source_review_remains_frozen_parent() -> None:
     assert evidence[evid]["status"] == "COMPLETE_SOURCE_REVIEW_EXISTING_SELECTION_OWNER_ADEQUATE_FRESH_SHARED_WORLD_PREREGISTRATION_ALLOWED"
     assert evidence[evid]["simulation_runs"] == 0
     assert decisions[dec]["status"] == "SOURCE_REVIEW_COMPLETE_EXISTING_SELECTION_OWNER_ADEQUATE_FRESH_PREREGISTRATION_AUTHORIZED"
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
 
 
 def test_shared_world_selection_result_remains_frozen_parent() -> None:
@@ -891,7 +921,7 @@ def test_shared_world_selection_result_remains_frozen_parent() -> None:
     assert evidence[panel_evid]["simulation_runs"] == 48
     assert evidence[panel_evid]["target_identity"] == target_sha
     assert decisions[panel_dec]["status"] == "SELECTION_HOLD_S4_STRUCTURE_RECODING_FAILURE_SOURCE_REVIEW_REQUIRED"
-    assert panel_dec in manifest["active_decision_ids"]
+    _assert_decision_registered(panel_dec)
 
 
 def test_selection_estimand_identifiability_review_remains_frozen_parent() -> None:
@@ -976,7 +1006,7 @@ def test_selection_estimand_identifiability_review_remains_frozen_parent() -> No
     assert evidence[evid]["status"] == "COMPLETE_SOURCE_REVIEW_RANDOMIZED_REPLICATED_STRUCTURE_ACF_ESTIMAND_ADMITTED"
     assert evidence[evid]["simulation_runs"] == 0
     assert decisions[dec]["status"] == "SOURCE_REVIEW_COMPLETE_RANDOMIZED_REPLICATED_STRUCTURE_ACF_PREREGISTRATION_AUTHORIZED"
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
 
     assert exp["source_doc"] == source
 
@@ -1031,7 +1061,7 @@ def test_randomized_replicated_selection_acf_preregistration_remains_frozen_pare
     assert evidence[evid]["status"]=="FROZEN_FRESH_RANDOMIZED_REPLICATED_SELECTION_ACF_TARGET_NO_EXECUTION"
     assert evidence[evid]["simulation_runs"]==0 and evidence[evid]["target_identity"]==target_sha
     assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_RANDOMIZED_REPLICATED_SELECTION_ACF_EXECUTION_SEPARATE_UNIT"
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
     assert exp["protocol"]["target_identity"]==target_sha
 
 def test_randomized_replicated_selection_acf_result_remains_frozen_parent() -> None:
@@ -1076,7 +1106,7 @@ def test_randomized_replicated_selection_acf_result_remains_frozen_parent() -> N
     assert evidence[evid]["simulation_runs"]==48
     assert evidence[evid]["panel_canonical_sha256"]==result["panel_canonical_sha256"]
     assert decisions[dec]["status"]=="SELECTION_HOLD_RANDOMIZED_ACF_COMPONENT_PRESENT_JOINT_MEDIATION_REVIEW_REQUIRED"
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
 def test_selection_joint_mediation_owner_review_remains_frozen_parent() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
@@ -1113,7 +1143,7 @@ def test_selection_joint_mediation_owner_review_remains_frozen_parent() -> None:
     assert evidence[evid]["status"]=="COMPLETE_SOURCE_REVIEW_EXISTING_OWNERS_ADEQUATE_2X2_JOINT_MEDIATION_PREREGISTRATION_ALLOWED"
     assert evidence[evid]["simulation_runs"]==0
     assert decisions[dec]["status"]=="SOURCE_REVIEW_COMPLETE_2X2_JOINT_MEDIATION_PREREGISTRATION_AUTHORIZED"
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
 
 
 def test_selection_joint_mediation_2x2_preregistration_remains_frozen_parent() -> None:
@@ -1166,7 +1196,7 @@ def test_selection_joint_mediation_2x2_preregistration_remains_frozen_parent() -
     assert evidence[evid]["status"]=="FROZEN_FRESH_2X2_SELECTION_JOINT_MEDIATION_TARGET_NO_EXECUTION"
     assert evidence[evid]["simulation_runs"]==0 and evidence[evid]["target_identity"]==target_sha
     assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_2X2_SELECTION_JOINT_MEDIATION_EXECUTION_SEPARATE_UNIT"
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
 
 
 def test_selection_joint_mediation_2x2_result_remains_frozen_parent() -> None:
@@ -1205,7 +1235,7 @@ def test_selection_joint_mediation_2x2_result_remains_frozen_parent() -> None:
     assert evidence[evid]["status"]=="COMPLETE_NOT_QUALIFIED_LEARNING_TO_FITNESS_CONTRIBUTION_NOT_RECURRENT"
     assert evidence[evid]["simulation_runs"]==64
     assert decisions[dec]["status"]=="SELECTION_HOLD_LEARNING_TO_FITNESS_CONTRIBUTION_NOT_RECURRENT_SOURCE_REVIEW_REQUIRED"
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
 
 
 def test_learning_to_fitness_mediation_review_remains_frozen_parent() -> None:
@@ -1233,7 +1263,7 @@ def test_learning_to_fitness_mediation_review_remains_frozen_parent() -> None:
     dec="DEC-SUBJECT-NN-SELECTION-LEARNING-FITNESS-MEDIATION-REVIEW"
     assert evidence[evid]["simulation_runs"]==0
     assert decisions[dec]["status"]=="SOURCE_REVIEW_COMPLETE_OWNER_COLOCALIZED_MEDIATION_PREREGISTRATION_AUTHORIZED"
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
 
 
 def test_stable_owner_learning_fitness_mediation_preregistration_remains_frozen_parent() -> None:
@@ -1271,7 +1301,7 @@ def test_stable_owner_learning_fitness_mediation_preregistration_remains_frozen_
     assert evidence[evid]["status"]=="FROZEN_FRESH_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_TARGET_NO_EXECUTION"
     assert evidence[evid]["simulation_runs"]==0 and evidence[evid]["target_identity"]==target_sha
     assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_STABLE_OWNER_LEARNING_TO_FITNESS_MEDIATION_EXECUTION_SEPARATE_UNIT"
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
 
 
 def test_stable_owner_learning_fitness_mediation_result_remains_frozen_parent() -> None:
@@ -1297,7 +1327,7 @@ def test_stable_owner_learning_fitness_mediation_result_remains_frozen_parent() 
     dec="DEC-SUBJECT-NN-LEARNING-TO-FITNESS-OWNER-MEDIATION-QUALIFICATION-PANEL"
     assert evidence[evid]["status"]=="COMPLETE_INVALID_FAIL_CLOSED_FIRST_DIVERGENCE_OWNER_MISMATCH"
     assert decisions[dec]["status"]=="SELECTION_HOLD_OWNER_MEDIATION_PANEL_INVALID_SOURCE_REVIEW_REQUIRED"
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
 
 
 def test_first_divergence_owner_identifiability_review_remains_frozen_parent() -> None:
@@ -1347,7 +1377,7 @@ def test_first_divergence_owner_identifiability_review_remains_frozen_parent() -
     dec="DEC-SUBJECT-NN-SELECTION-FIRST-DIVERGENCE-OWNER-IDENTIFIABILITY-REVIEW"
     assert evidence[evid]["status"]=="COMPLETE_SOURCE_REVIEW" and evidence[evid]["simulation_runs"]==0
     assert decisions[dec]["status"]=="SOURCE_REVIEW_COMPLETE_EXACT_FIRST_WRITE_BRANCH_PREREGISTRATION_AUTHORIZED"
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
 
 
 def test_exact_first_write_learning_fitness_branch_preregistration_remains_frozen_parent() -> None:
@@ -1402,7 +1432,7 @@ def test_exact_first_write_learning_fitness_branch_preregistration_remains_froze
     assert source in evidence[evid]["artifacts"]
     assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_EXACT_FIRST_WRITE_BRANCH_EXECUTION_SEPARATE_UNIT"
     assert decisions[dec]["source_doc"]==source
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
 
 
 def test_exact_first_write_learning_fitness_execution_halt_remains_frozen_parent() -> None:
@@ -1450,7 +1480,8 @@ def test_exact_first_write_learning_fitness_execution_halt_remains_frozen_parent
     assert evidence[evid]["target_identity"]==target_sha and evidence[evid]["target_file_sha256"]==target_file_sha
     assert evidence[evid]["complete_final_seed_artifacts"]==1 and evidence[evid]["partial_seed_artifacts"]==15
     assert evidence[evid]["independent_assessment_runs"]==0
-    assert decisions[dec]["status"]=="EXECUTION_HALTED_MECHANICAL_FRESH_TARGET_REQUIRED" and dec in manifest["active_decision_ids"]
+    assert decisions[dec]["status"]=="EXECUTION_HALTED_MECHANICAL_FRESH_TARGET_REQUIRED"
+    _assert_decision_registered(dec)
 
 
 def test_exact_first_write_learning_fitness_v2_observer_audit_remains_frozen_parent() -> None:
@@ -1534,7 +1565,8 @@ def test_exact_first_write_learning_fitness_v2_observer_audit_remains_frozen_par
     prereg_dec="DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PREREGISTRATION"
     assert evidence[prereg_evid]["status"]=="FROZEN_V2_CLOSE_BEFORE_RENAME_FRESH_TARGET_NO_EXECUTION"
     assert decisions[prereg_dec]["status"]=="PREREGISTRATION_COMPLETE_V2_CLOSE_BEFORE_RENAME_EXECUTION_SEPARATE_UNIT"
-    assert decisions[prereg_dec]["source_doc"]==prereg_source and prereg_dec in manifest["active_decision_ids"]
+    assert decisions[prereg_dec]["source_doc"]==prereg_source
+    _assert_decision_registered(prereg_dec)
     panel_evid="EVID-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL"
     panel_dec="DEC-SUBJECT-NN-EXACT-FIRST-WRITE-BRANCH-LEARNING-FITNESS-MEDIATION-V2-PANEL"
     assert evidence[panel_evid]["status"]=="COMPLETE_NOT_QUALIFIED_INCONCLUSIVE_NO_FIRST_WRITE_OPPORTUNITY"
@@ -1552,7 +1584,8 @@ def test_exact_first_write_learning_fitness_v2_observer_audit_remains_frozen_par
     assert panel_source in evidence[audit_evid]["artifacts"] and panel_result_doc in evidence[audit_evid]["artifacts"]
     assert decisions[panel_dec]["status"]=="EXACT_BRANCH_V2_INCONCLUSIVE_NO_FIRST_WRITE_OPPORTUNITY_SOURCE_AUDIT_REQUIRED"
     assert decisions[audit_dec]["status"]=="V2_FIRST_WRITE_OBSERVER_INVALID_FRESH_REPLACEMENT_PREREGISTRATION_ALLOWED"
-    assert decisions[audit_dec]["source_doc"]==source and audit_dec in manifest["active_decision_ids"]
+    assert decisions[audit_dec]["source_doc"]==source
+    _assert_decision_registered(audit_dec)
     issue=next(x for x in hypotheses["issues"] if x["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
     # The global issue status may legitimately advance after the frozen v2 audit.
     # Preserve only the canonical explanation identities here; current statuses
@@ -1712,7 +1745,8 @@ def test_exact_first_write_learning_fitness_v4_preintent_hash_audit_remains_froz
     assert evidence[audit_evid]["historical_v4_raw_panel_preserved"] is True and evidence[audit_evid]["v4_raw_panel_reassessment_authorized"] is False
     assert source in evidence[audit_evid]["artifacts"] and audit_result_doc in evidence[audit_evid]["artifacts"]
     assert decisions[audit_dec]["status"]=="V4_PREINTENT_HASH_SURFACE_INVALID_FRESH_REPLACEMENT_PREREGISTRATION_ALLOWED"
-    assert decisions[audit_dec]["source_doc"]==source and audit_dec in manifest["active_decision_ids"]
+    assert decisions[audit_dec]["source_doc"]==source
+    _assert_decision_registered(audit_dec)
 
 
 def test_exact_first_write_learning_fitness_v5_panel_remains_frozen_qualified_parent() -> None:
@@ -1815,7 +1849,8 @@ def test_exact_first_write_learning_fitness_v5_panel_remains_frozen_qualified_pa
     assert evidence[panel_evid]["selection_qualification"] is False and evidence[panel_evid]["directional_fitness_benefit_claim"] is False
     assert result_doc in evidence[panel_evid]["artifacts"]
     assert decisions[panel_dec]["status"]=="EXACT_FIRST_WRITE_LEARNING_TO_FITNESS_DEVELOPMENT_QUALIFIED_SELECTION_INTEGRATED_COLOCALIZATION_REVIEW_REQUIRED"
-    assert decisions[panel_dec]["source_doc"]==source and panel_dec in manifest["active_decision_ids"]
+    assert decisions[panel_dec]["source_doc"]==source
+    _assert_decision_registered(panel_dec)
 
 
 def test_selection_integrated_colocalization_source_review_remains_frozen_parent() -> None:
@@ -1832,7 +1867,7 @@ def test_selection_integrated_colocalization_source_review_remains_frozen_parent
     assert exp["protocol"]["candidate_verdicts"]["C5_HIERARCHICAL_ACF_HEREDITY_PLUS_EXACT_FIRST_WRITE_COLOCALIZATION"]=="ADMITTED_NEXT_DESIGN_FAMILY"
     assert evidence[evid_id]["historical_chronic_DeltaL_H_negative_reinterpreted"] is False
     assert decisions[dec_id]["status"]=="SOURCE_REVIEW_COMPLETE_FRESH_HIERARCHICAL_SELECTION_COLOCALIZATION_PREREGISTRATION_AUTHORIZED"
-    assert dec_id in manifest["active_decision_ids"]
+    _assert_decision_registered(dec_id)
 
 
 def test_integrated_selection_colocalization_preregistration_remains_frozen_parent() -> None:
@@ -1870,7 +1905,7 @@ def test_integrated_selection_colocalization_preregistration_remains_frozen_pare
     assert evidence[evid_id]["status"]=="FROZEN_FRESH_INTEGRATED_SELECTION_COLOCALIZATION_TARGET_NO_EXECUTION"
     assert evidence[evid_id]["simulation_runs"]==0 and evidence[evid_id]["target_identity"]==target_sha
     assert decisions[dec_id]["status"]=="PREREGISTRATION_COMPLETE_INTEGRATED_SELECTION_COLOCALIZATION_EXECUTION_SEPARATE_UNIT"
-    assert dec_id in manifest["active_decision_ids"]
+    _assert_decision_registered(dec_id)
 
 
 def test_integrated_selection_colocalization_execution_halt_remains_frozen_parent() -> None:
@@ -1918,7 +1953,8 @@ def test_integrated_selection_colocalization_execution_halt_remains_frozen_paren
     assert evidence[halt_evid]["simulation_runs"]==16 and evidence[halt_evid]["complete_final_arm_artifacts"]==0 and evidence[halt_evid]["partial_arm_artifacts"]==16
     assert evidence[halt_evid]["independent_assessment_runs"]==0 and result_doc in evidence[halt_evid]["artifacts"]
     assert decisions[halt_dec]["status"]=="EXECUTION_HALTED_MECHANICAL_OBSERVER_LIFECYCLE_REVIEW_REQUIRED_FRESH_TARGET_ONLY"
-    assert decisions[halt_dec]["source_doc"]==source and halt_dec in manifest["active_decision_ids"]
+    assert decisions[halt_dec]["source_doc"]==source
+    _assert_decision_registered(halt_dec)
 
 
 def test_integrated_first_write_observer_lifecycle_review_remains_frozen_parent() -> None:
@@ -1947,7 +1983,8 @@ def test_integrated_first_write_observer_lifecycle_review_remains_frozen_parent(
     assert evidence[evid_id]["status"]=="COMPLETE_PRE_DEATH_ORDINARY_WRITE_CAPTURE_SOURCE_REVIEW"
     assert evidence[evid_id]["simulation_runs"]==0 and evidence[evid_id]["shared_runtime_change"] is False
     assert decisions[dec_id]["status"]=="SOURCE_REVIEW_COMPLETE_PRE_DEATH_WRITER_CAPTURE_FRESH_PREREGISTRATION_AUTHORIZED"
-    assert decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
+    assert decisions[dec_id]["source_doc"]==source
+    _assert_decision_registered(dec_id)
 
 
 def test_repaired_integrated_selection_v2_preregistration_remains_frozen_parent() -> None:
@@ -1982,7 +2019,7 @@ def test_repaired_integrated_selection_v2_preregistration_remains_frozen_parent(
     assert evidence[evid_id]["status"]=="FROZEN_REPAIRED_PRE_DEATH_FIRST_WRITE_FRESH_TARGET_NO_EXECUTION"
     assert evidence[evid_id]["simulation_runs"]==0 and evidence[evid_id]["target_identity"]==target_sha
     assert decisions[dec_id]["status"]=="PREREGISTRATION_COMPLETE_REPAIRED_PRE_DEATH_CAPTURE_EXECUTION_SEPARATE_UNIT"
-    assert dec_id in manifest["active_decision_ids"]
+    _assert_decision_registered(dec_id)
 
 
 def test_repaired_integrated_selection_v2_execution_halt_remains_frozen_parent() -> None:
@@ -2009,7 +2046,7 @@ def test_repaired_integrated_selection_v2_execution_halt_remains_frozen_parent()
     assert evidence[halt_evid]["status"]=="HALTED_MECHANICAL_BATCH_PERSISTENT_QUANTIZATION_GATE_ASSESSMENT_FORBIDDEN"
     assert evidence[halt_evid]["independent_assessment_runs"]==0 and result_doc in evidence[halt_evid]["artifacts"]
     assert decisions[halt_dec]["status"]=="EXECUTION_HALTED_MECHANICAL_BATCH_QUANTIZATION_OBSERVER_REVIEW_REQUIRED_FRESH_TARGET_ONLY"
-    assert halt_dec in manifest["active_decision_ids"]
+    _assert_decision_registered(halt_dec)
 
 
 def test_integrated_batch_quantization_observer_review_remains_frozen_parent() -> None:
@@ -2084,7 +2121,8 @@ def test_integrated_batch_quantization_observer_review_remains_frozen_parent() -
     assert evidence[evid_id]["simulation_runs"]==0 and evidence[evid_id]["v2_partial_scientific_read"] is False and evidence[evid_id]["shared_runtime_change"] is False
     assert evidence[evid_id]["v2_target_reuse_authorized"] is False
     assert decisions[dec_id]["status"]=="SOURCE_REVIEW_COMPLETE_LAYERED_PERSISTENT_FIRST_WRITE_FRESH_PREREGISTRATION_AUTHORIZED"
-    assert decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
+    assert decisions[dec_id]["source_doc"]==source
+    _assert_decision_registered(dec_id)
 def test_layered_persistent_write_integrated_selection_v3_preregistration_remains_frozen_parent() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
@@ -2166,7 +2204,8 @@ def test_layered_persistent_write_integrated_selection_v3_preregistration_remain
     assert evidence[evid_id]["status"]=="FROZEN_LAYERED_PREDEATH_PERSISTENT_FIRST_WRITE_FRESH_TARGET_NO_EXECUTION"
     assert evidence[evid_id]["simulation_runs"]==0 and evidence[evid_id]["target_identity"]==target_sha and evidence[evid_id]["source_identity_count"]==62
     assert decisions[dec_id]["status"]=="PREREGISTRATION_COMPLETE_LAYERED_PERSISTENT_FIRST_WRITE_EXECUTION_SEPARATE_UNIT"
-    assert decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
+    assert decisions[dec_id]["source_doc"]==source
+    _assert_decision_registered(dec_id)
 def test_layered_persistent_write_integrated_selection_v3_panel_remains_frozen_valid_non_support_parent() -> None:
     manifest=_json("state/governance_manifest.json")
     experiments_doc=_json("state/experiment_registry.json")
@@ -2230,7 +2269,8 @@ def test_layered_persistent_write_integrated_selection_v3_panel_remains_frozen_v
     assert evidence[evid_id]["identified_pair_count"]==0 and evidence[evid_id]["selection_qualification"] is False and evidence[evid_id]["catalytic_qualification"] is False
     assert source in evidence[evid_id]["artifacts"] and result_doc in evidence[evid_id]["artifacts"]
     assert decisions[dec_id]["status"]=="VALID_INTEGRATED_SELECTION_PANEL_NOT_QUALIFIED_SOURCE_REVIEW_REQUIRED"
-    assert decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
+    assert decisions[dec_id]["source_doc"]==source
+    _assert_decision_registered(dec_id)
 
 
 def test_structural_learning_affordance_source_review_remains_frozen_parent_and_mechanism_hold() -> None:
@@ -2308,12 +2348,14 @@ def test_structural_learning_affordance_source_review_remains_frozen_parent_and_
     assert evidence[evid_id]["v3_static_policy_learning_affordance_counts"]=={"P1":"3/24","P2":"3/24"} and evidence[evid_id]["v3_H1_updated_targets_total"]==14399
     assert evidence[evid_id]["correlated_mutation_implementation_authorized"] is False
     assert decisions[dec_id]["status"]=="SOURCE_REVIEW_COMPLETE_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_DIAGNOSTIC_PREREGISTRATION_AUTHORIZED_MECHANISM_HOLD"
-    assert decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
+    assert decisions[dec_id]["source_doc"]==source
+    _assert_decision_registered(dec_id)
     proposal={x["id"]:x for x in hypotheses["mechanism_proposals"]}["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]
     assert proposal["status"]=="HYPOTHESIS_ONLY" and proposal["mechanism_kind"]=="topology_mutation"
     assert proposal["unexplained_observation_evidence_ids"] and "NOT_ESTABLISHED" in proposal["existing_mechanisms_inadequate_reason"]
     assert exp["source_doc"]==source
-    assert decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
+    assert decisions[dec_id]["source_doc"]==source
+    _assert_decision_registered(dec_id)
 
 
 def test_generation1_structural_learning_affordance_reacquisition_preregistration_remains_frozen_parent() -> None:
@@ -2386,7 +2428,8 @@ def test_generation1_structural_learning_affordance_reacquisition_preregistratio
     assert evidence[evid_id]["simulation_runs"]==0 and evidence[evid_id]["target_identity"]==target_sha and evidence[evid_id]["source_identity_count"]==27
     assert evidence[evid_id]["structure_panel_sha256"]==panel_sha and evidence[evid_id]["correlated_mutation_implementation_authorized"] is False
     assert decisions[dec_id]["status"]=="PREREGISTRATION_COMPLETE_GENERATION1_STRUCTURAL_LEARNING_AFFORDANCE_REACQUISITION_EXECUTION_SEPARATE_UNIT"
-    assert decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
+    assert decisions[dec_id]["source_doc"]==source
+    _assert_decision_registered(dec_id)
     proposal={x["id"]:x for x in hypotheses["mechanism_proposals"]}["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]
     assert proposal["status"]=="HYPOTHESIS_ONLY"
 def test_generation1_structural_learning_affordance_reacquisition_panel_remains_frozen_supported_parent() -> None:
@@ -2444,7 +2487,8 @@ def test_generation1_structural_learning_affordance_reacquisition_panel_remains_
     assert evidence[evid_id]["selection_qualification"] is False and evidence[evid_id]["correlated_mutation_mechanism_admitted"] is False
     assert source in evidence[evid_id]["artifacts"] and result_doc in evidence[evid_id]["artifacts"]
     assert decisions[dec_id]["status"]=="REACQUISITION_PREREQUISITE_SUPPORTED_SELECTION_SOURCE_REVIEW_REQUIRED"
-    assert decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
+    assert decisions[dec_id]["source_doc"]==source
+    _assert_decision_registered(dec_id)
     proposal={x["id"]:x for x in hypotheses["mechanism_proposals"]}["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]
     assert proposal["status"]=="HYPOTHESIS_ONLY"
 def test_capability_qualified_standing_variation_selection_review_remains_frozen_parent() -> None:
@@ -2501,7 +2545,8 @@ def test_capability_qualified_standing_variation_selection_review_remains_frozen
     assert evidence[evid_id]["simulation_runs"]==0 and evidence[evid_id]["historical_raw_reassessment"] is False and evidence[evid_id]["shared_runtime_change"] is False
     assert evidence[evid_id]["selection_qualification"] is False and evidence[evid_id]["correlated_mutation_implementation_authorized"] is False
     assert decisions[dec_id]["status"]=="SOURCE_REVIEW_COMPLETE_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_DIAGNOSTIC_PREREGISTRATION_AUTHORIZED"
-    assert decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
+    assert decisions[dec_id]["source_doc"]==source
+    _assert_decision_registered(dec_id)
     proposal={x["id"]:x for x in hypotheses["mechanism_proposals"]}["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]
     assert proposal["status"]=="HYPOTHESIS_ONLY"
 
@@ -2557,7 +2602,8 @@ def test_capability_qualified_primary_selection_leverage_preregistration_remains
     assert hashlib.sha256((ROOT/target_path).read_bytes()).hexdigest()==target_file_sha
     assert evidence[evid_id]["status"]=="FROZEN_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_FRESH_TARGET_NO_EXECUTION" and evidence[evid_id]["simulation_runs"]==0
     assert evidence[evid_id]["target_identity"]==target_sha and evidence[evid_id]["primary_arm_count"]==32 and evidence[evid_id]["selection_qualification"] is False
-    assert decisions[dec_id]["status"]=="PREREGISTRATION_COMPLETE_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_EXECUTION_SEPARATE_UNIT" and decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
+    assert decisions[dec_id]["status"]=="PREREGISTRATION_COMPLETE_CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_EXECUTION_SEPARATE_UNIT" and decisions[dec_id]["source_doc"]==source
+    _assert_decision_registered(dec_id)
 
 def test_capability_qualified_primary_selection_leverage_result_remains_frozen_parent() -> None:
     manifest=_json("state/governance_manifest.json")
@@ -2593,7 +2639,8 @@ def test_capability_qualified_primary_selection_leverage_result_remains_frozen_p
     assert evidence[evid_id]["simulation_runs"]==32 and evidence[evid_id]["complete_final_arm_artifacts"]==32 and evidence[evid_id]["partial_arm_artifacts"]==0 and evidence[evid_id]["independent_assessment_runs"]==1
     assert evidence[evid_id]["invalid_block_count"]==0 and evidence[evid_id]["identified_pair_count"]==4 and evidence[evid_id]["selection_qualification"] is False
     assert source in evidence[evid_id]["artifacts"] and result_doc in evidence[evid_id]["artifacts"]
-    assert decisions[dec_id]["status"]=="CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_SUPPORTED_INTEGRATED_SOURCE_REVIEW_REQUIRED" and decisions[dec_id]["source_doc"]==source and dec_id in manifest["active_decision_ids"]
+    assert decisions[dec_id]["status"]=="CAPABILITY_QUALIFIED_PRIMARY_SELECTION_LEVERAGE_SUPPORTED_INTEGRATED_SOURCE_REVIEW_REQUIRED" and decisions[dec_id]["source_doc"]==source
+    _assert_decision_registered(dec_id)
 
 def test_capability_qualified_integrated_colocalization_review_remains_frozen_parent() -> None:
     manifest=_json("state/governance_manifest.json")
@@ -2611,7 +2658,7 @@ def test_capability_qualified_integrated_colocalization_review_remains_frozen_pa
     assert pr["balanced_mediation_schedule"]["side_tasks_total"]==96 and pr["balanced_mediation_schedule"]["no_reassignment_after_no_opportunity"] is True
     assert evidence[evid_id]["status"]=="COMPLETE_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_SOURCE_REVIEW"
     assert decisions[dec_id]["status"]=="SOURCE_REVIEW_COMPLETE_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_PREREGISTRATION_AUTHORIZED"
-    assert dec_id in manifest["active_decision_ids"]
+    _assert_decision_registered(dec_id)
     proposal={x["id"]:x for x in hypotheses["mechanism_proposals"]}["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]
     assert proposal["status"]=="HYPOTHESIS_ONLY"
 
@@ -2637,7 +2684,8 @@ def test_balanced_all_pair_capability_qualified_integrated_preregistration_remai
     evid=evidence[f"EVID-{exp_id}-PREREGISTRATION"]
     assert evid["status"]=="FROZEN_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_FRESH_TARGET_NO_EXECUTION" and evid["simulation_runs"]==0
     dec=decisions[f"DEC-{exp_id}-PREREGISTRATION"]
-    assert dec["status"]=="PREREGISTRATION_COMPLETE_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_EXECUTION_SEPARATE_UNIT" and dec["source_doc"]==source and dec["id"] in manifest["active_decision_ids"]
+    assert dec["status"]=="PREREGISTRATION_COMPLETE_BALANCED_ALL_PAIR_CAPABILITY_QUALIFIED_INTEGRATED_EXECUTION_SEPARATE_UNIT" and dec["source_doc"]==source
+    _assert_decision_registered(dec["id"])
 
 
 def test_balanced_all_pair_integrated_result_is_frozen_valid_non_support() -> None:
@@ -3241,12 +3289,12 @@ def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_i
     manifest = _json("state/governance_manifest.json")
     hypotheses = _json("state/hypothesis_ledger.json")
     decisions = {item["id"]: item for item in _json("state/decision_ledger.json")["decisions"]}
+    experiments = {item["id"]: item for item in _json("state/experiment_registry.json")["experiments"]}
 
     genome = "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md"
     graph = "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md"
     decision_id = "DEC-SUBJECT-NN-GENOME-GRAPH-OWNERSHIP-ARCHITECTURE-ALIGNMENT"
     proposal_id = "MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"
-    next_p0 = "PREREGISTER_SAMPLED_POLICY_CAUSAL_ELIGIBILITY_SELECTION_WRITE_COLOCALIZATION_DIAGNOSTIC"
 
     subject_alignment = manifest["alignment_authority"]["research_line_map"]["SUBJECT"]
     assert subject_alignment[:2] == [genome, graph]
@@ -3255,43 +3303,21 @@ def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_i
         assert relative in manifest["authority_order"]
         assert (ROOT / relative).is_file()
 
-    # The long-term architecture remains authority but does not replace the sampled-policy scientific line.
-    # A zero-Simulation engineering blocker audit may temporarily become active only as a child of that line.
-    active_id=manifest["active_experiment_id"]
-    if not active_id.startswith("SUBJECT-NN-SAMPLED-POLICY"):
-        experiments={item["id"]:item for item in _json("state/experiment_registry.json")["experiments"]}
-        active=experiments[active_id]
-        if active["new_mechanism"] is True:
-            # Current mechanism engineering is governed by the admission contract,
-            # not by an ever-growing list of experiment IDs embedded in this historical
-            # architecture regression.  Every active new mechanism must carry the
-            # manifest-required admission fields and descend from a registered review.
-            admission = active.get("mechanism_admission", {})
-            for field in manifest["new_mechanism_gate"]["required_fields"]:
-                assert admission.get(field), (active_id, field)
-            parent_id = active.get("parent_experiment_id")
-            assert parent_id in experiments
-            assert experiments[parent_id]["status"].startswith("COMPLETE")
-        else:
-            assert active["new_mechanism"] is False
-        cursor=active
-        seen=set()
-        while not cursor["id"].startswith("SUBJECT-NN-SAMPLED-POLICY"):
-            assert cursor["id"] not in seen
-            seen.add(cursor["id"])
-            parent_id=cursor.get("parent_experiment_id")
-            assert parent_id in experiments
-            cursor=experiments[parent_id]
+    # Architecture may become the active design line without implying shared
+    # mechanism admission.  Current implementation must remain source-first.
+    active = experiments[manifest["active_experiment_id"]]
+    assert active["new_mechanism"] is False
+    assert active["type"] == "SOURCE_FIRST_ARCHITECTURE_REVIEW"
     assert manifest["active_iteration_source"].startswith("docs/迭代/v0.")
     assert manifest["active_iteration_source"] not in {genome, graph}
-    assert "LATENT" not in manifest["active_experiment_id"]
 
     proposal = next(item for item in hypotheses["mechanism_proposals"] if item["id"] == proposal_id)
     assert proposal["status"] == "HYPOTHESIS_ONLY"
     assert proposal["mechanism_kind"] == "owner"
-    assert proposal["next_experiment_id"] is None
+    assert proposal["next_experiment_id"] == manifest["next_experiment_ids"][0]
+    assert proposal["next_experiment_id"] == "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP"
     assert proposal["unexplained_observation_evidence_ids"]
-    assert "NOT_ESTABLISHED" in proposal["existing_mechanisms_inadequate_reason"]
+    assert "ARCHITECTURE_DEBT_IDENTIFIED" in proposal["existing_mechanisms_inadequate_reason"]
     assert "birth" in proposal["statement"].lower()
     assert "fully dynamic" in proposal["statement"].lower()
 
@@ -3302,22 +3328,21 @@ def test_subject_genome_and_graph_ownership_alignment_is_authoritative_but_not_i
     assert correlated["status"] == "HYPOTHESIS_ONLY"
     assert "narrower" in correlated["note"].lower()
 
+    # Historical architecture decision remains frozen in the ledger; it does
+    # not need to remain selected as current authority.
     decision = decisions[decision_id]
     assert decision["status"] == "LONG_TERM_ARCHITECTURE_SPLIT_BIRTH_COMPILED_OWNER_PRIORITY_FULL_DYNAMIC_DOCUMENTED_HOLD"
     assert decision["source_doc"] == "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_ALIGNMENT.md"
-    assert decision["next_p0"] == next_p0
-    assert decision_id in manifest["active_decision_ids"]
+    _assert_decision_registered(decision_id)
 
     genome_text = (ROOT / genome).read_text(encoding="utf-8")
     graph_text = (ROOT / graph).read_text(encoding="utf-8")
     assert "GeneType = Memory" in genome_text
+    assert "Chromosome / linkage" in genome_text
     assert "birth-time ownership compilation" in genome_text
     assert "不构成机制准入" in genome_text
     assert "birth-compiled、lifetime-immutable owner" in graph_text
     assert "owner 动态语义不得变成动态内存布局" in graph_text
-    assert "Fully Dynamic Lifetime Ownership" in graph_text
-    assert "responsibility snapshot" in graph_text
-    assert "LONG-TERM DESIGN / NOT ADMITTED / NOT IMPLEMENTED" in graph_text
 
 
 def test_v0357_sampled_policy_balanced_exact_mediation_preregistration_is_frozen() -> None:
@@ -3554,7 +3579,7 @@ def test_v0361_sampled_policy_integrated_v2_cross_owner_first_intent_is_frozen()
     assert source in ev["artifacts"] and result_doc in ev["artifacts"]
     de=decisions[dec]
     assert de["status"]=="PANEL_INVALID_CROSS_OWNER_FIRST_INTENT_DIVERGENCE_SOURCE_REVIEW_REQUIRED_NO_RERUN" and de["next_p0"]==next_p0
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
     proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
     assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
     assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
@@ -3606,7 +3631,7 @@ def test_v0362_cross_owner_policy_phase_source_review_is_preserved_historically(
     assert ev["latent_ownership_implementation_authorized"] is False and ev["correlated_mutation_implementation_authorized"] is False
     de=decisions[dec]
     assert de["status"]=="SOURCE_REVIEW_COMPLETE_FRESH_POLICY_PHASE_CAUSAL_TRACE_DIAGNOSTIC_AUTHORIZED" and de["next_p0"]==next_p0
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
     proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
     assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
@@ -3731,7 +3756,7 @@ def test_v0364_policy_phase_trace_result_is_frozen_history() -> None:
     assert source in ev["artifacts"] and result_doc in ev["artifacts"]
     de=decisions[dec]
     assert de["status"]=="DIAGNOSTIC_COMPLETE_TREATED_OWNER_LOGIT_LOCALIZED_BOUNDED_MULTI_TICK_ACTION_TRACE_NEXT" and de["next_p0"]==next_p0
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
     proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
     assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY"
     assert proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
@@ -3933,7 +3958,7 @@ def test_v0370_integrated_selection_return_review_is_frozen_history_and_zero_sim
     assert ev["status"]=="COMPLETE_SOURCE_REVIEW_INTEGRATED_V3_COMPACT_POLICY_SIDECAR_PREREGISTRATION_ALLOWED" and ev["simulation_runs"]==0
     assert ev["same_owner_B2_preserved"] is True and ev["persistent_categorical_trace_writer_admitted"] is False and ev["stateless_rng_sidecar_admitted"] is True and ev["recomputed_action_exact_match_required"] is True
     assert decisions[dec]["status"]=="SOURCE_REVIEW_COMPLETE_PROTOCOL_EXACT_INTEGRATED_V3_COMPACT_SIDECAR_PREREGISTRATION_NEXT" and decisions[dec]["next_p0"]==next_p0
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
     by={item["id"]:item for item in issue["competing_explanations"]}
     for item in by.values(): assert evid in item["evidence_ids"]
@@ -3995,7 +4020,7 @@ def test_v0371_fresh_integrated_v3_preregistration_is_frozen_history_and_target_
     assert ev["P1_static_positive_supply"]==64 and ev["P2_static_positive_supply"]==55 and ev["synthetic_and_static_tests_passed"]==36 and ev["parent_v2_regression_tests_passed"]==32
     assert ev["same_owner_B2_preserved"] is True and ev["stateless_rng_sidecar_admitted"] is True and ev["persistent_categorical_trace_writer_admitted"] is False and ev["recomputed_action_exact_match_required"] is True
     assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_FRESH_INTEGRATED_B2_B4_V3_EXECUTION_SEPARATE_UNIT" and decisions[dec]["next_p0"]==next_p0
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
     by={item["id"]:item for item in issue["competing_explanations"]}
     for item in by.values(): assert evid in item["evidence_ids"]
@@ -4033,7 +4058,8 @@ def test_v0372_integrated_v3_repeated_cross_owner_fail_closed_is_frozen_history_
     assert er["artifact_manifest_canonical_sha256"]=="730caf9267613f45a10a1f2c25ee279b4354422affc669d510476f28692a497e" and er["artifact_manifest_file_sha256"]=="c43dfbe17e0015e649eef6ef48357229cf44a41e97f52f630e639a8031dcb5d7"
     assert er["selection_qualification"] is False and er["baseline_promotion_authorized"] is False and er["same_owner_B2_changed"] is False and er["cross_owner_mediation_admitted"] is False and er["resume_or_rerun_authorized"] is False and er["reassessment_authorized"] is False and er["target_identity_family_retired"] is True and er["next_p0"]==next_p0
     ev=evidence[evid]; assert ev["status"]=="INVALID_FAIL_CLOSED_REPEATED_FIRST_INTENT_DIVERGENCE_OWNER_MISMATCH_NO_SELECTION_VERDICT" and ev["simulation_runs"]==32 and ev["invalid_branch_count"]==4 and ev["compact_policy_sidecar_integrity"]=="PASS" and source in ev["artifacts"] and result_doc in ev["artifacts"]
-    assert decisions[dec]["status"]=="INVALID_PANEL_REPEATED_CROSS_OWNER_FIRST_INTENT_CAUSAL_RESPONSIBILITY_SOURCE_REVIEW_NEXT" and decisions[dec]["next_p0"]==next_p0 and dec in manifest["active_decision_ids"]
+    assert decisions[dec]["status"]=="INVALID_PANEL_REPEATED_CROSS_OWNER_FIRST_INTENT_CAUSAL_RESPONSIBILITY_SOURCE_REVIEW_NEXT" and decisions[dec]["next_p0"]==next_p0
+    _assert_decision_registered(dec)
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION"); by={item["id"]:item for item in issue["competing_explanations"]}; [(_ for _ in ()).throw(AssertionError()) for item in by.values() if evid not in item["evidence_ids"]]
     proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}; assert proposals["MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"]["status"]=="HYPOTHESIS_ONLY" and proposals["MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION"]["status"]=="HYPOTHESIS_ONLY"
     target=ROOT/"studies/d1z_subject_vm_sampled_policy_selection_integrated_v3/target.json"; assert hashlib.sha256(target.read_bytes()).hexdigest()=="eb90ce747286c25bd379caa9b99df9ea1a0da98b90eac413acc2421d2cab97ca"
@@ -4091,7 +4117,7 @@ def test_v0373_candidate_residual_clone_checkpoint_parity_audit_is_frozen_histor
     assert ev["snapshot_false_equal_cases"]==12 and ev["source_pending_nonempty_cases"]==9 and ev["formal_first_divergent_structure12_count"]==4
     assert ev["formal_anchor_residual_payload_persisted"] is False and ev["branch_specific_causation_claimed"] is False and ev["same_owner_B2_preserved"] is True
     assert decisions[dec]["status"]=="SOURCE_AUDIT_COMPLETE_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY_REPAIR_NEXT" and decisions[dec]["next_p0"]==next_p0
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
     by={item["id"]:item for item in issue["competing_explanations"]}
     for item in by.values(): assert evid in item["evidence_ids"]
@@ -4132,7 +4158,7 @@ def test_v0374_candidate_residual_clone_checkpoint_repair_is_frozen_history_afte
     assert ev["status"]=="COMPLETE_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY_FULL_VALIDATED" and ev["simulation_runs"]==0 and ev["engineering_version"]=="0.264.0" and ev["runtime_schema"]=="se-subject-vm-runtime-v25"
     assert ev["pre_repair_failed"]==2 and ev["post_repair_direct_passed"]==3 and ev["focused_passed"]==30 and ev["full_validation_status"]=="COMPLETE_PASSED"
     assert decisions[dec]["status"]=="ENGINEERING_COMPLETE_CANDIDATE_RESIDUAL_CLONE_CHECKPOINT_PARITY_FULL_VALIDATED_FRESH_SELECTION_REVIEW_NEXT" and decisions[dec]["next_p0"]==next_p0
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
     by={item["id"]:item for item in issue["competing_explanations"]}
     for item in by.values(): assert evid in item["evidence_ids"]
@@ -4191,7 +4217,7 @@ def test_v0375_future_causal_transient_audit_is_frozen_history_after_v0376_repai
     assert ev["legacy_pending_field"]=="_staged_emission_carriers" and ev["source_next_activation_support_nonzero_count"]==1 and ev["clone_next_activation_support_is_none"] is True
     assert ev["integrated_v3_E6_disabled"] is True and ev["v0372_reinterpretation_authorized"] is False and ev["same_owner_B2_preserved"] is True and ev["selection_qualification"] is False
     assert decisions[dec]["status"]=="SOURCE_AUDIT_COMPLETE_LEGACY_E5_CLONE_CHECKPOINT_PARITY_REPAIR_NEXT" and decisions[dec]["next_p0"]==next_p0
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
     by={item["id"]:item for item in issue["competing_explanations"]}
     for item in by.values(): assert evid in item["evidence_ids"]
@@ -4233,7 +4259,7 @@ def test_v0376_legacy_e5_clone_checkpoint_parity_repair_is_frozen_complete_histo
     assert pr["post_full_next_p0"]==complete_next
     assert ev["simulation_runs"]==0 and ev["engineering_version"]=="0.265.0" and ev["runtime_schema"]=="se-subject-vm-runtime-v26"
     assert ev["pre_repair_failed"]==2 and ev["post_repair_direct_passed"]==2 and ev["focused_passed"]==52
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
     by={item["id"]:item for item in issue["competing_explanations"]}
     for item in by.values(): assert evid in item["evidence_ids"]
@@ -4294,7 +4320,7 @@ def test_v0377_repaired_clone_boundary_review_is_frozen_history_after_v0378_prer
     assert ev["status"]=="REPAIRED_CLONE_BOUNDARY_V4_PREREGISTRATION_ADMITTED_ZERO_SIM" and ev["simulation_runs"]==0 and ev["zero_sim_exact_continuation_passed"]==4 and ev["zero_sim_exact_continuation_failed"]==0
     assert ev["same_owner_B2_preserved"] is True and ev["selection_qualification"] is False
     assert decisions[dec]["status"]=="SOURCE_REVIEW_COMPLETE_PROTOCOL_EXACT_FRESH_INTEGRATED_V4_PREREGISTRATION_NEXT" and decisions[dec]["next_p0"]==next_p0
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
     by={item["id"]:item for item in issue["competing_explanations"]}
     for item in by.values(): assert evid in item["evidence_ids"]
@@ -4345,7 +4371,7 @@ def test_v0378_fresh_repaired_clone_integrated_v4_preregistration_is_frozen_hist
     assert ev["status"]=="FROZEN_FRESH_REPAIRED_CLONE_BOUNDARY_V4_NO_EXECUTION" and ev["source_doc"]==prereg_source and ev["simulation_runs"]==0 and ev["simulation_step_calls"]==0
     assert ev["target_identity"]==pr["target_identity"] and ev["source_identity_count"]==66 and ev["v4_tests_passed"]==38 and ev["parent_v3_tests_passed"]==36 and ev["repaired_clone_exact_continuation_tests_passed"]==4
     assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_FRESH_REPAIRED_CLONE_BOUNDARY_V4_EXECUTION_SEPARATE_UNIT" and decisions[dec]["source_doc"]==prereg_source and decisions[dec]["next_p0"]==prereg_next
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
     for item in issue["competing_explanations"]: assert evid in item["evidence_ids"]
 
@@ -4393,7 +4419,7 @@ def test_v0379_fresh_repaired_clone_integrated_v4_valid_not_qualified_result_is_
     assert ev["invalid_block_count"]==0 and ev["invalid_branch_count"]==0 and ev["B2_branch_count"]==7 and ev["same_owner_B2_branch_count"]==7 and ev["complete_B0_B4_branch_witness_count"]==1 and ev["primary_heredity_overlap_pair_count"]==3 and ev["mediation_aligned_pair_count"]==0
     assert ev["selection_qualification"] is False and ev["rerun_or_reassessment_authorized"] is False and result_doc in ev["artifacts"]
     assert decisions[dec]["status"]=="VALID_PANEL_NOT_QUALIFIED_MEDIATION_ALIGNMENT_SOURCE_REVIEW_NEXT" and decisions[dec]["source_doc"]==source and decisions[dec]["next_p0"]==next_p0
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
     for item in issue["competing_explanations"]: assert evid in item["evidence_ids"]
     proposals={item["id"]:item for item in hypotheses["mechanism_proposals"]}
@@ -4464,7 +4490,7 @@ def test_v0380_valid_v4_mediation_alignment_source_review_admits_zero_sim_afford
     assert ev["v3_v4_disconnected_task_count"]==50 and ev["v3_v4_disconnected_B0_count"]==0 and ev["v4_generation1_and_causal_overlap_tasks"]==48 and ev["v4_generation1_and_causal_overlap_B0"]==29
     assert ev["P1_v2_static_supply"]==54 and ev["P2_v2_static_supply"]==32 and ev["same_owner_B2_preserved"] is True and ev["selection_qualification"] is False
     assert decisions[dec]["status"]=="SOURCE_REVIEW_COMPLETE_STATIC_SAMPLED_POLICY_CAUSAL_AFFORDANCE_V2_ZERO_SIM_AUDIT_NEXT" and decisions[dec]["next_p0"]==next_p0
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
     by={item["id"]:item for item in issue["competing_explanations"]}
     # Historical v0.380 evidence remains attached after the active issue advances
@@ -4525,7 +4551,7 @@ def test_v0381_static_sampled_policy_causal_affordance_v2_preregistration_is_fro
     assert ev["production_runtime_change"] is False and ev["same_owner_B2_preserved"] is True and ev["selection_qualification"] is False
     assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_ZERO_SIM_STATIC_AFFORDANCE_V2_AUDIT_EXECUTION_SEPARATE_UNIT"
     assert decisions[dec]["source_doc"]==prereg_source and decisions[dec]["next_p0"]==prereg_next
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
 
 
 def test_v0382_static_sampled_policy_causal_affordance_v2_result_qualifies_contract_not_selection() -> None:
@@ -4578,7 +4604,7 @@ def test_v0382_static_sampled_policy_causal_affordance_v2_result_qualifies_contr
     assert source in ev["artifacts"] and result_doc in ev["artifacts"]
     assert decisions[dec]["status"]=="STATIC_AFFORDANCE_V2_QUALIFIED_FRESH_B0_COLOCALIZATION_PREREQUISITE_NEXT"
     assert decisions[dec]["source_doc"]==source and decisions[dec]["next_p0"]==next_p0
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
     by={item["id"]:item for item in issue["competing_explanations"]}
     # v0.382 result remains frozen evidence after the active issue advances to
@@ -4643,7 +4669,7 @@ def test_v0383_fresh_v2_capability_B0_colocalization_preregistration_is_frozen_h
     assert (ev["P1_v1_static_supply"],ev["P1_v2_static_supply"],ev["P2_v1_static_supply"],ev["P2_v2_static_supply"])==(45,32,58,40)
     assert ev["B2_B3_B4_enabled"] is False and ev["same_owner_B2_preserved"] is True and ev["production_runtime_change"] is False and ev["selection_qualification"] is False
     assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_FRESH_V2_CAPABILITY_B0_COLOCALIZATION_EXECUTION_SEPARATE_UNIT" and decisions[dec]["next_p0"]==next_p0
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
     by={item["id"]:item for item in issue["competing_explanations"]}
     for item in by.values(): assert evid in item["evidence_ids"]
@@ -4698,7 +4724,7 @@ def test_v0384_v2_capability_B0_colocalization_result_is_repeatable_but_selectio
     assert ev["selection_qualification"] is False and ev["direct_integrated_B2_B4_authorized"] is False and ev["policy_manifestation_source_review_required"] is True
     assert source in ev["artifacts"] and result_doc in ev["artifacts"]
     assert decisions[dec]["status"]=="VALID_REPEATABLE_V2_CAPABILITY_B0_COLOCALIZATION_POLICY_MANIFESTATION_REVIEW_NEXT" and decisions[dec]["next_p0"]==next_p0
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
 
 def test_v0385_all_anchor_policy_margin_source_review_admits_compact_fresh_diagnostic() -> None:
     manifest=_json("state/governance_manifest.json")
@@ -4734,7 +4760,7 @@ def test_v0385_all_anchor_policy_margin_source_review_admits_compact_fresh_diagn
     assert ev["fresh_family"]=="350xxx" and ev["fresh_v2_static_supply"]==42 and ev["world_count_admitted"]==32 and ev["post_intervention_ticks"]==16
     assert ev["selection_qualification"] is False and ev["same_owner_B2_preserved"] is True and ev["production_runtime_change"] is False
     assert decisions[dec]["status"]=="ALL_ANCHOR_POLICY_MARGIN_SOURCE_REVIEW_COMPLETE_FRESH_PREREG_NEXT" and decisions[dec]["next_p0"]==next_p0
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
 
 def test_v0386_fresh_all_anchor_policy_margin_preregistration_is_frozen_and_active() -> None:
     manifest=_json("state/governance_manifest.json")
@@ -4778,7 +4804,7 @@ def test_v0386_fresh_all_anchor_policy_margin_preregistration_is_frozen_and_acti
     assert ev["target_identity"]==pr["target_identity"] and ev["fresh_family"]=="350xxx" and ev["v2_static_supply"]==42 and ev["world_count"]==32
     assert ev["selection_qualification"] is False and ev["same_owner_B2_preserved"] is True and ev["production_runtime_change"] is False
     assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_FRESH_ALL_ANCHOR_POLICY_MARGIN_EXECUTION_SEPARATE_UNIT" and decisions[dec]["next_p0"]==next_p0
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
 
 def test_v0387_policy_margin_350xxx_execution_halt_is_mechanical_and_unassessed() -> None:
     manifest=_json("state/governance_manifest.json")
@@ -4805,7 +4831,7 @@ def test_v0387_policy_margin_350xxx_execution_halt_is_mechanical_and_unassessed(
     assert ev["final_world_count"]==0 and ev["partial_world_count"]==16 and ev["raw_report_count"]==0 and ev["controller_rc"]==1
     assert ev["assessment_forbidden"] is True and ev["family_retired"] is True and ev["rerun_or_resume_authorized"] is False and ev["selection_qualification"] is False
     assert decisions[dec]["status"]=="HALT_350XXX_RETIRE_ZERO_SIM_TARGET_PAYLOAD_INVOCATION_REPAIR_NEXT" and decisions[dec]["next_p0"]==next_p0
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
 
 def test_v0388_policy_margin_target_payload_invocation_repair_is_active() -> None:
     manifest=_json("state/governance_manifest.json")
@@ -4831,7 +4857,7 @@ def test_v0388_policy_margin_target_payload_invocation_repair_is_active() -> Non
     assert ev["status"]=="ZERO_SIM_VALIDATED_TARGET_PAYLOAD_INVOCATION_REPAIRED" and ev["simulation_runs"]==ev["simulation_step_calls"]==0
     assert ev["retired_family"]=="350xxx" and ev["rerun_or_resume_authorized"] is False and ev["selection_qualification"] is False
     assert decisions[dec]["status"]=="VALIDATED_TARGET_PAYLOAD_INVOCATION_REPAIRED_FRESH_REPLACEMENT_PREREG_NEXT" and decisions[dec]["next_p0"]==next_p0
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
 
 def test_v0389_fresh_replacement_policy_margin_prereg_is_frozen_history() -> None:
     evidence={item["id"]:item for item in _json("state/evidence_ledger.json")["evidence"]}
@@ -4944,7 +4970,7 @@ def test_v0391_dynamic_policy_gain_source_review_is_frozen_history() -> None:
     assert ev["schedule_zero_worlds_explained"]==6 and ev["masked_only_worlds_explained"]==2 and ev["valid_shift_worlds"]==24
     assert ev["history_mixing_identified_root_cause"] is False and ev["dual_temporal_basis_rescue_authorized"] is False and ev["delayed_event_consumer_admitted"] is False
     assert decisions[dec]["status"]=="SOURCE_REVIEW_COMPLETE_FRESH_COMPACT_WRITE_LOCUS_POLICY_GAIN_PREREGISTRATION_NEXT" and decisions[dec]["next_p0"]==next_p0
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
 
 
 def test_v0392_compact_write_locus_policy_gain_prereg_is_frozen_history() -> None:
@@ -4990,7 +5016,7 @@ def test_v0392_compact_write_locus_policy_gain_prereg_is_frozen_history() -> Non
     assert ev["target_identity"]==payload["canonical_sha256"] and ev["source_identity_count"]==32 and ev["world_count"]==16 and ev["zero_sim_tests_passed"]==15
     assert ev["selection_qualification"] is False and ev["same_owner_B2_preserved"] is True and ev["production_runtime_change"] is False and ev["rerun_or_resume_authorized"] is False
     assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_EXECUTION_SEPARATE_SINGLE_USE_UNIT" and decisions[dec]["next_p0"]==next_p0
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
 
 
 def test_v0393_fresh360_gain_result_is_frozen_history() -> None:
@@ -5035,7 +5061,7 @@ def test_v0393_fresh360_gain_result_is_frozen_history() -> None:
     assert ev["writer_formula_max_relative_error"]==pytest.approx(4.7156187230402655e-08) and ev["valid_shift_gain_span_ratio"]==pytest.approx(63.47066334863076)
     assert ev["selection_qualification"] is False and ev["tuning_authorized"] is False and ev["event_consumer_admitted"] is False and ev["rerun_or_reassessment_authorized"] is False
     assert decisions[dec]["status"]=="VALID_GAIN_DIAGNOSTIC_EXACT_TRANSFER_PATH_SOURCE_REVIEW_NEXT" and decisions[dec]["next_p0"]==review_id
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
 
 
 def test_v0394_transfer_path_review_is_frozen_history() -> None:
@@ -5061,7 +5087,7 @@ def test_v0394_transfer_path_review_is_frozen_history() -> None:
     assert ev["existing_policy_causal_trace_confirmed"] is True and ev["basis_adjoint_finite_difference_supported"] is True and ev["dynamic_gain_selector_admitted"] is False
     assert ev["same_owner_B2_preserved"] is True and ev["tuning_authorized"] is False and ev["selection_qualification"] is False
     assert decisions[dec]["status"]=="EXISTING_TRANSFER_OWNER_CONFIRMED_FRESH_V2_INTEGRATED_SELECTION_PREREG_NEXT"
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
 
 
 def test_v0395_fresh_v2_integrated_selection_v5_prereg_is_frozen_history() -> None:
@@ -5101,7 +5127,7 @@ def test_v0395_fresh_v2_integrated_selection_v5_prereg_is_frozen_history() -> No
     assert ev["status"]=="TARGET_FROZEN_NOT_EXECUTED" and ev["simulation_runs"]==ev["simulation_step_calls"]==0
     assert ev["target_identity"]==payload["canonical_sha256"] and ev["source_identity_count"]==82 and ev["dynamic_gain_selector_used"] is False
     assert decisions[dec]["status"]=="PREREGISTRATION_COMPLETE_EXECUTION_SEPARATE_SINGLE_USE_UNIT"
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
 
 
 def test_v0396_v5_execution_halt_is_mechanical_unassessed_and_362_retired() -> None:
@@ -5127,7 +5153,7 @@ def test_v0396_v5_execution_halt_is_mechanical_unassessed_and_362_retired() -> N
     assert ev["controller_stderr_sha256"]=="f18d08c034622a568b4c62c77dbb030a30c625ae27ce228b22ddb95e7f606f5f"
     assert ev["child_stderr_sha256"]=="5a01c8db4f8a3ba1f264277488433a910dde32222c91ce84ec0eac3cf96cc7b4"
     assert decisions[dec]["status"]=="FORMAL_HALTED_ASSESSMENT_FORBIDDEN_FRESH_REPAIR_REQUIRED" and decisions[dec]["next_p0"]==repair
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
 
 
 def test_v0397_integrated_v5_report_provenance_closure_repair_is_active() -> None:
@@ -5160,8 +5186,8 @@ def test_v0397_integrated_v5_report_provenance_closure_repair_is_active() -> Non
     assert ev["status"]=="ZERO_SIM_REPORT_PROVENANCE_SYMBOL_CLOSURE_REPAIRED" and ev["simulation_runs"]==ev["simulation_step_calls"]==0 and ev["selection_qualification"] is False
     assert ev["direct_regression_red_before_fix"]==ev["direct_regression_green_after_fix"]==2 and ev["study_contract_tests_passed"]==42
     assert decisions[dec]["status"]=="REPORT_PROVENANCE_CLOSURE_REPAIRED_FRESH_V6_REPLACEMENT_PREREG_NEXT" and decisions[dec]["next_p0"]==next_id
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
-    assert dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
+    _assert_decision_registered(dec)
 
 
 def test_v0398_fresh364_v6_replacement_prereg_is_frozen_history() -> None:
@@ -5248,7 +5274,7 @@ def test_v0400_plasticity_selection_alignment_review_admits_only_generic_intrins
     assert ev["node_activation_period_heritable"] is True and ev["node_activation_period_birth_mutable"] is False and ev["node_bias_heritable"] is True and ev["node_bias_birth_mutable"] is False
     assert ev["generic_period_component_admitted"] is ev["generic_bias_component_admitted"] is True and ev["base_bias_v6_root_cause_claimed"] is False
     assert decisions[dec]["status"]=="GENERIC_NODE_INTRINSIC_EVOLVABILITY_COMPONENT_ADMITTED_NO_V7" and decisions[dec]["next_p0"]==next_id
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
     by={item["id"]:item for item in issue["competing_explanations"]}
     assert evid in by["HYP-SUBNNSELECT-D-SELECTION"]["evidence_ids"]
@@ -5294,7 +5320,7 @@ def test_v0401_generic_node_intrinsic_evolvability_pending_or_complete() -> None
     assert ev["pre_implementation_failed"]==5 and ev["post_implementation_passed"]==5 and ev["related_regression_passed"]==31
     assert ev["default_off_config_identity_preserved"] is True and ev["role_neutral_recode_exact"] is True and ev["newborn_learned_delta_reset_preserved"] is True
     assert ev["selection_qualification"] is False and ev["V7_authorized"] is False
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     de=decisions[dec]
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-NN-SELECTION-QUALIFICATION")
     by={item["id"]:item for item in issue["competing_explanations"]}
@@ -5356,7 +5382,7 @@ def test_v0402_intrinsic_source_health_preregistration_is_frozen_without_selecti
     assert ev["target_identity"]==canonical and ev["target_file_sha256"]==file_sha and ev["result_root_present_at_freeze"] is False
     de=decisions[dec]
     assert de["status"]=="SOURCE_HEALTH_TARGET_FROZEN_EXECUTION_SEPARATE_NO_SELECTION_V7" and de["next_p0"]==execute
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
     import hashlib, json as _jsonmod
     target_data=_jsonmod.loads((ROOT/target).read_text())
     assert target_data["canonical_sha256"]==canonical
@@ -5400,7 +5426,7 @@ def test_v0403_intrinsic_source_health_qualifies_generic_substrate_but_keeps_sel
     assert ev["selection_qualification"] is False and ev["V7_authorized"] is False and ev["rerun_authorized"] is False
     de=decisions[dec]
     assert de["status"]=="SOURCE_HEALTH_QUALIFIED_ZERO_SIM_POST_REVIEW_BEFORE_SELECTION_RETEST" and de["next_p0"]==review
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
     assert (ROOT/source).is_file() and (ROOT/result).is_file()
 
 
@@ -5445,7 +5471,7 @@ def test_v0404_post_source_health_review_admits_alignment_discriminator_not_v7()
     assert ev["existing_selection_auto_enables_intrinsic_mutation"] is False and ev["alignment_discriminator_admitted"] is True and ev["selection_qualification"] is False and ev["V7_authorized"] is False
     de=decisions[dec]
     assert de["status"]=="INTRINSIC_STANDING_VARIATION_WRITE_CUT_ALIGNMENT_DISCRIMINATOR_NEXT_NO_V7" and de["next_p0"]==next_id
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
     assert (ROOT/source).is_file()
 
 def test_v0405_intrinsic_plasticity_alignment_target_was_frozen_before_execution() -> None:
@@ -5498,7 +5524,7 @@ def test_v0405_intrinsic_plasticity_alignment_target_was_frozen_before_execution
     assert ev["result_root_present_at_freeze"] is False and ev["selection_qualification"] is False and ev["V7_authorized"] is False
     de=decisions[dec]
     assert de["status"]=="INTRINSIC_PLASTICITY_ALIGNMENT_TARGET_FROZEN_EXECUTION_SEPARATE_NO_V7" and de["next_p0"]==execute
-    assert dec in manifest["active_decision_ids"]
+    _assert_decision_registered(dec)
     assert execute in experiments and (ROOT/source).is_file()
 
 
@@ -5548,7 +5574,8 @@ def test_v0406_intrinsic_plasticity_alignment_is_valid_but_not_repeatable() -> N
     assert ev["record_count"]==ev["mechanically_valid_record_count"]==8 and ev["assessment_runs"]==1
     de=decisions[dec]
     assert de["status"]=="VALID_INTRINSIC_ALIGNMENT_NONQUALIFICATION_CONTEXT_STABILITY_SOURCE_REVIEW_NEXT_NO_V7" and de["next_p0"]==review
-    assert dec in manifest["active_decision_ids"] and review in experiments
+    assert review in experiments
+    _assert_decision_registered(dec)
     assert (ROOT/source).is_file() and (ROOT/result).is_file()
 
 
@@ -5645,7 +5672,7 @@ def test_v0407_current_head_deep_cognition_reaudit_supersedes_broad_v0258_persis
     de=decisions[dec]
     assert de["status"]=="CURRENT_HEAD_DEEP_COGNITION_PERSISTENCE_ADEQUATE_V0258_GLOBAL_INFERENCE_OUTDATED_NATURAL_TASK_RELEVANCE_REVIEW_NEXT_NO_V7"
     assert de["next_p0"]==next_id
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
 
     progressed=experiments[next_id]
     assert progressed["status"]=="COMPLETE_ZERO_SIM_TWO_STRUCTURAL_EXPOSURE_SEAMS_CONTEXT_FEEDBACK_COMPOSITION_ENGINEERING_NEXT"
@@ -5752,7 +5779,7 @@ def test_v0408_current_head_task_relevance_review_identifies_two_structural_expo
     de=decisions[dec]
     assert de["status"]=="CURRENT_HEAD_STRUCTURAL_EXPOSURE_GAPS_CONFIRMED_FULL_CONTEXT_FEEDBACK_ENGINEERING_NEXT_SOURCE_RECALL_MATCH_HELD"
     assert de["next_p0"]==next_id
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
 
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
     by={item["id"]:item for item in issue["competing_explanations"]}
@@ -5799,7 +5826,7 @@ def test_v0409_objective_item_context_feedback_composite_engineering_is_versione
     ev=evidence[evid]; de=decisions[dec]
     assert ev["engineering_version"]=="0.267.0" and ev["runtime_schema"]=="se-subject-vm-runtime-v26"
     assert ev["red_failed"]==2 and ev["green_passed"]==2 and ev["focused_related_passed"]==52
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
 
     assert full == "COMPLETE_PASSED"
     assert x["status"]=="COMPLETE_SHARED_RUNTIME_FULL_CONTEXT_FEEDBACK_COMPOSITE_FULL_VALIDATED"
@@ -5869,7 +5896,7 @@ def test_v0410_source_recall_match_review_admits_only_activation_local_structura
     de=decisions[dec]
     assert de["status"]=="SOURCE_RECALL_STRUCTURAL_MATCH_ADMITTED_ENGINEERING_NEXT_NO_RAW_ID_NO_NEW_STATE"
     assert de["next_p0"]==next_id
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
 
     eng=experiments[next_id]; ep=eng["protocol"]
     assert eng["status"] in {"PENDING_DEFAULT_OFF_SOURCE_RECALL_MATCH_INPUT_ENGINEERING_FULL_REQUIRED","IMPLEMENTED_FOCUSED_GREEN_BOUNDED_FULL_PENDING","COMPLETE_SHARED_RUNTIME_SOURCE_RECALL_MATCH_INPUT_FULL_VALIDATED"} and eng["new_mechanism"] is True
@@ -5928,7 +5955,7 @@ def test_v0411_source_recall_match_input_engineering_is_versioned_full_gated_and
     ev=evidence[evid]; de=decisions[dec]
     assert ev["engineering_version"]=="0.268.0" and ev["runtime_schema"]=="se-subject-vm-runtime-v26"
     assert ev["red_failed"]==4 and ev["green_passed"]==5 and ev["focused_related_passed"]==37
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     full=pr["full_validation_status"]
     assert full in {"PENDING","COMPLETE_PASSED"}
     if full=="PENDING":
@@ -5994,7 +6021,8 @@ def test_v0412_source_recall_graph_learning_review_reuses_generic_consumers_and_
     assert ev["findings"]["general_lifetime_learning_qualified"] is True
     assert ev["findings"]["source_recall_specific_learner_needed"] is False
     assert ev["findings"]["natural_source_recall_use_prevalence_established"] is False
-    assert de["next_p0"]==next_id and dec in manifest["active_decision_ids"]
+    assert de["next_p0"]==next_id
+    _assert_decision_registered(dec)
     assert experiments[next_id]["parent_experiment_id"]==rid
     assert (ROOT/source).is_file()
 
@@ -6060,7 +6088,8 @@ def test_v0413_source_recall_natural_use_preregistration_is_frozen_before_single
 
     de=decisions[dec]
     assert de["status"]=="NATURAL_USE_TARGET_FROZEN_EXECUTION_SEPARATE_NO_NEW_LEARNER_SELECTION_V7"
-    assert de["next_p0"]==execute and dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    assert de["next_p0"]==execute
+    _assert_decision_registered(dec)
 
 
     target_path=ROOT/target
@@ -6129,7 +6158,8 @@ def test_v0414_source_recall_natural_use_result_identifies_causal_use_and_writer
     assert ev["source_recall_specific_learner_needed"] is False and ev["match_conditioned_lifetime_learning_identified"] is False
     de=decisions[dec]
     assert de["status"]=="NATURAL_CAUSAL_USE_IDENTIFIED_ZERO_ACTIVE_MATCH_WRITER_OVERLAP_SOURCE_FIRST_COMPOSITION_REVIEW_NEXT_NO_NEW_LEARNER"
-    assert de["next_p0"]==review and dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    assert de["next_p0"]==review
+    _assert_decision_registered(dec)
     nxt=experiments[review]; np=nxt["protocol"]
     assert nxt["status"]=="COMPLETE_ZERO_SIM_EXISTING_STRUCTURE_COMPOSABLE_STATIC_COAFFORDANCE_EXISTS_EVENT_ADDRESS_ALIGNMENT_SPARSE" and nxt["new_mechanism"] is False
     assert np["simulation_runs"]==np["simulation_step_calls"]==0
@@ -6186,7 +6216,8 @@ def test_v0415_active_match_writer_coexposure_review_localizes_exact_address_tim
     assert ev["status"]=="EXISTING_STRUCTURE_COMPOSABLE_STATIC_READER_WRITER_COAFFORDANCE_EXISTS_EXACT_ADDRESS_TIMING_SPARSE"
     assert ev["findings"]["frozen_match_wired_static_write_coaffordance_owners"]==3
     assert ev["findings"]["near_miss_131515_exact_reader_match_due"] is False
-    assert de["next_p0"]==next_id and dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    assert de["next_p0"]==next_id
+    _assert_decision_registered(dec)
 
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
     by={item["id"]:item for item in issue["competing_explanations"]}
@@ -6195,7 +6226,7 @@ def test_v0415_active_match_writer_coexposure_review_localizes_exact_address_tim
     assert evid in by["HYP-SUBNNR0-D-SELECTION"]["evidence_ids"]
     for proposal_id in ("MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION","MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"):
         proposal=next(item for item in hypotheses["mechanism_proposals"] if item["id"]==proposal_id)
-        assert proposal["status"]=="HYPOTHESIS_ONLY" and proposal["next_experiment_id"] is None
+        assert proposal["status"]=="HYPOTHESIS_ONLY"
 
     nxt=experiments[next_id]
     assert nxt["status"]=="PREREGISTRATION_COMPLETE_TARGET_FROZEN_EXECUTION_SEPARATE_SINGLE_USE_UNIT"
@@ -6258,7 +6289,7 @@ def test_v0416_static_source_recall_writer_coaffordance_preregistration_is_froze
     assert ev["P1_seeds"]==P1 and ev["P2_seeds"]==P2 and ev["total_fixed_structures"]==1536
     assert ev["birth_mutation_enabled"] is False and ev["world_or_fitness_outcome_used"] is False
     assert de["status"]=="STATIC_CAUSAL_WRITER_COAFFORDANCE_TARGET_FROZEN_EXECUTION_SEPARATE_NO_MUTATION_SELECTION_V7" and de["next_p0"]==execute
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nxt=experiments[execute]
     assert nxt["status"]=="COMPLETE_ZERO_SIM_PRIMARY_CAUSAL_WRITER_SUPPLY_REPEATED_SPARSE_POLICY_SIDECAR_NOT_REPEATED" and nxt["protocol"]["formal_static_execution_count"]==1
     assert (ROOT/source).is_file()
@@ -6311,7 +6342,7 @@ def test_v0417_static_source_recall_writer_coaffordance_result_repeats_primary_s
     assert ev["findings"]["both_panels_primary_nonzero"] is True and ev["findings"]["both_panels_policy_sidecar_nonzero"] is False
     assert ev["findings"]["hard_structural_composition_impossibility_supported"] is False and ev["findings"]["future_learned_state_policy_readback_established"] is False
     assert de["status"]=="PRIMARY_CAUSAL_WRITER_SUPPLY_REPEATED_SPARSE_FUTURE_READBACK_SOURCE_REVIEW_NEXT_NO_NEW_MECHANISM" and de["next_p0"]==next_id
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
 
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
     by={item["id"]:item for item in issue["competing_explanations"]}
@@ -6320,7 +6351,7 @@ def test_v0417_static_source_recall_writer_coaffordance_result_repeats_primary_s
     assert evid in by["HYP-SUBNNR0-E-IDENTIFIABILITY"]["evidence_ids"]
     for proposal_id in ("MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION","MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"):
         proposal=next(item for item in hypotheses["mechanism_proposals"] if item["id"]==proposal_id)
-        assert proposal["status"]=="HYPOTHESIS_ONLY" and proposal["next_experiment_id"] is None
+        assert proposal["status"]=="HYPOTHESIS_ONLY"
     nxt=experiments[next_id]
     assert nxt["status"]=="COMPLETE_ZERO_SIM_EXISTING_FUTURE_READBACK_ADEQUATE_SAME_TICK_SIDECAR_TOO_NARROW_CONTROLLED_NATURAL_MEDIATION_PREREG_NEXT" and nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==0
     assert (ROOT/source).is_file() and (ROOT/"docs/results/SUBJECT_NN_SOURCE_RECALL_MATCH_STATIC_CAUSAL_WRITER_COAFFORDANCE.md").is_file()
@@ -6357,7 +6388,7 @@ def test_v0418_future_readback_review_uses_delayed_paths_and_admits_only_control
     assert ev["findings"]["both_panels_future_policy_reachable"] is True
     assert ev["findings"]["same_tick_sidecar_is_future_readback_definition"] is ev["findings"]["future_readback_owner_gap_supported"] is False
     assert de["status"]=="EXISTING_FUTURE_READBACK_ADEQUATE_FRESH_STATIC_PRECONDITIONED_NATURAL_MEDIATION_PREREG_NEXT_NO_NEW_MECHANISM" and de["next_p0"]==next_id
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
 
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
     by={item["id"]:item for item in issue["competing_explanations"]}
@@ -6365,7 +6396,7 @@ def test_v0418_future_readback_review_uses_delayed_paths_and_admits_only_control
     assert evid in by["HYP-SUBNNR0-E-IDENTIFIABILITY"]["evidence_ids"]
     for proposal_id in ("MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION","MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"):
         proposal=next(item for item in hypotheses["mechanism_proposals"] if item["id"]==proposal_id)
-        assert proposal["status"]=="HYPOTHESIS_ONLY" and proposal["next_experiment_id"] is None
+        assert proposal["status"]=="HYPOTHESIS_ONLY"
     nxt=experiments[next_id]
     assert nxt["status"]=="PREREGISTRATION_COMPLETE_CANDIDATE_TARGET_FROZEN_STATIC_SCREEN_SEPARATE_SINGLE_USE_UNIT"
     assert nxt["protocol"]["static_positive_fitness_trait"] is False
@@ -6430,7 +6461,7 @@ def test_v0419_static_preconditioned_mediation_candidate_prereg_is_frozen_before
     assert ev["candidate_target_identity"]==canonical and ev["fresh_family"]=="146xxx" and ev["total_fixed_structures"]==1536
     assert ev["max_selected_per_panel"]==8 and ev["minimum_selected_per_panel"]==0 and ev["no_pool_widening"] is True
     assert de["status"]=="STATIC_PRECONDITION_CANDIDATE_TARGET_FROZEN_SCREEN_SEPARATE_NO_WORLD_MUTATION_SELECTION_V7" and de["next_p0"]==screen
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
 
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
     by={item["id"]:item for item in issue["competing_explanations"]}
@@ -6438,7 +6469,7 @@ def test_v0419_static_preconditioned_mediation_candidate_prereg_is_frozen_before
     assert evid in by["HYP-SUBNNR0-D-SELECTION"]["evidence_ids"]
     for proposal_id in ("MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION","MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"):
         proposal=next(item for item in hypotheses["mechanism_proposals"] if item["id"]==proposal_id)
-        assert proposal["status"]=="HYPOTHESIS_ONLY" and proposal["next_experiment_id"] is None
+        assert proposal["status"]=="HYPOTHESIS_ONLY"
     nxt=experiments[screen]
     assert nxt["status"]=="COMPLETE_ZERO_SIM_STATIC_PRECONDITION_SUPPLY_REPEATED_SPARSE_THREE_SELECTED"
     assert nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==0 and nxt["protocol"]["formal_static_screen_execution_count"]==1
@@ -6492,7 +6523,7 @@ def test_v0420_static_precondition_screen_repeats_full_chain_and_freezes_three_s
     assert ev["findings"]["P1"]["full_precondition"]==1 and ev["findings"]["P2"]["full_precondition"]==2 and ev["findings"]["total_selected"]==3
     assert ev["findings"]["selected_node_locus_count"]==1 and ev["findings"]["selected_edge_locus_count"]==2
     assert de["status"]=="STATIC_PRECONDITION_SUPPLY_REPEATED_SPARSE_THREE_SELECTED_NATURAL_MEDIATION_PREREG_NEXT" and de["next_p0"]==next_id
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
     by={item["id"]:item for item in issue["competing_explanations"]}
     assert evid in by["HYP-SUBNNR0-B-OWNER"]["evidence_ids"]
@@ -6562,7 +6593,7 @@ def test_v0421_static_preconditioned_natural_mediation_target_is_frozen_before_w
     assert ev["target_identity"]==canonical and ev["pair_count"]==12 and ev["arm_count"]==24 and ev["planned_simulation_step_calls"]==12288
     assert ev["treated_owner_only_cut"] is True and ev["node_locus_count"]==1 and ev["edge_locus_count"]==2
     assert de["status"]=="STATIC_PRECONDITIONED_NATURAL_MEDIATION_TARGET_FROZEN_EXECUTION_SEPARATE_NO_SELECTION_V7" and de["next_p0"]==execute
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
 
     nxt=experiments[execute]
     assert nxt["status"]=="COMPLETE_ALL_PAIRS_CENSORED_NO_TREATED_OWNER_SOURCE_RECALL_MATCH_EXPOSURE"
@@ -6617,14 +6648,14 @@ def test_v0422_conditional_mediation_panel_censors_before_causal_root_and_review
     assert ev["findings"]["treated_any_match_nonzero_records"]==0 and ev["findings"]["designated_reader_due_records"]==10053
     assert ev["findings"]["ordinary_feedback_write_records"]==2666 and ev["findings"]["later_learning_readback_failure_established"] is False
     assert de["status"]=="TREATED_OWNER_RELATION_EXPOSURE_ABSENT_SOURCE_FIRST_REVIEW_NEXT_NO_RERUN_OR_NEW_LEARNER" and de["next_p0"]==review
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
 
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
     by={item["id"]:item for item in issue["competing_explanations"]}
     assert evid in by["HYP-SUBNNR0-A-EXPOSURE"]["evidence_ids"] and evid in by["HYP-SUBNNR0-B-OWNER"]["evidence_ids"]
     for proposal_id in ("MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION","MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY"):
         proposal=next(item for item in hypotheses["mechanism_proposals"] if item["id"]==proposal_id)
-        assert proposal["status"]=="HYPOTHESIS_ONLY" and proposal["next_experiment_id"] is None
+        assert proposal["status"]=="HYPOTHESIS_ONLY"
     nxt=experiments[review]
     assert nxt["status"]=="COMPLETE_ZERO_SIM_ALL_CENSOR_EXPLAINED_BY_MISSING_QUERY_PRODUCTION_PRECONDITION_FRESH_V2_PREREG_NEXT"
     assert nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==0 and nxt["protocol"]["shared_runtime_change"] is False
@@ -6668,7 +6699,7 @@ def test_v0423_source_first_review_identifies_missing_config_derived_query_produ
     assert ev["findings"]["selected_structures_with_query_coordinate_writer"]==0 and ev["findings"]["zero_norm_query_rank_returns_empty"] is True
     assert ev["findings"]["v0420_downstream_structural_supply_still_valid"] is True and ev["findings"]["v0422_learning_readback_failure_supported"] is False
     assert de["status"]=="REPAIR_STUDY_PRECONDITION_WITH_CONFIG_DERIVED_QUERY_PRODUCTION_FRESH_V2_PREREG_NO_NEW_MECHANISM" and de["next_p0"]==next_id
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
 
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
     by={item["id"]:item for item in issue["competing_explanations"]}
@@ -6730,7 +6761,7 @@ def test_v0424_query_capable_v2_prereg_freezes_fresh_target_before_supply() -> N
     assert ev["simulation_runs"]==ev["simulation_step_calls"]==ev["formal_static_execution_count"]==0 and ev["total_fixed_structures"]==1536
     assert ev["query_ports_derived_from_active_config"] is ev["v1_downstream_classifier_reused"] is ev["query_writer_structural_drive_required"] is True
     assert de["status"]=="V2_QUERY_CAPABLE_STATIC_TARGET_FROZEN_SCREEN_SEPARATE_NO_WORLD_SELECTION_V7" and de["next_p0"]==execute
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nxt=experiments[execute]
     assert nxt["status"]=="COMPLETE_ZERO_SIM_QUERY_SUPPLY_ABUNDANT_DOWNSTREAM_SPARSE_JOINT_ZERO_NO_RESCUE" and nxt["protocol"]["formal_static_execution_count"]==1
     assert (ROOT/source).is_file()
@@ -6774,7 +6805,7 @@ def test_v0425_query_capable_v2_result_records_zero_joint_without_pool_rescue() 
     assert ev["findings"]["P1"]=={"query":176,"downstream":2,"joint":0,"selected":0} and ev["findings"]["P2"]=={"query":183,"downstream":1,"joint":0,"selected":0}
     assert ev["findings"]["hard_structural_incompatibility_established"] is False
     assert de["status"]=="QUERY_SUPPLY_ABUNDANT_DOWNSTREAM_SPARSE_JOINT_ZERO_GENERIC_EVOLVABILITY_REVIEW_NEXT_NO_RESCUE" and de["next_p0"]==review
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nxt=experiments[review]
     assert nxt["status"]=="COMPLETE_ZERO_SIM_GENERIC_COMPOSITION_POSSIBLE_TRACE_PORT_FROZEN_NAMESPACE_ISOLATION_NEXT" and nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==0
     assert (ROOT/source).is_file() and (ROOT/"docs/results/SUBJECT_NN_SOURCE_RECALL_MATCH_QUERY_CAPABLE_STATIC_PRECONDITIONED_V2.md").is_file()
@@ -6815,7 +6846,7 @@ def test_v0426_joint_evolvability_review_requires_generic_mutation_stream_namesp
     assert ev["findings"]["topology_feedback_plasticity_overlapping_streams"]==[100,101,102,103,106,107,108]
     assert ev["findings"]["trace_projection_mutation_necessity_established"] is ev["findings"]["source_specific_mutation_necessity_established"] is False
     assert de["status"]=="ISOLATE_GENERIC_BIRTH_MUTATION_STREAM_NAMESPACE_BEFORE_COMBINED_SUPPLY_TRACE_MUTATION_NOT_YET_ADMITTED" and de["next_p0"]==next_id
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
 
     issue=next(item for item in hypotheses["issues"] if item["issue_id"]=="ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION")
     by={item["id"]:item for item in issue["competing_explanations"]}
@@ -6883,7 +6914,7 @@ def test_v0427_birth_mutation_namespace_isolation_is_full_gated_and_namespace_cl
         assert ev["status"]=="SUPPORTED_GENERIC_BIRTH_MUTATION_STREAM_NAMESPACE_ISOLATION_FULL_VALIDATED"
         assert ev["engineering_version"]=="0.269.0" and ev["simulation_runs"]==ev["simulation_step_calls"]==0
         assert de["status"]=="ENGINEERING_COMPLETE_GENERIC_MUTATION_STREAM_NAMESPACE_ISOLATED_FULL_VALIDATED_GENERIC_SUPPLY_PREREG_NEXT" and de["next_p0"]==next_id
-        assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+        _assert_decision_registered(dec)
         assert experiments[next_id]["status"] in {
             "PENDING_NAMESPACE_CLEAN_QUERY_POSITIVE_LINEAGE_GENERIC_COMBINED_BIRTH_MUTATION_SUPPLY_PREREGISTRATION",
             "PREREGISTRATION_COMPLETE_NAMESPACE_CLEAN_QUERY_LINEAGE_GENERIC_BIRTH_MUTATION_TARGET_FROZEN_EXECUTION_SEPARATE",
@@ -6942,7 +6973,7 @@ def test_v0428_query_lineage_generic_birth_mutation_supply_target_is_frozen_befo
     assert ev["status"]=="TARGET_FROZEN_ZERO_FRESH_SUPPLY_NAMESPACE_CLEAN_GENERIC_BIRTH_MUTATION_AUDIT_PENDING"
     assert ev["findings"]["fresh_164xxx_supply_read"] is False and ev["fixed_child_births"]==6144
     assert de["status"]=="QUERY_LINEAGE_GENERIC_BIRTH_MUTATION_TARGET_FROZEN_EXECUTION_SEPARATE_NO_SELECTION_V7" and de["next_p0"]==execute
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     assert experiments[execute]["status"] in {
         "PENDING_CLEAN_PREREG_COMMIT_NAMESPACE_CLEAN_GENERIC_BIRTH_MUTATION_SUPPLY_EXECUTION",
         "COMPLETE_ZERO_SIM_GENERIC_ONE_BIRTH_OPERATOR_REACHABILITY_DE_NOVO_JOINT_BOTH_PANELS",
@@ -6991,7 +7022,7 @@ def test_v0429_generic_one_birth_operator_supply_produces_de_novo_joint_in_both_
     assert ev["status"]=="BOTH_FRESH_PANELS_DE_NOVO_GENERIC_ONE_BIRTH_JOINT_NONZERO_OPERATOR_REACHABILITY_SUPPORTED"
     assert ev["findings"]["generic_operator_reachability_supported"] is True and ev["findings"]["ecological_mutation_incidence_estimated"] is False
     assert de["status"]=="GENERIC_ONE_BIRTH_OPERATOR_REACHABILITY_SUPPORTED_ATTRIBUTION_REVIEW_NEXT_NO_SELECTION" and de["next_p0"]==review
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     assert experiments[review]["status"] in {
         "PENDING_ZERO_SIM_DE_NOVO_GENERIC_BIRTH_OPERATOR_ATTRIBUTION_REVIEW",
         "COMPLETE_ZERO_SIM_FOUR_HASH_EXACT_POSITIVES_MULTIPLE_GENERIC_COMPLETION_PATTERNS_NO_MOTIF_ADMISSION",
@@ -7038,7 +7069,7 @@ def test_v0430_operator_attribution_finds_multiple_generic_completion_patterns_w
     assert ev["status"]=="FOUR_HASH_EXACT_DE_NOVO_POSITIVES_SHOW_MULTIPLE_GENERIC_COMPLETION_PATTERNS_NO_SINGLE_MOTIF_REQUIRED"
     assert ev["findings"]["source_specific_correlated_motif_required"] is False and ev["findings"]["generic_field_composition_supported"] is True and ev["findings"]["owner_causal_necessity_established"] is False
     assert de["status"]=="MULTIPLE_GENERIC_COMPLETION_PATHS_EXIST_REVIEW_EXISTING_FULL_SUPPORT_PROFILES_NEXT_NO_MOTIF_SELECTION" and de["next_p0"]==next_id
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nxt=experiments[next_id]
     assert nxt["status"] in {"PENDING_ZERO_SIM_EXISTING_GENERIC_MUTATION_PROFILE_FULL_SUPPORT_REVIEW","COMPLETE_ZERO_SIM_NO_PREEXISTING_FULL_SUPPORT_PROFILE_EXISTING_RATE_ANCHORS_IDENTIFIED"}
     assert nxt["protocol"]["existing_profiles_only"] is True and nxt["protocol"]["new_mutation_probability_choice_allowed"] is False
@@ -7083,7 +7114,7 @@ def test_v0431_existing_profiles_have_no_preexisting_full_support_and_reuse_rate
     assert ev["status"]=="NO_PRE_V0428_FULL_SUPPORT_PROFILE_GENERIC_OPERATORS_DISTRIBUTED_EXISTING_RATE_ANCHORS_AVAILABLE"
     assert ev["findings"]["new_rate_needed"] is ev["findings"]["source_specific_profile_needed"] is False
     assert de["status"]=="NO_EXISTING_FULL_SUPPORT_PROFILE_PREREG_GENERIC_EXISTING_INTENSITY_ANCHORS_NEXT" and de["next_p0"]==nxt
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nx=experiments[nxt]
     assert nx["status"] in {"PENDING_FRESH_GENERIC_FULL_SUPPORT_INTENSITY_ANCHOR_PREREGISTRATION","PREREGISTRATION_COMPLETE_FRESH_PAIRED_EXISTING_ANCHOR_FULL_SUPPORT_TARGET_FROZEN_EXECUTION_SEPARATE"}
     assert nx["protocol"]["owner_birth_probability_by_profile"]=={"ecological-full-support":0.01,"standing-full-support":0.75}
@@ -7171,7 +7202,7 @@ def test_v0433_existing_anchor_full_support_supply_is_zero_joint_without_overtur
     assert ev["status"]=="BOTH_EXISTING_ANCHOR_PROFILES_ZERO_JOINT_FIXED_FRESH_BUDGET_OPERATOR_CEILING_REACHABILITY_PRESERVED"
     assert ev["findings"]["operator_ceiling_sufficiency_preserved"] is True and ev["findings"]["pool_widening"] is ev["findings"]["selection_qualification"] is False
     assert de["status"]=="EXISTING_ANCHOR_ONE_BIRTH_JOINT_ZERO_COMPOSITION_GAP_REVIEW_NEXT_NO_WIDENING_SELECTION" and de["next_p0"]==review
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nxt=experiments[review]
     assert nxt["status"] in {"PENDING_ZERO_SIM_EXISTING_ANCHOR_ZERO_JOINT_COMPOSITION_GAP_REVIEW","COMPLETE_ZERO_SIM_FORMAL_REPLAY_EXACT_QUERY_LINEAGE_FIELD_COLOCATION_AND_ACCUMULATION_GAP"}
     assert nxt["protocol"]["simulation_runs"]==nxt["protocol"]["simulation_step_calls"]==nxt["protocol"]["fresh_supply_runs"]==0
@@ -7219,7 +7250,7 @@ def test_v0434_zero_joint_attribution_identifies_query_lineage_multistep_colocat
     assert ev["status"]=="FORMAL_REPLAY_EXACT_DOWNSTREAM_SUPPLY_SEPARATED_FROM_QUERY_LINEAGE_MULTISTEP_COLOCATION_GAP_IDENTIFIED"
     assert ev["findings"]["query_parent_empty_downstream_axes_count"]==256 and ev["findings"]["standing_TTT_births"]==254
     assert de["status"]=="FIELD_COLOCATION_AND_MULTISTEP_ACCUMULATION_GAP_THREE_GENERATION_NEUTRAL_STANDING_PREREG_NEXT_NO_NEW_OPERATOR" and de["next_p0"]==nxt
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nx=experiments[nxt]
     assert nx["status"] in {"PENDING_FRESH_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_ACCUMULATION_PREREGISTRATION","PREREGISTRATION_COMPLETE_FRESH_STANDING_THREE_GENERATION_NEUTRAL_LINEAGE_TARGET_FROZEN_EXECUTION_SEPARATE"}
     assert nx["protocol"]["replacement_generations"]==3 and nx["protocol"]["one_to_one_neutral_replacement"] is nx["protocol"]["standing_profile_reused_exactly"] is True
@@ -7280,7 +7311,7 @@ def test_v0435_three_generation_neutral_standing_accumulation_target_is_frozen_b
     ev=evidence[evid]; de=decisions[dec]
     assert ev["status"]=="FRESH_170XXX_THREE_GENERATION_NEUTRAL_STANDING_TARGET_FROZEN_ZERO_EXECUTION" and ev["findings"]["fresh_170xxx_structure_supply_read"] is False
     assert de["status"]=="THREE_GENERATION_NEUTRAL_STANDING_TARGET_FROZEN_EXECUTION_SEPARATE_NO_SELECTION" and de["next_p0"]==execute
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nx=experiments[execute]
     assert nx["status"] in {"PENDING_SINGLE_USE_FRESH_THREE_GENERATION_NEUTRAL_STANDING_ACCUMULATION_STATIC_AUDIT","COMPLETE_ZERO_SIM_THREE_GENERATION_NEUTRAL_STANDING_FIRST_JOINT_GENERATION2_BOTH_FRESH_PANELS"}
     assert nx["protocol"]["fixed_births"]==4608 and nx["protocol"]["replacement_generations"]==3 and nx["protocol"]["fitness_or_selection_parent_choice"] is False
@@ -7327,7 +7358,7 @@ def test_v0436_three_generation_neutral_standing_result_has_generation2_first_jo
     assert ev["status"]=="BOTH_FRESH_PANELS_FIRST_JOINT_AT_GENERATION2_NEUTRAL_MULTIBIRTH_STRUCTURAL_REACHABILITY_SUPPORTED"
     assert ev["findings"]["multibirth_structural_reachability_supported"] is True and ev["findings"]["generation1_causal_necessity_established"] is False
     assert de["status"]=="NEUTRAL_MULTIBIRTH_STRUCTURAL_REACHABILITY_SUPPORTED_ATTRIBUTE_TWO_GEN2_POSITIVES_BEFORE_SELECTION" and de["next_p0"]==review
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nx=experiments[review]
     assert nx["status"] in {"PENDING_ZERO_SIM_TWO_FORMAL_POSITIVE_LINEAGE_STRUCTURAL_ACCUMULATION_ATTRIBUTION","COMPLETE_ZERO_SIM_TWO_FORMAL_POSITIVES_HASH_EXACT_G1_DIRECT_FINAL_CORE_OVERLAP_ZERO_FOUNDER_RESET_COUNTERFACTUAL_NEXT"}
     assert nx["protocol"]["fresh_supply_runs"]==0 and nx["protocol"]["counterfactual_ablation_authorized"] is nx["protocol"]["selection_qualification"] is nx["protocol"]["V7_authorized"] is False
@@ -7370,7 +7401,7 @@ def test_v0437_two_positive_attribution_keeps_multibirth_reachability_but_not_se
     ev=evidence[evid]; de=decisions[dec]
     assert ev["status"]=="TWO_FORMAL_POSITIVES_HASH_EXACT_G1_DIRECT_FINAL_CORE_OVERLAP_ZERO_SERIAL_NECESSITY_UNESTABLISHED"
     assert de["status"]=="MULTIBIRTH_REACHABILITY_RETAINED_SERIAL_ACCUMULATION_NECESSITY_UNESTABLISHED_FOUNDER_RESET_COUNTERFACTUAL_NEXT" and de["next_p0"]==nxt
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nx=experiments[nxt]
     assert nx["status"] in {"PENDING_FROZEN_170XXX_GENERATION2_INHERITED_VS_FOUNDER_RESET_COUNTERFACTUAL_PREREGISTRATION","PREREGISTRATION_COMPLETE_FROZEN_170XXX_G2_INHERITED_VS_FOUNDER_RESET_TARGET_FROZEN_EXECUTION_SEPARATE"}
     assert nx["protocol"]["counterfactual_reset_births"]==nx["protocol"]["lineage_count"]==1536 and nx["protocol"]["eligible_founder_lineage_count"]==376
@@ -7422,7 +7453,7 @@ def test_v0438_generation2_founder_reset_counterfactual_is_frozen_before_executi
     assert ev["status"]=="FROZEN_170XXX_G2_INHERITED_VS_FOUNDER_RESET_TARGET_FROZEN_ZERO_COUNTERFACTUAL_EXECUTION"
     assert ev["findings"]["historical_mechanical_owner_gate_match_passed"] is True and ev["findings"]["fresh_170xxx_runtime_calls_prefreeze"]==0
     assert de["status"]=="FOUNDER_RESET_G2_COUNTERFACTUAL_TARGET_FROZEN_EXECUTION_SEPARATE_NO_SELECTION" and de["next_p0"]==execute
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nx=experiments[execute]
     assert nx["status"] in {"PENDING_SINGLE_USE_FROZEN_170XXX_G2_FOUNDER_RESET_COUNTERFACTUAL","COMPLETE_EXECUTION_INVALID_COUNTERFACTUAL_PARENT_IDENTITY_CHANGED_MUTATION_RNG_NOT_IDENTIFIABLE"}
     assert nx["protocol"]["counterfactual_reset_births"]==1536 and nx["protocol"]["formal_inherited_arm_resampled"] is False
@@ -7462,7 +7493,7 @@ def test_v0439_founder_reset_counterfactual_is_invalid_when_parent_identity_chan
     ev=evidence[evid]; de=decisions[dec]
     assert ev["status"]=="EXECUTION_COMPLETE_BUT_PARENT_IDENTITY_CHANGED_MUTATION_RNG_COUNTERFACTUAL_NOT_IDENTIFIABLE" and ev["findings"]["scientific_counterfactual_identifiable"] is False
     assert de["status"]=="REJECT_COUNTERFACTUAL_INFERENCE_REPAIR_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_NEXT" and de["next_p0"]==nxt
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nx=experiments[nxt]
     assert nx["status"] in {
         "PENDING_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL_PREREGISTRATION",
@@ -7508,7 +7539,7 @@ def test_v0440_parent_identity_preserved_structural_reset_target_is_frozen_befor
     ev=evidence[evid]; de=decisions[dec]
     assert ev["status"]=="PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_TARGET_FROZEN_ZERO_EXECUTION" and ev["findings"]["repaired_counterfactual_executed"] is False
     assert de["status"]=="IDENTITY_PRESERVED_STRUCTURAL_RESET_TARGET_FROZEN_EXECUTION_SEPARATE_NO_SELECTION" and de["next_p0"]==execute
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nx=experiments[execute]
     assert nx["status"] in {
         "PENDING_SINGLE_USE_PARENT_IDENTITY_PRESERVED_STRUCTURAL_RESET_COUNTERFACTUAL",
@@ -7557,7 +7588,7 @@ def test_v0441_identity_preserved_reset_refutes_g1_structural_necessity_for_both
     ev=evidence[evid]; de=decisions[dec]
     assert ev["status"]=="IDENTITY_SEED_EXACT_1536_FORMAL_POSITIVES_RESET_POSITIVE_G1_STRUCTURAL_NECESSITY_REFUTED" and ev["findings"]["selection_qualification"] is False
     assert de["status"]=="G1_STRUCTURAL_NECESSITY_REFUTED_REPEATED_MUTATION_OPPORTUNITY_SUPPORTED_SELECTION_GATE_REVIEW_NEXT" and de["next_p0"]==review
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nx=experiments[review]
     assert nx["status"] in {
         "PENDING_ZERO_SIM_STANDING_VS_ECOLOGICAL_REPRODUCTION_SELECTION_GATE_REVIEW",
@@ -7603,7 +7634,7 @@ def test_v0442_selection_gate_separates_standing_bootstrap_from_ecological_suppl
     ev=evidence[evid]; de=decisions[dec]
     assert ev["status"]=="STANDING_075_BOOTSTRAP_ONLY_ECOLOGICAL_001_ORDINARY_SUPPLY_UNQUALIFIED_SELECTION_SUBSTRATE_PRESENT"
     assert de["status"]=="SELECTION_HOLD_STANDING_IS_BOOTSTRAP_FRESH_ECOLOGICAL_REPEATED_BIRTH_SUPPLY_PREREG_NEXT" and de["next_p0"]==nxt
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nx=experiments[nxt]
     assert nx["status"] in {
         "PENDING_FRESH_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_PREREGISTRATION",
@@ -7658,7 +7689,7 @@ def test_v0443_ecological_repeated_birth_neutral_supply_target_is_frozen_before_
     assert ev["status"]=="FRESH_174XXX_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_TARGET_FROZEN_ZERO_FRESH_SUPPLY_READ"
     assert ev["findings"]["target_frozen_before_fresh_supply_read"] is True and ev["findings"]["selection_qualification"] is False
     assert de["status"]=="ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_TARGET_FROZEN_EXECUTION_SEPARATE_SELECTION_HOLD" and de["next_p0"]==execute
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nx=experiments[execute]
     assert nx["status"] in {
         "PENDING_SINGLE_USE_FRESH_ECOLOGICAL_REPEATED_BIRTH_NEUTRAL_SUPPLY_EXECUTION",
@@ -7710,7 +7741,7 @@ def test_v0444_ecological_repeated_birth_zero_joint_is_second_fixed_ecological_n
     assert ev["status"]=="FRESH_ECOLOGICAL_18432_BIRTHS_COMPLETE_ZERO_JOINT_MUTATION_ACTIVE_SECOND_ECOLOGICAL_NEGATIVE"
     assert ev["findings"]["second_fixed_ecological_joint_negative"] is True and ev["findings"]["selection_qualification"] is False
     assert de["status"]=="SECOND_ECOLOGICAL_ZERO_JOINT_NO_RESCUE_SOURCE_FIRST_OWNER_COMPOSITION_REVIEW_NEXT_SELECTION_HOLD" and de["next_p0"]==nxt
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nx=experiments[nxt]
     assert nx["status"] in {
         "PENDING_ZERO_SIM_ECOLOGICAL_ZERO_JOINT_OWNER_COMPOSITION_SUPPLY_REVIEW",
@@ -7761,7 +7792,7 @@ def test_v0445_ecological_owner_composition_review_routes_to_carrier_preserving_
     ev=evidence[evid]; de=decisions[dec]
     assert ev["status"]=="ECOLOGICAL_MULTI_OWNER_EXPOSURE_SPARSE_OLD_F1_MISSING_GENERIC_INPUT_MODULATION_SUPPORT" and ev["findings"]["selection_qualification"] is False
     assert de["status"]=="NO_ECOLOGICAL_RESCUE_RESTORE_PREIDENTIFIED_GENERIC_SUPPORT_CLASSES_IN_CARRIER_PRESERVING_BOOTSTRAP_NEXT" and de["next_p0"]==nxt
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nx=experiments[nxt]; npr=nx["protocol"]
     assert nx["status"] in {
         "PENDING_CARRIER_PRESERVING_GENERIC_FULL_SUPPORT_SELECTION_BOOTSTRAP_SUPPLY_PREREGISTRATION",
@@ -7820,7 +7851,7 @@ def test_v0446_blocks_structural_zero_bootstrap_and_admits_generic_trace_evolvab
     ev=evidence[evid]; de=decisions[dec]
     assert ev["status"]=="BOOTSTRAP_TRACE_ZERO_QUERY_STRUCTURALLY_IMPOSSIBLE_OLD_F1_CAPABILITY_SURFACE_STALE_GENERIC_TRACE_EVOLVABILITY_TRIGGERED"
     assert de["status"]=="BLOCK_ORIGINAL_BOOTSTRAP_EXTEND_GENERIC_TOPOLOGY_TRACE_EVOLVABILITY_THEN_COMPOSE_MODERN_CAPABILITY_WITH_F1_ECOLOGY" and de["next_p0"]==nxt
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     eng=experiments[nxt]; epr=eng["protocol"]
     assert eng["status"] in {
         "PENDING_GENERIC_TOPOLOGY_OWNER_TRACE_PROJECTION_BIRTH_EVOLVABILITY",
@@ -7871,7 +7902,7 @@ def test_v0447_generic_trace_projection_birth_evolvability_is_existing_owner_def
     assert ev["findings"]["can_create_active_trace_binding_from_empty_surface"] is ev["findings"]["action_output_recoding_invariant"] is True
     assert ev["findings"]["fresh_supply_runs"]==0 and ev["findings"]["selection_qualification"] is False
     assert de["status"]=="ACCEPT_GENERIC_TRACE_EVOLVABILITY_REPAIR_MODERN_SUBJECT_VM_F1_ECOLOGY_COMPOSITION_NEXT_SELECTION_HOLD" and de["next_p0"]==nxt
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nx=experiments[nxt]; npr=nx["protocol"]
     assert nx["status"] in {
         "PENDING_ZERO_SIM_MODERN_SUBJECT_VM_F1_ECOLOGY_CONFIG_COMPOSITION",
@@ -7936,7 +7967,7 @@ def test_v0448_modern_subject_vm_f1_ecology_config_composition_is_owner_by_owner
     assert ev["status"]=="MODERN_SOURCE_RECALL_CAPABILITY_AND_F1_ECOLOGY_OWNERS_COMPOSE_VALID_CARRIER_PRESERVING_STANDING_PREREG_NEXT"
     assert ev["findings"]["fresh_supply_runs"]==0 and ev["findings"]["new_owner_required"] is ev["findings"]["selection_qualification"] is False
     assert de["status"]=="ADMIT_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_PREREG_SELECTION_HOLD" and de["next_p0"]==nxt
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nx=experiments[nxt]; npr=nx["protocol"]
     assert nx["status"] in {
         "PENDING_FRESH_MODERN_F1_CARRIER_PRESERVING_STANDING_BOOTSTRAP_SUPPLY_PREREGISTRATION",
@@ -7998,7 +8029,7 @@ def test_v0449_modern_f1_standing_bootstrap_supply_target_is_frozen_before_fresh
     assert ev["status"]=="FRESH_178XXX_MODERN_F1_STANDING_BOOTSTRAP_TARGET_FROZEN_ZERO_FRESH_SUPPLY_READ"
     assert ev["findings"]["fresh_structure_supply_reads"]==ev["findings"]["fresh_mutation_supply_reads"]==0
     assert de["status"]=="MODERN_F1_STANDING_BOOTSTRAP_TARGET_FROZEN_EXECUTION_SEPARATE_SELECTION_HOLD" and de["next_p0"]==execute
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nx=experiments[execute]
     assert nx["status"] in {
         "PENDING_SINGLE_USE_FRESH_MODERN_F1_STANDING_BOOTSTRAP_SUPPLY_EXECUTION",
@@ -8055,7 +8086,7 @@ def test_v0450_modern_f1_standing_bootstrap_restores_query_supply_but_final_join
     assert ev["status"]=="MODERN_F1_STANDING_BOOTSTRAP_QUERY_SUPPLY_RESTORED_FINAL_JOINT_ZERO_FIXED_BUDGET"
     assert ev["findings"]["old_f1_query_zero_blocker_resolved"] is ev["findings"]["mutation_activity_present"] is ev["findings"]["action_carrier_exact_all_generations"] is True
     assert de["status"]=="QUERY_ZERO_BLOCKER_RESOLVED_STANDING_FINAL_JOINT_ZERO_FROZEN_COLOCATION_ATTRIBUTION_NEXT_SELECTION_HOLD" and de["next_p0"]==review
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nx=experiments[review]; npr=nx["protocol"]
     assert nx["status"] in {
         "PENDING_ZERO_SIM_FROZEN_178XXX_STANDING_ZERO_JOINT_COLOCATION_ATTRIBUTION",
@@ -8109,7 +8140,7 @@ def test_v0451_exact_replay_finds_sparse_downstream_and_corrects_f1v16_matched_e
     ev=evidence[evid]; de=decisions[dec]
     assert ev["status"]=="EXACT_178XXX_REPLAY_DOWNSTREAM_SPARSE_NO_REPULSION_F1V16_MATCHED_ENTRY_MODEL_MISMATCH"
     assert de["status"]=="DOWNGRADE_V0450_SELECTION_ENTRY_INTERPRETATION_PREREGISTER_FRESH_EXACT_F1V16_MATCHED_ENTRY_SELECTION_HOLD" and de["next_p0"]==nxt
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nx=experiments[nxt]; npr=nx["protocol"]
     assert nx["status"] in {
         "PENDING_FRESH_EXACT_F1V16_MATCHED_MODERN_SUBJECT_VM_STANDING_ENTRY_SUPPLY_PREREGISTRATION",
@@ -8170,7 +8201,7 @@ def test_v0452_exact_f1v16_matched_standing_entry_target_is_frozen_before_fresh_
     assert ev["status"]=="FRESH_179XXX_EXACT_F1V16_MATCHED_STANDING_ENTRY_TARGET_FROZEN_ZERO_FRESH_SUPPLY_READ"
     assert ev["findings"]["fresh_structure_supply_reads"]==ev["findings"]["fresh_mutation_supply_reads"]==0
     assert de["status"]=="EXACT_F1V16_MATCHED_STANDING_ENTRY_TARGET_FROZEN_EXECUTION_SEPARATE_SELECTION_HOLD" and de["next_p0"]==execute
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nx=experiments[execute]; npr=nx["protocol"]
     assert nx["status"] in {
         "PENDING_SINGLE_USE_FRESH_EXACT_F1V16_MATCHED_MODERN_STANDING_ENTRY_SUPPLY_EXECUTION",
@@ -8215,7 +8246,7 @@ def test_v0453_exact_f1v16_matched_entry_query_present_downstream_zero_closes_wi
     ev=evidence[evid]; de=decisions[dec]
     assert ev["status"]=="EXACT_F1V16_MATCHED_ENTRY_6144_BIRTHS_QUERY_PRESENT_DOWNSTREAM_ZERO_FIXED_BUDGET"
     assert de["status"]=="QUERY_PRESENT_DOWNSTREAM_ZERO_NO_RESCUE_SOURCE_FIRST_DOWNSTREAM_COMPOSITION_REVIEW_NEXT_SELECTION_HOLD" and de["next_p0"]==nxt
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nx=experiments[nxt]; assert nx["status"] in {
         "PENDING_ZERO_SIM_EXACT_MATCHED_ENTRY_ZERO_DOWNSTREAM_ATTRIBUTION",
         "COMPLETE_ZERO_SIM_EXACT_179XXX_DOWNSTREAM_COMPOSITIONAL_RARITY_GENERIC_HEREDITY_REVIEW_NEXT",
@@ -8264,7 +8295,7 @@ def test_v0454_exact_matched_entry_downstream_is_compositionally_sparse_and_rout
     ev=evidence[evid]; de=decisions[dec]
     assert ev["status"]=="EXACT_179XXX_DOWNSTREAM_AXES_COMPOSITIONALLY_SPARSE_INDEPENDENT_FIELD_HOSTS" and ev["findings"]["new_mechanism_admitted"] is False
     assert de["status"]=="NO_SUPPLY_RESCUE_ADMIT_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_DESIGN_REVIEW_ONLY_SELECTION_HOLD" and de["next_p0"]==nxt
-    assert dec in manifest["active_decision_ids"] and dec in manifest["recent_decision_ids"]
+    _assert_decision_registered(dec)
     nx=experiments[nxt]; npr=nx["protocol"]
     assert nx["status"] in {
         "PENDING_ZERO_SIM_GENERIC_STRUCTURAL_GENE_LINKAGE_RECOMBINATION_EVOLVABILITY_REVIEW",

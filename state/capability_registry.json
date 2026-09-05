@@ -1508,7 +1508,7 @@
         "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
         "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW"
       ],
-      "emergence_role": "Important horizontal discovery-reuse and information-reservoir accelerator for open-ended emergence, but not a prerequisite for the existence of a knowledge-OFF long-horizon genetic selection response. Knowledge ON still depends on evolving sender/receiver/storage/routing/verification and can co-evolve those structures with accumulated lifetime content.",
+      "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
         "No current unified natural knowledge-use/verification/selection qualification",
         "Must account for corruption/staleness/source provenance and later calibration",
@@ -1516,8 +1516,8 @@
         "Must not create a second cognition network, teacher/value owner, or correct-query shortcut",
         "Legacy KnowledgeSystem transfer has its own delivery/corruption semantics and is not the unified physical SignalEvent transport",
         "The existing all-held-copy SubjectVM knowledge-response component expands each copy into a fixed 45-float context/action/outcome carrier and is not automatically the natural unified representation route",
-        "A knowledge-OFF migrated U0 retains independent scientific authority for testing whether ordinary heritable variation and reproductive consequence produce non-neutral long-horizon genetic response",
-        "Knowledge-ON positive adaptation may demonstrate acceleration/reuse/co-evolution but cannot substitute for qualification of the knowledge-OFF genetic-selection baseline"
+        "Knowledge-OFF remains an ablation/control, but integrated natural evolution is not required to qualify OFF first.",
+        "Implementation ordering currently puts Genome × birth-compiled Ownership before unified Knowledge because the recipient organization substrate is upstream; this is not a claim that Knowledge has lower scientific value."
       ]
     },
     {
@@ -1615,7 +1615,28 @@
         "Fresh 418xxx v2 formal assessment has full 32/32 first-birth exposure and strong natal physical expression, but D_mix is 12 positive / 9 zero / 11 negative with median 0; development-grade positive local structural-class contact is not qualified.",
         "Natal dispersal produces clear early parent-child decorrelation, yet frozen panel totals show cross-structural two-parent births T=3 and C=3; decorrelation-to-heterotypic-contact conversion is the next unresolved layer.",
         "Frozen 418xxx attribution shows +256 local edges fall 1367→1111 while heterotypic edges only change 108→113; later heterotypic totals are lower under treatment. Early decorrelation is therefore primarily contact dilution, not qualified heterotypic-contact creation.",
-        "Joint transaction is not globally starved (two-parent events 62 vs 50), but cross-structural events remain 3 vs 3; per-tick eligibility/proposal conversion is not frozen and remains unresolved."
+        "Joint transaction is not globally starved (two-parent events 62 vs 50), but cross-structural events remain 3 vs 3; per-tick eligibility/proposal conversion is not frozen and remains unresolved.",
+        "Independent fixed-locus parental-origin draws remain a bridge/control, not the final cross-gene organization representation; chromosome/linkage × birth-compiled ownership is the next architecture design priority."
+      ]
+    },
+    {
+      "id": "CAP-SUBJECT-GENOME-BIRTH-COMPILED-OWNERSHIP-ORGANIZATION",
+      "status": "ARCHITECTURE_PRIORITY_OPEN_NOT_IMPLEMENTED",
+      "maturity_level": "L0_DESIGN_OPEN",
+      "claim": "Project architecture now prioritizes role-neutral chromosome/linkage and deterministic birth-time ownership compilation as the missing genotype→organized-phenotype layer; runtime membership remains lifetime-immutable in the first design.",
+      "source_docs": [
+        "docs/迭代/v0.607_genome_chromosomal_linkage_birth_compiled_ownership_and_experiment_tree_realign治理.md",
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md"
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT"
+      ],
+      "limits": [
+        "No chromosome/linkage or ownership runtime implementation is qualified yet.",
+        "K_max/owner handles are execution resources, not semantic or logical genotype categories.",
+        "Fully dynamic lifetime owner refresh is parked.",
+        "No task-specific motif linkage, semantic chromosome, fitness-conditioned grouping, Selection or V7 claim."
       ]
     }
   ]

@@ -92,11 +92,19 @@ Owner slot 名称无语义。`owner 0`、`owner 1` 不对应 shared/private、Le
 - owner label 必须 permutation-exchangeable；
 - 跨代分析不得假设 `parent.owner_2 == child.owner_2`，只能依赖稳定 gene lineage / prototype ancestry / structural correspondence。
 
-固定 `K_max` 是资源边界，不是预定义功能模块数量。
+固定 `K_max` 是资源边界，不是预定义功能模块数量。更进一步，`K_max` 也**不是 genotype 的逻辑表达宽度**：organization genotype 不得被压缩成固定小词表的 owner category。遗传组织自由度应来自 gene relation / linkage / development 参数，最后才编译成 opaque bounded runtime handle。
+
+### 3.4 Chromosome / linkage 是跨 gene 组合保持的长期 owner
+
+当前 fixed-locus bridge 对每个 node/edge locus 独立选择 parental origin，适合先打通 two-parent ABI，但会持续拆散跨多个 loci 的共适应组合。长期不能用 task-specific motif binding 或“哪些字段应该一起”的 designer 列表修复；应引入 **role-neutral chromosome/linkage geometry**：stable gene identity 与遗传位置/连锁关系分离，重组在 linkage space 中发生 segment/crossover，而不是每个 locus 独立掷硬币。
+
+linkage 本身必须可遗传、可变异并保持 role-neutral：不得存在 Goal/Memory/Learning/Planner chromosome，也不得读取 fitness、probe、hidden task role 或历史成功 motif。chromosome adjacency 只改变跨代共同保存概率，不直接声明 runtime owner membership。NGLK 只是同一 node 上 mutation host covariance 的局部 bridge，不能替代 chromosome-level organization。
+
+第一设计不自动授权 variable-length genome、duplication、inversion 或 transposition；但 representation 必须给这些后续扩展保留 stable identity 与 provenance 边界，避免 fixed positional layout 再成为永久 ABI。
 
 ## 4. 出生/遗传边界：当前优先方向
 
-当前优先设计不是实体生命周期内动态 owner，而是：
+当前优先设计是 **Genome × Ownership 联合的出生时一次性发育/编排**，不是实体生命周期内动态 owner：
 
 ```text
 parent genotype
@@ -157,7 +165,7 @@ newborn 必须从 genotype 重新形成 phenotype；不得把亲代运行时的�
 - experiment pair label；
 - hidden task role。
 
-最简单、最可审计的初代 assignment 可以只是 latent key 与 owner prototype 的 deterministic affinity / nearest assignment。复杂 graph clustering、learned partitioner 或 outcome-conditioned developmental program 不应作为第一实现，因为它们会把“什么是好组织”重新硬编码进 compiler。
+第一版 compiler 必须 deterministic、只读 genotype，但不再把 `latent key → K 个 prototype → argmax owner slot` 视为默认终局，因为这会把组织逻辑宽度重新压成固定小词表。允许的最低设计应比较 factorized/relational organization 参数、chromosome-linked developmental relation 与 bounded handle compilation；`K_max` 只约束最终执行资源。复杂 learned partitioner 或 outcome-conditioned developmental program 仍不应作为第一实现，因为它们会把“什么是好组织”重新硬编码进 compiler。
 
 ## 7. 与当前 SubjectVM inheritance 的关系
 
@@ -180,7 +188,7 @@ newborn 必须从 genotype 重新形成 phenotype；不得把亲代运行时的�
 
 > “形成后的图如何表达 owner、如何保持 stable identity、如何并行执行、如何被 probe，以及 fully dynamic owner 若未来开放需要哪些 transaction/credit 约束？”
 
-当前研发重点在后者。Genome representation 在 graph architecture 未形成可辨识价值之前不应过早固化成复杂编码格式。
+当前研发重点改为二者共同设计：Genome 负责 chromosome/linkage 与可遗传 organization parameters，Graph Ownership 负责把它们在出生时编译成 lifetime-immutable execution/read/write responsibility manifest。两边都不得单独固化成永久 positional ABI。
 
 ## 9. 参考项目边界
 
@@ -212,7 +220,7 @@ newborn 必须从 genotype 重新形成 phenotype；不得把亲代运行时的�
 - recombination后由只读child genotype/config bounds的deterministic birth compatibility compiler处理机械冲突，并显式记录recombination load；
 - acquired learned delta、eligibility、runtime state仍不遗传；
 - parent pair交换必须保持遗传结果exact；
-- same-config fixed loci只是阶段性bridge，不资格化variable-length genome、gene duplication或evolvable linkage。
+- same-config fixed loci只是阶段性bridge，不资格化variable-length genome、gene duplication或evolvable linkage；当前 architecture priority 正是重新审查 chromosome/linkage + birth-compiled ownership，不能继续把 independent fixed-locus origin 当终局 organization。
 
 工程仍按三层分开：default-off recombination kernel/compiler 已完成组件实现与 FULL；optional sparse two-parent genetic parentage、即时 ancestry、checkpoint/clone 和 Birth ABI integration 也已完成 FULL；第三层的首个 default-off natural local reciprocal producer 已完成 shared-runtime implementation 与 fresh post-refactor bounded FULL。它复用双方各自已 accepted birth及普通 debit，不创造 passive donor；科学激活、其它双亲物理成本模型与 Selection 不得与前三层自动合并。不得把显式 donor sidecar或默认关闭的 producer 误写成已验证自然配偶选择。
 
@@ -365,7 +373,7 @@ natal placement 读取 transmitted/recombined **pre-mutation** allele：保留�
 
 ## 11. 当前治理状态
 
-- Genome / developmental ownership：整体长期架构仍为 **ARCHITECTURE HYPOTHESIS / PARTIALLY IMPLEMENTED**；same-config fixed-locus two-parent recombination、sparse mixed-parent Birth ABI、即时 parentage/bounded ancestry、default-off one-slot/two-acting-parent joint transaction 与 default-off inherited energy-costed isotropic natal-dispersal owner均已完成 shared-runtime substrate/FULL。full-transaction 与 SubjectVM structural-composition intervention owner已经分离；当前 reproduction-before-dispersal 的工程 owner 缺口已关闭，但 natal dispersal 的 scientific activation level、生态副作用与 heredity/fitness净效用尚未资格化；canonical production仍为 independent single-parent + natal dispersal disabled；active search、mutual targeted reproduction、mutation/locality/density/donor/preference/latent ownership仍各自独立，必须先 source-first admission；
-- birth-time latent ownership：只进入长期 graph architecture 对齐，**尚未 mechanism-admitted**；
-- fully dynamic lifetime ownership：在 graph alignment 中保留完整长期设计，**当前明确不实现**；
+- Genome / developmental ownership：整体长期架构仍为 **ARCHITECTURE HYPOTHESIS / PARTIALLY IMPLEMENTED**；same-config fixed-locus two-parent recombination、sparse mixed-parent Birth ABI、即时 parentage/bounded ancestry、default-off one-slot/two-acting-parent joint transaction 与 default-off inherited energy-costed isotropic natal-dispersal owner均已完成 shared-runtime substrate/FULL。但 independent fixed-locus origin 只保留为 bridge/control；继续扩 heredity 前优先设计 role-neutral chromosome/linkage 与 birth-time ownership development，避免高阶 gene combination 债务继续累积。
+- birth-time ownership：提升为当前 architecture priority，但仍是 **DESIGN PRIORITY / NOT IMPLEMENTED**；要求一次性 compile、lifetime immutable、parallel/probe/checkpoint 绑定，并避免固定 K 变成逻辑 owner 词表；
+- fully dynamic lifetime ownership：在 graph alignment 中保留长期设计，因 runtime recompilation、delayed-credit、state migration、并行与检测成本，**当前 PARK / 不实现**；
 - Selection 的近期 scientific next action 只由 active machine state 与 fresh evidence 决定；本架构文件不能替代实验准入、结果或下一实验决策。

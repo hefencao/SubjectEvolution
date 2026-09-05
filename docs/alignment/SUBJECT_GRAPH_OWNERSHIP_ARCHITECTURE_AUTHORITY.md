@@ -15,7 +15,7 @@
 - all-pair prospective integrated panel仍显示 **Learning-active structure 与 Selection-active structure 不稳定共位**；
 - local-activity credit 会产生大量 persistent writes，但其中很多不改变 canonical policy intent。
 
-这不是本文件用来“证明新机制必须实现”的证据；近期科学链始终应优先使用更便宜的 existing-owner diagnostics。这里仅说明长期架构不应继续默认：
+这些历史证据不是“某个 Selection negative 自动证明 owner 必须实现”的充分条件；但 owner 现在也不能继续只被当作 negative repair mechanism。随着 two-parent fixed-locus heredity 深化，**genotype 如何重复生成 organized phenotype** 已成为独立 architecture debt，因此 Genome × birth-compiled Ownership 可以在不等待另一个局部 negative 的前提下进入 source-first architecture priority。这里说明长期架构不应继续默认：
 
 > “多个相互独立的结构字段随机拼起来，最终自然会形成稳定的执行/写入责任共同体。”
 
@@ -43,7 +43,7 @@
 - task/joint classifier 不进入 fitness、parent choice、mutation target 或 founder selection；
 - fixed semantic intermediate ABI 可以作为待审边界继续存在，但其存在必须显式计入 representation debt，不能把它当作“网络已经自己形成该语义”。
 
-v0.551 已机械证明 current unified 462D / 24D ABI 上，既有 generic owner 在 U0 条件下可以从 empty graph 形成 node/edge/input/trace/Action-output structure；因此 fixed scaffold 不再拥有“graph genesis prerequisite”地位。
+已有 U0 mechanical evidence 证明 generic owner 可以从 empty graph 形成 node/edge/input/trace/Action-output structure；因此 fixed scaffold 不拥有“graph genesis prerequisite”地位。具体历史 ABI 与 evidence identity 只由 registry/result owner 保存。
 
 ### A1：assisted search/source-health control
 
@@ -163,7 +163,7 @@ node_owner_map(t_birth) == node_owner_map(t) == node_owner_map(t_death)
 edge_owner_map(t_birth) == edge_owner_map(t) == edge_owner_map(t_death)
 ```
 
-现阶段**不允许实体生命周期内 owner refresh**。
+现阶段**不允许实体生命周期内 owner refresh**。这是当前实施优先级而不只是保守 baseline：chromosome/genome 已承担跨代组织，birth compiler 可以一次性完成昂贵 assignment/worklist 编排；当前没有必要同时支付 fully dynamic owner 的 runtime recompilation、delayed-credit responsibility snapshot、owner-bound state migration 与 probe identity 成本。
 
 ### 3.2 为什么先选 lifetime immutable
 
@@ -197,19 +197,19 @@ node state、learned delta、eligibility 继续绑定 node/edge stable identity�
 
 ### 4.1 第一实现应当简单
 
-若未来机制独立准入，第一版优先考虑低自由度、确定性的 latent geometry，而不是复杂 graph clustering：
+若未来机制独立准入，第一版必须低成本、确定性、birth-only，但不应把组织空间先验压成 `q_i → K prototypes → argmax` 的固定小词表。优先比较：
 
 ```text
-node / edge gene latent key q_i
-owner gene prototype p_k
-active-owner mask
-        ↓
-score(q_i, p_k, inherited structural context)
-        ↓
-owner_handle(i)
+NodeGene / EdgeGene stable relation
++ role-neutral chromosome/linkage relation
++ factorized / relational organization parameters
+        ↓ deterministic birth development
+logical responsibility domains
+        ↓ bounded compilation
+opaque owner_handle / masks / worklists
 ```
 
-最简单可以是 bounded dot-product / distance + deterministic tie-break。
+这里的 `owner_handle` 是编译产物，不是 genotype category。一个 bounded K 可以存在于 runtime resource plane，但 genotype 的组织表达能力不能由 K 个 label 的分类宽度定义。
 
 禁止第一版直接使用：
 
@@ -223,7 +223,7 @@ owner_handle(i)
 
 ### 4.2 K_max 与 K_effective
 
-`K_max` 可以固定为物理上界；`K_effective` 由 genotype 中 active owner slots 与实际成员决定。
+`K_max` 可以固定为物理/执行上界；它不定义 genotype 的逻辑宽度。`K_effective` / runtime handles 由 birth development 的实际 domains 决定，必要时 compiler 可以在 bounded resource 下 fail closed 或记录 compilation load，而不能通过 designer semantic slots 强行压平组织。
 
 自然演化可以得到：
 
@@ -385,9 +385,9 @@ owner                     -> access/responsibility interpretation
 - 两者没有稳定共位；
 - sampled-policy causal eligibility 是已有、更靠近实际 sampled Action 的 failure-discrimination owner。
 
-因此近期科学动作仍由 active machine state 指定，并优先完成 existing sampled-policy / current-owner diagnostics。
+历史 sampled-policy/current-owner diagnostics 继续作为 evidence，但不再拥有“做完这些诊断后才允许讨论 ownership”的前置地位。当前 architecture priority 是先冻结 Genome chromosome/linkage 与 birth-compiled Ownership 的最小通用表示，再决定是否实现；工程验收也不以某个 Selection panel PASS 为目标。
 
-**Heritable latent ownership 的长期价值假设**是：演化也许需要一个比“独立随机字段 + 独立 mutation”更一般的组织自由度，让结构共同承担 execute/write responsibility；但是否需要它、是否改善 `write→policy→fitness` 共位，仍需要独立 evidence/admission。
+**Heritable ownership 的长期价值假设**是：演化需要一个比“独立随机字段 + independent fixed-locus recombination”更一般的组织自由度，让结构能够跨代共同保存并在出生时重新形成 execute/read/write responsibility。它仍需独立 mechanism admission 才能进入 shared runtime，但 admission 问题首先是 genotype→organized phenotype 表示是否充分，而不是只问它能否修复某个 `write→policy→fitness` negative。
 
 `CORRELATED-PLASTICITY-MOTIF-MUTATION` 因而可以被视为更窄的子假设/可能 phenotype：若 latent ownership以后成立，相关 motif 可能自然从 organization evolution 中产生，而不必由设计者硬编码一组字段必须一起突变。
 
@@ -397,7 +397,7 @@ owner                     -> access/responsibility interpretation
 
 ## 9. 为什么仍然要记录 fully dynamic 方案
 
-当前选择 birth-only immutable owner 是阶段性实现策略，不应让文档把更一般的动态 ownership可能性遗忘。未来如果证据表明：
+当前选择 birth-only immutable owner 是明确的实施优先级，不应让文档把更一般的动态 ownership可能性遗忘。Fully dynamic 只有在 birth-compiled organization 已实现且出现其无法解释的 lifetime reorganization blocker 后才重新打开。未来如果证据表明：
 
 - 同一实体长期发育需要重新组织 responsibility；
 - world phase / learned internal regime 使固定 birth partition成为明确 blocker；
@@ -649,7 +649,7 @@ SubjectEvolution 若形成类似的组织形态，应由本项目自己的遗传
 
 ### 当前科学动作边界
 
-继续遵循 active machine state：先完成更便宜的 fresh existing-owner causal / policy diagnostics，再决定是否需要新的 owner mechanism。
+当前 active architecture line 优先冻结 chromosome/linkage × birth-compiled ownership；不再先追加 fresh existing-owner causal/policy diagnostics，也不恢复被暂停的 representation shared migration。
 
 ### 长期 graph architecture 起始实现边界（未授权实现）
 
@@ -669,4 +669,4 @@ SubjectEvolution 若形成类似的组织形态，应由本项目自己的遗传
 
 ## 20. 一句话边界
 
-> **近期：让 owner assignment 成为出生时由遗传结构编译出的、实体一生不变的逻辑责任图；物理node/edge身份和并行布局保持稳定。长期：允许版本化 owner refresh，但必须通过 stable identity、原子编译计划、event-time credit snapshot和显式 state/transaction safety 保证它既不成为性能灾难，也不成为后验因果 selector。**
+> **近期：让 chromosome/linkage 与 organization genotype 在出生时一次性编译为实体一生不变的逻辑责任图；K/handle 只属于执行资源面，不能成为扁平化遗传词表，物理 node/edge identity 与并行布局保持稳定。长期 fully dynamic owner 继续 PARK，只有 birth-compiled organization 明确不足时才重新审查。**

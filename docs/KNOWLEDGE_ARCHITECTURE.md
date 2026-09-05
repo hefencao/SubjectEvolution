@@ -78,7 +78,7 @@ sample_count, created_tick, last_verified_tick, encoded_bytes
 
 每阶段都需进行“无知识、私有知识、有代价交换、零成本交换”对照。零成本交换只作失效对照，不能作为正式世界规则。
 
-另外，**无知识（knowledge OFF）必须拥有独立科学地位**：它用于检验普通遗传与生态后果本身能否在长程产生非中性 selection response。knowledge ON 主要比较适应速度、discovery reuse、储备/验证能力及其自身共演化；不能把 knowledge ON 当作 genetic trend existence 的前置条件。
+另外，**无知识（knowledge OFF）保留独立 ablation 地位，但不再是 integrated evolution 的前置资格门**。理论上普通遗传与生态后果可以独立形成 selection response；实际复杂系统的 OFF 重复发现成本可能极高，所以 natural mainline 可以让 knowledge machinery 与 reservoir 从早期共同演化。OFF/ON 主要用于比较适应速度、discovery reuse、储备/验证能力、重复发现成本及 communication machinery 净效用；任何一臂都不能被重命名成另一臂的机制证据。
 
 ## 必须报告的指标
 

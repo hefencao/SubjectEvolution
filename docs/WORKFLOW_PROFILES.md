@@ -93,13 +93,18 @@ studies/<domain>_<descriptive_slug>_vN/
 
 对 `main-exp/`、`evolve-subject/`、`evolve-env/`、`engineering/`、`docs/` 这些 **accepted work branch**，`main` 必须始终是当前 HEAD 的祖先，且 `main..HEAD` 的未 checkpoint 提交数 **hard budget=12**。12 是最大债务而不是目标值；一个完整 work unit 一旦关闭，应尽早 checkpoint。超过 12、或 accepted branch 已与 `main` 分叉，必须先停止新的实质进度并处理 lineage，不得继续累积。`branch-exp/`、`param-exp/` 属 HOLD/ARCHIVE 语义，不受该预算驱动进入 main。
 
+### 3.2.1 实验树节点与探索支线
+Git branch 不是科学树；parent/child 由 registry 拥有。每个重要节点有自己的 source/study；同一 parent 下的互斥方案分别进 `branch-exp/` / `param-exp/`，不得在一个 accepted branch 上轮流覆盖。
+
+恢复只读 global roots → `experiment_tree_navigation.active_path/context_docs` → active source；sibling 仅在比较时读 `exploration_refs`。HOLD 旁支由 exploration record/snapshot 保存，branch 名不得反向定义 science。
+
 ### 3.3 Engineering version progression
 项目版本不是每个 Git commit 的流水号，而是**accepted engineering/promotion unit** 的工程 epoch：
 
 - 只要该晋升单元改变共享/操作工程表面（至少 `src/` 或 `scripts/`），就必须相对其 main baseline 推进项目版本；
 - 同一晋升单元即使为了审查拆成多个 engineering commit，也只推进一次版本；
 - 纯文档、冻结结果回收、只改 study-local 数据/target 而没有共享工程变化，不因为 commit 数量自动 bump；
-- 当前工程线沿用既有 `0.x.0` 次版本推进习惯；本轮从 `0.193.0` 恢复到 `0.194.0`；
+- 当前工程线沿用既有 `0.x.0` 次版本推进习惯；
 - `se-validate --baseline-ref ...` 会比较 baseline/current version 与工程影响路径；有工程变化但版本未前进时直接失败。
 
 `docs/迭代/` 文件名不再承担“当前版本只有一个设计文档”的隐式数据库职责；长期方向文档由 `docs/alignment/` + machine manifest 管理，项目 archive 也不得按版本前缀删除仍受 Git 管理的活动设计。
@@ -191,16 +196,7 @@ PYTHONPATH=src python scripts/package_disaster_recovery_archive.py \
 `scripts/package_project_archive.py` 只生成 portable **source snapshot**（明确不含 `.git`），不满足本节的灾难恢复交付合同。完整灾备包也不得代替日常增量 patch。
 
 ### 4.3 Exact Replay 验收
-打包侧必须在 fresh baseline 上独立检查：
-
-- first dry-run 只识别预期 pending chain；
-- normal `git am` 产生 branch reflog；
-- main 只 FF；
-- second dry-run 已应用；
-- worktree clean；
-- `git fsck --full --no-dangling` 通过。
-
-这些是打包/验收实现细节，不需要操作员逐条手工执行。
+打包侧必须在 fresh baseline 独立确认：first dry-run 只识别预期 pending chain，normal `git am` 产生 branch reflog，main 只 FF，second dry-run 已应用，worktree clean，且 `git fsck --full --no-dangling` 通过。这些是打包/验收实现细节，不要求操作员逐条手工执行。
 
 ## 5. 探索与灾备历史
 线性 history 使用 Exact Patch Replay；含 merge topology 的探索历史不得伪装为线性 replay，应保留 Git bundle/snapshot，promotion 时清理为可审查的线性接受序列。
@@ -208,17 +204,7 @@ PYTHONPATH=src python scripts/package_disaster_recovery_archive.py \
 portable exploration snapshot 应保存 branch/head、commit graph、bundle、必要的 format-patch/cumulative patch 和 checksum；exploration record 只负责索引，不是历史载荷。
 
 ## 6. 用户本地长跑
-大 population、多 seed、长 horizon 可以交由操作员本地执行。交付前必须已经冻结：
-
-- target/registry/source identity；
-- `--max-workers` 仅作为 execution metadata；
-- checkpoint/resume 合同；
-- canonical `status → assemble → offline assess → pack-final`；
-- project-external result root；
-- smoke `formal_evidence=false`；
-- 结果后不得修改 gate/seed/horizon 的约束。
-
-formal 回收的轻量 bundle 必须足以重新做 canonical assessment；raw runtime/checkpoint 可作为额外审计材料，不必进入 Git。
+大 population、多 seed、长 horizon 可以交由操作员本地执行。交付前必须冻结 target/registry/source identity、checkpoint/resume、project-external result root、canonical `status → assemble → offline assess → pack-final`、smoke `formal_evidence=false` 与结果后不得改 gate/seed/horizon 的约束；`--max-workers` 只作 execution metadata。formal 回收的轻量 bundle 必须足以重做 canonical assessment，raw runtime/checkpoint 可只作额外审计。
 
 ## 7. 测试 ownership
 `FULL` 不等于运行所有历史研究测试。测试分层、batch 大小、deadline、bounded slices、resume report、exact-replay file isolation 等全部由 `docs/TESTING.md` 维护；本文件不复制这些参数。

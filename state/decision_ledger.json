@@ -6573,6 +6573,17 @@
         "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
       ],
       "next_p0": "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
+    },
+    {
+      "id": "DEC-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT",
+      "experiment_id": "REVIEW_SUBJECT_GENOME_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP_REALIGNMENT",
+      "status": "ACCEPT_ARCHITECTURE_PRIORITY_REALIGNMENT",
+      "source_doc": "docs/迭代/v0.607_genome_chromosomal_linkage_birth_compiled_ownership_and_experiment_tree_realign治理.md",
+      "decision": "Pause the unaccepted 86D representation shared migration. Restore Genome × Ownership co-design as the immediate architecture priority: role-neutral chromosome/linkage preserves cross-gene organization across recombination, then deterministic birth-time compilation produces lifetime-immutable ownership for parallel execution and exact probe/checkpoint binding. K_max is only an execution bound, fully dynamic lifetime ownership remains parked, and knowledge-OFF is an ablation rather than a prerequisite for integrated knowledge-ON evolution. Repair experiment navigation so global authority, active ancestor path, branch context and exploration siblings are distinct.",
+      "evidence_ids": [
+        "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT"
+      ],
+      "next_p0": "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP"
     }
   ]
 }

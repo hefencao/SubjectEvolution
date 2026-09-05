@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FACT_ONLY_ITEM_SOURCE_RECALL_PREFLIGHT_PASSED_SHARED_IMPLEMENTATION_NEXT",
-      "question": "Can the unified Subject Graph develop open-ended Goal-like cognition when both cross-lineage hereditary composition and inter-entity structured-information reuse are constrained, without oracle targets, designer value or a second cognition network?",
+      "status": "ACTIVE_GENOME_CHROMOSOMAL_LINKAGE_BIRTH_COMPILED_OWNERSHIP_DESIGN_NEXT",
+      "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -2804,7 +2804,7 @@
         }
       ],
       "next_experiment_ids": [
-        "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
+        "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP"
       ],
       "note": "v0.606 mechanically qualifies the narrow migration without Simulation/shared changes: 86D exact, item→source event strict-prior exact recall, fail-close controls, provenance re-ingest and SHARE coordinates3/4 world validation all pass while legacy462 remains exact. Next is shared implementation with bounded FULL; knowledge-OFF genetic baseline and knowledge admission remain later parallel science lines."
     },
@@ -6108,7 +6108,7 @@
       "id": "MECH-SUBJECT-NN-HERITABLE-LATENT-OWNERSHIP-GEOMETRY",
       "status": "HYPOTHESIS_ONLY",
       "mechanism_kind": "owner",
-      "statement": "Candidate role-neutral heritable developmental ownership geometry: stable node/edge genes carry exchangeable latent organization coordinates and birth-time compilation may assign them to bounded owner slots that control generic execute/read/write responsibility without semantic module labels. First implementation priority, if separately admitted, is birth-compiled lifetime-immutable ownership; fully dynamic lifetime refresh is documented only as a long-term versioned transaction design.",
+      "statement": "Candidate role-neutral heritable organization layer: chromosome/linkage and factorized developmental relations determine a birth-time ownership manifest over stable node/edge genes; membership is lifetime-immutable in the first implementation. K_max is an execution bound, not a flat genotype owner vocabulary. Fully dynamic lifetime refresh is parked.",
       "unexplained_observation_evidence_ids": [
         "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PANEL",
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
@@ -6117,13 +6117,14 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-STATIC-CAUSAL-WRITER-COAFFORDANCE-RESULT",
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW"
       ],
-      "existing_mechanisms_inadequate_reason": "NOT_ESTABLISHED. Independent fresh founder pools already generate strict source-recall reader→eligible mutable locus + ordinary writer co-affordance. The nonrecurrent same-tick policy sidecar may reflect an inappropriate future-readback proxy; review existing delayed/recurrent/retained paths before ownership admission.",
-      "next_experiment_id": null,
+      "existing_mechanisms_inadequate_reason": "ARCHITECTURE_DEBT_IDENTIFIED, IMPLEMENTATION_NECESSITY_NOT_YET_QUALIFIED. Current two-parent SubjectVM heredity composes independent fixed node/edge loci and has no chromosome/linkage or developmental ownership layer that can preserve/reconstruct high-order organization. This is a genotype→organized-phenotype representation gap distinct from proving that any particular latent-owner geometry improves Selection.",
+      "next_experiment_id": "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP",
       "evidence_ids": [
         "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PANEL",
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW"
       ],
-      "note": "Architecture-only hypothesis. Genome/development and graph/ownership authority are split across the two SUBJECT alignment documents. If later admitted, start with default-off birth compilation, lifetime-immutable owner manifests, stable node/edge identity, dense-mask parallel parity and probe/checkpoint identity. Fully dynamic owner refresh, owner-level persistent state and state migration remain long-term HOLD. MECH-SUBJECT-NN-CORRELATED-PLASTICITY-MOTIF-MUTATION remains a narrower HYPOTHESIS_ONLY possibility / possible emergent phenotype, not an implementation prerequisite."
+      "note": "Architecture-priority hypothesis, not shared-runtime admission. First design is birth-compiled/lifetime-immutable and must avoid fixed-K logical flattening. Fully dynamic owner refresh remains PARKED because runtime recompilation, delayed-credit, state migration, parallel and probe costs are not justified now.",
+      "priority": "P0_ARCHITECTURE_CO_DESIGN"
     },
     {
       "id": "MECH-SUBJECT-HEREDITY-LOCAL-RECIPROCAL-ACCEPTED-REPRODUCTION-PAIRING",
@@ -6180,6 +6181,22 @@
       ],
       "question": "Can an already-sampled parameterized MOVE_SOCIAL safely use its exact current-detected stable entity target as physical bearing without becoming a GPS, mate oracle, second Action selector or free transport?",
       "note": "Default-off shared-runtime implementation is accepted after bounded FULL 291 core files / 63 batches / 5 shards with zero failure/timeout on fingerprint 81e7379d...9e4c. This closes the generic address-to-bearing owner gap only; scientific activation/contact/reproduction/fitness effects remain untested and Selection/V7 stay HOLD."
+    },
+    {
+      "id": "MECH-SUBJECT-GENOME-ROLE-NEUTRAL-CHROMOSOMAL-LINKAGE",
+      "status": "HYPOTHESIS_ONLY",
+      "mechanism_kind": "hereditary-organization",
+      "statement": "Candidate role-neutral chromosome/linkage geometry separates stable gene identity from heritable linkage position/relation so two-parent recombination can exchange contiguous segments rather than independently drawing every node/edge locus.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW"
+      ],
+      "existing_mechanisms_inadequate_reason": "Current NGLK only correlates same-birth node-local mutation host choice, while fixed-locus recombination independently chooses parental origin per node/edge locus. Neither supplies evolvable cross-gene linkage that can preserve complex co-adapted organization without designer motif binding.",
+      "next_experiment_id": "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP",
+      "evidence_ids": [
+        "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT"
+      ],
+      "priority": "P0_ARCHITECTURE_CO_DESIGN",
+      "note": "No semantic chromosome labels, task-specific grouping, fitness-conditioned linkage, duplication or variable-length implementation is admitted by this review."
     }
   ],
   "mechanism_admission_rule": {
@@ -6191,7 +6208,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
+    "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP"
   ],
-  "note": "Current mainline: implement the mechanically qualified 86D fact-only + exact item-source ThoughtEvent recall + five-coordinate SHARE migration in shared SubjectVM code, then bounded FULL. No fresh science/Selection/V7 in implementation."
+  "note": "Current P0 is chromosome/linkage × birth-compiled lifetime-immutable ownership architecture design. Knowledge remains integrated-science important but is not the first implementation dependency; fully dynamic ownership stays parked."
 }

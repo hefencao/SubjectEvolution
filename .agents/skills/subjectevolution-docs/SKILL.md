@@ -14,9 +14,10 @@ Before changing scientific/project state, read in this order:
 1. `state/governance_manifest.json`;
 2. capability, experiment, hypothesis, decision, and evidence registries;
 3. every path required by manifest `authority_order`, especially `alignment_authority.always_read + active_read`;
-4. the current active experiment's exact `source_doc`.
+4. manifest `experiment_tree_navigation.active_path/context_docs` and the matching registry parent chain;
+5. the current active experiment's exact `source_doc`; inspect `exploration_refs` only when a sibling/held branch affects the current choice.
 
-`docs/PROJECT_STATUS.md`, recent chat, handoff text, and Git log are summaries, not a substitute for this reconstruction.
+Do not read every historical iteration document as if it were current authority. `docs/PROJECT_STATUS.md`, recent chat, handoff text, and Git log are summaries, not a substitute for this reconstruction.
 
 ## 2. Identify the one owner for each fact
 
@@ -64,3 +65,6 @@ A historical source SHA pins the bytes used by that evidence, not the future wor
 ## 7. Keep active normative Chinese complete
 
 For active alignment owners and the current experiment `source_doc`, preserve a complete Chinese normative explanation. English identifiers remain unchanged, but they cannot be the only carrier of a critical constraint.
+## 8. Keep the experiment tree navigable
+
+For a new non-trivial node, preserve `parent_experiment_id`, one concrete `source_doc`, small `context_docs`, and optional `exploration_refs`. Global `authority_order` must stay small; do not solve missing branch context by appending historical iteration files forever. When a direction is paused/superseded, move it to `paused_nodes`/history links and select only the new active path. Competing HOLD branches keep their own branch-local docs/studies until promotion.

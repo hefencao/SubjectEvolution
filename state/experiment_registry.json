@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
+  "active_experiment_id": "REVIEW_SUBJECT_GENOME_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP_REALIGNMENT",
   "next_experiment_ids": [
-    "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
+    "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP"
   ],
   "experiments": [
     {
@@ -37516,7 +37516,7 @@
     {
       "id": "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
       "type": "SHARED_IMPLEMENTATION",
-      "status": "PENDING_SHARED_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION_IMPLEMENTATION",
+      "status": "PAUSED_BEFORE_SHARED_ACCEPTANCE_ARCHITECTURE_REPRIORITIZED",
       "evidence_class": "ENGINEERING_IMPLEMENTATION",
       "new_mechanism": false,
       "purpose": "Implement the mechanically qualified Phase-A migration in shared SubjectVM semantics: production unified 86D fact-only input, complete five-coordinate SHARE argument ports, and exact ObjectiveItem-source ThoughtEvent addressed recall while preserving legacy462/checkpoint compatibility.",
@@ -37542,7 +37542,87 @@
         "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending shared implementation; bounded FULL required before acceptance.",
+      "result_summary": "Shared implementation is not accepted and is paused before canonical execution/acceptance. v0.606 mechanical preflight evidence remains valid; resume requires the chromosome/linkage × birth-compiled ownership architecture design to decide whether this migration still composes cleanly.",
+      "development_seeds": [],
+      "next_experiment_ids": [],
+      "pause_reason": "Genome/development and ownership architecture was reprioritized upstream; do not continue bounded FULL or treat branch-local WIP as canonical runtime.",
+      "context_docs": [
+        "docs/迭代/v0.607_genome_chromosomal_linkage_birth_compiled_ownership_and_experiment_tree_realign治理.md"
+      ],
+      "exploration_refs": []
+    },
+    {
+      "id": "REVIEW_SUBJECT_GENOME_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP_REALIGNMENT",
+      "type": "SOURCE_FIRST_ARCHITECTURE_REVIEW",
+      "status": "COMPLETE_GENOME_CHROMOSOMAL_LINKAGE_BIRTH_COMPILED_OWNERSHIP_PRIORITY_REALIGNED",
+      "evidence_class": "ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Reassess Genome/Ownership/Knowledge ordering, freeze birth-compiled lifetime-immutable ownership as current implementation priority, restore chromosome/linkage as the missing cross-gene organization layer, and repair experiment-tree navigation governance.",
+      "parent_experiment_id": "PREFLIGHT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
+      "source_doc": "docs/迭代/v0.607_genome_chromosomal_linkage_birth_compiled_ownership_and_experiment_tree_realign治理.md",
+      "context_docs": [
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
+        "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md",
+        "docs/KNOWLEDGE_ARCHITECTURE.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation architecture/governance review only; do not resume the paused 86D shared migration or run fresh science.",
+        "Do not admit fully dynamic lifetime ownership in this unit; preserve it as long-term parked design.",
+        "Do not solve gene combination with task-specific motif binding or semantic chromosome labels.",
+        "Do not make knowledge-OFF a prerequisite gate for integrated knowledge-ON evolution merely for experimental cleanliness.",
+        "Do not make K_max or runtime owner handles the logical genotype vocabulary."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "shared_runtime_change": false,
+        "fully_dynamic_lifetime_ownership": "PARKED",
+        "birth_compiled_lifetime_immutable_ownership": "P0_DESIGN_PRIORITY",
+        "chromosomal_linkage": "P0_DESIGN_PRIORITY",
+        "knowledge_off_role": "ABLATION_NOT_PREREQUISITE",
+        "paused_shared_migration": "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Architecture priority is realigned: role-neutral chromosome/linkage and birth-time once-only ownership compilation are the next design layer; fully dynamic lifetime ownership is parked; unified knowledge remains scientifically important but implementation follows the organization substrate; knowledge-OFF becomes an ablation rather than a prerequisite.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP"
+      ]
+    },
+    {
+      "id": "DESIGN_SUBJECT_GENOME_ROLE_NEUTRAL_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP",
+      "type": "ARCHITECTURE_DESIGN_REVIEW",
+      "status": "PENDING_SOURCE_FIRST_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP_DESIGN",
+      "evidence_class": "DESIGN_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Freeze the minimal role-neutral chromosome/linkage representation and birth-time lifetime-immutable ownership compiler contract before any shared implementation.",
+      "parent_experiment_id": "REVIEW_SUBJECT_GENOME_CHROMOSOMAL_LINKAGE_AND_BIRTH_COMPILED_OWNERSHIP_REALIGNMENT",
+      "source_doc": "docs/迭代/v0.607_genome_chromosomal_linkage_birth_compiled_ownership_and_experiment_tree_realign治理.md",
+      "context_docs": [
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
+        "docs/迭代/v0.455_generic_structural_gene_linkage_recombination_evolvability设计审查.md",
+        "docs/迭代/v0.468_fixed_locus_two_parent_recombination_kernel工程实现.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Source-first design only; no shared runtime implementation or fresh Simulation.",
+        "Chromosome/linkage must remain role-neutral and cannot use task role, fitness, probe outcome or historical successful motif as grouping authority.",
+        "Stable gene identity must be distinct from chromosome/linkage position and runtime owner handle.",
+        "K_max may bound execution resources but must not define genotype logical width.",
+        "Ownership membership is compiled once at birth and remains immutable for the entity lifetime in the first design.",
+        "Fully dynamic lifetime owner refresh stays parked; no owner-level persistent state migration in the first design.",
+        "Preserve compatibility boundaries for current fixed-locus two-parent heredity, checkpoint/clone/probe identity and parallel execution."
+      ],
+      "formal_evidence": false,
+      "evidence_ids": [
+        "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT"
+      ],
       "development_seeds": [],
       "next_experiment_ids": []
     }

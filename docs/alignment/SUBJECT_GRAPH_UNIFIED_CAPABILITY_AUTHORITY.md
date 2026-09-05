@@ -82,13 +82,13 @@ ordinary action consequence
 
 受控组件、recording-only observer、局部 transport/lifecycle 接缝、普通 feedback 更新或单次行为成功，都只能关闭各自明确覆盖的局部 owner/exposure/identifiability 问题；它们不能相互替代，也不能直接授权催化筛选。
 
-### 5.1 Baseline genetic selection 与 horizontal knowledge 必须正交
+### 5.1 Genetic selection 与 horizontal knowledge 的理论分离，不等于实验串行资格门
 
-结构化知识传播可以显著加速 discovery reuse、降低重复探索，并让 sender/receiver/storage/routing/verification 与 lifetime content 共同演化；但它**不是 ordinary long-horizon genetic selection 存在性的前置条件**。在 knowledge route 关闭的 U0 中，只要存在可遗传表型差异和 ordinary reproductive consequence，足够长程仍应允许出现非中性的 heritable selection response。若完全没有这种响应，首先审查 representation/action reachability、heredity/mutation survival、ecological gradient/stationarity 与实际 horizon/scale，不能仅归因“尚无知识传播”。
+结构化知识传播可以显著加速 discovery reuse、降低重复探索，并让 sender/receiver/storage/routing/verification 与 lifetime content 共同演化。理论上，knowledge 不是遗传选择存在的逻辑必要条件；但这**不能推导出 integrated evolution 必须先通过 knowledge-OFF 长程 baseline**。对复杂 cognition，OFF 的重复发现成本可能远超可负担 horizon，把它强制成前置门会人为删除目标系统的一条核心信息积累路径。
 
-这里要求的是 population/ancestry 层面的非中性遗传响应，而不是某个设计者命名的 cognition 指标在所有 source/world 都单调上升。合法 evidence 可以包括 heritable variant 与 ordinary reproductive consequence 的可重复关联、descendant/ancestry mass 相对 neutral drift 的 enrichment/depletion、以及 cohort-level ordinary function 的跨代适应性变化。
+因此 natural integrated line 可以从早期同时允许 genetic adaptation 与 knowledge reservoir/machinery 共演化，只要 knowledge content 来自 ordinary experience/physical transfer、没有 teacher/correctness oracle。knowledge-OFF 保留为后续 ablation/control，用于量化 adaptation rate、重复发现成本、reuse、reservoir、verification 与 communication machinery 的净贡献；OFF negative 不能单独否定 integrated evolution，ON positive 也不能被重命名成“纯遗传趋势”。
 
-knowledge-ON 是之后的正交 treatment：它可以改变 adaptation rate、sample efficiency、information reservoir 与 selection landscape，但不能用 ON 的 positive 替代 OFF baseline 的 genetic-selection existence；同样，OFF baseline较慢也不能推出 knowledge 没有长期价值。
+实现顺序与单实验信息价值也要分开：当前优先先恢复 Genome × birth-compiled Ownership 的可遗传组织 substrate，再接 unified Knowledge；这是工程依赖排序，不表示 Knowledge 的科学优先级更低。
 
 ## 6. Observer、probe 与受控组件
 
@@ -128,7 +128,7 @@ observer/oracle/select 可以用于验证主体之后的链路，或用于受控
 
 `biosim4` 只提供“genotype 描述局部结构与连接、个体再形成 neural phenotype”的编码启发；不得迁移固定 sensor/action/neuron capability 词表。HeteroSpikingStateNet 只提供 stable identity / dense handle、role / morphology 正交和 compiled ownership transaction 等工程启发，不是本项目 science evidence，也不得把 FunctionalDomain、shared/routed 或固定 K 变成本项目语义。
 
-最重要的治理边界是：**历史 co-localization mismatch 只能作为长期架构动机，不能证明 latent ownership 已经必要。** 当前科学动作只由 active machine state 指定，并应优先完成更便宜的 existing-owner causal / policy diagnostics；只有这些既有 owner 诊断仍不足，并出现独立 unexplained evidence 后，heritable ownership 才能进入正式 mechanism-admission。
+最重要的治理边界是：**历史 co-localization mismatch 不能单独证明某个 latent-owner 几何能改善 fitness，也不能授权语义化 owner。** 但 Genome×Ownership 现在拥有独立的 architecture 问题：two-parent independent fixed loci 尚不能表达“如何跨代保存并重新发育高阶组织”。因此 chromosome/linkage × birth-compiled ownership 可以先进入 source-first design；真正的 shared mechanism implementation 仍需在设计冻结后单独 admission。
 ## 10. Stable entity address 与 locomotor execution 必须分层
 
 稳定 entity address 可以作为普通 Action 的结构化参数，但它不是位置 oracle、value、mate label 或 action selector。若未来把 entity address 接到 locomotor execution，必须保持以下长期边界：

@@ -13,7 +13,7 @@ At the beginning or after interruption:
 
 1. activate the repository environment (`conda activate se`);
 2. inspect `git status`, current HEAD, governance status/check, and the active machine task;
-3. read the active source document and relevant authority;
+3. resolve manifest `experiment_tree_navigation`: read the active ancestor path, branch-specific `context_docs`, then the exact active source; inspect sibling `exploration_refs` only if they are decision-relevant;
 4. inspect existing result/log/report files before starting a replacement run;
 5. distinguish a running/resumable job from a failed, completed, or never-started job.
 
