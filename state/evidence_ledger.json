@@ -19644,6 +19644,50 @@
         "EVID-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation mechanism-admission review. It admits only the concrete relation mutation/lifecycle candidates to study-local mechanical preflight. No shared GenomeOrganization implementation, behavioral owner semantics, Knowledge integration, Goal/fitness benefit, Selection or V7 is qualified."
+    },
+    {
+      "id": "EVID-SUBJECT-GENOME-ORGANIZATION-RELATION-MUTATION-LIFECYCLE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_SUBJECT_GENOME_LINKAGE_AND_ORGANIZATION_RELATION_MUTATION_LIFECYCLE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "C1_O1_RELATION_MUTATION_AND_BIRTH_LIFECYCLE_MECHANICALLY_QUALIFIED",
+      "source_doc": "docs/迭代/v0.611_genome_organization_relation_mutation_birth_lifecycle机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "tests_passed": 5,
+        "mechanical_checks_passed": 20,
+        "mechanical_checks_total": 20,
+        "disabled_no_draw": true,
+        "one_proposal_one_noop_no_retry": true,
+        "gate_miss_one_draw_only": true,
+        "namespace_isolation": true,
+        "nglk_fpla_collision": false,
+        "four_enable_combinations_independent": true,
+        "parent_swap_post_mutation_exact": true,
+        "batch_order_invariant": true,
+        "organization_ref_origin_following": true,
+        "linkage_mutation_future_only": true,
+        "organization_mutation_current_manifest": true,
+        "production_executor_touched": false,
+        "shared_implementation_admitted": false,
+        "result_canonical_sha256": "5cb0e0b19f23f284f9be364b77caa0766fce30975feea7502a9f2045139afdb3",
+        "result_file_sha256": "50b25ffa8015a95e95c3d0f8838c26e55c029a88be12ed7c359a0a1dbdcce527",
+        "preflight_source_sha256": "6a07e19403c678dcdcf1e923e458c6588894d7bc67cf1a290af16f423b4f8c7f",
+        "preflight_test_sha256": "b84fd5c8f5d60f76a4e594a9c31c158c09cbdc6f9ae0bd37ebe8a3c422ddf4fc",
+        "source_doc_sha256": "3bdcc4940b20515f0be4a5cd5068a6492a40a4459400251c3d8accec4c50d200",
+        "next_component": "REVIEW_SUBJECT_GENOME_ORGANIZATION_SHARED_IMPLEMENTATION_ADMISSION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.611_genome_organization_relation_mutation_birth_lifecycle机械预检.md",
+        "studies/heredity_genome_organization_mutation_lifecycle_preflight_v1/preflight.py",
+        "studies/heredity_genome_organization_mutation_lifecycle_preflight_v1/test_preflight.py",
+        "studies/heredity_genome_organization_mutation_lifecycle_preflight_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-GENOME-ORGANIZATION-SUBSTRATE-ADMISSION-REVIEW"
+      ],
+      "claim_boundary": "Study-local mutation/lifecycle qualification only. It closes deterministic relation variation/inheritance timing mechanics but does not admit shared runtime, scheduler semantic changes, owner behavioral consumers, Knowledge/Goal benefit, fitness, Selection or V7."
     }
   ]
 }

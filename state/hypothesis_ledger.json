@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_C1_O1_MUTATION_LIFECYCLE_PREFLIGHT_ADMITTED_SHARED_IMPLEMENTATION_HOLD",
+      "status": "ACTIVE_GENOME_ORGANIZATION_MUTATION_LIFECYCLE_MECHANICALLY_QUALIFIED_SHARED_IMPLEMENTATION_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,7 +2804,7 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_SUBJECT_GENOME_LINKAGE_AND_ORGANIZATION_RELATION_MUTATION_LIFECYCLE"
+        "REVIEW_SUBJECT_GENOME_ORGANIZATION_SHARED_IMPLEMENTATION_ADMISSION"
       ],
       "note": "v0.606 mechanically qualifies the narrow migration without Simulation/shared changes: 86D exact, item→source event strict-prior exact recall, fail-close controls, provenance re-ingest and SHARE coordinates3/4 world validation all pass while legacy462 remains exact. Next is shared implementation with bounded FULL; knowledge-OFF genetic baseline and knowledge admission remain later parallel science lines."
     },
@@ -6118,7 +6118,7 @@
         "EVID-SUBJECT-NN-SOURCE-RECALL-MATCH-CAUSAL-WRITER-FUTURE-READBACK-REVIEW"
       ],
       "existing_mechanisms_inadequate_reason": "ARCHITECTURE_DEBT_IDENTIFIED, IMPLEMENTATION_NECESSITY_NOT_YET_QUALIFIED. Current two-parent SubjectVM heredity composes independent fixed node/edge loci and has no chromosome/linkage or developmental ownership layer that can preserve/reconstruct high-order organization. This is a genotype→organized-phenotype representation gap distinct from proving that any particular latent-owner geometry improves Selection.",
-      "next_experiment_id": "PREFLIGHT_SUBJECT_GENOME_LINKAGE_AND_ORGANIZATION_RELATION_MUTATION_LIFECYCLE",
+      "next_experiment_id": "REVIEW_SUBJECT_GENOME_ORGANIZATION_SHARED_IMPLEMENTATION_ADMISSION",
       "evidence_ids": [
         "EVID-SUBJECT-NN-SELECTION-BALANCED-ALL-PAIR-CAPABILITY-QUALIFIED-INTEGRATED-COLOCALIZATION-V1-PANEL",
         "EVID-SUBJECT-NN-SELECTION-INTEGRATED-COLOCALIZATION-MISMATCH-CREDIT-REVIEW",
@@ -6185,40 +6185,42 @@
     },
     {
       "id": "MECH-SUBJECT-GENOME-ROLE-NEUTRAL-CHROMOSOMAL-LINKAGE",
-      "status": "ADMITTED_FOR_MUTATION_LIFECYCLE_MECHANICAL_PREFLIGHT_SHARED_IMPLEMENTATION_NOT_ADMITTED",
+      "status": "MUTATION_LIFECYCLE_MECHANICALLY_QUALIFIED_SHARED_IMPLEMENTATION_REVIEW_NEXT",
       "mechanism_kind": "hereditary-organization",
       "statement": "Candidate homologous linkage-bond chromosome bridge: stable NodeGene/EdgeGene identities remain homology anchors while a separate role-neutral degree<=2 path-forest bond map defines co-inheritance blocks. Only bonds shared by both parents constrain current meiosis; no-bond must reproduce fixed-locus origins exactly.",
       "unexplained_observation_evidence_ids": [
         "EVID-SUBJECT-NN-GENERIC-STRUCTURAL-GENE-LINKAGE-RECOMBINATION-EVOLVABILITY-REVIEW"
       ],
       "existing_mechanisms_inadequate_reason": "Current NGLK only correlates same-birth node-local mutation host choice, while fixed-locus recombination independently chooses parental origin per node/edge locus. Neither supplies evolvable cross-gene linkage that can preserve complex co-adapted organization without designer motif binding.",
-      "next_experiment_id": "PREFLIGHT_SUBJECT_GENOME_LINKAGE_AND_ORGANIZATION_RELATION_MUTATION_LIFECYCLE",
+      "next_experiment_id": "REVIEW_SUBJECT_GENOME_ORGANIZATION_SHARED_IMPLEMENTATION_ADMISSION",
       "evidence_ids": [
         "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT",
         "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN",
         "EVID-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT",
-        "EVID-SUBJECT-GENOME-ORGANIZATION-SUBSTRATE-ADMISSION-REVIEW"
+        "EVID-SUBJECT-GENOME-ORGANIZATION-SUBSTRATE-ADMISSION-REVIEW",
+        "EVID-SUBJECT-GENOME-ORGANIZATION-RELATION-MUTATION-LIFECYCLE-PREFLIGHT"
       ],
       "priority": "P0_ARCHITECTURE_CO_DESIGN",
-      "note": "Concrete C1 representation is mechanically qualified and admitted only to mutation/lifecycle preflight. Generic FORM/BREAK must be result-blind, no-retry and same-birth mutation may affect future meiosis only. Shared implementation/Selection remain unadmitted."
+      "note": "Representation + mutation/lifecycle mechanics qualified. C1 remains unimplemented pending shared GenomeOrganization implementation admission; same-birth linkage mutation is future-meiosis-only, no retry/semantic target/Selection."
     },
     {
       "id": "MECH-SUBJECT-GRAPH-GENE-RELATIONAL-BIRTH-OWNERSHIP",
-      "status": "ADMITTED_FOR_MUTATION_LIFECYCLE_MECHANICAL_PREFLIGHT_SHARED_IMPLEMENTATION_NOT_ADMITTED",
+      "status": "MUTATION_LIFECYCLE_MECHANICALLY_QUALIFIED_SHARED_IMPLEMENTATION_REVIEW_NEXT",
       "mechanism_kind": "owner-organization",
       "statement": "Candidate role-neutral birth ownership representation: each stable structural GeneRef carries one organization_ref to another GeneRef or NONE; the birth compiler unions relations among expressed genes and derives canonical connected components as lifetime-immutable owner domains, with no fixed owner vocabulary or prototype classifier.",
       "unexplained_observation_evidence_ids": [
         "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT"
       ],
       "existing_mechanisms_inadequate_reason": "Current SubjectVM has stable structural loci and fixed-locus recombination but no genotype-owned relation that can redevelop arbitrary cross-gene responsibility domains after recombination. Fixed-K prototypes risk logical-width flattening, while NGLK only correlates same-node mutation hosts.",
-      "next_experiment_id": "PREFLIGHT_SUBJECT_GENOME_LINKAGE_AND_ORGANIZATION_RELATION_MUTATION_LIFECYCLE",
+      "next_experiment_id": "REVIEW_SUBJECT_GENOME_ORGANIZATION_SHARED_IMPLEMENTATION_ADMISSION",
       "evidence_ids": [
         "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN",
         "EVID-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT",
-        "EVID-SUBJECT-GENOME-ORGANIZATION-SUBSTRATE-ADMISSION-REVIEW"
+        "EVID-SUBJECT-GENOME-ORGANIZATION-SUBSTRATE-ADMISSION-REVIEW",
+        "EVID-SUBJECT-GENOME-ORGANIZATION-RELATION-MUTATION-LIFECYCLE-PREFLIGHT"
       ],
       "priority": "P0_MECHANICAL_PREFLIGHT",
-      "note": "Concrete O1 representation is mechanically qualified and admitted only to mutation/lifecycle preflight. organization_ref follows structural-gene origin and role-neutral same-birth mutation may affect current birth manifest. Behavioral owner semantics/shared implementation remain unadmitted."
+      "note": "Representation + mutation/lifecycle mechanics qualified. O1 remains unimplemented pending shared GenomeOrganization implementation admission; organization mutation precedes current birth compile but behavioral owner consumers stay separate."
     }
   ],
   "mechanism_admission_rule": {
@@ -6230,7 +6232,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_SUBJECT_GENOME_LINKAGE_AND_ORGANIZATION_RELATION_MUTATION_LIFECYCLE"
+    "REVIEW_SUBJECT_GENOME_ORGANIZATION_SHARED_IMPLEMENTATION_ADMISSION"
   ],
   "note": "Current P0 is chromosome/linkage × birth-compiled lifetime-immutable ownership architecture design. Knowledge remains integrated-science important but is not the first implementation dependency; fully dynamic ownership stays parked."
 }

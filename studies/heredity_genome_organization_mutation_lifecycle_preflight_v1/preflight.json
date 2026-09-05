@@ -1,0 +1,198 @@
+{
+  "schema": "subject-genome-organization-mutation-lifecycle-preflight-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "production_executor_touched": false,
+  "world_state_read": false,
+  "fitness_read": false,
+  "probe_answer_read": false,
+  "checks": {
+    "disabled_linkage_no_draw_exact": true,
+    "disabled_organization_no_draw_exact": true,
+    "linkage_invalid_proposal_single_noop_no_retry": true,
+    "linkage_form_break_path_forest_valid": true,
+    "linkage_parent_swap_inheritance_exact": true,
+    "organization_parent_swap_origin_following_exact": true,
+    "caller_swap_post_relation_mutation_exact": true,
+    "same_birth_linkage_mutation_not_retroactive": true,
+    "same_birth_linkage_mutation_changes_future_meiosis_map": true,
+    "same_birth_organization_mutation_changes_current_manifest": true,
+    "dormant_organization_relation_not_current_bridge": true,
+    "organization_self_target_explicit_noop": true,
+    "gate_miss_one_draw_no_proposal": true,
+    "linkage_ownership_enable_planes_independent": true,
+    "disabled_plane_does_not_draw_when_other_enabled": true,
+    "batch_order_invariant": true,
+    "single_parent_relation_mutation_deterministic": true,
+    "relation_namespaces_distinct": true,
+    "relation_namespaces_do_not_collide_with_nglk_fpla": true,
+    "state_payload_deterministic": true
+  },
+  "linkage_invalid_noop_reasons": [
+    "SELF_FORM",
+    "EXISTING_BOND",
+    "WOULD_CREATE_CYCLE",
+    "DEGREE_FULL",
+    "NO_BOND",
+    "EMPTY_NEIGHBOR_SLOT"
+  ],
+  "enable_combinations": {
+    "L0O0": {
+      "bonds": [],
+      "refs": {
+        "node:1": null,
+        "node:2": null,
+        "node:3": null,
+        "node:4": null,
+        "node:5": null,
+        "node:6": null,
+        "edge:1": null,
+        "edge:2": null,
+        "edge:3": null,
+        "edge:4": null,
+        "edge:5": null,
+        "edge:6": null
+      },
+      "linkage_accounting": {
+        "enabled_births": 0,
+        "draw_count": 0,
+        "triggered": 0,
+        "applied": 0,
+        "no_op": {}
+      },
+      "organization_accounting": {
+        "enabled_births": 0,
+        "draw_count": 0,
+        "triggered": 0,
+        "applied": 0,
+        "no_op": {}
+      }
+    },
+    "L0O1": {
+      "bonds": [],
+      "refs": {
+        "node:1": null,
+        "node:2": "node:1",
+        "node:3": null,
+        "node:4": null,
+        "node:5": null,
+        "node:6": null,
+        "edge:1": null,
+        "edge:2": null,
+        "edge:3": null,
+        "edge:4": null,
+        "edge:5": null,
+        "edge:6": null
+      },
+      "linkage_accounting": {
+        "enabled_births": 0,
+        "draw_count": 0,
+        "triggered": 0,
+        "applied": 0,
+        "no_op": {}
+      },
+      "organization_accounting": {
+        "enabled_births": 1,
+        "draw_count": 3,
+        "triggered": 1,
+        "applied": 1,
+        "no_op": {}
+      }
+    },
+    "L1O0": {
+      "bonds": [
+        [
+          "edge:5",
+          "node:1"
+        ]
+      ],
+      "refs": {
+        "node:1": null,
+        "node:2": null,
+        "node:3": null,
+        "node:4": null,
+        "node:5": null,
+        "node:6": null,
+        "edge:1": null,
+        "edge:2": null,
+        "edge:3": null,
+        "edge:4": null,
+        "edge:5": null,
+        "edge:6": null
+      },
+      "linkage_accounting": {
+        "enabled_births": 1,
+        "draw_count": 4,
+        "triggered": 1,
+        "applied": 1,
+        "no_op": {}
+      },
+      "organization_accounting": {
+        "enabled_births": 0,
+        "draw_count": 0,
+        "triggered": 0,
+        "applied": 0,
+        "no_op": {}
+      }
+    },
+    "L1O1": {
+      "bonds": [
+        [
+          "edge:5",
+          "node:1"
+        ]
+      ],
+      "refs": {
+        "node:1": null,
+        "node:2": "node:1",
+        "node:3": null,
+        "node:4": null,
+        "node:5": null,
+        "node:6": null,
+        "edge:1": null,
+        "edge:2": null,
+        "edge:3": null,
+        "edge:4": null,
+        "edge:5": null,
+        "edge:6": null
+      },
+      "linkage_accounting": {
+        "enabled_births": 1,
+        "draw_count": 4,
+        "triggered": 1,
+        "applied": 1,
+        "no_op": {}
+      },
+      "organization_accounting": {
+        "enabled_births": 1,
+        "draw_count": 3,
+        "triggered": 1,
+        "applied": 1,
+        "no_op": {}
+      }
+    }
+  },
+  "current_origin_sha256": "dcc4fc03d791ee741eccfc40de1be486c641606b42b63043077682781d9a772b",
+  "mutated_child_linkage_bonds": [
+    [
+      "edge:1",
+      "edge:5"
+    ],
+    [
+      "node:1",
+      "node:2"
+    ]
+  ],
+  "current_manifest_component_count_before_org_mutation": 12,
+  "current_manifest_component_count_after_org_mutation": 11,
+  "state_payload_sha256": "150cfa64baec80ef5665166a431139e6506ef795dbfb126eea68310555579dc0",
+  "namespace_contract": {
+    "chromosome_linkage": "0x43484c4b",
+    "organization_relation": "0x4f52474e",
+    "retry_until_valid": false,
+    "self_organization_target": "EXPLICIT_NO_OP",
+    "invalid_linkage_proposal": "ONE_PROPOSAL_ONE_NO_OP_WITH_REASON"
+  },
+  "claim_boundary": "Study-local mutation/lifecycle mechanics only; no shared runtime, production executor, owner behavioral semantics, Goal/Knowledge benefit, fitness, Selection or V7 claim."
+}

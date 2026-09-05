@@ -1623,22 +1623,24 @@
     },
     {
       "id": "CAP-SUBJECT-GENOME-BIRTH-COMPILED-OWNERSHIP-ORGANIZATION",
-      "status": "CONCRETE_RELATION_MUTATION_LIFECYCLE_PREFLIGHT_ADMITTED_SHARED_NOT_IMPLEMENTED",
-      "maturity_level": "L0_MECHANISM_PREFLIGHT_ADMITTED",
-      "claim": "Mechanically qualified C1 homologous linkage and O1 gene-relational birth ownership now have source-first admission for a dedicated relation-mutation/birth-lifecycle preflight. A future shared GenomeOrganization sidecar may host both orthogonal planes, but shared runtime and behavioral owner semantics remain unadmitted.",
+      "status": "RELATION_MUTATION_LIFECYCLE_MECHANICALLY_QUALIFIED_SHARED_IMPLEMENTATION_REVIEW_NEXT",
+      "maturity_level": "L0_MECHANICALLY_CLOSED_PRE_IMPLEMENTATION",
+      "claim": "C1/O1 relation representation, inheritance, generic role-neutral mutation, birth timing, namespace isolation, disabled no-draw and deterministic identity are mechanically qualified study-local. The next decision is whether to admit one default-off shared GenomeOrganization implementation; no shared runtime or behavioral owner semantics exist yet.",
       "source_docs": [
         "docs/迭代/v0.607_genome_chromosomal_linkage_birth_compiled_ownership_and_experiment_tree_realign治理.md",
         "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
         "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
         "docs/迭代/v0.608_role_neutral_chromosomal_linkage_and_relational_birth_ownership_source-first设计审查.md",
         "docs/迭代/v0.609_homologous_linkage_block_and_relational_birth_ownership机械预检.md",
-        "docs/迭代/v0.610_genome_organization_substrate_mechanism_admission_source-first审查.md"
+        "docs/迭代/v0.610_genome_organization_substrate_mechanism_admission_source-first审查.md",
+        "docs/迭代/v0.611_genome_organization_relation_mutation_birth_lifecycle机械预检.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-BIRTH-COMPILED-OWNERSHIP-PRIORITY-REALIGNMENT",
         "EVID-SUBJECT-GENOME-CHROMOSOMAL-LINKAGE-RELATIONAL-BIRTH-OWNERSHIP-DESIGN",
         "EVID-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT",
-        "EVID-SUBJECT-GENOME-ORGANIZATION-SUBSTRATE-ADMISSION-REVIEW"
+        "EVID-SUBJECT-GENOME-ORGANIZATION-SUBSTRATE-ADMISSION-REVIEW",
+        "EVID-SUBJECT-GENOME-ORGANIZATION-RELATION-MUTATION-LIFECYCLE-PREFLIGHT"
       ],
       "limits": [
         "Admission reaches only study-local relation-mutation/lifecycle preflight; no shared src/config/checkpoint implementation yet.",
