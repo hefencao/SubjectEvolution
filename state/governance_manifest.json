@@ -26,15 +26,18 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-SHARED-IMPLEMENTATION",
+  "active_research_line": "SUBJECT-KNOWLEDGE-POST-PACKET-INTEGRATION-ORDER",
   "active_task": {
-    "id": "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE",
-    "status": "COMPLETE_SHARED_IMPLEMENTATION_FULL_VALIDATED_DEFAULT_OFF_ACCEPTED",
-    "purpose": "Record engineering acceptance of the 0.285.0 default-off ThoughtToken packet/epistemic substrate after bounded FULL without starting Knowledge-ON science."
+    "id": "REVIEW_POST_PACKET_KNOWLEDGE_INTEGRATION_ORDER_SOURCE_FIRST",
+    "status": "COMPLETE_POST_PACKET_ORDER_86D_COMPOSITION_PREFLIGHT_FIRST_ADDRESSABILITY_AFTER_86D",
+    "purpose": "Freeze the lowest-cost post-packet integration order and the newly identified epistemic addressability/reservoir boundaries before any fresh science or shared implementation.",
+    "next_p0": "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION"
   },
-  "active_experiment_id": "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE",
-  "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.618_thought_token_packet_epistemic_substrate工程实现.md",
+  "active_experiment_id": "REVIEW_POST_PACKET_KNOWLEDGE_INTEGRATION_ORDER_SOURCE_FIRST",
+  "next_experiment_ids": [
+    "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION"
+  ],
+  "active_iteration_source": "docs/迭代/v0.619_post_packet_integration_order_and_epistemic_addressability_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -106,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-SUBSTRATE-ENGINEERING"
+    "DEC-SUBJECT-KNOWLEDGE-POST-PACKET-INTEGRATION-ORDER"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -119,7 +122,6 @@
     "minimum_han_characters": 80
   },
   "recent_decision_ids": [
-    "DEC-SUBJECT-NN-OPERATION-TOKEN-TRACE-PROJECTION-SEARCH-GEOMETRY-REVIEW",
     "DEC-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-OBSERVER-PREFLIGHT",
     "DEC-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-DESIGN-REVIEW",
     "DEC-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-RECORDER-PREFLIGHT",
@@ -134,7 +136,8 @@
     "DEC-SUBJECT-GENOME-HOMOLOGOUS-LINKAGE-BLOCK-RELATIONAL-BIRTH-OWNERSHIP-PREFLIGHT",
     "DEC-SUBJECT-GENOME-ORGANIZATION-SUBSTRATE-ADMISSION-REVIEW",
     "DEC-SUBJECT-GENOME-ORGANIZATION-RELATION-MUTATION-LIFECYCLE-PREFLIGHT",
-    "DEC-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ADMISSION"
+    "DEC-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ADMISSION",
+    "DEC-SUBJECT-KNOWLEDGE-POST-PACKET-INTEGRATION-ORDER"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -154,20 +157,23 @@
       "DESIGN_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_PACKET_STORAGE_AND_EPISTEMIC_INGRESS",
       "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_INGRESS",
       "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_SHARED_IMPLEMENTATION_ADMISSION",
-      "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE"
+      "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE",
+      "REVIEW_POST_PACKET_KNOWLEDGE_INTEGRATION_ORDER_SOURCE_FIRST"
     ],
     "context_docs": [
+      "docs/迭代/v0.619_post_packet_integration_order_and_epistemic_addressability_source-first审查.md",
       "docs/迭代/v0.618_thought_token_packet_epistemic_substrate工程实现.md",
-      "docs/迭代/v0.617_knowledge_thought_token_packet_shared_implementation_admission_source-first审查.md",
-      "docs/迭代/v0.616_knowledge_thought_token_packet_epistemic_ingress机械预检.md",
+      "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md",
+      "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md",
+      "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
       "docs/KNOWLEDGE_ARCHITECTURE.md"
     ],
     "paused_nodes": [
       {
         "id": "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
-        "status": "PAUSED_AFTER_PACKET_SUBSTRATE_ACCEPTANCE_PENDING_POST_PACKET_REVIEW",
-        "resume_gate": "POST_PACKET_SOURCE_FIRST_INTEGRATION_ORDER_DECISION",
-        "reason": "The packet substrate gate is now satisfied, but the old dirty 86D WIP must not auto-resume. Keep it hard-blocked until a new source-first post-packet review decides whether and how to split fact-only Objective-Fact, exact item-source provenance and the five-coordinate SHARE actuator from canonical main."
+        "status": "SUPERSEDED_BY_POST_PACKET_REIMPLEMENTATION_PATH_DO_NOT_RESUME_DIRTY_WIP",
+        "resume_gate": "NEVER_RESUME_DIRTY_WIP_USE_POST_PACKET_REIMPLEMENTATION_PATH",
+        "reason": "v0.619 resolves the post-packet order: reuse only the qualified fact/item-source/5-coordinate semantics, reconstruct them from canonical 0.285.0 main in a new composition preflight, and never resume/rebase/merge the old dirty implementation worktree wholesale."
       }
     ],
     "exploration_refs": [],

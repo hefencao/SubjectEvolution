@@ -1,0 +1,102 @@
+{
+  "schema": "se-knowledge-post-packet-integration-order-review-v1",
+  "classification": "PACKET_SUBSTRATE_ACCEPTED_86D_POST_PACKET_COMPOSITION_PREFLIGHT_FIRST_THEN_FACT_ONLY_MIGRATION_THEN_EPISTEMIC_HERITABLE_ADDRESSABILITY_THEN_IMMEDIATE_CAUSAL_QUALIFICATION_AND_RESERVOIR_READBACK_KNOWLEDGE_OFF_GENETIC_BASELINE_PARALLEL_AFTER_86D",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "source_facts": {
+    "packet_shared_substrate_is_full_accepted": true,
+    "current_unified_base_is_462": true,
+    "existing_fact_only_candidate_is_86_and_config_valid": true,
+    "epistemic_suffix_is_25_coordinates_on_both_bases": true,
+    "462_and_86_keep_same_factorized_root_families": true,
+    "epistemic_ports_are_not_classified_by_factorized_descriptor": true,
+    "operations_mutation_uses_factorized_descriptor": true,
+    "packet_ingress_is_separate_suffix_after_fact_builder": true,
+    "epistemic_storage_persists_more_than_immediate_ingress": true,
+    "stored_epistemic_copy_has_no_current_payload_readback_call": true,
+    "slice_b_long_term_reservoir_was_explicitly_deferred": true,
+    "pre_packet_86d_mechanics_were_already_qualified": true,
+    "knowledge_off_baseline_is_not_blocked_by_knowledge_on": true,
+    "old_86d_work_is_still_hard_paused_for_post_packet_review": true
+  },
+  "source_fact_passed": 14,
+  "source_fact_total": 14,
+  "input_geometry": {
+    "current_462": {
+      "width": 462,
+      "root_coordinate_counts": {
+        "base": 16,
+        "entity-reference": 30,
+        "objective-item": 404,
+        "relation-reference": 12
+      },
+      "root_child_counts": {
+        "base": 16,
+        "entity-reference": 5,
+        "objective-item": 4,
+        "relation-reference": 1
+      }
+    },
+    "fact_only_86": {
+      "width": 86,
+      "root_coordinate_counts": {
+        "base": 16,
+        "entity-reference": 30,
+        "objective-item": 28,
+        "relation-reference": 12
+      },
+      "root_child_counts": {
+        "base": 16,
+        "entity-reference": 5,
+        "objective-item": 4,
+        "relation-reference": 1
+      }
+    },
+    "current_plus_epistemic_width": 487,
+    "fact_only_plus_epistemic_width": 111,
+    "current_plus_epistemic_descriptor_error": "unclassified SubjectVM input port: epistemic-packet-present",
+    "fact_only_plus_epistemic_descriptor_error": "unclassified SubjectVM input port: epistemic-packet-present",
+    "interpretation": "86D removes coordinate-heavy derived joins without changing the four top-level factorized families; epistemic addressability is therefore orthogonal but should be designed against the stable post-migration ABI."
+  },
+  "dependency_decision": {
+    "common_precondition": [
+      "reconstruct the qualified 86D fact/item-source/5-argument candidate from canonical 0.285.0 main in a study-local post-packet composition preflight",
+      "prove default-off packet identity and active 111D fact+epistemic composition without merging the old dirty WIP",
+      "only then implement the 86D migration as a fresh shared epoch with bounded FULL"
+    ],
+    "knowledge_off_lane_after_86d": [
+      "source-first long-horizon genetic selection trend baseline",
+      "knowledge remains OFF for this baseline; it is not blocked on reservoir work"
+    ],
+    "knowledge_on_lane_after_86d": [
+      "design and mechanically preflight epistemic as a role-neutral heritable input-address family",
+      "shared implementation/acceptance of epistemic addressability",
+      "small immediate packet causal qualification with transport/content/ingress cuts",
+      "design and qualify stored-copy content-addressed reservoir readback into the same 25D ingress",
+      "integrated Knowledge-ON evolution and OFF/ON acceleration/reuse comparison"
+    ],
+    "do_not_do_next": [
+      "do not resume or merge the old dirty 86D branch wholesale",
+      "do not spend fresh Knowledge-ON ecological budget while packet input is not heritably addressable",
+      "do not implement epistemic descriptor geometry on the temporary 462D production ABI first",
+      "do not treat persistent payload storage as an already queryable long-term reservoir"
+    ],
+    "epistemic_descriptor_future_constraint": "Prefer one independent top-level epistemic family so its family-level proposal mass does not depend on 462D versus 86D coordinate count; separately preflight the presence-versus-token internal sibling geometry instead of assigning semantic weights."
+  },
+  "next_p0": "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION",
+  "source_sha256": {
+    "src/se/subject_vm/profiles.py": "d0f2298789bd003c597b8a70f588dde8d32b2486ed6b6d987790c3ddf7b18ba3",
+    "src/se/subject_vm/ports.py": "076bfafdd7d75272973f1b83cb7ea6196ea5f326d159b975b33e9e0c77becacc",
+    "src/se/subject_vm/input_address_mutation.py": "c61fd5135cf63017fb18261469b692eb0908c83106ccedd529f0c55c8679fc6c",
+    "src/se/subject_vm/lifecycle.py": "f70453e2405a0a4432ba74c713d4a4f28f5715fd716d399109a70137f0215c18",
+    "src/se/runtime/subject_vm_activation.py": "5b55ec7ff87ff75f234fe7fd028bcb390ce634863489c556d00ea22ad2f3cb4b",
+    "src/se/knowledge/epistemic.py": "491e8868c4037bb79f6c7415414d800fc00091e1c677fac87466eb2add262290",
+    "src/se/knowledge/epistemic_storage.py": "78f3becc591e8b4c1a59fd11f2010ed0b57f83de2d367f9c9c8fb0ada1c50e81",
+    "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md": "5fd4cbc051eeee7bf04f6c264b1c73cc42687e283b7c52eb4220e73003b6565c",
+    "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md": "87e7fde7d5c1a0afcda534478157df064ff62b9d5982d7feacb067cc667d3420",
+    "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md": "91a25989a93525adf96b1d93087316127b095f5cd6da5f3f379d7b2bc08cce47",
+    "docs/迭代/v0.618_thought_token_packet_epistemic_substrate工程实现.md": "38d94efff4e7170e35c7f6c626f776682fcd201a7395a872397c4601ac417a83"
+  }
+}

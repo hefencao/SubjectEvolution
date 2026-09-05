@@ -20046,6 +20046,68 @@
         "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-SHARED-IMPLEMENTATION-ADMISSION"
       ],
       "claim_boundary": "Accepted default-off shared engineering substrate only. The final bounded FULL completed 63/63 core batches over 295 files/5 shards with complete=true and passed=true on the frozen runtime source tree. This does not qualify useful transferred knowledge, long-term recall/reservoir behavior, ecology, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-PACKET-INTEGRATION-ORDER-REVIEW",
+      "experiment_id": "REVIEW_POST_PACKET_KNOWLEDGE_INTEGRATION_ORDER_SOURCE_FIRST",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "status": "POST_PACKET_ORDER_AND_EPISTEMIC_ADDRESSABILITY_GAP_FROZEN",
+      "source_doc": "docs/迭代/v0.619_post_packet_integration_order_and_epistemic_addressability_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "PACKET_SUBSTRATE_ACCEPTED_86D_POST_PACKET_COMPOSITION_PREFLIGHT_FIRST_THEN_FACT_ONLY_MIGRATION_THEN_EPISTEMIC_HERITABLE_ADDRESSABILITY_THEN_IMMEDIATE_CAUSAL_QUALIFICATION_AND_RESERVOIR_READBACK_KNOWLEDGE_OFF_GENETIC_BASELINE_PARALLEL_AFTER_86D",
+        "source_facts_passed": 14,
+        "source_facts_total": 14,
+        "review_tests_passed": 7,
+        "current_fact_input_width": 462,
+        "fact_only_input_width": 86,
+        "epistemic_suffix_width": 25,
+        "current_plus_epistemic_width": 487,
+        "fact_only_plus_epistemic_width": 111,
+        "factorized_root_child_counts_462": {
+          "base": 16,
+          "entity-reference": 5,
+          "objective-item": 4,
+          "relation-reference": 1
+        },
+        "factorized_root_child_counts_86": {
+          "base": 16,
+          "entity-reference": 5,
+          "objective-item": 4,
+          "relation-reference": 1
+        },
+        "objective_item_coordinate_count_462": 404,
+        "objective_item_coordinate_count_86": 28,
+        "epistemic_factorized_descriptor_supported": false,
+        "epistemic_descriptor_failure": "unclassified SubjectVM input port: epistemic-packet-present",
+        "operations_mode_depends_on_factorized_descriptor": true,
+        "legacy_flat_is_not_long_term_fix": true,
+        "persistent_packet_storage_exists": true,
+        "stored_payload_readback_exists": false,
+        "post_packet_86d_composition_preflight_first": true,
+        "dirty_86d_auto_resume": false,
+        "knowledge_off_genetic_baseline_parallel_after_86d": true,
+        "fresh_knowledge_on_before_addressability": false,
+        "review_file_sha256": "306428f273f16a615628ab92a01f1475452726be14813c36c8c8595e646eaeea",
+        "review_canonical_sha256": "035d0bf889be9d3baa53bb4bf53fdd34719e400fdf272341f1b8e59077fc09b5",
+        "review_source_sha256": "f01d68540ac3309961d07dc7870398b78fd6465b6f91e4ab29d1fa26cc7e34f5",
+        "test_source_sha256": "c20062e03144ce8bc289c656a6fd55412acac07a1d3b111316e7728875dc291e",
+        "source_doc_sha256": "cfc6c42875e24602610038f985a083458daf8fa12dc4b225f65ac651d8d67db7",
+        "next_component": "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.619_post_packet_integration_order_and_epistemic_addressability_source-first审查.md",
+        "studies/knowledge_post_packet_integration_order_review_v1/review.py",
+        "studies/knowledge_post_packet_integration_order_review_v1/review.json",
+        "studies/knowledge_post_packet_integration_order_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-SUBSTRATE-ENGINEERING",
+        "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation source/architecture ordering evidence. It confirms a heritable addressability gap and absent long-term payload readback, and selects the next mechanical composition preflight. It does not implement 86D, admit an epistemic descriptor design, establish packet usefulness, qualify a reservoir, or authorize integrated Knowledge-ON ecology, Selection or V7."
     }
   ]
 }

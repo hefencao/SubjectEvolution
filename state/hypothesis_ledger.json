@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_PACKET_SUBSTRATE_ACCEPTED_POST_PACKET_INTEGRATION_ORDER_REVIEW_REQUIRED",
+      "status": "ACTIVE_POST_PACKET_86D_COMPOSITION_PREFLIGHT_NEXT_EPISTEMIC_ADDRESSABILITY_AND_RESERVOIR_OPEN",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2803,8 +2803,10 @@
           ]
         }
       ],
-      "next_experiment_ids": [],
-      "note": "v0.606 mechanically qualifies the narrow migration without Simulation/shared changes: 86D exact, item→source event strict-prior exact recall, fail-close controls, provenance re-ingest and SHARE coordinates3/4 world validation all pass while legacy462 remains exact. Next is shared implementation with bounded FULL; knowledge-OFF genetic baseline and knowledge admission remain later parallel science lines."
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION"
+      ],
+      "note": "v0.619 freezes post-packet order after 14/14 source facts and 7/7 contracts: current 25D epistemic ingress is runtime-readable but not supported by schema-factorized heritable input descriptors; persistent packet copies have no long-term payload readback. Next is a zero-Simulation post-packet reconstruction/composition preflight of the already-qualified 86D fact/item-source/5-coordinate candidate from canonical 0.285.0 main. After 86D acceptance, Knowledge-OFF genetic baseline may proceed in parallel while the Knowledge-ON lane separately qualifies epistemic addressability, immediate causal use and reservoir readback."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6237,10 +6239,11 @@
         "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-STORAGE-EPISTEMIC-INGRESS-DESIGN",
         "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-INGRESS-PREFLIGHT",
         "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-SHARED-IMPLEMENTATION-ADMISSION",
-        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-SUBSTRATE-ENGINEERING"
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-SUBSTRATE-ENGINEERING",
+        "EVID-SUBJECT-KNOWLEDGE-POST-PACKET-INTEGRATION-ORDER-REVIEW"
       ],
-      "priority": "P0_POST_PACKET_INTEGRATION_ORDER_REVIEW",
-      "note": "v0.618 implements and bounded-FULL accepts the separate default-off 0.285.0 packet/epistemic substrate. The implementation node remains the completed concrete target; next scientific/engineering order must be reassessed separately among packet causal qualification, 86D fact/source/actuator splitting, long-term recall/reservoir and integrated Knowledge-ON evolution."
+      "priority": "P0_POST_PACKET_86D_COMPOSITION_PREFLIGHT",
+      "note": "The packet/epistemic transport-storage-immediate-ingress substrate remains FULL-accepted. v0.619 finds two downstream gaps rather than a packet-owner failure: factorized heredity cannot yet address epistemic ports and stored copies lack long-term readback. The next current-route unit is post-packet 86D composition preflight; concrete epistemic addressability design is intentionally deferred until after a fresh-from-main 86D migration."
     }
   ],
   "mechanism_admission_rule": {
@@ -6251,6 +6254,8 @@
     ],
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
-  "next_experiment_ids": [],
+  "next_experiment_ids": [
+    "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION"
+  ],
   "note": "GenomeOrganization shared substrate is accepted. Unified Knowledge source audit now retains physical SignalEvent + KnowledgeArena + later verification + inherited capacities, demotes parallel/direct Action legacy routes, and sends packet/storage/epistemic ingress to source-first design. Fully dynamic ownership and paused 86D shared migration remain blocked."
 }

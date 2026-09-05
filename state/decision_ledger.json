@@ -6707,6 +6707,17 @@
         "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-SUBSTRATE-ENGINEERING"
       ],
       "next_p0": null
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-PACKET-INTEGRATION-ORDER",
+      "experiment_id": "REVIEW_POST_PACKET_KNOWLEDGE_INTEGRATION_ORDER_SOURCE_FIRST",
+      "status": "SELECT_POST_PACKET_86D_COMPOSITION_PREFLIGHT_FIRST_KEEP_KNOWLEDGE_OFF_PARALLEL",
+      "source_doc": "docs/迭代/v0.619_post_packet_integration_order_and_epistemic_addressability_source-first审查.md",
+      "decision": "Do not spend fresh Knowledge-ON budget or implement epistemic descriptor geometry on the temporary 462D production ABI. First reconstruct the qualified 86D fact/item-source/five-coordinate candidate from canonical 0.285.0 main in a zero-Simulation post-packet composition preflight, then implement that migration in a fresh shared epoch with bounded FULL. After 86D acceptance, allow Knowledge-OFF long-horizon genetic selection review in parallel; on the Knowledge-ON lane separately design/qualify heritable epistemic addressability, then immediate packet causal cuts, then stored-copy reservoir readback, then integrated evolution. Keep the old dirty 86D WIP hard-blocked and never treat persistent copies as already queryable memory.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-PACKET-INTEGRATION-ORDER-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION"
     }
   ]
 }

@@ -1,7 +1,9 @@
 {
   "format_version": 1,
-  "active_experiment_id": "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE",
-  "next_experiment_ids": [],
+  "active_experiment_id": "REVIEW_POST_PACKET_KNOWLEDGE_INTEGRATION_ORDER_SOURCE_FIRST",
+  "next_experiment_ids": [
+    "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -38494,6 +38496,124 @@
         ],
         "existing_mechanisms_inadequate_reason": "Existing components do not already provide the admitted natural route: legacy KnowledgeSystem transfer performs its own delivery/corruption and can bypass physical SignalEvent timing/detection/capacity; K3/latent routes publish competing Action residuals; the 45D/copy SubjectVM bus is a fixed semantic expansion. v0.614-0.616 show that a new default-off composition seam is required to bind current graph-produced ThoughtToken bytes to the one physical SignalEvent transaction, receiver-local KnowledgeArena storage and a separate epistemic SubjectVM suffix without reusing those legacy shortcuts."
       }
+    },
+    {
+      "id": "REVIEW_POST_PACKET_KNOWLEDGE_INTEGRATION_ORDER_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "COMPLETE_POST_PACKET_ORDER_86D_COMPOSITION_PREFLIGHT_FIRST_ADDRESSABILITY_AFTER_86D",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Reassess post-packet integration order after 0.285.0 acceptance, distinguishing runtime packet ingress from heritable addressability and persistent storage from queryable reservoir before choosing fresh science or resuming representation migration.",
+      "parent_experiment_id": "IMPLEMENT_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_THOUGHT_TOKEN_PACKET_EPISTEMIC_SUBSTRATE",
+      "source_doc": "docs/迭代/v0.619_post_packet_integration_order_and_epistemic_addressability_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.619_post_packet_integration_order_and_epistemic_addressability_source-first审查.md",
+        "docs/迭代/v0.618_thought_token_packet_epistemic_substrate工程实现.md",
+        "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md",
+        "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md",
+        "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
+        "docs/KNOWLEDGE_ARCHITECTURE.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Source-first/zero-Simulation only; do not change shared runtime/config or select fresh identities.",
+        "Treat 0.285.0 packet transport/storage/immediate ingress as accepted engineering substrate, not Knowledge usefulness evidence.",
+        "Audit heritable input-address reachability separately from runtime input width; do not use legacy-flat sampling as a substitute for role-neutral factorized addressability.",
+        "Audit persistent packet storage separately from queryable long-term reservoir; do not infer readback from copy persistence.",
+        "Do not resume, rebase or merge the old dirty 86D implementation worktree; use only canonical docs/preflight evidence as design authority.",
+        "Preserve the v0.605 rule that Knowledge-OFF long-horizon genetic selection baseline does not depend on Knowledge-ON machinery.",
+        "Do not admit a concrete epistemic descriptor implementation in this review; only freeze constraints for a later design/preflight.",
+        "Choose one next P0 that minimizes shared ABI churn and keeps packet/fact authority orthogonal."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "source_first": true,
+        "source_facts_passed": 14,
+        "source_facts_total": 14,
+        "review_tests_passed": 7,
+        "classification": "PACKET_SUBSTRATE_ACCEPTED_86D_POST_PACKET_COMPOSITION_PREFLIGHT_FIRST_THEN_FACT_ONLY_MIGRATION_THEN_EPISTEMIC_HERITABLE_ADDRESSABILITY_THEN_IMMEDIATE_CAUSAL_QUALIFICATION_AND_RESERVOIR_READBACK_KNOWLEDGE_OFF_GENETIC_BASELINE_PARALLEL_AFTER_86D",
+        "current_fact_input_width": 462,
+        "fact_only_input_width": 86,
+        "epistemic_suffix_width": 25,
+        "current_plus_epistemic_width": 487,
+        "fact_only_plus_epistemic_width": 111,
+        "factorized_root_family_geometry_same_462_vs_86": true,
+        "epistemic_factorized_descriptor_supported_currently": false,
+        "epistemic_descriptor_failure": "unclassified SubjectVM input port: epistemic-packet-present",
+        "persistent_epistemic_copy_storage_exists": true,
+        "stored_epistemic_payload_readback_exists": false,
+        "old_dirty_86d_auto_resume_authorized": false,
+        "post_packet_composition_preflight_required": true,
+        "knowledge_off_genetic_baseline_parallel_after_86d": true,
+        "fresh_knowledge_on_before_addressability_authorized": false,
+        "review_file_sha256": "306428f273f16a615628ab92a01f1475452726be14813c36c8c8595e646eaeea",
+        "review_canonical_sha256": "035d0bf889be9d3baa53bb4bf53fdd34719e400fdf272341f1b8e59077fc09b5",
+        "review_source_sha256": "f01d68540ac3309961d07dc7870398b78fd6465b6f91e4ab29d1fa26cc7e34f5",
+        "test_source_sha256": "c20062e03144ce8bc289c656a6fd55412acac07a1d3b111316e7728875dc291e",
+        "source_doc_sha256": "cfc6c42875e24602610038f985a083458daf8fa12dc4b225f65ac651d8d67db7",
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-SUBSTRATE-ENGINEERING",
+        "EVID-SUBJECT-KNOWLEDGE-POST-PACKET-INTEGRATION-ORDER-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Post-packet source review passes 14/14 source facts and 7/7 contracts. The accepted 25D epistemic suffix is runtime-readable but currently absent from the schema-factorized heritable input descriptor on both 462D and 86D bases; persistent packet copies also have no production payload readback caller. The existing 86D candidate reduces the fact ABI to 86D and composes to 111D with epistemic ingress while retaining the same four top-level factorized families. Therefore the next P0 is a zero-Simulation post-packet composition preflight reconstructed from canonical 0.285.0 main; only after a fresh-from-main 86D shared migration should the Knowledge-ON lane implement epistemic addressability, run a small immediate causal qualification, add stored-reservoir readback and enter integrated evolution. Knowledge-OFF long-horizon genetic baseline remains parallel after 86D.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_PACKET_FACT_ONLY_ITEM_SOURCE_MIGRATION_COMPOSITION",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_POST_PACKET_FACT_ONLY_MIGRATION_COMPOSITION_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Reconstruct the already-qualified fact-only 86D/item-source exact recall/five-coordinate SHARE candidate from canonical 0.285.0 main and mechanically verify composition with the accepted packet/epistemic substrate without touching the old dirty WIP.",
+      "parent_experiment_id": "REVIEW_POST_PACKET_KNOWLEDGE_INTEGRATION_ORDER_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.619_post_packet_integration_order_and_epistemic_addressability_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.619_post_packet_integration_order_and_epistemic_addressability_source-first审查.md",
+        "docs/迭代/v0.618_thought_token_packet_epistemic_substrate工程实现.md",
+        "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md",
+        "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Study-local/zero-Simulation only; no shared source, version or config mutation.",
+        "Reconstruct from canonical main and frozen v0.606 semantics; do not read implementation bytes from the dirty v0.607 worktree as authority.",
+        "Require legacy 462D compatibility, exact 86D fact-only candidate and active epistemic combined width 111D.",
+        "Keep epistemic suffix outside Objective-Fact authority and preserve packet disabled identity semantics.",
+        "Require item-source exact-event structural provenance and packet provenance to remain distinct owners.",
+        "Require five-coordinate SHARE reachability without consuming or relabeling epistemic input coordinates.",
+        "Do not fix epistemic descriptor addressability in this preflight; record that as the later Knowledge-ON lane after 86D acceptance.",
+        "No fresh science, Selection or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "source_first": false,
+        "expected_fact_only_width": 86,
+        "expected_fact_plus_epistemic_width": 111,
+        "dirty_wip_resume_allowed": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-PACKET-INTEGRATION-ORDER-REVIEW",
+        "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation post-packet composition preflight defined by v0.619; no result yet.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

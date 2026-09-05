@@ -1492,7 +1492,7 @@
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
       "status": "SHARED_IMPLEMENTED_FULL_VALIDATED_DEFAULT_OFF_ACCEPTED",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "The first unified ThoughtToken packet/epistemic route is accepted as a default-off shared substrate at engineering 0.285.0 after bounded FULL 63/63 batches over 295 core files/5 shards. It uses one physical SignalEvent queue, receiver-local payload storage, KnowledgeArena copy accounting, a separate 25D SubjectVM epistemic suffix and real CPU/GPU step parity. Useful Knowledge-ON behavior remains unqualified.",
+      "claim": "The 0.285.0 unified ThoughtToken packet/epistemic route remains an accepted default-off shared transport/storage/immediate-ingress substrate. Post-packet source review now distinguishes that engineering capability from two still-open cognition capabilities: schema-factorized heredity cannot yet address the 25D epistemic suffix, and persistent receiver-local packet copies have no production long-term payload readback. Useful Knowledge-ON behavior remains unqualified.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1504,7 +1504,8 @@
         "docs/迭代/v0.615_knowledge_thought_token_packet_storage_epistemic_ingress_source-first设计.md",
         "docs/迭代/v0.616_knowledge_thought_token_packet_epistemic_ingress机械预检.md",
         "docs/迭代/v0.617_knowledge_thought_token_packet_shared_implementation_admission_source-first审查.md",
-        "docs/迭代/v0.618_thought_token_packet_epistemic_substrate工程实现.md"
+        "docs/迭代/v0.618_thought_token_packet_epistemic_substrate工程实现.md",
+        "docs/迭代/v0.619_post_packet_integration_order_and_epistemic_addressability_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1516,18 +1517,18 @@
         "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-STORAGE-EPISTEMIC-INGRESS-DESIGN",
         "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-INGRESS-PREFLIGHT",
         "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-SHARED-IMPLEMENTATION-ADMISSION",
-        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-SUBSTRATE-ENGINEERING"
+        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-SUBSTRATE-ENGINEERING",
+        "EVID-SUBJECT-KNOWLEDGE-POST-PACKET-INTEGRATION-ORDER-REVIEW"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
-        "Shared implementation is engineering-accepted default-off; this does not qualify useful Knowledge-ON behavior.",
-        "Implementation must use one physical InformationSystem queue and no second packet delivery owner.",
-        "New dynamic-knowledge-epistemic-v1 is exclusive with legacy learning/transfer/Action-router schemas in v1.",
-        "KnowledgeArena remains logical copy/capacity owner; receiver-local ThoughtToken payload storage cannot provide global/sender content teleport.",
-        "Model storage charges 64 bytes per copy even when receiver-local physical payload bytes dedup.",
-        "Epistemic input remains a separate 25D suffix with one immediate packet per receiver/tick in v1; multi-packet external evidence scheduling is deferred.",
-        "Paused 86D fact-only migration remains a separate later engineering epoch.",
-        "Knowledge-ON science, variable-length packet, held-copy forwarding, truth/source reputation, Selection/V7 remain unqualified."
+        "Shared packet implementation is engineering-accepted default-off; this does not qualify useful Knowledge-ON behavior.",
+        "InformationSystem remains the only physical packet delivery owner and KnowledgeArena remains logical copy/capacity owner.",
+        "The accepted 25D suffix is runtime-readable, but schema-factorized operations heredity currently fails closed on epistemic-* ports; natural heritable addressability is not yet qualified.",
+        "Persistent receiver-local packet copies are stored and lifecycle-managed, but no production long-term payload readback currently re-enters cognition; storage is not yet a queryable reservoir.",
+        "The old dirty 86D implementation worktree remains hard-blocked; post-packet composition must be reconstructed from canonical main before a fresh shared migration epoch.",
+        "After 86D acceptance, Knowledge-OFF long-horizon genetic baseline may proceed independently of Knowledge-ON addressability/reservoir work.",
+        "Variable-length packets, held-copy forwarding, truth/source reputation, multi-packet external evidence scheduling, integrated Knowledge-ON ecology, Selection and V7 remain unqualified."
       ]
     },
     {
