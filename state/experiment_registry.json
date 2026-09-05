@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE",
+  "active_experiment_id": "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL_PREREGISTRATION",
   "next_experiment_ids": [
-    "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL_PREREGISTRATION"
+    "PREREGISTER_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL"
   ],
   "experiments": [
     {
@@ -39190,13 +39190,14 @@
     {
       "id": "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL_PREREGISTRATION",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_FRESH_CAUSAL_PANEL_PREREGISTRATION_REVIEW",
+      "status": "COMPLETE_FRESH_32_SOURCE_TARGET_DESIGN_QUALIFIED_PREREGISTRATION_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Freeze the fresh single-use immediate epistemic packet causal panel target: source family/count, genotype-only admission, presence/token strata, post-receipt paired estimand, support threshold and no-rescue rules before preregistration.",
       "parent_experiment_id": "PREFLIGHT_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PIPELINE",
-      "source_doc": "docs/迭代/v0.628_post_86d_immediate_epistemic_packet_causal_pipeline机械预检.md",
+      "source_doc": "docs/迭代/v0.629_post_86d_immediate_epistemic_packet_causal_panel_preregistration_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.629_post_86d_immediate_epistemic_packet_causal_panel_preregistration_source-first审查.md",
         "docs/迭代/v0.628_post_86d_immediate_epistemic_packet_causal_pipeline机械预检.md",
         "docs/迭代/v0.627_post_86d_immediate_epistemic_packet_causal_qualification_source-first审查.md"
       ],
@@ -39210,19 +39211,79 @@
       ],
       "protocol": {
         "simulation_runs": 0,
+        "simulation_step_calls": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
         "new_mechanism": false,
-        "preflight_evidence_id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PIPELINE-PREFLIGHT",
+        "identity_baseline": "2ecc7df3dbe8a13ceb9bc6ae3ffa187564f18114",
+        "fresh_seed_start": 629101,
+        "fresh_seed_end": 629116,
+        "seed_count": 16,
+        "births_per_seed": 64,
+        "fixed_birth_pool": 1024,
+        "presence_supply": 50,
+        "token_unique_supply": 53,
+        "panel_sources": 32,
+        "presence_sources": 16,
+        "token_sources": 16,
+        "design_contracts_passed": 15,
+        "design_contracts_total": 15,
+        "fresh_execution_authorized": false,
+        "reservoir_readback_in_scope": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "review_canonical_sha256": "1c2e9952f09a9faa4769e9bb965348c29036dd34a21e9d01e1da81eb1f9e67d7",
+        "review_source_sha256": "0573949201c6ae800a32137afdc6211dbf2c8229ec177cdc9b21845753638095",
+        "review_test_sha256": "2e928938b35a22a9b9f1da5b2ea57a4e0b60960d5a5aa3f322ad3d351d3293cd",
+        "source_doc_sha256": "f3001231675531c5f0c89715d522498a1d21cc96ae5f17309ba8fe2744ed1cb7"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PIPELINE-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-PREREGISTRATION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Source-first preregistration review freezes fresh seeds629101..629116 before any causal execution. The fixed1024-birth pool supplies50 presence and53 token candidates; canonical genotype-only selection freezes16+16 unique receivers with no replacement/extension. Primary excludes all direct epistemic nodes and uses post-receipt LIVE vs ingress-cut downstream node/trace support. ROBUST/SPARSE/ASYMMETRIC/ZERO/INVALID and no-rescue rules are frozen. Fresh execution remains unauthorized until a separate preregistration target is committed.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL"
+      ]
+    },
+    {
+      "id": "PREREGISTER_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_TARGET_FREEZE_NO_EXECUTION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze the exact32-receiver immediate epistemic packet causal panel target, runner/assessment identities, paired arms and single-use output contract before any fresh execution.",
+      "parent_experiment_id": "REVIEW_POST_86D_IMMEDIATE_EPISTEMIC_PACKET_CAUSAL_PANEL_PREREGISTRATION",
+      "source_doc": "docs/迭代/v0.629_post_86d_immediate_epistemic_packet_causal_panel_preregistration_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.629_post_86d_immediate_epistemic_packet_causal_panel_preregistration_source-first审查.md",
+        "docs/迭代/v0.628_post_86d_immediate_epistemic_packet_causal_pipeline机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Preregistration/target freeze only; do not execute the fresh panel in this unit.",
+        "Use exactly the v0.629 32 receiver identities derived from seeds629101..629116; no seed replacement or pool extension.",
+        "Freeze runner/assessment/source identities, post-receipt LIVE/INGRESS-CUT primary, token sign-opposite support and transport support before execution.",
+        "Freeze ROBUST/SPARSE/ASYMMETRIC/ZERO/INVALID classification and no-rescue rules byte-exact.",
+        "No reservoir readback, reward/fitness selector, Selection or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "new_mechanism": false,
+        "review_evidence_id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-PREREGISTRATION-REVIEW",
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-QUALIFICATION-REVIEW",
-        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PIPELINE-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PIPELINE-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-PREREGISTRATION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first review to freeze a fresh single-use immediate packet causal panel after the mechanically qualified v0.628 pipeline.",
+      "result_summary": "Pending exact target freeze for the fresh32-source immediate packet causal panel; execution remains unauthorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

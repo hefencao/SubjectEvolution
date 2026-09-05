@@ -1515,7 +1515,8 @@
         "docs/迭代/v0.625_post_86d_epistemic_addressability_shared_implementation_admission_source-first审查.md",
         "docs/迭代/v0.626_post_86d_epistemic_heritable_input_addressability工程实现.md",
         "docs/迭代/v0.627_post_86d_immediate_epistemic_packet_causal_qualification_source-first审查.md",
-        "docs/迭代/v0.628_post_86d_immediate_epistemic_packet_causal_pipeline机械预检.md"
+        "docs/迭代/v0.628_post_86d_immediate_epistemic_packet_causal_pipeline机械预检.md",
+        "docs/迭代/v0.629_post_86d_immediate_epistemic_packet_causal_panel_preregistration_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1537,7 +1538,8 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-SHARED-IMPLEMENTATION-ADMISSION",
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-QUALIFICATION-REVIEW",
-        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PIPELINE-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PIPELINE-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-PREREGISTRATION-REVIEW"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
@@ -1550,7 +1552,8 @@
         "The v0.623 descriptor shape is design-only; current shared input_address_mutation.py still fail-closes on epistemic-* ports until mechanical preflight and separate implementation admission/engineering complete.",
         "v0.624 mechanically qualifies the epistemic descriptor only in study-local form; production input_address_mutation still fail-closes on epistemic-* until a separate shared implementation is admitted and accepted.",
         "0.287.0 FULL-accepts heritable addressability of immediate epistemic evidence; this is not evidence that packet receipt is causally useful or that persistent copies are queryable long-term memory.",
-        "v0.628 mechanically qualifies the immediate packet causal-assay pipeline on fixed outcome-free structural supply; no fresh causal support rate, usefulness, semantics, ecology or reservoir claim exists yet."
+        "v0.628 mechanically qualifies the immediate packet causal-assay pipeline on fixed outcome-free structural supply; no fresh causal support rate, usefulness, semantics, ecology or reservoir claim exists yet.",
+        "v0.629 freezes a fresh32-receiver immediate causal target design but has not executed it; fixed scaffold-based supply supports controlled causal qualification only, not natural topology/ecological supply."
       ]
     },
     {
