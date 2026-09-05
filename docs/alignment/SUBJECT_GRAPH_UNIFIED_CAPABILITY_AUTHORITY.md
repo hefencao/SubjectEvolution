@@ -82,6 +82,14 @@ ordinary action consequence
 
 受控组件、recording-only observer、局部 transport/lifecycle 接缝、普通 feedback 更新或单次行为成功，都只能关闭各自明确覆盖的局部 owner/exposure/identifiability 问题；它们不能相互替代，也不能直接授权催化筛选。
 
+### 5.1 Baseline genetic selection 与 horizontal knowledge 必须正交
+
+结构化知识传播可以显著加速 discovery reuse、降低重复探索，并让 sender/receiver/storage/routing/verification 与 lifetime content 共同演化；但它**不是 ordinary long-horizon genetic selection 存在性的前置条件**。在 knowledge route 关闭的 U0 中，只要存在可遗传表型差异和 ordinary reproductive consequence，足够长程仍应允许出现非中性的 heritable selection response。若完全没有这种响应，首先审查 representation/action reachability、heredity/mutation survival、ecological gradient/stationarity 与实际 horizon/scale，不能仅归因“尚无知识传播”。
+
+这里要求的是 population/ancestry 层面的非中性遗传响应，而不是某个设计者命名的 cognition 指标在所有 source/world 都单调上升。合法 evidence 可以包括 heritable variant 与 ordinary reproductive consequence 的可重复关联、descendant/ancestry mass 相对 neutral drift 的 enrichment/depletion、以及 cohort-level ordinary function 的跨代适应性变化。
+
+knowledge-ON 是之后的正交 treatment：它可以改变 adaptation rate、sample efficiency、information reservoir 与 selection landscape，但不能用 ON 的 positive 替代 OFF baseline 的 genetic-selection existence；同样，OFF baseline较慢也不能推出 knowledge 没有长期价值。
+
 ## 6. Observer、probe 与受控组件
 
 observer/oracle/select 可以用于验证主体之后的链路，或用于受控组件的诊断；但在验证某项主体能力时：

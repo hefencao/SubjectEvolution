@@ -4,7 +4,7 @@
 
 ## 结论
 
-建议引入知识层，但不采用全局神经网络或大规模强化学习。知识应是可复制、可遗忘、可损坏且有成本的动态存在数据；基因保留较慢的身体参数、特征/行动架构和策略先验，知识保存从个体经历或其他承载体取得的局部策略残差。这样可以加快适应，同时不把期望行动直接写入控制器。
+建议保留知识作为可复制、可遗忘、可损坏、可验证且有成本的动态存在数据，但它不是第二控制器，也不是 genetic selection 的启动器。基因/Subject Graph 负责较慢的结构与可遗传计算能力；knowledge 保存从个体经历或其他承载体取得的结构化 evidence/content，并通过统一 Subject Graph / ThoughtEvent / recall 路径被主体继续加工。它的主要作用是加快 discovery reuse 和形成横向信息储备，而不是在无遗传适应趋势时用固定知识残差直接补出正确 Action。
 
 本评估形成时以 `inherited-linear-policy-v1` 作为既有策略基线；任何知识接入若改变策略 schema，都必须显式形成新的模型身份并与旧实验分开。该句是设计约束，不声明当前 runtime 仍停留在该历史结构。
 
@@ -16,11 +16,17 @@
 
 ## 数据分层
 
-建议的策略关系为：
+历史 K3 曾使用“遗传先验 + knowledge residual”作为受控因果组件；在 unified Subject Graph 已成为唯一生产 cognition/action-routing owner 后，这种 direct residual 只保留为 legacy control，不再是长期 natural route。当前长期关系改为：
 
 ```text
-行动 logits = 遗传先验(观察) + 本地知识副本形成的稀疏残差(观察)
+local / transferred structured evidence
+        → bounded storage + provenance + verification + cost
+        → role-neutral physical information transport
+        → Subject Graph / ThoughtEvent / recall
+        → ordinary Action / consequence
 ```
+
+knowledge content不能直接变成 Action logits；graph是否采用、拒绝、组合或再次传播该 evidence，必须由同一主体网络在 ordinary consequence 下形成。
 
 遗传层适合保存：
 
@@ -67,10 +73,12 @@ sample_count, created_tick, last_verified_tick, encoded_bytes
 
 1. `K1`：只实现知识目录、承载体副本、容量/维持成本和传输计划；知识尚不影响策略，用于验证复制、丢失和成本守恒。
 2. `K2`：行动结算产生局部后果记录，知识副本按经验更新；不使用全局回报或反向传播。
-3. `K3`：以新策略 schema 接入稀疏知识残差，并分别输出遗传、知识对 logits 和行动的贡献。
+3. `K3`：把结构化 knowledge evidence 通过统一 information boundary 接入 Subject Graph / ThoughtEvent / recall，并用 ingress/transport/content cuts证明 receiver 使用；legacy 稀疏 knowledge→logit residual 只作对照。
 4. `K4`：知识内容具有复制谱系、变体和承载体分布，进入候选主体图；评估其持续性、宿主成本、复制优势和利益边界。
 
 每阶段都需进行“无知识、私有知识、有代价交换、零成本交换”对照。零成本交换只作失效对照，不能作为正式世界规则。
+
+另外，**无知识（knowledge OFF）必须拥有独立科学地位**：它用于检验普通遗传与生态后果本身能否在长程产生非中性 selection response。knowledge ON 主要比较适应速度、discovery reuse、储备/验证能力及其自身共演化；不能把 knowledge ON 当作 genetic trend existence 的前置条件。
 
 ## 必须报告的指标
 

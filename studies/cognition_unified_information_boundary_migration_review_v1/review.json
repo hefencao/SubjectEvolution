@@ -1,0 +1,184 @@
+{
+  "schema": "se-cognition-unified-information-boundary-migration-review-v1",
+  "classification": "EXISTING_86D_FACT_ONLY_SCHEMA_QUALIFIED_AS_MIGRATION_BASELINE_376D_DERIVED_JOIN_ECHO_RETIREMENT_SUPPORTED_ITEM_SOURCE_EXACT_RECALL_SEAM_MISSING_FIVE_COORDINATE_ACTUATOR_COMPLETION_CONFIG_VALID_TRACE_CODEBOOK_FULLY_SATURATED_KNOWLEDGE_ACCELERATOR_NOT_GENETIC_SELECTION_PREREQUISITE_PREFLIGHT_NEXT",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "fresh_family_selected": false,
+  "input_migration": {
+    "current_width": 462,
+    "existing_fact_only_schema": "objective-entity-relation-objective-item-feedback-input-ports-v1",
+    "fact_only_width": 86,
+    "new_input_schema_required": false,
+    "retained_fact_surface": {
+      "base": 16,
+      "entity_working_set": 30,
+      "relation_working_set": 12,
+      "objective_item_facts": 16,
+      "objective_item_world_feedback": 12
+    },
+    "retired_derived_echo_width": 376,
+    "retired_derived_echo_fraction_of_current": 0.8138528138528138,
+    "retired_families": {
+      "item_target_join": 20,
+      "item_parent_join": 16,
+      "item_candidate_action_echo": 32,
+      "item_candidate_argument_echo": 288,
+      "item_relation_join": 4,
+      "item_source_recall_equality_join": 16
+    },
+    "fact_only_derived_join_name_counts": {
+      "target-reference": 0,
+      "parent-reference": 0,
+      "candidate-action": 0,
+      "candidate-argument": 0,
+      "relation-reference-slot": 0,
+      "source-recall-position": 0
+    }
+  },
+  "existing_sidecar_reuse": {
+    "graph_can_emit_objective_item_reference": true,
+    "item_reference_resolves_exact_stable_item_id": true,
+    "item_reference_can_restore_item_target_sidecar": true,
+    "objective_item_source_thought_event_id_is_already_bound_after_exact_commit": true,
+    "thought_event_retains_original_graph_token": true,
+    "thought_event_retains_target_and_relation_provenance_sidecars": true,
+    "selected_recall_can_reingest_target_relation_provenance": true
+  },
+  "missing_seam": {
+    "id": "OBJECTIVE_ITEM_SOURCE_EXACT_THOUGHT_EVENT_ADDRESSED_RECALL",
+    "operation_has_objective_item_reference_sidecar": true,
+    "recall_request_has_generic_exact_event_include_address": false,
+    "current_structural_recall_addresses": [
+      "address_relation_event_ids"
+    ],
+    "current_operation_to_recall_drops_objective_item_reference": true,
+    "required_semantics": "When the graph emits exactly one live ObjectiveItem reference, resolve that item's already-bound source ThoughtEvent ID as a structural include-address; Shared Recall must return only that exact strict-prior event or fail closed if missing/stale/evicted. The event ID never enters neural float or similarity scoring."
+  },
+  "actuator_capacity_completion": {
+    "current_argument_port_count": 3,
+    "ordinary_share_coordinate_count": 5,
+    "current_unreachable_share_coordinates": [
+      3,
+      4
+    ],
+    "existing_spare_trace_ports": [
+      22,
+      23
+    ],
+    "candidate_argument_ports_migration": [
+      16,
+      17,
+      18,
+      22,
+      23
+    ],
+    "migration_config_valid_without_trace_width_growth": true,
+    "trace_width": 24,
+    "fixed_consumer_port_count_after_completion": 24,
+    "spare_trace_ports_after_completion": [],
+    "interpretation": "LOW_COST_COMPLETE_OPERATION_CODEBOOK_BASELINE_NOT_SEMANTIC_FREE_LATENT_QUALIFICATION"
+  },
+  "migration_architecture": {
+    "phase_a": [
+      "REUSE_EXISTING_86D_FACT_ONLY_INPUT_SCHEMA",
+      "KEEP_STABLE_IDENTITY_PROVENANCE_AS_SIDECARS",
+      "ADD_OBJECTIVE_ITEM_SOURCE_EXACT_EVENT_ADDRESSED_RECALL",
+      "COMPLETE_SHARE_ARGUMENT_OUTPUT_3_TO_5_USING_EXISTING_SPARE_TRACE_PORTS"
+    ],
+    "phase_a_does_not": [
+      "DELETE_OBJECTIVE_ITEM_OWNER_OR_CHECKPOINT_STATE",
+      "DELETE_LEGACY_462D_SCHEMA",
+      "CLAIM_24D_OPERATION_TOKEN_IS_GENERAL_SEMANTIC_FREE_LATENT",
+      "ADD_SEMANTIC_BINDER_OR_SECOND_MEMORY"
+    ],
+    "phase_b_open_question": "Whether ThoughtEvent latent memory should later be separated from the fully saturated physical/candidate operation codebook remains an independent architecture question. Phase A must not pre-answer it."
+  },
+  "evolution_and_knowledge_ordering": {
+    "knowledge_is_required_for_baseline_genetic_selection_trend": false,
+    "knowledge_role": "ACCELERATOR_AND_HORIZONTAL_DISCOVERY_REUSE_AXIS",
+    "knowledge_on_still_requires_genetic_evolution": true,
+    "knowledge_on_can_coevolve_storage_routing_verification_and_accumulated_content": true,
+    "knowledge_off_baseline_requirement": "Under sufficiently long stationary/recurrent ordinary ecology, heritable variation must be able to produce a non-neutral population/ancestry response without any inter-entity structured-knowledge route. Absence of knowledge is not an admissible explanation for a complete absence of long-horizon genetic selection response.",
+    "trend_not_required_to_be": "A monotonic positive sign for one designer-chosen cognition metric across every source/world.",
+    "trend_should_be_measured_as": [
+      "HERITABLE_VARIANT_TO_ORDINARY_REPRODUCTIVE_CONSEQUENCE_ASSOCIATION",
+      "DESCENDANT_OR_ANCESTRY_MASS_ENRICHMENT_BEYOND_NEUTRAL_DRIFT",
+      "COHORT_LEVEL_ADAPTIVE_RESPONSE_OR_EFFICIENCY_CHANGE_ACROSS_GENERATIONS",
+      "PERSISTENCE_UNDER_KNOWLEDGE_OFF_CONTROL"
+    ],
+    "knowledge_on_later_contrast_should_measure": [
+      "TIME_TO_ADAPTIVE_RESPONSE",
+      "SAMPLE_EFFICIENCY_OF_DISCOVERY_REUSE",
+      "RETENTION_AND_RECOMBINATION_OF_LIFETIME_DISCOVERIES",
+      "COEVOLUTION_OF_SENDER_RECEIVER_STORAGE_ROUTING_VERIFICATION"
+    ]
+  },
+  "direction": {
+    "next_p0": "PREFLIGHT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
+    "after_migration_genetic_baseline": "REVIEW_UNASSISTED_LONG_HORIZON_GENETIC_SELECTION_TREND_BASELINE",
+    "knowledge_axis": "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION",
+    "knowledge_axis_blocks_genetic_baseline": false,
+    "selection_V7_authorized": false
+  },
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/profiles.py",
+      "sha256": "d0f2298789bd003c597b8a70f588dde8d32b2486ed6b6d987790c3ddf7b18ba3"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "9444b5700d199bb8fe91a8ce2151a878e1b783d0538bb938f489c6b430634d78"
+    },
+    {
+      "path": "src/se/subject_vm/ports.py",
+      "sha256": "56b2e21f5532c3e2569ae3db489befaec475bfec962fbfe1543a79fe01d88f58"
+    },
+    {
+      "path": "src/se/subject_vm/entity_relation_working_set.py",
+      "sha256": "16ae77281f36c5f9ec565e6f06ef61885183ce2774f10529ebd9f08a64ae3011"
+    },
+    {
+      "path": "src/se/subject_vm/recall_request.py",
+      "sha256": "9514e996d1446322c76dd6a50a16154072feeb9ab5fb6b81f3282871662b445c"
+    },
+    {
+      "path": "src/se/subject_vm/thought_event.py",
+      "sha256": "29f54d931425eae5fd007b33165a882f3bcf97483f7292a256218bf6d642ec32"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "159d6c5813fdcbb40327d2e5d72fc6820f263a0a8a2014ad0f29f669552d2777"
+    },
+    {
+      "path": "src/se/execution.py",
+      "sha256": "6e2dff1a697efefa44ed94b04f8a322bd63d67ad833fec26ecf6e3f9715d652c"
+    },
+    {
+      "path": "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
+      "sha256": "9b3fcc60753a3aeb726988daf3d8549e4173a591a11ea382fc5b9efe37cbb153"
+    },
+    {
+      "path": "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+      "sha256": "f164b6b6a4494dc1620ec10c29f67e8b49ed2166f50625e1f8858acc684f6fba"
+    },
+    {
+      "path": "docs/KNOWLEDGE_ARCHITECTURE.md",
+      "sha256": "1de23945fa6204d3ffcffab1f3527711156f06a2929e569adcae02bd51a43a05"
+    },
+    {
+      "path": "docs/迭代/v0.465_production_f1_intervention_debt_substrate_gradient_scale_source-first审查.md",
+      "sha256": "15c3e7e44e61131b1d35e3f073e4f38c51b0957028f364b271597a79e845d831"
+    },
+    {
+      "path": "docs/迭代/v0.466_horizontal_exchange_emergence_single_parent_knowledge_priority_source-first审查.md",
+      "sha256": "7cc23f3e2c9f98295eb0a5c60855259265a1c16021c6a14bf1b53e353dbfe5c0"
+    },
+    {
+      "path": "docs/迭代/v0.604_generic_subject_vm_semantic_ingress_capacity_and_horizontal_knowledge_realign_source-first审查.md",
+      "sha256": "5b02b1dadb7fb081382fdb7000ab15fda234791fe2eec593e1eb92e0e1d36c54"
+    }
+  ],
+  "canonical_sha256": "28fdf13b983ea55be18e37b9a332b317b34c978353e5b25c6ac78d8d4f307104"
+}

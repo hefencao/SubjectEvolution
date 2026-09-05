@@ -19401,6 +19401,65 @@
         "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW"
       ],
       "claim_boundary": "Zero-Simulation source/architecture review. It identifies current producer/declared/consumer/actuator representation mismatches and reorders architecture work. It does not prove that shrinking 462D improves behavior, authorize a replacement schema, activate knowledge transport, establish a positive selection gradient, or qualify Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_INFORMATION_REPRESENTATION_BOUNDARY_MIGRATION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "status": "EXISTING_FACT_ONLY_MIGRATION_BASELINE_AND_INDEPENDENT_GENETIC_SELECTION_AUTHORITY_CONFIRMED",
+      "source_doc": "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "EXISTING_86D_FACT_ONLY_SCHEMA_QUALIFIED_AS_MIGRATION_BASELINE_376D_DERIVED_JOIN_ECHO_RETIREMENT_SUPPORTED_ITEM_SOURCE_EXACT_RECALL_SEAM_MISSING_FIVE_COORDINATE_ACTUATOR_COMPLETION_CONFIG_VALID_TRACE_CODEBOOK_FULLY_SATURATED_KNOWLEDGE_ACCELERATOR_NOT_GENETIC_SELECTION_PREREQUISITE_PREFLIGHT_NEXT",
+        "current_input_width": 462,
+        "fact_only_input_width": 86,
+        "derived_echo_retirement_width": 376,
+        "new_input_schema_required": false,
+        "retained_fact_surface": {
+          "base": 16,
+          "entity_working_set": 30,
+          "relation_working_set": 12,
+          "objective_item_facts": 16,
+          "objective_item_world_feedback": 12
+        },
+        "existing_item_reference_resolves_stable_item_and_target": true,
+        "objective_item_source_thought_event_binding_exists": true,
+        "thought_event_retains_original_graph_token_and_provenance": true,
+        "missing_item_source_exact_event_addressed_recall": true,
+        "argument_coordinate_current": 3,
+        "argument_coordinate_required_by_share": 5,
+        "argument_ports_candidate": [
+          16,
+          17,
+          18,
+          22,
+          23
+        ],
+        "argument_completion_config_valid_without_trace_growth": true,
+        "trace_consumer_ports_after_completion": 24,
+        "trace_width": 24,
+        "knowledge_required_for_baseline_genetic_selection_trend": false,
+        "knowledge_role": "ACCELERATOR_AND_HORIZONTAL_DISCOVERY_REUSE_AXIS",
+        "knowledge_on_still_requires_genetic_evolution": true,
+        "future_genetic_baseline": "REVIEW_UNASSISTED_LONG_HORIZON_GENETIC_SELECTION_TREND_BASELINE",
+        "parallel_knowledge_axis": "REVIEW_UNIFIED_SUBJECT_GRAPH_STRUCTURED_KNOWLEDGE_PROPAGATION_ADMISSION",
+        "review_canonical_sha256": "28fdf13b983ea55be18e37b9a332b317b34c978353e5b25c6ac78d8d4f307104",
+        "review_file_sha256": "20dc874db2598b0981b2444fb0b3744d99537fb75e3f1e25fcc3e1052529c7b6",
+        "next_component": "PREFLIGHT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
+        "studies/cognition_unified_information_boundary_migration_review_v1/review.json",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
+        "docs/KNOWLEDGE_ARCHITECTURE.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
+        "EVID-SUBJECT-NN-HORIZONTAL-EXCHANGE-EMERGENCE-PRIORITY-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation source/architecture review. It qualifies a migration design and independent knowledge-OFF genetic-selection authority, not the shared implementation, not the success of a long-horizon evolutionary trend, and not a unified knowledge lifecycle. No fresh science, Selection or V7 is authorized."
     }
   ]
 }

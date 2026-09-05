@@ -6551,6 +6551,17 @@
         "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_INFORMATION_REPRESENTATION_BOUNDARY_MIGRATION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_INFORMATION_REPRESENTATION_BOUNDARY_MIGRATION_SOURCE_FIRST",
+      "status": "ACCEPT_EXISTING_86D_FACT_ONLY_MIGRATION_AND_INDEPENDENT_KNOWLEDGE_OFF_GENETIC_BASELINE",
+      "source_doc": "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
+      "decision": "Use the existing 86D fact-only activation schema as the first migration baseline instead of inventing a new compressed semantic ABI. Retire the 376D derived ObjectiveItem join/echo surface from the production migration candidate while preserving stable item/source/target/relation sidecars and legacy 462D compatibility. Preflight a narrow ObjectiveItem→source ThoughtEvent exact-address recall seam and complete SHARE argument reachability from 3 to 5 using existing trace ports 22/23. Treat knowledge propagation as an acceleration/horizontal-reuse axis that can co-evolve with genetic machinery and accumulated content, but require a later knowledge-OFF long-horizon genetic baseline to establish that ordinary heredity/ecology itself can produce non-neutral selection response.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
     }
   ]
 }

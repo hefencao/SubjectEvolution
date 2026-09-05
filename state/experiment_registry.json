@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INTERNAL_COMPOSITIONAL_REPRESENTATION_BOUNDARY_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_INFORMATION_REPRESENTATION_BOUNDARY_MIGRATION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_INFORMATION_REPRESENTATION_BOUNDARY_MIGRATION_SOURCE_FIRST"
+    "PREFLIGHT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
   ],
   "experiments": [
     {
@@ -37400,12 +37400,12 @@
     {
       "id": "REVIEW_UNIFIED_SUBJECT_INFORMATION_REPRESENTATION_BOUNDARY_MIGRATION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_UNIFIED_INFORMATION_REPRESENTATION_BOUNDARY_MIGRATION_REVIEW",
+      "status": "COMPLETE_EXISTING_86D_FACT_ONLY_SCHEMA_REUSED_376D_DERIVED_ECHO_RETIREMENT_SUPPORTED_ITEM_SOURCE_RECALL_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Freeze the minimum unified information interface and a compatibility/retirement migration plan so producer, declared neural ABI, consumer and actuator capacities agree without replacing graph-internal composition with fixed semantic echo buses.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INTERNAL_COMPOSITIONAL_REPRESENTATION_BOUNDARY_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.604_generic_subject_vm_semantic_ingress_capacity_and_horizontal_knowledge_realign_source-first审查.md",
+      "source_doc": "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
       "stop_conditions": [
         "Zero-Simulation/source-first only; no fresh identity or shared runtime/config change.",
         "Separate physical/objective evidence from stable identity/provenance sidecars and graph-derived intermediate content before proposing any schema migration.",
@@ -37416,6 +37416,65 @@
       ],
       "protocol": {
         "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "future_fresh_family_selected": false,
+        "current_input_width": 462,
+        "fact_only_input_width": 86,
+        "retired_derived_echo_width": 376,
+        "new_input_schema_required": false,
+        "item_source_exact_event_address_missing": true,
+        "current_argument_coordinate_count": 3,
+        "ordinary_share_coordinate_count": 5,
+        "candidate_argument_ports_migration": [
+          16,
+          17,
+          18,
+          22,
+          23
+        ],
+        "trace_width": 24,
+        "fixed_consumer_port_count_after_completion": 24,
+        "knowledge_required_for_baseline_genetic_selection_trend": false,
+        "knowledge_axis_blocks_genetic_baseline": false,
+        "review_canonical_sha256": "28fdf13b983ea55be18e37b9a332b317b34c978353e5b25c6ac78d8d4f307104",
+        "review_file_sha256": "20dc874db2598b0981b2444fb0b3744d99537fb75e3f1e25fcc3e1052529c7b6",
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
+        "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "The repository already contains a valid 86D fact-only activation schema that removes all 376D ObjectiveItem derived target/parent/candidate/relation/source-recall joins without deleting the underlying stable sidecar owners. Exact item continuation already resolves stable item/target identity and each ObjectiveItem is bound to its committed source ThoughtEvent; the missing seam is only an exact item-source ThoughtEvent include-address for Shared Recall. Completing graph SHARE arguments from 3 to 5 coordinates can reuse trace ports 22/23 without growing trace width, but saturates all 24 consumer-codebook ports and is not a semantic-free-latent qualification. Knowledge propagation is frozen as an acceleration/horizontal-reuse axis, not a prerequisite for knowledge-OFF long-horizon genetic selection trends.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically qualify, without shared runtime changes, the proposed Phase-A SubjectVM migration: existing 86D fact-only input, exact ObjectiveItem→source ThoughtEvent addressed recall, and complete five-coordinate SHARE argument decoding while preserving legacy 462D compatibility.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_INFORMATION_REPRESENTATION_BOUNDARY_MIGRATION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
+      "stop_conditions": [
+        "Zero-Simulation/nonfresh study-local only; no shared runtime/config/checkpoint change.",
+        "Reuse the existing 86D fact-only activation schema exactly; do not invent a new input embedding or semantic coordinate.",
+        "Exactly-one live ObjectiveItem reference may resolve only its already-bound source ThoughtEvent ID; strict-prior exact event must be returned or missing/stale/evicted/wrong-owner cases fail closed.",
+        "The source ThoughtEvent ID remains structural and must not enter neural floats or latent similarity scoring; recalled token must equal the committed source token under identity content mode.",
+        "Target/relation provenance re-ingest must reuse existing ThoughtEvent/working-set owners and remain exact/fail-closed.",
+        "Five candidate argument coordinates must round-trip through graph candidate decoding and ordinary SHARE parameter validation, including coordinates 3 and 4, without increasing trace width.",
+        "Legacy 462D unified profile/config semantics and frozen identities remain unchanged; no Selection/V7 or fresh science."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
         "future_fresh_family_selected": false,
@@ -37423,10 +37482,10 @@
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW"
+        "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending unified information representation boundary/compatibility migration review.",
+      "result_summary": "Pending nonfresh mechanical preflight of fact-only input + item-source exact recall + five-coordinate argument completion.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
