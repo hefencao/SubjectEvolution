@@ -25091,6 +25091,36 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESIDUAL-RESERVE-BUDGET-REVIEW"
       ],
       "claim_boundary": "Development apparatus only. The two consumed development seeds do not qualify scientific replenishment prevalence or attribution. No all32 replay, environment/resource intervention, repricing, Knowledge utility, Selection or V7 authority."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-INFORMATION-VALUE-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER_INFORMATION_VALUE",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "ALL32_FROZEN_T_REPLENISHMENT_REPLAY_INFORMATION_VALUE_POSITIVE",
+      "source_doc": "docs/迭代/v0.740_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_observer_information_value重审.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "210a1cc21bf902c4112e05d498548599ef532cdfcd76078237aab413213262c6",
+        "source_count": 32,
+        "panel_counts": {
+          "P1": 13,
+          "P2": 19
+        },
+        "T_only": true,
+        "followup_steps": 24,
+        "scientific_all32_runs": 0,
+        "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL_PIPELINE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.740_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_observer_information_value重审.md",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_information_value_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-OBSERVER-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation information-value and cohort/funnel freeze only. No32-source observer outcome, environment/resource rescue, policy modification, repricing, Knowledge utility, Selection or V7 authority."
     }
   ]
 }

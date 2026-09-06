@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER_INFORMATION_VALUE",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER_INFORMATION_VALUE"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL_PIPELINE"
   ],
   "experiments": [
     {
@@ -45518,16 +45518,16 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER_INFORMATION_VALUE",
       "type": "INFORMATION_VALUE_REVIEW",
-      "status": "PENDING_REPLENISHMENT_OBSERVER_INFORMATION_VALUE_REVIEW",
+      "status": "COMPLETE_ALL32_FROZEN_T_REPLENISHMENT_REPLAY_INFORMATION_VALUE_POSITIVE_PIPELINE_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Decide whether and how to replay the frozen32 natural-saturation T checkpoints with the passive replenishment observer, freezing the HARVEST-to-store-to-conversion funnel before reading scientific observer outcomes.",
       "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER",
-      "source_doc": "docs/迭代/v0.739_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_observer机械预检.md",
+      "source_doc": "docs/迭代/v0.740_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_observer_information_value重审.md",
       "context_docs": [
-        "docs/迭代/v0.739_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_observer机械预检.md",
-        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_observer_preflight_v1/preflight.json",
-        "docs/迭代/v0.738_post_repair_natural_epistemic_readback_first_newborn_post_conversion_residual_reserve_budget_source-first审查.md"
+        "docs/迭代/v0.740_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_observer_information_value重审.md",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_information_value_review_v1/review.json",
+        "docs/迭代/v0.739_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_observer机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -45539,14 +45539,63 @@
       "protocol": {
         "simulation_runs": 0,
         "scientific_all32_runs": 0,
+        "review_canonical_sha256": "210a1cc21bf902c4112e05d498548599ef532cdfcd76078237aab413213262c6",
+        "source_count": 32,
+        "panel_counts": {
+          "P1": 13,
+          "P2": 19
+        },
+        "followup_steps": 24,
+        "T_only": true,
+        "packet_negative30_support_only": true,
         "intervention_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-OBSERVER-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-INFORMATION-VALUE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation information-value review.",
+      "result_summary": "Zero-Simulation review freezes the original32 outcome-independent natural-saturation checkpoint identities and selects a T-only passive replenishment replay. The funnel is HARVEST selection→resolution/raw→store ingress→later conversion; raw-resource SHARE and spatial processing are exact-zero/disabled drift controls. No scientific replay or intervention has run.",
       "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL_PIPELINE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL_PIPELINE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_ALL32_REPLENISHMENT_PANEL_PIPELINE_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Exercise the exact future T-only replenishment observer worker through ProcessPool and atomic persistence on development-consumed sources before the fixed32 scientific replay.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER_INFORMATION_VALUE",
+      "source_doc": "docs/迭代/v0.740_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_observer_information_value重审.md",
+      "context_docs": [
+        "docs/迭代/v0.740_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_observer_information_value重审.md",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_information_value_review_v1/review.json",
+        "docs/迭代/v0.739_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_observer机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development-consumed apparatus sources only; do not execute the fixed32 scientific replay.",
+        "Future worker must call the same v0.739 observer core and exact-rebuild frozen T.",
+        "Exercise ProcessPool/atomic persistence and fail-closed duplicate root before target/raw execution.",
+        "No new fresh or parameter/environment intervention."
+      ],
+      "protocol": {
+        "development_only": true,
+        "scientific_all32_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-INFORMATION-VALUE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending development formal-pipeline preflight.",
+      "development_seeds": [
+        66100103,
+        66100107
+      ],
       "next_experiment_ids": []
     }
   ]

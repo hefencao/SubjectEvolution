@@ -14,7 +14,7 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.737 已将packet sender cost定位为2/32 rare catastrophic tail而非广泛reserve瓶颈；v0.738进一步发现packet-negative30中25/30连乐观no-outflow gross envelope也达不到1.8，主层后移到post-conversion replenishment。v0.739现已用66100103/107机械资格化step-boundary passive replenishment observer：alive/death fixed24均exact重建frozen T，并可记录HARVEST selection/resolution/raw、owner store ingress、metabolism converted/decay与typed-zero death tail；32-source scientific replay仍为0。下一 P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER_INFORMATION_VALUE`。
+v0.740 已zero-Simulation冻结原始32个natural-saturation checkpoint（P1=13/P2=19）和HARVEST→resolution/raw→store ingress→later conversion funnel；只允许T-only passive replay，packet-negative30/25/5仅作支持分层。现有raw无法回答该gate而新fresh无信息增益。下一 P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL_PIPELINE`，先用development-consumed source实际exercise future ProcessPool/atomic worker，32-source scientific replay仍为0。
 
 ## 4. 类型化任务进度树
 - `[MAIN-EXP]`：packet-cost tail已闭环；v0.738显示post-conversion一般残差主要是25/30 gross replenishment不足，5/30才是outflow/timing second-stage，下一步只做replenishment observer机械预检。
