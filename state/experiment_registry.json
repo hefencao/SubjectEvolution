@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL_PIPELINE",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PREREGISTRATION",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PREREGISTRATION"
+    "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL"
   ],
   "experiments": [
     {
@@ -42283,15 +42283,15 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PREREGISTRATION",
       "type": "PREREGISTRATION_REVIEW",
-      "status": "PENDING_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PREREGISTRATION_REVIEW",
+      "status": "COMPLETE_FRESH655_LIFECYCLE_FUNNEL_TARGET_DESIGN_ADMITTED_TARGET_FREEZE_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Freeze exact fresh655 estimands/target boundaries after actual-runner development validation and before any fresh outcome.",
       "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL_PIPELINE",
-      "source_doc": "docs/迭代/v0.683_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel_pipeline机械预检.md",
+      "source_doc": "docs/迭代/v0.684_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_preregistration_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.683_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel_pipeline机械预检.md",
-        "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1/development_runner_preflight.json"
+        "docs/迭代/v0.684_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_preregistration_source-first审查.md",
+        "studies/knowledge_first_newborn_lifecycle_funnel_preregistration_review_v1/review.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -42301,14 +42301,66 @@
         "Zero stage positives remain valid and source absence separate."
       ],
       "protocol": {
+        "candidate_fresh_family": "655xxx",
+        "panel_1_seed_range": [
+          655101,
+          655132
+        ],
+        "panel_2_seed_range": [
+          655133,
+          655164
+        ],
+        "world_count": 64,
+        "panel_size": 32,
+        "phase_horizon": 192,
+        "max_workers": 16,
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_first_newborn_lifecycle_funnel_panel_v1",
+        "result_root_absent": true,
+        "actual_runner_preflight_sha256": "3342d852be962e1d4558b8fffd8b2c1b72c5c647543fd5ba9a8115bca0f27281",
+        "review_canonical_sha256": "ef1ac8c1fa2091d04a8a8c206df36fe8c43b2ac32dd7fb279294c13167a9bf0e",
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-PANEL-PIPELINE-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-PANEL-PIPELINE-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-PREREGISTRATION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending fresh655 preregistration review.",
+      "result_summary": "Preregistration review admits the exact655 target design after actual-runner development validation:2x32 exact192, prospective first-newborn source, nonexclusive lifecycle-stage authority, zero-positive-valid, no support floor,16 workers and a single-use absent result root. No655 target or outcome exists yet.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL"
+      ]
+    },
+    {
+      "id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_FRESH655_FIRST_NEWBORN_LIFECYCLE_FUNNEL_TARGET_FREEZE",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze source identities, actual formal entrypoint, target canonical hash and single-use root before fresh655 execution.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PREREGISTRATION",
+      "source_doc": "docs/迭代/v0.684_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_preregistration_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.684_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_preregistration_source-first审查.md",
+        "studies/knowledge_first_newborn_lifecycle_funnel_preregistration_review_v1/review.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No655 execution before canonical prereg commit.",
+        "Target rebuild and source identity hashes must be exact.",
+        "Result root must be absent at freeze.",
+        "No rate/horizon/newborn-energy tuning."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-PREREGISTRATION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending target freeze.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

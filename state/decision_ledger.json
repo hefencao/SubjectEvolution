@@ -7456,6 +7456,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-PANEL-PIPELINE-PREFLIGHT"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PREREGISTRATION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-PREREGISTRATION-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PREREGISTRATION",
+      "status": "ADMIT_FRESH655_TARGET_FREEZE_NEXT",
+      "source_doc": "docs/迭代/v0.684_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_preregistration_source-first审查.md",
+      "decision": "Admit the frozen-design lifecycle funnel target for655xxx after source/runner/root checks. Next create target and formal CLI, validate exact rebuild, then canonicalize before any fresh execution.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-PREREGISTRATION-REVIEW"
+      ],
+      "next_p0": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL"
     }
   ]
 }

@@ -1,0 +1,109 @@
+{
+  "schema": "se-first-newborn-lifecycle-funnel-preregistration-review-v1",
+  "source_facts": {
+    "information_value_review_exact": true,
+    "actual_runner_preflight_exact": true,
+    "actual_runner_contracts_complete": true,
+    "candidate_family_655_exact": true,
+    "freshness_current_hits_zero": true,
+    "freshness_history_hits_zero": true,
+    "freshness_filename_hits_zero": true,
+    "single_use_result_root_absent": true
+  },
+  "source_fact_passed": 8,
+  "source_fact_total": 8,
+  "frozen_target_design": {
+    "panels": {
+      "P1": [
+        655101,
+        655132
+      ],
+      "P2": [
+        655133,
+        655164
+      ]
+    },
+    "independent_source_count": 64,
+    "panel_size": 32,
+    "phase_horizon": 192,
+    "arm": "intact-lifetime-plasticity",
+    "source": "prospective first ordinary newborn after completed birth phase; within-phase tie lowest stable entity_id",
+    "formal_authority": "nonexclusive source-level lifecycle stages plus first-crossing/max continuous support",
+    "stage_fields": [
+      "energy_ready_any",
+      "fertility_ready_any",
+      "eligible_any",
+      "energy_and_fertility_each_any_without_overlap",
+      "attempt_any",
+      "success_any",
+      "direct_birth_any"
+    ],
+    "support_fields": [
+      "source_policy_tick_count",
+      "death_phase",
+      "death_latency",
+      "death_cause",
+      "birth_energy",
+      "birth_fertility",
+      "max_energy_at_policy",
+      "max_fertility_at_policy_feature",
+      "first_energy_ready_phase",
+      "first_fertility_ready_phase",
+      "first_eligible_phase",
+      "first_attempt_phase",
+      "first_success_phase"
+    ],
+    "category_secondary_only": true,
+    "source_absence_separate": true,
+    "zero_positive_valid": true,
+    "support_floor": null
+  },
+  "execution_contract": {
+    "single_cli_invocation": true,
+    "max_workers": 16,
+    "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_first_newborn_lifecycle_funnel_panel_v1",
+    "partial_to_final_atomic_per_seed": true,
+    "automatic_resume_rerun_overwrite": false,
+    "no_seed_replacement": true,
+    "no_horizon_extension": true,
+    "no_rate_energy_tuning": true,
+    "fresh_execution_before_prereg_commit": false
+  },
+  "assessment_boundary": {
+    "raw_execution_interpretation": false,
+    "separate_assessor_required": true,
+    "wilson95_per_stage": true,
+    "panelwise_and_aggregate": true,
+    "no_causal_intervention_from_descriptive_stage": true,
+    "readback_utility_qualification": false,
+    "selection_qualification": false,
+    "V7_authorized": false
+  },
+  "review_contracts": {
+    "target_freezes_two_by_32": true,
+    "target_freezes_exact192": true,
+    "target_freezes_first_newborn_outcome_blind": true,
+    "target_freezes_nonexclusive_stage_authority": true,
+    "category_not_primary": true,
+    "zero_positive_valid": true,
+    "no_support_floor": true,
+    "source_absence_separate": true,
+    "actual_runner_preflight_pinned": true,
+    "max_workers16": true,
+    "single_use_root_absent": true,
+    "no_resume_rerun_overwrite": true,
+    "no_seed_replacement": true,
+    "no_horizon_rate_energy_tuning": true,
+    "raw_assessment_separate": true,
+    "no_lifecycle_intervention_authorized": true,
+    "no_readback_qualification": true,
+    "fresh_execution_deferred_until_canonical_prereg": true
+  },
+  "review_contract_passed": 18,
+  "review_contract_total": 18,
+  "classification": "FRESH655_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PREREGISTRATION_DESIGN_ADMITTED_TARGET_FREEZE_NEXT",
+  "next_component": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "canonical_sha256": "ef1ac8c1fa2091d04a8a8c206df36fe8c43b2ac32dd7fb279294c13167a9bf0e"
+}
