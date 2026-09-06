@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE",
+  "active_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL"
+    "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL"
   ],
   "experiments": [
     {
@@ -45308,15 +45308,16 @@
     {
       "id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL",
       "type": "RAW_EXECUTION",
-      "status": "PENDING_SINGLE_USE_M_UNSEEN29_M1_RETENTION_RAW_EXECUTION",
+      "status": "COMPLETE_M_UNSEEN29_T_M1_RAW_IMMUTABLE_RETENTION_ASSESSMENT_NEXT",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Execute the frozen29-source T/M1 retention target exactly once and close immutable raw integrity before any scientific assessment.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE",
-      "source_doc": "docs/迭代/v0.735_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_target冻结.md",
+      "source_doc": "docs/迭代/v0.736_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel_raw执行.md",
       "context_docs": [
+        "docs/迭代/v0.736_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel_raw执行.md",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v2_raw_closeout/closeout.json",
         "docs/迭代/v0.735_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_target冻结.md",
-        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_target_freeze_review_v1/review.json",
         "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v2/target.json"
       ],
       "exploration_refs": [],
@@ -45333,13 +45334,63 @@
         "followup_steps": 24,
         "max_workers": 16,
         "single_use": true,
-        "scientific_assessment_performed": false
+        "scientific_assessment_performed": false,
+        "execution_canonical_sha256": "abb483d43209763e38e94589de4ac7745e5e95f5558580dc4bb4615b60a9c445",
+        "execution_file_sha256": "b1a44cfce9a8abf5b150ab6798693406b7f5bd522cc97cccb08dfd91555f6038",
+        "closeout_canonical_sha256": "4344a931ebcb39b1482d9acb80efca7966816c8199bff6748eeb6f7c8acfb08c",
+        "final_count": 29,
+        "partial_count": 0,
+        "all_source_identity_exact": true,
+        "all_T_frozen_exact": true,
+        "single_use_consumed": true
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-TARGET-FREEZE"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-TARGET-FREEZE",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-RAW"
       ],
       "formal_evidence": true,
-      "result_summary": "Pending single-use raw execution.",
+      "result_summary": "The sole frozen29-source M-unseen T/M1 retention invocation completed 29/29 final with zero partial/failure. Every source revalidated frozen checkpoint/raw/source identity and exactly rebuilt v0.727 T; one-shot refund and post-step energy closure remain mechanically valid. Raw effect direction/prevalence/survival/crossing are intentionally unassessed until the separate assessor.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL"
+      ]
+    },
+    {
+      "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL",
+      "type": "FORMAL_ASSESSMENT",
+      "status": "PENDING_M_UNSEEN29_PACKET_COST_RETENTION_ASSESSMENT",
+      "evidence_class": "ASSESSMENT",
+      "new_mechanism": false,
+      "purpose": "Read the permanently consumed 29-source T/M1 raw exactly once as immutable evidence and estimate the frozen fixed24 post-step retention mediation effect before any repricing or new experiment.",
+      "parent_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL",
+      "source_doc": "docs/迭代/v0.736_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel_raw执行.md",
+      "context_docs": [
+        "docs/迭代/v0.736_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel_raw执行.md",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v2_raw_closeout/closeout.json",
+        "docs/迭代/v0.735_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_target冻结.md",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v2/target.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Read only immutable v0.736 raw; no Simulation/rerun/resume/replacement/rebalance/window extension.",
+        "Use the frozen29-source M-unseen primary before any packet-triggered conditional/support analysis.",
+        "Report P1/P2, positive/zero/negative and support only after aggregate primary; no post-hoc source filtering.",
+        "Treat this as post-outcome internal-holdout mechanism evidence, not independent fresh confirmation.",
+        "No packet/conversion repricing, Knowledge utility qualification, Selection or V7 inside assessment."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "6ddc64f8a9bcd1efdda49eacf5feceb32d3b3302866fb68e789161e6cde7259b",
+        "execution_canonical_sha256": "abb483d43209763e38e94589de4ac7745e5e95f5558580dc4bb4615b60a9c445",
+        "source_count": 29,
+        "primary": "M1_minus_T_post_step_energy_mean24",
+        "scientific_assessment_performed": false,
+        "raw_mutation": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-RAW"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Pending independent assessment of immutable v0.736 raw.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

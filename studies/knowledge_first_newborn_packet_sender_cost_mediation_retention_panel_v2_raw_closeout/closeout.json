@@ -1,0 +1,49 @@
+{
+  "canonical_sha256": "4344a931ebcb39b1482d9acb80efca7966816c8199bff6748eeb6f7c8acfb08c",
+  "classification": "M_UNSEEN29_T_M1_RAW_COMPLETE_IMMUTABLE_RETENTION_ASSESSMENT_NEXT",
+  "closeout_contract_passed": 10,
+  "closeout_contract_total": 10,
+  "closeout_contracts": {
+    "M_unseen29_permanently_consumed": true,
+    "all29_retained_regardless_packet_or_effect": true,
+    "assessment_separate_next": true,
+    "knowledge_utility_selection_v7_hold": true,
+    "no_rerun_resume_replacement_rebalance_extension": true,
+    "packet_conversion_repricing_hold": true,
+    "raw_only_no_effect_aggregation": true,
+    "refund_prevalence_not_summarized_in_closeout": true,
+    "retention_effect_not_summarized_in_closeout": true,
+    "survival_crossing_effect_not_summarized_in_closeout": true
+  },
+  "next_component": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL",
+  "raw_manifest": {
+    "execution_canonical_sha256": "abb483d43209763e38e94589de4ac7745e5e95f5558580dc4bb4615b60a9c445",
+    "execution_file_sha256": "b1a44cfce9a8abf5b150ab6798693406b7f5bd522cc97cccb08dfd91555f6038",
+    "final_count": 29,
+    "partial_count": 0,
+    "scientific_assessment_performed": false,
+    "source_count": 29,
+    "target_canonical_sha256": "6ddc64f8a9bcd1efdda49eacf5feceb32d3b3302866fb68e789161e6cde7259b",
+    "target_file_sha256": "f8c7aebab191593ee9f34d7e61991d42027ce9852925b825113f2a73fdb7644a"
+  },
+  "raw_mutation": false,
+  "schema": "se-first-newborn-packet-sender-cost-mediation-retention-raw-closeout-v1",
+  "scientific_assessment_performed": false,
+  "source_fact_passed": 13,
+  "source_fact_total": 13,
+  "source_facts": {
+    "execution_canonical_exact": true,
+    "failure_absent": true,
+    "final_count29": true,
+    "partial_zero": true,
+    "per_source_integrity_all": true,
+    "scientific_assessment_false": true,
+    "single_cli_invocation": true,
+    "source_count29": true,
+    "source_order_exact": true,
+    "target_sha_exact": true,
+    "worker_T_frozen_all_exact": true,
+    "worker_current_worktree": true,
+    "worker_identity_all_exact": true
+  }
+}

@@ -24958,6 +24958,36 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-CHECKPOINT-BINDING-PREFLIGHT"
       ],
       "claim_boundary": "Preregistered post-outcome internal-holdout target only. No M1 holdout outcome has run; no independent confirmation, repricing, Knowledge utility, Selection or V7 claim exists."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-RAW",
+      "experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL",
+      "evidence_class": "RAW_EXECUTION",
+      "status": "M_UNSEEN29_T_M1_RAW_COMPLETE_IMMUTABLE",
+      "source_doc": "docs/迭代/v0.736_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel_raw执行.md",
+      "simulation_runs": 58,
+      "simulation_step_calls": 1392,
+      "formal": true,
+      "findings": {
+        "closeout_canonical_sha256": "4344a931ebcb39b1482d9acb80efca7966816c8199bff6748eeb6f7c8acfb08c",
+        "execution_canonical_sha256": "abb483d43209763e38e94589de4ac7745e5e95f5558580dc4bb4615b60a9c445",
+        "execution_file_sha256": "b1a44cfce9a8abf5b150ab6798693406b7f5bd522cc97cccb08dfd91555f6038",
+        "source_count": 29,
+        "final_count": 29,
+        "partial_count": 0,
+        "all_source_identity_exact": true,
+        "all_T_frozen_exact": true,
+        "scientific_assessment_performed": false,
+        "next_component": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.736_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel_raw执行.md",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v2_raw_closeout/closeout.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-TARGET-FREEZE"
+      ],
+      "claim_boundary": "Immutable raw execution authority only. The 29-source effect direction, packet prevalence, survival and 1.8 crossing are intentionally not assessed in this node; no repricing/Knowledge utility/Selection/V7 claim is authorized."
     }
   ]
 }

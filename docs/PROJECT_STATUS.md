@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.735 已zero-Simulation冻结exact29个M-unseen natural-exposure checkpoint（P1=11/P2=18）、formal v2 executable source binding、M1 first-packet-only intervention和fixed24 post-step retention primary。target canonical=`6ddc64f8...`，validate-only再次解析29/29且single-use result root absent。该panel仍是fresh66100内部post-outcome holdout，不是独立confirmation。下一 P0：`EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL`唯一一次raw execution；raw节点不提前看effect。
+v0.736 已完成唯一一次exact29个M-unseen T/M1 raw execution：29/29 final、0 partial/failure，冻结checkpoint/raw/source identity与v0.727 T重建全部exact，one-shot refund和24-step post-step energy closure保持机械有效。该raw已永久consumed，但M1−T retention、packet prevalence、survival/crossing尚未汇总。下一 P0：`ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL`独立读取immutable raw；repricing/Knowledge utility/Selection/V7继续HOLD。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：fresh66100已永久consumed；v0.731已把packet-cost mediation收窄为29个M-unseen internal holdout + first-packet-only refund + fixed24 post-step retention。下一节点仅机械预检one-shot refund与post-step observer，不执行holdout。
+- `[MAIN-EXP]`：fresh66100与其29-source M-unseen packet-cost mediation extension均已永久consumed；v0.736 raw完整但effect仍未评估，下一节点只做独立assessment。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

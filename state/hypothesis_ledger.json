@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_PACKET_COST_M1_RETENTION_RAW_NEXT",
+      "status": "ACTIVE_PACKET_COST_M1_RETENTION_ASSESSMENT_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL"
+        "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL"
       ],
-      "note": "v0.735 freezes exactly29 M-unseen checkpoint identities and the M1 post-step retention target with formal v2 executable source binding. No M1 holdout outcome has run; single-use raw execution is next."
+      "note": "v0.736 permanently consumes the exact29 M-unseen T/M1 retention cohort with 29/29 final, frozen identity/T rebuild exact and post-step closure valid. Effect direction/prevalence/survival remain deliberately unread until the independent assessment."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL"
+    "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL"
   ],
   "note": "v0.735 freezes the29-source M1 retention target; single-use raw execution is next and no holdout outcome has yet run."
 }
