@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
-    "status": "COMPLETE_FRESH656_LIFETIME_OUTFLOW_REUSABLE_OWNER_TIME_IRRECOVERABLE_TIME_PROFILE_PREFLIGHT_NEXT",
-    "purpose": "Maximize read-only reuse of consumed fresh656 after refined owner apparatus qualification and identify the irrecoverable information gap.",
-    "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER"
+    "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER",
+    "status": "COMPLETE_FIRST_NEWBORN_RESERVE_TIME_PROFILE_MECHANICALLY_VALID_INFORMATION_VALUE_REVIEW_NEXT",
+    "purpose": "Development-qualify exact per-tick first-newborn reserve and refined owner timing without repeating consumed fresh656 lifetime flow.",
+    "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_INFORMATION_VALUE"
   },
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
+  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_INFORMATION_VALUE"
   ],
-  "active_iteration_source": "docs/迭代/v0.700_post_repair_natural_epistemic_readback_first_newborn_refined_outflow_fresh656_frozen_raw信息价值重审.md",
+  "active_iteration_source": "docs/迭代/v0.701_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_observer机械预检.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-REFINED-OUTFLOW-FRESH656-FROZEN-RAW-REVIEW"
+    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-PREFLIGHT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

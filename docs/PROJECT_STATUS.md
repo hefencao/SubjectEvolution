@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.700只读fresh656完成：64/64旧retention residual现在可exact复用为lifetime effective total outflow（median1.1358）；18/64累计income足以补birth→1.8 gap，而18/18 lifetime outflow也至少达到各自gap。但fresh656 raw从未保存refined owner或per-tick顺序，不能反演reserve-crossing机制，且656永久consumed不得重跑。唯一P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER`，development5204/5205只补owner+timing新信息。
+v0.701 development reserve time-profile observer 已20/20机械闭合：5204可把0.640000 packet receiver debit精确定位在policy之前；5205有5个positive-income ticks，max any-stage reserve=1.100582高于max policy-visible=1.088027，证明apparatus能识别income落地后的短暂reserve与下一policy之间的合法outflow。该结果仍只有apparatus含义，不代表fresh prevalence或cost causality。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_INFORMATION_VALUE`，零Simulation冻结最小fresh timing estimands后再决定是否消费新family。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.700已最大化复用fresh656 lifetime flow并证明owner/timing历史不可恢复；下一节点只开发per-tick reserve observer，不重复旧panel。
+- `[MAIN-EXP]`：v0.701已机械资格化per-tick policy/stage reserve + refined owner timing；下一节点先做information-value review，不重跑656、不调energy/readback成本。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

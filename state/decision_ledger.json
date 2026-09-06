@@ -7643,6 +7643,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-REFINED-OUTFLOW-FRESH656-FROZEN-RAW-REVIEW"
       ],
       "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER",
+      "status": "ACCEPT_TIME_PROFILE_APPARATUS_REVIEW_INFORMATION_VALUE_BEFORE_FRESH",
+      "source_doc": "docs/迭代/v0.701_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_observer机械预检.md",
+      "decision": "Accept the development reserve time-profile observer as mechanically valid. It can separate pre-policy packet debit, policy-visible reserve, post-policy income and same-tick/next-policy outflow. Do not transfer development prevalence or tune costs; perform a zero-Simulation information-value review before allocating a new fresh family.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_INFORMATION_VALUE"
     }
   ]
 }

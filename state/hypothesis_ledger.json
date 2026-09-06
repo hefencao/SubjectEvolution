@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FIRST_NEWBORN_FRESH656_LIFETIME_OUTFLOW_EXACT_TIME_PROFILE_PREFLIGHT_NEXT",
+      "status": "ACTIVE_FIRST_NEWBORN_RESERVE_TIME_PROFILE_MECHANICALLY_VALID_INFORMATION_VALUE_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER"
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_INFORMATION_VALUE"
       ],
-      "note": "v0.700 reuses consumed fresh656 exactly for lifetime total outflow: all18 cumulative-income>=gap sources also have lifetime outflow>=gap, but owner/tick ordering is absent from raw. Next development-qualify a refined per-tick reserve profile; never rerun656."
+      "note": "v0.701 development5204/5205 qualifies exact per-tick reserve/owner timing without shared instrumentation: a0.64 packet receive debit is separable before policy, while positive income can create a within-tick peak above the next policy reserve. Next zero-Simulation review decides the minimum fresh timing estimands; never rerun656 or tune costs from development prevalence."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",

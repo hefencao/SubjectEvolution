@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
+  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_INFORMATION_VALUE"
   ],
   "experiments": [
     {
@@ -43138,16 +43138,16 @@
     {
       "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER",
+      "status": "COMPLETE_FIRST_NEWBORN_RESERVE_TIME_PROFILE_MECHANICALLY_VALID_INFORMATION_VALUE_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Development-qualify a study-local per-tick reserve observer that composes v0.699 refined debit owners with policy-visible and key settlement-stage energy checkpoints, without repeating fresh656 lifetime estimands.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
-      "source_doc": "docs/迭代/v0.700_post_repair_natural_epistemic_readback_first_newborn_refined_outflow_fresh656_frozen_raw信息价值重审.md",
+      "source_doc": "docs/迭代/v0.701_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_observer机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.700_post_repair_natural_epistemic_readback_first_newborn_refined_outflow_fresh656_frozen_raw信息价值重审.md",
-        "studies/knowledge_first_newborn_refined_outflow_fresh656_frozen_raw_review_v1/review.json",
-        "docs/迭代/v0.699_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_ledger_refinement机械预检.md"
+        "docs/迭代/v0.701_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_observer机械预检.md",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_observer_preflight_v1/preflight.json",
+        "docs/迭代/v0.700_post_repair_natural_epistemic_readback_first_newborn_refined_outflow_fresh656_frozen_raw信息价值重审.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -43162,18 +43162,64 @@
           5204,
           5205
         ],
+        "mechanical_contract_passed": 20,
+        "mechanical_contract_total": 20,
+        "preflight_canonical_sha256": "736d1b9077bd606ecd6ddc77728d75471a922148c6172e5efe347a8b25c97d54",
+        "observer_file_sha256": "323e1f13a0e8918cebfdd067c726b7b9ed7804c798f1bccb6dc8d3885f904cc5",
+        "seed5204_packet_receive_effective": 0.6400000005960464,
+        "seed5204_positive_income_tick_count": 0,
+        "seed5205_positive_income_tick_count": 5,
+        "seed5205_max_policy_visible_energy": 1.088026762008667,
+        "seed5205_max_any_stage_energy": 1.1005820035934448,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-REFINED-OUTFLOW-FRESH656-FROZEN-RAW-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-REFINED-OUTFLOW-FRESH656-FROZEN-RAW-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending development time-profile observer.",
+      "result_summary": "Development5204/5205 reserve time-profile observer passes20/20 and preserves v0.699 lifecycle, Level1 and refined owner totals. 5204 directly separates a0.640000 accepted packet receiver debit before policy visibility. 5205 records5 positive-income ticks and a higher within-tick reserve peak1.100582 than max policy-visible1.088027; phase25 reaches1.100582 after metabolism+SHARE then ordinary central/physiology outflow leaves1.088027 for the next policy. This qualifies timing apparatus only, not fresh prevalence or cost intervention.",
       "development_seeds": [
         5204,
         5205
       ],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_INFORMATION_VALUE"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_INFORMATION_VALUE",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_INFORMATION_VALUE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Decide whether a new fresh first-newborn reserve time-profile panel adds decision-changing natural timing/owner information beyond consumed fresh656 lifetime flow, and freeze the minimum estimands if justified.",
+      "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER",
+      "source_doc": "docs/迭代/v0.701_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_observer机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.701_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_observer机械预检.md",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_observer_preflight_v1/preflight.json",
+        "docs/迭代/v0.700_post_repair_natural_epistemic_readback_first_newborn_refined_outflow_fresh656_frozen_raw信息价值重审.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation source-first review only; do not execute a fresh family.",
+        "Never rerun consumed fresh656.",
+        "Do not infer natural owner prevalence from development5204/5205.",
+        "Distinguish cumulative-income insufficiency, transient reserve crossing and policy-visible reserve crossing without tuning energy/readback/environment parameters.",
+        "Owner timing remains descriptive until a separately admitted intervention is justified."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation information-value review after mechanically qualified reserve time-profile apparatus.",
+      "development_seeds": [],
       "next_experiment_ids": []
     }
   ]
