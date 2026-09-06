@@ -22271,6 +22271,56 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PANEL-PREREGISTRATION-REVIEW"
       ],
       "claim_boundary": "Development mechanical pipeline evidence only. The controlled chain is not natural support or runtime-request qualification.653xxx remains unexecuted; hit, utility, Selection and V7 remain unqualified."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FRESH653_ATTRIBUTION_TARGET_FROZEN_ACTUAL_RUNNER_DEVELOPMENT_VALIDATED",
+      "source_doc": "docs/迭代/v0.669_post_repair_natural_epistemic_readback_runtime_request_attribution_panel预注册.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 202,
+      "formal": false,
+      "findings": {
+        "target_canonical_sha256": "1800d1d88c120aed073cf1f0d5da2ea297824358a9ae48ca1930e058d27fd2ce",
+        "actual_runner_development_preflight_sha256": "ca347686134f130d74ead3c6e0cbdf70adf1bf0061998d78082fed458507f146",
+        "fresh_family": "653xxx",
+        "panel_1_seed_range": [
+          653101,
+          653132
+        ],
+        "panel_2_seed_range": [
+          653133,
+          653164
+        ],
+        "independent_source_count": 64,
+        "birth_exposure_denominator": "ordinary births at risk through first source inclusive or191-step censor",
+        "functional_followup_world_steps": 3,
+        "functional_complete_observations": 6,
+        "functional_right_censor_reasons": [
+          "F1_HORIZON",
+          "SOURCE_LOST"
+        ],
+        "qualification_retry": false,
+        "result_root_absent_at_freeze": true,
+        "fresh_scientific_runs": 0,
+        "next_component": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.669_post_repair_natural_epistemic_readback_runtime_request_attribution_panel预注册.md",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1/README.md",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1/core.py",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1/contract.py",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1/run_panel.py",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1/development_runner_preflight.py",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1/development_runner_preflight.json",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1/target.json",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PANEL-PIPELINE-PREFLIGHT"
+      ],
+      "claim_boundary": "Preregistration plus development-only actual-runner validation; no653xxx outcome, qualification retry, utility or selection evidence."
     }
   ]
 }

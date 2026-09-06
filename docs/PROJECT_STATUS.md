@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.668 attribution pipeline preflight已22/22 PASS：真实ordinary newborn上的7-edge delay1 controlled chain在3个world-step产生6个readback观察，前5次query/request均0，第6次(depth8)首次query=1/request=1；phase190/191 source censor逻辑只观察到exact-F1 phase192，不执行193/194。pipeline与late-source estimand均已机械闭合，fresh653仍未执行。唯一P0：`PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL`。
+v0.669 fresh653 attribution prereg已冻结：actual future runner用5204 controlled +5205 natural做2-worker ProcessPool dry-run **12/12 PASS**；target SHA `1800d1d8…`，22个source identities。source分母定义为first-source前births-at-risk；functional follow-up固定3 world steps/6 observations，phase190/191=`F1_HORIZON`、follow-up内source loss=`SOURCE_LOST`，均只right-censor功能归因。653xxx仍未执行。唯一P0：`EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.668已机械验证depth8三步传播与late-source censor；下一节点冻结fresh653 actual target/runner，fresh仍未执行。
+- `[MAIN-EXP]`：v0.669已冻结fresh653 attribution-only target/actual runner；下一节点仅允许一次single-use raw执行，不重新应用v0.663的8/32资格门。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

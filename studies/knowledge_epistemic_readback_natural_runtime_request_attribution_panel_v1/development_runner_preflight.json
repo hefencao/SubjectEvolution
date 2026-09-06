@@ -1,0 +1,35 @@
+{
+  "canonical_sha256": "ca347686134f130d74ead3c6e0cbdf70adf1bf0061998d78082fed458507f146",
+  "controlled_summary": {
+    "first_requested_observation": 6,
+    "focus_observation_count": 6,
+    "source_birth_phase_step": 7
+  },
+  "development_seeds": [
+    5204,
+    5205
+  ],
+  "fresh_scientific_runs": 0,
+  "mechanical_contract_passed": 12,
+  "mechanical_contract_total": 12,
+  "mechanical_contracts": {
+    "controlled_depth8_first_request_at_observation6": true,
+    "controlled_observation6_incoming_edge_explains_state": true,
+    "controlled_source_complete_three_step_followup": true,
+    "controlled_trace_captured_on_all_observations": true,
+    "development_does_not_use_fresh_653xxx": true,
+    "development_result_root_is_temporary": true,
+    "fresh_scientific_runs_zero": true,
+    "natural_birth_denominator_matches_readback_birth_accounting": true,
+    "natural_has_no_controlled_fixture": true,
+    "natural_source_absent_finishes_exact192": true,
+    "process_pool_two_workers_complete": true,
+    "same_actual_runner_run_sources_used": true
+  },
+  "natural_summary": {
+    "ordinary_birth_opportunities": 8,
+    "phase_step_calls": 192,
+    "source_available": false
+  },
+  "schema": "se-natural-epistemic-readback-runtime-request-attribution-runner-development-preflight-v1"
+}

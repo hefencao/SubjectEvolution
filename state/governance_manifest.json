@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PIPELINE",
-    "status": "COMPLETE_ATTRIBUTION_PIPELINE_DEPTH8_DELAY_CHAIN_AND_LATE_SOURCE_CENSORING_VALID_PREREGISTRATION_NEXT",
-    "purpose": "Development-validate the3-step attribution observer, max-depth delayed propagation visibility, and late-source right-censoring before any653xxx target is frozen.",
-    "next_p0": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL"
+    "id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
+    "status": "PREREGISTERED_FRESH653_ATTRIBUTION_TARGET_ACTUAL_RUNNER_VALIDATED_EXECUTION_NEXT",
+    "purpose": "Freeze clean653xxx attribution target, actual runner, birth-exposure and fixed3-step/right-censor contracts before any fresh outcome is consumed.",
+    "next_p0": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL"
   },
-  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PIPELINE",
+  "active_experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
   "next_experiment_ids": [
-    "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL"
+    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL"
   ],
-  "active_iteration_source": "docs/迭代/v0.668_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_pipeline机械预检.md",
+  "active_iteration_source": "docs/迭代/v0.669_post_repair_natural_epistemic_readback_runtime_request_attribution_panel预注册.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PANEL-PIPELINE-PREFLIGHT"
+    "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PREREGISTRATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -207,12 +207,13 @@
       "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_OBSERVER",
       "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_INFORMATION_VALUE",
       "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PREREGISTRATION",
-      "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PIPELINE"
+      "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PIPELINE",
+      "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL"
     ],
     "context_docs": [
-      "docs/迭代/v0.655_post_repair_natural_epistemic_readback_runtime_request_fresh_preregistration_source-first审查.md",
-      "studies/knowledge_epistemic_readback_runtime_request_fresh_preregistration_review_v1/review.json",
-      "studies/knowledge_epistemic_readback_runtime_request_fresh_preregistration_review_v1/fresh_identity_audit.json"
+      "docs/迭代/v0.669_post_repair_natural_epistemic_readback_runtime_request_attribution_panel预注册.md",
+      "studies/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1/target.json",
+      "studies/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1/development_runner_preflight.json"
     ],
     "paused_nodes": [
       {
