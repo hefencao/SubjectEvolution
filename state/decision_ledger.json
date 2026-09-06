@@ -7115,6 +7115,17 @@
         "EVID-SUBJECT-VM-OBJECTIVE-ITEM-DEAD-TARGET-LIFECYCLE-REPAIR-ENGINEERING-CHECKPOINT"
       ],
       "next_p0": "REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE"
+    },
+    {
+      "id": "DEC-EPISTEMIC-LEGACY-CULTURAL-ROOT-DIAGNOSTIC-NAMESPACE-ENGINEERING",
+      "experiment_id": "REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE",
+      "status": "ACCEPT_REPAIR_CORRECTNESS_HOLD_MAIN_PROMOTION_PIPELINE_REPREFLIGHT_REQUIRED",
+      "source_doc": "docs/迭代/v0.653_epistemic_legacy_cultural_root_diagnostic_namespace工程修复.md",
+      "decision": "Accept the0.290.0 namespace repair itself as FULL-validated engineering correctness: direct/legacy regressions pass, baseline/composed exact F1 seed5201 both complete192/192, and bounded FULL closes63/63 with no failures/timeouts. Do not promote the engineering chain to main or authorize fresh runtime-request execution yet; first run the separate post-repair mechanical pipeline re-preflight covering source-found/source-absent and exact next-phase observation.",
+      "evidence_ids": [
+        "EVID-EPISTEMIC-LEGACY-CULTURAL-ROOT-DIAGNOSTIC-NAMESPACE-ENGINEERING"
+      ],
+      "next_p0": "REPREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE"
     }
   ]
 }

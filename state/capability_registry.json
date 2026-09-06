@@ -1491,7 +1491,7 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "PERSISTENT_READBACK_SHARED_ACCEPTED_ENGINEERING_BRANCH_OBJECTIVE_REPAIR_DONE_EPISTEMIC_DIAGNOSTIC_REPAIR_NEXT",
+      "status": "PERSISTENT_READBACK_SHARED_ACCEPTED_ENGINEERING_BRANCH_BOTH_SHARED_BLOCKERS_REPAIRED_REPREFLIGHT_AND_FULL_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
       "claim": "The default-off ThoughtToken packet/86D/addressability substrate plus0.288.0 dedicated receiver-local later-readback are shared FULL-validated. The same Subject Graph can inherit an independent24D epistemic query projection and scalar request, rank paid older receiver-local contents without value/truth/recency priors, and re-enter the existing25D epistemic ABI under max2 staged physical cost. Natural query formation and usefulness remain unqualified.",
       "source_docs": [
@@ -1539,7 +1539,8 @@
         "docs/迭代/v0.649_post_86d_natural_epistemic_readback_runtime_request_panel_pipeline机械预检.md",
         "docs/迭代/v0.650_subject_vm_objective_item_dead_target_lifecycle_repair_source-first审查.md",
         "docs/迭代/v0.651_epistemic_legacy_cultural_root_diagnostic_namespace_source-first审查.md",
-        "docs/迭代/v0.652_subject_vm_objective_item_dead_target_lifecycle工程修复checkpoint.md"
+        "docs/迭代/v0.652_subject_vm_objective_item_dead_target_lifecycle工程修复checkpoint.md",
+        "docs/迭代/v0.653_epistemic_legacy_cultural_root_diagnostic_namespace工程修复.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1585,7 +1586,8 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PIPELINE-PREFLIGHT",
         "EVID-SUBJECT-VM-OBJECTIVE-ITEM-DEAD-TARGET-LIFECYCLE-REPAIR-REVIEW",
         "EVID-EPISTEMIC-LEGACY-CULTURAL-ROOT-DIAGNOSTIC-NAMESPACE-REVIEW",
-        "EVID-SUBJECT-VM-OBJECTIVE-ITEM-DEAD-TARGET-LIFECYCLE-REPAIR-ENGINEERING-CHECKPOINT"
+        "EVID-SUBJECT-VM-OBJECTIVE-ITEM-DEAD-TARGET-LIFECYCLE-REPAIR-ENGINEERING-CHECKPOINT",
+        "EVID-EPISTEMIC-LEGACY-CULTURAL-ROOT-DIAGNOSTIC-NAMESPACE-ENGINEERING"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
@@ -1616,7 +1618,8 @@
         "v0.649 blocks fresh runtime-request preregistration: both exact baseline F1 and readback-composed F1 development seed5201 hit the same end-of-step stale ObjectiveItem target invariant after same-step target death. Repair shared stable-identity death invalidation and re-preflight; this is not a readback negative.",
         "v0.650 selects the generic repair boundary: stable dead-target ObjectiveItems are invalidated by the existing working-set owner during SubjectVMRuntime.release_deaths, with parent cascade and no rebinding/retention/readback/validator changes.0.289.0 engineering + FULL is required before pipeline re-preflight.",
         "v0.651 identifies the second pre-fresh engineering blocker: receiver-local epistemic payload IDs cannot enter legacy KnowledgeCatalog root diagnostics. Catalog-empty legacy root presence is not applicable and must return typed empty arrays, matching existing long-run diagnostic semantics; no global epistemic root is admitted.",
-        "v0.652 branch checkpoint implements0.289.0 ObjectiveItem same-step dead-target invalidation; focused2/2, working-set15/15 and baseline F1 192/192 pass. It is intentionally not promoted until the v0.651 epistemic diagnostic repair, composed/pipeline replay and bounded FULL pass."
+        "v0.652 branch checkpoint implements0.289.0 ObjectiveItem same-step dead-target invalidation; focused2/2, working-set15/15 and baseline F1 192/192 pass. It is intentionally not promoted until the v0.651 epistemic diagnostic repair, composed/pipeline replay and bounded FULL pass.",
+        "v0.653 implements the catalog-empty typed-empty legacy cultural-root guard on the0.290.0 engineering tree. Epistemic substrate17/17 and historical baseline/composed F1 seed5201 both complete192/192, but5201 has no first joint newborn; source-found pipeline remains unqualified pending zero-fresh re-preflight and combined-tree FULL."
       ]
     },
     {

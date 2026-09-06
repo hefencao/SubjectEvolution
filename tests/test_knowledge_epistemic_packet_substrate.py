@@ -863,3 +863,101 @@ def test_default_off_epistemic_extensions_preserve_frozen_config_identity(tmp_pa
         {"subject_vm": asdict(enabled_vm)}
     )["subject_vm"]
     assert enabled_vm_payload["activation"]["epistemic_ingress"]["enabled"] is True
+
+
+def test_catalog_empty_epistemic_transfer_has_no_legacy_root_presence(tmp_path) -> None:
+    from se.knowledge.system import KnowledgeSystem
+    from se.knowledge.types import ACQUISITION_TRANSFER
+
+    cfg = _epistemic_cfg_for_unit(tmp_path)
+    knowledge = KnowledgeSystem(
+        cfg,
+        tmp_path / "epistemic-root-diagnostic",
+        initial_entity_ids=np.asarray([101, 202], dtype=np.uint64),
+        initial_subject_ids=np.asarray([501, 502], dtype=np.uint64),
+        initial_knowledge_capacities=np.asarray([256, 256], dtype=np.int32),
+    )
+    store = knowledge.epistemic_payload_store
+    assert store is not None
+    local_content_id = store.intern(
+        holder_subject_id=502,
+        payload_q=quantize_thought_token(np.arange(TOKEN_WIDTH, dtype=np.float32)),
+    )
+    copy_id = knowledge.arena.append(
+        holder_subject_id=502,
+        content_id=local_content_id,
+        source_subject_id=501,
+        confidence=0.0,
+        sample_count=0,
+        created_tick=1,
+        last_verified_tick=0,
+        encoded_bytes=WIRE_BYTES,
+        acquisition_kind=ACQUISITION_TRANSFER,
+    )
+    store.record_copy(
+        copy_id=copy_id,
+        local_content_id=local_content_id,
+        holder_subject_id=502,
+        source_subject_id=501,
+        source_action_event_id=77,
+        physical_signal_event_id=88,
+        receive_tick=1,
+        transport_confidence=1.0,
+    )
+    assert knowledge.catalog.size == 0
+    entities, roots = knowledge.active_transferred_root_presence(
+        alive=np.asarray([True, True]),
+        primary_subject_ids=np.asarray([501, 502], dtype=np.uint64),
+    )
+    assert entities.dtype == np.int32 and entities.size == 0
+    assert roots.dtype == np.uint64 and roots.size == 0
+
+
+def test_catalog_backed_transfer_root_presence_remains_exact(tmp_path) -> None:
+    from dataclasses import replace
+    from se.cfg import load_config
+    from se.knowledge.system import KnowledgeSystem
+    from se.knowledge.types import ACQUISITION_TRANSFER, OUTCOME_WIDTH
+
+    base = load_config(Path(__file__).resolve().parents[1] / "configs" / "mvp_small.json")
+    cfg = replace(
+        base,
+        knowledge=replace(
+            base.knowledge,
+            enabled=True,
+            initial_content_count=0,
+            initial_holders_fraction=0.0,
+        ),
+    )
+    knowledge = KnowledgeSystem(
+        cfg,
+        tmp_path / "legacy-root-diagnostic",
+        initial_entity_ids=np.asarray([101], dtype=np.uint64),
+        initial_subject_ids=np.asarray([501], dtype=np.uint64),
+    )
+    root = knowledge.catalog.append(
+        parent_content_id=0,
+        context_key=3,
+        action_id=1,
+        outcome_vector=np.zeros(OUTCOME_WIDTH, dtype=np.float32),
+        encoded_bytes=64,
+        created_tick=0,
+        source_subject_id=401,
+    )
+    knowledge.arena.append(
+        holder_subject_id=501,
+        content_id=root,
+        source_subject_id=401,
+        confidence=1.0,
+        sample_count=0,
+        created_tick=1,
+        last_verified_tick=1,
+        encoded_bytes=64,
+        acquisition_kind=ACQUISITION_TRANSFER,
+    )
+    entities, roots = knowledge.active_transferred_root_presence(
+        alive=np.asarray([True]),
+        primary_subject_ids=np.asarray([501], dtype=np.uint64),
+    )
+    assert entities.tolist() == [0]
+    assert roots.tolist() == [int(root)]

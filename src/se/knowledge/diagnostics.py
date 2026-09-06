@@ -237,6 +237,11 @@ class KnowledgeDiagnosticsMixin:
         primary_subject_ids: np.ndarray,
     ) -> tuple[np.ndarray, np.ndarray]:
         """Deduplicated ``(entity_index, root_id)`` for active transfer copies."""
+        if self.catalog.size == 0:
+            return (
+                np.empty(0, dtype=np.int32),
+                np.empty(0, dtype=np.uint64),
+            )
         subject_to_entity = {
             int(subject): int(index)
             for index, subject in enumerate(np.asarray(primary_subject_ids, dtype=np.uint64))

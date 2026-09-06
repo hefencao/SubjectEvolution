@@ -21629,6 +21629,52 @@
         "EVID-SUBJECT-VM-OBJECTIVE-ITEM-DEAD-TARGET-LIFECYCLE-REPAIR-REVIEW"
       ],
       "claim_boundary": "Engineering correctness acceptance for the generic dead-target lifecycle repair only. Main promotion remains deferred until the independently reviewed epistemic diagnostic namespace repair closes and the combined tree passes composed/pipeline replay plus its own FULL; no runtime-request, utility, Selection or V7 claim is made."
+    },
+    {
+      "id": "EVID-EPISTEMIC-LEGACY-CULTURAL-ROOT-DIAGNOSTIC-NAMESPACE-ENGINEERING",
+      "experiment_id": "REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE",
+      "evidence_class": "ENGINEERING_IMPLEMENTATION",
+      "status": "IMPLEMENTED_FULL_VALIDATED_REPREFLIGHT_PENDING_PROMOTION_DEFERRED",
+      "source_doc": "docs/迭代/v0.653_epistemic_legacy_cultural_root_diagnostic_namespace工程修复.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 384,
+      "formal": false,
+      "findings": {
+        "engineering_version": "0.290.0",
+        "epistemic_substrate_tests_passed": 17,
+        "epistemic_substrate_tests_total": 17,
+        "catalog_empty_typed_empty_guard": true,
+        "legacy_catalog_backed_root_exact": true,
+        "baseline_f1_phase_steps": 192,
+        "baseline_f1_canonical_sha256": "e7caecb3eef6554f3506c3d2dc27b3d80438931f378d1cdd06ed05c3fc3bf22e",
+        "composed_f1_phase_steps": 192,
+        "composed_f1_canonical_sha256": "386f8dd7619183e1216826a262bcfb7b2738536a193c41f116e6d42d64f757aa",
+        "first_joint_newborn_observed": false,
+        "bounded_full_complete": true,
+        "bounded_full_passed": true,
+        "accepted": false,
+        "main_promoted": false,
+        "next_component": "REPREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE",
+        "final_full_source_tree_sha256": "3d5cfd8688954e6afac6c747c95710b695d0c7b40079bf90912b505b98e99df8",
+        "final_full_completed_batch_count": 63,
+        "final_full_failed_batch_count": 0,
+        "final_full_timeout_count": 0
+      },
+      "artifacts": [
+        "docs/迭代/v0.653_epistemic_legacy_cultural_root_diagnostic_namespace工程修复.md",
+        "src/se/knowledge/diagnostics.py",
+        "tests/test_knowledge_epistemic_packet_substrate.py",
+        "studies/epistemic_legacy_cultural_root_diagnostic_namespace_repair_v1/README.md",
+        "studies/epistemic_legacy_cultural_root_diagnostic_namespace_repair_v1/validation.json",
+        "studies/epistemic_legacy_cultural_root_diagnostic_namespace_repair_v1/combined_baseline_5201.json",
+        "studies/epistemic_legacy_cultural_root_diagnostic_namespace_repair_v1/combined_composed_5201.json",
+        "studies/epistemic_legacy_cultural_root_diagnostic_namespace_repair_v1/full_validation.json",
+        "studies/epistemic_legacy_cultural_root_diagnostic_namespace_repair_v1/full_test_report.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-EPISTEMIC-LEGACY-CULTURAL-ROOT-DIAGNOSTIC-NAMESPACE-REVIEW"
+      ],
+      "claim_boundary": "Engineering correctness evidence for the catalog-empty legacy-root diagnostic guard and combined shared tree. FULL is complete/passed, but main promotion and fresh runtime-request qualification remain deferred until the separate post-repair pipeline re-preflight closes; no utility, Selection or V7 claim is made."
     }
   ]
 }

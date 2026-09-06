@@ -1,24 +1,26 @@
 # SubjectEvolution 当前项目状态
-版本：**0.289.0**
+版本：**0.290.0**
 
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前engineering branch摘要。稳定治理锚点：`SG-11G4 / 12b18282`。
 
 ## 1. 当前主任务
-`REPAIR_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE` 已在engineering branch实现0.289.0：新增focused **2/2**、working-set file **15/15 PASS**；historical baseline exact F1 seed5201从修复前phase80 invariant恢复为 **192/192 COMPLETE**。
+`REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE` 已实现v0.651冻结的catalog-empty typed-empty guard。完整epistemic substrate **17/17 PASS**。
+
+combined historical development seed5201：baseline exact F1 **192/192 COMPLETE**；readback-composed exact F1 **192/192 COMPLETE**。因此v0.649 dead-target blocker与v0.651 legacy-root namespace blocker均已从0.290.0执行链消失，未发现第三个shared crash。
 
 ## 2. 当前接受边界
-0.289.0 repair correctness已经bounded FULL验证并作为engineering unit accepted，但尚未进入canonical main。v0.651已经独立canonical了第二个shared blocker：catalog-empty epistemic local payload id被legacy cultural-root diagnostic误当KnowledgeCatalog id。
+seed5201两条轨迹都没有first joint newborn，因此这些replay只证明共享执行阻断关闭，不证明source-found capture、runtime request、hit或utility。第二repair尚未main promotion；其自身bounded FULL也仍待完成。
 
-因此当前仍缺：第二repair、readback-composed F1完整replay、runtime-request pipeline re-preflight，以及0.290.0组合树自己的bounded FULL。
+0.289.0 ObjectiveItem repair自身已FULL 63/63并engineering-accepted；0.290.0第二repair保持独立commit。
 
 ## 3. 下一动作
-唯一P0：`REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE`。该repair保持独立commit，最终工程版本推进到0.290.0。两项repair的最终树全部验证通过后才ff-only进入main；fresh runtime-request family继续HOLD。
+唯一P0：`REPREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE`。在fresh family之前重新机械覆盖source-found/source-absent、exact next-phase observer、standing-zero与fixed192 horizon。v0.653同时必须完成combined-tree bounded FULL；两项都通过后才允许engineering lineage ff-only进入main并重新审查fresh prereg。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.651 namespace source-first review 已 canonical；fresh runtime-request panel仍HOLD。
-- `[ENGINEERING]`：0.289.0 ObjectiveItem dead-target lifecycle repair自身FULL已63/63通过并engineering-accepted；main promotion延后，当前转入独立epistemic diagnostic repair。
-- `[EVOLVE-SUBJECT]`：当前无独立活动机制变更；不得把本次correctness repair解释为新的认知能力。
+- `[MAIN-EXP]`：下一节点是post-repair zero-fresh pipeline re-preflight；fresh panel仍未授权。
+- `[ENGINEERING]`：0.289.0 first repair已FULL accepted；0.290.0 namespace guard已实现并完成combined F1 replay，FULL待完成，main未promotion。
+- `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
-- `[BRANCH-EXP]`：当前无待promotion的竞争探索分支。
+- `[BRANCH-EXP]`：当前无待promotion竞争探索分支。
 - `[PARAM-EXP]`：当前无参数探索分支。
-- `[DOC-GOV]`：当前无独立治理改造；文档只随上述活动单元原子更新。
+- `[DOC-GOV]`：当前无独立治理改造；state/docs仅随活动工程单元原子更新。
