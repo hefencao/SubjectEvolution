@@ -1,0 +1,277 @@
+{
+  "schema": "se-first-newborn-energy-flow-panel-target-v1",
+  "study_id": "SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PANEL-V1",
+  "evidence_class": "PREREGISTRATION",
+  "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PREREGISTRATION",
+  "runtime_version": "0.290.0",
+  "baseline_ref": "60b30d8cc8b3",
+  "panels": {
+    "P1": [
+      656101,
+      656102,
+      656103,
+      656104,
+      656105,
+      656106,
+      656107,
+      656108,
+      656109,
+      656110,
+      656111,
+      656112,
+      656113,
+      656114,
+      656115,
+      656116,
+      656117,
+      656118,
+      656119,
+      656120,
+      656121,
+      656122,
+      656123,
+      656124,
+      656125,
+      656126,
+      656127,
+      656128,
+      656129,
+      656130,
+      656131,
+      656132
+    ],
+    "P2": [
+      656133,
+      656134,
+      656135,
+      656136,
+      656137,
+      656138,
+      656139,
+      656140,
+      656141,
+      656142,
+      656143,
+      656144,
+      656145,
+      656146,
+      656147,
+      656148,
+      656149,
+      656150,
+      656151,
+      656152,
+      656153,
+      656154,
+      656155,
+      656156,
+      656157,
+      656158,
+      656159,
+      656160,
+      656161,
+      656162,
+      656163,
+      656164
+    ]
+  },
+  "independent_source_unit": "world_seed",
+  "independent_source_count": 64,
+  "arm": "intact-lifetime-plasticity",
+  "source_contract": {
+    "total_phase_horizon": 192,
+    "candidate": "first ordinary newborn after completed phase step",
+    "within_tick_tie_break": "lowest newborn stable entity_id",
+    "source_selection_outcome_blind": true,
+    "source_absence_retained": true,
+    "source_absence_flow_estimands_na": true,
+    "source_absence_seed_replacement": false
+  },
+  "estimands": {
+    "source_availability_per_panel": true,
+    "flow_prevalence_denominator": "source_present_worlds_only",
+    "source_absent_is_not_flow_negative": true,
+    "fields": [
+      "harvest_attempt_any",
+      "harvest_success_any",
+      "energy_channel0_acquired_any",
+      "nonenergy_harvest_success_without_energy_channel",
+      "realized_harvested_energy_any",
+      "shared_energy_received_any",
+      "tracked_positive_income_any",
+      "energy_channel_acquired_but_no_realized_energy",
+      "positive_income_but_energy_not_ready"
+    ],
+    "continuous_support": [
+      "harvest_attempt_count",
+      "harvest_success_count",
+      "harvest_resource_delta_sum",
+      "realized_harvested_energy",
+      "shared_energy_received",
+      "tracked_positive_energy_income",
+      "birth_energy",
+      "max_policy_energy",
+      "terminal_energy",
+      "max_resource_store",
+      "terminal_resource_store",
+      "base_maintenance_lower_bound",
+      "tracked_income_retention_residual",
+      "action_counts",
+      "death_phase",
+      "death_cause"
+    ],
+    "tracked_residual_component_exact": false,
+    "report_panel_and_aggregate_wilson95": true,
+    "zero_positive_execution_valid": true,
+    "support_floor": null
+  },
+  "frozen_environment": {
+    "phase_horizon": 192,
+    "reproduction_energy_requirement": 1.8,
+    "endowment_tuning_forbidden": true,
+    "requirement_tuning_forbidden": true,
+    "environment_resource_tuning_forbidden": true,
+    "maintenance_tuning_forbidden": true,
+    "readback_tuning_forbidden": true
+  },
+  "runner_apparatus": {
+    "shared_core_path": "studies/knowledge_first_newborn_energy_flow_panel_v1/core.py",
+    "actual_runner_path": "studies/knowledge_first_newborn_energy_flow_panel_v1/run_panel.py",
+    "formal_entrypoint_path": "studies/knowledge_first_newborn_energy_flow_panel_v1/formal_entrypoint.py",
+    "development_preflight_canonical_sha256": "39f75f6f715176a4da4098b56a2ab97c174087449de94a12f65e1dc706c9a3a3",
+    "development_seeds": [
+      5204,
+      5205
+    ],
+    "development_contracts_complete": true,
+    "source_absence_typed_not_negative": true
+  },
+  "freshness_authority": {
+    "audit_path": "studies/knowledge_first_newborn_energy_flow_information_value_review_v1/fresh_identity_audit.json",
+    "audit_file_sha256": "70193da8b1e36fbd80dc17b461c842bd47c1eeaba6ce0e7454da1060e5714505",
+    "audit_scope": "frozen pre-design exact-token audit",
+    "current_repo_and_results_exact_integer_token_hits": 0,
+    "git_history_exact_integer_token_hits": 0,
+    "filename_exact_token_hits": 0
+  },
+  "execution_contract": {
+    "single_cli_invocation": true,
+    "runner_flag": "--run-panel",
+    "max_workers": 16,
+    "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_first_newborn_energy_flow_panel_v1",
+    "result_root_absent_at_freeze": true,
+    "partial_to_final_atomic_per_seed": true,
+    "automatic_resume_rerun_overwrite": false,
+    "no_seed_replacement": true,
+    "no_horizon_extension": true,
+    "no_parameter_tuning": true,
+    "fresh_execution_before_prereg_commit": false
+  },
+  "assessment_boundary": {
+    "raw_execution_does_not_interpret_flow": true,
+    "assessment_is_separate_unit": true,
+    "source_availability_separate": true,
+    "flow_prevalence_source_present_only": true,
+    "residual_component_exact_claim_forbidden": true,
+    "energy_lifecycle_intervention_authorized": false,
+    "readback_utility_qualification": false,
+    "selection_qualification": false,
+    "V7_authorized": false
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.690_post_repair_natural_epistemic_readback_first_newborn_energy_flow_information_value_source-first审查.md",
+      "sha256": "ee4c38d59371c7db1dcd1d555c1aeda84b4d2216bf236d08c88a99e1541a831a"
+    },
+    {
+      "path": "docs/迭代/v0.691_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel_pipeline机械预检.md",
+      "sha256": "af98b391497d1f3f76c767f92a512fca0cf9363d233742cde388f7b691ae7e58"
+    },
+    {
+      "path": "docs/迭代/v0.692_post_repair_natural_epistemic_readback_first_newborn_energy_flow_preregistration_source-first审查.md",
+      "sha256": "cf5d6d6df5d8a65fec80f4635c3dc8e047ab5ef674577509d3d73cfc66985c86"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_flow_information_value_review_v1/review.json",
+      "sha256": "122d4d2e4e9b71e72b0c2dfde7677059e993c16ae5dbb3096ee9681b9ae174a9"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_flow_information_value_review_v1/fresh_identity_audit.json",
+      "sha256": "70193da8b1e36fbd80dc17b461c842bd47c1eeaba6ce0e7454da1060e5714505"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_flow_preregistration_review_v1/review.json",
+      "sha256": "85c7b9f3fafe74e9de869288db17cc89ea4a15198e6b7f9a0ff1f18f0b884721"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_flow_panel_v1/core.py",
+      "sha256": "072e7fba09575fbdad278eaf8329215261e2b214208c6df5cda6c072047f6181"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_flow_panel_v1/run_panel.py",
+      "sha256": "83b5b759753ee5d3ad8bfdec44a5b50783b535a16d120926b121f5683b2ab760"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_flow_panel_v1/development_runner_preflight.json",
+      "sha256": "e3a37e56df3788f85c2a9e30e6e68a6a240f1bb9d253b46577228d43a29e18a0"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_flow_panel_v1/contract.py",
+      "sha256": "7369da717d739b673b8abf5242181a1aff6ee27daf4a86701b0cbc4f982b6921"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_flow_panel_v1/formal_entrypoint.py",
+      "sha256": "41da78b729316c14ae793685e59027beb189047e7b62fc459256cc5cac09441e"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_lifecycle_funnel_observer_preflight_v1/preflight.py",
+      "sha256": "6738a7ddc912f91c0ac109dff10f194b5357a31beefc2c78591e2fb20a572cde"
+    },
+    {
+      "path": "studies/knowledge_epistemic_readback_activation_composition_preflight_v1/preflight.py",
+      "sha256": "39d170057836697118b0a18d9e2b9307764e09c8c384a45dace184ae1208c767"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+      "sha256": "56a7d2665b7d44bdf04786542aeccb28f541fe5d65119de70ea16758ef27c417"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "11bd9aee39f0e9b917654684007eedda7f986d65682d7193dd42ea9a3a4c88bd"
+    },
+    {
+      "path": "src/se/runtime/state.py",
+      "sha256": "eda5ec8417140d72a728bebd63e3d1781cfc8b76e72da86f219245257fd7c241"
+    },
+    {
+      "path": "src/se/runtime/resource_metabolism.py",
+      "sha256": "4bd7ff2e74b6279f0804d247e7355acb6b1d32bc688bcf489e04624085900005"
+    },
+    {
+      "path": "src/se/runtime/harvest_commit.py",
+      "sha256": "0d3adddc0fe0d228ff3ce69cf220486aa654e37002463905485e9d910acf2fc4"
+    },
+    {
+      "path": "src/se/runtime/share_settlement.py",
+      "sha256": "e98f7df1f8d9e04772244c43d55d64bcef20823cb19e61feb0f70e12298be0dd"
+    },
+    {
+      "path": "src/se/runtime/reproduction.py",
+      "sha256": "34f69982ed0fba347e2b4a8b4d9c9bd34ff0915daa72429cee632ff6b539d16e"
+    },
+    {
+      "path": "src/se/runtime/reproduction_transaction.py",
+      "sha256": "5b6321db9946c22b3aebc520d4d9ae5c2b5ecb3de6ceadc6054b16222012e464"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "18044dd34f8433a16474557578929eaf17e8865f867d6e2b5c07d36f77e71b8c"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "add01d6cfa9502a8be0e42a08b50e139f80502ce8fef34eb421692a123ec1d40"
+    }
+  ],
+  "source_identity_count": 23,
+  "canonical_sha256": "818fc9d6a7dc2ea449b6af67df729243f4eaed22d5750cce2947f0ed8fb95fc9"
+}

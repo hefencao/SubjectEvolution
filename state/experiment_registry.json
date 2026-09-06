@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PREREGISTRATION",
+  "active_experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
   "next_experiment_ids": [
-    "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL"
+    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL"
   ],
   "experiments": [
     {
@@ -42733,14 +42733,15 @@
     {
       "id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
       "type": "PREREGISTRATION",
-      "status": "PENDING_FRESH656_FIRST_NEWBORN_ENERGY_FLOW_TARGET_FREEZE",
+      "status": "COMPLETE_FRESH656_FIRST_NEWBORN_ENERGY_FLOW_TARGET_FROZEN_SINGLE_USE_EXECUTION_NEXT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze the fresh656 two-panel energy-flow target, source identities and single-use formal entrypoint after the preregistration review is canonical.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PREREGISTRATION",
-      "source_doc": "docs/迭代/v0.692_post_repair_natural_epistemic_readback_first_newborn_energy_flow_preregistration_source-first审查.md",
+      "source_doc": "docs/迭代/v0.693_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel预注册.md",
       "context_docs": [
-        "docs/迭代/v0.692_post_repair_natural_epistemic_readback_first_newborn_energy_flow_preregistration_source-first审查.md",
+        "docs/迭代/v0.693_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel预注册.md",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1/target.json",
         "studies/knowledge_first_newborn_energy_flow_preregistration_review_v1/review.json"
       ],
       "exploration_refs": [],
@@ -42751,14 +42752,69 @@
         "No energy/lifecycle/readback parameter tuning."
       ],
       "protocol": {
+        "fresh_family": "656xxx",
+        "panel_1_seed_range": [
+          656101,
+          656132
+        ],
+        "panel_2_seed_range": [
+          656133,
+          656164
+        ],
+        "independent_source_count": 64,
+        "source_identity_count": 23,
+        "target_canonical_sha256": "818fc9d6a7dc2ea449b6af67df729243f4eaed22d5750cce2947f0ed8fb95fc9",
+        "target_file_sha256": "3f6488255e6241ddb201d43a9d582478f992a4139c2643dd372a2b65e937523d",
+        "max_workers": 16,
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_first_newborn_energy_flow_panel_v1",
+        "result_root_absent_at_freeze": true,
+        "source_absence_typed": true,
+        "flow_prevalence_denominator_source_present_only": true,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PREREGISTRATION-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PREREGISTRATION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending fresh656 target freeze.",
+      "result_summary": "Fresh656 energy-flow target is frozen at64 exact192 worlds with23 source identities and a single-use16-worker formal entrypoint. Source absence is typed NA and excluded from flow-prevalence denominators; target rebuild remains exact after future result-root creation. No656 outcome exists yet and raw/assessment plus parameter/readback boundaries remain frozen.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL"
+      ]
+    },
+    {
+      "id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
+      "type": "RAW_EXECUTION",
+      "status": "PENDING_FRESH656_FIRST_NEWBORN_ENERGY_FLOW_SINGLE_USE_EXECUTION",
+      "evidence_class": "RAW_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Consume the frozen fresh656 target exactly once with the validated16-worker formal runner.",
+      "parent_experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
+      "source_doc": "docs/迭代/v0.693_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel预注册.md",
+      "context_docs": [
+        "docs/迭代/v0.693_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel预注册.md",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1/target.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Exactly one authorized --run-panel invocation after canonical preregistration.",
+        "Any apparatus failure consumes656; no rerun/resume/replacement.",
+        "Raw execution does not interpret flow prevalence or causal mechanism.",
+        "No parameter/readback change from raw outcomes."
+      ],
+      "protocol": {
+        "fresh_family": "656xxx",
+        "single_use": true,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending single-use fresh656 raw execution.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

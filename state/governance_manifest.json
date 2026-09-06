@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PREREGISTRATION",
-    "status": "COMPLETE_FRESH656_FIRST_NEWBORN_ENERGY_FLOW_PREREGISTRATION_DESIGN_ADMITTED_TARGET_FREEZE_NEXT",
-    "purpose": "Freeze the fresh656 energy-flow formal design boundary before target creation.",
-    "next_p0": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL"
+    "id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
+    "status": "COMPLETE_FRESH656_FIRST_NEWBORN_ENERGY_FLOW_TARGET_FROZEN_SINGLE_USE_EXECUTION_NEXT",
+    "purpose": "Freeze fresh656 energy-flow target and source identities before the sole formal execution.",
+    "next_p0": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL"
   },
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PREREGISTRATION",
+  "active_experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
   "next_experiment_ids": [
-    "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL"
+    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL"
   ],
-  "active_iteration_source": "docs/迭代/v0.692_post_repair_natural_epistemic_readback_first_newborn_energy_flow_preregistration_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.693_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel预注册.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PREREGISTRATION-REVIEW"
+    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PREREGISTRATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

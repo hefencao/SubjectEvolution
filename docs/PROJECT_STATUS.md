@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.692 energy-flow preregistration review已9/9 facts+19/19 contracts PASS：冻结fresh656 2×32 exact192 design、source-absent typed NA/source-present-only flow denominator、16-worker single-use root与raw/assessment分离；656尚未执行。唯一P0：`PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL`。
+v0.693 fresh656 energy-flow target已冻结：64 exact192 worlds、23 source identities、target SHA `818fc9d6…`，contract5/5与`--validate-only` PASS；single-use root freeze时absent，source-absent typed NA。唯一P0：`EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL`，仅可在本prereg canonical后执行一次。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.692已准入fresh656 target freeze；下一节点只生成target/薄formal entrypoint，canonical前不执行。
+- `[MAIN-EXP]`：v0.693已冻结fresh656 target；下一节点是唯一一次16-worker formal raw execution，失败也不得重跑。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

@@ -23136,6 +23136,37 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PANEL-PIPELINE-PREFLIGHT"
       ],
       "claim_boundary": "Preregistration design review only. No656 target/outcome, energy-flow prevalence, component-exact cost attribution or energy/readback intervention."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FRESH656_ENERGY_FLOW_TARGET_FROZEN",
+      "source_doc": "docs/迭代/v0.693_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "target_canonical_sha256": "818fc9d6a7dc2ea449b6af67df729243f4eaed22d5750cce2947f0ed8fb95fc9",
+        "target_file_sha256": "3f6488255e6241ddb201d43a9d582478f992a4139c2643dd372a2b65e937523d",
+        "fresh_family": "656xxx",
+        "world_count": 64,
+        "source_identity_count": 23,
+        "result_root_absent_at_freeze": true,
+        "source_absence_typed": true,
+        "next_component": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.693_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel预注册.md",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1/target.json",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1/contract.py",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1/formal_entrypoint.py",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PREREGISTRATION-REVIEW"
+      ],
+      "claim_boundary": "Preregistration only. No656 outcome, energy-flow prevalence, cost-cause attribution or energy/readback intervention."
     }
   ]
 }
