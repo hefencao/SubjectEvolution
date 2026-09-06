@@ -1,0 +1,244 @@
+{
+  "schema": "se-first-newborn-lifecycle-funnel-target-v1",
+  "study_id": "SUBJECT-FIRST-NEWBORN-LIFECYCLE-FUNNEL-PANEL-V1",
+  "evidence_class": "PREREGISTRATION",
+  "runtime_version": "0.290.0",
+  "baseline_ref": "d4d8d2ab2f92",
+  "panels": {
+    "P1": [
+      655101,
+      655102,
+      655103,
+      655104,
+      655105,
+      655106,
+      655107,
+      655108,
+      655109,
+      655110,
+      655111,
+      655112,
+      655113,
+      655114,
+      655115,
+      655116,
+      655117,
+      655118,
+      655119,
+      655120,
+      655121,
+      655122,
+      655123,
+      655124,
+      655125,
+      655126,
+      655127,
+      655128,
+      655129,
+      655130,
+      655131,
+      655132
+    ],
+    "P2": [
+      655133,
+      655134,
+      655135,
+      655136,
+      655137,
+      655138,
+      655139,
+      655140,
+      655141,
+      655142,
+      655143,
+      655144,
+      655145,
+      655146,
+      655147,
+      655148,
+      655149,
+      655150,
+      655151,
+      655152,
+      655153,
+      655154,
+      655155,
+      655156,
+      655157,
+      655158,
+      655159,
+      655160,
+      655161,
+      655162,
+      655163,
+      655164
+    ]
+  },
+  "independent_source_unit": "world_seed",
+  "independent_source_count": 64,
+  "arm": "intact-lifetime-plasticity",
+  "phase_horizon": 192,
+  "source_contract": {
+    "source": "first ordinary newborn after completed birth phase",
+    "within_phase_tie_break": "lowest stable entity_id",
+    "source_selection_uses_future_survival": false,
+    "source_selection_uses_future_reproduction": false,
+    "source_selection_uses_readback": false,
+    "source_selection_uses_fitness": false,
+    "source_absence_separate": true
+  },
+  "funnel_contract": {
+    "formal_authority": "nonexclusive source-level stages",
+    "stage_fields": [
+      "energy_ready_any",
+      "fertility_ready_any",
+      "eligible_any",
+      "energy_and_fertility_each_any_without_overlap",
+      "attempt_any",
+      "success_any",
+      "direct_birth_any"
+    ],
+    "support_fields": [
+      "source_policy_tick_count",
+      "death_phase",
+      "death_latency",
+      "death_cause",
+      "birth_energy",
+      "birth_fertility",
+      "max_energy_at_policy",
+      "max_fertility_at_policy_feature",
+      "first_energy_ready_phase",
+      "first_fertility_ready_phase",
+      "first_eligible_phase",
+      "first_attempt_phase",
+      "first_success_phase"
+    ],
+    "category_secondary_only": true,
+    "reproduce_mask_must_equal_same_tick_energy_and_fertility": true,
+    "no_post_death_negative_imputation": true,
+    "zero_positive_valid": true,
+    "support_floor": null
+  },
+  "runner_apparatus": {
+    "actual_runner_core": "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1/run_panel.py:run_sources",
+    "formal_entrypoint": "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1/formal_entrypoint.py",
+    "development_runner_preflight_sha256": "3342d852be962e1d4558b8fffd8b2c1b72c5c647543fd5ba9a8115bca0f27281",
+    "development_seeds": [
+      5204,
+      5205
+    ],
+    "information_value_review_sha256": "96d153a1b3065c9ab6f879af8ea4b9d3e1690ae8262beefb40b7eb28c8b8d87a",
+    "preregistration_review_sha256": "ef1ac8c1fa2091d04a8a8c206df36fe8c43b2ac32dd7fb279294c13167a9bf0e"
+  },
+  "execution_contract": {
+    "single_cli_invocation": true,
+    "runner_flag": "--run-panel",
+    "max_workers": 16,
+    "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_first_newborn_lifecycle_funnel_panel_v1",
+    "result_root_absent_at_freeze": true,
+    "partial_to_final_atomic_per_seed": true,
+    "automatic_resume_rerun_overwrite": false,
+    "no_seed_replacement": true,
+    "no_horizon_extension": true,
+    "no_rate_or_newborn_energy_tuning": true,
+    "fresh_execution_before_prereg_commit": false
+  },
+  "assessment_boundary": {
+    "raw_execution_does_not_interpret_stage_prevalence": true,
+    "assessment_is_separate_unit": true,
+    "wilson95_per_stage": true,
+    "panelwise_and_aggregate": true,
+    "descriptive_stage_does_not_authorize_lifecycle_intervention": true,
+    "readback_utility_qualification": false,
+    "selection_qualification": false,
+    "V7_authorized": false
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.681_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_observer机械预检.md",
+      "sha256": "5a04b61f6dfce999ba8071c1d71c1e08d426a9b7bd815f7104443de80fbc1f9c"
+    },
+    {
+      "path": "docs/迭代/v0.682_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_information_value_source-first审查.md",
+      "sha256": "9d685b47a9b2fe8db71e0b4a0c04bb7fee12a34a972116423c32b99711b7c8e7"
+    },
+    {
+      "path": "docs/迭代/v0.683_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel_pipeline机械预检.md",
+      "sha256": "2d696e875e15c59f5b5c082ffd02d40fc2c489b91be65517ff06dafb1dc0b26d"
+    },
+    {
+      "path": "docs/迭代/v0.684_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_preregistration_source-first审查.md",
+      "sha256": "b90a469aa99189c9027a176198f4f9d8bb605f66715e056e83a9a0f8ffb19387"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_lifecycle_funnel_observer_preflight_v1/preflight.py",
+      "sha256": "6738a7ddc912f91c0ac109dff10f194b5357a31beefc2c78591e2fb20a572cde"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_lifecycle_funnel_observer_preflight_v1/preflight.json",
+      "sha256": "6badd732cf8ce7cd18624184e884824eaec76b3652b81ca6abac08ce14500d8d"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_lifecycle_funnel_information_value_review_v1/review.json",
+      "sha256": "3d86aa0e12e76cb1c57c3ed1c2d0dd40ec67f266f72cb9ca8bbefe738a3769f2"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_lifecycle_funnel_information_value_review_v1/fresh_identity_audit.json",
+      "sha256": "de04949c679b22d6a973a39293006df0fce5d716f4651bb8c57831bdf0e8009d"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1/core.py",
+      "sha256": "be8d433291082b2bdcd68a513d43bf6f42d308bca169562267ba0ecdb19b4338"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1/run_panel.py",
+      "sha256": "7143e470abe5ba9f50488c52645207f8a18f0e73704dcd7f44497f584702d4b8"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1/development_runner_preflight.json",
+      "sha256": "3ce8f49d4924899e4874741ec50d4058b109f55af815e81fa59489bdbf63df85"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_lifecycle_funnel_preregistration_review_v1/review.json",
+      "sha256": "cb062df98502749b7238d168fff35cf27510fb3a9422d9966efdb5e3172baade"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1/contract.py",
+      "sha256": "e50f8309babeae553e1f2e43a2dd5c377901688f56e65617e3597cad5f4afaae"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1/formal_entrypoint.py",
+      "sha256": "dbc3e015e9d1ccf60ddf4be606d75383a4d3f69fe83a78db83a1f4739cbc6e32"
+    },
+    {
+      "path": "studies/knowledge_epistemic_readback_activation_composition_preflight_v1/preflight.py",
+      "sha256": "39d170057836697118b0a18d9e2b9307764e09c8c384a45dace184ae1208c767"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+      "sha256": "56a7d2665b7d44bdf04786542aeccb28f541fe5d65119de70ea16758ef27c417"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "18044dd34f8433a16474557578929eaf17e8865f867d6e2b5c07d36f77e71b8c"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "11bd9aee39f0e9b917654684007eedda7f986d65682d7193dd42ea9a3a4c88bd"
+    },
+    {
+      "path": "src/se/runtime/reproduction.py",
+      "sha256": "34f69982ed0fba347e2b4a8b4d9c9bd34ff0915daa72429cee632ff6b539d16e"
+    },
+    {
+      "path": "src/se/runtime/state.py",
+      "sha256": "eda5ec8417140d72a728bebd63e3d1781cfc8b76e72da86f219245257fd7c241"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "add01d6cfa9502a8be0e42a08b50e139f80502ce8fef34eb421692a123ec1d40"
+    }
+  ],
+  "source_identity_count": 21,
+  "canonical_sha256": "d6a2db51b77ce7390b6c8709b18f032aaf8e83faf429d89ccf9f578bbb557ded"
+}
