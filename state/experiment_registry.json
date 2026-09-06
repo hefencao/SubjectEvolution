@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_OBSERVER",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_INFORMATION_VALUE",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_INFORMATION_VALUE"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL"
   ],
   "experiments": [
     {
@@ -41766,14 +41766,15 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_INFORMATION_VALUE",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_INHERITED_LINEAGE_MATURATION_INFORMATION_VALUE_REVIEW",
+      "status": "COMPLETE_NATURAL_MATURATION_LOW_INFORMATION_SOURCE_CONDITIONED_DESCENDANT_CONTROL_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Estimate whether a bounded natural descendant-lineage assay can distinguish existing whole-node coadaptation from insufficient ecological opportunity under actual birth/mutation rates.",
       "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_OBSERVER",
-      "source_doc": "docs/迭代/v0.673_post_repair_natural_epistemic_readback_inherited_lineage_maturation_observer机械预检.md",
+      "source_doc": "docs/迭代/v0.674_post_repair_natural_epistemic_readback_inherited_lineage_maturation_information_value_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.673_post_repair_natural_epistemic_readback_inherited_lineage_maturation_observer机械预检.md"
+        "docs/迭代/v0.674_post_repair_natural_epistemic_readback_inherited_lineage_maturation_information_value_source-first审查.md",
+        "studies/knowledge_epistemic_readback_inherited_lineage_maturation_information_value_review_v1/review.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -41784,13 +41785,53 @@
       ],
       "protocol": {
         "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "review_canonical_sha256": "3eaeee383119d1b0ebe92654b777644a5c1d8d9c5a82900b771937b358cb7785",
+        "tick120_progress_worlds": 60,
+        "tick120_max_generation1_worlds": 59,
+        "tick120_max_generation_ge2_worlds": 1,
+        "tick120_birth_median": 12.5,
+        "development5205_first_newborn_descendant_births": 0
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-INHERITED-LINEAGE-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-INHERITED-MATURATION-INFORMATION-VALUE"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Existing exact192 ecology has sparse multi-generation supply:59/60 readable tick120 worlds stop at max generation1 and only1 reaches generation2; development5205 first newborn has0 direct descendants. A new natural readback-maturation panel would compound rare source and descendant opportunity. Source-conditioned first-ordinary-newborn descendant-opportunity control is higher-value next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PIPELINE_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Validate an exact192 observer that prospectively marks the first ordinary newborn per world and measures its direct descendant opportunity without conditioning on readback/request/hit/fitness.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_INFORMATION_VALUE",
+      "source_doc": "docs/迭代/v0.674_post_repair_natural_epistemic_readback_inherited_lineage_maturation_information_value_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.674_post_repair_natural_epistemic_readback_inherited_lineage_maturation_information_value_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development-only preflight before any formal control identities.",
+        "Select first ordinary newborn before future survival/reproduction.",
+        "Always continue to exact192; no run-until-descendant.",
+        "No readback fixture, mutation/rate/horizon change or shared runtime instrumentation."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-INHERITED-LINEAGE-OBSERVER-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-INHERITED-MATURATION-INFORMATION-VALUE"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending inherited-lineage maturation information-value and budget review.",
+      "result_summary": "Pending source-conditioned descendant-opportunity observer/pipeline preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

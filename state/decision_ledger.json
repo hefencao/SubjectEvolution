@@ -7346,6 +7346,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-INHERITED-LINEAGE-OBSERVER-PREFLIGHT"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_INFORMATION_VALUE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-INHERITED-MATURATION-INFORMATION-VALUE",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_INFORMATION_VALUE",
+      "status": "DEFER_NATURAL_MATURATION_PANEL_PREFLIGHT_SOURCE_CONDITIONED_DESCENDANT_CONTROL_NEXT",
+      "source_doc": "docs/迭代/v0.674_post_repair_natural_epistemic_readback_inherited_lineage_maturation_information_value_source-first审查.md",
+      "decision": "Do not open a fresh natural readback-maturation panel while exact192 multi-generation supply is sparse. First isolate lifecycle opportunity by prospectively marking the first ordinary newborn and following direct descendants to the unchanged192-step endpoint, with no readback/request/fitness conditioning.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-INHERITED-MATURATION-INFORMATION-VALUE"
+      ],
+      "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL"
     }
   ]
 }
