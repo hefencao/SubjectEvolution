@@ -24059,6 +24059,63 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-OBSERVER-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation information-value/sample-design evidence only. fixed128 and66000xxx are planning/future-pipeline identities, not a preregistered target or authorized formal run. Natural acquisition/class prevalence, causal attribution and all intervention remain unqualified."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-PANEL-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL_PIPELINE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "ONE_ARM_DUAL_AUTHORITY_COMBINED_ACQUISITION_RESERVE_PIPELINE_MECHANICALLY_VALID",
+      "source_doc": "docs/迭代/v0.714_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_panel_pipeline机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 384,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "3e6bd0fb6a601d6cc9b62d1ce7e2154bb9900105d16d122edc8b9f7942a0ca91",
+        "mechanical_contract_passed": 33,
+        "mechanical_contract_total": 33,
+        "development_seeds": [
+          5204,
+          5205
+        ],
+        "one_f1_arm_per_source": true,
+        "reserve_projection_exact_v0701": {
+          "5204": true,
+          "5205": true
+        },
+        "acquisition_projection_exact_v0712": {
+          "5204": true,
+          "5205": true
+        },
+        "same_tick_phase_join": {
+          "5204": true,
+          "5205": true
+        },
+        "typed_source_absence_exact192_zero_birth": true,
+        "raw_share_exact_zero_current_f1": true,
+        "atomic_single_use_persistence": true,
+        "future_candidate_family": "66000xxx",
+        "future_planning_worlds": 128,
+        "future_target_present": false,
+        "candidate_fresh_jobs_executed": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PREREGISTRATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.714_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_panel_pipeline机械预检.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1/README.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1/contract.py",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1/core.py",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1/run_panel.py",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1/formal_entrypoint.py",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1/development_runner_preflight.py",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1/development_runner_preflight.json",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1/test_pipeline_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-INFORMATION-VALUE"
+      ],
+      "claim_boundary": "Development apparatus evidence only. It proves one-world dual-observer exact composition and future persistence semantics on5204/5205; it does not freeze a target, execute any66000xxx seed, qualify natural acquisition/class associations or authorize any intervention."
     }
   ]
 }

@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FIRST_NEWBORN_ACQUISITION_FIXED128_PLANNING_PIPELINE_PREFLIGHT_NEXT",
+      "status": "ACTIVE_FIRST_NEWBORN_ACQUISITION_COMBINED_PIPELINE_VALID_PREREGISTRATION_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL_PIPELINE"
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PREREGISTRATION"
       ],
-      "note": "v0.713 selects a fixed128=2x64 planning scale for a future same-run acquisition/reserve join, not a formal target. raw-resource SHARE is disabled in current F1, object ingress remains a real natural path, continuous acquisition variables are primary and POLICY_READY is support-only. Clean pre-design66000xxx proceeds only to development pipeline preflight; central/parameter intervention remains parked."
+      "note": "v0.714 combines frozen v0.701 reserve/timing and v0.712 acquisition/store observers around one production F1 arm.5204/5205 rebuild both projections exactly with same-tick join and single-use raw semantics. fixed128/66000xxx is still planning metadata only; preregistration target freeze is next, with no candidate execution or intervention."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL_PIPELINE"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PREREGISTRATION"
   ],
   "note": "v0.680 selects study-local lifecycle observation rather than any readback/environment/runtime intervention."
 }

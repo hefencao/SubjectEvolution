@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.713 zero-Simulation information-value review 选择 fixed128=2×64 作为未来 acquisition/reserve 同-run panel 的**规划规模**，不是 preregistered target：按fresh65700 gross-sufficient 14/64点率，两个64-source panel各≥8的planning probability约96.24%；POLICY_READY只作support且无最低门。当前F1 raw-resource SHARE本来就disabled，object→store production semantics已有正向unit coverage，fresh656又有4/64 own-HARVEST-channel0=0但realized-energy>0的natural support，因此不先造窄non-HARVEST fixture。严格freshness拒绝碰撞的65800xxx，并在写入前确认66000101..164、66000201..264 exact-token clean；candidate执行仍为0。唯一P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL_PIPELINE`，只做development5204/5205 combined pipeline预检；formal、central decomposition与所有调参继续HOLD。
+v0.714 development-only combined pipeline 已证明每个source只执行1次production F1 arm，就能同时 exact 重建 frozen v0.701 reserve/timing 与 v0.712 acquisition/store projection；5204/5205两边均exact，per-tick phase join也exact，mechanical33/33。future runner同时保留typed exact192 zero-birth source absence、raw-SHARE exact-zero control、object signed/positive ingress、atomic partial→final和same-root reentry fail-closed。`target.json`仍不存在，66000xxx candidate jobs=0。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PREREGISTRATION`，只冻结fixed128 target/estimands/source identity；formal、central decomposition与所有调参继续HOLD。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.713选择fixed128连续acquisition/reserve planning scale并冻结clean66000xxx future identity；下一节点只做development combined pipeline preflight，尚未preregister或执行fresh。
+- `[MAIN-EXP]`：v0.714 one-arm combined pipeline 33/33机械闭合且双frozen projection exact；下一节点只做fixed128 preregistration/target freeze，66000xxx仍未执行。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

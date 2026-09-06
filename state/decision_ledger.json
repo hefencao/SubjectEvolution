@@ -7786,6 +7786,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-INFORMATION-VALUE"
       ],
       "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL_PIPELINE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-PANEL-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL_PIPELINE",
+      "status": "ACCEPT_ONE_ARM_DUAL_AUTHORITY_COMBINED_PIPELINE_PREREGISTRATION_NEXT_NO_FRESH",
+      "source_doc": "docs/迭代/v0.714_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_panel_pipeline机械预检.md",
+      "decision": "Accept the development combined runner: wrapper stacking executes one production F1 arm per source while reproducing the frozen v0.701 reserve/timing and v0.712 acquisition/store projections exactly and joining their per-tick phases. Keep object signed and positive ingress separate, raw-resource SHARE as exact-zero current-F1 control, typed source absence and atomic single-use persistence. Proceed only to fixed128 target/preregistration freeze; do not execute66000xxx or authorize intervention.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-PANEL-PIPELINE-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PREREGISTRATION"
     }
   ]
 }
