@@ -1,0 +1,90 @@
+{
+  "schema": "se-natural-epistemic-readback-runtime-request-attribution-panel-v1-raw-closeout-v1",
+  "target_sha256": "1800d1d88c120aed073cf1f0d5da2ea297824358a9ae48ca1930e058d27fd2ce",
+  "execution_canonical_sha256": "39292da149348b97c0f65f123409934134f9e54d2096f37aee26aab5d40a186d",
+  "execution_file_sha256": "d798228ce1e6f70e8c521f3204b874cab74a26c7a4f22b3f6eaddde48314e305",
+  "result_tree_digest": "176ab45ee6a8af253bb2de4854d43d8a322f91dd15237052a8ab660d4cd87627",
+  "runner_invocation_count": 1,
+  "requested_worker_count": 16,
+  "source_count": 64,
+  "total_phase_step_calls": 11630,
+  "panel_raw": {
+    "P1": {
+      "source_count": 32,
+      "source_available_count_raw": 2,
+      "ordinary_births_at_risk_raw": 434,
+      "first_source_events_raw": 2,
+      "functional_complete_count_raw": 2,
+      "functional_right_censored_count_raw": 0,
+      "runtime_request_any_count_raw": 0,
+      "quantized_query_nonzero_any_count_raw": 0,
+      "threshold_requested_any_count_raw": 0,
+      "source_birth_phase_steps_raw": [
+        17,
+        40
+      ]
+    },
+    "P2": {
+      "source_count": 32,
+      "source_available_count_raw": 3,
+      "ordinary_births_at_risk_raw": 449,
+      "first_source_events_raw": 3,
+      "functional_complete_count_raw": 3,
+      "functional_right_censored_count_raw": 0,
+      "runtime_request_any_count_raw": 0,
+      "quantized_query_nonzero_any_count_raw": 0,
+      "threshold_requested_any_count_raw": 0,
+      "source_birth_phase_steps_raw": [
+        125,
+        43,
+        62
+      ]
+    }
+  },
+  "aggregate_source_available_count_raw": 5,
+  "aggregate_ordinary_births_at_risk_raw": 883,
+  "aggregate_functional_complete_count_raw": 5,
+  "aggregate_functional_right_censored_count_raw": 0,
+  "aggregate_runtime_request_any_count_raw": 0,
+  "source_facts": {
+    "target_identity_exact": true,
+    "execution_canonical_exact": true,
+    "execution_file_sha_exact": true,
+    "result_tree_digest_exact": true,
+    "all_64_frozen_sources_present": true,
+    "execution_source_final_counts_64": true,
+    "execution_partial_count_zero": true,
+    "no_failures_file": true,
+    "all_source_hashes_identity_and_censor_valid": true,
+    "birth_exposure_matches_readback_inherited_births": true,
+    "all_fresh_rows_uncontrolled": true,
+    "all_source_selections_prospective": true,
+    "observer_call_accounting_exact": true,
+    "single_cli_invocation_recorded": true,
+    "scientific_assessment_not_performed": true,
+    "automatic_rerun_resume_overwrite_false": true
+  },
+  "source_fact_passed": 16,
+  "source_fact_total": 16,
+  "closeout_contracts": {
+    "raw_counts_are_not_assessment": true,
+    "fresh_653xxx_is_permanently_consumed": true,
+    "raw_rerun_resume_overwrite_forbidden": true,
+    "births_at_risk_and_first_source_events_remain_separate_raw_fields": true,
+    "right_censored_functional_sources_not_negative": true,
+    "do_not_apply_v0663_8_of_32_qualification_gate": true,
+    "zero_query_request_raw_does_not_authorize_parameter_tuning": true,
+    "utility_selection_v7_remain_unqualified": true
+  },
+  "closeout_contract_passed": 8,
+  "closeout_contract_total": 8,
+  "classification": "FRESH_653XXX_ATTRIBUTION_RAW_COMPLETE_SINGLE_USE_CONSUMED_ASSESSMENT_SEPARATE",
+  "next_component": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
+  "fresh_identity_consumed": true,
+  "scientific_assessment_performed": false,
+  "runtime_request_qualification": false,
+  "knowledge_utility_qualification": false,
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "canonical_sha256": "dfd9c2f9bdd5aa108b81f938de209f766c66306fbe58129e470cb21df69b4935"
+}

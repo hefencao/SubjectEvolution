@@ -7302,6 +7302,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PREREGISTRATION"
       ],
       "next_p0": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-RAW",
+      "experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
+      "status": "CLOSE_FRESH653_ATTRIBUTION_RAW_COMPLETE_ASSESSMENT_NEXT",
+      "source_doc": "docs/迭代/v0.670_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_raw执行.md",
+      "decision": "Permanently consume653xxx after the sole runner invocation completes64/64 final with0 failure. Freeze raw births-at-risk/source/query/request/censor counts without applying qualification gates or attribution; proceed only to read-only assessment.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-RAW"
+      ],
+      "next_p0": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL"
     }
   ]
 }

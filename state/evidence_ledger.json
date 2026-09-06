@@ -22321,6 +22321,49 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PANEL-PIPELINE-PREFLIGHT"
       ],
       "claim_boundary": "Preregistration plus development-only actual-runner validation; no653xxx outcome, qualification retry, utility or selection evidence."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-RAW",
+      "experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
+      "evidence_class": "RAW_EXECUTION",
+      "status": "FRESH653_ATTRIBUTION_RAW_COMPLETE_SINGLE_USE_CONSUMED_ASSESSMENT_SEPARATE",
+      "source_doc": "docs/迭代/v0.670_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_raw执行.md",
+      "simulation_runs": 64,
+      "simulation_step_calls": 11630,
+      "formal": true,
+      "findings": {
+        "target_canonical_sha256": "1800d1d88c120aed073cf1f0d5da2ea297824358a9ae48ca1930e058d27fd2ce",
+        "execution_canonical_sha256": "39292da149348b97c0f65f123409934134f9e54d2096f37aee26aab5d40a186d",
+        "execution_file_sha256": "d798228ce1e6f70e8c521f3204b874cab74a26c7a4f22b3f6eaddde48314e305",
+        "result_tree_digest": "176ab45ee6a8af253bb2de4854d43d8a322f91dd15237052a8ab660d4cd87627",
+        "closeout_canonical_sha256": "dfd9c2f9bdd5aa108b81f938de209f766c66306fbe58129e470cb21df69b4935",
+        "fresh_family": "653xxx",
+        "source_count": 64,
+        "final_count": 64,
+        "partial_count": 0,
+        "P1_first_source_events_raw": 2,
+        "P1_births_at_risk_raw": 434,
+        "P2_first_source_events_raw": 3,
+        "P2_births_at_risk_raw": 449,
+        "functional_complete_count_raw": 5,
+        "functional_right_censored_count_raw": 0,
+        "runtime_request_any_count_raw": 0,
+        "scientific_assessment_performed": false,
+        "next_component": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.670_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_raw执行.md",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1_raw_closeout/README.md",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1_raw_closeout/closeout.py",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1_raw_closeout/closeout.json",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1_raw_closeout/test_closeout.py"
+      ],
+      "external_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1",
+      "external_result_tree_digest": "176ab45ee6a8af253bb2de4854d43d8a322f91dd15237052a8ab660d4cd87627",
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PREREGISTRATION"
+      ],
+      "claim_boundary": "Immutable fresh653 raw only; no attribution conclusion, qualification retry, utility, Selection or V7."
     }
   ]
 }

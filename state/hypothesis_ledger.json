@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FRESH653_ATTRIBUTION_PREREGISTERED_SINGLE_USE_RAW_EXECUTION_NEXT",
+      "status": "ACTIVE_FRESH653_ATTRIBUTION_RAW_COMPLETE_READ_ONLY_ASSESSMENT_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL"
+        "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL"
       ],
-      "note": "v0.669 freezes clean653xxx attribution-only target after the same future runner passes5204/5205 ProcessPool dry-run. Birth exposure is first-source risk exposure; complete functional attribution is fixed3 world steps/6 readback observations with F1_HORIZON and SOURCE_LOST right-censor. No v0.663 qualification retry or parameter tuning."
+      "note": "v0.670 permanently consumes fresh653 with64/64 final raw. P1/P2 first-source events are2/434 and3/449 births-at-risk; all5 sources have complete6-observation follow-up, no right-censor and raw query/request0. These counts remain uninterpreted until read-only assessment."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
+  "active_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL"
+    "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL"
   ],
   "experiments": [
     {
@@ -41579,38 +41579,91 @@
     {
       "id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
       "type": "RAW_EXECUTION",
-      "status": "PENDING_SINGLE_USE_FRESH653_ATTRIBUTION_RAW_EXECUTION",
+      "status": "COMPLETE_FRESH653_ATTRIBUTION_RAW_64_SOURCE_CONSUMED_ASSESSMENT_NEXT",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Consume frozen653xxx attribution target exactly once and record birth-normalized source exposure plus fixed3-step path-state attribution without interpreting outcomes.",
       "parent_experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
-      "source_doc": "docs/迭代/v0.669_post_repair_natural_epistemic_readback_runtime_request_attribution_panel预注册.md",
+      "source_doc": "docs/迭代/v0.670_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_raw执行.md",
       "context_docs": [
-        "docs/迭代/v0.669_post_repair_natural_epistemic_readback_runtime_request_attribution_panel预注册.md",
-        "studies/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1/target.json"
+        "docs/迭代/v0.670_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_raw执行.md",
+        "docs/迭代/v0.669_post_repair_natural_epistemic_readback_runtime_request_attribution_panel预注册.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
-        "One runner invocation only; any outcome consumes653xxx.",
-        "No resume/rerun/overwrite/seed replacement or horizon extension.",
-        "Raw execution must not interpret source/request qualification or utility."
+        "653xxx is permanently consumed; no rerun/resume/overwrite.",
+        "Raw exposure/source/request counts are not scientific attribution.",
+        "Do not apply v0.663 8/32 gates or tune thresholds/mutation/horizon."
       ],
       "protocol": {
         "single_use": true,
         "fresh_family": "653xxx",
         "target_canonical_sha256": "1800d1d88c120aed073cf1f0d5da2ea297824358a9ae48ca1930e058d27fd2ce",
-        "runner_invocation_count": 0,
+        "runner_invocation_count": 1,
         "requested_worker_count": 16,
         "source_count": 64,
-        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1",
+        "final_count": 64,
+        "partial_count": 0,
+        "execution_canonical_sha256": "39292da149348b97c0f65f123409934134f9e54d2096f37aee26aab5d40a186d",
+        "execution_file_sha256": "d798228ce1e6f70e8c521f3204b874cab74a26c7a4f22b3f6eaddde48314e305",
+        "raw_tree_digest": "176ab45ee6a8af253bb2de4854d43d8a322f91dd15237052a8ab660d4cd87627",
+        "closeout_canonical_sha256": "dfd9c2f9bdd5aa108b81f938de209f766c66306fbe58129e470cb21df69b4935",
+        "P1_source_available_raw": 2,
+        "P2_source_available_raw": 3,
+        "P1_births_at_risk_raw": 434,
+        "P2_births_at_risk_raw": 449,
+        "aggregate_functional_complete_raw": 5,
+        "aggregate_functional_right_censored_raw": 0,
+        "aggregate_runtime_request_any_raw": 0,
+        "total_phase_step_calls": 11630,
+        "scientific_assessment_performed": false,
         "raw_rerun_allowed": false,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PREREGISTRATION"
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PREREGISTRATION",
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-RAW"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Fresh653 attribution raw completed64/64 final,0 partial/failure. Raw P1/P2 first-source events are2/434 births-at-risk and3/449 births-at-risk; all5 sources have complete6-observation follow-up,0 right-censor and0 query/request. Counts remain uninterpreted until separate assessment.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL"
+      ]
+    },
+    {
+      "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
+      "type": "FORMAL_ASSESSMENT",
+      "status": "PENDING_IMMUTABLE_FRESH653_ATTRIBUTION_ASSESSMENT",
+      "evidence_class": "ASSESSMENT",
+      "new_mechanism": false,
+      "purpose": "Read frozen v0.669 target and immutable653 raw to assess birth-normalized source incidence and complete3-step path-state/request attribution without new Simulation.",
+      "parent_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
+      "source_doc": "docs/迭代/v0.670_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_raw执行.md",
+      "context_docs": [
+        "docs/迭代/v0.670_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_raw执行.md",
+        "docs/迭代/v0.669_post_repair_natural_epistemic_readback_runtime_request_attribution_panel预注册.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No fresh Simulation or result mutation.",
+        "Keep source incidence, birth exposure and functional request attribution separate.",
+        "Right-censored sources cannot count as functional negatives.",
+        "No threshold/mutation/horizon tuning or qualification retry."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "raw_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1",
+        "target_canonical_sha256": "1800d1d88c120aed073cf1f0d5da2ea297824358a9ae48ca1930e058d27fd2ce",
+        "raw_closeout_canonical_sha256": "dfd9c2f9bdd5aa108b81f938de209f766c66306fbe58129e470cb21df69b4935"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PREREGISTRATION",
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-RAW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending single-use fresh653 attribution raw execution.",
+      "result_summary": "Pending read-only fresh653 attribution assessment.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
