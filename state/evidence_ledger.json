@@ -22680,6 +22680,36 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-RAW"
       ],
       "claim_boundary": "Qualifies generic first-newborn direct-descendant opportunity under exact192 and its uncertainty. Does not identify survival/maturity/partner/action mechanism, does not qualify readback maturation, and the fresh653×fresh654 product is planning-only rather than a joint confidence interval."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-DESCENDANT-ZERO-LIFECYCLE-ATTRIBUTION-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "EXISTING_STUDY_LOCAL_LIFECYCLE_FUNNEL_IDENTIFIABLE",
+      "source_doc": "docs/迭代/v0.680_post_repair_natural_epistemic_readback_first_newborn_descendant_zero_lifecycle_attribution_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "9d446c7915f073198d7ed6971c6d9e16a3d057390ba15c4e1a5a1bc90c3e12f0",
+        "reproduction_energy_requirement": 1.8,
+        "fertility_threshold": 0.5,
+        "newborn_initial_fertility": 0.05,
+        "partner_required_for_current_f1_reproduction": false,
+        "shared_runtime_change_required": false,
+        "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.680_post_repair_natural_epistemic_readback_first_newborn_descendant_zero_lifecycle_attribution_source-first审查.md",
+        "studies/knowledge_first_newborn_descendant_zero_lifecycle_attribution_review_v1/README.md",
+        "studies/knowledge_first_newborn_descendant_zero_lifecycle_attribution_review_v1/review.py",
+        "studies/knowledge_first_newborn_descendant_zero_lifecycle_attribution_review_v1/review.json",
+        "studies/knowledge_first_newborn_descendant_zero_lifecycle_attribution_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-ASSESSMENT"
+      ],
+      "claim_boundary": "Mechanical observability/source review only. It does not identify which lifecycle stage is empirically dominant and does not qualify a causal lifecycle intervention."
     }
   ]
 }

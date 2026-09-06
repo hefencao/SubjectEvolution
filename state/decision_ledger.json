@@ -7412,6 +7412,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-ASSESSMENT"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-DESCENDANT-ZERO-LIFECYCLE-ATTRIBUTION-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_SOURCE_FIRST",
+      "status": "SELECT_STUDY_LOCAL_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.680_post_repair_natural_epistemic_readback_first_newborn_descendant_zero_lifecycle_attribution_source-first审查.md",
+      "decision": "Use existing production stable-ID/death/readiness/action/resolution/birth seams to build a study-local first-newborn lifecycle funnel observer. Do not add shared runtime instrumentation, rerun654, treat partner as a reproduction gate, or tune horizon/rates.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-DESCENDANT-ZERO-LIFECYCLE-ATTRIBUTION-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER"
     }
   ]
 }

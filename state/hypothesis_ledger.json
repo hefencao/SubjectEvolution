@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_GENERIC_FIRST_NEWBORN_GENERATIONAL_DEPTH_BOTTLENECK_LIFECYCLE_ATTRIBUTION_NEXT",
+      "status": "ACTIVE_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER_PREFLIGHT_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_SOURCE_FIRST"
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER"
       ],
-      "note": "v0.679 qualifies0/64 first-newborn direct descendants under exact192 (upper95 5.66%) despite870 post-source births;931/934 births are generation1 and only3 generation2. Same-scale readback maturation is unidentifiable. Source survival secondary is missing, so generic lifecycle attribution is next."
+      "note": "v0.680 finds the generic newborn lifecycle funnel is fully observable with existing production seams: stable-ID death, energy>=1.8, fertility>=0.5, REPRODUCE mask/action, resolution and actual birth. Partner is not a current F1 reproduction gate. Development preflight is next."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_SOURCE_FIRST"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER"
   ],
-  "note": "v0.679 shifts the active bottleneck upstream from readback host maturation to generic newborn generational depth. No new fresh run is authorized; first review survival/maturity/partner/action observability."
+  "note": "v0.680 selects study-local lifecycle observation rather than any readback/environment/runtime intervention."
 }

@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
-    "status": "COMPLETE_EXACT192_DESCENDANT_UPPER95_5P66_GENERIC_GENERATIONAL_DEPTH_BOTTLENECK_LIFECYCLE_ATTRIBUTION_NEXT",
-    "purpose": "Assess immutable fresh654 descendant opportunity and separate generic generational depth from readback-specific maturation.",
-    "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_SOURCE_FIRST"
+    "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_SOURCE_FIRST",
+    "status": "COMPLETE_EXISTING_STUDY_LOCAL_FIRST_NEWBORN_LIFECYCLE_FUNNEL_IDENTIFIABLE_PREFLIGHT_NEXT",
+    "purpose": "Review which existing production seams can localize the generic first-newborn generational-depth bottleneck.",
+    "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER"
   },
-  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_SOURCE_FIRST"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER"
   ],
-  "active_iteration_source": "docs/迭代/v0.679_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel正式评估.md",
+  "active_iteration_source": "docs/迭代/v0.680_post_repair_natural_epistemic_readback_first_newborn_descendant_zero_lifecycle_attribution_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-ASSESSMENT"
+    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-DESCENDANT-ZERO-LIFECYCLE-ATTRIBUTION-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -218,11 +218,12 @@
       "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PREREGISTRATION",
       "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
       "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
-      "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL"
+      "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
+      "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.679_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel正式评估.md",
-      "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1_assessment/assessment.json"
+      "docs/迭代/v0.680_post_repair_natural_epistemic_readback_first_newborn_descendant_zero_lifecycle_attribution_source-first审查.md",
+      "studies/knowledge_first_newborn_descendant_zero_lifecycle_attribution_review_v1/review.json"
     ],
     "paused_nodes": [
       {

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_SOURCE_FIRST"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER"
   ],
   "experiments": [
     {
@@ -42083,15 +42083,16 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_REVIEW",
+      "status": "COMPLETE_EXISTING_STUDY_LOCAL_FIRST_NEWBORN_LIFECYCLE_FUNNEL_IDENTIFIABLE_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Identify the lowest-debt generic lifecycle stage that explains first-newborn0/64 direct-descendant opportunity before any readback or ecology intervention.",
       "parent_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
-      "source_doc": "docs/迭代/v0.679_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel正式评估.md",
+      "source_doc": "docs/迭代/v0.680_post_repair_natural_epistemic_readback_first_newborn_descendant_zero_lifecycle_attribution_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.679_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel正式评估.md",
-        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1_assessment/assessment.json"
+        "docs/迭代/v0.680_post_repair_natural_epistemic_readback_first_newborn_descendant_zero_lifecycle_attribution_source-first审查.md",
+        "studies/knowledge_first_newborn_descendant_zero_lifecycle_attribution_review_v1/review.json",
+        "docs/迭代/v0.679_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel正式评估.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -42102,13 +42103,63 @@
       ],
       "protocol": {
         "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "review_canonical_sha256": "9d446c7915f073198d7ed6971c6d9e16a3d057390ba15c4e1a5a1bc90c3e12f0",
+        "funnel_stages": [
+          "alive/death",
+          "energy_ready",
+          "fertility_ready",
+          "reproduction_eligible",
+          "reproduce_action_selected",
+          "resolution_success",
+          "direct_birth_committed"
+        ],
+        "f1_reproduction_energy_requirement": 1.8,
+        "fertility_threshold": 0.5,
+        "newborn_initial_fertility": 0.05,
+        "partner_is_required_reproduction_gate": false,
+        "shared_runtime_sidecar_required": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-DESCENDANT-ZERO-LIFECYCLE-ATTRIBUTION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Source review finds the fresh6540/64 generational-depth result is mechanically attributable with existing study-local stable-ID seams. Production already exposes death cause/latency, row-exact energy readiness, fertility>=0.5, REPRODUCE mask/action, resolution and birth parent IDs. Current independent-birth F1 does not require a partner. Shared lifecycle instrumentation,654 rerun and horizon/rate rescue are rejected; development observer preflight is next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Development-validate a study-local stable-ID first-newborn lifecycle funnel observer on unchanged exact192 F1 before any fresh lifecycle attribution design.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.680_post_repair_natural_epistemic_readback_first_newborn_descendant_zero_lifecycle_attribution_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.680_post_repair_natural_epistemic_readback_first_newborn_descendant_zero_lifecycle_attribution_source-first审查.md",
+        "studies/knowledge_first_newborn_descendant_zero_lifecycle_attribution_review_v1/review.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development identities only; no fresh formal world.",
+        "Observer must be read-only and source choice stays first ordinary newborn.",
+        "Exact192 horizon and reproduction/resource physics unchanged.",
+        "Do not infer causality from a descriptive development trace."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-ASSESSMENT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-DESCENDANT-ZERO-LIFECYCLE-ATTRIBUTION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending generic first-newborn lifecycle attribution review.",
+      "result_summary": "Pending development-only lifecycle funnel observer preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
