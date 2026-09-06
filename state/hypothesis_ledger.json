@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FIRST_NEWBORN_EXACT_OUTFLOW_LEDGER_VALID_OWNER_INFORMATION_VALUE_REVIEW_NEXT",
+      "status": "ACTIVE_FIRST_NEWBORN_LEVEL1_OUTFLOW_VALID_OWNER_LEDGER_REFINEMENT_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE"
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT"
       ],
-      "note": "v0.697 validates exact effective-outflow closure without shared instrumentation, but Level2 owner coverage differs sharply between development5204/5205. Re-audit production debit authority and owner information value before any fresh panel; do not infer prevalence or tune energy/readback from apparatus residuals."
+      "note": "v0.698 re-audit preserves exact Level1 energy accounting but identifies enabled omitted Level2 debits: accepted epistemic packet reception plus subject-object interaction/custody transition/contained maintenance. Refine these source-locally on development5204/5205 before fresh; 5204 packet arithmetic remains diagnostic rather than attribution."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",

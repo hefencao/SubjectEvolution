@@ -7610,6 +7610,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-LEDGER-PREFLIGHT"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-OWNER-INFORMATION-VALUE-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
+      "status": "PRESERVE_LEVEL1_REJECT_LEVEL2_SUFFICIENCY_REFINE_OMITTED_OWNER_SEAMS",
+      "source_doc": "docs/迭代/v0.698_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_information_value重审.md",
+      "decision": "Preserve v0.697 exact Level1 energy-outflow authority, but do not consume a fresh family with its current Level2 taxonomy. Add exact study-local accepted packet-receiver and object-ecology debit owners on development5204/5205 first. The 0.64-vs-0.6455 arithmetic is diagnostic only and does not authorize retrospective packet attribution or parameter tuning.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-OWNER-INFORMATION-VALUE-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT"
     }
   ]
 }

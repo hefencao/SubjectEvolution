@@ -1,0 +1,89 @@
+{
+  "schema": "se-first-newborn-energy-outflow-owner-information-value-review-v1",
+  "source_facts": {
+    "v0697_preflight_exact": true,
+    "v0697_level1_closed": true,
+    "packet_wire_bytes_exact64": true,
+    "packet_receive_cost_exact0p64": true,
+    "packet_sender_cost_exact1p14": true,
+    "packet_receive_debits_receiver_energy": true,
+    "packet_receive_occurs_before_policy": true,
+    "v0697_signal_wrapper_covers_sender_side": true,
+    "v0697_did_not_attribute_packet_receive": true,
+    "object_interaction_energy_nonzero": true,
+    "object_interaction_debits_per_subject": true,
+    "custody_transition_energy_nonzero": true,
+    "custody_transition_debits_actor": true,
+    "contained_maintenance_energy_nonzero": true,
+    "contained_maintenance_debits_carrier": true,
+    "object_costs_occur_outside_central_bundle": true,
+    "resource_processing_energy_zero": true,
+    "harvest_contest_energy_zero": true,
+    "working_memory_disabled": true,
+    "routing_cost_disabled": true,
+    "knowledge_learning_disabled": true,
+    "knowledge_maintenance_zero": true,
+    "differentiation_disabled": true,
+    "embodied_repair_energy_zero": true,
+    "v0697_seed5204_residual_can_fit_one_packet": true,
+    "v0697_seed5205_residual_too_small_for_one_packet": true
+  },
+  "source_fact_passed": 26,
+  "source_fact_total": 26,
+  "diagnostic_arithmetic": {
+    "v0697_seed5204_unattributed": 0.645500147208073,
+    "v0697_seed5205_unattributed": 0.061999908135320185,
+    "packet_receive_cost_per_accepted_packet": 0.64,
+    "packet_sender_cost_per_emitted_packet": 1.1400000000000001,
+    "seed5204_residual_after_hypothetical_one_packet": 0.005500147208073014,
+    "seed5204_fraction_explained_by_hypothetical_one_packet": 0.9914792471669258,
+    "seed5205_packet_receive_upper_bound_from_residual": 0,
+    "interpretation": "The arithmetic makes packet reception a high-information omitted owner for 5204, but the review does not infer that a packet was actually accepted. A development-only per-source ledger refinement must measure it directly."
+  },
+  "owner_audit": {
+    "already_covered": [
+      "signal including sender-side epistemic packet cost and projection costs",
+      "outgoing SHARE actual",
+      "central operating bundle including base/movement/load/functional-maintenance/SubjectVM/readback/resource-sensing/terrain",
+      "physiology settlement",
+      "SubjectVM association"
+    ],
+    "enabled_missing_high_information": [
+      "accepted epistemic packet receiver debit",
+      "subject-object material interaction debit",
+      "object-custody transition attempt debit",
+      "contained-object maintenance debit"
+    ],
+    "present_but_zero_or_disabled_here": [
+      "resource-metabolism processing energy",
+      "harvest-contest energy",
+      "working-memory energy",
+      "knowledge routing/legacy transfer/maintenance energy",
+      "differentiation capacity energy",
+      "embodied material-repair energy"
+    ],
+    "required_refinement": "Add exact study-local per-source packet-receive and object-ecology debit bundles while preserving Level1 authority and explicit residual. Do not add shared instrumentation unless the refined residual remains material."
+  },
+  "review_contracts": {
+    "zero_simulation_review": true,
+    "fresh656_never_rerun": true,
+    "level1_authority_preserved": true,
+    "v0697_level2_not_rejected_as_incorrect": true,
+    "v0697_level2_rejected_as_incomplete_for_fresh_owner_attribution": true,
+    "packet_receive_not_inferred_from_arithmetic_only": true,
+    "object_ecology_not_assumed_causal_before_measurement": true,
+    "zero_cost_paths_excluded_from_current_explanation": true,
+    "no_energy_parameter_tuning": true,
+    "no_readback_parameter_tuning": true,
+    "no_shared_runtime_instrumentation_yet": true,
+    "development_refinement_next": true
+  },
+  "review_contract_passed": 12,
+  "review_contract_total": 12,
+  "classification": "FIRST_NEWBORN_LEVEL2_OWNER_TAXONOMY_INCOMPLETE_PACKET_RX_AND_OBJECT_ECOLOGY_SEAMS_MUST_BE_ADDED_BEFORE_FRESH",
+  "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT",
+  "fresh_scientific_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "canonical_sha256": "3623bfc7752ccd422dd76c499562824d5962537c84657adcc6987b18945f573b"
+}

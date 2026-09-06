@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_LEDGER_OBSERVER",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT"
   ],
   "experiments": [
     {
@@ -42991,16 +42991,16 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE_REVIEW",
+      "status": "COMPLETE_LEVEL1_PRESERVED_LEVEL2_OWNER_TAXONOMY_INCOMPLETE_REFINEMENT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Re-audit the production energy-debit code path and decide whether the mechanically valid Level2 owner subset is sufficiently informative for a fresh panel, or whether omitted debit seams must first be added study-locally.",
       "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_LEDGER_OBSERVER",
-      "source_doc": "docs/迭代/v0.697_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_ledger_observer机械预检.md",
+      "source_doc": "docs/迭代/v0.698_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_information_value重审.md",
       "context_docs": [
-        "docs/迭代/v0.697_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_ledger_observer机械预检.md",
-        "studies/knowledge_first_newborn_energy_outflow_ledger_observer_preflight_v1/preflight.json",
-        "docs/迭代/v0.696_post_repair_natural_epistemic_readback_first_newborn_energy_net_accumulation_outflow_source-first审查.md"
+        "docs/迭代/v0.698_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_information_value重审.md",
+        "studies/knowledge_first_newborn_energy_outflow_owner_information_value_review_v1/review.json",
+        "docs/迭代/v0.697_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_ledger_observer机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -43010,15 +43010,71 @@
         "Do not tune endowment/requirement/environment/maintenance/readback from residual magnitude."
       ],
       "protocol": {
+        "source_fact_passed": 26,
+        "source_fact_total": 26,
+        "review_contract_passed": 12,
+        "review_contract_total": 12,
+        "packet_receive_cost_per_accepted_packet": 0.64,
+        "enabled_missing_owner_classes": [
+          "epistemic_packet_receiver",
+          "subject_object_interaction",
+          "custody_transition",
+          "contained_object_maintenance"
+        ],
+        "fresh_scientific_runs": 0,
+        "simulation_step_calls": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-LEDGER-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-OWNER-INFORMATION-VALUE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation re-audit preserves v0.697 Level1 exact outflow but rejects the current Level2 taxonomy as sufficient for fresh attribution. Production has enabled direct debits omitted by v0.697: accepted epistemic packet reception (0.64 each), subject-object material interaction, custody transition attempts, and contained-object maintenance. The 5204 residual 0.645500 is diagnostically compatible with one 0.64 receiver debit but this is not inferred without measurement. Development-only owner-ledger refinement is next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Development-refine the mechanically valid Level1 ledger with exact per-source packet-receiver and object-ecology debit owners before any fresh owner-attribution panel.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
+      "source_doc": "docs/迭代/v0.698_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_information_value重审.md",
+      "context_docs": [
+        "docs/迭代/v0.698_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_information_value重审.md",
+        "studies/knowledge_first_newborn_energy_outflow_owner_information_value_review_v1/review.json",
+        "docs/迭代/v0.697_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_ledger_observer机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development seeds5204/5205 only; no fresh identity.",
+        "Preserve v0.697 Level1 exact total-outflow authority and source lifecycle.",
+        "Measure packet receiver and object-ecology debits from exact source-local energy changes; no aggregate allocation.",
+        "Keep residual explicit and nonnegative.",
+        "No energy/lifecycle/readback parameter change and no shared runtime instrumentation."
+      ],
+      "protocol": {
+        "development_seeds": [
+          5204,
+          5205
+        ],
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-LEDGER-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-OWNER-INFORMATION-VALUE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation owner-information-value and production debit-path review.",
-      "development_seeds": [],
+      "result_summary": "Pending development-only refined owner ledger.",
+      "development_seeds": [
+        5204,
+        5205
+      ],
       "next_experiment_ids": []
     }
   ]

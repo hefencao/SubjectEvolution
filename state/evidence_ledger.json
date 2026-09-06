@@ -23321,6 +23321,57 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-NET-ACCUMULATION-OUTFLOW-REVIEW"
       ],
       "claim_boundary": "Development apparatus evidence only. It qualifies exact total-outflow and residual closure, not natural owner prevalence, a causal cost component, or any energy/lifecycle/readback intervention."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-OWNER-INFORMATION-VALUE-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "LEVEL1_VALID_LEVEL2_OWNER_TAXONOMY_INCOMPLETE",
+      "source_doc": "docs/迭代/v0.698_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_information_value重审.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "3623bfc7752ccd422dd76c499562824d5962537c84657adcc6987b18945f573b",
+        "source_fact_passed": 26,
+        "source_fact_total": 26,
+        "review_contract_passed": 12,
+        "review_contract_total": 12,
+        "packet_wire_bytes": 64,
+        "packet_receive_cost_per_accepted_packet": 0.64,
+        "packet_sender_cost_per_emitted_packet": 1.14,
+        "seed5204_v0697_residual": 0.645500147208073,
+        "seed5204_residual_after_hypothetical_one_packet": 0.005500147208073014,
+        "seed5205_v0697_residual": 0.061999908135320185,
+        "enabled_missing_owner_classes": [
+          "epistemic_packet_receiver",
+          "subject_object_interaction",
+          "custody_transition",
+          "contained_object_maintenance"
+        ],
+        "zero_or_disabled_current_paths": [
+          "resource_processing_energy",
+          "harvest_contest_energy",
+          "working_memory",
+          "knowledge_routing_learning_maintenance",
+          "differentiation",
+          "embodied_repair_energy"
+        ],
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT"
+      },
+      "artifacts": [
+        "docs/迭代/v0.698_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_information_value重审.md",
+        "studies/knowledge_first_newborn_energy_outflow_owner_information_value_review_v1/README.md",
+        "studies/knowledge_first_newborn_energy_outflow_owner_information_value_review_v1/review.py",
+        "studies/knowledge_first_newborn_energy_outflow_owner_information_value_review_v1/review.json",
+        "studies/knowledge_first_newborn_energy_outflow_owner_information_value_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-LEDGER-PREFLIGHT"
+      ],
+      "claim_boundary": "Source/config review only. It proves omitted enabled debit seams and invalidates Level2 sufficiency for fresh attribution; it does not prove that any particular development or fresh source incurred a packet/object debit, nor identify a causal energy bottleneck."
     }
   ]
 }
