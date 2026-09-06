@@ -1,0 +1,93 @@
+{
+  "branch_disposition": {
+    "A_current_cell_opportunity": {
+      "boundary": "Current-cell channel0 absence is rejected, but typical fair-share amount remains small. Resolving whether spatial/resource quantity is the dominant carrier bottleneck requires a new counterfactual or intervention and is not authorized by this hard-stop review.",
+      "decision": "PARTIAL_REMAINING_QUANTITY_CONSTRAINT_NOT_ABSENCE",
+      "evidence": {
+        "median_fraction_of_full_request": 0.03415584137021137,
+        "median_immediate_opportunity": 0.026641556268764868,
+        "positive_events": 122,
+        "zero_events": 0
+      }
+    },
+    "B_contextual_preference": {
+      "boundary": "Contextual modules do alter p0 event-by-event, but the aggregate shift is tiny and centered at zero; no preference intervention is admitted.",
+      "decision": "NOT_PRIMARY",
+      "evidence": {
+        "contextual_delta_mean": -0.00018010373975409837,
+        "contextual_delta_median": 0.0,
+        "effective_p0_mean": 0.25280011286501025,
+        "inherited_baseline_p0_mean": 0.25298021660476433,
+        "relative_abs_mean_shift": 0.0007119281585384906
+      }
+    },
+    "C_exclusive_allocation": {
+      "boundary": "The resolver is following inherited/general preference plus keyed exclusive single-channel sampling. Whether exclusivity is misaligned with body energy requirements cannot be isolated from the remaining opportunity-quantity constraint without a new mechanism/counterfactual study.",
+      "decision": "REAL_AND_ARCHITECTURALLY_RELEVANT_NOT_ISOLATED_AS_SOLE_CAUSE",
+      "evidence": {
+        "expected_selected0": 30.84161376953125,
+        "realized_selected0": 36,
+        "sampling_standardized_difference": 1.0826557803513064,
+        "selected_other_with_positive_opportunity": 86
+      }
+    },
+    "D_storage_room": {
+      "boundary": "No storage-room intervention is admitted.",
+      "decision": "REJECT_CURRENT_EVENT_LEVEL",
+      "evidence": {
+        "clipped_events": 0,
+        "counterfactual_admitted_min": 0.78
+      }
+    }
+  },
+  "canonical_sha256": "fded8ab0da6b7d8cc31810bdf0c0381e6b7313de5ba7dd1b8e14be8a051bbdc5",
+  "classification": "POST_ASSESSMENT_HARD_STOP_GENERIC_LIFECYCLE_PAUSED_OPPORTUNITY_QUANTITY_AND_EXCLUSIVE_ALLOCATION_BOTH_REMAIN_UNIFIED_COGNITION_KNOWLEDGE_REENTRY_NEXT",
+  "intervention_authorized": false,
+  "new_observer_runs": 0,
+  "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_REENTRY_AFTER_GENERIC_LIFECYCLE_SPLIT",
+  "options": {
+    "add_another_observer": "REJECT_BY_V0748_POST_ASSESSMENT_HARD_STOP",
+    "choose_A_now": "REJECT_REQUIRES_NEW_SPATIAL_OR_RESOURCE_COUNTERFACTUAL",
+    "choose_B_now": "REJECT_CONTEXTUAL_EFFECT_TOO_SMALL_TO_BE_PRIMARY",
+    "choose_C_now": "REJECT_AS_SOLE_CAUSE_OPPORTUNITY_QUANTITY_REMAINS_MIXED",
+    "choose_D_now": "REJECT_ZERO_CLIPPING",
+    "pause_generic_lifecycle_and_return_to_unified_cognition_knowledge": "SELECT"
+  },
+  "review_contract_passed": 13,
+  "review_contract_total": 13,
+  "review_contracts": {
+    "broader_unified_cognition_knowledge_reentry_allowed": true,
+    "generic_lifecycle_paused": true,
+    "gross_support_not_promoted_to_primary": true,
+    "knowledge_maturation_specific_path_remains_parked": true,
+    "no_A_intervention": true,
+    "no_B_intervention": true,
+    "no_C_intervention": true,
+    "no_D_intervention": true,
+    "no_deeper_observer_panel": true,
+    "no_new_threshold_rescue": true,
+    "selection_v7_hold": true,
+    "zero_new_observer": true,
+    "zero_simulation": true
+  },
+  "schema": "se-generic-first-newborn-channel0-route-hard-stop-review-v1",
+  "simulation_runs": 0,
+  "source_fact_passed": 14,
+  "source_fact_total": 14,
+  "source_facts": {
+    "all32_sampling_difference_within_two_descriptive_sd": true,
+    "assessment_exact": true,
+    "channel0_present_all122": true,
+    "contextual_delta_median_zero": true,
+    "contextual_mean_shift_under_one_tenth_percent_of_baseline": true,
+    "gross_insufficient25_sampling_near_expected": true,
+    "gross_strata_support_only": true,
+    "keyed_sampling_exact": true,
+    "new_observer_runs_zero": true,
+    "opportunity_median_is_small_fraction_of_full_request": true,
+    "simulation_runs_zero": true,
+    "storage_clip_zero122": true,
+    "v0746_route_split_exact": true,
+    "v0748_hard_stop_exact": true
+  }
+}

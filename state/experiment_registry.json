@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
+  "active_experiment_id": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_REENTRY_AFTER_GENERIC_LIFECYCLE_SPLIT"
   ],
   "experiments": [
     {
@@ -46174,16 +46174,18 @@
     {
       "id": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_POST_ASSESSMENT_ROUTE_HARD_STOP_REVIEW",
+      "status": "COMPLETE_GENERIC_LIFECYCLE_PAUSED_UNIFIED_KNOWLEDGE_REENTRY_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Apply the v0.748 post-assessment hard stop to the immutable observer assessment: choose exactly one A/B/C/D owner/source review branch or pause generic lifecycle, without new observer data or Simulation.",
       "parent_experiment_id": "ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
-      "source_doc": "docs/迭代/v0.752_generic_first_newborn_channel0_harvest_observer_panel正式评估.md",
+      "source_doc": "docs/迭代/v0.753_generic_first_newborn_channel0_route_hard_stop_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.753_generic_first_newborn_channel0_route_hard_stop_source-first审查.md",
+        "studies/generic_first_newborn_channel0_route_hard_stop_review_v1/review.json",
         "docs/迭代/v0.752_generic_first_newborn_channel0_harvest_observer_panel正式评估.md",
         "studies/heredity_first_newborn_channel0_harvest_observer_panel_assessment_v1/assessment.json",
-        "studies/generic_first_newborn_channel0_harvest_observer_information_value_review_v1/review.json"
+        "docs/迭代/v0.746_natural_epistemic_readback_generational_depth_diagnostic_route_alignment_source-first重审.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -46194,15 +46196,64 @@
         "No environment/resource/policy/Knowledge/Selection/V7 intervention."
       ],
       "protocol": {
+        "review_canonical_sha256": "fded8ab0da6b7d8cc31810bdf0c0381e6b7313de5ba7dd1b8e14be8a051bbdc5",
+        "source_fact_passed": 14,
+        "source_fact_total": 14,
+        "review_contract_passed": 13,
+        "review_contract_total": 13,
         "simulation_runs": 0,
         "new_observer_runs": 0,
+        "generic_lifecycle_paused": true,
+        "knowledge_maturation_specific_path_parked": true,
+        "broader_unified_knowledge_reentry_allowed": true,
         "intervention_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-ASSESSMENT"
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-ASSESSMENT",
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-ROUTE-HARD-STOP"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending route hard-stop review over immutable assessment.",
+      "result_summary": "The v0.748 post-assessment hard stop is enforced. Current-cell channel0 absence and storage clipping are rejected; contextual p0 shift is tiny (~0.071% of baseline mean), while both small opportunity quantity (median ~3.42% of full request) and general-preference exclusive allocation remain real. Isolating A vs C would require a new counterfactual/intervention and would reopen scope drift, so generic first-newborn lifecycle attribution is paused. Natural inherited-readback maturation stays parked, but broader unified cognition/Knowledge re-entry is now the active next review.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_REENTRY_AFTER_GENERIC_LIFECYCLE_SPLIT"
+      ]
+    },
+    {
+      "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_REENTRY_AFTER_GENERIC_LIFECYCLE_SPLIT",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_UNIFIED_KNOWLEDGE_REENTRY_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Re-read the unified Subject Graph/Knowledge capability tree after the generic-lifecycle route split and select the highest-information next cognition/Knowledge unit that does not depend on inherited-readback maturation.",
+      "parent_experiment_id": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP",
+      "source_doc": "docs/迭代/v0.753_generic_first_newborn_channel0_route_hard_stop_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.753_generic_first_newborn_channel0_route_hard_stop_source-first审查.md",
+        "docs/迭代/v0.746_natural_epistemic_readback_generational_depth_diagnostic_route_alignment_source-first重审.md",
+        "docs/迭代/v0.614_unified_structured_knowledge_propagation_admission_source-first审查.md",
+        "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md",
+        "docs/迭代/v0.641_post_86d_natural_epistemic_readback_qualification_boundary_source-first审查.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation source/capability review first.",
+        "Do not unpark inherited-readback maturation merely because generic lifecycle is paused.",
+        "Do not make generic lifecycle/energy a prerequisite for all unified Knowledge work.",
+        "Prefer existing shared owner composition over a new parallel Knowledge network.",
+        "No Selection/V7 or designer reward/value admission."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "new_mechanism_admitted": false,
+        "intervention_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-ROUTE-HARD-STOP"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending unified cognition/Knowledge re-entry source review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

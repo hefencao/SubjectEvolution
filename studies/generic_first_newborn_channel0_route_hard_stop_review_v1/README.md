@@ -1,0 +1,3 @@
+# Generic first-newborn channel0 route hard-stop review v1
+
+Zero-Simulation post-assessment route decision required by v0.748. The review does not collect new observer data. It finds that current-cell channel0 absence and storage clipping are rejected, contextual preference changes are too small to be primary, while both small opportunity quantity and general-preference exclusive allocation remain real. Isolating A versus C would require a new counterfactual/intervention, so the generic lifecycle line is paused rather than extended. Broader unified cognition/Knowledge re-entry is next; the specific inherited-readback maturation route remains parked.

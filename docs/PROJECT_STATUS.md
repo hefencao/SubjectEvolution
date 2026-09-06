@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.752 已完成 immutable raw 正式评估：122/122真实HARVEST事件当时channel0 immediate opportunity均>0，storage clip=0/122；effective p0 mean≈0.252800，inherited baseline≈0.252980，contextual delta mean≈-0.000180、median=0；`sum(p0)` expected selected0≈30.842，realized=36（约+1.083σ），且keyed draw逐event exact。因而current-cell channel0缺席、广泛storage阻塞、contextual module强烈压低energy preference都不再是主要解释；最受支持的是 inherited/general resource preference + exclusive keyed single-channel allocation按设计把多数HARVEST分给其它channel。下一 P0：`REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP`，只读assessment在既有A/B/C/D中选一个owner review或暂停，禁止再加observer。
+v0.753 已执行 v0.748 预先冻结的 post-assessment hard stop：generic first-newborn lifecycle attribution **PAUSE**。v0.752 已排除 current-cell channel0缺席和storage clipping，contextual p0平均偏移仅约baseline的0.071%；但典型channel0 immediate opportunity median≈0.02664、仅约full request的3.42%，同时general preference + exclusive single-channel allocation又真实使86/122 positive-opportunity HARVEST选到其它channel。A的供给量约束与C的exclusive allocation都仍真实，进一步隔离必须新增counterfactual/intervention，会重新进入scope drift。natural inherited-readback maturation继续PARK，但 broader unified cognition/Knowledge 不再被energy/resource链阻塞。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_REENTRY_AFTER_GENERIC_LIFECYCLE_SPLIT`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.752 已把122个HARVEST的current-cell opportunity / contextual p0 / keyed sampling / storage clipping正式拆开；A即时机会缺席与D storage阻塞不支持，B contextual强压低不支持为主因，C inherited/general preference + exclusive allocation最受支持。当前执行route hard-stop review，不再采新observer数据。
+- `[MAIN-EXP]`：v0.753 已按预注册hard stop暂停generic first-newborn lifecycle attribution，不再新增resource/physiology observer或counterfactual；A机会量与C exclusive allocation作为未关闭generic机制保留。active priority切回 broader unified Subject Graph / Knowledge re-entry。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

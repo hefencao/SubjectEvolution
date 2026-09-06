@@ -25524,6 +25524,42 @@
         "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-RAW"
       ],
       "claim_boundary": "Immutable-raw event-level assessment only. It rules out current-cell channel0 absence and storage clipping as explanations for the86 selected-other events and shows contextual p0 changes are small relative to inherited baseline. It does not itself qualify an allocation defect or authorize environment/resource/policy/Knowledge/Selection/V7 changes. Gross25/5 strata remain support/outcome-linked, not independent causal groups."
+    },
+    {
+      "id": "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-ROUTE-HARD-STOP",
+      "experiment_id": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "GENERIC_LIFECYCLE_PAUSED_AFTER_POST_ASSESSMENT_HARD_STOP",
+      "source_doc": "docs/迭代/v0.753_generic_first_newborn_channel0_route_hard_stop_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "fded8ab0da6b7d8cc31810bdf0c0381e6b7313de5ba7dd1b8e14be8a051bbdc5",
+        "source_fact_passed": 14,
+        "source_fact_total": 14,
+        "review_contract_passed": 13,
+        "review_contract_total": 13,
+        "channel0_absence_rejected": true,
+        "storage_clip_rejected": true,
+        "contextual_preference_not_primary": true,
+        "opportunity_quantity_constraint_remains": true,
+        "exclusive_allocation_architecturally_relevant_remains": true,
+        "generic_lifecycle_paused": true,
+        "broader_unified_knowledge_reentry_allowed": true,
+        "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_REENTRY_AFTER_GENERIC_LIFECYCLE_SPLIT"
+      },
+      "artifacts": [
+        "docs/迭代/v0.753_generic_first_newborn_channel0_route_hard_stop_source-first审查.md",
+        "studies/generic_first_newborn_channel0_route_hard_stop_review_v1/README.md",
+        "studies/generic_first_newborn_channel0_route_hard_stop_review_v1/review.py",
+        "studies/generic_first_newborn_channel0_route_hard_stop_review_v1/review.json",
+        "studies/generic_first_newborn_channel0_route_hard_stop_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-ASSESSMENT"
+      ],
+      "claim_boundary": "Route/governance stop only. It preserves unresolved generic opportunity-quantity and exclusive-allocation mechanisms but authorizes no lifecycle/environment/resource/policy intervention. Natural inherited-readback maturation remains parked; broader unified cognition/Knowledge is allowed to re-enter independently."
     }
   ]
 }

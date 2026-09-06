@@ -8204,6 +8204,17 @@
         "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-ASSESSMENT"
       ],
       "next_p0": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP"
+    },
+    {
+      "id": "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-ROUTE-HARD-STOP",
+      "experiment_id": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP",
+      "status": "PAUSE_GENERIC_LIFECYCLE_RETURN_TO_UNIFIED_KNOWLEDGE_REENTRY",
+      "source_doc": "docs/迭代/v0.753_generic_first_newborn_channel0_route_hard_stop_source-first审查.md",
+      "decision": "Enforce the post-assessment hard stop. Do not choose A or C by adding a new counterfactual: opportunity quantity and exclusive allocation both remain plausible carrier constraints and isolating them would reopen scope drift. Pause generic first-newborn lifecycle attribution, keep inherited-readback maturation parked, and return to a zero-Simulation unified Subject Graph/Knowledge re-entry review.",
+      "evidence_ids": [
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-ROUTE-HARD-STOP"
+      ],
+      "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_REENTRY_AFTER_GENERIC_LIFECYCLE_SPLIT"
     }
   ]
 }
