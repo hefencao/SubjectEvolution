@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
-    "status": "COMPLETE_FRESH656_NET_ACCUMULATION_GAP_DESCRIPTIVELY_LOCALIZED_OUTFLOW_REVIEW_NEXT",
-    "purpose": "Assess immutable fresh656 energy-flow raw and localize the remaining generic newborn energy gap without intervention.",
-    "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_NET_ACCUMULATION_OUTFLOW_SOURCE_FIRST"
+    "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_NET_ACCUMULATION_OUTFLOW_SOURCE_FIRST",
+    "status": "COMPLETE_FIRST_NEWBORN_ENERGY_NET_ACCUMULATION_TWO_LEVEL_STUDY_LOCAL_LEDGER_SELECTED_PREFLIGHT_NEXT",
+    "purpose": "Review exact source-specific energy outflow observability after fresh656 localized the gap downstream of positive income.",
+    "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_LEDGER_OBSERVER"
   },
-  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_NET_ACCUMULATION_OUTFLOW_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_NET_ACCUMULATION_OUTFLOW_SOURCE_FIRST"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_LEDGER_OBSERVER"
   ],
-  "active_iteration_source": "docs/迭代/v0.695_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel正式评估.md",
+  "active_iteration_source": "docs/迭代/v0.696_post_repair_natural_epistemic_readback_first_newborn_energy_net_accumulation_outflow_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-ASSESSMENT"
+    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-NET-ACCUMULATION-OUTFLOW-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

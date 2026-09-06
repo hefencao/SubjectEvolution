@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_NET_ACCUMULATION_OUTFLOW_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_NET_ACCUMULATION_OUTFLOW_SOURCE_FIRST"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_LEDGER_OBSERVER"
   ],
   "experiments": [
     {
@@ -42892,15 +42892,16 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_NET_ACCUMULATION_OUTFLOW_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_FIRST_NEWBORN_ENERGY_NET_ACCUMULATION_OUTFLOW_SOURCE_REVIEW",
+      "status": "COMPLETE_FIRST_NEWBORN_ENERGY_NET_ACCUMULATION_TWO_LEVEL_STUDY_LOCAL_LEDGER_SELECTED_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Identify the lowest-debt study-local observation needed to separate first-newborn net energy accumulation from specific production outflow owners before any intervention.",
       "parent_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
-      "source_doc": "docs/迭代/v0.695_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel正式评估.md",
+      "source_doc": "docs/迭代/v0.696_post_repair_natural_epistemic_readback_first_newborn_energy_net_accumulation_outflow_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.695_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel正式评估.md",
-        "studies/knowledge_first_newborn_energy_flow_panel_v1_assessment/assessment.json"
+        "docs/迭代/v0.696_post_repair_natural_epistemic_readback_first_newborn_energy_net_accumulation_outflow_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_net_accumulation_outflow_source_review_v1/review.json",
+        "docs/迭代/v0.695_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel正式评估.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -42910,14 +42911,63 @@
         "Do not tune endowment/requirement/environment/maintenance/readback from the descriptive gap."
       ],
       "protocol": {
+        "review_canonical_sha256": "7ca37f446486c248be5a8a98db140e0aaa1a5ed1ff59290e1e24f06f11a2cec4",
+        "level1_exact_effective_outflow": true,
+        "level2_attributable_owner_classes": [
+          "base_maintenance",
+          "central_operating_bundle",
+          "signal_actual",
+          "outgoing_share_actual",
+          "subject_vm_association_actual",
+          "physiology_settlement_actual",
+          "other_direct_debit_residual"
+        ],
+        "unattributed_residual_allowed": true,
+        "closure_required": true,
+        "requested_vs_effective_separate": true,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-ASSESSMENT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-NET-ACCUMULATION-OUTFLOW-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first review of net accumulation/outflow observability.",
+      "result_summary": "Source review selects a two-level study-local first-newborn energy ledger. Level1 closes exact effective outflow from start/end energy plus existing harvested/share positive-income counters. Level2 attributes only owner classes with exact study-local seams and retains an explicit residual; central operating costs are kept as a bundle rather than fake component precision. Shared runtime instrumentation and parameter/readback intervention are rejected.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_LEDGER_OBSERVER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_LEDGER_OBSERVER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_FIRST_NEWBORN_ENERGY_OUTFLOW_LEDGER_OBSERVER_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Development-validate exact effective-outflow closure and the lowest-debt attributable owner classes for a stable first-newborn source.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_NET_ACCUMULATION_OUTFLOW_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.696_post_repair_natural_epistemic_readback_first_newborn_energy_net_accumulation_outflow_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.696_post_repair_natural_epistemic_readback_first_newborn_energy_net_accumulation_outflow_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_net_accumulation_outflow_source_review_v1/review.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development identities only; no fresh formal world.",
+        "Level1 energy ledger must close per tick including death tick.",
+        "Attributed classes may be incomplete but residual must close exactly; no aggregate StepStats allocation.",
+        "No endowment/requirement/environment/maintenance/readback change."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-NET-ACCUMULATION-OUTFLOW-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending development-only energy outflow ledger observer preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

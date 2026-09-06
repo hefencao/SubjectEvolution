@@ -1,0 +1,90 @@
+{
+  "schema": "se-first-newborn-energy-net-accumulation-outflow-source-review-v1",
+  "source_facts": {
+    "assessment_exact": true,
+    "assessment_all64_source_present": true,
+    "assessment_harvest_success64": true,
+    "assessment_positive_income59": true,
+    "assessment_all_peak_below_requirement": true,
+    "base_maintenance_exact0p012": true,
+    "differentiation_disabled": true,
+    "working_memory_disabled": true,
+    "routing_cost_disabled": true,
+    "knowledge_maintenance_zero": true,
+    "harvest_contest_energy_zero": true,
+    "positive_harvest_counter_exists": true,
+    "positive_share_counter_exists": true,
+    "central_cost_single_vector_before_debit": true,
+    "central_cost_final_helper_has_rows_and_cost": true,
+    "signal_debit_actor_rows_visible": true,
+    "share_outgoing_visible_in_resolution": true,
+    "association_cost_rows_visible": true,
+    "resource_metabolism_entity_rows_visible": true,
+    "shared_runtime_sidecar_not_required": true
+  },
+  "source_fact_passed": 20,
+  "source_fact_total": 20,
+  "architecture_options": {
+    "A_tune_requirement_or_endowment": "REJECT_RESULT_DRIVEN_RESCUE",
+    "B_reduce_base_or_subjectvm_cost": "REJECT_CAUSE_NOT_COMPONENT_LOCALIZED",
+    "C_add_shared_per_entity_cost_sidecar": "REJECT_UNNECESSARY_BEFORE_STUDY_LOCAL_LEDGER",
+    "D_component_exact_every_owner_immediately": "REJECT_HIGH_DEBT_PREMATURE",
+    "E_two_level_study_local_energy_ledger": "SELECT_LOWEST_DEBT"
+  },
+  "selected_ledger": {
+    "level1_exact_effective_outflow": "E_start + delta_harvested_energy_total + delta_shared_energy_received_total - E_end",
+    "positive_income_authority": [
+      "harvested_energy_total",
+      "shared_energy_received_total"
+    ],
+    "birth_phase_excluded": "source selected after completed birth phase; ledger begins on next source-alive step",
+    "death_final_state": "capture stable source before commit_deaths clears identity/store, as v0.689 already validated",
+    "level2_attributable_classes": [
+      "base_maintenance",
+      "central_operating_bundle_requested_and_effective",
+      "signal_actual_debit",
+      "outgoing_share_actual",
+      "subject_vm_association_actual",
+      "physiology_settlement_actual",
+      "other_direct_debit_residual"
+    ],
+    "central_bundle_contains": [
+      "movement/load",
+      "functional maintenance",
+      "subject_vm recall/readback/topology/feedback/plasticity",
+      "resource sensing",
+      "physiology capacity",
+      "terrain"
+    ],
+    "unattributed_allowed": true,
+    "closure_required": "sum attributable effective classes + unattributed == level1 effective total outflow within float tolerance",
+    "requested_vs_effective_separate": true,
+    "no_negative_cost_imputation": true
+  },
+  "review_contracts": {
+    "no_fresh_simulation_in_review": true,
+    "exact_total_outflow_primary": true,
+    "positive_inflow_authority_frozen": true,
+    "birth_not_recounted_as_income": true,
+    "death_tick_preserved": true,
+    "base_maintenance_exact_owner": true,
+    "central_bundle_is_not_fake_component_split": true,
+    "explicit_direct_owner_debits_may_be_separated": true,
+    "unattributed_residual_allowed": true,
+    "closure_gate_required": true,
+    "requested_and_effective_cost_not_conflated": true,
+    "aggregate_stepstats_not_allocated_to_source": true,
+    "shared_runtime_change_rejected": true,
+    "parameter_tuning_rejected": true,
+    "readback_specific_intervention_rejected": true,
+    "development_preflight_next": true,
+    "fresh656_never_rerun": true
+  },
+  "review_contract_passed": 17,
+  "review_contract_total": 17,
+  "classification": "FIRST_NEWBORN_NET_ACCUMULATION_GAP_EXACT_EFFECTIVE_OUTFLOW_LEDGER_EXISTING_SEAMS_SUFFICIENT_PREFLIGHT_NEXT",
+  "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_LEDGER_OBSERVER",
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "canonical_sha256": "7ca37f446486c248be5a8a98db140e0aaa1a5ed1ff59290e1e24f06f11a2cec4"
+}

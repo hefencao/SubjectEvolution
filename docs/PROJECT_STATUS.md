@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.695 fresh656正式评估完成：HARVEST source success64/64（751/751 resolutions），tracked positive income59/64=92.2%（Wilson95约83.0-96.6%），但这59/64全部仍energy-not-ready；18/64累计income已>=birth→1.8缺口，仍64/64 peak<1.8、63 energy-depleted。描述性断点后移到net accumulation/retention-outflow，具体cost owner未识别。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_NET_ACCUMULATION_OUTFLOW_SOURCE_FIRST`。
+v0.696 outflow source review已20/20 facts+17/17 contracts PASS：选择study-local两层ledger——Level1以start/end energy+harvest/share counter exact闭合effective outflow；Level2只拆base、central bundle、signal/share/association/physiology等现成可归属大类，并保留residual闭合。无需shared sidecar、不假装component-exact。唯一P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_LEDGER_OBSERVER`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.695已把generic newborn断点从acquisition继续后移到net accumulation；下一节点只审existing outflow observer seams，不先调参。
+- `[MAIN-EXP]`：v0.696已选择exact total outflow + attributable subset + residual的低债务ledger；下一节点development机械闭合，不改runtime。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
