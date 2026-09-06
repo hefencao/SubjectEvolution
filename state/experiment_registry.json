@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_REENTRY_AFTER_GENERIC_LIFECYCLE_SPLIT",
+  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_OBSERVER",
   "next_experiment_ids": [
-    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_OBSERVER"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_INFORMATION_VALUE"
   ],
   "experiments": [
     {
@@ -46272,19 +46272,17 @@
     {
       "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_OBSERVER",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_OBSERVER_PREFLIGHT",
+      "status": "COMPLETE_PASSIVE_FUNNEL_OBSERVER_QUALIFIED_INFORMATION_VALUE_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically validate a study-local passive funnel observer over accepted same-generation packet+ingress owners, separating sender ThoughtToken/SIGNAL/packet freeze, physical delivery, receiver admission/ingress and receiver epistemic-address coexposure without readback, fitness, fresh source selection or shared instrumentation.",
       "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_REENTRY_AFTER_GENERIC_LIFECYCLE_SPLIT",
-      "source_doc": "docs/迭代/v0.754_unified_subject_graph_knowledge_reentry_same_generation_horizontal_flow_source-first审查.md",
+      "source_doc": "docs/迭代/v0.755_natural_immediate_horizontal_epistemic_flow_observer机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.755_natural_immediate_horizontal_epistemic_flow_observer机械预检.md",
+        "studies/knowledge_natural_immediate_horizontal_flow_observer_preflight_v1/preflight.json",
         "docs/迭代/v0.754_unified_subject_graph_knowledge_reentry_same_generation_horizontal_flow_source-first审查.md",
-        "studies/knowledge_unified_reentry_review_v1/review.json",
-        "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md",
-        "docs/迭代/v0.642_post_86d_natural_epistemic_readback_activation_composition机械预检.md",
-        "src/se/runtime/signalling.py",
-        "src/se/knowledge/epistemic.py"
+        "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -46298,19 +46296,77 @@
         "Do not measure utility/fitness or authorize Selection/V7."
       ],
       "protocol": {
-        "simulation_runs": 0,
+        "preflight_canonical_sha256": "7674d5cc32aa35170d7173730c3633415c5836ec62fa612a860ed7884325f221",
+        "mechanical_contract_passed": 19,
+        "mechanical_contract_total": 19,
+        "development_seeds": [
+          755001
+        ],
+        "development_cycles": 8,
+        "development_simulation_runs": 2,
+        "development_step_calls": 48,
+        "natural_baseline_observer_exact_parity": true,
+        "natural_pending_emitted_total": 223,
+        "natural_packet_frozen_total": 14,
+        "natural_physical_event_total": 8,
+        "natural_delivered_packet_total": 6,
+        "natural_receiver_committed_total": 6,
+        "natural_graph_ingress_present_total": 6,
+        "natural_graph_epistemic_addressed_total": 0,
+        "natural_graph_coexposed_total": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
-        "new_mechanism_admitted": false,
-        "intervention_authorized": false,
-        "selection_v7_authorized": false
+        "new_mechanism_admitted": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-UNIFIED-REENTRY-SAME-GENERATION-IMMEDIATE-FLOW",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-IMMEDIATE-HORIZONTAL-FLOW-OBSERVER-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Study-local passive funnel observer is mechanically qualified with19/19 contracts. A controlled production-positive fixture exposes packet freeze, physical delivery, receiver commit/ingress and a structure-only epistemic address. On fixed outcome-independent development seed755001, observer/no-observer F1 records are byte-canonical identical over24 ticks. The observed development trajectory contains223 pending-token emissions,14 packet freezes,6 delivered/committed immediate ingresses, but0 active epistemic-address/coexposure; this is mechanical development context only, not population prevalence or a Knowledge negative. Zero fresh science and no shared runtime change.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_INFORMATION_VALUE"
+      ]
+    },
+    {
+      "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_INFORMATION_VALUE",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_NATURAL_HORIZONTAL_FLOW_INFORMATION_VALUE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review whether the mechanically identifiable same-generation natural horizontal funnel has enough independent information value and legally available address supply to justify a fresh natural exposure panel, without treating the single development trajectory as scientific prevalence.",
+      "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_OBSERVER",
+      "source_doc": "docs/迭代/v0.755_natural_immediate_horizontal_epistemic_flow_observer机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.755_natural_immediate_horizontal_epistemic_flow_observer机械预检.md",
+        "studies/knowledge_natural_immediate_horizontal_flow_observer_preflight_v1/preflight.json",
+        "docs/迭代/v0.629_post_86d_immediate_epistemic_packet_causal_panel_preregistration_source-first审查.md",
+        "docs/迭代/v0.645_post_86d_natural_epistemic_readback_structural_supply正式评估.md",
+        "src/se/subject_vm/input_address_mutation.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation/source-first review only.",
+        "Do not treat development seed755001 counts as population prevalence or a gate.",
+        "Audit standing/ecological epistemic input-address supply authority before any fresh target.",
+        "If a fresh panel is justified, freeze independent seed/source denominators before observing packet/address outcomes.",
+        "Do not raise input-address mutation rate, preplant addresses, select positive receivers, or enable later readback.",
+        "No utility/fitness/Selection/V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "intervention_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-IMMEDIATE-HORIZONTAL-FLOW-OBSERVER-PREFLIGHT",
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending study-local passive funnel observer mechanical preflight; no natural prevalence or utility claim exists yet.",
+      "result_summary": "Pending zero-Simulation information-value and address-supply authority review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

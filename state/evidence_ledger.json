@@ -25596,6 +25596,48 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
       ],
       "claim_boundary": "Zero-Simulation route selection only. Existing controlled immediate packet-content causal penetration and production owner composition justify a natural same-generation funnel preflight, not natural packet prevalence, semantic correctness, utility, fitness, readback maturation, Selection/V7 or any shared mechanism change."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-IMMEDIATE-HORIZONTAL-FLOW-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_OBSERVER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "PASSIVE_HORIZONTAL_FUNNEL_OBSERVER_MECHANICALLY_QUALIFIED",
+      "source_doc": "docs/迭代/v0.755_natural_immediate_horizontal_epistemic_flow_observer机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 48,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "7674d5cc32aa35170d7173730c3633415c5836ec62fa612a860ed7884325f221",
+        "mechanical_contract_passed": 19,
+        "mechanical_contract_total": 19,
+        "controlled_packet_freeze": 1,
+        "controlled_delivered_packet": 1,
+        "controlled_receiver_commit": 1,
+        "controlled_epistemic_address": true,
+        "natural_development_seed": 755001,
+        "natural_baseline_observer_exact_parity": true,
+        "natural_pending_emitted_total": 223,
+        "natural_packet_frozen_total": 14,
+        "natural_delivered_packet_total": 6,
+        "natural_receiver_committed_total": 6,
+        "natural_graph_ingress_present_total": 6,
+        "natural_graph_epistemic_addressed_total": 0,
+        "natural_graph_coexposed_total": 0,
+        "fresh_scientific_runs": 0,
+        "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_INFORMATION_VALUE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.755_natural_immediate_horizontal_epistemic_flow_observer机械预检.md",
+        "studies/knowledge_natural_immediate_horizontal_flow_observer_preflight_v1/README.md",
+        "studies/knowledge_natural_immediate_horizontal_flow_observer_preflight_v1/preflight.py",
+        "studies/knowledge_natural_immediate_horizontal_flow_observer_preflight_v1/preflight.json",
+        "studies/knowledge_natural_immediate_horizontal_flow_observer_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-UNIFIED-REENTRY-SAME-GENERATION-IMMEDIATE-FLOW",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
+      ],
+      "claim_boundary": "Mechanical observer qualification only. Development seed755001 is fixed and outcome-independent but supplies no population prevalence claim. Its nonzero packet/ingress and zero epistemic-address coexposure only establish that the observer separates funnel layers. No mutation rescue, fresh science, utility, readback maturation, Selection/V7 or shared runtime intervention is authorized."
     }
   ]
 }

@@ -8227,6 +8227,18 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
       ],
       "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_OBSERVER"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-IMMEDIATE-HORIZONTAL-FLOW-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_OBSERVER",
+      "status": "OBSERVER_QUALIFIED_REVIEW_INFORMATION_VALUE_BEFORE_FRESH_PANEL",
+      "source_doc": "docs/迭代/v0.755_natural_immediate_horizontal_epistemic_flow_observer机械预检.md",
+      "decision": "Accept the passive same-generation horizontal funnel observer as mechanically qualified. Do not infer a natural address failure from the single development trajectory. Next perform a zero-Simulation information-value/source-authority review of epistemic input-address supply and fresh panel denominators; only that review may authorize a fresh natural exposure preregistration.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-IMMEDIATE-HORIZONTAL-FLOW-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
+      ],
+      "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_INFORMATION_VALUE"
     }
   ]
 }

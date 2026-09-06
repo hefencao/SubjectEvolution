@@ -1,0 +1,3 @@
+# Natural immediate horizontal epistemic flow observer preflight v1
+
+v0.755 study-local mechanical preflight for the same-generation Knowledge re-entry route. It wraps already-executed production seams to observe current ThoughtToken/SIGNAL packet freeze, physical delivery, receiver packet commit/25D ingress, and receiver epistemic-address coexposure. A controlled production-positive fixture proves all positive seams are visible; one fixed outcome-independent development seed proves the observer leaves the ordinary F1 record exactly unchanged. No fresh scientific prevalence, utility, readback maturation, Selection or shared instrumentation is qualified.

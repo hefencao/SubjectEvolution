@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.754 已完成 unified Knowledge re-entry：选择 **same-generation natural immediate epistemic flow**，而不是恢复 inherited reservoir-readback maturation。production 已有 `current ThoughtToken → BODY-owned SIGNAL → physical SignalEvent → receiver packet admission/storage → immediate25D epistemic ingress → same Subject Graph` owner 链；v0.632 又已正式资格化 controlled immediate penetration 为 ROBUST（presence 15/16、token 16/16、`T↔-T` content 16/16）。当前真正未资格化的是普通 Knowledge-ON 轨迹里 sender packet、physical delivery、receiver commit/ingress 与 receiver epistemic-address 的自然共暴露。下一 P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_OBSERVER`，只做 study-local passive/mechanical funnel observer；不要求 descendant/readback，不跑 fresh/utility，不改 shared runtime。
+v0.755 已机械资格化 same-generation natural immediate epistemic funnel observer：**19/19 contracts PASS**，controlled positive 可见 packet freeze→physical delivery→receiver commit/ingress→epistemic address；固定、结果无关 development seed `755001` 上 observer/no-observer 24-tick F1 record SHA exact相同。该development trajectory自然出现223个pending-token emission、14次packet freeze、6次delivered/committed immediate ingress，但active receiver epistemic-address/coexposure为0；这些数字只证明funnel可分层观察，不是population prevalence或Knowledge negative。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_INFORMATION_VALUE`，先0-Simulation审查standing/ecological address supply authority与fresh denominator，禁止看到development 0 address就调mutation或直接跑formal。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.754 以19/19 source facts、15/15 next contracts正式把 same-generation horizontal immediate flow选为Knowledge重入主线；inherited readback maturation继续PARK，legacy router/control、readback-specific NGLK/GenomeOrganization repair、direct utility/fitness与owner行为语义均未准入。下一单元只验证passive natural funnel observer。
+- `[MAIN-EXP]`：v0.755 passive funnel observer已在controlled positive与fixed natural development两侧机械闭合，并证明零副作用；当前转入information-value/source-authority review。same-generation flow仍是active Knowledge主线，inherited readback maturation继续PARK。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
