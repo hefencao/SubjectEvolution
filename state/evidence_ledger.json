@@ -22498,6 +22498,45 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-INHERITED-LINEAGE-OBSERVER-PREFLIGHT"
       ],
       "claim_boundary": "Budget/information-value review only; does not prove source-conditioned opportunity is zero or authorize ecology/rate changes."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "EXACT192_FIRST_NEWBORN_DESCENDANT_OPPORTUNITY_PIPELINE_VALID",
+      "source_doc": "docs/迭代/v0.675_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 384,
+      "formal": false,
+      "findings": {
+        "development_seeds": [
+          5204,
+          5205
+        ],
+        "mechanical_contract_passed": 18,
+        "mechanical_contract_total": 18,
+        "seed5204_births": 12,
+        "seed5204_source_phase": 7,
+        "seed5204_direct_descendants": 0,
+        "seed5205_births": 8,
+        "seed5205_source_phase": 14,
+        "seed5205_direct_descendants": 0,
+        "preflight_canonical_sha256": "5d741dac4f8d76e604f8a0311eb7c486074d8cd9fa103c1ca10b88afbd0ccc7e",
+        "core_file_sha256": "6081591234ecf7aed3f6ae3d19a4dddffe9c941bc0d2271b68b9203ce0826334",
+        "formal_identity_selected": false,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PREREGISTRATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.675_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel机械预检.md",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_preflight_v1/README.md",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_preflight_v1/core.py",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_preflight_v1/preflight.json",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-INHERITED-MATURATION-INFORMATION-VALUE"
+      ],
+      "claim_boundary": "Development-only actual-pipeline evidence. The two zero-descendant worlds are not a natural prevalence estimate and do not qualify readback maturation or runtime request."
     }
   ]
 }

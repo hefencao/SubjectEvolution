@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_INFORMATION_VALUE",
+  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PREREGISTRATION"
   ],
   "experiments": [
     {
@@ -41807,14 +41807,16 @@
     {
       "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PIPELINE_PREFLIGHT",
+      "status": "COMPLETE_EXACT192_FIRST_NEWBORN_DESCENDANT_OPPORTUNITY_PIPELINE_VALID_PREREGISTRATION_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Validate an exact192 observer that prospectively marks the first ordinary newborn per world and measures its direct descendant opportunity without conditioning on readback/request/hit/fitness.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_INFORMATION_VALUE",
-      "source_doc": "docs/迭代/v0.674_post_repair_natural_epistemic_readback_inherited_lineage_maturation_information_value_source-first审查.md",
+      "source_doc": "docs/迭代/v0.675_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.674_post_repair_natural_epistemic_readback_inherited_lineage_maturation_information_value_source-first审查.md"
+        "docs/迭代/v0.675_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel机械预检.md",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_preflight_v1/preflight.json",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_preflight_v1/core.py"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -41824,14 +41826,66 @@
         "No readback fixture, mutation/rate/horizon change or shared runtime instrumentation."
       ],
       "protocol": {
+        "development_seeds": [
+          5204,
+          5205
+        ],
+        "development_simulation_runs": 2,
+        "development_phase_step_calls": 384,
+        "mechanical_contract_passed": 18,
+        "mechanical_contract_total": 18,
+        "core_file_sha256": "6081591234ecf7aed3f6ae3d19a4dddffe9c941bc0d2271b68b9203ce0826334",
+        "preflight_canonical_sha256": "5d741dac4f8d76e604f8a0311eb7c486074d8cd9fa103c1ca10b88afbd0ccc7e",
+        "exact_phase_horizon": 192,
+        "source_selection": "first_ordinary_newborn_lowest_stable_entity_id_within_first_birth_phase",
+        "descendant_identity": "production_genetic_parent_stable_ids",
+        "formal_identity_selected": false,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-INHERITED-MATURATION-INFORMATION-VALUE"
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-INHERITED-MATURATION-INFORMATION-VALUE",
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-conditioned descendant-opportunity observer/pipeline preflight.",
+      "result_summary": "Actual exact192 observer passes18/18 contracts on development seeds5204/5205. It prospectively selects the first ordinary newborn by stable identity, continues unconditionally to phase192, and derives descendants only from production genetic-parent stable IDs. Both development sources have0 descendants; this is apparatus evidence, not a natural prevalence estimate.",
+      "development_seeds": [
+        5204,
+        5205
+      ],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PREREGISTRATION"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PREREGISTRATION",
+      "type": "PREREGISTRATION_REVIEW",
+      "status": "PENDING_DESCENDANT_OPPORTUNITY_FORMAL_INFORMATION_VALUE_AND_IDENTITY_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Decide whether the exact192 source-conditioned descendant-opportunity control has enough information value for fresh formal execution and freeze panel/budget/zero-positive-valid boundaries before any identities are consumed.",
+      "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
+      "source_doc": "docs/迭代/v0.675_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.675_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel机械预检.md",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_preflight_v1/preflight.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No fresh control execution in review.",
+        "Do not use development5204/5205 zero descendants as prevalence.",
+        "No horizon/reproduction/mutation/standing tuning.",
+        "Any formal source must remain first-ordinary-newborn prospective and outcome-blind."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending formal descendant-opportunity preregistration review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

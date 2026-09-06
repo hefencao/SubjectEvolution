@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.674 information-value review已完成：immutable fresh653中60个可读tick120 world有59个max_generation=1，仅1个到generation2；birth median12.5。development5205 first newborn在exact192内0 direct descendants。直接natural readback maturation fresh panel会叠加rare source×rare descendant供给，信息价值低。唯一P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL`。
+v0.675 source-conditioned descendant-opportunity pipeline preflight已18/18 PASS：同一actual observer用development5204/5205各完整跑exact192，first ordinary newborn分别在phase7/14 prospectively冻结，后代只由production genetic-parent stable IDs识别；两world分别12/8 births且均0 descendants。development零值不作为自然比例。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PREREGISTRATION`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.674判定natural maturation panel当前复合供给风险过高；下一节点先验证first-ordinary-newborn source-conditioned descendant opportunity control，exact192不扩窗。
+- `[MAIN-EXP]`：v0.675已机械闭合exact192 first-newborn descendant-opportunity observer；下一节点只审formal control的信息价值、fresh identity与固定预算，不直接执行。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

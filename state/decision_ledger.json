@@ -7357,6 +7357,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-INHERITED-MATURATION-INFORMATION-VALUE"
       ],
       "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
+      "status": "ACCEPT_PIPELINE_PREREGISTRATION_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.675_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel机械预检.md",
+      "decision": "Accept the exact192 first-ordinary-newborn descendant-opportunity observer as mechanically valid. Do not infer natural zero from development5204/5205; review formal information value and freeze identities/budget before any fresh control run.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PREREGISTRATION"
     }
   ]
 }

@@ -1,0 +1,410 @@
+{
+  "schema": "se-source-conditioned-descendant-opportunity-pipeline-preflight-v1",
+  "development_seeds": [
+    5204,
+    5205
+  ],
+  "development_results": [
+    {
+      "seed": 5204,
+      "phase_step_calls": 192,
+      "selected_source_available": true,
+      "selected_source_entity_id": 65,
+      "selected_source_subject_id": 1000000128,
+      "selected_source_phase_step": 7,
+      "source_selection_snapshot": {
+        "phase_step": 7,
+        "entity_id": 65,
+        "subject_id": 1000000128,
+        "generation": 1,
+        "parent_count": 1,
+        "parent_entity_ids": [
+          36
+        ]
+      },
+      "ordinary_birth_count": 12,
+      "direct_descendant_count": 0,
+      "descendant_lineage_birth_count": 0,
+      "direct_descendant_entity_ids": [],
+      "descendant_lineage_entity_ids": [],
+      "first_descendant_phase_step": null,
+      "birth_records": [
+        {
+          "phase_step": 7,
+          "child_entity_id": 65,
+          "child_subject_id": 1000000128,
+          "generation": 1,
+          "parent_count": 1,
+          "parent_entity_ids": [
+            36
+          ],
+          "parent_subject_ids": [
+            1000000070
+          ],
+          "is_direct_descendant_of_source": false,
+          "is_descendant_of_source_lineage": false
+        },
+        {
+          "phase_step": 16,
+          "child_entity_id": 66,
+          "child_subject_id": 1000000129,
+          "generation": 1,
+          "parent_count": 1,
+          "parent_entity_ids": [
+            1
+          ],
+          "parent_subject_ids": [
+            1000000000
+          ],
+          "is_direct_descendant_of_source": false,
+          "is_descendant_of_source_lineage": false
+        },
+        {
+          "phase_step": 17,
+          "child_entity_id": 67,
+          "child_subject_id": 1000000130,
+          "generation": 1,
+          "parent_count": 1,
+          "parent_entity_ids": [
+            10
+          ],
+          "parent_subject_ids": [
+            1000000018
+          ],
+          "is_direct_descendant_of_source": false,
+          "is_descendant_of_source_lineage": false
+        },
+        {
+          "phase_step": 24,
+          "child_entity_id": 68,
+          "child_subject_id": 1000000131,
+          "generation": 1,
+          "parent_count": 1,
+          "parent_entity_ids": [
+            64
+          ],
+          "parent_subject_ids": [
+            1000000126
+          ],
+          "is_direct_descendant_of_source": false,
+          "is_descendant_of_source_lineage": false
+        },
+        {
+          "phase_step": 24,
+          "child_entity_id": 69,
+          "child_subject_id": 1000000132,
+          "generation": 1,
+          "parent_count": 1,
+          "parent_entity_ids": [
+            11
+          ],
+          "parent_subject_ids": [
+            1000000020
+          ],
+          "is_direct_descendant_of_source": false,
+          "is_descendant_of_source_lineage": false
+        },
+        {
+          "phase_step": 26,
+          "child_entity_id": 70,
+          "child_subject_id": 1000000133,
+          "generation": 1,
+          "parent_count": 1,
+          "parent_entity_ids": [
+            17
+          ],
+          "parent_subject_ids": [
+            1000000032
+          ],
+          "is_direct_descendant_of_source": false,
+          "is_descendant_of_source_lineage": false
+        },
+        {
+          "phase_step": 52,
+          "child_entity_id": 71,
+          "child_subject_id": 1000000134,
+          "generation": 1,
+          "parent_count": 1,
+          "parent_entity_ids": [
+            57
+          ],
+          "parent_subject_ids": [
+            1000000112
+          ],
+          "is_direct_descendant_of_source": false,
+          "is_descendant_of_source_lineage": false
+        },
+        {
+          "phase_step": 94,
+          "child_entity_id": 72,
+          "child_subject_id": 1000000135,
+          "generation": 1,
+          "parent_count": 1,
+          "parent_entity_ids": [
+            9
+          ],
+          "parent_subject_ids": [
+            1000000016
+          ],
+          "is_direct_descendant_of_source": false,
+          "is_descendant_of_source_lineage": false
+        },
+        {
+          "phase_step": 111,
+          "child_entity_id": 73,
+          "child_subject_id": 1000000136,
+          "generation": 1,
+          "parent_count": 1,
+          "parent_entity_ids": [
+            9
+          ],
+          "parent_subject_ids": [
+            1000000016
+          ],
+          "is_direct_descendant_of_source": false,
+          "is_descendant_of_source_lineage": false
+        },
+        {
+          "phase_step": 128,
+          "child_entity_id": 74,
+          "child_subject_id": 1000000137,
+          "generation": 1,
+          "parent_count": 1,
+          "parent_entity_ids": [
+            41
+          ],
+          "parent_subject_ids": [
+            1000000080
+          ],
+          "is_direct_descendant_of_source": false,
+          "is_descendant_of_source_lineage": false
+        },
+        {
+          "phase_step": 135,
+          "child_entity_id": 75,
+          "child_subject_id": 1000000138,
+          "generation": 1,
+          "parent_count": 1,
+          "parent_entity_ids": [
+            53
+          ],
+          "parent_subject_ids": [
+            1000000104
+          ],
+          "is_direct_descendant_of_source": false,
+          "is_descendant_of_source_lineage": false
+        },
+        {
+          "phase_step": 142,
+          "child_entity_id": 76,
+          "child_subject_id": 1000000139,
+          "generation": 1,
+          "parent_count": 1,
+          "parent_entity_ids": [
+            21
+          ],
+          "parent_subject_ids": [
+            1000000040
+          ],
+          "is_direct_descendant_of_source": false,
+          "is_descendant_of_source_lineage": false
+        }
+      ],
+      "source_selection_uses_readback": false,
+      "source_selection_uses_future_survival": false,
+      "source_selection_uses_future_reproduction": false,
+      "source_selection_uses_request": false,
+      "source_selection_uses_hit": false,
+      "source_selection_uses_fitness": false,
+      "run_until_descendant": false,
+      "horizon_extended": false
+    },
+    {
+      "seed": 5205,
+      "phase_step_calls": 192,
+      "selected_source_available": true,
+      "selected_source_entity_id": 65,
+      "selected_source_subject_id": 1000000128,
+      "selected_source_phase_step": 14,
+      "source_selection_snapshot": {
+        "phase_step": 14,
+        "entity_id": 65,
+        "subject_id": 1000000128,
+        "generation": 1,
+        "parent_count": 1,
+        "parent_entity_ids": [
+          33
+        ]
+      },
+      "ordinary_birth_count": 8,
+      "direct_descendant_count": 0,
+      "descendant_lineage_birth_count": 0,
+      "direct_descendant_entity_ids": [],
+      "descendant_lineage_entity_ids": [],
+      "first_descendant_phase_step": null,
+      "birth_records": [
+        {
+          "phase_step": 14,
+          "child_entity_id": 65,
+          "child_subject_id": 1000000128,
+          "generation": 1,
+          "parent_count": 1,
+          "parent_entity_ids": [
+            33
+          ],
+          "parent_subject_ids": [
+            1000000064
+          ],
+          "is_direct_descendant_of_source": false,
+          "is_descendant_of_source_lineage": false
+        },
+        {
+          "phase_step": 21,
+          "child_entity_id": 66,
+          "child_subject_id": 1000000129,
+          "generation": 1,
+          "parent_count": 1,
+          "parent_entity_ids": [
+            18
+          ],
+          "parent_subject_ids": [
+            1000000034
+          ],
+          "is_direct_descendant_of_source": false,
+          "is_descendant_of_source_lineage": false
+        },
+        {
+          "phase_step": 25,
+          "child_entity_id": 67,
+          "child_subject_id": 1000000130,
+          "generation": 1,
+          "parent_count": 1,
+          "parent_entity_ids": [
+            42
+          ],
+          "parent_subject_ids": [
+            1000000082
+          ],
+          "is_direct_descendant_of_source": false,
+          "is_descendant_of_source_lineage": false
+        },
+        {
+          "phase_step": 26,
+          "child_entity_id": 68,
+          "child_subject_id": 1000000131,
+          "generation": 1,
+          "parent_count": 1,
+          "parent_entity_ids": [
+            8
+          ],
+          "parent_subject_ids": [
+            1000000014
+          ],
+          "is_direct_descendant_of_source": false,
+          "is_descendant_of_source_lineage": false
+        },
+        {
+          "phase_step": 33,
+          "child_entity_id": 69,
+          "child_subject_id": 1000000132,
+          "generation": 1,
+          "parent_count": 1,
+          "parent_entity_ids": [
+            4
+          ],
+          "parent_subject_ids": [
+            1000000006
+          ],
+          "is_direct_descendant_of_source": false,
+          "is_descendant_of_source_lineage": false
+        },
+        {
+          "phase_step": 37,
+          "child_entity_id": 70,
+          "child_subject_id": 1000000133,
+          "generation": 1,
+          "parent_count": 1,
+          "parent_entity_ids": [
+            35
+          ],
+          "parent_subject_ids": [
+            1000000068
+          ],
+          "is_direct_descendant_of_source": false,
+          "is_descendant_of_source_lineage": false
+        },
+        {
+          "phase_step": 43,
+          "child_entity_id": 71,
+          "child_subject_id": 1000000134,
+          "generation": 1,
+          "parent_count": 1,
+          "parent_entity_ids": [
+            31
+          ],
+          "parent_subject_ids": [
+            1000000060
+          ],
+          "is_direct_descendant_of_source": false,
+          "is_descendant_of_source_lineage": false
+        },
+        {
+          "phase_step": 173,
+          "child_entity_id": 72,
+          "child_subject_id": 1000000135,
+          "generation": 1,
+          "parent_count": 1,
+          "parent_entity_ids": [
+            30
+          ],
+          "parent_subject_ids": [
+            1000000058
+          ],
+          "is_direct_descendant_of_source": false,
+          "is_descendant_of_source_lineage": false
+        }
+      ],
+      "source_selection_uses_readback": false,
+      "source_selection_uses_future_survival": false,
+      "source_selection_uses_future_reproduction": false,
+      "source_selection_uses_request": false,
+      "source_selection_uses_hit": false,
+      "source_selection_uses_fitness": false,
+      "run_until_descendant": false,
+      "horizon_extended": false
+    }
+  ],
+  "mechanical_contracts": {
+    "two_development_sources_complete": true,
+    "exact192_all_sources": true,
+    "first_ordinary_newborn_selected_when_birth_exists": true,
+    "source_selection_snapshot_matches_first_birth": true,
+    "stable_parent_ids_positive": true,
+    "single_parent_development_f1": true,
+    "descendants_identified_only_from_parent_ids": true,
+    "source_death_does_not_stop_observation": true,
+    "always_run_full_horizon": true,
+    "no_horizon_extension": true,
+    "source_selection_not_readback_conditioned": true,
+    "source_selection_not_survival_conditioned": true,
+    "source_selection_not_reproduction_conditioned": true,
+    "source_selection_not_request_hit_fitness_conditioned": true,
+    "no_shared_runtime_instrumentation_required": true,
+    "fresh_scientific_runs_zero": true,
+    "no_formal_identity_selected": true,
+    "result_is_opportunity_control_not_readback_capability": true
+  },
+  "mechanical_contract_passed": 18,
+  "mechanical_contract_total": 18,
+  "classification": "SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PIPELINE_MECHANICALLY_VALID_PREREGISTRATION_REVIEW_NEXT",
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PREREGISTRATION",
+  "fresh_scientific_runs": 0,
+  "formal_identity_selected": false,
+  "shared_runtime_change": false,
+  "runtime_request_qualification": false,
+  "knowledge_utility_qualification": false,
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "core_file_sha256": "6081591234ecf7aed3f6ae3d19a4dddffe9c941bc0d2271b68b9203ce0826334",
+  "canonical_sha256": "5d741dac4f8d76e604f8a0311eb7c486074d8cd9fa103c1ca10b88afbd0ccc7e"
+}
