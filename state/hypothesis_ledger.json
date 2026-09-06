@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_POST_CONVERSION_REPLENISHMENT_IDENTIFIABILITY_PREFLIGHT_NEXT",
+      "status": "ACTIVE_POST_CONVERSION_REPLENISHMENT_INFORMATION_VALUE_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER"
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER_INFORMATION_VALUE"
       ],
-      "note": "v0.738 localizes the general packet-negative post-conversion residual:25/30 remain below1.8 even after an optimistic fixed-trajectory no-outflow bound (median shortfall~0.778), with bursty conversion/replenishment; only5/30 are gross-sufficient outflow/timing second-stage cases. Next passively identify HARVEST/resolver/store/processing seams on frozen T replay."
+      "note": "v0.739 qualifies a passive frozen-T replenishment observer on alive/death development paths without all32 scientific replay; next freeze the HARVEST→raw→store→conversion identifiability funnel before observer outcomes."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER_INFORMATION_VALUE"
   ],
   "note": "v0.735 freezes the29-source M1 retention target; single-use raw execution is next and no holdout outcome has yet run."
 }

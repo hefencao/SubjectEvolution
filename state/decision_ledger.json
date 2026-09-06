@@ -8050,6 +8050,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESIDUAL-RESERVE-BUDGET-REVIEW"
       ],
       "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER",
+      "status": "ACCEPT_PASSIVE_STEP_BOUNDARY_REPLENISHMENT_OBSERVER_REVIEW_INFORMATION_VALUE_NEXT",
+      "source_doc": "docs/迭代/v0.739_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_observer机械预检.md",
+      "decision": "Accept the stable step-boundary passive replenishment observer rather than nested metabolism monkeypatching: it exact-rebuilds frozen conversion-treatment T for alive and death development paths while closing HARVEST/store/metabolism ledgers. Do not run all32 yet; first freeze the scientific funnel and cohort semantics in a zero-Simulation information-value review.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-OBSERVER-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER_INFORMATION_VALUE"
     }
   ]
 }

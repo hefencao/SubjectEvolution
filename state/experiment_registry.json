@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESIDUAL_RESERVE_BUDGET_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER_INFORMATION_VALUE"
   ],
   "experiments": [
     {
@@ -45468,17 +45468,17 @@
     {
       "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER_PREFLIGHT",
+      "status": "COMPLETE_FROZEN_T_REPLENISHMENT_OBSERVER_PASSIVE_EXACT_INFORMATION_VALUE_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Adapt the passive v0.712 acquisition/store ledger to frozen natural-exposure checkpoint T replay and prove it exactly preserves v0.727 conversion-treatment trajectories before any all32 scientific observer replay.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESIDUAL_RESERVE_BUDGET_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.738_post_repair_natural_epistemic_readback_first_newborn_post_conversion_residual_reserve_budget_source-first审查.md",
+      "source_doc": "docs/迭代/v0.739_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_observer机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.739_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_observer机械预检.md",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_observer_preflight_v1/preflight.json",
         "docs/迭代/v0.738_post_repair_natural_epistemic_readback_first_newborn_post_conversion_residual_reserve_budget_source-first审查.md",
-        "studies/knowledge_first_newborn_post_conversion_residual_reserve_budget_review_v1/review.json",
-        "docs/迭代/v0.712_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_observer机械预检.md",
-        "studies/knowledge_first_newborn_energy_acquisition_cadence_observer_preflight_v1/preflight.py"
+        "docs/迭代/v0.712_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_observer机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -45489,15 +45489,63 @@
       ],
       "protocol": {
         "development_only": true,
+        "development_seeds": [
+          66100103,
+          66100107
+        ],
         "scientific_all32_runs": 0,
+        "preflight_canonical_sha256": "50703fa89f66ec4b32467e7059ea75f3717770b0f55d0c97d9ff0e21f7337b42",
+        "all_T_frozen_exact": true,
+        "records24_each": true,
+        "whole_tick_store_closure": true,
         "shared_runtime_change": false,
         "intervention_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESIDUAL-RESERVE-BUDGET-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESIDUAL-RESERVE-BUDGET-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-OBSERVER-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending development mechanical preflight of the frozen-checkpoint replenishment observer.",
+      "result_summary": "Development-only frozen-checkpoint T replay qualifies a passive replenishment observer without changing trajectories. The stable step-boundary ledger records HARVEST selection/resolution/raw delta, owner-specific store ingress, metabolism converted/decayed, direct share and typed-zero post-death continuation while exact-rebuilding frozen v0.727 T. No all32 scientific replenishment replay has run.",
+      "development_seeds": [
+        66100103,
+        66100107
+      ],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER_INFORMATION_VALUE"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER_INFORMATION_VALUE",
+      "type": "INFORMATION_VALUE_REVIEW",
+      "status": "PENDING_REPLENISHMENT_OBSERVER_INFORMATION_VALUE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Decide whether and how to replay the frozen32 natural-saturation T checkpoints with the passive replenishment observer, freezing the HARVEST-to-store-to-conversion funnel before reading scientific observer outcomes.",
+      "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER",
+      "source_doc": "docs/迭代/v0.739_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_observer机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.739_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_observer机械预检.md",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_observer_preflight_v1/preflight.json",
+        "docs/迭代/v0.738_post_repair_natural_epistemic_readback_first_newborn_post_conversion_residual_reserve_budget_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation during information-value review.",
+        "Retain the original32 natural-exposure cohort; packet-negative30 may be a support stratum only.",
+        "Do not authorize environment/resource rescue, HARVEST policy changes, conversion/packet/outflow repricing, new fresh, Selection or V7.",
+        "If replay is admitted, freeze the selection→resolution/raw→store-ingress→conversion/processing funnel before any observer outcome read."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "scientific_all32_runs": 0,
+        "intervention_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-OBSERVER-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation information-value review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

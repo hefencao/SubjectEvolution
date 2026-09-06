@@ -1,0 +1,42 @@
+{
+  "canonical_sha256": "50703fa89f66ec4b32467e7059ea75f3717770b0f55d0c97d9ff0e21f7337b42",
+  "classification": "FROZEN_T_REPLENISHMENT_OBSERVER_PASSIVE_EXACT_INFORMATION_VALUE_REVIEW_NEXT",
+  "development_seeds": [
+    66100103,
+    66100107
+  ],
+  "intervention_authorized": false,
+  "mechanical_contract_passed": 11,
+  "mechanical_contract_total": 11,
+  "mechanical_contracts": {
+    "all32_scientific_replay_not_run": true,
+    "conversion_T_cut_preserved": true,
+    "frozen_T_exact_required": true,
+    "future_scientific_replay_retains_original32_then_stratifies_packet_negative30": true,
+    "mechanical_only_development_cases_not_scientific_replenishment_support": true,
+    "no_action_resource_affinity_store_processing_mutation": true,
+    "no_environment_or_parameter_change": true,
+    "no_new_fresh": true,
+    "no_shared_runtime_config_change": true,
+    "passive_study_local_wrappers_only": true,
+    "selection_v7_hold": true
+  },
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER_INFORMATION_VALUE",
+  "schema": "se-post-conversion-resource-replenishment-observer-preflight-v1",
+  "scientific_all32_runs": 0,
+  "shared_runtime_change": false,
+  "source_fact_passed": 10,
+  "source_fact_total": 10,
+  "source_facts": {
+    "all_T_frozen_exact": true,
+    "development_cases2": true,
+    "harvest_fields_recorded": true,
+    "metabolism_store_closure": true,
+    "owner_store_deltas_recorded": true,
+    "parent_exact": true,
+    "processing_support_recorded": true,
+    "realized_energy_matches_converted0": true,
+    "records24_each": true,
+    "whole_tick_store_closure": true
+  }
+}
