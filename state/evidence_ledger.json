@@ -24832,6 +24832,33 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation design correction only. The29-source M-unseen set is an internal post-outcome holdout, not independent fresh confirmation. No new M effect, packet repricing, readiness rescue, Knowledge utility, Selection or V7 is qualified."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL_PIPELINE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "FIRST_PACKET_ONLY_REFUND_POST_STEP_RETENTION_PIPELINE_VALID",
+      "source_doc": "docs/迭代/v0.732_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel_pipeline机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "1f71e99f26aad1e67558abdee3e20396a7f7502f1d3699cfb161f8f9745002bc",
+        "development_seed_count": 3,
+        "M_unseen_holdout_runs": 0,
+        "one_shot_refund_valid": true,
+        "post_step_energy_closure_valid": true,
+        "frozen_T_exact": true,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.732_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel_pipeline机械预检.md",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_pipeline_preflight_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-ESTIMAND-REVIEW"
+      ],
+      "claim_boundary": "Mechanical development evidence only; the three cases are M-consumed apparatus sources. No29-source mediation effect or repricing authority exists."
     }
   ]
 }

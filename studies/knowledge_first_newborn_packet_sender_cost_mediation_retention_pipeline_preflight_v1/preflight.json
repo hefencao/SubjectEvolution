@@ -1,0 +1,132 @@
+{
+  "schema": "se-first-newborn-packet-sender-cost-mediation-retention-pipeline-preflight-v1",
+  "development_seeds": [
+    66100107,
+    66100220,
+    66100103
+  ],
+  "M_unseen_holdout_count": 29,
+  "one_shot_probe": {
+    "first_call": [
+      true,
+      false
+    ],
+    "second_call": [
+      false,
+      false
+    ],
+    "later_non_source_call": [
+      false,
+      false
+    ],
+    "consumed": true
+  },
+  "development_results": [
+    {
+      "seed": 66100107,
+      "frozen_T_exact": true,
+      "T_source_packet_count": 1,
+      "M1_source_packet_count": 1,
+      "M1_refund_count": 1,
+      "M1_refund_total": 1.1400000000000001,
+      "first_source_packet_identity_exact": true,
+      "T_max_closure_error": 0.0,
+      "M1_max_closure_error": 0.0,
+      "T_post_step_mean24": 0.4005667621677276,
+      "M1_post_step_mean24": 1.2957863907019298,
+      "M1_minus_T_post_step_mean24": 0.8952196285342022,
+      "T_endpoint_energy": 0.0,
+      "M1_endpoint_energy": 1.0675404071807861,
+      "T_death_relative_step": 21,
+      "M1_death_relative_step": null,
+      "T_last_post_step_energy": 0.0,
+      "M1_last_post_step_energy": 1.0675404071807861
+    },
+    {
+      "seed": 66100220,
+      "frozen_T_exact": true,
+      "T_source_packet_count": 1,
+      "M1_source_packet_count": 1,
+      "M1_refund_count": 1,
+      "M1_refund_total": 1.1400000000000001,
+      "first_source_packet_identity_exact": true,
+      "T_max_closure_error": 0.0,
+      "M1_max_closure_error": 0.0,
+      "T_post_step_mean24": 0.15744016488315538,
+      "M1_post_step_mean24": 1.2426234185695648,
+      "M1_minus_T_post_step_mean24": 1.0851832536864094,
+      "T_endpoint_energy": 0.0,
+      "M1_endpoint_energy": 1.064316749572754,
+      "T_death_relative_step": 21,
+      "M1_death_relative_step": null,
+      "T_last_post_step_energy": 0.0,
+      "M1_last_post_step_energy": 1.064316749572754
+    },
+    {
+      "seed": 66100103,
+      "frozen_T_exact": true,
+      "T_source_packet_count": 0,
+      "M1_source_packet_count": 0,
+      "M1_refund_count": 0,
+      "M1_refund_total": 0.0,
+      "first_source_packet_identity_exact": null,
+      "T_max_closure_error": 0.0,
+      "M1_max_closure_error": 0.0,
+      "T_post_step_mean24": 0.9226094186306,
+      "M1_post_step_mean24": 0.9226094186306,
+      "M1_minus_T_post_step_mean24": 0.0,
+      "T_endpoint_energy": 0.7065099477767944,
+      "M1_endpoint_energy": 0.7065099477767944,
+      "T_death_relative_step": null,
+      "M1_death_relative_step": null,
+      "T_last_post_step_energy": 0.7065099477767944,
+      "M1_last_post_step_energy": 0.7065099477767944
+    }
+  ],
+  "source_facts": {
+    "parent_exact": true,
+    "development_and_holdout_disjoint": true,
+    "M_unseen_holdout_count_remains29": true,
+    "all_development_T_frozen_exact": true,
+    "positive_first_packet_identity_exact": true,
+    "positive_exactly_one_refund": true,
+    "positive_refund_exact1p14": true,
+    "negative_no_source_packet": true,
+    "negative_no_refund": true,
+    "direct_energy_closure_T": true,
+    "direct_energy_closure_M1": true,
+    "endpoint_equals_last_post_step_T": true,
+    "endpoint_equals_last_post_step_M1": true,
+    "one_shot_first_call_refunds_source_only": true,
+    "one_shot_second_call_refunds_nothing": true,
+    "one_shot_later_non_source_refunds_nothing": true,
+    "review_does_not_execute_holdout": true
+  },
+  "source_fact_passed": 17,
+  "source_fact_total": 17,
+  "mechanical_contracts": {
+    "development_only_no_M_unseen_execution": true,
+    "one_shot_refund_state_machine_qualified": true,
+    "later_source_packets_must_retain_production_cost": true,
+    "first_packet_admission_identity_precedes_refund": true,
+    "direct_post_step_energy_recorded_each_fixed24_step": true,
+    "post_step_energy_closes_against_energy_equation": true,
+    "endpoint_is_last_post_step_energy": true,
+    "frozen_T_exact_rebuild_required_before_M1_interpretation": true,
+    "packet_absent_is_exact_zero_intervention": true,
+    "development_positive_retention_changes_are_apparatus_sensitivity_only": true,
+    "M_unseen29_target_not_frozen_here": true,
+    "M_unseen29_scientific_execution_not_authorized_here": true,
+    "no_shared_runtime_or_config_change": true,
+    "no_repricing_new_fresh_selection_v7": true
+  },
+  "mechanical_contract_passed": 14,
+  "mechanical_contract_total": 14,
+  "classification": "FIRST_PACKET_ONLY_REFUND_AND_POST_STEP_RETENTION_PIPELINE_MECHANICALLY_VALID_TARGET_FREEZE_REVIEW_NEXT",
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE",
+  "scientific_holdout_runs": 0,
+  "shared_runtime_change": false,
+  "scientific_checkpoint_assay_authorized": false,
+  "intervention_authorized": false,
+  "canonical_sha256": "1f71e99f26aad1e67558abdee3e20396a7f7502f1d3699cfb161f8f9745002bc"
+}

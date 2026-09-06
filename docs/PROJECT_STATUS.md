@@ -14,7 +14,7 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.731 在真正运行科学M扩展前修正了两项设计债务。v0.730 已读取M的 `66100103/66100107/66100220` 不能再混入新effect估计，因此原32 natural-exposure只保留为context，下一科学internal holdout固定为其余 **29个M-unseen checkpoint（P1=11，P2=18）**。primary也从对post-packet debit失明的max/policy-only量改成fixed24 **post-step source-energy mean**；M1只refund第一次production-admitted exact-source packet，后续packet恢复production cost。下一 P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL_PIPELINE`，只做development mechanics，不得读取29个M outcome。
+v0.732 已机械资格化 v0.731 的新M1合同：first exact-source packet只refund一次、后续packet恢复production cost；direct fixed24 post-step energy逐步与现有income/outflow能量恒等式闭合，三个development T均exact重建frozen authority，29个M-unseen outcome保持0次执行。下一 P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE`，只冻结29个checkpoint/runner/assessment identity，仍不执行M1。
 
 ## 4. 类型化任务进度树
 - `[MAIN-EXP]`：fresh66100已永久consumed；v0.731已把packet-cost mediation收窄为29个M-unseen internal holdout + first-packet-only refund + fixed24 post-step retention。下一节点仅机械预检one-shot refund与post-step observer，不执行holdout。

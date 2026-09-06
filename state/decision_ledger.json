@@ -7973,6 +7973,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-ESTIMAND-REVIEW"
       ],
       "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL_PIPELINE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL_PIPELINE",
+      "status": "ACCEPT_ONE_SHOT_REFUND_POST_STEP_RETENTION_PIPELINE_TARGET_FREEZE_NEXT",
+      "source_doc": "docs/迭代/v0.732_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel_pipeline机械预检.md",
+      "decision": "Accept the development-only M1 pipeline: refund only the first production-admitted exact-source packet, later packets retain production cost, direct post-step energy closes exactly against the existing energy equation, and frozen T paths rebuild exactly. Keep all29 M-unseen outcomes unread and proceed only to a separate target freeze.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-PIPELINE-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE"
     }
   ]
 }
