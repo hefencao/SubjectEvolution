@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL",
-    "status": "COMPLETE_REPLENISHMENT_OBSERVER_RAW_IMMUTABLE_FUNNEL_ASSESSMENT_NEXT",
-    "purpose": "Close the single-use32-source replenishment observer raw without interpreting the funnel.",
-    "next_p0": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL"
+    "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL",
+    "status": "COMPLETE_HARVEST_ACTION_RESOLVER_PASS_CHANNEL0_OPPORTUNITY_ALLOCATION_GATE_UNRESOLVED",
+    "purpose": "Formally assess replenishment raw and localize the remaining broad gate without over-attributing channel0 scarcity or preference failure.",
+    "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_IDENTIFIABILITY"
   },
-  "active_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL",
+  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL",
   "next_experiment_ids": [
-    "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_IDENTIFIABILITY"
   ],
-  "active_iteration_source": "docs/迭代/v0.743_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_panel_raw执行.md",
+  "active_iteration_source": "docs/迭代/v0.744_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_panel正式评估.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -556,12 +556,13 @@
       "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER_INFORMATION_VALUE",
       "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL_PIPELINE",
       "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_TARGET_FREEZE",
-      "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL"
+      "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL",
+      "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL"
     ],
     "context_docs": [
-      "docs/迭代/v0.743_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_panel_raw执行.md",
-      "studies/knowledge_first_newborn_post_conversion_resource_replenishment_panel_v1_raw_closeout/closeout.json",
-      "docs/迭代/v0.742_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_target冻结.md"
+      "docs/迭代/v0.744_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_panel正式评估.md",
+      "studies/knowledge_first_newborn_post_conversion_resource_replenishment_panel_v1_assessment/assessment.json",
+      "docs/迭代/v0.743_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_panel_raw执行.md"
     ],
     "paused_nodes": [
       {

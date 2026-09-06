@@ -1,0 +1,177 @@
+{
+  "schema": "se-first-newborn-post-conversion-resource-replenishment-assessment-v1",
+  "source_facts": {
+    "source32": true,
+    "all32_harvest": true,
+    "all_harvest_resolved_success": true,
+    "all_successful_harvest_has_some_raw": true,
+    "channel0_events36_of122": true,
+    "other_channel_only86_of122": true,
+    "channel0_source21_of32": true,
+    "raw0_to_store0_source_gate_passes": true,
+    "raw_store_ratio_matches_affinity": true,
+    "object_ingress_rare3_of32": true,
+    "raw_share_exact_zero": true,
+    "processing_support_all_one": true,
+    "later_conversion21_of32": true,
+    "gross_sufficient5_all_channel0_positive": true,
+    "gross_insufficient25_channel0_positive14": true,
+    "current_resource_sensing_disabled": true,
+    "functional_modules_enabled": true,
+    "selective_harvest_schema": true
+  },
+  "source_fact_passed": 18,
+  "source_fact_total": 18,
+  "all32": {
+    "n": 32,
+    "source_any_harvest": 32,
+    "harvest_selected_total": 122,
+    "harvest_success_total": 122,
+    "source_any_channel0_raw": 21,
+    "channel0_positive_harvest_events": 36,
+    "raw0_total": 6.348709615878761,
+    "source_any_harvest_store0": 21,
+    "harvest_store0_total": 7.206410211510956,
+    "source_any_object_store0": 3,
+    "object_store0_total": 0.07500000111758709,
+    "direct_energy_share_total": 1.2000000178813934,
+    "source_any_later_conversion": 21,
+    "later_conversion_total": 7.233778108842671,
+    "affinity0": {
+      "n": 32,
+      "mean": 0.9970932006835938,
+      "median": 1.0037841796875,
+      "min": 0.5341796875,
+      "max": 1.450927734375
+    }
+  },
+  "harvest_event_composition": {
+    "selected_success_events": 122,
+    "any_raw_positive_events": 122,
+    "channel0_positive_events": 36,
+    "channel0_positive_fraction": 0.29508196721311475,
+    "channel0_positive_wilson95": [
+      0.22140712952798178,
+      0.3812675337462038
+    ],
+    "other_channels_only_events": 86,
+    "all_zero_raw_events": 0,
+    "channel_raw_totals": [
+      6.348709615878761,
+      2.585502043366432,
+      3.5162242529913783,
+      3.786755906417966
+    ]
+  },
+  "support_strata": {
+    "packet_negative30": {
+      "n": 30,
+      "source_any_harvest": 30,
+      "harvest_selected_total": 113,
+      "harvest_success_total": 113,
+      "source_any_channel0_raw": 19,
+      "channel0_positive_harvest_events": 33,
+      "raw0_total": 6.228422154672444,
+      "source_any_harvest_store0": 19,
+      "harvest_store0_total": 7.080265357159078,
+      "source_any_object_store0": 2,
+      "object_store0_total": 0.05000000074505806,
+      "direct_energy_share_total": 1.2000000178813934,
+      "source_any_later_conversion": 19,
+      "later_conversion_total": 7.082633254118264,
+      "affinity0": {
+        "n": 30,
+        "mean": 0.9963053385416667,
+        "median": 1.0037841796875,
+        "min": 0.5341796875,
+        "max": 1.450927734375
+      }
+    },
+    "gross_insufficient25": {
+      "n": 25,
+      "source_any_harvest": 25,
+      "harvest_selected_total": 91,
+      "harvest_success_total": 91,
+      "source_any_channel0_raw": 14,
+      "channel0_positive_harvest_events": 21,
+      "raw0_total": 2.915500743314624,
+      "source_any_harvest_store0": 14,
+      "harvest_store0_total": 3.041487987153232,
+      "source_any_object_store0": 2,
+      "object_store0_total": 0.05000000074505806,
+      "direct_energy_share_total": 0.6000000089406967,
+      "source_any_later_conversion": 14,
+      "later_conversion_total": 3.0438558841124177,
+      "affinity0": {
+        "n": 25,
+        "mean": 0.959677734375,
+        "median": 0.968017578125,
+        "min": 0.5341796875,
+        "max": 1.3798828125
+      }
+    },
+    "gross_sufficient5": {
+      "n": 5,
+      "source_any_harvest": 5,
+      "harvest_selected_total": 22,
+      "harvest_success_total": 22,
+      "source_any_channel0_raw": 5,
+      "channel0_positive_harvest_events": 12,
+      "raw0_total": 3.31292141135782,
+      "source_any_harvest_store0": 5,
+      "harvest_store0_total": 4.038777370005846,
+      "source_any_object_store0": 0,
+      "object_store0_total": 0.0,
+      "direct_energy_share_total": 0.6000000089406967,
+      "source_any_later_conversion": 5,
+      "later_conversion_total": 4.038777370005846,
+      "affinity0": {
+        "n": 5,
+        "mean": 1.179443359375,
+        "median": 1.185302734375,
+        "min": 1.008544921875,
+        "max": 1.450927734375
+      }
+    }
+  },
+  "affinity_store_relation": {
+    "max_abs_event_or_source_ratio_error": 6.419633113985412e-08,
+    "gross_insufficient25_affinity0": {
+      "n": 25,
+      "mean": 0.959677734375,
+      "median": 0.968017578125,
+      "min": 0.5341796875,
+      "max": 1.3798828125
+    },
+    "gross_sufficient5_affinity0": {
+      "n": 5,
+      "mean": 1.179443359375,
+      "median": 1.185302734375,
+      "min": 1.008544921875,
+      "max": 1.450927734375
+    },
+    "interpretation": "affinity is a secondary multiplier, but positive raw0 passes to store0 according to inherited affinity rather than failing at storage"
+  },
+  "architecture_source_audit": {
+    "main_policy_resource_coordinate": "policy_resource_view collapses four channels into one affinity/storage-room-weighted utility scalar; HARVEST action is not channel-specific",
+    "movement_resource_gradient": "radius1 affinity-weighted aggregate over four normalized channels when resource_sensing_schema is disabled",
+    "functional_harvest_preference": "enabled contextual functional modules receive raw four-channel local_resources and may modulate four-channel fixed-budget preference",
+    "harvest_channel_control": "single HARVEST action followed by preference-weighted keyed-random exclusive channel draw; no explicit HARVEST_CHANNEL0 action",
+    "unidentified_terms": [
+      "per-HARVEST raw four-channel local opportunity before allocation",
+      "effective contextual harvest_preference_q for exact source",
+      "keyed HARVEST channel draw / selected request channel",
+      "pre-harvest raw storage-room rejection"
+    ],
+    "implication": "current raw cannot distinguish channel0 scarcity/opportunity from contextual preference or stochastic allocation; do not change environment or preference yet"
+  },
+  "classification": "HARVEST_ACTION_AND_RESOLVER_PASS_CHANNEL0_OPPORTUNITY_ALLOCATION_COMPOSITION_GATE_UNRESOLVED_AFFINITY_SECONDARY",
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_IDENTIFIABILITY",
+  "scientific_interpretation": "Post-conversion replenishment failure is not broad HARVEST-action absence or resolver failure. The dominant unresolved gate lies between successful raw harvest and energy-bearing channel0 acquisition. Gross-sufficient sources combine more/stronger channel0 encounters with somewhat higher affinity0; raw0-to-store0 is mechanically intact. Existing raw cannot separate local channel0 opportunity, contextual preference and stochastic exclusive channel allocation.",
+  "intervention_authorized": false,
+  "environment_change_authorized": false,
+  "harvest_policy_change_authorized": false,
+  "repricing_authorized": false,
+  "raw_mutation": false,
+  "canonical_sha256": "4a85f425470fef21253fdc7106b4457fb6ff334cfb5f1450a0c53391c687b54f"
+}

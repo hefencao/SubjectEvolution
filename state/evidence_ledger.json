@@ -25209,6 +25209,39 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-TARGET-FREEZE"
       ],
       "claim_boundary": "Immutable raw observer authority only; no HARVEST/replenishment funnel aggregate or intervention claim."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-ASSESSMENT",
+      "experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL",
+      "evidence_class": "ASSESSMENT",
+      "status": "HARVEST_ACTION_RESOLVER_PASS_CHANNEL0_OPPORTUNITY_ALLOCATION_GATE_UNRESOLVED",
+      "source_doc": "docs/迭代/v0.744_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_panel正式评估.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "assessment_canonical_sha256": "4a85f425470fef21253fdc7106b4457fb6ff334cfb5f1450a0c53391c687b54f",
+        "source_count": 32,
+        "source_any_harvest": 32,
+        "harvest_selected_total": 122,
+        "harvest_success_total": 122,
+        "successful_any_raw_total": 122,
+        "channel0_positive_events": 36,
+        "other_channel_only_events": 86,
+        "source_any_channel0_raw": 21,
+        "source_any_harvest_store0": 21,
+        "gross_insufficient25_channel0_source_count": 14,
+        "gross_sufficient5_channel0_source_count": 5,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_IDENTIFIABILITY"
+      },
+      "artifacts": [
+        "docs/迭代/v0.744_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_panel正式评估.md",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_panel_v1_assessment/assessment.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-RAW"
+      ],
+      "claim_boundary": "Mechanism localization only. Local channel0 opportunity, contextual preference and stochastic channel allocation remain confounded; no environment/resource/policy/repricing authority."
     }
   ]
 }

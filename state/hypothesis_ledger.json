@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_POST_CONVERSION_REPLENISHMENT_FUNNEL_ASSESSMENT_NEXT",
+      "status": "ACTIVE_CHANNEL0_HARVEST_OPPORTUNITY_ALLOCATION_IDENTIFIABILITY_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL"
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_IDENTIFIABILITY"
       ],
-      "note": "v0.743 permanently consumes the fixed32 replenishment observer replay with32/32 exact raw; funnel outcomes remain unread until v0.744 assessment."
+      "note": "v0.744 eliminates broad HARVEST absence/resolver failure and localizes replenishment to successful-HARVEST channel composition:36/122 channel0 vs86/122 other-only. Local channel0 opportunity, contextual preference and keyed exclusive draw remain confounded."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_IDENTIFIABILITY"
   ],
   "note": "v0.735 freezes the29-source M1 retention target; single-use raw execution is next and no holdout outcome has yet run."
 }
