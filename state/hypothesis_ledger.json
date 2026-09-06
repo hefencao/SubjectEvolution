@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_NATURAL_READBACK_RUNTIME_REQUEST_OBSERVER_EXACT_FRESH_PANEL_REVIEW_NEXT",
+      "status": "ACTIVE_NATURAL_READBACK_RUNTIME_REQUEST_PROSPECTIVE_PANEL_PIPELINE_PREFLIGHT_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PREREGISTRATION"
+        "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE"
       ],
-      "note": "v0.647 closes observer mechanics:17/17 contracts, exact baseline parity, no duplicate projection/accounting, and a real transition demonstrates request-visible without exposure. Next is source-first fresh runtime-request panel design; no natural request qualification yet."
+      "note": "v0.648 selects prospective exact-F1 first-joint-newborn sources: birth occurs after current activation, so next phase request is future outcome. Readback is not standing-bootstrapped; only0.01 ecological births can create it. Full pipeline preflight is next before fresh identity freeze."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PREREGISTRATION"
+    "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE"
   ],
-  "note": "Natural readback structural supply and observer mechanics are now closed. Next design a fresh prospective runtime-request panel; keep older-content/hit/utility downstream and do not reuse650xxx positives."
+  "note": "Runtime-request observer mechanics are closed and a prospective source design is selected. Preflight exact F1 phase wrapping/source capture next; no fresh runtime-request family has been frozen or executed."
 }

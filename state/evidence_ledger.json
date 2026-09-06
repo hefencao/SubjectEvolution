@@ -21427,6 +21427,44 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-QUALIFICATION-REVIEW"
       ],
       "claim_boundary": "Controlled mechanical observer exactness only. It proves request/hit layers can be observed without shared instrumentation but does not qualify natural runtime request, older-content opportunity, hit, utility, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PREREGISTRATION-REVIEW",
+      "experiment_id": "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PREREGISTRATION",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "PROSPECTIVE_FIRST_JOINT_NEWBORN_NEXT_PHASE_PANEL_SELECTED_PIPELINE_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.648_post_86d_natural_epistemic_readback_runtime_request_panel_preregistration_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "source_facts_passed": 19,
+        "source_facts_total": 19,
+        "review_contracts_passed": 32,
+        "review_contracts_total": 32,
+        "exact_f1_phase_horizon": 192,
+        "source_search_phase_steps": 191,
+        "followup_phase_steps": 1,
+        "readback_standing_bootstrap": false,
+        "readback_ecological_outer_rate": 0.01,
+        "prospective_birth_source_precedes_next_activation": true,
+        "source_availability_floor_per_32": 8,
+        "runtime_request_readiness_floor_per_32": 8,
+        "valid_execution_minimum_positive": 0,
+        "canonical_sha256": "87622fe1d8d659fd0602ba8f780367064d0f155a971bfdb81a8373943cc781d4",
+        "next_component": "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.648_post_86d_natural_epistemic_readback_runtime_request_panel_preregistration_source-first审查.md",
+        "studies/knowledge_epistemic_readback_runtime_request_panel_preregistration_review_v1/README.md",
+        "studies/knowledge_epistemic_readback_runtime_request_panel_preregistration_review_v1/review.py",
+        "studies/knowledge_epistemic_readback_runtime_request_panel_preregistration_review_v1/review.json",
+        "studies/knowledge_epistemic_readback_runtime_request_panel_preregistration_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-OBSERVER-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-fresh panel design only. It selects source timing/horizon and stop rules but does not execute a fresh source or qualify runtime request, older-content hit, utility, Selection or V7."
     }
   ]
 }

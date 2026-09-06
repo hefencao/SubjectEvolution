@@ -7060,6 +7060,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-OBSERVER-PREFLIGHT"
       ],
       "next_p0": "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PREREGISTRATION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PREREGISTRATION-REVIEW",
+      "experiment_id": "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PREREGISTRATION",
+      "status": "SELECT_PROSPECTIVE_FIRST_JOINT_NEWBORN_EXACT_NEXT_PHASE_PANEL_PIPELINE_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.648_post_86d_natural_epistemic_readback_runtime_request_panel_preregistration_source-first审查.md",
+      "decision": "Use exact F1 intact phase harness. Keep readback zero through the existing standing bootstrap and mutate it only on ordinary0.01 ecological births. Per seed, inspect committed newborn structure after each of the first191 phase steps, choose the first alive joint query/request child in allocation order using no future request/hit/fitness, and observe exactly its next F1 phase activation. Keep older-content/hit secondary; preflight the full pipeline before fresh identity freeze.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PREREGISTRATION-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE"
     }
   ]
 }
