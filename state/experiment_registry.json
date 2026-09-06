@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_OBSERVER"
   ],
   "experiments": [
     {
@@ -42490,15 +42490,15 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST_REVIEW",
+      "status": "COMPLETE_ENERGY_MECHANISM_UNRESOLVED_STUDY_LOCAL_ENERGY_FLOW_OBSERVER_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Identify why ordinary first-newborn energy never reaches the reproduction requirement before changing endowment, environment, maintenance, reproduction semantics or readback.",
       "parent_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
-      "source_doc": "docs/迭代/v0.687_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel正式评估.md",
+      "source_doc": "docs/迭代/v0.688_post_repair_natural_epistemic_readback_first_newborn_energy_readiness_zero_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.687_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel正式评估.md",
-        "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1_assessment/assessment.json"
+        "docs/迭代/v0.688_post_repair_natural_epistemic_readback_first_newborn_energy_readiness_zero_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_readiness_zero_source_review_v1/review.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -42508,14 +42508,55 @@
         "Do not modify readback while generic newborn energy is upstream."
       ],
       "protocol": {
+        "review_canonical_sha256": "1e6ea538265a84ff9de882f303c95327216ae488cf0c622de339987b3c50f2e4",
+        "birth_to_requirement_gap_at_allocation": 0.9,
+        "median_completed_birth_to_requirement_gap": 0.9252143979072571,
+        "median_base_maintenance_lower_bound": 0.648,
+        "median_gross_income_needed_lower_bound": 1.573214397907257,
+        "selected_observer": "study-local stable-ID energy-flow observer",
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-ASSESSMENT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-READINESS-ZERO-SOURCE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first energy-readiness-zero mechanism review.",
+      "result_summary": "Source-first review preserves the fresh655 energy-stage finding but rejects parameter rescue. Current fixed-conservative reproduction gives newborn0.9 endowment vs future requirement1.8; completed-birth median0.8748 and median54 policy ticks imply >=1.573 gross energy income would be needed when counting only base0.012/tick maintenance. Historical SG-22 did not qualify higher provisioning. Existing per-entity harvested/shared cumulative energy plus HARVEST resolution/resource-store seams can localize acquisition/conversion/retention without shared runtime change.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_OBSERVER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_OBSERVER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_FIRST_NEWBORN_ENERGY_FLOW_OBSERVER_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Validate a development-only stable-ID energy-flow observer that separates HARVEST acquisition, resource conversion, tracked positive energy income and retained-energy/outflow residual for the first ordinary newborn.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.688_post_repair_natural_epistemic_readback_first_newborn_energy_readiness_zero_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.688_post_repair_natural_epistemic_readback_first_newborn_energy_readiness_zero_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_readiness_zero_source_review_v1/review.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development only; no fresh family.",
+        "Do not change endowment, reproduction requirement, environment/resource rates or maintenance.",
+        "Tracked-income residual is descriptive and not a component-exact cost decomposition.",
+        "No readback-specific intervention."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-READINESS-ZERO-SOURCE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending development-only energy-flow observer preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

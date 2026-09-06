@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
-    "status": "COMPLETE_FRESH655_ENERGY_READINESS_ZERO_UPPER95_5P66_FERTILITY_NONZERO_SOURCE_FIRST_REVIEW_NEXT",
-    "purpose": "Assess immutable fresh655 lifecycle funnel and localize the first observed necessary stage.",
-    "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST"
+    "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST",
+    "status": "COMPLETE_ENERGY_MECHANISM_UNRESOLVED_STUDY_LOCAL_ENERGY_FLOW_OBSERVER_PREFLIGHT_NEXT",
+    "purpose": "Review the fresh655 energy-readiness gap source-first and choose the lowest-debt causal observer before any parameter intervention.",
+    "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_OBSERVER"
   },
-  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_OBSERVER"
   ],
-  "active_iteration_source": "docs/迭代/v0.687_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel正式评估.md",
+  "active_iteration_source": "docs/迭代/v0.688_post_repair_natural_epistemic_readback_first_newborn_energy_readiness_zero_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-ASSESSMENT"
+    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-READINESS-ZERO-SOURCE-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

@@ -22969,6 +22969,38 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-RAW"
       ],
       "claim_boundary": "Qualifies descriptive lifecycle-stage localization under current exact192 F1. Does not identify the causal energy mechanism or authorize endowment/environment/maintenance/reproduction/readback changes."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-READINESS-ZERO-SOURCE-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "ENERGY_READINESS_ZERO_CAUSE_UNRESOLVED_EXISTING_ENERGY_FLOW_SEAMS_SELECTED",
+      "source_doc": "docs/迭代/v0.688_post_repair_natural_epistemic_readback_first_newborn_energy_readiness_zero_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "1e6ea538265a84ff9de882f303c95327216ae488cf0c622de339987b3c50f2e4",
+        "reproduction_endowment": 0.9,
+        "reproduction_requirement": 1.8,
+        "parent_reserve": 0.8,
+        "base_maintenance_per_tick": 0.012,
+        "median_gross_income_needed_lower_bound": 1.573214397907257,
+        "sg22_higher_provisioning_qualified": false,
+        "selected_observer": "study-local energy-flow observer",
+        "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_OBSERVER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.688_post_repair_natural_epistemic_readback_first_newborn_energy_readiness_zero_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_readiness_zero_source_review_v1/README.md",
+        "studies/knowledge_first_newborn_energy_readiness_zero_source_review_v1/review.py",
+        "studies/knowledge_first_newborn_energy_readiness_zero_source_review_v1/review.json",
+        "studies/knowledge_first_newborn_energy_readiness_zero_source_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-ASSESSMENT"
+      ],
+      "claim_boundary": "Source-first mechanism review only. Does not identify the causal energy owner or authorize endowment/requirement/environment/maintenance/readback changes."
     }
   ]
 }

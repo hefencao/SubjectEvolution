@@ -7500,6 +7500,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-ASSESSMENT"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-READINESS-ZERO-SOURCE-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST",
+      "status": "SELECT_STUDY_LOCAL_FIRST_NEWBORN_ENERGY_FLOW_OBSERVER_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.688_post_repair_natural_epistemic_readback_first_newborn_energy_readiness_zero_source-first审查.md",
+      "decision": "Do not rescue fresh655 by changing reproduction requirement, newborn endowment, environment resource rates or maintenance. First validate a study-local source-specific energy-flow observer using existing harvested/shared cumulative fields, HARVEST resolution and resource-store seams.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-READINESS-ZERO-SOURCE-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_OBSERVER"
     }
   ]
 }

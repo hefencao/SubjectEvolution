@@ -1,0 +1,100 @@
+{
+  "schema": "se-first-newborn-energy-readiness-zero-source-review-v1",
+  "source_facts": {
+    "fresh655_assessment_exact": true,
+    "energy_ready_zero_64": true,
+    "fertility_ready_nonzero_22": true,
+    "energy_depleted_deaths_61": true,
+    "fixed_conservative_schema": true,
+    "endowment_0p9": true,
+    "requirement_1p8": true,
+    "parent_reserve_0p8": true,
+    "base_maintenance_0p012": true,
+    "birth_energy_below_endowment_after_development": true,
+    "all_max_energy_below_requirement": true,
+    "sg22_provisioning_not_qualified": true,
+    "sg23_no_single_early_cold_start_cause": true,
+    "newborn_cumulative_harvest_energy_resets_zero": true,
+    "newborn_cumulative_shared_energy_resets_zero": true,
+    "harvested_energy_total_tracks_realized_positive_body_energy": true,
+    "shared_energy_received_total_tracks_positive_share_receipts": true,
+    "harvest_resolution_exposes_per_channel_resource_delta": true,
+    "object_interaction_energy_is_cost_not_positive_income": true,
+    "study_local_stable_id_observation_possible": true
+  },
+  "source_fact_passed": 20,
+  "source_fact_total": 20,
+  "energy_budget_lower_bound": {
+    "birth_to_requirement_gap_at_allocation": 0.9,
+    "median_completed_birth_to_requirement_gap": 0.9252143979072571,
+    "median_policy_ticks": 54.0,
+    "base_maintenance_per_tick": 0.012,
+    "median_base_maintenance_lower_bound": 0.648,
+    "median_gross_income_needed_to_reach_requirement_ignoring_all_nonbase_costs": 1.573214397907257
+  },
+  "selected_observer_contract": {
+    "source": "same prospective first ordinary newborn stable entity ID",
+    "income": [
+      "harvested_energy_total delta",
+      "shared_energy_received_total delta"
+    ],
+    "acquisition": [
+      "HARVEST intent count",
+      "HARVEST success count",
+      "resolution_resource_delta sum by4 channels"
+    ],
+    "conversion": [
+      "max/final resource_store by4 channels",
+      "realized harvested-energy delta"
+    ],
+    "retention": [
+      "birth/policy/final energy",
+      "max energy",
+      "base maintenance lower bound",
+      "tracked-income minus retained-energy residual"
+    ],
+    "actions": [
+      "MOVE/SIGNAL/SHARE/HARVEST counts for context, not value"
+    ],
+    "death": [
+      "death latency/cause/final energy from production death plan"
+    ],
+    "authority": "observer-only descriptive energy-flow funnel; no reward/value or intervention"
+  },
+  "architecture_options": {
+    "A_lower_reproduction_requirement": "REJECT_RESULT_DRIVEN_GATE_TUNING",
+    "B_raise_newborn_endowment": "REJECT_HISTORICALLY_NOT_QUALIFIED_AND_CAUSE_UNRESOLVED",
+    "C_raise_environment_resource_or_harvest_rate": "REJECT_SOURCE_SPECIFIC_INCOME_UNMEASURED",
+    "D_reduce_maintenance_or_subjectvm_cost": "REJECT_OUTFLOW_COMPOSITION_UNMEASURED",
+    "E_add_shared_runtime_energy_sidecar": "REJECT_UNNECESSARY",
+    "F_study_local_energy_flow_observer": "SELECT_LOWEST_DEBT"
+  },
+  "review_contracts": {
+    "no_fresh_simulation": true,
+    "no_parameter_change": true,
+    "no_shared_runtime_change": true,
+    "preserve_reproduction_semantics": true,
+    "historical_provisioning_result_respected": true,
+    "separate_income_acquisition_conversion_retention": true,
+    "source_stable_id_prospective": true,
+    "cumulative_income_fields_are_observer_only": true,
+    "harvest_action_not_assumed_equal_realized_energy": true,
+    "base_maintenance_is_lower_bound_not_total_cost": true,
+    "residual_not_claimed_as_component_exact": true,
+    "readback_changes_blocked_while_generic_energy_upstream": true,
+    "environment_changes_not_authorized": true,
+    "next_is_development_preflight": true,
+    "formal_energy_flow_panel_not_yet_admitted": true,
+    "no_causal_owner_claim": true,
+    "no_selection_or_v7_claim": true
+  },
+  "review_contract_passed": 17,
+  "review_contract_total": 17,
+  "classification": "FIRST_NEWBORN_ENERGY_READINESS_ZERO_REQUIRES_SOURCE_SPECIFIC_ENERGY_FLOW_ATTRIBUTION_EXISTING_SEAMS_SUFFICIENT_PREFLIGHT_NEXT",
+  "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_OBSERVER",
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "energy_mechanism_identified": false,
+  "lifecycle_intervention_authorized": false,
+  "canonical_sha256": "1e6ea538265a84ff9de882f303c95327216ae488cf0c622de339987b3c50f2e4"
+}
