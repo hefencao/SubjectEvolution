@@ -7214,6 +7214,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-PREREGISTRATION"
       ],
       "next_p0": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-RAW",
+      "experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
+      "status": "CLOSE_REPLACEMENT_FRESH_652XXX_RAW_COMPLETE_ASSESSMENT_NEXT",
+      "source_doc": "docs/迭代/v0.662_post_repair_natural_epistemic_readback_runtime_request_replacement_panel_raw执行.md",
+      "decision": "Close the sole652xxx runner invocation as complete immutable raw:64 final/0 partial/0 failure. Preserve raw P1/P2 source=4/32 and primary request=0/32 without applying the frozen8/32 gates in this unit. Permanently consume652; assess source and request breadth separately next, with no threshold/mutation tuning.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-RAW"
+      ],
+      "next_p0": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL"
     }
   ]
 }

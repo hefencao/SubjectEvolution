@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
+  "active_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL"
+    "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL"
   ],
   "experiments": [
     {
@@ -41163,36 +41163,84 @@
     {
       "id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
       "type": "RAW_EXECUTION",
-      "status": "PENDING_SINGLE_USE_REPLACEMENT_FRESH_652XXX_RUNTIME_REQUEST_RAW_EXECUTION",
+      "status": "COMPLETE_RAW_REPLACEMENT_FRESH_652XXX_64_SOURCE_CONSUMED_ASSESSMENT_NEXT",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Consume the frozen replacement652xxx runtime-request target exactly once with the development-validated actual runner v2.",
       "parent_experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
-      "source_doc": "docs/迭代/v0.661_post_repair_natural_epistemic_readback_runtime_request_replacement_panel预注册.md",
+      "source_doc": "docs/迭代/v0.662_post_repair_natural_epistemic_readback_runtime_request_replacement_panel_raw执行.md",
       "context_docs": [
-        "docs/迭代/v0.661_post_repair_natural_epistemic_readback_runtime_request_replacement_panel预注册.md",
-        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v2/target.json",
-        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v2/run_panel.py"
+        "docs/迭代/v0.662_post_repair_natural_epistemic_readback_runtime_request_replacement_panel_raw执行.md",
+        "docs/迭代/v0.661_post_repair_natural_epistemic_readback_runtime_request_replacement_panel预注册.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
-        "Run only after v0.661 canonical.",
-        "One runner invocation only; no resume/rerun/overwrite.",
-        "No scientific assessment in raw unit."
+        "652xxx is permanently consumed; no rerun/resume/overwrite.",
+        "Raw counts must not apply preregistered support floors; assessment is separate.",
+        "Do not tune request/similarity/mutation parameters from raw outcomes.",
+        "Do not claim hit/utility/Selection/V7."
       ],
       "protocol": {
         "single_use": true,
         "fresh_family": "652xxx",
         "target_canonical_sha256": "84de079db9fe68064f76591f40e176428bc8b16bf1488fd044a41689fc4e618c",
-        "independent_source_count": 64,
-        "max_workers": 16,
+        "runner_invocation_count": 1,
+        "requested_worker_count": 16,
+        "source_count": 64,
+        "final_count": 64,
+        "partial_count": 0,
+        "execution_canonical_sha256": "32a24e6350eca96bdf14323ef0090d3daa25819b5e9cab30d963fa8a58736232",
+        "execution_file_sha256": "500ca7f5dcfd6a6a5d7f9d384b47c03d78e6f9fcaa0c9b0a3bffb13394501590",
+        "raw_tree_digest": "567faaab568a5173ed3a15c8ad722732db358ac3abc7ee74b12d2bac7af88247",
+        "closeout_canonical_sha256": "37131eec398a25c1c296a7839a71612f5801d40543e68e1491d7cb965ab4b182",
+        "P1_source_available_raw": 4,
+        "P2_source_available_raw": 4,
+        "P1_runtime_request_primary_raw": 0,
+        "P2_runtime_request_primary_raw": 0,
+        "total_phase_step_calls": 11207,
+        "scientific_assessment_performed": false,
+        "raw_rerun_allowed": false,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-PREREGISTRATION"
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-PREREGISTRATION",
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-RAW"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Fresh replacement652xxx raw execution completed64/64 final sources with0 partial/failure. Raw P1/P2 each have4/32 prospective joint sources and0/32 primary runtime requests; all available sources paid projection but next-phase request_value and quantized query remained zero. These are raw counts only;8/32 gates are deferred to independent assessment.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL"
+      ]
+    },
+    {
+      "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
+      "type": "FORMAL_ASSESSMENT",
+      "status": "PENDING_REPLACEMENT_FRESH_652XXX_RUNTIME_REQUEST_ASSESSMENT",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "new_mechanism": false,
+      "purpose": "Assess immutable652xxx raw against the frozen source-availability and runtime-request breadth gates without rerunning fresh science.",
+      "parent_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
+      "source_doc": "docs/迭代/v0.662_post_repair_natural_epistemic_readback_runtime_request_replacement_panel_raw执行.md",
+      "context_docs": [
+        "docs/迭代/v0.662_post_repair_natural_epistemic_readback_runtime_request_replacement_panel_raw执行.md",
+        "docs/迭代/v0.661_post_repair_natural_epistemic_readback_runtime_request_replacement_panel预注册.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Read immutable raw only; no fresh rerun.",
+        "Apply source and request gates separately and report conditional rate.",
+        "Do not tune thresholds or infer hit/utility."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-RAW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending single-use replacement raw execution.",
+      "result_summary": "Pending immutable raw assessment.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

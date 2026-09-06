@@ -21988,6 +21988,48 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-FRESH-REVIEW"
       ],
       "claim_boundary": "Preregistration plus development-only actual-runner validation; no652xxx outcome or runtime-request qualification."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-RAW",
+      "experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
+      "evidence_class": "RAW_EXECUTION",
+      "status": "FRESH_652XXX_RAW_COMPLETE_SINGLE_USE_CONSUMED_ASSESSMENT_SEPARATE",
+      "source_doc": "docs/迭代/v0.662_post_repair_natural_epistemic_readback_runtime_request_replacement_panel_raw执行.md",
+      "simulation_runs": 64,
+      "simulation_step_calls": 11207,
+      "formal": true,
+      "findings": {
+        "target_canonical_sha256": "84de079db9fe68064f76591f40e176428bc8b16bf1488fd044a41689fc4e618c",
+        "execution_canonical_sha256": "32a24e6350eca96bdf14323ef0090d3daa25819b5e9cab30d963fa8a58736232",
+        "source_count": 64,
+        "final_count": 64,
+        "partial_count": 0,
+        "P1_source_available_raw": 4,
+        "P2_source_available_raw": 4,
+        "P1_runtime_request_primary_raw": 0,
+        "P2_runtime_request_primary_raw": 0,
+        "aggregate_source_available_raw": 8,
+        "aggregate_runtime_request_primary_raw": 0,
+        "scientific_assessment_performed": false,
+        "raw_rerun_allowed": false,
+        "closeout_canonical_sha256": "37131eec398a25c1c296a7839a71612f5801d40543e68e1491d7cb965ab4b182",
+        "next_component": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.662_post_repair_natural_epistemic_readback_runtime_request_replacement_panel_raw执行.md",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v2_raw_closeout/README.md",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v2_raw_closeout/closeout.py",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v2_raw_closeout/closeout.json",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v2_raw_closeout/test_closeout.py",
+        "/home/unkloser/projects/SubjectEvolution-results/knowledge_epistemic_readback_natural_runtime_request_panel_v2/execution.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-PREREGISTRATION"
+      ],
+      "claim_boundary": "Raw single-use execution only. Source/request counts are not yet qualification; hit, causal information effect, utility, fitness, Selection and V7 remain unqualified.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_epistemic_readback_natural_runtime_request_panel_v2",
+      "execution_file_sha256": "500ca7f5dcfd6a6a5d7f9d384b47c03d78e6f9fcaa0c9b0a3bffb13394501590",
+      "raw_tree_digest": "567faaab568a5173ed3a15c8ad722732db358ac3abc7ee74b12d2bac7af88247"
     }
   ]
 }
