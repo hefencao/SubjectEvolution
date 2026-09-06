@@ -1,0 +1,25 @@
+from __future__ import annotations
+import hashlib,json,math
+from pathlib import Path
+from typing import Any
+HERE=Path(__file__).resolve().parent
+ASSESS=Path('studies/knowledge_first_newborn_lifecycle_funnel_panel_v1_assessment/assessment.json')
+PREF=Path('studies/knowledge_first_newborn_energy_flow_observer_preflight_v1/preflight.json')
+AUDIT=HERE/'fresh_identity_audit.json'
+ASSESS_SHA='068e8f0bc618f39a12fcf0f6e9557a08db5097b6a312472b611cebac34c5c2a5'
+PREF_SHA='17bd4805cacad188b77a08de97a152991492438174e3c0d967d3df33899fccf6'
+CLASS='FRESH656_FIRST_NEWBORN_ENERGY_FLOW_INFORMATION_VALUE_POSITIVE_PIPELINE_PREFLIGHT_NEXT'
+NEXT='PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL_PIPELINE'
+def canon(v:Any)->str:return hashlib.sha256(json.dumps(v,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+def wilson(x:int,n:int)->list[float]:
+ z=1.959963984540054;p=x/n;den=1+z*z/n;c=(p+z*z/(2*n))/den;h=z*math.sqrt(p*(1-p)/n+z*z/(4*n*n))/den;return [float(max(0,c-h)),float(min(1,c+h))]
+def build_review()->dict[str,Any]:
+ a=json.loads(ASSESS.read_text());p=json.loads(PREF.read_text());audit=json.loads(AUDIT.read_text())
+ facts={'fresh655_assessment_exact':a['canonical_sha256']==ASSESS_SHA,'energy_ready_zero64_formal':a['panel_assessment']['ALL']['stages']['energy_ready_any']['count']==0,'v0689_preflight_exact':p['canonical_sha256']==PREF_SHA,'v0689_contracts_complete':p['mechanical_contract_passed']==p['mechanical_contract_total']==18,'development_contains_no_income_case':p['development_results'][0]['tracked_positive_energy_income']==0,'development_contains_positive_income_case':p['development_results'][1]['tracked_positive_energy_income']>0,'development_positive_income_still_energy_death':p['development_results'][1]['death_cause']==1,'candidate656_repo_results_hits_zero':audit['current_repo_and_results_exact_integer_token_hits']==0,'candidate656_history_hits_zero':audit['git_history_exact_integer_token_hits']==0,'candidate656_filename_hits_zero':audit['filename_exact_token_hits']==0}
+ estimands={'harvest_attempt_any':'HARVEST selected at least once','harvest_success_any':'successful HARVEST resolution at least once','energy_channel0_acquired_any':'sum HARVEST resource_delta channel0 > 0','nonenergy_harvest_success_without_energy_channel':'HARVEST success but no channel0 acquisition','realized_harvested_energy_any':'harvested_energy_total delta > 0','shared_energy_received_any':'shared_energy_received_total delta > 0','tracked_positive_income_any':'realized harvested energy + shared received > 0','energy_channel_acquired_but_no_realized_energy':'channel0 raw acquired but realized harvested-energy delta remains0','positive_income_but_energy_not_ready':'tracked income >0 but max policy energy remains below1.8','continuous_support':['four-channel HARVEST resource_delta sums','realized harvested energy','shared energy received','tracked positive income','birth/max/terminal energy','max/final resource_store','base maintenance lower bound','tracked-income retention residual','action counts','death latency/cause']}
+ contracts={'two_panels_32_each':True,'independent_world_seed':True,'exact192_unchanged':True,'prospective_first_newborn_source':True,'source_selection_outcome_blind':True,'nonexclusive_energy_flow_estimands':True,'zero_positive_valid':True,'no_support_floor':True,'panelwise_and_aggregate_wilson95':True,'continuous_distributions_required':True,'residual_not_component_exact':True,'development_not_prevalence':True,'no_parameter_change':True,'no_shared_runtime_change':True,'fresh_execution_deferred':True,'no_causal_intervention_from_descriptive_flow':True,'readback_changes_blocked':True,'freshness_zero_hits':all(v==0 for k,v in audit.items() if k.endswith('_hits'))}
+ sample={'worlds':64,'panels':2,'panel_size':32,'zero_of_32_wilson95':wilson(0,32),'zero_of_64_wilson95':wilson(0,64),'reason':'64 sources retain two-panel replication and bound any absent energy-flow pathway below5.66% at Wilson95; fresh655 already established first-newborn source supply64/64.'}
+ r={'schema':'se-first-newborn-energy-flow-information-value-review-v1','source_facts':facts,'source_fact_passed':sum(facts.values()),'source_fact_total':len(facts),'frozen_estimands':estimands,'review_contracts':contracts,'review_contract_passed':sum(contracts.values()),'review_contract_total':len(contracts),'sample_size_review':sample,'candidate_fresh_family':'656xxx','panels':{'P1':[656101,656132],'P2':[656133,656164]},'freshness_audit':audit,'classification':CLASS,'next_component':NEXT,'fresh_scientific_runs':0,'shared_runtime_change':False,'energy_flow_prevalence_qualified':False,'intervention_authorized':False};r['canonical_sha256']=canon(r);return r
+def main():
+ r=build_review();(HERE/'review.json').write_text(json.dumps(r,ensure_ascii=False,indent=2)+'\n');print(json.dumps({k:r[k] for k in ('source_fact_passed','source_fact_total','review_contract_passed','review_contract_total','sample_size_review','classification','next_component','canonical_sha256')},ensure_ascii=False,indent=2))
+if __name__=='__main__':main()

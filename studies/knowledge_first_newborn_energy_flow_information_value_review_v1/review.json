@@ -1,0 +1,110 @@
+{
+  "schema": "se-first-newborn-energy-flow-information-value-review-v1",
+  "source_facts": {
+    "fresh655_assessment_exact": true,
+    "energy_ready_zero64_formal": true,
+    "v0689_preflight_exact": true,
+    "v0689_contracts_complete": true,
+    "development_contains_no_income_case": true,
+    "development_contains_positive_income_case": true,
+    "development_positive_income_still_energy_death": true,
+    "candidate656_repo_results_hits_zero": true,
+    "candidate656_history_hits_zero": true,
+    "candidate656_filename_hits_zero": true
+  },
+  "source_fact_passed": 10,
+  "source_fact_total": 10,
+  "frozen_estimands": {
+    "harvest_attempt_any": "HARVEST selected at least once",
+    "harvest_success_any": "successful HARVEST resolution at least once",
+    "energy_channel0_acquired_any": "sum HARVEST resource_delta channel0 > 0",
+    "nonenergy_harvest_success_without_energy_channel": "HARVEST success but no channel0 acquisition",
+    "realized_harvested_energy_any": "harvested_energy_total delta > 0",
+    "shared_energy_received_any": "shared_energy_received_total delta > 0",
+    "tracked_positive_income_any": "realized harvested energy + shared received > 0",
+    "energy_channel_acquired_but_no_realized_energy": "channel0 raw acquired but realized harvested-energy delta remains0",
+    "positive_income_but_energy_not_ready": "tracked income >0 but max policy energy remains below1.8",
+    "continuous_support": [
+      "four-channel HARVEST resource_delta sums",
+      "realized harvested energy",
+      "shared energy received",
+      "tracked positive income",
+      "birth/max/terminal energy",
+      "max/final resource_store",
+      "base maintenance lower bound",
+      "tracked-income retention residual",
+      "action counts",
+      "death latency/cause"
+    ]
+  },
+  "review_contracts": {
+    "two_panels_32_each": true,
+    "independent_world_seed": true,
+    "exact192_unchanged": true,
+    "prospective_first_newborn_source": true,
+    "source_selection_outcome_blind": true,
+    "nonexclusive_energy_flow_estimands": true,
+    "zero_positive_valid": true,
+    "no_support_floor": true,
+    "panelwise_and_aggregate_wilson95": true,
+    "continuous_distributions_required": true,
+    "residual_not_component_exact": true,
+    "development_not_prevalence": true,
+    "no_parameter_change": true,
+    "no_shared_runtime_change": true,
+    "fresh_execution_deferred": true,
+    "no_causal_intervention_from_descriptive_flow": true,
+    "readback_changes_blocked": true,
+    "freshness_zero_hits": true
+  },
+  "review_contract_passed": 18,
+  "review_contract_total": 18,
+  "sample_size_review": {
+    "worlds": 64,
+    "panels": 2,
+    "panel_size": 32,
+    "zero_of_32_wilson95": [
+      0.0,
+      0.1071791982550706
+    ],
+    "zero_of_64_wilson95": [
+      0.0,
+      0.05662405979280534
+    ],
+    "reason": "64 sources retain two-panel replication and bound any absent energy-flow pathway below5.66% at Wilson95; fresh655 already established first-newborn source supply64/64."
+  },
+  "candidate_fresh_family": "656xxx",
+  "panels": {
+    "P1": [
+      656101,
+      656132
+    ],
+    "P2": [
+      656133,
+      656164
+    ]
+  },
+  "freshness_audit": {
+    "schema": "se-fresh656-first-newborn-energy-flow-identity-audit-v1",
+    "candidate_family": "656xxx",
+    "panel_1_seed_range": [
+      656101,
+      656132
+    ],
+    "panel_2_seed_range": [
+      656133,
+      656164
+    ],
+    "current_repo_and_results_exact_integer_token_hits": 0,
+    "git_history_exact_integer_token_hits": 0,
+    "filename_exact_token_hits": 0,
+    "audit_note": "Exact-token freshness only; no656 Simulation was executed."
+  },
+  "classification": "FRESH656_FIRST_NEWBORN_ENERGY_FLOW_INFORMATION_VALUE_POSITIVE_PIPELINE_PREFLIGHT_NEXT",
+  "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL_PIPELINE",
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "energy_flow_prevalence_qualified": false,
+  "intervention_authorized": false,
+  "canonical_sha256": "86966b001cbc18bffa8bcb63cbd59b7abe4bc147389b3edc8f007e03a7ae2de1"
+}

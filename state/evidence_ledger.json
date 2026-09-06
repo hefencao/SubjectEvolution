@@ -23036,6 +23036,39 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-READINESS-ZERO-SOURCE-REVIEW"
       ],
       "claim_boundary": "Development apparatus evidence only. Does not estimate natural energy-flow prevalence or authorize energy/lifecycle parameter changes."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-INFORMATION-VALUE-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_INFORMATION_VALUE",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FRESH656_ENERGY_FLOW_INFORMATION_VALUE_POSITIVE",
+      "source_doc": "docs/迭代/v0.690_post_repair_natural_epistemic_readback_first_newborn_energy_flow_information_value_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "86966b001cbc18bffa8bcb63cbd59b7abe4bc147389b3edc8f007e03a7ae2de1",
+        "world_count": 64,
+        "panel_size": 32,
+        "zero_of_64_wilson95_upper": 0.05662405979280534,
+        "candidate_fresh_family": "656xxx",
+        "freshness_exact_token_hits": 0,
+        "nonexclusive_formal_authority": true,
+        "tracked_residual_component_exact": false,
+        "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL_PIPELINE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.690_post_repair_natural_epistemic_readback_first_newborn_energy_flow_information_value_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_flow_information_value_review_v1/README.md",
+        "studies/knowledge_first_newborn_energy_flow_information_value_review_v1/review.py",
+        "studies/knowledge_first_newborn_energy_flow_information_value_review_v1/review.json",
+        "studies/knowledge_first_newborn_energy_flow_information_value_review_v1/fresh_identity_audit.json",
+        "studies/knowledge_first_newborn_energy_flow_information_value_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-OBSERVER-PREFLIGHT"
+      ],
+      "claim_boundary": "Information-value/design review only. No656 execution, natural energy-flow prevalence, component-exact cost attribution, parameter intervention or readback qualification."
     }
   ]
 }

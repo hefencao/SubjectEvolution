@@ -7522,6 +7522,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-OBSERVER-PREFLIGHT"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_INFORMATION_VALUE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-INFORMATION-VALUE-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_INFORMATION_VALUE",
+      "status": "SELECT_64_WORLD_FRESH656_ENERGY_FLOW_PIPELINE_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.690_post_repair_natural_epistemic_readback_first_newborn_energy_flow_information_value_source-first审查.md",
+      "decision": "Admit a64-world two-panel exact192 first-newborn energy-flow diagnostic for pipeline preflight. Preserve nonexclusive acquisition/income/retention estimands with continuous support and zero-positive-valid reporting; do not tune lifecycle/environment/readback parameters or interpret the residual as component-exact.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-INFORMATION-VALUE-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL_PIPELINE"
     }
   ]
 }

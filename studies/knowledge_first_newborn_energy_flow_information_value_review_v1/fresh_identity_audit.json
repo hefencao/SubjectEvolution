@@ -1,0 +1,10 @@
+{
+  "schema": "se-fresh656-first-newborn-energy-flow-identity-audit-v1",
+  "candidate_family": "656xxx",
+  "panel_1_seed_range": [656101, 656132],
+  "panel_2_seed_range": [656133, 656164],
+  "current_repo_and_results_exact_integer_token_hits": 0,
+  "git_history_exact_integer_token_hits": 0,
+  "filename_exact_token_hits": 0,
+  "audit_note": "Exact-token freshness only; no656 Simulation was executed."
+}

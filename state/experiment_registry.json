@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_OBSERVER",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_INFORMATION_VALUE",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_INFORMATION_VALUE"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL_PIPELINE"
   ],
   "experiments": [
     {
@@ -42577,15 +42577,16 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_INFORMATION_VALUE",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_FIRST_NEWBORN_ENERGY_FLOW_INFORMATION_VALUE_REVIEW",
+      "status": "COMPLETE_FRESH656_FIRST_NEWBORN_ENERGY_FLOW_INFORMATION_VALUE_POSITIVE_PIPELINE_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Decide whether a fresh first-newborn energy-flow panel can distinguish acquisition composition, realized income and retention/outflow bottlenecks with bounded cost.",
       "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_OBSERVER",
-      "source_doc": "docs/迭代/v0.689_post_repair_natural_epistemic_readback_first_newborn_energy_flow_observer机械预检.md",
+      "source_doc": "docs/迭代/v0.690_post_repair_natural_epistemic_readback_first_newborn_energy_flow_information_value_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.689_post_repair_natural_epistemic_readback_first_newborn_energy_flow_observer机械预检.md",
-        "studies/knowledge_first_newborn_energy_flow_observer_preflight_v1/preflight.json"
+        "docs/迭代/v0.690_post_repair_natural_epistemic_readback_first_newborn_energy_flow_information_value_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_flow_information_value_review_v1/review.json",
+        "studies/knowledge_first_newborn_energy_flow_information_value_review_v1/fresh_identity_audit.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -42595,14 +42596,65 @@
         "Tracked residual is descriptive, not component-exact."
       ],
       "protocol": {
+        "candidate_fresh_family": "656xxx",
+        "panel_1_seed_range": [
+          656101,
+          656132
+        ],
+        "panel_2_seed_range": [
+          656133,
+          656164
+        ],
+        "world_count": 64,
+        "panel_size": 32,
+        "exact_phase_horizon": 192,
+        "zero_stage_positive_valid": true,
+        "support_floor": null,
+        "review_canonical_sha256": "86966b001cbc18bffa8bcb63cbd59b7abe4bc147389b3edc8f007e03a7ae2de1",
+        "freshness_exact_token_hits": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-OBSERVER-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-INFORMATION-VALUE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending energy-flow information-value review.",
+      "result_summary": "Source-first review selects a64-world two-panel exact192 fresh energy-flow diagnostic. Formal authority preserves nonexclusive acquisition/realized-income/share/retention estimands and continuous support rather than a single category; zero remains valid with Wilson95 upper5.66% at64. Candidate656xxx has zero exact-token freshness hits. No656 target/outcome exists yet and no energy/lifecycle parameter intervention is authorized.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL_PIPELINE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL_PIPELINE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_FIRST_NEWBORN_ENERGY_FLOW_FORMAL_PIPELINE_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Validate the actual future ProcessPool runner and formal serialization of exact192 first-newborn energy-flow estimands before freezing fresh656 target.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_INFORMATION_VALUE",
+      "source_doc": "docs/迭代/v0.690_post_repair_natural_epistemic_readback_first_newborn_energy_flow_information_value_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.690_post_repair_natural_epistemic_readback_first_newborn_energy_flow_information_value_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_flow_information_value_review_v1/review.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development identities only; no656 execution.",
+        "Actual runner must reuse the v0.689 read-only energy-flow observer and preserve exact192 F1/source identity.",
+        "Formal output must retain nonexclusive estimands plus continuous support; residual stays descriptive.",
+        "No endowment/requirement/environment/maintenance/readback change."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-INFORMATION-VALUE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending development-only formal energy-flow pipeline preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
