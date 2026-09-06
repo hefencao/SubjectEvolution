@@ -14,7 +14,7 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.742 已zero-Simulation冻结exact32个natural-saturation T-only replenishment observer target（P1=13/P2=19），pin source/checkpoint/raw/driver identities、runner hashes和single-use root；validate-only 32/32且root absent。下一 P0：`EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL`唯一一次raw replay；raw节点不提前汇总HARVEST funnel。
+v0.743 已完成唯一一次32-source T-only replenishment observer raw replay：32/32 final、0 partial/failure、32/32 identity/T frozen exact；raw closeout canonical=`01031cdc...`，未汇总任何HARVEST funnel。下一 P0：`ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL`只读immutable raw，先all32再30/25/5支持分层。
 
 ## 4. 类型化任务进度树
 - `[MAIN-EXP]`：packet-cost tail已闭环；v0.738显示post-conversion一般残差主要是25/30 gross replenishment不足，5/30才是outflow/timing second-stage，下一步只做replenishment observer机械预检。

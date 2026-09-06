@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_POST_CONVERSION_REPLENISHMENT_RAW_REPLAY_NEXT",
+      "status": "ACTIVE_POST_CONVERSION_REPLENISHMENT_FUNNEL_ASSESSMENT_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL"
+        "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL"
       ],
-      "note": "v0.742 freezes exact32 T-only replenishment observer target and single-use root; no scientific observer outcome has run."
+      "note": "v0.743 permanently consumes the fixed32 replenishment observer replay with32/32 exact raw; funnel outcomes remain unread until v0.744 assessment."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL"
+    "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL"
   ],
   "note": "v0.735 freezes the29-source M1 retention target; single-use raw execution is next and no holdout outcome has yet run."
 }

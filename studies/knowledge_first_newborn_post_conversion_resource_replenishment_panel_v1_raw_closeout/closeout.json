@@ -1,0 +1,42 @@
+{
+  "schema": "se-first-newborn-post-conversion-resource-replenishment-raw-closeout-v1",
+  "source_facts": {
+    "target_sha_exact": true,
+    "execution_canonical_exact": true,
+    "source32": true,
+    "final32": true,
+    "partial_zero": true,
+    "failure_absent": true,
+    "all_per_source_integrity": true,
+    "assessment_false": true,
+    "single_cli": true
+  },
+  "source_fact_passed": 9,
+  "source_fact_total": 9,
+  "raw_manifest": {
+    "target_canonical_sha256": "e11b4ce9e2bef64c1df3d5aea889df19ed4c5268622236952303ba9a1b6e4d22",
+    "execution_canonical_sha256": "74c761bf5b588baa3e8f12534f22b07d117e8f3bd26ea20617d6b40a8e92877d",
+    "execution_file_sha256": "b219cb189ffb03a0e51834334956f1bbbe7b84b4e4baa6c23e6c76a82b637448",
+    "source_count": 32,
+    "final_count": 32,
+    "partial_count": 0
+  },
+  "closeout_contracts": {
+    "raw_only_no_funnel_summary": true,
+    "single_use_result_root_consumed": true,
+    "no_rerun_resume_replacement_extension": true,
+    "all32_retained": true,
+    "packet_negative30_not_used_for_raw_selection": true,
+    "assessment_separate_next": true,
+    "no_environment_or_policy_change": true,
+    "no_repricing": true,
+    "selection_v7_hold": true
+  },
+  "closeout_contract_passed": 9,
+  "closeout_contract_total": 9,
+  "classification": "REPLENISHMENT_OBSERVER_RAW_COMPLETE_IMMUTABLE_FUNNEL_ASSESSMENT_NEXT",
+  "next_component": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL",
+  "scientific_assessment_performed": false,
+  "raw_mutation": false,
+  "canonical_sha256": "01031cdc4f84942a706639a69d758a1765b07d9324b967d5439df0755b212ba9"
+}

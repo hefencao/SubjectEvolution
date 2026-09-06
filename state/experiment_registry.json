@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_TARGET_FREEZE",
+  "active_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL"
+    "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL"
   ],
   "experiments": [
     {
@@ -45657,16 +45657,16 @@
     {
       "id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL",
       "type": "RAW_EXECUTION",
-      "status": "PENDING_SINGLE_USE_REPLENISHMENT_OBSERVER_RAW_REPLAY",
+      "status": "COMPLETE_REPLENISHMENT_OBSERVER_RAW_IMMUTABLE_FUNNEL_ASSESSMENT_NEXT",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Execute the frozen32 T-only passive replenishment observer exactly once and close raw integrity before funnel assessment.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_TARGET_FREEZE",
-      "source_doc": "docs/迭代/v0.742_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_target冻结.md",
+      "source_doc": "docs/迭代/v0.743_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_panel_raw执行.md",
       "context_docs": [
-        "docs/迭代/v0.742_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_target冻结.md",
-        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_target_freeze_review_v1/review.json",
-        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_panel_v1/target.json"
+        "docs/迭代/v0.743_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_panel_raw执行.md",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_panel_v1_raw_closeout/closeout.json",
+        "docs/迭代/v0.742_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_target冻结.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -45677,17 +45677,57 @@
       ],
       "protocol": {
         "target_canonical_sha256": "e11b4ce9e2bef64c1df3d5aea889df19ed4c5268622236952303ba9a1b6e4d22",
+        "execution_canonical_sha256": "74c761bf5b588baa3e8f12534f22b07d117e8f3bd26ea20617d6b40a8e92877d",
+        "execution_file_sha256": "b219cb189ffb03a0e51834334956f1bbbe7b84b4e4baa6c23e6c76a82b637448",
+        "closeout_canonical_sha256": "01031cdc4f84942a706639a69d758a1765b07d9324b967d5439df0755b212ba9",
         "source_count": 32,
-        "followup_steps": 24,
-        "max_workers": 16,
-        "single_use": true,
+        "final_count": 32,
+        "partial_count": 0,
+        "single_use_consumed": true,
         "scientific_assessment_performed": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-TARGET-FREEZE"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-TARGET-FREEZE",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-RAW"
       ],
       "formal_evidence": true,
-      "result_summary": "Pending single-use observer raw replay.",
+      "result_summary": "The sole fixed32 T-only replenishment observer replay completed32/32 final with zero partial/failure, exact source identity and exact frozen T reconstruction. Raw closure is complete and immutable; HARVEST/replenishment funnel outcomes remain intentionally unassessed until the separate assessor.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL"
+      ]
+    },
+    {
+      "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL",
+      "type": "FORMAL_ASSESSMENT",
+      "status": "PENDING_REPLENISHMENT_FUNNEL_ASSESSMENT",
+      "evidence_class": "ASSESSMENT",
+      "new_mechanism": false,
+      "purpose": "Assess the immutable32-source replenishment observer raw using the predeclared HARVEST→raw→store→later-conversion funnel before any intervention.",
+      "parent_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL",
+      "source_doc": "docs/迭代/v0.743_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_panel_raw执行.md",
+      "context_docs": [
+        "docs/迭代/v0.743_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_panel_raw执行.md",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_panel_v1_raw_closeout/closeout.json",
+        "docs/迭代/v0.740_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_observer_information_value重审.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Read only immutable v0.743 raw; no Simulation/rerun.",
+        "Assess all32 first, then packet-negative30 and25/5 support strata.",
+        "Do not change funnel after seeing outcomes.",
+        "No environment/resource/policy/repricing intervention in assessment."
+      ],
+      "protocol": {
+        "source_count": 32,
+        "simulation_runs": 0,
+        "raw_mutation": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-RAW"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Pending funnel assessment.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
