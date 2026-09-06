@@ -24401,6 +24401,55 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RATE-BALANCE-CAUSAL-ASSAY-INFORMATION-VALUE"
       ],
       "claim_boundary": "Development mechanical evidence only. Natural5204/5205 do not exercise saturation; the identical bounded raw-store fixture proves cut source-locality and expression mechanics only. No natural effect, production capacity change, Knowledge utility, Selection or V7 is qualified."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PANEL-INFORMATION-VALUE",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_INFORMATION_VALUE_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FIRST_SATURATION_DYNAMIC_REGIME_FIXED64_INFORMATION_VALUE_POSITIVE",
+      "source_doc": "docs/迭代/v0.721_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_information_value_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "df2490aad4a0d24313e61de1a5c00cb012bc56bfae0b5e7d8965c4882207f8bb",
+        "source_fact_passed": 15,
+        "source_fact_total": 15,
+        "review_contract_passed": 22,
+        "review_contract_total": 22,
+        "selected_estimator": "first_production_saturation_dynamic_regime",
+        "birth_onset_equivalent_before_exposure": true,
+        "planning_worlds": 64,
+        "panels": 2,
+        "panel_size": 32,
+        "exposure_count_prior": 70,
+        "exposure_rate_prior": 0.546875,
+        "exposure_wilson95": [
+          0.4605263667221713,
+          0.6304920436271872
+        ],
+        "first_exposure_offset_max": 62,
+        "pre_source_search": 64,
+        "exposure_search": 64,
+        "followup": 24,
+        "max_step_calls": 11264,
+        "realized_exposure_minimum_gate": null,
+        "fresh_family_allocated": false,
+        "formal_panel_authorized": false,
+        "shared_runtime_change": false,
+        "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_PIPELINE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.721_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_information_value_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_information_value_review_v1/README.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_information_value_review_v1/review.py",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_information_value_review_v1/review.json",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_information_value_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-EXPRESSION-CUT-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation planning/design evidence only. It selects a dynamic-regime estimator and planning scale; no fresh target, natural treatment effect, production capacity optimization, Selection or V7 is qualified."
     }
   ]
 }

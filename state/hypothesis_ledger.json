@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FIRST_NEWBORN_CONVERSION_CAP_CUT_MECHANICALLY_VALID_FORMAL_DESIGN_REVIEW_NEXT",
+      "status": "ACTIVE_FIRST_SATURATION_CONVERSION_CAP_DYNAMIC_REGIME_PIPELINE_PREFLIGHT_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_INFORMATION_VALUE_SOURCE_FIRST"
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_PIPELINE"
       ],
-      "note": "v0.720 mechanically closes checkpoint/source-locality for the conversion-cap cut. Natural5204/5205 saturation remains0 and fixture effect is mechanical-only; next is zero-Simulation estimator information-value review, not fresh execution or production repricing."
+      "note": "v0.721 selects fixed64=2x32 first-natural-saturation common-prehistory dynamic regime with source-search64/exposure-search64/followup24; no-exposure delta is mechanism-exact zero and no realized exposure gate exists. Next is development pipeline preflight only."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_INFORMATION_VALUE_SOURCE_FIRST"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_PIPELINE"
   ],
   "note": "v0.680 selects study-local lifecycle observation rather than any readback/environment/runtime intervention."
 }

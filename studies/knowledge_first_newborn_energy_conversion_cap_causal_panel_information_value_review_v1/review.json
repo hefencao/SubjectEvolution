@@ -1,0 +1,154 @@
+{
+  "schema": "se-first-newborn-energy-conversion-cap-causal-panel-information-value-review-v1",
+  "source_facts": {
+    "closeout_exact": true,
+    "preflight_exact": true,
+    "temporal_exact": true,
+    "planning_raw_count128": true,
+    "planning_source_present128": true,
+    "raw_saturation_estimand_rebuild_exact": true,
+    "natural_exposure70": true,
+    "natural_noexposure58": true,
+    "panel_exposure32_38": true,
+    "all_gross_sufficient_stage2_exposed": true,
+    "first_exposure_offset_max62": true,
+    "source_phase_max26": true,
+    "all_exposed_have_world_followup120plus": true,
+    "preflight_cut_is_metabolism_local": true,
+    "preflight_shared_runtime_change_zero": true
+  },
+  "source_fact_passed": 15,
+  "source_fact_total": 15,
+  "fresh66000_readonly_planning_prior": {
+    "exposure_count": 70,
+    "denominator": 128,
+    "rate": 0.546875,
+    "wilson95": [
+      0.4605263667221713,
+      0.6304920436271872
+    ],
+    "panel_counts": {
+      "P1": 32,
+      "P2": 38
+    },
+    "first_saturation_offset": {
+      "count": 70,
+      "min": 2.0,
+      "q1": 7.75,
+      "median": 17.5,
+      "mean": 21.542857142857144,
+      "q3": 35.0,
+      "max": 62.0
+    },
+    "source_phase": {
+      "count": 128,
+      "min": 7.0,
+      "q1": 9.0,
+      "median": 11.0,
+      "mean": 11.9453125,
+      "q3": 14.0,
+      "max": 26.0
+    },
+    "source_remaining_after_first_saturation": {
+      "count": 70,
+      "min": 5.0,
+      "q1": 38.75,
+      "median": 71.0,
+      "mean": 77.72857142857143,
+      "q3": 103.25,
+      "max": 181.0
+    },
+    "historical_control_source_survival_to_followup": {
+      "16": 68,
+      "24": 66,
+      "32": 62,
+      "48": 46,
+      "64": 39,
+      "96": 21
+    }
+  },
+  "candidate_estimators": {
+    "birth_onset_all_source_cut": {
+      "status": "CAUSALLY_VALID_BUT_COMPUTATIONALLY_REDUNDANT",
+      "definition": "Apply the same study-local metabolism-only cap removal from the first post-birth metabolism tick for every source.",
+      "equivalence": "Before production saturation, available_raw<=production cap so min(available_raw, cap) is identical; the study-local cut is restored before physiology maintenance and has no other consumer.",
+      "cost": "Duplicates T/C prehistory even while treatment is mechanically inert."
+    },
+    "first_production_saturation_dynamic_regime": {
+      "status": "SELECT",
+      "definition": "Run common untreated source history until the first pre-metabolism step with store0>inherited conversion cap0; checkpoint before metabolism and branch C/T for fixed24 steps.",
+      "no_exposure_semantics": "If the source dies or reaches the fixed64 post-birth search limit without saturation, birth-onset T and C would have remained exact; all-source treatment delta is therefore mechanism-exact zero, not missing-value imputation.",
+      "external_validity": "Exposure is an ordinary pre-treatment production fact; treatment does not choose source, exposure timing, raw amount, genotype or outcome.",
+      "cost": "Shares all inert prehistory and duplicates only24 post-exposure steps."
+    }
+  },
+  "selected_estimator": "first_production_saturation_dynamic_regime",
+  "planning_design": {
+    "worlds": 64,
+    "panels": 2,
+    "panel_size": 32,
+    "pre_source_search_world_steps": 64,
+    "post_birth_first_saturation_search_steps": 64,
+    "paired_post_exposure_followup_steps": 24,
+    "max_phase_step_calls_per_world_bound": 176,
+    "max_panel_phase_step_calls_bound": 11264,
+    "fresh66000_prior_lower95_exposure_rate": 0.4605263667221713,
+    "probability_each32_panel_at_least8_exposed_at_prior_lower95": 0.9958241709492002,
+    "probability_both32_panels_at_least8_exposed_at_prior_lower95": 0.9916657794466619,
+    "realized_exposure_minimum_gate": null,
+    "no_exposure_is_valid_outcome": true,
+    "no_seed_replacement_or_window_extension": true
+  },
+  "planned_estimands": {
+    "primary_all_source": "Mean per-source paired difference in maximum policy-visible energy during the fixed24 post-exposure window; no-exposure dynamic-regime sources contribute exact zero treatment delta.",
+    "primary_exposed_conditional": "Same paired max-policy-energy difference among naturally exposed sources only, reported with exposure prevalence and panel identity.",
+    "secondary_binary": "Paired policy_requirement_crossing_any within24; source death before24 is retained as ordinary outcome, not censor/replacement.",
+    "support": [
+      "source alive at24",
+      "death phase/cause",
+      "endpoint energy or zero if dead",
+      "converted channel0 total",
+      "tracked positive energy income",
+      "effective total outflow",
+      "policy-visible energy trajectory"
+    ],
+    "causal_scope": "Effect of removing the metabolism throughput cap without charging the physiological maintenance/development cost of a larger inherited capacity; not a production capacity optimization."
+  },
+  "review_contracts": {
+    "zero_simulation_review": true,
+    "consumed_fresh66000_readonly_planning_prior_only": true,
+    "birth_onset_and_dynamic_regime_equivalence_requires_metabolism_only_cut": true,
+    "first_saturation_exposure_is_pre_treatment": true,
+    "source_selected_before_exposure_and_treatment": true,
+    "no_exposure_zero_is_mechanism_exact_not_imputed": true,
+    "fixed64_planning_scale_selected": true,
+    "two32_panels_preserve_replication": true,
+    "both_panel_exposure_planning_probability_above0p99_at_prior_lower95": true,
+    "realized_exposure_has_no_minimum_gate": true,
+    "fixed_pre_source_search64": true,
+    "fixed_post_birth_exposure_search64": true,
+    "historical_first_exposure_max62_within_search": true,
+    "fixed_followup24_exceeds_v0718_median_longest_saturated_run22": true,
+    "historical_control_survival66of70_to24": true,
+    "source_death_is_outcome_not_administrative_censor": true,
+    "no_seed_replacement_extension_run_until_k": true,
+    "no_fresh_identity_allocated": true,
+    "formal_panel_not_authorized": true,
+    "production_intervention_not_authorized": true,
+    "shared_runtime_change_zero": true,
+    "selection_v7_hold": true
+  },
+  "review_contract_passed": 22,
+  "review_contract_total": 22,
+  "classification": "FIRST_SATURATION_DYNAMIC_REGIME_EQUIVALENT_TO_BIRTH_ONSET_CUT_FIXED64_PLANNING_SCALE_PIPELINE_PREFLIGHT_NEXT",
+  "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_PIPELINE",
+  "fresh_scientific_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_family_allocated": false,
+  "formal_panel_authorized": false,
+  "intervention_authorized": false,
+  "shared_runtime_change": false,
+  "selection_qualified": false,
+  "V7_authorized": false,
+  "canonical_sha256": "df2490aad4a0d24313e61de1a5c00cb012bc56bfae0b5e7d8965c4882207f8bb"
+}

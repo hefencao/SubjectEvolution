@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_EXPRESSION_CUT_COMMON_PREHISTORY",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_INFORMATION_VALUE_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_INFORMATION_VALUE_SOURCE_FIRST"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_PIPELINE"
   ],
   "experiments": [
     {
@@ -44441,16 +44441,17 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_INFORMATION_VALUE_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_CONVERSION_CAP_CAUSAL_PANEL_INFORMATION_VALUE_REVIEW",
+      "status": "COMPLETE_FIRST_SATURATION_DYNAMIC_REGIME_FIXED64_PLANNING_SCALE_PIPELINE_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Choose the lowest-cost externally valid formal estimator for the mechanically qualified source-local conversion-cap cut, comparing birth-onset ITT with first-natural-saturation dynamic regime and source-relative follow-up.",
       "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_EXPRESSION_CUT_COMMON_PREHISTORY",
-      "source_doc": "docs/迭代/v0.720_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_expression_cut_common_prehistory机械预检.md",
+      "source_doc": "docs/迭代/v0.721_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_information_value_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.721_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_information_value_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_information_value_review_v1/review.json",
         "docs/迭代/v0.720_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_expression_cut_common_prehistory机械预检.md",
-        "studies/knowledge_first_newborn_energy_conversion_cap_expression_cut_common_prehistory_preflight_v1/preflight.json",
-        "docs/迭代/v0.719_post_repair_natural_epistemic_readback_first_newborn_energy_rate_balance_causal_assay_information_value_source-first审查.md"
+        "studies/knowledge_first_newborn_energy_conversion_cap_expression_cut_common_prehistory_preflight_v1/preflight.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -44462,21 +44463,81 @@
         "No production conversion/cost/environment/readback/reproduction change or Selection/V7 claim."
       ],
       "protocol": {
-        "mechanical_preflight_canonical_sha256": "aaceb466e1e1220d414cc3d7edc1197085e825425f8006d74c4a3d308d74dde3",
-        "candidate_estimators": [
-          "birth_onset_all_source_ITT",
-          "first_production_saturation_dynamic_regime"
+        "review_canonical_sha256": "df2490aad4a0d24313e61de1a5c00cb012bc56bfae0b5e7d8965c4882207f8bb",
+        "source_fact_passed": 15,
+        "source_fact_total": 15,
+        "review_contract_passed": 22,
+        "review_contract_total": 22,
+        "selected_estimator": "first_production_saturation_dynamic_regime",
+        "planning_worlds": 64,
+        "planning_panels": 2,
+        "planning_panel_size": 32,
+        "pre_source_search": 64,
+        "post_birth_exposure_search": 64,
+        "paired_followup": 24,
+        "max_phase_step_calls": 11264,
+        "fresh66000_planning_exposure_count": 70,
+        "fresh66000_planning_exposure_rate": 0.546875,
+        "fresh66000_exposure_wilson95": [
+          0.4605263667221713,
+          0.6304920436271872
         ],
-        "simulation_runs": 0,
+        "both_panels_at_least8_probability_at_prior_lower95": 0.9916657794466619,
+        "realized_exposure_minimum_gate": null,
+        "fresh_family_allocated": false,
+        "formal_panel_authorized": false,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-EXPRESSION-CUT-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PANEL-INFORMATION-VALUE"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation review shows the metabolism-only birth-onset cut is exactly inert before first production saturation, so a first-saturation common-prehistory dynamic regime is causally equivalent while sharing all inert prehistory. Consumed fresh66000 gives70/128 natural exposure (P1/P2=32/38), first-exposure offset max62 and a conservative lower95 exposure rate46.1%. Select fixed64=2x32 planning scale, pre-source64, post-birth exposure-search64 and paired follow-up24; realized exposure has no minimum gate. Worst-case11264 step calls. Pipeline preflight precedes any fresh/preregistration.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_PIPELINE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_PIPELINE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_FIRST_SATURATION_DYNAMIC_REGIME_CAUSAL_PIPELINE_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Development-qualify the full first-natural-saturation common-prehistory conversion-cap causal runner, fixed24 paired follow-up, no-exposure zero semantics and future atomic single-use persistence before preregistration.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_INFORMATION_VALUE_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.721_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_information_value_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.721_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_information_value_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_information_value_review_v1/review.json",
+        "docs/迭代/v0.720_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_expression_cut_common_prehistory机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development only; no fresh family or candidate formal seed.",
+        "Prove the metabolism-only cut is exact/inert before production saturation and trigger only on pre-treatment source store0>inherited cap0.",
+        "Branch T/C from one pre-metabolism checkpoint and run fixed24 follow-up without adaptive extension.",
+        "No-exposure/source-before-exposure-death must remain typed and all-source treatment delta exact zero, not missing imputation.",
+        "Future persistence must be atomic/single-use; shared runtime/config remains unchanged.",
+        "Do not preregister or authorize production intervention/Selection/V7 in the preflight."
+      ],
+      "protocol": {
+        "planning_worlds": 64,
+        "planning_panels": 2,
+        "pre_source_search": 64,
+        "post_birth_exposure_search": 64,
+        "paired_followup": 24,
+        "development_only": true,
         "fresh_scientific_runs": 0,
         "formal_panel_authorized": false,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-EXPRESSION-CUT-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PANEL-INFORMATION-VALUE"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation formal-design information-value review; no fresh or formal execution is authorized.",
+      "result_summary": "Pending development-only dynamic-regime pipeline preflight; no fresh or formal run exists.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
