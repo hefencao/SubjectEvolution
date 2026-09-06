@@ -1,0 +1,298 @@
+{
+  "schema": "se-first-newborn-energy-flow-fresh656-raw-closeout-v1",
+  "source_facts": {
+    "target_identity_exact": true,
+    "execution_target_exact": true,
+    "execution_canonical_exact": true,
+    "execution_file_exact": true,
+    "result_tree_exact": true,
+    "source_count_64": true,
+    "partial_count_zero": true,
+    "failures_absent": true,
+    "single_cli_invocation": true,
+    "max_workers16": true,
+    "raw_assessment_false": true,
+    "no_resume_rerun_overwrite": true,
+    "all_exact192": true,
+    "source_absence_semantics_preserved": true,
+    "all_nonexclusive_authority": true,
+    "all_residual_descriptive": true
+  },
+  "source_fact_passed": 16,
+  "source_fact_total": 16,
+  "panels_raw": {
+    "P1": {
+      "world_count": 32,
+      "source_available_count_raw": 32,
+      "source_absent_count_raw": 0,
+      "flow_counts_raw": {
+        "harvest_attempt_any": 32,
+        "harvest_success_any": 32,
+        "energy_channel0_acquired_any": 27,
+        "nonenergy_harvest_success_without_energy_channel": 5,
+        "realized_harvested_energy_any": 30,
+        "shared_energy_received_any": 18,
+        "tracked_positive_income_any": 30,
+        "energy_channel_acquired_but_no_realized_energy": 0,
+        "positive_income_but_energy_not_ready": 30
+      },
+      "death_cause_counts_raw": {
+        "1": 32
+      },
+      "harvest_attempt_count_raw_total": 354,
+      "harvest_success_count_raw_total": 354,
+      "harvest_resource_delta_sum_raw": [
+        12.8616639720276,
+        14.627643147483468,
+        17.08559217862785,
+        14.124690184369683
+      ],
+      "continuous_raw": {
+        "tracked_positive_energy_income": {
+          "min": 0.0,
+          "median": 0.24894355237483978,
+          "max": 2.5135985910892487,
+          "mean": 0.526255359814968,
+          "count": 32
+        },
+        "realized_harvested_energy": {
+          "min": 0.0,
+          "median": 0.07429143786430359,
+          "max": 2.113598585128784,
+          "mean": 0.36419212067266926,
+          "count": 32
+        },
+        "shared_energy_received": {
+          "min": 0.0,
+          "median": 0.18413982540369034,
+          "max": 0.800000011920929,
+          "mean": 0.1620632391422987,
+          "count": 32
+        },
+        "max_policy_energy": {
+          "min": 0.8624410629272461,
+          "median": 0.8761017769575119,
+          "max": 1.521664708852768,
+          "mean": 0.9243558649905026,
+          "count": 32
+        },
+        "tracked_income_retention_residual": {
+          "min": 0.873992383480072,
+          "median": 1.1214448362588882,
+          "max": 3.384660392999649,
+          "mean": 1.3984339981689118,
+          "count": 32
+        },
+        "base_maintenance_lower_bound": {
+          "min": 0.18,
+          "median": 0.72,
+          "max": 1.8960000000000001,
+          "mean": 0.802875,
+          "count": 32
+        }
+      },
+      "max_resource_store_raw_max": [
+        1.2278801202774048,
+        1.0391747951507568,
+        1.350738763809204,
+        1.2364850044250488
+      ],
+      "terminal_resource_store_raw_max": [
+        0.7866650819778442,
+        0.6909402012825012,
+        0.803115963935852,
+        0.77345210313797
+      ]
+    },
+    "P2": {
+      "world_count": 32,
+      "source_available_count_raw": 32,
+      "source_absent_count_raw": 0,
+      "flow_counts_raw": {
+        "harvest_attempt_any": 32,
+        "harvest_success_any": 32,
+        "energy_channel0_acquired_any": 28,
+        "nonenergy_harvest_success_without_energy_channel": 4,
+        "realized_harvested_energy_any": 29,
+        "shared_energy_received_any": 11,
+        "tracked_positive_income_any": 29,
+        "energy_channel_acquired_but_no_realized_energy": 0,
+        "positive_income_but_energy_not_ready": 29
+      },
+      "death_cause_counts_raw": {
+        "1": 31,
+        "None": 1
+      },
+      "harvest_attempt_count_raw_total": 397,
+      "harvest_success_count_raw_total": 397,
+      "harvest_resource_delta_sum_raw": [
+        21.082509648054838,
+        19.94448504038155,
+        23.84308583661914,
+        14.831435844302177
+      ],
+      "continuous_raw": {
+        "tracked_positive_energy_income": {
+          "min": 0.0,
+          "median": 0.2859913073480129,
+          "max": 3.4526058435440063,
+          "mean": 0.6866713417985011,
+          "count": 32
+        },
+        "realized_harvested_energy": {
+          "min": 0.0,
+          "median": 0.13523093238472939,
+          "max": 3.2611429691314697,
+          "mean": 0.5915002348192502,
+          "count": 32
+        },
+        "shared_energy_received": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.6000000238418579,
+          "mean": 0.09517110697925091,
+          "count": 32
+        },
+        "max_policy_energy": {
+          "min": 0.8718676120042801,
+          "median": 0.8759663254022598,
+          "max": 1.684081256389618,
+          "mean": 0.9636261640116572,
+          "count": 32
+        },
+        "tracked_income_retention_residual": {
+          "min": 0.8719362616539001,
+          "median": 1.1630307994782925,
+          "max": 3.734957993030548,
+          "mean": 1.542925111047225,
+          "count": 32
+        },
+        "base_maintenance_lower_bound": {
+          "min": 0.18,
+          "median": 0.714,
+          "max": 2.184,
+          "mean": 0.8662500000000001,
+          "count": 32
+        }
+      },
+      "max_resource_store_raw_max": [
+        1.4620654582977295,
+        1.2143701314926147,
+        1.514212965965271,
+        1.024376630783081
+      ],
+      "terminal_resource_store_raw_max": [
+        0.7453418374061584,
+        0.6259303092956543,
+        1.334540843963623,
+        0.6679031252861023
+      ]
+    }
+  },
+  "aggregate_raw": {
+    "world_count": 64,
+    "source_available_count_raw": 64,
+    "source_absent_count_raw": 0,
+    "flow_counts_raw": {
+      "harvest_attempt_any": 64,
+      "harvest_success_any": 64,
+      "energy_channel0_acquired_any": 55,
+      "nonenergy_harvest_success_without_energy_channel": 9,
+      "realized_harvested_energy_any": 59,
+      "shared_energy_received_any": 29,
+      "tracked_positive_income_any": 59,
+      "energy_channel_acquired_but_no_realized_energy": 0,
+      "positive_income_but_energy_not_ready": 59
+    },
+    "death_cause_counts_raw": {
+      "1": 63,
+      "None": 1
+    },
+    "harvest_attempt_count_raw_total": 751,
+    "harvest_success_count_raw_total": 751,
+    "harvest_resource_delta_sum_raw": [
+      33.94417362008244,
+      34.57212818786502,
+      40.92867801524699,
+      28.95612602867186
+    ],
+    "continuous_raw": {
+      "tracked_positive_energy_income": {
+        "min": 0.0,
+        "median": 0.2612934224307537,
+        "max": 3.4526058435440063,
+        "mean": 0.6064633508067345,
+        "count": 64
+      },
+      "realized_harvested_energy": {
+        "min": 0.0,
+        "median": 0.09600306302309036,
+        "max": 3.2611429691314697,
+        "mean": 0.4778461777459597,
+        "count": 64
+      },
+      "shared_energy_received": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 0.800000011920929,
+        "mean": 0.1286171730607748,
+        "count": 64
+      },
+      "max_policy_energy": {
+        "min": 0.8624410629272461,
+        "median": 0.8760090917348862,
+        "max": 1.684081256389618,
+        "mean": 0.9439910145010799,
+        "count": 64
+      },
+      "tracked_income_retention_residual": {
+        "min": 0.8719362616539001,
+        "median": 1.135785024613142,
+        "max": 3.734957993030548,
+        "mean": 1.4706795546080684,
+        "count": 64
+      },
+      "base_maintenance_lower_bound": {
+        "min": 0.18,
+        "median": 0.72,
+        "max": 2.184,
+        "mean": 0.8345625,
+        "count": 64
+      }
+    },
+    "max_resource_store_raw_max": [
+      1.4620654582977295,
+      1.2143701314926147,
+      1.514212965965271,
+      1.2364850044250488
+    ],
+    "terminal_resource_store_raw_max": [
+      0.7866650819778442,
+      0.6909402012825012,
+      1.334540843963623,
+      0.77345210313797
+    ]
+  },
+  "closeout_contracts": {
+    "raw_counts_only": true,
+    "no_wilson_or_flow_interpretation": true,
+    "fresh656_permanently_consumed": true,
+    "no_rerun_resume_replacement": true,
+    "assessment_separate_next": true,
+    "shared_runtime_change_zero": true,
+    "target_rebuild_still_exact_after_result_root_exists": true,
+    "fresh_execution_count_one": true,
+    "source_absence_denominator_deferred_to_assessment": true,
+    "tracked_residual_not_component_exact": true
+  },
+  "closeout_contract_passed": 10,
+  "closeout_contract_total": 10,
+  "execution_canonical_sha256": "1bf93f44d45d6b0ecd3d8c43c80c5a1a35ac4702c52b6f5a6b769425be584513",
+  "execution_file_sha256": "9fa2a3e487eea7fe4983bb14026a9b1572da450131bc3a4fcabb133935d5cd3e",
+  "raw_tree_digest": "b0f31201c4c5979937ec17e7596e42680fd5c1fffbfd59184a930e2810c5b11a",
+  "classification": "FRESH656_FIRST_NEWBORN_ENERGY_FLOW_RAW_COMPLETE_SINGLE_USE_CONSUMED_ASSESSMENT_NEXT",
+  "next_component": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
+  "fresh_family_consumed": true,
+  "shared_runtime_change": false,
+  "canonical_sha256": "d1e832f97d9339b1644de3997b58fbcee978fd1cc74ed80c2b3cbf7eef943f7e"
+}

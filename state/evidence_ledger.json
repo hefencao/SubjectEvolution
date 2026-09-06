@@ -23167,6 +23167,48 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PREREGISTRATION-REVIEW"
       ],
       "claim_boundary": "Preregistration only. No656 outcome, energy-flow prevalence, cost-cause attribution or energy/readback intervention."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-RAW",
+      "experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
+      "evidence_class": "RAW_EXECUTION",
+      "status": "FRESH656_ENERGY_FLOW_RAW_COMPLETE_SINGLE_USE_CONSUMED",
+      "source_doc": "docs/迭代/v0.694_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel_raw执行.md",
+      "simulation_runs": 64,
+      "simulation_step_calls": 12288,
+      "formal": true,
+      "findings": {
+        "target_canonical_sha256": "818fc9d6a7dc2ea449b6af67df729243f4eaed22d5750cce2947f0ed8fb95fc9",
+        "execution_canonical_sha256": "1bf93f44d45d6b0ecd3d8c43c80c5a1a35ac4702c52b6f5a6b769425be584513",
+        "execution_file_sha256": "9fa2a3e487eea7fe4983bb14026a9b1572da450131bc3a4fcabb133935d5cd3e",
+        "result_tree_digest": "b0f31201c4c5979937ec17e7596e42680fd5c1fffbfd59184a930e2810c5b11a",
+        "closeout_canonical_sha256": "d1e832f97d9339b1644de3997b58fbcee978fd1cc74ed80c2b3cbf7eef943f7e",
+        "source_available_count_raw": 64,
+        "flow_counts_raw": {
+          "harvest_attempt_any": 64,
+          "harvest_success_any": 64,
+          "energy_channel0_acquired_any": 55,
+          "nonenergy_harvest_success_without_energy_channel": 9,
+          "realized_harvested_energy_any": 59,
+          "shared_energy_received_any": 29,
+          "tracked_positive_income_any": 59,
+          "energy_channel_acquired_but_no_realized_energy": 0,
+          "positive_income_but_energy_not_ready": 59
+        },
+        "fresh_identity_consumed": true,
+        "next_component": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.694_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel_raw执行.md",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1_raw_closeout/README.md",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1_raw_closeout/closeout.py",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1_raw_closeout/closeout.json",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1_raw_closeout/test_closeout.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PREREGISTRATION"
+      ],
+      "claim_boundary": "Immutable raw energy-flow counts/support only. Wilson uncertainty, descriptive localization and any mechanism review are separate assessment/source-review work."
     }
   ]
 }

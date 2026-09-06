@@ -7566,6 +7566,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PREREGISTRATION"
       ],
       "next_p0": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-RAW",
+      "experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
+      "status": "CLOSE_FRESH656_RAW_ASSESSMENT_NEXT",
+      "source_doc": "docs/迭代/v0.694_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel_raw执行.md",
+      "decision": "Permanently consume fresh656 after the sole runner invocation completed64/64 exact192 worlds. Preserve the energy-flow counts/ranges as raw only and perform a separate read-only uncertainty/localization assessment; no rerun, seed replacement or energy/readback parameter adjustment.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-RAW"
+      ],
+      "next_p0": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
+  "active_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL"
+    "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL"
   ],
   "experiments": [
     {
@@ -42787,15 +42787,16 @@
     {
       "id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
       "type": "RAW_EXECUTION",
-      "status": "PENDING_FRESH656_FIRST_NEWBORN_ENERGY_FLOW_SINGLE_USE_EXECUTION",
+      "status": "COMPLETE_FRESH656_FIRST_NEWBORN_ENERGY_FLOW_RAW_64_SOURCE_CONSUMED_ASSESSMENT_NEXT",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Consume the frozen fresh656 target exactly once with the validated16-worker formal runner.",
       "parent_experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
-      "source_doc": "docs/迭代/v0.693_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel预注册.md",
+      "source_doc": "docs/迭代/v0.694_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel_raw执行.md",
       "context_docs": [
-        "docs/迭代/v0.693_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel预注册.md",
-        "studies/knowledge_first_newborn_energy_flow_panel_v1/target.json"
+        "docs/迭代/v0.694_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel_raw执行.md",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1_raw_closeout/closeout.json",
+        "docs/迭代/v0.693_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel预注册.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -42806,15 +42807,67 @@
       ],
       "protocol": {
         "fresh_family": "656xxx",
-        "single_use": true,
+        "target_canonical_sha256": "818fc9d6a7dc2ea449b6af67df729243f4eaed22d5750cce2947f0ed8fb95fc9",
+        "runner_invocation_count": 1,
+        "requested_worker_count": 16,
+        "source_count": 64,
+        "final_count": 64,
+        "partial_count": 0,
+        "execution_canonical_sha256": "1bf93f44d45d6b0ecd3d8c43c80c5a1a35ac4702c52b6f5a6b769425be584513",
+        "execution_file_sha256": "9fa2a3e487eea7fe4983bb14026a9b1572da450131bc3a4fcabb133935d5cd3e",
+        "raw_tree_digest": "b0f31201c4c5979937ec17e7596e42680fd5c1fffbfd59184a930e2810c5b11a",
+        "closeout_canonical_sha256": "d1e832f97d9339b1644de3997b58fbcee978fd1cc74ed80c2b3cbf7eef943f7e",
+        "source_available_count_raw": 64,
+        "tracked_positive_income_any_raw": 59,
+        "energy_channel0_acquired_any_raw": 55,
+        "realized_harvested_energy_any_raw": 59,
+        "shared_energy_received_any_raw": 29,
+        "harvest_attempt_total_raw": 751,
+        "harvest_success_total_raw": 751,
+        "scientific_assessment_performed": false,
+        "raw_rerun_allowed": false,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PREREGISTRATION",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-RAW"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Fresh656 raw execution completed64/64 exact192 worlds with0 partial/failure in one16-worker invocation. All64 have first-newborn sources. Raw flow counts include HARVEST any64, energy-channel acquisition55, realized harvest59, SHARE income29, tracked positive income59 and positive-income-but-energy-not-ready59;63 energy-depleted deaths. These are immutable raw counts only; Wilson/flow interpretation is deferred to assessment.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL"
+      ]
+    },
+    {
+      "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
+      "type": "FORMAL_ASSESSMENT",
+      "status": "PENDING_FRESH656_FIRST_NEWBORN_ENERGY_FLOW_FORMAL_ASSESSMENT",
+      "evidence_class": "ASSESSMENT",
+      "new_mechanism": false,
+      "purpose": "Read immutable fresh656 raw to estimate energy-flow prevalence/uncertainty and descriptive flow localization without new Simulation.",
+      "parent_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
+      "source_doc": "docs/迭代/v0.694_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel_raw执行.md",
+      "context_docs": [
+        "docs/迭代/v0.694_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel_raw执行.md",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1_raw_closeout/closeout.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No fresh656 Simulation or raw mutation.",
+        "Use source-present denominator for flow prevalence and report source availability separately.",
+        "Apply panelwise/aggregate Wilson95 without post-hoc threshold tuning.",
+        "Tracked residual remains descriptive, not component-exact; no energy/readback intervention from assessment alone."
+      ],
+      "protocol": {
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PREREGISTRATION"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-RAW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending single-use fresh656 raw execution.",
+      "result_summary": "Pending independent read-only fresh656 energy-flow assessment.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
