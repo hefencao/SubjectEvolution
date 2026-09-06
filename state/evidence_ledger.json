@@ -21838,6 +21838,43 @@
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_epistemic_readback_natural_runtime_request_panel_v1",
       "failures_file_sha256": "0d303ab63d5c2e5f5dedf26fef755f397c5d322e1104aebf2a18968c21ea471f",
       "raw_tree_digest": "fe610d83f8c1af32cdbf7c018ddac2a6d52be97a3d5a80cd4bbdf7f9bf1b5921"
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-RUNNER-APPARATUS-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "RUNNER_CALLBACK_ABI_DRIFT_SHARED_HELPER_AND_REAL_ENTRY_PREFLIGHT_SELECTED",
+      "source_doc": "docs/迭代/v0.658_post_repair_natural_epistemic_readback_runtime_request_runner_apparatus_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "source_facts_passed": 11,
+        "review_contracts_passed": 20,
+        "classification": "RUNNER_CALLBACK_ABI_DRIFT_AND_INSUFFICIENT_ENTRY_TESTING_REPAIRABLE_WITH_SHARED_HELPER_AND_DEVELOPMENT_RUN_ARM_PREFLIGHT",
+        "f1_keyword_callback": [
+          "seed",
+          "p"
+        ],
+        "frozen_runner_callback": [
+          "seed",
+          "parameters"
+        ],
+        "651xxx_consumed": true,
+        "canonical_sha256": "8265a8d3fd218df68fe4517ad62a6419d9c965c3b63f5622973d4e0fc7b1fb52",
+        "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR"
+      },
+      "artifacts": [
+        "docs/迭代/v0.658_post_repair_natural_epistemic_readback_runtime_request_runner_apparatus_source-first审查.md",
+        "studies/knowledge_epistemic_readback_runtime_request_runner_apparatus_repair_review_v1/README.md",
+        "studies/knowledge_epistemic_readback_runtime_request_runner_apparatus_repair_review_v1/review.py",
+        "studies/knowledge_epistemic_readback_runtime_request_runner_apparatus_repair_review_v1/review.json",
+        "studies/knowledge_epistemic_readback_runtime_request_runner_apparatus_repair_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-RAW-APPARATUS-FAILURE"
+      ],
+      "claim_boundary": "Apparatus source review only; no fresh execution and no runtime-request scientific claim."
     }
   ]
 }

@@ -14,7 +14,7 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.657已收口651xxx single-use raw失败：64/64都在Simulation构造前因runner `_composed_cfg`不接受F1关键字`p=`而失败，64 partial / 0 final，fresh651永久consumed且禁止rerun；没有任何runtime-request scientific outcome。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR`。
+v0.657已收口651xxx single-use raw失败：64/64都在Simulation构造前因runner `_composed_cfg`不接受F1关键字`p=`而失败，64 partial / 0 final，fresh651永久consumed且禁止rerun；没有任何runtime-request scientific outcome。v0.658已定位callback ABI drift并冻结v2 shared-helper + real-entry preflight合同。唯一P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR`。
 
 ## 4. 类型化任务进度树
 - `[MAIN-EXP]`：v0.657将651xxx raw执行收口为pre-Simulation apparatus failure；下一节点先修runner apparatus，再审计新的fresh family。

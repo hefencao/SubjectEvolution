@@ -7170,6 +7170,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-RAW-APPARATUS-FAILURE"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-RUNNER-APPARATUS-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR",
+      "status": "REQUIRE_NEW_V2_SHARED_CALLBACK_AND_REAL_DEVELOPMENT_ENTRY_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.658_post_repair_natural_epistemic_readback_runtime_request_runner_apparatus_source-first审查.md",
+      "decision": "Do not patch/retry651xxx. Build a new v2 runner whose shared composed-config callback exactly accepts keyword-only seed and p, reuse that helper in both preflight and future runner, and development-test exact F1 plus at least two ProcessPool sources before auditing another fresh family. Scientific191+1/source/request contracts stay unchanged.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-RUNNER-APPARATUS-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR"
     }
   ]
 }
