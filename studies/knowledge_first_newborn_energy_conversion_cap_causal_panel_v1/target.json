@@ -1,0 +1,311 @@
+{
+  "baseline_ref": "73596d942072a0c8d33ad1f4f694d0e3c836a45b",
+  "canonical_sha256": "e39c7d7274ffda7c152db90bfabdb34c3b1cd7025651489f598068ef5898f056",
+  "claim_boundary": {
+    "V7_authorized": false,
+    "controlled_fixture_natural_support": false,
+    "production_conversion_change_authorized": false,
+    "selection_qualified": false
+  },
+  "dynamic_regime_contract": {
+    "death_before_exposure_effect": "mechanism_exact_zero",
+    "exposure": "first pre-metabolism store0 > inherited conversion_cap0 + tolerance",
+    "exposure_is_pre_treatment": true,
+    "no_saturation_effect": "mechanism_exact_zero",
+    "no_seed_replacement": true,
+    "no_source_effect": "mechanism_exact_zero",
+    "no_window_extension": true,
+    "paired_followup": 24,
+    "post_birth_exposure_search": 64,
+    "pre_source_search": 64,
+    "realized_exposure_minimum_gate": null,
+    "source_candidate": "first ordinary newborn within fixed64 completed production steps",
+    "source_tie_break": "lowest newborn stable entity_id"
+  },
+  "estimand_contract": {
+    "panelwise_and_aggregate": true,
+    "primary_all_source": "mean per-world paired delta max_policy_visible_energy; no-exposure worlds exact zero",
+    "primary_exposed_conditional": "same paired delta among naturally exposed sources; exposure prevalence reported separately",
+    "secondary_crossing": "paired policy_requirement_crossing_any within fixed24",
+    "support": [
+      "delta_endpoint_energy",
+      "delta_converted0_total",
+      "delta_effective_total_outflow",
+      "C/T source_alive_at_endpoint",
+      "C/T death_relative_step",
+      "C/T policy-visible trajectories"
+    ],
+    "uncertainty": {
+      "continuous_mean_ci": "two-sided Student-t 95% CI over independent world seeds; conditional CI typed NA if n<2",
+      "crossing_discordance": "report treatment-only/control-only/both/neither and exact two-sided McNemar support",
+      "exposure_prevalence_ci": "Wilson95"
+    }
+  },
+  "evidence_class": "PREREGISTRATION",
+  "execution_contract": {
+    "automatic_resume_rerun_overwrite": false,
+    "max_phase_step_call_bound": 11264,
+    "max_workers": 16,
+    "max_workers_scientific_identity": false,
+    "raw_only_no_assessment": true,
+    "result_root_absent_at_freeze": true,
+    "runner_flag": "--run-panel",
+    "single_cli_invocation": true,
+    "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1"
+  },
+  "formal_jobs_fixture_offsets_all_none": true,
+  "freshness_authority": {
+    "audit_file_sha256": "311bd6888d8a4ad16c400fbc492abd38502a06bcf791b08474f5ce8f53f6cb0c",
+    "audit_path": "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_preregistration_review_v1/fresh_identity_audit.json",
+    "candidate_family": "66100xxx",
+    "pre_design_exact_token_clean": true
+  },
+  "independent_source_count": 64,
+  "independent_source_unit": "world_seed",
+  "interpretation_contract": {
+    "all_source_lower95_gt0": "conversion cap is a causal contributor to reserve at the sampled first-newborn protocol scale; still not a production optimization claim",
+    "converted_gain_without_reserve_gain": "throughput gain is absorbed by downstream outflow/behavioral feedback; return to temporal competition rather than raising production capacity",
+    "exposed_lower95_gt0_but_all_source_not": "cap constrains reserve conditional on natural saturation, while overall impact remains exposure-limited/uncertain",
+    "no_material_exposed_effect": "conversion saturation is likely descriptive rather than dominant causal lever at this scale; return to persistent outflow/acquisition alternatives",
+    "reserve_gain_with_worse_endpoint_or_death": "possible throttling/stability tradeoff; inspect downstream behavior/outflow before any intervention"
+  },
+  "panels": {
+    "P1": [
+      66100101,
+      66100102,
+      66100103,
+      66100104,
+      66100105,
+      66100106,
+      66100107,
+      66100108,
+      66100109,
+      66100110,
+      66100111,
+      66100112,
+      66100113,
+      66100114,
+      66100115,
+      66100116,
+      66100117,
+      66100118,
+      66100119,
+      66100120,
+      66100121,
+      66100122,
+      66100123,
+      66100124,
+      66100125,
+      66100126,
+      66100127,
+      66100128,
+      66100129,
+      66100130,
+      66100131,
+      66100132
+    ],
+    "P2": [
+      66100201,
+      66100202,
+      66100203,
+      66100204,
+      66100205,
+      66100206,
+      66100207,
+      66100208,
+      66100209,
+      66100210,
+      66100211,
+      66100212,
+      66100213,
+      66100214,
+      66100215,
+      66100216,
+      66100217,
+      66100218,
+      66100219,
+      66100220,
+      66100221,
+      66100222,
+      66100223,
+      66100224,
+      66100225,
+      66100226,
+      66100227,
+      66100228,
+      66100229,
+      66100230,
+      66100231,
+      66100232
+    ]
+  },
+  "runner_contract": {
+    "atomic_partial_to_final": true,
+    "development_and_formal_same_execute_seed": true,
+    "development_preflight_canonical_sha256": "d093725c1150cbe706fb918006b5effd2a2958e5816548e591dde4efcfdc62e1",
+    "development_preflight_path": "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_formal_pipeline_preflight_v1/preflight.json",
+    "formal_entrypoint_path": "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/formal_entrypoint.py",
+    "pipeline_path": "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/pipeline.py",
+    "processpool_development_exercised": true,
+    "run_panel_path": "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/run_panel.py"
+  },
+  "runtime_version": "0.290.0",
+  "schema": "se-first-newborn-energy-conversion-cap-causal-panel-target-v1",
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.721_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_information_value_source-first审查.md",
+      "sha256": "9900f6b15e039c28c605398dff92d52f23becd01bebe4020ebaaae72e03215a9"
+    },
+    {
+      "path": "docs/迭代/v0.722_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_pipeline机械预检.md",
+      "sha256": "142b90ee39c846fe9bd839df60028111bbc35d21eb925332be17bb8766e61831"
+    },
+    {
+      "path": "docs/迭代/v0.723_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_preregistration重审.md",
+      "sha256": "c13538b086b751ce8a437f17ee81209f41bc58a4a2fa5af417a0459a50e9858f"
+    },
+    {
+      "path": "docs/迭代/v0.724_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_formal_pipeline机械预检.md",
+      "sha256": "936503b5cbfab27f316922205be5c0aa78892d85598b12f7793e97a9be212ef9"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_information_value_review_v1/review.json",
+      "sha256": "dea48ca4d1d8eb73310778c47ef7dc35ff28ea3ef079a487f73b3f08c8d50137"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_pipeline_preflight_v1/core.py",
+      "sha256": "e09c1b059b0b0b796de3998c4db21e174ed10c5915eb5cd2b77fd904bf12efb3"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_pipeline_preflight_v1/preflight.json",
+      "sha256": "191642ce60c92597f9589b9732d396d041b0fac7961c718815ed766b090415cf"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_preregistration_review_v1/fresh_identity_audit.json",
+      "sha256": "311bd6888d8a4ad16c400fbc492abd38502a06bcf791b08474f5ce8f53f6cb0c"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_preregistration_review_v1/review.json",
+      "sha256": "96d926a7931a0eb8dda1e979d3f4bfa4ed8838936e9fdf9def53a923eb96d388"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_formal_pipeline_preflight_v1/preflight.json",
+      "sha256": "efc01b4f2fe368894cf34519f0eff62604121d8c16fd8f21fc06e34bb471ba88"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/pipeline.py",
+      "sha256": "891e57c11351871bd911892439d3be101baaf87c6f90eabc8c12f3e165dddd7d"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/run_panel.py",
+      "sha256": "834c583cdd4d3eb59a9287d8e22bb2bf3d08deb6e029db163aa2faef37379eb6"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/contract.py",
+      "sha256": "daba62080641d9a103ea853251c2939c21e76870c712707ecc917cc4c625f29e"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/formal_entrypoint.py",
+      "sha256": "5d2e1f09b53d8cd54088185bfeccbff6f3421a1d66b0241e5c07f9fb40c00b6a"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_conversion_cap_expression_cut_common_prehistory_preflight_v1/preflight.py",
+      "sha256": "710a5d38a1d6b2bf24e060dd97c92894e8ffdf5ad0a07d7afdf16bbe59cfc3b7"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_lifecycle_funnel_observer_preflight_v1/preflight.py",
+      "sha256": "6738a7ddc912f91c0ac109dff10f194b5357a31beefc2c78591e2fb20a572cde"
+    },
+    {
+      "path": "studies/knowledge_epistemic_readback_activation_composition_preflight_v1/preflight.py",
+      "sha256": "39d170057836697118b0a18d9e2b9307764e09c8c384a45dace184ae1208c767"
+    },
+    {
+      "path": "studies/knowledge_post_86d_immediate_packet_causal_panel_v1/contract.py",
+      "sha256": "e87b88e57b5f2573f91af799aba6ac821bce36d4854ecc43420d3457262447e5"
+    },
+    {
+      "path": "studies/heredity_joint_reproduction_descendant_ancestry_fitness_v2/runner_core.py",
+      "sha256": "a83aa9908fb8ec5dc9558d7c602ffb79778c7b3cd4326caaa5c3265a060fce26"
+    },
+    {
+      "path": "configs/mvp_short_object_custody_contested_access_v1.json",
+      "sha256": "6d962047daa3df3a19c6c47ce3149627f804db8bc9cf0fa116e2563f98e559e1"
+    },
+    {
+      "path": "src/se/cfg.py",
+      "sha256": "8b5f381b29c84399e8baf52b5295ced308447365d7aacd27aad7bef7918d23bc"
+    },
+    {
+      "path": "src/se/checkpointing.py",
+      "sha256": "0060077e9d7d0c1b562ac18f971a2666efc78fbe044e6092a98c8417139e7393"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+      "sha256": "56a7d2665b7d44bdf04786542aeccb28f541fe5d65119de70ea16758ef27c417"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "11bd9aee39f0e9b917654684007eedda7f986d65682d7193dd42ea9a3a4c88bd"
+    },
+    {
+      "path": "src/se/runtime/state.py",
+      "sha256": "eda5ec8417140d72a728bebd63e3d1781cfc8b76e72da86f219245257fd7c241"
+    },
+    {
+      "path": "src/se/runtime/resource_metabolism.py",
+      "sha256": "4bd7ff2e74b6279f0804d247e7355acb6b1d32bc688bcf489e04624085900005"
+    },
+    {
+      "path": "src/se/differentiation/physiology.py",
+      "sha256": "61893bfd1b2f89330f3fbb2dcc035629ca2639ccce15e205c14efd3c417b6644"
+    },
+    {
+      "path": "src/se/runtime/subject_vm_epistemic_readback.py",
+      "sha256": "507048a384af49b8eff24f057cbb12aa7f83f6595f28df3118688706a6b1b33a"
+    },
+    {
+      "path": "src/se/knowledge/epistemic_packet.py",
+      "sha256": "0cc123f7df27ec2ca745f4ec1f3ca9560207ba3ff5c8f67921df976183f5a131"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "3bb554a6706f9245da4c3feba1957fc8c8803f803dbb9ac85f76f7519b8e403e"
+    },
+    {
+      "path": "src/se/subject_vm/epistemic_readback.py",
+      "sha256": "ba0c2b88aaae415ed29aed51e5434b2f00c1079a971a8e686106655b1435a352"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "3be3e731d30736942a5da54251238e7b43f79549df71501f9494a30526f5824f"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "4e76d10701e6ede437bd5ca1ff524133b6c47617cdd759cc68e37614876e5efe"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "18044dd34f8433a16474557578929eaf17e8865f867d6e2b5c07d36f77e71b8c"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "add01d6cfa9502a8be0e42a08b50e139f80502ce8fef34eb421692a123ec1d40"
+    }
+  ],
+  "study_id": "SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PANEL-V1",
+  "treatment_contract": {
+    "affinity_change": false,
+    "config_change": false,
+    "effective_conversion_cap": "same-source inherited resource_store_capacity0",
+    "environment_change": false,
+    "genotype_change": false,
+    "ingress_change": false,
+    "physiology_maintenance_cost_change": false,
+    "policy_change": false,
+    "production_parameter_recommendation": false,
+    "reproduction_requirement_change": false,
+    "scope": "exact source entity, channel0, metabolism expression only",
+    "store_capacity_change": false
+  }
+}

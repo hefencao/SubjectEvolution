@@ -24574,6 +24574,40 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PREREGISTRATION-REVIEW"
       ],
       "claim_boundary": "Development apparatus evidence only. Controlled exposure remains fixture-only and no fresh66100 or natural treatment effect is produced."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-TARGET-FREEZE",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_TARGET_FREEZE",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FRESH66100_CONVERSION_CAP_CAUSAL_TARGET_FROZEN",
+      "source_doc": "docs/迭代/v0.725_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_target冻结.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "52cd100d865c3c7be5b5c0011e1228625179b4939ae316f8a8716b32236af0b2",
+        "target_canonical_sha256": "e39c7d7274ffda7c152db90bfabdb34c3b1cd7025651489f598068ef5898f056",
+        "target_file_sha256": "8d88a202e71c68d47c2608a82489235e8936cdaf8261064d42e41cf830069bc8",
+        "source_identity_count": 35,
+        "worlds": 64,
+        "panels": 2,
+        "pre_source_search": 64,
+        "exposure_search": 64,
+        "followup": 24,
+        "candidate_jobs_executed": 0,
+        "next_component": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.725_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_target冻结.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_target_freeze_review_v1/review.json",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/target.json",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/contract.py",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/formal_entrypoint.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-FORMAL-PIPELINE-PREFLIGHT"
+      ],
+      "claim_boundary": "Preregistration/target identity only. No fresh66100 outcome, production optimization, Selection or V7 claim exists."
     }
   ]
 }

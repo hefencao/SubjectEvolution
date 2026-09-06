@@ -14,7 +14,7 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.724 已把 formal apparatus 收敛为唯一 `pipeline.execute_seed()`：development 与 future formal worker不再各有一套 orchestration。真实2-worker ProcessPool同时走过5204 death-before-exposure、5205 fixed64 no-saturation和controlled5205 exposure→24-step C/T；natural语义与 controlled完整paired trajectory均复现v0.722，子进程源码也确认来自当前worktree。下一 P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_TARGET_FREEZE`，复用v0.723 pre-design-clean fresh66100，zero-Simulation冻结target；candidate仍0。
+v0.725 已冻结 pre-design-clean **fresh66100** causal target：2×32 independent worlds，first-newborn source-search64、natural first-saturation search64、paired follow-up24。primary 同时冻结 all-source `Δ max policy-visible energy`（no-exposure机制精确0）与 exposed-conditional effect；crossing只是secondary，converted0/endpoint/outflow/death作为机制support。几种可能结果的后续解释也已在 outcome 前冻结。target pin 35 个 source identities，single-use result root仍absent。下一 P0：`EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL`，只允许 canonical 后唯一一次 raw invocation，assessment另开节点。
 
 ## 4. 类型化任务进度树
 - `[MAIN-EXP]`：v0.722 已机械关闭dynamic trigger、F1 continuation、no-exposure zero、fixed24 paired consequence与single-use persistence；下一节点只做zero-Simulation preregistration review，尚无 fresh target/执行。

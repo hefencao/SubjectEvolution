@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_FORMAL_PIPELINE",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_TARGET_FREEZE",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_TARGET_FREEZE"
+    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL"
   ],
   "experiments": [
     {
@@ -44695,16 +44695,17 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_TARGET_FREEZE",
       "type": "PREREGISTRATION_REVIEW",
-      "status": "PENDING_FRESH66100_TARGET_FREEZE_AFTER_FORMAL_PIPELINE_PREFLIGHT",
+      "status": "COMPLETE_FRESH66100_CONVERSION_CAP_CAUSAL_TARGET_FROZEN_SINGLE_USE_RAW_EXECUTION_NEXT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze the already pre-design-clean fresh66100 2x32 first-saturation conversion-cap causal target after the exact future formal pipeline is development-qualified.",
       "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_FORMAL_PIPELINE",
-      "source_doc": "docs/迭代/v0.724_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_formal_pipeline机械预检.md",
+      "source_doc": "docs/迭代/v0.725_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_target冻结.md",
       "context_docs": [
-        "docs/迭代/v0.724_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_formal_pipeline机械预检.md",
-        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_formal_pipeline_preflight_v1/preflight.json",
-        "docs/迭代/v0.723_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_preregistration重审.md"
+        "docs/迭代/v0.725_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_target冻结.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_target_freeze_review_v1/review.json",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/target.json",
+        "docs/迭代/v0.724_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_formal_pipeline机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -44716,20 +44717,76 @@
         "No production intervention/Selection/V7."
       ],
       "protocol": {
-        "reserved_family": "66100xxx",
+        "review_canonical_sha256": "52cd100d865c3c7be5b5c0011e1228625179b4939ae316f8a8716b32236af0b2",
+        "target_canonical_sha256": "e39c7d7274ffda7c152db90bfabdb34c3b1cd7025651489f598068ef5898f056",
+        "target_file_sha256": "8d88a202e71c68d47c2608a82489235e8936cdaf8261064d42e41cf830069bc8",
+        "target_source_identity_count": 35,
+        "candidate_family": "66100xxx",
+        "panels": {
+          "P1": [
+            66100101,
+            66100132
+          ],
+          "P2": [
+            66100201,
+            66100232
+          ]
+        },
         "worlds": 64,
         "pre_source_search": 64,
         "post_birth_exposure_search": 64,
         "paired_followup": 24,
+        "realized_exposure_minimum_gate": null,
         "candidate_jobs_executed": 0,
-        "formal_panel_authorized": false,
+        "formal_execution_authorized_after_canonical_only": true,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-FORMAL-PIPELINE-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-FORMAL-PIPELINE-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-TARGET-FREEZE"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation target freeze; fresh66100 remains reserved clean and unexecuted.",
+      "result_summary": "Fresh66100 causal target is frozen after formal-pipeline development qualification. The target fixes 2x32 independent worlds, first-saturation64/64/24 dynamic regime, all-source mechanism-exact zero for no-exposure, exposed-conditional effect, uncertainty/reporting/interpretation contracts, 35 source identities and single-use raw execution. No candidate has run.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL"
+      ]
+    },
+    {
+      "id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL",
+      "type": "RAW_EXECUTION",
+      "status": "PENDING_SINGLE_USE_FRESH66100_CONVERSION_CAP_CAUSAL_RAW_EXECUTION",
+      "evidence_class": "RAW_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Execute the frozen fresh66100 2x32 first-saturation conversion-cap causal target exactly once and close raw integrity without scientific assessment.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_TARGET_FREEZE",
+      "source_doc": "docs/迭代/v0.725_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_target冻结.md",
+      "context_docs": [
+        "docs/迭代/v0.725_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_target冻结.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/target.json",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_target_freeze_review_v1/review.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Invoke the canonical formal entrypoint exactly once after target-freeze canonicalization.",
+        "No rerun/resume/replacement/window extension regardless of outcome or apparatus failure.",
+        "Raw execution only: do not interpret causal effect in the execution node.",
+        "Require target/source identity, final/partial tree and raw canonical integrity before assessment.",
+        "No production intervention/Selection/V7."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "e39c7d7274ffda7c152db90bfabdb34c3b1cd7025651489f598068ef5898f056",
+        "worlds": 64,
+        "max_workers": 16,
+        "single_use": true,
+        "candidate_family": "66100xxx",
+        "scientific_assessment_performed": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-TARGET-FREEZE"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending post-canonical single-use raw execution; fresh66100 currently unconsumed.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
