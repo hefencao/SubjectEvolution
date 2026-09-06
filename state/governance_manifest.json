@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-GENERIC-FIRST-NEWBORN-GENERATIONAL-DEPTH-VIABILITY",
   "active_task": {
-    "id": "EXECUTE_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
-    "status": "COMPLETE_UNIQUE_RAW_32_OF_32_FINAL_ASSESSMENT_NEXT",
-    "purpose": "Record the single-use exact32 passive observer raw execution without scientific interpretation.",
-    "next_p0": "ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
+    "id": "ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
+    "status": "COMPLETE_CHANNEL0_CURRENT_CELL_PRESENT_STORAGE_UNCLIPPED_ROUTE_HARD_STOP_NEXT",
+    "purpose": "Assess the immutable exact32 channel0 observer raw and localize the remaining owner without opening intervention.",
+    "next_p0": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP"
   },
-  "active_experiment_id": "EXECUTE_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
+  "active_experiment_id": "ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
   "next_experiment_ids": [
-    "ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
+    "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP"
   ],
-  "active_iteration_source": "docs/迭代/v0.751_generic_first_newborn_channel0_harvest_observer_panel_raw执行.md",
+  "active_iteration_source": "docs/迭代/v0.752_generic_first_newborn_channel0_harvest_observer_panel正式评估.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-RAW"
+    "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-ASSESSMENT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -122,7 +122,6 @@
     "minimum_han_characters": 80
   },
   "recent_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-RAW-EXECUTION",
     "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-ASSESSMENT",
     "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-TEMPORAL-COMPETITION-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RATE-BALANCE-CAUSAL-ASSAY-INFORMATION-VALUE",
@@ -145,7 +144,8 @@
     "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-INFORMATION-VALUE",
     "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-PREFLIGHT",
     "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-TARGET-FREEZE",
-    "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-RAW"
+    "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-RAW",
+    "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-ASSESSMENT"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -564,12 +564,13 @@
       "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_INFORMATION_VALUE",
       "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
       "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL_TARGET_FREEZE",
-      "EXECUTE_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
+      "EXECUTE_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
+      "ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
     ],
     "context_docs": [
-      "docs/迭代/v0.751_generic_first_newborn_channel0_harvest_observer_panel_raw执行.md",
-      "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/raw_execution.json",
-      "docs/迭代/v0.750_generic_first_newborn_channel0_harvest_observer_panel_target冻结.md"
+      "docs/迭代/v0.752_generic_first_newborn_channel0_harvest_observer_panel正式评估.md",
+      "studies/heredity_first_newborn_channel0_harvest_observer_panel_assessment_v1/assessment.json",
+      "docs/迭代/v0.751_generic_first_newborn_channel0_harvest_observer_panel_raw执行.md"
     ],
     "paused_nodes": [
       {

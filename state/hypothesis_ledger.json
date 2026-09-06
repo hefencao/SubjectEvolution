@@ -5065,7 +5065,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-FIRST-NEWBORN-GENERATIONAL-DEPTH-VIABILITY",
-      "status": "ACTIVE_CHANNEL0_OBSERVER_RAW_COMPLETE_ASSESSMENT_NEXT",
+      "status": "ACTIVE_CHANNEL0_OBSERVER_ASSESSED_ROUTE_HARD_STOP_NEXT",
       "question": "Why do prospectively selected first ordinary newborns almost never reach direct-descendant opportunity under current exact192 F1, and which generic carrier-viability stage is identifiable without tuning the environment to the observed outcome?",
       "competing_explanations": [
         {
@@ -5128,9 +5128,9 @@
         }
       ],
       "next_experiment_ids": [
-        "ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
+        "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP"
       ],
-      "note": "v0.751 unique exact32 raw invocation is complete:32/32 final,0 partial/failure, all source identities/T/24-step contracts exact,122 source HARVEST records captured but scientifically unassessed. Panel is consumed; next is read-only assessment under the v0.748 hard stop."
+      "note": "v0.752 assessment: channel0 immediate opportunity122/122, storage clip0/122; contextual p0 mean0.252800 vs inherited0.252980 (delta mean -0.000180, median0); realized selected0=36 vs expected30.842 (~1.083 SD). Exclusive single-channel allocation is leading, but the v0.748 hard-stop review must choose one owner branch or pause before any intervention."
     }
   ],
   "mechanism_proposals": [
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
+    "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP"
   ],
-  "note": "v0.751 unique exact32 raw invocation is complete:32/32 final,0 partial/failure, all source identities/T/24-step contracts exact,122 source HARVEST records captured but scientifically unassessed. Panel is consumed; next is read-only assessment under the v0.748 hard stop."
+  "note": "v0.752 assessment: channel0 immediate opportunity122/122, storage clip0/122; contextual p0 mean0.252800 vs inherited0.252980 (delta mean -0.000180, median0); realized selected0=36 vs expected30.842 (~1.083 SD). Exclusive single-channel allocation is leading, but the v0.748 hard-stop review must choose one owner branch or pause before any intervention."
 }

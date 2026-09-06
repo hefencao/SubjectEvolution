@@ -8193,6 +8193,17 @@
         "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-RAW"
       ],
       "next_p0": "ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-ASSESSMENT",
+      "experiment_id": "ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
+      "status": "ASSESSMENT_COMPLETE_ROUTE_HARD_STOP_REVIEW_REQUIRED",
+      "source_doc": "docs/迭代/v0.752_generic_first_newborn_channel0_harvest_observer_panel正式评估.md",
+      "decision": "Accept the immutable32-source assessment. Current-cell channel0 opportunity is present122/122, storage clipping is0/122, and contextual p0 remains near inherited baseline; exclusive keyed allocation is the leading upstream architecture explanation, but because contextual deltas are nonzero and opportunity quantity remains a separate lifecycle consideration, do not jump directly to intervention. Execute the required zero-Simulation route hard-stop review and choose one owner/source review or pause.",
+      "evidence_ids": [
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-ASSESSMENT"
+      ],
+      "next_p0": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP"
     }
   ]
 }

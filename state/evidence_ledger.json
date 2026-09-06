@@ -25484,6 +25484,46 @@
         "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-TARGET-FREEZE"
       ],
       "claim_boundary": "Raw execution integrity only. The122 HARVEST count is a denominator/completeness check; opportunity, p0, sampling, storage and support-stratum scientific composition remain unread until the separate assessment. No rerun/replacement/intervention authority."
+    },
+    {
+      "id": "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-ASSESSMENT",
+      "experiment_id": "ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "status": "CHANNEL0_CURRENT_CELL_PRESENT_STORAGE_UNCLIPPED_CONTEXTUAL_P0_NEAR_BASELINE_EXCLUSIVE_ALLOCATION_LEADING",
+      "source_doc": "docs/迭代/v0.752_generic_first_newborn_channel0_harvest_observer_panel正式评估.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "assessment_canonical_sha256": "600085b34197a7293c7e049e53a9b632343135cbcab2ae28fae77144aacfd336",
+        "source_count": 32,
+        "harvest_event_count": 122,
+        "channel0_opportunity_positive_events": 122,
+        "channel0_opportunity_zero_events": 0,
+        "channel0_storage_clipped_events": 0,
+        "contextual_p0_changed_events": 80,
+        "contextual_delta_p0_mean": -0.00018010373975409837,
+        "contextual_delta_p0_median": 0.0,
+        "expected_selected0_sum_p0": 30.84161376953125,
+        "realized_selected0": 36,
+        "sampling_standardized_difference": 1.0826557803513064,
+        "gross_insufficient25_expected_selected0": 21.92352294921875,
+        "gross_insufficient25_realized_selected0": 21,
+        "gross_sufficient5_expected_selected0": 6.597412109375,
+        "gross_sufficient5_realized_selected0": 12,
+        "next_component": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP"
+      },
+      "artifacts": [
+        "docs/迭代/v0.752_generic_first_newborn_channel0_harvest_observer_panel正式评估.md",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_assessment_v1/README.md",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_assessment_v1/assessor.py",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_assessment_v1/assessment.json",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_assessment_v1/test_assessor.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-RAW"
+      ],
+      "claim_boundary": "Immutable-raw event-level assessment only. It rules out current-cell channel0 absence and storage clipping as explanations for the86 selected-other events and shows contextual p0 changes are small relative to inherited baseline. It does not itself qualify an allocation defect or authorize environment/resource/policy/Knowledge/Selection/V7 changes. Gross25/5 strata remain support/outcome-linked, not independent causal groups."
     }
   ]
 }

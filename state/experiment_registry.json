@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
+  "active_experiment_id": "ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
   "next_experiment_ids": [
-    "ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
+    "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP"
   ],
   "experiments": [
     {
@@ -46121,17 +46121,17 @@
     {
       "id": "ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
       "type": "ASSESSMENT",
-      "status": "PENDING_IMMUTABLE_RAW_SCIENTIFIC_ASSESSMENT",
+      "status": "COMPLETE_CHANNEL0_CURRENT_CELL_PRESENT_STORAGE_UNCLIPPED_CONTEXTUAL_P0_NEAR_BASELINE_ROUTE_HARD_STOP_NEXT",
       "evidence_class": "FORMAL_ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Assess the immutable32-source passive-observer raw against the frozen channel0 opportunity/preference/sampling/storage readouts, then obey the post-assessment route hard stop.",
       "parent_experiment_id": "EXECUTE_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
-      "source_doc": "docs/迭代/v0.751_generic_first_newborn_channel0_harvest_observer_panel_raw执行.md",
+      "source_doc": "docs/迭代/v0.752_generic_first_newborn_channel0_harvest_observer_panel正式评估.md",
       "context_docs": [
+        "docs/迭代/v0.752_generic_first_newborn_channel0_harvest_observer_panel正式评估.md",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_assessment_v1/assessment.json",
         "docs/迭代/v0.751_generic_first_newborn_channel0_harvest_observer_panel_raw执行.md",
-        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/raw_execution.json",
-        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/target.json",
-        "studies/generic_first_newborn_channel0_harvest_observer_information_value_review_v1/review.json"
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/target.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -46142,18 +46142,67 @@
         "No environment/resource/policy/Knowledge/Selection/V7 intervention."
       ],
       "protocol": {
-        "target_canonical_sha256": "15a1c3f269ab7681ea6d9e4da22e9ed52f3b5e1c1dce30bb9514acdb0ce38901",
-        "execution_canonical_sha256": "5bc536f385884b852a91d36326f7eb4bff61869c20c28d3b03d7c0d831162769",
+        "assessment_canonical_sha256": "600085b34197a7293c7e049e53a9b632343135cbcab2ae28fae77144aacfd336",
         "source_count": 32,
-        "harvest_event_expected": 122,
+        "harvest_event_count": 122,
+        "channel0_opportunity_positive_events": 122,
+        "channel0_opportunity_zero_events": 0,
+        "channel0_storage_clipped_events": 0,
+        "effective_p0_mean": 0.25280011286501025,
+        "inherited_baseline_p0_mean": 0.25298021660476433,
+        "contextual_delta_p0_mean": -0.00018010373975409837,
+        "contextual_delta_p0_median": 0.0,
+        "contextual_p0_changed_events": 80,
+        "expected_selected0_sum_p0": 30.84161376953125,
+        "realized_selected0": 36,
+        "sampling_standardized_difference": 1.0826557803513064,
         "simulation_runs": 0,
+        "raw_mutation": false,
         "intervention_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-RAW"
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-RAW",
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending read-only scientific assessment of immutable raw.",
+      "result_summary": "Read-only assessment finds channel0 immediate opportunity positive in122/122 real HARVEST events and storage clipping0/122. Effective contextual p0 remains very close to inherited baseline (mean delta -0.000180, median0), while realized selected0=36 vs sum(p0)=30.842 (~+1.083 SD) with exact keyed reconstruction. Immediate channel0 absence, broad storage clipping and strong contextual suppression are not primary explanations; inherited/general preference plus exclusive keyed single-channel allocation is the leading architecture-level explanation, but the route hard-stop review must select the next owner review before any mechanism claim/intervention.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_POST_ASSESSMENT_ROUTE_HARD_STOP_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Apply the v0.748 post-assessment hard stop to the immutable observer assessment: choose exactly one A/B/C/D owner/source review branch or pause generic lifecycle, without new observer data or Simulation.",
+      "parent_experiment_id": "ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
+      "source_doc": "docs/迭代/v0.752_generic_first_newborn_channel0_harvest_observer_panel正式评估.md",
+      "context_docs": [
+        "docs/迭代/v0.752_generic_first_newborn_channel0_harvest_observer_panel正式评估.md",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_assessment_v1/assessment.json",
+        "studies/generic_first_newborn_channel0_harvest_observer_information_value_review_v1/review.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation and no new observer readout.",
+        "Treat P1/P2 and gross support strata as support only.",
+        "Do not convert contextual nonzero delta into a defect merely because it is not byte-exact zero; assess magnitude against the frozen branch meaning.",
+        "Choose one owner/source review branch or pause generic lifecycle; no automatic deeper observer panel.",
+        "No environment/resource/policy/Knowledge/Selection/V7 intervention."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "new_observer_runs": 0,
+        "intervention_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-ASSESSMENT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending route hard-stop review over immutable assessment.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

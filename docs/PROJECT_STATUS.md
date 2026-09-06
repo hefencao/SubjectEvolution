@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.751 已从 v0.750 frozen target canonical HEAD 完成唯一一次 raw-only all32 invocation：**32/32 final、0 partial、0 failure**，source identity / frozen T / 24-step branch record 均 **32/32 exact**；execution canonical=`5bc536f3…2769`。raw observer共捕获122个真实source HARVEST event，仅作为denominator完整性检查，本轮未读取 opportunity/p0/storage科学组成。panel已永久consumed，禁止rerun/resume/replacement。下一 P0：`ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL`，只读immutable raw并执行frozen readouts；assessment后必须遵守route hard stop。
+v0.752 已完成 immutable raw 正式评估：122/122真实HARVEST事件当时channel0 immediate opportunity均>0，storage clip=0/122；effective p0 mean≈0.252800，inherited baseline≈0.252980，contextual delta mean≈-0.000180、median=0；`sum(p0)` expected selected0≈30.842，realized=36（约+1.083σ），且keyed draw逐event exact。因而current-cell channel0缺席、广泛storage阻塞、contextual module强烈压低energy preference都不再是主要解释；最受支持的是 inherited/general resource preference + exclusive keyed single-channel allocation按设计把多数HARVEST分给其它channel。下一 P0：`REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP`，只读assessment在既有A/B/C/D中选一个owner review或暂停，禁止再加observer。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.751 unique raw 已32/32 final且全部identity/T/24-step exact；panel consumed，当前只进入read-only assessment。结果后只能选一个owner review或暂停generic lifecycle，不得自动新增更细observer。
+- `[MAIN-EXP]`：v0.752 已把122个HARVEST的current-cell opportunity / contextual p0 / keyed sampling / storage clipping正式拆开；A即时机会缺席与D storage阻塞不支持，B contextual强压低不支持为主因，C inherited/general preference + exclusive allocation最受支持。当前执行route hard-stop review，不再采新observer数据。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
