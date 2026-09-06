@@ -1,7 +1,9 @@
 {
   "format_version": 1,
-  "active_experiment_id": "IMPLEMENT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK",
-  "next_experiment_ids": [],
+  "active_experiment_id": "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_QUALIFICATION_BOUNDARY_SOURCE_FIRST",
+  "next_experiment_ids": [
+    "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_ACTIVATION_COMPOSITION"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -39927,6 +39929,109 @@
       ],
       "formal_evidence": false,
       "result_summary": "Engineering0.288.0 default-off dedicated epistemic query readback is FULL-validated and accepted. Storage v15/runtime v30 preserve old-checkpoint disabled defaults; same-graph whole-node query/request phenotype, receiver-local content-level ranking, staged max2 reservation/25D overlay and one world settlement pass focused CPU/GPU integration. The final unchanged-source bounded FULL completed63/63 batches over297 core files/5 shards with complete=true, passed=true, 0 failed batches and 0 timeout on fingerprint 7c521141a4daa6efa4d7eb3873242fcccb88a00026dab6239ed42f810dc8d5fd. Natural query formation, retrieval utility, Knowledge-ON ecology, Selection and V7 remain unqualified.",
+      "development_seeds": [],
+      "next_experiment_ids": []
+    },
+    {
+      "id": "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_QUALIFICATION_BOUNDARY_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "COMPLETE_NATURAL_READBACK_UTILITY_NOT_IDENTIFIABLE_ACTIVATION_COMPOSITION_PREFLIGHT_NEXT",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Determine whether natural query formation and later-readback utility are currently identifiable after the0.288.0 default-off substrate acceptance, separating activation, structural supply, runtime request, reservoir opportunity, hit, causal information use and net utility.",
+      "parent_experiment_id": "IMPLEMENT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK",
+      "source_doc": "docs/迭代/v0.641_post_86d_natural_epistemic_readback_qualification_boundary_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.641_post_86d_natural_epistemic_readback_qualification_boundary_source-first审查.md",
+        "studies/knowledge_epistemic_readback_natural_qualification_review_v1/review.json",
+        "docs/迭代/v0.640_post_86d_dedicated_epistemic_query_readback工程实现.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
+        "src/se/subject_vm/profiles.py",
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/lifecycle.py",
+        "src/se/cfg.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation/source-first review only; do not activate Knowledge-ON ecology or change shared runtime.",
+        "Do not interpret default-off zero query/request/readback as a scientific negative.",
+        "Do not tune0.5/0.8/readback costs or birth mutation rates from outcomes; generic existing structural mutation scales must be reviewed first.",
+        "Do not use seeded semantic knowledge, future hit/Action/fitness source selection, oracle query construction or legacy knowledge routers.",
+        "Selection and V7 remain HOLD."
+      ],
+      "protocol": {
+        "source_first": true,
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "source_facts_passed": 16,
+        "source_facts_total": 16,
+        "review_contracts_passed": 22,
+        "review_contracts_total": 22,
+        "classification": "NATURAL_READBACK_UTILITY_NOT_YET_IDENTIFIABLE_ACTIVATION_COMPOSITION_AND_SUPPLY_PREFLIGHT_REQUIRED",
+        "direct_utility_panel_authorized": false,
+        "activation_composition_preflight_required": true,
+        "qualification_layers": [
+          "activation_composition",
+          "heritable_structural_supply",
+          "runtime_request_supply",
+          "older_content_opportunity",
+          "content_hit_exposure",
+          "causal_information_use",
+          "ordinary_consequence_net_utility"
+        ],
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-ENGINEERING",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-QUALIFICATION-BOUNDARY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "16/16 source facts and22/22 review contracts show that direct natural readback utility is not yet identifiable: accepted0.288.0 is default-off, unified production/F1 does not compose epistemic packet+ingress+readback evolution, and zero readback would therefore confound activation absence with capability. Qualification must separate activation, heritable structural supply, runtime request, older-content opportunity, hit/exposure, causal information use and net ordinary-consequence utility. Zero-Simulation activation-composition preflight is next; Knowledge-ON ecology, Selection and V7 remain HOLD.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_ACTIVATION_COMPOSITION"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_ACTIVATION_COMPOSITION",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_ZERO_SIM_NATURAL_EPISTEMIC_READBACK_ACTIVATION_COMPOSITION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically validate a legal role-neutral Knowledge-ON activation composition over existing epistemic packet+ingress+accepted readback, generic mutation-scale candidates and observer-only separated supply/request/opportunity/hit/cost recording before any fresh natural panel.",
+      "parent_experiment_id": "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_QUALIFICATION_BOUNDARY_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.641_post_86d_natural_epistemic_readback_qualification_boundary_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.641_post_86d_natural_epistemic_readback_qualification_boundary_source-first审查.md",
+        "studies/knowledge_epistemic_readback_natural_qualification_review_v1/review.json",
+        "docs/迭代/v0.640_post_86d_dedicated_epistemic_query_readback工程实现.md",
+        "src/se/subject_vm/profiles.py",
+        "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+        "src/se/cfg.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation mechanical preflight only; do not run fresh ecology.",
+        "Keep legacy policy/latent/sparse/working-memory knowledge routers disabled and forbid seeded content.",
+        "Prefer existing generic F1 ecological mutation scales as the first candidate; standing bootstrap is supply control only.",
+        "Do not tune mutation rates or frozen readback thresholds/costs to obtain positive supply.",
+        "Recorder observables must remain observer-only and separately expose genotype supply, runtime request, older-copy opportunity, hit/exposure and cost."
+      ],
+      "protocol": {
+        "mechanical_only": true,
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-QUALIFICATION-BOUNDARY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation activation-composition preflight; no natural utility or supply result exists yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

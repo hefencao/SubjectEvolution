@@ -6983,6 +6983,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-ENGINEERING"
       ],
       "next_p0": null
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-QUALIFICATION-BOUNDARY-REVIEW",
+      "experiment_id": "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_QUALIFICATION_BOUNDARY_SOURCE_FIRST",
+      "status": "BLOCK_DIRECT_UTILITY_PANEL_ACTIVATION_COMPOSITION_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.641_post_86d_natural_epistemic_readback_qualification_boundary_source-first审查.md",
+      "decision": "Do not run a direct natural readback-utility panel from the accepted default-off0.288.0 substrate. First mechanically compose the existing physical epistemic packet, ingress and dedicated readback with role-neutral evolution supply and observer-only separated recording. Treat standing bootstrap only as supply control; do not tune mutation/readback thresholds from outcomes. After composition, qualify structural supply, runtime request, older-content opportunity, hit, causal information use and net utility as distinct estimands.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-QUALIFICATION-BOUNDARY-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_ACTIVATION_COMPOSITION"
     }
   ]
 }

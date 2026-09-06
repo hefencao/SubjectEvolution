@@ -21116,6 +21116,48 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-PREFLIGHT"
       ],
       "claim_boundary": "Shared engineering acceptance only. It establishes a default-off production later-readback substrate with inherited query/request structure, content-level receiver-local selection and paid max2 neural re-entry. It does not qualify natural query formation, semantic correctness, retrieval utility, Knowledge-ON ecology, fitness benefit, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-QUALIFICATION-BOUNDARY-REVIEW",
+      "experiment_id": "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_QUALIFICATION_BOUNDARY_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "NATURAL_READBACK_UTILITY_NOT_IDENTIFIABLE_ACTIVATION_COMPOSITION_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.641_post_86d_natural_epistemic_readback_qualification_boundary_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "NATURAL_READBACK_UTILITY_NOT_YET_IDENTIFIABLE_ACTIVATION_COMPOSITION_AND_SUPPLY_PREFLIGHT_REQUIRED",
+        "source_facts_passed": 16,
+        "source_facts_total": 16,
+        "review_contracts_passed": 22,
+        "review_contracts_total": 22,
+        "accepted_substrate_default_off": true,
+        "direct_utility_panel_authorized": false,
+        "activation_composition_preflight_required": true,
+        "default_unified_readback_enabled": false,
+        "default_knowledge_enabled": false,
+        "default_readback_evolution_enabled": false,
+        "generic_ecological_outer_mutation_candidate": 0.01,
+        "generic_field_mutation_candidate": 0.65,
+        "generic_gate_mutation_std_candidate": 0.25,
+        "standing_bootstrap_outer_control": 0.75,
+        "standing_bootstrap_is_natural_evidence": false,
+        "qualification_layer_count": 7,
+        "canonical_sha256": "06e2ce2b3aa653c04a3c7da45a606ca161a621195c710a4394b6e611bd7d7a72",
+        "next_component": "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_ACTIVATION_COMPOSITION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.641_post_86d_natural_epistemic_readback_qualification_boundary_source-first审查.md",
+        "studies/knowledge_epistemic_readback_natural_qualification_review_v1/review.py",
+        "studies/knowledge_epistemic_readback_natural_qualification_review_v1/review.json",
+        "studies/knowledge_epistemic_readback_natural_qualification_review_v1/test_review.py",
+        "studies/knowledge_epistemic_readback_natural_qualification_review_v1/README.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-ENGINEERING"
+      ],
+      "claim_boundary": "Zero-Simulation qualification-boundary review only. It does not activate readback evolution, demonstrate natural query supply, retrieval usefulness, semantic correctness, fitness benefit, Knowledge-ON ecology, Selection or V7."
     }
   ]
 }

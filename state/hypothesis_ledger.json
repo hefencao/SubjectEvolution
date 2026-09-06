@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_PERSISTENT_READBACK_SHARED_ENGINEERING_ACCEPTED_NATURAL_QUERY_UTILITY_UNQUALIFIED",
+      "status": "ACTIVE_NATURAL_READBACK_UTILITY_ACTIVATION_COMPOSITION_PREFLIGHT_REQUIRED",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2803,8 +2803,10 @@
           ]
         }
       ],
-      "next_experiment_ids": [],
-      "note": "v0.640 accepts the default-off dedicated later-readback substrate after final bounded FULL63/63 on fingerprint 7c521141a4daa6efa4d7eb3873242fcccb88a00026dab6239ed42f810dc8d5fd. Graph-owned query/request, persistent content authority, staged max2 re-entry and settlement are engineering-closed; natural query formation/usefulness remain unqualified."
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_ACTIVATION_COMPOSITION"
+      ],
+      "note": "v0.641 blocks a direct utility panel: accepted readback is default-off and natural activation/supply are not yet composed. Next P0 is zero-Simulation activation-composition preflight; no natural utility negative exists."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6252,6 +6254,8 @@
     ],
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
-  "next_experiment_ids": [],
-  "note": "v0.640 closes shared engineering acceptance for default-off dedicated epistemic later readback at0.288.0/storage-v15/runtime-v30. Final bounded FULL passed63/63 over297 core files/5 shards on fingerprint 7c521141a4daa6efa4d7eb3873242fcccb88a00026dab6239ed42f810dc8d5fd. Natural query formation, retrieval utility, Knowledge-ON ecology, Selection and V7 remain unqualified and require a separate source-first review."
+  "next_experiment_ids": [
+    "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_ACTIVATION_COMPOSITION"
+  ],
+  "note": "v0.641 source-first review finds natural readback utility not yet identifiable because0.288.0 is accepted default-off and current production/F1 does not compose epistemic packet+ingress+readback evolution. Zero-Simulation activation-composition preflight is next; supply, request, older-content opportunity, hit, causal information use and net utility remain separate unqualified layers."
 }
