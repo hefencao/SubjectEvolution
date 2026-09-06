@@ -1,0 +1,70 @@
+{
+  "schema": "se-v0649-runtime-request-pipeline-development-diagnostic-v1",
+  "seed": 5201,
+  "arm": "intact-lifetime-plasticity",
+  "readback_composed": true,
+  "formal_or_fresh_science": false,
+  "phase_step_calls": 66,
+  "first_joint_newborn_entity_id": 0,
+  "first_joint_newborn_birth_phase_step": 0,
+  "status": "BLOCKED_STALE_OBJECTIVE_ITEM_TARGET_AFTER_SAME_STEP_DEATH",
+  "failure_phase_step": 66,
+  "failure_sim_tick_after_increment": 66,
+  "error": "working-set objective-item target identity is stale",
+  "same_step_deaths": [
+    {
+      "row": 5,
+      "entity_id": 6,
+      "subject_id": 1000000010
+    },
+    {
+      "row": 65,
+      "entity_id": 66,
+      "subject_id": 1000000129
+    }
+  ],
+  "stale_objective_items": [
+    {
+      "owner_entity_id": 19,
+      "owner_subject_id": 1000000036,
+      "objective_item_slot": 0,
+      "objective_item_id": 281474976721386,
+      "parent_item_id": 0,
+      "target_entity_id": 6,
+      "target_subject_id": 1000000010,
+      "live_target_subject_id": null
+    },
+    {
+      "owner_entity_id": 19,
+      "owner_subject_id": 1000000036,
+      "objective_item_slot": 1,
+      "objective_item_id": 281474976721440,
+      "parent_item_id": 0,
+      "target_entity_id": 6,
+      "target_subject_id": 1000000010,
+      "live_target_subject_id": null
+    },
+    {
+      "owner_entity_id": 19,
+      "owner_subject_id": 1000000036,
+      "objective_item_slot": 2,
+      "objective_item_id": 281474976721277,
+      "parent_item_id": 0,
+      "target_entity_id": 6,
+      "target_subject_id": 1000000010,
+      "live_target_subject_id": null
+    },
+    {
+      "owner_entity_id": 19,
+      "owner_subject_id": 1000000036,
+      "objective_item_slot": 3,
+      "objective_item_id": 281474976721332,
+      "parent_item_id": 0,
+      "target_entity_id": 6,
+      "target_subject_id": 1000000010,
+      "live_target_subject_id": null
+    }
+  ],
+  "all_stale_targets_are_same_step_deaths": true,
+  "canonical_sha256": "aa67d7d383856536ba342135b7e825fafc9c2dfda038737593d8543b97ce1d5e"
+}

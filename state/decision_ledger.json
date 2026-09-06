@@ -7071,6 +7071,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PREREGISTRATION-REVIEW"
       ],
       "next_p0": "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE",
+      "status": "BLOCK_FRESH_RUNTIME_REQUEST_PANEL_REPAIR_SHARED_DEAD_TARGET_LIFECYCLE_NEXT",
+      "source_doc": "docs/迭代/v0.649_post_86d_natural_epistemic_readback_runtime_request_panel_pipeline机械预检.md",
+      "decision": "Do not freeze or execute a fresh runtime-request panel yet. Exact baseline F1 and the accepted readback-composed F1 both fail because a live working-set owner can retain ObjectiveItems targeting an entity that died later in the same world step. Preserve the invariant and seed; first source-review a generic stable-identity death-lifecycle invalidation that drops dead-target items and parent-missing descendants without rebinding, then implement it as separate engineering and re-preflight the same panel pipeline.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PIPELINE-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR_SOURCE_FIRST"
     }
   ]
 }

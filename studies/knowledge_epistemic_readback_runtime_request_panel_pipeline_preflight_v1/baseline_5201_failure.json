@@ -1,0 +1,70 @@
+{
+  "schema": "se-v0649-runtime-request-pipeline-development-diagnostic-v1",
+  "seed": 5201,
+  "arm": "intact-lifetime-plasticity",
+  "readback_composed": false,
+  "formal_or_fresh_science": false,
+  "phase_step_calls": 80,
+  "first_joint_newborn_entity_id": 0,
+  "first_joint_newborn_birth_phase_step": 0,
+  "status": "BLOCKED_STALE_OBJECTIVE_ITEM_TARGET_AFTER_SAME_STEP_DEATH",
+  "failure_phase_step": 80,
+  "failure_sim_tick_after_increment": 80,
+  "error": "working-set objective-item target identity is stale",
+  "same_step_deaths": [
+    {
+      "row": 70,
+      "entity_id": 71,
+      "subject_id": 1000000134
+    },
+    {
+      "row": 72,
+      "entity_id": 73,
+      "subject_id": 1000000136
+    }
+  ],
+  "stale_objective_items": [
+    {
+      "owner_entity_id": 18,
+      "owner_subject_id": 1000000034,
+      "objective_item_slot": 0,
+      "objective_item_id": 281474976724268,
+      "parent_item_id": 0,
+      "target_entity_id": 73,
+      "target_subject_id": 1000000136,
+      "live_target_subject_id": null
+    },
+    {
+      "owner_entity_id": 18,
+      "owner_subject_id": 1000000034,
+      "objective_item_slot": 1,
+      "objective_item_id": 281474976724327,
+      "parent_item_id": 0,
+      "target_entity_id": 73,
+      "target_subject_id": 1000000136,
+      "live_target_subject_id": null
+    },
+    {
+      "owner_entity_id": 18,
+      "owner_subject_id": 1000000034,
+      "objective_item_slot": 2,
+      "objective_item_id": 281474976724387,
+      "parent_item_id": 0,
+      "target_entity_id": 73,
+      "target_subject_id": 1000000136,
+      "live_target_subject_id": null
+    },
+    {
+      "owner_entity_id": 18,
+      "owner_subject_id": 1000000034,
+      "objective_item_slot": 3,
+      "objective_item_id": 281474976724447,
+      "parent_item_id": 0,
+      "target_entity_id": 73,
+      "target_subject_id": 1000000136,
+      "live_target_subject_id": null
+    }
+  ],
+  "all_stale_targets_are_same_step_deaths": true,
+  "canonical_sha256": "f0e215b94a3c739c9a08b66c4a7a2340b217755dfbf8f89f4c02abe7b0c4f281"
+}

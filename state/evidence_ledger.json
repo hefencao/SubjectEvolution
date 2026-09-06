@@ -21465,6 +21465,47 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-OBSERVER-PREFLIGHT"
       ],
       "claim_boundary": "Zero-fresh panel design only. It selects source timing/horizon and stop rules but does not execute a fresh source or qualify runtime request, older-content hit, utility, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "PIPELINE_BLOCKED_BY_SHARED_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_GAP",
+      "source_doc": "docs/迭代/v0.649_post_86d_natural_epistemic_readback_runtime_request_panel_pipeline机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 146,
+      "formal": false,
+      "findings": {
+        "source_facts_passed": 12,
+        "source_facts_total": 12,
+        "mechanical_contracts_passed": 12,
+        "mechanical_contracts_total": 12,
+        "development_seed": 5201,
+        "baseline_failure_phase_step": 80,
+        "composed_failure_phase_step": 66,
+        "baseline_all_stale_targets_same_step_deaths": true,
+        "composed_all_stale_targets_same_step_deaths": true,
+        "composed_first_joint_newborn_before_failure": false,
+        "baseline_diagnostic_sha256": "f0e215b94a3c739c9a08b66c4a7a2340b217755dfbf8f89f4c02abe7b0c4f281",
+        "composed_diagnostic_sha256": "aa67d7d383856536ba342135b7e825fafc9c2dfda038737593d8543b97ce1d5e",
+        "canonical_sha256": "dc99900447abd47dcc61f0a825e006aedd6a28a9f6f1444760fba430692e437c",
+        "classification": "PIPELINE_BLOCKED_BY_SHARED_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_GAP",
+        "next_component": "REVIEW_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.649_post_86d_natural_epistemic_readback_runtime_request_panel_pipeline机械预检.md",
+        "studies/knowledge_epistemic_readback_runtime_request_panel_pipeline_preflight_v1/README.md",
+        "studies/knowledge_epistemic_readback_runtime_request_panel_pipeline_preflight_v1/diagnose.py",
+        "studies/knowledge_epistemic_readback_runtime_request_panel_pipeline_preflight_v1/baseline_5201_failure.json",
+        "studies/knowledge_epistemic_readback_runtime_request_panel_pipeline_preflight_v1/composed_5201_failure.json",
+        "studies/knowledge_epistemic_readback_runtime_request_panel_pipeline_preflight_v1/preflight.py",
+        "studies/knowledge_epistemic_readback_runtime_request_panel_pipeline_preflight_v1/preflight.json",
+        "studies/knowledge_epistemic_readback_runtime_request_panel_pipeline_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PREREGISTRATION-REVIEW"
+      ],
+      "claim_boundary": "Development-only pipeline blocker evidence. It identifies a shared ObjectiveItem death-target lifecycle defect before any first joint source/request outcome and does not qualify natural runtime request, hit, utility, Selection or V7."
     }
   ]
 }
