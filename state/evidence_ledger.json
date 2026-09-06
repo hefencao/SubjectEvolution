@@ -22569,6 +22569,48 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation design/admission review only; candidate654 identities are unconsumed and no descendant prevalence or readback capability is measured."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FRESH654_TARGET_FROZEN_ACTUAL_RUNNER_DEVELOPMENT_VALIDATED",
+      "source_doc": "docs/迭代/v0.677_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel预注册.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 384,
+      "formal": false,
+      "findings": {
+        "target_canonical_sha256": "177682901b9ad42e057de9c087ff2fe87f5c663af78d317448ba46d353594ff3",
+        "actual_runner_development_preflight_sha256": "6488332893064b70e17abe70b083ad8129868ce11fa177552d5b125d451277a4",
+        "fresh_family": "654xxx",
+        "panel_1_seed_range": [
+          654101,
+          654132
+        ],
+        "panel_2_seed_range": [
+          654133,
+          654164
+        ],
+        "independent_source_count": 64,
+        "source_identity_count": 18,
+        "result_root_absent_at_freeze": true,
+        "fresh_scientific_runs": 0,
+        "next_component": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.677_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel预注册.md",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1/README.md",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1/contract.py",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1/run_panel.py",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1/development_runner_preflight.py",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1/development_runner_preflight.json",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1/target.json",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-PREREG-REVIEW"
+      ],
+      "claim_boundary": "Preregistration plus development-only actual-runner validation; no654 outcome or descendant-opportunity prevalence has been observed."
     }
   ]
 }

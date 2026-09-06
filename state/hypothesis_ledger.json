@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FRESH654_DESCENDANT_OPPORTUNITY_PREREGISTRATION_NEXT",
+      "status": "ACTIVE_FRESH654_DESCENDANT_OPPORTUNITY_PREREGISTERED_EXECUTION_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL"
+        "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL"
       ],
-      "note": "v0.676 admits a64-world 2x32 exact192 source-conditioned descendant-opportunity control. Candidate654101..654164 is clean across repo/results/history/filename token audits; zero positive remains valid and no fresh outcome is consumed."
+      "note": "v0.677 freezes the fresh654 2x32 exact192 descendant-opportunity target after actual-runner5204/5205 development validation. Result root is absent and654 remains unconsumed; one single-use raw execution is next."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL"
+    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL"
   ],
-  "note": "v0.676 design review admits fresh654 descendant-opportunity preregistration only. No target is frozen and no654 world has run."
+  "note": "v0.677 canonical preregistration is the gate before the only authorized fresh654 runner invocation. No654 outcome has been consumed in prereg."
 }

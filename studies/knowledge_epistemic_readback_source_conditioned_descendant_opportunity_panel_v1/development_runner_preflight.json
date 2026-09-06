@@ -1,0 +1,41 @@
+{
+  "canonical_sha256": "6488332893064b70e17abe70b083ad8129868ce11fa177552d5b125d451277a4",
+  "development_seeds": [
+    5204,
+    5205
+  ],
+  "development_summary": [
+    {
+      "descendant_lineage_birth_count": 0,
+      "direct_descendant_count": 0,
+      "ordinary_birth_count": 12,
+      "seed": 5204,
+      "source_phase": 7
+    },
+    {
+      "descendant_lineage_birth_count": 0,
+      "direct_descendant_count": 0,
+      "ordinary_birth_count": 8,
+      "seed": 5205,
+      "source_phase": 14
+    }
+  ],
+  "fresh_scientific_runs": 0,
+  "mechanical_contract_passed": 12,
+  "mechanical_contract_total": 12,
+  "mechanical_contracts": {
+    "both_exact192": true,
+    "both_first_newborn_sources_available": true,
+    "development_result_root_temporary": true,
+    "development_seeds_only": true,
+    "fresh_scientific_runs_zero": true,
+    "never_run_until_descendant": true,
+    "no_horizon_extension": true,
+    "parent_ids_present": true,
+    "process_pool_two_workers_complete": true,
+    "same_actual_runner_run_sources_used": true,
+    "source_selection_is_first_birth": true,
+    "source_selection_outcome_blind": true
+  },
+  "schema": "se-source-conditioned-descendant-opportunity-runner-development-preflight-v1"
+}
