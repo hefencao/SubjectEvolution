@@ -8072,6 +8072,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-INFORMATION-VALUE-REVIEW"
       ],
       "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL_PIPELINE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-PANEL-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL_PIPELINE",
+      "status": "ACCEPT_REPLENISHMENT_FORMAL_PIPELINE_FREEZE_TARGET_NEXT",
+      "source_doc": "docs/迭代/v0.741_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_panel_pipeline机械预检.md",
+      "decision": "Accept the exact future T-only replenishment worker/ProcessPool/atomic shell after two-source development exercise. Freeze the32-source target and runner identity before scientific replay; do not add another scientific mechanism or fresh family.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-PANEL-PIPELINE-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_TARGET_FREEZE"
     }
   ]
 }

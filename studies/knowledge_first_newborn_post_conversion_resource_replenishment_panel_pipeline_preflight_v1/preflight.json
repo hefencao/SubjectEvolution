@@ -1,0 +1,40 @@
+{
+  "schema": "se-first-newborn-post-conversion-resource-replenishment-panel-pipeline-preflight-v1",
+  "development_seeds": [
+    66100103,
+    66100107
+  ],
+  "source_facts": {
+    "review_exact": true,
+    "development2": true,
+    "final2": true,
+    "partial0": true,
+    "all_source_identity_exact": true,
+    "all_T_frozen_exact": true,
+    "records24_each": true,
+    "all_store_closure": true,
+    "duplicate_root_fail_closed": true,
+    "current_worktree_worker_paths": true
+  },
+  "source_fact_passed": 10,
+  "source_fact_total": 10,
+  "mechanical_contracts": {
+    "development_only": true,
+    "scientific_all32_runs_zero": true,
+    "same_execute_seed_future_formal": true,
+    "processpool_exercised": true,
+    "atomic_partial_final_exercised": true,
+    "target_absent": true,
+    "no_shared_runtime_change": true,
+    "no_scientific_assessment": true,
+    "no_new_fresh": true,
+    "no_intervention": true
+  },
+  "mechanical_contract_passed": 10,
+  "mechanical_contract_total": 10,
+  "classification": "REPLENISHMENT_PANEL_FORMAL_PIPELINE_MECHANICALLY_VALID_TARGET_FREEZE_NEXT",
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_TARGET_FREEZE",
+  "scientific_all32_runs": 0,
+  "shared_runtime_change": false,
+  "canonical_sha256": "a771a01585d68ad799bcf9556f61c014b9d767378580f369df5680afa96d6fcb"
+}

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER_INFORMATION_VALUE",
+  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL_PIPELINE",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL_PIPELINE"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_TARGET_FREEZE"
   ],
   "experiments": [
     {
@@ -45564,16 +45564,16 @@
     {
       "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL_PIPELINE",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_ALL32_REPLENISHMENT_PANEL_PIPELINE_PREFLIGHT",
+      "status": "COMPLETE_REPLENISHMENT_PANEL_FORMAL_PIPELINE_MECHANICALLY_VALID_TARGET_FREEZE_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Exercise the exact future T-only replenishment observer worker through ProcessPool and atomic persistence on development-consumed sources before the fixed32 scientific replay.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER_INFORMATION_VALUE",
-      "source_doc": "docs/迭代/v0.740_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_observer_information_value重审.md",
+      "source_doc": "docs/迭代/v0.741_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_panel_pipeline机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.740_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_observer_information_value重审.md",
-        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_information_value_review_v1/review.json",
-        "docs/迭代/v0.739_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_observer机械预检.md"
+        "docs/迭代/v0.741_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_panel_pipeline机械预检.md",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_panel_pipeline_preflight_v1/preflight.json",
+        "docs/迭代/v0.740_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_observer_information_value重审.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -45583,19 +45583,64 @@
         "No new fresh or parameter/environment intervention."
       ],
       "protocol": {
-        "development_only": true,
+        "development_seeds": [
+          66100103,
+          66100107
+        ],
+        "preflight_canonical_sha256": "a771a01585d68ad799bcf9556f61c014b9d767378580f369df5680afa96d6fcb",
+        "processpool_workers": 2,
         "scientific_all32_runs": 0,
+        "all_T_frozen_exact": true,
+        "records24_each": true,
+        "duplicate_root_fail_closed": true,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-INFORMATION-VALUE-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-INFORMATION-VALUE-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-PANEL-PIPELINE-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending development formal-pipeline preflight.",
+      "result_summary": "Development-only future formal shell preflight executes the exact v0.739 replenishment worker through ProcessPool and atomic persistence on two consumed sources, exact-rebuilding frozen T and failing closed on duplicate roots. No fixed32 scientific observer replay has run.",
       "development_seeds": [
         66100103,
         66100107
       ],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_TARGET_FREEZE"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_TARGET_FREEZE",
+      "type": "PREREGISTRATION_REVIEW",
+      "status": "PENDING_REPLENISHMENT_OBSERVER_TARGET_FREEZE",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze the exact32 source/checkpoint identities, T-only passive replenishment funnel, future runner hashes and single-use observer result root before scientific replay.",
+      "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL_PIPELINE",
+      "source_doc": "docs/迭代/v0.741_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_panel_pipeline机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.741_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_panel_pipeline机械预检.md",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_panel_pipeline_preflight_v1/preflight.json",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_information_value_review_v1/review.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation during target freeze.",
+        "Freeze exactly32 original natural-exposure sources with no replacement or support floor.",
+        "Pin future pipeline/run_panel source identity and single-use result root.",
+        "No environment/resource/policy/repricing intervention."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "scientific_all32_runs": 0,
+        "source_count": 32
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-PANEL-PIPELINE-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation target freeze.",
+      "development_seeds": [],
       "next_experiment_ids": []
     }
   ]
