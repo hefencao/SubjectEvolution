@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
-    "status": "COMPLETE_FRESH656_FIRST_NEWBORN_ENERGY_FLOW_RAW_64_SOURCE_CONSUMED_ASSESSMENT_NEXT",
-    "purpose": "Record immutable fresh656 energy-flow raw after the sole formal execution.",
-    "next_p0": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL"
+    "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
+    "status": "COMPLETE_FRESH656_NET_ACCUMULATION_GAP_DESCRIPTIVELY_LOCALIZED_OUTFLOW_REVIEW_NEXT",
+    "purpose": "Assess immutable fresh656 energy-flow raw and localize the remaining generic newborn energy gap without intervention.",
+    "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_NET_ACCUMULATION_OUTFLOW_SOURCE_FIRST"
   },
-  "active_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
+  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
   "next_experiment_ids": [
-    "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_NET_ACCUMULATION_OUTFLOW_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.694_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel_raw执行.md",
+  "active_iteration_source": "docs/迭代/v0.695_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel正式评估.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-RAW"
+    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-ASSESSMENT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

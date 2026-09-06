@@ -7577,6 +7577,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-RAW"
       ],
       "next_p0": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-ASSESSMENT",
+      "experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
+      "status": "LOCALIZE_DESCRIPTIVE_GAP_TO_NET_ACCUMULATION_REVIEW_OUTFLOW_NEXT",
+      "source_doc": "docs/迭代/v0.695_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel正式评估.md",
+      "decision": "Treat HARVEST action/resolution and broad positive-income supply as non-primary explanations for current first-newborn energy-readiness zero:64/64 harvest,59/64 tracked positive income, yet all64 remain below1.8. Review production outflow observability source-first before any parameter or readback intervention; tracked residual is not component-exact.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-ASSESSMENT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_NET_ACCUMULATION_OUTFLOW_SOURCE_FIRST"
     }
   ]
 }

@@ -23209,6 +23209,46 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PREREGISTRATION"
       ],
       "claim_boundary": "Immutable raw energy-flow counts/support only. Wilson uncertainty, descriptive localization and any mechanism review are separate assessment/source-review work."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-ASSESSMENT",
+      "experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
+      "evidence_class": "ASSESSMENT",
+      "status": "FRESH656_NET_ACCUMULATION_GAP_DESCRIPTIVELY_LOCALIZED",
+      "source_doc": "docs/迭代/v0.695_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel正式评估.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "assessment_canonical_sha256": "dfa3f93e0922f7e1c575c2b878791f236eaa3b509b4b1951cfff7698d9d720a7",
+        "source_available_count": 64,
+        "harvest_success_any_count": 64,
+        "harvest_success_any_wilson95": [
+          0.9433739770288436,
+          1.0
+        ],
+        "tracked_positive_income_any_count": 59,
+        "tracked_positive_income_wilson95": [
+          0.8298024712135222,
+          0.9661693219045645
+        ],
+        "positive_income_but_energy_not_ready_count": 59,
+        "energy_depleted_death_count": 63,
+        "sources_income_at_least_requirement_gap": 18,
+        "max_policy_energy": 1.684081256389618,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_NET_ACCUMULATION_OUTFLOW_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.695_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel正式评估.md",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1_assessment/README.md",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1_assessment/assessor.py",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1_assessment/assessment.json",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1_assessment/test_assessor.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-RAW"
+      ],
+      "claim_boundary": "Qualifies descriptive energy-flow prevalence and localizes the gap downstream of HARVEST success/positive income toward net accumulation. Does not identify a causal cost component and does not authorize energy/lifecycle/readback parameter changes."
     }
   ]
 }

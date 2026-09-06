@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FIRST_NEWBORN_ENERGY_FLOW_RAW_CONSUMED_ASSESSMENT_NEXT",
+      "status": "ACTIVE_FIRST_NEWBORN_NET_ACCUMULATION_GAP_OUTFLOW_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL"
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_NET_ACCUMULATION_OUTFLOW_SOURCE_FIRST"
       ],
-      "note": "v0.694 records immutable fresh656 energy-flow raw after one64-world formal execution. Raw counts show broad HARVEST/income supply but are not yet assessed; fresh656 is permanently consumed and no energy/readback intervention is authorized."
+      "note": "v0.695 formally shows broad HARVEST/positive-income supply while energy readiness remains zero; the remaining gap is descriptively downstream at net accumulation/retention-outflow. Specific cost ownership remains unresolved, so source-first observability review precedes intervention."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
