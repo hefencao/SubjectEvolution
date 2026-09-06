@@ -1,0 +1,3 @@
+# Runtime-request attribution panel pipeline preflight
+
+Development-only validation of the future653xxx attribution pipeline. A real ordinary newborn receives an apparatus-only eight-node seven-edge delay1 chain; the query/request host is node7. The exact F1 max2 scheduler must produce six readback observations over three world steps, with the first nonzero/request only at projection6 (activation depth8). Pure censor controls prove sources born at190/191 remain source-incidence positives but are functionally right-censored at exact-F1 phase192 rather than causing phase193/194 execution. No fresh653 outcome is consumed.

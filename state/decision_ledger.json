@@ -7280,6 +7280,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PANEL-PREREGISTRATION-REVIEW"
       ],
       "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PIPELINE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PANEL-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PIPELINE",
+      "status": "ACCEPT_ATTRIBUTION_PIPELINE_FREEZE_FRESH653_TARGET_NEXT",
+      "source_doc": "docs/迭代/v0.668_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_pipeline机械预检.md",
+      "decision": "Accept the3-step attribution pipeline: production max2 scheduler exposes the controlled7-edge delay1 path only at projection6/depth8, and phase190/191 sources are correctly right-censored without extending exact F1. Freeze the clean653xxx target/runner next; do not execute fresh data before canonical preregistration.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PANEL-PIPELINE-PREFLIGHT"
+      ],
+      "next_p0": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL"
     }
   ]
 }

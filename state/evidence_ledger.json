@@ -22234,6 +22234,43 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-INFORMATION-VALUE"
       ],
       "claim_boundary": "Fresh identity/design review only.653xxx outcomes remain unread/unexecuted. Right-censored late sources remain valid source-incidence observations but cannot support functional negatives."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PANEL-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PIPELINE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "ATTRIBUTION_PIPELINE_DEPTH8_DELAY_CHAIN_AND_LATE_SOURCE_CENSORING_MECHANICALLY_VALID",
+      "source_doc": "docs/迭代/v0.668_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_pipeline机械预检.md",
+      "simulation_runs": 1,
+      "simulation_step_calls": 19,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "5ac30fdde2a55883d606471e4a4b9ceaba21bbc46e44cda0f81e1d2c2d3e586f",
+        "mechanical_contract_passed": 22,
+        "mechanical_contract_total": 22,
+        "controlled_delay_chain_edges": 7,
+        "followup_world_steps": 3,
+        "readback_observation_count": 6,
+        "first_nonzero_query_projection": 6,
+        "first_requested_projection": 6,
+        "late_source_right_censor_phases": [
+          190,
+          191
+        ],
+        "fresh_scientific_runs": 0,
+        "next_component": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.668_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_pipeline机械预检.md",
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_panel_pipeline_preflight_v1/README.md",
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_panel_pipeline_preflight_v1/preflight.py",
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_panel_pipeline_preflight_v1/preflight.json",
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_panel_pipeline_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PANEL-PREREGISTRATION-REVIEW"
+      ],
+      "claim_boundary": "Development mechanical pipeline evidence only. The controlled chain is not natural support or runtime-request qualification.653xxx remains unexecuted; hit, utility, Selection and V7 remain unqualified."
     }
   ]
 }

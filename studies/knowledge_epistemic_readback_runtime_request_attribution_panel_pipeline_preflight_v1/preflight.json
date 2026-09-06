@@ -1,0 +1,186 @@
+{
+  "schema": "se-runtime-request-attribution-panel-pipeline-preflight-v1",
+  "development_seed": 5201,
+  "controlled_delay_chain": {
+    "source_pair": [
+      65,
+      1000000128
+    ],
+    "source_birth_phase_step": 16,
+    "phase_step_calls": 19,
+    "observations": [
+      {
+        "projection_index": 1,
+        "followup_world_step": 1,
+        "node_states": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "query_value": 0.0,
+        "request_value": 0.0,
+        "requested": false,
+        "quantized_query_nonzero": false
+      },
+      {
+        "projection_index": 2,
+        "followup_world_step": 1,
+        "node_states": [
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "query_value": 0.0,
+        "request_value": 0.0,
+        "requested": false,
+        "quantized_query_nonzero": false
+      },
+      {
+        "projection_index": 3,
+        "followup_world_step": 2,
+        "node_states": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "query_value": 0.0,
+        "request_value": 0.0,
+        "requested": false,
+        "quantized_query_nonzero": false
+      },
+      {
+        "projection_index": 4,
+        "followup_world_step": 2,
+        "node_states": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "query_value": 0.0,
+        "request_value": 0.0,
+        "requested": false,
+        "quantized_query_nonzero": false
+      },
+      {
+        "projection_index": 5,
+        "followup_world_step": 3,
+        "node_states": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        "query_value": 0.0,
+        "request_value": 0.0,
+        "requested": false,
+        "quantized_query_nonzero": false
+      },
+      {
+        "projection_index": 6,
+        "followup_world_step": 3,
+        "node_states": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "query_value": 1.0,
+        "request_value": 1.0,
+        "requested": true,
+        "quantized_query_nonzero": true
+      }
+    ],
+    "reachability_delay_depth": 7,
+    "first_nonzero_query_projection": 6,
+    "first_requested_projection": 6
+  },
+  "late_source_censor_controls": {
+    "phase189": {
+      "source_phase": 189,
+      "source_incidence_positive": true,
+      "requested_followup_end": 192,
+      "observed_followup_end": 192,
+      "functional_complete": true,
+      "functional_right_censored": false
+    },
+    "phase190": {
+      "source_phase": 190,
+      "source_incidence_positive": true,
+      "requested_followup_end": 193,
+      "observed_followup_end": 192,
+      "functional_complete": false,
+      "functional_right_censored": true
+    },
+    "phase191": {
+      "source_phase": 191,
+      "source_incidence_positive": true,
+      "requested_followup_end": 194,
+      "observed_followup_end": 192,
+      "functional_complete": false,
+      "functional_right_censored": true
+    }
+  },
+  "mechanical_contracts": {
+    "controlled_source_real_birth_before_followup": true,
+    "three_world_steps_exact": true,
+    "six_readback_observation_points": true,
+    "delay_chain_depth_exact_7": true,
+    "first_five_query_observations_zero": true,
+    "sixth_query_observation_nonzero": true,
+    "first_nonzero_query_at_projection6_depth8": true,
+    "first_request_at_projection6_depth8": true,
+    "sixth_quantized_query_nonzero": true,
+    "phase189_full_followup_complete_at192": true,
+    "phase190_source_incidence_preserved": true,
+    "phase190_functional_right_censored": true,
+    "phase191_source_incidence_preserved": true,
+    "phase191_functional_right_censored": true,
+    "no_phase193_or194_execution_required": true,
+    "source_search_estimand_stays_191": true,
+    "birth_denominator_required": true,
+    "controlled_chain_not_natural_support": true,
+    "fresh653_scientific_runs_zero": true,
+    "no_threshold_mutation_horizon_tuning": true,
+    "attribution_validity_minimum_positive_zero": true,
+    "fresh_preregistration_separate_unit": true
+  },
+  "mechanical_contract_passed": 22,
+  "mechanical_contract_total": 22,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "classification": "ATTRIBUTION_PIPELINE_MECHANICALLY_VALID_DEPTH8_DELAY_CHAIN_AND_LATE_SOURCE_CENSORING_PREREGISTRATION_NEXT",
+  "next_component": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
+  "runtime_request_qualification": false,
+  "knowledge_utility_qualification": false,
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "canonical_sha256": "5ac30fdde2a55883d606471e4a4b9ceaba21bbc46e44cda0f81e1d2c2d3e586f"
+}
