@@ -7632,6 +7632,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-OWNER-LEDGER-REFINEMENT-PREFLIGHT"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-REFINED-OUTFLOW-FRESH656-FROZEN-RAW-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
+      "status": "REUSE_FRESH656_LIFETIME_OUTFLOW_REQUIRE_NEW_TIME_PROFILE_FOR_OWNER_CAUSALITY",
+      "source_doc": "docs/迭代/v0.700_post_repair_natural_epistemic_readback_first_newborn_refined_outflow_fresh656_frozen_raw信息价值重审.md",
+      "decision": "Reuse fresh656 aggregate lifetime outflow exactly; do not rerun656 and do not pretend its lifetime summaries contain refined owners or temporal ordering. The next paid measurement is a development-qualified per-tick reserve/owner profile only.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-REFINED-OUTFLOW-FRESH656-FROZEN-RAW-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER"
     }
   ]
 }

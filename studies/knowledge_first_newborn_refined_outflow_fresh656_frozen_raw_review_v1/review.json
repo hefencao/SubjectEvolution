@@ -1,0 +1,77 @@
+{
+  "schema": "se-first-newborn-refined-outflow-fresh656-frozen-raw-review-v1",
+  "source_facts": {
+    "fresh656_execution_identity_exact": true,
+    "fresh656_closeout_identity_exact": true,
+    "fresh656_permanently_consumed": true,
+    "refined_development_apparatus_identity_exact": true,
+    "refined_development_contracts22of22": true,
+    "raw_source_files64": true,
+    "all_source_schema_equal": true,
+    "all_source_present": true,
+    "all_exact192": true,
+    "lifetime_total_outflow_formula_exact_all64": true,
+    "owner_fields_absent_all64": true,
+    "temporal_fields_absent_all64": true,
+    "packet_receive_count_absent": true,
+    "object_event_counts_absent": true,
+    "action_counts_are_aggregate_only": true,
+    "peak_phase_absent": true,
+    "income_timing_absent": true,
+    "owner_timing_absent": true
+  },
+  "source_fact_passed": 18,
+  "source_fact_total": 18,
+  "reusable_authority": {
+    "exact_lifetime_effective_outflow_authority": "birth_energy + realized_harvested_energy + shared_energy_received - terminal_energy",
+    "outflow_min": 0.8719362616539001,
+    "outflow_median": 1.135785024613142,
+    "outflow_max": 3.734957993030548,
+    "outflow_mean": 1.4706795546080684,
+    "tracked_income_median": 0.2612934224307537,
+    "tracked_income_max": 3.4526058435440063,
+    "cumulative_income_reaches_birth_to_requirement_gap_count": 18,
+    "those18_also_have_lifetime_outflow_at_least_gap_count": 18,
+    "max_policy_energy_max": 1.684081256389618,
+    "death_energy_depleted_count": 63
+  },
+  "irrecoverable_from_fresh656_raw": {
+    "cannot_reconstruct": [
+      "accepted packet receive count/debit",
+      "subject-object interaction debit",
+      "custody transition debit",
+      "contained maintenance debit",
+      "central/signal/physiology/association effective owner totals",
+      "owner prevalence"
+    ],
+    "cannot_reconstruct_temporal": [
+      "per-tick policy energy trajectory",
+      "phase of each positive income",
+      "phase/order of owner debits",
+      "post-income transient energy",
+      "which debit prevents next policy reserve crossing"
+    ],
+    "why": "Raw source files store aggregate lifetime summaries only. v0.699 makes owner boundaries observable prospectively but cannot retroactively manufacture events or ordering that fresh656 did not persist."
+  },
+  "review_contracts": {
+    "zero_simulation_review": true,
+    "fresh656_never_rerun": true,
+    "reuse_exact_lifetime_total_outflow": true,
+    "do_not_reclassify_aggregate_action_counts_as_owner_events": true,
+    "do_not_infer_packet_count_from_0p64_arithmetic": true,
+    "do_not_transfer_development_owner_prevalence": true,
+    "temporal_reserve_question_requires_new_measurement": true,
+    "new_measurement_must_reuse_refined_owner_ledger": true,
+    "new_measurement_should_not_repeat_existing_lifetime_flow_estimands": true,
+    "no_parameter_tuning": true,
+    "no_shared_runtime_change_in_review": true
+  },
+  "review_contract_passed": 11,
+  "review_contract_total": 11,
+  "classification": "FRESH656_LIFETIME_TOTAL_OUTFLOW_EXACTLY_REUSABLE_OWNER_AND_TEMPORAL_AUTHORITY_NOT_RECONSTRUCTIBLE_NEW_TIME_PROFILE_APPARATUS_NEXT",
+  "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER",
+  "fresh_scientific_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "canonical_sha256": "9fe7a2fe6eb072a82f855b8a8b2b9e2597c9f14faeb15f8a8e7f6b11183b0db0"
+}

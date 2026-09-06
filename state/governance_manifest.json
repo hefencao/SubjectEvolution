@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT",
-    "status": "COMPLETE_REFINED_OWNER_LEDGER_FLOAT_SCALE_RESIDUAL_FROZEN_RAW_REVIEW_NEXT",
-    "purpose": "Development-qualify exact packet receiver and object-ecology debit ownership on top of v0.697 Level1 outflow authority.",
-    "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE"
+    "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
+    "status": "COMPLETE_FRESH656_LIFETIME_OUTFLOW_REUSABLE_OWNER_TIME_IRRECOVERABLE_TIME_PROFILE_PREFLIGHT_NEXT",
+    "purpose": "Maximize read-only reuse of consumed fresh656 after refined owner apparatus qualification and identify the irrecoverable information gap.",
+    "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER"
   },
-  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER"
   ],
-  "active_iteration_source": "docs/迭代/v0.699_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_ledger_refinement机械预检.md",
+  "active_iteration_source": "docs/迭代/v0.700_post_repair_natural_epistemic_readback_first_newborn_refined_outflow_fresh656_frozen_raw信息价值重审.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-OWNER-LEDGER-REFINEMENT-PREFLIGHT"
+    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-REFINED-OUTFLOW-FRESH656-FROZEN-RAW-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

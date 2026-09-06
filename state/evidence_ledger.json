@@ -23413,6 +23413,45 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-OWNER-INFORMATION-VALUE-REVIEW"
       ],
       "claim_boundary": "Development apparatus qualification only. It proves these added owner boundaries close the previously unexplained development outflow to float scale; it does not establish their prevalence or causal importance in fresh656 or any new fresh family."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-REFINED-OUTFLOW-FRESH656-FROZEN-RAW-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FRESH656_LIFETIME_OUTFLOW_EXACT_OWNER_TIME_AUTHORITY_ABSENT",
+      "source_doc": "docs/迭代/v0.700_post_repair_natural_epistemic_readback_first_newborn_refined_outflow_fresh656_frozen_raw信息价值重审.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "9fe7a2fe6eb072a82f855b8a8b2b9e2597c9f14faeb15f8a8e7f6b11183b0db0",
+        "source_fact_passed": 18,
+        "source_fact_total": 18,
+        "review_contract_passed": 11,
+        "review_contract_total": 11,
+        "fresh656_source_count": 64,
+        "lifetime_outflow_formula_exact_count": 64,
+        "lifetime_outflow_median": 1.135785024613142,
+        "lifetime_outflow_max": 3.734957993030548,
+        "cumulative_income_reaches_gap_count": 18,
+        "those18_lifetime_outflow_reaches_gap_count": 18,
+        "max_policy_energy_max": 1.684081256389618,
+        "owner_fields_absent": true,
+        "temporal_fields_absent": true,
+        "fresh_scientific_runs": 0,
+        "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.700_post_repair_natural_epistemic_readback_first_newborn_refined_outflow_fresh656_frozen_raw信息价值重审.md",
+        "studies/knowledge_first_newborn_refined_outflow_fresh656_frozen_raw_review_v1/README.md",
+        "studies/knowledge_first_newborn_refined_outflow_fresh656_frozen_raw_review_v1/review.py",
+        "studies/knowledge_first_newborn_refined_outflow_fresh656_frozen_raw_review_v1/review.json",
+        "studies/knowledge_first_newborn_refined_outflow_fresh656_frozen_raw_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-OWNER-LEDGER-REFINEMENT-PREFLIGHT"
+      ],
+      "claim_boundary": "Read-only reuse of permanently consumed fresh656 raw. It upgrades the old retention residual to exact lifetime total outflow under the later-qualified Level1 equation, but does not manufacture owner decomposition or temporal ordering absent from raw."
     }
   ]
 }

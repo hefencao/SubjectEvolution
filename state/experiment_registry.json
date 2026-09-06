@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER"
   ],
   "experiments": [
     {
@@ -43092,16 +43092,16 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE_REVIEW",
+      "status": "COMPLETE_FRESH656_LIFETIME_OUTFLOW_REUSABLE_OWNER_TIME_IRRECOVERABLE_TIME_PROFILE_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Determine whether frozen fresh656 raw artifacts already retain enough source/event authority to reconstruct refined packet/object owner or temporal outflow information without rerunning consumed fresh656, and decide the minimum-cost next fresh measurement only if needed.",
       "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT",
-      "source_doc": "docs/迭代/v0.699_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_ledger_refinement机械预检.md",
+      "source_doc": "docs/迭代/v0.700_post_repair_natural_epistemic_readback_first_newborn_refined_outflow_fresh656_frozen_raw信息价值重审.md",
       "context_docs": [
-        "docs/迭代/v0.699_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_ledger_refinement机械预检.md",
-        "studies/knowledge_first_newborn_energy_outflow_owner_ledger_refinement_preflight_v1/preflight.json",
-        "docs/迭代/v0.695_post_repair_natural_epistemic_readback_first_newborn_energy_flow_formal_assessment.md"
+        "docs/迭代/v0.700_post_repair_natural_epistemic_readback_first_newborn_refined_outflow_fresh656_frozen_raw信息价值重审.md",
+        "studies/knowledge_first_newborn_refined_outflow_fresh656_frozen_raw_review_v1/review.json",
+        "docs/迭代/v0.699_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_ledger_refinement机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -43112,15 +43112,68 @@
         "No energy/readback parameter tuning."
       ],
       "protocol": {
+        "source_fact_passed": 18,
+        "source_fact_total": 18,
+        "review_contract_passed": 11,
+        "review_contract_total": 11,
+        "fresh656_lifetime_outflow_exact_reconstructible_count": 64,
+        "fresh656_cumulative_income_reaches_gap_count": 18,
+        "those18_lifetime_outflow_reaches_gap_count": 18,
+        "owner_fields_reconstructible": false,
+        "temporal_fields_reconstructible": false,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-OWNER-LEDGER-REFINEMENT-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-OWNER-LEDGER-REFINEMENT-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-REFINED-OUTFLOW-FRESH656-FROZEN-RAW-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending frozen-raw information-value review.",
+      "result_summary": "Consumed fresh656 raw can exactly reuse lifetime effective total outflow for64/64 sources; median1.135785. All18 sources whose cumulative income reaches the birth-to-1.8 gap also have lifetime outflow at least that gap, while all peak policy energies remain<1.8. But raw files contain only lifetime aggregates: refined owner fields and tick ordering were never persisted and cannot be reconstructed. A development time-profile observer is the minimum new information next.",
       "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Development-qualify a study-local per-tick reserve observer that composes v0.699 refined debit owners with policy-visible and key settlement-stage energy checkpoints, without repeating fresh656 lifetime estimands.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
+      "source_doc": "docs/迭代/v0.700_post_repair_natural_epistemic_readback_first_newborn_refined_outflow_fresh656_frozen_raw信息价值重审.md",
+      "context_docs": [
+        "docs/迭代/v0.700_post_repair_natural_epistemic_readback_first_newborn_refined_outflow_fresh656_frozen_raw信息价值重审.md",
+        "studies/knowledge_first_newborn_refined_outflow_fresh656_frozen_raw_review_v1/review.json",
+        "docs/迭代/v0.699_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_ledger_refinement机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development5204/5205 only; no fresh identity.",
+        "Preserve v0.699 refined owner closure and source lifecycle.",
+        "Record policy-visible and stage energy without changing production control flow.",
+        "No energy/readback parameter tuning or shared runtime instrumentation.",
+        "Do not repeat fresh656 lifetime prevalence estimands."
+      ],
+      "protocol": {
+        "development_seeds": [
+          5204,
+          5205
+        ],
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-REFINED-OUTFLOW-FRESH656-FROZEN-RAW-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending development time-profile observer.",
+      "development_seeds": [
+        5204,
+        5205
+      ],
       "next_experiment_ids": []
     }
   ]
