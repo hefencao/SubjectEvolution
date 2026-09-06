@@ -24926,6 +24926,38 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-FORMAL-RUNNER-PREFLIGHT"
       ],
       "claim_boundary": "Mechanical target-binding evidence only. No target or29-source mediation outcome is frozen/executed yet; no repricing or fitness/Knowledge utility claim exists."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-TARGET-FREEZE",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE",
+      "evidence_class": "PREREGISTRATION",
+      "status": "M_UNSEEN29_M1_RETENTION_TARGET_FROZEN",
+      "source_doc": "docs/迭代/v0.735_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_target冻结.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "8fce7b33aea75bed853b20ad2fb3e5a21530c13604376e81a222d0eac9161349",
+        "target_canonical_sha256": "6ddc64f8a9bcd1efdda49eacf5feceb32d3b3302866fb68e789161e6cde7259b",
+        "target_file_sha256": "f8c7aebab191593ee9f34d7e61991d42027ce9852925b825113f2a73fdb7644a",
+        "holdout_source_count": 29,
+        "panel_counts": {
+          "P1": 11,
+          "P2": 18
+        },
+        "primary": "M1_minus_T_post_step_energy_mean24",
+        "result_root_absent_at_freeze": true,
+        "next_component": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.735_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_target冻结.md",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_target_freeze_review_v1/review.json",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v2/target.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-CHECKPOINT-BINDING-PREFLIGHT"
+      ],
+      "claim_boundary": "Preregistered post-outcome internal-holdout target only. No M1 holdout outcome has run; no independent confirmation, repricing, Knowledge utility, Selection or V7 claim exists."
     }
   ]
 }

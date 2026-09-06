@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_CHECKPOINT_BINDING",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE"
+    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL"
   ],
   "experiments": [
     {
@@ -45150,37 +45150,57 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE",
       "type": "PREREGISTRATION_REVIEW",
-      "status": "PENDING_M_UNSEEN29_RETENTION_TARGET_FREEZE",
+      "status": "COMPLETE_M_UNSEEN29_M1_RETENTION_TARGET_FROZEN_SINGLE_USE_RAW_EXECUTION_NEXT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze the29 M-unseen checkpoint identities, one-shot M1/T runner identity and fixed24 post-step retention assessment contract before any holdout execution.",
       "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_CHECKPOINT_BINDING",
-      "source_doc": "docs/迭代/v0.732_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel_pipeline机械预检.md",
+      "source_doc": "docs/迭代/v0.735_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_target冻结.md",
       "context_docs": [
-        "docs/迭代/v0.734_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_checkpoint_target_binding机械预检.md",
-        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_checkpoint_binding_preflight_v1/preflight.json",
-        "docs/迭代/v0.731_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_estimand_information_value_source-first审查.md"
+        "docs/迭代/v0.735_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_target冻结.md",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_target_freeze_review_v1/review.json",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v2/target.json",
+        "docs/迭代/v0.734_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_checkpoint_target_binding机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
-        "Zero M-unseen Simulation during target freeze.",
-        "Freeze exactly the29 v0.731 holdout identities; no replacement, rebalance or packet-support floor.",
-        "Pin checkpoint file/state hashes and exact T/M1 runner/source identities.",
-        "Freeze fixed24 M1-T post-step energy primary and support/interpretation before execution.",
-        "No repricing/new fresh/Selection/V7."
+        "Zero Simulation during target freeze; no29-source T/M1 outcome read.",
+        "Freeze exactly29 v0.731 M-unseen identities with no replacement, panel rebalance, packet floor or window extension.",
+        "Pin executable checkpoint/raw/source/driver identities plus formal v2 runner source hashes.",
+        "Freeze one-shot first-source-packet M1 and fixed24 post-step retention primary/support/interpretation before execution.",
+        "Formal single-use external result root must be absent; validate-only must not create it.",
+        "No packet/conversion repricing, Knowledge utility, Selection or V7."
       ],
       "protocol": {
-        "holdout_count": 29,
+        "review_canonical_sha256": "8fce7b33aea75bed853b20ad2fb3e5a21530c13604376e81a222d0eac9161349",
+        "target_canonical_sha256": "6ddc64f8a9bcd1efdda49eacf5feceb32d3b3302866fb68e789161e6cde7259b",
+        "target_file_sha256": "f8c7aebab191593ee9f34d7e61991d42027ce9852925b825113f2a73fdb7644a",
+        "holdout_source_count": 29,
+        "panel_counts": {
+          "P1": 11,
+          "P2": 18
+        },
         "followup_steps": 24,
-        "candidate_runs": 0
+        "arms": [
+          "T",
+          "M1"
+        ],
+        "primary": "M1_minus_T_post_step_energy_mean24",
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v2",
+        "candidate_jobs_executed": 0,
+        "formal_execution_authorized_after_canonical_only": true,
+        "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-PIPELINE-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-CHECKPOINT-BINDING-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-TARGET-FREEZE"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending target freeze.",
+      "result_summary": "Zero-Simulation target freeze pins exactly29 M-unseen natural-exposure checkpoints (P1=11,P2=18), executable checkpoint/raw/source/driver identities, formal v2 runner hashes, one-shot first-packet M1 intervention, fixed24 post-step retention primary and predeclared support/interpretation. validate-only resolves29/29 with the single-use result root absent. This remains a post-outcome internal holdout, not independent confirmation.",
       "development_seeds": [],
-      "next_experiment_ids": []
+      "next_experiment_ids": [
+        "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL"
+      ]
     },
     {
       "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_FORMAL_RUNNER",
@@ -45284,6 +45304,44 @@
       "next_experiment_ids": [
         "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE"
       ]
+    },
+    {
+      "id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL",
+      "type": "RAW_EXECUTION",
+      "status": "PENDING_SINGLE_USE_M_UNSEEN29_M1_RETENTION_RAW_EXECUTION",
+      "evidence_class": "RAW_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Execute the frozen29-source T/M1 retention target exactly once and close immutable raw integrity before any scientific assessment.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE",
+      "source_doc": "docs/迭代/v0.735_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_target冻结.md",
+      "context_docs": [
+        "docs/迭代/v0.735_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_target冻结.md",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_target_freeze_review_v1/review.json",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v2/target.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Invoke the canonical v2 --run-panel exactly once after target freeze is canonical.",
+        "No rerun/resume/replacement/rebalance/packet floor/window extension regardless of outcome or worker failure.",
+        "Raw execution only; do not aggregate or interpret M1-T effect until separate assessment.",
+        "Require target/source identity and final/partial/raw canonical integrity before assessment.",
+        "No repricing/new fresh/Selection/V7."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "6ddc64f8a9bcd1efdda49eacf5feceb32d3b3302866fb68e789161e6cde7259b",
+        "source_count": 29,
+        "followup_steps": 24,
+        "max_workers": 16,
+        "single_use": true,
+        "scientific_assessment_performed": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-TARGET-FREEZE"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Pending single-use raw execution.",
+      "development_seeds": [],
+      "next_experiment_ids": []
     }
   ]
 }

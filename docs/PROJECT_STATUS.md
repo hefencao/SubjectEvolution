@@ -14,7 +14,7 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.734 发现并关闭target-binding债务：v0.733的v1 runner虽记录checkpoint SHA，但没有把target expected identity变成执行硬门。新v2 formal path现在会在result root创建前以及worker `execute_seed()`内部双重核对checkpoint file/state SHA、frozen raw file/canonical SHA、source/exposure与driver identity；伪造checkpoint SHA会在worker前fail-closed。正常development仍只使用3个M-consumed source，29个M-unseen outcome保持0次执行。下一 P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE`。
+v0.735 已zero-Simulation冻结exact29个M-unseen natural-exposure checkpoint（P1=11/P2=18）、formal v2 executable source binding、M1 first-packet-only intervention和fixed24 post-step retention primary。target canonical=`6ddc64f8...`，validate-only再次解析29/29且single-use result root absent。该panel仍是fresh66100内部post-outcome holdout，不是独立confirmation。下一 P0：`EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL`唯一一次raw execution；raw节点不提前看effect。
 
 ## 4. 类型化任务进度树
 - `[MAIN-EXP]`：fresh66100已永久consumed；v0.731已把packet-cost mediation收窄为29个M-unseen internal holdout + first-packet-only refund + fixed24 post-step retention。下一节点仅机械预检one-shot refund与post-step observer，不执行holdout。
