@@ -8171,6 +8171,17 @@
         "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-PREFLIGHT"
       ],
       "next_p0": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL_TARGET_FREEZE"
+    },
+    {
+      "id": "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-TARGET-FREEZE",
+      "experiment_id": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL_TARGET_FREEZE",
+      "status": "FREEZE_EXACT32_TARGET_SINGLE_USE_RAW_NEXT",
+      "source_doc": "docs/迭代/v0.750_generic_first_newborn_channel0_harvest_observer_panel_target冻结.md",
+      "decision": "Freeze the exact32 passive observer target and apparatus identities. The next legal action is one raw-only --run-panel invocation from this canonical target-freeze HEAD; any failure stops without rerun/replacement. Assessment remains a separate later unit.",
+      "evidence_ids": [
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-TARGET-FREEZE"
+      ],
+      "next_p0": "EXECUTE_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
     }
   ]
 }

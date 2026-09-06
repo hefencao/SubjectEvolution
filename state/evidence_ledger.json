@@ -25419,6 +25419,36 @@
         "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-INFORMATION-VALUE"
       ],
       "claim_boundary": "Mechanical panel-pipeline preflight only. all32 identities were checked without scientific replay; only two consumed development cases executed. No target freeze, scientific population readout, fresh supply, environment/resource/policy/Knowledge/Selection/V7 intervention."
+    },
+    {
+      "id": "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-TARGET-FREEZE",
+      "experiment_id": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL_TARGET_FREEZE",
+      "evidence_class": "PREREGISTRATION",
+      "status": "EXACT32_PASSIVE_OBSERVER_TARGET_FROZEN",
+      "source_doc": "docs/迭代/v0.750_generic_first_newborn_channel0_harvest_observer_panel_target冻结.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "target_canonical_sha256": "15a1c3f269ab7681ea6d9e4da22e9ed52f3b5e1c1dce30bb9514acdb0ce38901",
+        "baseline_ref": "36b135439dac850eede57dbb0467e0ab4aff299b",
+        "source_count": 32,
+        "followup_steps": 24,
+        "validate_only_passed": true,
+        "production_result_root_exists": false,
+        "scientific_replay_runs": 0,
+        "next_component": "EXECUTE_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.750_generic_first_newborn_channel0_harvest_observer_panel_target冻结.md",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/target.json",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/freeze_target.py",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/test_target.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-PREFLIGHT"
+      ],
+      "claim_boundary": "Target-freeze/preregistration only. No scientific panel invocation or outcome read. Target binds exact existing32 source identities,24-step T, apparatus hashes and single-use result root; no intervention authority."
     }
   ]
 }

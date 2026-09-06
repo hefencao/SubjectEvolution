@@ -5065,7 +5065,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-FIRST-NEWBORN-GENERATIONAL-DEPTH-VIABILITY",
-      "status": "ACTIVE_CHANNEL0_OBSERVER_PANEL_PIPELINE_READY_TARGET_FREEZE_NEXT",
+      "status": "ACTIVE_CHANNEL0_OBSERVER_TARGET_FROZEN_SINGLE_USE_RAW_NEXT",
       "question": "Why do prospectively selected first ordinary newborns almost never reach direct-descendant opportunity under current exact192 F1, and which generic carrier-viability stage is identifiable without tuning the environment to the observed outcome?",
       "competing_explanations": [
         {
@@ -5128,9 +5128,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL_TARGET_FREEZE"
+        "EXECUTE_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
       ],
-      "note": "v0.749 validates all32 frozen source identities and the multiprocess/atomic observer pipeline using only two consumed development cases. No target or production result root exists yet; scientific all32=0. Separate target freeze next."
+      "note": "v0.750 freezes exact32 source identities,24-step T, apparatus hashes and single-use result root; validate-only32/32 passes and result root is absent. Next is one raw-only invocation; scientific assessment remains separate."
     }
   ],
   "mechanism_proposals": [
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL_TARGET_FREEZE"
+    "EXECUTE_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
   ],
-  "note": "v0.749 validates all32 frozen source identities and the multiprocess/atomic observer pipeline using only two consumed development cases. No target or production result root exists yet; scientific all32=0. Separate target freeze next."
+  "note": "v0.750 freezes exact32 source identities,24-step T, apparatus hashes and single-use result root; validate-only32/32 passes and result root is absent. Next is one raw-only invocation; scientific assessment remains separate."
 }
