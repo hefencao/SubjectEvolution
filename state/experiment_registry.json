@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OWNER_CLOSURE_GAP_SOURCE_FIRST",
+  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL",
   "next_experiment_ids": [
-    "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POLICY_READY_POST_ENERGY_LIFECYCLE_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -43473,16 +43473,16 @@
     {
       "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL",
       "type": "FORMAL_ASSESSMENT",
-      "status": "PENDING_FRESH65700_PRIMARY_TIME_PROFILE_ASSESSMENT",
+      "status": "COMPLETE_FRESH65700_GROSS_INFLOW_SPREAD_DOMINANT_TWO_POLICY_READY_POST_ENERGY_REVIEW_NEXT",
       "evidence_class": "ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Independently assess immutable fresh65700 preregistered primary reserve/timing prevalence and uncertainty, with owner reporting descriptive and source-derived reproduction used only as post-hoc closure support.",
       "parent_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL",
-      "source_doc": "docs/迭代/v0.706_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_owner_closure_gap_source-first审查.md",
+      "source_doc": "docs/迭代/v0.707_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_panel正式评估.md",
       "context_docs": [
-        "docs/迭代/v0.706_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_owner_closure_gap_source-first审查.md",
-        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1_raw_closeout/closeout.json",
-        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1/target.json"
+        "docs/迭代/v0.707_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_panel正式评估.md",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1_assessment/assessment.json",
+        "docs/迭代/v0.706_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_owner_closure_gap_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -43493,15 +43493,79 @@
         "No energy/readback/environment intervention from descriptive assessment alone."
       ],
       "protocol": {
+        "assessment_canonical_sha256": "dedd5fabee315d8c1db15090041f9793f7e67a0db1b4d7e4f90f39d5a5101126",
+        "world_count": 64,
+        "source_available_count": 64,
+        "primary_class_counts": {
+          "GROSS_INCOME_INSUFFICIENT": 50,
+          "GROSS_SUFFICIENT_NEVER_TRANSIENT_READY": 12,
+          "TRANSIENT_READY_NOT_POLICY_READY": 0,
+          "POLICY_READY": 2
+        },
+        "gross_sufficient_count": 14,
+        "gross_sufficient_conditional_counts": {
+          "GROSS_SUFFICIENT_NEVER_TRANSIENT_READY": 12,
+          "TRANSIENT_READY_NOT_POLICY_READY": 0,
+          "POLICY_READY": 2
+        },
+        "packet_receive_any_count": 4,
+        "prepolicy_packet_readiness_loss_count": 0,
+        "postincome_transient_loss_count": 0,
+        "energy_depleted_death_count": 60,
+        "endpoint_alive_count": 4,
+        "policy_ready_seeds": [
+          65700101,
+          65700112
+        ],
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-RAW",
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-OWNER-GAP-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-OWNER-GAP-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-ASSESSMENT"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Fresh65700 assessment:50/64 gross-income-insufficient,12/64 gross-sufficient but never transient-ready,0/64 transient-ready-only,2/64 policy-ready. Within14 gross-sufficient sources,12/14 never form1.8 reserve,0/14 transient-only and2/14 policy-ready. No pre-policy packet readiness loss is observed; packet receive occurs4/64. Energy pressure remains high (60 energy-depleted deaths), but energy readiness is not universal impossibility. Review the two policy-ready sources downstream rather than tune costs.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POLICY_READY_POST_ENERGY_LIFECYCLE_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POLICY_READY_POST_ENERGY_LIFECYCLE_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_POLICY_READY_POST_ENERGY_LIFECYCLE_SOURCE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Read the two immutable fresh65700 policy-ready sources and production lifecycle seams to determine what can be established about reproduction eligibility/action/acceptance/direct descendants after the energy gate, without rerunning consumed raw.",
+      "parent_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL",
+      "source_doc": "docs/迭代/v0.707_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_panel正式评估.md",
+      "context_docs": [
+        "docs/迭代/v0.707_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_panel正式评估.md",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1_assessment/assessment.json",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_owner_gap_review_v1/review.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No fresh65700 Simulation or raw mutation.",
+        "Do not infer unpersisted fertility/action/acceptance fields from absence alone.",
+        "Use the v0.706 reproduction debit only where it gives exact accepted-parent settlement authority.",
+        "No energy or reproduction parameter tuning."
+      ],
+      "protocol": {
+        "policy_ready_seeds": [
+          65700101,
+          65700112
+        ],
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending independent immutable-raw assessment.",
+      "result_summary": "Pending source-first post-energy lifecycle review of the two policy-ready sources.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

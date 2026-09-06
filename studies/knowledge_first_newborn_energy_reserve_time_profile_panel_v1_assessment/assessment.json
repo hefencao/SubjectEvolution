@@ -1,0 +1,1038 @@
+{
+  "schema": "se-first-newborn-energy-reserve-time-profile-fresh65700-assessment-v1",
+  "source_facts": {
+    "target_exact": true,
+    "closeout_exact": true,
+    "owner_gap_review_exact": true,
+    "raw_count64": true,
+    "all_source_available": true,
+    "all_exact192": true,
+    "primary_classes_match_prereg": true,
+    "timing_fields_match_prereg": true,
+    "owner_any_fields_match_prereg": true,
+    "owner_total_fields_match_prereg": true,
+    "panelwise_aggregate_required": true,
+    "wilson_required": true,
+    "owner_descriptive_not_causal": true,
+    "timing_descriptive_not_intervention": true,
+    "reproduction_support_posthoc_only": true,
+    "death_code1_energy_depleted": true
+  },
+  "source_fact_passed": 16,
+  "source_fact_total": 16,
+  "panel_assessment": {
+    "P1": {
+      "world_count": 32,
+      "source_available": {
+        "count": 32,
+        "denominator": 32,
+        "rate": 1.0,
+        "wilson95": [
+          0.8928208017449293,
+          1.0
+        ]
+      },
+      "primary_class_prevalence": {
+        "GROSS_INCOME_INSUFFICIENT": {
+          "count": 26,
+          "denominator": 32,
+          "rate": 0.8125,
+          "wilson95": [
+            0.6469084479862404,
+            0.9111045531043405
+          ]
+        },
+        "GROSS_SUFFICIENT_NEVER_TRANSIENT_READY": {
+          "count": 4,
+          "denominator": 32,
+          "rate": 0.125,
+          "wilson95": [
+            0.04970134387480073,
+            0.2806830548165022
+          ]
+        },
+        "TRANSIENT_READY_NOT_POLICY_READY": {
+          "count": 0,
+          "denominator": 32,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        },
+        "POLICY_READY": {
+          "count": 2,
+          "denominator": 32,
+          "rate": 0.0625,
+          "wilson95": [
+            0.017310567031640967,
+            0.2014712314415458
+          ]
+        }
+      },
+      "gross_sufficient_conditional_primary": {
+        "denominator_definition": "gross_income_reaches_birth_to_requirement_gap_any source subset",
+        "denominator_count": 6,
+        "GROSS_SUFFICIENT_NEVER_TRANSIENT_READY": {
+          "count": 4,
+          "denominator": 6,
+          "rate": 0.6666666666666666,
+          "wilson95": [
+            0.299993315138392,
+            0.9032285888942195
+          ]
+        },
+        "TRANSIENT_READY_NOT_POLICY_READY": {
+          "count": 0,
+          "denominator": 6,
+          "rate": 0.0,
+          "wilson95": [
+            2.7755575615628914e-17,
+            0.3903342879021653
+          ]
+        },
+        "POLICY_READY": {
+          "count": 2,
+          "denominator": 6,
+          "rate": 0.3333333333333333,
+          "wilson95": [
+            0.09677141110578041,
+            0.700006684861608
+          ]
+        }
+      },
+      "timing_prevalence": {
+        "gross_income_reaches_birth_to_requirement_gap_any": {
+          "count": 6,
+          "denominator": 32,
+          "rate": 0.1875,
+          "wilson95": [
+            0.08889544689565954,
+            0.3530915520137596
+          ]
+        },
+        "transient_requirement_crossing_any": {
+          "count": 2,
+          "denominator": 32,
+          "rate": 0.0625,
+          "wilson95": [
+            0.017310567031640967,
+            0.2014712314415458
+          ]
+        },
+        "policy_requirement_crossing_any": {
+          "count": 2,
+          "denominator": 32,
+          "rate": 0.0625,
+          "wilson95": [
+            0.017310567031640967,
+            0.2014712314415458
+          ]
+        },
+        "transient_ready_not_policy_ready_any": {
+          "count": 0,
+          "denominator": 32,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        },
+        "prepolicy_packet_readiness_loss_any": {
+          "count": 0,
+          "denominator": 32,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        },
+        "postincome_transient_ready_lost_before_next_policy_any": {
+          "count": 0,
+          "denominator": 32,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        }
+      },
+      "owner_prevalence_descriptive": {
+        "metabolism_effective_outflow_any": {
+          "count": 1,
+          "denominator": 32,
+          "rate": 0.03125,
+          "wilson95": [
+            0.005537860164003122,
+            0.15744263820012558
+          ]
+        },
+        "packet_receive_effective_any": {
+          "count": 2,
+          "denominator": 32,
+          "rate": 0.0625,
+          "wilson95": [
+            0.017310567031640967,
+            0.2014712314415458
+          ]
+        },
+        "object_interaction_effective_any": {
+          "count": 29,
+          "denominator": 32,
+          "rate": 0.90625,
+          "wilson95": [
+            0.7578184527161212,
+            0.9675984487016337
+          ]
+        },
+        "custody_transition_effective_any": {
+          "count": 30,
+          "denominator": 32,
+          "rate": 0.9375,
+          "wilson95": [
+            0.7985287685584542,
+            0.982689432968359
+          ]
+        },
+        "contained_maintenance_effective_any": {
+          "count": 27,
+          "denominator": 32,
+          "rate": 0.84375,
+          "wilson95": [
+            0.682458504024696,
+            0.9313557971749429
+          ]
+        },
+        "share_effective_outflow_any": {
+          "count": 9,
+          "denominator": 32,
+          "rate": 0.28125,
+          "wilson95": [
+            0.15564580497742764,
+            0.45374509425916565
+          ]
+        },
+        "signal_effective_any": {
+          "count": 32,
+          "denominator": 32,
+          "rate": 1.0,
+          "wilson95": [
+            0.8928208017449293,
+            1.0
+          ]
+        },
+        "central_effective_any": {
+          "count": 32,
+          "denominator": 32,
+          "rate": 1.0,
+          "wilson95": [
+            0.8928208017449293,
+            1.0
+          ]
+        },
+        "physiology_effective_any": {
+          "count": 32,
+          "denominator": 32,
+          "rate": 1.0,
+          "wilson95": [
+            0.8928208017449293,
+            1.0
+          ]
+        },
+        "association_effective_any": {
+          "count": 0,
+          "denominator": 32,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        }
+      },
+      "death_any": {
+        "count": 31,
+        "denominator": 32,
+        "rate": 0.96875,
+        "wilson95": [
+          0.8425573617998744,
+          0.9944621398359969
+        ]
+      },
+      "energy_depleted_death": {
+        "count": 31,
+        "denominator": 32,
+        "rate": 0.96875,
+        "wilson95": [
+          0.8425573617998744,
+          0.9944621398359969
+        ]
+      },
+      "endpoint_alive": {
+        "count": 1,
+        "denominator": 32,
+        "rate": 0.03125,
+        "wilson95": [
+          0.005537860164003122,
+          0.15744263820012558
+        ]
+      }
+    },
+    "P2": {
+      "world_count": 32,
+      "source_available": {
+        "count": 32,
+        "denominator": 32,
+        "rate": 1.0,
+        "wilson95": [
+          0.8928208017449293,
+          1.0
+        ]
+      },
+      "primary_class_prevalence": {
+        "GROSS_INCOME_INSUFFICIENT": {
+          "count": 24,
+          "denominator": 32,
+          "rate": 0.75,
+          "wilson95": [
+            0.5789344100575552,
+            0.8674759908149096
+          ]
+        },
+        "GROSS_SUFFICIENT_NEVER_TRANSIENT_READY": {
+          "count": 8,
+          "denominator": 32,
+          "rate": 0.25,
+          "wilson95": [
+            0.1325240091850904,
+            0.4210655899424448
+          ]
+        },
+        "TRANSIENT_READY_NOT_POLICY_READY": {
+          "count": 0,
+          "denominator": 32,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        },
+        "POLICY_READY": {
+          "count": 0,
+          "denominator": 32,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        }
+      },
+      "gross_sufficient_conditional_primary": {
+        "denominator_definition": "gross_income_reaches_birth_to_requirement_gap_any source subset",
+        "denominator_count": 8,
+        "GROSS_SUFFICIENT_NEVER_TRANSIENT_READY": {
+          "count": 8,
+          "denominator": 8,
+          "rate": 1.0,
+          "wilson95": [
+            0.6755924351161198,
+            1.0
+          ]
+        },
+        "TRANSIENT_READY_NOT_POLICY_READY": {
+          "count": 0,
+          "denominator": 8,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.32440756488388023
+          ]
+        },
+        "POLICY_READY": {
+          "count": 0,
+          "denominator": 8,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.32440756488388023
+          ]
+        }
+      },
+      "timing_prevalence": {
+        "gross_income_reaches_birth_to_requirement_gap_any": {
+          "count": 8,
+          "denominator": 32,
+          "rate": 0.25,
+          "wilson95": [
+            0.1325240091850904,
+            0.4210655899424448
+          ]
+        },
+        "transient_requirement_crossing_any": {
+          "count": 0,
+          "denominator": 32,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        },
+        "policy_requirement_crossing_any": {
+          "count": 0,
+          "denominator": 32,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        },
+        "transient_ready_not_policy_ready_any": {
+          "count": 0,
+          "denominator": 32,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        },
+        "prepolicy_packet_readiness_loss_any": {
+          "count": 0,
+          "denominator": 32,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        },
+        "postincome_transient_ready_lost_before_next_policy_any": {
+          "count": 0,
+          "denominator": 32,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        }
+      },
+      "owner_prevalence_descriptive": {
+        "metabolism_effective_outflow_any": {
+          "count": 0,
+          "denominator": 32,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        },
+        "packet_receive_effective_any": {
+          "count": 2,
+          "denominator": 32,
+          "rate": 0.0625,
+          "wilson95": [
+            0.017310567031640967,
+            0.2014712314415458
+          ]
+        },
+        "object_interaction_effective_any": {
+          "count": 28,
+          "denominator": 32,
+          "rate": 0.875,
+          "wilson95": [
+            0.7193169451834978,
+            0.9502986561251991
+          ]
+        },
+        "custody_transition_effective_any": {
+          "count": 26,
+          "denominator": 32,
+          "rate": 0.8125,
+          "wilson95": [
+            0.6469084479862404,
+            0.9111045531043405
+          ]
+        },
+        "contained_maintenance_effective_any": {
+          "count": 21,
+          "denominator": 32,
+          "rate": 0.65625,
+          "wilson95": [
+            0.4831108797896222,
+            0.7958956207556682
+          ]
+        },
+        "share_effective_outflow_any": {
+          "count": 12,
+          "denominator": 32,
+          "rate": 0.375,
+          "wilson95": [
+            0.22933887309454212,
+            0.5474559264692255
+          ]
+        },
+        "signal_effective_any": {
+          "count": 32,
+          "denominator": 32,
+          "rate": 1.0,
+          "wilson95": [
+            0.8928208017449293,
+            1.0
+          ]
+        },
+        "central_effective_any": {
+          "count": 32,
+          "denominator": 32,
+          "rate": 1.0,
+          "wilson95": [
+            0.8928208017449293,
+            1.0
+          ]
+        },
+        "physiology_effective_any": {
+          "count": 32,
+          "denominator": 32,
+          "rate": 1.0,
+          "wilson95": [
+            0.8928208017449293,
+            1.0
+          ]
+        },
+        "association_effective_any": {
+          "count": 0,
+          "denominator": 32,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        }
+      },
+      "death_any": {
+        "count": 29,
+        "denominator": 32,
+        "rate": 0.90625,
+        "wilson95": [
+          0.7578184527161212,
+          0.9675984487016337
+        ]
+      },
+      "energy_depleted_death": {
+        "count": 29,
+        "denominator": 32,
+        "rate": 0.90625,
+        "wilson95": [
+          0.7578184527161212,
+          0.9675984487016337
+        ]
+      },
+      "endpoint_alive": {
+        "count": 3,
+        "denominator": 32,
+        "rate": 0.09375,
+        "wilson95": [
+          0.032401551298366194,
+          0.24218154728387864
+        ]
+      }
+    },
+    "ALL": {
+      "world_count": 64,
+      "source_available": {
+        "count": 64,
+        "denominator": 64,
+        "rate": 1.0,
+        "wilson95": [
+          0.9433759402071946,
+          1.0
+        ]
+      },
+      "primary_class_prevalence": {
+        "GROSS_INCOME_INSUFFICIENT": {
+          "count": 50,
+          "denominator": 64,
+          "rate": 0.78125,
+          "wilson95": [
+            0.6656721604337418,
+            0.8649768059328052
+          ]
+        },
+        "GROSS_SUFFICIENT_NEVER_TRANSIENT_READY": {
+          "count": 12,
+          "denominator": 64,
+          "rate": 0.1875,
+          "wilson95": [
+            0.11064643172948806,
+            0.29974360564101526
+          ]
+        },
+        "TRANSIENT_READY_NOT_POLICY_READY": {
+          "count": 0,
+          "denominator": 64,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.05662405979280534
+          ]
+        },
+        "POLICY_READY": {
+          "count": 2,
+          "denominator": 64,
+          "rate": 0.03125,
+          "wilson95": [
+            0.008612138346171874,
+            0.10697291770958313
+          ]
+        }
+      },
+      "gross_sufficient_conditional_primary": {
+        "denominator_definition": "gross_income_reaches_birth_to_requirement_gap_any source subset",
+        "denominator_count": 14,
+        "GROSS_SUFFICIENT_NEVER_TRANSIENT_READY": {
+          "count": 12,
+          "denominator": 14,
+          "rate": 0.8571428571428571,
+          "wilson95": [
+            0.6005862050302965,
+            0.9599060787285351
+          ]
+        },
+        "TRANSIENT_READY_NOT_POLICY_READY": {
+          "count": 0,
+          "denominator": 14,
+          "rate": 0.0,
+          "wilson95": [
+            1.3877787807814457e-17,
+            0.2153108027376358
+          ]
+        },
+        "POLICY_READY": {
+          "count": 2,
+          "denominator": 14,
+          "rate": 0.14285714285714285,
+          "wilson95": [
+            0.040093921271464966,
+            0.39941379496970353
+          ]
+        }
+      },
+      "timing_prevalence": {
+        "gross_income_reaches_birth_to_requirement_gap_any": {
+          "count": 14,
+          "denominator": 64,
+          "rate": 0.21875,
+          "wilson95": [
+            0.13502319406719474,
+            0.3343278395662582
+          ]
+        },
+        "transient_requirement_crossing_any": {
+          "count": 2,
+          "denominator": 64,
+          "rate": 0.03125,
+          "wilson95": [
+            0.008612138346171874,
+            0.10697291770958313
+          ]
+        },
+        "policy_requirement_crossing_any": {
+          "count": 2,
+          "denominator": 64,
+          "rate": 0.03125,
+          "wilson95": [
+            0.008612138346171874,
+            0.10697291770958313
+          ]
+        },
+        "transient_ready_not_policy_ready_any": {
+          "count": 0,
+          "denominator": 64,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.05662405979280534
+          ]
+        },
+        "prepolicy_packet_readiness_loss_any": {
+          "count": 0,
+          "denominator": 64,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.05662405979280534
+          ]
+        },
+        "postincome_transient_ready_lost_before_next_policy_any": {
+          "count": 0,
+          "denominator": 64,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.05662405979280534
+          ]
+        }
+      },
+      "owner_prevalence_descriptive": {
+        "metabolism_effective_outflow_any": {
+          "count": 1,
+          "denominator": 64,
+          "rate": 0.015625,
+          "wilson95": [
+            0.002763541923337505,
+            0.08334101600094265
+          ]
+        },
+        "packet_receive_effective_any": {
+          "count": 4,
+          "denominator": 64,
+          "rate": 0.0625,
+          "wilson95": [
+            0.024571201396618017,
+            0.14997485092208662
+          ]
+        },
+        "object_interaction_effective_any": {
+          "count": 57,
+          "denominator": 64,
+          "rate": 0.890625,
+          "wilson95": [
+            0.7910135867310387,
+            0.945998866555832
+          ]
+        },
+        "custody_transition_effective_any": {
+          "count": 56,
+          "denominator": 64,
+          "rate": 0.875,
+          "wilson95": [
+            0.7722543817887005,
+            0.9352775733666955
+          ]
+        },
+        "contained_maintenance_effective_any": {
+          "count": 48,
+          "denominator": 64,
+          "rate": 0.75,
+          "wilson95": [
+            0.631837235413303,
+            0.8398507346902941
+          ]
+        },
+        "share_effective_outflow_any": {
+          "count": 21,
+          "denominator": 64,
+          "rate": 0.328125,
+          "wilson95": [
+            0.22570557904469185,
+            0.45000894150908505
+          ]
+        },
+        "signal_effective_any": {
+          "count": 64,
+          "denominator": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "central_effective_any": {
+          "count": 64,
+          "denominator": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "physiology_effective_any": {
+          "count": 64,
+          "denominator": 64,
+          "rate": 1.0,
+          "wilson95": [
+            0.9433759402071946,
+            1.0
+          ]
+        },
+        "association_effective_any": {
+          "count": 0,
+          "denominator": 64,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.05662405979280534
+          ]
+        }
+      },
+      "death_any": {
+        "count": 60,
+        "denominator": 64,
+        "rate": 0.9375,
+        "wilson95": [
+          0.8500251490779133,
+          0.9754287986033819
+        ]
+      },
+      "energy_depleted_death": {
+        "count": 60,
+        "denominator": 64,
+        "rate": 0.9375,
+        "wilson95": [
+          0.8500251490779133,
+          0.9754287986033819
+        ]
+      },
+      "endpoint_alive": {
+        "count": 4,
+        "denominator": 64,
+        "rate": 0.0625,
+        "wilson95": [
+          0.024571201396618017,
+          0.14997485092208662
+        ]
+      }
+    }
+  },
+  "continuous_support": {
+    "birth_energy": {
+      "count": 64,
+      "min": 0.8637157082557678,
+      "median": 0.8739487826824188,
+      "mean": 0.8737490335479379,
+      "max": 0.8779685497283936,
+      "q1": 0.8717210590839386,
+      "q3": 0.8766168355941772
+    },
+    "birth_to_requirement_gap": {
+      "count": 64,
+      "min": 0.9220314502716065,
+      "median": 0.9260512173175812,
+      "mean": 0.9262509664520622,
+      "max": 0.9362842917442322,
+      "q1": 0.9233831644058228,
+      "q3": 0.9282789409160614
+    },
+    "tracked_positive_energy_income": {
+      "count": 64,
+      "min": 0.0,
+      "median": 0.2237523589283228,
+      "mean": 0.6395370284299133,
+      "max": 4.6076183915138245,
+      "q1": 0.02500000037252903,
+      "q3": 0.7059695273637772
+    },
+    "lifetime_effective_total_outflow": {
+      "count": 64,
+      "min": 0.8713318705558777,
+      "median": 1.0996240470558405,
+      "mean": 1.4761655334586976,
+      "max": 4.656195402145386,
+      "q1": 0.8994663399644196,
+      "q3": 1.5801855325698853
+    },
+    "max_policy_visible_energy": {
+      "count": 64,
+      "min": 0.867591917514801,
+      "median": 0.8762941062450409,
+      "mean": 0.95983128529042,
+      "max": 1.867684245109558,
+      "q1": 0.8725942522287369,
+      "q3": 0.9234335571527481
+    },
+    "max_any_stage_energy": {
+      "count": 64,
+      "min": 0.867591917514801,
+      "median": 0.8762941062450409,
+      "mean": 0.9618633696809411,
+      "max": 1.867684245109558,
+      "q1": 0.8725942522287369,
+      "q3": 0.9421291947364807
+    },
+    "max_stage_minus_policy_visible_energy": {
+      "count": 64,
+      "min": 0.0,
+      "median": 0.0,
+      "mean": 0.0020320843905210495,
+      "max": 0.018747985363006592,
+      "q1": 0.0,
+      "q3": 0.0
+    },
+    "positive_income_tick_count": {
+      "count": 64,
+      "min": 0.0,
+      "median": 3.0,
+      "mean": 13.9375,
+      "max": 110.0,
+      "q1": 1.0,
+      "q3": 16.0
+    },
+    "maximum_postincome_peak_to_next_policy_loss": {
+      "count": 30,
+      "min": 0.0,
+      "median": 0.018634207546710968,
+      "mean": 0.01663612276315689,
+      "max": 0.030069589614868164,
+      "q1": 0.012622237205505371,
+      "q3": 0.018972359597682953
+    }
+  },
+  "owner_total_support_descriptive": {
+    "metabolism_effective_outflow": {
+      "count": 64,
+      "min": 0.0,
+      "median": 1.0244548320770264e-08,
+      "mean": 1.8782156985253096e-07,
+      "max": 5.066394805908203e-06,
+      "q1": 0.0,
+      "q3": 4.889443516731262e-08
+    },
+    "packet_receive_effective": {
+      "count": 64,
+      "min": 0.0,
+      "median": 0.0,
+      "mean": 0.03999999980442226,
+      "max": 0.6400000005960464,
+      "q1": 0.0,
+      "q3": 0.0
+    },
+    "object_interaction_effective": {
+      "count": 64,
+      "min": 0.0,
+      "median": 0.002467229962348938,
+      "mean": 0.0053162808835622855,
+      "max": 0.02547764778137207,
+      "q1": 0.0009999871253967285,
+      "q3": 0.006637200713157654
+    },
+    "custody_transition_effective": {
+      "count": 64,
+      "min": 0.0,
+      "median": 0.012499991804361343,
+      "mean": 0.018281234792084433,
+      "max": 0.09999990463256836,
+      "q1": 0.004999995231628418,
+      "q3": 0.02499997615814209
+    },
+    "contained_maintenance_effective": {
+      "count": 64,
+      "min": 0.0,
+      "median": 0.0599999725818634,
+      "mean": 0.08587862043714267,
+      "max": 0.5999995023012161,
+      "q1": 0.005000002682209015,
+      "q3": 0.11999993026256561
+    },
+    "share_effective_outflow": {
+      "count": 64,
+      "min": 0.0,
+      "median": 0.0,
+      "mean": 0.06455780057876837,
+      "max": 0.40000003576278687,
+      "q1": 0.0,
+      "q3": 0.15124860405921936
+    },
+    "signal_effective": {
+      "count": 64,
+      "min": 0.03568890877068043,
+      "median": 0.1472016926854849,
+      "mean": 0.1883846220007399,
+      "max": 1.2990092784166336,
+      "q1": 0.11078858748078346,
+      "q3": 0.21312804101035
+    },
+    "central_effective": {
+      "count": 64,
+      "min": 0.171416278462857,
+      "median": 0.8356114944908768,
+      "mean": 1.0552829667081198,
+      "max": 2.892101511359215,
+      "q1": 0.6698577903443947,
+      "q3": 1.2052522188714647
+    },
+    "physiology_effective": {
+      "count": 64,
+      "min": 6.418675184249878e-05,
+      "median": 0.0015591047704219818,
+      "mean": 0.002838941140424822,
+      "max": 0.017349462490528822,
+      "q1": 0.0008163296151906252,
+      "q3": 0.0030510699725709856
+    },
+    "association_effective": {
+      "count": 64,
+      "min": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "max": 0.0,
+      "q1": 0.0,
+      "q3": 0.0
+    }
+  },
+  "posthoc_reproduction_closure_support": {
+    "source_count": 1,
+    "lifetime_total": 1.0,
+    "max_abs_revised_residual": 1.7881393432617188e-07,
+    "revised_bad_record_count": 0,
+    "authority": "post-hoc source-derived closure support only; not a v0.704 preregistered primary/secondary estimand"
+  },
+  "policy_ready_source_support": [
+    {
+      "panel": "P1",
+      "seed": 65700101,
+      "birth_energy": 0.8741483688354492,
+      "tracked_positive_energy_income": 2.530076652765274,
+      "max_policy_visible_energy": 1.867684245109558,
+      "max_any_stage_energy": 1.867684245109558,
+      "death_phase": 113,
+      "death_cause": 1
+    },
+    {
+      "panel": "P1",
+      "seed": 65700112,
+      "birth_energy": 0.8729645013809204,
+      "tracked_positive_energy_income": 4.6076183915138245,
+      "max_policy_visible_energy": 1.8221981525421143,
+      "max_any_stage_energy": 1.8221981525421143,
+      "death_phase": null,
+      "death_cause": null
+    }
+  ],
+  "assessment_contracts": {
+    "source_availability64": true,
+    "primary_counts_exact50_12_0_2": true,
+    "gross_sufficient14": true,
+    "gross_sufficient_conditional12_0_2": true,
+    "transient_only_zero64_upper95_below0p057": true,
+    "policy_ready_nonzero2": true,
+    "policy_ready_ci_excludes_zero": true,
+    "gross_never_is_majority_of_gross_sufficient_observed": true,
+    "gross_never_conditional_rate_above0p8": true,
+    "no_prepolicy_packet_readiness_loss_observed": true,
+    "no_postincome_transient_loss_observed": true,
+    "packet_receive_any4": true,
+    "energy_depleted60": true,
+    "endpoint_alive4": true,
+    "panel_policy_ready_asymmetry_preserved": true,
+    "panelwise_and_aggregate_wilson_reported": true,
+    "conditional_wilson_reported_without_posthoc_extension": true,
+    "reproduction_support_not_primary": true,
+    "owner_prevalence_descriptive_only": true,
+    "no_energy_readback_environment_intervention_authorized": true,
+    "fresh_simulation_zero": true,
+    "raw_mutation_zero": true
+  },
+  "assessment_contract_passed": 22,
+  "assessment_contract_total": 22,
+  "interpretation_boundary": {
+    "dominant_observed_gross_sufficient_pattern": "gross-sufficient but never transient-ready",
+    "transient_loss_hypothesis_status": "NO_OBSERVED_SUPPORT_NOT_EXCLUDED_AT_ARBITRARILY_SMALL_PREVALENCE",
+    "energy_gate_status": "NOT_UNIVERSAL_TWO_OF64_POLICY_READY",
+    "packet_readiness_block_status": "NO_OBSERVED_PREPOLICY_PACKET_READINESS_LOSS_DESCRIPTIVE_ONLY",
+    "post_energy_lifecycle_status": "OPEN_FOR_TWO_POLICY_READY_SOURCES"
+  },
+  "classification": "FRESH65700_GROSS_INFLOW_SPREAD_DOMINANT_AMONG_GROSS_SUFFICIENT_NO_TRANSIENT_ONLY_OBSERVED_TWO_POLICY_READY_POST_ENERGY_REVIEW_NEXT",
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POLICY_READY_POST_ENERGY_LIFECYCLE_SOURCE_FIRST",
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "energy_readback_environment_intervention_authorized": false,
+  "selection_qualified": false,
+  "V7_authorized": false,
+  "canonical_sha256": "dedd5fabee315d8c1db15090041f9793f7e67a0db1b4d7e4f90f39d5a5101126"
+}

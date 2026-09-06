@@ -23724,6 +23724,60 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-RAW"
       ],
       "claim_boundary": "Zero-Simulation source review. It repairs attribution of one frozen raw closure gap using uniquely enabled source/config semantics, but reproduction remains post-hoc support rather than a preregistered estimand. No causal cost intervention is qualified."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-ASSESSMENT",
+      "experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL",
+      "evidence_class": "ASSESSMENT",
+      "status": "FRESH65700_GROSS_INFLOW_SPREAD_DOMINANT_TWO_POLICY_READY",
+      "source_doc": "docs/迭代/v0.707_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_panel正式评估.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "assessment_canonical_sha256": "dedd5fabee315d8c1db15090041f9793f7e67a0db1b4d7e4f90f39d5a5101126",
+        "source_fact_passed": 16,
+        "source_fact_total": 16,
+        "assessment_contract_passed": 22,
+        "assessment_contract_total": 22,
+        "world_count": 64,
+        "source_available_count": 64,
+        "gross_income_insufficient_count": 50,
+        "gross_sufficient_never_transient_count": 12,
+        "transient_ready_not_policy_count": 0,
+        "policy_ready_count": 2,
+        "gross_sufficient_count": 14,
+        "gross_sufficient_never_transient_conditional_count": 12,
+        "transient_only_conditional_count": 0,
+        "policy_ready_conditional_count": 2,
+        "overall_transient_only_wilson95_upper": 0.05662405979280534,
+        "conditional_transient_only_wilson95_upper": 0.2153108027376358,
+        "packet_receive_any_count": 4,
+        "prepolicy_packet_readiness_loss_count": 0,
+        "postincome_transient_loss_count": 0,
+        "energy_depleted_death_count": 60,
+        "endpoint_alive_count": 4,
+        "policy_ready_seeds": [
+          65700101,
+          65700112
+        ],
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "intervention_authorized": false,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POLICY_READY_POST_ENERGY_LIFECYCLE_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.707_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_panel正式评估.md",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1_assessment/README.md",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1_assessment/assessor.py",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1_assessment/assessment.json",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1_assessment/test_assessor.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-RAW",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-OWNER-GAP-REVIEW"
+      ],
+      "claim_boundary": "Independent immutable-raw descriptive assessment of preregistered timing/owner prevalence. It supports reserve-formation timing localization and proves energy readiness is not universally absent, but does not identify a causal cost owner or authorize energy/readback/environment/reproduction intervention."
     }
   ]
 }
