@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_RESERVE_TEMPORAL_COMPETITION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_RESERVE_TEMPORAL_COMPETITION_SOURCE_FIRST"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RATE_BALANCE_CAUSAL_ASSAY_INFORMATION_VALUE_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -44244,17 +44244,17 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_RESERVE_TEMPORAL_COMPETITION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ACQUISITION_RESERVE_TEMPORAL_COMPETITION_SOURCE_FIRST_REVIEW",
+      "status": "COMPLETE_GROSS_SUFFICIENT_INTERMITTENT_CONVERSION_DUTY_CYCLE_VS_PERSISTENT_OUTFLOW_LOCALIZED_CAUSAL_INFORMATION_VALUE_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Read the41 immutable fresh66000 gross-sufficient-never-ready per-tick dual ledgers to separate conversion/backlog throughput timing from ongoing outflow timing before any causal intervention.",
       "parent_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL",
-      "source_doc": "docs/迭代/v0.717_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_panel正式评估.md",
+      "source_doc": "docs/迭代/v0.718_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_reserve_temporal_competition_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.718_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_reserve_temporal_competition_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_acquisition_reserve_temporal_competition_review_v1/review.json",
         "docs/迭代/v0.717_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_panel正式评估.md",
-        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1_assessment/assessment.json",
-        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1/target.json",
-        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1_raw_closeout/closeout.json"
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1_assessment/assessment.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -44265,17 +44265,84 @@
         "If existing raw cannot distinguish throughput from a specific outflow owner, record the identifiability gap before any new fresh or intervention."
       ],
       "protocol": {
-        "source_raw_tree_digest": "9c0fee76a662756c4d94f00b6cdcb338f428cd968195650173045acbfc9b940e",
-        "gross_sufficient_never_ready_source_count": 41,
+        "review_canonical_sha256": "fa76125c3945765d82e2dd743b9c90c89ffdf47e4c1966fd05b387862dadce85",
+        "selected_source_count": 41,
+        "saturated_transition_count": 1611,
+        "saturated_positive_count": 1551,
+        "saturated_positive_rate": 0.962756052141527,
+        "saturated_policy_delta_median": 0.021397113800048828,
+        "unsaturated_transition_count": 3480,
+        "unsaturated_positive_count": 207,
+        "unsaturated_positive_rate": 0.059482758620689656,
+        "unsaturated_policy_delta_median": -0.018731236457824707,
+        "saturated_next_metabolism_income_mean": 0.04063104815471254,
+        "unsaturated_next_metabolism_income_mean": 0.001630922338400764,
+        "saturated_postpolicy_outflow_mean": 0.020955550720297207,
+        "unsaturated_postpolicy_outflow_mean": 0.02198231412200177,
+        "saturated_central_outflow_fraction": 0.7410574540226968,
+        "unsaturated_central_outflow_fraction": 0.7155019188879501,
+        "longest_saturated_run_median": 22.0,
+        "max_saturated_episode_policy_gain_median": 0.45100831985473633,
+        "policy_store_availability_envelope_ready_count": 7,
+        "negative_mean_rate_source_count": 38,
+        "positive_mean_rate_source_count": 3,
+        "energy_depleted_dead_count": 34,
+        "endpoint_alive_count": 7,
+        "simulation_runs": 0,
+        "raw_mutation": false,
+        "shared_runtime_change": false,
+        "intervention_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-TEMPORAL-COMPETITION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation per-tick review of the41 gross-sufficient-never-ready sources closes the inter-policy recurrence and localizes the second-stage failure to intermittent conversion duty-cycle versus nearly persistent post-policy outflow. Saturated-next transitions are96.3% positive with median +0.0214; unsaturated-next transitions are only5.95% positive with median -0.0187. Post-policy outflow is nearly unchanged across states while next metabolism income changes ~25x.38/41 have negative mean income-minus-outflow rate;34 die energy-depleted,7 are endpoint-right-censored. Central dominates persistent outflow in both states but is not a state-specific spike. Compare causal-assay information value before any intervention.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RATE_BALANCE_CAUSAL_ASSAY_INFORMATION_VALUE_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RATE_BALANCE_CAUSAL_ASSAY_INFORMATION_VALUE_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ENERGY_RATE_BALANCE_CAUSAL_ASSAY_INFORMATION_VALUE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Compare the information value, confounding and generalization risk of conversion-throughput, acquisition-cadence, persistent-outflow and horizon/right-censoring causal controls after v0.718 temporal localization, without running any intervention.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_RESERVE_TEMPORAL_COMPETITION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.718_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_reserve_temporal_competition_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.718_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_reserve_temporal_competition_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_acquisition_reserve_temporal_competition_review_v1/review.json",
+        "docs/迭代/v0.717_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_panel正式评估.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation review; do not allocate intervention seeds or change production parameters.",
+        "Compare causal questions, not which parameter most easily yields reproduction.",
+        "Preserve34 complete energy-depleted lifecycles separately from7 endpoint-right-censored sources.",
+        "Central owner share is descriptive and may not be selected solely because it is numerically dominant.",
+        "Any admitted assay must be paired/common-prehistory or otherwise isolate the intended rate-balance side and must not silently alter multiple environment/network pressures."
+      ],
+      "protocol": {
+        "temporal_review_canonical_sha256": "fa76125c3945765d82e2dd743b9c90c89ffdf47e4c1966fd05b387862dadce85",
+        "candidate_assay_families": [
+          "conversion_throughput",
+          "acquisition_cadence",
+          "persistent_outflow",
+          "horizon_right_censoring"
+        ],
         "simulation_runs": 0,
         "shared_runtime_change": false,
         "intervention_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-ASSESSMENT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-TEMPORAL-COMPETITION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation per-tick source-first temporal-competition review; no conversion/cost/environment intervention is authorized.",
+      "result_summary": "Pending zero-Simulation causal-assay information-value review. No intervention is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

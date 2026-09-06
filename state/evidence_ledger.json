@@ -24259,6 +24259,56 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-RAW"
       ],
       "claim_boundary": "Independent read-only formal assessment of preregistered fresh66000 acquisition/reserve authority. It supports a two-stage descriptive localization and natural object-ingress coverage, but does not identify a causal conversion/cost owner or authorize any parameter/environment/readback/reproduction intervention."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-TEMPORAL-COMPETITION-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_RESERVE_TEMPORAL_COMPETITION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "GROSS_SUFFICIENT_INTERMITTENT_CONVERSION_DUTY_CYCLE_VS_PERSISTENT_OUTFLOW_LOCALIZED",
+      "source_doc": "docs/迭代/v0.718_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_reserve_temporal_competition_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "fa76125c3945765d82e2dd743b9c90c89ffdf47e4c1966fd05b387862dadce85",
+        "source_fact_passed": 10,
+        "source_fact_total": 10,
+        "review_contract_passed": 30,
+        "review_contract_total": 30,
+        "selected_source_count": 41,
+        "saturated_transition_count": 1611,
+        "saturated_positive_rate": 0.962756052141527,
+        "saturated_policy_delta_median": 0.021397113800048828,
+        "unsaturated_transition_count": 3480,
+        "unsaturated_positive_rate": 0.059482758620689656,
+        "unsaturated_policy_delta_median": -0.018731236457824707,
+        "postpolicy_outflow_state_difference_abs": 0.001026763401704563,
+        "next_metabolism_income_state_difference": 0.03900012581631178,
+        "central_outflow_fraction_saturated": 0.7410574540226968,
+        "central_outflow_fraction_unsaturated": 0.7155019188879501,
+        "longest_saturated_run_median": 22.0,
+        "max_saturated_episode_policy_gain_median": 0.45100831985473633,
+        "policy_store_availability_envelope_ready_count": 7,
+        "negative_mean_rate_source_count": 38,
+        "positive_mean_rate_source_count": 3,
+        "energy_depleted_dead_count": 34,
+        "endpoint_alive_count": 7,
+        "simulation_runs": 0,
+        "raw_mutation": false,
+        "intervention_authorized": false,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RATE_BALANCE_CAUSAL_ASSAY_INFORMATION_VALUE_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.718_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_reserve_temporal_competition_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_acquisition_reserve_temporal_competition_review_v1/README.md",
+        "studies/knowledge_first_newborn_energy_acquisition_reserve_temporal_competition_review_v1/review.py",
+        "studies/knowledge_first_newborn_energy_acquisition_reserve_temporal_competition_review_v1/review.json",
+        "studies/knowledge_first_newborn_energy_acquisition_reserve_temporal_competition_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-ASSESSMENT"
+      ],
+      "claim_boundary": "Zero-Simulation same-run per-tick source review. It identifies a rate/duty-cycle temporal competition and right-censoring boundary, but does not qualify any conversion-capacity, central-cost, environment acquisition or horizon intervention."
     }
   ]
 }

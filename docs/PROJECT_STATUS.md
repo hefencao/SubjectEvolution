@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.717 已正式只读评估 fresh66000：**87/128** lifetime gross-income-insufficient，**41/128** gross-sufficient-never-transient，**0/128** transient/policy-ready（0-event Wilson95 upper约2.91%）。41个second-stage source全部有positive HARVEST-store0、realized resource energy、store backlog与conversion saturation；natural object→store positive ingress已命中62/128。within-stratum realized throughput与income/outflow Spearman约0.951/0.946，但与max-policy reserve仅约0.385，static conversion capacity与max-policy约0.175；因此下一P0是复用同一per-tick raw定位throughput/outflow temporal competition，而不是调conversion/cost。assessment21/21 facts、34/34 contracts、7/7 tests；所有干预继续HOLD。 唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_RESERVE_TEMPORAL_COMPETITION_SOURCE_FIRST`。
+v0.718 已只读41个gross-sufficient-never-ready dual ledger完成rate-balance定位：1611个saturated-next transition中96.3% reserve上升（median +0.0214），3480个unsaturated transition仅5.95%上升（median −0.0187）；post-policy outflow mean约0.0210/0.0220几乎不变，真正变化是next metabolism income约0.0406/0.00163。38/41 lifetime mean income-rate仍低于outflow-rate；34/41 energy-depleted死亡，7/41 endpoint alive右删失。central约占两类post-policy outflow 72–74%但不是state-specific spike，不能据此repricing。review10/10 facts、30/30 contracts、6/6 tests。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RATE_BALANCE_CAUSAL_ASSAY_INFORMATION_VALUE_SOURCE_FIRST`；所有干预继续HOLD。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.717 fresh66000正式评估已把瓶颈分为87/128 acquisition scarcity +41/128 gross-sufficient temporal reserve failure；下一节点只读per-tick temporal competition，不做参数干预。
+- `[MAIN-EXP]`：v0.718 已把41个second-stage source定位到conversion duty-cycle vs persistent outflow rate balance；下一节点比较causal assay信息价值，不直接调参。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
