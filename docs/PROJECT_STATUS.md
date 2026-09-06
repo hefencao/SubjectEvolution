@@ -4,18 +4,22 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前执行摘要。稳定治理锚点：`SG-11G4 / 12b18282`。
 
 ## 1. 当前主任务
-`REVIEW_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR_SOURCE_FIRST` 已完成：**14/14 source facts + 25/25 contracts，4/4 focused PASS**。v0.649发现的same-step dead-target blocker已定位到shared SubjectVM death lifecycle，而不是readback/F1特例。
+`REVIEW_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE_SOURCE_FIRST` 已完成：**15/15 source facts + 20/20 contracts，4/4 focused PASS**。这是v0.650 ObjectiveItem repair的development validation继续前进后暴露的第二个、独立的shared compatibility blocker。
 
-## 2. 选定修复
-- owner：`SubjectVMEntityRelationWorkingSetOwner`；它已经唯一拥有ObjectiveItem tree、stable target sidecar与drop accounting。
-- trigger：`SubjectVMRuntime.release_deaths()`已有本次death的stable `(entity_id, subject_id)`。
-- 顺序：先清死亡owner自己的row，再在其余valid ObjectiveItems中删除exact dead-target root，并按既有parent-missing语义级联descendants。
-- 不rebind；不运行retention expiry；普通retained entity-reference策略不变；`validate_owners()`继续fail-closed。
+## 2. namespace结论
+- `dynamic-knowledge-epistemic-v1`禁止legacy seeded/catalog knowledge、legacy KnowledgeSystem transfer和legacy learning/router。
+- epistemic `KnowledgeArena.content_id`由receiver-local `ThoughtTokenPayloadStore`拥有，不是global `KnowledgeCatalog` id。
+- legacy `root_content_id()`只定义在KnowledgeCatalog。
+- `long_run_diagnostics()`已经在`catalog.size==0`时返回零root metrics；`active_transferred_root_presence()`是遗漏同一guard的单点。
 
-## 3. 工程边界
-这是保持现有科学语义的runtime correctness repair，因此下一提交类型是 `[ENGINEERING]`，不是新Subject机制。checkpoint/storage schema不变；readback0.5/0.8、mutation/cost、selection/value均不变。
+因此catalog为空时legacy cultural-root presence必须返回typed empty arrays；不能把local payload id映射/伪装成global root。
 
-版本必须 **0.288.0 → 0.289.0**；accepted shared runtime最终需要bounded FULL complete=true/passed=true。
+## 3. 工程链状态
+canonical main仍为0.288.0，尚未包含任何shared repair。下一engineering lineage必须依次实现：
+1. v0.650已授权的ObjectiveItem same-step dead-target invalidation；
+2. 本review授权的catalog-empty legacy-root diagnostic guard。
+
+最终engineering版本目标0.290.0；checkpoint/storage schema均不变。
 
 ## 4. 下一动作
-唯一P0：`REPAIR_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE`。focused先覆盖dead root、parent cascade、unrelated live target、stable pair与runtime release；再重跑v0.649 baseline/composed F1 development replay。FULL接受后回到同一runtime-request pipeline重新preflight，fresh family仍不授权。
+唯一P0：`REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE`，与pending ObjectiveItem repair在同一线性engineering branch中保持原子commit。完成后重跑baseline/composed F1 5201、重新preflight runtime-request pipeline，并做bounded FULL。全部通过前fresh runtime-request family继续HOLD。

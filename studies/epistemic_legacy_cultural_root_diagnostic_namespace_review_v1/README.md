@@ -1,0 +1,3 @@
+# Epistemic legacy cultural-root diagnostic namespace review v1
+
+Zero-Simulation source-first review of the compatibility blocker exposed after the ObjectiveItem death-lifecycle fix. `dynamic-knowledge-epistemic-v1` forbids legacy seeded/catalog knowledge, legacy transfer and legacy learning/router ownership; its KnowledgeArena `content_id` is receiver-local payload identity owned by `ThoughtTokenPayloadStore`. The legacy root diagnostic has no valid global root to report when `KnowledgeCatalog` is empty. The selected repair mirrors existing `long_run_diagnostics()`: return empty legacy-root presence when `catalog.size == 0`, without inventing an epistemic root namespace.

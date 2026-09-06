@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REPAIR_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE"
+    "REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE"
   ],
   "experiments": [
     {
@@ -40544,7 +40544,7 @@
     {
       "id": "REPAIR_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE",
       "type": "SHARED_ENGINEERING_IMPLEMENTATION",
-      "status": "PENDING_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR",
+      "status": "PENDING_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR_WITH_INDEPENDENT_EPISTEMIC_DIAGNOSTIC_BLOCKER_REVIEWED",
       "evidence_class": "ENGINEERING_IMPLEMENTATION",
       "new_mechanism": false,
       "purpose": "Implement the admitted generic SubjectVM ObjectiveItem dead-target invalidation in the existing death transaction without changing scientific semantics.",
@@ -40583,6 +40583,102 @@
       ],
       "formal_evidence": false,
       "result_summary": "Pending shared runtime correctness repair.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "COMPLETE_CATALOG_EMPTY_LEGACY_ROOT_DIAGNOSTIC_NOT_APPLICABLE_ENGINEERING_NEXT",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Resolve the content-identity namespace mismatch between receiver-local epistemic payload copies and legacy KnowledgeCatalog cultural-root diagnostics before accepting the pending engineering chain.",
+      "parent_experiment_id": "REPAIR_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE",
+      "source_doc": "docs/迭代/v0.651_epistemic_legacy_cultural_root_diagnostic_namespace_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.651_epistemic_legacy_cultural_root_diagnostic_namespace_source-first审查.md",
+        "studies/epistemic_legacy_cultural_root_diagnostic_namespace_review_v1/review.json",
+        "src/se/knowledge/diagnostics.py",
+        "src/se/knowledge/epistemic.py",
+        "src/se/knowledge/epistemic_storage.py",
+        "src/se/cfg.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation/source-first review only; no shared diagnostics changes in this unit.",
+        "Do not invent global epistemic roots or map local payload ids into KnowledgeCatalog.",
+        "Preserve catalog-backed legacy cultural-root diagnostics exactly.",
+        "Fresh runtime-request panel remains blocked until both engineering repairs, composed replay and FULL pass."
+      ],
+      "protocol": {
+        "source_first": true,
+        "source_facts_passed": 15,
+        "source_facts_total": 15,
+        "review_contracts_passed": 20,
+        "review_contracts_total": 20,
+        "classification": "CATALOG_EMPTY_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NOT_APPLICABLE",
+        "selected_guard": "catalog_size_zero_returns_typed_empty_root_presence",
+        "checkpoint_schema_change_required": false,
+        "storage_schema_change_required": false,
+        "next_engineering_version": "0.290.0",
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "canonical_sha256": "7a6421fab840f4e26dfb23ca751193371c686937e47315432c52bc4f0021ea73"
+      },
+      "evidence_ids": [
+        "EVID-EPISTEMIC-LEGACY-CULTURAL-ROOT-DIAGNOSTIC-NAMESPACE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "15/15 source facts and20/20 contracts show that receiver-local epistemic payload IDs have no valid legacy KnowledgeCatalog root identity. Existing long_run_diagnostics already treats catalog.size==0 as not-applicable; active_transferred_root_presence is the lone missing guard. Select typed empty legacy-root presence for catalog-empty state; do not invent global epistemic roots.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE"
+      ]
+    },
+    {
+      "id": "REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE",
+      "type": "SHARED_ENGINEERING_IMPLEMENTATION",
+      "status": "PENDING_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE_REPAIR",
+      "evidence_class": "ENGINEERING_IMPLEMENTATION",
+      "new_mechanism": false,
+      "purpose": "Add the catalog-empty not-applicable guard to legacy transferred-root diagnostics while preserving all catalog-backed behavior.",
+      "parent_experiment_id": "REVIEW_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.651_epistemic_legacy_cultural_root_diagnostic_namespace_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.651_epistemic_legacy_cultural_root_diagnostic_namespace_source-first审查.md",
+        "src/se/knowledge/diagnostics.py",
+        "tests/test_knowledge_epistemic_packet_substrate.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Implement only catalog-empty typed empty return in legacy root-presence diagnostic.",
+        "Do not change epistemic storage/readback or legacy catalog-backed root behavior.",
+        "Engineer after the already-admitted ObjectiveItem repair and advance final engineering version to0.290.0.",
+        "Acceptance requires direct/legacy regressions, composed F1 replay, pipeline re-preflight and bounded FULL."
+      ],
+      "protocol": {
+        "shared_runtime_change": true,
+        "expected_commit_type": "ENGINEERING",
+        "engineering_version_target": "0.290.0",
+        "checkpoint_schema_change": false,
+        "storage_schema_change": false,
+        "implementation_complete": false,
+        "bounded_full_required": true,
+        "bounded_full_complete": false,
+        "bounded_full_passed": false,
+        "fresh_scientific_runs": 0,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-EPISTEMIC-LEGACY-CULTURAL-ROOT-DIAGNOSTIC-NAMESPACE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending namespace-safe diagnostic engineering repair.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

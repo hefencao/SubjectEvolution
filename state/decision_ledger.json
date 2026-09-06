@@ -7093,6 +7093,17 @@
         "EVID-SUBJECT-VM-OBJECTIVE-ITEM-DEAD-TARGET-LIFECYCLE-REPAIR-REVIEW"
       ],
       "next_p0": "REPAIR_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE"
+    },
+    {
+      "id": "DEC-EPISTEMIC-LEGACY-CULTURAL-ROOT-DIAGNOSTIC-NAMESPACE-REVIEW",
+      "experiment_id": "REVIEW_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE_SOURCE_FIRST",
+      "status": "ADMIT_CATALOG_EMPTY_TYPED_EMPTY_LEGACY_ROOT_DIAGNOSTIC_REPAIR",
+      "source_doc": "docs/迭代/v0.651_epistemic_legacy_cultural_root_diagnostic_namespace_source-first审查.md",
+      "decision": "Treat legacy cultural-root presence as not applicable when KnowledgeCatalog is empty. Add only a typed empty return to active_transferred_root_presence, mirroring existing long_run_diagnostics. Do not map receiver-local epistemic payload IDs to KnowledgeCatalog, invent cross-holder roots, or alter legacy catalog-backed behavior. Implement as a separate engineering repair after the pending ObjectiveItem lifecycle repair; require composed F1 replay, pipeline re-preflight and bounded FULL before landing the engineering chain.",
+      "evidence_ids": [
+        "EVID-EPISTEMIC-LEGACY-CULTURAL-ROOT-DIAGNOSTIC-NAMESPACE-REVIEW"
+      ],
+      "next_p0": "REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE"
     }
   ]
 }
