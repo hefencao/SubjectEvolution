@@ -7016,6 +7016,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-STRUCTURAL-SUPPLY-PREREGISTRATION"
       ],
       "next_p0": "EXECUTE_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-STRUCTURAL-SUPPLY-RAW-CLOSEOUT",
+      "experiment_id": "EXECUTE_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY",
+      "status": "CLOSE_RAW_650XXX_AS_CONSUMED_ASSESSMENT_NEXT",
+      "source_doc": "docs/迭代/v0.644_post_86d_natural_epistemic_readback_structural_supply_raw执行.md",
+      "decision": "Close the fresh650xxx raw target as permanently consumed after one orchestration invocation calling the frozen audit_panel exactly once for P1 and once for P2. Both panel payloads are canonical and all18,432 fixed births completed with zero Simulation/world/fitness/Selection input. Do not rerun raw; assess the immutable P1/P2 files separately under the already-frozen source-level rules.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-STRUCTURAL-SUPPLY-RAW-EXECUTION"
+      ],
+      "next_p0": "ASSESS_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
     }
   ]
 }

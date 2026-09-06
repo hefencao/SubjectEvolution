@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY",
+  "active_experiment_id": "EXECUTE_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY",
   "next_experiment_ids": [
-    "EXECUTE_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
+    "ASSESS_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
   ],
   "experiments": [
     {
@@ -40115,17 +40115,15 @@
     {
       "id": "EXECUTE_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY",
       "type": "RAW_EXECUTION",
-      "status": "PENDING_SINGLE_USE_FRESH_650XXX_STRUCTURAL_SUPPLY_EXECUTION",
+      "status": "COMPLETE_RAW_FRESH_650XXX_64_SOURCE_18432_BIRTH_CONSUMED_ASSESSMENT_NOT_RUN",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Consume the frozen fresh650xxx static ordinary-birth structural-supply target exactly once and record raw query/request/joint supply without runtime request/hit/utility interpretation.",
       "parent_experiment_id": "PREREGISTER_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY",
-      "source_doc": "docs/迭代/v0.643_post_86d_natural_epistemic_readback_structural_supply预注册.md",
+      "source_doc": "docs/迭代/v0.644_post_86d_natural_epistemic_readback_structural_supply_raw执行.md",
       "context_docs": [
-        "docs/迭代/v0.643_post_86d_natural_epistemic_readback_structural_supply预注册.md",
-        "studies/knowledge_epistemic_readback_natural_structural_supply_v1/target.json",
-        "studies/knowledge_epistemic_readback_natural_structural_supply_v1/contract.py",
-        "studies/knowledge_epistemic_readback_natural_structural_supply_v1/run_static_audit.py"
+        "docs/迭代/v0.644_post_86d_natural_epistemic_readback_structural_supply_raw执行.md",
+        "docs/迭代/v0.643_post_86d_natural_epistemic_readback_structural_supply预注册.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -40137,20 +40135,88 @@
       "protocol": {
         "single_use": true,
         "fresh_family": "650xxx",
+        "target_canonical_sha256": "1cff451e21c6e3e94b1bbe901e63a6df8d850925c100440dd79664538d0ef4d4",
         "independent_source_count": 64,
         "fixed_births": 18432,
+        "formal_orchestration_invocation_count": 1,
+        "panel_audit_call_count": 2,
+        "panel_audit_calls": {
+          "P1": 1,
+          "P2": 1
+        },
+        "frozen_thin_cli_invoked": false,
+        "thin_cli_output_root_issue_detected_pre_execution": true,
+        "frozen_contract_modified": false,
+        "P1_canonical_sha256": "43b6562a6ac46dad50504beb3cd15668874cc405a2b43544580135435552f2c2",
+        "P2_canonical_sha256": "5a2bb10f59dd422163cbec4a7a92757906825c7aac72e931f6f2c8a547e0ab8f",
+        "P1_file_sha256": "5fde613ce90c8b6184b3af5ddfb57ebe3070869cb6888d55e42c8ae883b776e6",
+        "P2_file_sha256": "77adf38e42fe9742602eba4f5742a5ef254dbabda586ddd114d1906dc809e4d7",
+        "status_file_sha256": "d5fe48e77a2aa2e11ca0324f9d15b98b53a0177a65caa4501e3af0918587c134",
+        "raw_tree_digest": "785aabef1a72a304fb078bc391119c375b2a1b0f50c436265fe504be6900fb03",
+        "P1_source_support_count_raw": 25,
+        "P2_source_support_count_raw": 20,
+        "P1_total_joint_descendants_raw": 91,
+        "P2_total_joint_descendants_raw": 51,
+        "total_fixed_births_complete": true,
+        "all_trajectories_executed": true,
         "simulation_runs": 0,
         "simulation_step_calls": 0,
+        "world_or_fitness_outcome_used": false,
+        "selection_parent_choice_used": false,
+        "scientific_assessment_performed": false,
+        "raw_rerun_allowed": false,
         "shared_runtime_change": false,
-        "assessment_separate_unit": true,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-STRUCTURAL-SUPPLY-PREREGISTRATION"
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-STRUCTURAL-SUPPLY-PREREGISTRATION",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-STRUCTURAL-SUPPLY-RAW-EXECUTION"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Fresh650xxx raw execution is complete and permanently consumed: P1/P2 each executed32 independent seeds ×24 founders ×4 trajectories ×3 generations, totaling18,432 fixed ordinary-birth exposures, zero Simulation. Raw payloads report P1 support25/32 with91 joint descendants and P2 support20/32 with51 joint descendants. Scientific assessment has not run; runtime request/hit/utility remain unqualified.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ASSESS_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
+      ]
+    },
+    {
+      "id": "ASSESS_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY",
+      "type": "FORMAL_ASSESSMENT",
+      "status": "PENDING_RAW_ONLY_STRUCTURAL_SUPPLY_ASSESSMENT",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "new_mechanism": false,
+      "purpose": "Assess the immutable650xxx P1/P2 raw structural-supply root under the v0.643 frozen source-level rules without rerunning raw or changing thresholds.",
+      "parent_experiment_id": "EXECUTE_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY",
+      "source_doc": "docs/迭代/v0.644_post_86d_natural_epistemic_readback_structural_supply_raw执行.md",
+      "context_docs": [
+        "docs/迭代/v0.644_post_86d_natural_epistemic_readback_structural_supply_raw执行.md",
+        "docs/迭代/v0.643_post_86d_natural_epistemic_readback_structural_supply预注册.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Do not assess until v0.644 raw closeout is canonical main.",
+        "Require both P1/P2 canonical hashes and18,432-birth completeness exact.",
+        "Do not rerun raw or adjust the8/32 downstream-readiness breadth gate.",
+        "Structural supply qualification must stop before runtime request, older-content opportunity, hit, utility, Selection or V7."
+      ],
+      "protocol": {
+        "raw_only": true,
+        "raw_rerun_allowed": false,
+        "target_canonical_sha256": "1cff451e21c6e3e94b1bbe901e63a6df8d850925c100440dd79664538d0ef4d4",
+        "P1_canonical_sha256": "43b6562a6ac46dad50504beb3cd15668874cc405a2b43544580135435552f2c2",
+        "P2_canonical_sha256": "5a2bb10f59dd422163cbec4a7a92757906825c7aac72e931f6f2c8a547e0ab8f",
+        "source_level_readiness_floor_per_panel": 8,
+        "minimum_positive_required_for_valid_execution": 0,
+        "shared_runtime_change": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-STRUCTURAL-SUPPLY-RAW-EXECUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending single-use execution; no650xxx fresh structural supply has been consumed yet.",
+      "result_summary": "Pending independent raw-only assessment; no raw rerun allowed.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

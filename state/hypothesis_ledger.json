@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_NATURAL_READBACK_STRUCTURAL_SUPPLY_PREREGISTERED_FRESH_EXECUTION_NEXT",
+      "status": "ACTIVE_NATURAL_READBACK_STRUCTURAL_SUPPLY_RAW_COMPLETE_ASSESSMENT_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
+        "ASSESS_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
       ],
-      "note": "v0.643 freezes fresh650xxx structural supply without consuming it:64 seed-level independent sources,6144 trajectories and18,432 unconditional ordinary-birth exposures at existing generic ecological readback scale. Zero remains a valid result; >=8/32 per panel only gates whether a later runtime-request panel has enough source breadth. Runtime request/hit/utility remain unqualified."
+      "note": "v0.644 raw650xxx is complete/consumed: both32-source panels and all18,432 ordinary-birth exposures finished with no world/fitness/Selection input. Raw support is25/32 and20/32, but formal structural-supply qualification remains a separate assessment; runtime request/hit/utility remain unqualified."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
+    "ASSESS_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
   ],
-  "note": "Unified Knowledge readback shared substrate remains0.288.0 accepted default-off. v0.643 now freezes a fresh650xxx ordinary-birth structural-supply target; no fresh supply has been read. Execute that target exactly once before any runtime request/hit/utility qualification; Selection/V7 remain HOLD."
+  "note": "v0.644 closes the single-use fresh650xxx raw structural-supply root. Do not rerun. Assess only the existing P1/P2 payloads against the v0.643 frozen source-level rules before proceeding to runtime request qualification."
 }
