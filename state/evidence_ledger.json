@@ -23682,6 +23682,48 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-PREREGISTRATION"
       ],
       "claim_boundary": "Immutable raw execution authority. Primary reserve timing checkpoints and Level1 energy closure are complete, but one source exposes an unresolved refined-owner debit between post-signal and pre-central; owner prevalence/causal interpretation is held pending source review. No rerun or intervention is authorized."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-OWNER-GAP-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OWNER_CLOSURE_GAP_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FRESH65700_REFINED_OWNER_GAP_UNIQUELY_RECONSTRUCTED_REPRODUCTION_SUPPORT_ONLY",
+      "source_doc": "docs/迭代/v0.706_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_owner_closure_gap_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "5a3f05d917f52ad4079009cc5d648946573b525d09a751ae00f058894a7eed1f",
+        "source_fact_passed": 24,
+        "source_fact_total": 24,
+        "review_contract_passed": 11,
+        "review_contract_total": 11,
+        "gap_seed": 65700112,
+        "gap_phase": 191,
+        "post_signal_to_pre_central_drop": 1.0,
+        "configured_reproduction_parent_debit": 1.0,
+        "nonzero_postsignal_precentral_record_count": 1,
+        "derived_reproduction_owner_source_count": 1,
+        "derived_reproduction_owner_total": 1.0,
+        "revised_owner_max_abs_residual": 1.7881393432617188e-07,
+        "revised_owner_bad_record_count": 0,
+        "reproduction_owner_preregistered": false,
+        "primary_timing_assessment_admitted": true,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "next_component": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.706_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_owner_closure_gap_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_owner_gap_review_v1/README.md",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_owner_gap_review_v1/review.py",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_owner_gap_review_v1/review.json",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_owner_gap_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-RAW"
+      ],
+      "claim_boundary": "Zero-Simulation source review. It repairs attribution of one frozen raw closure gap using uniquely enabled source/config semantics, but reproduction remains post-hoc support rather than a preregistered estimand. No causal cost intervention is qualified."
     }
   ]
 }

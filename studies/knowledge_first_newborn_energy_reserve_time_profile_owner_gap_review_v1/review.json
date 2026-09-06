@@ -1,0 +1,110 @@
+{
+  "schema": "se-first-newborn-energy-reserve-time-profile-owner-gap-source-review-v1",
+  "source_facts": {
+    "closeout_exact": true,
+    "target_exact": true,
+    "target_baseline_exact": true,
+    "all_reviewed_source_paths_equal_target_baseline": true,
+    "raw_gap_exactly_one_source": true,
+    "raw_gap_seed65700112_phase191": true,
+    "only_one_nonzero_postsignal_precentral_segment": true,
+    "segment_seed65700112_phase191": true,
+    "segment_drop_exact1": true,
+    "reproduction_schema_fixed_conservative": true,
+    "reproduction_investment_single_level09": true,
+    "reproduction_base_cost01": true,
+    "reproduction_parent_debit_exact1": true,
+    "ordinary_knowledge_transfer_probability_zero": true,
+    "ordinary_knowledge_transfer_cost_zero": true,
+    "knowledge_learning_disabled": true,
+    "working_memory_disabled": true,
+    "knowledge_maintenance_cost_zero": true,
+    "embodied_repair_disabled": true,
+    "embodied_repair_cost_zero": true,
+    "reconstructed_reproduction_source_count1": true,
+    "reconstructed_reproduction_total1": true,
+    "revised_owner_closure64": true,
+    "revised_owner_max_abs_residual_float_scale": true
+  },
+  "source_fact_passed": 24,
+  "source_fact_total": 24,
+  "baseline_source_identity": {
+    "src/se/runtime/sim.py": {
+      "baseline_sha256": "11bd9aee39f0e9b917654684007eedda7f986d65682d7193dd42ea9a3a4c88bd",
+      "current_sha256": "11bd9aee39f0e9b917654684007eedda7f986d65682d7193dd42ea9a3a4c88bd",
+      "exact": true
+    },
+    "src/se/runtime/reproduction.py": {
+      "baseline_sha256": "34f69982ed0fba347e2b4a8b4d9c9bd34ff0915daa72429cee632ff6b539d16e",
+      "current_sha256": "34f69982ed0fba347e2b4a8b4d9c9bd34ff0915daa72429cee632ff6b539d16e",
+      "exact": true
+    },
+    "src/se/runtime/reproduction_transaction.py": {
+      "baseline_sha256": "5b6321db9946c22b3aebc520d4d9ae5c2b5ecb3de6ceadc6054b16222012e464",
+      "current_sha256": "5b6321db9946c22b3aebc520d4d9ae5c2b5ecb3de6ceadc6054b16222012e464",
+      "exact": true
+    },
+    "src/se/knowledge/system.py": {
+      "baseline_sha256": "028807463921eb40da3672da53ad7f128e35cff5d03e28bdc979b75443eb8770",
+      "current_sha256": "028807463921eb40da3672da53ad7f128e35cff5d03e28bdc979b75443eb8770",
+      "exact": true
+    },
+    "src/se/runtime/embodied.py": {
+      "baseline_sha256": "6bb455934d9577b2a0c74b98dacff11e6e64deb7b7c51ae26bbeef825792e3da",
+      "current_sha256": "6bb455934d9577b2a0c74b98dacff11e6e64deb7b7c51ae26bbeef825792e3da",
+      "exact": true
+    },
+    "studies/knowledge_first_newborn_energy_reserve_time_profile_observer_preflight_v1/preflight.py": {
+      "baseline_sha256": "323e1f13a0e8918cebfdd067c726b7b9ed7804c798f1bccb6dc8d3885f904cc5",
+      "current_sha256": "323e1f13a0e8918cebfdd067c726b7b9ed7804c798f1bccb6dc8d3885f904cc5",
+      "exact": true
+    }
+  },
+  "competing_precentral_energy_seams": {
+    "ordinary_knowledge_transfer": "EXCLUDED_CONFIG_TRANSFER_PROBABILITY_AND_COST_ZERO",
+    "knowledge_outcome_learning": "EXCLUDED_LEARNING_DISABLED",
+    "working_memory_update": "EXCLUDED_WORKING_MEMORY_DISABLED",
+    "knowledge_maintenance": "EXCLUDED_COST_ZERO",
+    "embodied_repair": "EXCLUDED_DISABLED_AND_COST_ZERO",
+    "environment_hazard": "EXCLUDED_ENERGY_OWNER_HAZARD_DEBITS_INTEGRITY_ONLY_AFTER_PRECENTRAL",
+    "central_operating_bundle": "EXCLUDED_TIMING_DEBIT_OCCURS_AFTER_PRECENTRAL_CHECKPOINT",
+    "reproduction_parent_debit": "UNIQUE_ENABLED_NONZERO_MATCH_EXACT1"
+  },
+  "segment_nonzero_rows": [
+    {
+      "panel": "P1",
+      "seed": 65700112,
+      "phase_step": 191,
+      "segment_drop": 1.0,
+      "primary_reserve_class": "POLICY_READY"
+    }
+  ],
+  "derived_reproduction_owner_support": {
+    "source_count": 1,
+    "lifetime_total": 1.0,
+    "max_abs_revised_residual": 1.7881393432617188e-07,
+    "revised_bad_record_count": 0,
+    "authority": "post-hoc source-derived closure support only; not a v0.704 preregistered primary/secondary estimand"
+  },
+  "review_contracts": {
+    "zero_simulation_review": true,
+    "fresh65700_never_rerun": true,
+    "raw_never_mutated": true,
+    "primary_timing_authority_unchanged": true,
+    "reproduction_owner_is_source_derived_posthoc_support": true,
+    "reproduction_owner_not_new_preregistered_primary": true,
+    "frozen_ten_owner_estimands_remain_individually_valid": true,
+    "revised_owner_sum_can_be_used_as_closure_support": true,
+    "owner_causal_intervention_still_not_authorized": true,
+    "formal_assessment_may_proceed_primary_timing": true,
+    "shared_runtime_change_zero": true
+  },
+  "review_contract_passed": 11,
+  "review_contract_total": 11,
+  "classification": "FRESH65700_OWNER_GAP_UNIQUELY_RECONSTRUCTIBLE_AS_REPRODUCTION_PARENT_DEBIT_PRIMARY_TIMING_ASSESSMENT_NEXT",
+  "next_component": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL",
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "intervention_authorized": false,
+  "canonical_sha256": "5a3f05d917f52ad4079009cc5d648946573b525d09a751ae00f058894a7eed1f"
+}
