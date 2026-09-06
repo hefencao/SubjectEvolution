@@ -21748,6 +21748,52 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PIPELINE-REPREFLIGHT"
       ],
       "claim_boundary": "Zero-fresh preregistration design review only. It freezes a clean family and prospective panel contract but does not execute or qualify runtime request, hit, utility, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FRESH_651XXX_64_SOURCE_RUNTIME_REQUEST_TARGET_FROZEN_EXECUTION_SEPARATE",
+      "source_doc": "docs/迭代/v0.656_post_repair_natural_epistemic_readback_runtime_request_panel预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "target_canonical_sha256": "ecabdfd33173a8b300778f16d65012c4c7b6493c0e642f9804cbd023411b1a3e",
+        "fresh_family": "651xxx",
+        "panel_1_seed_range": [
+          651101,
+          651132
+        ],
+        "panel_2_seed_range": [
+          651133,
+          651164
+        ],
+        "independent_source_count": 64,
+        "source_search_phase_steps": 191,
+        "followup_phase_steps": 1,
+        "source_availability_floor_per_panel": 8,
+        "runtime_request_floor_per_panel": 8,
+        "minimum_positive_required_for_valid_execution": 0,
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_epistemic_readback_natural_runtime_request_panel_v1",
+        "result_root_absent_at_freeze": true,
+        "single_cli_invocation": true,
+        "max_workers": 16,
+        "fresh_scientific_runs": 0,
+        "next_component": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.656_post_repair_natural_epistemic_readback_runtime_request_panel预注册.md",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v1/README.md",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v1/contract.py",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v1/run_panel.py",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v1/target.json",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-FRESH-PREREGISTRATION-REVIEW"
+      ],
+      "claim_boundary": "Preregistration only. Fresh651xxx outcomes remain unread/unexecuted. This freezes prospective runtime-request observation only; hit, information effect, net utility, fitness, Selection and V7 remain unqualified."
     }
   ]
 }

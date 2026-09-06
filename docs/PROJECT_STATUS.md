@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.655已选择clean fresh family **651xxx** 并冻结P1=651101..651132、P2=651133..651164的191+1设计；本单元0 fresh。唯一P0：`PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL`，冻结actual runner/target/result-root后才允许独立execution。
+v0.656已把651xxx actual runner/target/result-root正式冻结：target SHA `ecabdfd33173a8b300778f16d65012c4c7b6493c0e642f9804cbd023411b1a3e`，single-use root冻结时不存在，runner一次调用以最多16 workers完成P1+P2。唯一P0：`EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL`；只有v0.656 canonical后才允许第一次消费651xxx。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.654 post-repair pipeline re-preflight 20/20 PASS；下一节点是fresh preregistration review，fresh执行仍未授权。
+- `[MAIN-EXP]`：v0.656 fresh651xxx panel已预注册；下一节点是独立single-use raw execution，assessment仍分离。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

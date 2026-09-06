@@ -1,0 +1,240 @@
+{
+  "schema": "se-natural-epistemic-readback-runtime-request-panel-target-v1",
+  "study_id": "SUBJECT-KNOWLEDGE-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-V1",
+  "evidence_class": "PREREGISTRATION",
+  "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_FRESH_PREREGISTRATION",
+  "runtime_version": "0.290.0",
+  "baseline_ref": "b92f5b1f2529",
+  "question": "Across two fresh32-world-seed exact-F1 panels, does the first prospectively selected ordinary-birth joint readback structure form a runtime-visible epistemic request on its exact next F1 phase activation?",
+  "fresh_identity_audit": {
+    "schema": "se-fresh-identity-audit-v1",
+    "audit_head": "417b4c25",
+    "token_rule": "independent integer token: negative/positive alphanumeric boundaries; SHA/long-identifier substrings do not count",
+    "search_surfaces": [
+      "Git tracked authority at main@417b4c25 plus current zero-fresh review worktree",
+      "/home/unkloser/projects/SubjectEvolution-results text (*.json,*.jsonl,*.md,*.txt,*.log,*.csv)"
+    ],
+    "selected_parent_family": "651xxx",
+    "panel_1_seed_range": [
+      651101,
+      651132
+    ],
+    "panel_2_seed_range": [
+      651133,
+      651164
+    ],
+    "seed_count": 64,
+    "git_exact_token_hits": 0,
+    "external_exact_token_hits": 0,
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "fresh_outcomes_read": false
+  },
+  "panels": {
+    "P1": [
+      651101,
+      651102,
+      651103,
+      651104,
+      651105,
+      651106,
+      651107,
+      651108,
+      651109,
+      651110,
+      651111,
+      651112,
+      651113,
+      651114,
+      651115,
+      651116,
+      651117,
+      651118,
+      651119,
+      651120,
+      651121,
+      651122,
+      651123,
+      651124,
+      651125,
+      651126,
+      651127,
+      651128,
+      651129,
+      651130,
+      651131,
+      651132
+    ],
+    "P2": [
+      651133,
+      651134,
+      651135,
+      651136,
+      651137,
+      651138,
+      651139,
+      651140,
+      651141,
+      651142,
+      651143,
+      651144,
+      651145,
+      651146,
+      651147,
+      651148,
+      651149,
+      651150,
+      651151,
+      651152,
+      651153,
+      651154,
+      651155,
+      651156,
+      651157,
+      651158,
+      651159,
+      651160,
+      651161,
+      651162,
+      651163,
+      651164
+    ]
+  },
+  "independent_source_unit": "world_seed",
+  "independent_source_count": 64,
+  "arm": "intact-lifetime-plasticity",
+  "source_contract": {
+    "source_search_phase_steps": 191,
+    "followup_phase_steps": 1,
+    "total_phase_horizon": 192,
+    "candidate": "first_alive_joint_structural_newborn_after_completed_phase_step",
+    "joint_structural_definition": "expressed_query_port_and_expressed_nonzero_request_gate",
+    "within_tick_tie_break": "lowest_offspring_entity_id",
+    "source_selection_uses_future_request": false,
+    "source_selection_uses_future_hit": false,
+    "source_selection_uses_fitness_or_action_success": false,
+    "final_192nd_phase_birth_is_not_source_eligible": true,
+    "focus_observation": "exact_next_f1_phase_activation_only"
+  },
+  "primary_estimand": {
+    "event": "projection_paid_and_threshold_requested_and_quantized_query_nonzero",
+    "source_availability_floor_per_panel": 8,
+    "runtime_request_floor_per_panel": 8,
+    "valid_execution_minimum_positive": 0,
+    "source_availability_denominator": "all_32_world_seeds",
+    "request_support_denominator": "all_32_world_seeds",
+    "conditional_request_rate_also_reported": true,
+    "threshold_crossing_recorded_separately": true,
+    "older_content_opportunity_secondary_only": true,
+    "selection_and_exposure_secondary_only": true
+  },
+  "frozen_parameters": {
+    "readback_ordinary_ecological_mutation_probability": 0.01,
+    "request_threshold": 0.5,
+    "similarity_threshold": 0.8,
+    "readback_standing_bootstrap_forbidden": true
+  },
+  "execution_contract": {
+    "single_cli_invocation": true,
+    "runner_flag": "--run-panel",
+    "max_workers": 16,
+    "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_epistemic_readback_natural_runtime_request_panel_v1",
+    "result_root_absent_at_freeze": true,
+    "partial_to_final_atomic_per_seed": true,
+    "automatic_resume_rerun_overwrite": false,
+    "no_seed_replacement": true,
+    "no_search_horizon_extension": true,
+    "no_followup_extension_after_negative_first_activation": true,
+    "no_threshold_or_mutation_tuning": true,
+    "controlled_v0654_fixture_excluded_from_support": true,
+    "fresh_execution_before_prereg_commit": false
+  },
+  "assessment_boundary": {
+    "raw_execution_does_not_interpret_floors": true,
+    "assessment_is_separate_unit": true,
+    "runtime_request_qualification_before_assessment": false,
+    "knowledge_utility_qualification": false,
+    "selection_qualification": false,
+    "V7_authorized": false
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.655_post_repair_natural_epistemic_readback_runtime_request_fresh_preregistration_source-first审查.md",
+      "sha256": "e3613e0240a39bc5548a2746f552c7fb14d9101e4528d06453d2d03fb999008a"
+    },
+    {
+      "path": "studies/knowledge_epistemic_readback_runtime_request_fresh_preregistration_review_v1/review.json",
+      "sha256": "d4554ebfd94262fd2e4d7b046e4ef37638a64d65b7a5281d8cfac1b2e8e5c981"
+    },
+    {
+      "path": "studies/knowledge_epistemic_readback_runtime_request_fresh_preregistration_review_v1/fresh_identity_audit.json",
+      "sha256": "223e133ec30897bc65cce3ac71a246f0101cafa14e1f44139b1901f6e066d18f"
+    },
+    {
+      "path": "docs/迭代/v0.654_post_repair_natural_epistemic_readback_runtime_request_panel_pipeline机械复验.md",
+      "sha256": "6b90d4b945ccd565abbac23e8ed959be98618a05dc808d5b9176a83986824d3a"
+    },
+    {
+      "path": "studies/knowledge_epistemic_readback_runtime_request_panel_pipeline_repreflight_v1/preflight.json",
+      "sha256": "ad152d47f3da7d06d48eef9f5d070256710d7c2e9670105150ef84975b88d1c7"
+    },
+    {
+      "path": "studies/knowledge_epistemic_readback_runtime_request_panel_pipeline_repreflight_v1/preflight.py",
+      "sha256": "f2db8e0b723f4ce66a15edbeb2ad4a25178aa542f78f41e43e6584a4ba6a1f7a"
+    },
+    {
+      "path": "studies/knowledge_epistemic_readback_runtime_request_observer_preflight_v1/preflight.py",
+      "sha256": "8c6660c0c20d0971ea338aa86391beed1b72a1403346c960da707f24366254d0"
+    },
+    {
+      "path": "studies/knowledge_epistemic_readback_activation_composition_preflight_v1/preflight.py",
+      "sha256": "39d170057836697118b0a18d9e2b9307764e09c8c384a45dace184ae1208c767"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+      "sha256": "56a7d2665b7d44bdf04786542aeccb28f541fe5d65119de70ea16758ef27c417"
+    },
+    {
+      "path": "src/se/runtime/subject_vm_activation.py",
+      "sha256": "872503c51aa6c648e151f2e22831b8708d987e858c2e3a70527a045400f4fb8c"
+    },
+    {
+      "path": "src/se/runtime/subject_vm_epistemic_readback.py",
+      "sha256": "507048a384af49b8eff24f057cbb12aa7f83f6595f28df3118688706a6b1b33a"
+    },
+    {
+      "path": "src/se/subject_vm/epistemic_readback.py",
+      "sha256": "ba0c2b88aaae415ed29aed51e5434b2f00c1079a971a8e686106655b1435a352"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "fbe03f1b290619e44fcd113317ce242975826a25eca72a873f44ccac486e74ce"
+    },
+    {
+      "path": "src/se/knowledge/epistemic_readback.py",
+      "sha256": "fbe259400866c90947e7a185e458d548c7003c90907e6dd9d19b66e2dc5208e4"
+    },
+    {
+      "path": "src/se/knowledge/diagnostics.py",
+      "sha256": "18cf8ba0c69de2c2318692d7cdeaf503de09b6d1fac2acf07d1b9e14364b4fa6"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "add01d6cfa9502a8be0e42a08b50e139f80502ce8fef34eb421692a123ec1d40"
+    },
+    {
+      "path": "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v1/contract.py",
+      "sha256": "c46e564f23951021a422db39d648cfd46b5aa34f5b535ce681016597b518be2c"
+    },
+    {
+      "path": "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v1/run_panel.py",
+      "sha256": "da9f4aec25ae882c9e908d14c3ff893b985715b7c2dabc92525821d0fd3edf95"
+    },
+    {
+      "path": "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v1/README.md",
+      "sha256": "e38d5816b7ef1f57573114129a5d9755bf90860f3b5423032fb20b39d29633b1"
+    }
+  ],
+  "source_identity_count": 19,
+  "canonical_sha256": "ecabdfd33173a8b300778f16d65012c4c7b6493c0e642f9804cbd023411b1a3e"
+}

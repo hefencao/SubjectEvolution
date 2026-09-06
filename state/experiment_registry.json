@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_FRESH_PREREGISTRATION",
+  "active_experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL",
   "next_experiment_ids": [
-    "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL"
+    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL"
   ],
   "experiments": [
     {
@@ -40844,32 +40844,102 @@
     {
       "id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL",
       "type": "PREREGISTRATION",
-      "status": "PENDING_FRESH_651XXX_RUNTIME_REQUEST_PANEL_PREREGISTRATION",
+      "status": "PREREGISTERED_FRESH_651XXX_64_SOURCE_RUNTIME_REQUEST_PANEL_EXECUTION_NEXT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze the exact651xxx runner, target identities, result root, preregistered support rules and single-use execution contract before any fresh outcome is consumed.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_FRESH_PREREGISTRATION",
-      "source_doc": "docs/迭代/v0.655_post_repair_natural_epistemic_readback_runtime_request_fresh_preregistration_source-first审查.md",
+      "source_doc": "docs/迭代/v0.656_post_repair_natural_epistemic_readback_runtime_request_panel预注册.md",
       "context_docs": [
+        "docs/迭代/v0.656_post_repair_natural_epistemic_readback_runtime_request_panel预注册.md",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v1/target.json",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v1/contract.py",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v1/run_panel.py",
         "docs/迭代/v0.655_post_repair_natural_epistemic_readback_runtime_request_fresh_preregistration_source-first审查.md",
-        "studies/knowledge_epistemic_readback_runtime_request_fresh_preregistration_review_v1/review.json",
-        "studies/knowledge_epistemic_readback_runtime_request_fresh_preregistration_review_v1/fresh_identity_audit.json"
+        "docs/迭代/v0.654_post_repair_natural_epistemic_readback_runtime_request_panel_pipeline机械复验.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
-        "Do not execute651xxx fresh outcomes in this preregistration unit.",
-        "Freeze runner/target/result-root before execution and prohibit seed replacement/horizon extension/threshold tuning.",
-        "Keep v0.654 controlled fixture excluded from natural support."
+        "Execute fresh651xxx only after this preregistration commit is canonical on main.",
+        "Use exactly651101..651164 in two32-seed panels with fixed191+1 exact-F1 horizon; no seed replacement or horizon extension.",
+        "Select only the first alive joint structural newborn after a completed birth step, before future request/hit/fitness; final192nd-step births are ineligible.",
+        "Freeze request0.5, similarity0.8 and ordinary readback mutation0.01; do not tune from outcomes.",
+        "Raw execution must not interpret support floors or claim utility/Selection/V7."
       ],
       "protocol": {
+        "preregistration_complete": true,
+        "fresh_execution_separate_unit": true,
+        "shared_runtime_change": false,
+        "target_canonical_sha256": "ecabdfd33173a8b300778f16d65012c4c7b6493c0e642f9804cbd023411b1a3e",
+        "fresh_family": "651xxx",
+        "independent_source_unit": "world_seed",
+        "independent_source_count": 64,
+        "panel_size": 32,
+        "source_search_phase_steps": 191,
+        "followup_phase_steps": 1,
+        "total_phase_horizon": 192,
+        "source_availability_floor_per_panel": 8,
+        "runtime_request_floor_per_panel": 8,
+        "minimum_positive_required_for_valid_execution": 0,
+        "request_threshold": 0.5,
+        "similarity_threshold": 0.8,
+        "readback_ordinary_ecological_mutation_probability": 0.01,
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_epistemic_readback_natural_runtime_request_panel_v1",
+        "result_root_absent_at_freeze": true,
+        "single_cli_invocation": true,
+        "max_workers": 16,
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
         "fresh_scientific_runs": 0,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-FRESH-PREREGISTRATION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Fresh651xxx runtime-request target is frozen without consuming outcomes: P1=651101..651132, P2=651133..651164, exact191+1 F1 prospective source/follow-up,8/32 source and request breadth floors, zero-positive-valid execution, and frozen0.5/0.8/0.01 parameters. Target SHA ecabdfd33173a8b300778f16d65012c4c7b6493c0e642f9804cbd023411b1a3e; single-use external result root was absent at freeze; one runner invocation may use at most16 independent workers after canonical preregistration.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL"
+      ]
+    },
+    {
+      "id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL",
+      "type": "RAW_EXECUTION",
+      "status": "PENDING_SINGLE_USE_FRESH_651XXX_RUNTIME_REQUEST_RAW_EXECUTION",
+      "evidence_class": "RAW_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Consume the frozen fresh651xxx exact-F1 runtime-request target exactly once and record source availability plus exact-next-phase request layers without scientific assessment.",
+      "parent_experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL",
+      "source_doc": "docs/迭代/v0.656_post_repair_natural_epistemic_readback_runtime_request_panel预注册.md",
+      "context_docs": [
+        "docs/迭代/v0.656_post_repair_natural_epistemic_readback_runtime_request_panel预注册.md",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v1/target.json",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v1/run_panel.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Run only after v0.656 preregistration is canonical and the single-use result root is absent.",
+        "Invoke the frozen runner exactly once for all64 seeds; no resume/rerun/overwrite, seed replacement or threshold/horizon tuning.",
+        "Preserve partial artifacts on failure and do not launch a replacement fresh family.",
+        "Do not interpret raw request/source counts as utility, Selection or V7."
+      ],
+      "protocol": {
+        "single_use": true,
+        "fresh_family": "651xxx",
+        "target_canonical_sha256": "ecabdfd33173a8b300778f16d65012c4c7b6493c0e642f9804cbd023411b1a3e",
+        "independent_source_count": 64,
+        "max_workers": 16,
+        "scientific_assessment_performed": false,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-FRESH-PREREGISTRATION-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending frozen runner/target preregistration.",
+      "result_summary": "Pending single-use fresh651xxx raw execution.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
