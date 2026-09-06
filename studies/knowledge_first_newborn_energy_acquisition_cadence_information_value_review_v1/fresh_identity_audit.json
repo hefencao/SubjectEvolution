@@ -1,0 +1,22 @@
+{
+  "schema": "se-fresh66000-first-newborn-energy-acquisition-cadence-identity-audit-v1",
+  "candidate_family": "66000xxx",
+  "panel_1_seed_range": [66000101, 66000164],
+  "panel_2_seed_range": [66000201, 66000264],
+  "candidate_seed_count": 128,
+  "candidate_seed_width_digits": 8,
+  "pre_design_baseline_ref": "52ea9c7600524691b2cf526ac17c83148be46f44",
+  "rejected_candidate_family": "65800xxx",
+  "rejected_candidate_collision_token": 65800221,
+  "rejected_candidate_collision_reason": "Exact integer token already appears in external historical raw_context_sha256 text; freshness rule was not relaxed for hash context.",
+  "current_canonical_worktree_exact_integer_token_hits": 0,
+  "other_persistent_worktree_exact_integer_token_hits": 0,
+  "external_results_exact_integer_token_hits": 0,
+  "git_history_broader_prefix_change_commits_checked": 24,
+  "git_history_exact_integer_token_hits": 0,
+  "filename_exact_token_hits": 0,
+  "result_root_absent": true,
+  "candidate_seed_config_construction_valid": true,
+  "audit_method": "Pre-design exact-token audit. Current worktrees/results use digit-boundary regex over the two fixed 64-seed ranges. Git history first uses conservative pickaxe substring '66000' to identify all 24 commits where the broader prefix changes, then exact digit-boundary candidate-range matching over those patches. Zero broader-prefix change would have been sufficient; nonzero prefix hits were refined without relaxing exact-token freshness.",
+  "audit_note": "No 66000101..66000164 or 66000201..66000264 Simulation was executed. Candidate values entered repository content only after this audit completed."
+}

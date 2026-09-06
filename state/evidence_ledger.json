@@ -24007,6 +24007,58 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-IDENTIFIABILITY"
       ],
       "claim_boundary": "Development apparatus evidence only. It qualifies source identity preservation and per-tick store/metabolism/HARVEST-affinity/channel0-conversion closure on5204/5205. Positive raw-SHARE/object channel0 ingress is not exercised by these development sources, and no natural cadence prevalence, class association, causal mechanism, fresh panel or parameter intervention is qualified."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-INFORMATION-VALUE",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_INFORMATION_VALUE",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FRESH66000_FIXED128_CONTINUOUS_ACQUISITION_INFORMATION_VALUE_POSITIVE_PIPELINE_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.713_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_information_value重审.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "a0802a96ffc9ecebd60969645e8ef9e54d71e1abf7a0ab3b99afefce2ec02ffb",
+        "source_fact_passed": 22,
+        "source_fact_total": 22,
+        "review_contract_passed": 19,
+        "review_contract_total": 19,
+        "raw_resource_share_disabled_current_f1": true,
+        "fresh656_realized_without_own_harvest_channel0_count": 4,
+        "narrow_nonharvest_fixture_required": false,
+        "planning_worlds": 128,
+        "planning_panels": 2,
+        "planning_panel_size": 64,
+        "world_horizon": 192,
+        "expected_gross_sufficient_sources": 28.0,
+        "probability_at_least16_gross_sufficient": 0.9977044639627545,
+        "both_panels_probability_at_least8_gross_sufficient": 0.9623692748999327,
+        "expected_object_only_support_if_rate_repeats": 8.0,
+        "probability_at_least4_object_only_if_rate_repeats": 0.9620625756645446,
+        "policy_ready_minimum_support_gate": null,
+        "rejected_candidate_family": "65800xxx",
+        "rejected_collision_token": 65800221,
+        "candidate_fresh_family": "66000xxx",
+        "candidate_exact_token_audit_clean": true,
+        "formal_panel_authorized": false,
+        "intervention_authorized": false,
+        "candidate_fresh_jobs_executed": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL_PIPELINE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.713_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_information_value重审.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_information_value_review_v1/README.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_information_value_review_v1/fresh_identity_audit.json",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_information_value_review_v1/review.py",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_information_value_review_v1/review.json",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_information_value_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-OBSERVER-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation information-value/sample-design evidence only. fixed128 and66000xxx are planning/future-pipeline identities, not a preregistered target or authorized formal run. Natural acquisition/class prevalence, causal attribution and all intervention remain unqualified."
     }
   ]
 }

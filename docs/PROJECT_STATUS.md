@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.712 development-only preflight 已机械验证 first-newborn energy-acquisition cadence observer：5204/5205完整复现v0.689 source/HARVEST/raw-flow authority，per-tick metabolism/store/continuity closure最大误差约2.82e-8；5205的4个positive HARVEST→store0 ticks形成4个delayed resource-energy ticks，conversion backlog saturation=0。mechanical 27/27、focused5/5。5204/5205未命中positive raw-SHARE/object channel0，因此只算generic signed-store seam已纳入并整体闭合，不声称其正向实例已development覆盖。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_INFORMATION_VALUE`；candidate fresh、central decomposition与调参继续HOLD。
+v0.713 zero-Simulation information-value review 选择 fixed128=2×64 作为未来 acquisition/reserve 同-run panel 的**规划规模**，不是 preregistered target：按fresh65700 gross-sufficient 14/64点率，两个64-source panel各≥8的planning probability约96.24%；POLICY_READY只作support且无最低门。当前F1 raw-resource SHARE本来就disabled，object→store production semantics已有正向unit coverage，fresh656又有4/64 own-HARVEST-channel0=0但realized-energy>0的natural support，因此不先造窄non-HARVEST fixture。严格freshness拒绝碰撞的65800xxx，并在写入前确认66000101..164、66000201..264 exact-token clean；candidate执行仍为0。唯一P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL_PIPELINE`，只做development5204/5205 combined pipeline预检；formal、central decomposition与所有调参继续HOLD。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.712 development observer 27/27机械闭合并保持v0.689 authority；下一节点先做information-value/coverage review，不直接分配fresh。
+- `[MAIN-EXP]`：v0.713选择fixed128连续acquisition/reserve planning scale并冻结clean66000xxx future identity；下一节点只做development combined pipeline preflight，尚未preregister或执行fresh。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

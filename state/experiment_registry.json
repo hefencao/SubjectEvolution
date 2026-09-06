@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_OBSERVER",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_INFORMATION_VALUE",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_INFORMATION_VALUE"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL_PIPELINE"
   ],
   "experiments": [
     {
@@ -43868,17 +43868,18 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_INFORMATION_VALUE",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ENERGY_ACQUISITION_CADENCE_INFORMATION_VALUE_REVIEW",
+      "status": "COMPLETE_FRESH66000_FIXED128_CONTINUOUS_ACQUISITION_INFORMATION_VALUE_POSITIVE_PIPELINE_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Decide whether a new class-matched fresh first-newborn acquisition-cadence panel is information-positive after v0.710-v0.712, including sample/estimand/freshness design and whether non-HARVEST positive-path mechanical coverage must be strengthened first.",
       "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_OBSERVER",
-      "source_doc": "docs/迭代/v0.712_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_observer机械预检.md",
+      "source_doc": "docs/迭代/v0.713_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_information_value重审.md",
       "context_docs": [
+        "docs/迭代/v0.713_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_information_value重审.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_information_value_review_v1/review.json",
         "docs/迭代/v0.712_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_observer机械预检.md",
         "studies/knowledge_first_newborn_energy_acquisition_cadence_observer_preflight_v1/preflight.json",
-        "studies/knowledge_first_newborn_reserve_formation_temporal_decomposition_review_v1/review.json",
-        "docs/迭代/v0.711_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_identifiability_source-first审查.md"
+        "studies/knowledge_first_newborn_reserve_formation_temporal_decomposition_review_v1/review.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -43888,16 +43889,111 @@
         "Do not authorize parameter/environment/readback/reproduction intervention from descriptive cadence data."
       ],
       "protocol": {
-        "fresh_scientific_runs": 0,
+        "review_canonical_sha256": "a0802a96ffc9ecebd60969645e8ef9e54d71e1abf7a0ab3b99afefce2ec02ffb",
+        "source_fact_passed": 22,
+        "source_fact_total": 22,
+        "review_contract_passed": 19,
+        "review_contract_total": 19,
+        "planning_only_not_preregistration": true,
+        "candidate_fresh_family": "66000xxx",
+        "candidate_panels": {
+          "P1": [
+            66000101,
+            66000164
+          ],
+          "P2": [
+            66000201,
+            66000264
+          ]
+        },
+        "planning_worlds": 128,
+        "planning_panels": 2,
+        "planning_panel_size": 64,
+        "world_horizon": 192,
+        "planned_phase_step_calls": 24576,
+        "fresh65700_gross_sufficient_planning_rate": 0.21875,
+        "both_panels_probability_at_least8_gross_sufficient": 0.9623692748999327,
+        "fresh656_object_only_planning_rate": 0.0625,
+        "probability_at_least4_object_only_if_rate_repeats": 0.9620625756645446,
+        "policy_ready_minimum_support_gate": null,
+        "raw_resource_share_disabled_current_f1": true,
+        "narrow_nonharvest_fixture_required": false,
+        "freshness_rejected_family": "65800xxx",
+        "freshness_rejected_collision_token": 65800221,
+        "candidate_exact_token_audit_clean": true,
+        "formal_panel_authorized": false,
+        "intervention_authorized": false,
         "candidate_fresh_jobs_executed": 0,
+        "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-OBSERVER-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-INFORMATION-VALUE"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation information-value and observer-coverage review before any new fresh acquisition-cadence panel.",
+      "result_summary": "Zero-Simulation review selects a fixed128=2x64 planning scale for a future same-run acquisition/reserve panel, with continuous ingress/affinity/store/conversion/realized-energy estimands primary and POLICY_READY support-only. Current F1 raw-resource SHARE is structurally disabled, while object->store is enabled and production-unit-covered; therefore missing positive raw-SHARE/object hits in development5204/5205 do not justify a narrow fixture. A rejected65800xxx exact-token collision is preserved; pre-design66000xxx two64 ranges are exact-token clean across worktrees/results/history/filenames and the future root is absent. This is not preregistration: formal execution and intervention remain unauthorized; development pipeline preflight is next.",
       "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL_PIPELINE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL_PIPELINE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_ENERGY_ACQUISITION_CADENCE_PANEL_PIPELINE_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Development-qualify a future single-use first-newborn pipeline that composes v0.712 acquisition/store authority with v0.701 reserve/timing authority in the same world and persists the joined per-tick raw without executing candidate66000 seeds.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_INFORMATION_VALUE",
+      "source_doc": "docs/迭代/v0.713_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_information_value重审.md",
+      "context_docs": [
+        "docs/迭代/v0.713_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_information_value重审.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_information_value_review_v1/review.json",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_observer_preflight_v1/preflight.py",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_observer_preflight_v1/preflight.py",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1/development_runner_preflight.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development5204/5205 only; candidate66000101..66000164 and66000201..66000264 must not enter a Simulation job.",
+        "Study-local pipeline only; shared runtime/config and scientific F1 semantics remain unchanged.",
+        "Development output must exact-rebuild both v0.712 acquisition authority and v0.701 reserve/timing authority for the same first-newborn source.",
+        "raw_share_store_delta must remain exact zero under the frozen current-F1 energy-only SHARE config; object ingress remains signed and separately persisted.",
+        "Future raw persistence must be atomic/single-use, typed source absence must require exact192 zero-birth proof, and result-root reentry must fail closed.",
+        "Do not freeze a formal target or authorize candidate execution in this preflight."
+      ],
+      "protocol": {
+        "development_seeds": [
+          5204,
+          5205
+        ],
+        "future_candidate_family": "66000xxx",
+        "future_planning_worlds": 128,
+        "future_panels": {
+          "P1": [
+            66000101,
+            66000164
+          ],
+          "P2": [
+            66000201,
+            66000264
+          ]
+        },
+        "planning_only_not_preregistration": true,
+        "candidate_fresh_jobs_executed": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-INFORMATION-VALUE"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending development-only combined acquisition/reserve formal-pipeline preflight; candidate66000 fresh remains unexecuted and no formal target is frozen.",
+      "development_seeds": [
+        5204,
+        5205
+      ],
       "next_experiment_ids": []
     }
   ]

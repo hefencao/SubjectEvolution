@@ -7775,6 +7775,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-OBSERVER-PREFLIGHT"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_INFORMATION_VALUE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-INFORMATION-VALUE",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_INFORMATION_VALUE",
+      "status": "SELECT_FIXED128_CONTINUOUS_ACQUISITION_PLANNING_SCALE_PIPELINE_PREFLIGHT_NEXT_NO_FORMAL",
+      "source_doc": "docs/迭代/v0.713_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_information_value重审.md",
+      "decision": "Do not add a narrow non-HARVEST first-newborn fixture: current F1 raw-resource SHARE is disabled, object->store production semantics are already positively unit-tested, and fresh656 supplies independent natural non-HARVEST support. Select fixed128=2x64 only as the lowest tested two-panel planning scale with >95% probability that both panels contain at least8 gross-sufficient sources under the conservative14/64 prior. Make continuous acquisition/reserve joins primary; POLICY_READY is support-only with no floor. Preserve strict freshness by rejecting collided65800xxx and carrying clean pre-design66000xxx only into development pipeline preflight. No preregistration, formal execution or intervention is authorized.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-INFORMATION-VALUE"
+      ],
+      "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL_PIPELINE"
     }
   ]
 }
