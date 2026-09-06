@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESIDUAL_RESERVE_BUDGET_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESIDUAL_RESERVE_BUDGET_SOURCE_FIRST"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER"
   ],
   "experiments": [
     {
@@ -45418,16 +45418,17 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESIDUAL_RESERVE_BUDGET_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_POST_CONVERSION_RESIDUAL_RESERVE_BUDGET_REVIEW",
+      "status": "COMPLETE_MAJORITY_REPLENISHMENT_GROSS_INSUFFICIENT_MINORITY_OUTFLOW_SECOND_STAGE_OBSERVER_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Use immutable fresh66100 conversion-treatment trajectories to distinguish residual acquisition insufficiency from ordinary persistent outflow after conversion cap and rare packet-tail effects have been localized.",
       "parent_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL",
-      "source_doc": "docs/迭代/v0.737_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel正式评估.md",
+      "source_doc": "docs/迭代/v0.738_post_repair_natural_epistemic_readback_first_newborn_post_conversion_residual_reserve_budget_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.738_post_repair_natural_epistemic_readback_first_newborn_post_conversion_residual_reserve_budget_source-first审查.md",
+        "studies/knowledge_first_newborn_post_conversion_residual_reserve_budget_review_v1/review.json",
         "docs/迭代/v0.737_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel正式评估.md",
-        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v2_assessment/assessment.json",
-        "docs/迭代/v0.727_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel正式评估.md"
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v2_assessment/assessment.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -45439,13 +45440,64 @@
       "protocol": {
         "simulation_runs": 0,
         "raw_mutation": false,
+        "intervention_authorized": false,
+        "review_canonical_sha256": "032e056dbafffa8ccc0090cc08fff1486361c9d279c4258c53a51626239bc62a",
+        "natural_exposure_count": 32,
+        "packet_negative_count": 30,
+        "packet_negative_gross_insufficient_count": 25,
+        "packet_negative_gross_sufficient_count": 5,
+        "gross_insufficient_shortfall_median": 0.7777808636426926,
+        "conversion_positive_ticks_median": 2.0,
+        "conversion_positive_ticks_le3_count": 26,
+        "first6_income_fraction_median": 0.8110524089089459,
+        "last6_income_lt_outflow_count": 27,
+        "gross_sufficient_no_outflow_cross_step_median": 16.0,
+        "gross_sufficient_outflow_at_cross_median": 0.42594337463378906
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESIDUAL-RESERVE-BUDGET-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation fixed-trajectory budget review finds the general post-conversion residual is mainly replenishment/gross-energy insufficiency:25/30 packet-negative natural-exposure sources remain below1.8 even under an optimistic no-outflow envelope, with median shortfall~0.778. Conversion/income is bursty (median2 positive conversion ticks;26/30 <=3; median81.1% of income arrives in first6). Only5/30 are gross-sufficient and remain a second-stage outflow/timing stratum. Next identify HARVEST/resolver/store/processing replenishment seams with a passive v0.712-style checkpoint observer before any parameter/environment change.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Adapt the passive v0.712 acquisition/store ledger to frozen natural-exposure checkpoint T replay and prove it exactly preserves v0.727 conversion-treatment trajectories before any all32 scientific observer replay.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESIDUAL_RESERVE_BUDGET_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.738_post_repair_natural_epistemic_readback_first_newborn_post_conversion_residual_reserve_budget_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.738_post_repair_natural_epistemic_readback_first_newborn_post_conversion_residual_reserve_budget_source-first审查.md",
+        "studies/knowledge_first_newborn_post_conversion_residual_reserve_budget_review_v1/review.json",
+        "docs/迭代/v0.712_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_observer机械预检.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_observer_preflight_v1/preflight.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development/apparatus replay only; do not execute the all32 scientific replenishment observer panel yet.",
+        "Observer must be study-local/passive and frozen T projection must rebuild v0.727 authority exactly.",
+        "Record HARVEST selection/resolution/raw delta, store ingress by owner, direct share, metabolism converted/decayed and processing support without changing shared runtime/config.",
+        "No environment/resource rescue, conversion/packet repricing, new fresh, Selection or V7."
+      ],
+      "protocol": {
+        "development_only": true,
+        "scientific_all32_runs": 0,
+        "shared_runtime_change": false,
         "intervention_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-ASSESSMENT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESIDUAL-RESERVE-BUDGET-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation residual reserve budget source-first review.",
+      "result_summary": "Pending development mechanical preflight of the frozen-checkpoint replenishment observer.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

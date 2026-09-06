@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL",
-    "status": "COMPLETE_PACKET_COST_CATASTROPHIC_TAIL_NOT_BROAD_RESERVE_BOTTLENECK_RESIDUAL_REVIEW_NEXT",
-    "purpose": "Assess the frozen29-source M-unseen packet-cost retention primary and localize whether packet debit is broad or tail-only.",
-    "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESIDUAL_RESERVE_BUDGET_SOURCE_FIRST"
+    "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESIDUAL_RESERVE_BUDGET_SOURCE_FIRST",
+    "status": "COMPLETE_MAJORITY_REPLENISHMENT_GROSS_INSUFFICIENT_MINORITY_OUTFLOW_SECOND_STAGE_OBSERVER_PREFLIGHT_NEXT",
+    "purpose": "Localize the post-conversion packet-negative reserve residual into gross replenishment insufficiency versus outflow/timing before another intervention.",
+    "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER"
   },
-  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESIDUAL_RESERVE_BUDGET_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESIDUAL_RESERVE_BUDGET_SOURCE_FIRST"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER"
   ],
-  "active_iteration_source": "docs/迭代/v0.737_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel正式评估.md",
+  "active_iteration_source": "docs/迭代/v0.738_post_repair_natural_epistemic_readback_first_newborn_post_conversion_residual_reserve_budget_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-ASSESSMENT"
+    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESIDUAL-RESERVE-BUDGET-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -122,7 +122,6 @@
     "minimum_han_characters": 80
   },
   "recent_decision_ids": [
-    "DEC-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-COMPOSITION-PREFLIGHT",
     "DEC-SUBJECT-POST-PACKET-FACT-ONLY-MIGRATION-SHARED-IMPLEMENTATION-ADMISSION",
     "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-RESERVE-FORMATION-TEMPORAL-DECOMPOSITION",
     "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-IDENTIFIABILITY",
@@ -145,7 +144,8 @@
     "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-CHECKPOINT-BINDING-PREFLIGHT",
     "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-TARGET-FREEZE",
     "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-RAW",
-    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-ASSESSMENT"
+    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-ASSESSMENT",
+    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESIDUAL-RESERVE-BUDGET-REVIEW"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -550,14 +550,14 @@
       "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_CHECKPOINT_BINDING",
       "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE",
       "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL",
-      "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL"
+      "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL",
+      "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESIDUAL_RESERVE_BUDGET_SOURCE_FIRST"
     ],
     "context_docs": [
+      "docs/迭代/v0.738_post_repair_natural_epistemic_readback_first_newborn_post_conversion_residual_reserve_budget_source-first审查.md",
+      "studies/knowledge_first_newborn_post_conversion_residual_reserve_budget_review_v1/review.json",
       "docs/迭代/v0.737_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel正式评估.md",
-      "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v2_assessment/assessment.json",
-      "docs/迭代/v0.736_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel_raw执行.md",
-      "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v2_raw_closeout/closeout.json",
-      "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v2/target.json"
+      "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v2_assessment/assessment.json"
     ],
     "paused_nodes": [
       {

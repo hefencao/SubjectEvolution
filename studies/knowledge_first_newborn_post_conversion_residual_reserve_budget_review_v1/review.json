@@ -1,0 +1,133 @@
+{
+  "V7_authorized": false,
+  "canonical_sha256": "032e056dbafffa8ccc0090cc08fff1486361c9d279c4258c53a51626239bc62a",
+  "classification": "POST_CONVERSION_RESIDUAL_MAJORITY_REPLENISHMENT_INSUFFICIENT_MINORITY_GROSS_SUFFICIENT_OUTFLOW_SECOND_STAGE_OBSERVER_PREFLIGHT_NEXT",
+  "context": {
+    "natural_exposure_count": 32,
+    "packet_negative_count": 30,
+    "packet_positive_count": 2
+  },
+  "conversion_repricing_authorized": false,
+  "environment_change_authorized": false,
+  "gross_sufficient5": {
+    "actual_T_max_shortfall": {
+      "max": 0.3872013866901398,
+      "mean": 0.24014468789100651,
+      "median": 0.27070217132568364,
+      "min": 0.12635790109634404,
+      "q1": 0.12883507013320927,
+      "q3": 0.2876269102096558
+    },
+    "all_alive_endpoint": true,
+    "no_outflow_cross_step": {
+      "max": 19.0,
+      "mean": 13.2,
+      "median": 16.0,
+      "min": 3.0,
+      "q1": 12.0,
+      "q3": 16.0
+    },
+    "outflow_at_no_outflow_cross": {
+      "max": 0.5870321244001389,
+      "mean": 0.4092271775007248,
+      "median": 0.42594337463378906,
+      "min": 0.22730572521686554,
+      "q1": 0.25009988248348236,
+      "q3": 0.5557547807693481
+    }
+  },
+  "identifiability_gap": {
+    "current_raw_can_show": "energy income/outflow, converted0 cadence and fixed-trajectory gross sufficiency",
+    "current_raw_cannot_distinguish": [
+      "source did not select HARVEST",
+      "HARVEST selected but resolver/resource unavailable",
+      "successful raw acquisition but channel/store affinity limited",
+      "object/share raw-store ingress versus HARVEST ingress",
+      "processing/support limitation after store refill"
+    ],
+    "selected_observer_fields": [
+      "HARVEST selected",
+      "HARVEST resolution success/failure",
+      "raw resource delta",
+      "harvest store delta",
+      "object/raw-share store delta",
+      "direct energy share",
+      "store pre/post metabolism/end",
+      "converted/decayed by channel",
+      "processing support/requested/realized energy"
+    ]
+  },
+  "intervention_authorized": false,
+  "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER",
+  "packet_negative30": {
+    "alive_endpoint_count": 27,
+    "conversion_positive_ticks": {
+      "max": 5.0,
+      "mean": 2.1,
+      "median": 2.0,
+      "min": 1.0,
+      "q1": 1.0,
+      "q3": 3.0
+    },
+    "conversion_positive_ticks_le3_count": 26,
+    "first6_income_fraction": {
+      "max": 1.0,
+      "mean": 0.729024287943899,
+      "median": 0.8110524089089459,
+      "min": 0.04606894045967091,
+      "q1": 0.5367351149887014,
+      "q3": 1.0
+    },
+    "gross_insufficient_count": 25,
+    "gross_sufficient_count": 5,
+    "insufficient_shortfall": {
+      "max": 1.510541021078825,
+      "mean": 0.7974259991943836,
+      "median": 0.7777808636426926,
+      "min": 0.001070189476013228,
+      "q1": 0.5304766569286585,
+      "q3": 1.0327340692281723
+    },
+    "insufficient_shortfall_le_0p2_count": 1,
+    "last6_income_lt_outflow_count": 27
+  },
+  "packet_repricing_authorized": false,
+  "raw_mutation": false,
+  "review_contract_passed": 14,
+  "review_contract_total": 14,
+  "review_contracts": {
+    "do_not_adjust_environment_or_resource_supply_from_this_review": true,
+    "do_not_raise_conversion_capacity_again": true,
+    "future_T_must_exact_rebuild_frozen_v0727": true,
+    "future_replay_keeps_all32_checkpoints_then_stratifies_packet_negative30": true,
+    "gross_sufficient5_retained_as_second_stage_outflow_stratum": true,
+    "majority_replenishment_insufficiency_precedes_outflow_repricing": true,
+    "next_observer_reuses_v0712_acquisition_store_authority": true,
+    "no_new_fresh_first": true,
+    "no_outflow_envelope_is_optimistic_fixed_trajectory_bound_not_counterfactual_claim": true,
+    "observer_read_only_no_shared_runtime_change": true,
+    "packet_negative30_primary_general_residual_description": true,
+    "packet_positive2_retained_as_context_not_general_bottleneck": true,
+    "selection_v7_hold": true,
+    "zero_simulation_review": true
+  },
+  "schema": "se-first-newborn-post-conversion-residual-reserve-budget-review-v1",
+  "selection_qualified": false,
+  "simulation_runs": 0,
+  "source_fact_passed": 12,
+  "source_fact_total": 12,
+  "source_facts": {
+    "backward_energy_reconstruction_matches_direct29": true,
+    "frontloaded_income_majority": true,
+    "gross_insufficient_shortfall_not_marginal": true,
+    "gross_sufficient_all_alive": true,
+    "late_income_below_outflow_majority": true,
+    "natural_exposure32": true,
+    "packet_negative30": true,
+    "packet_negative_gross_insufficient25": true,
+    "packet_negative_gross_sufficient5": true,
+    "packet_positive2": true,
+    "sparse_conversion_majority": true,
+    "v0737_exact": true
+  }
+}

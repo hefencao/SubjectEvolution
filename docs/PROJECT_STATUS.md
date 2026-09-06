@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.737 已完成29个M-unseen packet-cost retention正式评估：primary `M1−T R24`为29/29 exact zero，P1 11/11、P2 18/18均全零；原因是29/29都没有source epistemic packet/refund。放回原32 natural-exposure context仅2/32 packet-positive，恰为已知1.14 catastrophic treatment-only-death cases。因此packet sender cost定位为稀疏catastrophic-tail mediator而非广泛reserve瓶颈，不进入repricing confirmation。下一 P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESIDUAL_RESERVE_BUDGET_SOURCE_FIRST`，只读现有T raw重新区分acquisition不足与ordinary outflow。
+v0.738 已把post-conversion residual分层：完整30个packet-negative natural-exposure source中，25/30即使采用“保留全部observed income、删除全部outflow”的乐观固定轨迹上界仍低于1.8，shortfall中位约0.778；conversion-positive tick中位仅2，26/30最多3 tick，前6步贡献income中位约81.1%，27/30末6步income仍低于outflow。只有5/30属于gross-sufficient outflow/timing second-stage。下一 P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_OBSERVER`，复用v0.712式HARVEST/store/processing被动ledger，在frozen T checkpoint replay上先做exact机械预检。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：fresh66100与29-source packet-cost internal holdout均已闭环；v0.737拒绝广泛packet-cost bottleneck，只保留2/32 rare catastrophic-tail mediation，主线回到post-conversion residual reserve budget。
+- `[MAIN-EXP]`：packet-cost tail已闭环；v0.738显示post-conversion一般残差主要是25/30 gross replenishment不足，5/30才是outflow/timing second-stage，下一步只做replenishment observer机械预检。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
