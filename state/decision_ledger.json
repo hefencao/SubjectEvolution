@@ -8116,6 +8116,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-ASSESSMENT"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_IDENTIFIABILITY"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-CHANNEL0-HARVEST-ALLOCATION-OPPORTUNITY-IDENTIFIABILITY",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_IDENTIFIABILITY",
+      "status": "ADMIT_PASSIVE_RESOLVER_OBSERVER_PREFLIGHT_NO_FRESH_NO_INTERVENTION",
+      "source_doc": "docs/迭代/v0.745_post_repair_natural_epistemic_readback_first_newborn_post_conversion_channel0_harvest_allocation_opportunity_identifiability_source-first审查.md",
+      "decision": "Do not interpret other-channel-only HARVEST as channel0 scarcity or preference failure. Current production exposes enough immutable snapshot/plan/random/allocation state to separate immediate same-cell channel0 opportunity, contextual preference, keyed draw and storage constraint. Admit only a passive frozen-T mechanical observer preflight; keep all resource/policy/Knowledge/Selection interventions parked.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-CHANNEL0-HARVEST-ALLOCATION-OPPORTUNITY-IDENTIFIABILITY"
+      ],
+      "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER"
     }
   ]
 }

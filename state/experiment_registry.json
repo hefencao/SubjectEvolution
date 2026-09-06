@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_IDENTIFIABILITY",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_IDENTIFIABILITY"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER"
   ],
   "experiments": [
     {
@@ -45743,19 +45743,17 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_IDENTIFIABILITY",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_IDENTIFIABILITY_REVIEW",
+      "status": "COMPLETE_CHANNEL0_OPPORTUNITY_CONTEXTUAL_PREFERENCE_DRAW_IDENTIFIABLE_PASSIVE_OBSERVER_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Determine whether existing runtime seams can separate pre-HARVEST local channel0 opportunity, contextual channel preference, keyed channel draw and storage-room constraint before any environment or harvest-policy intervention.",
       "parent_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL",
-      "source_doc": "docs/迭代/v0.744_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_panel正式评估.md",
+      "source_doc": "docs/迭代/v0.745_post_repair_natural_epistemic_readback_first_newborn_post_conversion_channel0_harvest_allocation_opportunity_identifiability_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.745_post_repair_natural_epistemic_readback_first_newborn_post_conversion_channel0_harvest_allocation_opportunity_identifiability_source-first审查.md",
+        "studies/knowledge_first_newborn_channel0_harvest_allocation_opportunity_identifiability_review_v1/review.json",
         "docs/迭代/v0.744_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_panel正式评估.md",
-        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_panel_v1_assessment/assessment.json",
-        "src/se/env/niches.py",
-        "src/se/runtime/functional_execution.py",
-        "src/se/execution.py",
-        "src/se/policy.py"
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_panel_v1_assessment/assessment.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -45765,14 +45763,63 @@
         "No environment/resource, movement sensing, HARVEST preference, affinity, conversion, packet or outflow intervention."
       ],
       "protocol": {
+        "review_canonical_sha256": "baa38a673106a8c955d631580bbcb929821a2c0d9ce5c8e57eccc33f1929e084",
+        "source_fact_passed": 12,
+        "source_fact_total": 12,
+        "review_contract_passed": 12,
+        "review_contract_total": 12,
+        "total_raw_harvest_request_budget": 0.78,
+        "passive_resolver_observer_identifiable": true,
         "simulation_runs": 0,
+        "scientific_observer_runs": 0,
+        "shared_runtime_change": false,
+        "new_fresh_authorized": false,
         "intervention_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-ASSESSMENT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-CHANNEL0-HARVEST-ALLOCATION-OPPORTUNITY-IDENTIFIABILITY"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first allocation/opportunity identifiability review.",
+      "result_summary": "Zero-Simulation source audit separates the single HARVEST action from raw four-channel contextual allocation. Existing snapshot/plan/keyed-random seams can identify per-event channel0 immediate same-cell opportunity, effective preference, keyed draw, selected channel, storage rejection and gathered amount without shared runtime changes. The86/122 other-channel-only events therefore cannot yet be attributed to environment scarcity or network preference failure. Admit passive resolver observer mechanical preflight only; no fresh or intervention.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_PASSIVE_RESOLVER_OBSERVER_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically validate a study-local passive resolver observer that reads local four-channel opportunity, effective harvest preference, keyed exclusive draw, selected channel, storage rejection and gathered amount while exact-rebuilding frozen conversion-treatment T trajectories.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_IDENTIFIABILITY",
+      "source_doc": "docs/迭代/v0.745_post_repair_natural_epistemic_readback_first_newborn_post_conversion_channel0_harvest_allocation_opportunity_identifiability_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.745_post_repair_natural_epistemic_readback_first_newborn_post_conversion_channel0_harvest_allocation_opportunity_identifiability_source-first审查.md",
+        "studies/knowledge_first_newborn_channel0_harvest_allocation_opportunity_identifiability_review_v1/review.json",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_observer_preflight_v1/preflight.py",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_panel_v1/run_panel.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development/frozen-T replay only; do not allocate or execute candidate fresh seeds.",
+        "Observer must call the original resolver unchanged and must not alter snapshot, intents, keyed draw, plan, allocator or world state.",
+        "Frozen T trajectory must exact-rebuild the v0.727 treatment path while all observer-derived opportunity fields remain passive.",
+        "No environment/resource, movement sensing, HARVEST preference, affinity, conversion, packet/outflow repricing or Selection/V7 intervention."
+      ],
+      "protocol": {
+        "development_only": true,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "intervention_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-CHANNEL0-HARVEST-ALLOCATION-OPPORTUNITY-IDENTIFIABILITY"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending development/frozen-T mechanical preflight; no scientific channel0 opportunity distribution has been read.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

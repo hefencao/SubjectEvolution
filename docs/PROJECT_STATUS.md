@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.744 正式评估把post-conversion replenishment进一步定位：32/32 source会HARVEST，122/122 resolver success且都有raw，但只有36/122 successful events带channel0，86/122为other-channel-only；positive raw0→store0按affinity机械通过。当前最大未识别项是local channel0 opportunity、contextual harvest preference与keyed exclusive draw的混合。下一 P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_IDENTIFIABILITY`，继续0 Simulation source audit。
+v0.745 zero-Simulation source audit 已把 v0.744 的 86/122 other-channel-only HARVEST 拆成可识别的 production seam：上层 HARVEST/MOVE_RESOURCE 使用 affinity-weighted aggregate utility，allocation 层则可读取 raw 四通道并形成 contextual preference，随后由 keyed exclusive draw 选择单一 channel；same-cell allocator 是 fair-share，不是顺序扣减。现有 immutable snapshot + resolver plan + keyed-random identity 已足够被动读取即时 channel0 opportunity、preference、draw、selected channel、storage rejection 与 gathered。下一 P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER`，仅做 frozen-T/development mechanical preflight；fresh、environment/resource、movement sensing、HARVEST preference 与 repricing 继续 HOLD。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：packet-cost tail已闭环；v0.738显示post-conversion一般残差主要是25/30 gross replenishment不足，5/30才是outflow/timing second-stage，下一步只做replenishment observer机械预检。
+- `[MAIN-EXP]`：v0.745 已把 successful HARVEST 后的 channel0 opportunity / contextual preference / keyed draw / storage constraint 变成可被动拆分的观测问题；下一步仅机械预检 resolver observer，尚不进入 environment/resource 或 policy 调参。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
