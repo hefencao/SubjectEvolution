@@ -22710,6 +22710,44 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-ASSESSMENT"
       ],
       "claim_boundary": "Mechanical observability/source review only. It does not identify which lifecycle stage is empirically dominant and does not qualify a causal lifecycle intervention."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER_MECHANICALLY_VALID",
+      "source_doc": "docs/迭代/v0.681_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_observer机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 384,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "621b8ea4b250e4816a4921254016cdd06c05e0e4ba70c8ff08cefa189d52bcb7",
+        "observer_file_sha256": "6738a7ddc912f91c0ac109dff10f194b5357a31beefc2c78591e2fb20a572cde",
+        "development_seeds": [
+          5204,
+          5205
+        ],
+        "mechanical_contract_passed": 18,
+        "mechanical_contract_total": 18,
+        "seed5204_policy_ticks": 11,
+        "seed5204_category": "NEITHER_READINESS_REACHED",
+        "seed5205_policy_ticks": 71,
+        "seed5205_fertility_ready_ticks": 57,
+        "seed5205_category": "ENERGY_NOT_READY",
+        "fresh_scientific_runs": 0,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_INFORMATION_VALUE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.681_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_observer机械预检.md",
+        "studies/knowledge_first_newborn_lifecycle_funnel_observer_preflight_v1/README.md",
+        "studies/knowledge_first_newborn_lifecycle_funnel_observer_preflight_v1/preflight.py",
+        "studies/knowledge_first_newborn_lifecycle_funnel_observer_preflight_v1/preflight.json",
+        "studies/knowledge_first_newborn_lifecycle_funnel_observer_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-DESCENDANT-ZERO-LIFECYCLE-ATTRIBUTION-REVIEW"
+      ],
+      "claim_boundary": "Development-only observer validation. The two traces do not estimate natural lifecycle-stage prevalence or authorize a lifecycle/environment intervention."
     }
   ]
 }

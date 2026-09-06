@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.680 lifecycle source review已20/20 facts+18/18 contracts PASS：现有production seam足以study-local观测stable source death、energy>=1.8、fertility>=0.5、REPRODUCE mask/action、resolver与actual birth。当前F1为independent-birth，partner不是reproduction gate。无需shared sidecar、无需重跑654。唯一P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER`。
+v0.681 lifecycle-funnel observer preflight已18/18 PASS：development5204/5205均与v0.675 first-newborn source/birth路径exact一致；5204在11个policy ticks后energy-death且energy/fertility均未ready，5205活71 ticks、fertility-ready57 ticks但energy从未达到1.8，最终同样energy-death。两枚仅是apparatus evidence，不能估计natural prevalence。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_INFORMATION_VALUE`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.680已把generic newborn lifecycle拆成现成可观测funnel；下一节点只做development observer preflight，不改runtime/环境。
+- `[MAIN-EXP]`：v0.681已机械验证generic first-newborn lifecycle funnel observer；下一节点先审formal attribution的信息价值与预算，不把development energy trace外推成natural结论。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

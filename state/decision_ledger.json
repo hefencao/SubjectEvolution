@@ -7423,6 +7423,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-DESCENDANT-ZERO-LIFECYCLE-ATTRIBUTION-REVIEW"
       ],
       "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER",
+      "status": "ACCEPT_STUDY_LOCAL_LIFECYCLE_FUNNEL_OBSERVER_REVIEW_INFORMATION_VALUE_NEXT",
+      "source_doc": "docs/迭代/v0.681_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_observer机械预检.md",
+      "decision": "Accept the existing-seam stable-ID lifecycle funnel as mechanically valid. Keep5204/5205 as apparatus evidence only; review formal information value before any fresh lifecycle panel, and do not tune horizon, newborn energy or reproduction rate.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-OBSERVER-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_INFORMATION_VALUE"
     }
   ]
 }

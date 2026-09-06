@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_INFORMATION_VALUE"
   ],
   "experiments": [
     {
@@ -42134,15 +42134,15 @@
     {
       "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER_PREFLIGHT",
+      "status": "COMPLETE_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER_MECHANICALLY_VALID_INFORMATION_VALUE_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Development-validate a study-local stable-ID first-newborn lifecycle funnel observer on unchanged exact192 F1 before any fresh lifecycle attribution design.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.680_post_repair_natural_epistemic_readback_first_newborn_descendant_zero_lifecycle_attribution_source-first审查.md",
+      "source_doc": "docs/迭代/v0.681_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_observer机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.680_post_repair_natural_epistemic_readback_first_newborn_descendant_zero_lifecycle_attribution_source-first审查.md",
-        "studies/knowledge_first_newborn_descendant_zero_lifecycle_attribution_review_v1/review.json"
+        "docs/迭代/v0.681_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_observer机械预检.md",
+        "studies/knowledge_first_newborn_lifecycle_funnel_observer_preflight_v1/preflight.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -42152,14 +42152,63 @@
         "Do not infer causality from a descriptive development trace."
       ],
       "protocol": {
+        "development_seeds": [
+          5204,
+          5205
+        ],
+        "development_phase_step_calls": 384,
+        "mechanical_contract_passed": 18,
+        "mechanical_contract_total": 18,
+        "observer_file_sha256": "6738a7ddc912f91c0ac109dff10f194b5357a31beefc2c78591e2fb20a572cde",
+        "preflight_canonical_sha256": "621b8ea4b250e4816a4921254016cdd06c05e0e4ba70c8ff08cefa189d52bcb7",
+        "seed5204_category": "NEITHER_READINESS_REACHED",
+        "seed5205_category": "ENERGY_NOT_READY",
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-DESCENDANT-ZERO-LIFECYCLE-ATTRIBUTION-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-DESCENDANT-ZERO-LIFECYCLE-ATTRIBUTION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-OBSERVER-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending development-only lifecycle funnel observer preflight.",
+      "result_summary": "Development-only exact192 preflight validates a read-only stable-ID first-newborn lifecycle funnel using existing policy/death/resolution/birth seams. v0.675 source identity/birth counts remain exact. seed5204 dies energy-depleted before either readiness gate; seed5205 reaches fertility readiness for57 policy ticks but never reaches energy requirement1.8 and later dies energy-depleted. These two traces prove observability only, not natural prevalence.",
+      "development_seeds": [
+        5204,
+        5205
+      ],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_INFORMATION_VALUE"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_INFORMATION_VALUE",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_FIRST_NEWBORN_LIFECYCLE_FUNNEL_INFORMATION_VALUE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Decide whether a fresh exact192 first-newborn lifecycle-funnel attribution panel can identify the dominant upstream stage with bounded cost and without treating development traces as prevalence.",
+      "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER",
+      "source_doc": "docs/迭代/v0.681_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_observer机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.681_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_observer机械预检.md",
+        "studies/knowledge_first_newborn_lifecycle_funnel_observer_preflight_v1/preflight.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No fresh Simulation in information-value review.",
+        "Do not infer natural energy bottleneck from development5204/5205.",
+        "No horizon/newborn-energy/reproduction-rate tuning.",
+        "Preserve generic lifecycle attribution before readback-specific work."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-OBSERVER-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending source-first information-value review for a formal first-newborn lifecycle funnel panel.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
