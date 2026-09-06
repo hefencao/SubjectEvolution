@@ -7687,6 +7687,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-PREREGISTRATION"
       ],
       "next_p0": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-RAW-CLOSEOUT",
+      "experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL",
+      "status": "ACCEPT_RAW_COMPLETE_HOLD_REFINED_OWNER_INTERPRETATION_SOURCE_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.705_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_panel_raw执行.md",
+      "decision": "Accept fresh65700 as permanently consumed and raw-complete:64/64 exact192 sources with primary timing authority intact. Preserve the single seed65700112 phase191 ~1.0 post-signal/pre-central debit as an unresolved refined-owner gap; do not post-hoc assign it or interpret owner prevalence until source-first review.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-RAW"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OWNER_CLOSURE_GAP_SOURCE_FIRST"
     }
   ]
 }

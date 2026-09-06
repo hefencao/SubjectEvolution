@@ -1,0 +1,327 @@
+{
+  "schema": "se-first-newborn-energy-reserve-time-profile-fresh65700-raw-closeout-v1",
+  "source_facts": {
+    "target_canonical_exact": true,
+    "target_file_exact": true,
+    "target_postexec_verifies": true,
+    "target_postexec_result_root_present_expected": true,
+    "execution_schema_exact": true,
+    "execution_target_exact": true,
+    "execution_canonical_exact": true,
+    "execution_file_exact": true,
+    "raw_tree_exact": true,
+    "expected_jobs_exact": true,
+    "source_count64_final64": true,
+    "source_present64": true,
+    "partial_zero": true,
+    "failures_absent": true,
+    "single_cli_invocation": true,
+    "max_workers16": true,
+    "raw_assessment_false": true,
+    "no_resume_rerun_overwrite": true,
+    "all_raw_schema_exact": true,
+    "all_raw_canonical_exact": true,
+    "all_manifest_raw_identity_exact": true,
+    "all_exact192": true,
+    "all_records_persisted_exact": true,
+    "all_policy_capture_exact": true,
+    "all_stage_energy_nonnegative": true,
+    "all_level1_outflow_nonnegative": true,
+    "all_level1_closure_error_zero": true,
+    "refined_owner_closure_63of64": true,
+    "refined_owner_gap_exactly_one_source": true,
+    "gap_source_seed65700112": true,
+    "gap_one_phase191_record": true
+  },
+  "source_fact_passed": 31,
+  "source_fact_total": 31,
+  "panels_raw": {
+    "P1": {
+      "world_count_raw": 32,
+      "source_available_count_raw": 32,
+      "source_absent_count_raw": 0,
+      "primary_class_counts_raw": {
+        "GROSS_INCOME_INSUFFICIENT": 26,
+        "GROSS_SUFFICIENT_NEVER_TRANSIENT_READY": 4,
+        "TRANSIENT_READY_NOT_POLICY_READY": 0,
+        "POLICY_READY": 2
+      },
+      "timing_counts_raw": {
+        "gross_income_reaches_birth_to_requirement_gap_any": 6,
+        "transient_requirement_crossing_any": 2,
+        "policy_requirement_crossing_any": 2,
+        "transient_ready_not_policy_ready_any": 0,
+        "prepolicy_packet_readiness_loss_any": 0,
+        "postincome_transient_ready_lost_before_next_policy_any": 0
+      },
+      "owner_any_counts_raw": {
+        "metabolism_effective_outflow_any": 1,
+        "packet_receive_effective_any": 2,
+        "object_interaction_effective_any": 29,
+        "custody_transition_effective_any": 30,
+        "contained_maintenance_effective_any": 27,
+        "share_effective_outflow_any": 9,
+        "signal_effective_any": 32,
+        "central_effective_any": 32,
+        "physiology_effective_any": 32,
+        "association_effective_any": 0
+      },
+      "death_cause_counts_raw": {
+        "1": 31,
+        "None": 1
+      },
+      "refined_owner_float_scale_closure_count_raw": 31,
+      "refined_owner_gap_count_raw": 1,
+      "continuous_raw": {
+        "tracked_positive_energy_income": {
+          "count": 32,
+          "min": 0.0,
+          "median": 0.3138924613595009,
+          "mean": 0.6328283091716003,
+          "max": 4.6076183915138245
+        },
+        "lifetime_effective_total_outflow": {
+          "count": 32,
+          "min": 0.8719394207000732,
+          "median": 1.1859482303261757,
+          "mean": 1.48095554948668,
+          "max": 4.656195402145386
+        },
+        "max_policy_visible_energy": {
+          "count": 32,
+          "min": 0.867591917514801,
+          "median": 0.8760676681995392,
+          "mean": 0.9798227995634079,
+          "max": 1.867684245109558
+        },
+        "max_any_stage_energy": {
+          "count": 32,
+          "min": 0.867591917514801,
+          "median": 0.8760676681995392,
+          "mean": 0.9817281253635883,
+          "max": 1.867684245109558
+        },
+        "max_stage_minus_policy_visible_energy": {
+          "count": 32,
+          "min": 0.0,
+          "median": 0.0,
+          "mean": 0.0019053258001804352,
+          "max": 0.018538594245910645
+        },
+        "maximum_postincome_peak_to_next_policy_loss": {
+          "count": 17,
+          "min": 0.0,
+          "median": 0.018657490611076355,
+          "mean": 0.016738533097154954,
+          "max": 0.027460187673568726
+        }
+      }
+    },
+    "P2": {
+      "world_count_raw": 32,
+      "source_available_count_raw": 32,
+      "source_absent_count_raw": 0,
+      "primary_class_counts_raw": {
+        "GROSS_INCOME_INSUFFICIENT": 24,
+        "GROSS_SUFFICIENT_NEVER_TRANSIENT_READY": 8,
+        "TRANSIENT_READY_NOT_POLICY_READY": 0,
+        "POLICY_READY": 0
+      },
+      "timing_counts_raw": {
+        "gross_income_reaches_birth_to_requirement_gap_any": 8,
+        "transient_requirement_crossing_any": 0,
+        "policy_requirement_crossing_any": 0,
+        "transient_ready_not_policy_ready_any": 0,
+        "prepolicy_packet_readiness_loss_any": 0,
+        "postincome_transient_ready_lost_before_next_policy_any": 0
+      },
+      "owner_any_counts_raw": {
+        "metabolism_effective_outflow_any": 0,
+        "packet_receive_effective_any": 2,
+        "object_interaction_effective_any": 28,
+        "custody_transition_effective_any": 26,
+        "contained_maintenance_effective_any": 21,
+        "share_effective_outflow_any": 12,
+        "signal_effective_any": 32,
+        "central_effective_any": 32,
+        "physiology_effective_any": 32,
+        "association_effective_any": 0
+      },
+      "death_cause_counts_raw": {
+        "1": 29,
+        "None": 3
+      },
+      "refined_owner_float_scale_closure_count_raw": 32,
+      "refined_owner_gap_count_raw": 0,
+      "continuous_raw": {
+        "tracked_positive_energy_income": {
+          "count": 32,
+          "min": 0.0,
+          "median": 0.06619043089449406,
+          "mean": 0.6462457476882264,
+          "max": 3.483123689889908
+        },
+        "lifetime_effective_total_outflow": {
+          "count": 32,
+          "min": 0.8713318705558777,
+          "median": 0.9418330937623978,
+          "mean": 1.4713755174307153,
+          "max": 3.8470959961414337
+        },
+        "max_policy_visible_energy": {
+          "count": 32,
+          "min": 0.8681527376174927,
+          "median": 0.8765068054199219,
+          "mean": 0.9398397710174322,
+          "max": 1.2531707286834717
+        },
+        "max_any_stage_energy": {
+          "count": 32,
+          "min": 0.8681527376174927,
+          "median": 0.8765068054199219,
+          "mean": 0.9419986139982939,
+          "max": 1.2658501863479614
+        },
+        "max_stage_minus_policy_visible_energy": {
+          "count": 32,
+          "min": 0.0,
+          "median": 0.0,
+          "mean": 0.002158842980861664,
+          "max": 0.018747985363006592
+        },
+        "maximum_postincome_peak_to_next_policy_loss": {
+          "count": 13,
+          "min": 0.012520670890808105,
+          "median": 0.012742742896080017,
+          "mean": 0.016502201557159424,
+          "max": 0.030069589614868164
+        }
+      }
+    }
+  },
+  "aggregate_raw": {
+    "world_count_raw": 64,
+    "source_available_count_raw": 64,
+    "source_absent_count_raw": 0,
+    "primary_class_counts_raw": {
+      "GROSS_INCOME_INSUFFICIENT": 50,
+      "GROSS_SUFFICIENT_NEVER_TRANSIENT_READY": 12,
+      "TRANSIENT_READY_NOT_POLICY_READY": 0,
+      "POLICY_READY": 2
+    },
+    "timing_counts_raw": {
+      "gross_income_reaches_birth_to_requirement_gap_any": 14,
+      "transient_requirement_crossing_any": 2,
+      "policy_requirement_crossing_any": 2,
+      "transient_ready_not_policy_ready_any": 0,
+      "prepolicy_packet_readiness_loss_any": 0,
+      "postincome_transient_ready_lost_before_next_policy_any": 0
+    },
+    "owner_any_counts_raw": {
+      "metabolism_effective_outflow_any": 1,
+      "packet_receive_effective_any": 4,
+      "object_interaction_effective_any": 57,
+      "custody_transition_effective_any": 56,
+      "contained_maintenance_effective_any": 48,
+      "share_effective_outflow_any": 21,
+      "signal_effective_any": 64,
+      "central_effective_any": 64,
+      "physiology_effective_any": 64,
+      "association_effective_any": 0
+    },
+    "death_cause_counts_raw": {
+      "1": 60,
+      "None": 4
+    },
+    "refined_owner_float_scale_closure_count_raw": 63,
+    "refined_owner_gap_count_raw": 1,
+    "continuous_raw": {
+      "tracked_positive_energy_income": {
+        "count": 64,
+        "min": 0.0,
+        "median": 0.2237523589283228,
+        "mean": 0.6395370284299133,
+        "max": 4.6076183915138245
+      },
+      "lifetime_effective_total_outflow": {
+        "count": 64,
+        "min": 0.8713318705558777,
+        "median": 1.0996240470558405,
+        "mean": 1.4761655334586976,
+        "max": 4.656195402145386
+      },
+      "max_policy_visible_energy": {
+        "count": 64,
+        "min": 0.867591917514801,
+        "median": 0.8762941062450409,
+        "mean": 0.95983128529042,
+        "max": 1.867684245109558
+      },
+      "max_any_stage_energy": {
+        "count": 64,
+        "min": 0.867591917514801,
+        "median": 0.8762941062450409,
+        "mean": 0.9618633696809411,
+        "max": 1.867684245109558
+      },
+      "max_stage_minus_policy_visible_energy": {
+        "count": 64,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.0020320843905210495,
+        "max": 0.018747985363006592
+      },
+      "maximum_postincome_peak_to_next_policy_loss": {
+        "count": 30,
+        "min": 0.0,
+        "median": 0.018634207546710968,
+        "mean": 0.01663612276315689,
+        "max": 0.030069589614868164
+      }
+    }
+  },
+  "refined_owner_gap_raw": [
+    {
+      "panel": "P1",
+      "seed": 65700112,
+      "source_entity_id": 65,
+      "primary_reserve_class": "POLICY_READY",
+      "gap_records": [
+        {
+          "phase_step": 191,
+          "unattributed_effective_outflow": 0.9999998807907104,
+          "effective_total_outflow": 1.0126633048057556,
+          "explicit_effective_sum": 0.012663424015045166,
+          "post_signal_energy": 1.8221981525421143,
+          "pre_central_energy": 0.8221981525421143,
+          "post_signal_to_pre_central_drop": 1.0,
+          "closure_error": 0.0
+        }
+      ]
+    }
+  ],
+  "closeout_contracts": {
+    "raw_counts_only_no_wilson": true,
+    "no_mechanism_attribution": true,
+    "fresh65700_permanently_consumed": true,
+    "no_rerun_resume_replacement_extension": true,
+    "primary_timing_raw_remains_valid": true,
+    "owner_gap_not_posthoc_assigned": true,
+    "owner_prevalence_interpretation_hold": true,
+    "source_first_owner_gap_review_next": true,
+    "assessment_after_gap_boundary_review": true,
+    "shared_runtime_change_zero": true,
+    "target_rebuild_not_required_postexec": true
+  },
+  "closeout_contract_passed": 11,
+  "closeout_contract_total": 11,
+  "execution_canonical_sha256": "32dbffc95069de3990b8b01d755e88ecc0d123010b583baf4ae42b6a1f1b071b",
+  "execution_file_sha256": "d93f5ba60f95f8c6d6189c39e2729c70735c64e3e5c686de23d86549e07289f4",
+  "raw_tree_digest": "0e9ab41e908afa032aa85bb3c81040778ae530725b93a4733643513e3bc553df",
+  "classification": "FRESH65700_TIME_PROFILE_RAW_COMPLETE_SINGLE_USE_CONSUMED_ONE_REFINED_OWNER_GAP_SOURCE_REVIEW_NEXT",
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OWNER_CLOSURE_GAP_SOURCE_FIRST",
+  "fresh_family_consumed": true,
+  "formal_invocations": 1,
+  "shared_runtime_change": false,
+  "canonical_sha256": "57e40031b3e25def997e4c52e86752d516b54c9632b5f3d5e2344448525616d9"
+}

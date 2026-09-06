@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.704 零Simulation preregistration 已冻结 fresh65700 `65700101..65700164`（2×32）single-use target：13/13 source facts、26/26 review contracts，target canonical `71bec961…`，26个source identities；`verify_target()` 与 formal `--validate-only` 均PASS，result root仍absent，candidate jobs=0。四类reserve primary、6个timing estimands、10类refined owner totals与per-tick raw persistence均进入target，raw execution仍禁止科学解释。唯一P0：`EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL`，仅在v0.704 canonical后允许唯一一次`--run-panel --max-workers 16`。
+v0.705 已唯一一次消费fresh65700：64/64 exact192 source-present、0 partial/failure。raw primary classes=`50 gross-insufficient / 12 gross-sufficient-never-transient / 0 transient-not-policy / 2 policy-ready`；Level1 timing/energy closure64/64完整。但refined owner additive ledger仅63/64 float-scale，seed65700112 phase191出现约1.0的post-signal→pre-central未归属debit。该gap不破坏policy-ready timing authority，但owner prevalence/归因暂HOLD。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OWNER_CLOSURE_GAP_SOURCE_FIRST`，只读定位source seam，绝不重跑65700。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.704已冻结fresh65700 single-use target并validate-only通过；下一节点为唯一一次formal raw execution，执行后family永久consumed且assessment独立。
+- `[MAIN-EXP]`：v0.705已永久consumed fresh65700；primary timing raw完整，但1/64 refined-owner gap要求先source-first review，再独立assessment。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
