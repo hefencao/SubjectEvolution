@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.715 已零Simulation冻结 fresh66000 fixed128=2×64 exact192 target：canonical `53dbe0e9…`，target file `89ba04b2…`，37项source identity；primary authority是same-run continuous acquisition/store/affinity/conversion/backlog/realized-energy→reserve localization，POLICY_READY/all classes无minimum floor，raw SHARE为exact-zero target invariant，object signed/positive/negative分量保留。prereg14/14 source facts、34/34 contracts、7/7 tests，`--validate-only` PASS且result root仍absent，candidate jobs=0。唯一P0：`EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL`，只允许冻结target唯一一次raw execution；assessment、central decomposition与所有调参继续HOLD。
+v0.716 已按 v0.715 frozen target 唯一一次消费 fresh66000：128/128 exact192 source-present、128/128 one F1 arm、0 partial/failure；execution `1b0a049d…`，raw tree `9c0fee76…`。独立 raw-only closeout 35/35 integrity facts、12/12 contracts、5/5 tests，确认 target/execution/per-source canonical identity、same-run reserve/acquisition phase join、raw SHARE zero invariant与机械闭合；本节点未读取任何 scientific distribution。fresh66000永久consumed，唯一P0：`ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL`；rerun、central decomposition与所有调参继续HOLD。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.715 fresh66000 fixed128 target已冻结并validate-only通过；下一节点只做唯一一次single-use raw execution，不在runner中做科学评估。
+- `[MAIN-EXP]`：v0.716 fresh66000 single-use raw已128/128完整消费并通过raw-only integrity closeout；下一节点只读assessment，不允许rerun/改raw。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

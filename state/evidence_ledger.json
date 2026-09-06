@@ -24164,6 +24164,52 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-PANEL-PIPELINE-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation preregistration evidence only. It freezes the exact future panel/apparatus/estimands and grants no natural outcome or causal claim. Candidate66000 execution occurred zero times in this node; intervention remains unauthorized."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-RAW",
+      "experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL",
+      "evidence_class": "RAW_EXECUTION",
+      "status": "FRESH66000_ACQUISITION_CADENCE_RAW_COMPLETE_SINGLE_USE_CONSUMED_INTEGRITY_CLOSED",
+      "source_doc": "docs/迭代/v0.716_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_panel_raw执行.md",
+      "simulation_runs": 128,
+      "simulation_step_calls": 24576,
+      "formal": true,
+      "findings": {
+        "target_canonical_sha256": "53dbe0e9a8383dab2cec59b4f850abb083b7e442bb75a51d9d8fc4e04a349452",
+        "execution_canonical_sha256": "1b0a049de00ff9f0aec41ce57d74c4fb389bada3b84cdcad399185ebc381ecec",
+        "execution_file_sha256": "9edc64b766164e991bf0828684cbb298beb3868fdb5afca201c8b0a672f96f28",
+        "raw_tree_digest": "9c0fee76a662756c4d94f00b6cdcb338f428cd968195650173045acbfc9b940e",
+        "raw_tree_file_count": 641,
+        "closeout_canonical_sha256": "1196947175e1b676baaeae619d79eb00e63285f1d50cd0dc89f32935d49351d3",
+        "source_count": 128,
+        "source_available_count": 128,
+        "final_count": 128,
+        "partial_count": 0,
+        "formal_invocations": 1,
+        "one_f1_arm_per_source_count": 128,
+        "exact192_count": 128,
+        "same_run_phase_join_count": 128,
+        "raw_share_zero_invariant_count": 128,
+        "integrity_fact_passed": 35,
+        "integrity_fact_total": 35,
+        "closeout_contract_passed": 12,
+        "closeout_contract_total": 12,
+        "scientific_assessment_performed": false,
+        "fresh_family_consumed": true,
+        "shared_runtime_change": false,
+        "next_component": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.716_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_panel_raw执行.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1_raw_closeout/README.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1_raw_closeout/closeout.py",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1_raw_closeout/closeout.json",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1_raw_closeout/test_closeout.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-PREREGISTRATION"
+      ],
+      "claim_boundary": "Formal raw execution plus read-only integrity closeout only. It proves the frozen128 result tree is complete, canonical, single-use and mechanically joined. No acquisition/reserve distribution, class prevalence, association, causal owner importance or intervention is qualified until the separate assessor."
     }
   ]
 }

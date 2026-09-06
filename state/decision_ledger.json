@@ -7808,6 +7808,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-PREREGISTRATION"
       ],
       "next_p0": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-RAW-EXECUTION",
+      "experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL",
+      "status": "ACCEPT_FRESH66000_RAW_INTEGRITY_CLOSED_ASSESSMENT_NEXT_NO_RERUN",
+      "source_doc": "docs/迭代/v0.716_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_panel_raw执行.md",
+      "decision": "Accept fresh66000 as permanently consumed and mechanically complete after the sole frozen invocation:128/128 exact192 sources,0 partial/failure, one F1 arm per source, exact target/execution/raw identities, same-run reserve/acquisition phase joins, raw-SHARE zero invariant and closed mechanical ledgers. Do not interpret distributions in the raw node. Proceed only to independent read-only assessment; no rerun/replacement/extension or intervention is authorized.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-RAW"
+      ],
+      "next_p0": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL"
     }
   ]
 }
