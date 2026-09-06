@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.709 information-value review 选择先复用fresh65700 upstream raw：64/64已有逐tick reserve/income/outflow/owner authority，62/64仍非policy-ready，新增Simulation=0。相反post-energy仅2/64 support且缺source fertility/action/resolution；按3.125% observed point rate，384 worlds才约91.4%概率得到>=8个policy-ready source，还需新observer。downstream因此park而非否定，新fresh/调参均未授权。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_TEMPORAL_DECOMPOSITION_SOURCE_FIRST`，只读分解gross够却never-ready的时间结构。
+v0.710 immutable-raw temporal decomposition 将 first-newborn energy gate 拆成两层：50/64 lifetime gross income 本身不足；14个gross-sufficient中12个仍never-transient、2个policy-ready。never组pre-gross net rate中位−0.00566/tick、crossing前outflow/gap中位1.406且10/12已>=完整gap；ready组net rate+0.00598、outflow/gap0.823。单个positive tick收入幅度近似，但metabolism-harvest income tick density由gross-insufficient 3.67%→never 34.0%→ready 51.8%，说明当前最高信息价值在energy-acquisition cadence而非直接削central cost。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_IDENTIFIABILITY_SOURCE_FIRST`；new fresh、central decomposition和所有energy/readback/environment参数调整继续HOLD。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.709选择零成本复用fresh65700 dense upstream timing raw；rare post-energy新fresh parked，下一节点做reserve-formation temporal decomposition。
+- `[MAIN-EXP]`：v0.710把reserve failure拆成gross acquisition不足与gross-sufficient后的持续净积累失败；下一节点审查metabolism-harvest energy-entry cadence的可识别性。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

@@ -7742,6 +7742,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-RESERVE-VS-POST-ENERGY-INFORMATION-VALUE"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_TEMPORAL_DECOMPOSITION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-RESERVE-FORMATION-TEMPORAL-DECOMPOSITION",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_TEMPORAL_DECOMPOSITION_SOURCE_FIRST",
+      "status": "LOCALIZE_TWO_STAGE_RESERVE_GAP_REVIEW_ENERGY_ACQUISITION_CADENCE_BEFORE_COST_DECOMPOSITION",
+      "source_doc": "docs/迭代/v0.710_post_repair_natural_epistemic_readback_first_newborn_reserve_formation_temporal_decomposition_source-first审查.md",
+      "decision": "Fresh65700 temporal decomposition separates gross-acquisition insufficiency from gross-sufficient sustained-net-accumulation failure. Positive-income event amplitude is similar between never-ready and policy-ready sources, while metabolism-harvest income cadence and pre-gross net rate differ strongly. Review the production energy-acquisition cadence seam before decomposing central operating cost or allocating new fresh; keep all parameter intervention blocked.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-RESERVE-FORMATION-TEMPORAL-DECOMPOSITION"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_IDENTIFIABILITY_SOURCE_FIRST"
     }
   ]
 }

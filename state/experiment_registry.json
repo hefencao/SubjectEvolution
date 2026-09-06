@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_VS_POST_ENERGY_INFORMATION_VALUE",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_TEMPORAL_DECOMPOSITION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_TEMPORAL_DECOMPOSITION_SOURCE_FIRST"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_IDENTIFIABILITY_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -43625,16 +43625,16 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_TEMPORAL_DECOMPOSITION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_RESERVE_FORMATION_TEMPORAL_DECOMPOSITION",
+      "status": "COMPLETE_TWO_STAGE_GROSS_ACQUISITION_AND_SUSTAINED_NET_ACCUMULATION_GAP_ENERGY_ACQUISITION_CADENCE_REVIEW_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Read immutable fresh65700 per-tick income/reserve/outflow records to decompose why gross-sufficient first-newborns usually never form transient1.8 reserve, comparing gross-insufficient, gross-sufficient-never-transient and policy-ready groups.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_VS_POST_ENERGY_INFORMATION_VALUE",
-      "source_doc": "docs/迭代/v0.709_post_repair_natural_epistemic_readback_first_newborn_reserve_formation_vs_post_energy_information_value重审.md",
+      "source_doc": "docs/迭代/v0.710_post_repair_natural_epistemic_readback_first_newborn_reserve_formation_temporal_decomposition_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.709_post_repair_natural_epistemic_readback_first_newborn_reserve_formation_vs_post_energy_information_value重审.md",
-        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1_assessment/assessment.json",
-        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1_raw_closeout/closeout.json"
+        "docs/迭代/v0.710_post_repair_natural_epistemic_readback_first_newborn_reserve_formation_temporal_decomposition_source-first审查.md",
+        "studies/knowledge_first_newborn_reserve_formation_temporal_decomposition_review_v1/review.json",
+        "docs/迭代/v0.709_post_repair_natural_epistemic_readback_first_newborn_reserve_formation_vs_post_energy_information_value重审.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -43644,14 +43644,82 @@
         "No energy/readback/reproduction parameter tuning."
       ],
       "protocol": {
+        "review_canonical_sha256": "ba412ab45c35665ab1c4bf98017e689ca9acf6367b7929cde3da467f142597d2",
+        "source_fact_passed": 14,
+        "source_fact_total": 14,
+        "review_contract_passed": 29,
+        "review_contract_total": 29,
+        "class_counts": {
+          "GROSS_INCOME_INSUFFICIENT": 50,
+          "GROSS_SUFFICIENT_NEVER_TRANSIENT_READY": 12,
+          "TRANSIENT_READY_NOT_POLICY_READY": 0,
+          "POLICY_READY": 2
+        },
+        "gross_insufficient_lifetime_income_to_gap_median": 0.07302077067221507,
+        "never_gross_crossing_latency_median_ticks": 57.0,
+        "never_pre_gross_net_rate_median": -0.0056564635706479564,
+        "ready_pre_gross_net_rate_median": 0.005984464571589515,
+        "never_pre_gross_outflow_to_gap_median": 1.4062194856190173,
+        "ready_pre_gross_outflow_to_gap_median": 0.8227736051460233,
+        "never_pre_gross_outflow_debt_ge_gap_count": 10,
+        "ready_pre_gross_outflow_debt_ge_gap_count": 0,
+        "never_max_contiguous_net_gain_ge_gap_count": 1,
+        "ready_max_contiguous_net_gain_ge_gap_count": 2,
+        "metabolism_income_tick_density_medians": {
+          "GROSS_INCOME_INSUFFICIENT": 0.036725067385444746,
+          "GROSS_SUFFICIENT_NEVER_TRANSIENT_READY": 0.3401411374014114,
+          "POLICY_READY": 0.5184981684981684
+        },
+        "harvest_commit_income_any_source_count": 0,
+        "never_pre_gross_central_effective_share_median": 0.7852265242330692,
+        "ready_pre_gross_central_effective_share_median": 0.7047563143993765,
+        "central_bundle_decomposition_parked": true,
+        "new_fresh_authorized": false,
+        "intervention_authorized": false,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-RESERVE-VS-POST-ENERGY-INFORMATION-VALUE"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-RESERVE-VS-POST-ENERGY-INFORMATION-VALUE",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-RESERVE-FORMATION-TEMPORAL-DECOMPOSITION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending immutable-raw reserve-formation temporal decomposition.",
+      "result_summary": "Immutable fresh65700 decomposition separates a two-stage energy bottleneck:50/64 sources never acquire lifetime gross income equal to their birth-to-1.8 gap; among14 gross-sufficient sources,12 never form transient reserve while2 become policy-ready. Never-ready sources have negative median pre-gross net rate and10/12 accumulate outflow at least the full gap before theoretical gross crossing; ready sources have positive median net rate and0/2 such debt. Positive-tick amount is similar, while metabolism-harvest income cadence orders gross-insufficient < never-ready < ready. Central is a large burden in both outcome groups and is not yet causal attribution. Review acquisition cadence next; no new fresh or intervention.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_IDENTIFIABILITY_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_IDENTIFIABILITY_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ENERGY_ACQUISITION_CADENCE_IDENTIFIABILITY_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Map the production energy-acquisition path from HARVEST resolution/resource storage through metabolism energy entry and determine which source-specific cadence facts are already recoverable versus requiring a new study-local observer.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_TEMPORAL_DECOMPOSITION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.710_post_repair_natural_epistemic_readback_first_newborn_reserve_formation_temporal_decomposition_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.710_post_repair_natural_epistemic_readback_first_newborn_reserve_formation_temporal_decomposition_source-first审查.md",
+        "studies/knowledge_first_newborn_reserve_formation_temporal_decomposition_review_v1/review.json",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1_assessment/assessment.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation source review; do not allocate a new fresh family.",
+        "Do not infer source HARVEST action/resolution/store state from population aggregates.",
+        "Do not change energy, environment, packet, readback or reproduction parameters.",
+        "Prefer existing immutable source-specific artifacts before admitting any new observer."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-RESERVE-FORMATION-TEMPORAL-DECOMPOSITION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending source-first production-seam and frozen-observability review of first-newborn energy-acquisition cadence.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

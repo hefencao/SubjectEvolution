@@ -23866,6 +23866,57 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POLICY-READY-POST-ENERGY-LIFECYCLE-REVIEW"
       ],
       "claim_boundary": "Zero-Simulation information-value triage. Point-rate sample calculations are planning aids only, not gates. It selects read-only reuse of existing dense upstream timing raw and parks, rather than rejects, a new rare downstream lifecycle panel."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-RESERVE-FORMATION-TEMPORAL-DECOMPOSITION",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_TEMPORAL_DECOMPOSITION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FRESH65700_RESERVE_FORMATION_TWO_STAGE_ACQUISITION_AND_SUSTAINED_NET_ACCUMULATION_LOCALIZED",
+      "source_doc": "docs/迭代/v0.710_post_repair_natural_epistemic_readback_first_newborn_reserve_formation_temporal_decomposition_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "ba412ab45c35665ab1c4bf98017e689ca9acf6367b7929cde3da467f142597d2",
+        "source_fact_passed": 14,
+        "source_fact_total": 14,
+        "review_contract_passed": 29,
+        "review_contract_total": 29,
+        "gross_income_insufficient_count": 50,
+        "gross_sufficient_never_transient_count": 12,
+        "policy_ready_count": 2,
+        "gross_insufficient_lifetime_income_to_gap_median": 0.07302077067221507,
+        "never_pre_gross_net_rate_median": -0.0056564635706479564,
+        "ready_pre_gross_net_rate_median": 0.005984464571589515,
+        "never_pre_gross_outflow_to_gap_median": 1.4062194856190173,
+        "ready_pre_gross_outflow_to_gap_median": 0.8227736051460233,
+        "never_pre_gross_debt_ge_gap_count": 10,
+        "ready_pre_gross_debt_ge_gap_count": 0,
+        "never_full_gap_contiguous_net_window_count": 1,
+        "ready_full_gap_contiguous_net_window_count": 2,
+        "gross_insufficient_metabolism_income_tick_density_median": 0.036725067385444746,
+        "never_metabolism_income_tick_density_median": 0.3401411374014114,
+        "ready_metabolism_income_tick_density_median": 0.5184981684981684,
+        "harvest_commit_income_any_source_count": 0,
+        "never_pre_gross_central_effective_share_median": 0.7852265242330692,
+        "ready_pre_gross_central_effective_share_median": 0.7047563143993765,
+        "new_fresh_authorized": false,
+        "intervention_authorized": false,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_IDENTIFIABILITY_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.710_post_repair_natural_epistemic_readback_first_newborn_reserve_formation_temporal_decomposition_source-first审查.md",
+        "studies/knowledge_first_newborn_reserve_formation_temporal_decomposition_review_v1/README.md",
+        "studies/knowledge_first_newborn_reserve_formation_temporal_decomposition_review_v1/review.py",
+        "studies/knowledge_first_newborn_reserve_formation_temporal_decomposition_review_v1/review.json",
+        "studies/knowledge_first_newborn_reserve_formation_temporal_decomposition_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-RESERVE-VS-POST-ENERGY-INFORMATION-VALUE"
+      ],
+      "claim_boundary": "Zero-Simulation immutable-raw temporal decomposition. It localizes gross acquisition and sustained net-accumulation timing structure and reports existing owner/income-stage composition descriptively; it does not identify a causal cost subowner, change environment/resource semantics, or authorize energy/packet/readback/reproduction intervention."
     }
   ]
 }
