@@ -7368,6 +7368,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-PREFLIGHT"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PREREGISTRATION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-PREREG-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PREREGISTRATION",
+      "status": "ADMIT_FRESH654_PREREGISTRATION",
+      "source_doc": "docs/迭代/v0.676_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_preregistration_source-first审查.md",
+      "decision": "Admit a64-world two-panel exact192 source-conditioned descendant-opportunity control with zero-positive-valid execution and no support floor. Candidate654101..654164 is freshness-clean; freeze target/runner separately before any execution.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-PREREG-REVIEW"
+      ],
+      "next_p0": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL"
     }
   ]
 }

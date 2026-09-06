@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.675 source-conditioned descendant-opportunity pipeline preflight已18/18 PASS：同一actual observer用development5204/5205各完整跑exact192，first ordinary newborn分别在phase7/14 prospectively冻结，后代只由production genetic-parent stable IDs识别；两world分别12/8 births且均0 descendants。development零值不作为自然比例。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PREREGISTRATION`。
+v0.676 preregistration review已20/20 PASS：fresh654101..654164在repo/results、Git history、filename三类exact-token audit均0命中；准入2×32 exact192 first-newborn descendant-opportunity control，source absence单列、0 positive合法、无support floor。64全零时Wilson95%上界5.66%，足以判断同规模readback maturation是否不可辨识。唯一P0：`PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.675已机械闭合exact192 first-newborn descendant-opportunity observer；下一节点只审formal control的信息价值、fresh identity与固定预算，不直接执行。
+- `[MAIN-EXP]`：v0.676已准入fresh654 descendant-opportunity formal control设计；下一节点只冻结actual runner/target/result root，canonical前禁止执行。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
