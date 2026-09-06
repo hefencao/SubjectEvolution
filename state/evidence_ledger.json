@@ -21707,6 +21707,47 @@
         "EVID-EPISTEMIC-LEGACY-CULTURAL-ROOT-DIAGNOSTIC-NAMESPACE-ENGINEERING"
       ],
       "claim_boundary": "Zero-fresh apparatus evidence only. Controlled source-found injection occurs after a real birth commit and is not natural supply or runtime-request support. Fresh execution, utility, Selection and V7 remain unqualified."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-FRESH-PREREGISTRATION-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_FRESH_PREREGISTRATION",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FRESH_651XXX_PREREGISTRATION_DESIGN_ADMITTED",
+      "source_doc": "docs/迭代/v0.655_post_repair_natural_epistemic_readback_runtime_request_fresh_preregistration_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "source_facts_passed": 15,
+        "source_facts_total": 15,
+        "review_contracts_passed": 36,
+        "review_contracts_total": 36,
+        "fresh_family": "651xxx",
+        "panel_1_seed_range": [
+          651101,
+          651132
+        ],
+        "panel_2_seed_range": [
+          651133,
+          651164
+        ],
+        "git_exact_token_hits": 0,
+        "external_exact_token_hits": 0,
+        "canonical_sha256": "b58b8dc3a968d75aa8596d4ea225ba41c57d7869402a72f12fff57df754ab929",
+        "next_component": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.655_post_repair_natural_epistemic_readback_runtime_request_fresh_preregistration_source-first审查.md",
+        "studies/knowledge_epistemic_readback_runtime_request_fresh_preregistration_review_v1/README.md",
+        "studies/knowledge_epistemic_readback_runtime_request_fresh_preregistration_review_v1/review.json",
+        "studies/knowledge_epistemic_readback_runtime_request_fresh_preregistration_review_v1/fresh_identity_audit.json",
+        "studies/knowledge_epistemic_readback_runtime_request_fresh_preregistration_review_v1/review.py",
+        "studies/knowledge_epistemic_readback_runtime_request_fresh_preregistration_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PIPELINE-REPREFLIGHT"
+      ],
+      "claim_boundary": "Zero-fresh preregistration design review only. It freezes a clean family and prospective panel contract but does not execute or qualify runtime request, hit, utility, Selection or V7."
     }
   ]
 }

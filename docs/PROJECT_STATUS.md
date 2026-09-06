@@ -14,7 +14,7 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_FRESH_PREREGISTRATION`。只做fresh identity audit与target freeze；不得在同一单元执行fresh outcome，也不得把v0.654 controlled fixture计入natural support。
+v0.655已选择clean fresh family **651xxx** 并冻结P1=651101..651132、P2=651133..651164的191+1设计；本单元0 fresh。唯一P0：`PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL`，冻结actual runner/target/result-root后才允许独立execution。
 
 ## 4. 类型化任务进度树
 - `[MAIN-EXP]`：v0.654 post-repair pipeline re-preflight 20/20 PASS；下一节点是fresh preregistration review，fresh执行仍未授权。

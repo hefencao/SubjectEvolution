@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_POST_REPAIR_PIPELINE_PASS_FRESH_RUNTIME_REQUEST_PREREGISTRATION_REVIEW_NEXT",
+      "status": "ACTIVE_FRESH_651XXX_RUNTIME_REQUEST_PREREGISTRATION_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,7 +2804,7 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_FRESH_PREREGISTRATION"
+        "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL"
       ],
       "note": "v0.648 selects prospective exact-F1 first-joint-newborn sources: birth occurs after current activation, so next phase request is future outcome. Readback is not standing-bootstrapped; only0.01 ecological births can create it. Full pipeline preflight is next before fresh identity freeze."
     },
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_FRESH_PREREGISTRATION"
+    "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL"
   ],
   "note": "Runtime-request observer mechanics are closed and a prospective source design is selected. Preflight exact F1 phase wrapping/source capture next; no fresh runtime-request family has been frozen or executed."
 }
