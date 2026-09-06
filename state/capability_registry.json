@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "IMMEDIATE_CAUSAL_ROBUST_PERSISTENT_READBACK_GAP_OPEN_SHARED_IMPLEMENTATION_ADMITTED_PENDING_FULL",
+      "status": "PERSISTENT_READBACK_SHARED_FULL_VALIDATED_ACCEPTED_DEFAULT_OFF",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "The default-off packet/86D/addressability substrate remains shared accepted and immediate causal penetration remains ROBUST. v0.638 mechanically closes dedicated later-readback feasibility; v0.639 admits a default-off shared implementation with storage v15/runtime v30/project0.288.0, split structural/content/settlement ownership and bounded FULL. Production later readback still does not exist until that implementation is accepted.",
+      "claim": "The default-off ThoughtToken packet/86D/addressability substrate plus0.288.0 dedicated receiver-local later-readback are shared FULL-validated. The same Subject Graph can inherit an independent24D epistemic query projection and scalar request, rank paid older receiver-local contents without value/truth/recency priors, and re-enter the existing25D epistemic ABI under max2 staged physical cost. Natural query formation and usefulness remain unqualified.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1526,7 +1526,8 @@
         "docs/迭代/v0.636_post_86d_nonaliased_reservoir_readback_architecture_source-first审查.md",
         "docs/迭代/v0.637_post_86d_dedicated_epistemic_query_readback_source-first设计.md",
         "docs/迭代/v0.638_post_86d_dedicated_epistemic_query_readback机械预检.md",
-        "docs/迭代/v0.639_post_86d_dedicated_epistemic_query_readback_shared_implementation_admission_source-first审查.md"
+        "docs/迭代/v0.639_post_86d_dedicated_epistemic_query_readback_shared_implementation_admission_source-first审查.md",
+        "docs/迭代/v0.640_post_86d_dedicated_epistemic_query_readback工程实现.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1559,7 +1560,8 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-NONALIASED-RESERVOIR-READBACK-ARCHITECTURE-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-DESIGN",
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-PREFLIGHT",
-        "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-IMPLEMENTATION-ADMISSION"
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-IMPLEMENTATION-ADMISSION",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-ENGINEERING"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
@@ -1574,11 +1576,11 @@
         "v0.630 freezes the first32-receiver immediate causal target but contains zero fresh execution; useful packet causal support remains unqualified until raw closeout and independent assessment.",
         "v0.631 consumes the first32-receiver raw causal panel with32/32 completeness but performs no assessment; causal support-rate remains unqualified until the independent assessor is canonical.",
         "ROBUST immediate causal penetration does not imply semantic correctness, long-term reservoir readback, fitness/ecological benefit, source truth/reputation, Selection or V7.",
-        "Persistent receiver-local copies remain unqueryable in production. v0.633 only selects a graph-query associative readback architecture for design; request/query thresholds, physical costs, scheduler integration and implementation are not yet admitted.",
+        "Before v0.640 persistent receiver-local copies lacked production later readback;0.288.0 now FULL-accepts the dedicated default-off readback substrate, while natural query formation/usefulness remain unqualified.",
         "v0.634 fixes the first associative reservoir readback design but does not mechanically preflight or implement it.",
         "v0.635 blocks v0.634 direct preflight as the next action: the23D query is the saturated non-port20 operation/address codebook, port20 couples local ThoughtEvent query content to the external gate, and lowest copy_id is append-order/primacy correlated.",
         "v0.636 selects a dedicated same-graph epistemic query projection and content-level retrieval for exact design. ThoughtEvent exact dereference remains only a short-horizon control.",
-        "v0.639 authorizes only a default-off implementation; production later readback, evolved query use, retrieval utility, Knowledge-ON ecology, Selection and V7 remain unqualified until separate acceptance/science."
+        "v0.640 FULL-accepts dedicated later readback as a default-off shared substrate on fingerprint 7c521141a4daa6efa4d7eb3873242fcccb88a00026dab6239ed42f810dc8d5fd; natural evolved query use, retrieval utility, Knowledge-ON ecology, Selection and V7 remain unqualified."
       ]
     },
     {

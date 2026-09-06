@@ -21070,6 +21070,52 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation implementation admission only; no shared code is changed and no evolved-query/usefulness/ecology/Selection/V7 claim is made."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-ENGINEERING",
+      "experiment_id": "IMPLEMENT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK",
+      "evidence_class": "ENGINEERING_IMPLEMENTATION",
+      "status": "SHARED_IMPLEMENTATION_FULL_VALIDATED_DEFAULT_OFF_ACCEPTED",
+      "source_doc": "docs/迭代/v0.640_post_86d_dedicated_epistemic_query_readback工程实现.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "engineering_version": "0.288.0",
+        "storage_schema": "se-subject-vm-storage-v15",
+        "runtime_schema": "se-subject-vm-runtime-v30",
+        "direct_readback_tests_passed": 13,
+        "neighborhood_regression_passed": 72,
+        "cpu_gpu_host_path_parity": true,
+        "readback_transition_limit": 2,
+        "paired_fixture_world_settlement_units": 39,
+        "bounded_full_complete": true,
+        "bounded_full_passed": true,
+        "accepted": true,
+        "final_full_baseline": "57aa065e2b6ec3fc6ee7a03c4b5d6a54920d3f68",
+        "final_full_source_tree_sha256": "7c521141a4daa6efa4d7eb3873242fcccb88a00026dab6239ed42f810dc8d5fd",
+        "final_full_core_file_count": 297,
+        "final_full_shard_count": 5,
+        "final_full_planned_batch_count": 63,
+        "final_full_completed_batch_count": 63,
+        "final_full_failed_batch_count": 0,
+        "final_full_timeout_count": 0,
+        "source_doc_sha256": "063751b306567adeb1f2388e64cc5957133020b1d6e5b61e2861a7136a20067f",
+        "readback_core_test_sha256": "6d217ffb67d621d332f9ab4c20b728ac68572bd697de75f4d5824092fa2e1bbe"
+      },
+      "artifacts": [
+        "docs/迭代/v0.640_post_86d_dedicated_epistemic_query_readback工程实现.md",
+        "src/se/subject_vm/epistemic_readback.py",
+        "src/se/knowledge/epistemic_readback.py",
+        "src/se/runtime/subject_vm_epistemic_readback.py",
+        "src/se/runtime/subject_vm_epistemic_readback_cost.py",
+        "tests/test_subject_vm_epistemic_readback.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-IMPLEMENTATION-ADMISSION",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-PREFLIGHT"
+      ],
+      "claim_boundary": "Shared engineering acceptance only. It establishes a default-off production later-readback substrate with inherited query/request structure, content-level receiver-local selection and paid max2 neural re-entry. It does not qualify natural query formation, semantic correctness, retrieval utility, Knowledge-ON ecology, fitness benefit, Selection or V7."
     }
   ]
 }

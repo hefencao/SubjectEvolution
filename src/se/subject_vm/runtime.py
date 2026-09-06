@@ -145,6 +145,12 @@ from .signal_projection import (
     SubjectVMSignalProjectionBatch,
     project_signal_carriers,
 )
+from .epistemic_readback import (
+    SubjectVMEpistemicQueryProjectionBatch,
+    SubjectVMEpistemicReadbackAccounting,
+    SubjectVMEpistemicReadbackPhysicalCostBatch,
+    project_epistemic_query,
+)
 from .target_projection import (
     SubjectVMSignalTargetProjectionAccounting,
     SubjectVMSignalTargetProjectionBatch,
@@ -196,7 +202,8 @@ RUNTIME_SCHEMA_V25 = "se-subject-vm-runtime-v25"
 RUNTIME_SCHEMA_V26 = "se-subject-vm-runtime-v26"
 RUNTIME_SCHEMA_V27 = "se-subject-vm-runtime-v27"
 RUNTIME_SCHEMA_V28 = "se-subject-vm-runtime-v28"
-RUNTIME_SCHEMA = "se-subject-vm-runtime-v29"
+RUNTIME_SCHEMA_V29 = "se-subject-vm-runtime-v29"
+RUNTIME_SCHEMA = "se-subject-vm-runtime-v30"
 
 _EMISSION_CREDIT_SCHEDULING_ACCOUNTING_DEFAULTS = {
     "matched": 0,
@@ -749,6 +756,7 @@ class SubjectVMRuntime:
         feedback_ingress_accounting: SubjectVMFeedbackIngressAccounting | None = None,
         feedback_plasticity_accounting: SubjectVMFeedbackPlasticityAccounting | None = None,
         signal_projection_accounting: SubjectVMSignalProjectionAccounting | None = None,
+        epistemic_readback_accounting: SubjectVMEpistemicReadbackAccounting | None = None,
         signal_target_projection_accounting: SubjectVMSignalTargetProjectionAccounting | None = None,
         prediction_accounting: SubjectVMPredictionAccounting | None = None,
         staged_candidate_residuals: SubjectVMCandidateResidualBatch | None = None,
@@ -859,6 +867,9 @@ class SubjectVMRuntime:
         self.signal_projection_accounting = (
             signal_projection_accounting or SubjectVMSignalProjectionAccounting()
         )
+        self.epistemic_readback_accounting = (
+            epistemic_readback_accounting or SubjectVMEpistemicReadbackAccounting()
+        )
         self.signal_target_projection_accounting = (
             signal_target_projection_accounting or SubjectVMSignalTargetProjectionAccounting()
         )
@@ -875,6 +886,9 @@ class SubjectVMRuntime:
         self._pending_previous_internal_event_ids: np.ndarray | None = None
         self._pending_causal_evidence_event_ids: np.ndarray | None = None
         self.last_recall_physical_cost_batch: SubjectVMRecallPhysicalCostBatch | None = None
+        self.last_epistemic_readback_physical_cost_batch: (
+            SubjectVMEpistemicReadbackPhysicalCostBatch | None
+        ) = None
         self.last_thought_event_recall_selection: SubjectVMThoughtEventRecallSelectionBatch | None = None
         self.last_emitted_cognition_operation: SubjectVMCognitionOperationBatch | None = None
         self.last_emitted_thought_event_recall_request: SubjectVMThoughtEventRecallRequest | None = None
@@ -1792,6 +1806,89 @@ class SubjectVMRuntime:
         batch = project_signal_carriers(self.storage, rows)
         self.signal_projection_accounting.record(batch)
         return batch
+
+    @property
+    def epistemic_readback_enabled(self) -> bool:
+        return bool(self.cfg.epistemic_readback.enabled)
+
+    def project_epistemic_query(
+        self, rows: np.ndarray
+    ) -> SubjectVMEpistemicQueryProjectionBatch:
+        if not self.epistemic_readback_enabled or self.storage is None:
+            raise RuntimeError("subject_vm epistemic readback is not enabled")
+        batch = project_epistemic_query(self.storage, rows)
+        self.epistemic_readback_accounting.record_projection(batch)
+        return batch
+
+    def clear_epistemic_readback_physical_cost_batch(self) -> None:
+        self.last_epistemic_readback_physical_cost_batch = None
+
+    def accumulate_epistemic_readback_physical_cost(
+        self, batch: SubjectVMEpistemicReadbackPhysicalCostBatch
+    ) -> None:
+        value = batch.normalized()
+        current = self.last_epistemic_readback_physical_cost_batch
+        if current is None:
+            self.last_epistemic_readback_physical_cost_batch = value
+            return
+        current = current.normalized()
+        if int(current.tick) != int(value.tick):
+            raise ValueError("epistemic readback physical-cost ticks differ")
+        rows = np.union1d(current.rows, value.rows).astype(np.int32, copy=False)
+        position = {int(row): index for index, row in enumerate(rows.tolist())}
+        fields = (
+            "projection_cost_units", "search_cost_units", "read_cost_units",
+            "ingress_cost_units", "total_cost_units",
+        )
+        sums = {name: np.zeros(rows.size, dtype=np.int64) for name in fields}
+        energy = np.zeros(rows.size, dtype=np.float64)
+        for source in (current, value):
+            for src_index, row in enumerate(source.rows.tolist()):
+                dst = position[int(row)]
+                for name in fields:
+                    sums[name][dst] += int(getattr(source, name)[src_index])
+                energy[dst] += float(source.energy_cost[src_index])
+        self.last_epistemic_readback_physical_cost_batch = (
+            SubjectVMEpistemicReadbackPhysicalCostBatch(
+                tick=int(value.tick), rows=rows,
+                projection_cost_units=sums["projection_cost_units"],
+                search_cost_units=sums["search_cost_units"],
+                read_cost_units=sums["read_cost_units"],
+                ingress_cost_units=sums["ingress_cost_units"],
+                total_cost_units=sums["total_cost_units"], energy_cost=energy,
+            ).normalized()
+        )
+
+    def epistemic_readback_physical_cost_for_rows(
+        self, rows: np.ndarray, *, tick: int
+    ) -> SubjectVMEpistemicReadbackPhysicalCostBatch:
+        normalized = np.asarray(rows, dtype=np.int32)
+        batch = self.last_epistemic_readback_physical_cost_batch
+        if batch is None or int(batch.tick) != int(tick):
+            return SubjectVMEpistemicReadbackPhysicalCostBatch.empty(int(tick), normalized)
+        batch = batch.normalized()
+        index = {int(row): i for i, row in enumerate(batch.rows.tolist())}
+        fields = (
+            "projection_cost_units", "search_cost_units", "read_cost_units",
+            "ingress_cost_units", "total_cost_units",
+        )
+        arrays = {name: np.zeros(normalized.size, dtype=np.int64) for name in fields}
+        energy = np.zeros(normalized.size, dtype=np.float64)
+        for out, row in enumerate(normalized.tolist()):
+            src = index.get(int(row))
+            if src is None:
+                continue
+            for name in fields:
+                arrays[name][out] = getattr(batch, name)[src]
+            energy[out] = batch.energy_cost[src]
+        return SubjectVMEpistemicReadbackPhysicalCostBatch(
+            tick=int(tick), rows=normalized.copy(),
+            projection_cost_units=arrays["projection_cost_units"],
+            search_cost_units=arrays["search_cost_units"],
+            read_cost_units=arrays["read_cost_units"],
+            ingress_cost_units=arrays["ingress_cost_units"],
+            total_cost_units=arrays["total_cost_units"], energy_cost=energy,
+        ).normalized()
 
     @property
     def signal_target_projection_enabled(self) -> bool:
@@ -4253,6 +4350,7 @@ class SubjectVMRuntime:
                 feedback_ingress_accounting=self.feedback_ingress_accounting,
                 feedback_plasticity_accounting=self.feedback_plasticity_accounting,
                 signal_projection_accounting=self.signal_projection_accounting,
+                epistemic_readback_accounting=self.epistemic_readback_accounting,
                 signal_target_projection_accounting=self.signal_target_projection_accounting,
             )
         if self.genome_organization is not None:
@@ -4336,6 +4434,9 @@ class SubjectVMRuntime:
         scratch_feedback_ingress_accounting = copy.deepcopy(self.feedback_ingress_accounting)
         scratch_feedback_plasticity_accounting = copy.deepcopy(self.feedback_plasticity_accounting)
         scratch_signal_projection_accounting = copy.deepcopy(self.signal_projection_accounting)
+        scratch_epistemic_readback_accounting = copy.deepcopy(
+            self.epistemic_readback_accounting
+        )
         scratch_signal_target_projection_accounting = copy.deepcopy(
             self.signal_target_projection_accounting
         )
@@ -4417,6 +4518,7 @@ class SubjectVMRuntime:
             feedback_ingress_accounting=scratch_feedback_ingress_accounting,
             feedback_plasticity_accounting=scratch_feedback_plasticity_accounting,
             signal_projection_accounting=scratch_signal_projection_accounting,
+            epistemic_readback_accounting=scratch_epistemic_readback_accounting,
             signal_target_projection_accounting=scratch_signal_target_projection_accounting,
         )
         if scratch_genome_organization is not None:
@@ -4453,6 +4555,7 @@ class SubjectVMRuntime:
             (self.feedback_ingress_accounting, scratch_feedback_ingress_accounting),
             (self.feedback_plasticity_accounting, scratch_feedback_plasticity_accounting),
             (self.signal_projection_accounting, scratch_signal_projection_accounting),
+            (self.epistemic_readback_accounting, scratch_epistemic_readback_accounting),
             (self.signal_target_projection_accounting, scratch_signal_target_projection_accounting),
         ):
             live.__dict__.clear()
@@ -4564,6 +4667,10 @@ class SubjectVMRuntime:
     def snapshot_state(self) -> dict[str, Any] | None:
         if self.storage is None:
             return None
+        if self.last_epistemic_readback_physical_cost_batch is not None:
+            raise RuntimeError(
+                "subject_vm cannot checkpoint unsettled epistemic readback physical cost"
+            )
         if (
             self._pending_thought_tokens is not None
             or self._pending_objective_item_ids is not None
@@ -4598,6 +4705,7 @@ class SubjectVMRuntime:
                 self.emission_carrier_lifecycle_serial
             ),
             "signal_projection_accounting": asdict(self.signal_projection_accounting),
+            "epistemic_readback_accounting": asdict(self.epistemic_readback_accounting),
             "signal_target_projection_accounting": asdict(self.signal_target_projection_accounting),
             "prediction_accounting": asdict(self.prediction_accounting),
             "carried_recall_request_pending": self.carried_recall_request is not None,
@@ -4690,6 +4798,7 @@ class SubjectVMRuntime:
         schema = payload.get("schema")
         if schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V29,
             RUNTIME_SCHEMA_V28,
             RUNTIME_SCHEMA_V27,
             RUNTIME_SCHEMA_V26,
@@ -4720,7 +4829,7 @@ class SubjectVMRuntime:
             RUNTIME_SCHEMA_V1,
         }:
             raise ValueError("unsupported subject_vm runtime checkpoint schema")
-        if cfg.genome_organization.enabled and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V28}:
+        if cfg.genome_organization.enabled and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28}:
             raise ValueError(
                 "enabled subject_vm genome organization requires a checkpoint carrying hereditary relation state"
             )
@@ -4771,6 +4880,7 @@ class SubjectVMRuntime:
         )
         compatibility_empty_prediction = cfg.prediction.enabled and schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V29,
             RUNTIME_SCHEMA_V28,
             RUNTIME_SCHEMA_V27,
             RUNTIME_SCHEMA_V26,
@@ -4782,7 +4892,7 @@ class SubjectVMRuntime:
         }
         compatibility_empty_entity_relation_working_set = (
             cfg.entity_relation_working_set_enabled
-            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25, RUNTIME_SCHEMA_V24, RUNTIME_SCHEMA_V23}
+            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25, RUNTIME_SCHEMA_V24, RUNTIME_SCHEMA_V23}
         )
         if schema == RUNTIME_SCHEMA_V1:
             expected_contract = STAGE1_DEVICE_CONTRACT.schema
@@ -4925,7 +5035,7 @@ class SubjectVMRuntime:
         if (
             cfg.feedback_plasticity.emission_carrier_lifecycle_schema
             == SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_SCHEMA
-            and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25, RUNTIME_SCHEMA_V24}
+            and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25, RUNTIME_SCHEMA_V24}
         ):
             pending_payload = payload.get("emission_carrier_lifecycle_pending")
             if pending_payload is not None:
@@ -4938,7 +5048,7 @@ class SubjectVMRuntime:
                 )
         staged_candidate_residuals = None
         last_staged_candidate_residuals = None
-        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25}:
+        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25}:
             for field_name in (
                 "candidate_residual_pending",
                 "candidate_residual_last_staged",
@@ -4959,7 +5069,7 @@ class SubjectVMRuntime:
         staged_emission_carriers = None
         emission_credit_scheduling_accounting = None
         emission_carrier_accounting = None
-        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26}:
+        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26}:
             for field_name in (
                 "legacy_emission_carrier_pending",
                 "emission_credit_scheduling_accounting",
@@ -4993,6 +5103,10 @@ class SubjectVMRuntime:
                 for key, default in _EMISSION_CARRIER_ACCOUNTING_DEFAULTS.items()
             }
 
+        if schema == RUNTIME_SCHEMA and "epistemic_readback_accounting" not in payload:
+            raise ValueError(
+                "current subject_vm runtime checkpoint is missing epistemic_readback_accounting"
+            )
         signal_projection_raw = payload.get("signal_projection_accounting", {})
         signal_projection_accounting = SubjectVMSignalProjectionAccounting(
             **{
@@ -5002,6 +5116,17 @@ class SubjectVMRuntime:
                     else int(signal_projection_raw.get(key, default))
                 )
                 for key, default in asdict(SubjectVMSignalProjectionAccounting()).items()
+            }
+        )
+        epistemic_readback_raw = payload.get("epistemic_readback_accounting", {})
+        epistemic_readback_accounting = SubjectVMEpistemicReadbackAccounting(
+            **{
+                key: (
+                    float(epistemic_readback_raw.get(key, default))
+                    if isinstance(default, float)
+                    else int(epistemic_readback_raw.get(key, default))
+                )
+                for key, default in asdict(SubjectVMEpistemicReadbackAccounting()).items()
             }
         )
         signal_target_projection_raw = payload.get("signal_target_projection_accounting", {})
@@ -5070,6 +5195,7 @@ class SubjectVMRuntime:
         thought_event_recall_accounting = SubjectVMThoughtEventRecallAccounting()
         if cfg.thought_event_recall_enabled and schema in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V29,
             RUNTIME_SCHEMA_V28,
             RUNTIME_SCHEMA_V27,
             RUNTIME_SCHEMA_V26,
@@ -5283,6 +5409,7 @@ class SubjectVMRuntime:
             feedback_ingress_accounting=feedback_ingress_accounting,
             feedback_plasticity_accounting=feedback_plasticity_accounting,
             signal_projection_accounting=signal_projection_accounting,
+            epistemic_readback_accounting=epistemic_readback_accounting,
             signal_target_projection_accounting=signal_target_projection_accounting,
             prediction_accounting=prediction_accounting,
             staged_candidate_residuals=staged_candidate_residuals,
@@ -5313,6 +5440,7 @@ class SubjectVMRuntime:
             "prediction_enabled": self.prediction_enabled,
             "prediction_accounting": asdict(self.prediction_accounting),
             "signal_projection_enabled": self.signal_projection_enabled,
+            "epistemic_readback_enabled": self.epistemic_readback_enabled,
             "signal_target_projection_enabled": self.signal_target_projection_enabled,
             "eligibility_enabled": self.eligibility_enabled,
             "association_enabled": self.association_enabled,
@@ -5361,6 +5489,7 @@ class SubjectVMRuntime:
                 else self.entity_relation_working_set_owner.diagnostics()
             ),
             "signal_projection_accounting": asdict(self.signal_projection_accounting),
+            "epistemic_readback_accounting": asdict(self.epistemic_readback_accounting),
             "signal_target_projection_accounting": asdict(self.signal_target_projection_accounting),
             "genome_organization": (
                 None
@@ -5472,6 +5601,9 @@ class SubjectVMRuntime:
             signal_projection_accounting=SubjectVMSignalProjectionAccounting(
                 **asdict(self.signal_projection_accounting)
             ),
+            epistemic_readback_accounting=SubjectVMEpistemicReadbackAccounting(
+                **asdict(self.epistemic_readback_accounting)
+            ),
             signal_target_projection_accounting=SubjectVMSignalTargetProjectionAccounting(
                 **asdict(self.signal_target_projection_accounting)
             ),
@@ -5543,6 +5675,9 @@ __all__ = [
     "RUNTIME_SCHEMA_V24",
     "RUNTIME_SCHEMA_V25",
     "RUNTIME_SCHEMA_V26",
+    "RUNTIME_SCHEMA_V27",
+    "RUNTIME_SCHEMA_V28",
+    "RUNTIME_SCHEMA_V29",
     "STAGE1_DEVICE_CONTRACT",
     "STAGE2_DEVICE_CONTRACT",
     "STAGE3_DEVICE_CONTRACT",

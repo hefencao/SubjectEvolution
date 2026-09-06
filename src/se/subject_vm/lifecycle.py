@@ -20,6 +20,7 @@ from .feedback_ingress import SubjectVMFeedbackIngressAccounting
 from .feedback_plasticity import SubjectVMFeedbackPlasticityAccounting
 from .topology_evolution import SubjectVMTopologyEvolutionAccounting
 from .signal_projection import SubjectVMSignalProjectionAccounting
+from .epistemic_readback import SubjectVMEpistemicReadbackAccounting
 from .target_projection import SubjectVMSignalTargetProjectionAccounting
 from .thought_event import SubjectVMThoughtEventRecallAccounting
 
@@ -31,6 +32,7 @@ _MASK64 = (1 << 64) - 1
 # namespace so unrelated deterministic birth mutation remains byte-for-byte stable.
 _MUTATION_NAMESPACE_FEEDBACK_PLASTICITY = 0x46504C41  # "FPLA"
 _MUTATION_NAMESPACE_NODE_GENE_LINKAGE = 0x4E474C4B  # "NGLK"
+_MUTATION_NAMESPACE_EPISTEMIC_READBACK = 0x45505242  # "EPRB"
 
 
 @dataclass
@@ -321,12 +323,14 @@ def _disable_node(storage: SubjectVMStorage, *, row: int, node: int) -> int:
         ("node_output_port", "node_output_gate"),
         ("node_trace_port", "node_trace_gate"),
         ("node_signal_port", "node_signal_gate"),
+        ("node_epistemic_query_port", "node_epistemic_query_gate"),
         ("node_target_port", "node_target_gate"),
         ("node_recall_port", "node_recall_gate"),
         ("node_feedback_port", "node_feedback_gate"),
     ):
         getattr(storage, port_name)[row, node] = np.int16(-1)
         getattr(storage, gate_name)[row, node] = np.float32(0.0)
+    storage.node_epistemic_request_gate[row, node] = np.float32(0.0)
     storage.node_eligibility_gate[row, node] = np.float32(0.0)
     storage.node_eligibility_value[row, node] = np.float32(0.0)
     storage.node_eligibility_age[row, node] = np.uint16(0)
@@ -923,6 +927,78 @@ def _mutate_signal_projection_row(
         accounting.mutated_births += 1
 
 
+def _mutate_epistemic_readback_row(
+    storage: SubjectVMStorage, *, parent_row: int, child_row: int,
+    child_entity_id: int, child_subject_id: int,
+    accounting: SubjectVMEpistemicReadbackAccounting,
+    identity_seed_override: int | None = None,
+) -> None:
+    cfg = storage.cfg.epistemic_readback.evolution
+    accounting.inherited_births += 1
+    if not cfg.enabled:
+        return
+    seed = _resolved_birth_identity_seed(
+        storage, parent_row=parent_row, child_entity_id=child_entity_id,
+        child_subject_id=child_subject_id, identity_seed_override=identity_seed_override,
+    )
+    ns = _MUTATION_NAMESPACE_EPISTEMIC_READBACK
+    if _draw(seed, 1, namespace=ns) >= float(cfg.mutation_probability):
+        return
+    expressed = np.flatnonzero(storage.node_expressed[child_row])
+    if expressed.size == 0:
+        return
+    active = np.flatnonzero(storage.node_expressed[child_row] & (storage.node_epistemic_query_port[child_row] >= 0))
+    host = int(active[0]) if active.size else int(
+        expressed[int(_draw(seed, 2, namespace=ns) * expressed.size) % expressed.size]
+    )
+    changed = False
+    if _draw(seed, 3, namespace=ns) < float(cfg.port_mutation_probability):
+        choices = int(storage.cfg.epistemic_readback.query_width) + 1
+        choice = int(_draw(seed, 4, namespace=ns) * choices) % choices
+        new_port = -1 if choice == int(storage.cfg.epistemic_readback.query_width) else choice
+        storage.node_epistemic_query_port[child_row, host] = np.int16(new_port)
+        if new_port < 0:
+            storage.node_epistemic_query_gate[child_row, host] = np.float32(0.0)
+        elif float(storage.node_epistemic_query_gate[child_row, host]) == 0.0:
+            fallback = max(float(cfg.gate_mutation_std) * 0.5, 1.0e-4)
+            storage.node_epistemic_query_gate[child_row, host] = np.float32(
+                np.clip(fallback, float(cfg.gate_min), float(cfg.gate_max))
+            )
+        accounting.port_mutations += 1
+        changed = True
+    if (
+        int(storage.node_epistemic_query_port[child_row, host]) >= 0
+        and _draw(seed, 5, namespace=ns) < float(cfg.query_gate_mutation_probability)
+    ):
+        proposal = float(storage.node_epistemic_query_gate[child_row, host]) + float(cfg.gate_mutation_std) * _signed_unit(seed, 6, namespace=ns)
+        proposal = float(np.clip(proposal, float(cfg.gate_min), float(cfg.gate_max)))
+        if abs(proposal) < 1.0e-7:
+            proposal = float(np.clip(max(float(cfg.gate_mutation_std) * 0.5, 1.0e-4), float(cfg.gate_min), float(cfg.gate_max)))
+        storage.node_epistemic_query_gate[child_row, host] = np.float32(proposal)
+        accounting.query_gate_mutations += 1
+        changed = True
+    if _draw(seed, 7, namespace=ns) < float(cfg.request_gate_mutation_probability):
+        proposal = float(storage.node_epistemic_request_gate[child_row, host]) + float(cfg.gate_mutation_std) * _signed_unit(seed, 8, namespace=ns)
+        proposal = float(np.clip(proposal, float(cfg.gate_min), float(cfg.gate_max)))
+        if abs(proposal) < 1.0e-7:
+            proposal = float(np.clip(max(float(cfg.gate_mutation_std) * 0.5, 1.0e-4), float(cfg.gate_min), float(cfg.gate_max)))
+        storage.node_epistemic_request_gate[child_row, host] = np.float32(proposal)
+        accounting.request_gate_mutations += 1
+        changed = True
+    query_active = np.flatnonzero(storage.node_expressed[child_row] & (storage.node_epistemic_query_port[child_row] >= 0))
+    for node in query_active[int(storage.cfg.epistemic_readback.max_query_paths):].tolist():
+        storage.node_epistemic_query_port[child_row, node] = np.int16(-1)
+        storage.node_epistemic_query_gate[child_row, node] = np.float32(0.0)
+        changed = True
+    request_active = np.flatnonzero(storage.node_expressed[child_row] & (storage.node_epistemic_request_gate[child_row] != 0.0))
+    excess_request = request_active[int(storage.cfg.epistemic_readback.max_request_paths):]
+    if excess_request.size:
+        storage.node_epistemic_request_gate[child_row, excess_request] = np.float32(0.0)
+        changed = True
+    if changed:
+        accounting.mutated_births += 1
+
+
 def _mutate_signal_target_projection_row(
     storage: SubjectVMStorage, *, parent_row: int, child_row: int, child_entity_id: int, child_subject_id: int, accounting: SubjectVMSignalTargetProjectionAccounting, identity_seed_override: int | None = None,
 ) -> None:
@@ -978,6 +1054,7 @@ def inherit_birth_rows(
     feedback_ingress_accounting: SubjectVMFeedbackIngressAccounting | None = None,
     feedback_plasticity_accounting: SubjectVMFeedbackPlasticityAccounting | None = None,
     signal_projection_accounting: SubjectVMSignalProjectionAccounting | None = None,
+    epistemic_readback_accounting: SubjectVMEpistemicReadbackAccounting | None = None,
     signal_target_projection_accounting: SubjectVMSignalTargetProjectionAccounting | None = None,
     node_local_mutation_linkage_accounting: SubjectVMNodeLocalMutationLinkageAccounting | None = None,
 ) -> None:
@@ -990,7 +1067,8 @@ def inherit_birth_rows(
         storage, parent_rows=parents, child_rows=children, child_entity_ids=child_entities, child_subject_ids=child_subjects,
         mutation=mutation, accounting=accounting, topology_evolution_accounting=topology_evolution_accounting,
         feedback_ingress_accounting=feedback_ingress_accounting, feedback_plasticity_accounting=feedback_plasticity_accounting,
-        signal_projection_accounting=signal_projection_accounting, signal_target_projection_accounting=signal_target_projection_accounting,
+        signal_projection_accounting=signal_projection_accounting, epistemic_readback_accounting=epistemic_readback_accounting,
+        signal_target_projection_accounting=signal_target_projection_accounting,
         node_local_mutation_linkage_accounting=node_local_mutation_linkage_accounting,
     )
 
@@ -1009,6 +1087,7 @@ def mutate_birth_rows(
     feedback_ingress_accounting: SubjectVMFeedbackIngressAccounting | None = None,
     feedback_plasticity_accounting: SubjectVMFeedbackPlasticityAccounting | None = None,
     signal_projection_accounting: SubjectVMSignalProjectionAccounting | None = None,
+    epistemic_readback_accounting: SubjectVMEpistemicReadbackAccounting | None = None,
     signal_target_projection_accounting: SubjectVMSignalTargetProjectionAccounting | None = None,
     node_local_mutation_linkage_accounting: SubjectVMNodeLocalMutationLinkageAccounting | None = None,
 ) -> None:
@@ -1080,6 +1159,16 @@ def mutate_birth_rows(
             raise ValueError("Subject VM signal projection inheritance requires accounting")
         for parent, child, entity_id, subject_id, identity_seed in zip(parents.tolist(), children.tolist(), child_entities.tolist(), child_subjects.tolist(), identity_seeds, strict=True):
             _mutate_signal_projection_row(storage, parent_row=int(parent), child_row=int(child), child_entity_id=int(entity_id), child_subject_id=int(subject_id), accounting=signal_projection_accounting, identity_seed_override=identity_seed)
+    if storage.cfg.epistemic_readback.enabled:
+        if epistemic_readback_accounting is None:
+            raise ValueError("Subject VM epistemic readback inheritance requires accounting")
+        for parent, child, entity_id, subject_id, linked_host, identity_seed in zip(parents.tolist(), children.tolist(), child_entities.tolist(), child_subjects.tolist(), linked_hosts, identity_seeds, strict=True):
+            _mutate_epistemic_readback_row(
+                storage, parent_row=int(parent), child_row=int(child),
+                child_entity_id=int(entity_id), child_subject_id=int(subject_id),
+                accounting=epistemic_readback_accounting,
+                identity_seed_override=identity_seed,
+            )
     if storage.cfg.signal_target_projection.enabled:
         if signal_target_projection_accounting is None:
             raise ValueError("Subject VM signal target projection inheritance requires accounting")

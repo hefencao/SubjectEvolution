@@ -6,5 +6,18 @@ from .storage import KnowledgeArena, KnowledgeCatalog
 from .system import KnowledgeSystem
 from .epistemic_packet import EpistemicPacketSidecarBatch
 from .epistemic_storage import ThoughtTokenPayloadStore
+from .epistemic_readback import (
+    EpistemicReadbackSelectionBatch,
+    epistemic_readback_eligible_copy_counts,
+    materialize_epistemic_readback_tokens,
+    select_epistemic_readback_contents,
+)
 
-__all__ = [*_types_all, "KnowledgeArena", "KnowledgeCatalog", "KnowledgeSystem", "EpistemicPacketSidecarBatch", "ThoughtTokenPayloadStore"]
+__all__ = [
+    *_types_all, "KnowledgeArena", "KnowledgeCatalog", "KnowledgeSystem",
+    "EpistemicPacketSidecarBatch", "ThoughtTokenPayloadStore",
+    "EpistemicReadbackSelectionBatch",
+    "epistemic_readback_eligible_copy_counts",
+    "materialize_epistemic_readback_tokens",
+    "select_epistemic_readback_contents",
+]

@@ -261,3 +261,78 @@ def test_ordered_scheduler_runs_full_budget_without_request_row_gating(
         3
     ] * parameters.subjects
     assert runtime.last_emitted_thought_event_recall_request is None
+
+
+def test_ordered_scheduler_offers_exactly_two_epistemic_readback_transitions(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Readback is attached to the two existing transitions, never after internal2."""
+    parameters = qe0.Parameters()
+    runtime = _enable_ordered(
+        qe0._runtime(parameters), max_microsteps=2, persist_intermediate=True
+    )
+    fixture = qe0._fixture(runtime, 74612, parameters)
+    initial_request = qe0._initial_request(
+        fixture, parameters, source="neutral-initial-query"
+    )
+    assert runtime.storage is not None
+    runtime.storage.node_trace_port[0, :] = np.int16(-1)
+    runtime.storage.validate_internal()
+    monkeypatch.setattr(
+        runtime, "consume_carried_recall_request", lambda **_kwargs: initial_request
+    )
+    monkeypatch.setattr(
+        adapter,
+        "build_objective_input_ports",
+        lambda **_kwargs: np.zeros((parameters.subjects, 16), dtype=np.float32),
+    )
+    monkeypatch.setattr(
+        type(runtime), "epistemic_readback_enabled", property(lambda _self: True)
+    )
+
+    calls: list[tuple[np.ndarray, np.ndarray]] = []
+
+    def fake_readback(_simulation, *, rows, input_values, available_energy, excluded_content_ids):
+        rows = np.asarray(rows, dtype=np.int32)
+        energy = np.asarray(available_energy, dtype=np.float64)
+        calls.append((rows.copy(), energy.copy()))
+        count = int(rows.size)
+        zeros = np.zeros(count, dtype=np.int64)
+        return SimpleNamespace(
+            remaining_energy=energy.copy(),
+            excluded_content_ids=tuple(excluded_content_ids),
+            input_values=np.asarray(input_values, dtype=np.float32).copy(),
+            exposed=np.zeros(count, dtype=bool),
+            selected_content_ids=np.zeros(count, dtype=np.uint64),
+            cost_batch=SimpleNamespace(
+                projection_cost_units=zeros.copy(),
+                search_cost_units=zeros.copy(),
+                read_cost_units=zeros.copy(),
+                ingress_cost_units=zeros.copy(),
+            ),
+        )
+
+    monkeypatch.setattr(adapter, "prepare_epistemic_readback_transition", fake_readback)
+    simulation, rows = _simulation(runtime, parameters)
+    adapter.subject_vm_action_potentials(
+        simulation,
+        rows,
+        np.ones(parameters.subjects, dtype=np.float32) * 5.0,
+        np.zeros((parameters.subjects, 4), dtype=np.float32),
+        SimpleNamespace(
+            signals=np.zeros((parameters.subjects, 1), dtype=np.float32),
+            subject_vm_signals=None,
+            uncertainty=np.zeros(parameters.subjects, dtype=np.float32),
+        ),
+    )
+
+    assert len(calls) == 2
+    assert all(np.array_equal(call_rows, rows) for call_rows, _ in calls)
+    trace = runtime.last_cognitive_microstep_trace
+    assert trace is not None
+    assert trace["executed_microsteps"] == 2
+    assert trace["epistemic_readback_exposed_rows_by_step"] == (0, 0)
+    assert trace["epistemic_readback_cost_units_by_step"] == (
+        (0, 0, 0, 0),
+        (0, 0, 0, 0),
+    )

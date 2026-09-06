@@ -6960,6 +6960,29 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-IMPLEMENTATION-ADMISSION"
       ],
       "next_p0": "IMPLEMENT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-IMPLEMENTATION-CANDIDATE",
+      "experiment_id": "IMPLEMENT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK",
+      "status": "SUPERSEDED_BY_FULL_VALIDATED_ACCEPTANCE",
+      "source_doc": "docs/迭代/v0.640_post_86d_dedicated_epistemic_query_readback工程实现.md",
+      "decision": "Keep the 0.288.0 dedicated epistemic query readback as the active default-off shared implementation candidate. Production code now carries storage-v15 structural query/request fields, runtime-v30 checkpointed accounting, receiver-local content ranking, staged max2 reservation/25D overlay and one world settlement; direct focused and CPU/GPU integration pass. Do not mark the capability accepted until the unchanged-source bounded FULL reaches complete=true and passed=true; natural query usefulness, Knowledge-ON ecology, Selection and V7 remain unqualified.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-IMPLEMENTATION-ADMISSION",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-ENGINEERING"
+      ],
+      "next_p0": null
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-ENGINEERING-ACCEPTANCE",
+      "experiment_id": "IMPLEMENT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK",
+      "status": "ACCEPT_0_288_DEDICATED_EPISTEMIC_QUERY_READBACK_FULL_VALIDATED_DEFAULT_OFF",
+      "source_doc": "docs/迭代/v0.640_post_86d_dedicated_epistemic_query_readback工程实现.md",
+      "decision": "Accept the0.288.0 default-off dedicated epistemic query readback shared implementation after the final unchanged-source bounded FULL completed63/63 batches over297 core files/5 shards with complete=true and passed=true, 0 failed batches and 0 timeout on fingerprint 7c521141a4daa6efa4d7eb3873242fcccb88a00026dab6239ed42f810dc8d5fd. The accepted boundary is storage-v15/runtime-v30 same-graph query/request heredity, receiver-local content selection, staged max2 reservation/25D overlay and one world settlement. Do not infer natural query formation, retrieval utility, Knowledge-ON ecology, Selection or V7 from engineering acceptance.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-ENGINEERING"
+      ],
+      "next_p0": null
     }
   ]
 }

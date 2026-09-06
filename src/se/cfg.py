@@ -1666,6 +1666,9 @@ def validate_config(cfg: SimulationConfig) -> None:
     )
     epistemic_schema = cfg.knowledge.schema == KNOWLEDGE_EPISTEMIC_SCHEMA
     epistemic_ingress = bool(cfg.subject_vm.activation.epistemic_ingress.enabled)
+    epistemic_readback = bool(cfg.subject_vm.epistemic_readback.enabled)
+    if epistemic_readback and not epistemic_schema:
+        raise ValueError("SubjectVM epistemic readback requires dynamic-knowledge-epistemic-v1")
     if epistemic_schema:
         if not epistemic_ingress:
             raise ValueError("epistemic knowledge requires SubjectVM epistemic ingress")

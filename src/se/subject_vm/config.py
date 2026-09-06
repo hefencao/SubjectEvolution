@@ -186,6 +186,12 @@ SUBJECT_VM_SIGNAL_PROJECTION_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_SIGNAL_PROJECTION_EVOLUTION_SCHEMA = "bounded-heritable-signal-projection-v1"
 SUBJECT_VM_SIGNAL_PROJECTION_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_SIGNAL_PROJECTION_PHYSICAL_COST_SCHEMA = "signal-carrier-projection-physical-energy-v1"
+SUBJECT_VM_EPISTEMIC_READBACK_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_EPISTEMIC_READBACK_SCHEMA = "dedicated-epistemic-query-readback-v1"
+SUBJECT_VM_EPISTEMIC_READBACK_EVOLUTION_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_EPISTEMIC_READBACK_EVOLUTION_SCHEMA = "bounded-heritable-epistemic-query-readout-v1"
+SUBJECT_VM_EPISTEMIC_READBACK_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_EPISTEMIC_READBACK_PHYSICAL_COST_SCHEMA = "epistemic-readback-physical-energy-v1"
 SUBJECT_VM_SIGNAL_TARGET_PROJECTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_SIGNAL_TARGET_PROJECTION_SCHEMA = "bounded-role-neutral-partner-slot-v1"
 SUBJECT_VM_SIGNAL_TARGET_PROJECTION_EVOLUTION_DISABLED_SCHEMA = "disabled"
@@ -1170,6 +1176,51 @@ class SubjectVMSignalProjectionConfig:
 
 
 @dataclass(frozen=True)
+class SubjectVMEpistemicReadbackEvolutionConfig:
+    """Heritable whole-node mutation contract for dedicated memory-query readout."""
+
+    schema: str = SUBJECT_VM_EPISTEMIC_READBACK_EVOLUTION_DISABLED_SCHEMA
+    enabled: bool = False
+    mutation_probability: float = 0.0
+    port_mutation_probability: float = 0.0
+    query_gate_mutation_probability: float = 0.0
+    request_gate_mutation_probability: float = 0.0
+    gate_mutation_std: float = 0.0
+    gate_min: float = 0.0
+    gate_max: float = 0.0
+
+
+@dataclass(frozen=True)
+class SubjectVMEpistemicReadbackPhysicalCostConfig:
+    """Content-neutral physical cost for query projection and reservoir access."""
+
+    schema: str = SUBJECT_VM_EPISTEMIC_READBACK_PHYSICAL_COST_DISABLED_SCHEMA
+    enabled: bool = False
+    projection_path_cost_units: int = 0
+    search_copy_cost_units: int = 0
+    read_base_cost_units: int = 0
+    read_per_coordinate_cost_units: int = 0
+    ingress_cost_units: int = 0
+    energy_per_cost_unit: float = 0.0
+
+
+@dataclass(frozen=True)
+class SubjectVMEpistemicReadbackConfig:
+    """Dedicated same-graph query/readback contract over 24D epistemic packets."""
+
+    schema: str = SUBJECT_VM_EPISTEMIC_READBACK_DISABLED_SCHEMA
+    enabled: bool = False
+    query_width: int = 0
+    query_clip: float = 0.0
+    request_threshold: float = 0.0
+    similarity_threshold: float = 0.0
+    max_query_paths: int = 0
+    max_request_paths: int = 0
+    evolution: SubjectVMEpistemicReadbackEvolutionConfig = SubjectVMEpistemicReadbackEvolutionConfig()
+    physical_cost: SubjectVMEpistemicReadbackPhysicalCostConfig = SubjectVMEpistemicReadbackPhysicalCostConfig()
+
+
+@dataclass(frozen=True)
 class SubjectVMSignalTargetProjectionEvolutionConfig:
     """Heritable role-neutral candidate-slot projection mutation contract."""
 
@@ -1355,6 +1406,7 @@ class SubjectVMConfig:
     feedback_plasticity: SubjectVMFeedbackPlasticityConfig = SubjectVMFeedbackPlasticityConfig()
     interaction_event_reception: SubjectVMInteractionEventReceptionConfig = SubjectVMInteractionEventReceptionConfig()
     signal_projection: SubjectVMSignalProjectionConfig = SubjectVMSignalProjectionConfig()
+    epistemic_readback: SubjectVMEpistemicReadbackConfig = SubjectVMEpistemicReadbackConfig()
     signal_target_projection: SubjectVMSignalTargetProjectionConfig = SubjectVMSignalTargetProjectionConfig()
     prediction: SubjectVMPredictionConfig = SubjectVMPredictionConfig()
 
@@ -1484,6 +1536,10 @@ class SubjectVMConfig:
     @property
     def signal_projection_enabled(self) -> bool:
         return bool(self.signal_projection.enabled)
+
+    @property
+    def epistemic_readback_enabled(self) -> bool:
+        return bool(self.epistemic_readback.enabled)
 
     @property
     def signal_target_projection_enabled(self) -> bool:
@@ -2359,6 +2415,72 @@ def _load_signal_projection_config(raw: Any) -> SubjectVMSignalProjectionConfig:
     )
 
 
+def _load_epistemic_readback_evolution_config(raw: Any) -> SubjectVMEpistemicReadbackEvolutionConfig:
+    if raw is None:
+        return SubjectVMEpistemicReadbackEvolutionConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.epistemic_readback.evolution must be an object")
+    allowed = {"schema", "enabled", "mutation_probability", "port_mutation_probability", "query_gate_mutation_probability", "request_gate_mutation_probability", "gate_mutation_std", "gate_min", "gate_max"}
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm.epistemic_readback.evolution fields: {unknown}")
+    return SubjectVMEpistemicReadbackEvolutionConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_EPISTEMIC_READBACK_EVOLUTION_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        mutation_probability=float(raw.get("mutation_probability", 0.0)),
+        port_mutation_probability=float(raw.get("port_mutation_probability", 0.0)),
+        query_gate_mutation_probability=float(raw.get("query_gate_mutation_probability", 0.0)),
+        request_gate_mutation_probability=float(raw.get("request_gate_mutation_probability", 0.0)),
+        gate_mutation_std=float(raw.get("gate_mutation_std", 0.0)),
+        gate_min=float(raw.get("gate_min", 0.0)),
+        gate_max=float(raw.get("gate_max", 0.0)),
+    )
+
+
+def _load_epistemic_readback_physical_cost_config(raw: Any) -> SubjectVMEpistemicReadbackPhysicalCostConfig:
+    if raw is None:
+        return SubjectVMEpistemicReadbackPhysicalCostConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.epistemic_readback.physical_cost must be an object")
+    allowed = {"schema", "enabled", "projection_path_cost_units", "search_copy_cost_units", "read_base_cost_units", "read_per_coordinate_cost_units", "ingress_cost_units", "energy_per_cost_unit"}
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm.epistemic_readback.physical_cost fields: {unknown}")
+    return SubjectVMEpistemicReadbackPhysicalCostConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_EPISTEMIC_READBACK_PHYSICAL_COST_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        projection_path_cost_units=int(raw.get("projection_path_cost_units", 0)),
+        search_copy_cost_units=int(raw.get("search_copy_cost_units", 0)),
+        read_base_cost_units=int(raw.get("read_base_cost_units", 0)),
+        read_per_coordinate_cost_units=int(raw.get("read_per_coordinate_cost_units", 0)),
+        ingress_cost_units=int(raw.get("ingress_cost_units", 0)),
+        energy_per_cost_unit=float(raw.get("energy_per_cost_unit", 0.0)),
+    )
+
+
+def _load_epistemic_readback_config(raw: Any) -> SubjectVMEpistemicReadbackConfig:
+    if raw is None:
+        return SubjectVMEpistemicReadbackConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.epistemic_readback must be an object")
+    allowed = {"schema", "enabled", "query_width", "query_clip", "request_threshold", "similarity_threshold", "max_query_paths", "max_request_paths", "evolution", "physical_cost"}
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm.epistemic_readback fields: {unknown}")
+    return SubjectVMEpistemicReadbackConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_EPISTEMIC_READBACK_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        query_width=int(raw.get("query_width", 0)),
+        query_clip=float(raw.get("query_clip", 0.0)),
+        request_threshold=float(raw.get("request_threshold", 0.0)),
+        similarity_threshold=float(raw.get("similarity_threshold", 0.0)),
+        max_query_paths=int(raw.get("max_query_paths", 0)),
+        max_request_paths=int(raw.get("max_request_paths", 0)),
+        evolution=_load_epistemic_readback_evolution_config(raw.get("evolution")),
+        physical_cost=_load_epistemic_readback_physical_cost_config(raw.get("physical_cost")),
+    )
+
+
 def _load_signal_target_projection_evolution_config(raw: Any) -> SubjectVMSignalTargetProjectionEvolutionConfig:
     if raw is None:
         return SubjectVMSignalTargetProjectionEvolutionConfig()
@@ -2628,6 +2750,7 @@ def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
         "feedback_plasticity",
         "interaction_event_reception",
         "signal_projection",
+        "epistemic_readback",
         "signal_target_projection",
         "prediction",
     }
@@ -2684,6 +2807,7 @@ def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
         feedback_plasticity=_load_feedback_plasticity_config(raw.get("feedback_plasticity")),
         interaction_event_reception=_load_interaction_event_reception_config(raw.get("interaction_event_reception")),
         signal_projection=_load_signal_projection_config(raw.get("signal_projection")),
+        epistemic_readback=_load_epistemic_readback_config(raw.get("epistemic_readback")),
         signal_target_projection=_load_signal_target_projection_config(raw.get("signal_target_projection")),
         prediction=_load_prediction_config(raw.get("prediction")),
     )
@@ -4021,6 +4145,43 @@ def _validate_disabled_signal_projection(cfg: SubjectVMSignalProjectionConfig) -
         raise ValueError("disabled subject_vm signal projection requires exact defaults")
 
 
+def _validate_epistemic_readback(cfg: SubjectVMEpistemicReadbackConfig, *, node_capacity: int) -> None:
+    if cfg.schema != SUBJECT_VM_EPISTEMIC_READBACK_SCHEMA or not cfg.enabled:
+        raise ValueError("enabled subject_vm epistemic readback requires the approved schema")
+    if cfg.query_width != 24 or cfg.query_clip != 8.0:
+        raise ValueError("epistemic readback requires the fixed24D clip-8 packet basis")
+    if cfg.request_threshold != 0.5 or cfg.similarity_threshold != 0.8:
+        raise ValueError("epistemic readback requires frozen0.5 request and0.8 similarity thresholds")
+    if not 1 <= cfg.max_query_paths <= node_capacity or not 1 <= cfg.max_request_paths <= node_capacity:
+        raise ValueError("epistemic readback path bounds must fit current SubjectVM node capacity")
+    evolution = cfg.evolution
+    if evolution.enabled:
+        if evolution.schema != SUBJECT_VM_EPISTEMIC_READBACK_EVOLUTION_SCHEMA:
+            raise ValueError("enabled epistemic readback evolution requires approved schema")
+        for name in ("mutation_probability", "port_mutation_probability", "query_gate_mutation_probability", "request_gate_mutation_probability"):
+            value = float(getattr(evolution, name))
+            if not 0.0 <= value <= 1.0:
+                raise ValueError(f"subject_vm epistemic readback {name} must be in [0,1]")
+        if not 0.0 < evolution.gate_mutation_std <= 64.0:
+            raise ValueError("epistemic readback gate_mutation_std must be in (0,64]")
+        if not -64.0 <= evolution.gate_min < evolution.gate_max <= 64.0:
+            raise ValueError("epistemic readback gate bounds must be ordered in [-64,64]")
+    elif evolution != SubjectVMEpistemicReadbackEvolutionConfig():
+        raise ValueError("disabled epistemic readback evolution requires exact defaults")
+    physical = cfg.physical_cost
+    if not physical.enabled or physical.schema != SUBJECT_VM_EPISTEMIC_READBACK_PHYSICAL_COST_SCHEMA:
+        raise ValueError("enabled epistemic readback requires the approved physical-cost contract")
+    if (physical.projection_path_cost_units, physical.search_copy_cost_units, physical.read_base_cost_units, physical.read_per_coordinate_cost_units, physical.ingress_cost_units) != (2, 1, 2, 1, 3):
+        raise ValueError("epistemic readback physical cost units differ from admitted design")
+    if physical.energy_per_cost_unit != 7.8125e-6:
+        raise ValueError("epistemic readback physical energy scale differs from admitted design")
+
+
+def _validate_disabled_epistemic_readback(cfg: SubjectVMEpistemicReadbackConfig) -> None:
+    if cfg != SubjectVMEpistemicReadbackConfig():
+        raise ValueError("disabled subject_vm epistemic readback requires exact defaults")
+
+
 def _validate_signal_target_projection(cfg: SubjectVMSignalTargetProjectionConfig) -> None:
     if cfg.schema != SUBJECT_VM_SIGNAL_TARGET_PROJECTION_SCHEMA or not cfg.enabled:
         raise ValueError("enabled subject_vm signal target projection requires the approved schema")
@@ -4171,6 +4332,21 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
                 raise ValueError("signal projection requires active Subject VM graph execution")
         else:
             _validate_disabled_signal_projection(cfg.signal_projection)
+        if cfg.epistemic_readback.enabled:
+            _validate_epistemic_readback(cfg.epistemic_readback, node_capacity=cfg.total_node_capacity)
+            if not cfg.activation_enabled or not cfg.trace_enabled:
+                raise ValueError("epistemic readback requires active SubjectVM graph and ThoughtToken trace")
+            if not subject_vm_epistemic_ingress_enabled(cfg.activation):
+                raise ValueError("epistemic readback requires the existing25D epistemic ingress")
+            micro = cfg.thought_event.recall.cognitive_microstep
+            if (
+                not micro.enabled
+                or micro.schema != SUBJECT_VM_COGNITIVE_MICROSTEP_ORDERED_BUDGET_SCHEMA
+                or int(micro.max_microsteps) != 2
+            ):
+                raise ValueError("epistemic readback requires the frozen ordered max2 cognition scheduler")
+        else:
+            _validate_disabled_epistemic_readback(cfg.epistemic_readback)
         if cfg.signal_target_projection.enabled:
             _validate_signal_target_projection(cfg.signal_target_projection)
             if not cfg.activation_enabled:
@@ -4361,6 +4537,7 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
     _validate_disabled_feedback_plasticity(cfg.feedback_plasticity)
     _validate_disabled_interaction_event_reception(cfg.interaction_event_reception)
     _validate_disabled_signal_projection(cfg.signal_projection)
+    _validate_disabled_epistemic_readback(cfg.epistemic_readback)
     _validate_disabled_signal_target_projection(cfg.signal_target_projection)
     _validate_disabled_prediction(cfg.prediction)
 
@@ -4964,6 +5141,39 @@ def _disabled_signal_projection_payload(value: Any) -> bool:
     )
 
 
+def _disabled_epistemic_readback_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    if not isinstance(value, Mapping):
+        return False
+    evolution = value.get("evolution")
+    physical = value.get("physical_cost")
+    evolution_disabled = evolution is None or (
+        isinstance(evolution, Mapping)
+        and evolution.get("schema") == SUBJECT_VM_EPISTEMIC_READBACK_EVOLUTION_DISABLED_SCHEMA
+        and evolution.get("enabled") is False
+        and all(float(evolution.get(name, 0.0)) == 0.0 for name in ("mutation_probability", "port_mutation_probability", "query_gate_mutation_probability", "request_gate_mutation_probability", "gate_mutation_std", "gate_min", "gate_max"))
+    )
+    physical_disabled = physical is None or (
+        isinstance(physical, Mapping)
+        and physical.get("schema") == SUBJECT_VM_EPISTEMIC_READBACK_PHYSICAL_COST_DISABLED_SCHEMA
+        and physical.get("enabled") is False
+        and all(int(physical.get(name, 0)) == 0 for name in ("projection_path_cost_units", "search_copy_cost_units", "read_base_cost_units", "read_per_coordinate_cost_units", "ingress_cost_units"))
+        and float(physical.get("energy_per_cost_unit", 0.0)) == 0.0
+    )
+    return (
+        value.get("schema") == SUBJECT_VM_EPISTEMIC_READBACK_DISABLED_SCHEMA
+        and value.get("enabled") is False
+        and int(value.get("query_width", 0)) == 0
+        and float(value.get("query_clip", 0.0)) == 0.0
+        and float(value.get("request_threshold", 0.0)) == 0.0
+        and float(value.get("similarity_threshold", 0.0)) == 0.0
+        and int(value.get("max_query_paths", 0)) == 0
+        and int(value.get("max_request_paths", 0)) == 0
+        and evolution_disabled and physical_disabled
+    )
+
+
 def _disabled_signal_target_projection_payload(value: Any) -> bool:
     if value is None:
         return True
@@ -5311,6 +5521,10 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
         section.get("signal_projection")
     ):
         section.pop("signal_projection", None)
+    if isinstance(section, dict) and _disabled_epistemic_readback_payload(
+        section.get("epistemic_readback")
+    ):
+        section.pop("epistemic_readback", None)
     if isinstance(section, dict) and _disabled_signal_target_projection_payload(
         section.get("signal_target_projection")
     ):
@@ -5478,6 +5692,12 @@ __all__ = [
     "SUBJECT_VM_SIGNAL_PROJECTION_EVOLUTION_SCHEMA",
     "SUBJECT_VM_SIGNAL_PROJECTION_PHYSICAL_COST_DISABLED_SCHEMA",
     "SUBJECT_VM_SIGNAL_PROJECTION_PHYSICAL_COST_SCHEMA",
+    "SUBJECT_VM_EPISTEMIC_READBACK_DISABLED_SCHEMA",
+    "SUBJECT_VM_EPISTEMIC_READBACK_SCHEMA",
+    "SUBJECT_VM_EPISTEMIC_READBACK_EVOLUTION_DISABLED_SCHEMA",
+    "SUBJECT_VM_EPISTEMIC_READBACK_EVOLUTION_SCHEMA",
+    "SUBJECT_VM_EPISTEMIC_READBACK_PHYSICAL_COST_DISABLED_SCHEMA",
+    "SUBJECT_VM_EPISTEMIC_READBACK_PHYSICAL_COST_SCHEMA",
     "SUBJECT_VM_SIGNAL_TARGET_PROJECTION_DISABLED_SCHEMA",
     "SUBJECT_VM_SIGNAL_TARGET_PROJECTION_SCHEMA",
     "SUBJECT_VM_SIGNAL_TARGET_PROJECTION_EVOLUTION_DISABLED_SCHEMA",
@@ -5535,6 +5755,9 @@ __all__ = [
     "SubjectVMSignalProjectionConfig",
     "SubjectVMSignalProjectionEvolutionConfig",
     "SubjectVMSignalProjectionPhysicalCostConfig",
+    "SubjectVMEpistemicReadbackConfig",
+    "SubjectVMEpistemicReadbackEvolutionConfig",
+    "SubjectVMEpistemicReadbackPhysicalCostConfig",
     "SubjectVMSignalTargetProjectionConfig",
     "SubjectVMSignalTargetProjectionEvolutionConfig",
     "SubjectVMSignalTargetProjectionPhysicalCostConfig",

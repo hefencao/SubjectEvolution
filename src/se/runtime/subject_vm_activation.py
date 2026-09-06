@@ -31,6 +31,7 @@ from ..subject_vm import (
     subject_vm_candidate_residual_ingress_enabled,
 )
 from ..subject_vm.activation_contribution import SubjectVMActivationContributionBatch
+from .subject_vm_epistemic_readback import prepare_epistemic_readback_transition
 
 if TYPE_CHECKING:
     from ..information import InformationObservation
@@ -133,6 +134,8 @@ def subject_vm_action_potentials(
     )
     runtime.advance_thought_events(active, tick=simulation.tick)
     runtime.clear_recall_physical_cost_batch()
+    if hasattr(runtime, "clear_epistemic_readback_physical_cost_batch"):
+        runtime.clear_epistemic_readback_physical_cost_batch()
     if not runtime.has_expressed_graph(active):
         runtime.clear_staged_candidate_residuals()
         simulation._stage_subject_vm_activation_contribution_trace(None)
@@ -254,6 +257,9 @@ def subject_vm_action_potentials(
     # every emitted candidate is offered in graph emission order, while the
     # existing policy mask/sampler and world settlement remain authoritative.
     candidate_feedback_steps: list[dict[str, object]] = []
+    epistemic_readback_exposed_rows_by_step: list[int] = []
+    epistemic_readback_selected_content_ids_by_step: list[tuple[int, ...]] = []
+    epistemic_readback_cost_units_by_step: list[tuple[int, int, int, int]] = []
 
     def expose_candidate_feedback(
         *,
@@ -407,6 +413,12 @@ def subject_vm_action_potentials(
         current_result = result
         current_contribution = result.contribution_trace
         current_pending = None
+        epistemic_readback_energy = np.maximum(
+            np.asarray(energy, dtype=np.float64), 0.0
+        ).copy()
+        epistemic_readback_exclusions = tuple(
+            frozenset() for _ in range(int(current_rows.size))
+        )
         for step_index in range(int(micro_cfg.max_microsteps)):
             expected_ordinal = step_index + 1
             operation = current_result.emitted_cognition_operation
@@ -493,9 +505,40 @@ def subject_vm_action_potentials(
                 tuple(int(value) for value in intermediate_ids.tolist())
             )
 
+            next_input_values = np.asarray(inputs, dtype=np.float32)
+            if bool(getattr(runtime, "epistemic_readback_enabled", False)):
+                readback = prepare_epistemic_readback_transition(
+                    simulation,
+                    rows=current_rows,
+                    input_values=next_input_values,
+                    available_energy=epistemic_readback_energy,
+                    excluded_content_ids=epistemic_readback_exclusions,
+                )
+                epistemic_readback_energy = readback.remaining_energy
+                epistemic_readback_exclusions = readback.excluded_content_ids
+                next_input_values = readback.input_values
+                epistemic_readback_exposed_rows_by_step.append(
+                    int(np.count_nonzero(readback.exposed))
+                )
+                epistemic_readback_selected_content_ids_by_step.append(
+                    tuple(
+                        int(value)
+                        for value in np.asarray(
+                            readback.selected_content_ids[readback.exposed], dtype=np.uint64
+                        ).tolist()
+                    )
+                )
+                epistemic_readback_cost_units_by_step.append(
+                    (
+                        int(np.sum(readback.cost_batch.projection_cost_units, dtype=np.int64)),
+                        int(np.sum(readback.cost_batch.search_cost_units, dtype=np.int64)),
+                        int(np.sum(readback.cost_batch.read_cost_units, dtype=np.int64)),
+                        int(np.sum(readback.cost_batch.ingress_cost_units, dtype=np.int64)),
+                    )
+                )
             current_result = runtime.activate(
                 rows=current_rows,
-                input_values=np.asarray(inputs, dtype=np.float32),
+                input_values=next_input_values,
                 tick=simulation.tick,
                 output_width=len(Action),
                 contribution_trace_rows=contribution_rows,
@@ -755,6 +798,15 @@ def subject_vm_action_potentials(
                 "termination_reason": "cognition_budget_exhausted",
                 "world_boundary_yield": True,
                 "candidate_feedback_steps": tuple(candidate_feedback_steps),
+                "epistemic_readback_exposed_rows_by_step": tuple(
+                    epistemic_readback_exposed_rows_by_step
+                ),
+                "epistemic_readback_selected_content_ids_by_step": tuple(
+                    epistemic_readback_selected_content_ids_by_step
+                ),
+                "epistemic_readback_cost_units_by_step": tuple(
+                    epistemic_readback_cost_units_by_step
+                ),
             }
         )
     elif candidate_feedback_steps:

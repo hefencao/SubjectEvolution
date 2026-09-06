@@ -41,7 +41,8 @@ STORAGE_SCHEMA_V10 = "se-subject-vm-storage-v10"
 STORAGE_SCHEMA_V11 = "se-subject-vm-storage-v11"
 STORAGE_SCHEMA_V12 = "se-subject-vm-storage-v12"
 STORAGE_SCHEMA_V13 = "se-subject-vm-storage-v13"
-STORAGE_SCHEMA = "se-subject-vm-storage-v14"
+STORAGE_SCHEMA_V14 = "se-subject-vm-storage-v14"
+STORAGE_SCHEMA = "se-subject-vm-storage-v15"
 ACTIVATION_PHASE_MASK = np.uint8(1)
 LOCAL_ELIGIBILITY_FLAG = np.uint8(1)
 SUPPORTED_PLASTICITY_FLAGS = np.uint8(LOCAL_ELIGIBILITY_FLAG)
@@ -109,6 +110,9 @@ class SubjectVMStorage:
         self.node_trace_gate = np.zeros((e, n), dtype=np.float32)
         self.node_signal_port = np.full((e, n), -1, dtype=np.int16)
         self.node_signal_gate = np.zeros((e, n), dtype=np.float32)
+        self.node_epistemic_query_port = np.full((e, n), -1, dtype=np.int16)
+        self.node_epistemic_query_gate = np.zeros((e, n), dtype=np.float32)
+        self.node_epistemic_request_gate = np.zeros((e, n), dtype=np.float32)
         self.node_target_port = np.full((e, n), -1, dtype=np.int16)
         self.node_target_gate = np.zeros((e, n), dtype=np.float32)
         # P1 explicit neutral Objective-Fact prediction readout identity.
@@ -243,6 +247,9 @@ class SubjectVMStorage:
         self.node_trace_gate[rows] = 0.0
         self.node_signal_port[rows] = -1
         self.node_signal_gate[rows] = 0.0
+        self.node_epistemic_query_port[rows] = -1
+        self.node_epistemic_query_gate[rows] = 0.0
+        self.node_epistemic_request_gate[rows] = 0.0
         self.node_target_port[rows] = -1
         self.node_target_gate[rows] = 0.0
         self.node_prediction_port[rows] = -1
@@ -346,6 +353,9 @@ class SubjectVMStorage:
             "node_trace_gate",
             "node_signal_port",
             "node_signal_gate",
+            "node_epistemic_query_port",
+            "node_epistemic_query_gate",
+            "node_epistemic_request_gate",
             "node_target_port",
             "node_target_gate",
             "node_prediction_port",
@@ -475,6 +485,9 @@ class SubjectVMStorage:
         insertion = names.index("node_recall_port")
         return names[:insertion] + (
             "node_modulation_gate",
+            "node_epistemic_query_port",
+            "node_epistemic_query_gate",
+            "node_epistemic_request_gate",
             "node_prediction_port",
             "node_prediction_gate",
             "node_learned_bias_delta",
@@ -520,7 +533,7 @@ class SubjectVMStorage:
     ) -> "SubjectVMStorage":
         schema = payload.get("schema")
         if schema not in {
-            STORAGE_SCHEMA, STORAGE_SCHEMA_V13, STORAGE_SCHEMA_V12, STORAGE_SCHEMA_V11, STORAGE_SCHEMA_V10, STORAGE_SCHEMA_V9, STORAGE_SCHEMA_V8, STORAGE_SCHEMA_V7, STORAGE_SCHEMA_V6, STORAGE_SCHEMA_V5, STORAGE_SCHEMA_V4, STORAGE_SCHEMA_V3, STORAGE_SCHEMA_V2, STORAGE_SCHEMA_V1
+            STORAGE_SCHEMA, STORAGE_SCHEMA_V14, STORAGE_SCHEMA_V13, STORAGE_SCHEMA_V12, STORAGE_SCHEMA_V11, STORAGE_SCHEMA_V10, STORAGE_SCHEMA_V9, STORAGE_SCHEMA_V8, STORAGE_SCHEMA_V7, STORAGE_SCHEMA_V6, STORAGE_SCHEMA_V5, STORAGE_SCHEMA_V4, STORAGE_SCHEMA_V3, STORAGE_SCHEMA_V2, STORAGE_SCHEMA_V1
         }:
             raise ValueError("unsupported subject_vm storage snapshot schema")
         if schema == STORAGE_SCHEMA_V1 and cfg.activation_enabled:
@@ -589,12 +602,17 @@ class SubjectVMStorage:
         elif schema == STORAGE_SCHEMA_V13:
             names = tuple(name for name in result.snapshot_array_names() if name not in {
                 "node_prediction_port", "node_prediction_gate",
+                "node_epistemic_query_port", "node_epistemic_query_gate", "node_epistemic_request_gate",
+            })
+        elif schema == STORAGE_SCHEMA_V14:
+            names = tuple(name for name in result.snapshot_array_names() if name not in {
+                "node_epistemic_query_port", "node_epistemic_query_gate", "node_epistemic_request_gate",
             })
         else:
             names = result.snapshot_array_names()
-        if schema not in {STORAGE_SCHEMA, STORAGE_SCHEMA_V13}:
+        if schema not in {STORAGE_SCHEMA, STORAGE_SCHEMA_V14, STORAGE_SCHEMA_V13}:
             names = tuple(name for name in names if name != "node_modulation_gate")
-        if schema != STORAGE_SCHEMA:
+        if schema not in {STORAGE_SCHEMA, STORAGE_SCHEMA_V14}:
             names = tuple(name for name in names if name not in {"node_prediction_port", "node_prediction_gate"})
         for name in names:
             if name not in arrays:
@@ -1021,6 +1039,35 @@ class SubjectVMStorage:
         if np.any(occupied_ticks < -1) or np.any(empty_ticks != -1):
             raise ValueError("subject_vm local eligibility tick ownership is invalid")
 
+    def _validate_epistemic_readback_projection(self) -> None:
+        ports = np.asarray(self.node_epistemic_query_port, dtype=np.int16)
+        query_gates = np.asarray(self.node_epistemic_query_gate, dtype=np.float32)
+        request_gates = np.asarray(self.node_epistemic_request_gate, dtype=np.float32)
+        if np.any(~np.isfinite(query_gates)) or np.any(~np.isfinite(request_gates)):
+            raise ValueError("subject_vm epistemic readback gates must be finite")
+        if self.cfg.epistemic_readback.enabled:
+            if np.any((ports < -1) | (ports >= int(self.cfg.epistemic_readback.query_width))):
+                raise ValueError("subject_vm epistemic query port is outside packet width")
+            if np.any((ports < 0) & (query_gates != 0.0)):
+                raise ValueError("disabled epistemic query path requires zero query gate")
+            if np.any((ports >= 0) & ~self.node_expressed):
+                raise ValueError("unexpressed node cannot own epistemic query port")
+            if np.any((request_gates != 0.0) & ~self.node_expressed):
+                raise ValueError("unexpressed node cannot own epistemic request gate")
+            query_count = np.sum(self.node_expressed & (ports >= 0), axis=1)
+            request_count = np.sum(self.node_expressed & (request_gates != 0.0), axis=1)
+            if np.any(query_count > int(self.cfg.epistemic_readback.max_query_paths)):
+                raise ValueError("subject_vm epistemic query active path count exceeds config")
+            if np.any(request_count > int(self.cfg.epistemic_readback.max_request_paths)):
+                raise ValueError("subject_vm epistemic request active path count exceeds config")
+        elif (
+            np.any(ports != -1)
+            or np.any(query_gates != 0.0)
+            or np.any(request_gates != 0.0)
+        ):
+            raise ValueError("disabled subject_vm epistemic readback cannot retain readout structure")
+
+
     def _validate_prediction_projection(self) -> None:
         ports = np.asarray(self.node_prediction_port, dtype=np.int16)
         gates = np.asarray(self.node_prediction_gate, dtype=np.float32)
@@ -1134,6 +1181,7 @@ class SubjectVMStorage:
         if not self.cfg.feedback_ingress.enabled and np.any(valid_feedback):
             raise ValueError("disabled subject_vm feedback ingress cannot retain feedback state")
         self._validate_signal_projection()
+        self._validate_epistemic_readback_projection()
         self._validate_prediction_projection()
         self._validate_feedback_learned_deltas()
         if self.cfg.activation_enabled:
@@ -1223,6 +1271,9 @@ __all__ = [
     "STORAGE_SCHEMA_V9",
     "STORAGE_SCHEMA_V10",
     "STORAGE_SCHEMA_V11",
+    "STORAGE_SCHEMA_V12",
+    "STORAGE_SCHEMA_V13",
+    "STORAGE_SCHEMA_V14",
     "SUPPORTED_OPERATOR_IDS",
     "SubjectVMRegionUsage",
     "SubjectVMStorage",

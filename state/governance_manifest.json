@@ -28,16 +28,13 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "REVIEW_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK_SHARED_IMPLEMENTATION_ADMISSION",
-    "status": "COMPLETE_SHARED_IMPLEMENTATION_ADMITTED_DEFAULT_OFF_STORAGE_V15_RUNTIME_V30_VERSION_0_288_FULL_REQUIRED",
-    "purpose": "Decide whether the mechanically closed dedicated epistemic query readback may enter accepted shared SubjectVM implementation and freeze its ownership/schema/settlement/validation boundary.",
-    "next_p0": "IMPLEMENT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
+    "id": "IMPLEMENT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK",
+    "status": "COMPLETE_0_288_DEDICATED_EPISTEMIC_QUERY_READBACK_FULL_VALIDATED_ACCEPTED",
+    "purpose": "Accepted0.288.0 default-off dedicated epistemic query readback shared substrate; choose the next natural query/usefulness qualification review as a separate unit."
   },
-  "active_experiment_id": "REVIEW_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK_SHARED_IMPLEMENTATION_ADMISSION",
-  "next_experiment_ids": [
-    "IMPLEMENT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
-  ],
-  "active_iteration_source": "docs/迭代/v0.639_post_86d_dedicated_epistemic_query_readback_shared_implementation_admission_source-first审查.md",
+  "active_experiment_id": "IMPLEMENT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK",
+  "next_experiment_ids": [],
+  "active_iteration_source": "docs/迭代/v0.640_post_86d_dedicated_epistemic_query_readback工程实现.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +106,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-IMPLEMENTATION-ADMISSION"
+    "DEC-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-ENGINEERING-ACCEPTANCE"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -178,17 +175,17 @@
       "REVIEW_POST_86D_EPISTEMIC_RESERVOIR_NONALIASED_READBACK_ARCHITECTURES",
       "DESIGN_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK",
       "PREFLIGHT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK",
-      "REVIEW_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK_SHARED_IMPLEMENTATION_ADMISSION"
+      "REVIEW_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK_SHARED_IMPLEMENTATION_ADMISSION",
+      "IMPLEMENT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK"
     ],
     "context_docs": [
+      "docs/迭代/v0.640_post_86d_dedicated_epistemic_query_readback工程实现.md",
       "docs/迭代/v0.639_post_86d_dedicated_epistemic_query_readback_shared_implementation_admission_source-first审查.md",
-      "studies/knowledge_post_86d_dedicated_epistemic_query_readback_implementation_admission_v1/review.json",
       "docs/迭代/v0.638_post_86d_dedicated_epistemic_query_readback机械预检.md",
-      "src/se/subject_vm/storage.py",
-      "src/se/subject_vm/runtime.py",
-      "src/se/runtime/subject_vm_activation.py",
-      "src/se/runtime/subject_vm_recall_cost.py",
-      "src/se/runtime/sim.py"
+      "src/se/subject_vm/epistemic_readback.py",
+      "src/se/knowledge/epistemic_readback.py",
+      "src/se/runtime/subject_vm_epistemic_readback.py",
+      "src/se/runtime/subject_vm_epistemic_readback_cost.py"
     ],
     "paused_nodes": [
       {

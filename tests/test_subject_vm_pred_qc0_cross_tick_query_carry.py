@@ -14,7 +14,12 @@ from se.subject_vm import (
     load_subject_vm_config,
     validate_subject_vm_config,
 )
-from se.subject_vm.runtime import RUNTIME_SCHEMA, RUNTIME_SCHEMA_V21, RUNTIME_SCHEMA_V28
+from se.subject_vm.runtime import (
+    RUNTIME_SCHEMA,
+    RUNTIME_SCHEMA_V21,
+    RUNTIME_SCHEMA_V28,
+    RUNTIME_SCHEMA_V29,
+)
 from se.subject_vm.thought_event import SubjectVMThoughtEventRecallAccounting
 
 
@@ -270,7 +275,7 @@ def test_v29_carried_exact_event_address_roundtrips_and_v28_missing_fields_resto
 
     payload = rt.snapshot_state()
     assert payload is not None
-    assert payload["schema"] == RUNTIME_SCHEMA == "se-subject-vm-runtime-v29"
+    assert payload["schema"] == RUNTIME_SCHEMA == "se-subject-vm-runtime-v30"
     request_payload = payload["carried_recall_request"]["request"]
     assert request_payload["address_event_ids"][0] == int(f["target_ids"][0])
     assert request_payload["address_event_ticks"][0] == p.activation_tick - 1
@@ -290,6 +295,25 @@ def test_v29_carried_exact_event_address_roundtrips_and_v28_missing_fields_resto
     )
     np.testing.assert_array_equal(
         restored.carried_recall_request.request.address_event_ticks, exact_ticks
+    )
+
+    v29 = dict(payload)
+    v29["schema"] = RUNTIME_SCHEMA_V29
+    v29.pop("epistemic_readback_accounting", None)
+    restored_v29 = SubjectVMRuntime.restore(
+        rt.cfg,
+        entity_capacity=p.subjects,
+        payload=v29,
+        alive=alive,
+        entity_ids=rt.storage.owner_entity_id.copy(),
+        subject_ids=rt.storage.owner_subject_id.copy(),
+    )
+    assert restored_v29.carried_recall_request is not None
+    np.testing.assert_array_equal(
+        restored_v29.carried_recall_request.request.address_event_ids, exact_ids
+    )
+    np.testing.assert_array_equal(
+        restored_v29.carried_recall_request.request.address_event_ticks, exact_ticks
     )
 
     legacy = dict(payload)
