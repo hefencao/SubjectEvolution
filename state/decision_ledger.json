@@ -7258,6 +7258,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-OBSERVER-PREFLIGHT"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_INFORMATION_VALUE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-INFORMATION-VALUE",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_INFORMATION_VALUE",
+      "status": "SELECT_BIRTH_NORMALIZED_191_SEARCH_FIXED_THREE_STEP_ATTRIBUTION_PANEL_PREREGISTRATION_REVIEW",
+      "source_doc": "docs/迭代/v0.666_post_repair_natural_epistemic_readback_runtime_request_attribution_information_value_source-first审查.md",
+      "decision": "A new fresh panel is worth its cost only as mechanism attribution. Preserve the191-step source search, record ordinary/readback birth denominators, and after a prospective source observe exactly3 world steps with two readback points each. The3-step bound is derived from8-node simple-path depth, edge delay<=1, period1 and max2 cognition. Do not rerun652 or tune0.01/0.5/0.8/8-of-32.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-INFORMATION-VALUE"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PREREGISTRATION"
     }
   ]
 }

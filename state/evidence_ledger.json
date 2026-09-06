@@ -22152,6 +22152,49 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ZERO-ATTRIBUTION-REVIEW"
       ],
       "claim_boundary": "Development-only observer/mechanical identifiability evidence. It does not estimate fresh source/request rates or qualify request, hit, utility, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-INFORMATION-VALUE",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_INFORMATION_VALUE",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FRESH_ATTRIBUTION_PANEL_INFORMATION_VALUE_POSITIVE_FIXED_THREE_STEP_FOLLOWUP_SELECTED",
+      "source_doc": "docs/迭代/v0.666_post_repair_natural_epistemic_readback_runtime_request_attribution_information_value_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "21498aae2ab6c90759d2441ec15c302f0f3675619db984219fba22cc32948a89",
+        "source_fact_passed": 17,
+        "source_fact_total": 17,
+        "review_contract_passed": 27,
+        "review_contract_total": 27,
+        "source_search_phase_steps": 191,
+        "followup_world_steps": 3,
+        "observed_activation_depths": [
+          1,
+          2,
+          4,
+          5,
+          7,
+          8
+        ],
+        "max_simple_delayed_edges": 7,
+        "birth_denominator_required": true,
+        "attribution_not_qualification_rerun": true,
+        "fresh_scientific_runs": 0,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PREREGISTRATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.666_post_repair_natural_epistemic_readback_runtime_request_attribution_information_value_source-first审查.md",
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_information_value_review_v1/README.md",
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_information_value_review_v1/review.py",
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_information_value_review_v1/review.json",
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_information_value_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-OBSERVER-PREFLIGHT"
+      ],
+      "claim_boundary": "Information-value/design review only. It authorizes preregistration review for an attribution panel, not fresh execution or runtime-request qualification. Hit, utility, Selection and V7 remain unqualified."
     }
   ]
 }

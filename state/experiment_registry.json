@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_OBSERVER",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_INFORMATION_VALUE",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_INFORMATION_VALUE"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PREREGISTRATION"
   ],
   "experiments": [
     {
@@ -41363,16 +41363,16 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_INFORMATION_VALUE",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ATTRIBUTION_INFORMATION_VALUE_REVIEW",
+      "status": "COMPLETE_FRESH_ATTRIBUTION_PANEL_INFORMATION_VALUE_POSITIVE_PREREGISTRATION_REVIEW_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Decide whether another fresh attribution panel is worth its cost, what birth-normalized and first-activation observables it must carry, and whether exact-next-activation remains a scientifically valid primary rather than only a strict control.",
       "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_OBSERVER",
-      "source_doc": "docs/迭代/v0.665_post_repair_natural_epistemic_readback_runtime_request_attribution_observer机械预检.md",
+      "source_doc": "docs/迭代/v0.666_post_repair_natural_epistemic_readback_runtime_request_attribution_information_value_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.666_post_repair_natural_epistemic_readback_runtime_request_attribution_information_value_source-first审查.md",
         "docs/迭代/v0.665_post_repair_natural_epistemic_readback_runtime_request_attribution_observer机械预检.md",
-        "studies/knowledge_epistemic_readback_runtime_request_attribution_observer_preflight_v1/preflight.json",
-        "docs/迭代/v0.663_post_repair_natural_epistemic_readback_runtime_request_replacement_panel正式评估.md"
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_information_value_review_v1/review.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -41382,13 +41382,63 @@
       ],
       "protocol": {
         "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "source_search_phase_steps": 191,
+        "followup_world_steps": 3,
+        "three_step_observed_activation_depths": [
+          1,
+          2,
+          4,
+          5,
+          7,
+          8
+        ],
+        "max_expressed_nodes": 8,
+        "max_simple_delayed_edges": 7,
+        "edge_delay_max": 1,
+        "max_microsteps": 2,
+        "attribution_not_qualification_rerun": true,
+        "minimum_positive_required_for_valid_execution": 0
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-INFORMATION-VALUE"
+      ],
+      "formal_evidence": false,
+      "result_summary": "A new fresh panel has incremental information value only as attribution: keep the191-step prospective source search, add cumulative ordinary-birth/readback-birth denominators, then observe exactly3 post-source world steps. With8 max expressed nodes, edge delay<=1, period1 and max2 cognition, readback observation depths [1,2,4,5,7,8] cover any7-edge simple delayed path. The panel must not reuse8/32 as an attribution validity gate or tune mutation/threshold/horizon.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PREREGISTRATION"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PREREGISTRATION",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ATTRIBUTION_PANEL_PREREGISTRATION_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Select a clean fresh identity family and freeze the exact birth-normalized191-search + fixed3-step path-attribution panel design before target/runner preregistration.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_INFORMATION_VALUE",
+      "source_doc": "docs/迭代/v0.666_post_repair_natural_epistemic_readback_runtime_request_attribution_information_value_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.666_post_repair_natural_epistemic_readback_runtime_request_attribution_information_value_source-first审查.md",
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_information_value_review_v1/review.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No fresh execution in review.",
+        "Keep191 source search and fixed3-step followup.",
+        "No threshold/mutation/floor tuning and no reuse of consumed652xxx."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-OBSERVER-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-INFORMATION-VALUE"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending information-value review.",
+      "result_summary": "Pending fresh attribution-panel preregistration review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

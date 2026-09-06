@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.665 attribution observer preflight已23/23 PASS：development seed5201前191 phase-step记录11次ordinary births，readback inherited births exact=11、mutated births=0；controlled real-newborn在phase16建立joint source，phase17两个max2 transition均period1/due=true但state=0/contribution=0。当前exact-F1 period mutation关闭且16-node初始period模板全1，因此fresh652的zero request不再可归因为not-due schedule。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_INFORMATION_VALUE`，先判断是否值得新fresh以及合理功能观察窗口。
+v0.666 information-value review已17/17 facts +27/27 contracts PASS：新fresh只有作为attribution panel才有增量价值。source search保持191步并记录ordinary/readback birth denominator；prospective source后固定3个world steps，readback观察depth=[1,2,4,5,7,8]，在8-node、edge delay<=1、period1、max2 cognition下覆盖任意7-edge simple delayed path。该panel不是v0.663资格重试，不以8/32作为attribution validity gate。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PREREGISTRATION`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.665 attribution observer已机械闭合birth opportunity与path-state观测；下一节点先做information-value review，不直接增加fresh panel。
+- `[MAIN-EXP]`：v0.666已选择birth-normalized191-search + fixed3-step fresh attribution panel；下一节点只做fresh identity/preregistration review，仍不执行fresh。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
