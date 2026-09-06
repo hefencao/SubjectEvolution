@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL",
-    "status": "PREREGISTERED_FRESH_651XXX_64_SOURCE_RUNTIME_REQUEST_PANEL_EXECUTION_NEXT",
-    "purpose": "Freeze the exact fresh651xxx runtime-request runner/target/result-root before any fresh outcome is consumed.",
-    "next_p0": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL"
+    "id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL",
+    "status": "FAILED_SINGLE_USE_FRESH_651XXX_PRE_SIMULATION_APPARATUS_CONSUMED_NO_ASSESSMENT",
+    "purpose": "Close the consumed651xxx pre-Simulation runner apparatus failure without scientific interpretation.",
+    "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR"
   },
-  "active_experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL",
+  "active_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR"
   ],
-  "active_iteration_source": "docs/迭代/v0.656_post_repair_natural_epistemic_readback_runtime_request_panel预注册.md",
+  "active_iteration_source": "docs/迭代/v0.657_post_repair_natural_epistemic_readback_runtime_request_panel_raw失败收口.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PREREGISTRATION"
+    "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-RAW-APPARATUS-FAILURE"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -195,7 +195,8 @@
       "REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE",
       "REPREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE",
       "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_FRESH_PREREGISTRATION",
-      "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL"
+      "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL",
+      "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL"
     ],
     "context_docs": [
       "docs/迭代/v0.655_post_repair_natural_epistemic_readback_runtime_request_fresh_preregistration_source-first审查.md",

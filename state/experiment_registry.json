@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL",
+  "active_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR"
   ],
   "experiments": [
     {
@@ -40908,38 +40908,87 @@
     {
       "id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL",
       "type": "RAW_EXECUTION",
-      "status": "PENDING_SINGLE_USE_FRESH_651XXX_RUNTIME_REQUEST_RAW_EXECUTION",
+      "status": "FAILED_SINGLE_USE_FRESH_651XXX_PRE_SIMULATION_RUNNER_SIGNATURE_APPARATUS_CONSUMED_NO_ASSESSMENT",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Consume the frozen fresh651xxx exact-F1 runtime-request target exactly once and record source availability plus exact-next-phase request layers without scientific assessment.",
       "parent_experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL",
-      "source_doc": "docs/迭代/v0.656_post_repair_natural_epistemic_readback_runtime_request_panel预注册.md",
+      "source_doc": "docs/迭代/v0.657_post_repair_natural_epistemic_readback_runtime_request_panel_raw失败收口.md",
       "context_docs": [
+        "docs/迭代/v0.657_post_repair_natural_epistemic_readback_runtime_request_panel_raw失败收口.md",
         "docs/迭代/v0.656_post_repair_natural_epistemic_readback_runtime_request_panel预注册.md",
-        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v1/target.json",
-        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v1/run_panel.py"
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_raw_failure_v1/closeout.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
-        "Run only after v0.656 preregistration is canonical and the single-use result root is absent.",
-        "Invoke the frozen runner exactly once for all64 seeds; no resume/rerun/overwrite, seed replacement or threshold/horizon tuning.",
-        "Preserve partial artifacts on failure and do not launch a replacement fresh family.",
-        "Do not interpret raw request/source counts as utility, Selection or V7."
+        "651xxx is permanently consumed: no resume/rerun/overwrite or repaired-runner retry.",
+        "Do not interpret pre-Simulation apparatus failure as source-availability or runtime-request negative.",
+        "Do not run scientific assessment because no fresh scientific outcome exists.",
+        "Repair runner signature/entry apparatus on development-only identities before auditing a new fresh family."
       ],
       "protocol": {
         "single_use": true,
         "fresh_family": "651xxx",
         "target_canonical_sha256": "ecabdfd33173a8b300778f16d65012c4c7b6493c0e642f9804cbd023411b1a3e",
-        "independent_source_count": 64,
-        "max_workers": 16,
+        "runner_invocation_count": 1,
+        "requested_worker_count": 16,
+        "failure_count": 64,
+        "partial_count": 64,
+        "final_count": 0,
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_outcomes": 0,
+        "fresh_identity_consumed": true,
+        "raw_rerun_allowed": false,
         "scientific_assessment_performed": false,
+        "failure_class": "RUNNER_SIGNATURE_KEYWORD_MISMATCH_BEFORE_SIMULATION_CONSTRUCTION",
+        "failures_file_sha256": "0d303ab63d5c2e5f5dedf26fef755f397c5d322e1104aebf2a18968c21ea471f",
+        "raw_tree_digest": "fe610d83f8c1af32cdbf7c018ddac2a6d52be97a3d5a80cd4bbdf7f9bf1b5921",
+        "closeout_canonical_sha256": "090f2682d9b8735a9ed35ec5e0ef88fd532336036dd12f75520feb6260408665",
+        "shared_runtime_change": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PREREGISTRATION",
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-RAW-APPARATUS-FAILURE"
+      ],
+      "formal_evidence": true,
+      "result_summary": "The one authorized fresh651xxx runner invocation failed for all64 seeds before Simulation construction because the frozen composed-config wrapper did not accept the F1 harness keyword p=. Result root contains64 forensic partial directories,0 finals and only failures.json. No request/source scientific outcome exists;651xxx is permanently consumed and rerun is forbidden.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review the frozen runner signature failure and select a development-validated replacement apparatus without changing scientific panel semantics.",
+      "parent_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL",
+      "source_doc": "docs/迭代/v0.657_post_repair_natural_epistemic_readback_runtime_request_panel_raw失败收口.md",
+      "context_docs": [
+        "docs/迭代/v0.657_post_repair_natural_epistemic_readback_runtime_request_panel_raw失败收口.md",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v1/run_panel.py",
+        "src/se/experiments/catalytic_feedback_network_incubation_f1.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No651xxx rerun.",
+        "Do not change request/source scientific estimands while repairing apparatus.",
+        "Validate exact F1 keyword signature and end-to-end development entry before any new fresh audit."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PREREGISTRATION"
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-RAW-APPARATUS-FAILURE"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending single-use fresh651xxx raw execution.",
+      "result_summary": "Pending source-first apparatus repair review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

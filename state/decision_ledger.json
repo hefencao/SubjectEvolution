@@ -7159,6 +7159,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PREREGISTRATION"
       ],
       "next_p0": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-RAW-APPARATUS-FAILURE",
+      "experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL",
+      "status": "CLOSE_FRESH_651XXX_AS_PRE_SIMULATION_APPARATUS_FAILURE_CONSUMED_REPAIR_RUNNER_NEXT",
+      "source_doc": "docs/迭代/v0.657_post_repair_natural_epistemic_readback_runtime_request_panel_raw失败收口.md",
+      "decision": "Close the only651xxx fresh invocation as an apparatus failure: all64 workers failed before Simulation construction because the frozen composed-config wrapper rejected F1 keyword p=. Permanently consume651xxx; forbid rerun/resume/overwrite and scientific assessment. Review and development-validate a corrected runner with unchanged191+1/source/request semantics, then audit and preregister a new fresh family.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-RAW-APPARATUS-FAILURE"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR"
     }
   ]
 }

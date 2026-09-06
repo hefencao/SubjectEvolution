@@ -21794,6 +21794,50 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-FRESH-PREREGISTRATION-REVIEW"
       ],
       "claim_boundary": "Preregistration only. Fresh651xxx outcomes remain unread/unexecuted. This freezes prospective runtime-request observation only; hit, information effect, net utility, fitness, Selection and V7 remain unqualified."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-RAW-APPARATUS-FAILURE",
+      "experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL",
+      "evidence_class": "RAW_EXECUTION",
+      "status": "FRESH_651XXX_CONSUMED_PRE_SIMULATION_RUNNER_SIGNATURE_APPARATUS_FAILURE_NO_SCIENTIFIC_OUTCOME",
+      "source_doc": "docs/迭代/v0.657_post_repair_natural_epistemic_readback_runtime_request_panel_raw失败收口.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "target_canonical_sha256": "ecabdfd33173a8b300778f16d65012c4c7b6493c0e642f9804cbd023411b1a3e",
+        "runner_invocation_count": 1,
+        "failure_count": 64,
+        "P1_failures": 32,
+        "P2_failures": 32,
+        "partial_count": 64,
+        "final_count": 0,
+        "fresh_identity_consumed": true,
+        "fresh_scientific_outcome_available": false,
+        "failure_class": "_composed_cfg_unexpected_keyword_p",
+        "failure_precedes_simulation_construction": true,
+        "failures_file_sha256": "0d303ab63d5c2e5f5dedf26fef755f397c5d322e1104aebf2a18968c21ea471f",
+        "raw_tree_digest": "fe610d83f8c1af32cdbf7c018ddac2a6d52be97a3d5a80cd4bbdf7f9bf1b5921",
+        "closeout_canonical_sha256": "090f2682d9b8735a9ed35ec5e0ef88fd532336036dd12f75520feb6260408665",
+        "raw_rerun_allowed": false,
+        "scientific_assessment_performed": false,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR"
+      },
+      "artifacts": [
+        "docs/迭代/v0.657_post_repair_natural_epistemic_readback_runtime_request_panel_raw失败收口.md",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_raw_failure_v1/README.md",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_raw_failure_v1/closeout.py",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_raw_failure_v1/closeout.json",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_raw_failure_v1/test_closeout.py",
+        "/home/unkloser/projects/SubjectEvolution-results/knowledge_epistemic_readback_natural_runtime_request_panel_v1/failures.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PREREGISTRATION"
+      ],
+      "claim_boundary": "Single-use raw apparatus failure only. No Simulation was constructed and no natural source/request outcome exists; do not assess or rerun651xxx.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_epistemic_readback_natural_runtime_request_panel_v1",
+      "failures_file_sha256": "0d303ab63d5c2e5f5dedf26fef755f397c5d322e1104aebf2a18968c21ea471f",
+      "raw_tree_digest": "fe610d83f8c1af32cdbf7c018ddac2a6d52be97a3d5a80cd4bbdf7f9bf1b5921"
     }
   ]
 }
