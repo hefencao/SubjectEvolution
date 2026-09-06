@@ -1,0 +1,169 @@
+{
+  "schema": "se-readback-host-drive-coexpression-architecture-review-v1",
+  "source_facts": {
+    "v0671_valid": true,
+    "fresh653_complete_sources_5": true,
+    "all_source_births_have_readback_mutation_delta_1": true,
+    "all_source_births_have_query_port_mutation": true,
+    "all_source_births_have_request_gate_mutation": true,
+    "all_sources_have_exactly_one_cumulative_readback_mutated_birth": true,
+    "therefore_no_prior_readback_mutation_in_at_risk_history": true,
+    "source_is_selected_immediately_after_completed_birth_step": true,
+    "functional_followup_tracks_same_source_not_descendants": true,
+    "readback_fields_are_whole_node_structural_alleles": true,
+    "whole_node_inheritance_is_existing_owner": true,
+    "specialized_readback_mutator_does_not_accept_linked_host": true,
+    "v0640_explicitly_rejects_readback_nglk_coupling": true,
+    "v0456_nglk_excludes_specialized_projection_owners": true,
+    "f1_nglk_enabled": true,
+    "f1_genome_organization_disabled": true,
+    "readback_host_is_independent_random_expressed_node_when_no_active_query": true
+  },
+  "source_fact_passed": 17,
+  "source_fact_total": 17,
+  "review_contracts": {
+    "do_not_claim_new_linkage_mechanism_required_from_fresh653": true,
+    "do_not_attach_readback_to_nglk_without_separate_general_admission": true,
+    "do_not_add_readback_specific_semantic_binder": true,
+    "do_not_redefine_source_as_already_driven_host": true,
+    "do_not_raise_readback_mutation_rate": true,
+    "do_not_lower_request_threshold": true,
+    "do_not_extend_three_step_same_newborn_followup": true,
+    "preserve_whole_node_readback_heredity": true,
+    "distinguish_de_novo_placement_from_cross_generation_coadaptation": true,
+    "next_assay_must_follow_inherited_readback_structure_across_descendant_births": true,
+    "next_assay_records_readback_allele_persistence_and_host_identity": true,
+    "next_assay_records_generic_node_local_mutations_on_same_readback_host": true,
+    "next_assay_records_host_drive_reachability_and_actual_activation": true,
+    "next_assay_uses_fixed_bounded_generation_or_birth_budget_not_run_until_positive": true,
+    "next_assay_does_not_use_fitness_probe_or_request_outcome_to_choose_lineage": true,
+    "development_mechanical_preflight_before_new_fresh_identity": true,
+    "genome_organization_enablement_not_yet_authorized": true,
+    "knowledge_utility_selection_v7_remain_hold": true
+  },
+  "review_contract_passed": 18,
+  "review_contract_total": 18,
+  "fresh653_source_birth_summary": [
+    {
+      "panel": "P1",
+      "seed": 653101,
+      "source_birth_phase_step": 17,
+      "births_at_risk": 3,
+      "source_birth_readback_delta": {
+        "inherited_births": 1,
+        "mutated_births": 1,
+        "port_mutations": 1,
+        "query_gate_mutations": 1,
+        "request_gate_mutations": 1
+      },
+      "cumulative_readback_accounting": {
+        "inherited_births": 3,
+        "mutated_births": 1,
+        "port_mutations": 1,
+        "query_gate_mutations": 1,
+        "request_gate_mutations": 1
+      }
+    },
+    {
+      "panel": "P1",
+      "seed": 653131,
+      "source_birth_phase_step": 40,
+      "births_at_risk": 5,
+      "source_birth_readback_delta": {
+        "inherited_births": 1,
+        "mutated_births": 1,
+        "port_mutations": 1,
+        "query_gate_mutations": 1,
+        "request_gate_mutations": 1
+      },
+      "cumulative_readback_accounting": {
+        "inherited_births": 5,
+        "mutated_births": 1,
+        "port_mutations": 1,
+        "query_gate_mutations": 1,
+        "request_gate_mutations": 1
+      }
+    },
+    {
+      "panel": "P2",
+      "seed": 653145,
+      "source_birth_phase_step": 125,
+      "births_at_risk": 15,
+      "source_birth_readback_delta": {
+        "inherited_births": 1,
+        "mutated_births": 1,
+        "port_mutations": 1,
+        "query_gate_mutations": 1,
+        "request_gate_mutations": 1
+      },
+      "cumulative_readback_accounting": {
+        "inherited_births": 15,
+        "mutated_births": 1,
+        "port_mutations": 1,
+        "query_gate_mutations": 1,
+        "request_gate_mutations": 1
+      }
+    },
+    {
+      "panel": "P2",
+      "seed": 653151,
+      "source_birth_phase_step": 43,
+      "births_at_risk": 9,
+      "source_birth_readback_delta": {
+        "inherited_births": 1,
+        "mutated_births": 1,
+        "port_mutations": 1,
+        "query_gate_mutations": 1,
+        "request_gate_mutations": 1
+      },
+      "cumulative_readback_accounting": {
+        "inherited_births": 9,
+        "mutated_births": 1,
+        "port_mutations": 1,
+        "query_gate_mutations": 1,
+        "request_gate_mutations": 1
+      }
+    },
+    {
+      "panel": "P2",
+      "seed": 653153,
+      "source_birth_phase_step": 62,
+      "births_at_risk": 13,
+      "source_birth_readback_delta": {
+        "inherited_births": 1,
+        "mutated_births": 1,
+        "port_mutations": 1,
+        "query_gate_mutations": 0,
+        "request_gate_mutations": 1
+      },
+      "cumulative_readback_accounting": {
+        "inherited_births": 13,
+        "mutated_births": 1,
+        "port_mutations": 1,
+        "query_gate_mutations": 0,
+        "request_gate_mutations": 1
+      }
+    }
+  ],
+  "architecture_options": {
+    "A_direct_nglk_coupling": "REJECT_EXISTING_AUTHORITY_AND_INSUFFICIENT_EVIDENCE",
+    "B_driven_source_filter": "REJECT_MEASUREMENT_SELECTION_NOT_CAPABILITY",
+    "C_raise_rate_or_followup": "REJECT_POST_HOC_SCALE_RESCUE",
+    "D_enable_genome_organization_now": "DEFER_UNTESTED_NEED",
+    "E_inherited_lineage_maturation_assay": "SELECT_LOWEST_DEBT_IDENTIFIABILITY_NEXT"
+  },
+  "interpretation": {
+    "fresh653_estimand": "All five observed sources are de novo readback-mutant newborns with no earlier readback mutation in their at-risk histories. Immediate same-newborn zero drive therefore does not identify failure of inherited whole-node coadaptation.",
+    "current_architecture": "Readback alleles already inherit as whole-node structure; specialized mutation-host independence from NGLK is accepted and intentional. Existing architecture must first be given an assay that allows inherited descendants and later generic structural mutations to act.",
+    "next_question": "Can a role-neutral readback allele persist across descendant births and acquire or retain ordinary graph drive at the same host under existing heredity/mutation machinery, before any new linkage owner is admitted?"
+  },
+  "classification": "FIRST_JOINT_NEWBORN_ASSAY_MEASURES_DE_NOVO_READBACK_PLACEMENT_INHERITED_COADAPTATION_UNTESTED_ARCHITECTURE_INTERVENTION_PREMATURE",
+  "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_OBSERVER",
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "runtime_request_qualification": false,
+  "knowledge_utility_qualification": false,
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "canonical_sha256": "01a378050bb796e78dfa75d375caba7033ed73a9f44bfea2f97192f7ad8dacca"
+}

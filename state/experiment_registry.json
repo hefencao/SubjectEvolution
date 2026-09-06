@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_HOST_DRIVE_COEXPRESSION_ARCHITECTURE_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_HOST_DRIVE_COEXPRESSION_ARCHITECTURE_SOURCE_FIRST"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_OBSERVER"
   ],
   "experiments": [
     {
@@ -41683,16 +41683,16 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_HOST_DRIVE_COEXPRESSION_ARCHITECTURE_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_HOST_DRIVE_COEXPRESSION_ARCHITECTURE_REVIEW",
+      "status": "COMPLETE_DE_NOVO_PLACEMENT_IDENTIFIED_INHERITED_COADAPTATION_UNTESTED_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Compare existing whole-node heredity, GenomeOrganization and specialized projection mutation ownership against the observed readback-host drive coexpression gap without semantic binding or silent NGLK expansion.",
       "parent_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
-      "source_doc": "docs/迭代/v0.671_post_repair_natural_epistemic_readback_runtime_request_attribution_panel正式评估.md",
+      "source_doc": "docs/迭代/v0.672_post_repair_natural_epistemic_readback_runtime_request_host_drive_coexpression_architecture_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.672_post_repair_natural_epistemic_readback_runtime_request_host_drive_coexpression_architecture_source-first审查.md",
         "docs/迭代/v0.671_post_repair_natural_epistemic_readback_runtime_request_attribution_panel正式评估.md",
-        "docs/迭代/v0.640_post_86d_dedicated_epistemic_query_readback工程实现.md",
-        "docs/迭代/v0.456_generic_node_local_birth_mutation_host_linkage工程实现.md"
+        "docs/迭代/v0.640_post_86d_dedicated_epistemic_query_readback工程实现.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -41703,13 +41703,51 @@
       ],
       "protocol": {
         "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "review_canonical_sha256": "01a378050bb796e78dfa75d375caba7033ed73a9f44bfea2f97192f7ad8dacca",
+        "fresh653_complete_sources": 5,
+        "source_births_with_readback_mutation": 5,
+        "sources_with_prior_readback_mutation_in_at_risk_history": 0
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-HOST-DRIVE-COADAPTATION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "All5 fresh653 first-joint sources are de novo readback-mutant newborns with no earlier readback mutation in their at-risk histories. Immediate host-drive zero therefore does not test inherited whole-node coadaptation. Direct NGLK coupling, driven-source filtering and rate/window rescue are rejected; inherited-lineage maturation observer is next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_OBSERVER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_OBSERVER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_INHERITED_READBACK_LINEAGE_MATURATION_OBSERVER_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Prove a development-only observer can prospectively freeze a readback source and follow inherited allele/host identity, descendant births, same-host generic mutations and actual drive under a fixed descendant budget.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_HOST_DRIVE_COEXPRESSION_ARCHITECTURE_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.672_post_repair_natural_epistemic_readback_runtime_request_host_drive_coexpression_architecture_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.672_post_repair_natural_epistemic_readback_runtime_request_host_drive_coexpression_architecture_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development-only; no fresh scientific family.",
+        "No request/hit/fitness-conditioned lineage choice.",
+        "No NGLK/readback coupling or shared runtime modification.",
+        "Fixed descendant/generation budget, never run-until-positive."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-ASSESSMENT"
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-HOST-DRIVE-COADAPTATION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first architecture review of readback-host drive coexpression.",
+      "result_summary": "Pending inherited-lineage maturation observer preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

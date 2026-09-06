@@ -22400,6 +22400,39 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-RAW"
       ],
       "claim_boundary": "Attribution of fresh653 source exposure and fixed-window host-drive formation only; does not qualify runtime request, prescribe NGLK coupling, or establish utility/Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-HOST-DRIVE-COADAPTATION-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_HOST_DRIVE_COEXPRESSION_ARCHITECTURE_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "DE_NOVO_READBACK_PLACEMENT_IDENTIFIED_INHERITED_COADAPTATION_UNTESTED",
+      "source_doc": "docs/迭代/v0.672_post_repair_natural_epistemic_readback_runtime_request_host_drive_coexpression_architecture_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "01a378050bb796e78dfa75d375caba7033ed73a9f44bfea2f97192f7ad8dacca",
+        "fresh653_sources": 5,
+        "source_birth_readback_mutation_count": 5,
+        "sources_with_prior_readback_mutation": 0,
+        "direct_nglk_coupling": "REJECT",
+        "driven_source_filter": "REJECT",
+        "rate_or_followup_rescue": "REJECT",
+        "genome_organization_enablement": "DEFER",
+        "inherited_lineage_maturation_assay": "SELECT",
+        "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_OBSERVER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.672_post_repair_natural_epistemic_readback_runtime_request_host_drive_coexpression_architecture_source-first审查.md",
+        "studies/knowledge_epistemic_readback_host_drive_coexpression_architecture_review_v1/README.md",
+        "studies/knowledge_epistemic_readback_host_drive_coexpression_architecture_review_v1/review.py",
+        "studies/knowledge_epistemic_readback_host_drive_coexpression_architecture_review_v1/review.json",
+        "studies/knowledge_epistemic_readback_host_drive_coexpression_architecture_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-ASSESSMENT"
+      ],
+      "claim_boundary": "Identifiability/source-review only; does not prove inherited coadaptation succeeds or authorize any new linkage mechanism."
     }
   ]
 }
