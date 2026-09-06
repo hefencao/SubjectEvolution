@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.730 已机械验证post-admission source-local 1.14 refund：frozen T可exact rebuild，T/M第一次source packet的ActionEvent/payload identity一致，非source packet不refund，packet-absent control M==T exact。但原计划的`M-T max policy energy`在两个packet-positive apparatus case中均为0，因为原T peak发生在packet debit之前；peak对retention mediation机械失明。下一 P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_ESTIMAND_INFORMATION_VALUE_SOURCE_FIRST`，先冻结fixed24 retention-sensitive estimand，再决定all32 checkpoint assay。
+v0.731 在真正运行科学M扩展前修正了两项设计债务。v0.730 已读取M的 `66100103/66100107/66100220` 不能再混入新effect估计，因此原32 natural-exposure只保留为context，下一科学internal holdout固定为其余 **29个M-unseen checkpoint（P1=11，P2=18）**。primary也从对post-packet debit失明的max/policy-only量改成fixed24 **post-step source-energy mean**；M1只refund第一次production-admitted exact-source packet，后续packet恢复production cost。下一 P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL_PIPELINE`，只做development mechanics，不得读取29个M outcome。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：fresh66100已永久consumed并完成conversion-cap causal assessment；v0.728进一步定位packet sender-cost signature，下一节点只做zero-Simulation mediation information-value review，不分配新fresh。
+- `[MAIN-EXP]`：fresh66100已永久consumed；v0.731已把packet-cost mediation收窄为29个M-unseen internal holdout + first-packet-only refund + fixed24 post-step retention。下一节点仅机械预检one-shot refund与post-step observer，不执行holdout。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

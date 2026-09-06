@@ -24796,6 +24796,42 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-INFORMATION-VALUE"
       ],
       "claim_boundary": "Mechanical apparatus evidence only. Packet-positive seeds were selected from known outcomes to exercise the path; their M survival/endpoint changes are not scientific mediation effects. The main scientific result is that peak max is mechanically blind to post-peak packet debit and must not be used as the mediation primary."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-ESTIMAND-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_ESTIMAND_INFORMATION_VALUE_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "M_UNSEEN29_FIRST_PACKET_ONLY_POST_STEP_RETENTION_ESTIMAND_SELECTED",
+      "source_doc": "docs/迭代/v0.731_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_estimand_information_value_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "cc10d33d404112cc01dc2c144f977265a3d6a0da04de822c582d504757b72f93",
+        "natural_exposure_context_count": 32,
+        "development_M_consumed_seeds": [
+          66100103,
+          66100107,
+          66100220
+        ],
+        "M_unseen_holdout_count": 29,
+        "holdout_panel_counts": {
+          "P1": 11,
+          "P2": 18
+        },
+        "selected_primary": "M1_MINUS_T_MEAN24_POST_STEP_SOURCE_ENERGY",
+        "selected_intervention": "M1_FIRST_PRODUCTION_ADMITTED_EXACT_SOURCE_PACKET_POST_ADMISSION_REFUND_ONLY",
+        "repeated_refund_deferred": true,
+        "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL_PIPELINE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.731_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_estimand_information_value_source-first审查.md",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_estimand_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation design correction only. The29-source M-unseen set is an internal post-outcome holdout, not independent fresh confirmation. No new M effect, packet repricing, readiness rescue, Knowledge utility, Selection or V7 is qualified."
     }
   ]
 }

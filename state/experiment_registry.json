@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_ESTIMAND_INFORMATION_VALUE_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_ESTIMAND_INFORMATION_VALUE_SOURCE_FIRST"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL_PIPELINE"
   ],
   "experiments": [
     {
@@ -45013,40 +45013,123 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_ESTIMAND_INFORMATION_VALUE_SOURCE_FIRST",
       "type": "INFORMATION_VALUE_REVIEW",
-      "status": "PENDING_PACKET_SENDER_COST_MEDIATION_RETENTION_ESTIMAND_REVIEW",
+      "status": "COMPLETE_M_UNSEEN29_FIRST_PACKET_ONLY_POST_STEP_RETENTION_PIPELINE_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Choose a fixed24 all32 retention-sensitive M-T estimand that is mechanistically aligned with post-peak packet debit while avoiding outcome-selected endpoint tuning before any scientific checkpoint assay.",
       "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION",
-      "source_doc": "docs/迭代/v0.730_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation机械预检.md",
+      "source_doc": "docs/迭代/v0.731_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_estimand_information_value_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.730_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation机械预检.md",
-        "studies/knowledge_first_newborn_packet_sender_cost_mediation_preflight_v1/preflight.json",
-        "docs/迭代/v0.729_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_information_value_source-first审查.md"
+        "docs/迭代/v0.731_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_estimand_information_value_source-first审查.md",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_estimand_review_v1/review.json",
+        "docs/迭代/v0.730_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
-        "Zero Simulation in estimand review.",
-        "Define all32 fixed-window estimands before running any scientific M arm.",
-        "Do not optimize an estimand only around the two known treatment-only deaths; packet-triggered subsets remain support only.",
-        "Dead-source handling and packet-absent exact-zero semantics must be frozen explicitly.",
-        "No repricing/new fresh/Selection/V7."
+        "Zero Simulation in estimand review; no new M outcome is executed/read.",
+        "Preserve the original32 natural-exposure cohort as context, but exclude the three v0.730 M-consumed development sources from any new effect estimate.",
+        "Freeze the remaining29 M-unseen checkpoints without replacement, panel rebalance or packet-support floor.",
+        "Use one-shot first exact-source production-admitted packet refund; all later source packets retain production cost.",
+        "Primary is fixed24 post-step source-energy mean M1-T with dead-after-death zero; max is rejected and endpoint/survival remain support.",
+        "No repricing/new fresh/Selection/V7; internal holdout is not independent confirmation."
       ],
       "protocol": {
-        "candidate_estimands": [
-          "survival_adjusted_policy_energy_auc24",
-          "endpoint_energy24",
-          "endpoint_survival24"
+        "review_canonical_sha256": "cc10d33d404112cc01dc2c144f977265a3d6a0da04de822c582d504757b72f93",
+        "natural_exposure_context_count": 32,
+        "development_M_consumed_seeds": [
+          66100103,
+          66100107,
+          66100220
         ],
+        "M_unseen_holdout_seeds": [
+          66100104,
+          66100110,
+          66100111,
+          66100112,
+          66100119,
+          66100124,
+          66100127,
+          66100129,
+          66100130,
+          66100131,
+          66100132,
+          66100206,
+          66100208,
+          66100209,
+          66100210,
+          66100211,
+          66100212,
+          66100213,
+          66100214,
+          66100215,
+          66100216,
+          66100217,
+          66100218,
+          66100219,
+          66100221,
+          66100222,
+          66100225,
+          66100226,
+          66100229
+        ],
+        "holdout_panel_counts": {
+          "P1": 11,
+          "P2": 18
+        },
+        "selected_primary": "M1_MINUS_T_MEAN24_POST_STEP_SOURCE_ENERGY",
+        "selected_intervention": "M1_FIRST_PRODUCTION_ADMITTED_EXACT_SOURCE_PACKET_POST_ADMISSION_REFUND_ONLY",
+        "later_source_packet_cost": "PRODUCTION_COST_RESTORED",
         "simulation_runs": 0,
         "scientific_checkpoint_assay_authorized": false,
         "intervention_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-ESTIMAND-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation retention-estimand information-value review.",
+      "result_summary": "Zero-Simulation re-review corrects two design problems before any scientific M extension: the three v0.730 M-consumed development sources are removed from new effect estimation, leaving29 M-unseen natural-exposure checkpoints (P1=11,P2=18), and the mechanically blind max primary is replaced by fixed24 post-step source-energy mean. M1 refunds only the first production-admitted exact-source packet; later packets pay production cost. This remains an internal post-outcome holdout, not independent confirmation.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL_PIPELINE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL_PIPELINE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_FIRST_PACKET_ONLY_REFUND_POST_STEP_RETENTION_PIPELINE_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Development-qualify a one-shot first-source-packet post-admission refund and direct post-step energy observer/pipeline before any of the29 M-unseen checkpoint outcomes are executed.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_ESTIMAND_INFORMATION_VALUE_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.731_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_estimand_information_value_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.731_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_estimand_information_value_source-first审查.md",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_estimand_review_v1/review.json",
+        "docs/迭代/v0.730_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development/apparatus cases only; do not execute any of the29 M-unseen holdout M1 arms.",
+        "Exercise one-shot refund state and prove later exact-source packets retain production cost using a controlled mechanical path.",
+        "Direct post-step source energy must close exactly against endpoint/income/effective-outflow telescoping.",
+        "Known development T paths may be rebuilt for apparatus identity only and remain excluded from scientific effect estimation.",
+        "No target freeze or holdout execution until this node is canonical complete.",
+        "No shared runtime/config change, repricing, new fresh, Selection or V7."
+      ],
+      "protocol": {
+        "M_unseen_holdout_count": 29,
+        "development_M_consumed_count": 3,
+        "followup_steps": 24,
+        "primary": "M1_MINUS_T_MEAN24_POST_STEP_SOURCE_ENERGY",
+        "scientific_holdout_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-ESTIMAND-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending development-only first-packet refund and post-step retention pipeline preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

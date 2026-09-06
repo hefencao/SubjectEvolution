@@ -7962,6 +7962,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-PREFLIGHT"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_ESTIMAND_INFORMATION_VALUE_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-ESTIMAND-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_ESTIMAND_INFORMATION_VALUE_SOURCE_FIRST",
+      "status": "SELECT_M_UNSEEN29_FIRST_PACKET_ONLY_POST_STEP_RETENTION_PIPELINE_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.731_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_estimand_information_value_source-first审查.md",
+      "decision": "Preserve all32 fresh66100 natural-exposure sources as context but exclude the three v0.730 M-consumed development sources from any new effect estimate. Freeze the remaining29 M-unseen checkpoints as an internal holdout, replace max/policy-only primary with fixed24 post-step source-energy mean, and use a one-shot first production-admitted exact-source packet refund so later packets retain production cost. Do not run the holdout until a development-only pipeline preflight and separate target freeze are canonical; no repricing or independent-confirmation claim.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-ESTIMAND-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL_PIPELINE"
     }
   ]
 }
