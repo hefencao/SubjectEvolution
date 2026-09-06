@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_DOWNSTREAM_OUTFLOW_DIVERGENCE_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_INFORMATION_VALUE_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_INFORMATION_VALUE_SOURCE_FIRST"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION"
   ],
   "experiments": [
     {
@@ -44908,36 +44908,85 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_INFORMATION_VALUE_SOURCE_FIRST",
       "type": "INFORMATION_VALUE_REVIEW",
-      "status": "PENDING_PACKET_SENDER_COST_MEDIATION_INFORMATION_VALUE_SOURCE_FIRST",
+      "status": "COMPLETE_FROZEN32_POST_ADMISSION_SOURCE_LOCAL_REFUND_DESIGN_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Determine whether the32 frozen fresh66100 natural-exposure checkpoints can support an all-source packet-sender-cost mediation assay that preserves ordinary SIGNAL/packet content and isolates physical sender debit before any new fresh or repricing.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_DOWNSTREAM_OUTFLOW_DIVERGENCE_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.728_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_downstream_outflow_divergence_source-first审查.md",
+      "source_doc": "docs/迭代/v0.729_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_information_value_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.729_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_information_value_source-first审查.md",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_information_value_review_v1/review.json",
         "docs/迭代/v0.728_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_downstream_outflow_divergence_source-first审查.md",
-        "studies/knowledge_first_newborn_energy_conversion_cap_downstream_outflow_review_v1/review.json",
-        "docs/迭代/v0.642_post_86d_natural_epistemic_readback_activation_composition机械预检.md"
+        "docs/迭代/v0.617_knowledge_thought_token_packet_shared_implementation_admission_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
-        "Zero Simulation in information-value review; do not replay fresh66100 yet.",
-        "Use all32 frozen natural exposure sources if a mediation assay is admitted; never select only the two treatment-only death seeds.",
-        "Prefer a cost-only mediation that preserves ordinary SIGNAL and packet content/eligibility; packet-off is not an acceptable substitute for physical-cost isolation.",
-        "Audit whether frozen exposure checkpoints plus deterministic paired continuation provide sufficient common-prehistory authority before allocating new fresh.",
+        "Zero Simulation in information-value review; no replay yet.",
+        "Use all32 frozen natural exposure checkpoints in any later assay; no outcome-selected subset.",
+        "Packet mediation must preserve production affordability/current packet sidecar and ordinary SIGNAL; packet-off or pre-freeze zero-cost are invalid substitutes.",
+        "Treat any checkpoint assay as post-outcome mechanistic follow-up, not independent confirmation.",
         "No packet/conversion/central/environment/reproduction repricing, Selection or V7."
       ],
       "protocol": {
         "frozen_exposure_sources": 32,
+        "selected_arm_design": [
+          "C",
+          "T",
+          "M"
+        ],
+        "mediation_primary": "M_MINUS_T_MAX_POLICY_VISIBLE_ENERGY",
+        "post_admission_source_local_refund": true,
+        "fresh_prehistory_rerun": false,
         "simulation_runs": 0,
         "fresh_family_allocated": false,
         "intervention_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-DOWNSTREAM-OUTFLOW-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-DOWNSTREAM-OUTFLOW-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-INFORMATION-VALUE"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation packet sender-cost mediation information-value review.",
+      "result_summary": "Zero-Simulation review selects all32 frozen natural-exposure checkpoints for a three-arm post-outcome mechanistic follow-up. M keeps the v0.727 conversion-cap removal, executes production packet eligibility/1.14 affordability and freezes the exact packet sidecar first, then refunds only the exact first-newborn sender debit for actually attached packets while preserving ordinary SIGNAL/projection and receiver cost. Packet-off, pre-affordability zero-cost, all-entity refund and two-death-seed selection are rejected. Mechanical preflight is required before any checkpoint assay; no production repricing is authorized.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_PACKET_SENDER_COST_MEDIATION_MECHANICAL_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically prove exact-source post-admission packet sender debit refund preserves current packet sidecar/ordinary SIGNAL and can rebuild frozen v0.727 T authority before any all32 checkpoint assay.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_INFORMATION_VALUE_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.729_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_information_value_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.729_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_information_value_source-first审查.md",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_information_value_review_v1/review.json",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/pipeline.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development/checkpoint mechanics only; do not run a32-source scientific mediation panel in this node.",
+        "Verify production affordability/attachment occurs before refund and first intervention packet sidecar identity is exact.",
+        "Refund exact first-newborn sender only; preserve ordinary SIGNAL, signal projections, receiver packet cost and other entities.",
+        "Include at least one packet-positive controlled or frozen-checkpoint exercise and one packet-absent M==T exact control.",
+        "Rebuild frozen v0.727 T trajectory exactly from checkpoint before admitting a scientific checkpoint assay.",
+        "No parameter repricing, new fresh, Selection or V7."
+      ],
+      "protocol": {
+        "scientific_checkpoint_assay_authorized": false,
+        "fresh_family_allocated": false,
+        "shared_runtime_change": false,
+        "intervention_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-INFORMATION-VALUE"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending packet sender-cost mediation mechanical preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

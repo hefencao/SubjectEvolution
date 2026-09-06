@@ -24724,6 +24724,39 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-ASSESSMENT"
       ],
       "claim_boundary": "Zero-Simulation localization only. Two catastrophic treatment-specific outflow jumps strongly match the1.14 packet sender cost with reproduction excluded, but frozen raw lacks Action/SignalEvent/packet event identity. This does not authorize packet repricing or prove the exact mediation path."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-INFORMATION-VALUE",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_INFORMATION_VALUE_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FROZEN32_SOURCE_LOCAL_POST_ADMISSION_PACKET_COST_REFUND_DESIGN_SELECTED",
+      "source_doc": "docs/迭代/v0.729_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_information_value_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "68078916f426ef4ab5921a50ceacedbb42e803b7559a753637671e1738be3dca",
+        "frozen_exposure_checkpoint_count": 32,
+        "arms": [
+          "C",
+          "T",
+          "M"
+        ],
+        "mediation_primary": "M_MINUS_T_MAX_POLICY_VISIBLE_ENERGY",
+        "production_affordability_preserved": true,
+        "current_packet_sidecar_preserved_at_intervention_boundary": true,
+        "fresh_prehistory_rerun": false,
+        "post_outcome_mechanistic_followup": true,
+        "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.729_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_information_value_source-first审查.md",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_information_value_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-DOWNSTREAM-OUTFLOW-REVIEW"
+      ],
+      "claim_boundary": "Design/information-value evidence only. The proposed refund can isolate sender debit after production packet admission, but no mediation outcome has been run. Any later checkpoint assay is post-outcome mechanistic follow-up and cannot independently authorize production repricing."
     }
   ]
 }
