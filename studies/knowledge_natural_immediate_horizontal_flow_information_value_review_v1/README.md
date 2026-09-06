@@ -1,0 +1,3 @@
+# Natural immediate horizontal flow information-value review v1
+
+v0.756 zero-Simulation source review. It audits whether the v0.755 same-generation horizontal funnel is ready for fresh natural qualification. The review finds a profile-composition debt rather than a network failure: the current F1 standing bootstrap is still86D/legacy-flat and the immediate111D ecological profile still uses legacy-flat input-address mutation, while the accepted natural authority is operation-factorized binding with the existing0.65/0.65 field rates and the FULL-accepted111D epistemic descriptor. Fresh science is blocked until a nonfresh mechanical composition preflight closes that mismatch.

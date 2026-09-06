@@ -25638,6 +25638,57 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
       ],
       "claim_boundary": "Mechanical observer qualification only. Development seed755001 is fixed and outcome-independent but supplies no population prevalence claim. Its nonzero packet/ingress and zero epistemic-address coexposure only establish that the observer separates funnel layers. No mutation rescue, fresh science, utility, readback maturation, Selection/V7 or shared runtime intervention is authorized."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-FLOW-INFORMATION-VALUE-ADDRESS-PROFILE",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_INFORMATION_VALUE",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FRESH_BLOCKED_BY_KNOWLEDGE_ON_ADDRESS_PROFILE_COMPOSITION_DEBT",
+      "source_doc": "docs/迭代/v0.756_natural_immediate_horizontal_flow_information_value_and_address_profile_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "b2bc9e5ca7703475a443eef9ce7c1d478bfd0c3b532356a0b51f5cbe74899bf0",
+        "source_fact_passed": 17,
+        "source_fact_total": 17,
+        "next_contract_passed": 15,
+        "next_contract_total": 15,
+        "v0755_development_zero_address_natural_negative": false,
+        "current_standing_width": 86,
+        "current_standing_epistemic_ingress": false,
+        "current_standing_schema": "legacy-flat-v1",
+        "current_immediate_ecological_width": 111,
+        "current_immediate_ecological_schema": "legacy-flat-v1",
+        "accepted_operations_profile_available": true,
+        "accepted_rate_authority": [
+          0.75,
+          0.01,
+          0.65,
+          0.65
+        ],
+        "v0567_generic_source_support": [
+          13,
+          32
+        ],
+        "v0629_controlled_presence_supply": 50,
+        "v0629_controlled_token_unique_supply": 53,
+        "fresh_panel_authorized": false,
+        "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_ADDRESS_PROFILE_COMPOSITION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.756_natural_immediate_horizontal_flow_information_value_and_address_profile_source-first审查.md",
+        "studies/knowledge_natural_immediate_horizontal_flow_information_value_review_v1/README.md",
+        "studies/knowledge_natural_immediate_horizontal_flow_information_value_review_v1/review.py",
+        "studies/knowledge_natural_immediate_horizontal_flow_information_value_review_v1/review.json",
+        "studies/knowledge_natural_immediate_horizontal_flow_information_value_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-IMMEDIATE-HORIZONTAL-FLOW-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING"
+      ],
+      "claim_boundary": "Zero-Simulation source/profile review only. It identifies a Knowledge-ON activation-composition mismatch and blocks fresh science. It does not establish natural epistemic-address prevalence, network failure, mutation-rate insufficiency, utility/fitness benefit, Selection/V7 or any shared runtime intervention."
     }
   ]
 }

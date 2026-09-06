@@ -8239,6 +8239,19 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_INFORMATION_VALUE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-FLOW-INFORMATION-VALUE-ADDRESS-PROFILE",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_INFORMATION_VALUE",
+      "status": "BLOCK_FRESH_PANEL_COMPOSE_ACCEPTED_111D_OPERATIONS_PROFILE_NEXT",
+      "source_doc": "docs/迭代/v0.756_natural_immediate_horizontal_flow_information_value_and_address_profile_source-first审查.md",
+      "decision": "Do not run a fresh natural horizontal panel on the v0.755 profile. The receiver-address layer is confounded by a known profile-composition debt: historical86D legacy-flat standing supply and111D legacy-flat ecological mutation are not the accepted natural epistemic address authority. First mechanically compose the FULL-accepted111D descriptor with schema-factorized-operations-v1 and existing generic0.75/0.01 owner plus0.65/0.65 presence/address rates. Do not raise rates, preplant addresses, modify the network or treat development seed755001 as prevalence evidence.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-FLOW-INFORMATION-VALUE-ADDRESS-PROFILE",
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING"
+      ],
+      "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_ADDRESS_PROFILE_COMPOSITION"
     }
   ]
 }

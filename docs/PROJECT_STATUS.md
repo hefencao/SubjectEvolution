@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.755 已机械资格化 same-generation natural immediate epistemic funnel observer：**19/19 contracts PASS**，controlled positive 可见 packet freeze→physical delivery→receiver commit/ingress→epistemic address；固定、结果无关 development seed `755001` 上 observer/no-observer 24-tick F1 record SHA exact相同。该development trajectory自然出现223个pending-token emission、14次packet freeze、6次delivered/committed immediate ingress，但active receiver epistemic-address/coexposure为0；这些数字只证明funnel可分层观察，不是population prevalence或Knowledge negative。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_INFORMATION_VALUE`，先0-Simulation审查standing/ecological address supply authority与fresh denominator，禁止看到development 0 address就调mutation或直接跑formal。
+v0.756 已完成 zero-Simulation information-value/source-authority review，并正式**阻断当前profile上的fresh panel**。原因不是v0.755 development的0 address本身，而是发现 Knowledge-ON address profile 没有把已接受机制组合起来：F1 standing bootstrap仍是 **86D + epistemic disabled + legacy-flat**；v0.755 immediate ecological runtime虽已111D，却仍是 **legacy-flat + presence=0**。与此同时，operation-factorized input binding 已FULL接受，generic rate authority已冻结为 standing/ecological owner `0.75/0.01`、presence/address `0.65/0.65`，v0.567 fresh source-health为13/32，v0.626又FULL接受111D epistemic descriptor。下一 P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_ADDRESS_PROFILE_COMPOSITION`，只做nonfresh机械组合；不得提mutation率、预植positive receiver或消费fresh。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.755 passive funnel observer已在controlled positive与fixed natural development两侧机械闭合，并证明零副作用；当前转入information-value/source-authority review。same-generation flow仍是active Knowledge主线，inherited readback maturation继续PARK。
+- `[MAIN-EXP]`：v0.756 以17/17 source facts、15/15 contracts把v0.755的0 address重新定位为**activation/profile composition debt**，不是network/mutation negative。fresh horizontal science保持BLOCK；下一单元只把accepted111D descriptor + operations schema +既有generic rates正确组合到Knowledge-ON standing/ecological profile。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

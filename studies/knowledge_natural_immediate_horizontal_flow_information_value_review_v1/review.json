@@ -1,0 +1,79 @@
+{
+  "candidate_disposition": {
+    "compose_accepted_operations_profile_for_knowledge_on": {
+      "decision": "SELECT_NEXT",
+      "reason": "This reuses already accepted mechanism, rates and111D descriptor and repairs only the experiment activation composition before fresh science."
+    },
+    "raise_mutation_rate_or_preplant_epistemic_addresses": {
+      "decision": "REJECT",
+      "reason": "Generic operation rates are already source-authorized and fresh source-health qualified; preplanting or retuning would answer a different question."
+    },
+    "run_fresh_panel_on_current_v0755_profile": {
+      "decision": "REJECT",
+      "reason": "A negative or sparse receiver-address result would mix natural formation with a known profile-authority mismatch: founders start from86D standing variation and ecological births use legacy-flat rather than the accepted operations authority."
+    },
+    "treat_legacy_flat111_as_natural_authority": {
+      "decision": "REJECT",
+      "reason": "v0.623 explicitly rejected flat epistemic sampling as width-coupled; it remains compat/control."
+    }
+  },
+  "canonical_sha256": "b2bc9e5ca7703475a443eef9ce7c1d478bfd0c3b532356a0b51f5cbe74899bf0",
+  "classification": "FRESH_NATURAL_HORIZONTAL_PANEL_BLOCKED_BY_ADDRESS_PROFILE_COMPOSITION_DEBT_ACCEPTED_111D_OPERATION_FACTORIZED_PROFILE_PREFLIGHT_NEXT",
+  "diagnosis": {
+    "accepted_resolution": "Compose the already-FULL-accepted operations schema with existing generic rate anchors: standing/ecological owner incidence0.75/0.01, presence/address field gates0.65/0.65, old disable-q0, and the accepted111D epistemic descriptor.",
+    "development_zero_address": "NOT_A_NATURAL_NEGATIVE",
+    "ecological_supply": "AUTHORITY_MISMATCH: immediate Knowledge-ON runtime is111D but still uses legacy-flat-v1; flat sampling can mechanically hit epistemic ports, but that path was explicitly rejected as the long-term addressability authority.",
+    "fresh_population_claim": false,
+    "mutation_rate_insufficiency_claim": false,
+    "network_or_architecture_defect_claim": false,
+    "standing_supply": "COMPOSITION_GAP: _prime_learning_standing_variation constructs the historical 86D F1 standing config directly, so Knowledge-ON founders cannot receive accepted epistemic addresses from the standing bootstrap."
+  },
+  "fresh_scientific_runs": 0,
+  "intervention_authorized": false,
+  "new_mechanism_admitted": false,
+  "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_ADDRESS_PROFILE_COMPOSITION",
+  "next_contract_passed": 15,
+  "next_contract_total": 15,
+  "next_preflight_contract": {
+    "enable111d_epistemic_descriptor_in_ecological_composition": true,
+    "enable111d_epistemic_descriptor_in_standing_composition": true,
+    "fresh_panel_denominators_must_be_outcome_independent": true,
+    "later_readback_remains_disabled": true,
+    "legacy_flat_remains_compat_not_natural_authority": true,
+    "mechanical_preflight_before_fresh_preregistration": true,
+    "no_fresh_identity_selected": true,
+    "no_mutation_rate_rescue": true,
+    "no_preplanted_positive_receiver": true,
+    "no_shared_runtime_change_expected": true,
+    "reuse_operations_schema_no_new_mutation_mechanism": true,
+    "reuse_presence_address_rates_065": true,
+    "reuse_standing_owner075_ecological_owner001": true,
+    "utility_fitness_selection_v7_hold": true,
+    "zero_simulation": true
+  },
+  "schema": "se-natural-immediate-horizontal-flow-information-value-review-v1",
+  "selection_v7_authorized": false,
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "source_fact_passed": 17,
+  "source_fact_total": 17,
+  "source_facts": {
+    "accepted_operations_schema_is_available": true,
+    "controlled_immediate_causal_penetration_robust": true,
+    "current_f1_ecological_base_still_legacy_flat": true,
+    "current_f1_standing_epistemic_ingress_disabled": true,
+    "current_f1_standing_still_legacy_flat": true,
+    "current_f1_standing_width_is86": true,
+    "epistemic_descriptor_shared_full_accepted": true,
+    "flat_epistemic_candidate_previously_rejected_for_width_coupling": true,
+    "operation_ecological_source_health_qualified": true,
+    "operation_factorization_rate_authority_exists": true,
+    "operation_profile_mechanically_qualified": true,
+    "v0629_controlled_supply_used_operations_profile": true,
+    "v0755_development_zero_address_is_not_prevalence_gate": true,
+    "v0755_immediate_ecological_still_legacy_flat": true,
+    "v0755_immediate_runtime_width_is111": true,
+    "v0755_observer_exact_parity": true,
+    "v0755_preflight_exact": true
+  }
+}
