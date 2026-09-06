@@ -14,7 +14,7 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.729 已选择 packet sender-cost mediation 的最窄设计：复用全部32个 fresh66100 natural-exposure checkpoint，三臂 C/T/M；M先按production 1.14 affordability冻结packet sidecar，再只refund exact first-newborn sender已实际支付的debit，ordinary SIGNAL/projection、packet content与receiver cost保持不变。packet-off、pre-freeze cost=0、all-entity refund与只挑两个death seed均被拒绝。该follow-up是post-outcome mechanism study，不是独立confirmation。下一 P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION`。
+v0.730 已机械验证post-admission source-local 1.14 refund：frozen T可exact rebuild，T/M第一次source packet的ActionEvent/payload identity一致，非source packet不refund，packet-absent control M==T exact。但原计划的`M-T max policy energy`在两个packet-positive apparatus case中均为0，因为原T peak发生在packet debit之前；peak对retention mediation机械失明。下一 P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_ESTIMAND_INFORMATION_VALUE_SOURCE_FIRST`，先冻结fixed24 retention-sensitive estimand，再决定all32 checkpoint assay。
 
 ## 4. 类型化任务进度树
 - `[MAIN-EXP]`：fresh66100已永久consumed并完成conversion-cap causal assessment；v0.728进一步定位packet sender-cost signature，下一节点只做zero-Simulation mediation information-value review，不分配新fresh。

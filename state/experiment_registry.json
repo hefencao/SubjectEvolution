@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_INFORMATION_VALUE_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_ESTIMAND_INFORMATION_VALUE_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -44956,37 +44956,97 @@
     {
       "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_PACKET_SENDER_COST_MEDIATION_MECHANICAL_PREFLIGHT",
+      "status": "COMPLETE_PACKET_REFUND_MECHANICS_VALID_PEAK_MEDIATION_ESTIMAND_BLIND_RETENTION_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically prove exact-source post-admission packet sender debit refund preserves current packet sidecar/ordinary SIGNAL and can rebuild frozen v0.727 T authority before any all32 checkpoint assay.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_INFORMATION_VALUE_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.729_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_information_value_source-first审查.md",
+      "source_doc": "docs/迭代/v0.730_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.729_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_information_value_source-first审查.md",
-        "studies/knowledge_first_newborn_packet_sender_cost_mediation_information_value_review_v1/review.json",
-        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/pipeline.py"
+        "docs/迭代/v0.730_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation机械预检.md",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_preflight_v1/preflight.json",
+        "docs/迭代/v0.729_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_information_value_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
-        "Development/checkpoint mechanics only; do not run a32-source scientific mediation panel in this node.",
-        "Verify production affordability/attachment occurs before refund and first intervention packet sidecar identity is exact.",
-        "Refund exact first-newborn sender only; preserve ordinary SIGNAL, signal projections, receiver packet cost and other entities.",
-        "Include at least one packet-positive controlled or frozen-checkpoint exercise and one packet-absent M==T exact control.",
-        "Rebuild frozen v0.727 T trajectory exactly from checkpoint before admitting a scientific checkpoint assay.",
-        "No parameter repricing, new fresh, Selection or V7."
+        "Mechanical/checkpoint exercise only; outcome-selected packet-positive seeds are apparatus cases, not scientific support.",
+        "Frozen v0.727 T trajectory must rebuild exactly before M interpretation.",
+        "First source packet sidecar identity must match before refund; refund only exact source sender debit.",
+        "Packet-absent control must remain M==T exact.",
+        "Do not run the all32 checkpoint mediation panel until retention-sensitive estimand review replaces the mechanically blind peak primary.",
+        "No repricing, new fresh, Selection or V7."
       ],
       "protocol": {
+        "packet_positive_mechanical_seeds": [
+          66100107,
+          66100220
+        ],
+        "packet_absent_control_seed": 66100103,
+        "packet_refund": 1.14,
+        "frozen_T_exact": true,
+        "first_packet_identity_exact": true,
+        "packet_absent_M_equals_T": true,
+        "peak_mediation_delta_in_positive_cases": [
+          0.0,
+          0.0
+        ],
         "scientific_checkpoint_assay_authorized": false,
-        "fresh_family_allocated": false,
+        "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
         "intervention_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-INFORMATION-VALUE"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-INFORMATION-VALUE",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending packet sender-cost mediation mechanical preflight.",
+      "result_summary": "Checkpoint mechanics validate source-local post-admission 1.14 packet refund: frozen T rebuilds exactly, first packet ActionEvent/payload identity is exact before refund, non-source packets are not refunded, and packet-absent control is M==T exact. However M-T max-policy delta is exactly0 in both packet-positive apparatus cases because the v0.727 T peak occurs before the packet debit; the proposed peak mediation primary is mechanically blind. Retention-sensitive estimand review is required before any all32 checkpoint assay.",
+      "development_seeds": [
+        66100107,
+        66100220,
+        66100103
+      ],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_ESTIMAND_INFORMATION_VALUE_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_ESTIMAND_INFORMATION_VALUE_SOURCE_FIRST",
+      "type": "INFORMATION_VALUE_REVIEW",
+      "status": "PENDING_PACKET_SENDER_COST_MEDIATION_RETENTION_ESTIMAND_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Choose a fixed24 all32 retention-sensitive M-T estimand that is mechanistically aligned with post-peak packet debit while avoiding outcome-selected endpoint tuning before any scientific checkpoint assay.",
+      "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION",
+      "source_doc": "docs/迭代/v0.730_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.730_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation机械预检.md",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_preflight_v1/preflight.json",
+        "docs/迭代/v0.729_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_information_value_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation in estimand review.",
+        "Define all32 fixed-window estimands before running any scientific M arm.",
+        "Do not optimize an estimand only around the two known treatment-only deaths; packet-triggered subsets remain support only.",
+        "Dead-source handling and packet-absent exact-zero semantics must be frozen explicitly.",
+        "No repricing/new fresh/Selection/V7."
+      ],
+      "protocol": {
+        "candidate_estimands": [
+          "survival_adjusted_policy_energy_auc24",
+          "endpoint_energy24",
+          "endpoint_survival24"
+        ],
+        "simulation_runs": 0,
+        "scientific_checkpoint_assay_authorized": false,
+        "intervention_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation retention-estimand information-value review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

@@ -7951,6 +7951,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-INFORMATION-VALUE"
       ],
       "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION",
+      "status": "ACCEPT_REFUND_APPARATUS_REJECT_PEAK_MEDIATION_PRIMARY_REVIEW_RETENTION_ESTIMAND",
+      "source_doc": "docs/迭代/v0.730_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation机械预检.md",
+      "decision": "Accept the exact-source post-admission packet sender refund apparatus: frozen T rebuilds exactly, first packet sidecar identity matches before refund, non-source packets retain cost, and packet-absent M is exact T. Reject M-T max policy-visible energy as the mediation primary because both packet-positive mechanical cases have zero max delta despite large retention/survival sensitivity; review fixed24 retention estimands before any all32 assay.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_ESTIMAND_INFORMATION_VALUE_SOURCE_FIRST"
     }
   ]
 }

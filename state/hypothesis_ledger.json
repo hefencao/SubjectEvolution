@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION"
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_ESTIMAND_INFORMATION_VALUE_SOURCE_FIRST"
       ],
-      "note": "v0.729 selects all32 frozen natural-exposure checkpoints for a post-outcome C/T/M packet sender-cost mediation design. M preserves production 1.14 affordability and packet sidecar first, then refunds only the exact first-newborn sender debit; packet-off/pre-freeze zero-cost/outcome-selected two-seed assays are rejected. This is mechanistic follow-up, not independent confirmation; mechanical preflight is next and no repricing is authorized."
+      "note": "v0.730 mechanically validates exact-source post-admission1.14 refund and exact frozen-T replay, with packet-absent M==T. But M-T max-policy is exactly0 in both packet-positive apparatus cases because the original treatment peak precedes packet debit; peak is therefore a mechanically blind mediation primary. Next is zero-Simulation fixed24 retention-estimand review; no scientific M panel or repricing is authorized."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_ESTIMAND_INFORMATION_VALUE_SOURCE_FIRST"
   ],
   "note": "v0.680 selects study-local lifecycle observation rather than any readback/environment/runtime intervention."
 }
