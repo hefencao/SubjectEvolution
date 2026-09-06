@@ -7038,6 +7038,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-STRUCTURAL-SUPPLY-ASSESSMENT"
       ],
       "next_p0": "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_QUALIFICATION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-QUALIFICATION-REVIEW",
+      "experiment_id": "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_QUALIFICATION_SOURCE_FIRST",
+      "status": "USE_STUDY_LOCAL_EXACT_OBSERVER_PREFLIGHT_NO_SHARED_INSTRUMENTATION",
+      "source_doc": "docs/迭代/v0.646_post_86d_natural_epistemic_readback_runtime_request_qualification_boundary_source-first审查.md",
+      "decision": "Do not add shared runtime instrumentation and do not infer runtime request from existing exposure-only trace. Preflight a study-local wrapper that captures the one real SubjectVMRuntime.project_epistemic_query call and aligns it with the real transition result without duplicate accounting. Treat projection-paid + threshold-requested + quantized-query-nonzero as the first runtime-request event; keep older-content opportunity and hit separate. Do not reuse650xxx positives or tune thresholds/mutation rates.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-QUALIFICATION-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_OBSERVER"
     }
   ]
 }

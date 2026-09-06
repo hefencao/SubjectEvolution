@@ -28,14 +28,14 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "ASSESS_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY",
-    "status": "COMPLETE_STRUCTURAL_SUPPLY_OBSERVED_BOTH_PANELS_BREADTH_READY_RUNTIME_REQUEST_REVIEW_NEXT",
-    "purpose": "Structural supply/source breadth qualified; move one layer only to source-first runtime request formation review.",
-    "next_p0": "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_QUALIFICATION_SOURCE_FIRST"
+    "id": "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_QUALIFICATION_SOURCE_FIRST",
+    "status": "COMPLETE_EXISTING_TRACE_INSUFFICIENT_STUDY_LOCAL_EXACT_OBSERVER_PREFLIGHT_NEXT",
+    "purpose": "Select study-local exact observer rather than shared instrumentation; preflight it before any fresh runtime-request panel.",
+    "next_p0": "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_OBSERVER"
   },
-  "active_experiment_id": "ASSESS_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY",
+  "active_experiment_id": "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_QUALIFICATION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_QUALIFICATION_SOURCE_FIRST"
+    "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_OBSERVER"
   ],
   "active_iteration_source": "docs/迭代/v0.642_post_86d_natural_epistemic_readback_activation_composition机械预检.md",
   "hard_blocks": [
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-STRUCTURAL-SUPPLY-ASSESSMENT"
+    "DEC-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-QUALIFICATION-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -184,13 +184,15 @@
       "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_ACTIVATION_COMPOSITION",
       "PREREGISTER_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY",
       "EXECUTE_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY",
-      "ASSESS_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
+      "ASSESS_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY",
+      "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_QUALIFICATION_SOURCE_FIRST"
     ],
     "context_docs": [
+      "docs/迭代/v0.646_post_86d_natural_epistemic_readback_runtime_request_qualification_boundary_source-first审查.md",
+      "studies/knowledge_epistemic_readback_runtime_request_qualification_review_v1/review.json",
       "docs/迭代/v0.645_post_86d_natural_epistemic_readback_structural_supply正式评估.md",
-      "docs/迭代/v0.644_post_86d_natural_epistemic_readback_structural_supply_raw执行.md",
-      "studies/knowledge_epistemic_readback_natural_structural_supply_v1/assessor.py",
       "src/se/subject_vm/epistemic_readback.py",
+      "src/se/runtime/subject_vm_epistemic_readback.py",
       "src/se/runtime/subject_vm_activation.py"
     ],
     "paused_nodes": [

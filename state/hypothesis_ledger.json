@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_NATURAL_READBACK_STRUCTURAL_SUPPLY_QUALIFIED_RUNTIME_REQUEST_REVIEW_NEXT",
+      "status": "ACTIVE_NATURAL_READBACK_RUNTIME_REQUEST_OBSERVER_PREFLIGHT_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_QUALIFICATION_SOURCE_FIRST"
+        "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_OBSERVER"
       ],
-      "note": "v0.645 validates fresh650xxx and qualifies ordinary-birth heritable query+request structural supply:25/32 and20/32 sources support, both above8/32. Structural supply is no longer the next bottleneck; runtime activation threshold crossing is still unqualified and must be reviewed separately."
+      "note": "v0.646 closes the observability design: current trace is insufficient, but existing production projection/transition objects expose all request layers and can be captured study-locally without duplicate calls or shared instrumentation. Mechanical observer preflight is next; no fresh runtime-request panel is authorized yet."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_QUALIFICATION_SOURCE_FIRST"
+    "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_OBSERVER"
   ],
-  "note": "Natural later-readback qualification has crossed the structural-supply layer. Next is source-first runtime request formation, not mutation tuning or utility/Selection.650xxx raw is immutable and must never rerun."
+  "note": "Natural readback structural supply is qualified. The next blocker is runtime request observability, not mutation supply. v0.646 selects a study-local exact observer seam; preflight it before any fresh activation panel."
 }
