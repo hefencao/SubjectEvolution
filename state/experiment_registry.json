@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
+  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE"
   ],
   "experiments": [
     {
@@ -43039,16 +43039,16 @@
     {
       "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT",
+      "status": "COMPLETE_REFINED_OWNER_LEDGER_FLOAT_SCALE_RESIDUAL_INFORMATION_VALUE_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Development-refine the mechanically valid Level1 ledger with exact per-source packet-receiver and object-ecology debit owners before any fresh owner-attribution panel.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
-      "source_doc": "docs/迭代/v0.698_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_information_value重审.md",
+      "source_doc": "docs/迭代/v0.699_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_ledger_refinement机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.698_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_information_value重审.md",
-        "studies/knowledge_first_newborn_energy_outflow_owner_information_value_review_v1/review.json",
-        "docs/迭代/v0.697_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_ledger_observer机械预检.md"
+        "docs/迭代/v0.699_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_ledger_refinement机械预检.md",
+        "studies/knowledge_first_newborn_energy_outflow_owner_ledger_refinement_preflight_v1/preflight.json",
+        "docs/迭代/v0.698_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_information_value重审.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -43063,18 +43063,64 @@
           5204,
           5205
         ],
+        "mechanical_contract_passed": 22,
+        "mechanical_contract_total": 22,
+        "preflight_canonical_sha256": "85ba46cdaf86cb45989cc40fe3aeb3ac7e163887c6d003ef55879b2d33a15ded",
+        "seed5204_packet_receive_effective": 0.6400000005960464,
+        "seed5204_refined_residual": 1.2801537741663482e-07,
+        "seed5205_object_interaction_effective": 0.0019999798387289047,
+        "seed5205_custody_transition_effective": 0.01999998651444912,
+        "seed5205_contained_maintenance_effective": 0.040000003296881914,
+        "seed5205_refined_residual": -6.151473975340993e-08,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-OWNER-INFORMATION-VALUE-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-OWNER-INFORMATION-VALUE-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-OWNER-LEDGER-REFINEMENT-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending development-only refined owner ledger.",
+      "result_summary": "Development5204/5205 refined owner ledger passes22/22 and preserves v0.697 Level1/old owners exactly. The formerly unexplained 5204 0.645500 outflow is 0.640000 packet receive +0.000500 object interaction +0.005000 custody transition to float residual 1.28e-7. The 5205 0.0619999 residual is 0.002000 interaction +0.020000 custody transition +0.040000 contained maintenance to float residual -6.15e-8. Apparatus now closes development outflow without shared instrumentation; fresh prevalence/causality remains unqualified.",
       "development_seeds": [
         5204,
         5205
       ],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Determine whether frozen fresh656 raw artifacts already retain enough source/event authority to reconstruct refined packet/object owner or temporal outflow information without rerunning consumed fresh656, and decide the minimum-cost next fresh measurement only if needed.",
+      "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT",
+      "source_doc": "docs/迭代/v0.699_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_ledger_refinement机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.699_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_ledger_refinement机械预检.md",
+        "studies/knowledge_first_newborn_energy_outflow_owner_ledger_refinement_preflight_v1/preflight.json",
+        "docs/迭代/v0.695_post_repair_natural_epistemic_readback_first_newborn_energy_flow_formal_assessment.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "fresh656 is permanently consumed and must never rerun.",
+        "Inspect frozen fresh656 artifacts before designing new fresh measurement.",
+        "Do not transfer development owner prevalence to fresh sources.",
+        "Separate lifetime owner totals from the temporal reserve-crossing question.",
+        "No energy/readback parameter tuning."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-OWNER-LEDGER-REFINEMENT-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending frozen-raw information-value review.",
+      "development_seeds": [],
       "next_experiment_ids": []
     }
   ]

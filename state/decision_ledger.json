@@ -7621,6 +7621,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-OWNER-INFORMATION-VALUE-REVIEW"
       ],
       "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-OWNER-LEDGER-REFINEMENT-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT",
+      "status": "ACCEPT_REFINED_OWNER_LEDGER_REVIEW_FROZEN_FRESH_RAW_BEFORE_NEW_FRESH",
+      "source_doc": "docs/迭代/v0.699_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_ledger_refinement机械预检.md",
+      "decision": "Accept the study-local refined owner ledger as mechanically complete to float scale on development5204/5205. Do not infer fresh owner prevalence or tune costs. Inspect consumed fresh656 frozen raw for reconstructible packet/object/time-profile authority before allocating a new fresh family.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-OWNER-LEDGER-REFINEMENT-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE"
     }
   ]
 }

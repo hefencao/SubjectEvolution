@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
-    "status": "COMPLETE_LEVEL1_PRESERVED_LEVEL2_INCOMPLETE_OWNER_LEDGER_REFINEMENT_NEXT",
-    "purpose": "Re-audit whether the v0.697 Level2 outflow owner taxonomy covers current F1 production debit authority before any fresh attribution.",
-    "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT"
+    "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT",
+    "status": "COMPLETE_REFINED_OWNER_LEDGER_FLOAT_SCALE_RESIDUAL_FROZEN_RAW_REVIEW_NEXT",
+    "purpose": "Development-qualify exact packet receiver and object-ecology debit ownership on top of v0.697 Level1 outflow authority.",
+    "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE"
   },
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
+  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE"
   ],
-  "active_iteration_source": "docs/迭代/v0.698_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_information_value重审.md",
+  "active_iteration_source": "docs/迭代/v0.699_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_ledger_refinement机械预检.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-OWNER-INFORMATION-VALUE-REVIEW"
+    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-OWNER-LEDGER-REFINEMENT-PREFLIGHT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

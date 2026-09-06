@@ -23372,6 +23372,47 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-LEDGER-PREFLIGHT"
       ],
       "claim_boundary": "Source/config review only. It proves omitted enabled debit seams and invalidates Level2 sufficiency for fresh attribution; it does not prove that any particular development or fresh source incurred a packet/object debit, nor identify a causal energy bottleneck."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-OWNER-LEDGER-REFINEMENT-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_LEDGER_REFINEMENT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "REFINED_FIRST_NEWBORN_OWNER_LEDGER_FLOAT_SCALE_CLOSURE",
+      "source_doc": "docs/迭代/v0.699_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_ledger_refinement机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 384,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "85ba46cdaf86cb45989cc40fe3aeb3ac7e163887c6d003ef55879b2d33a15ded",
+        "mechanical_contract_passed": 22,
+        "mechanical_contract_total": 22,
+        "seed5204_total_outflow": 0.8718162775039673,
+        "seed5204_packet_receive_effective": 0.6400000005960464,
+        "seed5204_object_interaction_effective": 0.000500023365020752,
+        "seed5204_custody_transition_effective": 0.004999995231628418,
+        "seed5204_contained_maintenance_effective": 0.0,
+        "seed5204_refined_residual": 1.2801537741663482e-07,
+        "seed5205_total_outflow": 1.3667167127132416,
+        "seed5205_packet_receive_effective": 0.0,
+        "seed5205_object_interaction_effective": 0.0019999798387289047,
+        "seed5205_custody_transition_effective": 0.01999998651444912,
+        "seed5205_contained_maintenance_effective": 0.040000003296881914,
+        "seed5205_refined_residual": -6.151473975340993e-08,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_REFINED_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.699_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_owner_ledger_refinement机械预检.md",
+        "studies/knowledge_first_newborn_energy_outflow_owner_ledger_refinement_preflight_v1/README.md",
+        "studies/knowledge_first_newborn_energy_outflow_owner_ledger_refinement_preflight_v1/preflight.py",
+        "studies/knowledge_first_newborn_energy_outflow_owner_ledger_refinement_preflight_v1/preflight.json",
+        "studies/knowledge_first_newborn_energy_outflow_owner_ledger_refinement_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-OWNER-INFORMATION-VALUE-REVIEW"
+      ],
+      "claim_boundary": "Development apparatus qualification only. It proves these added owner boundaries close the previously unexplained development outflow to float scale; it does not establish their prevalence or causal importance in fresh656 or any new fresh family."
     }
   ]
 }
