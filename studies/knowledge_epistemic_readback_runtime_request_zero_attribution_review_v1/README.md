@@ -1,0 +1,3 @@
+# Runtime-request zero attribution source-first review
+
+This review keeps the failed preregistered gates intact and asks what is still identifiable. The prior neutral supply panel used288 fixed births per seed, while source-absent fresh652 worlds have only median13 births by tick120. The fresh raw omitted a uniform191-step birth opportunity count. Separately, newborn dynamic node state resets to zero and the structural source definition does not constrain next-tick due/state, while readback projection consumes node_state×gate. Therefore neither low source breadth nor zero request should be repaired by parameter tuning before a development-only birth-opportunity/path-state observer.

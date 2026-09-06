@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ZERO_ATTRIBUTION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ZERO_ATTRIBUTION_SOURCE_FIRST"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_OBSERVER"
   ],
   "experiments": [
     {
@@ -41267,14 +41267,16 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ZERO_ATTRIBUTION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_RUNTIME_REQUEST_ZERO_ATTRIBUTION_SOURCE_FIRST",
+      "status": "COMPLETE_BIRTH_OPPORTUNITY_AND_FIRST_ACTIVATION_PATH_STATE_NOT_PARAMETER_IDENTIFIABLE_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Explain the gap between prior neutral structural supply and exact-F1 prospective source breadth, and the zero next-activation projection among available joint sources, before any new intervention.",
       "parent_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
-      "source_doc": "docs/迭代/v0.663_post_repair_natural_epistemic_readback_runtime_request_replacement_panel正式评估.md",
+      "source_doc": "docs/迭代/v0.664_post_repair_natural_epistemic_readback_runtime_request_zero_attribution_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.663_post_repair_natural_epistemic_readback_runtime_request_replacement_panel正式评估.md"
+        "docs/迭代/v0.664_post_repair_natural_epistemic_readback_runtime_request_zero_attribution_source-first审查.md",
+        "docs/迭代/v0.663_post_repair_natural_epistemic_readback_runtime_request_replacement_panel正式评估.md",
+        "studies/knowledge_epistemic_readback_runtime_request_zero_attribution_review_v1/review.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -41284,13 +41286,59 @@
       ],
       "protocol": {
         "fresh_scientific_runs": 0,
-        "shared_runtime_change": false
+        "shared_runtime_change": false,
+        "neutral_fixed_births_per_seed": 288,
+        "fresh_source_absent_tick120_progress_count": 56,
+        "fresh_source_absent_tick120_births_median": 13.0,
+        "fresh_source_absent_tick120_births_mean": 12.946428571428571,
+        "fresh_source_absent_tick120_births_range": [
+          5,
+          21
+        ],
+        "fresh_source_available_count": 8,
+        "fresh_runtime_request_primary_count": 0,
+        "parameter_tuning_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-ASSESSMENT"
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ZERO-ATTRIBUTION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first zero attribution.",
+      "result_summary": "v0.645 uses288 fixed births/seed whereas56 source-absent fresh652 worlds show only median13 births by tick120; raw lacks uniform191-step birth opportunity, so4/32 cannot identify mutation weakness. Newborn dynamic node_state resets while structural source requires only query-port/request-gate presence;0/8 next-activation request therefore cannot identify the0.5 threshold before due/state/contribution/quantization attribution.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_OBSERVER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_OBSERVER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_BIRTH_OPPORTUNITY_AND_FIRST_ACTIVATION_PATH_STATE_OBSERVER_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Development-validate a read-only observer that normalizes natural birth opportunity and decomposes the first activation of prospective readback path nodes without changing runtime/accounting.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ZERO_ATTRIBUTION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.664_post_repair_natural_epistemic_readback_runtime_request_zero_attribution_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.664_post_repair_natural_epistemic_readback_runtime_request_zero_attribution_source-first审查.md",
+        "studies/knowledge_epistemic_readback_runtime_request_zero_attribution_review_v1/review.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development identities only; no fresh panel or rerun.",
+        "Do not change source/request floors,191-step horizon,0.01 mutation,0.5 request threshold or0.8 similarity.",
+        "Observer must not repeat projection or mutate SubjectVM/world/accounting."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "development_only": true
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ZERO-ATTRIBUTION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending development-only birth-opportunity/path-state observer preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

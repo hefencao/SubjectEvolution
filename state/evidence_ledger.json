@@ -22071,6 +22071,48 @@
       "claim_boundary": "Formal runtime-request breadth assessment only. Source breadth fails first; conditional zero request is attribution signal but hit, utility, fitness, Selection and V7 remain unqualified.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_epistemic_readback_natural_runtime_request_panel_v2",
       "assessment_file_sha256": "8906251f727281b8407d813162973b8a43d0b3ef735619207e443d9fde6a6166"
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ZERO-ATTRIBUTION-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ZERO_ATTRIBUTION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "SOURCE_BREADTH_AND_ZERO_REQUEST_NOT_PARAMETER_IDENTIFIABLE_OBSERVER_PREFLIGHT_SELECTED",
+      "source_doc": "docs/迭代/v0.664_post_repair_natural_epistemic_readback_runtime_request_zero_attribution_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "4239215bd7a4c95d204a9858e981789addc4b89e6a81afbcbc454576438642b4",
+        "source_fact_passed": 18,
+        "source_fact_total": 18,
+        "review_contract_passed": 22,
+        "review_contract_total": 22,
+        "neutral_fixed_births_per_seed": 288,
+        "fresh_source_absent_tick120_progress_count": 56,
+        "fresh_source_absent_tick120_births_median": 13.0,
+        "fresh_source_absent_tick120_births_mean": 12.946428571428571,
+        "fresh_source_absent_tick120_births_range": [
+          5,
+          21
+        ],
+        "fresh_source_available_count": 8,
+        "fresh_runtime_request_primary_count": 0,
+        "birth_opportunity_normalization_required": true,
+        "first_activation_path_state_attribution_required": true,
+        "parameter_tuning_authorized": false,
+        "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_OBSERVER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.664_post_repair_natural_epistemic_readback_runtime_request_zero_attribution_source-first审查.md",
+        "studies/knowledge_epistemic_readback_runtime_request_zero_attribution_review_v1/README.md",
+        "studies/knowledge_epistemic_readback_runtime_request_zero_attribution_review_v1/review.py",
+        "studies/knowledge_epistemic_readback_runtime_request_zero_attribution_review_v1/review.json",
+        "studies/knowledge_epistemic_readback_runtime_request_zero_attribution_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-ASSESSMENT"
+      ],
+      "claim_boundary": "Source-first identifiability review only. Low source breadth is not attributed to mutation without normalized birth opportunity, and zero next-activation request is not attributed to the request threshold without due/state/contribution/quantization observation. Runtime request, hit, utility, Selection and V7 remain unqualified."
     }
   ]
 }

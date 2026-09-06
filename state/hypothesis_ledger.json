@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_RUNTIME_REQUEST_SOURCE_BREADTH_AND_ZERO_EXPRESSION_ATTRIBUTION_NEXT",
+      "status": "ACTIVE_RUNTIME_REQUEST_BIRTH_OPPORTUNITY_AND_FIRST_ACTIVATION_PATH_STATE_PREFLIGHT_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL"
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_OBSERVER"
       ],
-      "note": "v0.648 selects prospective exact-F1 first-joint-newborn sources: birth occurs after current activation, so next phase request is future outcome. Readback is not standing-bootstrapped; only0.01 ecological births can create it. Full pipeline preflight is next before fresh identity freeze."
+      "note": "v0.664 separates source breadth from unnormalized natural birth opportunity and zero request from first-activation path expression. No mutation/threshold/horizon tuning is authorized before the development observer preflight."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ZERO_ATTRIBUTION_SOURCE_FIRST"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_OBSERVER"
   ],
   "note": "Runtime-request observer mechanics are closed and a prospective source design is selected. Preflight exact F1 phase wrapping/source capture next; no fresh runtime-request family has been frozen or executed."
 }

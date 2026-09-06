@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.657已收口651xxx single-use raw失败：64/64都在Simulation构造前因runner `_composed_cfg`不接受F1关键字`p=`而失败，64 partial / 0 final，fresh651永久consumed且禁止rerun；没有任何runtime-request scientific outcome。v0.659已用5201 single-process与5202/5203 ProcessPool实际验证v2 runner apparatus，10/10+12/12 PASS。v0.663已正式评估replacement652xxx：P1/P2 source availability均4/32<8/32，primary request均0/32，conditional request均0/4；first failed gate=`SOURCE_AVAILABILITY_BREADTH`。8个available source虽projection paid，但next-activation request_value/query都为0。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ZERO_ATTRIBUTION_SOURCE_FIRST`，同时解释source breadth与activation-expression两层，不后验调参。
+v0.663的replacement652xxx正式结果保持：P1/P2 source availability均4/32<8/32，primary request均0/32，conditional request均0/4。v0.664 source-first review现已18/18 facts +22/22 contracts PASS：v0.645固定288 births/seed，而56个fresh652 source-absent world到tick120仅median13 births（5..21），因此4/32不能在未归一化birth opportunity前归罪mutation；newborn dynamic node_state又在inherit时重置，joint source只保证port/gate结构，所以0/8不能在观察due/state/contribution/quantization前归罪0.5 threshold。唯一P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_OBSERVER`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.663 formal assessment已关闭raw解释；下一节点是source-first zero attribution，禁止rerun/降门槛/延长窗口。
+- `[MAIN-EXP]`：v0.664 zero-attribution review已关闭“直接调参”路线；下一节点是development-only birth-opportunity + first-activation path-state observer preflight。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
