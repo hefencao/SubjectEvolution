@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL_PIPELINE",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_TARGET_FREEZE",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_TARGET_FREEZE"
+    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL"
   ],
   "experiments": [
     {
@@ -45612,16 +45612,17 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_TARGET_FREEZE",
       "type": "PREREGISTRATION_REVIEW",
-      "status": "PENDING_REPLENISHMENT_OBSERVER_TARGET_FREEZE",
+      "status": "COMPLETE_REPLENISHMENT_OBSERVER_TARGET_FROZEN_SINGLE_USE_RAW_REPLAY_NEXT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze the exact32 source/checkpoint identities, T-only passive replenishment funnel, future runner hashes and single-use observer result root before scientific replay.",
       "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL_PIPELINE",
-      "source_doc": "docs/迭代/v0.741_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_panel_pipeline机械预检.md",
+      "source_doc": "docs/迭代/v0.742_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_target冻结.md",
       "context_docs": [
-        "docs/迭代/v0.741_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_panel_pipeline机械预检.md",
-        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_panel_pipeline_preflight_v1/preflight.json",
-        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_information_value_review_v1/review.json"
+        "docs/迭代/v0.742_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_target冻结.md",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_target_freeze_review_v1/review.json",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_panel_v1/target.json",
+        "docs/迭代/v0.741_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_panel_pipeline机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -45633,13 +45634,60 @@
       "protocol": {
         "simulation_runs": 0,
         "scientific_all32_runs": 0,
-        "source_count": 32
+        "source_count": 32,
+        "panel_counts": {
+          "P1": 13,
+          "P2": 19
+        },
+        "target_canonical_sha256": "e11b4ce9e2bef64c1df3d5aea889df19ed4c5268622236952303ba9a1b6e4d22",
+        "target_file_sha256": "980e2e9023d6f73075312cc652af82002c37379eef3d1fd52a92c3a936a5462f",
+        "result_root_absent": true
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-PANEL-PIPELINE-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-PANEL-PIPELINE-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-TARGET-FREEZE"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation target freeze.",
+      "result_summary": "Zero-Simulation target freeze binds the exact32 original natural-saturation source/checkpoint identities, T-only replenishment funnel, future runner hashes and absent single-use result root. validate-only resolves32/32; no scientific observer outcome has run.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL"
+      ]
+    },
+    {
+      "id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL",
+      "type": "RAW_EXECUTION",
+      "status": "PENDING_SINGLE_USE_REPLENISHMENT_OBSERVER_RAW_REPLAY",
+      "evidence_class": "RAW_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Execute the frozen32 T-only passive replenishment observer exactly once and close raw integrity before funnel assessment.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_TARGET_FREEZE",
+      "source_doc": "docs/迭代/v0.742_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_target冻结.md",
+      "context_docs": [
+        "docs/迭代/v0.742_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_target冻结.md",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_target_freeze_review_v1/review.json",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_panel_v1/target.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Invoke canonical run-panel exactly once after target freeze canonical.",
+        "No rerun/resume/source replacement/window extension.",
+        "Raw only; do not summarize HARVEST/replenishment funnel until separate assessor.",
+        "No environment/resource/policy/repricing intervention."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "e11b4ce9e2bef64c1df3d5aea889df19ed4c5268622236952303ba9a1b6e4d22",
+        "source_count": 32,
+        "followup_steps": 24,
+        "max_workers": 16,
+        "single_use": true,
+        "scientific_assessment_performed": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-TARGET-FREEZE"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Pending single-use observer raw replay.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

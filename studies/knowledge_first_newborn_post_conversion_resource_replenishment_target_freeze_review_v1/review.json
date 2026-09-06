@@ -1,0 +1,40 @@
+{
+  "schema": "se-first-newborn-post-conversion-resource-replenishment-target-freeze-review-v1",
+  "target_canonical_sha256": "e11b4ce9e2bef64c1df3d5aea889df19ed4c5268622236952303ba9a1b6e4d22",
+  "target_file_sha256": "980e2e9023d6f73075312cc652af82002c37379eef3d1fd52a92c3a936a5462f",
+  "source_count": 32,
+  "panel_counts": {
+    "P1": 13,
+    "P2": 19
+  },
+  "result_root_absent": true,
+  "source_facts": {
+    "review_exact": true,
+    "preflight_exact": true,
+    "sources32": true,
+    "panels13_19": true,
+    "result_root_absent": true,
+    "runner_hashes5": true
+  },
+  "review_contracts": {
+    "zero_simulation": true,
+    "scientific_all32_runs_zero": true,
+    "target_source_identity_executable": true,
+    "target_runner_identity_pinned": true,
+    "single_use_root_absent": true,
+    "no_support_floor": true,
+    "no_source_replacement": true,
+    "no_window_extension": true,
+    "raw_only_before_assessment": true,
+    "no_intervention": true
+  },
+  "classification": "REPLENISHMENT_OBSERVER_TARGET_FROZEN_SINGLE_USE_RAW_REPLAY_NEXT",
+  "next_component": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL",
+  "simulation_runs": 0,
+  "scientific_all32_runs": 0,
+  "source_fact_passed": 6,
+  "source_fact_total": 6,
+  "review_contract_passed": 10,
+  "review_contract_total": 10,
+  "canonical_sha256": "a71d07fa3a8e68dbb4c5744f5079e26ff2c0a682dffb58533f42bd8e1e0e1685"
+}

@@ -8083,6 +8083,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-PANEL-PIPELINE-PREFLIGHT"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_TARGET_FREEZE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-TARGET-FREEZE",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_TARGET_FREEZE",
+      "status": "FREEZE_REPLENISHMENT_TARGET_EXECUTE_RAW_NEXT",
+      "source_doc": "docs/迭代/v0.742_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_target冻结.md",
+      "decision": "Freeze the exact32 T-only replenishment observer target and single-use result root after apparatus qualification. Proceed to the single raw replay; do not inspect funnel aggregates until separate assessment.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-TARGET-FREEZE"
+      ],
+      "next_p0": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL"
     }
   ]
 }

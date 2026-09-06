@@ -25153,6 +25153,33 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-INFORMATION-VALUE-REVIEW"
       ],
       "claim_boundary": "Development apparatus only; no32-source replenishment science or intervention authority."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-TARGET-FREEZE",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_TARGET_FREEZE",
+      "evidence_class": "PREREGISTRATION",
+      "status": "REPLENISHMENT_OBSERVER_TARGET_FROZEN",
+      "source_doc": "docs/迭代/v0.742_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_target冻结.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "target_canonical_sha256": "e11b4ce9e2bef64c1df3d5aea889df19ed4c5268622236952303ba9a1b6e4d22",
+        "target_file_sha256": "980e2e9023d6f73075312cc652af82002c37379eef3d1fd52a92c3a936a5462f",
+        "source_count": 32,
+        "result_root_absent": true,
+        "scientific_all32_runs": 0,
+        "next_component": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.742_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_target冻结.md",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_target_freeze_review_v1/review.json",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_panel_v1/target.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-PANEL-PIPELINE-PREFLIGHT"
+      ],
+      "claim_boundary": "Target freeze only; no32-source observer outcome or intervention authority."
     }
   ]
 }
