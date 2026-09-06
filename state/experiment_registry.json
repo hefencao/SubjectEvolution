@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_FORMAL_RUNNER",
+  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_CHECKPOINT_BINDING",
   "next_experiment_ids": [
     "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE"
   ],
@@ -45154,11 +45154,11 @@
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze the29 M-unseen checkpoint identities, one-shot M1/T runner identity and fixed24 post-step retention assessment contract before any holdout execution.",
-      "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_FORMAL_RUNNER",
+      "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_CHECKPOINT_BINDING",
       "source_doc": "docs/迭代/v0.732_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel_pipeline机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.733_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_formal_runner机械预检.md",
-        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_formal_runner_preflight_v1/preflight.json",
+        "docs/迭代/v0.734_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_checkpoint_target_binding机械预检.md",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_checkpoint_binding_preflight_v1/preflight.json",
         "docs/迭代/v0.731_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_estimand_information_value_source-first审查.md"
       ],
       "exploration_refs": [],
@@ -45225,6 +45225,57 @@
       ],
       "formal_evidence": false,
       "result_summary": "Development-only formal-shell preflight runs the exact future pipeline through a real2-worker ProcessPool on the three already M-consumed sources. All T branches rebuild frozen authority, worker imports resolve the active worktree, atomic finalization closes3/3 with0 partial, and a second same-root call fails closed before workers. All29 M-unseen outcomes remain unread; target freeze is now mechanically eligible.",
+      "development_seeds": [
+        66100107,
+        66100220,
+        66100103
+      ],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_CHECKPOINT_BINDING"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_CHECKPOINT_BINDING",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "COMPLETE_CHECKPOINT_RAW_IDENTITY_EXECUTION_BOUND_TARGET_FREEZE_NEXT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Bind every future target source checkpoint/raw/source/exposure identity into parent-process and worker execution authority before target freeze.",
+      "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_FORMAL_RUNNER",
+      "source_doc": "docs/迭代/v0.734_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_checkpoint_target_binding机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.734_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_checkpoint_target_binding机械预检.md",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_checkpoint_binding_preflight_v1/preflight.json",
+        "docs/迭代/v0.733_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_formal_runner机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Only three already M-consumed development sources may execute; all29 M-unseen outcomes remain unread.",
+        "Do not modify the frozen v1 runner; use a new v2 path for target-bound source identity enforcement.",
+        "Tampered expected checkpoint/raw/source identity must fail before result-root creation; worker must recheck identity.",
+        "T must still exact rebuild frozen v0.727 authority after identity validation.",
+        "Target remains absent/unfrozen until this node is canonical.",
+        "No repricing/new fresh/Selection/V7."
+      ],
+      "protocol": {
+        "preflight_canonical_sha256": "6ea4cb1f13253273bc104e89bc416b75c42d709c733d02faee0e58715024189c",
+        "development_source_count": 3,
+        "M_unseen_holdout_runs": 0,
+        "tampered_identity_fail_closed_before_root": true,
+        "worker_identity_recheck": true,
+        "source_identity_sha256": {
+          "pipeline_v2.py": "e4dc99d629a304f069f972dc5ec94b906bd7341c4378c3a287d5ffc98834eada",
+          "run_panel_v2.py": "d41a511cd5f897d25c58c0bf2ccc39a557c81a11e3939168b266602fa01901ff"
+        },
+        "target_frozen": false,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-FORMAL-RUNNER-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-CHECKPOINT-BINDING-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "A v2 future formal path turns target checkpoint/raw/source/exposure hashes into executable authority. A deliberately corrupted checkpoint SHA fails before result-root creation; normal2-worker development completes3/3 with every raw identity exact and T frozen exact. All29 M-unseen outcomes remain unread; target freeze is next.",
       "development_seeds": [
         66100107,
         66100220,

@@ -7995,6 +7995,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-FORMAL-RUNNER-PREFLIGHT"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-CHECKPOINT-BINDING-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_CHECKPOINT_BINDING",
+      "status": "ACCEPT_FORMAL_V2_CHECKPOINT_BINDING_TARGET_FREEZE_NEXT",
+      "source_doc": "docs/迭代/v0.734_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_checkpoint_target_binding机械预检.md",
+      "decision": "Do not treat checkpoint hashes as documentary metadata. Use the new v2 formal path so target source checkpoint file/state hash, frozen raw file/canonical hash, source/exposure and driver identities are validated before result-root creation and rechecked inside each worker execute_seed. Preserve v1 as frozen history. With the v2 tamper probe and2-worker development pass complete, proceed to a separate29-source target freeze.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-CHECKPOINT-BINDING-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE"
     }
   ]
 }

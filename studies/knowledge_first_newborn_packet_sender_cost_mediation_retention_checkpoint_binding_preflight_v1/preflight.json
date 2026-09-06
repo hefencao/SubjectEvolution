@@ -1,0 +1,84 @@
+{
+  "schema": "se-first-newborn-packet-sender-cost-mediation-retention-checkpoint-binding-preflight-v1",
+  "development_source_identities": [
+    {
+      "seed": 66100107,
+      "panel": "P1",
+      "source_entity_id": 65,
+      "exposure_tick": 16,
+      "exposure_offset": 6,
+      "checkpoint_path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/source_P1_66100107/world/exposure.sechk",
+      "checkpoint_file_sha256": "11a4ca291b41feafd4e6104d1f33fa1cbea70f05723515aa752e0e2d64909dc2",
+      "checkpoint_state_sha256": "669f1043d26376a692f6dafc899886f4a6e86c651a0a760a2251682602a6efcf",
+      "frozen_raw_path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/source_P1_66100107/raw.json",
+      "frozen_raw_file_sha256": "637c5c8a67cd11e29d5c8c15a7949cba9c80e29f716b05118d271164a228164b",
+      "frozen_raw_canonical_sha256": "4237b24ab0c345398fa7370636bccadb2ac2b6743b0ace90b532f676fb456f28",
+      "driver_sidecar_canonical_sha256": "46e89daa6b86b114c6a363f60803290dd12af2fc2606bf7a7acf6a6b580f7a0e"
+    },
+    {
+      "seed": 66100220,
+      "panel": "P2",
+      "source_entity_id": 65,
+      "exposure_tick": 73,
+      "exposure_offset": 59,
+      "checkpoint_path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/source_P2_66100220/world/exposure.sechk",
+      "checkpoint_file_sha256": "ed0ed30393b41fb4839b11130b39cc3379bcfe10bbdc323a5507e8feb0fa026a",
+      "checkpoint_state_sha256": "ec5b1c6d9a6161fd3a6be37ad506bf8cabb6f7f30889208fa2950483e5458f8f",
+      "frozen_raw_path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/source_P2_66100220/raw.json",
+      "frozen_raw_file_sha256": "0cf598ddf7c6d60a1a120ef5339f08ba85ce41a350cde3c0fa5095b397539892",
+      "frozen_raw_canonical_sha256": "19c8b008b50bf66f0c0b2e89d15e8029a6c20261ab60a1f6eebe7152d741ddf6",
+      "driver_sidecar_canonical_sha256": "144e790137a92b02d53695cd0c49801eb85da526be0f59950aebb07dc9abf80b"
+    },
+    {
+      "seed": 66100103,
+      "panel": "P1",
+      "source_entity_id": 65,
+      "exposure_tick": 40,
+      "exposure_offset": 27,
+      "checkpoint_path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/source_P1_66100103/world/exposure.sechk",
+      "checkpoint_file_sha256": "7ca5426a8f2ab835683193037c34d12e01b19f7156747f70266c311a35fcacff",
+      "checkpoint_state_sha256": "2f5f5dbbb5b3a7e5cb1715c23ed9e2055694fc10e66686f3ec34a50183519b28",
+      "frozen_raw_path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/source_P1_66100103/raw.json",
+      "frozen_raw_file_sha256": "563e8ec9e7ecfe62d997ad41a932cecef1634753a99f140abb41054282588cbb",
+      "frozen_raw_canonical_sha256": "34ff1131e4f3c6004d204d325b23644a416192ed96aafccc0fe4f3b4a1ab7bed",
+      "driver_sidecar_canonical_sha256": "a30813935e421ff8926552f67865130e57b27d73c3475abecb44c47c29f3145a"
+    }
+  ],
+  "source_facts": {
+    "parent_exact": true,
+    "development3_only": true,
+    "tampered_checkpoint_hash_fails": true,
+    "tampered_identity_fails_before_result_root_creation": true,
+    "processpool_execution3_final": true,
+    "all_raw_source_identity_exact": true,
+    "all_T_frozen_exact": true,
+    "worker_import_current_worktree": true,
+    "holdout29_not_executed": true,
+    "target_absent": true
+  },
+  "source_fact_passed": 10,
+  "source_fact_total": 10,
+  "mechanical_contracts": {
+    "checkpoint_file_hash_is_execution_authority": true,
+    "checkpoint_semantic_state_hash_is_execution_authority": true,
+    "frozen_raw_file_and_canonical_hash_are_execution_authority": true,
+    "source_entity_exposure_driver_identity_bound": true,
+    "main_process_preflight_before_result_root": true,
+    "worker_rechecks_identity_inside_execute_seed": true,
+    "shared_execute_seed_processpool_atomic_shell": true,
+    "target_freeze_still_separate": true,
+    "no_holdout_M1_execution": true,
+    "no_repricing_selection_v7": true
+  },
+  "mechanical_contract_passed": 10,
+  "mechanical_contract_total": 10,
+  "source_identity_sha256": {
+    "pipeline_v2.py": "e4dc99d629a304f069f972dc5ec94b906bd7341c4378c3a287d5ffc98834eada",
+    "run_panel_v2.py": "d41a511cd5f897d25c58c0bf2ccc39a557c81a11e3939168b266602fa01901ff"
+  },
+  "classification": "CHECKPOINT_RAW_SOURCE_IDENTITY_EXECUTION_BOUND_FORMAL_V2_TARGET_FREEZE_NEXT",
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE",
+  "holdout_scientific_runs": 0,
+  "target_frozen": false,
+  "canonical_sha256": "6ea4cb1f13253273bc104e89bc416b75c42d709c733d02faee0e58715024189c"
+}

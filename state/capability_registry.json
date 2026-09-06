@@ -1491,7 +1491,7 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "PERSISTENT_READBACK_SHARED_ACCEPTED_PACKET_COST_M1_FORMAL_RUNNER_VALID_TARGET_FREEZE_NEXT",
+      "status": "PERSISTENT_READBACK_SHARED_ACCEPTED_PACKET_COST_M1_CHECKPOINT_BINDING_VALID_TARGET_FREEZE_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
       "claim": "The default-off ThoughtToken packet/86D/addressability substrate plus0.288.0 dedicated receiver-local later-readback are shared FULL-validated. The same Subject Graph can inherit an independent24D epistemic query projection and scalar request, rank paid older receiver-local contents without value/truth/recency priors, and re-enter the existing25D epistemic ABI under max2 staged physical cost. Natural query formation and usefulness remain unqualified.",
       "source_docs": [
@@ -1615,7 +1615,8 @@
         "docs/迭代/v0.730_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation机械预检.md",
         "docs/迭代/v0.731_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_estimand_information_value_source-first审查.md",
         "docs/迭代/v0.732_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel_pipeline机械预检.md",
-        "docs/迭代/v0.733_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_formal_runner机械预检.md"
+        "docs/迭代/v0.733_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_formal_runner机械预检.md",
+        "docs/迭代/v0.734_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_checkpoint_target_binding机械预检.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1742,7 +1743,8 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-PREFLIGHT",
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-ESTIMAND-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-PIPELINE-PREFLIGHT",
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-FORMAL-RUNNER-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-FORMAL-RUNNER-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-CHECKPOINT-BINDING-PREFLIGHT"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
