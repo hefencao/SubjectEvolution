@@ -7434,6 +7434,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-OBSERVER-PREFLIGHT"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_INFORMATION_VALUE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-INFORMATION-VALUE-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_INFORMATION_VALUE",
+      "status": "SELECT_64_WORLD_FRESH655_LIFECYCLE_FUNNEL_PIPELINE_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.682_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_information_value_source-first审查.md",
+      "decision": "Admit a64-world two-panel exact192 first-newborn lifecycle-funnel diagnostic for pipeline preflight. Freeze nonexclusive stage prevalence/first-crossing/max support with zero-positive-valid reporting; do not treat development traces as prevalence or tune lifecycle/environment parameters.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-INFORMATION-VALUE-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL_PIPELINE"
     }
   ]
 }

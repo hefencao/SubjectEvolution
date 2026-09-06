@@ -1,0 +1,10 @@
+{
+  "schema": "se-fresh655-first-newborn-lifecycle-funnel-identity-audit-v1",
+  "candidate_family": "655xxx",
+  "panel_1_seed_range": [655101, 655132],
+  "panel_2_seed_range": [655133, 655164],
+  "current_repo_and_results_exact_integer_token_hits": 0,
+  "git_history_exact_integer_token_hits": 0,
+  "filename_exact_token_hits": 0,
+  "audit_note": "Exact-token audits only; hexadecimal/hash substrings and larger decimal-number substrings are not seed identity collisions. No fresh Simulation was executed."
+}

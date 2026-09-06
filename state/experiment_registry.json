@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_INFORMATION_VALUE",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_INFORMATION_VALUE"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL_PIPELINE"
   ],
   "experiments": [
     {
@@ -42183,15 +42183,16 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_INFORMATION_VALUE",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_FIRST_NEWBORN_LIFECYCLE_FUNNEL_INFORMATION_VALUE_REVIEW",
+      "status": "COMPLETE_FRESH655_FIRST_NEWBORN_LIFECYCLE_FUNNEL_INFORMATION_VALUE_POSITIVE_PIPELINE_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Decide whether a fresh exact192 first-newborn lifecycle-funnel attribution panel can identify the dominant upstream stage with bounded cost and without treating development traces as prevalence.",
       "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_OBSERVER",
-      "source_doc": "docs/迭代/v0.681_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_observer机械预检.md",
+      "source_doc": "docs/迭代/v0.682_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_information_value_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.681_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_observer机械预检.md",
-        "studies/knowledge_first_newborn_lifecycle_funnel_observer_preflight_v1/preflight.json"
+        "docs/迭代/v0.682_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_information_value_source-first审查.md",
+        "studies/knowledge_first_newborn_lifecycle_funnel_information_value_review_v1/review.json",
+        "studies/knowledge_first_newborn_lifecycle_funnel_information_value_review_v1/fresh_identity_audit.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -42201,14 +42202,65 @@
         "Preserve generic lifecycle attribution before readback-specific work."
       ],
       "protocol": {
+        "candidate_fresh_family": "655xxx",
+        "panel_1_seed_range": [
+          655101,
+          655132
+        ],
+        "panel_2_seed_range": [
+          655133,
+          655164
+        ],
+        "world_count": 64,
+        "panel_size": 32,
+        "exact_phase_horizon": 192,
+        "zero_stage_positive_valid": true,
+        "support_floor": null,
+        "review_canonical_sha256": "96d153a1b3065c9ab6f879af8ea4b9d3e1690ae8262beefb40b7eb28c8b8d87a",
+        "freshness_exact_token_hits": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-OBSERVER-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-INFORMATION-VALUE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first information-value review for a formal first-newborn lifecycle funnel panel.",
+      "result_summary": "Source-first review selects a64-world two-panel exact192 fresh lifecycle-funnel diagnostic. fresh654 already guarantees high first-newborn source supply and long remaining horizon;64 worlds tighten any zero stage to Wilson95 upper5.66%. Formal authority is nonexclusive per-stage prevalence/first-crossing/max support, not a single category. Candidate655xxx has zero exact-token freshness hits; no655 target or outcome exists yet.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL_PIPELINE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL_PIPELINE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_FIRST_NEWBORN_LIFECYCLE_FUNNEL_FORMAL_PIPELINE_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Validate an actual future ProcessPool runner and formal serialization of the exact192 first-newborn lifecycle funnel before freezing fresh655 target.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_INFORMATION_VALUE",
+      "source_doc": "docs/迭代/v0.682_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_information_value_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.682_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_information_value_source-first审查.md",
+        "studies/knowledge_first_newborn_lifecycle_funnel_information_value_review_v1/review.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development identities only; no655 execution.",
+        "Actual runner must use the v0.681 read-only lifecycle funnel and preserve exact192 F1.",
+        "No category-only formal authority or hidden stage imputation after source death.",
+        "No horizon/rate/newborn-energy change."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-INFORMATION-VALUE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending development-only formal pipeline preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

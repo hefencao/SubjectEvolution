@@ -22748,6 +22748,40 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-DESCENDANT-ZERO-LIFECYCLE-ATTRIBUTION-REVIEW"
       ],
       "claim_boundary": "Development-only observer validation. The two traces do not estimate natural lifecycle-stage prevalence or authorize a lifecycle/environment intervention."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-INFORMATION-VALUE-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_INFORMATION_VALUE",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FRESH655_LIFECYCLE_FUNNEL_INFORMATION_VALUE_POSITIVE",
+      "source_doc": "docs/迭代/v0.682_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_information_value_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "96d153a1b3065c9ab6f879af8ea4b9d3e1690ae8262beefb40b7eb28c8b8d87a",
+        "world_count": 64,
+        "panel_size": 32,
+        "zero_of_64_wilson95_upper": 0.05662405979280534,
+        "fresh654_source_available_count": 64,
+        "fresh654_min_remaining_horizon": 166,
+        "candidate_fresh_family": "655xxx",
+        "freshness_exact_token_hits": 0,
+        "single_category_formal_authority": false,
+        "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL_PIPELINE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.682_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_information_value_source-first审查.md",
+        "studies/knowledge_first_newborn_lifecycle_funnel_information_value_review_v1/README.md",
+        "studies/knowledge_first_newborn_lifecycle_funnel_information_value_review_v1/review.py",
+        "studies/knowledge_first_newborn_lifecycle_funnel_information_value_review_v1/review.json",
+        "studies/knowledge_first_newborn_lifecycle_funnel_information_value_review_v1/fresh_identity_audit.json",
+        "studies/knowledge_first_newborn_lifecycle_funnel_information_value_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-OBSERVER-PREFLIGHT"
+      ],
+      "claim_boundary": "Information-value and design review only. No655 execution, natural stage prevalence, causal lifecycle intervention, or readback qualification."
     }
   ]
 }

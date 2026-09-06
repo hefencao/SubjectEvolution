@@ -1,0 +1,105 @@
+{
+  "schema": "se-first-newborn-lifecycle-funnel-information-value-review-v1",
+  "source_facts": {
+    "fresh654_assessment_identity_exact": true,
+    "v0681_preflight_identity_exact": true,
+    "fresh654_source_available_64_of_64": true,
+    "fresh654_direct_descendant_zero_64": true,
+    "fresh654_remaining_horizon_min_166": true,
+    "fresh654_post_source_births_nonzero": true,
+    "v0681_observer_contract_18_of_18": true,
+    "v0681_development_only": true,
+    "current_funnel_uses_nonexclusive_stage_observables": true,
+    "partner_not_primary_gate": true,
+    "source_death_ends_at_risk_ticks_not_negative_imputation": true,
+    "zero_stage_positive_is_valid_result": true,
+    "candidate655_repo_results_exact_hits_zero": true,
+    "candidate655_git_history_exact_hits_zero": true,
+    "candidate655_filename_exact_hits_zero": true
+  },
+  "source_fact_passed": 15,
+  "source_fact_total": 15,
+  "frozen_estimands": {
+    "source_available": "first ordinary newborn prospectively frozen after completed birth phase",
+    "source_policy_tick_count": "number of actual policy ticks observed while source is alive",
+    "death": "death phase, latency and production cause code",
+    "energy_ready_any": "ever energy >= row-exact reproduction requirement at policy time",
+    "fertility_ready_any": "ever fertility >=0.5 at policy time",
+    "eligible_any": "ever REPRODUCE action mask true; must equal same-tick energy_ready && fertility_ready",
+    "energy_and_fertility_each_any_without_overlap": "both individual thresholds reached at least once but eligible_any false",
+    "attempt_any": "ever actual REPRODUCE intent selected",
+    "success_any": "ever REPRODUCE resolution success",
+    "direct_birth_any": "ever committed child with source stable entity ID as parent",
+    "continuous_support": "birth energy/fertility, max policy-time energy/fertility, first threshold crossing phases, death latency, policy ticks at risk"
+  },
+  "review_contracts": {
+    "two_panels_32_each": true,
+    "independent_world_seed_unit": true,
+    "exact192_unchanged": true,
+    "first_newborn_source_outcome_blind": true,
+    "no_readback_conditioning": true,
+    "no_survival_conditioning": true,
+    "nonexclusive_stage_prevalence_primary": true,
+    "single_category_not_authority": true,
+    "wilson95_per_stage": true,
+    "panelwise_and_aggregate_report": true,
+    "zero_positive_valid": true,
+    "no_support_floor": true,
+    "no_horizon_rate_energy_tuning": true,
+    "no_shared_runtime_change": true,
+    "fresh_execution_deferred": true,
+    "development_traces_not_prevalence": true,
+    "no_causal_intervention_claim": true,
+    "freshness_audit_zero_hits": true
+  },
+  "review_contract_passed": 18,
+  "review_contract_total": 18,
+  "sample_size_review": {
+    "worlds": 64,
+    "panels": 2,
+    "panel_size": 32,
+    "zero_of_32_wilson95": [
+      0.0,
+      0.1071791982550706
+    ],
+    "zero_of_64_wilson95": [
+      0.0,
+      0.05662405979280534
+    ],
+    "reason": "64 worlds tighten a stage-level zero upper95 to5.66% while preserving two32-world replication; fresh654 already shows source availability64/64 and >=166 remaining phases."
+  },
+  "candidate_fresh_family": "655xxx",
+  "panels": {
+    "P1": [
+      655101,
+      655132
+    ],
+    "P2": [
+      655133,
+      655164
+    ]
+  },
+  "freshness_audit": {
+    "schema": "se-fresh655-first-newborn-lifecycle-funnel-identity-audit-v1",
+    "candidate_family": "655xxx",
+    "panel_1_seed_range": [
+      655101,
+      655132
+    ],
+    "panel_2_seed_range": [
+      655133,
+      655164
+    ],
+    "current_repo_and_results_exact_integer_token_hits": 0,
+    "git_history_exact_integer_token_hits": 0,
+    "filename_exact_token_hits": 0,
+    "audit_note": "Exact-token audits only; hexadecimal/hash substrings and larger decimal-number substrings are not seed identity collisions. No fresh Simulation was executed."
+  },
+  "classification": "FRESH655_FIRST_NEWBORN_LIFECYCLE_FUNNEL_INFORMATION_VALUE_POSITIVE_PIPELINE_PREFLIGHT_NEXT",
+  "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL_PIPELINE",
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "natural_stage_prevalence_qualified": false,
+  "lifecycle_intervention_authorized": false,
+  "canonical_sha256": "96d153a1b3065c9ab6f879af8ea4b9d3e1690ae8262beefb40b7eb28c8b8d87a"
+}
