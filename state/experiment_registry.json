@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POLICY_READY_POST_ENERGY_LIFECYCLE_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_VS_POST_ENERGY_INFORMATION_VALUE",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_VS_POST_ENERGY_INFORMATION_VALUE"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_TEMPORAL_DECOMPOSITION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -43581,16 +43581,16 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_VS_POST_ENERGY_INFORMATION_VALUE",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_RESERVE_FORMATION_VS_POST_ENERGY_INFORMATION_VALUE_REVIEW",
+      "status": "COMPLETE_REUSE_DENSE_RESERVE_RAW_FIRST_RARE_POST_ENERGY_NEW_FRESH_PARKED",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Compare the decision value, sample cost and reconstructibility of measuring dominant reserve-formation timing versus rare post-energy lifecycle stages before allocating another fresh family or intervention.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POLICY_READY_POST_ENERGY_LIFECYCLE_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.708_post_repair_natural_epistemic_readback_first_newborn_policy_ready_post_energy_lifecycle_source-first审查.md",
+      "source_doc": "docs/迭代/v0.709_post_repair_natural_epistemic_readback_first_newborn_reserve_formation_vs_post_energy_information_value重审.md",
       "context_docs": [
-        "docs/迭代/v0.708_post_repair_natural_epistemic_readback_first_newborn_policy_ready_post_energy_lifecycle_source-first审查.md",
-        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1_assessment/assessment.json",
-        "studies/knowledge_first_newborn_policy_ready_post_energy_lifecycle_review_v1/review.json"
+        "docs/迭代/v0.709_post_repair_natural_epistemic_readback_first_newborn_reserve_formation_vs_post_energy_information_value重审.md",
+        "studies/knowledge_first_newborn_reserve_vs_post_energy_information_value_review_v1/review.json",
+        "docs/迭代/v0.708_post_repair_natural_epistemic_readback_first_newborn_policy_ready_post_energy_lifecycle_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -43600,14 +43600,58 @@
         "Prefer reuse of existing immutable raw and mechanically qualified observers."
       ],
       "protocol": {
+        "review_canonical_sha256": "f4742e15c7b0564248d1462c82d6853175a564ec83c4796052363fa9615f79dc",
+        "upstream_existing_source_support": 64,
+        "upstream_non_policy_ready_support": 62,
+        "upstream_new_simulation_worlds": 0,
+        "downstream_policy_ready_support": 2,
+        "downstream_new_observer_required": true,
+        "downstream_new_fresh_parked": true,
+        "new_fresh_authorized": false,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POLICY-READY-POST-ENERGY-LIFECYCLE-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POLICY-READY-POST-ENERGY-LIFECYCLE-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-RESERVE-VS-POST-ENERGY-INFORMATION-VALUE"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending information-value triage between dominant upstream reserve formation and rare post-energy lifecycle.",
+      "result_summary": "Information-value triage selects read-only fresh65700 reserve-formation temporal decomposition: all64 sources have complete per-tick authority and62 are non-policy-ready. A downstream lifecycle panel has only2/64 observed support, lacks source fertility/action/resolution fields and would require a new observer plus a much larger fresh panel. Downstream is parked, not rejected; no new fresh or intervention is authorized.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_TEMPORAL_DECOMPOSITION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_TEMPORAL_DECOMPOSITION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_RESERVE_FORMATION_TEMPORAL_DECOMPOSITION",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Read immutable fresh65700 per-tick income/reserve/outflow records to decompose why gross-sufficient first-newborns usually never form transient1.8 reserve, comparing gross-insufficient, gross-sufficient-never-transient and policy-ready groups.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_VS_POST_ENERGY_INFORMATION_VALUE",
+      "source_doc": "docs/迭代/v0.709_post_repair_natural_epistemic_readback_first_newborn_reserve_formation_vs_post_energy_information_value重审.md",
+      "context_docs": [
+        "docs/迭代/v0.709_post_repair_natural_epistemic_readback_first_newborn_reserve_formation_vs_post_energy_information_value重审.md",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1_assessment/assessment.json",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1_raw_closeout/closeout.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation and no raw mutation.",
+        "No causal owner attribution from descriptive timing decomposition.",
+        "No fresh seed allocation.",
+        "No energy/readback/reproduction parameter tuning."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-RESERVE-VS-POST-ENERGY-INFORMATION-VALUE"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending immutable-raw reserve-formation temporal decomposition.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

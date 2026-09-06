@@ -1,0 +1,140 @@
+{
+  "schema": "se-first-newborn-reserve-vs-post-energy-information-value-review-v1",
+  "source_facts": {
+    "assessment_exact": true,
+    "post_energy_review_exact": true,
+    "raw_count64": true,
+    "non_policy_ready62": true,
+    "policy_ready2": true,
+    "upstream_per_tick_records64": true,
+    "upstream_core_continuous_fields64": true,
+    "upstream_checkpoints_present": true,
+    "upstream_stage_income_present": true,
+    "upstream_owner_fields_present": true,
+    "downstream_source_internal_stage_irrecoverable": true,
+    "downstream_new_observer_required": true,
+    "downstream_new_fresh_required_for_prevalence": true,
+    "fresh65700_never_rerun": true
+  },
+  "source_fact_passed": 14,
+  "source_fact_total": 14,
+  "existing_raw_field_completeness": {
+    "records": 64,
+    "birth_energy": 64,
+    "tracked_positive_energy_income": 64,
+    "lifetime_effective_total_outflow": 64,
+    "max_policy_visible_energy": 64,
+    "max_any_stage_energy": 64
+  },
+  "information_value_options": {
+    "A_reuse_fresh65700_reserve_temporal_decomposition": {
+      "new_simulation_worlds": 0,
+      "existing_source_support": 64,
+      "non_policy_ready_support": 62,
+      "gross_sufficient_never_transient_support": 12,
+      "per_tick_authority_available": true,
+      "new_observer_required": false,
+      "decision": "SELECT_FIRST",
+      "reason": "Dense support and all required temporal ledger fields already exist in immutable raw."
+    },
+    "B_new_post_energy_lifecycle_panel": {
+      "existing_policy_ready_support": 2,
+      "source_internal_stage_fields_available": false,
+      "new_observer_required": true,
+      "new_fresh_required": true,
+      "point_planning_prior_policy_ready_rate": 0.03125,
+      "sample_options": {
+        "64": {
+          "worlds": 64,
+          "expected_policy_ready_at_point_prior": 2.0,
+          "probability_at_least_4": 0.1399741677660924,
+          "probability_at_least_8": 0.0008455043598896812,
+          "probability_at_least_12": 6.263636992770612e-07,
+          "world_multiplier_vs_fresh65700": 1.0
+        },
+        "128": {
+          "worlds": 128,
+          "expected_policy_ready_at_point_prior": 4.0,
+          "probability_at_least_4": 0.5696353678560376,
+          "probability_at_least_8": 0.04831259498724379,
+          "probability_at_least_12": 0.0007185150096140205,
+          "world_multiplier_vs_fresh65700": 2.0
+        },
+        "192": {
+          "worlds": 192,
+          "expected_policy_ready_at_point_prior": 6.0,
+          "probability_at_least_4": 0.8530192921976374,
+          "probability_at_least_8": 0.2538057341045488,
+          "probability_at_least_12": 0.01834172503541096,
+          "world_multiplier_vs_fresh65700": 3.0
+        },
+        "256": {
+          "worlds": 256,
+          "expected_policy_ready_at_point_prior": 8.0,
+          "probability_at_least_4": 0.9598491968985978,
+          "probability_at_least_8": 0.5492595023742928,
+          "probability_at_least_12": 0.1084781655370442,
+          "world_multiplier_vs_fresh65700": 4.0
+        },
+        "320": {
+          "worlds": 320,
+          "expected_policy_ready_at_point_prior": 10.0,
+          "probability_at_least_4": 0.990477401479836,
+          "probability_at_least_8": 0.7840636864239989,
+          "probability_at_least_12": 0.30139441728093647,
+          "world_multiplier_vs_fresh65700": 5.0
+        },
+        "384": {
+          "worlds": 384,
+          "expected_policy_ready_at_point_prior": 12.0,
+          "probability_at_least_4": 0.9979492494350733,
+          "probability_at_least_8": 0.9139266692016683,
+          "probability_at_least_12": 0.5402222494338914,
+          "world_multiplier_vs_fresh65700": 6.0
+        },
+        "448": {
+          "worlds": 448,
+          "expected_policy_ready_at_point_prior": 14.0,
+          "probability_at_least_4": 0.9995881306832751,
+          "probability_at_least_8": 0.9702715004277923,
+          "probability_at_least_12": 0.7439808998511243,
+          "world_multiplier_vs_fresh65700": 7.0
+        },
+        "512": {
+          "worlds": 512,
+          "expected_policy_ready_at_point_prior": 16.0,
+          "probability_at_least_4": 0.9999215298195445,
+          "probability_at_least_8": 0.9908278573934585,
+          "probability_at_least_12": 0.8769199047883828,
+          "world_multiplier_vs_fresh65700": 8.0
+        }
+      },
+      "decision": "PARK_UNTIL_UPSTREAM_REUSE_EXHAUSTED_OR_POLICY_READY_SUPPLY_RISES",
+      "reason": "Rare support makes downstream stage attribution expensive before upstream reserve-formation information is exhausted."
+    },
+    "C_parameter_or_cost_intervention_now": {
+      "decision": "REJECT_NO_CAUSAL_OWNER_QUALIFICATION"
+    }
+  },
+  "review_contracts": {
+    "zero_simulation_review": true,
+    "no_new_fresh_identity": true,
+    "fresh65700_permanently_consumed": true,
+    "planning_prior_not_success_gate": true,
+    "downstream_sample_not_preregistered": true,
+    "upstream_reuse_selected_before_new_fresh": true,
+    "downstream_work_parked_not_rejected": true,
+    "no_parameter_intervention": true,
+    "next_review_uses_immutable_raw_only": true,
+    "shared_runtime_change_zero": true
+  },
+  "review_contract_passed": 10,
+  "review_contract_total": 10,
+  "classification": "REUSE_FRESH65700_DENSE_RESERVE_FORMATION_RAW_BEFORE_RARE_POST_ENERGY_NEW_FRESH",
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_TEMPORAL_DECOMPOSITION_SOURCE_FIRST",
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "new_fresh_authorized": false,
+  "intervention_authorized": false,
+  "canonical_sha256": "f4742e15c7b0564248d1462c82d6853175a564ec83c4796052363fa9615f79dc"
+}

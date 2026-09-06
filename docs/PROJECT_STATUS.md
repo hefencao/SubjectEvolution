@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.708 source review 已拆开两枚policy-ready source：65700112在phase191 exact1.0 parent debit后可严格确认为1次committed direct birth并存活到endpoint；65700101在phase65..70有6个energy-ready policy ticks，却lifetime 0 committed birth并于phase113 energy-depleted。后者fertility / REPRODUCE action / resolution reason未被frozen65700 source-specific序列化，不能再细分。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_VS_POST_ENERGY_INFORMATION_VALUE`，先比较rare downstream与dominant upstream的测量收益/样本成本，再决定新fresh。
+v0.709 information-value review 选择先复用fresh65700 upstream raw：64/64已有逐tick reserve/income/outflow/owner authority，62/64仍非policy-ready，新增Simulation=0。相反post-energy仅2/64 support且缺source fertility/action/resolution；按3.125% observed point rate，384 worlds才约91.4%概率得到>=8个policy-ready source，还需新observer。downstream因此park而非否定，新fresh/调参均未授权。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_TEMPORAL_DECOMPOSITION_SOURCE_FIRST`，只读分解gross够却never-ready的时间结构。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.708确认policy-ready后direct reproduction可达但非自动：1/2 committed birth；另一source内部stage不可恢复。下一节点先做upstream-vs-downstream信息价值比较。
+- `[MAIN-EXP]`：v0.709选择零成本复用fresh65700 dense upstream timing raw；rare post-energy新fresh parked，下一节点做reserve-formation temporal decomposition。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

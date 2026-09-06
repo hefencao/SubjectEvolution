@@ -7731,6 +7731,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POLICY-READY-POST-ENERGY-LIFECYCLE-REVIEW"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_VS_POST_ENERGY_INFORMATION_VALUE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-RESERVE-VS-POST-ENERGY-INFORMATION-VALUE",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_VS_POST_ENERGY_INFORMATION_VALUE",
+      "status": "REUSE_DENSE_FRESH65700_RESERVE_RAW_FIRST_PARK_RARE_DOWNSTREAM_NEW_FRESH",
+      "source_doc": "docs/迭代/v0.709_post_repair_natural_epistemic_readback_first_newborn_reserve_formation_vs_post_energy_information_value重审.md",
+      "decision": "Prefer zero-Simulation reserve-formation temporal decomposition of existing fresh65700 raw before allocating a rare policy-ready downstream panel. The upstream path has62/64 support and complete per-tick authority; downstream has2/64 support, missing source lifecycle fields and would need a new observer plus roughly6x fresh65700 worlds for ~91% planning probability of >=8 policy-ready sources at the observed point rate. Park downstream without rejecting it.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-RESERVE-VS-POST-ENERGY-INFORMATION-VALUE"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_TEMPORAL_DECOMPOSITION_SOURCE_FIRST"
     }
   ]
 }

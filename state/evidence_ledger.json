@@ -23823,6 +23823,49 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-ASSESSMENT"
       ],
       "claim_boundary": "Zero-Simulation source review. Exact parent-debit semantics establish committed direct-birth presence/absence for the two policy-ready sources, but unpersisted fertility/action/resolution stages remain irrecoverable. No new prevalence or intervention is qualified."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-RESERVE-VS-POST-ENERGY-INFORMATION-VALUE",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_VS_POST_ENERGY_INFORMATION_VALUE",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "RESERVE_REUSE_INFORMATION_VALUE_DOMINATES_RARE_DOWNSTREAM_NEW_FRESH",
+      "source_doc": "docs/迭代/v0.709_post_repair_natural_epistemic_readback_first_newborn_reserve_formation_vs_post_energy_information_value重审.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "f4742e15c7b0564248d1462c82d6853175a564ec83c4796052363fa9615f79dc",
+        "source_fact_passed": 14,
+        "source_fact_total": 14,
+        "review_contract_passed": 10,
+        "review_contract_total": 10,
+        "upstream_existing_source_support": 64,
+        "upstream_non_policy_ready_support": 62,
+        "upstream_gross_sufficient_never_transient_support": 12,
+        "upstream_new_simulation_worlds": 0,
+        "downstream_existing_policy_ready_support": 2,
+        "downstream_point_planning_rate": 0.03125,
+        "downstream_worlds256_p_at_least8": 0.5492595023742928,
+        "downstream_worlds384_p_at_least8": 0.9139266692016683,
+        "downstream_worlds512_p_at_least8": 0.9908278573934585,
+        "downstream_new_observer_required": true,
+        "new_fresh_authorized": false,
+        "intervention_authorized": false,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_TEMPORAL_DECOMPOSITION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.709_post_repair_natural_epistemic_readback_first_newborn_reserve_formation_vs_post_energy_information_value重审.md",
+        "studies/knowledge_first_newborn_reserve_vs_post_energy_information_value_review_v1/README.md",
+        "studies/knowledge_first_newborn_reserve_vs_post_energy_information_value_review_v1/review.py",
+        "studies/knowledge_first_newborn_reserve_vs_post_energy_information_value_review_v1/review.json",
+        "studies/knowledge_first_newborn_reserve_vs_post_energy_information_value_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POLICY-READY-POST-ENERGY-LIFECYCLE-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation information-value triage. Point-rate sample calculations are planning aids only, not gates. It selects read-only reuse of existing dense upstream timing raw and parks, rather than rejects, a new rare downstream lifecycle panel."
     }
   ]
 }
