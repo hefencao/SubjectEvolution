@@ -26,18 +26,18 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-KNOWLEDGE-UNIFIED-COMPOSITION-REENTRY",
+  "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP",
-    "status": "COMPLETE_GENERIC_LIFECYCLE_PAUSED_UNIFIED_KNOWLEDGE_REENTRY_NEXT",
-    "purpose": "Enforce the post-assessment route hard stop and return active priority to broader unified cognition/Knowledge without erasing generic lifecycle evidence.",
-    "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_REENTRY_AFTER_GENERIC_LIFECYCLE_SPLIT"
+    "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_REENTRY_AFTER_GENERIC_LIFECYCLE_SPLIT",
+    "status": "COMPLETE_SAME_GENERATION_NATURAL_IMMEDIATE_EPISTEMIC_FLOW_SELECTED_PREFLIGHT_NEXT",
+    "purpose": "Select the highest-information unified Knowledge re-entry path without depending on inherited-readback maturation.",
+    "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_OBSERVER"
   },
-  "active_experiment_id": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_REENTRY_AFTER_GENERIC_LIFECYCLE_SPLIT",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_REENTRY_AFTER_GENERIC_LIFECYCLE_SPLIT"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_OBSERVER"
   ],
-  "active_iteration_source": "docs/迭代/v0.753_generic_first_newborn_channel0_route_hard_stop_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.754_unified_subject_graph_knowledge_reentry_same_generation_horizontal_flow_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-ROUTE-HARD-STOP"
+    "DEC-SUBJECT-KNOWLEDGE-UNIFIED-REENTRY-SAME-GENERATION-IMMEDIATE-FLOW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -122,7 +122,6 @@
     "minimum_han_characters": 80
   },
   "recent_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-TEMPORAL-COMPETITION-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RATE-BALANCE-CAUSAL-ASSAY-INFORMATION-VALUE",
     "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-EXPRESSION-CUT-PREFLIGHT",
     "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PANEL-INFORMATION-VALUE",
@@ -145,7 +144,8 @@
     "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-TARGET-FREEZE",
     "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-RAW",
     "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-ASSESSMENT",
-    "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-ROUTE-HARD-STOP"
+    "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-ROUTE-HARD-STOP",
+    "DEC-SUBJECT-KNOWLEDGE-UNIFIED-REENTRY-SAME-GENERATION-IMMEDIATE-FLOW"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -566,13 +566,15 @@
       "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL_TARGET_FREEZE",
       "EXECUTE_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
       "ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
-      "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP"
+      "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP",
+      "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_REENTRY_AFTER_GENERIC_LIFECYCLE_SPLIT"
     ],
     "context_docs": [
+      "docs/迭代/v0.754_unified_subject_graph_knowledge_reentry_same_generation_horizontal_flow_source-first审查.md",
+      "studies/knowledge_unified_reentry_review_v1/review.json",
       "docs/迭代/v0.753_generic_first_newborn_channel0_route_hard_stop_source-first审查.md",
-      "studies/generic_first_newborn_channel0_route_hard_stop_review_v1/review.json",
-      "docs/迭代/v0.752_generic_first_newborn_channel0_harvest_observer_panel正式评估.md",
-      "docs/迭代/v0.746_natural_epistemic_readback_generational_depth_diagnostic_route_alignment_source-first重审.md"
+      "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md",
+      "docs/迭代/v0.672_post_repair_natural_epistemic_readback_runtime_request_host_drive_coexpression_architecture_source-first审查.md"
     ],
     "paused_nodes": [
       {

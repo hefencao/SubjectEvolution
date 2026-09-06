@@ -1,0 +1,82 @@
+{
+  "candidate_disposition": {
+    "direct_knowledge_utility_or_fitness_panel": {
+      "decision": "PREMATURE",
+      "reason": "Natural horizontal exposure/use has not been qualified; utility would confound carrier formation, receiver address coexposure, information effect and real physical cost."
+    },
+    "inherited_reservoir_readback_maturation": {
+      "decision": "PARK",
+      "reason": "The specific natural readback route remains blocked by generic generational-depth opportunity; v0.753 deliberately did not reopen it."
+    },
+    "knowledge_off_genetic_baseline": {
+      "decision": "PARALLEL_NOT_BLOCKING",
+      "reason": "Knowledge-OFF remains useful for long-horizon genetic selection, but it is not a prerequisite for qualifying Knowledge-ON horizontal propagation."
+    },
+    "legacy_knowledge_copy_transfer_or_policy_router": {
+      "decision": "CONTROL_ONLY",
+      "reason": "It is a parallel legacy authority and cannot become the natural unified route."
+    },
+    "owner_execute_write_semantics_or_dynamic_ownership": {
+      "decision": "HOLD",
+      "reason": "Birth-compiled organization substrate is accepted; no observation here requires owner behavior semantics or lifetime owner refresh."
+    },
+    "readback_host_genomeorganization_or_nglk_binding": {
+      "decision": "REJECT_NOW",
+      "reason": "v0.672 found intervention premature, and accepted authority forbids silently granting the specialized readback mutator generic NGLK host authority."
+    },
+    "same_generation_natural_immediate_epistemic_flow": {
+      "decision": "SELECT_NEXT",
+      "reason": "All production owners already exist and controlled immediate content penetration is ROBUST. Natural formation/exposure remains unqualified and does not require a source to reproduce again."
+    }
+  },
+  "canonical_sha256": "a9f55675ff0f6dd33a642700eaa63b9239d39bc9e49d3135df3a86b92aebbce7",
+  "classification": "SAME_GENERATION_NATURAL_IMMEDIATE_EPISTEMIC_FLOW_SELECTED_INHERITED_READBACK_MATURATION_PARKED_PASSIVE_FUNNEL_PREFLIGHT_NEXT",
+  "new_mechanism_admitted": false,
+  "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_OBSERVER",
+  "next_contract_passed": 15,
+  "next_contract_total": 15,
+  "next_preflight_contract": {
+    "do_not_call_readback_or_require_older_content": true,
+    "do_not_measure_fitness_or_selection": true,
+    "do_not_use_semantic_correctness_truth_reputation_or_designer_reward": true,
+    "if_observer_seam_is_insufficient_return_to_source_review_not_instrument_subject": true,
+    "mechanical_preflight_before_fresh_science": true,
+    "no_fresh_target_or_formal_panel_in_preflight": true,
+    "no_shared_runtime_change_expected": true,
+    "observe_delivery_receiver_commit_ingress_layers_separately": true,
+    "observe_receiver_epistemic_address_coexposure_without_selecting_positive_receivers": true,
+    "observe_sender_signal_token_packet_freeze_layers_separately": true,
+    "preserve_body_owned_signal_and_current_thought_token_packet_source": true,
+    "preserve_ordinary_f1_signal_physics": true,
+    "preserve_physical_delivery_attention_byte_storage_energy_costs": true,
+    "same_generation_only_no_descendant_requirement": true,
+    "study_local_observer_only": true
+  },
+  "schema": "se-unified-subject-graph-knowledge-reentry-review-v1",
+  "selection_v7_authorized": false,
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "source_fact_passed": 19,
+  "source_fact_total": 19,
+  "source_facts": {
+    "architecture_says_unified_structured_lifecycle_not_yet_natural_qualified": true,
+    "authority_requires_one_physical_transport_and_one_graph_cognition_owner": true,
+    "broader_unified_knowledge_reentry_allowed": true,
+    "generic_lifecycle_parked": true,
+    "immediate_causal_assessment_robust": true,
+    "immediate_content_support_16_of16": true,
+    "immediate_presence_support_15_of16": true,
+    "immediate_token_support_16_of16": true,
+    "knowledge_on_composition_disables_legacy_learning_policy_routes": true,
+    "knowledge_on_composition_preserves_f1_information_physics": true,
+    "natural_maturation_still_parked": true,
+    "packet_freezes_current_pending_thought_token": true,
+    "packet_requires_body_owned_signal": true,
+    "physical_delivery_owner_precedes_receiver_commit": true,
+    "v0632_explicitly_did_not_qualify_ecology": true,
+    "v0672_blocks_readback_architecture_intervention": true,
+    "v0746_route_split_exact": true,
+    "v0753_explicitly_returns_broader_unified_knowledge": true,
+    "v0753_hard_stop_exact": true
+  }
+}

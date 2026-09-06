@@ -8215,6 +8215,18 @@
         "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-ROUTE-HARD-STOP"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_REENTRY_AFTER_GENERIC_LIFECYCLE_SPLIT"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-UNIFIED-REENTRY-SAME-GENERATION-IMMEDIATE-FLOW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_REENTRY_AFTER_GENERIC_LIFECYCLE_SPLIT",
+      "status": "SELECT_SAME_GENERATION_NATURAL_IMMEDIATE_HORIZONTAL_FLOW_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.754_unified_subject_graph_knowledge_reentry_same_generation_horizontal_flow_source-first审查.md",
+      "decision": "Return the active Knowledge line to same-generation natural immediate epistemic flow. Reuse the accepted current-ThoughtToken/BODY-SIGNAL/SignalEvent/receiver-ingress owner chain and first mechanically qualify a passive natural funnel observer. Keep inherited reservoir-readback maturation parked; do not introduce readback-specific NGLK/GenomeOrganization binding, legacy Knowledge routers, utility/fitness testing or owner-behavior semantics before natural horizontal exposure is identifiable.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-UNIFIED-REENTRY-SAME-GENERATION-IMMEDIATE-FLOW",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
+      ],
+      "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_OBSERVER"
     }
   ]
 }

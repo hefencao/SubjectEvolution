@@ -25560,6 +25560,42 @@
         "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-ASSESSMENT"
       ],
       "claim_boundary": "Route/governance stop only. It preserves unresolved generic opportunity-quantity and exclusive-allocation mechanisms but authorizes no lifecycle/environment/resource/policy intervention. Natural inherited-readback maturation remains parked; broader unified cognition/Knowledge is allowed to re-enter independently."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-UNIFIED-REENTRY-SAME-GENERATION-IMMEDIATE-FLOW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_REENTRY_AFTER_GENERIC_LIFECYCLE_SPLIT",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "SAME_GENERATION_NATURAL_IMMEDIATE_EPISTEMIC_FLOW_SELECTED",
+      "source_doc": "docs/迭代/v0.754_unified_subject_graph_knowledge_reentry_same_generation_horizontal_flow_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "a9f55675ff0f6dd33a642700eaa63b9239d39bc9e49d3135df3a86b92aebbce7",
+        "source_fact_passed": 19,
+        "source_fact_total": 19,
+        "next_contract_passed": 15,
+        "next_contract_total": 15,
+        "immediate_controlled_classification": "ROBUST",
+        "presence_support": 15,
+        "token_support": 16,
+        "token_content_support": 16,
+        "same_generation_flow_selected": true,
+        "inherited_readback_maturation_parked": true,
+        "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_OBSERVER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.754_unified_subject_graph_knowledge_reentry_same_generation_horizontal_flow_source-first审查.md",
+        "studies/knowledge_unified_reentry_review_v1/README.md",
+        "studies/knowledge_unified_reentry_review_v1/review.py",
+        "studies/knowledge_unified_reentry_review_v1/review.json",
+        "studies/knowledge_unified_reentry_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-ROUTE-HARD-STOP",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
+      ],
+      "claim_boundary": "Zero-Simulation route selection only. Existing controlled immediate packet-content causal penetration and production owner composition justify a natural same-generation funnel preflight, not natural packet prevalence, semantic correctness, utility, fitness, readback maturation, Selection/V7 or any shared mechanism change."
     }
   ]
 }

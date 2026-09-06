@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_REENTRY_AFTER_GENERIC_LIFECYCLE_SPLIT",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_REENTRY_AFTER_GENERIC_LIFECYCLE_SPLIT"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_OBSERVER"
   ],
   "experiments": [
     {
@@ -46222,18 +46222,18 @@
     {
       "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_REENTRY_AFTER_GENERIC_LIFECYCLE_SPLIT",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_UNIFIED_KNOWLEDGE_REENTRY_REVIEW",
+      "status": "COMPLETE_SAME_GENERATION_NATURAL_IMMEDIATE_EPISTEMIC_FLOW_SELECTED_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Re-read the unified Subject Graph/Knowledge capability tree after the generic-lifecycle route split and select the highest-information next cognition/Knowledge unit that does not depend on inherited-readback maturation.",
       "parent_experiment_id": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP",
-      "source_doc": "docs/迭代/v0.753_generic_first_newborn_channel0_route_hard_stop_source-first审查.md",
+      "source_doc": "docs/迭代/v0.754_unified_subject_graph_knowledge_reentry_same_generation_horizontal_flow_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.754_unified_subject_graph_knowledge_reentry_same_generation_horizontal_flow_source-first审查.md",
+        "studies/knowledge_unified_reentry_review_v1/review.json",
         "docs/迭代/v0.753_generic_first_newborn_channel0_route_hard_stop_source-first审查.md",
-        "docs/迭代/v0.746_natural_epistemic_readback_generational_depth_diagnostic_route_alignment_source-first重审.md",
-        "docs/迭代/v0.614_unified_structured_knowledge_propagation_admission_source-first审查.md",
         "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md",
-        "docs/迭代/v0.641_post_86d_natural_epistemic_readback_qualification_boundary_source-first审查.md",
+        "docs/迭代/v0.672_post_repair_natural_epistemic_readback_runtime_request_host_drive_coexpression_architecture_source-first审查.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md"
       ],
       "exploration_refs": [],
@@ -46245,15 +46245,72 @@
         "No Selection/V7 or designer reward/value admission."
       ],
       "protocol": {
+        "review_canonical_sha256": "a9f55675ff0f6dd33a642700eaa63b9239d39bc9e49d3135df3a86b92aebbce7",
+        "source_fact_passed": 19,
+        "source_fact_total": 19,
+        "next_contract_passed": 15,
+        "next_contract_total": 15,
         "simulation_runs": 0,
+        "shared_runtime_change": false,
         "new_mechanism_admitted": false,
-        "intervention_authorized": false
+        "same_generation_immediate_flow_selected": true,
+        "inherited_readback_maturation_parked": true,
+        "selection_v7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-ROUTE-HARD-STOP"
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-ROUTE-HARD-STOP",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-UNIFIED-REENTRY-SAME-GENERATION-IMMEDIATE-FLOW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending unified cognition/Knowledge re-entry source review.",
+      "result_summary": "Zero-Simulation re-entry review selects same-generation natural immediate epistemic flow as the highest-information Knowledge next step. Accepted production owners already provide current ThoughtToken -> BODY-owned SIGNAL -> physical SignalEvent -> receiver packet admission/storage -> immediate25D epistemic ingress, and v0.632 formally qualifies ROBUST controlled content-sensitive graph penetration (15/16 presence,16/16 token,16/16 sign-opposite content). Natural formation/coexposure remains unqualified but requires no descendant generation. Inherited reservoir-readback maturation stays parked; direct utility, readback-specific NGLK/GenomeOrganization repair, legacy routers and owner-behavior expansion remain unadmitted.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_OBSERVER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_OBSERVER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_OBSERVER_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically validate a study-local passive funnel observer over accepted same-generation packet+ingress owners, separating sender ThoughtToken/SIGNAL/packet freeze, physical delivery, receiver admission/ingress and receiver epistemic-address coexposure without readback, fitness, fresh source selection or shared instrumentation.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_REENTRY_AFTER_GENERIC_LIFECYCLE_SPLIT",
+      "source_doc": "docs/迭代/v0.754_unified_subject_graph_knowledge_reentry_same_generation_horizontal_flow_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.754_unified_subject_graph_knowledge_reentry_same_generation_horizontal_flow_source-first审查.md",
+        "studies/knowledge_unified_reentry_review_v1/review.json",
+        "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md",
+        "docs/迭代/v0.642_post_86d_natural_epistemic_readback_activation_composition机械预检.md",
+        "src/se/runtime/signalling.py",
+        "src/se/knowledge/epistemic.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development/mechanical only; no fresh target or formal natural-prevalence panel.",
+        "No descendant/generational-depth requirement and no later reservoir readback/older-content requirement.",
+        "Preserve ordinary F1 information loss/noise/delay and accepted packet sender/receiver physical costs.",
+        "Observer must not duplicate production calls or alter SubjectVM/Knowledge/accounting/RNG/policy state.",
+        "Record sender, physical delivery, receiver admission/ingress and receiver epistemic-address coexposure as separate layers.",
+        "Do not select development/future sources by packet/ingress/address/graph-response outcome.",
+        "If an exact passive seam is unavailable, return to source-first observer review rather than adding subject-visible instrumentation.",
+        "Do not measure utility/fitness or authorize Selection/V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "new_mechanism_admitted": false,
+        "intervention_authorized": false,
+        "selection_v7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-UNIFIED-REENTRY-SAME-GENERATION-IMMEDIATE-FLOW",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending study-local passive funnel observer mechanical preflight; no natural prevalence or utility claim exists yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
