@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.703 future single-use time-profile pipeline 已用development5204/5205机械资格化：23/23 contracts，source-present per-tick raw 与v0.701逐字段exact并完整持久化11/71 records；typed source absence 仅在F1 arm report独立证明exact192+zero births时成立，wrong horizon / missing target / reused result root均fail-closed。四类v0.702 reserve classification已用pure derivation fixture覆盖。候选fresh65700仍0执行。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PREREGISTRATION`，零Simulation冻结target/source identity后才可授权formal。
+v0.704 零Simulation preregistration 已冻结 fresh65700 `65700101..65700164`（2×32）single-use target：13/13 source facts、26/26 review contracts，target canonical `71bec961…`，26个source identities；`verify_target()` 与 formal `--validate-only` 均PASS，result root仍absent，candidate jobs=0。四类reserve primary、6个timing estimands、10类refined owner totals与per-tick raw persistence均进入target，raw execution仍禁止科学解释。唯一P0：`EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL`，仅在v0.704 canonical后允许唯一一次`--run-panel --max-workers 16`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.703已机械资格化future fresh65700 single-use runner；下一节点仅做preregistration/target freeze，fresh outcome仍为0。
+- `[MAIN-EXP]`：v0.704已冻结fresh65700 single-use target并validate-only通过；下一节点为唯一一次formal raw execution，执行后family永久consumed且assessment独立。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

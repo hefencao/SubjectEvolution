@@ -1,0 +1,320 @@
+{
+  "schema": "se-first-newborn-energy-reserve-time-profile-panel-target-v1",
+  "study_id": "SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-PANEL-V1",
+  "evidence_class": "PREREGISTRATION",
+  "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PREREGISTRATION",
+  "runtime_version": "0.290.0",
+  "baseline_ref": "c8628130d47adedd081eebf4f444c3eed9ca7647",
+  "panels": {
+    "P1": [
+      65700101,
+      65700102,
+      65700103,
+      65700104,
+      65700105,
+      65700106,
+      65700107,
+      65700108,
+      65700109,
+      65700110,
+      65700111,
+      65700112,
+      65700113,
+      65700114,
+      65700115,
+      65700116,
+      65700117,
+      65700118,
+      65700119,
+      65700120,
+      65700121,
+      65700122,
+      65700123,
+      65700124,
+      65700125,
+      65700126,
+      65700127,
+      65700128,
+      65700129,
+      65700130,
+      65700131,
+      65700132
+    ],
+    "P2": [
+      65700133,
+      65700134,
+      65700135,
+      65700136,
+      65700137,
+      65700138,
+      65700139,
+      65700140,
+      65700141,
+      65700142,
+      65700143,
+      65700144,
+      65700145,
+      65700146,
+      65700147,
+      65700148,
+      65700149,
+      65700150,
+      65700151,
+      65700152,
+      65700153,
+      65700154,
+      65700155,
+      65700156,
+      65700157,
+      65700158,
+      65700159,
+      65700160,
+      65700161,
+      65700162,
+      65700163,
+      65700164
+    ]
+  },
+  "independent_source_unit": "world_seed",
+  "independent_source_count": 64,
+  "arm": "intact-lifetime-plasticity",
+  "source_contract": {
+    "total_phase_horizon": 192,
+    "candidate": "first ordinary newborn after completed phase step",
+    "within_tick_tie_break": "lowest newborn stable entity_id",
+    "source_selection_outcome_blind": true,
+    "source_absence_retained": true,
+    "source_absence_estimands_na": true,
+    "source_absence_seed_replacement": false
+  },
+  "primary_reserve_classification": {
+    "requirement": 1.8,
+    "classification_order": [
+      "POLICY_READY",
+      "TRANSIENT_READY_NOT_POLICY_READY",
+      "GROSS_SUFFICIENT_NEVER_TRANSIENT_READY",
+      "GROSS_INCOME_INSUFFICIENT"
+    ],
+    "classes": [
+      "GROSS_INCOME_INSUFFICIENT",
+      "GROSS_SUFFICIENT_NEVER_TRANSIENT_READY",
+      "TRANSIENT_READY_NOT_POLICY_READY",
+      "POLICY_READY"
+    ],
+    "gross_sufficient": "tracked_positive_energy_income >= birth_to_requirement_gap",
+    "transient_ready": "max_any_stage_energy >= 1.8",
+    "policy_ready": "max_policy_visible_energy >= 1.8"
+  },
+  "estimands": {
+    "source_prevalence_denominator": "source_present_worlds_only",
+    "primary_class_prevalence": true,
+    "conditional_primary_class_distribution": "gross_income_sufficient_source_subset",
+    "empty_conditional_subset": "typed_na",
+    "timing_fields": [
+      "gross_income_reaches_birth_to_requirement_gap_any",
+      "transient_requirement_crossing_any",
+      "policy_requirement_crossing_any",
+      "transient_ready_not_policy_ready_any",
+      "prepolicy_packet_readiness_loss_any",
+      "postincome_transient_ready_lost_before_next_policy_any"
+    ],
+    "owner_any_fields": [
+      "metabolism_effective_outflow_any",
+      "packet_receive_effective_any",
+      "object_interaction_effective_any",
+      "custody_transition_effective_any",
+      "contained_maintenance_effective_any",
+      "share_effective_outflow_any",
+      "signal_effective_any",
+      "central_effective_any",
+      "physiology_effective_any",
+      "association_effective_any"
+    ],
+    "owner_total_fields": [
+      "metabolism_effective_outflow",
+      "packet_receive_effective",
+      "object_interaction_effective",
+      "custody_transition_effective",
+      "contained_maintenance_effective",
+      "share_effective_outflow",
+      "signal_effective",
+      "central_effective",
+      "physiology_effective",
+      "association_effective"
+    ],
+    "continuous_support": [
+      "birth_energy",
+      "birth_to_requirement_gap",
+      "tracked_positive_energy_income",
+      "lifetime_effective_total_outflow",
+      "max_policy_visible_energy",
+      "max_any_stage_energy",
+      "max_stage_minus_policy_visible_energy",
+      "positive_income_tick_count",
+      "maximum_postincome_peak_to_next_policy_loss",
+      "death_phase",
+      "death_cause"
+    ],
+    "per_tick_records_persisted": true,
+    "old_lifetime_flow_primary_again": false,
+    "support_floor": null,
+    "zero_positive_execution_valid": true
+  },
+  "runner_apparatus": {
+    "core_path": "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1/core.py",
+    "runner_path": "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1/run_panel.py",
+    "contract_path": "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1/contract.py",
+    "formal_entrypoint_path": "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1/formal_entrypoint.py",
+    "development_preflight_path": "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1/development_runner_preflight.json",
+    "development_preflight_canonical_sha256": "b019c06f184cd505c75109989513249ca5046cf0486b7f9372c0ef91cfd8dc56",
+    "development_contracts_complete": true,
+    "canonical_v0701_observer_composed": true,
+    "typed_source_absence_exact192_zero_birth_only": true
+  },
+  "freshness_authority": {
+    "audit_path": "studies/knowledge_first_newborn_energy_reserve_time_profile_information_value_review_v1/fresh_identity_audit.json",
+    "audit_file_sha256": "a73d25ec16e746e7d519fa143ac10bc227e4fd9d2662d3f51c12c16954f9ddc0",
+    "audit_scope": "pre-design exact-token audit at v0.701 canonical",
+    "candidate_family": "65700xxx",
+    "candidate_seed_width_digits": 8,
+    "current_repo_and_results_exact_integer_token_hits": 0,
+    "git_history_exact_integer_token_hits": 0,
+    "filename_exact_token_hits": 0
+  },
+  "execution_contract": {
+    "single_cli_invocation": true,
+    "runner_flag": "--run-panel",
+    "max_workers": 16,
+    "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_first_newborn_energy_reserve_time_profile_panel_v1",
+    "result_root_absent_at_freeze": true,
+    "partial_to_final_atomic_per_seed": true,
+    "automatic_resume_rerun_overwrite": false,
+    "no_seed_replacement": true,
+    "no_horizon_extension": true,
+    "no_adaptive_sample_extension": true,
+    "no_parameter_tuning": true,
+    "fresh_execution_before_prereg_commit": false
+  },
+  "assessment_boundary": {
+    "raw_execution_scientific_assessment": false,
+    "separate_raw_closeout_required": true,
+    "separate_assessor_required": true,
+    "source_availability_reported_separately": true,
+    "panelwise_and_aggregate_prevalence": true,
+    "wilson95_for_source_level_prevalence": true,
+    "conditional_subset_empty_is_na": true,
+    "owner_prevalence_descriptive_not_causal": true,
+    "timing_prevalence_descriptive_not_intervention": true,
+    "energy_readback_environment_intervention_authorized": false,
+    "selection_qualification": false,
+    "V7_authorized": false
+  },
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.701_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_observer机械预检.md",
+      "sha256": "1f754ceea676ce680e4f43c7973c6943e8fa6605878c0cc78766bbd791fdd59d"
+    },
+    {
+      "path": "docs/迭代/v0.702_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_information_value重审.md",
+      "sha256": "02b10407c7b6b5f81f4ac6488a350eb050c91c280bcf41fc57ce6eb73e8ce8c3"
+    },
+    {
+      "path": "docs/迭代/v0.703_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_panel_pipeline机械预检.md",
+      "sha256": "8aa6b34b1073ebec42ab3acc206610bbd4805d4ef7c1a23ad3a23168f7a0a457"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_reserve_time_profile_observer_preflight_v1/preflight.py",
+      "sha256": "323e1f13a0e8918cebfdd067c726b7b9ed7804c798f1bccb6dc8d3885f904cc5"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_reserve_time_profile_observer_preflight_v1/preflight.json",
+      "sha256": "d6393a5323cc8617b94bdc1063a7684645d2c823d9c3a40402196434b2785ba8"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_reserve_time_profile_information_value_review_v1/review.json",
+      "sha256": "7ad8d941357fda01c51c2413ca6c040114cd3958fac17dd6130906bcdc0204b9"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_reserve_time_profile_information_value_review_v1/fresh_identity_audit.json",
+      "sha256": "a73d25ec16e746e7d519fa143ac10bc227e4fd9d2662d3f51c12c16954f9ddc0"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1/core.py",
+      "sha256": "7c43b02028851df201e60f026d095598e5e627caeb289ff5e479ed6ff7014b95"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1/run_panel.py",
+      "sha256": "27bfd751ffe3a276ae886b363913de417b7fc6625ca72ab8afca9b5487a79318"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1/contract.py",
+      "sha256": "10f0a3d61af0aeb80ba5967dcf301eab081df3c11c92aab45153182fe975aa33"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1/formal_entrypoint.py",
+      "sha256": "1d21077ae3932e005000194d093d07c3d0215d32c936431dd6ec8ee56ece99a5"
+    },
+    {
+      "path": "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1/development_runner_preflight.json",
+      "sha256": "b167e05447a581acbd441032cd1e9efdefa576ef54fcfbb7d4118143f46e73f4"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+      "sha256": "56a7d2665b7d44bdf04786542aeccb28f541fe5d65119de70ea16758ef27c417"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "11bd9aee39f0e9b917654684007eedda7f986d65682d7193dd42ea9a3a4c88bd"
+    },
+    {
+      "path": "src/se/runtime/resource_metabolism.py",
+      "sha256": "4bd7ff2e74b6279f0804d247e7355acb6b1d32bc688bcf489e04624085900005"
+    },
+    {
+      "path": "src/se/knowledge/epistemic.py",
+      "sha256": "491e8868c4037bb79f6c7415414d800fc00091e1c677fac87466eb2add262290"
+    },
+    {
+      "path": "src/se/runtime/signalling.py",
+      "sha256": "6c0483567a3114bd8f6cfb7888050514ce0f02a5d2359aa0b9c65921e291d07e"
+    },
+    {
+      "path": "src/se/env/object_custody.py",
+      "sha256": "677de32122eb00decfa85163275c575e952df693b8433c3e5233062000ae22c9"
+    },
+    {
+      "path": "src/se/runtime/subject_object_interaction.py",
+      "sha256": "29ce8c132a347d7455ebd8bb3d00fa2dd839ac4fa1ac70d9b42b25c889756f18"
+    },
+    {
+      "path": "src/se/runtime/subject_object_custody_action_runtime.py",
+      "sha256": "4479863bedd48cb22a38156728b3ce14d1d788d47e4cc74729165994a9583457"
+    },
+    {
+      "path": "src/se/runtime/share_settlement.py",
+      "sha256": "e98f7df1f8d9e04772244c43d55d64bcef20823cb19e61feb0f70e12298be0dd"
+    },
+    {
+      "path": "src/se/runtime/functional_execution.py",
+      "sha256": "b5aebb68e77bbc9a82efa6ae1e249eb729ef53e9dcd361a9f46e2f95656e09c0"
+    },
+    {
+      "path": "src/se/runtime/physiology.py",
+      "sha256": "19bd55d11a10b449879df78d1ad8bb27c7af950e8217a4d6c5b4638e3d790aeb"
+    },
+    {
+      "path": "src/se/runtime/subject_vm_association_cost.py",
+      "sha256": "bf5d23dc5b47b91f875a58e9379d7a3d5c544e5865d0af14a24fe12b41364c1b"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "18044dd34f8433a16474557578929eaf17e8865f867d6e2b5c07d36f77e71b8c"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "add01d6cfa9502a8be0e42a08b50e139f80502ce8fef34eb421692a123ec1d40"
+    }
+  ],
+  "source_identity_count": 26,
+  "canonical_sha256": "71bec961663305f0fe671fcb61b8330c53179b4e710b2cef1274869c7ac928de"
+}

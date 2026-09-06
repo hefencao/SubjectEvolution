@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL_PIPELINE",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PREREGISTRATION",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PREREGISTRATION"
+    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL"
   ],
   "experiments": [
     {
@@ -43305,16 +43305,17 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PREREGISTRATION",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PREREGISTRATION_REVIEW",
+      "status": "COMPLETE_FRESH65700_TIME_PROFILE_PREREGISTERED_SINGLE_USE_FORMAL_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Freeze the fresh65700 target/source identities, single-use result root, fixed2x32 panels, raw/derived estimands and assessment boundary after pipeline qualification, without executing candidate seeds.",
       "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL_PIPELINE",
-      "source_doc": "docs/迭代/v0.703_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_panel_pipeline机械预检.md",
+      "source_doc": "docs/迭代/v0.704_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_preregistration.md",
       "context_docs": [
-        "docs/迭代/v0.703_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_panel_pipeline机械预检.md",
-        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1/development_runner_preflight.json",
-        "docs/迭代/v0.702_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_information_value重审.md"
+        "docs/迭代/v0.704_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_preregistration.md",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_preregistration_review_v1/review.json",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1/target.json",
+        "docs/迭代/v0.703_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_panel_pipeline机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -43325,15 +43326,89 @@
         "Formal execution is not authorized until preregistration/target are canonical."
       ],
       "protocol": {
+        "source_fact_passed": 13,
+        "source_fact_total": 13,
+        "review_contract_passed": 26,
+        "review_contract_total": 26,
+        "review_canonical_sha256": "2ea59ff27351a50139fc2ef0f0a12335479e1e7e7ff0fa120339bda3419b832d",
+        "target_canonical_sha256": "71bec961663305f0fe671fcb61b8330c53179b4e710b2cef1274869c7ac928de",
+        "target_file_sha256": "9ff476feda67c1a7fff1f698dd9fdb0b3218fdc82998bca7d41d3a5aad2f084a",
+        "target_source_identity_count": 26,
         "candidate_fresh_family": "65700xxx",
+        "panels": {
+          "P1": [
+            65700101,
+            65700132
+          ],
+          "P2": [
+            65700133,
+            65700164
+          ]
+        },
+        "worlds": 64,
+        "max_workers": 16,
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_first_newborn_energy_reserve_time_profile_panel_v1",
+        "result_root_absent_at_freeze": true,
+        "candidate_fresh_jobs_executed": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-PANEL-PIPELINE-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-PANEL-PIPELINE-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation preregistration and exact target freeze for the mechanically qualified fresh65700 timing pipeline.",
+      "result_summary": "Zero-Simulation preregistration freezes target71bec961… with26 source identities, fixed2x32 fresh65700 seeds, exact192 first-newborn source semantics, four reserve classes, six timing fields, ten refined owner totals, per-tick raw persistence and single-use root. verify_target and formal validate-only pass while result root remains absent. No candidate world has executed; formal becomes eligible only after this preregistration is canonical.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL"
+      ]
+    },
+    {
+      "id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL",
+      "type": "FORMAL_EXECUTION",
+      "status": "PENDING_FRESH65700_SINGLE_USE_FORMAL_EXECUTION_AFTER_CANONICAL_PREREG",
+      "evidence_class": "RAW_FORMAL_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Execute the frozen fresh65700 first-newborn reserve time-profile panel exactly once and persist raw per-source timing/owner authority without scientific assessment.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PREREGISTRATION",
+      "source_doc": "docs/迭代/v0.704_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_preregistration.md",
+      "context_docs": [
+        "docs/迭代/v0.704_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_preregistration.md",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1/target.json",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1/formal_entrypoint.py",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1/development_runner_preflight.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Invoke formal --run-panel exactly once after v0.704 is canonical.",
+        "No resume/rerun/overwrite even on partial or unexpected outcome.",
+        "No seed replacement, horizon extension, adaptive sample extension or parameter tuning.",
+        "Raw execution performs no scientific assessment; closeout/assessment are separate units.",
+        "The result root must be absent immediately before the unique invocation."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "71bec961663305f0fe671fcb61b8330c53179b4e710b2cef1274869c7ac928de",
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_first_newborn_energy_reserve_time_profile_panel_v1",
+        "panels": {
+          "P1": [
+            65700101,
+            65700132
+          ],
+          "P2": [
+            65700133,
+            65700164
+          ]
+        },
+        "max_workers": 16,
+        "formal_invocation_budget": 1,
+        "formal_invocations": 0
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending unique fresh65700 formal raw execution after canonical preregistration.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

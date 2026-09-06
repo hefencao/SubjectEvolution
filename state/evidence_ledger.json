@@ -23587,6 +23587,47 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-INFORMATION-VALUE-REVIEW"
       ],
       "claim_boundary": "Development apparatus evidence only. It qualifies future raw persistence, typed absence, derived timing classes and single-use fail-closed behavior; no fresh65700 outcome, natural timing/owner prevalence, causal cost effect or intervention is qualified."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-PREREGISTRATION",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FRESH65700_TIME_PROFILE_TARGET_FROZEN",
+      "source_doc": "docs/迭代/v0.704_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_preregistration.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "2ea59ff27351a50139fc2ef0f0a12335479e1e7e7ff0fa120339bda3419b832d",
+        "target_canonical_sha256": "71bec961663305f0fe671fcb61b8330c53179b4e710b2cef1274869c7ac928de",
+        "target_file_sha256": "9ff476feda67c1a7fff1f698dd9fdb0b3218fdc82998bca7d41d3a5aad2f084a",
+        "target_source_identity_count": 26,
+        "source_fact_passed": 13,
+        "source_fact_total": 13,
+        "review_contract_passed": 26,
+        "review_contract_total": 26,
+        "candidate_seed_min": 65700101,
+        "candidate_seed_max": 65700164,
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_first_newborn_energy_reserve_time_profile_panel_v1",
+        "result_root_absent_at_freeze": true,
+        "validate_only_passed": true,
+        "candidate_fresh_jobs_executed": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "next_component": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.704_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_preregistration.md",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_preregistration_review_v1/README.md",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_preregistration_review_v1/review.py",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_preregistration_review_v1/review.json",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_preregistration_review_v1/test_review.py",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1/target.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-PANEL-PIPELINE-PREFLIGHT"
+      ],
+      "claim_boundary": "Preregistration/target-freeze authority only. It freezes what one future formal execution may measure and how it must be assessed; no fresh65700 outcome, natural timing/owner prevalence, causal cost effect or intervention is yet evidence."
     }
   ]
 }

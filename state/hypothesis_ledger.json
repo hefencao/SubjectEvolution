@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FIRST_NEWBORN_FRESH65700_TIME_PROFILE_PIPELINE_MECHANICALLY_VALID_PREREGISTRATION_REVIEW_NEXT",
+      "status": "ACTIVE_FIRST_NEWBORN_FRESH65700_TIME_PROFILE_PREREGISTERED_SINGLE_USE_FORMAL_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PREREGISTRATION"
+        "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL"
       ],
-      "note": "v0.703 qualifies the future fresh65700 runner on development5204/5205: per-tick source raw is exact to v0.701, v0.702 timing classes derive independently, source absence/result-root/target failures are typed/fail-closed. Next is zero-Simulation preregistration and target freeze; candidate fresh seeds still have zero executions."
+      "note": "v0.704 freezes target71bec961… for exactly one fresh65700 2x32/exact192 timing run after canonical preregistration. Per-tick reserve classes and refined owner timing are fixed; candidate executions remain0 and raw run/closeout/assessment must stay separate."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
