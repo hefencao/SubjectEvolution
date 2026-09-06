@@ -1,0 +1,108 @@
+{
+  "schema": "se-source-conditioned-descendant-opportunity-panel-v1-assessment-v1",
+  "panel_assessment": {
+    "P1": {
+      "world_count": 32,
+      "source_available_count": 32,
+      "source_availability_wilson95": [
+        0.8928208017449293,
+        1.0
+      ],
+      "direct_descendant_any_count": 0,
+      "conditional_direct_descendant_rate": 0.0,
+      "conditional_direct_descendant_wilson95": [
+        0.0,
+        0.1071791982550706
+      ]
+    },
+    "P2": {
+      "world_count": 32,
+      "source_available_count": 32,
+      "source_availability_wilson95": [
+        0.8928208017449293,
+        1.0
+      ],
+      "direct_descendant_any_count": 0,
+      "conditional_direct_descendant_rate": 0.0,
+      "conditional_direct_descendant_wilson95": [
+        0.0,
+        0.1071791982550706
+      ]
+    }
+  },
+  "aggregate": {
+    "world_count": 64,
+    "source_available_count": 64,
+    "source_availability_wilson95": [
+      0.9433759402071946,
+      1.0
+    ],
+    "direct_descendant_any_count": 0,
+    "conditional_direct_descendant_rate": 0.0,
+    "conditional_direct_descendant_wilson95": [
+      0.0,
+      0.05662405979280534
+    ],
+    "ordinary_birth_count": 934,
+    "post_source_ordinary_birth_count": 870,
+    "post_source_births_per_world_median": 13.0,
+    "source_phase_range": [
+      7,
+      26
+    ],
+    "source_phase_median": 11.0,
+    "remaining_horizon_phase_range": [
+      166,
+      185
+    ],
+    "birth_generation_counts": {
+      "1": 931,
+      "2": 3
+    }
+  },
+  "planning": {
+    "fresh653_observed_readback_source_rate": 0.078125,
+    "conditional_descendant_upper95": 0.05662405979280534,
+    "planning_product_rate_upper_anchor": 0.004423754671312917,
+    "optimistic_expected_readback_source_descendants_per64_using_fresh653_point_rate_and_descendant_upper95": 0.2831202989640267,
+    "worlds_for_1_expected_event_at_planning_upper_anchor": 227,
+    "worlds_for_8_expected_events_at_planning_upper_anchor": 1809,
+    "planning_product_is_not_joint_confidence_interval": true
+  },
+  "apparatus_limitation": {
+    "target_secondary_source_endpoint_survival_was_not_serialized": true,
+    "existing_f1_artifacts_do_not_recover_source_stable_id_endpoint_survival": true,
+    "primary_direct_descendant_outcome_remains_identified_from_complete_birth_ancestry": true,
+    "mechanistic_split_survival_vs_maturation_vs_partner_vs_action_unresolved": true
+  },
+  "assessment_contracts": {
+    "raw_closeout_identity_exact": true,
+    "all64_source_available": true,
+    "primary_denominator_exact64": true,
+    "aggregate_direct_descendant_zero": true,
+    "panel_zero_consistent": true,
+    "wilson95_preregistered_method_used": true,
+    "source_availability_separate": true,
+    "development_zero_not_used_in_estimate": true,
+    "fresh653_source_rate_planning_only": true,
+    "compound_product_not_claimed_as_joint_confidence_interval": true,
+    "source_endpoint_survival_secondary_missing_acknowledged": true,
+    "missing_secondary_does_not_invalidate_complete_birth_ancestry_primary": true,
+    "no_rerun_or_result_mutation": true,
+    "no_horizon_rate_or_standing_rescue": true,
+    "natural_readback_maturation_not_qualified": true,
+    "generic_generation_depth_attribution_supported_by_birth_generations": true
+  },
+  "assessment_contract_passed": 16,
+  "assessment_contract_total": 16,
+  "classification": "EXACT192_FIRST_NEWBORN_DESCENDANT_OPPORTUNITY_UPPER95_5P66_PERCENT_GENERIC_GENERATIONAL_DEPTH_BOTTLENECK_READBACK_MATURATION_SAME_SCALE_UNIDENTIFIABLE",
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_SOURCE_FIRST",
+  "fresh_scientific_runs": 0,
+  "fresh_identity_consumed": true,
+  "shared_runtime_change": false,
+  "runtime_request_qualification": false,
+  "knowledge_utility_qualification": false,
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "canonical_sha256": "0001b99bd6cea9b7ea22b43d19c329608e53386c5d1384bc1c433dc8275ca515"
+}

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
+  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
   "next_experiment_ids": [
-    "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -42024,15 +42024,16 @@
     {
       "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
       "type": "FORMAL_ASSESSMENT",
-      "status": "PENDING_IMMUTABLE_FRESH654_DESCENDANT_OPPORTUNITY_ASSESSMENT",
+      "status": "COMPLETE_EXACT192_DESCENDANT_UPPER95_5P66_GENERIC_GENERATIONAL_DEPTH_BOTTLENECK_LIFECYCLE_ATTRIBUTION_NEXT",
       "evidence_class": "ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Read immutable fresh654 raw to estimate conditional descendant opportunity and compound readback-maturation planning scale without new Simulation.",
       "parent_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
-      "source_doc": "docs/迭代/v0.678_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel_raw执行.md",
+      "source_doc": "docs/迭代/v0.679_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel正式评估.md",
       "context_docs": [
-        "docs/迭代/v0.678_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel_raw执行.md",
-        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1_raw_closeout/closeout.json"
+        "docs/迭代/v0.679_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel正式评估.md",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1_assessment/assessment.json",
+        "docs/迭代/v0.678_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel_raw执行.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -42044,13 +42045,70 @@
       "protocol": {
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
-        "raw_closeout_canonical_sha256": "ca9660c9cf9649b7fc42b892cdba602a5c345a3f7bfa2198305f77f24b338f8d"
+        "assessment_canonical_sha256": "0001b99bd6cea9b7ea22b43d19c329608e53386c5d1384bc1c433dc8275ca515",
+        "world_count": 64,
+        "source_available_count": 64,
+        "direct_descendant_any_count": 0,
+        "conditional_direct_descendant_wilson95": [
+          0.0,
+          0.05662405979280534
+        ],
+        "ordinary_birth_count": 934,
+        "post_source_ordinary_birth_count": 870,
+        "source_phase_range": [
+          7,
+          26
+        ],
+        "birth_generation_counts": {
+          "1": 931,
+          "2": 3
+        },
+        "fresh653_readback_source_rate_planning_only": 0.078125,
+        "planning_product_upper_anchor": 0.004423754671312917,
+        "optimistic_expected_readback_source_descendants_per64_upper_anchor": 0.2831202989640267,
+        "source_endpoint_survival_secondary_missing": true,
+        "same_scale_readback_maturation_identifiable": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-RAW"
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-RAW",
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-ASSESSMENT"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Read-only fresh654 assessment qualifies a generic exact192 generational-depth bottleneck:64/64 first-newborn sources,0 direct descendants, Wilson95 upper5.66%;934 total births and870 post-source births show reproduction continues, but generation1=931 vs generation2=3. Same-scale natural readback maturation is therefore unidentifiable. Source endpoint survival secondary was not serialized, so survival/maturity/partner/action mechanisms remain unresolved and654 may not be rerun.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Identify the lowest-debt generic lifecycle stage that explains first-newborn0/64 direct-descendant opportunity before any readback or ecology intervention.",
+      "parent_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
+      "source_doc": "docs/迭代/v0.679_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel正式评估.md",
+      "context_docs": [
+        "docs/迭代/v0.679_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel正式评估.md",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1_assessment/assessment.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No fresh Simulation in source-first review.",
+        "Do not rerun654 to recover missing source endpoint survival.",
+        "Do not tune horizon/reproduction/readback/topology rates from0/64.",
+        "Prefer existing production diagnostics and study-local stable-ID observation before any shared runtime change."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending read-only fresh654 assessment.",
+      "result_summary": "Pending generic first-newborn lifecycle attribution review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

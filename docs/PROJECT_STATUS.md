@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.678 fresh654 single-use raw已完成：64/64 exact192 final、0 partial/failure，64/64 first-newborn source available，P1/P2 direct descendant any均0/32，ordinary births469/465；closeout16/16 facts+8/8 contracts PASS。654xxx永久consumed，raw不解释0。唯一P0：`ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL`。
+v0.679 fresh654正式评估已完成：64/64 source available、0/64 direct descendants，Wilson95 upper=5.66%；source之后仍有870 births且source phase7..26，但934 births中931为generation1、仅3为generation2，说明上游瓶颈是generic generational depth，不是readback source本身。source endpoint survival secondary未序列化，不能区分早死/成熟能量/partner/action。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_SOURCE_FIRST`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.678已收口fresh654 immutable raw；下一节点只读计算conditional descendant uncertainty与compound maturation budget，不运行新world。
+- `[MAIN-EXP]`：v0.679已把same-scale readback maturation判定为被generic generational-depth bottleneck先验压住；下一节点zero-fresh审newborn lifecycle断点，不直接扩样本/扩窗。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

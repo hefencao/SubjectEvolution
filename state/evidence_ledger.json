@@ -22644,6 +22644,42 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-PREREGISTRATION"
       ],
       "claim_boundary": "Immutable raw lifecycle-opportunity counts only. Wilson uncertainty and readback-maturation planning interpretation are separate assessment work."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-ASSESSMENT",
+      "experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
+      "evidence_class": "ASSESSMENT",
+      "status": "EXACT192_FIRST_NEWBORN_DESCENDANT_UPPER95_5P66_GENERIC_GENERATIONAL_DEPTH_BOTTLENECK",
+      "source_doc": "docs/迭代/v0.679_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel正式评估.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "assessment_canonical_sha256": "0001b99bd6cea9b7ea22b43d19c329608e53386c5d1384bc1c433dc8275ca515",
+        "source_available_count": 64,
+        "direct_descendant_any_count": 0,
+        "conditional_descendant_upper95": 0.05662405979280534,
+        "ordinary_birth_count": 934,
+        "post_source_ordinary_birth_count": 870,
+        "birth_generation1_count": 931,
+        "birth_generation2_count": 3,
+        "fresh653_source_rate_planning_only": 0.078125,
+        "planning_product_upper_anchor": 0.004423754671312917,
+        "expected_readback_source_descendants_per64_upper_anchor": 0.2831202989640267,
+        "source_endpoint_survival_secondary_missing": true,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_DESCENDANT_ZERO_LIFECYCLE_ATTRIBUTION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.679_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel正式评估.md",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1_assessment/README.md",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1_assessment/assessor.py",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1_assessment/assessment.json",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1_assessment/test_assessor.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-RAW"
+      ],
+      "claim_boundary": "Qualifies generic first-newborn direct-descendant opportunity under exact192 and its uncertainty. Does not identify survival/maturity/partner/action mechanism, does not qualify readback maturation, and the fresh653×fresh654 product is planning-only rather than a joint confidence interval."
     }
   ]
 }
