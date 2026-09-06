@@ -23961,6 +23961,52 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-RESERVE-FORMATION-TEMPORAL-DECOMPOSITION"
       ],
       "claim_boundary": "Zero-Simulation source/observability review only. It maps delayed raw-store energy production and proves frozen65700 lacks the same-source fields needed to distinguish ingress, affinity and conversion; fresh656 supplies independent lifetime support but cannot substitute for a class-matched per-tick join. No fresh panel or intervention is authorized."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_OBSERVER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_OBSERVER_MECHANICALLY_VALID",
+      "source_doc": "docs/迭代/v0.712_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_observer机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 384,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "c477a7df815bc3fadcec0b7d8da579a82e4476e7a5d78d9e38484cffa095bde0",
+        "mechanical_contract_passed": 27,
+        "mechanical_contract_total": 27,
+        "development_seeds": [
+          5204,
+          5205
+        ],
+        "source_identity_matches_v0689": true,
+        "lifetime_flow_matches_v0689": true,
+        "max_metabolism_store_abs_error": 2.8222579495640332e-08,
+        "max_whole_tick_store_abs_error": 0.0,
+        "max_store_continuity_abs_error": 0.0,
+        "max_realized_vs_converted0_abs_error": 3.725290298461914e-09,
+        "max_converted0_rule_abs_error": 0.0,
+        "max_harvest_assimilation_abs_error": 2.325396053493023e-08,
+        "seed5205_positive_resource_energy_tick_count": 4,
+        "seed5205_positive_harvest_store0_tick_count": 4,
+        "seed5205_channel0_conversion_saturated_tick_count": 0,
+        "nonharvest_positive_channel0_path_exercised_development": false,
+        "candidate_fresh_jobs_executed": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_INFORMATION_VALUE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.712_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_observer机械预检.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_observer_preflight_v1/README.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_observer_preflight_v1/preflight.py",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_observer_preflight_v1/preflight.json",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_observer_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-IDENTIFIABILITY"
+      ],
+      "claim_boundary": "Development apparatus evidence only. It qualifies source identity preservation and per-tick store/metabolism/HARVEST-affinity/channel0-conversion closure on5204/5205. Positive raw-SHARE/object channel0 ingress is not exercised by these development sources, and no natural cadence prevalence, class association, causal mechanism, fresh panel or parameter intervention is qualified."
     }
   ]
 }

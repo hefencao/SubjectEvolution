@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_IDENTIFIABILITY_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_OBSERVER",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_OBSERVER"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_INFORMATION_VALUE"
   ],
   "experiments": [
     {
@@ -43759,17 +43759,17 @@
     {
       "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_OBSERVER",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_DEVELOPMENT_ENERGY_ACQUISITION_CADENCE_OBSERVER_PREFLIGHT",
+      "status": "COMPLETE_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_OBSERVER_MECHANICALLY_VALID_INFORMATION_VALUE_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Development-validate a study-local per-tick first-newborn observer that closes raw-store ingress, inherited affinity/capacity and delayed metabolism energy realization using existing production seams.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_IDENTIFIABILITY_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.711_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_identifiability_source-first审查.md",
+      "source_doc": "docs/迭代/v0.712_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_observer机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.712_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_observer机械预检.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_observer_preflight_v1/preflight.json",
         "docs/迭代/v0.711_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_identifiability_source-first审查.md",
-        "studies/knowledge_first_newborn_energy_acquisition_cadence_identifiability_review_v1/review.json",
-        "studies/knowledge_first_newborn_energy_flow_observer_preflight_v1/preflight.py",
-        "studies/knowledge_first_newborn_energy_reserve_time_profile_observer_preflight_v1/preflight.py"
+        "studies/knowledge_first_newborn_energy_flow_observer_preflight_v1/preflight.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -43779,22 +43779,125 @@
         "Do not use population aggregates to fill missing source fields or tune parameters."
       ],
       "protocol": {
+        "preflight_canonical_sha256": "c477a7df815bc3fadcec0b7d8da579a82e4476e7a5d78d9e38484cffa095bde0",
+        "mechanical_contract_passed": 27,
+        "mechanical_contract_total": 27,
         "development_seeds": [
           5204,
           5205
         ],
+        "source_entity_ids": {
+          "5204": 65,
+          "5205": 65
+        },
+        "source_phases": {
+          "5204": 7,
+          "5205": 14
+        },
+        "source_policy_ticks": {
+          "5204": 11,
+          "5205": 71
+        },
+        "death_phases": {
+          "5204": 18,
+          "5205": 85
+        },
+        "harvest_attempt_success_counts": {
+          "5204": [
+            2,
+            2
+          ],
+          "5205": [
+            8,
+            8
+          ]
+        },
+        "realized_resource_energy": {
+          "5204": 0.0,
+          "5205": 0.08916711807250977
+        },
+        "direct_energy_share_received": {
+          "5204": 0.0,
+          "5205": 0.4000000059604645
+        },
+        "positive_resource_energy_tick_count": {
+          "5204": 0,
+          "5205": 4
+        },
+        "positive_harvest_store0_tick_count": {
+          "5204": 0,
+          "5205": 4
+        },
+        "positive_raw_share_store0_tick_count": {
+          "5204": 0,
+          "5205": 0
+        },
+        "positive_object_store0_tick_count": {
+          "5204": 0,
+          "5205": 0
+        },
+        "channel0_conversion_saturated_tick_count": {
+          "5204": 0,
+          "5205": 0
+        },
+        "max_metabolism_store_abs_error": 2.8222579495640332e-08,
+        "max_whole_tick_store_abs_error": 0.0,
+        "max_store_continuity_abs_error": 0.0,
+        "max_realized_vs_converted0_abs_error": 3.725290298461914e-09,
+        "max_converted0_rule_abs_error": 0.0,
+        "max_harvest_assimilation_abs_error": 2.325396053493023e-08,
+        "nonharvest_positive_channel0_path_exercised_development": false,
+        "candidate_fresh_jobs_executed": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-IDENTIFIABILITY"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-IDENTIFIABILITY",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-OBSERVER-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending development-only mechanical preflight of source-specific raw-store ingress and delayed metabolism cadence observer.",
+      "result_summary": "Development5204/5205 study-local acquisition observer passes27/27 while exactly preserving v0.689 source identity/lifetime HARVEST/raw-flow authority. Per-tick metabolism/store/continuity and channel0 realization rules close to <=2.83e-8. 5205 has4 positive HARVEST-store0 ticks and4 delayed resource-energy ticks with0 conversion-saturation ticks. Positive raw-SHARE/object channel0 paths are not exercised by these two development sources, so those generic seams are included in whole-ledger closure but positive-path coverage is not claimed. Review information value/coverage next; candidate fresh remains unauthorized.",
       "development_seeds": [
         5204,
         5205
       ],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_INFORMATION_VALUE"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_INFORMATION_VALUE",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ENERGY_ACQUISITION_CADENCE_INFORMATION_VALUE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Decide whether a new class-matched fresh first-newborn acquisition-cadence panel is information-positive after v0.710-v0.712, including sample/estimand/freshness design and whether non-HARVEST positive-path mechanical coverage must be strengthened first.",
+      "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_OBSERVER",
+      "source_doc": "docs/迭代/v0.712_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_observer机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.712_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_observer机械预检.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_observer_preflight_v1/preflight.json",
+        "studies/knowledge_first_newborn_reserve_formation_temporal_decomposition_review_v1/review.json",
+        "docs/迭代/v0.711_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_identifiability_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation review; do not allocate or execute candidate fresh seeds.",
+        "Separate information-value/sample design from preregistration and formal execution.",
+        "Account explicitly for missing positive raw-SHARE/object channel0 development coverage.",
+        "Do not authorize parameter/environment/readback/reproduction intervention from descriptive cadence data."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "candidate_fresh_jobs_executed": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-OBSERVER-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation information-value and observer-coverage review before any new fresh acquisition-cadence panel.",
+      "development_seeds": [],
       "next_experiment_ids": []
     }
   ]

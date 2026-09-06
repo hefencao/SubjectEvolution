@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FIRST_NEWBORN_ENERGY_ACQUISITION_OBSERVER_PREFLIGHT_NEXT",
+      "status": "ACTIVE_FIRST_NEWBORN_ENERGY_ACQUISITION_OBSERVER_VALID_INFORMATION_VALUE_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_OBSERVER"
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_INFORMATION_VALUE"
       ],
-      "note": "v0.711 shows energy cadence cannot be reduced to HARVEST frequency: current F1 uses delayed raw-store metabolism with HARVEST/raw SHARE/object ingress plus inherited affinity and store/conversion capacities. fresh65700 lacks same-source source-action/store/genotype fields, so development-only study-local observer preflight is next; no fresh/intervention."
+      "note": "v0.712 development5204/5205 observer preserves v0.689 flow authority and closes per-tick raw-store/metabolism/channel0 energy semantics. 5205 shows4 HARVEST-store0 ingress ticks ->4 delayed energy ticks with no conversion saturation. Positive raw-SHARE/object channel0 paths are not development-exercised; information-value/coverage review precedes any fresh."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",

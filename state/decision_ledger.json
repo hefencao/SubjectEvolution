@@ -7764,6 +7764,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-IDENTIFIABILITY"
       ],
       "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_OBSERVER"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_OBSERVER",
+      "status": "ACCEPT_DEVELOPMENT_ACQUISITION_CADENCE_OBSERVER_INFORMATION_VALUE_REVIEW_NEXT_NO_FRESH",
+      "source_doc": "docs/迭代/v0.712_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_observer机械预检.md",
+      "decision": "Accept the development5204/5205 study-local acquisition observer: it preserves v0.689 authority and closes metabolism/store/continuity plus HARVEST-affinity/channel0 conversion semantics to float scale. Positive raw-SHARE/object channel0 paths are not exercised in these development sources, so do not claim positive-path qualification. Perform a zero-Simulation information-value/coverage review before any fresh panel.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-OBSERVER-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_INFORMATION_VALUE"
     }
   ]
 }
