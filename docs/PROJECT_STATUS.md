@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.690 energy-flow information-value review已10/10 facts+18/18 contracts PASS：选择2×32=64 exact192 fresh656 diagnostic，以非互斥HARVEST/acquisition/realized-harvest/SHARE/tracked-income/retention estimands和连续支持作为formal authority；0/64合法且Wilson95 upper=5.66%。656xxx三层freshness audit=0 hit，尚未执行。唯一P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL_PIPELINE`。
+v0.691 energy-flow formal pipeline preflight已18/18 PASS：future ProcessPool路径在5204/5205上与v0.689 source-present字段exact，并把source absence修为typed NA而非negative/failure；fresh656未进入任何job。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PREREGISTRATION`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.690已准入fresh656 energy-flow formal design；下一节点只验证future runner/serialization，不执行656。
+- `[MAIN-EXP]`：v0.691已验证future energy-flow runner与source-absence语义；下一节点审fresh656 preregistration/target freeze边界。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

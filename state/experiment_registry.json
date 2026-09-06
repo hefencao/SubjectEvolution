@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_INFORMATION_VALUE",
+  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL_PIPELINE",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL_PIPELINE"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PREREGISTRATION"
   ],
   "experiments": [
     {
@@ -42629,15 +42629,17 @@
     {
       "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL_PIPELINE",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_FIRST_NEWBORN_ENERGY_FLOW_FORMAL_PIPELINE_PREFLIGHT",
+      "status": "COMPLETE_FIRST_NEWBORN_ENERGY_FLOW_FORMAL_PIPELINE_MECHANICALLY_VALID_PREREGISTRATION_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Validate the actual future ProcessPool runner and formal serialization of exact192 first-newborn energy-flow estimands before freezing fresh656 target.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_INFORMATION_VALUE",
-      "source_doc": "docs/迭代/v0.690_post_repair_natural_epistemic_readback_first_newborn_energy_flow_information_value_source-first审查.md",
+      "source_doc": "docs/迭代/v0.691_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel_pipeline机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.690_post_repair_natural_epistemic_readback_first_newborn_energy_flow_information_value_source-first审查.md",
-        "studies/knowledge_first_newborn_energy_flow_information_value_review_v1/review.json"
+        "docs/迭代/v0.691_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel_pipeline机械预检.md",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1/development_runner_preflight.json",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1/core.py",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1/run_panel.py"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -42647,14 +42649,63 @@
         "No endowment/requirement/environment/maintenance/readback change."
       ],
       "protocol": {
+        "development_seeds": [
+          5204,
+          5205
+        ],
+        "mechanical_contract_passed": 18,
+        "mechanical_contract_total": 18,
+        "development_runner_preflight_sha256": "39f75f6f715176a4da4098b56a2ab97c174087449de94a12f65e1dc706c9a3a3",
+        "core_file_sha256": "072e7fba09575fbdad278eaf8329215261e2b214208c6df5cda6c072047f6181",
+        "run_panel_file_sha256": "83b5b759753ee5d3ad8bfdec44a5b50783b535a16d120926b121f5683b2ab760",
+        "source_absence_typed": true,
+        "fresh_scientific_runs": 0,
+        "fresh656_used": false,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-INFORMATION-VALUE-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PANEL-PIPELINE-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Actual future ProcessPool run_sources reproduces v0.689 source-present energy-flow fields exactly on development5204/5205 while adding typed source-absence semantics: absent worlds retain source_available=false and NA flow estimands rather than becoming negatives or apparatus failures. Nonexclusive energy-flow authority and descriptive residual marking remain intact; no656 identity was executed.",
+      "development_seeds": [
+        5204,
+        5205
+      ],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PREREGISTRATION"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PREREGISTRATION",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_FIRST_NEWBORN_ENERGY_FLOW_PREREGISTRATION_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review the frozen fresh656 energy-flow design boundary, single-use execution contract, source-absence denominator and source identity before target freeze.",
+      "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL_PIPELINE",
+      "source_doc": "docs/迭代/v0.691_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel_pipeline机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.691_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel_pipeline机械预检.md",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1/development_runner_preflight.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No fresh656 Simulation in preregistration review.",
+        "Source absence must remain separate from energy-flow negatives.",
+        "No endowment/requirement/environment/maintenance/readback tuning.",
+        "Target freeze/execution remain separate canonical units."
+      ],
+      "protocol": {
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-INFORMATION-VALUE-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PANEL-PIPELINE-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending development-only formal energy-flow pipeline preflight.",
+      "result_summary": "Pending fresh656 energy-flow preregistration review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

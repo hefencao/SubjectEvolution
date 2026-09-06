@@ -7533,6 +7533,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-INFORMATION-VALUE-REVIEW"
       ],
       "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL_PIPELINE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PANEL-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL_PIPELINE",
+      "status": "ACCEPT_ENERGY_FLOW_FORMAL_PIPELINE_PREREGISTRATION_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.691_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel_pipeline机械预检.md",
+      "decision": "Accept the generalized study-local formal runner: source-present energy-flow observation is exact to v0.689, while source absence is retained as typed NA rather than negative/failure. Review fresh656 preregistration before target freeze; no formal execution or parameter change yet.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PANEL-PIPELINE-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PREREGISTRATION"
     }
   ]
 }

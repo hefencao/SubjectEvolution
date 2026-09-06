@@ -23069,6 +23069,42 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-OBSERVER-PREFLIGHT"
       ],
       "claim_boundary": "Information-value/design review only. No656 execution, natural energy-flow prevalence, component-exact cost attribution, parameter intervention or readback qualification."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PANEL-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL_PIPELINE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "FIRST_NEWBORN_ENERGY_FLOW_FORMAL_PIPELINE_MECHANICALLY_VALID",
+      "source_doc": "docs/迭代/v0.691_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel_pipeline机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 384,
+      "formal": false,
+      "findings": {
+        "development_runner_preflight_sha256": "39f75f6f715176a4da4098b56a2ab97c174087449de94a12f65e1dc706c9a3a3",
+        "development_seeds": [
+          5204,
+          5205
+        ],
+        "mechanical_contract_passed": 18,
+        "mechanical_contract_total": 18,
+        "source_present_exact_v0689": true,
+        "source_absence_typed_not_negative": true,
+        "fresh656_used": false,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PREREGISTRATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.691_post_repair_natural_epistemic_readback_first_newborn_energy_flow_panel_pipeline机械预检.md",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1/README.md",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1/core.py",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1/run_panel.py",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1/development_runner_preflight.py",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1/development_runner_preflight.json",
+        "studies/knowledge_first_newborn_energy_flow_panel_v1/test_pipeline_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-INFORMATION-VALUE-REVIEW"
+      ],
+      "claim_boundary": "Development apparatus evidence only. No656 execution/prevalence, no component-exact cost attribution and no energy/lifecycle/readback intervention."
     }
   ]
 }
