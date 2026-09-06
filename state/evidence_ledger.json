@@ -22611,6 +22611,39 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-PREREG-REVIEW"
       ],
       "claim_boundary": "Preregistration plus development-only actual-runner validation; no654 outcome or descendant-opportunity prevalence has been observed."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-RAW",
+      "experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
+      "evidence_class": "RAW_EXECUTION",
+      "status": "FRESH654_RAW_COMPLETE_SINGLE_USE_CONSUMED",
+      "source_doc": "docs/迭代/v0.678_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel_raw执行.md",
+      "simulation_runs": 64,
+      "simulation_step_calls": 12288,
+      "formal": true,
+      "findings": {
+        "target_canonical_sha256": "177682901b9ad42e057de9c087ff2fe87f5c663af78d317448ba46d353594ff3",
+        "execution_canonical_sha256": "555275bd54c27e1aa20df07afaba4ed85e003b260dea64ab631b254b9d40d1ec",
+        "execution_file_sha256": "8a3665ff6391b2865710540f2c441f506ca15f34fd60f3a4b0cb10b3e13ee63d",
+        "result_tree_digest": "4365985ff538f6fdf133f3c3b224df80e0d98b77bd6e33c78f95bf243ab646b9",
+        "closeout_canonical_sha256": "ca9660c9cf9649b7fc42b892cdba602a5c345a3f7bfa2198305f77f24b338f8d",
+        "source_available_count_raw": 64,
+        "direct_descendant_any_count_raw": 0,
+        "ordinary_birth_count_raw": 934,
+        "fresh_identity_consumed": true,
+        "next_component": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.678_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel_raw执行.md",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1_raw_closeout/README.md",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1_raw_closeout/closeout.py",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1_raw_closeout/closeout.json",
+        "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1_raw_closeout/test_closeout.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-PREREGISTRATION"
+      ],
+      "claim_boundary": "Immutable raw lifecycle-opportunity counts only. Wilson uncertainty and readback-maturation planning interpretation are separate assessment work."
     }
   ]
 }

@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
-    "status": "PREREGISTERED_FRESH654_DESCENDANT_OPPORTUNITY_TARGET_ACTUAL_RUNNER_VALIDATED_EXECUTION_NEXT",
-    "purpose": "Freeze fresh654 target and actual runner before any lifecycle-opportunity outcome is consumed.",
-    "next_p0": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL"
+    "id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
+    "status": "COMPLETE_FRESH654_DESCENDANT_OPPORTUNITY_RAW_64_SOURCE_CONSUMED_ASSESSMENT_NEXT",
+    "purpose": "Close immutable fresh654 lifecycle-opportunity raw execution without interpreting0 descendants.",
+    "next_p0": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL"
   },
-  "active_experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
+  "active_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL"
+    "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL"
   ],
-  "active_iteration_source": "docs/迭代/v0.677_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel预注册.md",
+  "active_iteration_source": "docs/迭代/v0.678_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel_raw执行.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-PREREGISTRATION"
+    "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-SOURCE-CONDITIONED-DESCENDANT-OPPORTUNITY-RAW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -216,12 +216,12 @@
       "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_INFORMATION_VALUE",
       "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
       "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PREREGISTRATION",
-      "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL"
+      "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL",
+      "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_SOURCE_CONDITIONED_DESCENDANT_OPPORTUNITY_PANEL"
     ],
     "context_docs": [
-      "docs/迭代/v0.677_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel预注册.md",
-      "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1/target.json",
-      "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1/development_runner_preflight.json"
+      "docs/迭代/v0.678_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel_raw执行.md",
+      "studies/knowledge_epistemic_readback_source_conditioned_descendant_opportunity_panel_v1_raw_closeout/closeout.json"
     ],
     "paused_nodes": [
       {
