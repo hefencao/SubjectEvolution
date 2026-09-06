@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_NATURAL_READBACK_STRUCTURAL_SUPPLY_PREREGISTRATION_REQUIRED",
+      "status": "ACTIVE_NATURAL_READBACK_STRUCTURAL_SUPPLY_PREREGISTERED_FRESH_EXECUTION_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREREGISTER_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
+        "EXECUTE_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
       ],
-      "note": "v0.642 closes activation composition and mechanical nonzero supply; natural ordinary-birth structural supply remains unmeasured and must be preregistered before runtime request/hit/utility."
+      "note": "v0.643 freezes fresh650xxx structural supply without consuming it:64 seed-level independent sources,6144 trajectories and18,432 unconditional ordinary-birth exposures at existing generic ecological readback scale. Zero remains a valid result; >=8/32 per panel only gates whether a later runtime-request panel has enough source breadth. Runtime request/hit/utility remain unqualified."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREREGISTER_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
+    "EXECUTE_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
   ],
-  "note": "v0.642 mechanically validates Knowledge-ON packet+ingress+accepted readback composition over unchanged F1 channel physics and shows nonzero readback structural supply under the existing generic ecological mutation scale. The4096-pair scan is feasibility only, not natural incidence/support. Prospective ordinary-birth structural-supply preregistration is next."
+  "note": "Unified Knowledge readback shared substrate remains0.288.0 accepted default-off. v0.643 now freezes a fresh650xxx ordinary-birth structural-supply target; no fresh supply has been read. Execute that target exactly once before any runtime request/hit/utility qualification; Selection/V7 remain HOLD."
 }

@@ -7005,6 +7005,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-ACTIVATION-COMPOSITION-PREFLIGHT"
       ],
       "next_p0": "PREREGISTER_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-STRUCTURAL-SUPPLY-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY",
+      "status": "FREEZE_FRESH_650XXX_STRUCTURAL_SUPPLY_TARGET_SINGLE_USE_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.643_post_86d_natural_epistemic_readback_structural_supply预注册.md",
+      "decision": "Freeze650101..650164 as64 independent source seeds in two32-source panels under the pre-existing neutral repeated-birth budget:24 founders/seed,4 unconditional trajectories/founder,3 generations,18,432 fixed births. Reuse generic ecological readback mutation0.01 outer/0.65 field/0.25 gate std without outcome-conditioned tuning. Valid execution has minimum positive=0; >=8/32 source support per panel is only a downstream runtime-request breadth gate. Execute fresh650xxx only after this preregistration is canonical.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-STRUCTURAL-SUPPLY-PREREGISTRATION"
+      ],
+      "next_p0": "EXECUTE_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
     }
   ]
 }

@@ -1,0 +1,307 @@
+{
+  "schema": "se-natural-epistemic-readback-structural-supply-target-v1",
+  "study_id": "SUBJECT-KNOWLEDGE-NATURAL-EPISTEMIC-READBACK-STRUCTURAL-SUPPLY-V1",
+  "evidence_class": "PREREGISTRATION",
+  "parent_experiment_id": "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_ACTIVATION_COMPOSITION",
+  "runtime_version": "0.288.0",
+  "question": "Under the existing generic ordinary-ecological full-support birth mutation profile plus accepted readback evolution, does a fresh fixed neutral repeated-birth panel produce nonzero heritable query+request structural supply before runtime request/hit/utility or Selection?",
+  "fresh_identity_audit": {
+    "schema": "se-fresh-identity-audit-v1",
+    "audit_head": "d2ab962d",
+    "token_rule": "independent integer token: negative/positive alphanumeric boundaries; SHA/long-identifier substrings do not count",
+    "search_surfaces": [
+      "Git/worktree authority before fresh target materialization",
+      "/home/unkloser/projects/SubjectEvolution-results text (*.json,*.jsonl,*.md,*.txt,*.log,*.csv)"
+    ],
+    "rejected_parent_families": [
+      {
+        "family": "643xxx",
+        "external_or_git_hits": [
+          643185
+        ]
+      },
+      {
+        "family": "644xxx",
+        "external_or_git_hits": [
+          644088
+        ]
+      },
+      {
+        "family": "645xxx",
+        "external_or_git_hits": [
+          645524
+        ]
+      },
+      {
+        "family": "646xxx",
+        "external_or_git_hits": [
+          646472,
+          646583
+        ]
+      },
+      {
+        "family": "647xxx",
+        "external_or_git_hits": [
+          647738
+        ]
+      },
+      {
+        "family": "648xxx",
+        "external_or_git_hits": [
+          648246,
+          648643
+        ]
+      },
+      {
+        "family": "649xxx",
+        "external_or_git_hits": [
+          649770
+        ]
+      }
+    ],
+    "selected_parent_family": "650xxx",
+    "parent_seed_range": [
+      650101,
+      650164
+    ],
+    "parent_seed_count": 64,
+    "parent_git_exact_token_hits": 0,
+    "parent_external_exact_token_hits": 0,
+    "descendant_entity_id_range": [
+      650200001,
+      650218432
+    ],
+    "descendant_subject_id_range": [
+      650300001,
+      650318432
+    ],
+    "descendant_identity_count_each": 18432,
+    "descendant_entity_git_exact_token_hits": 0,
+    "descendant_entity_external_exact_token_hits": 0,
+    "descendant_subject_git_exact_token_hits": 0,
+    "descendant_subject_external_exact_token_hits": 0,
+    "fresh_founder_structure_supply_read_during_audit": false,
+    "fresh_descendant_mutation_supply_read_during_audit": false,
+    "simulation_runs": 0,
+    "simulation_step_calls": 0
+  },
+  "panels": {
+    "P1": [
+      650101,
+      650102,
+      650103,
+      650104,
+      650105,
+      650106,
+      650107,
+      650108,
+      650109,
+      650110,
+      650111,
+      650112,
+      650113,
+      650114,
+      650115,
+      650116,
+      650117,
+      650118,
+      650119,
+      650120,
+      650121,
+      650122,
+      650123,
+      650124,
+      650125,
+      650126,
+      650127,
+      650128,
+      650129,
+      650130,
+      650131,
+      650132
+    ],
+    "P2": [
+      650133,
+      650134,
+      650135,
+      650136,
+      650137,
+      650138,
+      650139,
+      650140,
+      650141,
+      650142,
+      650143,
+      650144,
+      650145,
+      650146,
+      650147,
+      650148,
+      650149,
+      650150,
+      650151,
+      650152,
+      650153,
+      650154,
+      650155,
+      650156,
+      650157,
+      650158,
+      650159,
+      650160,
+      650161,
+      650162,
+      650163,
+      650164
+    ]
+  },
+  "independent_source_unit": "seed",
+  "independent_source_count": 64,
+  "founder_rows_per_seed": 24,
+  "fresh_founder_count": 1536,
+  "trajectories_per_founder": 4,
+  "trajectory_count": 6144,
+  "replacement_generations": 3,
+  "total_fixed_births": 18432,
+  "ecological_profile": {
+    "existing_generic_scale_reused": true,
+    "topology_owner_birth_probability": 0.01,
+    "feedback_ingress_owner_birth_probability": 0.01,
+    "feedback_plasticity_owner_birth_probability": 0.01,
+    "epistemic_readback_owner_birth_probability": 0.01,
+    "readback_field_probability": 0.65,
+    "readback_gate_mutation_std": 0.25,
+    "readback_gate_min": -1.5,
+    "readback_gate_max": 1.5,
+    "outcome_or_fitness_read_by_mutation": false
+  },
+  "budget_authority": {
+    "exact_v0443_neutral_repeated_birth_budget_reuse": true,
+    "trajectory_count": 6144,
+    "trajectories_per_founder": 4,
+    "replacement_generations": 3,
+    "selected_from_v0642_mechanical_positive_rate": false,
+    "selected_from_fresh_outcome": false
+  },
+  "lineage_contract": {
+    "four_independent_trajectories_per_founder": true,
+    "one_child_per_trajectory_per_generation": true,
+    "next_generation_parent_is_previous_generation_only_child": true,
+    "all_trajectories_execute_all_generations": true,
+    "founder_or_descendant_readback_status_used_for_execution": false,
+    "fitness_or_selection_parent_choice": false,
+    "world_outcome_used_for_parent_choice": false,
+    "dynamic_or_learned_state_carried_between_static_generations": false
+  },
+  "estimands": {
+    "primary_structural_axes": [
+      "query_positive",
+      "request_positive",
+      "joint_query_request_positive"
+    ],
+    "generation_counts": [
+      1,
+      2,
+      3
+    ],
+    "first_joint_generation_counts": [
+      "1",
+      "2",
+      "3",
+      "none"
+    ],
+    "source_support_by_seed": true,
+    "minimum_positive_required_for_valid_execution": 0,
+    "downstream_runtime_request_readiness_floor_per_32_source_panel": 8,
+    "readiness_floor_authority": "reuse existing 32-source causal-panel minimum support breadth; not v0.642 4096-grid positive rate",
+    "no_pool_widening": true,
+    "no_horizon_extension": true,
+    "no_seed_replacement": true,
+    "zero_result_is_not_impossible_supply": true
+  },
+  "execution_contract": {
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "fresh_supply_runs_before_clean_prereg_commit": 0,
+    "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_epistemic_readback_natural_structural_supply_v1",
+    "result_root_absent_at_freeze": true,
+    "run_only_after_clean_prereg_commit": true,
+    "fixed_births": 18432
+  },
+  "claim_boundary": "Fresh ordinary ecological structural-supply qualification only. Positive joint structure does not prove runtime request, older-content opportunity, hit, information effect, net utility, fitness enrichment, Selection or V7. Zero cannot authorize widening or rate tuning.",
+  "runtime_request_qualification": false,
+  "knowledge_utility_qualification": false,
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "source_identity": [
+    {
+      "path": "docs/迭代/v0.642_post_86d_natural_epistemic_readback_activation_composition机械预检.md",
+      "sha256": "b7837e923eba1cb53a6ad8aef27436a3b99bbc66b3ce814326d329965d821446"
+    },
+    {
+      "path": "studies/knowledge_epistemic_readback_activation_composition_preflight_v1/preflight.py",
+      "sha256": "39d170057836697118b0a18d9e2b9307764e09c8c384a45dace184ae1208c767"
+    },
+    {
+      "path": "studies/knowledge_epistemic_readback_activation_composition_preflight_v1/preflight.json",
+      "sha256": "16c379d02ae500e06dad75606f2d71a6007866174f0eb0276e1e6f5f14027fc8"
+    },
+    {
+      "path": "docs/迭代/v0.641_post_86d_natural_epistemic_readback_qualification_boundary_source-first审查.md",
+      "sha256": "4f9193d00ba59e6287ad07e6385963a72347273a2d982175726156f9c3154439"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_ecological_repeated_birth_neutral_supply_v1/contract.py",
+      "sha256": "d82a613a7f402ddb2591c912b4b943ac9d8144be42b09b421e3e3be90577f2f0"
+    },
+    {
+      "path": "docs/迭代/v0.443_generic_full_support_ecological_repeated_birth_neutral_supply预注册.md",
+      "sha256": "a285e458b31502a798822bd80acbb5ec77b2c4f381ffa3d5059d9ddb68ae406d"
+    },
+    {
+      "path": "studies/d1z_subject_vm_generic_full_support_birth_mutation_intensity_anchor_supply_v1/contract.py",
+      "sha256": "a0723296ddce7538f083089c30d4622a774feb4860d51bdb1782bfad4a71d57f"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+      "sha256": "56a7d2665b7d44bdf04786542aeccb28f541fe5d65119de70ea16758ef27c417"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "3be3e731d30736942a5da54251238e7b43f79549df71501f9494a30526f5824f"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "3bb554a6706f9245da4c3feba1957fc8c8803f803dbb9ac85f76f7519b8e403e"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "4e76d10701e6ede437bd5ca1ff524133b6c47617cdd759cc68e37614876e5efe"
+    },
+    {
+      "path": "src/se/subject_vm/epistemic_readback.py",
+      "sha256": "ba0c2b88aaae415ed29aed51e5434b2f00c1079a971a8e686106655b1435a352"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "44038c389dc80a9c2a773fe80e642b017cde43453f529a012b6cd66086445fea"
+    },
+    {
+      "path": "studies/knowledge_epistemic_readback_natural_structural_supply_v1/fresh_identity_audit.json",
+      "sha256": "ff9782e53bdbe690f690ed21a8c26bfdd1c56b75ef08825cd652c4b7c712072d"
+    },
+    {
+      "path": "studies/knowledge_epistemic_readback_natural_structural_supply_v1/contract.py",
+      "sha256": "19b4d063a27950fa7fe3ab8392db837cbd76665e5f583b71c161b4f543551c49"
+    },
+    {
+      "path": "studies/knowledge_epistemic_readback_natural_structural_supply_v1/run_static_audit.py",
+      "sha256": "47a4ce5f9bc882926b61a68f73be016e4cf9627b2d7a992fbb6f210892caab29"
+    },
+    {
+      "path": "studies/knowledge_epistemic_readback_natural_structural_supply_v1/README.md",
+      "sha256": "e8f39931b317674de546d7bec7563d7c6466061029bc88b7929c82bc6746ce1a"
+    }
+  ],
+  "canonical_sha256": "1cff451e21c6e3e94b1bbe901e63a6df8d850925c100440dd79664538d0ef4d4"
+}

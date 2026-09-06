@@ -21202,6 +21202,52 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-QUALIFICATION-BOUNDARY-REVIEW"
       ],
       "claim_boundary": "Zero-Simulation mechanical composition/supply-feasibility evidence only. The4096 identity scan is not a natural prevalence estimate and creates no support threshold. It does not qualify runtime request, reservoir opportunity, hit, information effect, net utility, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-STRUCTURAL-SUPPLY-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FRESH_650XXX_64_SOURCE_18432_BIRTH_TARGET_FROZEN_EXECUTION_SEPARATE",
+      "source_doc": "docs/迭代/v0.643_post_86d_natural_epistemic_readback_structural_supply预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "target_canonical_sha256": "1cff451e21c6e3e94b1bbe901e63a6df8d850925c100440dd79664538d0ef4d4",
+        "fresh_parent_family": "650xxx",
+        "parent_seed_range": [
+          650101,
+          650164
+        ],
+        "independent_source_unit": "seed",
+        "independent_source_count": 64,
+        "panel_size": 32,
+        "fresh_founder_count": 1536,
+        "trajectory_count": 6144,
+        "replacement_generations": 3,
+        "total_fixed_births": 18432,
+        "minimum_positive_required_for_valid_execution": 0,
+        "downstream_runtime_request_readiness_floor_per_panel": 8,
+        "readiness_floor_is_structural_pass_gate": false,
+        "fresh_founder_structure_supply_read_before_prereg": false,
+        "fresh_descendant_mutation_supply_read_before_prereg": false,
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "next_component": "EXECUTE_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
+      },
+      "artifacts": [
+        "docs/迭代/v0.643_post_86d_natural_epistemic_readback_structural_supply预注册.md",
+        "studies/knowledge_epistemic_readback_natural_structural_supply_v1/README.md",
+        "studies/knowledge_epistemic_readback_natural_structural_supply_v1/fresh_identity_audit.json",
+        "studies/knowledge_epistemic_readback_natural_structural_supply_v1/target.json",
+        "studies/knowledge_epistemic_readback_natural_structural_supply_v1/contract.py",
+        "studies/knowledge_epistemic_readback_natural_structural_supply_v1/run_static_audit.py",
+        "studies/knowledge_epistemic_readback_natural_structural_supply_v1/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-ACTIVATION-COMPOSITION-PREFLIGHT"
+      ],
+      "claim_boundary": "Preregistration only. Fresh650xxx structural supply remains unread/unexecuted. The target qualifies only ordinary-birth query/request structure; it does not qualify runtime request, older-content opportunity, hit, information effect, net utility, fitness, Selection or V7."
     }
   ]
 }

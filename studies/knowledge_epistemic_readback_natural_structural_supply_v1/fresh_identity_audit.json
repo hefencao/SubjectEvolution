@@ -1,0 +1,34 @@
+{
+  "schema": "se-fresh-identity-audit-v1",
+  "audit_head": "d2ab962d",
+  "token_rule": "independent integer token: negative/positive alphanumeric boundaries; SHA/long-identifier substrings do not count",
+  "search_surfaces": [
+    "Git/worktree authority before fresh target materialization",
+    "/home/unkloser/projects/SubjectEvolution-results text (*.json,*.jsonl,*.md,*.txt,*.log,*.csv)"
+  ],
+  "rejected_parent_families": [
+    {"family": "643xxx", "external_or_git_hits": [643185]},
+    {"family": "644xxx", "external_or_git_hits": [644088]},
+    {"family": "645xxx", "external_or_git_hits": [645524]},
+    {"family": "646xxx", "external_or_git_hits": [646472, 646583]},
+    {"family": "647xxx", "external_or_git_hits": [647738]},
+    {"family": "648xxx", "external_or_git_hits": [648246, 648643]},
+    {"family": "649xxx", "external_or_git_hits": [649770]}
+  ],
+  "selected_parent_family": "650xxx",
+  "parent_seed_range": [650101, 650164],
+  "parent_seed_count": 64,
+  "parent_git_exact_token_hits": 0,
+  "parent_external_exact_token_hits": 0,
+  "descendant_entity_id_range": [650200001, 650218432],
+  "descendant_subject_id_range": [650300001, 650318432],
+  "descendant_identity_count_each": 18432,
+  "descendant_entity_git_exact_token_hits": 0,
+  "descendant_entity_external_exact_token_hits": 0,
+  "descendant_subject_git_exact_token_hits": 0,
+  "descendant_subject_external_exact_token_hits": 0,
+  "fresh_founder_structure_supply_read_during_audit": false,
+  "fresh_descendant_mutation_supply_read_during_audit": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0
+}
