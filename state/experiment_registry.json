@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_INFORMATION_VALUE",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_INFORMATION_VALUE"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL_PIPELINE"
   ],
   "experiments": [
     {
@@ -43191,16 +43191,16 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_INFORMATION_VALUE",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_INFORMATION_VALUE_REVIEW",
+      "status": "COMPLETE_FRESH65700_TIME_PROFILE_INFORMATION_VALUE_POSITIVE_PIPELINE_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Decide whether a new fresh first-newborn reserve time-profile panel adds decision-changing natural timing/owner information beyond consumed fresh656 lifetime flow, and freeze the minimum estimands if justified.",
       "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_OBSERVER",
-      "source_doc": "docs/迭代/v0.701_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_observer机械预检.md",
+      "source_doc": "docs/迭代/v0.702_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_information_value重审.md",
       "context_docs": [
-        "docs/迭代/v0.701_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_observer机械预检.md",
-        "studies/knowledge_first_newborn_energy_reserve_time_profile_observer_preflight_v1/preflight.json",
-        "docs/迭代/v0.700_post_repair_natural_epistemic_readback_first_newborn_refined_outflow_fresh656_frozen_raw信息价值重审.md"
+        "docs/迭代/v0.702_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_information_value重审.md",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_information_value_review_v1/review.json",
+        "docs/迭代/v0.701_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_observer机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -43211,15 +43211,78 @@
         "Owner timing remains descriptive until a separately admitted intervention is justified."
       ],
       "protocol": {
+        "source_fact_passed": 18,
+        "source_fact_total": 18,
+        "review_contract_passed": 21,
+        "review_contract_total": 21,
+        "candidate_fresh_family": "65700xxx",
+        "panels": {
+          "P1": [
+            65700101,
+            65700132
+          ],
+          "P2": [
+            65700133,
+            65700164
+          ]
+        },
+        "worlds": 64,
+        "panel_size": 32,
+        "freshness_audit_file_sha256": "a73d25ec16e746e7d519fa143ac10bc227e4fd9d2662d3f51c12c16954f9ddc0",
+        "review_canonical_sha256": "492507270a33d81edb9be9a011bae51ac91cd61450af31fb1257e63bc920ba9d",
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-INFORMATION-VALUE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation information-value review after mechanically qualified reserve time-profile apparatus.",
+      "result_summary": "Zero-Simulation review selects a fixed2x32 fresh65700 time-profile panel because consumed fresh656 leaves18/64 gross-income-sufficient sources unresolved between never-transient-ready, transient-ready-not-policy-ready and policy-ready classes. New64 has ~99.9% planning probability of at least8 gross-sufficient sources if the old rate roughly repeats versus~71.5% for32, while0/64 Wilson95 upper is5.66%. Candidate65700101..65700164 passed pre-design exact-token freshness after six-digit namespace proved densely collision-prone. No intervention or parameter change is authorized.",
       "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL_PIPELINE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL_PIPELINE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL_PIPELINE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Development-qualify the future single-use fresh65700 reserve time-profile runner, raw persistence and typed source-absence/derived-estimand contract without executing candidate seeds.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_INFORMATION_VALUE",
+      "source_doc": "docs/迭代/v0.702_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_information_value重审.md",
+      "context_docs": [
+        "docs/迭代/v0.702_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_information_value重审.md",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_information_value_review_v1/review.json",
+        "docs/迭代/v0.701_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_observer机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development5204/5205 only; candidate65700101..65700164 must not enter a job.",
+        "Source-present raw must preserve v0.701 per-tick owner/timing authority and closure.",
+        "Source absence and empty conditional subsets must remain typed NA, never rerun triggers.",
+        "Future result root must fail closed on existence; no resume/rerun/overwrite path.",
+        "No shared runtime or energy/readback/environment parameter change."
+      ],
+      "protocol": {
+        "development_seeds": [
+          5204,
+          5205
+        ],
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-INFORMATION-VALUE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending development qualification of future fresh65700 single-use time-profile pipeline.",
+      "development_seeds": [
+        5204,
+        5205
+      ],
       "next_experiment_ids": []
     }
   ]

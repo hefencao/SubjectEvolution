@@ -1,0 +1,20 @@
+{
+  "schema": "se-fresh65700-first-newborn-energy-reserve-time-profile-identity-audit-v1",
+  "candidate_family": "65700xxx",
+  "panel_1_seed_range": [65700101, 65700132],
+  "panel_2_seed_range": [65700133, 65700164],
+  "candidate_seed_width_digits": 8,
+  "pre_design_baseline_ref": "28c0843e82b89c599c88b86fd41a97eab869729c",
+  "current_repo_and_results_exact_integer_token_hits": 0,
+  "git_history_exact_integer_token_hits": 0,
+  "filename_exact_token_hits": 0,
+  "result_root_absent": true,
+  "candidate_seed_config_construction_valid": true,
+  "six_digit_namespace_scan": {
+    "candidate_family_range_checked": "657xxx..999xxx",
+    "clean_complete_64_seed_families": 0,
+    "unique_six_digit_integer_tokens_seen_in_current_tree_and_results": 628194,
+    "interpretation": "Six-digit namespace is densely occupied by historical numeric result values; moving to an eight-digit seed namespace preserves rather than relaxes the exact-token freshness rule."
+  },
+  "audit_note": "Frozen pre-design exact-token audit. No 65700101..65700164 Simulation was executed; the candidate seed values entered repository content only after this audit was completed."
+}
