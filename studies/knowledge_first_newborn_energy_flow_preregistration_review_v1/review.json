@@ -1,0 +1,120 @@
+{
+  "schema": "se-first-newborn-energy-flow-preregistration-review-v1",
+  "source_facts": {
+    "information_value_review_exact": true,
+    "actual_runner_preflight_exact": true,
+    "actual_runner_contracts_complete": true,
+    "actual_runner_source_absence_typed": true,
+    "candidate_family_656_exact": true,
+    "frozen_freshness_current_hits_zero": true,
+    "frozen_freshness_history_hits_zero": true,
+    "frozen_freshness_filename_hits_zero": true,
+    "single_use_result_root_absent": true
+  },
+  "source_fact_passed": 9,
+  "source_fact_total": 9,
+  "frozen_target_design": {
+    "panels": {
+      "P1": [
+        656101,
+        656132
+      ],
+      "P2": [
+        656133,
+        656164
+      ]
+    },
+    "independent_source_count": 64,
+    "panel_size": 32,
+    "phase_horizon": 192,
+    "arm": "intact-lifetime-plasticity",
+    "source": "prospective first ordinary newborn after completed birth phase; within-phase tie lowest stable entity_id",
+    "source_absence": "retained as source_available=false; flow estimands NA; never a negative or rerun trigger",
+    "formal_authority": "nonexclusive source-level energy-flow estimands plus continuous support",
+    "estimand_fields": [
+      "harvest_attempt_any",
+      "harvest_success_any",
+      "energy_channel0_acquired_any",
+      "nonenergy_harvest_success_without_energy_channel",
+      "realized_harvested_energy_any",
+      "shared_energy_received_any",
+      "tracked_positive_income_any",
+      "energy_channel_acquired_but_no_realized_energy",
+      "positive_income_but_energy_not_ready"
+    ],
+    "support_fields": [
+      "harvest_attempt_count",
+      "harvest_success_count",
+      "harvest_resource_delta_sum",
+      "realized_harvested_energy",
+      "shared_energy_received",
+      "tracked_positive_energy_income",
+      "birth_energy",
+      "max_policy_energy",
+      "terminal_energy",
+      "max_resource_store",
+      "terminal_resource_store",
+      "base_maintenance_lower_bound",
+      "tracked_income_retention_residual",
+      "action_counts",
+      "death_phase",
+      "death_cause"
+    ],
+    "tracked_residual_component_exact": false,
+    "zero_positive_valid": true,
+    "support_floor": null
+  },
+  "execution_contract": {
+    "single_cli_invocation": true,
+    "max_workers": 16,
+    "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_first_newborn_energy_flow_panel_v1",
+    "partial_to_final_atomic_per_seed": true,
+    "automatic_resume_rerun_overwrite": false,
+    "no_seed_replacement": true,
+    "no_horizon_extension": true,
+    "no_endowment_requirement_environment_maintenance_readback_tuning": true,
+    "fresh_execution_before_prereg_commit": false
+  },
+  "assessment_boundary": {
+    "raw_execution_interpretation": false,
+    "separate_assessor_required": true,
+    "source_availability_reported_separately": true,
+    "flow_prevalence_denominator_source_present_only": true,
+    "wilson95_per_estimand": true,
+    "panelwise_and_aggregate": true,
+    "continuous_support_reported": true,
+    "residual_component_exact_claim_forbidden": true,
+    "no_energy_lifecycle_intervention_from_descriptive_flow": true,
+    "readback_utility_qualification": false,
+    "selection_qualification": false,
+    "V7_authorized": false
+  },
+  "review_contracts": {
+    "target_freezes_two_by_32": true,
+    "target_freezes_exact192": true,
+    "target_freezes_first_newborn_outcome_blind": true,
+    "target_freezes_source_absence_separate": true,
+    "target_freezes_nonexclusive_energy_flow_authority": true,
+    "continuous_support_required": true,
+    "residual_stays_descriptive": true,
+    "zero_positive_valid": true,
+    "no_support_floor": true,
+    "actual_runner_preflight_pinned": true,
+    "max_workers16": true,
+    "single_use_root_absent": true,
+    "no_resume_rerun_overwrite": true,
+    "no_seed_replacement": true,
+    "no_horizon_or_parameter_tuning": true,
+    "raw_assessment_separate": true,
+    "source_present_denominator_frozen": true,
+    "no_energy_or_readback_intervention_authorized": true,
+    "fresh_execution_deferred_until_canonical_prereg": true
+  },
+  "review_contract_passed": 19,
+  "review_contract_total": 19,
+  "classification": "FRESH656_FIRST_NEWBORN_ENERGY_FLOW_PREREGISTRATION_DESIGN_ADMITTED_TARGET_FREEZE_NEXT",
+  "next_component": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL",
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "canonical_sha256": "242595da861f11b9b56e89ea51523458c1f83d22eed9f2fde27c31010a2635be"
+}

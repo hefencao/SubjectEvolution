@@ -23105,6 +23105,37 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-INFORMATION-VALUE-REVIEW"
       ],
       "claim_boundary": "Development apparatus evidence only. No656 execution/prevalence, no component-exact cost attribution and no energy/lifecycle/readback intervention."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PREREGISTRATION-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PREREGISTRATION",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FRESH656_ENERGY_FLOW_PREREGISTRATION_DESIGN_ADMITTED",
+      "source_doc": "docs/迭代/v0.692_post_repair_natural_epistemic_readback_first_newborn_energy_flow_preregistration_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "242595da861f11b9b56e89ea51523458c1f83d22eed9f2fde27c31010a2635be",
+        "candidate_fresh_family": "656xxx",
+        "world_count": 64,
+        "panel_size": 32,
+        "source_absence_typed": true,
+        "flow_prevalence_denominator_source_present_only": true,
+        "single_use_root_absent": true,
+        "next_component": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.692_post_repair_natural_epistemic_readback_first_newborn_energy_flow_preregistration_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_flow_preregistration_review_v1/README.md",
+        "studies/knowledge_first_newborn_energy_flow_preregistration_review_v1/review.py",
+        "studies/knowledge_first_newborn_energy_flow_preregistration_review_v1/review.json",
+        "studies/knowledge_first_newborn_energy_flow_preregistration_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-PANEL-PIPELINE-PREFLIGHT"
+      ],
+      "claim_boundary": "Preregistration design review only. No656 target/outcome, energy-flow prevalence, component-exact cost attribution or energy/readback intervention."
     }
   ]
 }

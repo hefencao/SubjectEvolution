@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FIRST_NEWBORN_ENERGY_FLOW_PIPELINE_VALID_PREREGISTRATION_REVIEW_NEXT",
+      "status": "ACTIVE_FIRST_NEWBORN_ENERGY_FLOW_PREREGISTRATION_ADMITTED_TARGET_FREEZE_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PREREGISTRATION"
+        "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_PANEL"
       ],
-      "note": "v0.691 validates the actual future energy-flow ProcessPool path and preserves source absence as typed NA while keeping v0.689 source-present fields exact. Preregistration review is next; fresh656 and parameter/readback interventions remain blocked."
+      "note": "v0.692 admits fresh656 target freeze with source absence separate from flow prevalence and no replacement/rerun semantics. Target creation is next; no656 execution or energy/readback intervention exists yet."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
