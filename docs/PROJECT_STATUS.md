@@ -14,7 +14,7 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-fresh66100 已唯一一次执行并永久consumed。raw 64/64完整：32个natural first-saturation exposed、30个source在exposure前死亡、2个fixed64内始终不saturated；32个exposed均有完整24-step C/T，其余world保持机制精确zero。当前还没有paired effect结论。下一 P0：`ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL`，只读immutable raw按v0.725冻结的all-source/exposed estimands评估。
+v0.727 fresh66100正式评估给出第一个明确causal结论：去掉source-local channel0 conversion cap会稳定抬高peak reserve。all-source mean `+0.152`（95%CI `+0.088..+0.217`），32个natural-exposed mean `+0.305`（`+0.199..+0.411`），P1/P2同向且32/32 exposed delta>0。但 **0/32 treatment跨1.8**，因此cap是真实串联瓶颈、却不是充分解释；endpoint effect CI跨0，并有2个control-alive/treatment-dead source伴随约+1.06额外累计outflow。下一 P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_DOWNSTREAM_OUTFLOW_DIVERGENCE_SOURCE_FIRST`，只读32对trajectory定位额外reserve何时变成额外outflow，再决定是否需要owner/action observer。
 
 ## 4. 类型化任务进度树
 - `[MAIN-EXP]`：v0.722 已机械关闭dynamic trigger、F1 continuation、no-exposure zero、fixed24 paired consequence与single-use persistence；下一节点只做zero-Simulation preregistration review，尚无 fresh target/执行。

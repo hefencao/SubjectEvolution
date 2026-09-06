@@ -24638,6 +24638,53 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-TARGET-FREEZE"
       ],
       "claim_boundary": "Immutable raw execution authority only. Exposure/category supply is visible, but treatment-effect magnitude/direction is not assessed in this node."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-ASSESSMENT",
+      "experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL",
+      "evidence_class": "ASSESSMENT",
+      "status": "CONVERSION_CAP_CAUSALLY_RAISES_RESERVE_NOT_SUFFICIENT_FOR_1P8_DOWNSTREAM_TRADEOFF_PRESENT",
+      "source_doc": "docs/迭代/v0.727_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel正式评估.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "assessment_canonical_sha256": "3638a51c2702582fbbe4ccdf8fc0e41990f047aaec4161fc017a334bb4f8ed90",
+        "all_source_mean_delta": 0.15234588645398617,
+        "all_source_ci95": [
+          0.08811133511026625,
+          0.21658043779770608
+        ],
+        "exposed_mean_delta": 0.30469177290797234,
+        "exposed_ci95": [
+          0.19867196337039233,
+          0.41071158244555234
+        ],
+        "exposed_positive_count": 32,
+        "exposed_count": 32,
+        "treatment_crossing_count": 0,
+        "treatment_only_death_count": 2,
+        "delta_converted0_ci95": [
+          0.049062798807002886,
+          0.2369293249814347
+        ],
+        "delta_endpoint_ci95": [
+          -0.06290477781148691,
+          0.1768231143854751
+        ],
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_DOWNSTREAM_OUTFLOW_DIVERGENCE_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.727_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel正式评估.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1_assessment/README.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1_assessment/assessor.py",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1_assessment/assessment.json",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1_assessment/test_assessor.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-RAW"
+      ],
+      "claim_boundary": "Formal causal qualification of the study-local cap-removal effect on peak reserve only. It does not establish1.8 rescue, endpoint/fitness benefit or authorize production capacity changes."
     }
   ]
 }

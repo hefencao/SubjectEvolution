@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL",
+  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL",
   "next_experiment_ids": [
-    "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_DOWNSTREAM_OUTFLOW_DIVERGENCE_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -44800,15 +44800,16 @@
     {
       "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL",
       "type": "FORMAL_ASSESSMENT",
-      "status": "PENDING_FRESH66100_CONVERSION_CAP_CAUSAL_ASSESSMENT",
+      "status": "COMPLETE_CONVERSION_CAP_CAUSAL_RESERVE_CONTRIBUTOR_NOT_SUFFICIENT_DOWNSTREAM_OUTFLOW_REVIEW_NEXT",
       "evidence_class": "ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Read immutable fresh66100 raw and estimate the preregistered all-source and exposed-conditional conversion-cap causal effects without rerun or raw mutation.",
       "parent_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL",
-      "source_doc": "docs/迭代/v0.726_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_raw执行.md",
+      "source_doc": "docs/迭代/v0.727_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel正式评估.md",
       "context_docs": [
+        "docs/迭代/v0.727_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel正式评估.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1_assessment/assessment.json",
         "docs/迭代/v0.726_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_raw执行.md",
-        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_raw_closeout_v1/closeout.json",
         "docs/迭代/v0.725_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_target冻结.md"
       ],
       "exploration_refs": [],
@@ -44820,18 +44821,76 @@
         "No production intervention/Selection/V7 inside assessment."
       ],
       "protocol": {
+        "assessment_canonical_sha256": "3638a51c2702582fbbe4ccdf8fc0e41990f047aaec4161fc017a334bb4f8ed90",
         "worlds": 64,
-        "exposed_raw_count": 32,
-        "target_canonical_sha256": "e39c7d7274ffda7c152db90bfabdb34c3b1cd7025651489f598068ef5898f056",
-        "raw_execution_canonical_sha256": "c20bc2ddaa48587c6eb24f372a5940f9f0262c7715b228dbe660eb268d683272",
+        "natural_exposed_count": 32,
+        "all_source_delta_mean": 0.15234588645398617,
+        "all_source_delta_ci95": [
+          0.08811133511026625,
+          0.21658043779770608
+        ],
+        "exposed_delta_mean": 0.30469177290797234,
+        "exposed_delta_ci95": [
+          0.19867196337039233,
+          0.41071158244555234
+        ],
+        "exposed_positive_count": 32,
+        "T_crossing_count": 0,
+        "C_crossing_count": 0,
+        "treatment_only_death_count": 2,
+        "delta_endpoint_ci95": [
+          -0.06290477781148691,
+          0.1768231143854751
+        ],
         "simulation_runs": 0,
-        "raw_mutation": false
+        "raw_mutation": false,
+        "intervention_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-RAW"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-RAW",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-ASSESSMENT"
       ],
       "formal_evidence": true,
-      "result_summary": "Pending independent immutable-raw causal assessment.",
+      "result_summary": "Fresh66100 paired assessment establishes a real conversion-cap causal reserve effect: all-source mean delta max-policy +0.152 (95% CI +0.088..+0.217), exposed mean +0.305 (+0.199..+0.411), both panels positive and32/32 exposed deltas positive. Yet0/32 treatment branches cross1.8, so cap removal is not sufficient. Endpoint benefit is not robust and2 control-alive/treatment-dead sources show large downstream outflow divergence. Review paired temporal outflow divergence before any production capacity change.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_DOWNSTREAM_OUTFLOW_DIVERGENCE_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_DOWNSTREAM_OUTFLOW_DIVERGENCE_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_CONVERSION_CAP_TREATMENT_INDUCED_DOWNSTREAM_OUTFLOW_DIVERGENCE_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Read the32 immutable fresh66100 paired trajectories to localize when extra conversion/reserve becomes extra outflow or endpoint harm before considering owner instrumentation or another causal lever.",
+      "parent_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL",
+      "source_doc": "docs/迭代/v0.727_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel正式评估.md",
+      "context_docs": [
+        "docs/迭代/v0.727_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel正式评估.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1_assessment/assessment.json",
+        "docs/迭代/v0.725_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_target冻结.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation and zero raw mutation; use only consumed fresh66100 paired trajectories.",
+        "Keep v0.727 causal peak-reserve result fixed; do not reinterpret support fields as new primary outcomes.",
+        "Localize temporal T-C income/reserve/outflow divergence and treatment-only deaths without inventing owner/action attribution absent from raw.",
+        "If owner/action identity is not recoverable, record the identifiability gap before any new observer/fresh.",
+        "No production conversion/cost/environment/readback/reproduction change, Selection or V7."
+      ],
+      "protocol": {
+        "selected_exposed_sources": 32,
+        "paired_followup": 24,
+        "simulation_runs": 0,
+        "raw_mutation": false,
+        "intervention_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-ASSESSMENT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation paired trajectory review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

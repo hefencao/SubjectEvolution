@@ -7918,6 +7918,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-TARGET-FREEZE"
       ],
       "next_p0": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-ASSESSMENT",
+      "experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL",
+      "status": "ACCEPT_CONVERSION_CAP_AS_CAUSAL_SERIAL_BOTTLENECK_REJECT_SUFFICIENT_RESCUE_REVIEW_DOWNSTREAM_OUTFLOW",
+      "source_doc": "docs/迭代/v0.727_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel正式评估.md",
+      "decision": "Accept source-local channel0 conversion cap as a real causal contributor to first-newborn peak reserve, but reject it as a sufficient explanation for1.8 readiness because0/32 treatment branches cross the gate. Do not raise production capacity; first review treatment-induced downstream outflow/endpoint divergence in existing paired raw.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-ASSESSMENT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_DOWNSTREAM_OUTFLOW_DIVERGENCE_SOURCE_FIRST"
     }
   ]
 }
