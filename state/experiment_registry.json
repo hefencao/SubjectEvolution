@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL_PIPELINE",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PREREGISTRATION",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PREREGISTRATION"
+    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL"
   ],
   "experiments": [
     {
@@ -44025,17 +44025,18 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PREREGISTRATION",
       "type": "PREREGISTRATION_REVIEW",
-      "status": "PENDING_ENERGY_ACQUISITION_CADENCE_PREREGISTRATION",
+      "status": "COMPLETE_FRESH66000_FIXED128_TARGET_FROZEN_SINGLE_USE_FORMAL_EXECUTION_NEXT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze the fixed128 two-panel first-newborn acquisition/reserve target, source identities, estimands and single-use execution contract after the combined pipeline preflight, without executing any candidate seed.",
       "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL_PIPELINE",
-      "source_doc": "docs/迭代/v0.714_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_panel_pipeline机械预检.md",
+      "source_doc": "docs/迭代/v0.715_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_preregistration.md",
       "context_docs": [
+        "docs/迭代/v0.715_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_preregistration.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_preregistration_review_v1/review.json",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1/target.json",
         "docs/迭代/v0.714_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_panel_pipeline机械预检.md",
-        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1/development_runner_preflight.json",
-        "docs/迭代/v0.713_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_information_value重审.md",
-        "studies/knowledge_first_newborn_energy_acquisition_cadence_information_value_review_v1/fresh_identity_audit.json"
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1/development_runner_preflight.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -44047,6 +44048,14 @@
         "No parameter, environment, packet, readback, reproduction or central-cost intervention is authorized."
       ],
       "protocol": {
+        "review_canonical_sha256": "897a568947a92e4ebdbce76ca9e15644b2c933f8cde489965980603966641cf4",
+        "source_fact_passed": 14,
+        "source_fact_total": 14,
+        "review_contract_passed": 34,
+        "review_contract_total": 34,
+        "target_canonical_sha256": "53dbe0e9a8383dab2cec59b4f850abb083b7e442bb75a51d9d8fc4e04a349452",
+        "target_file_sha256": "89ba04b25628a56a9193c40f6c8283351a7be18dec5cac04fbb696e58cb68757",
+        "target_source_identity_count": 37,
         "candidate_family": "66000xxx",
         "panels": {
           "P1": [
@@ -44061,17 +44070,86 @@
         "worlds": 128,
         "world_horizon": 192,
         "planned_phase_step_calls": 24576,
-        "max_workers_execution_metadata": 16,
+        "primary_authority": "continuous_acquisition_to_reserve_localization",
         "policy_ready_minimum_support_gate": null,
+        "all_class_minimum_support_gate": null,
+        "one_f1_arm_per_source": true,
+        "dual_frozen_projection_exact": true,
+        "same_tick_phase_join_required": true,
+        "raw_share_exact_zero_target_invariant": true,
+        "object_signed_positive_negative_retained": true,
+        "max_workers_execution_metadata": 16,
+        "result_root_absent_at_freeze": true,
+        "formal_execution_authorized_after_canonical_only": true,
         "candidate_fresh_jobs_executed": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-PANEL-PIPELINE-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-PANEL-PIPELINE-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending target/preregistration freeze only. Combined pipeline is mechanically qualified, but no66000xxx formal outcome or execution authority exists yet.",
+      "result_summary": "Preregistration freezes fresh66000 fixed128=2x64 exact192 target53dbe0e9… with37 pinned source identities. Primary authority is same-run continuous acquisition/store/affinity/conversion/backlog/realized-energy to reserve localization; POLICY_READY and all classes have no minimum support floor. The one-arm combined v0.701/v0.712 apparatus is pinned, raw SHARE is an exact-zero target invariant, object signed/positive/negative deltas are retained, and single-use root is absent. No candidate ran in preregistration. After this node is canonical, the next node may execute the frozen panel once with no rerun/replacement/extension.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL"
+      ]
+    },
+    {
+      "id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL",
+      "type": "RAW_EXECUTION",
+      "status": "PENDING_SINGLE_USE_FRESH66000_RAW_EXECUTION",
+      "evidence_class": "RAW_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Execute the frozen fresh66000 fixed128 first-newborn acquisition/reserve panel exactly once and persist raw outputs without scientific assessment.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PREREGISTRATION",
+      "source_doc": "docs/迭代/v0.715_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_preregistration.md",
+      "context_docs": [
+        "docs/迭代/v0.715_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_preregistration.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1/target.json",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_preregistration_review_v1/review.json",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1/development_runner_preflight.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Run the frozen formal entrypoint exactly once with --run-panel; validate target/root immediately before execution.",
+        "Execute exactly66000101..66000164 and66000201..66000264, exact192 each; no seed replacement, horizon extension or adaptive sample extension.",
+        "Use max-workers16 as execution metadata only; do not change target, parameters, environment, observer or runner after preregistration.",
+        "No resume/rerun/overwrite regardless of partial or surprising outcomes; any failure is preserved and handled by raw closeout.",
+        "Raw execution performs no scientific assessment or intervention decision.",
+        "After execution, freeze raw identity/manifest in an independent closeout before any assessor reads outcomes."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "53dbe0e9a8383dab2cec59b4f850abb083b7e442bb75a51d9d8fc4e04a349452",
+        "target_file_sha256": "89ba04b25628a56a9193c40f6c8283351a7be18dec5cac04fbb696e58cb68757",
+        "candidate_family": "66000xxx",
+        "panels": {
+          "P1": [
+            66000101,
+            66000164
+          ],
+          "P2": [
+            66000201,
+            66000264
+          ]
+        },
+        "worlds": 128,
+        "world_horizon": 192,
+        "planned_phase_step_calls": 24576,
+        "max_workers": 16,
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_first_newborn_energy_acquisition_cadence_panel_v1",
+        "formal_invocation_budget": 1,
+        "automatic_resume_rerun_overwrite": false,
+        "candidate_fresh_jobs_executed": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending the unique frozen fresh66000 raw execution. No candidate outcome exists yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

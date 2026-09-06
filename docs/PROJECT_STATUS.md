@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.714 development-only combined pipeline 已证明每个source只执行1次production F1 arm，就能同时 exact 重建 frozen v0.701 reserve/timing 与 v0.712 acquisition/store projection；5204/5205两边均exact，per-tick phase join也exact，mechanical33/33。future runner同时保留typed exact192 zero-birth source absence、raw-SHARE exact-zero control、object signed/positive ingress、atomic partial→final和same-root reentry fail-closed。`target.json`仍不存在，66000xxx candidate jobs=0。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PREREGISTRATION`，只冻结fixed128 target/estimands/source identity；formal、central decomposition与所有调参继续HOLD。
+v0.715 已零Simulation冻结 fresh66000 fixed128=2×64 exact192 target：canonical `53dbe0e9…`，target file `89ba04b2…`，37项source identity；primary authority是same-run continuous acquisition/store/affinity/conversion/backlog/realized-energy→reserve localization，POLICY_READY/all classes无minimum floor，raw SHARE为exact-zero target invariant，object signed/positive/negative分量保留。prereg14/14 source facts、34/34 contracts、7/7 tests，`--validate-only` PASS且result root仍absent，candidate jobs=0。唯一P0：`EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL`，只允许冻结target唯一一次raw execution；assessment、central decomposition与所有调参继续HOLD。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.714 one-arm combined pipeline 33/33机械闭合且双frozen projection exact；下一节点只做fixed128 preregistration/target freeze，66000xxx仍未执行。
+- `[MAIN-EXP]`：v0.715 fresh66000 fixed128 target已冻结并validate-only通过；下一节点只做唯一一次single-use raw execution，不在runner中做科学评估。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

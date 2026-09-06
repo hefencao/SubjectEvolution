@@ -7797,6 +7797,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-PANEL-PIPELINE-PREFLIGHT"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PREREGISTRATION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-PREREGISTRATION",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PREREGISTRATION",
+      "status": "FREEZE_FRESH66000_FIXED128_CONTINUOUS_ACQUISITION_RESERVE_TARGET_SINGLE_USE_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.715_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_preregistration.md",
+      "decision": "Freeze target53dbe0e9… for exactly128=2x64 fresh66000 worlds at exact192. Primary authority is continuous acquisition-to-reserve localization with one-arm same-run v0.701/v0.712 projections; POLICY_READY is support-only with no floor, raw-resource SHARE is an exact-zero target invariant and object signed/positive/negative deltas are retained. Pin37 source identities and single-use raw semantics. Candidate execution is deferred until this preregistration is canonical; afterward only the dedicated raw-execution node may invoke --run-panel once.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-PREREGISTRATION"
+      ],
+      "next_p0": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL"
     }
   ]
 }

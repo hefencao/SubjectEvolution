@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FIRST_NEWBORN_ACQUISITION_COMBINED_PIPELINE_VALID_PREREGISTRATION_NEXT",
+      "status": "ACTIVE_FIRST_NEWBORN_ACQUISITION_FRESH66000_PREREGISTERED_RAW_EXECUTION_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PREREGISTRATION"
+        "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL"
       ],
-      "note": "v0.714 combines frozen v0.701 reserve/timing and v0.712 acquisition/store observers around one production F1 arm.5204/5205 rebuild both projections exactly with same-tick join and single-use raw semantics. fixed128/66000xxx is still planning metadata only; preregistration target freeze is next, with no candidate execution or intervention."
+      "note": "v0.715 freezes the one-arm continuous acquisition/reserve fresh66000 fixed128 target without candidate execution. POLICY_READY is support-only, raw SHARE is zero invariant and object signed/positive/negative store effects are retained. Next is one single-use raw execution only; no assessment/intervention until independent closeout."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PREREGISTRATION"
+    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL"
   ],
   "note": "v0.680 selects study-local lifecycle observation rather than any readback/environment/runtime intervention."
 }
