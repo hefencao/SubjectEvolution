@@ -24608,6 +24608,36 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-FORMAL-PIPELINE-PREFLIGHT"
       ],
       "claim_boundary": "Preregistration/target identity only. No fresh66100 outcome, production optimization, Selection or V7 claim exists."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-RAW",
+      "experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL",
+      "evidence_class": "RAW_EXECUTION",
+      "status": "FRESH66100_RAW64_COMPLETE_IMMUTABLE",
+      "source_doc": "docs/迭代/v0.726_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_raw执行.md",
+      "simulation_runs": 64,
+      "simulation_step_calls": 4573,
+      "formal": true,
+      "findings": {
+        "closeout_canonical_sha256": "e0e96f0027aaccfc24a7c063420d9d03b8c0e75bff4c4fe236cad539f6210d2c",
+        "execution_canonical_sha256": "c20bc2ddaa48587c6eb24f372a5940f9f0262c7715b228dbe660eb268d683272",
+        "source_count": 64,
+        "source_present_count": 64,
+        "natural_exposure_count": 32,
+        "death_before_exposure_count": 30,
+        "no_saturation_fixed64_count": 2,
+        "paired_step_calls": 1536,
+        "scientific_assessment_performed": false,
+        "next_component": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.726_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_raw执行.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_raw_closeout_v1/closeout.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-TARGET-FREEZE"
+      ],
+      "claim_boundary": "Immutable raw execution authority only. Exposure/category supply is visible, but treatment-effect magnitude/direction is not assessed in this node."
     }
   ]
 }

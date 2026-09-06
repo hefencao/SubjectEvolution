@@ -1,0 +1,52 @@
+{
+  "canonical_sha256": "e0e96f0027aaccfc24a7c063420d9d03b8c0e75bff4c4fe236cad539f6210d2c",
+  "classification": "FRESH66100_RAW_COMPLETE_IMMUTABLE_CAUSAL_ASSESSMENT_NEXT",
+  "closeout_contract_passed": 9,
+  "closeout_contract_total": 9,
+  "closeout_contracts": {
+    "all64_retained": true,
+    "assessment_separate_next": true,
+    "fresh66100_permanently_consumed": true,
+    "natural_exposure_count_manifest_only": true,
+    "no_rerun_resume_replacement_extension": true,
+    "paired_effect_not_summarized_in_closeout": true,
+    "production_intervention_hold": true,
+    "raw_only_no_effect_assessment": true,
+    "selection_v7_hold": true
+  },
+  "next_component": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL",
+  "raw_manifest": {
+    "branched_source_count": 32,
+    "category_counts": {
+      "NATURAL_FIRST_SATURATION_EXPOSED": 32,
+      "NO_SATURATION_WITHIN_FIXED64": 2,
+      "SOURCE_DIED_BEFORE_EXPOSURE": 30
+    },
+    "common_step_calls": 3037,
+    "execution_canonical_sha256": "c20bc2ddaa48587c6eb24f372a5940f9f0262c7715b228dbe660eb268d683272",
+    "execution_file_sha256": "5e8b8bd8c2422af63461e1e7a8c2dd4cadf64dbcb3b11e1dc4f16c2408bf220f",
+    "natural_exposure_count": 32,
+    "paired_step_calls": 1536,
+    "source_count": 64,
+    "source_present_count": 64
+  },
+  "raw_mutation": false,
+  "schema": "se-first-newborn-energy-conversion-cap-causal-panel-raw-closeout-v1",
+  "scientific_assessment_performed": false,
+  "source_fact_passed": 12,
+  "source_fact_total": 12,
+  "source_facts": {
+    "assessment_false": true,
+    "execution_canonical_exact": true,
+    "failure_absent": true,
+    "final64": true,
+    "partial_zero": true,
+    "per_source_integrity_all": true,
+    "seed_order_exact": true,
+    "single_cli": true,
+    "source64": true,
+    "source_present64": true,
+    "target_sha_exact": true,
+    "worker_source_binding_active": true
+  }
+}
