@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_DOWNSTREAM_OUTFLOW_DIVERGENCE_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_DOWNSTREAM_OUTFLOW_DIVERGENCE_SOURCE_FIRST"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_INFORMATION_VALUE_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -44860,37 +44860,84 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_DOWNSTREAM_OUTFLOW_DIVERGENCE_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_CONVERSION_CAP_TREATMENT_INDUCED_DOWNSTREAM_OUTFLOW_DIVERGENCE_SOURCE_FIRST",
+      "status": "COMPLETE_SPARSE_DISCRETE_OUTFLOW_PACKET_SENDER_COST_SIGNATURE_LOCALIZED_MEDIATION_REVIEW_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Read the32 immutable fresh66100 paired trajectories to localize when extra conversion/reserve becomes extra outflow or endpoint harm before considering owner instrumentation or another causal lever.",
       "parent_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL",
-      "source_doc": "docs/迭代/v0.727_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel正式评估.md",
+      "source_doc": "docs/迭代/v0.728_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_downstream_outflow_divergence_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.727_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel正式评估.md",
-        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1_assessment/assessment.json",
-        "docs/迭代/v0.725_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_target冻结.md"
+        "docs/迭代/v0.728_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_downstream_outflow_divergence_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_downstream_outflow_review_v1/review.json",
+        "docs/迭代/v0.727_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel正式评估.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
         "Zero Simulation and zero raw mutation; use only consumed fresh66100 paired trajectories.",
-        "Keep v0.727 causal peak-reserve result fixed; do not reinterpret support fields as new primary outcomes.",
-        "Localize temporal T-C income/reserve/outflow divergence and treatment-only deaths without inventing owner/action attribution absent from raw.",
-        "If owner/action identity is not recoverable, record the identifiability gap before any new observer/fresh.",
-        "No production conversion/cost/environment/readback/reproduction change, Selection or V7."
+        "Preserve v0.727 causal peak-reserve effect and treat support timing only as source-first localization.",
+        "Do not upgrade a numeric cost signature to exact Action/SignalEvent identity when frozen raw did not serialize that identity.",
+        "Do not reprice conversion, packet, central, environment or reproduction; first review packet sender cost mediation information value.",
+        "No Selection or V7."
       ],
       "protocol": {
         "selected_exposed_sources": 32,
         "paired_followup": 24,
+        "large_outflow_source_count": 5,
+        "large_outflow_event_count": 6,
+        "catastrophic_packet_signature_event_count": 2,
+        "packet_sender_cost": 1.14,
+        "treatment_only_death_seeds": [
+          66100107,
+          66100220
+        ],
         "simulation_runs": 0,
         "raw_mutation": false,
         "intervention_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-ASSESSMENT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-DOWNSTREAM-OUTFLOW-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation paired trajectory review.",
+      "result_summary": "Read-only paired trajectory review finds downstream outflow divergence is sparse/discrete rather than a general operating-cost increase: only5/32 exposed sources have >0.05 treatment-specific outflow jumps and only2 have >1.0. The two treatment-only death trajectories contain +1.140004/+1.139974 jumps, float-scale matching the composed F1 epistemic packet sender debit 0.5+64*0.01=1.14; same-tick reproduction is excluded because policy energy is below1.8. Frozen raw lacks Action/SignalEvent/packet event identity, so this is a strong packet-cost signature, not exact event identity. Review packet sender-cost mediation before any repricing or new fresh.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_INFORMATION_VALUE_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_INFORMATION_VALUE_SOURCE_FIRST",
+      "type": "INFORMATION_VALUE_REVIEW",
+      "status": "PENDING_PACKET_SENDER_COST_MEDIATION_INFORMATION_VALUE_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Determine whether the32 frozen fresh66100 natural-exposure checkpoints can support an all-source packet-sender-cost mediation assay that preserves ordinary SIGNAL/packet content and isolates physical sender debit before any new fresh or repricing.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_DOWNSTREAM_OUTFLOW_DIVERGENCE_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.728_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_downstream_outflow_divergence_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.728_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_downstream_outflow_divergence_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_downstream_outflow_review_v1/review.json",
+        "docs/迭代/v0.642_post_86d_natural_epistemic_readback_activation_composition机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation in information-value review; do not replay fresh66100 yet.",
+        "Use all32 frozen natural exposure sources if a mediation assay is admitted; never select only the two treatment-only death seeds.",
+        "Prefer a cost-only mediation that preserves ordinary SIGNAL and packet content/eligibility; packet-off is not an acceptable substitute for physical-cost isolation.",
+        "Audit whether frozen exposure checkpoints plus deterministic paired continuation provide sufficient common-prehistory authority before allocating new fresh.",
+        "No packet/conversion/central/environment/reproduction repricing, Selection or V7."
+      ],
+      "protocol": {
+        "frozen_exposure_sources": 32,
+        "simulation_runs": 0,
+        "fresh_family_allocated": false,
+        "intervention_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-DOWNSTREAM-OUTFLOW-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation packet sender-cost mediation information-value review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

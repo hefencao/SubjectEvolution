@@ -1,0 +1,194 @@
+{
+  "schema": "se-first-newborn-conversion-cap-downstream-outflow-review-v1",
+  "parent_assessment_canonical_sha256": "3638a51c2702582fbbe4ccdf8fc0e41990f047aaec4161fc017a334bb4f8ed90",
+  "source_facts": {
+    "assessment_exact": true,
+    "exposed32": true,
+    "all_exposed_peak_gain_positive": true,
+    "outflow_delta_median_near_zero": true,
+    "large_outflow_sparse_5_of32": true,
+    "catastrophic_outflow_2_of32": true,
+    "packet_sender_cost_exact1p14": true,
+    "catastrophic_events_match_packet_cost_signature": true,
+    "packet_signature_seeds_equal_treatment_only_death_seeds": true,
+    "catastrophic_policy_energy_below_reproduction_requirement": true,
+    "reproduction_parent_debit_is1p0_not1p14": true,
+    "object_single_intent_energy_bound_small": true,
+    "custody_transition_cost_small": true,
+    "contained_maintenance_per_object_small": true,
+    "mid_events_include_share_compatible_values": true,
+    "frozen_raw_lacks_action_and_packet_event_identity": true,
+    "paired_output_knowledge_event_files_empty_for_catastrophic_sources": true,
+    "packet_cost_historically_carrier_not_final_ecology": true,
+    "packet_sender_cost_exceeds_median_birth_gap": true
+  },
+  "source_fact_passed": 19,
+  "source_fact_total": 19,
+  "review_contracts": {
+    "zero_simulation_review": true,
+    "fresh66100_not_rerun": true,
+    "conversion_cap_causal_conclusion_preserved": true,
+    "do_not_reprice_conversion_from_this_review": true,
+    "do_not_reprice_packet_from_signature_only": true,
+    "packet_signature_is_strong_localization_not_event_identity_proof": true,
+    "same_signal_vs_action_switch_unresolved": true,
+    "mid_tier_0p1_to0p2_owner_not_overattributed": true,
+    "generic_central_repricing_deprioritized_by_sparse_event_shape": true,
+    "next_review_should_test_packet_cost_mediation_value_before_new_observer_or_fresh": true,
+    "reuse_frozen_exposure_checkpoints_if_legally_sufficient": true,
+    "all32_exposed_selection_required_if_followup_assay": true,
+    "no_outcome_selected_two_seed_only_assay": true,
+    "ordinary_signal_and_packet_content_should_be_preserved_in_cost_mediation_design": true,
+    "production_intervention_not_authorized": true,
+    "selection_v7_hold": true
+  },
+  "review_contract_passed": 16,
+  "review_contract_total": 16,
+  "event_morphology": {
+    "exposed_source_count": 32,
+    "source_max_event_gt_0p05_count": 5,
+    "source_max_event_gt_1p0_count": 2,
+    "large_event_count": 6,
+    "large_event_rounded_magnitudes": {
+      "1.14": 2,
+      "0.2": 2,
+      "0.144": 1,
+      "0.128": 1
+    },
+    "large_events": [
+      {
+        "seed": 66100107,
+        "panel": "P1",
+        "relative_step": 6,
+        "delta_outflow": 1.1400043368339539,
+        "delta_income": -0.039891183376312256,
+        "control_policy_energy": 0.9417057037353516,
+        "treatment_policy_energy": 1.4381588995456696,
+        "control_death": null,
+        "treatment_death": null
+      },
+      {
+        "seed": 66100111,
+        "panel": "P1",
+        "relative_step": 12,
+        "delta_outflow": 0.19999991357326508,
+        "delta_income": -0.03491133451461792,
+        "control_policy_energy": 0.22905025631189346,
+        "treatment_policy_energy": 0.8747617900371552,
+        "control_death": null,
+        "treatment_death": null
+      },
+      {
+        "seed": 66100132,
+        "panel": "P1",
+        "relative_step": 13,
+        "delta_outflow": 0.1999797523021698,
+        "delta_income": -0.041585326194763184,
+        "control_policy_energy": 0.44705796986818314,
+        "treatment_policy_energy": 1.4962080121040344,
+        "control_death": null,
+        "treatment_death": null
+      },
+      {
+        "seed": 66100132,
+        "panel": "P1",
+        "relative_step": 17,
+        "delta_outflow": 0.1439213752746582,
+        "delta_income": -0.0036619901657104492,
+        "control_policy_energy": 0.5560611933469772,
+        "treatment_policy_energy": 1.3090546429157257,
+        "control_death": null,
+        "treatment_death": null
+      },
+      {
+        "seed": 66100212,
+        "panel": "P2",
+        "relative_step": 24,
+        "delta_outflow": 0.1282958686351776,
+        "delta_income": 0.0,
+        "control_policy_energy": 0.5682934448122978,
+        "treatment_policy_energy": 0.6965892016887665,
+        "control_death": null,
+        "treatment_death": null
+      },
+      {
+        "seed": 66100220,
+        "panel": "P2",
+        "relative_step": 2,
+        "delta_outflow": 1.1399743854999542,
+        "delta_income": 0.041075199842453,
+        "control_policy_energy": 0.5555972456932068,
+        "treatment_policy_energy": 1.4269253611564636,
+        "control_death": null,
+        "treatment_death": null
+      }
+    ],
+    "delta_total_outflow": {
+      "count": 32,
+      "max": 1.0636537075042725,
+      "mean": 0.08603688073344529,
+      "median": -0.00026922672986984253,
+      "min": -0.006658822298049927,
+      "q1": -0.0022319555282592773,
+      "q3": 2.7662143111228943e-05,
+      "sd": 0.26601930913616767,
+      "student_t_95": [
+        -0.009873307872347886,
+        0.18194706933923846
+      ]
+    }
+  },
+  "owner_source_audit": {
+    "packet_sender_cost": 1.1400000000000001,
+    "packet_send_base": 0.5,
+    "packet_send_per_byte": 0.01,
+    "packet_wire_bytes": 64,
+    "reproduction_parent_debit": 1.0,
+    "reproduction_requirement": 1.8,
+    "share_amount_ceiling": 0.2,
+    "object_single_intent_energy_bound": 0.006,
+    "custody_transition_energy_cost": 0.005,
+    "contained_maintenance_energy_cost_per_object": 0.02,
+    "packet_signature_events": [
+      {
+        "seed": 66100107,
+        "panel": "P1",
+        "relative_step": 6,
+        "delta_outflow": 1.1400043368339539,
+        "delta_income": -0.039891183376312256,
+        "control_policy_energy": 0.9417057037353516,
+        "treatment_policy_energy": 1.4381588995456696,
+        "control_death": null,
+        "treatment_death": null
+      },
+      {
+        "seed": 66100220,
+        "panel": "P2",
+        "relative_step": 2,
+        "delta_outflow": 1.1399743854999542,
+        "delta_income": 0.041075199842453,
+        "control_policy_energy": 0.5555972456932068,
+        "treatment_policy_energy": 1.4269253611564636,
+        "control_death": null,
+        "treatment_death": null
+      }
+    ],
+    "packet_signature_interpretation": "STRONG_COST_SIGNATURE_WITH_REPRODUCTION_EXCLUDED_BUT_ACTION_PACKET_EVENT_ID_NOT_SERIALIZED",
+    "mid_tier_event_interpretation": "SHARE_COMPATIBLE_BUT_NOT_UNIQUELY_ATTRIBUTABLE_FROM_FROZEN_RAW"
+  },
+  "information_value": {
+    "generic_action_owner_observer_first": "REJECT_TOO_BROAD_CATASTROPHIC_NEGATIVE_PATH_ALREADY_LOCALIZED_TO_PACKET_COST_SIGNATURE",
+    "packet_sender_cost_mediation_review": "SELECT_NEXT_ZERO_SIMULATION_REVIEW",
+    "direct_packet_repricing": "REJECT_CAUSAL_MEDIATION_NOT_YET_QUALIFIED",
+    "direct_conversion_repricing": "REJECT_CONVERSION_CAUSAL_BUT_INSUFFICIENT_AND_DOWNSTREAM_TRADEOFF_EXISTS",
+    "fresh_new_family_now": "REJECT_FROZEN32_EXPOSURE_CHECKPOINTS_MAY_SUPPORT_LOWER_COST_MEDIATION_ASSAY"
+  },
+  "classification": "CONVERSION_CAP_CAUSAL_RESERVE_GAIN_WITH_SPARSE_DISCRETE_DOWNSTREAM_OUTFLOW_PACKET_SENDER_COST_SIGNATURE_LOCALIZED_MEDIATION_INFORMATION_VALUE_NEXT",
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_INFORMATION_VALUE_SOURCE_FIRST",
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "intervention_authorized": false,
+  "selection_qualified": false,
+  "V7_authorized": false,
+  "canonical_sha256": "2c45a5a641ed991abf71ef231616314fb128cdff1d8e1766d55b1bfb75094800"
+}

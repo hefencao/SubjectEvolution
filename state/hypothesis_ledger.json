@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_DOWNSTREAM_OUTFLOW_DIVERGENCE_SOURCE_FIRST"
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_INFORMATION_VALUE_SOURCE_FIRST"
       ],
-      "note": "v0.727 shows cap removal causally raises peak reserve (all-source +0.152 CI +0.088..+0.217; exposed +0.305 CI +0.199..+0.411;32/32 exposed positive) but0/32 crosses1.8. Two treatment-only energy deaths expose downstream outflow tradeoff. Next is zero-Simulation paired trajectory review."
+      "note": "v0.728 shows the v0.727 endpoint tradeoff is sparse/discrete rather than a general operating-cost increase: only5/32 exposed sources have >0.05 T-C outflow jumps. The two treatment-only deaths each contain a ~1.14 jump that float-scale matches the composed F1 epistemic packet sender debit, with same-tick reproduction excluded by policy energy<1.8. Frozen raw lacks Action/SignalEvent identity, so next is zero-Simulation packet sender-cost mediation information-value review; no repricing is authorized."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_DOWNSTREAM_OUTFLOW_DIVERGENCE_SOURCE_FIRST"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_INFORMATION_VALUE_SOURCE_FIRST"
   ],
   "note": "v0.680 selects study-local lifecycle observation rather than any readback/environment/runtime intervention."
 }

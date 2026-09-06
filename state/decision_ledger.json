@@ -7929,6 +7929,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-ASSESSMENT"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_DOWNSTREAM_OUTFLOW_DIVERGENCE_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-DOWNSTREAM-OUTFLOW-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_DOWNSTREAM_OUTFLOW_DIVERGENCE_SOURCE_FIRST",
+      "status": "SELECT_PACKET_SENDER_COST_MEDIATION_REVIEW_BEFORE_REPRICING_OR_GENERIC_OWNER_OBSERVER",
+      "source_doc": "docs/迭代/v0.728_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_downstream_outflow_divergence_source-first审查.md",
+      "decision": "Accept that conversion-cap downstream harm is sparse/discrete, not a generic continuous operating-cost increase. Treat the two ~1.14 treatment-only-death jumps as a strong epistemic packet sender-cost signature with reproduction excluded, while keeping exact Action/packet event identity unresolved. Do not reprice packet or conversion parameters. First review whether all32 frozen natural exposure checkpoints can support a cost-only packet-sender mediation assay that preserves ordinary SIGNAL and packet content.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-DOWNSTREAM-OUTFLOW-REVIEW"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_INFORMATION_VALUE_SOURCE_FIRST"
     }
   ]
 }

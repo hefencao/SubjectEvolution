@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.727 fresh66100正式评估给出第一个明确causal结论：去掉source-local channel0 conversion cap会稳定抬高peak reserve。all-source mean `+0.152`（95%CI `+0.088..+0.217`），32个natural-exposed mean `+0.305`（`+0.199..+0.411`），P1/P2同向且32/32 exposed delta>0。但 **0/32 treatment跨1.8**，因此cap是真实串联瓶颈、却不是充分解释；endpoint effect CI跨0，并有2个control-alive/treatment-dead source伴随约+1.06额外累计outflow。下一 P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_DOWNSTREAM_OUTFLOW_DIVERGENCE_SOURCE_FIRST`，只读32对trajectory定位额外reserve何时变成额外outflow，再决定是否需要owner/action observer。
+v0.728 已把 v0.727 的 downstream tradeoff 定位为**稀疏离散事件**而非普遍 operating-cost 上升：只有5/32 exposed source出现>0.05的T-C outflow jump；两个treatment-only death各出现约`+1.14`单步jump，float-scale精确匹配当前epistemic packet sender debit `0.5+64×0.01=1.14`，且同tick policy energy<1.8排除accepted reproduction。fresh raw未保存Action/SignalEvent identity，因此这里只资格化packet-cost signature，不直接repricing。下一 P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_INFORMATION_VALUE_SOURCE_FIRST`，先审32个frozen exposure checkpoint能否支持保留ordinary SIGNAL/packet内容的cost-only mediation。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.722 已机械关闭dynamic trigger、F1 continuation、no-exposure zero、fixed24 paired consequence与single-use persistence；下一节点只做zero-Simulation preregistration review，尚无 fresh target/执行。
+- `[MAIN-EXP]`：fresh66100已永久consumed并完成conversion-cap causal assessment；v0.728进一步定位packet sender-cost signature，下一节点只做zero-Simulation mediation information-value review，不分配新fresh。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

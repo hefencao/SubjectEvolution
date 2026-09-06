@@ -24685,6 +24685,45 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-RAW"
       ],
       "claim_boundary": "Formal causal qualification of the study-local cap-removal effect on peak reserve only. It does not establish1.8 rescue, endpoint/fitness benefit or authorize production capacity changes."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-DOWNSTREAM-OUTFLOW-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_DOWNSTREAM_OUTFLOW_DIVERGENCE_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "SPARSE_DISCRETE_DOWNSTREAM_OUTFLOW_PACKET_SENDER_COST_SIGNATURE_LOCALIZED",
+      "source_doc": "docs/迭代/v0.728_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_downstream_outflow_divergence_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "2c45a5a641ed991abf71ef231616314fb128cdff1d8e1766d55b1bfb75094800",
+        "exposed_source_count": 32,
+        "large_outflow_source_count": 5,
+        "large_outflow_event_count": 6,
+        "large_event_rounded_magnitudes": {
+          "1.14": 2,
+          "0.2": 2,
+          "0.144": 1,
+          "0.128": 1
+        },
+        "packet_sender_cost": 1.14,
+        "packet_signature_seeds": [
+          66100107,
+          66100220
+        ],
+        "reproduction_parent_debit": 1.0,
+        "reproduction_requirement": 1.8,
+        "event_identity_serialized": false,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_INFORMATION_VALUE_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.728_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_downstream_outflow_divergence_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_downstream_outflow_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-ASSESSMENT"
+      ],
+      "claim_boundary": "Zero-Simulation localization only. Two catastrophic treatment-specific outflow jumps strongly match the1.14 packet sender cost with reproduction excluded, but frozen raw lacks Action/SignalEvent/packet event identity. This does not authorize packet repricing or prove the exact mediation path."
     }
   ]
 }
