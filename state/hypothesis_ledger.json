@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_NATURAL_READBACK_RUNTIME_REQUEST_OBSERVER_PREFLIGHT_NEXT",
+      "status": "ACTIVE_NATURAL_READBACK_RUNTIME_REQUEST_OBSERVER_EXACT_FRESH_PANEL_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_OBSERVER"
+        "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PREREGISTRATION"
       ],
-      "note": "v0.646 closes the observability design: current trace is insufficient, but existing production projection/transition objects expose all request layers and can be captured study-locally without duplicate calls or shared instrumentation. Mechanical observer preflight is next; no fresh runtime-request panel is authorized yet."
+      "note": "v0.647 closes observer mechanics:17/17 contracts, exact baseline parity, no duplicate projection/accounting, and a real transition demonstrates request-visible without exposure. Next is source-first fresh runtime-request panel design; no natural request qualification yet."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_OBSERVER"
+    "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PREREGISTRATION"
   ],
-  "note": "Natural readback structural supply is qualified. The next blocker is runtime request observability, not mutation supply. v0.646 selects a study-local exact observer seam; preflight it before any fresh activation panel."
+  "note": "Natural readback structural supply and observer mechanics are now closed. Next design a fresh prospective runtime-request panel; keep older-content/hit/utility downstream and do not reuse650xxx positives."
 }

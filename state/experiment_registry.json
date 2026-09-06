@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_QUALIFICATION_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_OBSERVER",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_OBSERVER"
+    "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PREREGISTRATION"
   ],
   "experiments": [
     {
@@ -40302,20 +40302,19 @@
     {
       "id": "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_OBSERVER",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_STUDY_LOCAL_RUNTIME_REQUEST_OBSERVER_PREFLIGHT",
+      "status": "COMPLETE_STUDY_LOCAL_RUNTIME_REQUEST_OBSERVER_MECHANICALLY_EXACT_FRESH_PANEL_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically prove a study-local observer can capture exact production readback request layers without duplicate projection, accounting drift, state/action/energy changes or shared instrumentation.",
       "parent_experiment_id": "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_QUALIFICATION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.646_post_86d_natural_epistemic_readback_runtime_request_qualification_boundary_source-first审查.md",
+      "source_doc": "docs/迭代/v0.647_post_86d_natural_epistemic_readback_runtime_request_observer机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.647_post_86d_natural_epistemic_readback_runtime_request_observer机械预检.md",
+        "studies/knowledge_epistemic_readback_runtime_request_observer_preflight_v1/preflight.json",
         "docs/迭代/v0.646_post_86d_natural_epistemic_readback_runtime_request_qualification_boundary_source-first审查.md",
-        "studies/knowledge_epistemic_readback_runtime_request_qualification_review_v1/review.json",
-        "src/se/subject_vm/epistemic_readback.py",
         "src/se/subject_vm/runtime.py",
         "src/se/runtime/subject_vm_epistemic_readback.py",
-        "src/se/runtime/subject_vm_activation.py",
-        "tests/test_subject_vm_epistemic_readback.py"
+        "src/se/runtime/subject_vm_activation.py"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -40327,18 +40326,76 @@
       ],
       "protocol": {
         "mechanical_only": true,
-        "study_local_observer": true,
-        "shared_runtime_change": false,
+        "mechanical_contracts_passed": 17,
+        "mechanical_contracts_total": 17,
+        "classification": "STUDY_LOCAL_RUNTIME_REQUEST_OBSERVER_MECHANICALLY_EXACT_FRESH_PANEL_REVIEW_NEXT",
+        "controlled_simulation_step_calls": 2,
         "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "project_wrapper_calls": 2,
+        "transition_wrapper_calls": 2,
+        "production_projection_calls_baseline": 2,
+        "production_projection_calls_observer": 2,
+        "subject_vm_snapshot_exact": true,
+        "entity_energy_exact": true,
+        "accounting_exact": true,
+        "published_trace_sans_wall_exact": true,
+        "second_transition_request_visible": true,
+        "second_transition_exposed": false,
+        "runtime_request_qualification": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "canonical_sha256": "e2883f0b77fe01b74255d7cc926785b19c09052725b15f6e02306dd1876ae843"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-QUALIFICATION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-OBSERVER-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "17/17 mechanical contracts pass on controlled production Simulation. The study-local observer captures exactly the two real projection/transition calls without duplicate accounting and preserves SubjectVM snapshot, entity energy, readback stats/accounting and published trace exactly. A real second microstep remains request-visible with an eligible copy/search payment but is not selected/exposed after same-chain exclusion, mechanically proving runtime request and hit/exposure are distinct layers.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PREREGISTRATION"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PREREGISTRATION",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_FRESH_RUNTIME_REQUEST_PANEL_PREREGISTRATION_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Freeze unbiased fresh-source selection, prehistory/activation timing, support estimands and stop conditions for natural runtime request formation using the v0.647 exact study-local observer.",
+      "parent_experiment_id": "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_OBSERVER",
+      "source_doc": "docs/迭代/v0.647_post_86d_natural_epistemic_readback_runtime_request_observer机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.647_post_86d_natural_epistemic_readback_runtime_request_observer机械预检.md",
+        "studies/knowledge_epistemic_readback_runtime_request_observer_preflight_v1/preflight.json",
+        "docs/迭代/v0.645_post_86d_natural_epistemic_readback_structural_supply正式评估.md",
+        "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+        "src/se/runtime/sim.py",
+        "src/se/runtime/subject_vm_activation.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-fresh source-first review first; do not execute a new panel in the design unit.",
+        "Do not reuse or reconstruct650xxx positive descendants.",
+        "Select/checkpoint sources only from information available before future runtime request/hit outcomes.",
+        "Keep runtime request primary independent of older-content opportunity and hit.",
+        "Preserve F1 channel physics and frozen0.5/0.8/mutation scales."
+      ],
+      "protocol": {
+        "source_first": true,
+        "fresh_execution_authorized": false,
+        "shared_runtime_change": false,
         "runtime_request_qualification": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-QUALIFICATION-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-OBSERVER-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending study-local exact observer preflight.",
+      "result_summary": "Pending source-first panel preregistration review; no fresh runtime-request source executed.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
