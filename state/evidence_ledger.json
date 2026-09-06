@@ -22782,6 +22782,42 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-OBSERVER-PREFLIGHT"
       ],
       "claim_boundary": "Information-value and design review only. No655 execution, natural stage prevalence, causal lifecycle intervention, or readback qualification."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-PANEL-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL_PIPELINE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "FIRST_NEWBORN_LIFECYCLE_FUNNEL_ACTUAL_RUNNER_PIPELINE_VALID",
+      "source_doc": "docs/迭代/v0.683_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel_pipeline机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 384,
+      "formal": false,
+      "findings": {
+        "development_runner_preflight_sha256": "3342d852be962e1d4558b8fffd8b2c1b72c5c647543fd5ba9a8115bca0f27281",
+        "mechanical_contract_passed": 16,
+        "mechanical_contract_total": 16,
+        "development_seeds": [
+          5204,
+          5205
+        ],
+        "fresh655_used": false,
+        "nonexclusive_stage_serialization": true,
+        "max_support_serialization": true,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PREREGISTRATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.683_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel_pipeline机械预检.md",
+        "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1/README.md",
+        "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1/core.py",
+        "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1/run_panel.py",
+        "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1/development_runner_preflight.py",
+        "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1/development_runner_preflight.json",
+        "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1/test_pipeline_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-INFORMATION-VALUE-REVIEW"
+      ],
+      "claim_boundary": "Development actual-runner apparatus only; no655 target/outcome or natural lifecycle-stage prevalence."
     }
   ]
 }

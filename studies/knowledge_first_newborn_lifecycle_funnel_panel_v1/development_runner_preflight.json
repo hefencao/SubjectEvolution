@@ -1,0 +1,66 @@
+{
+  "schema": "se-first-newborn-lifecycle-funnel-panel-runner-development-preflight-v1",
+  "development_seeds": [
+    5204,
+    5205
+  ],
+  "development_summaries": [
+    {
+      "seed": 5204,
+      "source_phase": 7,
+      "source_policy_tick_count": 11,
+      "death_phase": 18,
+      "death_cause": 1,
+      "energy_ready_any": false,
+      "fertility_ready_any": false,
+      "eligible_any": false,
+      "attempt_any": false,
+      "success_any": false,
+      "direct_birth_any": false,
+      "max_energy_at_policy": 0.8718162775039673,
+      "max_fertility_at_policy_feature": 0.0494999997317791,
+      "category": "NEITHER_READINESS_REACHED"
+    },
+    {
+      "seed": 5205,
+      "source_phase": 14,
+      "source_policy_tick_count": 71,
+      "death_phase": 85,
+      "death_cause": 1,
+      "energy_ready_any": false,
+      "fertility_ready_any": true,
+      "eligible_any": false,
+      "attempt_any": false,
+      "success_any": false,
+      "direct_birth_any": false,
+      "max_energy_at_policy": 1.088026762008667,
+      "max_fertility_at_policy_feature": 0.9640740752220154,
+      "category": "ENERGY_NOT_READY"
+    }
+  ],
+  "mechanical_contracts": {
+    "same_future_run_sources_used": true,
+    "two_worker_process_pool_complete": true,
+    "both_exact192": true,
+    "source_identity_matches_v0681": true,
+    "birth_count_matches_v0681": true,
+    "funnel_counts_match_v0681": true,
+    "nonexclusive_boolean_derivation_exact": true,
+    "without_overlap_flag_exact": true,
+    "max_support_present": true,
+    "category_secondary_only": true,
+    "development_only_ids": true,
+    "fresh655_not_used": true,
+    "shared_runtime_change_zero": true,
+    "fresh_scientific_runs_zero": true,
+    "result_root_temporary": true,
+    "no_horizon_rate_energy_change": true
+  },
+  "mechanical_contract_passed": 16,
+  "mechanical_contract_total": 16,
+  "classification": "FIRST_NEWBORN_LIFECYCLE_FUNNEL_FORMAL_PIPELINE_MECHANICALLY_VALID_PREREGISTRATION_REVIEW_NEXT",
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PREREGISTRATION",
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "canonical_sha256": "3342d852be962e1d4558b8fffd8b2c1b72c5c647543fd5ba9a8115bca0f27281"
+}
