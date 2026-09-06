@@ -1,0 +1,109 @@
+{
+  "schema": "se-first-newborn-lifecycle-funnel-fresh655-raw-closeout-v1",
+  "source_facts": {
+    "target_identity_exact": true,
+    "execution_target_exact": true,
+    "execution_canonical_exact": true,
+    "execution_file_exact": true,
+    "result_tree_exact": true,
+    "source_count_64": true,
+    "partial_count_zero": true,
+    "failures_absent": true,
+    "single_cli_invocation": true,
+    "max_workers16": true,
+    "raw_assessment_false": true,
+    "no_resume_rerun_overwrite": true,
+    "all_exact192": true,
+    "all_source_available": true,
+    "all_nonexclusive_authority": true,
+    "all_category_secondary": true
+  },
+  "source_fact_passed": 16,
+  "source_fact_total": 16,
+  "panels_raw": {
+    "P1": {
+      "source_count": 32,
+      "source_available_count_raw": 32,
+      "death_count_raw": 31,
+      "final_alive_count_raw": 1,
+      "stage_counts_raw": {
+        "energy_ready_any": 0,
+        "fertility_ready_any": 13,
+        "eligible_any": 0,
+        "energy_and_fertility_each_any_without_overlap": 0,
+        "attempt_any": 0,
+        "success_any": 0,
+        "direct_birth_any": 0
+      },
+      "death_cause_counts_raw": {
+        "1": 31,
+        "None": 1
+      },
+      "max_energy_at_policy_raw_max": 1.2919846177101135,
+      "max_fertility_at_policy_raw_max": 2.0
+    },
+    "P2": {
+      "source_count": 32,
+      "source_available_count_raw": 32,
+      "death_count_raw": 30,
+      "final_alive_count_raw": 2,
+      "stage_counts_raw": {
+        "energy_ready_any": 0,
+        "fertility_ready_any": 9,
+        "eligible_any": 0,
+        "energy_and_fertility_each_any_without_overlap": 0,
+        "attempt_any": 0,
+        "success_any": 0,
+        "direct_birth_any": 0
+      },
+      "death_cause_counts_raw": {
+        "1": 30,
+        "None": 2
+      },
+      "max_energy_at_policy_raw_max": 1.073368638753891,
+      "max_fertility_at_policy_raw_max": 2.0
+    }
+  },
+  "aggregate_raw": {
+    "source_count": 64,
+    "source_available_count_raw": 64,
+    "death_count_raw": 61,
+    "final_alive_count_raw": 3,
+    "stage_counts_raw": {
+      "energy_ready_any": 0,
+      "fertility_ready_any": 22,
+      "eligible_any": 0,
+      "energy_and_fertility_each_any_without_overlap": 0,
+      "attempt_any": 0,
+      "success_any": 0,
+      "direct_birth_any": 0
+    },
+    "death_cause_counts_raw": {
+      "1": 61,
+      "None": 3
+    },
+    "direct_birth_count_raw": 0,
+    "max_energy_at_policy_raw_max": 1.2919846177101135,
+    "max_fertility_at_policy_raw_max": 2.0
+  },
+  "closeout_contracts": {
+    "raw_counts_only": true,
+    "no_wilson_or_stage_interpretation": true,
+    "fresh655_permanently_consumed": true,
+    "no_rerun_resume_replacement": true,
+    "assessment_separate_next": true,
+    "shared_runtime_change_zero": true,
+    "target_rebuild_still_exact": true,
+    "fresh_execution_count_one": true
+  },
+  "closeout_contract_passed": 8,
+  "closeout_contract_total": 8,
+  "execution_canonical_sha256": "10f0be2f79988d058bf22881effc4999e161cd5d696a5e243f77fd7a8f78565a",
+  "execution_file_sha256": "33090b1af50f643be5041cd219cfed6b0f6994596cc384e77bf48cb1bb8e518e",
+  "raw_tree_digest": "a79fd9624659e08375cecded362359dcf2ee27959251cee6bcc5950118416ffb",
+  "classification": "FRESH655_FIRST_NEWBORN_LIFECYCLE_FUNNEL_RAW_COMPLETE_SINGLE_USE_CONSUMED_ASSESSMENT_NEXT",
+  "next_component": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
+  "fresh_family_consumed": true,
+  "shared_runtime_change": false,
+  "canonical_sha256": "35e985ae6ffd0497d96647815f722e490202e49284758f9fa65e0d20e15aeaa6"
+}

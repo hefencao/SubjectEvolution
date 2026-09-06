@@ -22892,6 +22892,45 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-PREREGISTRATION-REVIEW"
       ],
       "claim_boundary": "Preregistration only; no655 outcome, stage prevalence, lifecycle intervention or readback qualification."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-RAW",
+      "experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
+      "evidence_class": "RAW_EXECUTION",
+      "status": "FRESH655_LIFECYCLE_FUNNEL_RAW_COMPLETE_SINGLE_USE_CONSUMED",
+      "source_doc": "docs/迭代/v0.686_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel_raw执行.md",
+      "simulation_runs": 64,
+      "simulation_step_calls": 12288,
+      "formal": true,
+      "findings": {
+        "target_canonical_sha256": "d6a2db51b77ce7390b6c8709b18f032aaf8e83faf429d89ccf9f578bbb557ded",
+        "execution_canonical_sha256": "10f0be2f79988d058bf22881effc4999e161cd5d696a5e243f77fd7a8f78565a",
+        "execution_file_sha256": "33090b1af50f643be5041cd219cfed6b0f6994596cc384e77bf48cb1bb8e518e",
+        "raw_tree_digest": "a79fd9624659e08375cecded362359dcf2ee27959251cee6bcc5950118416ffb",
+        "closeout_canonical_sha256": "35e985ae6ffd0497d96647815f722e490202e49284758f9fa65e0d20e15aeaa6",
+        "source_available_count_raw": 64,
+        "energy_ready_any_raw": 0,
+        "fertility_ready_any_raw": 22,
+        "eligible_any_raw": 0,
+        "attempt_any_raw": 0,
+        "success_any_raw": 0,
+        "direct_birth_any_raw": 0,
+        "death_count_raw": 61,
+        "final_alive_count_raw": 3,
+        "fresh_identity_consumed": true,
+        "next_component": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.686_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel_raw执行.md",
+        "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1_raw_closeout/README.md",
+        "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1_raw_closeout/closeout.py",
+        "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1_raw_closeout/closeout.json",
+        "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1_raw_closeout/test_closeout.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-PREREGISTRATION"
+      ],
+      "claim_boundary": "Immutable raw lifecycle-funnel counts only. Wilson uncertainty and stage/mechanism interpretation are separate assessment/review work."
     }
   ]
 }

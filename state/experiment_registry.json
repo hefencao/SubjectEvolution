@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
+  "active_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL"
+    "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL"
   ],
   "experiments": [
     {
@@ -42383,15 +42383,16 @@
     {
       "id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
       "type": "RAW_EXECUTION",
-      "status": "PENDING_FRESH655_FIRST_NEWBORN_LIFECYCLE_FUNNEL_SINGLE_USE_EXECUTION",
+      "status": "COMPLETE_FRESH655_LIFECYCLE_FUNNEL_RAW_64_SOURCE_CONSUMED_ASSESSMENT_NEXT",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Consume the frozen fresh655 lifecycle-funnel target exactly once with the canonical formal entrypoint.",
       "parent_experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
-      "source_doc": "docs/迭代/v0.685_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel预注册.md",
+      "source_doc": "docs/迭代/v0.686_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel_raw执行.md",
       "context_docs": [
+        "docs/迭代/v0.686_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel_raw执行.md",
         "docs/迭代/v0.685_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel预注册.md",
-        "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1/target.json"
+        "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1_raw_closeout/closeout.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -42401,17 +42402,68 @@
         "Do not tune lifecycle/environment/readback from raw outcomes."
       ],
       "protocol": {
+        "single_use": true,
         "fresh_family": "655xxx",
         "target_canonical_sha256": "d6a2db51b77ce7390b6c8709b18f032aaf8e83faf429d89ccf9f578bbb557ded",
-        "runner_invocation_count": 0,
-        "fresh_scientific_runs": 0,
+        "runner_invocation_count": 1,
+        "requested_worker_count": 16,
+        "source_count": 64,
+        "final_count": 64,
+        "partial_count": 0,
+        "execution_canonical_sha256": "10f0be2f79988d058bf22881effc4999e161cd5d696a5e243f77fd7a8f78565a",
+        "execution_file_sha256": "33090b1af50f643be5041cd219cfed6b0f6994596cc384e77bf48cb1bb8e518e",
+        "raw_tree_digest": "a79fd9624659e08375cecded362359dcf2ee27959251cee6bcc5950118416ffb",
+        "closeout_canonical_sha256": "35e985ae6ffd0497d96647815f722e490202e49284758f9fa65e0d20e15aeaa6",
+        "aggregate_energy_ready_raw": 0,
+        "aggregate_fertility_ready_raw": 22,
+        "aggregate_eligible_raw": 0,
+        "aggregate_death_raw": 61,
+        "aggregate_final_alive_raw": 3,
+        "raw_rerun_allowed": false,
+        "scientific_assessment_performed": false,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-PREREGISTRATION"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-PREREGISTRATION",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-RAW"
       ],
       "formal_evidence": true,
-      "result_summary": "Pending single-use fresh655 raw execution.",
+      "result_summary": "Fresh655 raw execution completed64/64 exact192 worlds with0 partial/failure. All64 first-newborn sources are available; raw stage counts are energy-ready0, fertility-ready22, eligible/attempt/success/direct-birth0, deaths61 and final-alive3. These counts are immutable raw only; uncertainty and causal stage attribution are deferred to assessment.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL"
+      ]
+    },
+    {
+      "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
+      "type": "FORMAL_ASSESSMENT",
+      "status": "PENDING_IMMUTABLE_FRESH655_LIFECYCLE_FUNNEL_ASSESSMENT",
+      "evidence_class": "ASSESSMENT",
+      "new_mechanism": false,
+      "purpose": "Read immutable fresh655 lifecycle-funnel raw to estimate stage prevalence/uncertainty and localize the generic newborn bottleneck without new Simulation.",
+      "parent_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
+      "source_doc": "docs/迭代/v0.686_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel_raw执行.md",
+      "context_docs": [
+        "docs/迭代/v0.686_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel_raw执行.md",
+        "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1_raw_closeout/closeout.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No fresh Simulation or raw mutation.",
+        "Apply preregistered stage-wise Wilson95 and panel/aggregate reporting.",
+        "Do not convert descriptive stage prevalence into lifecycle intervention without source-first mechanism review.",
+        "No readback/horizon/rate rescue."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "raw_closeout_canonical_sha256": "35e985ae6ffd0497d96647815f722e490202e49284758f9fa65e0d20e15aeaa6"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-RAW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending read-only fresh655 lifecycle-funnel assessment.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

@@ -7478,6 +7478,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-PREREGISTRATION"
       ],
       "next_p0": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-RAW",
+      "experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
+      "status": "CLOSE_FRESH655_RAW_ASSESSMENT_NEXT",
+      "source_doc": "docs/迭代/v0.686_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel_raw执行.md",
+      "decision": "Permanently consume fresh655 after the sole runner invocation completed64/64 exact192 worlds. Preserve stage/death counts as raw facts only and perform a separate read-only assessment; no rerun or parameter rescue.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-RAW"
+      ],
+      "next_p0": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL"
     }
   ]
 }
