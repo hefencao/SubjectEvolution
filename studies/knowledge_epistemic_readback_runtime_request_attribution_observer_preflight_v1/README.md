@@ -1,0 +1,3 @@
+# Runtime-request attribution observer preflight
+
+Development-only preflight for two unresolved layers after v0.663/v0.664. The natural control records exact ordinary-birth opportunity and readback birth accounting across the first191 exact-F1 phase steps. A controlled post-birth source validates that the observer can read period/phase/due/state/gate/contribution from the same production projection without repeating it. Synthetic records validate zero classifications for due-zero state, cancellation, and float-nonzero/quantized-zero. No fresh scientific seed, threshold, horizon, mutation rate, shared runtime, hit, utility, Selection, or V7 changes are allowed.

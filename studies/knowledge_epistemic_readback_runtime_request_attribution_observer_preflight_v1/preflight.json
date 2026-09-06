@@ -1,0 +1,3098 @@
+{
+  "schema": "se-natural-epistemic-readback-runtime-request-attribution-observer-preflight-v1",
+  "development_seed": 5201,
+  "natural_control": {
+    "controlled_source_fixture": false,
+    "phase_step_calls": 192,
+    "full_horizon_complete": true,
+    "source_pair": null,
+    "source_birth_phase_step": 0,
+    "source_birth_state_zero": false,
+    "birth_records": [
+      {
+        "phase_step": 1,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 2,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 3,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 4,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 5,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 6,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 7,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 8,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 9,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 10,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 11,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 12,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 13,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 14,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 15,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 16,
+        "ordinary_births": 1,
+        "readback_accounting_delta": {
+          "inherited_births": 1,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 17,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 18,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 19,
+        "ordinary_births": 1,
+        "readback_accounting_delta": {
+          "inherited_births": 1,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 20,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 21,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 22,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 23,
+        "ordinary_births": 1,
+        "readback_accounting_delta": {
+          "inherited_births": 1,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 24,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 25,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 26,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 27,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 28,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 29,
+        "ordinary_births": 1,
+        "readback_accounting_delta": {
+          "inherited_births": 1,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 30,
+        "ordinary_births": 1,
+        "readback_accounting_delta": {
+          "inherited_births": 1,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 31,
+        "ordinary_births": 1,
+        "readback_accounting_delta": {
+          "inherited_births": 1,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 32,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 33,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 34,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 35,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 36,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 37,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 38,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 39,
+        "ordinary_births": 1,
+        "readback_accounting_delta": {
+          "inherited_births": 1,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 40,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 41,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 42,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 43,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 44,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 45,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 46,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 47,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 48,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 49,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 50,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 51,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 52,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 53,
+        "ordinary_births": 1,
+        "readback_accounting_delta": {
+          "inherited_births": 1,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 54,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 55,
+        "ordinary_births": 1,
+        "readback_accounting_delta": {
+          "inherited_births": 1,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 56,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 57,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 58,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 59,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 60,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 61,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 62,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 63,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 64,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 65,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 66,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 67,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 68,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 69,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 70,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 71,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 72,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 73,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 74,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 75,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 76,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 77,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 78,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 79,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 80,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 81,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 82,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 83,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 84,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 85,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 86,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 87,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 88,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 89,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 90,
+        "ordinary_births": 1,
+        "readback_accounting_delta": {
+          "inherited_births": 1,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 91,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 92,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 93,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 94,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 95,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 96,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 97,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 98,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 99,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 100,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 101,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 102,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 103,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 104,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 105,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 106,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 107,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 108,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 109,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 110,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 111,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 112,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 113,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 114,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 115,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 116,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 117,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 118,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 119,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 120,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 121,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 122,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 123,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 124,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 125,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 126,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 127,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 128,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 129,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 130,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 131,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 132,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 133,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 134,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 135,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 136,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 137,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 138,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 139,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 140,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 141,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 142,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 143,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 144,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 145,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 146,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 147,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 148,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 149,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 150,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 151,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 152,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 153,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 154,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 155,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 156,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 157,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 158,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 159,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 160,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 161,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 162,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 163,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 164,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 165,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 166,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 167,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 168,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 169,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 170,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 171,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 172,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 173,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 174,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 175,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 176,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 177,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 178,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 179,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 180,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 181,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 182,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 183,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 184,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 185,
+        "ordinary_births": 1,
+        "readback_accounting_delta": {
+          "inherited_births": 1,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 186,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 187,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 188,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 189,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 190,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 191,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 192,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      }
+    ],
+    "ordinary_births_first_191": 11,
+    "readback_inherited_births_first_191": 11,
+    "readback_mutated_births_first_191": 0,
+    "query_bearing_newborns_first_191": 0,
+    "request_bearing_newborns_first_191": 0,
+    "joint_newborns_first_191": 0,
+    "focus_records": [],
+    "project_wrapper_calls": 384
+  },
+  "controlled_source_control": {
+    "controlled_source_fixture": true,
+    "phase_step_calls": 17,
+    "full_horizon_complete": false,
+    "source_pair": [
+      65,
+      1000000128
+    ],
+    "source_birth_phase_step": 16,
+    "source_birth_state_zero": true,
+    "birth_records": [
+      {
+        "phase_step": 1,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 2,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 3,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 4,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 5,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 6,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 7,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 8,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 9,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 10,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 11,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 12,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 13,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 14,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 15,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 16,
+        "ordinary_births": 1,
+        "readback_accounting_delta": {
+          "inherited_births": 1,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      },
+      {
+        "phase_step": 17,
+        "ordinary_births": 0,
+        "readback_accounting_delta": {
+          "inherited_births": 0,
+          "mutated_births": 0,
+          "port_mutations": 0,
+          "query_gate_mutations": 0,
+          "request_gate_mutations": 0
+        },
+        "query_bearing_newborns": 0,
+        "request_bearing_newborns": 0,
+        "joint_newborns": 0
+      }
+    ],
+    "ordinary_births_first_191": 1,
+    "readback_inherited_births_first_191": 1,
+    "readback_mutated_births_first_191": 0,
+    "query_bearing_newborns_first_191": 0,
+    "request_bearing_newborns_first_191": 0,
+    "joint_newborns_first_191": 0,
+    "focus_records": [
+      {
+        "transition_index": 0,
+        "tick": 16,
+        "query_paths": [
+          {
+            "node": 0,
+            "port": 0,
+            "activation_period": 1,
+            "activation_phase": 0,
+            "due": true,
+            "state": 0.0,
+            "gate": 1.0,
+            "contribution": 0.0
+          }
+        ],
+        "request_paths": [
+          {
+            "node": 0,
+            "activation_period": 1,
+            "activation_phase": 0,
+            "due": true,
+            "state": 0.0,
+            "gate": 1.0,
+            "contribution": 0.0
+          }
+        ],
+        "request_value": 0.0,
+        "threshold_requested": false,
+        "quantized_query_nonzero": false,
+        "request_zero_classification": "DUE_ZERO_STATE",
+        "query_zero_classification": "DUE_ZERO_STATE"
+      },
+      {
+        "transition_index": 1,
+        "tick": 16,
+        "query_paths": [
+          {
+            "node": 0,
+            "port": 0,
+            "activation_period": 1,
+            "activation_phase": 0,
+            "due": true,
+            "state": 0.0,
+            "gate": 1.0,
+            "contribution": 0.0
+          }
+        ],
+        "request_paths": [
+          {
+            "node": 0,
+            "activation_period": 1,
+            "activation_phase": 0,
+            "due": true,
+            "state": 0.0,
+            "gate": 1.0,
+            "contribution": 0.0
+          }
+        ],
+        "request_value": 0.0,
+        "threshold_requested": false,
+        "quantized_query_nonzero": false,
+        "request_zero_classification": "DUE_ZERO_STATE",
+        "query_zero_classification": "DUE_ZERO_STATE"
+      }
+    ],
+    "project_wrapper_calls": 34
+  },
+  "synthetic_classification_controls": {
+    "not_due": "NOT_DUE",
+    "due_zero_state": "DUE_ZERO_STATE",
+    "nonzero_cancellation": "NONZERO_CONTRIBUTION_CANCELLATION",
+    "float_nonzero_quantized_zero": "FLOAT_NONZERO_QUANTIZED_ZERO"
+  },
+  "natural_f1_activation_period_authority": {
+    "node_period_probability": 0.0,
+    "max_activation_period": 0,
+    "initial_periods": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "mechanical_contracts": {
+    "natural_control_runs_exact_192_phase_steps": true,
+    "natural_birth_opportunity_recorded_for_first_191": true,
+    "ordinary_births_match_readback_inherited_births": true,
+    "natural_query_request_joint_counts_recorded": true,
+    "controlled_source_is_real_post_birth_fixture": true,
+    "controlled_source_dynamic_state_zero_at_birth": true,
+    "controlled_followup_is_exact_next_phase": true,
+    "controlled_focus_has_two_max2_projection_records": true,
+    "focus_records_period_phase_due_state_gate_contribution": true,
+    "controlled_period1_paths_are_due": true,
+    "controlled_due_zero_state_remains_zero": true,
+    "production_projection_reconstruction_exact": true,
+    "synthetic_not_due_classified": true,
+    "synthetic_due_zero_classified": true,
+    "synthetic_nonzero_cancellation_classified": true,
+    "synthetic_float_nonzero_quantized_zero_classified": true,
+    "natural_f1_period_mutation_disabled": true,
+    "natural_f1_initial_periods_all_one": true,
+    "observer_does_not_repeat_projection_for_focus": true,
+    "fresh_scientific_runs_zero": true,
+    "shared_runtime_change_zero": true,
+    "no_threshold_horizon_or_mutation_tuning": true,
+    "next_step_is_information_value_review": true
+  },
+  "mechanical_contract_passed": 23,
+  "mechanical_contract_total": 23,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "classification": "BIRTH_OPPORTUNITY_AND_FIRST_ACTIVATION_PATH_STATE_OBSERVER_MECHANICALLY_VALID",
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_INFORMATION_VALUE",
+  "runtime_request_qualification": false,
+  "knowledge_utility_qualification": false,
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "canonical_sha256": "4674846f811a96f16c06d0619576ae73e0c113ce1b09f299d96e8ff861ddd843"
+}

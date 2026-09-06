@@ -7247,6 +7247,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ZERO-ATTRIBUTION-REVIEW"
       ],
       "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_OBSERVER"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_OBSERVER",
+      "status": "ACCEPT_ATTRIBUTION_OBSERVER_INFORMATION_VALUE_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.665_post_repair_natural_epistemic_readback_runtime_request_attribution_observer机械预检.md",
+      "decision": "Accept the development-only observer: future attribution can normalize ordinary birth opportunity and decompose path due/state/gate/contribution/quantization without shared instrumentation. Current F1 period mutation is disabled and period template is1, so not-due is not a natural explanation. Review information value before any new fresh panel or longer functional window.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-OBSERVER-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_INFORMATION_VALUE"
     }
   ]
 }

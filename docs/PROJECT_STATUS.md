@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.663的replacement652xxx正式结果保持：P1/P2 source availability均4/32<8/32，primary request均0/32，conditional request均0/4。v0.664 source-first review现已18/18 facts +22/22 contracts PASS：v0.645固定288 births/seed，而56个fresh652 source-absent world到tick120仅median13 births（5..21），因此4/32不能在未归一化birth opportunity前归罪mutation；newborn dynamic node_state又在inherit时重置，joint source只保证port/gate结构，所以0/8不能在观察due/state/contribution/quantization前归罪0.5 threshold。唯一P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_OBSERVER`。
+v0.665 attribution observer preflight已23/23 PASS：development seed5201前191 phase-step记录11次ordinary births，readback inherited births exact=11、mutated births=0；controlled real-newborn在phase16建立joint source，phase17两个max2 transition均period1/due=true但state=0/contribution=0。当前exact-F1 period mutation关闭且16-node初始period模板全1，因此fresh652的zero request不再可归因为not-due schedule。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_INFORMATION_VALUE`，先判断是否值得新fresh以及合理功能观察窗口。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.664 zero-attribution review已关闭“直接调参”路线；下一节点是development-only birth-opportunity + first-activation path-state observer preflight。
+- `[MAIN-EXP]`：v0.665 attribution observer已机械闭合birth opportunity与path-state观测；下一节点先做information-value review，不直接增加fresh panel。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

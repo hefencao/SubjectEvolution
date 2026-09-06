@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ZERO_ATTRIBUTION_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_OBSERVER",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_OBSERVER"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_INFORMATION_VALUE"
   ],
   "experiments": [
     {
@@ -41313,15 +41313,16 @@
     {
       "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_OBSERVER",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_BIRTH_OPPORTUNITY_AND_FIRST_ACTIVATION_PATH_STATE_OBSERVER_PREFLIGHT",
+      "status": "COMPLETE_BIRTH_OPPORTUNITY_AND_FIRST_ACTIVATION_PATH_STATE_OBSERVER_MECHANICALLY_VALID_INFORMATION_VALUE_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Development-validate a read-only observer that normalizes natural birth opportunity and decomposes the first activation of prospective readback path nodes without changing runtime/accounting.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ZERO_ATTRIBUTION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.664_post_repair_natural_epistemic_readback_runtime_request_zero_attribution_source-first审查.md",
+      "source_doc": "docs/迭代/v0.665_post_repair_natural_epistemic_readback_runtime_request_attribution_observer机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.665_post_repair_natural_epistemic_readback_runtime_request_attribution_observer机械预检.md",
         "docs/迭代/v0.664_post_repair_natural_epistemic_readback_runtime_request_zero_attribution_source-first审查.md",
-        "studies/knowledge_epistemic_readback_runtime_request_zero_attribution_review_v1/review.json"
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_observer_preflight_v1/preflight.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -41332,13 +41333,62 @@
       "protocol": {
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
-        "development_only": true
+        "development_only": true,
+        "mechanical_contract_passed": 23,
+        "mechanical_contract_total": 23,
+        "natural_development_seed": 5201,
+        "natural_births_first_191": 11,
+        "natural_readback_inherited_births_first_191": 11,
+        "natural_readback_mutated_births_first_191": 0,
+        "natural_joint_newborns_first_191": 0,
+        "controlled_source_birth_phase_step": 16,
+        "controlled_followup_transitions": 2,
+        "f1_node_period_probability": 0.0,
+        "f1_max_activation_period": 0,
+        "f1_initial_periods_all_one": true
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ZERO-ATTRIBUTION-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ZERO-ATTRIBUTION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-OBSERVER-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending development-only birth-opportunity/path-state observer preflight.",
+      "result_summary": "Development observer mechanically closes both missing observability layers: exact-F1 seed5201 records11 ordinary births through191 phase steps and exact readback inherited-birth accounting; a real post-birth controlled joint source is observed on its exact next activation as due(period1) but zero-state/zero-contribution. Current F1 period mutation is disabled and all initial periods are1, so natural fresh652 zero projection is not explained by not-due scheduling.",
+      "development_seeds": [
+        5201
+      ],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_INFORMATION_VALUE"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_INFORMATION_VALUE",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ATTRIBUTION_INFORMATION_VALUE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Decide whether another fresh attribution panel is worth its cost, what birth-normalized and first-activation observables it must carry, and whether exact-next-activation remains a scientifically valid primary rather than only a strict control.",
+      "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_OBSERVER",
+      "source_doc": "docs/迭代/v0.665_post_repair_natural_epistemic_readback_runtime_request_attribution_observer机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.665_post_repair_natural_epistemic_readback_runtime_request_attribution_observer机械预检.md",
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_observer_preflight_v1/preflight.json",
+        "docs/迭代/v0.663_post_repair_natural_epistemic_readback_runtime_request_replacement_panel正式评估.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No fresh execution in review.",
+        "Do not tune mutation/threshold/horizon/floors to rescue prior negative.",
+        "Any longer functional window must be derived from existing graph dynamics before outcomes."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-OBSERVER-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending information-value review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

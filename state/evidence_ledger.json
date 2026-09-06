@@ -22113,6 +22113,45 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-ASSESSMENT"
       ],
       "claim_boundary": "Source-first identifiability review only. Low source breadth is not attributed to mutation without normalized birth opportunity, and zero next-activation request is not attributed to the request threshold without due/state/contribution/quantization observation. Runtime request, hit, utility, Selection and V7 remain unqualified."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_OBSERVER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "BIRTH_OPPORTUNITY_AND_FIRST_ACTIVATION_PATH_STATE_OBSERVER_MECHANICALLY_VALID",
+      "source_doc": "docs/迭代/v0.665_post_repair_natural_epistemic_readback_runtime_request_attribution_observer机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 208,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "4674846f811a96f16c06d0619576ae73e0c113ce1b09f299d96e8ff861ddd843",
+        "mechanical_contract_passed": 23,
+        "mechanical_contract_total": 23,
+        "natural_births_first_191": 11,
+        "natural_readback_inherited_births_first_191": 11,
+        "natural_readback_mutated_births_first_191": 0,
+        "natural_joint_newborns_first_191": 0,
+        "controlled_source_birth_phase_step": 16,
+        "controlled_followup_transitions": 2,
+        "controlled_path_due": true,
+        "controlled_path_state_zero": true,
+        "f1_node_period_probability": 0.0,
+        "f1_max_activation_period": 0,
+        "f1_initial_periods_all_one": true,
+        "fresh_scientific_runs": 0,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_INFORMATION_VALUE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.665_post_repair_natural_epistemic_readback_runtime_request_attribution_observer机械预检.md",
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_observer_preflight_v1/README.md",
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_observer_preflight_v1/preflight.py",
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_observer_preflight_v1/preflight.json",
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_observer_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ZERO-ATTRIBUTION-REVIEW"
+      ],
+      "claim_boundary": "Development-only observer/mechanical identifiability evidence. It does not estimate fresh source/request rates or qualify request, hit, utility, Selection or V7."
     }
   ]
 }
