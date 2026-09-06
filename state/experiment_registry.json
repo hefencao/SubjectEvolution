@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_PIPELINE",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_PREREGISTRATION",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_PREREGISTRATION"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_FORMAL_PIPELINE"
   ],
   "experiments": [
     {
@@ -44581,16 +44581,17 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_PREREGISTRATION",
       "type": "PREREGISTRATION_REVIEW",
-      "status": "PENDING_CONVERSION_CAP_CAUSAL_PANEL_PREREGISTRATION_REVIEW",
+      "status": "COMPLETE_CAUSAL_DESIGN_RETAINED_TARGET_FREEZE_BLOCKED_FORMAL_PIPELINE_PREFLIGHT_NEXT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Zero-Simulation review to freeze outcome-independent fresh identity, exact2x32 target, fixed64/64/24 dynamic-regime estimands, pinned runner/cut/source identities and single-use raw execution contract before any formal world runs.",
       "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_PIPELINE",
-      "source_doc": "docs/迭代/v0.722_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_pipeline机械预检.md",
+      "source_doc": "docs/迭代/v0.723_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_preregistration重审.md",
       "context_docs": [
+        "docs/迭代/v0.723_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_preregistration重审.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_preregistration_review_v1/review.json",
         "docs/迭代/v0.722_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_pipeline机械预检.md",
-        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_pipeline_preflight_v1/preflight.json",
-        "docs/迭代/v0.721_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_information_value_source-first审查.md"
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_pipeline_preflight_v1/preflight.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -44602,24 +44603,84 @@
         "Do not authorize production conversion/cost/environment/readback/reproduction changes, Selection or V7."
       ],
       "protocol": {
+        "review_canonical_sha256": "b6f75e13e3de6dc27052e072ce419591e50c5d70c6ff15d78a38c4fe8856d31e",
+        "source_fact_passed": 15,
+        "source_fact_total": 15,
+        "review_contract_passed": 22,
+        "review_contract_total": 22,
+        "reserved_candidate_family": "66100xxx",
+        "panels": {
+          "P1": [
+            66100101,
+            66100132
+          ],
+          "P2": [
+            66100201,
+            66100232
+          ]
+        },
         "planned_worlds": 64,
-        "planned_panels": 2,
-        "planned_panel_size": 32,
         "pre_source_search": 64,
         "post_birth_exposure_search": 64,
         "paired_followup": 24,
-        "realized_exposure_minimum_gate": null,
-        "fresh_identity_allocated": false,
+        "target_frozen": false,
         "candidate_jobs_executed": 0,
         "formal_panel_authorized": false,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PIPELINE-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PIPELINE-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PREREGISTRATION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation preregistration review. No fresh identity, target or candidate outcome is frozen/executed yet.",
+      "result_summary": "Zero-Simulation preregistration re-review retains the first-saturation conversion-cap causal question and fixed64/64/24 estimator, and reserves pre-design-clean fresh66100, but blocks target freeze because the exact future formal execute_seed/ProcessPool/run_sources orchestration has not yet been development-exercised. No candidate ran.",
       "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_FORMAL_PIPELINE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_FORMAL_PIPELINE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_FORMAL_ORCHESTRATION_PROCESSPOOL_DEVELOPMENT_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Development-qualify one exact conversion-cap dynamic-regime execute_seed function shared by development and future formal workers, including ProcessPool and formal atomic persistence, before fresh66100 target freeze.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_PREREGISTRATION",
+      "source_doc": "docs/迭代/v0.723_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_preregistration重审.md",
+      "context_docs": [
+        "docs/迭代/v0.723_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_preregistration重审.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_preregistration_review_v1/review.json",
+        "docs/迭代/v0.722_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_pipeline机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development seeds/fixtures only; no fresh66100 candidate Simulation.",
+        "Development and future formal workers must call the same execute_seed callable; no duplicated orchestration.",
+        "Actually exercise 2-worker ProcessPool import/serialization and formal partial-to-final persistence.",
+        "Retain 5204/5205 typed no-exposure semantics and controlled exposure as mechanical-only branch coverage.",
+        "Do not freeze target or authorize run-panel until this node is canonical and complete.",
+        "No shared runtime/config or production intervention."
+      ],
+      "protocol": {
+        "development_seeds": [
+          5204,
+          5205
+        ],
+        "max_workers": 2,
+        "fresh66100_candidate_jobs": 0,
+        "formal_panel_authorized": false,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PREREGISTRATION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending development-only formal orchestration preflight; fresh66100 remains reserved but unfrozen/unexecuted.",
+      "development_seeds": [
+        5204,
+        5205
+      ],
       "next_experiment_ids": []
     }
   ]

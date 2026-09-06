@@ -1,0 +1,114 @@
+{
+  "V7_authorized": false,
+  "apparatus_gap": {
+    "classification": "FORMAL_ORCHESTRATION_NOT_YET_DEVELOPMENT_EXERCISED",
+    "risk_if_target_frozen_now": "The first full exercise of newly composed formal orchestration would occur on single-use fresh66100, repeating the class of apparatus risk that previously consumed a fresh family without scientific evidence.",
+    "what_is_not_yet_qualified": [
+      "the exact future formal execute_seed orchestration as one callable",
+      "ProcessPoolExecutor worker import/serialization path",
+      "formal per-source partial-to-final rename through the future run_sources shell",
+      "formal execution manifest assembly from worker returns"
+    ],
+    "what_is_qualified": [
+      "post-repair F1 phase driver continuation through tick128",
+      "first-newborn source selection and typed no-exposure semantics",
+      "first-saturation pre-treatment trigger",
+      "source-local conversion-cap cut and fixed24 paired branch",
+      "study-local atomic seed persistence primitive"
+    ]
+  },
+  "candidate_simulation_runs": 0,
+  "canonical_sha256": "b6f75e13e3de6dc27052e072ce419591e50c5d70c6ff15d78a38c4fe8856d31e",
+  "classification": "CAUSAL_ESTIMAND_RETAINED_TARGET_FREEZE_BLOCKED_FORMAL_ORCHESTRATION_PROCESSPOOL_DEVELOPMENT_PREFLIGHT_NEXT",
+  "decision": "BLOCK_TARGET_FREEZE_KEEP_CAUSAL_DESIGN_RESERVE_FRESH66100_AND_INSERT_DEVELOPMENT_FORMAL_PIPELINE_PREFLIGHT",
+  "formal_panel_authorized": false,
+  "fresh_identity": {
+    "audit_file_sha256": "311bd6888d8a4ad16c400fbc492abd38502a06bcf791b08474f5ce8f53f6cb0c",
+    "candidate_jobs_executed": 0,
+    "family": "66100xxx",
+    "panel_1_seed_range": [
+      66100101,
+      66100132
+    ],
+    "panel_2_seed_range": [
+      66100201,
+      66100232
+    ],
+    "result_root_absent": true,
+    "status": "RESERVED_PRE_DESIGN_CLEAN_NOT_TARGET_FROZEN"
+  },
+  "intervention_authorized": false,
+  "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_FORMAL_PIPELINE",
+  "retained_design": {
+    "no_seed_replacement_or_extension": true,
+    "paired_followup": 24,
+    "panels": {
+      "P1": [
+        66100101,
+        66100132
+      ],
+      "P2": [
+        66100201,
+        66100232
+      ]
+    },
+    "post_birth_exposure_search": 64,
+    "pre_source_search": 64,
+    "primary_all_source": "paired delta max policy-visible energy; no-exposure exact zero",
+    "primary_exposed_conditional": "same paired delta among naturally exposed sources",
+    "realized_exposure_minimum_gate": null,
+    "secondary": "paired policy-requirement crossing within fixed24",
+    "worlds": 64
+  },
+  "retained_scientific_question": "Among first-newborn sources that naturally reach pre-treatment channel0 store saturation, what is the paired 24-step effect of removing only the source-local metabolism conversion cap on maximum policy-visible reserve, with no-exposure sources contributing mechanism-exact zero?",
+  "review_contract_passed": 22,
+  "review_contract_total": 22,
+  "review_contracts": {
+    "candidate_simulation_count_zero": true,
+    "controlled_fixture_effect_remains_mechanical_only": true,
+    "do_not_authorize_run_panel": true,
+    "do_not_freeze_target_before_formal_orchestration_preflight": true,
+    "keep_first_saturation_dynamic_regime": true,
+    "keep_fixed64_64_24_design": true,
+    "keep_noexposure_mechanism_exact_zero": true,
+    "keep_realized_exposure_minimum_gate_none": true,
+    "keep_selected_causal_question": true,
+    "no_environment_cost_readback_reproduction_change": true,
+    "no_outcome_based_seed_change": true,
+    "no_production_parameter_change": true,
+    "no_selection_or_v7_claim": true,
+    "require_atomic_partial_to_final_in_formal_shell": true,
+    "require_development5204_5205_formal_shell_path": true,
+    "require_future_exposed_branch_path_mechanical_exercise": true,
+    "require_one_exact_execute_seed_function_shared_by_development_and_formal": true,
+    "require_processpool_two_worker_exercise": true,
+    "require_typed_noexposure_roundtrip_in_formal_shell": true,
+    "reserve_clean66100_identity_without_execution": true,
+    "shared_runtime_change_zero": true,
+    "zero_simulation_review": true
+  },
+  "schema": "se-first-newborn-energy-conversion-cap-causal-panel-preregistration-review-v1",
+  "selection_qualified": false,
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "source_fact_passed": 15,
+  "source_fact_total": 15,
+  "source_facts": {
+    "candidate_cfg_boundaries_construct": true,
+    "dynamic_regime_selected": true,
+    "fresh66100_audit_clean": true,
+    "fresh66100_result_root_absent": true,
+    "fresh66100_seed_count64": true,
+    "planning_fixed64_64_24": true,
+    "v0721_exact": true,
+    "v0722_atomic_persistence_exercised": true,
+    "v0722_controlled_branch_exercised": true,
+    "v0722_exact": true,
+    "v0722_has_no_future_formal_run_sources": true,
+    "v0722_mechanics_complete": true,
+    "v0722_no_processpool_executor": true,
+    "v0722_noexposure_categories_covered": true,
+    "v0722_phase_driver_exact_to128": true
+  },
+  "target_frozen": false
+}

@@ -7885,6 +7885,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PIPELINE-PREFLIGHT"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_PREREGISTRATION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PREREGISTRATION-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_PREREGISTRATION",
+      "status": "BLOCK_TARGET_FREEZE_INSERT_FORMAL_PIPELINE_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.723_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_preregistration重审.md",
+      "decision": "Retain the first-saturation conversion-cap paired causal design and pre-design-clean fresh66100 identity, but do not freeze target. First extract one exact execute_seed callable shared by development/formal and exercise the ProcessPool/atomic formal shell on development only.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PREREGISTRATION-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_FORMAL_PIPELINE"
     }
   ]
 }

@@ -24505,6 +24505,38 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PANEL-INFORMATION-VALUE"
       ],
       "claim_boundary": "Development mechanical evidence only. Exact PhaseDriver/common-prehistory/no-exposure/paired-followup/persistence contracts do not establish a natural conversion-cap effect. The controlled offset4 raw-store fixture is apparatus sensitivity only and cannot authorize production repricing, Knowledge utility, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PREREGISTRATION-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "status": "CAUSAL_DESIGN_RETAINED_TARGET_FREEZE_BLOCKED_FORMAL_PIPELINE_GAP",
+      "source_doc": "docs/迭代/v0.723_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_preregistration重审.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "b6f75e13e3de6dc27052e072ce419591e50c5d70c6ff15d78a38c4fe8856d31e",
+        "source_fact_passed": 15,
+        "review_contract_passed": 22,
+        "reserved_family": "66100xxx",
+        "target_frozen": false,
+        "candidate_jobs_executed": 0,
+        "formal_orchestration_development_exercised": false,
+        "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_FORMAL_PIPELINE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.723_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_preregistration重审.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_preregistration_review_v1/README.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_preregistration_review_v1/review.py",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_preregistration_review_v1/review.json",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_preregistration_review_v1/test_review.py",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_preregistration_review_v1/fresh_identity_audit.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PIPELINE-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation target-readiness review only. It reserves a clean candidate identity and retains the causal estimator, but explicitly does not freeze a target or authorize candidate execution."
     }
   ]
 }

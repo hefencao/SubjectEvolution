@@ -1,0 +1,18 @@
+{
+  "schema": "se-fresh66100-first-newborn-energy-conversion-cap-causal-identity-audit-v1",
+  "candidate_family": "66100xxx",
+  "panel_1_seed_range": [66100101, 66100132],
+  "panel_2_seed_range": [66100201, 66100232],
+  "candidate_seed_count": 64,
+  "candidate_seed_width_digits": 8,
+  "pre_design_baseline_ref": "7ecc6ae12a9bad8bbacf611ca3ee420406e5d78e",
+  "current_canonical_worktree_exact_integer_token_hits": 0,
+  "other_persistent_worktree_exact_integer_token_hits": 0,
+  "external_results_exact_integer_token_hits": 0,
+  "git_history_broader_prefix_change_commits_checked": 11,
+  "git_history_exact_integer_token_hits": 0,
+  "filename_exact_token_hits": 0,
+  "result_root_absent": true,
+  "audit_method": "Pre-design exact-token audit. Current checkout, the other persistent SubjectEvolution worktree and external SubjectEvolution-results were scanned using digit-boundary regex over the fixed two-by-32 candidate ranges. Git history used conservative pickaxe substring 66100 to find 11 broader-prefix change commits, then exact digit-boundary candidate matching over those patches. Filenames were checked separately. Candidate values entered repository content only after this audit completed.",
+  "audit_note": "No 66100101..66100132 or 66100201..66100232 Simulation was executed during freshness selection."
+}
