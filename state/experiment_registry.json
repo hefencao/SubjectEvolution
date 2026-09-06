@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_HOST_DRIVE_COEXPRESSION_ARCHITECTURE_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_OBSERVER",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_OBSERVER"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_INFORMATION_VALUE"
   ],
   "experiments": [
     {
@@ -41723,14 +41723,15 @@
     {
       "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_OBSERVER",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_INHERITED_READBACK_LINEAGE_MATURATION_OBSERVER_PREFLIGHT",
+      "status": "COMPLETE_INHERITED_LINEAGE_OBSERVER_MECHANICALLY_VALID_INFORMATION_VALUE_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Prove a development-only observer can prospectively freeze a readback source and follow inherited allele/host identity, descendant births, same-host generic mutations and actual drive under a fixed descendant budget.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_HOST_DRIVE_COEXPRESSION_ARCHITECTURE_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.672_post_repair_natural_epistemic_readback_runtime_request_host_drive_coexpression_architecture_source-first审查.md",
+      "source_doc": "docs/迭代/v0.673_post_repair_natural_epistemic_readback_inherited_lineage_maturation_observer机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.672_post_repair_natural_epistemic_readback_runtime_request_host_drive_coexpression_architecture_source-first审查.md"
+        "docs/迭代/v0.673_post_repair_natural_epistemic_readback_inherited_lineage_maturation_observer机械预检.md",
+        "studies/knowledge_epistemic_readback_inherited_lineage_maturation_observer_preflight_v1/preflight.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -41740,14 +41741,56 @@
         "Fixed descendant/generation budget, never run-until-positive."
       ],
       "protocol": {
+        "development_seed": 5205,
+        "ordinary_births_observed": 8,
+        "controlled_descendant_generations": 3,
+        "mechanical_contract_passed": 16,
+        "mechanical_contract_total": 16,
+        "preflight_canonical_sha256": "1b2b540d0b67bd63c3d2b80d8d48b1bbb67d3ef874a3764fe3168946fa3f530a",
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-HOST-DRIVE-COADAPTATION-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-HOST-DRIVE-COADAPTATION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-INHERITED-LINEAGE-OBSERVER-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending inherited-lineage maturation observer preflight.",
+      "result_summary": "Existing production ancestry state can recover ordinary parent stable IDs, and production SubjectVM inheritance preserves a controlled readback whole-node allele across three descendants while later generic NGLK/input mutation independently lands on the same inherited host. Observer/mechanics are valid; natural information value/budget remains untested.",
+      "development_seeds": [
+        5205
+      ],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_INFORMATION_VALUE"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_INFORMATION_VALUE",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_INHERITED_LINEAGE_MATURATION_INFORMATION_VALUE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Estimate whether a bounded natural descendant-lineage assay can distinguish existing whole-node coadaptation from insufficient ecological opportunity under actual birth/mutation rates.",
+      "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_OBSERVER",
+      "source_doc": "docs/迭代/v0.673_post_repair_natural_epistemic_readback_inherited_lineage_maturation_observer机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.673_post_repair_natural_epistemic_readback_inherited_lineage_maturation_observer机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No fresh scientific family before budget/information-value review.",
+        "Do not increase mutation rates or use standing bootstrap to manufacture maturation.",
+        "Separate descendant opportunity from mechanism failure.",
+        "No request/hit/fitness-conditioned lineage selection."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-INHERITED-LINEAGE-OBSERVER-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending inherited-lineage maturation information-value and budget review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

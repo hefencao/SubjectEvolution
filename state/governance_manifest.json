@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_HOST_DRIVE_COEXPRESSION_ARCHITECTURE_SOURCE_FIRST",
-    "status": "COMPLETE_DE_NOVO_PLACEMENT_IDENTIFIED_INHERITED_COADAPTATION_UNTESTED_PREFLIGHT_NEXT",
-    "purpose": "Review whether fresh653 host-drive gap justifies architecture intervention or first requires inherited-lineage maturation evidence.",
-    "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_OBSERVER"
+    "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_OBSERVER",
+    "status": "COMPLETE_INHERITED_LINEAGE_OBSERVER_MECHANICALLY_VALID_INFORMATION_VALUE_REVIEW_NEXT",
+    "purpose": "Mechanically validate inherited readback lineage tracking and later generic same-host mutation observation.",
+    "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_INFORMATION_VALUE"
   },
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_HOST_DRIVE_COEXPRESSION_ARCHITECTURE_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_OBSERVER",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_OBSERVER"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_INFORMATION_VALUE"
   ],
-  "active_iteration_source": "docs/迭代/v0.672_post_repair_natural_epistemic_readback_runtime_request_host_drive_coexpression_architecture_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.673_post_repair_natural_epistemic_readback_inherited_lineage_maturation_observer机械预检.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-HOST-DRIVE-COADAPTATION-REVIEW"
+    "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-INHERITED-LINEAGE-OBSERVER-PREFLIGHT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -211,11 +211,12 @@
       "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
       "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
       "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
-      "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_HOST_DRIVE_COEXPRESSION_ARCHITECTURE_SOURCE_FIRST"
+      "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_HOST_DRIVE_COEXPRESSION_ARCHITECTURE_SOURCE_FIRST",
+      "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_OBSERVER"
     ],
     "context_docs": [
-      "docs/迭代/v0.672_post_repair_natural_epistemic_readback_runtime_request_host_drive_coexpression_architecture_source-first审查.md",
-      "studies/knowledge_epistemic_readback_host_drive_coexpression_architecture_review_v1/review.json"
+      "docs/迭代/v0.673_post_repair_natural_epistemic_readback_inherited_lineage_maturation_observer机械预检.md",
+      "studies/knowledge_epistemic_readback_inherited_lineage_maturation_observer_preflight_v1/preflight.json"
     ],
     "paused_nodes": [
       {

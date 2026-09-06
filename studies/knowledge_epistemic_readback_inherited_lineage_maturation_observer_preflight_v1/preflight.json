@@ -1,0 +1,205 @@
+{
+  "schema": "se-inherited-readback-lineage-maturation-observer-preflight-v1",
+  "ordinary_ancestry_control": {
+    "development_seed": 5205,
+    "birth_count": 8,
+    "births": [
+      {
+        "tick": 14,
+        "child_entity_id": 65,
+        "child_subject_id": 1000000128,
+        "generation": 1,
+        "parent_count": 1,
+        "parent_entity_ids": [
+          33
+        ],
+        "parent_subject_ids": [
+          1000000064
+        ]
+      },
+      {
+        "tick": 21,
+        "child_entity_id": 66,
+        "child_subject_id": 1000000129,
+        "generation": 1,
+        "parent_count": 1,
+        "parent_entity_ids": [
+          18
+        ],
+        "parent_subject_ids": [
+          1000000034
+        ]
+      },
+      {
+        "tick": 25,
+        "child_entity_id": 67,
+        "child_subject_id": 1000000130,
+        "generation": 1,
+        "parent_count": 1,
+        "parent_entity_ids": [
+          42
+        ],
+        "parent_subject_ids": [
+          1000000082
+        ]
+      },
+      {
+        "tick": 26,
+        "child_entity_id": 68,
+        "child_subject_id": 1000000131,
+        "generation": 1,
+        "parent_count": 1,
+        "parent_entity_ids": [
+          8
+        ],
+        "parent_subject_ids": [
+          1000000014
+        ]
+      },
+      {
+        "tick": 33,
+        "child_entity_id": 69,
+        "child_subject_id": 1000000132,
+        "generation": 1,
+        "parent_count": 1,
+        "parent_entity_ids": [
+          4
+        ],
+        "parent_subject_ids": [
+          1000000006
+        ]
+      },
+      {
+        "tick": 37,
+        "child_entity_id": 70,
+        "child_subject_id": 1000000133,
+        "generation": 1,
+        "parent_count": 1,
+        "parent_entity_ids": [
+          35
+        ],
+        "parent_subject_ids": [
+          1000000068
+        ]
+      },
+      {
+        "tick": 43,
+        "child_entity_id": 71,
+        "child_subject_id": 1000000134,
+        "generation": 1,
+        "parent_count": 1,
+        "parent_entity_ids": [
+          31
+        ],
+        "parent_subject_ids": [
+          1000000060
+        ]
+      },
+      {
+        "tick": 173,
+        "child_entity_id": 72,
+        "child_subject_id": 1000000135,
+        "generation": 1,
+        "parent_count": 1,
+        "parent_entity_ids": [
+          30
+        ],
+        "parent_subject_ids": [
+          1000000058
+        ]
+      }
+    ],
+    "all_single_parent": true,
+    "all_parent_ids_positive": true,
+    "all_child_ids_distinct": true
+  },
+  "controlled_inheritance_control": {
+    "controlled_only": true,
+    "generations": 3,
+    "records": [
+      {
+        "generation": 1,
+        "parent_row": 0,
+        "child_row": 1,
+        "readback_host": 0,
+        "query_port": 7,
+        "query_gate": 0.375,
+        "request_gate": -0.25,
+        "input_port_before": -1,
+        "input_port_after": 71,
+        "topology_input_mutation_delta": 1,
+        "nglk_linked_host_birth_delta": 1,
+        "readback_mutated_birth_delta": 0,
+        "expressed_nodes": [
+          0
+        ]
+      },
+      {
+        "generation": 2,
+        "parent_row": 1,
+        "child_row": 2,
+        "readback_host": 0,
+        "query_port": 7,
+        "query_gate": 0.375,
+        "request_gate": -0.25,
+        "input_port_before": 71,
+        "input_port_after": 34,
+        "topology_input_mutation_delta": 1,
+        "nglk_linked_host_birth_delta": 1,
+        "readback_mutated_birth_delta": 0,
+        "expressed_nodes": [
+          0
+        ]
+      },
+      {
+        "generation": 3,
+        "parent_row": 2,
+        "child_row": 3,
+        "readback_host": 0,
+        "query_port": 7,
+        "query_gate": 0.375,
+        "request_gate": -0.25,
+        "input_port_before": 34,
+        "input_port_after": 104,
+        "topology_input_mutation_delta": 1,
+        "nglk_linked_host_birth_delta": 1,
+        "readback_mutated_birth_delta": 0,
+        "expressed_nodes": [
+          0
+        ]
+      }
+    ],
+    "readback_allele_exact_all_generations": true,
+    "generic_input_mutation_on_readback_host_each_generation": true,
+    "specialized_readback_mutation_disabled_and_zero": true
+  },
+  "mechanical_contracts": {
+    "ordinary_simulation_births_observed": true,
+    "ordinary_birth_parent_ids_recoverable": true,
+    "f1_development_births_single_parent": true,
+    "stable_child_ids_unique": true,
+    "controlled_three_generation_lineage_complete": true,
+    "whole_node_readback_allele_exact_across_descendants": true,
+    "later_generic_mutation_detectable_on_inherited_readback_host": true,
+    "specialized_readback_mutator_not_used_for_co_location": true,
+    "nglk_remains_generic_only": true,
+    "lineage_selection_does_not_use_request_hit_fitness": true,
+    "future_observer_can_extend_descendant_set_from_parent_ids": true,
+    "future_observer_can_join_descendant_row_to_readback_host_snapshot": true,
+    "fixed_descendant_budget_required": true,
+    "no_shared_runtime_instrumentation_required": true,
+    "fresh_scientific_runs_zero": true,
+    "fresh_family_not_selected": true
+  },
+  "mechanical_contract_passed": 16,
+  "mechanical_contract_total": 16,
+  "classification": "INHERITED_READBACK_LINEAGE_MATURATION_OBSERVER_MECHANICALLY_VALID_INFORMATION_VALUE_REVIEW_NEXT",
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_INFORMATION_VALUE",
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "runtime_request_qualification": false,
+  "knowledge_utility_qualification": false,
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "canonical_sha256": "1b2b540d0b67bd63c3d2b80d8d48b1bbb67d3ef874a3764fe3168946fa3f530a"
+}

@@ -22433,6 +22433,38 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-ASSESSMENT"
       ],
       "claim_boundary": "Identifiability/source-review only; does not prove inherited coadaptation succeeds or authorize any new linkage mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-INHERITED-LINEAGE-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_OBSERVER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "INHERITED_LINEAGE_MATURATION_OBSERVER_MECHANICALLY_VALID",
+      "source_doc": "docs/迭代/v0.673_post_repair_natural_epistemic_readback_inherited_lineage_maturation_observer机械预检.md",
+      "simulation_runs": 1,
+      "simulation_step_calls": 192,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "1b2b540d0b67bd63c3d2b80d8d48b1bbb67d3ef874a3764fe3168946fa3f530a",
+        "ordinary_births_observed": 8,
+        "ordinary_ancestry_parent_id_valid": true,
+        "controlled_generations": 3,
+        "whole_node_readback_allele_exact_all_generations": true,
+        "generic_input_mutation_on_inherited_readback_host_all_generations": true,
+        "specialized_readback_mutation_used": false,
+        "fresh_scientific_runs": 0,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_INFORMATION_VALUE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.673_post_repair_natural_epistemic_readback_inherited_lineage_maturation_observer机械预检.md",
+        "studies/knowledge_epistemic_readback_inherited_lineage_maturation_observer_preflight_v1/README.md",
+        "studies/knowledge_epistemic_readback_inherited_lineage_maturation_observer_preflight_v1/preflight.py",
+        "studies/knowledge_epistemic_readback_inherited_lineage_maturation_observer_preflight_v1/preflight.json",
+        "studies/knowledge_epistemic_readback_inherited_lineage_maturation_observer_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-HOST-DRIVE-COADAPTATION-REVIEW"
+      ],
+      "claim_boundary": "Development-only observer/mechanical reachability; no natural maturation incidence, runtime-request qualification or utility."
     }
   ]
 }

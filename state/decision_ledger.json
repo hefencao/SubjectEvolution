@@ -7335,6 +7335,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-HOST-DRIVE-COADAPTATION-REVIEW"
       ],
       "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_OBSERVER"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-INHERITED-LINEAGE-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_OBSERVER",
+      "status": "ACCEPT_LINEAGE_OBSERVER_REVIEW_NATURAL_BUDGET_NEXT",
+      "source_doc": "docs/迭代/v0.673_post_repair_natural_epistemic_readback_inherited_lineage_maturation_observer机械预检.md",
+      "decision": "Accept existing stable-parent ancestry plus production whole-node inheritance as sufficient mechanical observer substrate. Demonstrate later generic same-host mutation without readback/NGLK coupling; review natural descendant opportunity and information value before fresh execution or architecture change.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-INHERITED-LINEAGE-OBSERVER-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_INFORMATION_VALUE"
     }
   ]
 }

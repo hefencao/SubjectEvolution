@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.672进一步确认fresh653的5/5 source都是source birth当胎首次发生的de novo readback mutation，之前at-risk history没有readback mutation；因此3-step host-drive zero只测即时placement，不测试whole-node遗传后的跨代共适应。直接NGLK coupling、driven-source筛选、rate/window rescue均拒绝，GenomeOrganization启用暂缓。唯一P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_OBSERVER`。
+v0.673 inherited-lineage observer preflight已16/16 PASS：development5205真实F1观察8个ordinary births且parent stable IDs可恢复；controlled production lineage中readback allele三代exact继承，同时后续generic NGLK/input mutation三代均可在同一inherited host被识别，readback自身mutation=0。现有mechanics足够，下一步先评估自然descendant opportunity与预算。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_INHERITED_LINEAGE_MATURATION_INFORMATION_VALUE`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.672识别出first-joint-newborn assay只覆盖de novo placement；下一节点先机械验证inherited-lineage maturation observer，再决定是否真需新架构。
+- `[MAIN-EXP]`：v0.673已机械闭合inherited-lineage observer；下一节点评估真实birth/mutation条件下的maturation信息价值与预算，不直接fresh扩窗。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
