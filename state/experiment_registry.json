@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_INFORMATION_VALUE",
+  "active_experiment_id": "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
+    "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL_TARGET_FREEZE"
   ],
   "experiments": [
     {
@@ -45970,18 +45970,17 @@
     {
       "id": "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_ALL32_PASSIVE_OBSERVER_PANEL_PREFLIGHT",
+      "status": "COMPLETE_EXACT32_PANEL_PIPELINE_MECHANICALLY_READY_TARGET_FREEZE_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Build and validate an exact32-source frozen-T passive observer panel pipeline from the existing outcome-independent replenishment target, without running the scientific panel.",
       "parent_experiment_id": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_INFORMATION_VALUE",
-      "source_doc": "docs/迭代/v0.748_generic_first_newborn_channel0_harvest_observer_information_value_source-first审查.md",
+      "source_doc": "docs/迭代/v0.749_generic_first_newborn_channel0_harvest_observer_panel_pipeline机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.749_generic_first_newborn_channel0_harvest_observer_panel_pipeline机械预检.md",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/preflight.json",
         "docs/迭代/v0.748_generic_first_newborn_channel0_harvest_observer_information_value_source-first审查.md",
-        "studies/generic_first_newborn_channel0_harvest_observer_information_value_review_v1/review.json",
-        "studies/generic_first_newborn_channel0_harvest_allocation_opportunity_observer_preflight_v1/core.py",
-        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_panel_v1/target.json",
-        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_panel_v1/run_panel.py"
+        "studies/generic_first_newborn_channel0_harvest_observer_information_value_review_v1/review.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -45992,19 +45991,68 @@
         "Formal target freeze and raw execution must be separate future nodes."
       ],
       "protocol": {
-        "development_only": true,
+        "source_fact_passed": 13,
+        "source_fact_total": 13,
+        "mechanical_contract_passed": 14,
+        "mechanical_contract_total": 14,
+        "preflight_canonical_sha256": "8c63062b9b57dd00862d12abfe6e52fa5e9745e74e94051dce6bf2c9fa24b6e4",
         "source_count": 32,
+        "development_cases": 2,
         "followup_steps": 24,
         "scientific_replay_runs": 0,
         "candidate_fresh_runs": 0,
+        "target_frozen": false,
+        "production_result_root_exists": false,
         "shared_runtime_change": false,
         "intervention_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-INFORMATION-VALUE"
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-INFORMATION-VALUE",
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending pipeline preflight; scientific all32 replay is not yet authorized for execution from this node.",
+      "result_summary": "Exact existing32 source identities validate; two consumed development cases pass the new multiprocess/atomic passive-observer pipeline with frozen T exact, and the production result root remains absent. target.json is intentionally absent. Apparatus is ready for a separate target freeze; no scientific all32 replay, fresh supply or intervention occurred.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL_TARGET_FREEZE"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL_TARGET_FREEZE",
+      "type": "TARGET_FREEZE",
+      "status": "PENDING_EXACT32_PASSIVE_OBSERVER_PANEL_TARGET_FREEZE",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze the exact existing32-source passive observer target, apparatus hashes, followup24, single-use result root and post-assessment hard stop without running the scientific panel.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
+      "source_doc": "docs/迭代/v0.749_generic_first_newborn_channel0_harvest_observer_panel_pipeline机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.749_generic_first_newborn_channel0_harvest_observer_panel_pipeline机械预检.md",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/preflight.json",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/pipeline.py",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/run_panel.py",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_panel_v1/target.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Target freeze only; scientific all32 invocation remains forbidden in this node.",
+        "Sources must be byte-identical existing outcome-independent32 identities; no replacement.",
+        "Followup remains24 and arm remains exact frozen conversion-cap-removal T.",
+        "Freeze pipeline/runner/observer-core hashes and the single-use external result root.",
+        "After future assessment, hard-stop at one owner review branch or pause generic lifecycle."
+      ],
+      "protocol": {
+        "source_count": 32,
+        "followup_steps": 24,
+        "scientific_replay_runs": 0,
+        "candidate_fresh_runs": 0,
+        "intervention_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending exact target freeze; no scientific replay.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

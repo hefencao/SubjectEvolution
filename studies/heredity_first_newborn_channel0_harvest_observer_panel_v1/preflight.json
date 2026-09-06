@@ -1,0 +1,55 @@
+{
+  "apparatus": {
+    "observer_core_sha256": "95c34d3b1f2f613f90a92fa708e6964b648742b70a7b9782b2016f80850d472a",
+    "pipeline_sha256": "b73f05f9a84015954b6c491af3a80b993781ed4efd699abe642e8c46232e3e48",
+    "runner_sha256": "4e6e80264851124db5974eca120d5a494e98fb8099aec8f2e5870c227ce01088",
+    "source_target_sha256": "980e2e9023d6f73075312cc652af82002c37379eef3d1fd52a92c3a936a5462f"
+  },
+  "candidate_fresh_runs": 0,
+  "canonical_sha256": "8c63062b9b57dd00862d12abfe6e52fa5e9745e74e94051dce6bf2c9fa24b6e4",
+  "classification": "EXACT32_FROZEN_T_PASSIVE_OBSERVER_PANEL_PIPELINE_MECHANICALLY_READY_TARGET_FREEZE_NEXT_NO_SCIENTIFIC_REPLAY",
+  "development_seeds": [
+    66100103,
+    66100107
+  ],
+  "intervention_authorized": false,
+  "mechanical_contract_passed": 14,
+  "mechanical_contract_total": 14,
+  "mechanical_contracts": {
+    "exact_existing32_source_cohort_only": true,
+    "followup_fixed24": true,
+    "formal_target_absent_until_separate_freeze": true,
+    "mechanical_preflight_only": true,
+    "no_all32_scientific_replay": true,
+    "no_candidate_fresh": true,
+    "no_environment_resource_movement_preference_affinity_conversion_repricing_change": true,
+    "no_horizon_extension": true,
+    "no_seed_replacement": true,
+    "observer_remains_study_local_passive": true,
+    "post_assessment_hard_stop_preserved": true,
+    "production_result_root_single_use": true,
+    "runner_requires_target_app_hashes": true,
+    "selection_v7_hold": true
+  },
+  "next_component": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL_TARGET_FREEZE",
+  "schema": "se-generic-first-newborn-channel0-harvest-observer-panel-preflight-v1",
+  "scientific_all32_runs": 0,
+  "shared_runtime_change": false,
+  "source_fact_passed": 13,
+  "source_fact_total": 13,
+  "source_facts": {
+    "all32_source_identity_exact_without_scientific_replay": true,
+    "development_all_T_frozen_exact": true,
+    "development_all_branch_records24": true,
+    "development_both_expose_harvest": true,
+    "development_cases2": true,
+    "development_no_scientific_assessment": true,
+    "existing_source_count32": true,
+    "information_value_review_exact": true,
+    "production_result_root_absent": true,
+    "runner_atomic_final2_partial0": true,
+    "runner_development_not_single_scientific_cli": true,
+    "runner_no_automatic_resume_overwrite": true,
+    "target_absent_before_freeze": true
+  }
+}

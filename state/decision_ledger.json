@@ -8160,6 +8160,17 @@
         "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-INFORMATION-VALUE"
       ],
       "next_p0": "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
+      "status": "PANEL_PIPELINE_READY_TARGET_FREEZE_NEXT",
+      "source_doc": "docs/迭代/v0.749_generic_first_newborn_channel0_harvest_observer_panel_pipeline机械预检.md",
+      "decision": "Accept the exact32 passive observer panel apparatus as mechanically ready. Freeze a separate target binding exact source identities, followup24, apparatus hashes and single-use result root before any scientific invocation. Do not execute all32 from the preflight node.",
+      "evidence_ids": [
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL_TARGET_FREEZE"
     }
   ]
 }

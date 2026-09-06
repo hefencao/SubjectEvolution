@@ -25383,6 +25383,42 @@
         "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OPPORTUNITY-OBSERVER-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation information-value/admission review only. It authorizes one exact existing32-source frozen-T passive replay after separate pipeline preflight and target freeze; it does not itself contain scientific replay outcomes or authorize any environment/resource/policy/Knowledge/Selection/V7 intervention."
+    },
+    {
+      "id": "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "EXACT32_PASSIVE_OBSERVER_PANEL_PIPELINE_MECHANICALLY_READY",
+      "source_doc": "docs/迭代/v0.749_generic_first_newborn_channel0_harvest_observer_panel_pipeline机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 48,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "8c63062b9b57dd00862d12abfe6e52fa5e9745e74e94051dce6bf2c9fa24b6e4",
+        "source_fact_passed": 13,
+        "source_fact_total": 13,
+        "mechanical_contract_passed": 14,
+        "mechanical_contract_total": 14,
+        "source_count": 32,
+        "development_cases": 2,
+        "scientific_all32_runs": 0,
+        "target_frozen": false,
+        "production_result_root_exists": false,
+        "next_component": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL_TARGET_FREEZE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.749_generic_first_newborn_channel0_harvest_observer_panel_pipeline机械预检.md",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/README.md",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/pipeline.py",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/run_panel.py",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/preflight.py",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/preflight.json",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-INFORMATION-VALUE"
+      ],
+      "claim_boundary": "Mechanical panel-pipeline preflight only. all32 identities were checked without scientific replay; only two consumed development cases executed. No target freeze, scientific population readout, fresh supply, environment/resource/policy/Knowledge/Selection/V7 intervention."
     }
   ]
 }
