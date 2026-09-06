@@ -22364,6 +22364,42 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PREREGISTRATION"
       ],
       "claim_boundary": "Immutable fresh653 raw only; no attribution conclusion, qualification retry, utility, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-ASSESSMENT",
+      "experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
+      "evidence_class": "ASSESSMENT",
+      "status": "BIRTH_NORMALIZED_SOURCE_NONZERO_FUNCTIONAL_ZERO_LOCALIZED_TO_HOST_DRIVE_COEXPRESSION",
+      "source_doc": "docs/迭代/v0.671_post_repair_natural_epistemic_readback_runtime_request_attribution_panel正式评估.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "assessment_canonical_sha256": "97fc33263d7fe7ff04587b6f27cd1c10e2e3556104d4ec103dfacab64611ac49",
+        "P1_first_source_events_per_birth_at_risk": 0.004608294930875576,
+        "P2_first_source_events_per_birth_at_risk": 0.0066815144766146995,
+        "aggregate_first_source_events_per_birth_at_risk": 0.0056625141562853904,
+        "complete_functional_sources": 5,
+        "no_actual_graph_drive_sources": 4,
+        "actual_graph_activity_readback_host_unengaged_sources": 1,
+        "host_nonzero_state_sources": 0,
+        "quantized_query_nonzero_sources": 0,
+        "threshold_requested_sources": 0,
+        "threshold_or_quantization_first_cause_supported": false,
+        "automatic_nglk_coupling_authorized": false,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_HOST_DRIVE_COEXPRESSION_ARCHITECTURE_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.671_post_repair_natural_epistemic_readback_runtime_request_attribution_panel正式评估.md",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1_assessment/README.md",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1_assessment/assessor.py",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1_assessment/assessment.json",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1_assessment/test_assessor.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-RAW"
+      ],
+      "claim_boundary": "Attribution of fresh653 source exposure and fixed-window host-drive formation only; does not qualify runtime request, prescribe NGLK coupling, or establish utility/Selection/V7."
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
+  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
   "next_experiment_ids": [
-    "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_HOST_DRIVE_COEXPRESSION_ARCHITECTURE_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -41634,36 +41634,82 @@
     {
       "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
       "type": "FORMAL_ASSESSMENT",
-      "status": "PENDING_IMMUTABLE_FRESH653_ATTRIBUTION_ASSESSMENT",
+      "status": "COMPLETE_BIRTH_NORMALIZED_SOURCE_NONZERO_FUNCTIONAL_ZERO_UPSTREAM_OF_THRESHOLD_HOST_DRIVE_COEXPRESSION_REVIEW_NEXT",
       "evidence_class": "ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Read frozen v0.669 target and immutable653 raw to assess birth-normalized source incidence and complete3-step path-state/request attribution without new Simulation.",
       "parent_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
-      "source_doc": "docs/迭代/v0.670_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_raw执行.md",
+      "source_doc": "docs/迭代/v0.671_post_repair_natural_epistemic_readback_runtime_request_attribution_panel正式评估.md",
       "context_docs": [
-        "docs/迭代/v0.670_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_raw执行.md",
-        "docs/迭代/v0.669_post_repair_natural_epistemic_readback_runtime_request_attribution_panel预注册.md"
+        "docs/迭代/v0.671_post_repair_natural_epistemic_readback_runtime_request_attribution_panel正式评估.md",
+        "docs/迭代/v0.670_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_raw执行.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
-        "No fresh Simulation or result mutation.",
-        "Keep source incidence, birth exposure and functional request attribution separate.",
-        "Right-censored sources cannot count as functional negatives.",
-        "No threshold/mutation/horizon tuning or qualification retry."
+        "No fresh rerun or result mutation.",
+        "Do not tune request/similarity/mutation/horizon from this result.",
+        "Do not redefine source to require driven host.",
+        "Do not automatically couple specialized readback mutation to generic NGLK."
       ],
       "protocol": {
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
-        "raw_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1",
-        "target_canonical_sha256": "1800d1d88c120aed073cf1f0d5da2ea297824358a9ae48ca1930e058d27fd2ce",
-        "raw_closeout_canonical_sha256": "dfd9c2f9bdd5aa108b81f938de209f766c66306fbe58129e470cb21df69b4935"
+        "assessment_canonical_sha256": "97fc33263d7fe7ff04587b6f27cd1c10e2e3556104d4ec103dfacab64611ac49",
+        "P1_first_source_events": 2,
+        "P1_births_at_risk": 434,
+        "P2_first_source_events": 3,
+        "P2_births_at_risk": 449,
+        "aggregate_first_source_events": 5,
+        "aggregate_births_at_risk": 883,
+        "functional_complete_sources": 5,
+        "no_actual_graph_drive_sources": 4,
+        "graph_activity_host_unengaged_sources": 1,
+        "host_nonzero_state_sources": 0,
+        "quantized_query_nonzero_sources": 0,
+        "threshold_requested_sources": 0,
+        "qualification_retry": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PREREGISTRATION",
-        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-RAW"
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-RAW",
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-ASSESSMENT"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Read-only fresh653 assessment separates nonzero birth-normalized source exposure (5/883 births-at-risk) from functional request formation. All5 uncensored readback hosts stay at zero state across6 observations:4 sources have no actual graph drive;1 has graph activity elsewhere but no drive at the readback host. Threshold/quantization are downstream of the observed gap. v0.640 NGLK independence remains authoritative.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_HOST_DRIVE_COEXPRESSION_ARCHITECTURE_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_HOST_DRIVE_COEXPRESSION_ARCHITECTURE_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_HOST_DRIVE_COEXPRESSION_ARCHITECTURE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Compare existing whole-node heredity, GenomeOrganization and specialized projection mutation ownership against the observed readback-host drive coexpression gap without semantic binding or silent NGLK expansion.",
+      "parent_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
+      "source_doc": "docs/迭代/v0.671_post_repair_natural_epistemic_readback_runtime_request_attribution_panel正式评估.md",
+      "context_docs": [
+        "docs/迭代/v0.671_post_repair_natural_epistemic_readback_runtime_request_attribution_panel正式评估.md",
+        "docs/迭代/v0.640_post_86d_dedicated_epistemic_query_readback工程实现.md",
+        "docs/迭代/v0.456_generic_node_local_birth_mutation_host_linkage工程实现.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No new fresh Simulation.",
+        "Preserve v0.640 specialized-readback/NGLK independence unless an explicit general mechanism admission supersedes it.",
+        "Do not solve measurement by requiring driven source; capability must remain the subject of review.",
+        "No threshold/mutation/horizon tuning."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending read-only fresh653 attribution assessment.",
+      "result_summary": "Pending source-first architecture review of readback-host drive coexpression.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

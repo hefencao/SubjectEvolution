@@ -1,0 +1,195 @@
+{
+  "schema": "se-natural-epistemic-readback-runtime-request-attribution-panel-v1-assessment-v1",
+  "target_sha256": "1800d1d88c120aed073cf1f0d5da2ea297824358a9ae48ca1930e058d27fd2ce",
+  "raw_closeout_sha256": "dfd9c2f9bdd5aa108b81f938de209f766c66306fbe58129e470cb21df69b4935",
+  "validity_checks": {
+    "target_sha_exact": true,
+    "closeout_sha_exact": true,
+    "result_tree_digest_exact": true,
+    "raw_source_count_64": true,
+    "raw_all_uncontrolled": true,
+    "functional_complete_count_5": true,
+    "functional_right_censored_count_zero": true,
+    "each_complete_source_has_six_observations": true,
+    "births_at_risk_exact": true,
+    "first_source_events_exact": true,
+    "assessment_runs_no_simulation": true,
+    "v0663_qualification_not_retried": true
+  },
+  "validity_passed": 12,
+  "validity_total": 12,
+  "assessment_contracts": {
+    "source_incidence_and_functional_attribution_separate": true,
+    "birth_normalization_does_not_redefine_source": true,
+    "do_not_apply_8_of_32_gate": true,
+    "right_censor_contract_preserved": true,
+    "fixed_three_step_depth8_window_not_extended": true,
+    "zero_request_attribution_precedes_threshold_tuning": true,
+    "do_not_lower_request_threshold": true,
+    "do_not_increase_mutation_probability": true,
+    "do_not_expand_horizon": true,
+    "do_not_automatically_attach_readback_owner_to_nglk": true,
+    "v0640_specialized_readback_nglk_independence_preserved": true,
+    "next_action_is_source_first_architecture_review": true,
+    "knowledge_utility_selection_v7_remain_unqualified": true
+  },
+  "assessment_contract_passed": 13,
+  "assessment_contract_total": 13,
+  "panel_source_exposure": {
+    "P1": {
+      "world_count": 32,
+      "first_source_events": 2,
+      "ordinary_births_at_risk": 434,
+      "first_source_events_per_birth_at_risk": 0.004608294930875576
+    },
+    "P2": {
+      "world_count": 32,
+      "first_source_events": 3,
+      "ordinary_births_at_risk": 449,
+      "first_source_events_per_birth_at_risk": 0.0066815144766146995
+    }
+  },
+  "aggregate_source_exposure": {
+    "world_count": 64,
+    "first_source_events": 5,
+    "ordinary_births_at_risk": 883,
+    "first_source_events_per_birth_at_risk": 0.0056625141562853904
+  },
+  "complete_functional_sources": [
+    {
+      "panel": "P1",
+      "seed": 653101,
+      "source_birth_phase_step": 17,
+      "ordinary_births_at_risk": 3,
+      "host_nodes": [
+        0
+      ],
+      "structural_drive_depth_min": 0,
+      "structural_drive_depth_max": 0,
+      "graph_any_node_activity": true,
+      "graph_any_direct_drive": true,
+      "graph_any_edge_activity": true,
+      "host_any_direct_drive": false,
+      "host_any_incoming_edge_drive": false,
+      "host_any_nonzero_state": false,
+      "query_float_any_nonzero": false,
+      "query_quantized_any_nonzero": false,
+      "request_float_any_nonzero": false,
+      "request_threshold_any": false,
+      "category": "ACTUAL_GRAPH_ACTIVITY_PRESENT_BUT_READBACK_HOST_UNENGAGED"
+    },
+    {
+      "panel": "P1",
+      "seed": 653131,
+      "source_birth_phase_step": 40,
+      "ordinary_births_at_risk": 5,
+      "host_nodes": [
+        3
+      ],
+      "structural_drive_depth_min": 6,
+      "structural_drive_depth_max": 6,
+      "graph_any_node_activity": false,
+      "graph_any_direct_drive": false,
+      "graph_any_edge_activity": false,
+      "host_any_direct_drive": false,
+      "host_any_incoming_edge_drive": false,
+      "host_any_nonzero_state": false,
+      "query_float_any_nonzero": false,
+      "query_quantized_any_nonzero": false,
+      "request_float_any_nonzero": false,
+      "request_threshold_any": false,
+      "category": "NO_ACTUAL_GRAPH_DRIVE_IN_FIXED_FUNCTIONAL_WINDOW"
+    },
+    {
+      "panel": "P2",
+      "seed": 653145,
+      "source_birth_phase_step": 125,
+      "ordinary_births_at_risk": 15,
+      "host_nodes": [
+        5
+      ],
+      "structural_drive_depth_min": 2,
+      "structural_drive_depth_max": 2,
+      "graph_any_node_activity": false,
+      "graph_any_direct_drive": false,
+      "graph_any_edge_activity": false,
+      "host_any_direct_drive": false,
+      "host_any_incoming_edge_drive": false,
+      "host_any_nonzero_state": false,
+      "query_float_any_nonzero": false,
+      "query_quantized_any_nonzero": false,
+      "request_float_any_nonzero": false,
+      "request_threshold_any": false,
+      "category": "NO_ACTUAL_GRAPH_DRIVE_IN_FIXED_FUNCTIONAL_WINDOW"
+    },
+    {
+      "panel": "P2",
+      "seed": 653151,
+      "source_birth_phase_step": 43,
+      "ordinary_births_at_risk": 9,
+      "host_nodes": [
+        4
+      ],
+      "structural_drive_depth_min": 3,
+      "structural_drive_depth_max": 3,
+      "graph_any_node_activity": false,
+      "graph_any_direct_drive": false,
+      "graph_any_edge_activity": false,
+      "host_any_direct_drive": false,
+      "host_any_incoming_edge_drive": false,
+      "host_any_nonzero_state": false,
+      "query_float_any_nonzero": false,
+      "query_quantized_any_nonzero": false,
+      "request_float_any_nonzero": false,
+      "request_threshold_any": false,
+      "category": "NO_ACTUAL_GRAPH_DRIVE_IN_FIXED_FUNCTIONAL_WINDOW"
+    },
+    {
+      "panel": "P2",
+      "seed": 653153,
+      "source_birth_phase_step": 62,
+      "ordinary_births_at_risk": 13,
+      "host_nodes": [
+        1
+      ],
+      "structural_drive_depth_min": 3,
+      "structural_drive_depth_max": 3,
+      "graph_any_node_activity": false,
+      "graph_any_direct_drive": false,
+      "graph_any_edge_activity": false,
+      "host_any_direct_drive": false,
+      "host_any_incoming_edge_drive": false,
+      "host_any_nonzero_state": false,
+      "query_float_any_nonzero": false,
+      "query_quantized_any_nonzero": false,
+      "request_float_any_nonzero": false,
+      "request_threshold_any": false,
+      "category": "NO_ACTUAL_GRAPH_DRIVE_IN_FIXED_FUNCTIONAL_WINDOW"
+    }
+  ],
+  "functional_category_counts": {
+    "NO_ACTUAL_GRAPH_DRIVE_IN_FIXED_FUNCTIONAL_WINDOW": 4,
+    "ACTUAL_GRAPH_ACTIVITY_PRESENT_BUT_READBACK_HOST_UNENGAGED": 1,
+    "HOST_STATE_NONZERO_DOWNSTREAM_THRESHOLD_OR_QUANTIZATION_REVIEW_NEEDED": 0
+  },
+  "complete_source_count": 5,
+  "host_nonzero_state_count": 0,
+  "host_direct_drive_count": 0,
+  "host_incoming_drive_count": 0,
+  "graph_activity_any_count": 1,
+  "quantized_query_nonzero_count": 0,
+  "threshold_requested_count": 0,
+  "interpretation": {
+    "source_breadth": "Birth-normalized source incidence is nonzero; low per-world breadth is compatible with sparse natural birth opportunity and does not by itself identify a broken readback mutator.",
+    "functional_zero": "All five uncensored readback hosts remain at zero state for all six observations. Four sources have no actual graph drive in the window; one has graph activity elsewhere but no drive reaches the readback host. Therefore threshold and quantization are downstream of the observed failure.",
+    "nglk_boundary": "The accepted v0.640 implementation intentionally keeps specialized readback mutation independent of generic NGLK linked_node_host. This assessment does not override that authority or prescribe direct NGLK coupling."
+  },
+  "classification": "BIRTH_NORMALIZED_SOURCE_EXPOSURE_NONZERO_AND_FUNCTIONAL_ZERO_LOCALIZED_UPSTREAM_OF_THRESHOLD_TO_READBACK_HOST_DRIVE_COEXPRESSION",
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_HOST_DRIVE_COEXPRESSION_ARCHITECTURE_SOURCE_FIRST",
+  "fresh_scientific_runs": 0,
+  "runtime_request_qualification": false,
+  "knowledge_utility_qualification": false,
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "canonical_sha256": "97fc33263d7fe7ff04587b6f27cd1c10e2e3556104d4ec103dfacab64611ac49"
+}

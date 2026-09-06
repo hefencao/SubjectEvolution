@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.670 fresh653 attribution raw已唯一执行并永久consumed：64/64 final、0 partial/failure。P1/P2 first-source raw分别为2/434与3/449 births-at-risk；5/5 source均完整3-step/6-observation，0 right-censor，raw query/request仍0。raw不做归因。唯一P0：`ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL`。
+v0.671 fresh653只读assessment已完成：birth-normalized first-source exposure为P1=2/434、P2=3/449，aggregate=5/883。5个完整source中4个在6-observation窗口无任何实际graph drive，1个已有其它graph activity但readback host未被驱动；0/5 host形成nonzero state，因此0.5 threshold/quantization不是首个断点。v0.640明确的specialized readback/NGLK独立边界继续有效。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_HOST_DRIVE_COEXPRESSION_ARCHITECTURE_SOURCE_FIRST`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.670已关闭single-use fresh653 raw；下一节点只读assessment，继续禁止v0.663资格重试与参数/horizon调整。
+- `[MAIN-EXP]`：v0.671已把functional zero定位到readback-host drive coexpression/reachability；下一节点是source-first architecture review，不调阈值、mutation或horizon。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

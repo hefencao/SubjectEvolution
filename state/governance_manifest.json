@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
-    "status": "COMPLETE_FRESH653_ATTRIBUTION_RAW_64_SOURCE_CONSUMED_ASSESSMENT_NEXT",
-    "purpose": "Close immutable fresh653 attribution raw execution without interpreting outcomes.",
-    "next_p0": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL"
+    "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
+    "status": "COMPLETE_BIRTH_NORMALIZED_SOURCE_NONZERO_FUNCTIONAL_ZERO_UPSTREAM_OF_THRESHOLD_HOST_DRIVE_COEXPRESSION_REVIEW_NEXT",
+    "purpose": "Assess immutable fresh653 birth-normalized source exposure and host-drive functional attribution.",
+    "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_HOST_DRIVE_COEXPRESSION_ARCHITECTURE_SOURCE_FIRST"
   },
-  "active_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
+  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
   "next_experiment_ids": [
-    "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_HOST_DRIVE_COEXPRESSION_ARCHITECTURE_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.670_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_raw执行.md",
+  "active_iteration_source": "docs/迭代/v0.671_post_repair_natural_epistemic_readback_runtime_request_attribution_panel正式评估.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-RAW"
+    "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-ASSESSMENT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -209,12 +209,13 @@
       "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PREREGISTRATION",
       "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PIPELINE",
       "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
-      "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL"
+      "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL",
+      "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL"
     ],
     "context_docs": [
-      "docs/迭代/v0.670_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_raw执行.md",
-      "docs/迭代/v0.669_post_repair_natural_epistemic_readback_runtime_request_attribution_panel预注册.md",
-      "studies/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1_raw_closeout/closeout.json"
+      "docs/迭代/v0.671_post_repair_natural_epistemic_readback_runtime_request_attribution_panel正式评估.md",
+      "studies/knowledge_epistemic_readback_natural_runtime_request_attribution_panel_v1_assessment/assessment.json",
+      "docs/迭代/v0.640_post_86d_dedicated_epistemic_query_readback工程实现.md"
     ],
     "paused_nodes": [
       {
