@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
+  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
   "next_experiment_ids": [
-    "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ZERO_ATTRIBUTION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -41216,31 +41216,81 @@
     {
       "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
       "type": "FORMAL_ASSESSMENT",
-      "status": "PENDING_REPLACEMENT_FRESH_652XXX_RUNTIME_REQUEST_ASSESSMENT",
+      "status": "COMPLETE_SOURCE_BREADTH_FAILS_FIRST_CONDITIONAL_RUNTIME_REQUEST_ZERO_ATTRIBUTION_NEXT",
       "evidence_class": "FORMAL_ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Assess immutable652xxx raw against the frozen source-availability and runtime-request breadth gates without rerunning fresh science.",
       "parent_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
-      "source_doc": "docs/迭代/v0.662_post_repair_natural_epistemic_readback_runtime_request_replacement_panel_raw执行.md",
+      "source_doc": "docs/迭代/v0.663_post_repair_natural_epistemic_readback_runtime_request_replacement_panel正式评估.md",
       "context_docs": [
+        "docs/迭代/v0.663_post_repair_natural_epistemic_readback_runtime_request_replacement_panel正式评估.md",
         "docs/迭代/v0.662_post_repair_natural_epistemic_readback_runtime_request_replacement_panel_raw执行.md",
-        "docs/迭代/v0.661_post_repair_natural_epistemic_readback_runtime_request_replacement_panel预注册.md"
+        "/home/unkloser/projects/SubjectEvolution-results/knowledge_epistemic_readback_natural_runtime_request_panel_v2/assessment.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
-        "Read immutable raw only; no fresh rerun.",
-        "Apply source and request gates separately and report conditional rate.",
-        "Do not tune thresholds or infer hit/utility."
+        "Do not rerun652xxx or tune source/request thresholds, horizon or mutation.",
+        "Treat source availability as the first failed preregistered gate.",
+        "Conditional0/8 request is secondary attribution evidence, not independent qualification because source breadth fails.",
+        "Hit/utility/Selection/V7 remain unqualified."
+      ],
+      "protocol": {
+        "formal_assessment_complete": true,
+        "validity_passed": 12,
+        "validity_total": 12,
+        "P1_source_available": 4,
+        "P2_source_available": 4,
+        "source_floor": 8,
+        "P1_runtime_request_primary": 0,
+        "P2_runtime_request_primary": 0,
+        "request_floor": 8,
+        "conditional_request_total": 0,
+        "conditional_available_total": 8,
+        "source_availability_qualification": false,
+        "runtime_request_qualification": false,
+        "first_failed_gate": "SOURCE_AVAILABILITY_BREADTH",
+        "assessment_canonical_sha256": "e65e66f11477e81b2062e921ff6b6ffcc6e28b1e2a8137dc36a61eafeba5478b",
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-RAW",
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-ASSESSMENT"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Immutable652xxx assessment passes12/12 validity. Both panels have4/32 prospective joint sources, below frozen8/32, so source availability is the first failed gate. Both panels have0/32 primary requests and0/4 conditional request among available sources; all8 available sources paid projection but next-activation request_value/query stayed zero. No threshold/horizon/mutation tuning is authorized.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ZERO_ATTRIBUTION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ZERO_ATTRIBUTION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_RUNTIME_REQUEST_ZERO_ATTRIBUTION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Explain the gap between prior neutral structural supply and exact-F1 prospective source breadth, and the zero next-activation projection among available joint sources, before any new intervention.",
+      "parent_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
+      "source_doc": "docs/迭代/v0.663_post_repair_natural_epistemic_readback_runtime_request_replacement_panel正式评估.md",
+      "context_docs": [
+        "docs/迭代/v0.663_post_repair_natural_epistemic_readback_runtime_request_replacement_panel正式评估.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No fresh rerun or threshold/horizon/mutation tuning.",
+        "Separate source opportunity/supply from activation-expression/request formation.",
+        "Use existing mechanisms before proposing new owners."
       ],
       "protocol": {
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-RAW"
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending immutable raw assessment.",
+      "result_summary": "Pending source-first zero attribution.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

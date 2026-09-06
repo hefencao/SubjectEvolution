@@ -22030,6 +22030,47 @@
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_epistemic_readback_natural_runtime_request_panel_v2",
       "execution_file_sha256": "500ca7f5dcfd6a6a5d7f9d384b47c03d78e6f9fcaa0c9b0a3bffb13394501590",
       "raw_tree_digest": "567faaab568a5173ed3a15c8ad722732db358ac3abc7ee74b12d2bac7af88247"
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-ASSESSMENT",
+      "experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "status": "SOURCE_AVAILABILITY_BELOW_PREREGISTERED_BREADTH_AND_ZERO_NEXT_ACTIVATION_RUNTIME_REQUEST_AMONG_AVAILABLE_SOURCES",
+      "source_doc": "docs/迭代/v0.663_post_repair_natural_epistemic_readback_runtime_request_replacement_panel正式评估.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "assessment_canonical_sha256": "e65e66f11477e81b2062e921ff6b6ffcc6e28b1e2a8137dc36a61eafeba5478b",
+        "validity_passed": 12,
+        "P1_source_available": 4,
+        "P2_source_available": 4,
+        "source_floor": 8,
+        "P1_runtime_request_primary": 0,
+        "P2_runtime_request_primary": 0,
+        "request_floor": 8,
+        "conditional_request_count": 0,
+        "conditional_available_count": 8,
+        "source_availability_qualification": false,
+        "runtime_request_qualification": false,
+        "first_failed_gate": "SOURCE_AVAILABILITY_BREADTH",
+        "available_sources_projection_paid": 8,
+        "available_sources_query_nonzero": 0,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ZERO_ATTRIBUTION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.663_post_repair_natural_epistemic_readback_runtime_request_replacement_panel正式评估.md",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v2_assessment/README.md",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v2_assessment/assessor.py",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v2_assessment/test_assessor.py",
+        "/home/unkloser/projects/SubjectEvolution-results/knowledge_epistemic_readback_natural_runtime_request_panel_v2/assessment.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-RAW"
+      ],
+      "claim_boundary": "Formal runtime-request breadth assessment only. Source breadth fails first; conditional zero request is attribution signal but hit, utility, fitness, Selection and V7 remain unqualified.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_epistemic_readback_natural_runtime_request_panel_v2",
+      "assessment_file_sha256": "8906251f727281b8407d813162973b8a43d0b3ef735619207e443d9fde6a6166"
     }
   ]
 }

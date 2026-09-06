@@ -7225,6 +7225,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-RAW"
       ],
       "next_p0": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-ASSESSMENT",
+      "experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
+      "status": "DO_NOT_QUALIFY_RUNTIME_REQUEST_REVIEW_SOURCE_BREADTH_AND_ZERO_EXPRESSION_NEXT",
+      "source_doc": "docs/迭代/v0.663_post_repair_natural_epistemic_readback_runtime_request_replacement_panel正式评估.md",
+      "decision": "Do not qualify natural runtime request. Both panels fail the frozen source availability gate at4/32<8/32 and also record0/32 primary request. Treat source breadth as the first failed gate; retain0/8 conditional request with zero request_value/query as secondary attribution evidence. Do not lower floors, extend191 steps, or tune0.5/0.8/0.01. Review both source opportunity/supply and next-activation expression next.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-ASSESSMENT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ZERO_ATTRIBUTION_SOURCE_FIRST"
     }
   ]
 }
