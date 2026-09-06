@@ -100,6 +100,13 @@ Git branch 不是科学树；parent/child 由 registry 拥有。每个重要节�
 
 恢复只读 global roots → `experiment_tree_navigation.active_path/context_docs` → active source；sibling 仅在比较时读 `exploration_refs`。HOLD 旁支由 exploration record/snapshot 保存，branch 名不得反向定义 science。
 
+### 3.2.2 Worktree lifecycle
+Git **branch 是默认隔离机制**；串行研究/工程/探索不得为每个 branch 新建一个 `SubjectEvolution-*` 目录。正常长期布局只保留 `~/projects/SubjectEvolution` 一个源码 checkout，`~/projects/SubjectEvolution-results` 只作为外置结果目录。
+
+额外 Git worktree 只允许用于确实需要同时保持多个 live checkout 的长跑、临时 clean-main `ff-only` 或明确恢复/审计；默认放在 `/tmp/subjectevolution-*`，不得在 `~/projects/` 形成永久 sibling checkout 集合。worktree 的存在必须对应一个当前仍有效的具体用途。
+
+用途结束后，必须先保护剩余 WIP，再 `git worktree remove` + `git worktree prune`；已 clean 且 HEAD 已包含于 `main` 的历史 worktree 不得无理由带入下一 work unit。仅为持有 `main` 做 `git merge --ff-only` 的临时 worktree 在 checkpoint 验证后立即删除。具体每轮 census/cleanup 清单见 `.agents/skills/subjectevolution-git/SKILL.md`。
+
 ### 3.3 Engineering version progression
 项目版本不是每个 Git commit 的流水号，而是**accepted engineering/promotion unit** 的工程 epoch：
 

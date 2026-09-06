@@ -1,6 +1,6 @@
 ---
 name: subjectevolution-git
-description: Git classification, commit-title, branch/disposition, scope naming, and study-path naming workflow for the SubjectEvolution repository. Use whenever preparing, reviewing, or committing any SubjectEvolution change, especially when a title might default to EVOLVE-SUBJECT, subject-nn, d1z, SGxx, PRED-* or another historical label.
+description: Git classification, commit-title, branch/disposition, worktree lifecycle, checkout cleanup, scope naming, and study-path naming workflow for the SubjectEvolution repository. Use whenever preparing, reviewing, or committing any SubjectEvolution change, especially when a title might default to EVOLVE-SUBJECT, subject-nn, d1z, SGxx, PRED-* or another historical label.
 ---
 
 # SubjectEvolution Git Workflow
@@ -101,3 +101,31 @@ Before committing:
 5. run the validation tier required by the changed paths;
 6. run `git diff --check` and inspect `git status --short`;
 7. commit exactly the declared title unless a new unit is explicitly started.
+
+## 8. Keep checkout/worktree lifecycle bounded
+
+A Git **branch is the default isolation mechanism**. Serial research, engineering, and exploration should switch/create branches in the existing persistent checkout; do not create one `SubjectEvolution-*` filesystem directory per branch or experiment.
+
+Before substantive work, run a workspace census:
+
+1. record the current physical checkout, branch, HEAD, and `git status --short`;
+2. run `git worktree list --porcelain`;
+3. identify which worktree, if any, currently owns `main`;
+4. distinguish Git worktrees from result roots, ZIPs, backups, and independent repositories;
+5. preserve unrelated staged/untracked WIP instead of resetting, cleaning, or silently overwriting it.
+
+The normal steady state is one persistent source checkout at `~/projects/SubjectEvolution`; `~/projects/SubjectEvolution-results` may remain as the external result root required by study contracts.
+
+Create an extra worktree only when there is a real simultaneous-checkout requirement: a long-running process must hold a fixed tree, a temporary clean `main` checkout is required for an exact `ff-only` operation while protected WIP occupies the persistent checkout, or an explicit recovery/audit procedure requires isolation. Prefer `/tmp/subjectevolution-*`, give it one named purpose, and never use a worktree merely to avoid normal branch switching.
+
+Worktree cleanup is part of completing the work unit. When the exceptional reason ends:
+
+1. disposition/preserve any remaining WIP;
+2. verify the worktree is clean;
+3. `git worktree remove <path>`;
+4. `git worktree prune`;
+5. rerun `git worktree list --porcelain` and confirm no unexplained stale/prunable checkout remains.
+
+A clean worktree whose HEAD is already contained in `main` must not survive into an unrelated next work unit without an explicit simultaneous-checkout reason. A temporary worktree used only to hold `main` for `git merge --ff-only` must be removed immediately after the checkpoint is verified.
+
+Never delete a directory merely because its name resembles a stale worktree: an independent backup repository or result root is a different object and requires its own explicit disposition.

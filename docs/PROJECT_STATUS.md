@@ -23,4 +23,4 @@ v0.657已收口651xxx single-use raw失败：64/64都在Simulation构造前因ru
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
 - `[BRANCH-EXP]`：当前无待promotion竞争探索分支。
 - `[PARAM-EXP]`：当前无参数探索分支。
-- `[DOC-GOV]`：当前无独立治理改造；state/docs仅随活动工程单元原子更新。
+- `[DOC-GOV]`：workspace lifecycle已治理为project-local Skill：串行工作默认只用branch，额外worktree仅限明确并行/clean-main/recovery用途并在结束后remove+prune；当前治理不改变科学state。

@@ -128,6 +128,13 @@ def test_project_local_skills_exist_and_route_to_unique_authorities() -> None:
     assert "hard budget=12" in workflow
     assert "LINEAGE CHECKPOINT" in workflow
     assert "12 commits" in skills["subjectevolution-git"]
+    assert "branch is the default isolation mechanism" in skills["subjectevolution-git"].lower()
+    assert "git worktree list --porcelain" in skills["subjectevolution-git"]
+    assert "git worktree remove" in skills["subjectevolution-git"]
+    assert "git worktree prune" in skills["subjectevolution-git"]
+    assert "`/tmp/subjectevolution-*`" in skills["subjectevolution-git"]
+    assert "Git **branch 是默认隔离机制**" in workflow
+    assert "已 clean 且 HEAD 已包含于 `main`" in workflow
     assert "docs/history/GIT_LINEAGE_CHECKPOINT_2026-09-02.md" in workflow
     assert "Keep PROJECT_STATUS current, not historical" in skills["subjectevolution-docs"]
     assert "Keep governance regressions iteration-neutral" in skills["subjectevolution-docs"]
