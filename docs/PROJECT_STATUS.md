@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.716 已按 v0.715 frozen target 唯一一次消费 fresh66000：128/128 exact192 source-present、128/128 one F1 arm、0 partial/failure；execution `1b0a049d…`，raw tree `9c0fee76…`。独立 raw-only closeout 35/35 integrity facts、12/12 contracts、5/5 tests，确认 target/execution/per-source canonical identity、same-run reserve/acquisition phase join、raw SHARE zero invariant与机械闭合；本节点未读取任何 scientific distribution。fresh66000永久consumed，唯一P0：`ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL`；rerun、central decomposition与所有调参继续HOLD。
+v0.717 已正式只读评估 fresh66000：**87/128** lifetime gross-income-insufficient，**41/128** gross-sufficient-never-transient，**0/128** transient/policy-ready（0-event Wilson95 upper约2.91%）。41个second-stage source全部有positive HARVEST-store0、realized resource energy、store backlog与conversion saturation；natural object→store positive ingress已命中62/128。within-stratum realized throughput与income/outflow Spearman约0.951/0.946，但与max-policy reserve仅约0.385，static conversion capacity与max-policy约0.175；因此下一P0是复用同一per-tick raw定位throughput/outflow temporal competition，而不是调conversion/cost。assessment21/21 facts、34/34 contracts、7/7 tests；所有干预继续HOLD。 唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_RESERVE_TEMPORAL_COMPETITION_SOURCE_FIRST`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.716 fresh66000 single-use raw已128/128完整消费并通过raw-only integrity closeout；下一节点只读assessment，不允许rerun/改raw。
+- `[MAIN-EXP]`：v0.717 fresh66000正式评估已把瓶颈分为87/128 acquisition scarcity +41/128 gross-sufficient temporal reserve failure；下一节点只读per-tick temporal competition，不做参数干预。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

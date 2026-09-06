@@ -24210,6 +24210,55 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-PREREGISTRATION"
       ],
       "claim_boundary": "Formal raw execution plus read-only integrity closeout only. It proves the frozen128 result tree is complete, canonical, single-use and mechanically joined. No acquisition/reserve distribution, class prevalence, association, causal owner importance or intervention is qualified until the separate assessor."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-ASSESSMENT",
+      "experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL",
+      "evidence_class": "ASSESSMENT",
+      "status": "FRESH66000_TWO_STAGE_ACQUISITION_SCARCITY_AND_GROSS_SUFFICIENT_TEMPORAL_COMPETITION_LOCALIZED_NO_READY",
+      "source_doc": "docs/迭代/v0.717_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_panel正式评估.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "assessment_canonical_sha256": "019acf74e8fffc85f72a29e8388135a9800431cb8fd9fb03de1596b16483ac20",
+        "source_fact_passed": 21,
+        "source_fact_total": 21,
+        "assessment_contract_passed": 34,
+        "assessment_contract_total": 34,
+        "world_count": 128,
+        "source_available_count": 128,
+        "gross_income_insufficient_count": 87,
+        "gross_sufficient_never_transient_count": 41,
+        "transient_ready_not_policy_count": 0,
+        "policy_ready_count": 0,
+        "ready_wilson95_upper": 0.029136956273508416,
+        "object_positive_ingress_count": 62,
+        "conversion_saturated_any_count": 70,
+        "store_backlog_positive_count": 111,
+        "realized_resource_energy_positive_count": 111,
+        "gross_never_all_saturated_backlog_realized": true,
+        "gross_never_realized_income_spearman": 0.9512,
+        "gross_never_realized_outflow_spearman": 0.9458,
+        "gross_never_realized_max_policy_spearman": 0.3852,
+        "gross_never_conversion_capacity_max_policy_spearman": 0.1746,
+        "fresh_scientific_runs": 0,
+        "raw_mutation": false,
+        "shared_runtime_change": false,
+        "intervention_authorized": false,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_RESERVE_TEMPORAL_COMPETITION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.717_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_panel正式评估.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1_assessment/README.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1_assessment/assessor.py",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1_assessment/assessment.json",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1_assessment/test_assessor.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-RAW"
+      ],
+      "claim_boundary": "Independent read-only formal assessment of preregistered fresh66000 acquisition/reserve authority. It supports a two-stage descriptive localization and natural object-ingress coverage, but does not identify a causal conversion/cost owner or authorize any parameter/environment/readback/reproduction intervention."
     }
   ]
 }

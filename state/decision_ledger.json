@@ -7819,6 +7819,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-RAW"
       ],
       "next_p0": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-ASSESSMENT",
+      "experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL",
+      "status": "LOCALIZE_TWO_STAGE_ACQUISITION_AND_TEMPORAL_COMPETITION_REUSE_PER_TICK_RAW_NEXT_NO_INTERVENTION",
+      "source_doc": "docs/迭代/v0.717_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_panel正式评估.md",
+      "decision": "Fresh66000 confirms a two-stage first-newborn energy bottleneck:87/128 remain lifetime acquisition-insufficient;41/128 reach gross sufficiency but all fail transient reserve despite positive HARVEST ingress, realized energy, backlog and conversion saturation. Natural object-store positive ingress is observed62/128, closing that coverage question. Because acquisition/realized throughput co-varies with lifetime outflow much more strongly than peak reserve, including within the41-source stratum, and static conversion capacity has weak peak-reserve association, reuse the existing per-tick raw to localize throughput/outflow temporal competition before considering any causal experiment. No parameter or environment intervention.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-ASSESSMENT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_RESERVE_TEMPORAL_COMPETITION_SOURCE_FIRST"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL",
+  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL",
   "next_experiment_ids": [
-    "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_RESERVE_TEMPORAL_COMPETITION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -44162,17 +44162,17 @@
     {
       "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL",
       "type": "FORMAL_ASSESSMENT",
-      "status": "PENDING_FRESH66000_ACQUISITION_CADENCE_ASSESSMENT",
-      "evidence_class": "FORMAL_ASSESSMENT",
+      "status": "COMPLETE_FRESH66000_TWO_STAGE_ACQUISITION_SCARCITY_GROSS_SUFFICIENT_TEMPORAL_COMPETITION_LOCALIZED_NO_READY",
+      "evidence_class": "ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Read immutable fresh66000 acquisition/reserve raw and assess the preregistered continuous acquisition-to-reserve estimands panelwise and aggregate without rerun, raw mutation or intervention.",
       "parent_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL",
-      "source_doc": "docs/迭代/v0.716_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_panel_raw执行.md",
+      "source_doc": "docs/迭代/v0.717_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_panel正式评估.md",
       "context_docs": [
+        "docs/迭代/v0.717_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_panel正式评估.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1_assessment/assessment.json",
         "docs/迭代/v0.716_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_panel_raw执行.md",
-        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1_raw_closeout/closeout.json",
-        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1/target.json",
-        "docs/迭代/v0.715_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_preregistration.md"
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1_raw_closeout/closeout.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -44183,20 +44183,99 @@
         "Associations and owner summaries are descriptive localization only and do not authorize parameter/environment/packet/readback/reproduction/central intervention."
       ],
       "protocol": {
-        "fresh_family": "66000xxx",
-        "raw_tree_digest": "9c0fee76a662756c4d94f00b6cdcb338f428cd968195650173045acbfc9b940e",
-        "worlds": 128,
-        "panels": 2,
-        "panel_size": 64,
-        "world_horizon": 192,
-        "simulation_runs": 0,
-        "shared_runtime_change": false
+        "assessment_canonical_sha256": "019acf74e8fffc85f72a29e8388135a9800431cb8fd9fb03de1596b16483ac20",
+        "world_count": 128,
+        "source_available_count": 128,
+        "primary_class_counts": {
+          "GROSS_INCOME_INSUFFICIENT": 87,
+          "GROSS_SUFFICIENT_NEVER_TRANSIENT_READY": 41,
+          "TRANSIENT_READY_NOT_POLICY_READY": 0,
+          "POLICY_READY": 0
+        },
+        "gross_sufficient_count": 41,
+        "gross_sufficient_rate": 0.3203125,
+        "gross_sufficient_wilson95": [
+          0.24573020610600924,
+          0.40536588755478287
+        ],
+        "ready_count": 0,
+        "ready_wilson95_upper": 0.029136956273508416,
+        "harvest_store0_positive_count": 109,
+        "object_store0_positive_ingress_count": 62,
+        "object_store0_negative_outflow_count": 31,
+        "conversion_saturated_any_count": 70,
+        "store_backlog_positive_count": 111,
+        "realized_resource_energy_positive_count": 111,
+        "raw_share_zero_count": 128,
+        "gross_never_count": 41,
+        "gross_never_all_harvest_positive": true,
+        "gross_never_all_realized_positive": true,
+        "gross_never_all_backlog_positive": true,
+        "gross_never_all_conversion_saturated": true,
+        "gross_never_realized_energy_median": 1.525083065032959,
+        "gross_never_lifetime_outflow_median": 2.4969925433397293,
+        "gross_never_max_policy_energy_median": 0.9860093593597412,
+        "gross_never_conversion_saturated_tick_median": 34.0,
+        "gross_never_backlog_area_median": 14.888375392183661,
+        "pooled_realized_income_spearman": 0.9132390182905279,
+        "pooled_realized_outflow_spearman": 0.9117321395219189,
+        "pooled_realized_max_policy_spearman": 0.49068193134117,
+        "pooled_conversion_capacity_max_policy_spearman": 0.035633354696941955,
+        "gross_never_realized_income_spearman": 0.9512,
+        "gross_never_realized_outflow_spearman": 0.9458,
+        "gross_never_realized_max_policy_spearman": 0.3852,
+        "gross_never_conversion_capacity_max_policy_spearman": 0.1746,
+        "fresh_scientific_runs": 0,
+        "raw_mutation": false,
+        "shared_runtime_change": false,
+        "intervention_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-RAW"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-RAW",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-ASSESSMENT"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Fresh66000 immutable-raw assessment localizes two stages:87/128 first-newborns remain lifetime gross-income-insufficient, while41/128 are gross-sufficient yet never transient-ready;0/128 become transient/policy-ready (Wilson95 upper~2.91%). The41 gross-sufficient sources all have positive HARVEST-store0, realized resource energy, backlog and conversion saturation, so missing raw supply is not a common second-stage explanation. Acquisition/backlog/realized totals track lifetime income and outflow much more strongly than peak reserve, including within the41-source stratum; static conversion_capacity0 itself has weak rank association with peak reserve. This supports a read-only per-tick throughput/outflow temporal-competition review, not parameter intervention.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_RESERVE_TEMPORAL_COMPETITION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_RESERVE_TEMPORAL_COMPETITION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_ACQUISITION_RESERVE_TEMPORAL_COMPETITION_SOURCE_FIRST_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Read the41 immutable fresh66000 gross-sufficient-never-ready per-tick dual ledgers to separate conversion/backlog throughput timing from ongoing outflow timing before any causal intervention.",
+      "parent_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_PANEL",
+      "source_doc": "docs/迭代/v0.717_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_panel正式评估.md",
+      "context_docs": [
+        "docs/迭代/v0.717_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_panel正式评估.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1_assessment/assessment.json",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1/target.json",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_panel_v1_raw_closeout/closeout.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation and zero raw mutation; reuse only permanently consumed fresh66000 per-tick raw.",
+        "Primary analysis is the41 gross-sufficient-never-ready sources; use the87 gross-insufficient sources only as descriptive context, never as adaptive selection.",
+        "Align same-tick store-pre-metabolism, converted0/realized-energy, reserve checkpoints and frozen owner outflows; preserve the preregistered one-run timing authority.",
+        "Do not infer a conversion-capacity or cost intervention from pooled correlations; explicitly account for source lifetime/exposure and within-stratum timing.",
+        "If existing raw cannot distinguish throughput from a specific outflow owner, record the identifiability gap before any new fresh or intervention."
+      ],
+      "protocol": {
+        "source_raw_tree_digest": "9c0fee76a662756c4d94f00b6cdcb338f428cd968195650173045acbfc9b940e",
+        "gross_sufficient_never_ready_source_count": 41,
+        "simulation_runs": 0,
+        "shared_runtime_change": false,
+        "intervention_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending independent read-only assessment of the frozen fresh66000 raw tree. No scientific association or intervention claim exists from raw closeout alone.",
+      "result_summary": "Pending zero-Simulation per-tick source-first temporal-competition review; no conversion/cost/environment intervention is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
