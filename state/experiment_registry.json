@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RATE_BALANCE_CAUSAL_ASSAY_INFORMATION_VALUE_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_EXPRESSION_CUT_COMMON_PREHISTORY",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_EXPRESSION_CUT_COMMON_PREHISTORY"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_INFORMATION_VALUE_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -44363,16 +44363,17 @@
     {
       "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_EXPRESSION_CUT_COMMON_PREHISTORY",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_DEVELOPMENT_COMMON_PREHISTORY_CONVERSION_CAP_EXPRESSION_CUT_PREFLIGHT",
+      "status": "COMPLETE_COMMON_PREHISTORY_SOURCE_LOCAL_CONVERSION_CAP_CUT_MECHANICALLY_VALID_FORMAL_DESIGN_INFORMATION_VALUE_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Development-validate a study-local post-birth common-prehistory source-local channel0 conversion-cap expression cut before any fresh causal design.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RATE_BALANCE_CAUSAL_ASSAY_INFORMATION_VALUE_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.719_post_repair_natural_epistemic_readback_first_newborn_energy_rate_balance_causal_assay_information_value_source-first审查.md",
+      "source_doc": "docs/迭代/v0.720_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_expression_cut_common_prehistory机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.720_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_expression_cut_common_prehistory机械预检.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_expression_cut_common_prehistory_preflight_v1/preflight.json",
         "docs/迭代/v0.719_post_repair_natural_epistemic_readback_first_newborn_energy_rate_balance_causal_assay_information_value_source-first审查.md",
-        "studies/knowledge_first_newborn_energy_rate_balance_causal_assay_information_value_review_v1/review.json",
-        "docs/迭代/v0.718_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_reserve_temporal_competition_source-first审查.md"
+        "studies/knowledge_first_newborn_energy_rate_balance_causal_assay_information_value_review_v1/review.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -44384,25 +44385,99 @@
         "Do not freeze formal endpoint, follow-up horizon, fresh family, intervention parameter or Selection claim in mechanical preflight."
       ],
       "protocol": {
+        "preflight_canonical_sha256": "aaceb466e1e1220d414cc3d7edc1197085e825425f8006d74c4a3d308d74dde3",
+        "source_fact_passed": 8,
+        "source_fact_total": 8,
+        "mechanical_contract_passed": 27,
+        "mechanical_contract_total": 27,
         "development_seeds": [
           5204,
           5205
         ],
-        "future_treatment": "source_channel0_conversion_cap_equals_same_source_store_capacity0",
-        "post_birth_common_checkpoint": true,
+        "source_entity_ids": {
+          "5204": 65,
+          "5205": 65
+        },
+        "source_phases": {
+          "5204": 7,
+          "5205": 14
+        },
+        "common_development_phase_step_calls": 384,
+        "natural_saturation_support_counts": {
+          "5204": 0,
+          "5205": 0
+        },
+        "controlled_fixture_used": true,
+        "controlled_fixture_natural_support_claim": false,
+        "common_checkpoint_continuation_exact": true,
+        "production_next_step_replay_exact": true,
+        "continuation_comparator_excluded_diagnostic": "ENV-D object observation accounting only",
+        "FT_source_local_capacity_coordinate_only": true,
+        "non_source_post_metabolism_exact": true,
+        "source_other_channels_exact": true,
+        "fixture_source_converted0_gains": {
+          "5204": 1.235950433921856,
+          "5205": 1.0703664305210863
+        },
+        "fresh_scientific_runs": 0,
+        "formal_panel_authorized": false,
+        "intervention_authorized": false,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RATE-BALANCE-CAUSAL-ASSAY-INFORMATION-VALUE",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-EXPRESSION-CUT-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Development5204/5205 mechanically qualifies a study-local post-birth/pre-next-metabolism conversion-cap expression cut. Full checkpoint continuation and production next-step replay are exact after excluding only ENV-D observer accounting that existing regression explicitly defines as diagnostic-only. Identical source-store fixtures exercise the cut because natural development saturation remains0: FT changes exactly source-local channel0 conversion capacity to same-source inherited store capacity; non-source metabolism state and source other channels remain exact. Fixture effect is mechanical only, not natural support. Formal design information-value review is next.",
+      "development_seeds": [
+        5204,
+        5205
+      ],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_INFORMATION_VALUE_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_INFORMATION_VALUE_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_CONVERSION_CAP_CAUSAL_PANEL_INFORMATION_VALUE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Choose the lowest-cost externally valid formal estimator for the mechanically qualified source-local conversion-cap cut, comparing birth-onset ITT with first-natural-saturation dynamic regime and source-relative follow-up.",
+      "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_EXPRESSION_CUT_COMMON_PREHISTORY",
+      "source_doc": "docs/迭代/v0.720_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_expression_cut_common_prehistory机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.720_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_expression_cut_common_prehistory机械预检.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_expression_cut_common_prehistory_preflight_v1/preflight.json",
+        "docs/迭代/v0.719_post_repair_natural_epistemic_readback_first_newborn_energy_rate_balance_causal_assay_information_value_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation review; no fresh identity, preregistration or formal execution.",
+        "Do not use development fixture effect as natural exposure support.",
+        "Compare all-source birth-onset ITT against a pre-treatment first-production-saturation dynamic regime; define no-exposure handling before any fresh run.",
+        "Account prospectively for source-relative follow-up/right-censoring without extending consumed fresh66000.",
+        "Use fresh66000 only as immutable planning prior; no rerun/resume or outcome-conditioned seed selection.",
+        "No production conversion/cost/environment/readback/reproduction change or Selection/V7 claim."
+      ],
+      "protocol": {
+        "mechanical_preflight_canonical_sha256": "aaceb466e1e1220d414cc3d7edc1197085e825425f8006d74c4a3d308d74dde3",
+        "candidate_estimators": [
+          "birth_onset_all_source_ITT",
+          "first_production_saturation_dynamic_regime"
+        ],
+        "simulation_runs": 0,
         "fresh_scientific_runs": 0,
         "formal_panel_authorized": false,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RATE-BALANCE-CAUSAL-ASSAY-INFORMATION-VALUE"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-EXPRESSION-CUT-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending development-only common-prehistory mechanical preflight; no Simulation has run in this node yet.",
-      "development_seeds": [
-        5204,
-        5205
-      ],
+      "result_summary": "Pending zero-Simulation formal-design information-value review; no fresh or formal execution is authorized.",
+      "development_seeds": [],
       "next_experiment_ids": []
     }
   ]

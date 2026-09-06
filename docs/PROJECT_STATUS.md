@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.719 已0-Simulation比较conversion throughput、global acquisition cadence、persistent central outflow与horizon四类causal control，选择最窄的 **post-birth common-prehistory source-local channel0 conversion-cap expression cut** 进入development preflight：Treatment只把exact first-newborn source的effective conversion cap0提升到其自身inherited store capacity0，删除per-tick throughput cap，不读1.8/ready/outcome，不改genotype/config/ingress/outflow/policy/其它实体。central cut因bundle过宽保留second-line；acquisition cadence会污染全局prehistory；horizon仅处理7/41右删失且不得用于救0-ready。review18/18 facts、23/23 contracts、6/6 tests。唯一P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_EXPRESSION_CUT_COMMON_PREHISTORY`；formal与所有production干预继续HOLD。
+v0.720 已在development5204/5205机械资格化source-local channel0 conversion-cap cut：first newborn仍exact entity65/phase7与65/phase14；post-birth/pre-next-metabolism full-checkpoint continuation和production next-step replay exact（唯一归一化项是仓库既有回归明确规定不续存的ENV-D observer accounting）；FT capacity matrix只改source-local channel0，post-metabolism non-source energy/store/converted/decay、source其它channels和genotype全exact。两natural development source saturation仍为0，因此相同source-store fixture只用于机械exercise，converted0 gain为+1.236/+1.070，绝不算natural support。8/8 facts、27/27 contracts、6/6 exact-rebuild tests。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_INFORMATION_VALUE_SOURCE_FIRST`；先比较birth-onset ITT与first-natural-saturation dynamic regime，fresh/formal/production干预继续HOLD。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.719 已选中source-local conversion-cap expression cut作为下一development causal fixture；先机械证明common-prehistory/source-locality/control exact replay，不直接调production参数。
+- `[MAIN-EXP]`：v0.720 已机械闭合conversion-cap cut的common-prehistory、control replay和source-local first divergence；natural development无saturation，下一节点先选formal estimator，不直接分配fresh。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

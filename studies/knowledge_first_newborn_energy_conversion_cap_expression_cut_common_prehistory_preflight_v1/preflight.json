@@ -1,0 +1,333 @@
+{
+  "schema": "se-first-newborn-energy-conversion-cap-expression-cut-common-prehistory-preflight-v1",
+  "source_facts": {
+    "v0719_review_exact": true,
+    "v0712_preflight_exact": true,
+    "development_seeds_exact5204_5205": true,
+    "source_identity_matches_v0712": true,
+    "source_phase_matches_v0712": true,
+    "both_common_exact192": true,
+    "v0712_natural_saturation_zero_preserved": true,
+    "controlled_fixture_not_natural_support": true
+  },
+  "source_fact_passed": 8,
+  "source_fact_total": 8,
+  "development_results": [
+    {
+      "seed": 5204,
+      "phase_step_calls_common": 192,
+      "source_entity_id": 65,
+      "source_phase": 7,
+      "source_static_at_birth": {
+        "resource_store_capacity": [
+          1.273957663511743,
+          1.3397674347755075,
+          1.2304275135771385,
+          1.3047519119149842
+        ],
+        "resource_conversion_capacity": [
+          0.03800717620845394,
+          0.047198846504651164,
+          0.044376030286072676,
+          0.042895663384266945
+        ],
+        "birth_energy": 0.8718162775039673,
+        "birth_store": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "branch": {
+        "checkpoint_tick": 7,
+        "checkpoint_state_sha256": "1ad6b6a5f059c27bbeb1f74df47c973ea4f851f5b67c8a29b8cea299bc858ec5",
+        "continuation_comparator_excludes_only_env_d_observer_accounting": true,
+        "source_entity_id": 65,
+        "source_world_row_at_checkpoint": 64,
+        "source_static_at_checkpoint": {
+          "resource_store_capacity": [
+            1.273957663511743,
+            1.3397674347755075,
+            1.2304275135771385,
+            1.3047519119149842
+          ],
+          "resource_conversion_capacity": [
+            0.03800717620845394,
+            0.047198846504651164,
+            0.044376030286072676,
+            0.042895663384266945
+          ],
+          "birth_energy": 0.8718162775039673,
+          "birth_store": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "common_to_P_prestate_exact": true,
+        "common_to_P_prestate_leaf_count": 4484,
+        "FC_FT_prestate_exact_before_fixture": true,
+        "FC_FT_prestate_exact_after_fixture": true,
+        "production_replay_poststep_exact": true,
+        "production_replay_leaf_count": 4520,
+        "production_replay_first_mismatch": null,
+        "fixture": {
+          "source_entity_id": 65,
+          "world_row": 64,
+          "before_store0": 0.0,
+          "fixture_store0": 1.27395761013031,
+          "inherited_store_capacity0": 1.273957663511743,
+          "inherited_conversion_capacity0": 0.03800717620845394,
+          "fixture_reads_outcome_or_threshold": false,
+          "fixture_natural_support_claim": false
+        },
+        "P_cut_audit": {
+          "treatment": false,
+          "boundary_calls": 1,
+          "phenotype_calls": 0,
+          "source_match_count": 0,
+          "changed_capacity_coordinates": [],
+          "original_conversion_capacity0": null,
+          "treatment_conversion_capacity0": null,
+          "source_store_capacity0": null,
+          "genotype_batch_exact": null,
+          "source_local_index": null
+        },
+        "FC_cut_audit": {
+          "treatment": false,
+          "boundary_calls": 1,
+          "phenotype_calls": 0,
+          "source_match_count": 0,
+          "changed_capacity_coordinates": [],
+          "original_conversion_capacity0": null,
+          "treatment_conversion_capacity0": null,
+          "source_store_capacity0": null,
+          "genotype_batch_exact": null,
+          "source_local_index": null
+        },
+        "FT_cut_audit": {
+          "treatment": true,
+          "boundary_calls": 1,
+          "phenotype_calls": 1,
+          "source_match_count": 1,
+          "changed_capacity_coordinates": [
+            [
+              64,
+              0
+            ]
+          ],
+          "original_conversion_capacity0": 0.03800717620845394,
+          "treatment_conversion_capacity0": 1.273957663511743,
+          "source_store_capacity0": 1.273957663511743,
+          "genotype_batch_exact": true,
+          "source_local_index": 64
+        },
+        "metabolism_locality": {
+          "genotype_full_exact": true,
+          "non_source_energy_exact_post_metabolism": true,
+          "non_source_store_exact_post_metabolism": true,
+          "non_source_converted_exact": true,
+          "non_source_decayed_exact": true,
+          "source_other_channels_converted_exact": true,
+          "source_other_channels_store_exact": true,
+          "source_control_converted0": 0.03800717620845394,
+          "source_treatment_converted0": 1.27395761013031,
+          "source_converted0_gain": 1.235950433921856,
+          "source_control_energy_post_metabolism": 0.909823477268219,
+          "source_treatment_energy_post_metabolism": 2.1457738876342773,
+          "source_energy_gain_post_metabolism": 1.2359504103660583
+        },
+        "fixture_control_source_store_pre_metabolism0": 1.27395761013031,
+        "fixture_treatment_source_store_pre_metabolism0": 1.27395761013031,
+        "common_scout_source_converted0": 0.0
+      },
+      "common_arm": "intact-lifetime-plasticity",
+      "fresh_scientific_run": false,
+      "controlled_fixture_used_for_cut_exercise": true,
+      "controlled_fixture_natural_support_claim": false
+    },
+    {
+      "seed": 5205,
+      "phase_step_calls_common": 192,
+      "source_entity_id": 65,
+      "source_phase": 14,
+      "source_static_at_birth": {
+        "resource_store_capacity": [
+          1.1117826570993816,
+          1.0391224206402652,
+          0.9342331452976462,
+          1.0368685940109692
+        ],
+        "resource_conversion_capacity": [
+          0.041416226578295266,
+          0.03868840098253127,
+          0.04563812757846885,
+          0.04656569797053324
+        ],
+        "birth_energy": 0.8775495886802673,
+        "birth_store": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "branch": {
+        "checkpoint_tick": 14,
+        "checkpoint_state_sha256": "9a44767201e686d061d41670ce7fdc0444bb6361445aec4a5a8c576240308695",
+        "continuation_comparator_excludes_only_env_d_observer_accounting": true,
+        "source_entity_id": 65,
+        "source_world_row_at_checkpoint": 64,
+        "source_static_at_checkpoint": {
+          "resource_store_capacity": [
+            1.1117826570993816,
+            1.0391224206402652,
+            0.9342331452976462,
+            1.0368685940109692
+          ],
+          "resource_conversion_capacity": [
+            0.041416226578295266,
+            0.03868840098253127,
+            0.04563812757846885,
+            0.04656569797053324
+          ],
+          "birth_energy": 0.8775495886802673,
+          "birth_store": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "common_to_P_prestate_exact": true,
+        "common_to_P_prestate_leaf_count": 4514,
+        "FC_FT_prestate_exact_before_fixture": true,
+        "FC_FT_prestate_exact_after_fixture": true,
+        "production_replay_poststep_exact": true,
+        "production_replay_leaf_count": 4567,
+        "production_replay_first_mismatch": null,
+        "fixture": {
+          "source_entity_id": 65,
+          "world_row": 64,
+          "before_store0": 0.0,
+          "fixture_store0": 1.1117826700210571,
+          "inherited_store_capacity0": 1.1117826570993816,
+          "inherited_conversion_capacity0": 0.041416226578295266,
+          "fixture_reads_outcome_or_threshold": false,
+          "fixture_natural_support_claim": false
+        },
+        "P_cut_audit": {
+          "treatment": false,
+          "boundary_calls": 1,
+          "phenotype_calls": 0,
+          "source_match_count": 0,
+          "changed_capacity_coordinates": [],
+          "original_conversion_capacity0": null,
+          "treatment_conversion_capacity0": null,
+          "source_store_capacity0": null,
+          "genotype_batch_exact": null,
+          "source_local_index": null
+        },
+        "FC_cut_audit": {
+          "treatment": false,
+          "boundary_calls": 1,
+          "phenotype_calls": 0,
+          "source_match_count": 0,
+          "changed_capacity_coordinates": [],
+          "original_conversion_capacity0": null,
+          "treatment_conversion_capacity0": null,
+          "source_store_capacity0": null,
+          "genotype_batch_exact": null,
+          "source_local_index": null
+        },
+        "FT_cut_audit": {
+          "treatment": true,
+          "boundary_calls": 1,
+          "phenotype_calls": 1,
+          "source_match_count": 1,
+          "changed_capacity_coordinates": [
+            [
+              64,
+              0
+            ]
+          ],
+          "original_conversion_capacity0": 0.041416226578295266,
+          "treatment_conversion_capacity0": 1.1117826570993816,
+          "source_store_capacity0": 1.1117826570993816,
+          "genotype_batch_exact": true,
+          "source_local_index": 64
+        },
+        "metabolism_locality": {
+          "genotype_full_exact": true,
+          "non_source_energy_exact_post_metabolism": true,
+          "non_source_store_exact_post_metabolism": true,
+          "non_source_converted_exact": true,
+          "non_source_decayed_exact": true,
+          "source_other_channels_converted_exact": true,
+          "source_other_channels_store_exact": true,
+          "source_control_converted0": 0.041416226578295266,
+          "source_treatment_converted0": 1.1117826570993816,
+          "source_converted0_gain": 1.0703664305210863,
+          "source_control_energy_post_metabolism": 0.9189658164978027,
+          "source_treatment_energy_post_metabolism": 1.9893321990966797,
+          "source_energy_gain_post_metabolism": 1.070366382598877
+        },
+        "fixture_control_source_store_pre_metabolism0": 1.1117826700210571,
+        "fixture_treatment_source_store_pre_metabolism0": 1.1117826700210571,
+        "common_scout_source_converted0": 0.0
+      },
+      "common_arm": "intact-lifetime-plasticity",
+      "fresh_scientific_run": false,
+      "controlled_fixture_used_for_cut_exercise": true,
+      "controlled_fixture_natural_support_claim": false
+    }
+  ],
+  "mechanical_contracts": {
+    "documented_env_d_diagnostic_accounting_excluded_from_continuation_exact": true,
+    "both_common_to_P_prestate_exact": true,
+    "both_fixture_branch_prestate_exact_before_fixture": true,
+    "both_fixture_branch_prestate_exact_after_identical_fixture": true,
+    "both_production_replay_poststep_exact": true,
+    "fixture_is_same_source_store_capacity": true,
+    "fixture_does_not_read_outcome_or_threshold": true,
+    "P_and_FC_do_not_use_cut": true,
+    "FT_cut_expression_once": true,
+    "FT_genotype_batch_exact": true,
+    "FT_changes_only_source_local_channel0_capacity": true,
+    "FT_cap_equals_same_source_store_capacity": true,
+    "FT_cap_exceeds_production_cap": true,
+    "non_source_energy_exact_at_post_metabolism": true,
+    "non_source_store_exact_at_post_metabolism": true,
+    "non_source_converted_exact": true,
+    "non_source_decayed_exact": true,
+    "source_other_channels_converted_exact": true,
+    "source_other_channels_store_exact": true,
+    "source_channel0_conversion_increases_under_fixture": true,
+    "source_energy_increases_at_post_metabolism_under_fixture": true,
+    "checkpoint_is_post_birth_before_next_step": true,
+    "common_production_config_same_in_all_branches": true,
+    "treatment_specific_rng_draws_zero": true,
+    "fresh_scientific_runs_zero": true,
+    "formal_panel_not_authorized": true,
+    "shared_runtime_change_zero": true
+  },
+  "mechanical_contract_passed": 27,
+  "mechanical_contract_total": 27,
+  "natural_development_support_boundary": "5204/5205 retain zero natural channel0 saturation; the identical bounded source-store fixture exists only to exercise expression-cut mechanics and is not natural support.",
+  "classification": "SOURCE_LOCAL_CONVERSION_CAP_EXPRESSION_CUT_COMMON_PREHISTORY_MECHANICALLY_VALID_FORMAL_DESIGN_INFORMATION_VALUE_NEXT",
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_INFORMATION_VALUE_SOURCE_FIRST",
+  "fresh_scientific_runs": 0,
+  "formal_panel_authorized": false,
+  "intervention_authorized": false,
+  "shared_runtime_change": false,
+  "source_file_sha256": {
+    "v0719_review": "6dfc511b837f0e815b201f8c7108679fd8da6c7d079deed40ec949fad45f7a12",
+    "v0712_preflight": "c5121f28b627776c94f9b276f3a21bfae7ae71a6d12c8282f32fbcaa16304608",
+    "resource_metabolism": "4bd7ff2e74b6279f0804d247e7355acb6b1d32bc688bcf489e04624085900005",
+    "runtime_sim": "11bd9aee39f0e9b917654684007eedda7f986d65682d7193dd42ea9a3a4c88bd",
+    "f1": "56a7d2665b7d44bdf04786542aeccb28f541fe5d65119de70ea16758ef27c417"
+  },
+  "canonical_sha256": "aaceb466e1e1220d414cc3d7edc1197085e825425f8006d74c4a3d308d74dde3"
+}

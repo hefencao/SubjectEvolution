@@ -24353,6 +24353,54 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-TEMPORAL-COMPETITION-REVIEW"
       ],
       "claim_boundary": "Zero-Simulation causal-control selection only. It selects a development mechanical assay, not a production capacity change, formal effect, environment/cost intervention, Knowledge utility, Selection or V7 claim."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-EXPRESSION-CUT-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_EXPRESSION_CUT_COMMON_PREHISTORY",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "SOURCE_LOCAL_CONVERSION_CAP_EXPRESSION_CUT_COMMON_PREHISTORY_MECHANICALLY_VALID",
+      "source_doc": "docs/迭代/v0.720_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_expression_cut_common_prehistory机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 384,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "aaceb466e1e1220d414cc3d7edc1197085e825425f8006d74c4a3d308d74dde3",
+        "source_fact_passed": 8,
+        "source_fact_total": 8,
+        "mechanical_contract_passed": 27,
+        "mechanical_contract_total": 27,
+        "development_seeds": [
+          5204,
+          5205
+        ],
+        "natural_saturation_support_zero": true,
+        "controlled_fixture_natural_support_claim": false,
+        "checkpoint_continuation_exact": true,
+        "production_next_step_replay_exact": true,
+        "diagnostic_accounting_exclusion": "ENV-D observation accounting only",
+        "cut_capacity_coordinate_source_channel0_only": true,
+        "non_source_post_metabolism_exact": true,
+        "fixture_converted0_gains": [
+          1.235950433921856,
+          1.0703664305210863
+        ],
+        "fresh_scientific_runs": 0,
+        "formal_panel_authorized": false,
+        "intervention_authorized": false,
+        "shared_runtime_change": false,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_INFORMATION_VALUE_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.720_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_expression_cut_common_prehistory机械预检.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_expression_cut_common_prehistory_preflight_v1/README.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_expression_cut_common_prehistory_preflight_v1/preflight.py",
+        "studies/knowledge_first_newborn_energy_conversion_cap_expression_cut_common_prehistory_preflight_v1/preflight.json",
+        "studies/knowledge_first_newborn_energy_conversion_cap_expression_cut_common_prehistory_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RATE-BALANCE-CAUSAL-ASSAY-INFORMATION-VALUE"
+      ],
+      "claim_boundary": "Development mechanical evidence only. Natural5204/5205 do not exercise saturation; the identical bounded raw-store fixture proves cut source-locality and expression mechanics only. No natural effect, production capacity change, Knowledge utility, Selection or V7 is qualified."
     }
   ]
 }

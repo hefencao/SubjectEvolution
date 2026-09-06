@@ -7852,6 +7852,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RATE-BALANCE-CAUSAL-ASSAY-INFORMATION-VALUE"
       ],
       "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_EXPRESSION_CUT_COMMON_PREHISTORY"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-EXPRESSION-CUT-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_EXPRESSION_CUT_COMMON_PREHISTORY",
+      "status": "ACCEPT_SOURCE_LOCAL_CONVERSION_CAP_CUT_MECHANICS_FORMAL_DESIGN_INFORMATION_VALUE_NEXT",
+      "source_doc": "docs/迭代/v0.720_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_expression_cut_common_prehistory机械预检.md",
+      "decision": "Accept the development mechanics: source is selected before treatment, post-birth/pre-next-metabolism checkpoint continuation and production replay are exact after excluding only documented observer-only ENV-D accounting, and the treatment changes only exact-source channel0 capacity while non-source metabolism state stays exact. Because natural5204/5205 saturation is zero, retain the identical raw-store fixture as mechanical-only coverage and do not call it natural support. Review birth-onset ITT versus first-natural-saturation dynamic-regime information value before any fresh/preregistration.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-EXPRESSION-CUT-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_INFORMATION_VALUE_SOURCE_FIRST"
     }
   ]
 }
