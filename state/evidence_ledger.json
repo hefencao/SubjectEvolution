@@ -21303,6 +21303,50 @@
       "P2_file_sha256": "77adf38e42fe9742602eba4f5742a5ef254dbabda586ddd114d1906dc809e4d7",
       "status_file_sha256": "d5fe48e77a2aa2e11ca0324f9d15b98b53a0177a65caa4501e3af0918587c134",
       "raw_tree_digest": "785aabef1a72a304fb078bc391119c375b2a1b0f50c436265fe504be6900fb03"
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-STRUCTURAL-SUPPLY-ASSESSMENT",
+      "experiment_id": "ASSESS_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "status": "STRUCTURAL_SUPPLY_OBSERVED_BOTH_PANELS_DOWNSTREAM_BREADTH_READY",
+      "source_doc": "docs/迭代/v0.645_post_86d_natural_epistemic_readback_structural_supply正式评估.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "target_canonical_sha256": "1cff451e21c6e3e94b1bbe901e63a6df8d850925c100440dd79664538d0ef4d4",
+        "assessment_canonical_sha256": "5beb33bfba8af199609963c14ce59e01032ba82c1399a761a8d048112ed2f4ab",
+        "assessor_source_sha256": "9848bcfc15c2e023cccbebf5ceec2d0b5573d1d4efb74e69970cc1d40931d432",
+        "validity": true,
+        "P1_source_support_count": 25,
+        "P2_source_support_count": 20,
+        "aggregate_source_support_count": 45,
+        "aggregate_independent_source_count": 64,
+        "aggregate_total_joint_descendants": 142,
+        "downstream_source_support_floor_per_panel": 8,
+        "structural_supply_observed": true,
+        "downstream_runtime_request_breadth_ready": true,
+        "runtime_request_qualification": false,
+        "older_content_opportunity_qualification": false,
+        "content_hit_qualification": false,
+        "knowledge_utility_qualification": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_QUALIFICATION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.645_post_86d_natural_epistemic_readback_structural_supply正式评估.md",
+        "studies/knowledge_epistemic_readback_natural_structural_supply_v1/assessor.py",
+        "studies/knowledge_epistemic_readback_natural_structural_supply_v1/test_assessor.py",
+        "/home/unkloser/projects/SubjectEvolution-results/knowledge_epistemic_readback_natural_structural_supply_v1/assessment.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-STRUCTURAL-SUPPLY-RAW-EXECUTION"
+      ],
+      "claim_boundary": "Qualifies only fresh ordinary-birth heritable query+request structural supply and source breadth for a later runtime-request assay. It does not qualify runtime threshold crossing, older-content opportunity, hit, causal information use, net utility, fitness, Selection or V7.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_epistemic_readback_natural_structural_supply_v1",
+      "assessment_file_sha256": "a76c1ef1deab7f4ad7945d4c1dce29ef6213d776c4fd953ccc2e0556df8f8e9d",
+      "assessment_canonical_sha256": "5beb33bfba8af199609963c14ce59e01032ba82c1399a761a8d048112ed2f4ab"
     }
   ]
 }

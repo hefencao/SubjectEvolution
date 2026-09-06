@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY",
+  "active_experiment_id": "ASSESS_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY",
   "next_experiment_ids": [
-    "ASSESS_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
+    "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_QUALIFICATION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -40183,15 +40183,17 @@
     {
       "id": "ASSESS_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY",
       "type": "FORMAL_ASSESSMENT",
-      "status": "PENDING_RAW_ONLY_STRUCTURAL_SUPPLY_ASSESSMENT",
+      "status": "COMPLETE_STRUCTURAL_SUPPLY_OBSERVED_BOTH_PANELS_DOWNSTREAM_BREADTH_READY_RUNTIME_REQUEST_REVIEW_NEXT",
       "evidence_class": "FORMAL_ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Assess the immutable650xxx P1/P2 raw structural-supply root under the v0.643 frozen source-level rules without rerunning raw or changing thresholds.",
       "parent_experiment_id": "EXECUTE_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY",
-      "source_doc": "docs/迭代/v0.644_post_86d_natural_epistemic_readback_structural_supply_raw执行.md",
+      "source_doc": "docs/迭代/v0.645_post_86d_natural_epistemic_readback_structural_supply正式评估.md",
       "context_docs": [
+        "docs/迭代/v0.645_post_86d_natural_epistemic_readback_structural_supply正式评估.md",
         "docs/迭代/v0.644_post_86d_natural_epistemic_readback_structural_supply_raw执行.md",
-        "docs/迭代/v0.643_post_86d_natural_epistemic_readback_structural_supply预注册.md"
+        "docs/迭代/v0.643_post_86d_natural_epistemic_readback_structural_supply预注册.md",
+        "studies/knowledge_epistemic_readback_natural_structural_supply_v1/assessor.py"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -40202,21 +40204,78 @@
       ],
       "protocol": {
         "raw_only": true,
+        "formal_assessment_invocation_count": 1,
         "raw_rerun_allowed": false,
         "target_canonical_sha256": "1cff451e21c6e3e94b1bbe901e63a6df8d850925c100440dd79664538d0ef4d4",
-        "P1_canonical_sha256": "43b6562a6ac46dad50504beb3cd15668874cc405a2b43544580135435552f2c2",
-        "P2_canonical_sha256": "5a2bb10f59dd422163cbec4a7a92757906825c7aac72e931f6f2c8a547e0ab8f",
-        "source_level_readiness_floor_per_panel": 8,
+        "assessment_canonical_sha256": "5beb33bfba8af199609963c14ce59e01032ba82c1399a761a8d048112ed2f4ab",
+        "assessment_file_sha256": "a76c1ef1deab7f4ad7945d4c1dce29ef6213d776c4fd953ccc2e0556df8f8e9d",
+        "assessor_source_sha256": "9848bcfc15c2e023cccbebf5ceec2d0b5573d1d4efb74e69970cc1d40931d432",
+        "validity": true,
         "minimum_positive_required_for_valid_execution": 0,
-        "shared_runtime_change": false,
+        "source_level_readiness_floor_per_panel": 8,
+        "P1_source_support_count": 25,
+        "P2_source_support_count": 20,
+        "aggregate_source_support_count": 45,
+        "aggregate_independent_source_count": 64,
+        "aggregate_total_joint_descendants": 142,
+        "structural_supply_observed": true,
+        "downstream_runtime_request_breadth_ready": true,
+        "runtime_request_qualification": false,
+        "older_content_opportunity_qualification": false,
+        "content_hit_qualification": false,
+        "knowledge_utility_qualification": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-STRUCTURAL-SUPPLY-RAW-EXECUTION"
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-STRUCTURAL-SUPPLY-RAW-EXECUTION",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-STRUCTURAL-SUPPLY-ASSESSMENT"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Independent raw-only assessment is valid and classifies STRUCTURAL_SUPPLY_OBSERVED_BOTH_PANELS_DOWNSTREAM_BREADTH_READY. P1 supports25/32 sources and P2 supports20/32 against the frozen8/32 downstream breadth floor; aggregate45/64 sources and142 joint descendants. This qualifies ordinary-birth heritable query+request structural supply only. Runtime threshold crossing, older-content opportunity, hit, utility, Selection and V7 remain unqualified.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_QUALIFICATION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_QUALIFICATION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_RUNTIME_REQUEST_QUALIFICATION_SOURCE_FIRST_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Determine the minimum unbiased way to qualify natural runtime request formation from structurally-capable readback graphs before older-content opportunity, hit or utility assays.",
+      "parent_experiment_id": "ASSESS_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY",
+      "source_doc": "docs/迭代/v0.645_post_86d_natural_epistemic_readback_structural_supply正式评估.md",
+      "context_docs": [
+        "docs/迭代/v0.645_post_86d_natural_epistemic_readback_structural_supply正式评估.md",
+        "docs/迭代/v0.643_post_86d_natural_epistemic_readback_structural_supply预注册.md",
+        "src/se/subject_vm/epistemic_readback.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "src/se/runtime/subject_vm_epistemic_readback.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Source-first/zero-fresh review first; do not rerun650xxx structural supply.",
+        "Do not equate structural request_gate presence with runtime threshold crossing.",
+        "Do not choose sources by future request/hit or seed query/content semantics.",
+        "Do not require older-content opportunity in the same first runtime-request qualification unless source review proves it is necessary for observability.",
+        "Do not tune0.5 request threshold,0.8 similarity threshold or mutation rates from structural-supply outcomes."
+      ],
+      "protocol": {
+        "source_first": true,
+        "fresh_execution_authorized": false,
+        "shared_runtime_change": false,
+        "runtime_request_qualification": false,
+        "knowledge_utility_qualification": false,
+        "selection_qualification": false,
+        "V7_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-STRUCTURAL-SUPPLY-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending independent raw-only assessment; no raw rerun allowed.",
+      "result_summary": "Pending source-first review after structural supply qualified; no runtime-request experiment authorized yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

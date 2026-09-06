@@ -4,17 +4,13 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前执行摘要。稳定治理锚点：`SG-11G4 / 12b18282`。
 
 ## 1. 当前主任务
-`EXECUTE_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY` raw已完成并永久consumed。650xxx的64个independent seeds、6144 trajectories、18,432 fixed ordinary-birth exposures全部执行；Simulation/world outcome/fitness/Selection input均为0/false。
+`ASSESS_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY` 已完成，classification=`STRUCTURAL_SUPPLY_OBSERVED_BOTH_PANELS_DOWNSTREAM_BREADTH_READY`，validity=true。P1 **25/32**、P2 **20/32** independent sources有query+request joint descendants，均超过预注册8/32 downstream breadth floor；aggregate **45/64 sources、142 joint descendants**。
 
-## 2. raw结果与边界
-- P1：**25/32 source support，91 joint descendants**；P2：**20/32，51**。
-- raw合计45/64 supported sources、142 joint descendants；g1/g2/g3 joint分别19/43/80。
-- 两个panel canonical hash均已重算一致；raw tree digest `785aabef1a72a304fb078bc391119c375b2a1b0f50c436265fe504be6900fb03`。
-- 执行前发现冻结薄CLI共享root的机械bug，因此未修改frozen source，而是在一次进程中直接调用冻结`audit_panel(P1/P2)`各一次；fresh target没有第二次消费。
-- 本单元仍是raw closeout，不把25/32、20/32解释为runtime request或utility。
+## 2. 当前科学含义
+- ordinary-birth heritable readback structural supply已经资格化；现有generic ecological `0.01 outer / 0.65 field / 0.25 gate std` 不需要先加memory-specific mutation rate。
+- 650xxx raw永久consumed，禁止rerun。
+- structural `request_gate != 0` **不等于** production runtime request；真实request仍依赖运行态 `abs(sum(node_state*request_gate)) >= 0.5`。
+- older-content opportunity、content hit、causal information effect、net utility、fitness、Selection、V7仍未资格化。
 
 ## 3. 下一动作
-唯一P0：`ASSESS_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY`。只读既有immutable P1/P2，应用v0.643冻结规则：valid execution minimum positive=0；8/32 per panel仅判断是否具备下一runtime-request panel的source breadth。raw禁止rerun。
-
-## 4. 后续仍未资格化
-runtime request threshold crossing、older-content opportunity、content hit、causal information effect、含成本net utility、fitness、Selection、V7全部继续HOLD。
+唯一P0：`REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_QUALIFICATION_SOURCE_FIRST`。先source-first检查现有activation/reporting能否无偏记录 `structural capability -> state-active projection -> threshold crossing`；禁止按future request/hit选source，禁止人为构造正确query，禁止调0.5/0.8或mutation rate。

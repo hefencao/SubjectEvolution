@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_NATURAL_READBACK_STRUCTURAL_SUPPLY_RAW_COMPLETE_ASSESSMENT_NEXT",
+      "status": "ACTIVE_NATURAL_READBACK_STRUCTURAL_SUPPLY_QUALIFIED_RUNTIME_REQUEST_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "ASSESS_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
+        "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_QUALIFICATION_SOURCE_FIRST"
       ],
-      "note": "v0.644 raw650xxx is complete/consumed: both32-source panels and all18,432 ordinary-birth exposures finished with no world/fitness/Selection input. Raw support is25/32 and20/32, but formal structural-supply qualification remains a separate assessment; runtime request/hit/utility remain unqualified."
+      "note": "v0.645 validates fresh650xxx and qualifies ordinary-birth heritable query+request structural supply:25/32 and20/32 sources support, both above8/32. Structural supply is no longer the next bottleneck; runtime activation threshold crossing is still unqualified and must be reviewed separately."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "ASSESS_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
+    "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_QUALIFICATION_SOURCE_FIRST"
   ],
-  "note": "v0.644 closes the single-use fresh650xxx raw structural-supply root. Do not rerun. Assess only the existing P1/P2 payloads against the v0.643 frozen source-level rules before proceeding to runtime request qualification."
+  "note": "Natural later-readback qualification has crossed the structural-supply layer. Next is source-first runtime request formation, not mutation tuning or utility/Selection.650xxx raw is immutable and must never rerun."
 }
