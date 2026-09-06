@@ -8149,6 +8149,17 @@
         "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OPPORTUNITY-OBSERVER-PREFLIGHT"
       ],
       "next_p0": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_INFORMATION_VALUE"
+    },
+    {
+      "id": "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-INFORMATION-VALUE",
+      "experiment_id": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_INFORMATION_VALUE",
+      "status": "SELECT_ONE_BOUNDED_ALL32_PASSIVE_REPLAY_PANEL_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.748_generic_first_newborn_channel0_harvest_observer_information_value_source-first审查.md",
+      "decision": "Select one all32 exact frozen-T passive observer replay because its opportunity/preference/draw/storage decomposition changes the next owner-level architecture review. First preflight and freeze the exact existing cohort; no fresh, replacement, horizon extension or intervention. After raw assessment, hard-stop: choose one source/mechanism review branch or pause generic lifecycle; do not automatically design deeper attribution.",
+      "evidence_ids": [
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-INFORMATION-VALUE"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
     }
   ]
 }

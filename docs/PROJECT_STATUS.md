@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.747 已完成 v0.746 允许的 bounded mechanical closeout：在两个已消费 frozen-T case（66100103/66100107）上，passive resolver observer **2/2 exact rebuild 24-step T**，捕获8个真实source HARVEST event，14/14 source facts 与12/12 mechanical contracts通过；keyed draw可逐event重建selected channel/unconstrained request，request+storage、whole-tick store与realized-energy closure成立。这里只资格化observer wiring，**scientific all32 runs=0**。下一 P0 强制为 `REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_INFORMATION_VALUE`；在0 Simulation下决定是否值得读取32-source distribution，禁止因机械可行就自动继续。
+v0.748 zero-Simulation information-value review 已正式判断：只允许**一次** existing32 frozen-T passive replay。理由不是 observer 成本低，而是当前86个 other-channel HARVEST 可被分流到四类不同 owner：current-cell channel0 opportunity、contextual p0、按 `Σp0` 预期的 stochastic exclusive sampling、storage-room clipping。复用原 outcome-independent32 source identity 与24-step T；不换seed、不延长horizon、不生成fresh。下一 P0：`PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL`，仅冻结/验证pipeline；正式 scientific invocation 必须另做 target freeze。all32 assessment 后再次硬停，只能选择一个 source/mechanism review branch 或暂停 generic lifecycle，禁止自动继续更细 attribution。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.747 已机械资格化 re-homed channel0 passive resolver observer，2个consumed frozen-T case exact、8个HARVEST event wiring完整；当前硬停在 zero-Simulation information-value review，all32 scientific replay尚未授权。
+- `[MAIN-EXP]`：v0.748 已以10/10 source facts、11/11 contracts选择一次 exact existing32 frozen-T passive replay；当前仅进入panel pipeline preflight，scientific run仍未执行。assessment 后强制 route stop，不能把 generic lifecycle 再次线性下钻成无限资源诊断。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

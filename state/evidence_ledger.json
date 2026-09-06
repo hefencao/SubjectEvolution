@@ -25348,6 +25348,41 @@
         "EVID-SUBJECT-NATURAL-READBACK-GENERATIONAL-DEPTH-ROUTE-ALIGNMENT"
       ],
       "claim_boundary": "Mechanical qualification only on two already-consumed frozen-T cases. The8 observed events prove observer expressiveness/wiring, not population prevalence. No Knowledge/readback causal claim, all32 replay, fresh supply, environment/resource/policy change, Selection or V7 authority."
+    },
+    {
+      "id": "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-INFORMATION-VALUE",
+      "experiment_id": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_INFORMATION_VALUE",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "ONE_BOUNDED_ALL32_FROZEN_T_PASSIVE_REPLAY_HIGH_INFORMATION_VALUE",
+      "source_doc": "docs/迭代/v0.748_generic_first_newborn_channel0_harvest_observer_information_value_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "4a10b9001d492fc63083ea9607b11c1c399f033401c64cf5daac94a459e41fa9",
+        "source_fact_passed": 10,
+        "source_fact_total": 10,
+        "review_contract_passed": 11,
+        "review_contract_total": 11,
+        "existing_source_count": 32,
+        "followup_steps": 24,
+        "one_bounded_replay_authorized": true,
+        "post_assessment_hard_stop_required": true,
+        "scientific_replay_runs": 0,
+        "candidate_fresh_runs": 0,
+        "next_component": "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.748_generic_first_newborn_channel0_harvest_observer_information_value_source-first审查.md",
+        "studies/generic_first_newborn_channel0_harvest_observer_information_value_review_v1/README.md",
+        "studies/generic_first_newborn_channel0_harvest_observer_information_value_review_v1/review.py",
+        "studies/generic_first_newborn_channel0_harvest_observer_information_value_review_v1/review.json",
+        "studies/generic_first_newborn_channel0_harvest_observer_information_value_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OPPORTUNITY-OBSERVER-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation information-value/admission review only. It authorizes one exact existing32-source frozen-T passive replay after separate pipeline preflight and target freeze; it does not itself contain scientific replay outcomes or authorize any environment/resource/policy/Knowledge/Selection/V7 intervention."
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER",
+  "active_experiment_id": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_INFORMATION_VALUE",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_INFORMATION_VALUE"
+    "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
   ],
   "experiments": [
     {
@@ -45921,15 +45921,18 @@
     {
       "id": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_INFORMATION_VALUE",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_POST_PREFLIGHT_INFORMATION_VALUE_REVIEW",
+      "status": "COMPLETE_ONE_BOUNDED_ALL32_FROZEN_T_REPLAY_SELECTED_PANEL_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "After mechanical observer qualification, compare the information value of a generic all32 replay against pausing lifecycle attribution and returning to unified cognition/Knowledge or moving directly to an independent generic lifecycle mechanism-admission review.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER",
-      "source_doc": "docs/迭代/v0.746_natural_epistemic_readback_generational_depth_diagnostic_route_alignment_source-first重审.md",
+      "source_doc": "docs/迭代/v0.748_generic_first_newborn_channel0_harvest_observer_information_value_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.746_natural_epistemic_readback_generational_depth_diagnostic_route_alignment_source-first重审.md",
-        "studies/knowledge_natural_readback_generational_depth_route_alignment_review_v1/review.json"
+        "docs/迭代/v0.748_generic_first_newborn_channel0_harvest_observer_information_value_source-first审查.md",
+        "studies/generic_first_newborn_channel0_harvest_observer_information_value_review_v1/review.json",
+        "docs/迭代/v0.747_generic_first_newborn_channel0_harvest_allocation_opportunity_observer机械预检.md",
+        "studies/generic_first_newborn_channel0_harvest_allocation_opportunity_observer_preflight_v1/preflight.json",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_panel_v1/target.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -45938,14 +45941,70 @@
         "No intervention authority."
       ],
       "protocol": {
+        "source_fact_passed": 10,
+        "source_fact_total": 10,
+        "review_contract_passed": 11,
+        "review_contract_total": 11,
+        "review_canonical_sha256": "4a10b9001d492fc63083ea9607b11c1c399f033401c64cf5daac94a459e41fa9",
         "simulation_runs": 0,
+        "scientific_replay_runs": 0,
+        "candidate_fresh_runs": 0,
+        "existing_source_count": 32,
+        "followup_steps": 24,
+        "one_bounded_replay_authorized": true,
+        "post_assessment_hard_stop_required": true,
+        "shared_runtime_change": false,
         "intervention_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NATURAL-READBACK-GENERATIONAL-DEPTH-ROUTE-ALIGNMENT"
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OPPORTUNITY-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-INFORMATION-VALUE"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending; required hard stop after mechanical preflight.",
+      "result_summary": "Zero-Simulation information-value review selects one bounded all32 frozen-T passive replay because the readout maps the unresolved86 other-channel HARVEST events into different owner reviews: current-cell opportunity, contextual preference, expected stochastic exclusive sampling, or storage-room clipping. Reuse the exact outcome-independent32 source identities and24-step T arm; no fresh, replacement or extension. Assessment must hard-stop after choosing one source/mechanism review branch or pausing generic lifecycle; no automatic deeper attribution.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_ALL32_PASSIVE_OBSERVER_PANEL_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Build and validate an exact32-source frozen-T passive observer panel pipeline from the existing outcome-independent replenishment target, without running the scientific panel.",
+      "parent_experiment_id": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_INFORMATION_VALUE",
+      "source_doc": "docs/迭代/v0.748_generic_first_newborn_channel0_harvest_observer_information_value_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.748_generic_first_newborn_channel0_harvest_observer_information_value_source-first审查.md",
+        "studies/generic_first_newborn_channel0_harvest_observer_information_value_review_v1/review.json",
+        "studies/generic_first_newborn_channel0_harvest_allocation_opportunity_observer_preflight_v1/core.py",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_panel_v1/target.json",
+        "studies/knowledge_first_newborn_post_conversion_resource_replenishment_panel_v1/run_panel.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Mechanical/validate-only only; do not execute all32 scientific replay from this node.",
+        "Reuse exact existing32 source identities; no seed replacement or horizon extension.",
+        "Observer must exact-rebuild frozen T and remain study-local/passive.",
+        "No environment/resource, movement sensing, HARVEST preference, affinity, conversion or repricing intervention.",
+        "Formal target freeze and raw execution must be separate future nodes."
+      ],
+      "protocol": {
+        "development_only": true,
+        "source_count": 32,
+        "followup_steps": 24,
+        "scientific_replay_runs": 0,
+        "candidate_fresh_runs": 0,
+        "shared_runtime_change": false,
+        "intervention_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-INFORMATION-VALUE"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending pipeline preflight; scientific all32 replay is not yet authorized for execution from this node.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

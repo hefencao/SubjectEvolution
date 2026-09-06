@@ -1,0 +1,103 @@
+{
+  "schema": "se-generic-first-newborn-channel0-harvest-observer-information-value-review-v1",
+  "source_facts": {
+    "route_review_exact": true,
+    "mechanical_preflight_exact": true,
+    "replenishment_assessment_exact": true,
+    "existing_source_target_exact": true,
+    "existing_target_is_outcome_independent_all32": true,
+    "harvest_action_and_resolver_already_pass": true,
+    "channel0_composition_is_materially_unresolved": true,
+    "observer_is_mechanically_qualified": true,
+    "observer_all32_distribution_still_unread": true,
+    "no_new_fresh_needed": true
+  },
+  "source_fact_passed": 10,
+  "source_fact_total": 10,
+  "decision_branches": {
+    "A_current_cell_opportunity_sparse": {
+      "readout": "other-channel HARVEST events frequently have channel0_immediate_opportunity<=1e-8 or very small fair-share",
+      "next_review": "SOURCE_REVIEW_GENERIC_FIRST_NEWBORN_RESOURCE_SPATIAL_OPPORTUNITY_AND_AGGREGATE_MOVEMENT_ARCHITECTURE",
+      "not_authorized": "do not increase channel0 density or sensing radius from the result"
+    },
+    "B_opportunity_present_contextual_probability_low": {
+      "readout": "channel0 opportunity is present but effective p0 remains low relative to its inherited-affinity baseline / available energy-bearing opportunity",
+      "next_review": "SOURCE_REVIEW_GENERIC_FIRST_NEWBORN_CONTEXTUAL_HARVEST_PREFERENCE_ARCHITECTURE",
+      "not_authorized": "do not reweight preference or inject energy reward from the result"
+    },
+    "C_probability_supports_channel0_realized_sampling_matches": {
+      "readout": "opportunity and p0 are present and realized channel0 selections track the sum of per-event p0; exclusive stochastic allocation is behaving as specified",
+      "next_review": "MECHANISM_ADMISSION_REVIEW_GENERIC_FIRST_NEWBORN_EXCLUSIVE_HARVEST_ALLOCATION_VS_BODY_ENERGY_REQUIREMENT",
+      "not_authorized": "do not replace stochastic exclusive allocation directly"
+    },
+    "D_storage_room_binds": {
+      "readout": "counterfactual channel0 request is materially clipped by raw_harvest_storage_room0",
+      "next_review": "SOURCE_REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_STORAGE_ROOM_AND_ASSIMILATION_CAPACITY_ARCHITECTURE",
+      "not_authorized": "do not increase capacity or affinity directly"
+    }
+  },
+  "options": {
+    "A_run_one_all32_passive_replay": {
+      "decision": "SELECT",
+      "why": "low incremental cost, no fresh, exact existing cohort, and the readout maps the unresolved86 events into mutually different source/mechanism reviews rather than merely adding precision"
+    },
+    "B_pause_generic_lifecycle_now_return_to_unified_cognition": {
+      "decision": "DEFER_UNTIL_ONE_REPLAY_ASSESSMENT",
+      "why": "route drift is already corrected, but the generic0/64 descendant bottleneck is project-wide and one already-qualified replay can close a material owner-localization confound without opening intervention"
+    },
+    "C_enter_generic_mechanism_admission_now": {
+      "decision": "REJECT_PREMATURE_OWNER_NOT_LOCALIZED",
+      "why": "environment/movement opportunity, contextual preference, exclusive sampling and storage remain observationally mixed at population level"
+    },
+    "D_continue_attribution_after_replay_automatically": {
+      "decision": "REJECT_HARD_STOP_AFTER_ASSESSMENT",
+      "why": "the route review exists specifically to prevent an unbounded physiology/resource funnel"
+    }
+  },
+  "selected_replay_contract": {
+    "cohort": "reuse exact existing outcome-independent32 frozen-T source identities; no replacement, extension or new fresh",
+    "arm": "T_ONLY_CONVERSION_CAP_REMOVAL exact frozen reconstruction with passive resolver observer",
+    "primary_event_denominator": "all real source HARVEST events in the same24-step frozen T follow-up; retain all32 source reporting",
+    "primary_readouts": [
+      "channel0_immediate_opportunity positive/zero and distribution",
+      "same-cell channel0 fair-share distribution",
+      "effective channel0 preference probability p0",
+      "inherited-affinity baseline channel0 probability and contextual p0 delta",
+      "sum(p0) expected channel0 selections vs realized selected_channel0",
+      "selected-other events with positive channel0 opportunity",
+      "channel0 counterfactual request clipped by storage room",
+      "actual gathered channel0 positive"
+    ],
+    "group_reporting": [
+      "all32",
+      "P1/P2",
+      "gross-insufficient25 support",
+      "gross-sufficient5 support"
+    ],
+    "interpretation_boundary": "descriptive/attribution readout only; no environment, movement, preference, affinity, conversion, pricing, Knowledge, Selection or V7 intervention",
+    "post_assessment_hard_stop": "assessment may choose only one source/mechanism review branch or pause generic lifecycle; no automatic deeper observer panel"
+  },
+  "review_contracts": {
+    "zero_simulation_information_value_review": true,
+    "existing32_identity_only": true,
+    "no_new_fresh": true,
+    "no_seed_replacement": true,
+    "no_horizon_extension": true,
+    "no_environment_or_policy_intervention": true,
+    "scientific_replay_not_yet_run": true,
+    "mechanism_admission_not_yet_authorized": true,
+    "knowledge_readback_not_reopened_by_this_replay": true,
+    "post_assessment_hard_stop_required": true,
+    "selection_v7_hold": true
+  },
+  "review_contract_passed": 11,
+  "review_contract_total": 11,
+  "classification": "ONE_BOUNDED_ALL32_FROZEN_T_PASSIVE_REPLAY_HIGH_INFORMATION_VALUE_NO_FRESH_NO_INTERVENTION_POST_ASSESSMENT_ROUTE_STOP_REQUIRED",
+  "next_component": "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
+  "simulation_runs": 0,
+  "scientific_replay_runs": 0,
+  "candidate_fresh_runs": 0,
+  "shared_runtime_change": false,
+  "intervention_authorized": false,
+  "canonical_sha256": "4a10b9001d492fc63083ea9607b11c1c399f033401c64cf5daac94a459e41fa9"
+}
