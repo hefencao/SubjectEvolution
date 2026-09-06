@@ -40544,17 +40544,21 @@
     {
       "id": "REPAIR_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE",
       "type": "SHARED_ENGINEERING_IMPLEMENTATION",
-      "status": "PENDING_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR_WITH_INDEPENDENT_EPISTEMIC_DIAGNOSTIC_BLOCKER_REVIEWED",
+      "status": "COMPLETE_0_289_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_FULL_VALIDATED_ENGINEERING_ACCEPTED_PROMOTION_DEFERRED_SECOND_REPAIR",
       "evidence_class": "ENGINEERING_IMPLEMENTATION",
       "new_mechanism": false,
       "purpose": "Implement the admitted generic SubjectVM ObjectiveItem dead-target invalidation in the existing death transaction without changing scientific semantics.",
       "parent_experiment_id": "REVIEW_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.650_subject_vm_objective_item_dead_target_lifecycle_repair_source-first审查.md",
+      "source_doc": "docs/迭代/v0.652_subject_vm_objective_item_dead_target_lifecycle工程修复checkpoint.md",
       "context_docs": [
+        "docs/迭代/v0.652_subject_vm_objective_item_dead_target_lifecycle工程修复checkpoint.md",
         "docs/迭代/v0.650_subject_vm_objective_item_dead_target_lifecycle_repair_source-first审查.md",
+        "docs/迭代/v0.651_epistemic_legacy_cultural_root_diagnostic_namespace_source-first审查.md",
+        "studies/runtime_objective_item_dead_target_lifecycle_repair_v1/postrepair_baseline_5201.json",
+        "studies/runtime_objective_item_dead_target_lifecycle_repair_v1/full_validation.json",
+        "studies/runtime_objective_item_dead_target_lifecycle_repair_v1/full_test_report.json",
         "src/se/subject_vm/entity_relation_working_set.py",
-        "src/se/subject_vm/runtime.py",
-        "tests/test_subject_vm_entity_relation_working_set.py"
+        "src/se/subject_vm/runtime.py"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -40570,22 +40574,40 @@
         "engineering_version_to": "0.289.0",
         "checkpoint_schema_change": false,
         "storage_schema_change": false,
-        "implementation_complete": false,
+        "implementation_complete": true,
         "bounded_full_required": true,
-        "bounded_full_complete": false,
-        "bounded_full_passed": false,
+        "bounded_full_complete": true,
+        "bounded_full_passed": true,
         "fresh_scientific_runs": 0,
         "selection_qualification": false,
-        "V7_authorized": false
+        "V7_authorized": false,
+        "focused_validation_complete": true,
+        "focused_owner_runtime_tests_passed": 2,
+        "working_set_file_tests_passed": 15,
+        "postrepair_baseline_f1_complete": true,
+        "postrepair_baseline_f1_phase_steps": 192,
+        "accepted": true,
+        "main_promoted": false,
+        "final_full_baseline": "c7a717c8cdc2",
+        "final_full_source_tree_sha256": "5a780645873464d7436454ca79b6751e99b3ebffe716264a19f169363d9e53ae",
+        "final_full_core_file_count": 297,
+        "final_full_shard_count": 5,
+        "final_full_planned_batch_count": 63,
+        "final_full_completed_batch_count": 63,
+        "final_full_failed_batch_count": 0,
+        "final_full_timeout_count": 0
       },
       "evidence_ids": [
-        "EVID-SUBJECT-VM-OBJECTIVE-ITEM-DEAD-TARGET-LIFECYCLE-REPAIR-REVIEW"
+        "EVID-SUBJECT-VM-OBJECTIVE-ITEM-DEAD-TARGET-LIFECYCLE-REPAIR-REVIEW",
+        "EVID-SUBJECT-VM-OBJECTIVE-ITEM-DEAD-TARGET-LIFECYCLE-REPAIR-ENGINEERING-CHECKPOINT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending shared runtime correctness repair.",
-      "development_seeds": [],
+      "result_summary": "0.289.0 owner-local stable dead-target invalidation is engineering-accepted: focused2/2, working-set15/15, baseline exact F1 seed5201 192/192, and bounded FULL 63/63 batches over297 core files/5 shards complete+passed with 0 failed/timeout. Main promotion is intentionally deferred because the independently reviewed catalog-empty epistemic legacy-root diagnostic repair remains next; composed F1 and the runtime-request pipeline must be revalidated on the combined0.290.0 tree.",
+      "development_seeds": [
+        5201
+      ],
       "next_experiment_ids": [
-        "REVIEW_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE_SOURCE_FIRST"
+        "REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE"
       ]
     },
     {

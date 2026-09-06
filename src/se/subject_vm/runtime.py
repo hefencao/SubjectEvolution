@@ -4589,6 +4589,9 @@ class SubjectVMRuntime:
             self.prediction_owner.clear_rows(normalized)
         if self.entity_relation_working_set_owner is not None:
             self.entity_relation_working_set_owner.clear_rows(normalized)
+            self.entity_relation_working_set_owner.invalidate_dead_objective_item_targets(
+                entity_ids[normalized], subject_ids[normalized]
+            )
         if self.interaction_event_reception_owner is not None:
             self.interaction_event_reception_owner.release_subjects(subject_ids[normalized])
         if self.genome_organization is not None:

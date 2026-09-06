@@ -17,6 +17,8 @@ from se.subject_vm import (
     SUBJECT_VM_COGNITION_OPERATION_SCHEMA,
     SUBJECT_VM_COGNITIVE_MICROSTEP_ORDERED_BUDGET_SCHEMA,
     SUBJECT_VM_ENTITY_RELATION_WORKING_SET_INPUT_PORT_SCHEMA,
+    SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA,
+    SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH,
     SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH,
     SUBJECT_VM_OUTPUT_PORT_SCHEMA,
     SUBJECT_VM_RECALL_REQUEST_EMISSION_ORDERED_OPERATION_SCHEMA,
@@ -975,3 +977,148 @@ def test_item_continuation_keeps_address_unbound_on_invalid_entity_row() -> None
     assert bound.objective_item_reference_ids.tolist() == [int(assigned[0])]
     assert bound.objective_item_target_entity_ids.tolist() == [201]
     bound.normalized(row_count=view.row_count, token_width=int(tokens.shape[1]))
+
+
+
+def test_dead_target_invalidation_uses_exact_stable_pair_and_cascades_children() -> None:
+    alive, entity_ids, subject_ids = _world()
+    owner = SubjectVMEntityRelationWorkingSetOwner(
+        entity_capacity=3,
+        relation_capacity=1,
+        retention_ticks=8,
+        row_capacity=4,
+        objective_item_capacity=4,
+    )
+    rows = np.asarray([0], dtype=np.int32)
+    owner.initialize_rows(rows, entity_ids[:1], subject_ids[:1])
+    coordinates = np.full(
+        (1, SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH), -1, dtype=np.int16
+    )
+    values = np.zeros_like(coordinates, dtype=np.float32)
+    root = owner.record_objective_items(
+        rows=rows,
+        item_ids=np.zeros(1, dtype=np.uint64),
+        parent_item_ids=np.zeros(1, dtype=np.uint64),
+        item_kinds=np.zeros(1, dtype=np.int16),
+        target_entity_ids=np.asarray([201], dtype=np.uint64),
+        target_subject_ids=np.asarray([1201], dtype=np.uint64),
+        present=np.asarray([True]),
+        feasible=np.asarray([True]),
+        residuals=np.asarray([0.1], dtype=np.float32),
+        action_ids=np.asarray([0], dtype=np.int16),
+        argument_coordinates=coordinates,
+        argument_values=values,
+        cognition_ordinals=np.asarray([1], dtype=np.int32),
+        alive=alive,
+        world_entity_ids=entity_ids,
+        world_subject_ids=subject_ids,
+        tick=1,
+    )[0]
+    child = owner.record_objective_items(
+        rows=rows,
+        item_ids=np.zeros(1, dtype=np.uint64),
+        parent_item_ids=np.asarray([root], dtype=np.uint64),
+        item_kinds=np.zeros(1, dtype=np.int16),
+        target_entity_ids=np.asarray([301], dtype=np.uint64),
+        target_subject_ids=np.asarray([1301], dtype=np.uint64),
+        present=np.asarray([True]),
+        feasible=np.asarray([True]),
+        residuals=np.asarray([0.2], dtype=np.float32),
+        action_ids=np.asarray([1], dtype=np.int16),
+        argument_coordinates=coordinates,
+        argument_values=values,
+        cognition_ordinals=np.asarray([2], dtype=np.int32),
+        alive=alive,
+        world_entity_ids=entity_ids,
+        world_subject_ids=subject_ids,
+        tick=1,
+    )[0]
+    unrelated = owner.record_objective_items(
+        rows=rows,
+        item_ids=np.zeros(1, dtype=np.uint64),
+        parent_item_ids=np.zeros(1, dtype=np.uint64),
+        item_kinds=np.zeros(1, dtype=np.int16),
+        target_entity_ids=np.asarray([301], dtype=np.uint64),
+        target_subject_ids=np.asarray([1301], dtype=np.uint64),
+        present=np.asarray([True]),
+        feasible=np.asarray([True]),
+        residuals=np.asarray([0.3], dtype=np.float32),
+        action_ids=np.asarray([2], dtype=np.int16),
+        argument_coordinates=coordinates,
+        argument_values=values,
+        cognition_ordinals=np.asarray([3], dtype=np.int32),
+        alive=alive,
+        world_entity_ids=entity_ids,
+        world_subject_ids=subject_ids,
+        tick=1,
+    )[0]
+
+    # Same entity id but a different stable subject identity is not this death.
+    owner.invalidate_dead_objective_item_targets(
+        np.asarray([201], dtype=np.uint64), np.asarray([9999], dtype=np.uint64)
+    )
+    assert np.count_nonzero(owner.objective_item_valid[0]) == 3
+
+    owner.invalidate_dead_objective_item_targets(
+        np.asarray([201], dtype=np.uint64), np.asarray([1201], dtype=np.uint64)
+    )
+    remaining = owner.objective_item_identity[0, owner.objective_item_valid[0]]
+    assert remaining.tolist() == [int(unrelated)]
+    assert int(root) not in remaining.tolist()
+    assert int(child) not in remaining.tolist()
+    assert owner.accounting.objective_item_drops == 1
+    assert owner.accounting.objective_item_parent_drops == 1
+
+
+def test_runtime_release_deaths_invalidates_cross_owner_objective_target_before_validation() -> None:
+    base = _r2_config()
+    activation = replace(
+        base.activation,
+        input_port_schema=SUBJECT_VM_ENTITY_RELATION_OBJECTIVE_ITEM_INPUT_PORT_SCHEMA,
+        objective_item_capacity=2,
+    )
+    cfg = replace(base, activation=activation)
+    validate_subject_vm_config(cfg)
+    alive = np.asarray([True, True, True, False], dtype=bool)
+    entity_ids = np.asarray([101, 201, 301, 0], dtype=np.uint64)
+    subject_ids = np.asarray([1101, 1201, 1301, 0], dtype=np.uint64)
+    runtime = SubjectVMRuntime.initialize(
+        cfg,
+        entity_capacity=4,
+        active_rows=np.asarray([0, 1, 2], dtype=np.int32),
+        entity_ids=entity_ids,
+        subject_ids=subject_ids,
+    )
+    coordinates = np.full(
+        (1, SUBJECT_VM_OBJECTIVE_ITEM_ARGUMENT_WIDTH), -1, dtype=np.int16
+    )
+    runtime.record_objective_items(
+        rows=np.asarray([0], dtype=np.int32),
+        item_ids=np.zeros(1, dtype=np.uint64),
+        parent_item_ids=np.zeros(1, dtype=np.uint64),
+        item_kinds=np.zeros(1, dtype=np.int16),
+        target_entity_ids=np.asarray([201], dtype=np.uint64),
+        target_subject_ids=np.asarray([1201], dtype=np.uint64),
+        present=np.asarray([True]),
+        feasible=np.asarray([True]),
+        residuals=np.asarray([0.1], dtype=np.float32),
+        action_ids=np.asarray([0], dtype=np.int16),
+        argument_coordinates=coordinates,
+        argument_values=np.zeros_like(coordinates, dtype=np.float32),
+        cognition_ordinals=np.asarray([1], dtype=np.int32),
+        alive=alive,
+        world_entity_ids=entity_ids,
+        world_subject_ids=subject_ids,
+        tick=1,
+    )
+    owner = runtime.entity_relation_working_set_owner
+    assert owner is not None
+    assert np.count_nonzero(owner.objective_item_valid[0]) == 1
+
+    runtime.release_deaths(
+        np.asarray([1], dtype=np.int32), entity_ids, subject_ids
+    )
+    alive_after = alive.copy()
+    alive_after[1] = False
+    assert not np.any(owner.objective_item_valid[0])
+    runtime.validate_owners(alive_after, entity_ids, subject_ids)

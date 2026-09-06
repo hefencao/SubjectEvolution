@@ -37,7 +37,7 @@
   "next_experiment_ids": [
     "REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE"
   ],
-  "active_iteration_source": "docs/迭代/v0.642_post_86d_natural_epistemic_readback_activation_composition机械预检.md",
+  "active_iteration_source": "docs/迭代/v0.651_epistemic_legacy_cultural_root_diagnostic_namespace_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -190,15 +190,17 @@
       "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PREREGISTRATION",
       "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE",
       "REVIEW_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR_SOURCE_FIRST",
+      "REPAIR_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE",
       "REVIEW_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE_SOURCE_FIRST"
     ],
     "context_docs": [
+      "docs/迭代/v0.652_subject_vm_objective_item_dead_target_lifecycle工程修复checkpoint.md",
       "docs/迭代/v0.651_epistemic_legacy_cultural_root_diagnostic_namespace_source-first审查.md",
-      "studies/epistemic_legacy_cultural_root_diagnostic_namespace_review_v1/review.json",
-      "src/se/knowledge/diagnostics.py",
-      "src/se/knowledge/epistemic.py",
-      "src/se/knowledge/epistemic_storage.py",
-      "src/se/cfg.py"
+      "studies/runtime_objective_item_dead_target_lifecycle_repair_v1/postrepair_baseline_5201.json",
+      "src/se/subject_vm/entity_relation_working_set.py",
+      "src/se/subject_vm/runtime.py",
+      "studies/runtime_objective_item_dead_target_lifecycle_repair_v1/full_validation.json",
+      "studies/runtime_objective_item_dead_target_lifecycle_repair_v1/full_test_report.json"
     ],
     "paused_nodes": [
       {

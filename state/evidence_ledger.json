@@ -21582,6 +21582,53 @@
         "EVID-SUBJECT-VM-OBJECTIVE-ITEM-DEAD-TARGET-LIFECYCLE-REPAIR-REVIEW"
       ],
       "claim_boundary": "Source-first namespace review only. It selects a diagnostic not-applicable guard and does not change runtime, define epistemic semantic equivalence, qualify readback utility, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-OBJECTIVE-ITEM-DEAD-TARGET-LIFECYCLE-REPAIR-ENGINEERING-CHECKPOINT",
+      "experiment_id": "REPAIR_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE",
+      "evidence_class": "ENGINEERING_IMPLEMENTATION",
+      "status": "IMPLEMENTED_FULL_VALIDATED_ENGINEERING_ACCEPTED_PROMOTION_DEFERRED_SECOND_REPAIR",
+      "source_doc": "docs/迭代/v0.652_subject_vm_objective_item_dead_target_lifecycle工程修复checkpoint.md",
+      "simulation_runs": 1,
+      "simulation_step_calls": 192,
+      "formal": false,
+      "findings": {
+        "engineering_version": "0.289.0",
+        "focused_owner_runtime_tests_passed": 2,
+        "working_set_file_tests_passed": 15,
+        "postrepair_baseline_f1_complete": true,
+        "postrepair_baseline_f1_phase_steps": 192,
+        "postrepair_baseline_f1_canonical_sha256": "e7caecb3eef6554f3506c3d2dc27b3d80438931f378d1cdd06ed05c3fc3bf22e",
+        "checkpoint_schema_changed": false,
+        "storage_schema_changed": false,
+        "bounded_full_complete": true,
+        "bounded_full_passed": true,
+        "accepted": true,
+        "next_component": "REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE",
+        "main_promoted": false,
+        "final_full_baseline": "c7a717c8cdc2",
+        "final_full_source_tree_sha256": "5a780645873464d7436454ca79b6751e99b3ebffe716264a19f169363d9e53ae",
+        "final_full_core_file_count": 297,
+        "final_full_shard_count": 5,
+        "final_full_planned_batch_count": 63,
+        "final_full_completed_batch_count": 63,
+        "final_full_failed_batch_count": 0,
+        "final_full_timeout_count": 0
+      },
+      "artifacts": [
+        "docs/迭代/v0.652_subject_vm_objective_item_dead_target_lifecycle工程修复checkpoint.md",
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/runtime.py",
+        "tests/test_subject_vm_entity_relation_working_set.py",
+        "studies/runtime_objective_item_dead_target_lifecycle_repair_v1/README.md",
+        "studies/runtime_objective_item_dead_target_lifecycle_repair_v1/postrepair_baseline_5201.json",
+        "studies/runtime_objective_item_dead_target_lifecycle_repair_v1/full_validation.json",
+        "studies/runtime_objective_item_dead_target_lifecycle_repair_v1/full_test_report.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-VM-OBJECTIVE-ITEM-DEAD-TARGET-LIFECYCLE-REPAIR-REVIEW"
+      ],
+      "claim_boundary": "Engineering correctness acceptance for the generic dead-target lifecycle repair only. Main promotion remains deferred until the independently reviewed epistemic diagnostic namespace repair closes and the combined tree passes composed/pipeline replay plus its own FULL; no runtime-request, utility, Selection or V7 claim is made."
     }
   ]
 }

@@ -7104,6 +7104,17 @@
         "EVID-EPISTEMIC-LEGACY-CULTURAL-ROOT-DIAGNOSTIC-NAMESPACE-REVIEW"
       ],
       "next_p0": "REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-OBJECTIVE-ITEM-DEAD-TARGET-LIFECYCLE-REPAIR-ENGINEERING-CHECKPOINT",
+      "experiment_id": "REPAIR_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE",
+      "status": "ACCEPT_REPAIR_CORRECTNESS_HOLD_MAIN_PROMOTION_SECOND_REPAIR_REQUIRED",
+      "source_doc": "docs/迭代/v0.652_subject_vm_objective_item_dead_target_lifecycle工程修复checkpoint.md",
+      "decision": "Accept the0.289.0 ObjectiveItem dead-target repair itself as FULL-validated engineering correctness: focused and baseline replay pass and bounded FULL closes63/63 with no failures/timeouts. Do not promote the branch to main yet. Apply the independently reviewed catalog-empty legacy-root diagnostic repair as the next atomic engineering commit, then re-run composed F1, runtime-request pipeline preflight and FULL on the combined0.290.0 tree.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-OBJECTIVE-ITEM-DEAD-TARGET-LIFECYCLE-REPAIR-ENGINEERING-CHECKPOINT"
+      ],
+      "next_p0": "REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE"
     }
   ]
 }

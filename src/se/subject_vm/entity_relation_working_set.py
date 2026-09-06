@@ -1303,6 +1303,57 @@ class SubjectVMEntityRelationWorkingSetOwner:
                         active[slot] = False
                         changed = True
 
+    def invalidate_dead_objective_item_targets(
+        self, dead_entity_ids: np.ndarray, dead_subject_ids: np.ndarray
+    ) -> None:
+        """Invalidate ObjectiveItems whose stable target died in this transaction.
+
+        This is an event-driven lifecycle operation, not a refresh. It deliberately
+        does not apply retention expiry or rebind identities. Direct dead-target
+        items are removed first; descendants whose parent identity then disappears
+        are removed in subsequent passes using the existing parent-drop accounting.
+        """
+
+        entities = np.asarray(dead_entity_ids, dtype=np.uint64)
+        subjects = np.asarray(dead_subject_ids, dtype=np.uint64)
+        if entities.ndim != 1 or subjects.ndim != 1 or entities.shape != subjects.shape:
+            raise ValueError("working-set dead target identities must be aligned vectors")
+        if entities.size == 0 or self.objective_item_capacity == 0:
+            return
+        if np.any(entities == 0) or np.any(subjects == 0):
+            raise ValueError("working-set dead target identities must be positive")
+        dead = set(zip(map(int, entities.tolist()), map(int, subjects.tolist()), strict=True))
+        for row in np.flatnonzero(self.occupied).tolist():
+            active = self.objective_item_valid[row].copy()
+            direct = [
+                int(slot)
+                for slot in np.flatnonzero(active).tolist()
+                if (
+                    int(self.objective_item_target_entity_id[row, slot]),
+                    int(self.objective_item_target_subject_id[row, slot]),
+                )
+                in dead
+            ]
+            for slot in direct:
+                self._clear_objective_item_slot(row, slot)
+                active[slot] = False
+                self.accounting.objective_item_drops += 1
+
+            changed = True
+            while changed:
+                changed = False
+                active_ids = {
+                    int(self.objective_item_identity[row, slot])
+                    for slot in np.flatnonzero(active).tolist()
+                }
+                for slot in np.flatnonzero(active).tolist():
+                    parent_id = int(self.objective_item_parent_identity[row, slot])
+                    if parent_id != 0 and parent_id not in active_ids:
+                        self._clear_objective_item_slot(row, int(slot))
+                        active[slot] = False
+                        self.accounting.objective_item_parent_drops += 1
+                        changed = True
+
     def _clear_objective_item_tree(self, row: int, slot: int) -> int:
         """Clear an item and retained descendants; return descendants cleared."""
 
