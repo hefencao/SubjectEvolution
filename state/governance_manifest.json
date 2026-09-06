@@ -28,14 +28,14 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE",
-    "status": "COMPLETE_PIPELINE_BLOCKED_SHARED_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR_NEXT",
-    "purpose": "Record the exact-F1 pipeline blocker and move to generic shared dead-target lifecycle repair review without fresh execution.",
-    "next_p0": "REVIEW_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR_SOURCE_FIRST"
+    "id": "REVIEW_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR_SOURCE_FIRST",
+    "status": "COMPLETE_OWNER_LOCAL_STABLE_DEAD_TARGET_INVALIDATION_ENGINEERING_NEXT",
+    "purpose": "Select the generic owner-local death-target lifecycle repair and hand off to separate versioned engineering implementation.",
+    "next_p0": "REPAIR_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE"
   },
-  "active_experiment_id": "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE",
+  "active_experiment_id": "REVIEW_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR_SOURCE_FIRST"
+    "REPAIR_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE"
   ],
   "active_iteration_source": "docs/迭代/v0.642_post_86d_natural_epistemic_readback_activation_composition机械预检.md",
   "hard_blocks": [
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PIPELINE-PREFLIGHT"
+    "DEC-SUBJECT-VM-OBJECTIVE-ITEM-DEAD-TARGET-LIFECYCLE-REPAIR-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -188,16 +188,15 @@
       "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_QUALIFICATION_SOURCE_FIRST",
       "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_OBSERVER",
       "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PREREGISTRATION",
-      "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE"
+      "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE",
+      "REVIEW_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR_SOURCE_FIRST"
     ],
     "context_docs": [
+      "docs/迭代/v0.650_subject_vm_objective_item_dead_target_lifecycle_repair_source-first审查.md",
+      "studies/runtime_objective_item_dead_target_lifecycle_repair_review_v1/review.json",
       "docs/迭代/v0.649_post_86d_natural_epistemic_readback_runtime_request_panel_pipeline机械预检.md",
-      "studies/knowledge_epistemic_readback_runtime_request_panel_pipeline_preflight_v1/preflight.json",
-      "studies/knowledge_epistemic_readback_runtime_request_panel_pipeline_preflight_v1/baseline_5201_failure.json",
-      "studies/knowledge_epistemic_readback_runtime_request_panel_pipeline_preflight_v1/composed_5201_failure.json",
       "src/se/subject_vm/entity_relation_working_set.py",
-      "src/se/subject_vm/runtime.py",
-      "src/se/runtime/sim.py"
+      "src/se/subject_vm/runtime.py"
     ],
     "paused_nodes": [
       {

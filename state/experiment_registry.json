@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE",
+  "active_experiment_id": "REVIEW_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR_SOURCE_FIRST"
+    "REPAIR_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE"
   ],
   "experiments": [
     {
@@ -40489,40 +40489,100 @@
     {
       "id": "REVIEW_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_SHARED_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR_SOURCE_FIRST",
+      "status": "COMPLETE_OWNER_LOCAL_STABLE_DEAD_TARGET_INVALIDATION_ENGINEERING_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Review the generic SubjectVM death transaction and select the minimal stable-identity ObjectiveItem target invalidation repair before any engineering implementation.",
       "parent_experiment_id": "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE",
-      "source_doc": "docs/迭代/v0.649_post_86d_natural_epistemic_readback_runtime_request_panel_pipeline机械预检.md",
+      "source_doc": "docs/迭代/v0.650_subject_vm_objective_item_dead_target_lifecycle_repair_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.650_subject_vm_objective_item_dead_target_lifecycle_repair_source-first审查.md",
+        "studies/runtime_objective_item_dead_target_lifecycle_repair_review_v1/review.json",
         "docs/迭代/v0.649_post_86d_natural_epistemic_readback_runtime_request_panel_pipeline机械预检.md",
         "src/se/subject_vm/entity_relation_working_set.py",
         "src/se/subject_vm/runtime.py",
-        "src/se/runtime/sim.py",
-        "studies/knowledge_epistemic_readback_runtime_request_panel_pipeline_preflight_v1/baseline_5201_failure.json",
-        "studies/knowledge_epistemic_readback_runtime_request_panel_pipeline_preflight_v1/composed_5201_failure.json"
+        "src/se/runtime/sim.py"
       ],
       "exploration_refs": [],
       "stop_conditions": [
-        "Source-first only; do not modify shared runtime in the review unit.",
-        "Do not weaken validate_owners or special-case F1.",
-        "Preserve stable entity+subject identity and existing ObjectiveItem parent/retention semantics.",
-        "Engineering implementation, version progression and FULL validation remain a separate unit."
+        "Source-first review only; shared runtime remains unchanged in this unit.",
+        "Do not weaken validate_owners, special-case F1 or move repair into Simulation internals.",
+        "Preserve stable entity+subject target identity, parent cascade and ordinary retention semantics.",
+        "Engineering implementation is separate, versioned0.289.0 and bounded-FULL validated."
       ],
       "protocol": {
         "source_first": true,
-        "simulation_runs": 0,
+        "source_facts_passed": 14,
+        "source_facts_total": 14,
+        "review_contracts_passed": 25,
+        "review_contracts_total": 25,
+        "classification": "OWNER_LOCAL_STABLE_DEAD_TARGET_INVALIDATION_AT_RUNTIME_DEATH_TRANSACTION",
+        "repair_owner": "SubjectVMEntityRelationWorkingSetOwner",
+        "runtime_trigger": "SubjectVMRuntime.release_deaths",
+        "checkpoint_schema_change_required": false,
+        "storage_schema_change_required": false,
+        "project_version_from": "0.288.0",
+        "project_version_to": "0.289.0",
+        "engineering_implementation_authorized": true,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "canonical_sha256": "e8136f249ff204b46b073ea9875438251ab084ab25e125829693f6bc90113381"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PIPELINE-PREFLIGHT",
+        "EVID-SUBJECT-VM-OBJECTIVE-ITEM-DEAD-TARGET-LIFECYCLE-REPAIR-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "14/14 source facts and25/25 review contracts select an owner-local stable dead-target invalidation triggered by SubjectVMRuntime.release_deaths. The working-set owner, not Simulation or validation, will clear valid ObjectiveItems targeting exact dead (entity_id,subject_id) pairs and then cascade parent-missing descendants using existing accounting semantics. No retention/readback/selection/checkpoint schema change is admitted. A separate0.289.0 ENGINEERING repair with bounded FULL is next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REPAIR_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE"
+      ]
+    },
+    {
+      "id": "REPAIR_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE",
+      "type": "SHARED_ENGINEERING_IMPLEMENTATION",
+      "status": "PENDING_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR",
+      "evidence_class": "ENGINEERING_IMPLEMENTATION",
+      "new_mechanism": false,
+      "purpose": "Implement the admitted generic SubjectVM ObjectiveItem dead-target invalidation in the existing death transaction without changing scientific semantics.",
+      "parent_experiment_id": "REVIEW_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.650_subject_vm_objective_item_dead_target_lifecycle_repair_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.650_subject_vm_objective_item_dead_target_lifecycle_repair_source-first审查.md",
+        "src/se/subject_vm/entity_relation_working_set.py",
+        "src/se/subject_vm/runtime.py",
+        "tests/test_subject_vm_entity_relation_working_set.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Implement only owner-local stable dead-target invalidation and runtime death dispatch.",
+        "Do not weaken invariant, add F1-specific code, change retention/readback/selection or checkpoint schemas.",
+        "Advance project version0.288.0->0.289.0.",
+        "Accepted repair requires focused regressions, v0.649 development replay and bounded FULL complete/passed."
+      ],
+      "protocol": {
+        "shared_runtime_change": true,
+        "expected_commit_type": "ENGINEERING",
+        "engineering_version_from": "0.288.0",
+        "engineering_version_to": "0.289.0",
+        "checkpoint_schema_change": false,
+        "storage_schema_change": false,
+        "implementation_complete": false,
+        "bounded_full_required": true,
+        "bounded_full_complete": false,
+        "bounded_full_passed": false,
+        "fresh_scientific_runs": 0,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PIPELINE-PREFLIGHT"
+        "EVID-SUBJECT-VM-OBJECTIVE-ITEM-DEAD-TARGET-LIFECYCLE-REPAIR-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending generic shared ObjectiveItem dead-target lifecycle repair review.",
+      "result_summary": "Pending shared runtime correctness repair.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

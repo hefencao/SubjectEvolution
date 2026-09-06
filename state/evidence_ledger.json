@@ -21506,6 +21506,45 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PREREGISTRATION-REVIEW"
       ],
       "claim_boundary": "Development-only pipeline blocker evidence. It identifies a shared ObjectiveItem death-target lifecycle defect before any first joint source/request outcome and does not qualify natural runtime request, hit, utility, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-OBJECTIVE-ITEM-DEAD-TARGET-LIFECYCLE-REPAIR-REVIEW",
+      "experiment_id": "REVIEW_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "OWNER_LOCAL_STABLE_DEAD_TARGET_INVALIDATION_AT_RUNTIME_DEATH_TRANSACTION",
+      "source_doc": "docs/迭代/v0.650_subject_vm_objective_item_dead_target_lifecycle_repair_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "source_facts_passed": 14,
+        "source_facts_total": 14,
+        "review_contracts_passed": 25,
+        "review_contracts_total": 25,
+        "classification": "OWNER_LOCAL_STABLE_DEAD_TARGET_INVALIDATION_AT_RUNTIME_DEATH_TRANSACTION",
+        "repair_owner": "SubjectVMEntityRelationWorkingSetOwner",
+        "runtime_trigger": "SubjectVMRuntime.release_deaths",
+        "stable_identity_pair_required": true,
+        "parent_missing_cascade_required": true,
+        "validator_relaxation_allowed": false,
+        "checkpoint_schema_change_required": false,
+        "storage_schema_change_required": false,
+        "project_version_to": "0.289.0",
+        "bounded_full_required": true,
+        "canonical_sha256": "e8136f249ff204b46b073ea9875438251ab084ab25e125829693f6bc90113381",
+        "next_component": "REPAIR_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.650_subject_vm_objective_item_dead_target_lifecycle_repair_source-first审查.md",
+        "studies/runtime_objective_item_dead_target_lifecycle_repair_review_v1/README.md",
+        "studies/runtime_objective_item_dead_target_lifecycle_repair_review_v1/review.py",
+        "studies/runtime_objective_item_dead_target_lifecycle_repair_review_v1/review.json",
+        "studies/runtime_objective_item_dead_target_lifecycle_repair_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PIPELINE-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation repair-boundary review only. It admits a correctness implementation but does not itself change runtime, qualify readback request, or alter scientific model semantics."
     }
   ]
 }
