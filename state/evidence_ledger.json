@@ -23001,6 +23001,41 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-ASSESSMENT"
       ],
       "claim_boundary": "Source-first mechanism review only. Does not identify the causal energy owner or authorize endowment/requirement/environment/maintenance/readback changes."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_OBSERVER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "FIRST_NEWBORN_ENERGY_FLOW_OBSERVER_MECHANICALLY_VALID",
+      "source_doc": "docs/迭代/v0.689_post_repair_natural_epistemic_readback_first_newborn_energy_flow_observer机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 384,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "17bd4805cacad188b77a08de97a152991492438174e3c0d967d3df33899fccf6",
+        "observer_file_sha256": "7f93994084dfe96724079fcbd417f9aeb64576769cfbcebfe54a445b1c15aec7",
+        "development_seeds": [
+          5204,
+          5205
+        ],
+        "mechanical_contract_passed": 18,
+        "mechanical_contract_total": 18,
+        "seed5204_tracked_positive_income": 0.0,
+        "seed5205_tracked_positive_income": 0.48916712403297424,
+        "seed5205_retention_residual": 1.3667167127132416,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_INFORMATION_VALUE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.689_post_repair_natural_epistemic_readback_first_newborn_energy_flow_observer机械预检.md",
+        "studies/knowledge_first_newborn_energy_flow_observer_preflight_v1/README.md",
+        "studies/knowledge_first_newborn_energy_flow_observer_preflight_v1/preflight.py",
+        "studies/knowledge_first_newborn_energy_flow_observer_preflight_v1/preflight.json",
+        "studies/knowledge_first_newborn_energy_flow_observer_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-READINESS-ZERO-SOURCE-REVIEW"
+      ],
+      "claim_boundary": "Development apparatus evidence only. Does not estimate natural energy-flow prevalence or authorize energy/lifecycle parameter changes."
     }
   ]
 }

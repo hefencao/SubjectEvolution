@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_OBSERVER",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_OBSERVER"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_INFORMATION_VALUE"
   ],
   "experiments": [
     {
@@ -42531,15 +42531,15 @@
     {
       "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_OBSERVER",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_FIRST_NEWBORN_ENERGY_FLOW_OBSERVER_PREFLIGHT",
+      "status": "COMPLETE_FIRST_NEWBORN_ENERGY_FLOW_OBSERVER_MECHANICALLY_VALID_INFORMATION_VALUE_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Validate a development-only stable-ID energy-flow observer that separates HARVEST acquisition, resource conversion, tracked positive energy income and retained-energy/outflow residual for the first ordinary newborn.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.688_post_repair_natural_epistemic_readback_first_newborn_energy_readiness_zero_source-first审查.md",
+      "source_doc": "docs/迭代/v0.689_post_repair_natural_epistemic_readback_first_newborn_energy_flow_observer机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.688_post_repair_natural_epistemic_readback_first_newborn_energy_readiness_zero_source-first审查.md",
-        "studies/knowledge_first_newborn_energy_readiness_zero_source_review_v1/review.json"
+        "docs/迭代/v0.689_post_repair_natural_epistemic_readback_first_newborn_energy_flow_observer机械预检.md",
+        "studies/knowledge_first_newborn_energy_flow_observer_preflight_v1/preflight.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -42549,14 +42549,60 @@
         "No readback-specific intervention."
       ],
       "protocol": {
+        "development_seeds": [
+          5204,
+          5205
+        ],
+        "mechanical_contract_passed": 18,
+        "mechanical_contract_total": 18,
+        "observer_file_sha256": "7f93994084dfe96724079fcbd417f9aeb64576769cfbcebfe54a445b1c15aec7",
+        "preflight_canonical_sha256": "17bd4805cacad188b77a08de97a152991492438174e3c0d967d3df33899fccf6",
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-READINESS-ZERO-SOURCE-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-READINESS-ZERO-SOURCE-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-OBSERVER-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending development-only energy-flow observer preflight.",
+      "result_summary": "Development-only energy-flow observer preserves v0.681 source/birth/death identities and separates acquisition composition from realized/tracked energy and retention residual. 5204 has2/2 successful HARVEST but no energy-channel acquisition/income;5205 has8/8 successful HARVEST plus0.489 tracked positive energy income yet still dies energy-depleted with1.367 unattributed retention/outflow residual. These are apparatus cases only, not prevalence.",
+      "development_seeds": [
+        5204,
+        5205
+      ],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_INFORMATION_VALUE"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_INFORMATION_VALUE",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_FIRST_NEWBORN_ENERGY_FLOW_INFORMATION_VALUE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Decide whether a fresh first-newborn energy-flow panel can distinguish acquisition composition, realized income and retention/outflow bottlenecks with bounded cost.",
+      "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_OBSERVER",
+      "source_doc": "docs/迭代/v0.689_post_repair_natural_epistemic_readback_first_newborn_energy_flow_observer机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.689_post_repair_natural_epistemic_readback_first_newborn_energy_flow_observer机械预检.md",
+        "studies/knowledge_first_newborn_energy_flow_observer_preflight_v1/preflight.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No fresh Simulation in information-value review.",
+        "Do not infer natural prevalence from5204/5205.",
+        "No endowment/requirement/environment/maintenance tuning.",
+        "Tracked residual is descriptive, not component-exact."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-OBSERVER-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending energy-flow information-value review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

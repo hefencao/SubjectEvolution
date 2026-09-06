@@ -1,0 +1,139 @@
+{
+  "schema": "se-first-newborn-energy-flow-observer-preflight-v1",
+  "development_seeds": [
+    5204,
+    5205
+  ],
+  "development_results": [
+    {
+      "seed": 5204,
+      "phase_step_calls": 192,
+      "source_entity_id": 65,
+      "source_phase": 7,
+      "ordinary_birth_count": 12,
+      "direct_birth_count": 0,
+      "source_policy_tick_count": 11,
+      "birth_energy": 0.8718162775039673,
+      "birth_harvested_energy_total": 0.0,
+      "birth_shared_energy_received_total": 0.0,
+      "harvest_attempt_count": 2,
+      "harvest_success_count": 2,
+      "harvest_resource_delta_sum": [
+        0.0,
+        0.02115841582417488,
+        0.7800000309944153,
+        0.0
+      ],
+      "realized_harvested_energy": 0.0,
+      "shared_energy_received": 0.0,
+      "tracked_positive_energy_income": 0.0,
+      "max_resource_store": [
+        0.0,
+        0.01856527104973793,
+        0.7208300828933716,
+        0.0
+      ],
+      "terminal_resource_store": [
+        0.0,
+        0.0,
+        0.4930981397628784,
+        0.0
+      ],
+      "terminal_energy": 0.0,
+      "max_policy_energy": 0.8718162775039673,
+      "base_maintenance_lower_bound": 0.132,
+      "tracked_income_retention_residual": 0.8718162775039673,
+      "death_phase": 18,
+      "death_cause": 1,
+      "action_counts": {
+        "MOVE_SOCIAL": 1,
+        "SIGNAL": 4,
+        "MOVE_RESOURCE": 3,
+        "REST": 1,
+        "HARVEST": 2
+      },
+      "observer_only": true,
+      "shared_runtime_change": false
+    },
+    {
+      "seed": 5205,
+      "phase_step_calls": 192,
+      "source_entity_id": 65,
+      "source_phase": 14,
+      "ordinary_birth_count": 8,
+      "direct_birth_count": 0,
+      "source_policy_tick_count": 71,
+      "birth_energy": 0.8775495886802673,
+      "birth_harvested_energy_total": 0.0,
+      "birth_shared_energy_received_total": 0.0,
+      "harvest_attempt_count": 8,
+      "harvest_success_count": 8,
+      "harvest_resource_delta_sum": [
+        0.08509517274796963,
+        0.8038021493703127,
+        0.0,
+        0.8088881336152554
+      ],
+      "realized_harvested_energy": 0.08916711807250977,
+      "shared_energy_received": 0.4000000059604645,
+      "tracked_positive_energy_income": 0.48916712403297424,
+      "max_resource_store": [
+        0.026638958603143692,
+        0.6653613448143005,
+        0.02500000037252903,
+        0.9043506383895874
+      ],
+      "terminal_resource_store": [
+        0.0,
+        0.02500000037252903,
+        0.0,
+        0.0
+      ],
+      "terminal_energy": 0.0,
+      "max_policy_energy": 1.088026762008667,
+      "base_maintenance_lower_bound": 0.852,
+      "tracked_income_retention_residual": 1.3667167127132416,
+      "death_phase": 85,
+      "death_cause": 1,
+      "action_counts": {
+        "MOVE_RESOURCE": 10,
+        "SIGNAL": 16,
+        "SHARE": 4,
+        "HARVEST": 8,
+        "MOVE_SOCIAL": 13,
+        "REST": 11,
+        "FLEE": 9
+      },
+      "observer_only": true,
+      "shared_runtime_change": false
+    }
+  ],
+  "mechanical_contracts": {
+    "two_worlds_complete": true,
+    "both_exact192": true,
+    "source_identity_matches_v0681": true,
+    "birth_count_matches_v0681": true,
+    "direct_birth_matches_v0681": true,
+    "policy_ticks_match_v0681": true,
+    "death_matches_v0681": true,
+    "birth_income_counters_zero": true,
+    "harvest_success_not_above_attempt": true,
+    "resource_delta_four_channels": true,
+    "tracked_income_nonnegative": true,
+    "retention_residual_nonnegative": true,
+    "base_maintenance_exact_lower_bound": true,
+    "death_snapshot_preserves_terminal_income": true,
+    "observer_only": true,
+    "development_only_ids": true,
+    "fresh_scientific_runs_zero": true,
+    "no_parameter_change": true
+  },
+  "mechanical_contract_passed": 18,
+  "mechanical_contract_total": 18,
+  "classification": "FIRST_NEWBORN_ENERGY_FLOW_OBSERVER_MECHANICALLY_VALID_INFORMATION_VALUE_REVIEW_NEXT",
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_INFORMATION_VALUE",
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "canonical_sha256": "17bd4805cacad188b77a08de97a152991492438174e3c0d967d3df33899fccf6",
+  "observer_file_sha256": "7f93994084dfe96724079fcbd417f9aeb64576769cfbcebfe54a445b1c15aec7"
+}

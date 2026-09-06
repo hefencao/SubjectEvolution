@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.688 source-first review已20/20 facts+17/17 contracts PASS：0.9 endowment vs1.8 future requirement、base maintenance0.012/tick意味着median54-tick source仅算基础成本就需>=1.573 gross income；历史更高provisioning未资格化。选择existing-seam study-local energy-flow observer，不调threshold/endowment/environment/maintenance。唯一P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_OBSERVER`。
+v0.689 energy-flow observer preflight已18/18 PASS：development5204 HARVEST2/2但仅非energy channels、tracked income=0；5205 HARVEST8/8并获得0.489 tracked positive energy，但outflow residual1.367仍导致energy-death。observer可区分acquisition composition与retention，且保持v0.681路径exact。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_FLOW_INFORMATION_VALUE`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.688已拒绝参数救援并选择source-specific energy-flow observer；下一节点只做development preflight。
+- `[MAIN-EXP]`：v0.689已机械验证source-specific energy-flow observer；下一节点审formal信息价值/预算，development两例不作prevalence。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
