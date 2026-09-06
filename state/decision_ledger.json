@@ -7192,6 +7192,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-RUNNER-APPARATUS-V2-PREFLIGHT"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_FRESH_IDENTITY"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-FRESH-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_FRESH_IDENTITY",
+      "status": "SELECT_REPLACEMENT_FRESH_652XXX_PREREGISTRATION_NEXT",
+      "source_doc": "docs/迭代/v0.660_post_repair_natural_epistemic_readback_runtime_request_replacement_fresh_source-first审查.md",
+      "decision": "Select clean652101..652164 as replacement two-panel identity after v2 apparatus validation. Keep all scientific191+1/request thresholds and support floors unchanged;651 remains consumed. Before fresh execution, preregister the actual v2 runner after development dry-running that same runner and freeze its source hashes/result root.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-FRESH-REVIEW"
+      ],
+      "next_p0": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL"
     }
   ]
 }

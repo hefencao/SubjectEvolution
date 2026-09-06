@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_FRESH_IDENTITY",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_FRESH_IDENTITY"
+    "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL"
   ],
   "experiments": [
     {
@@ -41055,13 +41055,16 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_FRESH_IDENTITY",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_REPLACEMENT_FRESH_IDENTITY_AUDIT",
+      "status": "COMPLETE_REPLACEMENT_FRESH_652XXX_CLEAN_PREREGISTRATION_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Audit the first clean post651 fresh family after v2 apparatus validation.",
       "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR",
-      "source_doc": "docs/迭代/v0.659_post_repair_natural_epistemic_readback_runtime_request_runner_apparatus机械预检.md",
+      "source_doc": "docs/迭代/v0.660_post_repair_natural_epistemic_readback_runtime_request_replacement_fresh_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.660_post_repair_natural_epistemic_readback_runtime_request_replacement_fresh_source-first审查.md",
+        "studies/knowledge_epistemic_readback_runtime_request_replacement_fresh_review_v1/review.json",
+        "studies/knowledge_epistemic_readback_runtime_request_replacement_fresh_review_v1/fresh_identity_audit.json",
         "docs/迭代/v0.659_post_repair_natural_epistemic_readback_runtime_request_runner_apparatus机械预检.md"
       ],
       "exploration_refs": [],
@@ -41071,14 +41074,59 @@
         "Preserve scientific panel contract."
       ],
       "protocol": {
+        "source_facts_passed": 14,
+        "review_contracts_passed": 36,
+        "fresh_family": "652xxx",
+        "panel_1_seed_range": [
+          652101,
+          652132
+        ],
+        "panel_2_seed_range": [
+          652133,
+          652164
+        ],
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "canonical_sha256": "5eb4c9f264cf93dfa581f4b74324c35f7944cdfc329f799ece80fc9bcf7e6b87"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-RUNNER-APPARATUS-V2-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-FRESH-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "14/14 facts and36/36 contracts select clean replacement family652xxx after v2 apparatus validation. P1=652101..652132,P2=652133..652164;191+1 and0.5/0.8/0.01 remain unchanged;651 is permanently consumed and no fresh652 outcome is read.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL"
+      ]
+    },
+    {
+      "id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_REPLACEMENT_FRESH_652XXX_RUNTIME_REQUEST_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze the corrected actual runner v2, development dry-run evidence, target identities and single-use result root before any652xxx outcome is consumed.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_FRESH_IDENTITY",
+      "source_doc": "docs/迭代/v0.660_post_repair_natural_epistemic_readback_runtime_request_replacement_fresh_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.660_post_repair_natural_epistemic_readback_runtime_request_replacement_fresh_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No652xxx fresh execution in prereg.",
+        "Use actual v2 runner importing validated shared core.",
+        "Development dry-run of actual runner required before target freeze."
+      ],
+      "protocol": {
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-RUNNER-APPARATUS-V2-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-FRESH-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending replacement fresh identity audit.",
+      "result_summary": "Pending replacement preregistration.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

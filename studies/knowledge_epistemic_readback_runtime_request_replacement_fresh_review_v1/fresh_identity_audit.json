@@ -1,0 +1,20 @@
+{
+  "schema": "se-fresh-identity-audit-v1",
+  "audit_head": "df5002f2",
+  "token_rule": "independent integer token: negative/positive alphanumeric boundaries; SHA/long-identifier substrings do not count",
+  "search_surfaces": [
+    "Git/worktree authority at main@df5002f2 before replacement target materialization",
+    "/home/unkloser/projects/SubjectEvolution-results text (*.json,*.jsonl,*.md,*.txt,*.log,*.csv)"
+  ],
+  "rejected_family": "651xxx",
+  "rejected_reason": "permanently consumed by the sole v0.656 single-use runner invocation",
+  "selected_parent_family": "652xxx",
+  "panel_1_seed_range": [652101, 652132],
+  "panel_2_seed_range": [652133, 652164],
+  "seed_count": 64,
+  "git_exact_token_hits": 0,
+  "external_exact_token_hits": 0,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_outcomes_read": false
+}
