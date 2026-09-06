@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.750 已冻结 exact32 passive observer scientific target：source=32、followup=24、source replacement=false、horizon extension=false、fresh=false；target 同时绑定 pipeline / runner / observer-core SHA、旧 source-target authority 与 single-use external result root。`run_panel.py --validate-only` 已 **32/32 PASS**，production result root仍不存在，scientific all32 runs=0。下一 P0：`EXECUTE_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL`，只能从 target-freeze canonical HEAD 做一次 raw-only `--run-panel --max-workers 16`；任一worker failure都停止，不允许rerun/replacement，assessment另立单元。
+v0.751 已从 v0.750 frozen target canonical HEAD 完成唯一一次 raw-only all32 invocation：**32/32 final、0 partial、0 failure**，source identity / frozen T / 24-step branch record 均 **32/32 exact**；execution canonical=`5bc536f3…2769`。raw observer共捕获122个真实source HARVEST event，仅作为denominator完整性检查，本轮未读取 opportunity/p0/storage科学组成。panel已永久consumed，禁止rerun/resume/replacement。下一 P0：`ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL`，只读immutable raw并执行frozen readouts；assessment后必须遵守route hard stop。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.750 已冻结 exact32/followup24 target 与 apparatus hashes，validate-only 32/32 PASS、result root absent；当前只允许一次 raw-only scientific invocation，assessment继续分离。
+- `[MAIN-EXP]`：v0.751 unique raw 已32/32 final且全部identity/T/24-step exact；panel consumed，当前只进入read-only assessment。结果后只能选一个owner review或暂停generic lifecycle，不得自动新增更细observer。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

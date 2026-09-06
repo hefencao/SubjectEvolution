@@ -25449,6 +25449,41 @@
         "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-PREFLIGHT"
       ],
       "claim_boundary": "Target-freeze/preregistration only. No scientific panel invocation or outcome read. Target binds exact existing32 source identities,24-step T, apparatus hashes and single-use result root; no intervention authority."
+    },
+    {
+      "id": "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-RAW",
+      "experiment_id": "EXECUTE_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
+      "evidence_class": "RAW_EXECUTION",
+      "status": "UNIQUE_RAW_32_OF_32_FINAL_UNASSESSED",
+      "source_doc": "docs/迭代/v0.751_generic_first_newborn_channel0_harvest_observer_panel_raw执行.md",
+      "simulation_runs": 32,
+      "simulation_step_calls": 768,
+      "formal": false,
+      "findings": {
+        "target_canonical_sha256": "15a1c3f269ab7681ea6d9e4da22e9ed52f3b5e1c1dce30bb9514acdb0ce38901",
+        "execution_canonical_sha256": "5bc536f385884b852a91d36326f7eb4bff61869c20c28d3b03d7c0d831162769",
+        "raw_closeout_canonical_sha256": "efa3298b71e0f4135e1e81a113742a21fb0b21f004123d7eb9753ce14e6772f2",
+        "source_count": 32,
+        "final_count": 32,
+        "partial_count": 0,
+        "failure_file_present": false,
+        "execution_invocations": 1,
+        "all_source_identity_exact": true,
+        "all_T_frozen_exact": true,
+        "all_branch_record_count24": true,
+        "harvest_event_total_raw_only": 122,
+        "scientific_assessment_performed": false,
+        "next_component": "ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.751_generic_first_newborn_channel0_harvest_observer_panel_raw执行.md",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/raw_execution.json",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/close_raw.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-TARGET-FREEZE"
+      ],
+      "claim_boundary": "Raw execution integrity only. The122 HARVEST count is a denominator/completeness check; opportunity, p0, sampling, storage and support-stratum scientific composition remain unread until the separate assessment. No rerun/replacement/intervention authority."
     }
   ]
 }

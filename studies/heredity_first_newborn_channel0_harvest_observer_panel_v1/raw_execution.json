@@ -1,0 +1,342 @@
+{
+  "all_T_frozen_exact": true,
+  "all_branch_record_count24": true,
+  "all_raw_unassessed": true,
+  "all_source_identity_exact": true,
+  "automatic_resume_rerun_overwrite": false,
+  "canonical_sha256": "efa3298b71e0f4135e1e81a113742a21fb0b21f004123d7eb9753ce14e6772f2",
+  "execution_sha256": "5bc536f385884b852a91d36326f7eb4bff61869c20c28d3b03d7c0d831162769",
+  "failure_file_present": false,
+  "final_count": 32,
+  "harvest_event_total_raw_only": 122,
+  "max_workers": 16,
+  "partial_count": 0,
+  "result_root": "/home/unkloser/projects/SubjectEvolution-results/generic_first_newborn_channel0_harvest_observer_panel_v1",
+  "schema": "se-generic-first-newborn-channel0-harvest-observer-raw-closeout-v1",
+  "scientific_assessment_performed": false,
+  "single_cli_invocation": true,
+  "source_count": 32,
+  "sources": [
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 5,
+      "panel": "P1",
+      "raw_canonical_sha256": "520bf5106b0b3e1d97dd9a370085d7c9cf2adc0bd0de311645e9d5ca1189b909",
+      "scientific_assessment_performed": false,
+      "seed": 66100103,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 2,
+      "panel": "P1",
+      "raw_canonical_sha256": "e3582741c492a233467bad2c7cad0bf0bab1153d595eaf7b2463427cb6bc86db",
+      "scientific_assessment_performed": false,
+      "seed": 66100104,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 3,
+      "panel": "P1",
+      "raw_canonical_sha256": "121f0e1ef99fd47332bc9a5d4936623b3ff76fa9129c09c4c84cc7ca6fc8bb41",
+      "scientific_assessment_performed": false,
+      "seed": 66100107,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 7,
+      "panel": "P1",
+      "raw_canonical_sha256": "4c969ed7f5b44d6597d364b3a481d21d601149c264bb978f7e8d86bbcb3ea2e8",
+      "scientific_assessment_performed": false,
+      "seed": 66100110,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 3,
+      "panel": "P1",
+      "raw_canonical_sha256": "557e3732ce9e36cdbf5e1518a2a38d6e8bcdd5ead46f1f4f4f85eade0142f7c8",
+      "scientific_assessment_performed": false,
+      "seed": 66100111,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 1,
+      "panel": "P1",
+      "raw_canonical_sha256": "44c14607e777f9a2fd088978815322c2e1b3cd1bbf0a58e7fb1f274c540f0068",
+      "scientific_assessment_performed": false,
+      "seed": 66100112,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 4,
+      "panel": "P1",
+      "raw_canonical_sha256": "b588968b6feb7edaa2648a57ca0200ec28ed10faafc4980ec25160d487ef92a2",
+      "scientific_assessment_performed": false,
+      "seed": 66100119,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 4,
+      "panel": "P1",
+      "raw_canonical_sha256": "919b9c425de24fef6de43451146001f16a91d43bc64a3e9f9097f53dd88071e6",
+      "scientific_assessment_performed": false,
+      "seed": 66100124,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 4,
+      "panel": "P1",
+      "raw_canonical_sha256": "3681a36a6c9ef39efddfb20bd313f8e1d5d687b985be4c18a9ce9c34be0cce02",
+      "scientific_assessment_performed": false,
+      "seed": 66100127,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 3,
+      "panel": "P1",
+      "raw_canonical_sha256": "ae90f1b59a02da698f902875cdf9f7b2dc31473c5c06127f3322f0dbd9f9fb66",
+      "scientific_assessment_performed": false,
+      "seed": 66100129,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 2,
+      "panel": "P1",
+      "raw_canonical_sha256": "e815251b877af8629bab5860193375092d7e2ec118906c97ae932b65929af0e0",
+      "scientific_assessment_performed": false,
+      "seed": 66100130,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 5,
+      "panel": "P1",
+      "raw_canonical_sha256": "e27cb5d51e9756b6edda9d6dc732405df070df3c09b63b3585d727be882b4020",
+      "scientific_assessment_performed": false,
+      "seed": 66100131,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 7,
+      "panel": "P1",
+      "raw_canonical_sha256": "ffca63891275f1a915717675f1668b524f48a5425a3ee0d122f4465511a78461",
+      "scientific_assessment_performed": false,
+      "seed": 66100132,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 7,
+      "panel": "P2",
+      "raw_canonical_sha256": "31f4ccab59964cd66d3b6ce50e5f72a6a83d0fe834856e11bd49e9d95a49c824",
+      "scientific_assessment_performed": false,
+      "seed": 66100206,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 1,
+      "panel": "P2",
+      "raw_canonical_sha256": "6c68ac9547373c475c44022d92e87fca5b4d71b0d3b60253f28f91df81751209",
+      "scientific_assessment_performed": false,
+      "seed": 66100208,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 3,
+      "panel": "P2",
+      "raw_canonical_sha256": "6b9f895c0d79dfa01bb5724565100108f3a16c0d93cd9733150883c572b839b5",
+      "scientific_assessment_performed": false,
+      "seed": 66100209,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 4,
+      "panel": "P2",
+      "raw_canonical_sha256": "b508e59303f66b4510e2e8027e6cadcd13960c71f01f3f6c47f8bf15b71b397e",
+      "scientific_assessment_performed": false,
+      "seed": 66100210,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 5,
+      "panel": "P2",
+      "raw_canonical_sha256": "87a52a8ac20ef239908c0fbe7b4249d67a3277062e2ee1566086dda5c0680e20",
+      "scientific_assessment_performed": false,
+      "seed": 66100211,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 2,
+      "panel": "P2",
+      "raw_canonical_sha256": "c6f843f6c22e094ffb057a00172163f0b8fb906e68e46d79980c8cdecd1b0b43",
+      "scientific_assessment_performed": false,
+      "seed": 66100212,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 2,
+      "panel": "P2",
+      "raw_canonical_sha256": "8fc8922c92afa959c9b5369f99ec872bc5875582e2ed2dfbf363619790526908",
+      "scientific_assessment_performed": false,
+      "seed": 66100213,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 2,
+      "panel": "P2",
+      "raw_canonical_sha256": "6fa5574c3a6d958880df03f7b8d9c6216a690d1b9f144d65b5061fe5388069a8",
+      "scientific_assessment_performed": false,
+      "seed": 66100214,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 5,
+      "panel": "P2",
+      "raw_canonical_sha256": "a64b93ed71d302d554a903ebb3c92ba5c1455bbb6f69157ae5a88b1926a59674",
+      "scientific_assessment_performed": false,
+      "seed": 66100215,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 2,
+      "panel": "P2",
+      "raw_canonical_sha256": "bb696e785fb02352702cf73974b579a1004fc34cb30270f549aa904623bddbcb",
+      "scientific_assessment_performed": false,
+      "seed": 66100216,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 1,
+      "panel": "P2",
+      "raw_canonical_sha256": "59f6183df54fe3d92f09637cbc368108c2afba9add2b9ecbea675b23c92d0e3b",
+      "scientific_assessment_performed": false,
+      "seed": 66100217,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 3,
+      "panel": "P2",
+      "raw_canonical_sha256": "1b1404837008f1aea3cf651b2a42a41ff6c56c34b063f38e743cd316705de91e",
+      "scientific_assessment_performed": false,
+      "seed": 66100218,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 6,
+      "panel": "P2",
+      "raw_canonical_sha256": "19528e9847dd23e233f563c82920c1b9d08cda5a0cf56073de5aab188799642f",
+      "scientific_assessment_performed": false,
+      "seed": 66100219,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 6,
+      "panel": "P2",
+      "raw_canonical_sha256": "c95c53aa8726a8a2b2b7d6c822f53d217461191cfc9c180ca6955f22928619d8",
+      "scientific_assessment_performed": false,
+      "seed": 66100220,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 5,
+      "panel": "P2",
+      "raw_canonical_sha256": "1db54e991c4dd75237e6e1842ce72d0be4c50e7bbff05c6b763790429cfb56d7",
+      "scientific_assessment_performed": false,
+      "seed": 66100221,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 2,
+      "panel": "P2",
+      "raw_canonical_sha256": "d162bd37e33be5c69bf367c59cd1d6481dbe0057619c362e944e7a2c8217bd58",
+      "scientific_assessment_performed": false,
+      "seed": 66100222,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 4,
+      "panel": "P2",
+      "raw_canonical_sha256": "3ed963a162837e41798e3cab0e623473e7c960abbd4d9156726a74a5db3322ec",
+      "scientific_assessment_performed": false,
+      "seed": 66100225,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 6,
+      "panel": "P2",
+      "raw_canonical_sha256": "1159d44ffd47b6339cc6504ac9972893b15615c88d48683271c6bb9b46769a09",
+      "scientific_assessment_performed": false,
+      "seed": 66100226,
+      "source_identity_exact": true
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 6,
+      "panel": "P2",
+      "raw_canonical_sha256": "97fa11d18bad162e8bff23a103b51bb19bb4de4b29dc0a96051b18635e23908e",
+      "scientific_assessment_performed": false,
+      "seed": 66100229,
+      "source_identity_exact": true
+    }
+  ],
+  "target_sha256": "15a1c3f269ab7681ea6d9e4da22e9ed52f3b5e1c1dce30bb9514acdb0ce38901"
+}

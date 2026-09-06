@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL_TARGET_FREEZE",
+  "active_experiment_id": "EXECUTE_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
+    "ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
   ],
   "experiments": [
     {
@@ -46068,16 +46068,17 @@
     {
       "id": "EXECUTE_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
       "type": "RAW_EXECUTION",
-      "status": "PENDING_SINGLE_USE_ALL32_PASSIVE_OBSERVER_RAW_EXECUTION",
+      "status": "COMPLETE_UNIQUE_RAW_32_OF_32_FINAL_ASSESSMENT_NEXT",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Execute the frozen exact32 passive channel0 observer panel exactly once, writing raw source artifacts only and stopping before scientific assessment.",
       "parent_experiment_id": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL_TARGET_FREEZE",
-      "source_doc": "docs/迭代/v0.750_generic_first_newborn_channel0_harvest_observer_panel_target冻结.md",
+      "source_doc": "docs/迭代/v0.751_generic_first_newborn_channel0_harvest_observer_panel_raw执行.md",
       "context_docs": [
+        "docs/迭代/v0.751_generic_first_newborn_channel0_harvest_observer_panel_raw执行.md",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/raw_execution.json",
         "docs/迭代/v0.750_generic_first_newborn_channel0_harvest_observer_panel_target冻结.md",
-        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/target.json",
-        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/run_panel.py"
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/target.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -46089,20 +46090,70 @@
       ],
       "protocol": {
         "target_canonical_sha256": "15a1c3f269ab7681ea6d9e4da22e9ed52f3b5e1c1dce30bb9514acdb0ce38901",
+        "execution_canonical_sha256": "5bc536f385884b852a91d36326f7eb4bff61869c20c28d3b03d7c0d831162769",
+        "raw_closeout_canonical_sha256": "efa3298b71e0f4135e1e81a113742a21fb0b21f004123d7eb9753ce14e6772f2",
         "source_count": 32,
+        "final_count": 32,
+        "partial_count": 0,
+        "failure_file_present": false,
         "followup_steps": 24,
         "max_workers": 16,
-        "single_cli_invocation_required": true,
-        "scientific_assessment_separate": true,
-        "execution_invocations": 0,
+        "execution_invocations": 1,
+        "all_source_identity_exact": true,
+        "all_T_frozen_exact": true,
+        "all_branch_record_count24": true,
+        "harvest_event_total_raw_only": 122,
+        "scientific_assessment_performed": false,
         "candidate_fresh_runs": 0,
         "intervention_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-TARGET-FREEZE"
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-TARGET-FREEZE",
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-RAW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending unique raw invocation from frozen target.",
+      "result_summary": "The frozen exact32 passive-observer panel was invoked exactly once from the target-freeze HEAD.32/32 sources are final,0 partial, no failure file; all source identities, frozen-T reconstructions and24-step branch counts are exact. The raw observer captured122 HARVEST events, used only as an execution-completeness count. No scientific opportunity/preference/storage assessment has been performed.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
+      ]
+    },
+    {
+      "id": "ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
+      "type": "ASSESSMENT",
+      "status": "PENDING_IMMUTABLE_RAW_SCIENTIFIC_ASSESSMENT",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "new_mechanism": false,
+      "purpose": "Assess the immutable32-source passive-observer raw against the frozen channel0 opportunity/preference/sampling/storage readouts, then obey the post-assessment route hard stop.",
+      "parent_experiment_id": "EXECUTE_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
+      "source_doc": "docs/迭代/v0.751_generic_first_newborn_channel0_harvest_observer_panel_raw执行.md",
+      "context_docs": [
+        "docs/迭代/v0.751_generic_first_newborn_channel0_harvest_observer_panel_raw执行.md",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/raw_execution.json",
+        "studies/heredity_first_newborn_channel0_harvest_observer_panel_v1/target.json",
+        "studies/generic_first_newborn_channel0_harvest_observer_information_value_review_v1/review.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Assessment is read-only; do not run Simulation or mutate external raw.",
+        "Use the frozen all-real-source-HARVEST denominator and readouts only.",
+        "Do not add post-outcome thresholds or reinterpret support strata as primary.",
+        "After assessment choose one explicit owner/source review branch or pause generic lifecycle; no automatic deeper observer panel.",
+        "No environment/resource/policy/Knowledge/Selection/V7 intervention."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "15a1c3f269ab7681ea6d9e4da22e9ed52f3b5e1c1dce30bb9514acdb0ce38901",
+        "execution_canonical_sha256": "5bc536f385884b852a91d36326f7eb4bff61869c20c28d3b03d7c0d831162769",
+        "source_count": 32,
+        "harvest_event_expected": 122,
+        "simulation_runs": 0,
+        "intervention_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-RAW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending read-only scientific assessment of immutable raw.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

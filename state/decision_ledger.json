@@ -8182,6 +8182,17 @@
         "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-TARGET-FREEZE"
       ],
       "next_p0": "EXECUTE_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-RAW",
+      "experiment_id": "EXECUTE_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL",
+      "status": "RAW_COMPLETE_ASSESS_IMMUTABLE_OUTPUT_NEXT",
+      "source_doc": "docs/迭代/v0.751_generic_first_newborn_channel0_harvest_observer_panel_raw执行.md",
+      "decision": "Close the unique all32 raw invocation as complete and unassessed:32/32 final,0 partial/failure, all source/T/24-step contracts exact. Proceed only to the separate read-only assessment; the raw panel is permanently consumed and must not be rerun or repaired post-outcome.",
+      "evidence_ids": [
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-RAW"
+      ],
+      "next_p0": "ASSESS_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PANEL"
     }
   ]
 }
