@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_NET_ACCUMULATION_OUTFLOW_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_LEDGER_OBSERVER",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_LEDGER_OBSERVER"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE"
   ],
   "experiments": [
     {
@@ -42942,15 +42942,16 @@
     {
       "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_LEDGER_OBSERVER",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_FIRST_NEWBORN_ENERGY_OUTFLOW_LEDGER_OBSERVER_PREFLIGHT",
+      "status": "COMPLETE_FIRST_NEWBORN_EXACT_EFFECTIVE_OUTFLOW_LEDGER_VALID_OWNER_SUBSET_INFORMATION_VALUE_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Development-validate exact effective-outflow closure and the lowest-debt attributable owner classes for a stable first-newborn source.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_NET_ACCUMULATION_OUTFLOW_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.696_post_repair_natural_epistemic_readback_first_newborn_energy_net_accumulation_outflow_source-first审查.md",
+      "source_doc": "docs/迭代/v0.697_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_ledger_observer机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.696_post_repair_natural_epistemic_readback_first_newborn_energy_net_accumulation_outflow_source-first审查.md",
-        "studies/knowledge_first_newborn_energy_net_accumulation_outflow_source_review_v1/review.json"
+        "docs/迭代/v0.697_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_ledger_observer机械预检.md",
+        "studies/knowledge_first_newborn_energy_outflow_ledger_observer_preflight_v1/preflight.json",
+        "docs/迭代/v0.696_post_repair_natural_epistemic_readback_first_newborn_energy_net_accumulation_outflow_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -42960,14 +42961,63 @@
         "No endowment/requirement/environment/maintenance/readback change."
       ],
       "protocol": {
+        "development_seeds": [
+          5204,
+          5205
+        ],
+        "mechanical_contract_passed": 21,
+        "mechanical_contract_total": 21,
+        "preflight_canonical_sha256": "11a1955f8b4bb6f9a654cca573d2ab4a2c6439805176487e4628a107ad541efb",
+        "level1_exact_effective_outflow": true,
+        "requested_vs_effective_separate": true,
+        "unattributed_residual_retained": true,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-NET-ACCUMULATION-OUTFLOW-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-NET-ACCUMULATION-OUTFLOW-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-LEDGER-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending development-only energy outflow ledger observer preflight.",
+      "result_summary": "Development 5204/5205 preserves the v0.689 first-newborn identity/lifecycle and passes21/21 mechanical contracts. Level1 effective total outflow closes exactly per tick and over lifetime. Level2 remains intentionally incomplete: explicit owner coverage is about26.0% for5204 versus95.5% for5205, with residual closing exactly. This validates the observer mechanics but makes a zero-Simulation owner-information-value/code-path review mandatory before any fresh panel.",
+      "development_seeds": [
+        5204,
+        5205
+      ],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Re-audit the production energy-debit code path and decide whether the mechanically valid Level2 owner subset is sufficiently informative for a fresh panel, or whether omitted debit seams must first be added study-locally.",
+      "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_LEDGER_OBSERVER",
+      "source_doc": "docs/迭代/v0.697_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_ledger_observer机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.697_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_ledger_observer机械预检.md",
+        "studies/knowledge_first_newborn_energy_outflow_ledger_observer_preflight_v1/preflight.json",
+        "docs/迭代/v0.696_post_repair_natural_epistemic_readback_first_newborn_energy_net_accumulation_outflow_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No fresh Simulation in owner-information-value review.",
+        "Do not infer natural owner prevalence from development5204/5205.",
+        "Audit production energy debit authority before formalizing the current Level2 taxonomy.",
+        "Do not tune endowment/requirement/environment/maintenance/readback from residual magnitude."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-LEDGER-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation owner-information-value and production debit-path review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

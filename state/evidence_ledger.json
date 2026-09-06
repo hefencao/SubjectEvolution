@@ -23282,6 +23282,45 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-FLOW-ASSESSMENT"
       ],
       "claim_boundary": "Mechanical observability/design review only. It does not quantify natural owner costs, identify a causal cost component, or authorize energy/readback intervention."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-OUTFLOW-LEDGER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_LEDGER_OBSERVER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "FIRST_NEWBORN_EXACT_EFFECTIVE_OUTFLOW_LEDGER_MECHANICALLY_VALID",
+      "source_doc": "docs/迭代/v0.697_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_ledger_observer机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 384,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "11a1955f8b4bb6f9a654cca573d2ab4a2c6439805176487e4628a107ad541efb",
+        "development_seeds": [
+          5204,
+          5205
+        ],
+        "mechanical_contract_passed": 21,
+        "mechanical_contract_total": 21,
+        "seed5204_effective_total_outflow": 0.8718162775039673,
+        "seed5204_explicit_effective_sum": 0.2263161302958943,
+        "seed5204_unattributed_effective_outflow": 0.645500147208073,
+        "seed5205_effective_total_outflow": 1.3667167127132416,
+        "seed5205_explicit_effective_sum": 1.3047168045779214,
+        "seed5205_unattributed_effective_outflow": 0.061999908135320185,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.697_post_repair_natural_epistemic_readback_first_newborn_energy_outflow_ledger_observer机械预检.md",
+        "studies/knowledge_first_newborn_energy_outflow_ledger_observer_preflight_v1/README.md",
+        "studies/knowledge_first_newborn_energy_outflow_ledger_observer_preflight_v1/preflight.py",
+        "studies/knowledge_first_newborn_energy_outflow_ledger_observer_preflight_v1/preflight.json",
+        "studies/knowledge_first_newborn_energy_outflow_ledger_observer_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-NET-ACCUMULATION-OUTFLOW-REVIEW"
+      ],
+      "claim_boundary": "Development apparatus evidence only. It qualifies exact total-outflow and residual closure, not natural owner prevalence, a causal cost component, or any energy/lifecycle/readback intervention."
     }
   ]
 }

@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.696 outflow source review已20/20 facts+17/17 contracts PASS：选择study-local两层ledger——Level1以start/end energy+harvest/share counter exact闭合effective outflow；Level2只拆base、central bundle、signal/share/association/physiology等现成可归属大类，并保留residual闭合。无需shared sidecar、不假装component-exact。唯一P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_LEDGER_OBSERVER`。
+v0.697 outflow ledger development preflight已21/21 contracts PASS：Level1逐tick/lifetime effective outflow exact闭合，且不改shared runtime。Level2在5205可归属约95.5%流出，但5204仅约26.0%，其余74.0%明确留在residual；因此observer mechanics已资格化，当前owner taxonomy尚不具备直接fresh formal的信息充分性。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE`，先做zero-Simulation production debit-path/source review，不调energy/lifecycle/readback参数。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.696已选择exact total outflow + attributable subset + residual的低债务ledger；下一节点development机械闭合，不改runtime。
+- `[MAIN-EXP]`：v0.697已关闭exact total-outflow机械可观察性；下一节点重审owner-subset信息价值与遗漏debit seam，fresh panel暂不启动。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

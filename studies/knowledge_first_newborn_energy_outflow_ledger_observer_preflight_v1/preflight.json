@@ -1,0 +1,93 @@
+{
+  "schema": "se-first-newborn-energy-outflow-ledger-observer-preflight-v1",
+  "development_seeds": [
+    5204,
+    5205
+  ],
+  "development_results": [
+    {
+      "seed": 5204,
+      "source_entity_id": 65,
+      "source_phase": 7,
+      "source_ledger_tick_count": 11,
+      "birth_energy": 0.8718162775039673,
+      "death_phase": 18,
+      "death_cause": 1,
+      "all_effective_outflow_nonnegative": true,
+      "all_unattributed_nonnegative": true,
+      "max_abs_closure_error": 0.0,
+      "sums": {
+        "delta_harvest_income": 0.0,
+        "delta_share_income": 0.0,
+        "effective_total_outflow": 0.8718162775039673,
+        "signal_effective": 0.060596201568841934,
+        "outgoing_share_actual": 0.0,
+        "central_requested": 0.1673150333316544,
+        "central_effective": 0.16543297334065213,
+        "base_requested": 0.132,
+        "physiology_effective": 0.0002869553864002228,
+        "association_effective": 0.0,
+        "explicit_effective_sum": 0.2263161302958943,
+        "unattributed_effective_outflow": 0.645500147208073
+      },
+      "telescoping_outflow": 0.8718162775039673
+    },
+    {
+      "seed": 5205,
+      "source_entity_id": 65,
+      "source_phase": 14,
+      "source_ledger_tick_count": 71,
+      "birth_energy": 0.8775495886802673,
+      "death_phase": 85,
+      "death_cause": 1,
+      "all_effective_outflow_nonnegative": true,
+      "all_unattributed_nonnegative": true,
+      "max_abs_closure_error": 0.0,
+      "sums": {
+        "delta_harvest_income": 0.08916711807250977,
+        "delta_share_income": 0.4000000059604645,
+        "effective_total_outflow": 1.3667167127132416,
+        "signal_effective": 0.23613741993904114,
+        "outgoing_share_actual": 0.0,
+        "central_requested": 1.0759755039146066,
+        "central_effective": 1.0671842834455416,
+        "base_requested": 0.852,
+        "physiology_effective": 0.0013951011933386326,
+        "association_effective": 0.0,
+        "explicit_effective_sum": 1.3047168045779214,
+        "unattributed_effective_outflow": 0.061999908135320185
+      },
+      "telescoping_outflow": 1.3667167127132416
+    }
+  ],
+  "mechanical_contracts": {
+    "two_development_worlds_complete": true,
+    "both_exact192": true,
+    "source_identity_phase_matches_v0689": true,
+    "birth_count_matches_v0689": true,
+    "death_matches_v0689": true,
+    "ledger_ticks_match_policy_ticks": true,
+    "tracked_income_matches_v0689": true,
+    "lifetime_effective_outflow_matches_v0689_residual": true,
+    "telescoping_matches_tick_sum": true,
+    "positive_income_deltas_nonnegative": true,
+    "effective_outflow_nonnegative": true,
+    "explicit_subset_never_exceeds_total": true,
+    "closure_exact": true,
+    "base_requested_exact": true,
+    "central_effective_not_above_requested": true,
+    "requested_effective_separate": true,
+    "unattributed_residual_retained": true,
+    "no_aggregate_stepstats_allocation": true,
+    "development_only_ids": true,
+    "fresh_scientific_runs_zero": true,
+    "shared_runtime_change_zero": true
+  },
+  "mechanical_contract_passed": 21,
+  "mechanical_contract_total": 21,
+  "classification": "FIRST_NEWBORN_EXACT_EFFECTIVE_OUTFLOW_LEDGER_MECHANICALLY_VALID_OWNER_SUBSET_INFORMATION_VALUE_REVIEW_NEXT",
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_OUTFLOW_OWNER_INFORMATION_VALUE",
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "canonical_sha256": "11a1955f8b4bb6f9a654cca573d2ab4a2c6439805176487e4628a107ad541efb"
+}
