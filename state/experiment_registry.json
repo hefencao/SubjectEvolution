@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL",
+  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL",
   "next_experiment_ids": [
-    "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESIDUAL_RESERVE_BUDGET_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -45358,16 +45358,17 @@
     {
       "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL",
       "type": "FORMAL_ASSESSMENT",
-      "status": "PENDING_M_UNSEEN29_PACKET_COST_RETENTION_ASSESSMENT",
+      "status": "COMPLETE_PACKET_COST_CATASTROPHIC_TAIL_NOT_BROAD_RESERVE_BOTTLENECK_RESIDUAL_REVIEW_NEXT",
       "evidence_class": "ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Read the permanently consumed 29-source T/M1 raw exactly once as immutable evidence and estimate the frozen fixed24 post-step retention mediation effect before any repricing or new experiment.",
       "parent_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL",
-      "source_doc": "docs/迭代/v0.736_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel_raw执行.md",
+      "source_doc": "docs/迭代/v0.737_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel正式评估.md",
       "context_docs": [
+        "docs/迭代/v0.737_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel正式评估.md",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v2_assessment/assessment.json",
         "docs/迭代/v0.736_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel_raw执行.md",
         "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v2_raw_closeout/closeout.json",
-        "docs/迭代/v0.735_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_target冻结.md",
         "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v2/target.json"
       ],
       "exploration_refs": [],
@@ -45384,13 +45385,67 @@
         "source_count": 29,
         "primary": "M1_minus_T_post_step_energy_mean24",
         "scientific_assessment_performed": false,
-        "raw_mutation": false
+        "raw_mutation": false,
+        "assessment_canonical_sha256": "3d9093027688002fe1a6221b6ffb48ba0d668c39b7722406219149e7716b9760",
+        "primary_mean": 0.0,
+        "primary_median": 0.0,
+        "primary_ci95": [
+          0.0,
+          0.0
+        ],
+        "primary_positive": 0,
+        "primary_zero": 29,
+        "primary_negative": 0,
+        "P1_zero": 11,
+        "P2_zero": 18,
+        "holdout_packet_positive_count": 0,
+        "context32_packet_positive_count": 2,
+        "context32_packet_positive_fraction": 0.0625,
+        "simulation_runs": 0,
+        "packet_repricing_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-RAW"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-RAW",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-ASSESSMENT"
       ],
       "formal_evidence": true,
-      "result_summary": "Pending independent assessment of immutable v0.736 raw.",
+      "result_summary": "The frozen29-source M-unseen primary is exactly zero for every source and both panels because no holdout T/M1 trajectory emits a source epistemic packet; all endpoint/outflow/survival/crossing support is likewise identical. Reconstructing the original outcome-independent context32 leaves only two source-packet-positive trajectories, exactly the known 1.14 catastrophic treatment-only-death cases. Packet sender cost is therefore localized catastrophic-tail mediation, not a broad reserve bottleneck or repricing authority.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESIDUAL_RESERVE_BUDGET_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESIDUAL_RESERVE_BUDGET_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_POST_CONVERSION_RESIDUAL_RESERVE_BUDGET_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Use immutable fresh66100 conversion-treatment trajectories to distinguish residual acquisition insufficiency from ordinary persistent outflow after conversion cap and rare packet-tail effects have been localized.",
+      "parent_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL",
+      "source_doc": "docs/迭代/v0.737_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel正式评估.md",
+      "context_docs": [
+        "docs/迭代/v0.737_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel正式评估.md",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v2_assessment/assessment.json",
+        "docs/迭代/v0.727_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel正式评估.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation; read only immutable fresh66100 T trajectories and already-frozen energy ledgers.",
+        "Do not treat the two packet-positive outcome-selected cases as the general residual bottleneck.",
+        "First compare fixed-trajectory acquisition/income envelope with observed outflow before introducing another owner observer or intervention.",
+        "No packet/conversion repricing, environment rescue, new fresh, Selection or V7 in the review."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "raw_mutation": false,
+        "intervention_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-ASSESSMENT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation residual reserve budget source-first review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

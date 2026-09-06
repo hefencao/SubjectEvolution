@@ -1,0 +1,128 @@
+{
+  "V7_authorized": false,
+  "assessment_contract_passed": 12,
+  "assessment_contract_total": 12,
+  "assessment_contracts": {
+    "broad_packet_cost_bottleneck_rejected": true,
+    "catastrophic_tail_localization_retained": true,
+    "development3_excluded_from_primary": true,
+    "development_positive_M_survival_not_promoted_to_holdout_effect": true,
+    "holdout29_equal_weight": true,
+    "mostly_exact_zero_branch_selected": true,
+    "no_conversion_repricing": true,
+    "no_knowledge_utility_selection_v7": true,
+    "no_packet_repricing_confirmation_next": true,
+    "panel_support_after_primary": true,
+    "primary_before_packet_conditional": true,
+    "return_to_general_residual_reserve_bottleneck": true
+  },
+  "canonical_sha256": "3d9093027688002fe1a6221b6ffb48ba0d668c39b7722406219149e7716b9760",
+  "classification": "PACKET_SENDER_COST_CATASTROPHIC_TAIL_MEDIATOR_NOT_BROAD_RESERVE_BOTTLENECK_RESIDUAL_RESERVE_REVIEW_NEXT",
+  "context32_packet_supply": {
+    "claim_boundary": "context prevalence support only; the two packet-positive M outcomes were used for apparatus development and are excluded from the 29-source effect estimate",
+    "development_packet_absent_seed": 66100103,
+    "holdout29_packet_positive_count": 0,
+    "natural_exposure_count": 32,
+    "packet_positive_development_seeds": [
+      66100107,
+      66100220
+    ],
+    "source_packet_positive_count": 2,
+    "source_packet_positive_fraction": 0.0625,
+    "source_packet_positive_wilson95": [
+      0.017310567031640967,
+      0.2014712314415458
+    ]
+  },
+  "conversion_repricing_authorized": false,
+  "holdout_support": {
+    "M1_refund_positive_count": 0,
+    "M1_refund_total": 0.0,
+    "M1_source_packet_positive_count": 0,
+    "T_source_packet_positive_count": 0,
+    "crossing_discordant_count": 0,
+    "endpoint_delta_nonzero_count": 0,
+    "outflow_delta_nonzero_count": 0,
+    "policy_mean_delta_nonzero_count": 0,
+    "survival_discordant_count": 0
+  },
+  "interpretation": {
+    "broad_effect": "REJECTED_IN_M_UNSEEN29",
+    "independent_confirmation": false,
+    "localized_effect": "RETAINED_FOR_TWO_OUTCOME_SELECTED_PACKET_POSITIVE_APPARATUS_CASES_ONLY",
+    "repricing_authority": false,
+    "selected_predeclared_branch": "MOSTLY_EXACT_ZERO_OR_FEW_LARGE_POSITIVE_CATASTROPHIC_TAIL_ONLY"
+  },
+  "knowledge_utility_qualified": false,
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESIDUAL_RESERVE_BUDGET_SOURCE_FIRST",
+  "packet_repricing_authorized": false,
+  "primary": {
+    "aggregate": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "max": 0.0,
+      "mean": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "n": 29,
+      "negative": 0,
+      "positive": 0,
+      "zero": 29
+    },
+    "estimand": "M1_minus_T_post_step_energy_mean24",
+    "panelwise": {
+      "P1": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "n": 11,
+        "negative": 0,
+        "positive": 0,
+        "zero": 11
+      },
+      "P2": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "n": 18,
+        "negative": 0,
+        "positive": 0,
+        "zero": 18
+      }
+    }
+  },
+  "raw_mutation": false,
+  "schema": "se-first-newborn-packet-sender-cost-mediation-retention-assessment-v1",
+  "selection_qualified": false,
+  "simulation_runs": 0,
+  "source_fact_passed": 14,
+  "source_fact_total": 14,
+  "source_facts": {
+    "P1_all_exact_zero": true,
+    "P2_all_exact_zero": true,
+    "all_T_frozen_exact": true,
+    "closeout_exact": true,
+    "context32_packet_positive_two": true,
+    "execution_exact": true,
+    "holdout_all_support_deltas_zero": true,
+    "holdout_no_refunds": true,
+    "holdout_no_source_packets": true,
+    "primary_all_exact_zero": true,
+    "raw29": true,
+    "raw_mutation_zero": true,
+    "simulation_runs_zero_in_assessor": true,
+    "target_exact": true
+  }
+}

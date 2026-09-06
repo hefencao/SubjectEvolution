@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.736 已完成唯一一次exact29个M-unseen T/M1 raw execution：29/29 final、0 partial/failure，冻结checkpoint/raw/source identity与v0.727 T重建全部exact，one-shot refund和24-step post-step energy closure保持机械有效。该raw已永久consumed，但M1−T retention、packet prevalence、survival/crossing尚未汇总。下一 P0：`ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL`独立读取immutable raw；repricing/Knowledge utility/Selection/V7继续HOLD。
+v0.737 已完成29个M-unseen packet-cost retention正式评估：primary `M1−T R24`为29/29 exact zero，P1 11/11、P2 18/18均全零；原因是29/29都没有source epistemic packet/refund。放回原32 natural-exposure context仅2/32 packet-positive，恰为已知1.14 catastrophic treatment-only-death cases。因此packet sender cost定位为稀疏catastrophic-tail mediator而非广泛reserve瓶颈，不进入repricing confirmation。下一 P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESIDUAL_RESERVE_BUDGET_SOURCE_FIRST`，只读现有T raw重新区分acquisition不足与ordinary outflow。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：fresh66100与其29-source M-unseen packet-cost mediation extension均已永久consumed；v0.736 raw完整但effect仍未评估，下一节点只做独立assessment。
+- `[MAIN-EXP]`：fresh66100与29-source packet-cost internal holdout均已闭环；v0.737拒绝广泛packet-cost bottleneck，只保留2/32 rare catastrophic-tail mediation，主线回到post-conversion residual reserve budget。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

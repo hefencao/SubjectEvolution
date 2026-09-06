@@ -24988,6 +24988,43 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-TARGET-FREEZE"
       ],
       "claim_boundary": "Immutable raw execution authority only. The 29-source effect direction, packet prevalence, survival and 1.8 crossing are intentionally not assessed in this node; no repricing/Knowledge utility/Selection/V7 claim is authorized."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-ASSESSMENT",
+      "experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_PANEL",
+      "evidence_class": "ASSESSMENT",
+      "status": "PACKET_COST_CATASTROPHIC_TAIL_NOT_BROAD_RESERVE_BOTTLENECK",
+      "source_doc": "docs/迭代/v0.737_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel正式评估.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "assessment_canonical_sha256": "3d9093027688002fe1a6221b6ffb48ba0d668c39b7722406219149e7716b9760",
+        "holdout_source_count": 29,
+        "primary_mean": 0.0,
+        "primary_ci95": [
+          0.0,
+          0.0
+        ],
+        "primary_positive_zero_negative": [
+          0,
+          29,
+          0
+        ],
+        "holdout_packet_positive_count": 0,
+        "context32_packet_positive_count": 2,
+        "context32_packet_positive_fraction": 0.0625,
+        "packet_repricing_authorized": false,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESIDUAL_RESERVE_BUDGET_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.737_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_panel正式评估.md",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v2_assessment/assessment.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-RAW"
+      ],
+      "claim_boundary": "Formal internal-holdout assessment rejects a broad packet-sender-cost retention effect because29/29 M-unseen sources have no source packet and exact-zero M1-T. The two known packet-positive development cases remain source-specific catastrophic-tail mechanism evidence only; this is not independent confirmation, packet repricing, Knowledge utility, Selection or V7 authority."
     }
   ]
 }
