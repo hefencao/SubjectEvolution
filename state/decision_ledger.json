@@ -7126,6 +7126,17 @@
         "EVID-EPISTEMIC-LEGACY-CULTURAL-ROOT-DIAGNOSTIC-NAMESPACE-ENGINEERING"
       ],
       "next_p0": "REPREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PIPELINE-REPREFLIGHT",
+      "experiment_id": "REPREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE",
+      "status": "ADMIT_FRESH_RUNTIME_REQUEST_PREREGISTRATION_REVIEW_ENGINEERING_CHAIN_PROMOTION_READY",
+      "source_doc": "docs/迭代/v0.654_post_repair_natural_epistemic_readback_runtime_request_panel_pipeline机械复验.md",
+      "decision": "Accept the repaired runtime-request panel pipeline mechanically. Natural source-absent termination and controlled prospective source-found/next-phase observer paths both close without fresh science. The controlled fixture is apparatus-only. Promote the two FULL-validated engineering repairs as one linear chain, then audit and freeze a genuinely fresh runtime-request family in a separate review before any execution.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PIPELINE-REPREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_FRESH_PREREGISTRATION"
     }
   ]
 }

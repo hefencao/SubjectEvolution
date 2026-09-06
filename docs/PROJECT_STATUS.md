@@ -4,21 +4,21 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前engineering branch摘要。稳定治理锚点：`SG-11G4 / 12b18282`。
 
 ## 1. 当前主任务
-`REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE` 已实现v0.651冻结的catalog-empty typed-empty guard。完整epistemic substrate **17/17 PASS**。
+v0.652/v0.653 两项shared correctness repair均已实现并各自通过bounded FULL；0.290.0 combined tree的epistemic substrate **17/17 PASS**，baseline/composed historical seed5201均 **192/192 COMPLETE**，没有第三个shared crash。
 
-combined historical development seed5201：baseline exact F1 **192/192 COMPLETE**；readback-composed exact F1 **192/192 COMPLETE**。因此v0.649 dead-target blocker与v0.651 legacy-root namespace blocker均已从0.290.0执行链消失，未发现第三个shared crash。
+v0.654 post-repair pipeline re-preflight进一步以 **20/20 mechanical contracts PASS** 关闭apparatus：natural source-absent 5201固定192-step终止；controlled source-found fixture在真实ordinary newborn birth commit后prospectively冻结source，并在exact next F1 phase捕获2个max2 transitions。
 
 ## 2. 当前接受边界
-seed5201两条轨迹都没有first joint newborn，因此这些replay只证明共享执行阻断关闭，不证明source-found capture、runtime request、hit或utility。第二repair尚未main promotion；其自身bounded FULL也仍待完成。
+controlled source-found fixture只验证source-selection时序/observer wiring，不计入natural structural supply或runtime-request support；v0.647仍是request-positive observer control，v0.645仍是natural structural-supply authority。fresh runtime-request outcome、hit与utility均未资格化。
 
-0.289.0 ObjectiveItem repair自身已FULL 63/63并engineering-accepted；0.290.0第二repair保持独立commit。
+两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-唯一P0：`REPREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE`。在fresh family之前重新机械覆盖source-found/source-absent、exact next-phase observer、standing-zero与fixed192 horizon。v0.653同时必须完成combined-tree bounded FULL；两项都通过后才允许engineering lineage ff-only进入main并重新审查fresh prereg。
+唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_FRESH_PREREGISTRATION`。只做fresh identity audit与target freeze；不得在同一单元执行fresh outcome，也不得把v0.654 controlled fixture计入natural support。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：下一节点是post-repair zero-fresh pipeline re-preflight；fresh panel仍未授权。
-- `[ENGINEERING]`：0.289.0 first repair已FULL accepted；0.290.0 namespace guard已实现并完成combined F1 replay，FULL待完成，main未promotion。
+- `[MAIN-EXP]`：v0.654 post-repair pipeline re-preflight 20/20 PASS；下一节点是fresh preregistration review，fresh执行仍未授权。
+- `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
 - `[BRANCH-EXP]`：当前无待promotion竞争探索分支。

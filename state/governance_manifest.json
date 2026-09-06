@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE",
-    "status": "COMPLETE_0_290_NAMESPACE_GUARD_FULL_VALIDATED_REPREFLIGHT_PENDING_PROMOTION_DEFERRED",
-    "purpose": "Record the namespace-safe0.290.0 diagnostic repair and validate the combined repaired tree before fresh runtime-request work.",
-    "next_p0": "REPREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE"
+    "id": "REPREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE",
+    "status": "COMPLETE_POST_REPAIR_PIPELINE_MECHANICALLY_VALID_FRESH_PREREGISTRATION_REVIEW_NEXT",
+    "purpose": "Revalidate source-absent and prospective source-found runtime-request panel apparatus after both shared correctness repairs.",
+    "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_FRESH_PREREGISTRATION"
   },
-  "active_experiment_id": "REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE",
+  "active_experiment_id": "REPREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE",
   "next_experiment_ids": [
-    "REPREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_FRESH_PREREGISTRATION"
   ],
-  "active_iteration_source": "docs/迭代/v0.653_epistemic_legacy_cultural_root_diagnostic_namespace工程修复.md",
+  "active_iteration_source": "docs/迭代/v0.654_post_repair_natural_epistemic_readback_runtime_request_panel_pipeline机械复验.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-EPISTEMIC-LEGACY-CULTURAL-ROOT-DIAGNOSTIC-NAMESPACE-ENGINEERING"
+    "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PIPELINE-REPREFLIGHT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -192,15 +192,13 @@
       "REVIEW_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_REPAIR_SOURCE_FIRST",
       "REPAIR_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE",
       "REVIEW_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE_SOURCE_FIRST",
-      "REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE"
+      "REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE",
+      "REPREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE"
     ],
     "context_docs": [
-      "docs/迭代/v0.653_epistemic_legacy_cultural_root_diagnostic_namespace工程修复.md",
-      "docs/迭代/v0.651_epistemic_legacy_cultural_root_diagnostic_namespace_source-first审查.md",
-      "studies/epistemic_legacy_cultural_root_diagnostic_namespace_repair_v1/validation.json",
-      "studies/epistemic_legacy_cultural_root_diagnostic_namespace_repair_v1/combined_baseline_5201.json",
-      "studies/epistemic_legacy_cultural_root_diagnostic_namespace_repair_v1/combined_composed_5201.json",
-      "src/se/knowledge/diagnostics.py"
+      "docs/迭代/v0.654_post_repair_natural_epistemic_readback_runtime_request_panel_pipeline机械复验.md",
+      "studies/knowledge_epistemic_readback_runtime_request_panel_pipeline_repreflight_v1/preflight.json",
+      "docs/迭代/v0.653_epistemic_legacy_cultural_root_diagnostic_namespace工程修复.md"
     ],
     "paused_nodes": [
       {

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE",
+  "active_experiment_id": "REPREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE",
   "next_experiment_ids": [
-    "REPREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_FRESH_PREREGISTRATION"
   ],
   "experiments": [
     {
@@ -40544,7 +40544,7 @@
     {
       "id": "REPAIR_SUBJECT_VM_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE",
       "type": "SHARED_ENGINEERING_IMPLEMENTATION",
-      "status": "COMPLETE_0_289_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_FULL_VALIDATED_ENGINEERING_ACCEPTED_PROMOTION_DEFERRED_SECOND_REPAIR",
+      "status": "COMPLETE_0_289_OBJECTIVE_ITEM_DEAD_TARGET_LIFECYCLE_FULL_VALIDATED_ENGINEERING_ACCEPTED_PROMOTED_WITH_0_290_CHAIN",
       "evidence_class": "ENGINEERING_IMPLEMENTATION",
       "new_mechanism": false,
       "purpose": "Implement the admitted generic SubjectVM ObjectiveItem dead-target invalidation in the existing death transaction without changing scientific semantics.",
@@ -40587,7 +40587,7 @@
         "postrepair_baseline_f1_complete": true,
         "postrepair_baseline_f1_phase_steps": 192,
         "accepted": true,
-        "main_promoted": false,
+        "main_promoted": true,
         "final_full_baseline": "c7a717c8cdc2",
         "final_full_source_tree_sha256": "5a780645873464d7436454ca79b6751e99b3ebffe716264a19f169363d9e53ae",
         "final_full_core_file_count": 297,
@@ -40664,7 +40664,7 @@
     {
       "id": "REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE",
       "type": "SHARED_ENGINEERING_IMPLEMENTATION",
-      "status": "COMPLETE_0_290_NAMESPACE_GUARD_FULL_VALIDATED_REPREFLIGHT_PENDING_PROMOTION_DEFERRED",
+      "status": "COMPLETE_0_290_NAMESPACE_GUARD_FULL_VALIDATED_REPREFLIGHT_PASS_ENGINEERING_ACCEPTED",
       "evidence_class": "ENGINEERING_IMPLEMENTATION",
       "new_mechanism": false,
       "purpose": "Add the catalog-empty not-applicable guard to legacy transferred-root diagnostics while preserving all catalog-backed behavior.",
@@ -40713,8 +40713,8 @@
         "combined_composed_f1_complete": true,
         "combined_composed_f1_phase_steps": 192,
         "combined_composed_first_joint_newborn_observed": false,
-        "accepted": false,
-        "main_promoted": false,
+        "accepted": true,
+        "main_promoted": true,
         "final_full_baseline": "f261b7ae6783",
         "final_full_source_tree_sha256": "3d5cfd8688954e6afac6c747c95710b695d0c7b40079bf90912b505b98e99df8",
         "final_full_core_file_count": 297,
@@ -40729,7 +40729,7 @@
         "EVID-EPISTEMIC-LEGACY-CULTURAL-ROOT-DIAGNOSTIC-NAMESPACE-ENGINEERING"
       ],
       "formal_evidence": false,
-      "result_summary": "0.290.0 catalog-empty legacy cultural-root diagnostic guard is FULL-validated: epistemic substrate 17/17, baseline/composed exact F1 seed5201 both 192/192, and bounded FULL 63/63 batches over297 core files/5 shards complete+passed with 0 failed/timeout on fingerprint 3d5cfd8688954e6afac6c747c95710b695d0c7b40079bf90912b505b98e99df8. Main promotion remains deferred until the post-repair runtime-request panel pipeline re-preflight closes source-found/source-absent apparatus semantics; no fresh runtime-request or utility claim is made.",
+      "result_summary": "0.290.0 catalog-empty legacy cultural-root diagnostic guard is FULL-validated: epistemic substrate 17/17, baseline/composed exact F1 seed5201 both 192/192, and bounded FULL 63/63 batches over297 core files/5 shards complete+passed with 0 failed/timeout on fingerprint 3d5cfd8688954e6afac6c747c95710b695d0c7b40079bf90912b505b98e99df8. The post-repair runtime-request panel pipeline re-preflight now passes20/20 and the linear engineering chain is promotion-ready/canonical with this handoff; no fresh runtime-request or utility claim is made.",
       "development_seeds": [
         5201
       ],
@@ -40740,17 +40740,17 @@
     {
       "id": "REPREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_POST_REPAIR_RUNTIME_REQUEST_PANEL_PIPELINE_REPREFLIGHT",
+      "status": "COMPLETE_POST_REPAIR_PIPELINE_MECHANICALLY_VALID_FRESH_PREREGISTRATION_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Re-preflight the prospective exact-F1 runtime-request panel pipeline after both shared correctness repairs, covering source-found/source-absent timing without fresh scientific execution.",
       "parent_experiment_id": "REPAIR_EPISTEMIC_LEGACY_CULTURAL_ROOT_DIAGNOSTIC_NAMESPACE",
-      "source_doc": "docs/迭代/v0.653_epistemic_legacy_cultural_root_diagnostic_namespace工程修复.md",
+      "source_doc": "docs/迭代/v0.654_post_repair_natural_epistemic_readback_runtime_request_panel_pipeline机械复验.md",
       "context_docs": [
-        "docs/迭代/v0.653_epistemic_legacy_cultural_root_diagnostic_namespace工程修复.md",
+        "docs/迭代/v0.654_post_repair_natural_epistemic_readback_runtime_request_panel_pipeline机械复验.md",
+        "studies/knowledge_epistemic_readback_runtime_request_panel_pipeline_repreflight_v1/preflight.json",
         "docs/迭代/v0.648_post_86d_natural_epistemic_readback_runtime_request_panel_preregistration_source-first审查.md",
-        "docs/迭代/v0.647_post_86d_natural_epistemic_readback_runtime_request_observer机械预检.md",
-        "studies/knowledge_epistemic_readback_runtime_request_panel_pipeline_preflight_v1/diagnose.py"
+        "docs/迭代/v0.653_epistemic_legacy_cultural_root_diagnostic_namespace工程修复.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -40761,17 +40761,61 @@
       ],
       "protocol": {
         "mechanical_only": true,
+        "development_seed": 5201,
+        "natural_source_absent_phase_steps": 192,
+        "controlled_source_found_birth_phase_step": 16,
+        "controlled_source_found_followup_phase_step": 17,
+        "focus_transition_records": 2,
+        "mechanical_contracts_passed": 20,
+        "mechanical_contracts_total": 20,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
+        "classification": "POST_REPAIR_PIPELINE_MECHANICALLY_VALID_FRESH_PREREGISTRATION_REVIEW_NEXT",
+        "canonical_sha256": "3c2e5f081c83361b7ddb5c6fd4261ef2d32e19f74702005e27dc8af361fbbbb7",
         "runtime_request_qualification": false,
         "selection_qualification": false,
         "V7_authorized": false
       },
       "evidence_ids": [
-        "EVID-EPISTEMIC-LEGACY-CULTURAL-ROOT-DIAGNOSTIC-NAMESPACE-ENGINEERING"
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PIPELINE-REPREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending post-repair pipeline re-preflight; fresh runtime-request family remains unauthorized.",
+      "result_summary": "Post-repair zero-fresh re-preflight passes20/20 mechanical contracts. Natural source-absent exact F1 seed5201 terminates at192/192 with no source; a study-local controlled joint fixture applied only after a real ordinary newborn birth commit at phase16 is prospectively captured and observed on its exact next phase17 activation with exactly two max2 transition records and no extra projection. The fixture is apparatus-only, not natural supply/request evidence. Fresh preregistration review is next.",
+      "development_seeds": [
+        5201
+      ],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_FRESH_PREREGISTRATION"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_FRESH_PREREGISTRATION",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_FRESH_RUNTIME_REQUEST_PREREGISTRATION_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Audit a fresh identity family and freeze the prospective natural runtime-request panel only after the repaired pipeline is mechanically closed.",
+      "parent_experiment_id": "REPREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE",
+      "source_doc": "docs/迭代/v0.654_post_repair_natural_epistemic_readback_runtime_request_panel_pipeline机械复验.md",
+      "context_docs": [
+        "docs/迭代/v0.654_post_repair_natural_epistemic_readback_runtime_request_panel_pipeline机械复验.md",
+        "docs/迭代/v0.648_post_86d_natural_epistemic_readback_runtime_request_panel_preregistration_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Review/freeze only; do not execute fresh runtime-request outcomes in the same unit.",
+        "Do not count the v0.654 controlled fixture as natural support.",
+        "Preserve 191+1 exact-F1 horizon, source-before-future-request selection and frozen0.5/0.8/0.01 parameters."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PIPELINE-REPREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending fresh family audit and target freeze.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

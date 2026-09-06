@@ -21675,6 +21675,38 @@
         "EVID-EPISTEMIC-LEGACY-CULTURAL-ROOT-DIAGNOSTIC-NAMESPACE-REVIEW"
       ],
       "claim_boundary": "Engineering correctness evidence for the catalog-empty legacy-root diagnostic guard and combined shared tree. FULL is complete/passed, but main promotion and fresh runtime-request qualification remain deferred until the separate post-repair pipeline re-preflight closes; no utility, Selection or V7 claim is made."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-PANEL-PIPELINE-REPREFLIGHT",
+      "experiment_id": "REPREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_PANEL_PIPELINE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "POST_REPAIR_PIPELINE_MECHANICALLY_VALID_FRESH_PREREGISTRATION_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.654_post_repair_natural_epistemic_readback_runtime_request_panel_pipeline机械复验.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 209,
+      "formal": false,
+      "findings": {
+        "mechanical_contracts_passed": 20,
+        "mechanical_contracts_total": 20,
+        "natural_source_absent_phase_steps": 192,
+        "controlled_source_found_birth_phase_step": 16,
+        "controlled_source_found_followup_phase_step": 17,
+        "controlled_focus_transition_records": 2,
+        "controlled_fixture_is_natural_supply_evidence": false,
+        "canonical_sha256": "3c2e5f081c83361b7ddb5c6fd4261ef2d32e19f74702005e27dc8af361fbbbb7",
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_FRESH_PREREGISTRATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.654_post_repair_natural_epistemic_readback_runtime_request_panel_pipeline机械复验.md",
+        "studies/knowledge_epistemic_readback_runtime_request_panel_pipeline_repreflight_v1/README.md",
+        "studies/knowledge_epistemic_readback_runtime_request_panel_pipeline_repreflight_v1/preflight.py",
+        "studies/knowledge_epistemic_readback_runtime_request_panel_pipeline_repreflight_v1/preflight.json",
+        "studies/knowledge_epistemic_readback_runtime_request_panel_pipeline_repreflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-EPISTEMIC-LEGACY-CULTURAL-ROOT-DIAGNOSTIC-NAMESPACE-ENGINEERING"
+      ],
+      "claim_boundary": "Zero-fresh apparatus evidence only. Controlled source-found injection occurs after a real birth commit and is not natural supply or runtime-request support. Fresh execution, utility, Selection and V7 remain unqualified."
     }
   ]
 }

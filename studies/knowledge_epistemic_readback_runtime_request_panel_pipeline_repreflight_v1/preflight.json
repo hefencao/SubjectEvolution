@@ -1,0 +1,89 @@
+{
+  "schema": "se-post-repair-natural-epistemic-readback-runtime-request-panel-pipeline-repreflight-v1",
+  "development_seed": 5201,
+  "natural_source_absent_control": {
+    "controlled_source_fixture": false,
+    "phase_step_calls": 192,
+    "full_horizon_complete": true,
+    "source_found": false,
+    "source_pair": null,
+    "source_birth_phase_step": 0,
+    "controlled_injection_used": false,
+    "focus_records": [],
+    "project_wrapper_calls": 384,
+    "transition_wrapper_calls": 384
+  },
+  "controlled_source_found_control": {
+    "controlled_source_fixture": true,
+    "phase_step_calls": 17,
+    "full_horizon_complete": false,
+    "source_found": true,
+    "source_pair": [
+      65,
+      1000000128
+    ],
+    "source_birth_phase_step": 16,
+    "controlled_injection_used": true,
+    "focus_records": [
+      {
+        "transition_index": 0,
+        "request_value": 0.0,
+        "threshold_requested": false,
+        "quantized_query_nonzero": false,
+        "projection_paid": true,
+        "request_visible": false,
+        "eligible_copy_count": 0,
+        "search_paid": false,
+        "selected": false,
+        "exposed": false
+      },
+      {
+        "transition_index": 1,
+        "request_value": 0.0,
+        "threshold_requested": false,
+        "quantized_query_nonzero": false,
+        "projection_paid": true,
+        "request_visible": false,
+        "eligible_copy_count": 0,
+        "search_paid": false,
+        "selected": false,
+        "exposed": false
+      }
+    ],
+    "project_wrapper_calls": 34,
+    "transition_wrapper_calls": 34
+  },
+  "mechanical_contracts": {
+    "source_absent_runs_exact_192_steps": true,
+    "source_absent_does_not_extend_horizon": true,
+    "controlled_source_uses_real_ordinary_newborn": true,
+    "controlled_source_selected_before_future_activation": true,
+    "controlled_source_followup_exactly_one_phase_step": true,
+    "focus_has_exact_two_max2_transition_records": true,
+    "observer_projection_transition_calls_match": true,
+    "focus_records_reference_same_activation_not_extra_projection": true,
+    "source_selection_does_not_use_future_request": true,
+    "source_selection_does_not_use_future_hit": true,
+    "source_selection_does_not_use_fitness_or_action_success": true,
+    "controlled_fixture_not_natural_supply_evidence": true,
+    "standing_readback_preseed_remains_forbidden": true,
+    "ordinary_ecological_readback_rate_remains_0_01": true,
+    "fresh_scientific_runs_zero": true,
+    "fresh_family_still_unconsumed": true,
+    "runtime_request_primary_remains_request_visible": true,
+    "request_and_hit_layers_recorded_separately": true,
+    "no_threshold_mutation_or_horizon_tuning": true,
+    "fresh_preregistration_requires_separate_review": true
+  },
+  "mechanical_contract_passed": 20,
+  "mechanical_contract_total": 20,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "classification": "POST_REPAIR_PIPELINE_MECHANICALLY_VALID_FRESH_PREREGISTRATION_REVIEW_NEXT",
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_FRESH_PREREGISTRATION",
+  "runtime_request_qualification": false,
+  "knowledge_utility_qualification": false,
+  "selection_qualification": false,
+  "V7_authorized": false,
+  "canonical_sha256": "3c2e5f081c83361b7ddb5c6fd4261ef2d32e19f74702005e27dc8af361fbbbb7"
+}
