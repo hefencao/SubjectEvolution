@@ -22931,6 +22931,44 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-PREREGISTRATION"
       ],
       "claim_boundary": "Immutable raw lifecycle-funnel counts only. Wilson uncertainty and stage/mechanism interpretation are separate assessment/review work."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-ASSESSMENT",
+      "experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
+      "evidence_class": "ASSESSMENT",
+      "status": "FRESH655_FIRST_NEWBORN_ENERGY_READINESS_ZERO_DESCRIPTIVE_STAGE_LOCALIZED",
+      "source_doc": "docs/迭代/v0.687_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel正式评估.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "assessment_canonical_sha256": "068e8f0bc618f39a12fcf0f6e9557a08db5097b6a312472b611cebac34c5c2a5",
+        "energy_ready_count": 0,
+        "energy_ready_upper95": 0.05662405979280534,
+        "fertility_ready_count": 22,
+        "fertility_ready_rate": 0.34375,
+        "fertility_ready_wilson95": [
+          0.23923142078443355,
+          0.46596359790081815
+        ],
+        "energy_depleted_death_count": 61,
+        "final_alive_count": 3,
+        "reproduction_energy_requirement": 1.8,
+        "max_observed_policy_energy": 1.2919846177101135,
+        "max_energy_margin_to_requirement": -0.5080153822898865,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.687_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel正式评估.md",
+        "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1_assessment/README.md",
+        "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1_assessment/assessor.py",
+        "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1_assessment/assessment.json",
+        "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1_assessment/test_assessor.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-RAW"
+      ],
+      "claim_boundary": "Qualifies descriptive lifecycle-stage localization under current exact192 F1. Does not identify the causal energy mechanism or authorize endowment/environment/maintenance/reproduction/readback changes."
     }
   ]
 }

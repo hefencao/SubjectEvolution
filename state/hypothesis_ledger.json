@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FIRST_NEWBORN_LIFECYCLE_FUNNEL_FRESH655_RAW_CONSUMED_ASSESSMENT_NEXT",
+      "status": "ACTIVE_FIRST_NEWBORN_ENERGY_READINESS_ZERO_CAUSAL_SOURCE_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL"
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST"
       ],
-      "note": "v0.686 raw fresh655 is complete/consumed:64 sources, energy-ready0, fertility-ready22, eligible/attempt/success/direct-birth0, deaths61. Assessment is next; raw counts are not yet mechanism attribution."
+      "note": "v0.687 fresh655 assessment localizes the current exact192 first-newborn funnel break to energy readiness:0/64 energy-ready vs22/64 fertility-ready, max energy1.292<1.8 and61 energy-depleted deaths. Source-first causal energy-flow review is next before any parameter/environment change."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",

@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
-    "status": "COMPLETE_FRESH655_LIFECYCLE_FUNNEL_RAW_64_SOURCE_CONSUMED_ASSESSMENT_NEXT",
-    "purpose": "Close immutable fresh655 lifecycle-funnel raw execution without interpreting stage prevalence.",
-    "next_p0": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL"
+    "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
+    "status": "COMPLETE_FRESH655_ENERGY_READINESS_ZERO_UPPER95_5P66_FERTILITY_NONZERO_SOURCE_FIRST_REVIEW_NEXT",
+    "purpose": "Assess immutable fresh655 lifecycle funnel and localize the first observed necessary stage.",
+    "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST"
   },
-  "active_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
+  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
   "next_experiment_ids": [
-    "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.686_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel_raw执行.md",
+  "active_iteration_source": "docs/迭代/v0.687_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel正式评估.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-RAW"
+    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-ASSESSMENT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

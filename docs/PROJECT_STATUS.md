@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.686 fresh655 raw已single-use完成：64/64 exact192、0 failure/partial；raw energy-ready0、fertility-ready22、eligible/attempt/success/direct-birth0、death61、final-alive3。655永久consumed，raw不解释。唯一P0：`ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL`。
+v0.687 fresh655 assessment已正式定位：energy-ready0/64（Wilson95 upper5.66%），fertility-ready22/64，61/64 ENERGY_DEPLETED；全64 max policy energy最高1.292<1.8。当前首个必要stage断点是energy readiness，但因果机制未识别。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.686已完成fresh655 lifecycle-funnel raw closeout；下一节点独立评估stage prevalence/uncertainty，不重跑655。
+- `[MAIN-EXP]`：v0.687已把generic newborn跨代断点正式定位到energy readiness；下一节点审energy flow机制，不做参数救援。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

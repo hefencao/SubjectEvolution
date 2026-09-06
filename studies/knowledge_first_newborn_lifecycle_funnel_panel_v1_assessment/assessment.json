@@ -1,0 +1,375 @@
+{
+  "schema": "se-first-newborn-lifecycle-funnel-fresh655-assessment-v1",
+  "source_facts": {
+    "raw_closeout_exact": true,
+    "execution_target_exact": true,
+    "raw_count_64": true,
+    "all_exact192": true,
+    "all_source_available": true,
+    "death_code1_is_energy_depleted": true,
+    "formal_authority_nonexclusive": true,
+    "category_secondary_only": true
+  },
+  "source_fact_passed": 8,
+  "source_fact_total": 8,
+  "panel_assessment": {
+    "P1": {
+      "n": 32,
+      "stages": {
+        "energy_ready_any": {
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        },
+        "fertility_ready_any": {
+          "count": 13,
+          "rate": 0.40625,
+          "wilson95": [
+            0.2551963484266544,
+            0.5773997512461713
+          ]
+        },
+        "eligible_any": {
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        },
+        "energy_and_fertility_each_any_without_overlap": {
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        },
+        "attempt_any": {
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        },
+        "success_any": {
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        },
+        "direct_birth_any": {
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        }
+      },
+      "energy_depleted_death": {
+        "count": 31,
+        "rate": 0.96875,
+        "wilson95": [
+          0.8425573617998744,
+          0.9944621398359969
+        ]
+      },
+      "death_any": {
+        "count": 31,
+        "rate": 0.96875,
+        "wilson95": [
+          0.8425573617998744,
+          0.9944621398359969
+        ]
+      },
+      "final_alive": {
+        "count": 1,
+        "rate": 0.03125,
+        "wilson95": [
+          0.005537860164003122,
+          0.15744263820012558
+        ]
+      }
+    },
+    "P2": {
+      "n": 32,
+      "stages": {
+        "energy_ready_any": {
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        },
+        "fertility_ready_any": {
+          "count": 9,
+          "rate": 0.28125,
+          "wilson95": [
+            0.15564580497742764,
+            0.45374509425916565
+          ]
+        },
+        "eligible_any": {
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        },
+        "energy_and_fertility_each_any_without_overlap": {
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        },
+        "attempt_any": {
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        },
+        "success_any": {
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        },
+        "direct_birth_any": {
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.1071791982550706
+          ]
+        }
+      },
+      "energy_depleted_death": {
+        "count": 30,
+        "rate": 0.9375,
+        "wilson95": [
+          0.7985287685584542,
+          0.982689432968359
+        ]
+      },
+      "death_any": {
+        "count": 30,
+        "rate": 0.9375,
+        "wilson95": [
+          0.7985287685584542,
+          0.982689432968359
+        ]
+      },
+      "final_alive": {
+        "count": 2,
+        "rate": 0.0625,
+        "wilson95": [
+          0.017310567031640967,
+          0.2014712314415458
+        ]
+      }
+    },
+    "ALL": {
+      "n": 64,
+      "stages": {
+        "energy_ready_any": {
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.05662405979280534
+          ]
+        },
+        "fertility_ready_any": {
+          "count": 22,
+          "rate": 0.34375,
+          "wilson95": [
+            0.23923142078443355,
+            0.46596359790081815
+          ]
+        },
+        "eligible_any": {
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.05662405979280534
+          ]
+        },
+        "energy_and_fertility_each_any_without_overlap": {
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.05662405979280534
+          ]
+        },
+        "attempt_any": {
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.05662405979280534
+          ]
+        },
+        "success_any": {
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.05662405979280534
+          ]
+        },
+        "direct_birth_any": {
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.05662405979280534
+          ]
+        }
+      },
+      "energy_depleted_death": {
+        "count": 61,
+        "rate": 0.953125,
+        "wilson95": [
+          0.8710034625990631,
+          0.983930983213707
+        ]
+      },
+      "death_any": {
+        "count": 61,
+        "rate": 0.953125,
+        "wilson95": [
+          0.8710034625990631,
+          0.983930983213707
+        ]
+      },
+      "final_alive": {
+        "count": 3,
+        "rate": 0.046875,
+        "wilson95": [
+          0.016069016786292974,
+          0.12899653740093686
+        ]
+      }
+    }
+  },
+  "continuous_support": {
+    "reproduction_energy_requirement": 1.8,
+    "birth_energy": {
+      "min": 0.8638872504234314,
+      "q1": 0.8732088953256607,
+      "median": 0.8747856020927429,
+      "q3": 0.8759006857872009,
+      "max": 0.8781898617744446,
+      "mean": 0.8743163980543613
+    },
+    "max_energy_at_policy": {
+      "min": 0.863887220621109,
+      "q1": 0.8741563744843006,
+      "median": 0.8755548298358917,
+      "q3": 0.8923516608774662,
+      "max": 1.2919846177101135,
+      "mean": 0.9199036925565451
+    },
+    "max_energy_margin_to_requirement": -0.5080153822898865,
+    "energy_gain_birth_to_max": {
+      "min": -2.9802322387695312e-08,
+      "q1": -1.4901161193847656e-08,
+      "median": 1.4901161193847656e-08,
+      "q3": 0.019019950181245804,
+      "max": 0.42013847827911377,
+      "mean": 0.045587294502183795
+    },
+    "birth_fertility": {
+      "min": 0.0494999997317791,
+      "q1": 0.0494999997317791,
+      "median": 0.0494999997317791,
+      "q3": 0.0494999997317791,
+      "max": 0.0494999997317791,
+      "mean": 0.0494999997317791
+    },
+    "max_fertility_at_policy": {
+      "min": 0.0494999997317791,
+      "q1": 0.07398360595107079,
+      "median": 0.10947126150131226,
+      "q3": 0.8654488325119019,
+      "max": 2.0,
+      "mean": 0.44440554571338
+    },
+    "source_policy_tick_count": {
+      "min": 14.0,
+      "q1": 47.5,
+      "median": 54.0,
+      "q3": 82.5,
+      "max": 180.0,
+      "mean": 70.734375
+    },
+    "death_latency": {
+      "min": 14.0,
+      "q1": 47.0,
+      "median": 53.0,
+      "q3": 77.5,
+      "max": 153.0,
+      "mean": 65.37704918032787
+    },
+    "fertility_ready_source_max_energy": {
+      "min": 0.863887220621109,
+      "q1": 0.8748313598334789,
+      "median": 0.8780013397336006,
+      "q3": 1.0766250267624855,
+      "max": 1.2919846177101135,
+      "mean": 0.977927219461311
+    },
+    "fertility_not_ready_source_max_energy": {
+      "min": 0.8677280694246292,
+      "q1": 0.8741233870387077,
+      "median": 0.8751347288489342,
+      "q3": 0.8774226158857346,
+      "max": 1.0501377284526825,
+      "mean": 0.8895104165588107
+    }
+  },
+  "assessment_contracts": {
+    "stagewise_wilson95_applied": true,
+    "panelwise_and_aggregate_reported": true,
+    "energy_ready_zero_64": true,
+    "energy_ready_upper95_below_0p057": true,
+    "fertility_ready_nonzero": true,
+    "fertility_ready_ci_excludes_zero": true,
+    "eligibility_zero_is_downstream_of_energy_gate": true,
+    "all_observed_max_energy_below_requirement": true,
+    "energy_depleted_death_majority": true,
+    "horizon_survivors_also_not_energy_ready": true,
+    "descriptive_stage_localization_only": true,
+    "mechanism_causality_unresolved": true,
+    "no_parameter_or_environment_intervention_authorized": true,
+    "no_readback_qualification": true,
+    "fresh_simulation_zero": true,
+    "raw_mutation_zero": true
+  },
+  "assessment_contract_passed": 16,
+  "assessment_contract_total": 16,
+  "classification": "FRESH655_FIRST_NEWBORN_ENERGY_READINESS_ZERO_UPPER95_5P66_FERTILITY_NONZERO_DESCRIPTIVE_ENERGY_STAGE_LOCALIZED_SOURCE_FIRST_REVIEW_NEXT",
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST",
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "lifecycle_intervention_authorized": false,
+  "readback_utility_qualified": false,
+  "canonical_sha256": "068e8f0bc618f39a12fcf0f6e9557a08db5097b6a312472b611cebac34c5c2a5"
+}

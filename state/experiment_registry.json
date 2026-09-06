@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
+  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
   "next_experiment_ids": [
-    "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -42437,15 +42437,16 @@
     {
       "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
       "type": "FORMAL_ASSESSMENT",
-      "status": "PENDING_IMMUTABLE_FRESH655_LIFECYCLE_FUNNEL_ASSESSMENT",
+      "status": "COMPLETE_FRESH655_ENERGY_READINESS_ZERO_UPPER95_5P66_FERTILITY_NONZERO_SOURCE_FIRST_REVIEW_NEXT",
       "evidence_class": "ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Read immutable fresh655 lifecycle-funnel raw to estimate stage prevalence/uncertainty and localize the generic newborn bottleneck without new Simulation.",
       "parent_experiment_id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
-      "source_doc": "docs/迭代/v0.686_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel_raw执行.md",
+      "source_doc": "docs/迭代/v0.687_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel正式评估.md",
       "context_docs": [
-        "docs/迭代/v0.686_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel_raw执行.md",
-        "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1_raw_closeout/closeout.json"
+        "docs/迭代/v0.687_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel正式评估.md",
+        "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1_assessment/assessment.json",
+        "docs/迭代/v0.686_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel_raw执行.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -42455,15 +42456,66 @@
         "No readback/horizon/rate rescue."
       ],
       "protocol": {
+        "assessment_canonical_sha256": "068e8f0bc618f39a12fcf0f6e9557a08db5097b6a312472b611cebac34c5c2a5",
+        "world_count": 64,
+        "energy_ready_count": 0,
+        "energy_ready_wilson95": [
+          0.0,
+          0.05662405979280534
+        ],
+        "fertility_ready_count": 22,
+        "fertility_ready_wilson95": [
+          0.23923142078443355,
+          0.46596359790081815
+        ],
+        "energy_depleted_death_count": 61,
+        "final_alive_count": 3,
+        "reproduction_energy_requirement": 1.8,
+        "max_observed_energy": 1.2919846177101135,
+        "max_energy_margin_to_requirement": -0.5080153822898865,
         "fresh_scientific_runs": 0,
-        "shared_runtime_change": false,
-        "raw_closeout_canonical_sha256": "35e985ae6ffd0497d96647815f722e490202e49284758f9fa65e0d20e15aeaa6"
+        "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-RAW"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-RAW",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending read-only fresh655 lifecycle-funnel assessment.",
+      "result_summary": "Read-only fresh655 assessment localizes the first observable necessary-stage break to energy readiness under current exact192 F1:energy-ready0/64 (Wilson95 upper5.66%) while fertility-ready22/64, with both32-world panels independently energy0. Production energy requirement is1.8; all64 max policy-time energy stay below it (panel max1.292), and61/64 sources end with ENERGY_DEPLETED. This is descriptive stage localization only; the causal reason energy fails to accumulate remains unresolved.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_FIRST_NEWBORN_ENERGY_READINESS_ZERO_SOURCE_FIRST_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Identify why ordinary first-newborn energy never reaches the reproduction requirement before changing endowment, environment, maintenance, reproduction semantics or readback.",
+      "parent_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_LIFECYCLE_FUNNEL_PANEL",
+      "source_doc": "docs/迭代/v0.687_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel正式评估.md",
+      "context_docs": [
+        "docs/迭代/v0.687_post_repair_natural_epistemic_readback_first_newborn_lifecycle_funnel_panel正式评估.md",
+        "studies/knowledge_first_newborn_lifecycle_funnel_panel_v1_assessment/assessment.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No fresh Simulation in source-first review.",
+        "Do not lower reproduction requirement or raise newborn energy as a result-driven rescue.",
+        "Separate birth endowment, acquisition/harvest, assimilation/metabolism and maintenance costs.",
+        "Do not modify readback while generic newborn energy is upstream."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-LIFECYCLE-FUNNEL-ASSESSMENT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending source-first energy-readiness-zero mechanism review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
