@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.710 immutable-raw temporal decomposition 将 first-newborn energy gate 拆成两层：50/64 lifetime gross income 本身不足；14个gross-sufficient中12个仍never-transient、2个policy-ready。never组pre-gross net rate中位−0.00566/tick、crossing前outflow/gap中位1.406且10/12已>=完整gap；ready组net rate+0.00598、outflow/gap0.823。单个positive tick收入幅度近似，但metabolism-harvest income tick density由gross-insufficient 3.67%→never 34.0%→ready 51.8%，说明当前最高信息价值在energy-acquisition cadence而非直接削central cost。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_IDENTIFIABILITY_SOURCE_FIRST`；new fresh、central decomposition和所有energy/readback/environment参数调整继续HOLD。
+v0.711 source-first review 映射了当前F1的真实energy-entry链：HARVEST先经inherited affinity进入bounded raw store，raw SHARE/object transfer也能改store，下一tick才按inherited conversion capacity兑现energy；spatial processing disabled且processing energy cost=0。fresh656独立显示HARVEST resolution 64/64可达、751/751成功且与realized energy高度相关，但4/64无own HARVEST channel0仍有realized energy，证明non-HARVEST ingress实际存在。fresh65700缺source action/store/genotype/affinity/capacity，production logs也不能恢复同-source join。唯一P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_OBSERVER`，仅development5204/5205机械验证study-local per-tick ingress/metabolism closure；不授权fresh或调参。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.710把reserve failure拆成gross acquisition不足与gross-sufficient后的持续净积累失败；下一节点审查metabolism-harvest energy-entry cadence的可识别性。
+- `[MAIN-EXP]`：v0.711确认cadence归因需要同-source ingress/affinity/store/conversion join，frozen65700不可恢复；下一节点只做development observer机械预检。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

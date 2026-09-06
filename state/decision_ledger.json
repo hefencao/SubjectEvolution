@@ -7753,6 +7753,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-RESERVE-FORMATION-TEMPORAL-DECOMPOSITION"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_IDENTIFIABILITY_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-IDENTIFIABILITY",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_IDENTIFIABILITY_SOURCE_FIRST",
+      "status": "ADMIT_DEVELOPMENT_ENERGY_ACQUISITION_CADENCE_OBSERVER_PREFLIGHT_NO_FRESH",
+      "source_doc": "docs/迭代/v0.711_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_identifiability_source-first审查.md",
+      "decision": "Map energy cadence as store ingress plus inherited affinity/storage/conversion rather than HARVEST frequency alone. Existing fresh65700 cannot recover the required same-source join; use existing production seams to mechanically preflight a study-local per-tick observer on development5204/5205 before any new fresh. Keep central decomposition and all parameter/environment intervention parked.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-IDENTIFIABILITY"
+      ],
+      "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_OBSERVER"
     }
   ]
 }

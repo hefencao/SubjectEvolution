@@ -23917,6 +23917,50 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-RESERVE-VS-POST-ENERGY-INFORMATION-VALUE"
       ],
       "claim_boundary": "Zero-Simulation immutable-raw temporal decomposition. It localizes gross acquisition and sustained net-accumulation timing structure and reports existing owner/income-stage composition descriptively; it does not identify a causal cost subowner, change environment/resource semantics, or authorize energy/packet/readback/reproduction intervention."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-IDENTIFIABILITY",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_IDENTIFIABILITY_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "ENERGY_ACQUISITION_CADENCE_SOURCE_SEAMS_MAPPED_FROZEN_JOIN_INSUFFICIENT",
+      "source_doc": "docs/迭代/v0.711_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_identifiability_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "a14e0064aa60c2a828fec1e08aff29a0ca1810e1b681f1d39c9dfd2196dfa645",
+        "source_fact_passed": 22,
+        "source_fact_total": 22,
+        "review_contract_passed": 20,
+        "review_contract_total": 20,
+        "fresh656_harvest_resolution_any_count": 64,
+        "fresh656_harvest_attempt_success_total": 751,
+        "fresh656_realized_without_own_harvest_channel0_count": 4,
+        "fresh656_harvest_channel0_realized_energy_pearson": 0.965423362505917,
+        "fresh65700_same_source_join_available": false,
+        "channel0_conversion_theoretical_range": [
+          0.02,
+          0.06
+        ],
+        "channel0_store_theoretical_range": [
+          0.6,
+          1.8
+        ],
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_OBSERVER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.711_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_identifiability_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_identifiability_review_v1/README.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_identifiability_review_v1/review.py",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_identifiability_review_v1/review.json",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_identifiability_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-RESERVE-FORMATION-TEMPORAL-DECOMPOSITION"
+      ],
+      "claim_boundary": "Zero-Simulation source/observability review only. It maps delayed raw-store energy production and proves frozen65700 lacks the same-source fields needed to distinguish ingress, affinity and conversion; fresh656 supplies independent lifetime support but cannot substitute for a class-matched per-tick join. No fresh panel or intervention is authorized."
     }
   ]
 }

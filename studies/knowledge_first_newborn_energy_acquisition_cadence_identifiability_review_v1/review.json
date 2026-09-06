@@ -1,0 +1,198 @@
+{
+  "schema": "se-first-newborn-energy-acquisition-cadence-identifiability-review-v1",
+  "source_identity_sha256": {
+    "resource_metabolism": "4bd7ff2e74b6279f0804d247e7355acb6b1d32bc688bcf489e04624085900005",
+    "harvest_commit": "0d3adddc0fe0d228ff3ce69cf220486aa654e37002463905485e9d910acf2fc4",
+    "share_settlement": "e98f7df1f8d9e04772244c43d55d64bcef20823cb19e61feb0f70e12298be0dd",
+    "subject_object_interaction": "29ce8c132a347d7455ebd8bb3d00fa2dd839ac4fa1ac70d9b42b25c889756f18",
+    "niches": "05f1571fb8cae0f4b7176c03da7c90952ac0bb9129f9afac62d56c3458bee12f",
+    "physiology": "61893bfd1b2f89330f3fbb2dcc035629ca2639ccce15e205c14efd3c417b6644"
+  },
+  "source_facts": {
+    "v0710_exact": true,
+    "v0707_exact": true,
+    "v0695_exact": true,
+    "production_source_sha_exact": true,
+    "fresh65700_raw_count_64": true,
+    "fresh656_raw_count_64": true,
+    "fresh65700_required_source_fields_absent": true,
+    "fresh65700_run_dir_count_64": true,
+    "fresh65700_metrics_empty_64": true,
+    "fresh65700_knowledge_events_empty_64": true,
+    "fresh65700_evolution_progress_population_single_row_64": true,
+    "delayed_resource_metabolism_enabled": true,
+    "storage_constrained_intake_enabled": true,
+    "spatial_processing_disabled": true,
+    "processing_energy_zero_all_channels": true,
+    "independent_channel_conversion": true,
+    "fixed_budget_conversion_disabled": true,
+    "fixed_budget_storage_disabled": true,
+    "channel0_only_energy_effect": true,
+    "positive_conversion_capacity_theoretical": true,
+    "fresh656_harvest_resolution_universal": true,
+    "fresh656_nonharvest_store_ingress_empirically_required": true
+  },
+  "source_fact_passed": 22,
+  "source_fact_total": 22,
+  "production_path": {
+    "tick_order": [
+      "settle_resource_metabolism_before_step",
+      "policy/intent/resolution",
+      "object interaction/custody",
+      "HARVEST commit to raw store",
+      "raw SHARE settlement",
+      "remaining world/operating costs"
+    ],
+    "energy_realization_rule_current_f1": "At step start, channel0 store is converted under inherited per-channel conversion capacity; processing support is disabled and processing energy cost is zero; channel0 converted amount maps 1:1 to potential energy before max-energy clipping.",
+    "harvest_assimilation_rule": "HARVEST gathered raw is multiplied by inherited normalized resource affinity before bounded storage.",
+    "resource_store_positive_ingress_owners": [
+      "HARVEST assimilated raw via commit_assimilated_harvest/store_assimilated_resources",
+      "raw-resource SHARE receiver transfer via commit_shares",
+      "object-to-subject material transfer via subject_object_interaction settlement"
+    ],
+    "resource_store_negative_or_consuming_owners": [
+      "metabolism conversion",
+      "store decay",
+      "raw-resource SHARE sender transfer",
+      "subject-to-object material deposit",
+      "death cleanup/loss after source death"
+    ],
+    "base_channel0_conversion_per_tick": 0.04,
+    "theoretical_channel0_conversion_capacity_range": [
+      0.02,
+      0.06
+    ],
+    "base_channel0_store_capacity": 1.2,
+    "theoretical_channel0_store_capacity_range": [
+      0.6,
+      1.7999999999999998
+    ],
+    "resource_affinity_schema": "normalized-four-resource-affinity-v1",
+    "resource_affinity_strength": 0.75,
+    "resource_affinity_min_efficiency": 0.25,
+    "resource_affinity_max_efficiency": 1.75,
+    "store_decay_per_tick": 0.002
+  },
+  "fresh656_support": {
+    "source_count": 64,
+    "harvest_attempt_any_count": 64,
+    "harvest_success_any_count": 64,
+    "harvest_attempt_total": 751,
+    "harvest_success_total": 751,
+    "harvest_channel0_any_count": 55,
+    "realized_energy_any_count": 59,
+    "realized_without_source_harvest_channel0_count": 4,
+    "realized_without_source_harvest_channel0_seeds": [
+      656107,
+      656117,
+      656128,
+      656156
+    ],
+    "harvest_channel0_realized_energy_pearson": 0.965423362505917,
+    "terminal_store0_positive_count": 4
+  },
+  "fresh65700_missing_source_fields": {
+    "source_action_counts": true,
+    "source_harvest_attempt_count": true,
+    "source_harvest_success_count": true,
+    "source_harvest_resource_delta": true,
+    "source_resource_store": true,
+    "source_genotype": true,
+    "source_resource_affinity": true,
+    "source_conversion_capacity": true
+  },
+  "frozen_observability": {
+    "fresh65700": {
+      "has_per_tick_realized_energy_cadence": true,
+      "has_source_harvest_action_resolution": false,
+      "has_source_raw_channel_ingress": false,
+      "has_source_store_state": false,
+      "has_source_affinity": false,
+      "has_source_conversion_capacity": false,
+      "same_source_ingress_conversion_join_possible": false
+    },
+    "fresh656": {
+      "has_lifetime_source_harvest_action_resolution": true,
+      "has_lifetime_source_harvest_raw_channel_sums": true,
+      "has_lifetime_realized_energy": true,
+      "has_max_and_terminal_store": true,
+      "has_per_tick_cadence": false,
+      "same_family_as_fresh65700_classes": false
+    },
+    "conclusion": "No existing frozen artifact can join fresh65700 reserve class to source-specific per-tick store ingress, affinity and conversion capacity. A new observer is required for that decomposition; a new fresh panel is not yet required."
+  },
+  "minimal_observer": {
+    "scope": "study-local observer only; development5204/5205 mechanical preflight first",
+    "source_identity": [
+      "stable entity_id",
+      "source birth phase"
+    ],
+    "static_source_fields": [
+      "resource_affinity[4]",
+      "resource_store_capacity[4]",
+      "resource_conversion_capacity[4]"
+    ],
+    "per_tick_pre_metabolism": [
+      "resource_store_before[4]",
+      "energy_before"
+    ],
+    "per_tick_metabolism": [
+      "converted_by_entity[4]",
+      "decayed_by_entity[4]",
+      "energy_after",
+      "realized_energy_delta"
+    ],
+    "per_tick_harvest": [
+      "HARVEST selected",
+      "resolution success/failure",
+      "raw resource_delta[4]",
+      "harvest-only store delta[4]"
+    ],
+    "per_tick_other_store_ingress": [
+      "raw SHARE net store delta[4]",
+      "object interaction net store delta[4]"
+    ],
+    "per_tick_end": [
+      "resource_store_end[4]"
+    ],
+    "required_closure": "post-metabolism store + isolated HARVEST/share/object net deltas must equal end store, and end store must become next alive tick pre-metabolism store within float tolerance",
+    "shared_runtime_change_required": false
+  },
+  "review_contracts": {
+    "zero_simulation": true,
+    "no_raw_mutation": true,
+    "no_new_fresh": true,
+    "harvest_is_not_immediate_energy_current_f1": true,
+    "processing_energy_rejection_excluded_by_config": true,
+    "spatial_processing_excluded_by_config": true,
+    "channel0_is_only_direct_resource_energy_channel": true,
+    "conversion_capacity_has_inherited_threefold_theoretical_span": true,
+    "store_capacity_has_inherited_threefold_theoretical_span": true,
+    "affinity_is_inherited_and_pre_store": true,
+    "harvest_resolution_not_general_absence_in_fresh656": true,
+    "nonharvest_store_ingress_observed_in_fresh656": true,
+    "fresh65700_same_source_decomposition_irrecoverable": true,
+    "fresh656_cannot_substitute_for_fresh65700_class_join": true,
+    "minimal_observer_uses_existing_production_seams": true,
+    "minimal_observer_shared_runtime_change_zero": true,
+    "development_preflight_before_fresh": true,
+    "central_cost_decomposition_remains_parked": true,
+    "parameter_intervention_not_authorized": true,
+    "environment_intervention_not_authorized": true
+  },
+  "review_contract_passed": 20,
+  "review_contract_total": 20,
+  "interpretation_boundary": {
+    "cadence_bottleneck": "v0.710 realized-energy cadence cannot be reduced to HARVEST frequency: current production mediates energy through raw ingress, inherited affinity, bounded store and inherited conversion capacity.",
+    "fresh656_support": "Independent fresh656 shows HARVEST resolution is broadly available and strongly correlates with realized energy, but four sources realize energy without own HARVEST channel0, proving other store ingress matters.",
+    "frozen_limit": "fresh65700 lacks the source-specific action/store/genotype fields needed to assign its class differences to ingress versus affinity versus conversion.",
+    "admission": "Admit only a development mechanical preflight of a study-local observer; do not allocate fresh worlds or tune costs/environment."
+  },
+  "classification": "ENERGY_ACQUISITION_CADENCE_SPLITS_STORE_INGRESS_AFFINITY_AND_CONVERSION_EXISTING_FROZEN_RAW_INSUFFICIENT_DEVELOPMENT_OBSERVER_PREFLIGHT_NEXT",
+  "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_OBSERVER",
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "new_fresh_authorized": false,
+  "intervention_authorized": false,
+  "canonical_sha256": "a14e0064aa60c2a828fec1e08aff29a0ca1810e1b681f1d39c9dfd2196dfa645"
+}

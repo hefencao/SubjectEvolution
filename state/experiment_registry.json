@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_TEMPORAL_DECOMPOSITION_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_IDENTIFIABILITY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_IDENTIFIABILITY_SOURCE_FIRST"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_OBSERVER"
   ],
   "experiments": [
     {
@@ -43693,16 +43693,17 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_IDENTIFIABILITY_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ENERGY_ACQUISITION_CADENCE_IDENTIFIABILITY_REVIEW",
+      "status": "COMPLETE_STORE_INGRESS_AFFINITY_CONVERSION_IDENTIFIABILITY_DEVELOPMENT_OBSERVER_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Map the production energy-acquisition path from HARVEST resolution/resource storage through metabolism energy entry and determine which source-specific cadence facts are already recoverable versus requiring a new study-local observer.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_TEMPORAL_DECOMPOSITION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.710_post_repair_natural_epistemic_readback_first_newborn_reserve_formation_temporal_decomposition_source-first审查.md",
+      "source_doc": "docs/迭代/v0.711_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_identifiability_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.711_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_identifiability_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_identifiability_review_v1/review.json",
         "docs/迭代/v0.710_post_repair_natural_epistemic_readback_first_newborn_reserve_formation_temporal_decomposition_source-first审查.md",
-        "studies/knowledge_first_newborn_reserve_formation_temporal_decomposition_review_v1/review.json",
-        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1_assessment/assessment.json"
+        "studies/knowledge_first_newborn_energy_flow_panel_v1_assessment/assessment.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -43712,15 +43713,88 @@
         "Prefer existing immutable source-specific artifacts before admitting any new observer."
       ],
       "protocol": {
+        "review_canonical_sha256": "a14e0064aa60c2a828fec1e08aff29a0ca1810e1b681f1d39c9dfd2196dfa645",
+        "source_fact_passed": 22,
+        "source_fact_total": 22,
+        "review_contract_passed": 20,
+        "review_contract_total": 20,
+        "delayed_resource_metabolism": true,
+        "storage_constrained_intake": true,
+        "spatial_processing_enabled": false,
+        "processing_energy_cost_zero": true,
+        "channel0_conversion_base_per_tick": 0.04,
+        "channel0_conversion_theoretical_range": [
+          0.02,
+          0.06
+        ],
+        "channel0_store_base_capacity": 1.2,
+        "channel0_store_theoretical_range": [
+          0.6,
+          1.8
+        ],
+        "fresh656_harvest_attempt_any_count": 64,
+        "fresh656_harvest_success_any_count": 64,
+        "fresh656_harvest_attempt_success_total": 751,
+        "fresh656_harvest_channel0_any_count": 55,
+        "fresh656_realized_energy_any_count": 59,
+        "fresh656_nonharvest_ingress_support_count": 4,
+        "fresh656_harvest_channel0_realized_energy_pearson": 0.965423362505917,
+        "fresh65700_same_source_ingress_conversion_join_available": false,
+        "new_fresh_authorized": false,
+        "intervention_authorized": false,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-RESERVE-FORMATION-TEMPORAL-DECOMPOSITION"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-RESERVE-FORMATION-TEMPORAL-DECOMPOSITION",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-IDENTIFIABILITY"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first production-seam and frozen-observability review of first-newborn energy-acquisition cadence.",
+      "result_summary": "Current F1 energy entry is delayed raw-store metabolism: HARVEST/raw SHARE/object transfer feed store, HARVEST is affinity-scaled, and inherited store/conversion capacities shape later channel0 energy realization. Independent fresh656 shows HARVEST resolution is broadly available and strongly associated with realized energy, but four sources realize energy without own HARVEST channel0, proving other ingress matters. fresh65700 lacks source action/store/genotype/affinity/capacity and cannot recover same-source decomposition. Admit development-only observer preflight; no fresh or intervention.",
       "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_OBSERVER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_OBSERVER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_DEVELOPMENT_ENERGY_ACQUISITION_CADENCE_OBSERVER_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Development-validate a study-local per-tick first-newborn observer that closes raw-store ingress, inherited affinity/capacity and delayed metabolism energy realization using existing production seams.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_CADENCE_IDENTIFIABILITY_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.711_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_identifiability_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.711_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_identifiability_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_acquisition_cadence_identifiability_review_v1/review.json",
+        "studies/knowledge_first_newborn_energy_flow_observer_preflight_v1/preflight.py",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_observer_preflight_v1/preflight.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development5204/5205 only; no candidate fresh seed may execute.",
+        "Observer must be study-local and leave shared runtime/config unchanged.",
+        "Per-tick store/metabolism ledger must close at float tolerance and preserve first-newborn stable identity.",
+        "Do not use population aggregates to fill missing source fields or tune parameters."
+      ],
+      "protocol": {
+        "development_seeds": [
+          5204,
+          5205
+        ],
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-IDENTIFIABILITY"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending development-only mechanical preflight of source-specific raw-store ingress and delayed metabolism cadence observer.",
+      "development_seeds": [
+        5204,
+        5205
+      ],
       "next_experiment_ids": []
     }
   ]
