@@ -1,0 +1,55 @@
+{
+  "schema": "se-natural-readback-generational-depth-route-alignment-review-v1",
+  "source_contracts": {
+    "v0663": true,
+    "v0671": true,
+    "v0672": true,
+    "v0674": true,
+    "v0679": true,
+    "v0687": true,
+    "v0717": true,
+    "v0727": true,
+    "v0737": true,
+    "v0745": true,
+    "charter": true,
+    "alignment": true
+  },
+  "facts": {
+    "runtime_request_was_direct_knowledge_question_through_v0671": true,
+    "v0672_maturation_was_selected_as_existing_mechanism_identifiability_test": true,
+    "v0674_explicitly_recognized_compound_supply_and_switched_to_generic_control": true,
+    "v0679_formally_localized_generic_descendant_opportunity_zero_and_paused_readback_maturation": true,
+    "post_v0679_energy_chain_is_generic_carrier_viability_not_direct_readback_measurement": true,
+    "v0745_observer_remains_mechanically_useful_but_not_knowledge_specific": true,
+    "charter_requires_carrier_collapse_to_stop_capability_interpretation": true,
+    "alignment_separates_horizontal_knowledge_from_selection_and_forbids_observer_driven_runtime_rescue": true
+  },
+  "decisions": {
+    "knowledge_natural_maturation": "PARK_UNTIL_GENERIC_GENERATIONAL_DEPTH_IDENTIFIABLE_OR_REPAIRED_BY_INDEPENDENT_AUTHORITY",
+    "v0680_v0745_evidence": "RETAIN_AS_GENERIC_FIRST_NEWBORN_CARRIER_VIABILITY_EVIDENCE",
+    "old_knowledge_named_channel0_preflight": "SUPERSEDE_BY_GENERIC_LIFECYCLE_REHOME",
+    "generic_channel0_observer": "ALLOW_ONE_MECHANICAL_PREFLIGHT_AS_BOUNDED_CLOSEOUT",
+    "automatic_all32_scientific_replay": "BLOCK_PENDING_POST_PREFLIGHT_INFORMATION_VALUE_REVIEW",
+    "environment_or_policy_tuning": "BLOCK"
+  },
+  "contracts": {
+    "all_source_anchors_present": true,
+    "route_split_fixed_at_v0679": true,
+    "knowledge_failure_not_inferred_from_generic_energy_chain": true,
+    "generic_lifecycle_evidence_preserved": true,
+    "stale_knowledge_named_preflight_superseded": true,
+    "bounded_mechanical_preflight_only": true,
+    "scientific_replay_not_automatic": true,
+    "no_runtime_intervention": true,
+    "fresh_runs_zero": true,
+    "simulation_runs_zero": true
+  },
+  "classification": "ROUTE_SCOPE_DRIFT_CONFIRMED_AFTER_V0679_GENERIC_GENERATIONAL_DEPTH_SPLIT_KNOWLEDGE_MATURATION_PARKED_GENERIC_LIFECYCLE_REHOMED_BOUNDED_OBSERVER_PREFLIGHT_NEXT",
+  "superseded_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER",
+  "next_component": "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER",
+  "simulation_runs": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "intervention_authorized": false,
+  "canonical_sha256": "c25eb5dbfa6f2eb0447d0462941819cc4296abb399527907c9291d543c36f1cc"
+}

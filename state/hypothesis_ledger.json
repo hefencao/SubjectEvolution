@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_PREFLIGHT_NEXT",
+      "status": "ACTIVE_KNOWLEDGE_NATURAL_MATURATION_PARKED_GENERIC_LIFECYCLE_SPLIT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2803,10 +2803,8 @@
           ]
         }
       ],
-      "next_experiment_ids": [
-        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER"
-      ],
-      "note": "v0.745 zero-Simulation source audit confirms current HARVEST behavior is two-layered: action/movement consume affinity-weighted aggregate utility while functional allocation can read raw four-channel state and then performs keyed exclusive sampling. The86/122 other-channel-only events therefore cannot distinguish absent channel0 opportunity from low contextual preference or draw miss. Existing seams support a passive frozen-T observer; no fresh/intervention."
+      "next_experiment_ids": [],
+      "note": "v0.746 route review confirms direct readback diagnosis through v0.672, but v0.679 changes the estimand:0/64 first ordinary newborn direct descendants makes inherited readback maturation unidentifiable. v0.680-v0.745 are generic carrier-viability evidence, not Knowledge negatives. The knowledge maturation route is parked; broader unified cognition/Knowledge is not globally blocked."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -5064,6 +5062,73 @@
       ],
       "note": "v0.401 implements the v0.400-admitted generic intrinsic-node period/base-bias evolvability component. FULL pending; V7 and Selection retest remain blocked.",
       "next_experiment_ids": []
+    },
+    {
+      "issue_id": "ISSUE-SUBJECT-FIRST-NEWBORN-GENERATIONAL-DEPTH-VIABILITY",
+      "status": "ACTIVE_BOUNDED_CHANNEL0_OBSERVER_PREFLIGHT_NEXT",
+      "question": "Why do prospectively selected first ordinary newborns almost never reach direct-descendant opportunity under current exact192 F1, and which generic carrier-viability stage is identifiable without tuning the environment to the observed outcome?",
+      "competing_explanations": [
+        {
+          "id": "HYP-FIRSTNEWBORN-A-OPPORTUNITY",
+          "class": "A_signal_exposure_insufficient",
+          "status": "CHANNEL0_IMMEDIATE_OPPORTUNITY_VS_ALLOCATION_UNRESOLVED",
+          "statement": "v0.744/v0.745 show successful HARVEST is common but energy-bearing channel0 hits are sparse; local channel0 opportunity is not yet separated from contextual preference and keyed draw.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NATURAL-READBACK-GENERATIONAL-DEPTH-ROUTE-ALIGNMENT"
+          ],
+          "next_experiment_ids": [
+            "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER"
+          ]
+        },
+        {
+          "id": "HYP-FIRSTNEWBORN-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "BROAD_HARVEST_RESOLVER_STORE_OWNERS_PRESENT_NO_NEW_OWNER_ADMITTED",
+          "statement": "32/32 HARVEST,122/122 resolver success and raw0→store0 affinity closure reject a broad missing HARVEST/store owner explanation.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NATURAL-READBACK-GENERATIONAL-DEPTH-ROUTE-ALIGNMENT"
+          ],
+          "next_experiment_ids": [
+            "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER"
+          ]
+        },
+        {
+          "id": "HYP-FIRSTNEWBORN-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NOT_A_VALUE_QUALIFICATION",
+          "statement": "Carrier viability is an ecological substrate question; no scalar designer value, Knowledge utility or correct-action signal is admitted.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NATURAL-READBACK-GENERATIONAL-DEPTH-ROUTE-ALIGNMENT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-FIRSTNEWBORN-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_SELECTION_REMAINS_HOLD",
+          "statement": "The lifecycle diagnostic does not qualify selection pressure or evolutionary benefit.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NATURAL-READBACK-GENERATIONAL-DEPTH-ROUTE-ALIGNMENT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-FIRSTNEWBORN-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "PASSIVE_RESOLVER_OBSERVER_MECHANICALLY_IDENTIFIABLE_PREFLIGHT_NEXT",
+          "statement": "Existing snapshot/plan/keyed-random seams can separate immediate channel0 opportunity, preference, draw, storage rejection and gathered amount; one mechanical preflight is allowed before a new information-value decision.",
+          "evidence_ids": [
+            "EVID-SUBJECT-NATURAL-READBACK-GENERATIONAL-DEPTH-ROUTE-ALIGNMENT"
+          ],
+          "next_experiment_ids": [
+            "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER"
+          ]
+        }
+      ],
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER"
+      ],
+      "note": "Created by v0.746 route rehome. This issue owns generic first-newborn generational-depth/carrier-viability diagnostics from v0.679 onward. It must not be used as a Knowledge/readback negative or as authority to tune environment/resource/policy."
     }
   ],
   "mechanism_proposals": [
@@ -6255,7 +6320,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER"
+    "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER"
   ],
-  "note": "v0.745 zero-Simulation source audit confirms current HARVEST behavior is two-layered: action/movement consume affinity-weighted aggregate utility while functional allocation can read raw four-channel state and then performs keyed exclusive sampling. The86/122 other-channel-only events therefore cannot distinguish absent channel0 opportunity from low contextual preference or draw miss. Existing seams support a passive frozen-T observer; no fresh/intervention."
+  "note": "v0.746 rehomes post-v0.679 diagnostics under generic first-newborn generational-depth viability; Knowledge inherited maturation is parked. One bounded mechanical channel0 observer preflight is next, then a mandatory zero-Simulation information-value review."
 }

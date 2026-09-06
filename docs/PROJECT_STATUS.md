@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.745 zero-Simulation source audit 已把 v0.744 的 86/122 other-channel-only HARVEST 拆成可识别的 production seam：上层 HARVEST/MOVE_RESOURCE 使用 affinity-weighted aggregate utility，allocation 层则可读取 raw 四通道并形成 contextual preference，随后由 keyed exclusive draw 选择单一 channel；same-cell allocator 是 fair-share，不是顺序扣减。现有 immutable snapshot + resolver plan + keyed-random identity 已足够被动读取即时 channel0 opportunity、preference、draw、selected channel、storage rejection 与 gathered。下一 P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER`，仅做 frozen-T/development mechanical preflight；fresh、environment/resource、movement sensing、HARVEST preference 与 repricing 继续 HOLD。
+v0.746 路线重审确认：v0.663→v0.672 仍是直接 natural readback 诊断；v0.674 是为判断 inherited-maturation assay 信息价值而做的 generic control；真正的换轨点是 v0.679——first ordinary newborn direct descendant **0/64** 已把阻断资格化为 generic generational-depth bottleneck，并明确暂停 same-scale readback maturation。v0.680→v0.745 的 energy/resource 结果继续有效，但现正式重归类为 generic first-newborn carrier-viability evidence，不能再作为 Knowledge/readback negative。下一 P0 重命名为 `PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER`：只做一轮 frozen-T/development mechanical preflight；完成后必须先做 zero-Simulation information-value review，禁止自动进入 all32 replay，更不授权 environment/resource 或 HARVEST policy 调参。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.745 已把 successful HARVEST 后的 channel0 opportunity / contextual preference / keyed draw / storage constraint 变成可被动拆分的观测问题；下一步仅机械预检 resolver observer，尚不进入 environment/resource 或 policy 调参。
+- `[MAIN-EXP]`：v0.746 已把 post-v0.679 energy/resource 链从 Knowledge/readback 线剥离为 generic first-newborn carrier-viability 子线；natural inherited readback maturation PARK。generic 子线只允许完成已设计的 channel0 passive observer mechanical preflight，随后强制 information-value 重审。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

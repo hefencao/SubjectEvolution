@@ -25277,6 +25277,40 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESOURCE-REPLENISHMENT-ASSESSMENT"
       ],
       "claim_boundary": "Zero-Simulation source/identifiability review only. It proves the current event-level opportunity/preference/draw/storage/gathered decomposition is mechanically observable; it does not measure their scientific distribution and does not authorize environment/resource, movement, preference, affinity, conversion, packet/outflow, Knowledge utility, Selection or V7 changes."
+    },
+    {
+      "id": "EVID-SUBJECT-NATURAL-READBACK-GENERATIONAL-DEPTH-ROUTE-ALIGNMENT",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_GENERATIONAL_DEPTH_DIAGNOSTIC_ROUTE_ALIGNMENT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "ROUTE_SCOPE_DRIFT_CONFIRMED_AFTER_V0679_GENERIC_LIFECYCLE_REHOMED",
+      "source_doc": "docs/迭代/v0.746_natural_epistemic_readback_generational_depth_diagnostic_route_alignment_source-first重审.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "c25eb5dbfa6f2eb0447d0462941819cc4296abb399527907c9291d543c36f1cc",
+        "source_anchor_passed": 12,
+        "source_anchor_total": 12,
+        "route_contract_passed": 10,
+        "route_contract_total": 10,
+        "route_split_version": "v0.679",
+        "knowledge_maturation_parked": true,
+        "generic_lifecycle_evidence_retained": true,
+        "old_knowledge_named_preflight_superseded": true,
+        "bounded_generic_preflight_next": "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER",
+        "automatic_all32_replay_authorized": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.746_natural_epistemic_readback_generational_depth_diagnostic_route_alignment_source-first重审.md",
+        "studies/knowledge_natural_readback_generational_depth_route_alignment_review_v1/README.md",
+        "studies/knowledge_natural_readback_generational_depth_route_alignment_review_v1/review.py",
+        "studies/knowledge_natural_readback_generational_depth_route_alignment_review_v1/review.json",
+        "studies/knowledge_natural_readback_generational_depth_route_alignment_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-CHANNEL0-HARVEST-ALLOCATION-OPPORTUNITY-IDENTIFIABILITY"
+      ],
+      "claim_boundary": "Route/governance classification only. It preserves generic lifecycle evidence but does not qualify a Knowledge failure, generic lifecycle intervention, environment change, HARVEST policy change, Selection or V7."
     }
   ]
 }

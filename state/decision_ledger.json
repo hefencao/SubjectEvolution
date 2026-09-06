@@ -8127,6 +8127,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-CHANNEL0-HARVEST-ALLOCATION-OPPORTUNITY-IDENTIFIABILITY"
       ],
       "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER"
+    },
+    {
+      "id": "DEC-SUBJECT-NATURAL-READBACK-GENERATIONAL-DEPTH-ROUTE-ALIGNMENT",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_GENERATIONAL_DEPTH_DIAGNOSTIC_ROUTE_ALIGNMENT_SOURCE_FIRST",
+      "status": "PARK_KNOWLEDGE_MATURATION_REHOME_GENERIC_LIFECYCLE_BOUNDED_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.746_natural_epistemic_readback_generational_depth_diagnostic_route_alignment_source-first重审.md",
+      "decision": "Treat v0.679 as the route split. Natural inherited readback maturation is parked by a generic generational-depth identifiability gate; v0.680-v0.745 remain valid generic carrier-viability evidence. Supersede the knowledge-named channel0 observer node and permit exactly one generic mechanical preflight, followed by a mandatory information-value review before any scientific replay or intervention.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NATURAL-READBACK-GENERATIONAL-DEPTH-ROUTE-ALIGNMENT"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER"
     }
   ]
 }

@@ -26,18 +26,18 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
+  "active_research_line": "SUBJECT-GENERIC-FIRST-NEWBORN-GENERATIONAL-DEPTH-VIABILITY",
   "active_task": {
-    "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_IDENTIFIABILITY",
-    "status": "COMPLETE_CHANNEL0_OPPORTUNITY_ALLOCATION_IDENTIFIABLE_PASSIVE_OBSERVER_PREFLIGHT_NEXT",
-    "purpose": "Separate current-cell channel0 opportunity from contextual HARVEST preference, keyed exclusive draw and storage constraint without Simulation or intervention.",
-    "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER"
+    "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_GENERATIONAL_DEPTH_DIAGNOSTIC_ROUTE_ALIGNMENT_SOURCE_FIRST",
+    "status": "COMPLETE_ROUTE_SCOPE_DRIFT_CONFIRMED_GENERIC_LIFECYCLE_REHOMED",
+    "purpose": "Correct the post-v0.679 research-line scope without discarding valid lifecycle evidence, park natural inherited readback maturation, and bound any remaining channel0 observer work.",
+    "next_p0": "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER"
   },
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_IDENTIFIABILITY",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_GENERATIONAL_DEPTH_DIAGNOSTIC_ROUTE_ALIGNMENT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER"
+    "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER"
   ],
-  "active_iteration_source": "docs/迭代/v0.745_post_repair_natural_epistemic_readback_first_newborn_post_conversion_channel0_harvest_allocation_opportunity_identifiability_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.746_natural_epistemic_readback_generational_depth_diagnostic_route_alignment_source-first重审.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-CHANNEL0-HARVEST-ALLOCATION-OPPORTUNITY-IDENTIFIABILITY"
+    "DEC-SUBJECT-NATURAL-READBACK-GENERATIONAL-DEPTH-ROUTE-ALIGNMENT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -122,7 +122,6 @@
     "minimum_han_characters": 80
   },
   "recent_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-RESERVE-FORMATION-TEMPORAL-DECOMPOSITION",
     "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-IDENTIFIABILITY",
     "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-OBSERVER-PREFLIGHT",
     "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-INFORMATION-VALUE",
@@ -145,7 +144,8 @@
     "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-RAW",
     "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-ASSESSMENT",
     "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESIDUAL-RESERVE-BUDGET-REVIEW",
-    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-CHANNEL0-HARVEST-ALLOCATION-OPPORTUNITY-IDENTIFIABILITY"
+    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-CHANNEL0-HARVEST-ALLOCATION-OPPORTUNITY-IDENTIFIABILITY",
+    "DEC-SUBJECT-NATURAL-READBACK-GENERATIONAL-DEPTH-ROUTE-ALIGNMENT"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -558,12 +558,14 @@
       "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_TARGET_FREEZE",
       "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL",
       "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_RESOURCE_REPLENISHMENT_PANEL",
-      "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_IDENTIFIABILITY"
+      "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_IDENTIFIABILITY",
+      "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_GENERATIONAL_DEPTH_DIAGNOSTIC_ROUTE_ALIGNMENT_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.745_post_repair_natural_epistemic_readback_first_newborn_post_conversion_channel0_harvest_allocation_opportunity_identifiability_source-first审查.md",
-      "studies/knowledge_first_newborn_channel0_harvest_allocation_opportunity_identifiability_review_v1/review.json",
-      "docs/迭代/v0.744_post_repair_natural_epistemic_readback_first_newborn_post_conversion_resource_replenishment_panel正式评估.md"
+      "docs/迭代/v0.746_natural_epistemic_readback_generational_depth_diagnostic_route_alignment_source-first重审.md",
+      "studies/knowledge_natural_readback_generational_depth_route_alignment_review_v1/review.json",
+      "docs/迭代/v0.679_post_repair_natural_epistemic_readback_source_conditioned_descendant_opportunity_panel正式评估.md",
+      "docs/迭代/v0.745_post_repair_natural_epistemic_readback_first_newborn_post_conversion_channel0_harvest_allocation_opportunity_identifiability_source-first审查.md"
     ],
     "paused_nodes": [
       {
@@ -571,6 +573,12 @@
         "status": "SUPERSEDED_BY_FRESH_0_286_ACCEPTED_NEVER_RESUME_DIRTY_WIP",
         "resume_gate": "NEVER_RESUME_DIRTY_WIP_FRESH_0_286_ACCEPTED",
         "reason": "Fresh canonical 0.286.0 implementation is FULL-validated and accepted; preserve old dirty WIP only as historical forensic material and never resume/rebase/merge it."
+      },
+      {
+        "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POST_CONVERSION_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER",
+        "status": "SUPERSEDED_BY_V0746_GENERIC_LIFECYCLE_REHOME_NEVER_EXECUTE",
+        "resume_gate": "NEVER_EXECUTE_SUPERSEDED_KNOWLEDGE_NAMED_NODE",
+        "reason": "v0.746 confirms the estimand is generic first-newborn carrier viability after v0.679; use the generic re-homed preflight with the same mechanical contract instead."
       }
     ],
     "exploration_refs": [],
