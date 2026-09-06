@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_FRESH_IDENTITY",
+  "active_experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
   "next_experiment_ids": [
-    "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL"
+    "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL"
   ],
   "experiments": [
     {
@@ -41103,14 +41103,17 @@
     {
       "id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
       "type": "PREREGISTRATION",
-      "status": "PENDING_REPLACEMENT_FRESH_652XXX_RUNTIME_REQUEST_PREREGISTRATION",
+      "status": "PREREGISTERED_REPLACEMENT_FRESH_652XXX_ACTUAL_RUNNER_V2_VALIDATED_EXECUTION_NEXT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze the corrected actual runner v2, development dry-run evidence, target identities and single-use result root before any652xxx outcome is consumed.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_FRESH_IDENTITY",
-      "source_doc": "docs/迭代/v0.660_post_repair_natural_epistemic_readback_runtime_request_replacement_fresh_source-first审查.md",
+      "source_doc": "docs/迭代/v0.661_post_repair_natural_epistemic_readback_runtime_request_replacement_panel预注册.md",
       "context_docs": [
-        "docs/迭代/v0.660_post_repair_natural_epistemic_readback_runtime_request_replacement_fresh_source-first审查.md"
+        "docs/迭代/v0.661_post_repair_natural_epistemic_readback_runtime_request_replacement_panel预注册.md",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v2/target.json",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v2/run_panel.py",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v2/development_runner_preflight.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -41119,14 +41122,77 @@
         "Development dry-run of actual runner required before target freeze."
       ],
       "protocol": {
+        "preregistration_complete": true,
+        "fresh_family": "652xxx",
+        "target_canonical_sha256": "84de079db9fe68064f76591f40e176428bc8b16bf1488fd044a41689fc4e618c",
+        "actual_runner_development_preflight_sha256": "1d709937d518cacfe56f83477b043984cbe9f2dd115d20f156daadf0254b10a7",
+        "actual_runner_development_seeds": [
+          5204,
+          5205
+        ],
+        "independent_source_count": 64,
+        "panel_size": 32,
+        "source_search_phase_steps": 191,
+        "followup_phase_steps": 1,
+        "source_availability_floor_per_panel": 8,
+        "runtime_request_floor_per_panel": 8,
+        "minimum_positive_required_for_valid_execution": 0,
+        "request_threshold": 0.5,
+        "similarity_threshold": 0.8,
+        "ordinary_mutation_probability": 0.01,
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_epistemic_readback_natural_runtime_request_panel_v2",
+        "result_root_absent_at_freeze": true,
+        "max_workers": 16,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-FRESH-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-FRESH-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending replacement preregistration.",
+      "result_summary": "Replacement652xxx target frozen after actual runner v2 itself passed5204/5205 two-worker development dry-run. Target SHA 84de079db9fe68064f76591f40e176428bc8b16bf1488fd044a41689fc4e618c; P1/P2 each32 seeds, fixed191+1 and0.5/0.8/0.01 unchanged. Result root absent and fresh652 outcomes remain unread.",
+      "development_seeds": [
+        5204,
+        5205
+      ],
+      "next_experiment_ids": [
+        "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL"
+      ]
+    },
+    {
+      "id": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
+      "type": "RAW_EXECUTION",
+      "status": "PENDING_SINGLE_USE_REPLACEMENT_FRESH_652XXX_RUNTIME_REQUEST_RAW_EXECUTION",
+      "evidence_class": "RAW_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Consume the frozen replacement652xxx runtime-request target exactly once with the development-validated actual runner v2.",
+      "parent_experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
+      "source_doc": "docs/迭代/v0.661_post_repair_natural_epistemic_readback_runtime_request_replacement_panel预注册.md",
+      "context_docs": [
+        "docs/迭代/v0.661_post_repair_natural_epistemic_readback_runtime_request_replacement_panel预注册.md",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v2/target.json",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v2/run_panel.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Run only after v0.661 canonical.",
+        "One runner invocation only; no resume/rerun/overwrite.",
+        "No scientific assessment in raw unit."
+      ],
+      "protocol": {
+        "single_use": true,
+        "fresh_family": "652xxx",
+        "target_canonical_sha256": "84de079db9fe68064f76591f40e176428bc8b16bf1488fd044a41689fc4e618c",
+        "independent_source_count": 64,
+        "max_workers": 16,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending single-use replacement raw execution.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

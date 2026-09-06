@@ -1,0 +1,23 @@
+{
+  "schema": "se-actual-runtime-request-runner-v2-development-preflight-v1",
+  "development_seeds": [
+    5204,
+    5205
+  ],
+  "development_simulation_runs": 2,
+  "development_simulation_step_calls": 384,
+  "mechanical_contracts": {
+    "actual_runner_two_worker_complete": true,
+    "development_seed5204_192": true,
+    "development_seed5205_192": true,
+    "no_failures_file": true,
+    "actual_runner_uses_shared_v2_core": true,
+    "temporary_result_root_only": true,
+    "fresh_scientific_runs_zero": true
+  },
+  "mechanical_contract_passed": 7,
+  "mechanical_contract_total": 7,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "canonical_sha256": "1d709937d518cacfe56f83477b043984cbe9f2dd115d20f156daadf0254b10a7"
+}

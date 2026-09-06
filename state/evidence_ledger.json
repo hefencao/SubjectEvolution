@@ -21947,6 +21947,47 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-RUNNER-APPARATUS-V2-PREFLIGHT"
       ],
       "claim_boundary": "Fresh identity review only; no652xxx outcome or runtime-request qualification."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL",
+      "evidence_class": "PREREGISTRATION",
+      "status": "REPLACEMENT_FRESH_652XXX_TARGET_FROZEN_ACTUAL_RUNNER_V2_DEVELOPMENT_VALIDATED",
+      "source_doc": "docs/迭代/v0.661_post_repair_natural_epistemic_readback_runtime_request_replacement_panel预注册.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 384,
+      "formal": false,
+      "findings": {
+        "target_canonical_sha256": "84de079db9fe68064f76591f40e176428bc8b16bf1488fd044a41689fc4e618c",
+        "actual_runner_development_preflight_sha256": "1d709937d518cacfe56f83477b043984cbe9f2dd115d20f156daadf0254b10a7",
+        "fresh_family": "652xxx",
+        "panel_1_seed_range": [
+          652101,
+          652132
+        ],
+        "panel_2_seed_range": [
+          652133,
+          652164
+        ],
+        "independent_source_count": 64,
+        "result_root_absent_at_freeze": true,
+        "fresh_scientific_runs": 0,
+        "next_component": "EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.661_post_repair_natural_epistemic_readback_runtime_request_replacement_panel预注册.md",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v2/README.md",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v2/contract.py",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v2/run_panel.py",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v2/development_runner_preflight.py",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v2/development_runner_preflight.json",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v2/target.json",
+        "studies/knowledge_epistemic_readback_natural_runtime_request_panel_v2/test_contract.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-REPLACEMENT-FRESH-REVIEW"
+      ],
+      "claim_boundary": "Preregistration plus development-only actual-runner validation; no652xxx outcome or runtime-request qualification."
     }
   ]
 }

@@ -14,7 +14,7 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.657已收口651xxx single-use raw失败：64/64都在Simulation构造前因runner `_composed_cfg`不接受F1关键字`p=`而失败，64 partial / 0 final，fresh651永久consumed且禁止rerun；没有任何runtime-request scientific outcome。v0.659已用5201 single-process与5202/5203 ProcessPool实际验证v2 runner apparatus，10/10+12/12 PASS。v0.660已审计replacement fresh652xxx clean，14/14+36/36 PASS；651xxx仍永久consumed。唯一P0：`PREREGISTER_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL`，先development dry-run实际v2 runner再冻结target。
+v0.657已收口651xxx single-use raw失败：64/64都在Simulation构造前因runner `_composed_cfg`不接受F1关键字`p=`而失败，64 partial / 0 final，fresh651永久consumed且禁止rerun；没有任何runtime-request scientific outcome。v0.659已用5201 single-process与5202/5203 ProcessPool实际验证v2 runner apparatus，10/10+12/12 PASS。v0.661已用实际future runner v2对5204/5205完成2-worker development dry-run并冻结replacement652xxx target SHA `84de079d…`；fresh652仍未消费。唯一P0：`EXECUTE_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_PANEL`，canonical后单次执行。
 
 ## 4. 类型化任务进度树
 - `[MAIN-EXP]`：v0.657将651xxx raw执行收口为pre-Simulation apparatus failure；下一节点先修runner apparatus，再审计新的fresh family。
