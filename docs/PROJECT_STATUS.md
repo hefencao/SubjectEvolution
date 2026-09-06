@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.666 information-value review已17/17 facts +27/27 contracts PASS：新fresh只有作为attribution panel才有增量价值。source search保持191步并记录ordinary/readback birth denominator；prospective source后固定3个world steps，readback观察depth=[1,2,4,5,7,8]，在8-node、edge delay<=1、period1、max2 cognition下覆盖任意7-edge simple delayed path。该panel不是v0.663资格重试，不以8/32作为attribution validity gate。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PREREGISTRATION`。
+v0.667 fresh attribution prereg review已14/14 facts +32/32 contracts PASS：clean653xxx(P1=653101..132,P2=653133..164)零token命中。source incidence继续观察到phase191；完整3-step functional cohort要求source birth<=189，phase190/191 source保留为source positive但functional right-censored，禁止把exact F1延到193/194。唯一P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PIPELINE`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.666已选择birth-normalized191-search + fixed3-step fresh attribution panel；下一节点只做fresh identity/preregistration review，仍不执行fresh。
+- `[MAIN-EXP]`：v0.667已选择clean653xxx并冻结late-source right-censor设计；下一节点development-only pipeline preflight，fresh仍未执行。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

@@ -7269,6 +7269,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-INFORMATION-VALUE"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PREREGISTRATION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PANEL-PREREGISTRATION-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PREREGISTRATION",
+      "status": "SELECT_FRESH653_ATTRIBUTION_PIPELINE_PREFLIGHT_WITH_LATE_SOURCE_RIGHT_CENSORING",
+      "source_doc": "docs/迭代/v0.667_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_preregistration_source-first审查.md",
+      "decision": "Use clean653xxx for a future attribution panel only after pipeline preflight. Preserve source incidence through191; require full3-step functional followup only for sources born<=189; births190/191 are functional right-censored but remain source positives. Never extend exact F1 beyond192 to rescue late sources.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PANEL-PREREGISTRATION-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PIPELINE"
     }
   ]
 }

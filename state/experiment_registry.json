@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_INFORMATION_VALUE",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PREREGISTRATION",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PREREGISTRATION"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PIPELINE"
   ],
   "experiments": [
     {
@@ -41414,15 +41414,16 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PREREGISTRATION",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ATTRIBUTION_PANEL_PREREGISTRATION_REVIEW",
+      "status": "COMPLETE_FRESH653_ATTRIBUTION_DESIGN_ADMITTED_PIPELINE_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Select a clean fresh identity family and freeze the exact birth-normalized191-search + fixed3-step path-attribution panel design before target/runner preregistration.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_INFORMATION_VALUE",
-      "source_doc": "docs/迭代/v0.666_post_repair_natural_epistemic_readback_runtime_request_attribution_information_value_source-first审查.md",
+      "source_doc": "docs/迭代/v0.667_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_preregistration_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.666_post_repair_natural_epistemic_readback_runtime_request_attribution_information_value_source-first审查.md",
-        "studies/knowledge_epistemic_readback_runtime_request_attribution_information_value_review_v1/review.json"
+        "docs/迭代/v0.667_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_preregistration_source-first审查.md",
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_panel_preregistration_review_v1/review.json",
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_panel_preregistration_review_v1/fresh_identity_audit.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -41432,13 +41433,66 @@
       ],
       "protocol": {
         "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "fresh_family": "653xxx",
+        "panels": {
+          "P1": [
+            653101,
+            653132
+          ],
+          "P2": [
+            653133,
+            653164
+          ]
+        },
+        "source_search_phase_steps": 191,
+        "functional_followup_world_steps": 3,
+        "latest_full_followup_source_phase": 189,
+        "late_source_right_censor_phases": [
+          190,
+          191
+        ],
+        "attribution_validity_minimum_positive": 0
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-INFORMATION-VALUE",
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PANEL-PREREGISTRATION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Clean653xxx selected for a future attribution panel. Source incidence remains prospective through phase191. Because exact F1 ends at192 while full functional followup is3 steps, sources born190/191 remain source-incidence positives but are functionally right-censored rather than negative; no environment extension is allowed.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PIPELINE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PIPELINE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_ATTRIBUTION_PANEL_PIPELINE_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Development-validate the3-step attribution observer, max-depth delayed propagation visibility, and late-source right-censoring before any653xxx target is frozen.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PREREGISTRATION",
+      "source_doc": "docs/迭代/v0.667_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_preregistration_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.667_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_preregistration_source-first审查.md",
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_panel_preregistration_review_v1/review.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development identities only.",
+        "No fresh653 execution.",
+        "No F1 extension beyond192 and no threshold/mutation tuning."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-INFORMATION-VALUE"
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PANEL-PREREGISTRATION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending fresh attribution-panel preregistration review.",
+      "result_summary": "Pending attribution pipeline preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

@@ -22195,6 +22195,45 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-OBSERVER-PREFLIGHT"
       ],
       "claim_boundary": "Information-value/design review only. It authorizes preregistration review for an attribution panel, not fresh execution or runtime-request qualification. Hit, utility, Selection and V7 remain unqualified."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-PANEL-PREREGISTRATION-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PREREGISTRATION",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FRESH653_CLEAN_ATTRIBUTION_DESIGN_WITH_LATE_SOURCE_FUNCTIONAL_RIGHT_CENSORING",
+      "source_doc": "docs/迭代/v0.667_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_preregistration_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "5bbf2c786cf1c4e7d6fff64cf9923b986e86feec893a421ccf1dcf3684ad3c32",
+        "source_fact_passed": 14,
+        "source_fact_total": 14,
+        "review_contract_passed": 32,
+        "review_contract_total": 32,
+        "fresh_family": "653xxx",
+        "source_search_phase_steps": 191,
+        "functional_followup_world_steps": 3,
+        "latest_full_followup_source_phase": 189,
+        "late_source_right_censor_phases": [
+          190,
+          191
+        ],
+        "fresh_scientific_runs": 0,
+        "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PIPELINE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.667_post_repair_natural_epistemic_readback_runtime_request_attribution_panel_preregistration_source-first审查.md",
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_panel_preregistration_review_v1/README.md",
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_panel_preregistration_review_v1/fresh_identity_audit.json",
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_panel_preregistration_review_v1/review.py",
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_panel_preregistration_review_v1/review.json",
+        "studies/knowledge_epistemic_readback_runtime_request_attribution_panel_preregistration_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-ATTRIBUTION-INFORMATION-VALUE"
+      ],
+      "claim_boundary": "Fresh identity/design review only.653xxx outcomes remain unread/unexecuted. Right-censored late sources remain valid source-incidence observations but cannot support functional negatives."
     }
   ]
 }

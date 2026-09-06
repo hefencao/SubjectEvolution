@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PREREGISTRATION_REVIEW_NEXT",
+      "status": "ACTIVE_FRESH653_ATTRIBUTION_PIPELINE_PREFLIGHT_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PREREGISTRATION"
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PIPELINE"
       ],
-      "note": "v0.666 selects a fresh attribution-only panel design: birth-normalized191-step source search plus a mechanically derived fixed3-world-step followup covering any7-edge simple delay1 path in the current8-node/max2 schedule. No rescue tuning is authorized."
+      "note": "v0.667 selects clean653xxx and separates source incidence through191 from complete3-step functional attribution. Sources born190/191 are functionally right-censored, not negatives; exact F1 remains capped at192."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PREREGISTRATION"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_ATTRIBUTION_PANEL_PIPELINE"
   ],
   "note": "Runtime-request observer mechanics are closed and a prospective source design is selected. Preflight exact F1 phase wrapping/source capture next; no fresh runtime-request family has been frozen or executed."
 }

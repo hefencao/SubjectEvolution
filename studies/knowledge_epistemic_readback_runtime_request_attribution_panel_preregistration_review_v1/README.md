@@ -1,0 +1,3 @@
+# Fresh runtime-request attribution panel preregistration review
+
+Selects clean653xxx for a future attribution panel without consuming fresh outcomes. Source incidence remains prospective through exact-F1 phase191. Because exact F1 ends at phase192 while the mechanistically derived functional followup is three world steps, only sources born by phase189 can enter complete functional attribution; phase190/191 sources remain valid source-incidence observations but are right-censored for functional outcomes rather than counted as negatives. A pipeline preflight must close this censoring/observer implementation before any target is frozen.
