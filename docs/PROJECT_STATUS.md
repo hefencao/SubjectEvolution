@@ -14,7 +14,7 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.732 已机械资格化 v0.731 的新M1合同：first exact-source packet只refund一次、后续packet恢复production cost；direct fixed24 post-step energy逐步与现有income/outflow能量恒等式闭合，三个development T均exact重建frozen authority，29个M-unseen outcome保持0次执行。下一 P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE`，只冻结29个checkpoint/runner/assessment identity，仍不执行M1。
+v0.733 在target freeze前补齐了formal shell apparatus：future formal与development共享唯一`pipeline.execute_seed()`，真实2-worker ProcessPool在3个已M-consumed development source上完成3/3 final、0 partial，worker `se`/runner均来自当前worktree，同result root第二次调用在worker前fail-closed。29个M-unseen outcome仍为0次执行。下一 P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE`，冻结29个checkpoint、runner hashes与M1-T retention assessment合同。
 
 ## 4. 类型化任务进度树
 - `[MAIN-EXP]`：fresh66100已永久consumed；v0.731已把packet-cost mediation收窄为29个M-unseen internal holdout + first-packet-only refund + fixed24 post-step retention。下一节点仅机械预检one-shot refund与post-step observer，不执行holdout。

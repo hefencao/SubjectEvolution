@@ -7984,6 +7984,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-PIPELINE-PREFLIGHT"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-FORMAL-RUNNER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_FORMAL_RUNNER",
+      "status": "ACCEPT_FORMAL_RUNNER_DEVELOPMENT_TARGET_FREEZE_NEXT",
+      "source_doc": "docs/迭代/v0.733_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_formal_runner机械预检.md",
+      "decision": "Do not freeze the29-source mediation target until the exact future formal shell itself is exercised. Accept the shared execute_seed +2-worker ProcessPool + atomic persistence + current-worktree import + single-use-root development qualification on only the three already M-consumed sources. Proceed to target freeze with all29 holdout outcomes still unread.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-FORMAL-RUNNER-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE"
     }
   ]
 }

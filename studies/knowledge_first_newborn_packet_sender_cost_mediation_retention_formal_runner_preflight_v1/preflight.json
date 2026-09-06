@@ -1,0 +1,80 @@
+{
+  "schema": "se-first-newborn-packet-sender-cost-mediation-retention-formal-runner-preflight-v1",
+  "source_facts": {
+    "parent_exact": true,
+    "development_jobs_only": true,
+    "source_count3": true,
+    "final3": true,
+    "partial0": true,
+    "all_T_frozen_exact": true,
+    "second_same_root_fail_closed_before_workers": true,
+    "active_worktree_worker_paths": true,
+    "holdout_scientific_runs_zero": true
+  },
+  "source_fact_passed": 9,
+  "source_fact_total": 9,
+  "mechanical_contracts": {
+    "same_execute_seed_future_formal_and_development": true,
+    "processpool_2worker_exercised": true,
+    "atomic_partial_to_final_exercised": true,
+    "raw_canonical_persisted": true,
+    "result_root_single_use_fail_closed": true,
+    "target_absent_and_not_frozen_here": true,
+    "holdout29_not_executed": true,
+    "no_shared_runtime_change": true,
+    "no_repricing_selection_v7": true
+  },
+  "mechanical_contract_passed": 9,
+  "mechanical_contract_total": 9,
+  "development_execution": {
+    "schema": "se-first-newborn-packet-sender-cost-mediation-retention-execution-v1",
+    "target_sha256": null,
+    "source_count": 3,
+    "final_count": 3,
+    "partial_count": 0,
+    "max_workers": 2,
+    "single_cli_invocation": false,
+    "automatic_resume_rerun_overwrite": false,
+    "scientific_assessment_performed": false,
+    "sources": [
+      {
+        "seed": 66100107,
+        "panel": "P1",
+        "raw_canonical_sha256": "2064bcceb1759da7f79c2c342bc171e6a42dda5bcc3b951b81675d4187b993f3",
+        "T_frozen_exact": true,
+        "refund_count": 1,
+        "worker_run_panel_path": "/home/unkloser/projects/SubjectEvolution-post-86d-addressability/studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v1/run_panel.py",
+        "worker_se_path": "/home/unkloser/projects/SubjectEvolution-post-86d-addressability/src/se/__init__.py"
+      },
+      {
+        "seed": 66100220,
+        "panel": "P2",
+        "raw_canonical_sha256": "6f44a8b79767baa1c6e48157094c0da35960b8eaa16f5f52e027bb2a49831c42",
+        "T_frozen_exact": true,
+        "refund_count": 1,
+        "worker_run_panel_path": "/home/unkloser/projects/SubjectEvolution-post-86d-addressability/studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v1/run_panel.py",
+        "worker_se_path": "/home/unkloser/projects/SubjectEvolution-post-86d-addressability/src/se/__init__.py"
+      },
+      {
+        "seed": 66100103,
+        "panel": "P1",
+        "raw_canonical_sha256": "697cb88f4f6846f104c3c9bd5f63ab2fb6570fe6d9d9d7186445c705b069e422",
+        "T_frozen_exact": true,
+        "refund_count": 0,
+        "worker_run_panel_path": "/home/unkloser/projects/SubjectEvolution-post-86d-addressability/studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v1/run_panel.py",
+        "worker_se_path": "/home/unkloser/projects/SubjectEvolution-post-86d-addressability/src/se/__init__.py"
+      }
+    ],
+    "canonical_sha256": "8ea5890d9638afe53c26f9edbfb951cd48a2dd901bc94f403b24b059d37cebb6"
+  },
+  "source_identity_sha256": {
+    "pipeline.py": "ded2745bf5ad1b9a38791ef35d42c9253f8f86dcf3918e661114010d2001d0f5",
+    "run_panel.py": "337a9ad3faac6ddab473afd3597ea5a73b9bc3b7534b672f515dc7ea3ee1ac1f",
+    "retention_core.py": "a3df042fc01263c6382b781cbce2b72b103c6d528a7c4e441b81037e771e0c14"
+  },
+  "classification": "FORMAL_RUNNER_PROCESSPOOL_ATOMIC_SHELL_DEVELOPMENT_VALID_TARGET_FREEZE_NEXT",
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE",
+  "holdout_scientific_runs": 0,
+  "target_frozen": false,
+  "canonical_sha256": "d6e1cfc16d9ec828e33a2dc7a89e960781da806d28559d36ff3720c07b714f3a"
+}

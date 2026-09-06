@@ -24859,6 +24859,42 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-ESTIMAND-REVIEW"
       ],
       "claim_boundary": "Mechanical development evidence only; the three cases are M-consumed apparatus sources. No29-source mediation effect or repricing authority exists."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-FORMAL-RUNNER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_FORMAL_RUNNER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "FORMAL_RUNNER_PROCESSPOOL_ATOMIC_SHELL_DEVELOPMENT_VALID",
+      "source_doc": "docs/迭代/v0.733_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_formal_runner机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "d6e1cfc16d9ec828e33a2dc7a89e960781da806d28559d36ff3720c07b714f3a",
+        "development_source_count": 3,
+        "M_unseen_holdout_runs": 0,
+        "source_identity_sha256": {
+          "pipeline.py": "ded2745bf5ad1b9a38791ef35d42c9253f8f86dcf3918e661114010d2001d0f5",
+          "run_panel.py": "337a9ad3faac6ddab473afd3597ea5a73b9bc3b7534b672f515dc7ea3ee1ac1f",
+          "retention_core.py": "a3df042fc01263c6382b781cbce2b72b103c6d528a7c4e441b81037e771e0c14"
+        },
+        "processpool_workers": 2,
+        "final_count": 3,
+        "partial_count": 0,
+        "current_worktree_import_exact": true,
+        "same_root_rerun_fail_closed": true,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_PACKET_SENDER_COST_MEDIATION_RETENTION_TARGET_FREEZE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.733_post_repair_natural_epistemic_readback_first_newborn_packet_sender_cost_mediation_retention_formal_runner机械预检.md",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_formal_runner_preflight_v1/preflight.json",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v1/pipeline.py",
+        "studies/knowledge_first_newborn_packet_sender_cost_mediation_retention_panel_v1/run_panel.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-RETENTION-PIPELINE-PREFLIGHT"
+      ],
+      "claim_boundary": "Formal apparatus development evidence only. No29-source M1 effect has run and no target or production repricing is authorized."
     }
   ]
 }
