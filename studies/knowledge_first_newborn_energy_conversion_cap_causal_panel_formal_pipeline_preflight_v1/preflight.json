@@ -1,0 +1,1806 @@
+{
+  "canonical_sha256": "d093725c1150cbe706fb918006b5effd2a2958e5816548e591dde4efcfdc62e1",
+  "classification": "FORMAL_EXECUTE_SEED_PROCESSPOOL_ATOMIC_SHELL_DEVELOPMENT_EXACT_TARGET_FREEZE_REVIEW_NEXT",
+  "development_jobs": [
+    {
+      "fixture_offset": null,
+      "panel": "DEV_ZERO_DEATH",
+      "seed": 5204
+    },
+    {
+      "fixture_offset": null,
+      "panel": "DEV_ZERO_WINDOW",
+      "seed": 5205
+    },
+    {
+      "fixture_offset": 4,
+      "panel": "DEV_CONTROLLED_BRANCH",
+      "seed": 5205
+    }
+  ],
+  "execution": {
+    "automatic_resume_rerun_overwrite": false,
+    "branched_source_count": 1,
+    "canonical_sha256": "d4da46b0a2f7a7d04cc947ce3c2232fcf01a2a95ff116c58479cb4368fb16e6e",
+    "common_step_calls": 113,
+    "exposure_count": 1,
+    "final_count": 3,
+    "max_workers": 2,
+    "paired_step_calls": 48,
+    "partial_count": 0,
+    "schema": "se-first-newborn-energy-conversion-cap-causal-raw-execution-v1",
+    "scientific_assessment_performed": false,
+    "single_cli_invocation": false,
+    "source_count": 3,
+    "source_present_count": 3,
+    "sources": [
+      {
+        "branch_invoked": false,
+        "category": "SOURCE_DIED_BEFORE_EXPOSURE",
+        "common_step_calls": 18,
+        "controlled_fixture_used": false,
+        "exposure_found": false,
+        "paired_step_calls": 0,
+        "panel": "DEV_ZERO_DEATH",
+        "raw_canonical_sha256": "85e8b6762767937f726ae1b0d801d15bf9769e864924d3b505d515164902a17a",
+        "seed": 5204,
+        "source_available": true,
+        "worker_pipeline_path": "/home/unkloser/projects/SubjectEvolution-post-86d-addressability/studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/run_panel.py",
+        "worker_se_path": "/home/unkloser/projects/SubjectEvolution-post-86d-addressability/src/se/__init__.py"
+      },
+      {
+        "branch_invoked": false,
+        "category": "NO_SATURATION_WITHIN_FIXED64",
+        "common_step_calls": 78,
+        "controlled_fixture_used": false,
+        "exposure_found": false,
+        "paired_step_calls": 0,
+        "panel": "DEV_ZERO_WINDOW",
+        "raw_canonical_sha256": "e87e582683486bbf0a86fde8cb536512aae5206e839ea6b89b5577eca8e0e45a",
+        "seed": 5205,
+        "source_available": true,
+        "worker_pipeline_path": "/home/unkloser/projects/SubjectEvolution-post-86d-addressability/studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/run_panel.py",
+        "worker_se_path": "/home/unkloser/projects/SubjectEvolution-post-86d-addressability/src/se/__init__.py"
+      },
+      {
+        "branch_invoked": true,
+        "category": "CONTROLLED_FIRST_SATURATION_EXPOSURE_MECHANICAL_ONLY",
+        "common_step_calls": 17,
+        "controlled_fixture_used": true,
+        "exposure_found": true,
+        "paired_step_calls": 48,
+        "panel": "DEV_CONTROLLED_BRANCH",
+        "raw_canonical_sha256": "de0cb523317966558e0627aa67863d9f0de372394c5de64547be3ffb353b3db5",
+        "seed": 5205,
+        "source_available": true,
+        "worker_pipeline_path": "/home/unkloser/projects/SubjectEvolution-post-86d-addressability/studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/run_panel.py",
+        "worker_se_path": "/home/unkloser/projects/SubjectEvolution-post-86d-addressability/src/se/__init__.py"
+      }
+    ],
+    "target_sha256": null
+  },
+  "formal_panel_authorized": false,
+  "fresh66100_candidate_runs": 0,
+  "intervention_authorized": false,
+  "mechanical_contract_passed": 21,
+  "mechanical_contract_total": 21,
+  "mechanical_contracts": {
+    "active_worktree_source_binding_exact": true,
+    "candidate_jobs_zero": true,
+    "controlled_branch_uses_same_worker_callable": true,
+    "controlled_fixture_mechanical_only": true,
+    "controlled_paired_projection_exact_v0722": true,
+    "development_only_no_fresh66100": true,
+    "execution_manifest_roundtrip_exact": true,
+    "formal_panel_not_authorized": true,
+    "formal_shell_processpool_actually_exercised": true,
+    "natural_death_zero_semantics_preserved": true,
+    "natural_window_zero_semantics_preserved": true,
+    "no_seed_replacement": true,
+    "no_window_extension": true,
+    "partial_to_final_atomic_success": true,
+    "processpool_worker_import_identity_persisted": true,
+    "production_intervention_not_authorized": true,
+    "same_pipeline_execute_seed_for_development_and_future_formal": true,
+    "selection_v7_hold": true,
+    "shared_runtime_change_zero": true,
+    "single_use_second_attempt_fail_closed": true,
+    "target_not_frozen": true
+  },
+  "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_TARGET_FREEZE",
+  "raw_projections": {
+    "5204_natural": {
+      "all_source_delta_max_policy_visible_energy": 0.0,
+      "all_source_delta_policy_requirement_crossing": 0,
+      "branch_invoked": false,
+      "canonical_sha256": "85e8b6762767937f726ae1b0d801d15bf9769e864924d3b505d515164902a17a",
+      "category": "SOURCE_DIED_BEFORE_EXPOSURE",
+      "common_step_calls": 18,
+      "death_before_exposure": {
+        "cause": 1,
+        "entity_id": 65,
+        "final_energy": 0.0,
+        "final_integrity": 0.9502760767936707
+      },
+      "exposure_found": false,
+      "exposure_search_steps": 11,
+      "paired_step_calls": 0,
+      "panel": "DEV_ZERO_DEATH",
+      "schema": "se-first-newborn-energy-conversion-cap-causal-raw-source-v1",
+      "scientific_assessment_performed": false,
+      "seed": 5204,
+      "seed_replacement": false,
+      "source": {
+        "driver_sidecar_after_birth": {
+          "cycle": 2,
+          "requesters": [
+            27,
+            54,
+            20,
+            17,
+            64,
+            61,
+            26,
+            4,
+            51,
+            50,
+            16,
+            60,
+            44,
+            25,
+            57,
+            48
+          ],
+          "responders": [
+            45,
+            35,
+            42,
+            37,
+            55,
+            24,
+            33,
+            7,
+            12,
+            58,
+            2,
+            47,
+            41,
+            40,
+            6,
+            18
+          ]
+        },
+        "found": true,
+        "source_entity_id": 65,
+        "source_phase": 7,
+        "source_search_steps": 7,
+        "source_static": {
+          "birth_energy": 0.8718162775039673,
+          "birth_store": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "resource_conversion_capacity": [
+            0.03800717620845394,
+            0.047198846504651164,
+            0.044376030286072676,
+            0.042895663384266945
+          ],
+          "resource_store_capacity": [
+            1.273957663511743,
+            1.3397674347755075,
+            1.2304275135771385,
+            1.3047519119149842
+          ]
+        }
+      },
+      "source_available": true,
+      "window_extension": false,
+      "zero_semantics": "MECHANISM_EXACT_PRE_EXPOSURE_INERT"
+    },
+    "5205_controlled": {
+      "all_source_delta_max_policy_visible_energy": 0.42937904596328735,
+      "all_source_delta_policy_requirement_crossing": 1,
+      "branch_invoked": true,
+      "canonical_sha256": "de0cb523317966558e0627aa67863d9f0de372394c5de64547be3ffb353b3db5",
+      "category": "CONTROLLED_FIRST_SATURATION_EXPOSURE_MECHANICAL_ONLY",
+      "common_step_calls": 17,
+      "controlled_fixture": {
+        "before_store0": 0.0,
+        "fixture_store0": 1.1117826700210571,
+        "inherited_conversion_capacity0": 0.041416226578295266,
+        "inherited_store_capacity0": 1.1117826570993816,
+        "natural_support_claim": false,
+        "outcome_or_requirement_read": false,
+        "source_entity_id": 65,
+        "world_row": 64
+      },
+      "controlled_fixture_natural_support_claim": false,
+      "driver_sidecar": {
+        "cycle": 5,
+        "requesters": [
+          1,
+          7,
+          23,
+          60,
+          28,
+          65,
+          33,
+          48,
+          50,
+          9,
+          18,
+          19,
+          2,
+          12,
+          27,
+          13
+        ],
+        "responders": [
+          49,
+          62,
+          11,
+          32,
+          37,
+          63,
+          52,
+          8,
+          21,
+          16,
+          53,
+          15,
+          42,
+          31,
+          29,
+          47
+        ]
+      },
+      "exposure_fact": {
+        "inherited_conversion_capacity0": 0.041416226578295266,
+        "margin": 1.0703664434427618,
+        "saturated": true,
+        "source_alive": true,
+        "store0": 1.1117826700210571,
+        "world_row": 64
+      },
+      "exposure_found": true,
+      "exposure_offset": 4,
+      "exposure_tick": 17,
+      "paired": {
+        "C": {
+          "converted0_total": 0.9939894378790861,
+          "death_cause": null,
+          "death_relative_step": null,
+          "driver_sidecar_final": {
+            "cycle": 13,
+            "requesters": [
+              19,
+              68,
+              65,
+              36,
+              18,
+              70,
+              6,
+              24,
+              56,
+              67,
+              15,
+              31,
+              32,
+              5,
+              49,
+              30
+            ],
+            "responders": [
+              41,
+              16,
+              2,
+              54,
+              17,
+              25,
+              9,
+              38,
+              64,
+              39,
+              59,
+              12,
+              44,
+              1,
+              13,
+              60
+            ]
+          },
+          "effective_total_outflow": 0.4461972266435623,
+          "endpoint_energy": 1.752173662185669,
+          "final_tick": 41,
+          "followup_steps": 24,
+          "max_policy_visible_energy": 1.770429015159607,
+          "policy_requirement_crossing_any": false,
+          "policy_visible_tick_count": 24,
+          "records": [
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.012547552585601807,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.0457976162433624,
+              "relative_step": 1,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 18
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.012549340724945068,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.0746662318706512,
+              "relative_step": 2,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 19
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.01940363645553589,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.1035331338644028,
+              "relative_step": 3,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 20
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.02780240774154663,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.1255457252264023,
+              "relative_step": 4,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 21
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.019277870655059814,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.1391595751047134,
+              "relative_step": 5,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 22
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.020518004894256592,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.161297932267189,
+              "relative_step": 6,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 23
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.012555301189422607,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.1821961402893066,
+              "relative_step": 7,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 24
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.012555614113807678,
+              "income": 0.24141623079776764,
+              "policy_visible_energy": 1.2110570818185806,
+              "relative_step": 8,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 25
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.018998324871063232,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.4399176836013794,
+              "relative_step": 9,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 26
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.012556493282318115,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.4623355865478516,
+              "relative_step": 10,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 27
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.012556850910186768,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.491195261478424,
+              "relative_step": 11,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 28
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.018892109394073486,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.5200546383857727,
+              "relative_step": 12,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 29
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.027665793895721436,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.542578786611557,
+              "relative_step": 13,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 30
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.012558162212371826,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.5563292801380157,
+              "relative_step": 14,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 31
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.01871401071548462,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.585187315940857,
+              "relative_step": 15,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 32
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.018595874309539795,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.6078895330429077,
+              "relative_step": 16,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 33
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.018620431423187256,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.6307099163532257,
+              "relative_step": 17,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 34
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.027496635913848877,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.6535057127475739,
+              "relative_step": 18,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 35
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.027468502521514893,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.6674253344535828,
+              "relative_step": 19,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 36
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.012560427188873291,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.681372970342636,
+              "relative_step": 20,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 37
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.027458488941192627,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.7102287709712982,
+              "relative_step": 21,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 38
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.018356144428253174,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.7241865396499634,
+              "relative_step": 22,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 39
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.018233835697174072,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.7472466826438904,
+              "relative_step": 23,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 40
+            },
+            {
+              "converted0": 0.041416226578295266,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [],
+                "genotype_batch_exact": null,
+                "original_conversion_capacity0": null,
+                "phenotype_calls": 0,
+                "source_local_index": null,
+                "source_match_count": 0,
+                "source_store_capacity0": null,
+                "treatment": false,
+                "treatment_conversion_capacity0": null
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.018255412578582764,
+              "income": 0.0414162278175354,
+              "policy_visible_energy": 1.770429015159607,
+              "relative_step": 24,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 41
+            }
+          ],
+          "source_alive_at_endpoint": true,
+          "tracked_positive_energy_income": 1.1939894706010818,
+          "treatment": false
+        },
+        "T": {
+          "converted0_total": 1.152157656822587,
+          "death_cause": null,
+          "death_relative_step": null,
+          "driver_sidecar_final": {
+            "cycle": 13,
+            "requesters": [
+              19,
+              68,
+              65,
+              36,
+              18,
+              70,
+              6,
+              24,
+              56,
+              67,
+              15,
+              31,
+              32,
+              5,
+              49,
+              30
+            ],
+            "responders": [
+              41,
+              16,
+              2,
+              54,
+              17,
+              25,
+              72,
+              9,
+              38,
+              64,
+              39,
+              59,
+              12,
+              44,
+              1,
+              13
+            ]
+          },
+          "effective_total_outflow": 1.4275775700807571,
+          "endpoint_energy": 0.9289615154266357,
+          "final_tick": 41,
+          "followup_steps": 24,
+          "max_policy_visible_energy": 2.1998080611228943,
+          "policy_requirement_crossing_any": true,
+          "policy_visible_tick_count": 24,
+          "records": [
+            {
+              "converted0": 1.1117826570993816,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    64,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 64,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.01254737377166748,
+              "income": 1.1117826700210571,
+              "policy_visible_energy": 2.116163969039917,
+              "relative_step": 1,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 18
+            },
+            {
+              "converted0": 1.2895831957848714e-08,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    64,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 64,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.01254892349243164,
+              "income": 0.0,
+              "policy_visible_energy": 2.1036167442798615,
+              "relative_step": 2,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 19
+            },
+            {
+              "converted0": 0.0,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    64,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 64,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.01880812644958496,
+              "income": 0.0,
+              "policy_visible_energy": 2.0910677313804626,
+              "relative_step": 3,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 20
+            },
+            {
+              "converted0": 0.0,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    64,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 64,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.027801990509033203,
+              "income": 0.0,
+              "policy_visible_energy": 2.0722596347332,
+              "relative_step": 4,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 21
+            },
+            {
+              "converted0": 0.0,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    62,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 62,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.01873493194580078,
+              "income": 0.0,
+              "policy_visible_energy": 2.044457644224167,
+              "relative_step": 5,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 22
+            },
+            {
+              "converted0": 0.0,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    62,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 62,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.020000934600830078,
+              "income": 0.0,
+              "policy_visible_energy": 2.025722712278366,
+              "relative_step": 6,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 23
+            },
+            {
+              "converted0": 0.0,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    62,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 62,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.012555122375488281,
+              "income": 0.0,
+              "policy_visible_energy": 2.005721777677536,
+              "relative_step": 7,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 24
+            },
+            {
+              "converted0": 0.01919701136648655,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    62,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 62,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.012555554509162903,
+              "income": 0.21919699013233185,
+              "policy_visible_energy": 2.0123636722564697,
+              "relative_step": 8,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 25
+            },
+            {
+              "converted0": 0.0,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    63,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 63,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.018548011779785156,
+              "income": 0.0,
+              "policy_visible_energy": 2.1998080611228943,
+              "relative_step": 9,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 26
+            },
+            {
+              "converted0": 0.0,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    64,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 64,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.012556314468383789,
+              "income": 0.0,
+              "policy_visible_energy": 2.1812601387500763,
+              "relative_step": 10,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 27
+            },
+            {
+              "converted0": 0.0,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    64,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 64,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.012556791305541992,
+              "income": 0.0,
+              "policy_visible_energy": 2.1687038242816925,
+              "relative_step": 11,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 28
+            },
+            {
+              "converted0": 0.021177975460886955,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    64,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 64,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.018506765365600586,
+              "income": 0.021178007125854492,
+              "policy_visible_energy": 2.177325040102005,
+              "relative_step": 12,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 29
+            },
+            {
+              "converted0": 0.0,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    64,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 64,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 1.0125576257705688,
+              "income": 0.0,
+              "policy_visible_energy": 2.158818244934082,
+              "relative_step": 13,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 30
+            },
+            {
+              "converted0": 0.0,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    64,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 64,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.0125579833984375,
+              "income": 0.0,
+              "policy_visible_energy": 1.1462606489658356,
+              "relative_step": 14,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 31
+            },
+            {
+              "converted0": 0.0,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    64,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 64,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.01841425895690918,
+              "income": 0.0,
+              "policy_visible_energy": 1.1337026208639145,
+              "relative_step": 15,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 32
+            },
+            {
+              "converted0": 0.0,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    64,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 64,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.01832127571105957,
+              "income": 0.0,
+              "policy_visible_energy": 1.1152883619070053,
+              "relative_step": 16,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 33
+            },
+            {
+              "converted0": 0.0,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    64,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 64,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.018371105194091797,
+              "income": 0.0,
+              "policy_visible_energy": 1.0969670861959457,
+              "relative_step": 17,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 34
+            },
+            {
+              "converted0": 0.0,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    64,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 64,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.027532219886779785,
+              "income": 0.0,
+              "policy_visible_energy": 1.0785959661006927,
+              "relative_step": 18,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 35
+            },
+            {
+              "converted0": 0.0,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    63,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 63,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.02750229835510254,
+              "income": 0.0,
+              "policy_visible_energy": 1.0510637611150742,
+              "relative_step": 19,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 36
+            },
+            {
+              "converted0": 0.0,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    62,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 62,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.012560248374938965,
+              "income": 0.0,
+              "policy_visible_energy": 1.0235615074634552,
+              "relative_step": 20,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 37
+            },
+            {
+              "converted0": 0.0,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    64,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 64,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.02748936414718628,
+              "income": 0.0,
+              "policy_visible_energy": 1.011001244187355,
+              "relative_step": 21,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 38
+            },
+            {
+              "converted0": 0.0,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    64,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 64,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.01823270320892334,
+              "income": 0.0,
+              "policy_visible_energy": 0.9835118800401688,
+              "relative_step": 22,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 39
+            },
+            {
+              "converted0": 0.0,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    63,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 63,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.018135547637939453,
+              "income": 0.0,
+              "policy_visible_energy": 0.9652791917324066,
+              "relative_step": 23,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 40
+            },
+            {
+              "converted0": 0.0,
+              "cut_audit": {
+                "boundary_calls": 1,
+                "changed_capacity_coordinates": [
+                  [
+                    63,
+                    0
+                  ]
+                ],
+                "genotype_batch_exact": true,
+                "original_conversion_capacity0": 0.041416226578295266,
+                "phenotype_calls": 1,
+                "source_local_index": 63,
+                "source_match_count": 1,
+                "source_store_capacity0": 1.1117826570993816,
+                "treatment": true,
+                "treatment_conversion_capacity0": 1.1117826570993816
+              },
+              "cut_exercised": true,
+              "death": null,
+              "effective_outflow": 0.018182098865509033,
+              "income": 0.0,
+              "policy_visible_energy": 0.9471435844898224,
+              "relative_step": 24,
+              "source_alive_at_step_start": true,
+              "world_tick_after_step": 41
+            }
+          ],
+          "source_alive_at_endpoint": true,
+          "tracked_positive_energy_income": 1.3521576672792435,
+          "treatment": true
+        },
+        "delta_converted0_total": 0.15816821894350097,
+        "delta_effective_total_outflow": 0.9813803434371948,
+        "delta_endpoint_energy": -0.8232121467590332,
+        "delta_max_policy_visible_energy": 0.42937904596328735
+      },
+      "paired_step_calls": 48,
+      "panel": "DEV_CONTROLLED_BRANCH",
+      "schema": "se-first-newborn-energy-conversion-cap-causal-raw-source-v1",
+      "scientific_assessment_performed": false,
+      "seed": 5205,
+      "seed_replacement": false,
+      "source": {
+        "driver_sidecar_after_birth": {
+          "cycle": 4,
+          "requesters": [
+            6,
+            22,
+            64,
+            38,
+            4,
+            41,
+            42,
+            47,
+            56,
+            9,
+            14,
+            26,
+            58,
+            57,
+            59,
+            24
+          ],
+          "responders": [
+            28,
+            3,
+            34,
+            29,
+            12,
+            62,
+            2,
+            18,
+            11,
+            44,
+            35,
+            30,
+            23,
+            20,
+            32,
+            16
+          ]
+        },
+        "found": true,
+        "source_entity_id": 65,
+        "source_phase": 14,
+        "source_search_steps": 14,
+        "source_static": {
+          "birth_energy": 0.8775495886802673,
+          "birth_store": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "resource_conversion_capacity": [
+            0.041416226578295266,
+            0.03868840098253127,
+            0.04563812757846885,
+            0.04656569797053324
+          ],
+          "resource_store_capacity": [
+            1.1117826570993816,
+            1.0391224206402652,
+            0.9342331452976462,
+            1.0368685940109692
+          ]
+        }
+      },
+      "source_available": true,
+      "window_extension": false
+    },
+    "5205_natural": {
+      "all_source_delta_max_policy_visible_energy": 0.0,
+      "all_source_delta_policy_requirement_crossing": 0,
+      "branch_invoked": false,
+      "canonical_sha256": "e87e582683486bbf0a86fde8cb536512aae5206e839ea6b89b5577eca8e0e45a",
+      "category": "NO_SATURATION_WITHIN_FIXED64",
+      "common_step_calls": 78,
+      "death_before_exposure": null,
+      "exposure_found": false,
+      "exposure_search_steps": 64,
+      "paired_step_calls": 0,
+      "panel": "DEV_ZERO_WINDOW",
+      "schema": "se-first-newborn-energy-conversion-cap-causal-raw-source-v1",
+      "scientific_assessment_performed": false,
+      "seed": 5205,
+      "seed_replacement": false,
+      "source": {
+        "driver_sidecar_after_birth": {
+          "cycle": 4,
+          "requesters": [
+            6,
+            22,
+            64,
+            38,
+            4,
+            41,
+            42,
+            47,
+            56,
+            9,
+            14,
+            26,
+            58,
+            57,
+            59,
+            24
+          ],
+          "responders": [
+            28,
+            3,
+            34,
+            29,
+            12,
+            62,
+            2,
+            18,
+            11,
+            44,
+            35,
+            30,
+            23,
+            20,
+            32,
+            16
+          ]
+        },
+        "found": true,
+        "source_entity_id": 65,
+        "source_phase": 14,
+        "source_search_steps": 14,
+        "source_static": {
+          "birth_energy": 0.8775495886802673,
+          "birth_store": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "resource_conversion_capacity": [
+            0.041416226578295266,
+            0.03868840098253127,
+            0.04563812757846885,
+            0.04656569797053324
+          ],
+          "resource_store_capacity": [
+            1.1117826570993816,
+            1.0391224206402652,
+            0.9342331452976462,
+            1.0368685940109692
+          ]
+        }
+      },
+      "source_available": true,
+      "window_extension": false,
+      "zero_semantics": "MECHANISM_EXACT_PRE_EXPOSURE_INERT"
+    }
+  },
+  "schema": "se-first-newborn-energy-conversion-cap-causal-panel-formal-pipeline-preflight-v1",
+  "shared_runtime_change": false,
+  "source_fact_passed": 24,
+  "source_fact_total": 24,
+  "source_facts": {
+    "controlled_branch_invoked": true,
+    "controlled_exposure_fact_exact": true,
+    "controlled_exposure_offset_exact4": true,
+    "controlled_fixture_exact": true,
+    "controlled_natural_claim_false": true,
+    "controlled_paired_full_exact": true,
+    "controlled_source_exact": true,
+    "execution_roundtrip_exact": true,
+    "natural5204_category_exact": true,
+    "natural5204_death_exact": true,
+    "natural5204_delta_zero": true,
+    "natural5204_source_exact": true,
+    "natural5205_category_exact": true,
+    "natural5205_delta_zero": true,
+    "natural5205_search_exact64": true,
+    "natural5205_source_exact": true,
+    "no_partial_after_success": true,
+    "processpool_two_workers_used": true,
+    "second_attempt_rejected": true,
+    "three_development_jobs_final": true,
+    "v0722_exact": true,
+    "v0723_exact": true,
+    "workers_pipeline_from_active_worktree": true,
+    "workers_se_from_active_worktree": true
+  },
+  "target_frozen": false
+}

@@ -24537,6 +24537,43 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PIPELINE-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation target-readiness review only. It reserves a clean candidate identity and retains the causal estimator, but explicitly does not freeze a target or authorize candidate execution."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-FORMAL-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_FORMAL_PIPELINE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "FORMAL_EXECUTE_SEED_PROCESSPOOL_ATOMIC_SHELL_DEVELOPMENT_EXACT",
+      "source_doc": "docs/迭代/v0.724_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_formal_pipeline机械预检.md",
+      "simulation_runs": 3,
+      "simulation_step_calls": null,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "d093725c1150cbe706fb918006b5effd2a2958e5816548e591dde4efcfdc62e1",
+        "source_fact_passed": 24,
+        "mechanical_contract_passed": 21,
+        "processpool_workers": 2,
+        "natural5204_category": "SOURCE_DIED_BEFORE_EXPOSURE",
+        "natural5205_category": "NO_SATURATION_WITHIN_FIXED64",
+        "controlled5205_full_paired_exact_v0722": true,
+        "active_worktree_import_exact": true,
+        "single_use_second_attempt_rejected": true,
+        "fresh66100_candidate_runs": 0,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_TARGET_FREEZE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.724_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_formal_pipeline机械预检.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/README.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/pipeline.py",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_v1/run_panel.py",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_formal_pipeline_preflight_v1/README.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_formal_pipeline_preflight_v1/preflight.py",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_formal_pipeline_preflight_v1/preflight.json",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_formal_pipeline_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PREREGISTRATION-REVIEW"
+      ],
+      "claim_boundary": "Development apparatus evidence only. Controlled exposure remains fixture-only and no fresh66100 or natural treatment effect is produced."
     }
   ]
 }

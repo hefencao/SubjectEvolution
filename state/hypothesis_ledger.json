@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_CONVERSION_CAP_FORMAL_PIPELINE_PREFLIGHT_NEXT",
+      "status": "ACTIVE_CONVERSION_CAP_TARGET_FREEZE_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_FORMAL_PIPELINE"
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_TARGET_FREEZE"
       ],
-      "note": "v0.723 keeps the first-saturation causal design but blocks target freeze: future formal execute_seed/ProcessPool orchestration has not been development-exercised. fresh66100 is pre-design-clean reserved only; next is development formal-pipeline preflight."
+      "note": "v0.724 closes the formal orchestration gap with one shared execute_seed and actual2-worker ProcessPool reproducing v0.722 development paths. fresh66100 remains reserved/unexecuted; next is zero-Simulation target freeze."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6255,7 +6255,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_FORMAL_PIPELINE"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_TARGET_FREEZE"
   ],
   "note": "v0.680 selects study-local lifecycle observation rather than any readback/environment/runtime intervention."
 }

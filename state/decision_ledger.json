@@ -7896,6 +7896,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PREREGISTRATION-REVIEW"
       ],
       "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_FORMAL_PIPELINE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-FORMAL-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_FORMAL_PIPELINE",
+      "status": "ACCEPT_FORMAL_PIPELINE_MECHANICS_TARGET_FREEZE_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.724_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_formal_pipeline机械预检.md",
+      "decision": "Accept one shared pipeline.execute_seed plus actual two-worker ProcessPool/atomic formal shell after exact reproduction of v0.722 natural zero and controlled paired paths. Return to zero-Simulation fresh66100 target freeze; no candidate run yet.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-FORMAL-PIPELINE-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_TARGET_FREEZE"
     }
   ]
 }

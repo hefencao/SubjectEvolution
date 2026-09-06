@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_PREREGISTRATION",
+  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_FORMAL_PIPELINE",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_FORMAL_PIPELINE"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_TARGET_FREEZE"
   ],
   "experiments": [
     {
@@ -44642,15 +44642,16 @@
     {
       "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_FORMAL_PIPELINE",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_FORMAL_ORCHESTRATION_PROCESSPOOL_DEVELOPMENT_PREFLIGHT",
+      "status": "COMPLETE_FORMAL_EXECUTE_SEED_PROCESSPOOL_ATOMIC_SHELL_DEVELOPMENT_EXACT_TARGET_FREEZE_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Development-qualify one exact conversion-cap dynamic-regime execute_seed function shared by development and future formal workers, including ProcessPool and formal atomic persistence, before fresh66100 target freeze.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_PREREGISTRATION",
-      "source_doc": "docs/迭代/v0.723_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_preregistration重审.md",
+      "source_doc": "docs/迭代/v0.724_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_formal_pipeline机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.724_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_formal_pipeline机械预检.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_formal_pipeline_preflight_v1/preflight.json",
         "docs/迭代/v0.723_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_preregistration重审.md",
-        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_preregistration_review_v1/review.json",
         "docs/迭代/v0.722_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_pipeline机械预检.md"
       ],
       "exploration_refs": [],
@@ -44663,24 +44664,73 @@
         "No shared runtime/config or production intervention."
       ],
       "protocol": {
-        "development_seeds": [
-          5204,
-          5205
-        ],
+        "preflight_canonical_sha256": "d093725c1150cbe706fb918006b5effd2a2958e5816548e591dde4efcfdc62e1",
+        "source_fact_passed": 24,
+        "source_fact_total": 24,
+        "mechanical_contract_passed": 21,
+        "mechanical_contract_total": 21,
+        "development_jobs": 3,
         "max_workers": 2,
+        "natural_zero_paths": 2,
+        "controlled_branch_paths": 1,
         "fresh66100_candidate_jobs": 0,
+        "target_frozen": false,
         "formal_panel_authorized": false,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PREREGISTRATION-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PREREGISTRATION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-FORMAL-PIPELINE-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending development-only formal orchestration preflight; fresh66100 remains reserved but unfrozen/unexecuted.",
+      "result_summary": "Development formal-pipeline preflight now uses one exact pipeline.execute_seed shared by development and future formal workers. A real 2-worker ProcessPool reproduces v0.722 natural zero paths and the complete controlled paired branch exactly, with active-worktree imports and atomic persistence. fresh66100 remains unexecuted/unfrozen.",
       "development_seeds": [
         5204,
         5205
       ],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_TARGET_FREEZE"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_TARGET_FREEZE",
+      "type": "PREREGISTRATION_REVIEW",
+      "status": "PENDING_FRESH66100_TARGET_FREEZE_AFTER_FORMAL_PIPELINE_PREFLIGHT",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze the already pre-design-clean fresh66100 2x32 first-saturation conversion-cap causal target after the exact future formal pipeline is development-qualified.",
+      "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_FORMAL_PIPELINE",
+      "source_doc": "docs/迭代/v0.724_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_formal_pipeline机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.724_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_formal_pipeline机械预检.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_formal_pipeline_preflight_v1/preflight.json",
+        "docs/迭代/v0.723_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_preregistration重审.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero fresh66100 candidate Simulation during target freeze.",
+        "Reuse the v0.723 pre-design-clean66100 audit; do not reselect based on outcomes.",
+        "Freeze2x32, source-search64, exposure-search64, paired-followup24, no exposure floor, no replacement/extension.",
+        "Pin the exact v0.724 pipeline/run_sources plus v0.722 core/cut/config identities.",
+        "validate-only must not create result root.",
+        "No production intervention/Selection/V7."
+      ],
+      "protocol": {
+        "reserved_family": "66100xxx",
+        "worlds": 64,
+        "pre_source_search": 64,
+        "post_birth_exposure_search": 64,
+        "paired_followup": 24,
+        "candidate_jobs_executed": 0,
+        "formal_panel_authorized": false,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-FORMAL-PIPELINE-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation target freeze; fresh66100 remains reserved clean and unexecuted.",
+      "development_seeds": [],
       "next_experiment_ids": []
     }
   ]
