@@ -7181,6 +7181,17 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-RUNNER-APPARATUS-REVIEW"
       ],
       "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-RUNNER-APPARATUS-V2-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR",
+      "status": "ACCEPT_RUNNER_V2_APPARATUS_NEW_FRESH_AUDIT_NEXT",
+      "source_doc": "docs/迭代/v0.659_post_repair_natural_epistemic_readback_runtime_request_runner_apparatus机械预检.md",
+      "decision": "Accept the v2 shared callback/execute_seed apparatus after exact F1 and ProcessPool development validation. Keep651 consumed; audit a new fresh family before a new preregistration. Scientific191+1/request semantics and0.5/0.8/0.01 remain unchanged.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-RUNNER-APPARATUS-V2-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_FRESH_IDENTITY"
     }
   ]
 }

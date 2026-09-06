@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR",
+  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_FRESH_IDENTITY"
   ],
   "experiments": [
     {
@@ -41006,14 +41006,16 @@
     {
       "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_RUNTIME_REQUEST_RUNNER_APPARATUS_V2_DEVELOPMENT_PREFLIGHT",
+      "status": "COMPLETE_RUNNER_V2_CALLBACK_PROCESS_POOL_APPARATUS_VALID_NEW_FRESH_AUDIT_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Build and development-validate the corrected v2 runner apparatus before any new fresh family is audited.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR",
-      "source_doc": "docs/迭代/v0.658_post_repair_natural_epistemic_readback_runtime_request_runner_apparatus_source-first审查.md",
+      "source_doc": "docs/迭代/v0.659_post_repair_natural_epistemic_readback_runtime_request_runner_apparatus机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.658_post_repair_natural_epistemic_readback_runtime_request_runner_apparatus_source-first审查.md"
+        "docs/迭代/v0.659_post_repair_natural_epistemic_readback_runtime_request_runner_apparatus机械预检.md",
+        "studies/knowledge_epistemic_readback_runtime_request_runner_apparatus_v2/preflight.json",
+        "studies/knowledge_epistemic_readback_runtime_request_runner_apparatus_v2/core.py"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -41022,14 +41024,61 @@
         "No scientific threshold/source changes."
       ],
       "protocol": {
+        "development_seeds": [
+          5201,
+          5202,
+          5203
+        ],
+        "development_simulation_runs": 3,
+        "development_simulation_step_calls": 576,
+        "source_facts_passed": 10,
+        "mechanical_contracts_passed": 12,
+        "canonical_sha256": "289f51f22429842bf44e453aaa4b35418a00be9be4213dd4741ecf0914f3c0d2",
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-RUNNER-APPARATUS-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-RUNNER-APPARATUS-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-RUNNER-APPARATUS-V2-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending v2 runner apparatus development preflight.",
+      "result_summary": "v2 shared callback/execute_seed apparatus is mechanically valid: exact keyword-only seed/p callback,5201 single-process192/192,5202/5203 two-worker ProcessPool192/192, temporary-root partial->final closed. No fresh science;651 remains consumed.",
+      "development_seeds": [
+        5201,
+        5202,
+        5203
+      ],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_FRESH_IDENTITY"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_REPLACEMENT_FRESH_IDENTITY",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_REPLACEMENT_FRESH_IDENTITY_AUDIT",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Audit the first clean post651 fresh family after v2 apparatus validation.",
+      "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_RUNTIME_REQUEST_RUNNER_APPARATUS_REPAIR",
+      "source_doc": "docs/迭代/v0.659_post_repair_natural_epistemic_readback_runtime_request_runner_apparatus机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.659_post_repair_natural_epistemic_readback_runtime_request_runner_apparatus机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No fresh Simulation/outcome in identity review.",
+        "Do not reuse651xxx.",
+        "Preserve scientific panel contract."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-REPAIR-NATURAL-EPISTEMIC-READBACK-RUNTIME-REQUEST-RUNNER-APPARATUS-V2-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending replacement fresh identity audit.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
