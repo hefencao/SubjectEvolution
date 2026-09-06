@@ -21158,6 +21158,50 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-ENGINEERING"
       ],
       "claim_boundary": "Zero-Simulation qualification-boundary review only. It does not activate readback evolution, demonstrate natural query supply, retrieval usefulness, semantic correctness, fitness benefit, Knowledge-ON ecology, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-ACTIVATION-COMPOSITION-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_ACTIVATION_COMPOSITION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "ACTIVATION_COMPOSITION_VALID_GENERIC_ECOLOGICAL_SUPPLY_NONZERO_STRUCTURAL_SUPPLY_PREREGISTRATION_NEXT",
+      "source_doc": "docs/迭代/v0.642_post_86d_natural_epistemic_readback_activation_composition机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "classification": "ACTIVATION_COMPOSITION_MECHANICALLY_VALID_GENERIC_ECOLOGICAL_SUPPLY_NONZERO_NATURAL_STRUCTURAL_SUPPLY_PREREGISTRATION_NEXT",
+        "source_facts_passed": 13,
+        "source_facts_total": 13,
+        "mechanical_contracts_passed": 20,
+        "mechanical_contracts_total": 20,
+        "f1_channel_physics_preserved": true,
+        "legacy_knowledge_routers_enabled": false,
+        "seeded_content": false,
+        "ecological_outer_mutation_candidate": 0.01,
+        "field_mutation_candidate": 0.65,
+        "gate_mutation_std_candidate": 0.25,
+        "ecological_supply_scan_pairs": 4096,
+        "ecological_mutated_births": 37,
+        "ecological_query_bearing_children": 25,
+        "ecological_request_bearing_children": 27,
+        "ecological_query_and_request_children": 15,
+        "standing_query_and_request_children": 1244,
+        "mechanical_scan_natural_rate_estimate": false,
+        "support_floor_from_mechanical_scan": false,
+        "canonical_sha256": "e6b21487c21758d44c63b63ac309ece560c9457531634466c202f46d8216a686",
+        "next_component": "PREREGISTER_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
+      },
+      "artifacts": [
+        "docs/迭代/v0.642_post_86d_natural_epistemic_readback_activation_composition机械预检.md",
+        "studies/knowledge_epistemic_readback_activation_composition_preflight_v1/preflight.py",
+        "studies/knowledge_epistemic_readback_activation_composition_preflight_v1/preflight.json",
+        "studies/knowledge_epistemic_readback_activation_composition_preflight_v1/test_preflight.py",
+        "studies/knowledge_epistemic_readback_activation_composition_preflight_v1/README.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-QUALIFICATION-BOUNDARY-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation mechanical composition/supply-feasibility evidence only. The4096 identity scan is not a natural prevalence estimate and creates no support threshold. It does not qualify runtime request, reservoir opportunity, hit, information effect, net utility, Selection or V7."
     }
   ]
 }

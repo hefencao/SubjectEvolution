@@ -4,24 +4,24 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留当前执行摘要。稳定治理锚点：`SG-11G4 / 12b18282`。
 
 ## 1. 当前主任务
-`REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_QUALIFICATION_BOUNDARY_SOURCE_FIRST` 已完成：**16/16 source facts + 22/22 review contracts，3/3 focused PASS**，Simulation/fresh science/shared runtime均为0。结论不是“readback无用”，而是 accepted 0.288.0 仍 default-off，当前 production/F1 尚未组成 packet+ingress+readback evolution；直接跑utility会把 activation absence 与能力混淆。
+`PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_ACTIVATION_COMPOSITION` 已完成：**13/13 source facts + 20/20 mechanical contracts，5/5 focused PASS**，Simulation/fresh science/shared runtime均为0。generic ecological 1%/65% scale 的4096-pair mechanical scan产生37 mutated births、15个query+request child，证明机械供给非零；该scan不是natural incidence estimate。
 
 ## 2. 当前 shared capability 边界
-- 0.288.0 dedicated later-readback shared substrate保持FULL accepted；storage v15/runtime v30与最终63/63 FULL证据不变。
-- natural qualification必须拆为 activation composition → heritable structural supply → runtime request → older-content opportunity → hit/exposure → causal information use → ordinary-consequence net utility。
-- default profile中的0 query/request/readback不是scientific negative。
-- 首个mutation-scale候选优先复用现有generic F1 ecological尺度；standing bootstrap仅可作outcome-free supply control，不是natural formation evidence。
-- 禁止结果后调0.5/0.8/cost/mutation rate，禁止seeded semantic content、future-hit/fitness选source与legacy knowledge routers。
-- Knowledge-ON ecology、Selection/V7继续HOLD。
+- 0.288.0 later-readback substrate继续FULL accepted。
+- accepted packet+ingress+readback可在F1原有channel loss=0.15 / receiver noise=0.10 / source noise=0.03 / delay=3上合法组成；没有把causal control的zero-loss环境升级为自然环境。
+- legacy Knowledge routers与seeded content保持关闭。
+- readback evolution首选复用generic F1 ecological0.01 outer /0.65 field /0.25 gate scale；当前无证据需要memory-specific rate。
+- standing0.75 arm只作outcome-free supply control，不是natural formation evidence。
+- 4096 mechanical grid不形成support floor；runtime request、older-content opportunity、hit、information effect和net utility仍未资格化。
 
 ## 3. 类型化任务进度树
-- `[MAIN-EXP]`：v0.641 qualification-boundary review已关闭；下一P0为zero-Simulation activation-composition preflight。
-- `[EVOLVE-SUBJECT]`：0.288.0 readback implementation已accepted，无新shared implementation。
+- `[MAIN-EXP]`：v0.642 mechanical preflight完成；下一P0为natural ordinary-birth structural-supply preregistration。
+- `[EVOLVE-SUBJECT]`：无新shared implementation。
 - `[BRANCH-EXP]` / `[PARAM-EXP]` / `[EVOLVE-ENV]`：当前无active unit。
-- `[DOC-GOV]`：current source为v0.641 review。
+- `[DOC-GOV]`：current source为v0.642 preflight。
 
 ## 4. 当前验收状态
-工程substrate已accepted，但自然形成与utility尚未资格化。information effect与net utility必须分开：前者未来需要cost-matched payload-neutralization；后者保留treated真实readback成本。
+只关闭activation composition与generic-scale mechanical nonzero supply。不能从15/4096推natural rate，也不能把standing control算进primary。
 
 ## 5. 下一动作
-唯一P0：`PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_ACTIVATION_COMPOSITION`。保持zero-Simulation，机械验证合法Knowledge-ON packet+ingress+readback composition、generic mutation-scale候选、standing supply control边界与observer-only分层recording；通过后再决定是否进入natural structural-supply preregistration。
+唯一P0：`PREREGISTER_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY`。冻结prospective ordinary-birth primary、generic ecological mutation scale、source/observer边界与fresh execution separation；primary只测query path / request path / coexistence结构供给，不跨级测runtime hit或utility。

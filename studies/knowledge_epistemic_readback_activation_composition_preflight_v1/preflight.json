@@ -1,0 +1,83 @@
+{
+  "schema": "knowledge-epistemic-readback-activation-composition-preflight-v1",
+  "classification": "ACTIVATION_COMPOSITION_MECHANICALLY_VALID_GENERIC_ECOLOGICAL_SUPPLY_NONZERO_NATURAL_STRUCTURAL_SUPPLY_PREREGISTRATION_NEXT",
+  "source_facts": {
+    "f1_channel_physics_preserved_exact": true,
+    "epistemic_schema_and_packet_enabled": true,
+    "packet_cost_and_capacity_reuse_control_contract": true,
+    "seeded_knowledge_forbidden": true,
+    "legacy_knowledge_routers_all_off": true,
+    "ingress_and_readback_enabled_together": true,
+    "ecological_outer_rate_reuses_generic_f1": true,
+    "field_and_gate_scales_reuse_generic_f1": true,
+    "standing_control_changes_outer_supply_only": true,
+    "ecological_mechanical_query_request_supply_nonzero": true,
+    "standing_control_supply_nonzero": true,
+    "pure_projection_can_observe_runtime_request_without_state_write": true,
+    "transition_exposes_budget_request_opportunity_hit_cost_observables": true
+  },
+  "source_facts_passed": 13,
+  "source_facts_total": 13,
+  "mechanical_contracts": {
+    "zero_simulation_mechanical_only": true,
+    "control_packet_loss_zero_not_promoted_to_f1_channel_physics": true,
+    "control_packet_noise_zero_not_promoted_to_f1_channel_physics": true,
+    "control_packet_delay_zero_not_promoted_to_f1_channel_physics": true,
+    "packet_capacity_values_are_composition_control_not_natural_profile_claim": true,
+    "generic_ecological_supply_scan_is_mechanical_feasibility_not_rate_estimate": true,
+    "standing_scan_is_supply_control_not_natural_formation_evidence": true,
+    "no_support_floor_derived_from_4096_identity_scan": true,
+    "no_readback_threshold_cost_or_mutation_tuning": true,
+    "observer_reads_structural_genotype_without_feedback": true,
+    "observer_can_reconstruct_request_with_pure_projection": true,
+    "observer_can_record_older_copy_opportunity_from_transition_eligible_counts": true,
+    "observer_can_record_hit_exposure_and_selected_content_separately": true,
+    "observer_can_record_physical_cost_separately": true,
+    "future_structural_supply_panel_must_use_ordinary_births_not_forced_mutator_calls": true,
+    "future_reservoir_content_must_come_from_ordinary_physical_packet_history": true,
+    "future_source_selection_cannot_use_future_hit_action_fitness_or_semantic_label": true,
+    "future_information_effect_and_net_utility_remain_separate_estimands": true,
+    "selection_and_v7_remain_hold": true,
+    "no_shared_runtime_change_required_for_supply_observer": true
+  },
+  "mechanical_contracts_passed": 20,
+  "mechanical_contracts_total": 20,
+  "ecological_supply_scan": {
+    "pair_count": 4096,
+    "mutated_births": 37,
+    "port_mutations": 26,
+    "query_gate_mutations": 14,
+    "request_gate_mutations": 27,
+    "query_bearing_children": 25,
+    "request_bearing_children": 27,
+    "query_and_request_children": 15
+  },
+  "standing_supply_control_scan": {
+    "pair_count": 4096,
+    "mutated_births": 2683,
+    "port_mutations": 1982,
+    "query_gate_mutations": 1223,
+    "request_gate_mutations": 1986,
+    "query_bearing_children": 1920,
+    "request_bearing_children": 1986,
+    "query_and_request_children": 1244
+  },
+  "ecological_channel_physics": {
+    "direct_message_capacity": 16,
+    "channel_loss": 0.15,
+    "receiver_noise": 0.1,
+    "source_noise": 0.03,
+    "max_signal_delay": 3
+  },
+  "composition_control_packet_capacity": {
+    "holder_capacity_bytes": 512,
+    "attention_slots_per_tick": 4,
+    "receive_byte_budget_per_tick": 128
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREREGISTER_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY",
+  "interpretation": "Accepted packet+ingress+readback owners compose legally over unchanged F1 channel physics. The existing generic ecological mutation scale has nonzero deterministic mechanical query+request supply, so no bespoke readback mutation rate is justified before a prospective ordinary-birth structural-supply panel. Standing bootstrap remains a supply control only.",
+  "canonical_sha256": "e6b21487c21758d44c63b63ac309ece560c9457531634466c202f46d8216a686"
+}

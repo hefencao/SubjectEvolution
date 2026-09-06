@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_QUALIFICATION_BOUNDARY_SOURCE_FIRST",
-    "status": "COMPLETE_NATURAL_READBACK_UTILITY_NOT_IDENTIFIABLE_ACTIVATION_COMPOSITION_PREFLIGHT_NEXT",
-    "purpose": "Close natural readback qualification-boundary review and proceed only to zero-Simulation activation-composition preflight before any utility/ecology panel.",
-    "next_p0": "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_ACTIVATION_COMPOSITION"
+    "id": "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_ACTIVATION_COMPOSITION",
+    "status": "COMPLETE_ACTIVATION_COMPOSITION_VALID_GENERIC_ECOLOGICAL_SUPPLY_NONZERO_STRUCTURAL_SUPPLY_PREREGISTRATION_NEXT",
+    "purpose": "Close zero-Simulation activation-composition preflight and move only to prospective ordinary-birth structural-supply preregistration.",
+    "next_p0": "PREREGISTER_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
   },
-  "active_experiment_id": "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_QUALIFICATION_BOUNDARY_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_ACTIVATION_COMPOSITION",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_ACTIVATION_COMPOSITION"
+    "PREREGISTER_POST_86D_NATURAL_EPISTEMIC_READBACK_STRUCTURAL_SUPPLY"
   ],
-  "active_iteration_source": "docs/迭代/v0.641_post_86d_natural_epistemic_readback_qualification_boundary_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.642_post_86d_natural_epistemic_readback_activation_composition机械预检.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-QUALIFICATION-BOUNDARY-REVIEW"
+    "DEC-SUBJECT-KNOWLEDGE-POST-86D-NATURAL-EPISTEMIC-READBACK-ACTIVATION-COMPOSITION-PREFLIGHT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -180,16 +180,16 @@
       "PREFLIGHT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK",
       "REVIEW_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK_SHARED_IMPLEMENTATION_ADMISSION",
       "IMPLEMENT_POST_86D_DEDICATED_EPISTEMIC_QUERY_READBACK",
-      "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_QUALIFICATION_BOUNDARY_SOURCE_FIRST"
+      "REVIEW_POST_86D_NATURAL_EPISTEMIC_READBACK_QUALIFICATION_BOUNDARY_SOURCE_FIRST",
+      "PREFLIGHT_POST_86D_NATURAL_EPISTEMIC_READBACK_ACTIVATION_COMPOSITION"
     ],
     "context_docs": [
+      "docs/迭代/v0.642_post_86d_natural_epistemic_readback_activation_composition机械预检.md",
+      "studies/knowledge_epistemic_readback_activation_composition_preflight_v1/preflight.json",
       "docs/迭代/v0.641_post_86d_natural_epistemic_readback_qualification_boundary_source-first审查.md",
-      "studies/knowledge_epistemic_readback_natural_qualification_review_v1/review.json",
-      "docs/迭代/v0.640_post_86d_dedicated_epistemic_query_readback工程实现.md",
-      "src/se/subject_vm/profiles.py",
-      "src/se/subject_vm/config.py",
+      "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
       "src/se/subject_vm/lifecycle.py",
-      "src/se/cfg.py"
+      "src/se/runtime/subject_vm_epistemic_readback.py"
     ],
     "paused_nodes": [
       {
