@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.718 已只读41个gross-sufficient-never-ready dual ledger完成rate-balance定位：1611个saturated-next transition中96.3% reserve上升（median +0.0214），3480个unsaturated transition仅5.95%上升（median −0.0187）；post-policy outflow mean约0.0210/0.0220几乎不变，真正变化是next metabolism income约0.0406/0.00163。38/41 lifetime mean income-rate仍低于outflow-rate；34/41 energy-depleted死亡，7/41 endpoint alive右删失。central约占两类post-policy outflow 72–74%但不是state-specific spike，不能据此repricing。review10/10 facts、30/30 contracts、6/6 tests。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RATE_BALANCE_CAUSAL_ASSAY_INFORMATION_VALUE_SOURCE_FIRST`；所有干预继续HOLD。
+v0.719 已0-Simulation比较conversion throughput、global acquisition cadence、persistent central outflow与horizon四类causal control，选择最窄的 **post-birth common-prehistory source-local channel0 conversion-cap expression cut** 进入development preflight：Treatment只把exact first-newborn source的effective conversion cap0提升到其自身inherited store capacity0，删除per-tick throughput cap，不读1.8/ready/outcome，不改genotype/config/ingress/outflow/policy/其它实体。central cut因bundle过宽保留second-line；acquisition cadence会污染全局prehistory；horizon仅处理7/41右删失且不得用于救0-ready。review18/18 facts、23/23 contracts、6/6 tests。唯一P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_EXPRESSION_CUT_COMMON_PREHISTORY`；formal与所有production干预继续HOLD。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.718 已把41个second-stage source定位到conversion duty-cycle vs persistent outflow rate balance；下一节点比较causal assay信息价值，不直接调参。
+- `[MAIN-EXP]`：v0.719 已选中source-local conversion-cap expression cut作为下一development causal fixture；先机械证明common-prehistory/source-locality/control exact replay，不直接调production参数。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

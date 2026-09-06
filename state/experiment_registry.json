@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_RESERVE_TEMPORAL_COMPETITION_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RATE_BALANCE_CAUSAL_ASSAY_INFORMATION_VALUE_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RATE_BALANCE_CAUSAL_ASSAY_INFORMATION_VALUE_SOURCE_FIRST"
+    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_EXPRESSION_CUT_COMMON_PREHISTORY"
   ],
   "experiments": [
     {
@@ -44307,16 +44307,17 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RATE_BALANCE_CAUSAL_ASSAY_INFORMATION_VALUE_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_ENERGY_RATE_BALANCE_CAUSAL_ASSAY_INFORMATION_VALUE_REVIEW",
+      "status": "COMPLETE_CONVERSION_CAP_EXPRESSION_CUT_HIGHEST_INFORMATION_VALUE_DEVELOPMENT_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Compare the information value, confounding and generalization risk of conversion-throughput, acquisition-cadence, persistent-outflow and horizon/right-censoring causal controls after v0.718 temporal localization, without running any intervention.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_ACQUISITION_RESERVE_TEMPORAL_COMPETITION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.718_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_reserve_temporal_competition_source-first审查.md",
+      "source_doc": "docs/迭代/v0.719_post_repair_natural_epistemic_readback_first_newborn_energy_rate_balance_causal_assay_information_value_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.719_post_repair_natural_epistemic_readback_first_newborn_energy_rate_balance_causal_assay_information_value_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_rate_balance_causal_assay_information_value_review_v1/review.json",
         "docs/迭代/v0.718_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_reserve_temporal_competition_source-first审查.md",
-        "studies/knowledge_first_newborn_energy_acquisition_reserve_temporal_competition_review_v1/review.json",
-        "docs/迭代/v0.717_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_cadence_panel正式评估.md"
+        "studies/knowledge_first_newborn_energy_acquisition_reserve_temporal_competition_review_v1/review.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -44327,23 +44328,81 @@
         "Any admitted assay must be paired/common-prehistory or otherwise isolate the intended rate-balance side and must not silently alter multiple environment/network pressures."
       ],
       "protocol": {
-        "temporal_review_canonical_sha256": "fa76125c3945765d82e2dd743b9c90c89ffdf47e4c1966fd05b387862dadce85",
-        "candidate_assay_families": [
-          "conversion_throughput",
-          "acquisition_cadence",
-          "persistent_outflow",
-          "horizon_right_censoring"
-        ],
+        "review_canonical_sha256": "8613a400aa6d4f8c869d3c4b3cfb2a991276553a00ed29159ca7d23af94e7bfd",
+        "source_fact_passed": 18,
+        "source_fact_total": 18,
+        "review_contract_passed": 23,
+        "review_contract_total": 23,
+        "selected_assay": "conversion_cap_expression_cut",
+        "stage2_source_count": 41,
+        "energy_depleted_dead_count": 34,
+        "endpoint_alive_count": 7,
+        "positive_mean_rate_count": 3,
+        "selected_treatment": "source channel0 effective conversion cap := same-source inherited resource_store_capacity0",
+        "post_birth_common_checkpoint_required": true,
+        "stable_source_identity_required": true,
+        "config_genotype_unchanged": true,
+        "target_outcome_read": false,
+        "formal_followup_horizon_frozen": false,
+        "formal_panel_authorized": false,
+        "intervention_authorized": false,
         "simulation_runs": 0,
-        "shared_runtime_change": false,
-        "intervention_authorized": false
+        "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-TEMPORAL-COMPETITION-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-TEMPORAL-COMPETITION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RATE-BALANCE-CAUSAL-ASSAY-INFORMATION-VALUE"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation causal-assay information-value review. No intervention is authorized.",
+      "result_summary": "Zero-Simulation causal-assay review selects a post-birth common-prehistory source-local channel0 conversion-cap expression cut for development preflight. Treatment raises only the exact newborn source effective channel0 conversion cap to its own inherited store capacity0, removing the per-tick throughput cap without outcome-tuned multipliers, genotype/config change, environment cadence change or cost repricing. Central-bundle cut remains second-line because it is broad; global acquisition cadence and horizon are held. No formal or intervention is authorized.",
       "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_EXPRESSION_CUT_COMMON_PREHISTORY"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_EXPRESSION_CUT_COMMON_PREHISTORY",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_DEVELOPMENT_COMMON_PREHISTORY_CONVERSION_CAP_EXPRESSION_CUT_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Development-validate a study-local post-birth common-prehistory source-local channel0 conversion-cap expression cut before any fresh causal design.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RATE_BALANCE_CAUSAL_ASSAY_INFORMATION_VALUE_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.719_post_repair_natural_epistemic_readback_first_newborn_energy_rate_balance_causal_assay_information_value_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.719_post_repair_natural_epistemic_readback_first_newborn_energy_rate_balance_causal_assay_information_value_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_rate_balance_causal_assay_information_value_review_v1/review.json",
+        "docs/迭代/v0.718_post_repair_natural_epistemic_readback_first_newborn_energy_acquisition_reserve_temporal_competition_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development5204/5205 only; no fresh identity or formal panel may execute.",
+        "Select the first ordinary newborn before treatment, save a post-birth full checkpoint, and branch T/C from semantic-exact common prehistory.",
+        "Treatment may alter only exact-source channel0 effective conversion capacity to same-source inherited store capacity0; genotype/config/other channels/entities remain unchanged.",
+        "Control must replay current production exactly; no treatment-specific random draw or threshold/readiness/outcome lookup.",
+        "Prove first-divergence/source-locality and fail closed on source death/remap/duplicate; keep the cut study-local unless source review separately admits shared runtime.",
+        "Do not freeze formal endpoint, follow-up horizon, fresh family, intervention parameter or Selection claim in mechanical preflight."
+      ],
+      "protocol": {
+        "development_seeds": [
+          5204,
+          5205
+        ],
+        "future_treatment": "source_channel0_conversion_cap_equals_same_source_store_capacity0",
+        "post_birth_common_checkpoint": true,
+        "fresh_scientific_runs": 0,
+        "formal_panel_authorized": false,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RATE-BALANCE-CAUSAL-ASSAY-INFORMATION-VALUE"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending development-only common-prehistory mechanical preflight; no Simulation has run in this node yet.",
+      "development_seeds": [
+        5204,
+        5205
+      ],
       "next_experiment_ids": []
     }
   ]

@@ -7841,6 +7841,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-TEMPORAL-COMPETITION-REVIEW"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RATE_BALANCE_CAUSAL_ASSAY_INFORMATION_VALUE_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RATE-BALANCE-CAUSAL-ASSAY-INFORMATION-VALUE",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RATE_BALANCE_CAUSAL_ASSAY_INFORMATION_VALUE_SOURCE_FIRST",
+      "status": "SELECT_CONVERSION_CAP_EXPRESSION_CUT_DEVELOPMENT_PREFLIGHT_NO_FORMAL",
+      "source_doc": "docs/迭代/v0.719_post_repair_natural_epistemic_readback_first_newborn_energy_rate_balance_causal_assay_information_value_source-first审查.md",
+      "decision": "Among conversion throughput, global acquisition cadence, persistent central outflow and horizon controls, select only a development post-birth common-prehistory channel0 conversion-cap expression cut. The cut removes the per-tick cap up to the same-source inherited store capacity without reading readiness/outcome or changing genotype/config/ingress/outflow/policy. Hold central as broader second-line, acquisition cadence as global-prehistory confounded, and horizon as censoring-only. Mechanical preflight must precede any formal design or fresh run.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RATE-BALANCE-CAUSAL-ASSAY-INFORMATION-VALUE"
+      ],
+      "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_EXPRESSION_CUT_COMMON_PREHISTORY"
     }
   ]
 }

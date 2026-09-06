@@ -24309,6 +24309,50 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-ACQUISITION-CADENCE-ASSESSMENT"
       ],
       "claim_boundary": "Zero-Simulation same-run per-tick source review. It identifies a rate/duty-cycle temporal competition and right-censoring boundary, but does not qualify any conversion-capacity, central-cost, environment acquisition or horizon intervention."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RATE-BALANCE-CAUSAL-ASSAY-INFORMATION-VALUE",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RATE_BALANCE_CAUSAL_ASSAY_INFORMATION_VALUE_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "CONVERSION_CAP_EXPRESSION_CUT_SELECTED_DEVELOPMENT_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.719_post_repair_natural_epistemic_readback_first_newborn_energy_rate_balance_causal_assay_information_value_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "8613a400aa6d4f8c869d3c4b3cfb2a991276553a00ed29159ca7d23af94e7bfd",
+        "source_fact_passed": 18,
+        "source_fact_total": 18,
+        "review_contract_passed": 23,
+        "review_contract_total": 23,
+        "selected_assay": "conversion_cap_expression_cut",
+        "stage2_source_count": 41,
+        "dead_count": 34,
+        "endpoint_alive_count": 7,
+        "positive_rate_right_censored_count": 3,
+        "selected_treatment": "source channel0 effective conversion cap equals same-source inherited store capacity0",
+        "treatment_outcome_tuned": false,
+        "common_post_birth_checkpoint_required": true,
+        "central_bundle_cut_status": "HOLD_SECOND_LINE",
+        "acquisition_cadence_status": "HOLD_GLOBAL_PREHISTORY_CONFOUND",
+        "horizon_status": "HOLD_PROTOCOL_CONTROL",
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "intervention_authorized": false,
+        "formal_panel_authorized": false,
+        "next_component": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_EXPRESSION_CUT_COMMON_PREHISTORY"
+      },
+      "artifacts": [
+        "docs/迭代/v0.719_post_repair_natural_epistemic_readback_first_newborn_energy_rate_balance_causal_assay_information_value_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_rate_balance_causal_assay_information_value_review_v1/README.md",
+        "studies/knowledge_first_newborn_energy_rate_balance_causal_assay_information_value_review_v1/review.py",
+        "studies/knowledge_first_newborn_energy_rate_balance_causal_assay_information_value_review_v1/review.json",
+        "studies/knowledge_first_newborn_energy_rate_balance_causal_assay_information_value_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-TEMPORAL-COMPETITION-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation causal-control selection only. It selects a development mechanical assay, not a production capacity change, formal effect, environment/cost intervention, Knowledge utility, Selection or V7 claim."
     }
   ]
 }
