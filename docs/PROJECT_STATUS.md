@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.721 已0-Simulation选择 **first-production-saturation common-prehistory dynamic regime**：因为study-local metabolism cap cut在available_raw<=production cap时严格inert，它与birth-onset cut因果等价但共享全部无效prehistory。fresh66000只读prior给出70/128 natural exposure（P1/P2=32/38，Wilson95 46.1–63.0%），first exposure offset max62。选择fixed64=2×32、pre-source64、post-birth exposure-search64、paired follow-up24；以prior下界计算两panel都≥8 exposure概率99.17%，但realized exposure **无minimum gate**。worst-case 11,264 step calls≈fresh66000的45.8%。15/15 facts、22/22 contracts、6/6 tests。唯一P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_PIPELINE`；仍不分配fresh。
+v0.722 已把 v0.721 的 **first-production-saturation dynamic regime** 做成 development-only 可复验 runner：study-local PhaseDriver 在 post-repair epistemic composed F1 上 exact 到 tick128（7691 semantic leaves），覆盖 pre-source64 + post-birth exposure-search64 的完整 common prehistory；5204 自然覆盖 `SOURCE_DIED_BEFORE_EXPOSURE`，5205 覆盖 `NO_SATURATION_WITHIN_FIXED64`，两者均不 branch 且 all-source treatment delta 为机制精确0。controlled offset4 fixture 只验证 pre-exposure inert、same-checkpoint C/T 与 fixed24 consequence capture，不计 natural support；其更高 peak reserve 同时伴随后续 outflow 增大和更低 endpoint energy，因此不能据此 repricing。atomic single-use persistence 通过。**17/17 facts、33/33 contracts、6/6 tests**；fresh runs=0。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_PREREGISTRATION`，下一轮仍是 zero-Simulation，先冻结 fresh identity/target/runner hashes 才可能进入独立 preregistration。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.721 已选first-natural-saturation dynamic regime与fixed64/64/24低成本planning design；下一节点只做development runner/persistence preflight，不分配fresh。
+- `[MAIN-EXP]`：v0.722 已机械关闭dynamic trigger、F1 continuation、no-exposure zero、fixed24 paired consequence与single-use persistence；下一节点只做zero-Simulation preregistration review，尚无 fresh target/执行。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

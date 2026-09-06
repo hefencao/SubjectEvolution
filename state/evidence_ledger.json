@@ -24450,6 +24450,61 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-EXPRESSION-CUT-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation planning/design evidence only. It selects a dynamic-regime estimator and planning scale; no fresh target, natural treatment effect, production capacity optimization, Selection or V7 is qualified."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_PIPELINE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "FIRST_SATURATION_DYNAMIC_REGIME_CAUSAL_PIPELINE_MECHANICALLY_VALID",
+      "source_doc": "docs/迭代/v0.722_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_pipeline机械预检.md",
+      "simulation_runs": 11,
+      "simulation_step_calls": 423,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "3edc81c194ecbbdebb7109d685e8ebba59487e3ee8c286316e9f50521aa57b48",
+        "preflight_file_sha256": "191642ce60c92597f9589b9732d396d041b0fac7961c718815ed766b090415cf",
+        "source_fact_passed": 17,
+        "source_fact_total": 17,
+        "mechanical_contract_passed": 33,
+        "mechanical_contract_total": 33,
+        "phase_driver_parity_ticks": [
+          1,
+          24,
+          64,
+          128
+        ],
+        "phase_driver_final_semantic_leaf_count": 7691,
+        "composed_f1_phase_driver_exact": true,
+        "natural5204_category": "SOURCE_DIED_BEFORE_EXPOSURE",
+        "natural5205_category": "NO_SATURATION_WITHIN_FIXED64",
+        "no_exposure_zero_mechanism_exact": true,
+        "controlled_fixture_offset": 4,
+        "controlled_fixture_natural_support_claim": false,
+        "controlled_delta_max_policy_visible_energy": 0.42937904596328735,
+        "controlled_delta_endpoint_energy": -0.8232121467590332,
+        "controlled_delta_converted0_total": 0.15816821894350097,
+        "controlled_delta_effective_total_outflow": 0.9813803434371948,
+        "fixed_followup": 24,
+        "atomic_single_use_persistence": true,
+        "fresh_scientific_runs": 0,
+        "fresh_family_allocated": false,
+        "formal_panel_authorized": false,
+        "intervention_authorized": false,
+        "shared_runtime_change": false,
+        "next_component": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_CONVERSION_CAP_CAUSAL_PANEL_PREREGISTRATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.722_post_repair_natural_epistemic_readback_first_newborn_energy_conversion_cap_causal_panel_pipeline机械预检.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_pipeline_preflight_v1/README.md",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_pipeline_preflight_v1/core.py",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_pipeline_preflight_v1/preflight.py",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_pipeline_preflight_v1/preflight.json",
+        "studies/knowledge_first_newborn_energy_conversion_cap_causal_panel_pipeline_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PANEL-INFORMATION-VALUE"
+      ],
+      "claim_boundary": "Development mechanical evidence only. Exact PhaseDriver/common-prehistory/no-exposure/paired-followup/persistence contracts do not establish a natural conversion-cap effect. The controlled offset4 raw-store fixture is apparatus sensitivity only and cannot authorize production repricing, Knowledge utility, Selection or V7."
     }
   ]
 }
