@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_INFORMATION_VALUE",
+  "active_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL_PIPELINE",
   "next_experiment_ids": [
-    "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL_PIPELINE"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PREREGISTRATION"
   ],
   "experiments": [
     {
@@ -43247,16 +43247,16 @@
     {
       "id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL_PIPELINE",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL_PIPELINE",
+      "status": "COMPLETE_FIRST_NEWBORN_TIME_PROFILE_FORMAL_PIPELINE_MECHANICALLY_VALID_PREREGISTRATION_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Development-qualify the future single-use fresh65700 reserve time-profile runner, raw persistence and typed source-absence/derived-estimand contract without executing candidate seeds.",
       "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_INFORMATION_VALUE",
-      "source_doc": "docs/迭代/v0.702_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_information_value重审.md",
+      "source_doc": "docs/迭代/v0.703_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_panel_pipeline机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.702_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_information_value重审.md",
-        "studies/knowledge_first_newborn_energy_reserve_time_profile_information_value_review_v1/review.json",
-        "docs/迭代/v0.701_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_observer机械预检.md"
+        "docs/迭代/v0.703_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_panel_pipeline机械预检.md",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1/development_runner_preflight.json",
+        "docs/迭代/v0.702_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_information_value重审.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -43271,18 +43271,70 @@
           5204,
           5205
         ],
+        "development_workers": 2,
+        "mechanical_contract_passed": 23,
+        "mechanical_contract_total": 23,
+        "preflight_canonical_sha256": "b019c06f184cd505c75109989513249ca5046cf0486b7f9372c0ef91cfd8dc56",
+        "core_sha256": "7c43b02028851df201e60f026d095598e5e627caeb289ff5e479ed6ff7014b95",
+        "runner_sha256": "27bfd751ffe3a276ae886b363913de417b7fc6625ca72ab8afca9b5487a79318",
+        "contract_sha256": "10f0a3d61af0aeb80ba5967dcf301eab081df3c11c92aab45153182fe975aa33",
+        "formal_entrypoint_sha256": "1d21077ae3932e005000194d093d07c3d0215d32c936431dd6ec8ee56ece99a5",
+        "source_present_exact_v0701": true,
+        "source_absence_typed_na": true,
+        "wrong_horizon_fail_closed": true,
+        "result_root_reentry_fail_closed": true,
+        "candidate_fresh_family": "65700xxx",
+        "candidate_fresh_jobs_executed": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-INFORMATION-VALUE-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-INFORMATION-VALUE-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-PANEL-PIPELINE-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending development qualification of future fresh65700 single-use time-profile pipeline.",
+      "result_summary": "Development actual-runner preflight passes23/23. Future core composes canonical v0.701 observer rather than copying it; 5204/5205 source-present raw are exact to v0.701 and persist11/71 per-tick records. Typed source absence requires an independent F1 arm report proving exact192 and zero births; wrong horizon, missing target and result-root reentry fail closed. Four v0.702 reserve classes are pure-derivation qualified. Candidate65700101..65700164 were not executed.",
       "development_seeds": [
         5204,
         5205
       ],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PREREGISTRATION"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PREREGISTRATION",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PREREGISTRATION_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Freeze the fresh65700 target/source identities, single-use result root, fixed2x32 panels, raw/derived estimands and assessment boundary after pipeline qualification, without executing candidate seeds.",
+      "parent_experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL_PIPELINE",
+      "source_doc": "docs/迭代/v0.703_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_panel_pipeline机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.703_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_panel_pipeline机械预检.md",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1/development_runner_preflight.json",
+        "docs/迭代/v0.702_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_information_value重审.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation preregistration review; candidate65700101..65700164 remain unexecuted.",
+        "Target must pin pipeline, v0.701 observer, v0.702 review, production source identities and freshness audit.",
+        "Single-use result root must be absent before target freeze and execution.",
+        "No adaptive sample extension, seed replacement, horizon extension or parameter tuning.",
+        "Formal execution is not authorized until preregistration/target are canonical."
+      ],
+      "protocol": {
+        "candidate_fresh_family": "65700xxx",
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-PANEL-PIPELINE-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation preregistration and exact target freeze for the mechanically qualified fresh65700 timing pipeline.",
+      "development_seeds": [],
       "next_experiment_ids": []
     }
   ]

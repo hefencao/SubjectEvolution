@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.702零Simulation information-value review 已18/18 facts、21/21 contracts：选择固定fresh65700 `65700101..65700164`（2×32）来拆分 gross-income-sufficient source 的 never-transient-ready / transient-ready-not-policy-ready / policy-ready 三类，并记录refined owner timing。候选8位seed在v0.701 canonical上通过pre-design exact-token freshness；六位657..999因历史数值token过密无完整clean family。唯一P0：`PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL_PIPELINE`，只用development5204/5205资格化future single-use runner，不执行候选seed。
+v0.703 future single-use time-profile pipeline 已用development5204/5205机械资格化：23/23 contracts，source-present per-tick raw 与v0.701逐字段exact并完整持久化11/71 records；typed source absence 仅在F1 arm report独立证明exact192+zero births时成立，wrong horizon / missing target / reused result root均fail-closed。四类v0.702 reserve classification已用pure derivation fixture覆盖。候选fresh65700仍0执行。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PREREGISTRATION`，零Simulation冻结target/source identity后才可授权formal。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.702已冻结information-positive的fixed64 fresh65700 timing design；下一节点只做pipeline mechanical preflight，fresh outcome仍为0。
+- `[MAIN-EXP]`：v0.703已机械资格化future fresh65700 single-use runner；下一节点仅做preregistration/target freeze，fresh outcome仍为0。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

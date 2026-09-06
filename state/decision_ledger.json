@@ -7665,6 +7665,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-INFORMATION-VALUE-REVIEW"
       ],
       "next_p0": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL_PIPELINE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-PANEL-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL_PIPELINE",
+      "status": "ACCEPT_TIME_PROFILE_PIPELINE_PREREGISTRATION_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.703_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_panel_pipeline机械预检.md",
+      "decision": "Accept the development-qualified future fresh65700 runner: it reuses canonical v0.701 timing authority, persists per-tick raw atomically, derives v0.702 reserve classes, types true zero-birth exact192 source absence, and fails closed on missing target/reused result roots. Proceed only to zero-Simulation preregistration/target freeze; do not execute candidate seeds yet.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-PANEL-PIPELINE-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PREREGISTRATION"
     }
   ]
 }
