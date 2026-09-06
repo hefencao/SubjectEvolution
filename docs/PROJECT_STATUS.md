@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.746 路线重审确认：v0.663→v0.672 仍是直接 natural readback 诊断；v0.674 是为判断 inherited-maturation assay 信息价值而做的 generic control；真正的换轨点是 v0.679——first ordinary newborn direct descendant **0/64** 已把阻断资格化为 generic generational-depth bottleneck，并明确暂停 same-scale readback maturation。v0.680→v0.745 的 energy/resource 结果继续有效，但现正式重归类为 generic first-newborn carrier-viability evidence，不能再作为 Knowledge/readback negative。下一 P0 重命名为 `PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER`：只做一轮 frozen-T/development mechanical preflight；完成后必须先做 zero-Simulation information-value review，禁止自动进入 all32 replay，更不授权 environment/resource 或 HARVEST policy 调参。
+v0.747 已完成 v0.746 允许的 bounded mechanical closeout：在两个已消费 frozen-T case（66100103/66100107）上，passive resolver observer **2/2 exact rebuild 24-step T**，捕获8个真实source HARVEST event，14/14 source facts 与12/12 mechanical contracts通过；keyed draw可逐event重建selected channel/unconstrained request，request+storage、whole-tick store与realized-energy closure成立。这里只资格化observer wiring，**scientific all32 runs=0**。下一 P0 强制为 `REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_INFORMATION_VALUE`；在0 Simulation下决定是否值得读取32-source distribution，禁止因机械可行就自动继续。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.746 已把 post-v0.679 energy/resource 链从 Knowledge/readback 线剥离为 generic first-newborn carrier-viability 子线；natural inherited readback maturation PARK。generic 子线只允许完成已设计的 channel0 passive observer mechanical preflight，随后强制 information-value 重审。
+- `[MAIN-EXP]`：v0.747 已机械资格化 re-homed channel0 passive resolver observer，2个consumed frozen-T case exact、8个HARVEST event wiring完整；当前硬停在 zero-Simulation information-value review，all32 scientific replay尚未授权。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

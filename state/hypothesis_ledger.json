@@ -5065,7 +5065,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-FIRST-NEWBORN-GENERATIONAL-DEPTH-VIABILITY",
-      "status": "ACTIVE_BOUNDED_CHANNEL0_OBSERVER_PREFLIGHT_NEXT",
+      "status": "ACTIVE_CHANNEL0_OBSERVER_MECHANICALLY_QUALIFIED_INFORMATION_VALUE_REVIEW_NEXT",
       "question": "Why do prospectively selected first ordinary newborns almost never reach direct-descendant opportunity under current exact192 F1, and which generic carrier-viability stage is identifiable without tuning the environment to the observed outcome?",
       "competing_explanations": [
         {
@@ -5115,20 +5115,21 @@
         {
           "id": "HYP-FIRSTNEWBORN-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "PASSIVE_RESOLVER_OBSERVER_MECHANICALLY_IDENTIFIABLE_PREFLIGHT_NEXT",
+          "status": "PASSIVE_RESOLVER_OBSERVER_MECHANICALLY_QUALIFIED_POPULATION_DISTRIBUTION_UNREAD",
           "statement": "Existing snapshot/plan/keyed-random seams can separate immediate channel0 opportunity, preference, draw, storage rejection and gathered amount; one mechanical preflight is allowed before a new information-value decision.",
           "evidence_ids": [
-            "EVID-SUBJECT-NATURAL-READBACK-GENERATIONAL-DEPTH-ROUTE-ALIGNMENT"
+            "EVID-SUBJECT-NATURAL-READBACK-GENERATIONAL-DEPTH-ROUTE-ALIGNMENT",
+            "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OPPORTUNITY-OBSERVER-PREFLIGHT"
           ],
           "next_experiment_ids": [
-            "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER"
+            "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_INFORMATION_VALUE"
           ]
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER"
+        "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_INFORMATION_VALUE"
       ],
-      "note": "Created by v0.746 route rehome. This issue owns generic first-newborn generational-depth/carrier-viability diagnostics from v0.679 onward. It must not be used as a Knowledge/readback negative or as authority to tune environment/resource/policy."
+      "note": "v0.747 mechanically qualifies the generic channel0 passive resolver observer on two consumed frozen-T cases:2/2 exact24-step rebuild,8 HARVEST events, keyed draw/request/storage closure, no all32 scientific replay. The observer can separate immediate channel0 opportunity from contextual preference/draw mechanically, but population prevalence remains unread. Mandatory zero-Simulation information-value review next."
     }
   ],
   "mechanism_proposals": [
@@ -6320,7 +6321,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER"
+    "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_INFORMATION_VALUE"
   ],
-  "note": "v0.746 rehomes post-v0.679 diagnostics under generic first-newborn generational-depth viability; Knowledge inherited maturation is parked. One bounded mechanical channel0 observer preflight is next, then a mandatory zero-Simulation information-value review."
+  "note": "v0.747 mechanically qualifies the generic channel0 passive resolver observer on two consumed frozen-T cases:2/2 exact24-step rebuild,8 HARVEST events, keyed draw/request/storage closure, no all32 scientific replay. The observer can separate immediate channel0 opportunity from contextual preference/draw mechanically, but population prevalence remains unread. Mandatory zero-Simulation information-value review next."
 }

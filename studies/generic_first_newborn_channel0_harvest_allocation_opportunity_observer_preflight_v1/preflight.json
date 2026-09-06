@@ -1,0 +1,651 @@
+{
+  "candidate_fresh_runs": 0,
+  "canonical_sha256": "036e637f2ee2eb5455fe0f08d4607e9281bbb57780ad0152c2962247b12cda3c",
+  "classification": "GENERIC_FIRST_NEWBORN_CHANNEL0_PASSIVE_RESOLVER_OBSERVER_MECHANICALLY_QUALIFIED_FROZEN_T_EXACT_INFORMATION_VALUE_REVIEW_REQUIRED",
+  "development_frozen_T_seeds": [
+    66100103,
+    66100107
+  ],
+  "intervention_authorized": false,
+  "mechanical_case_count": 2,
+  "mechanical_cases": [
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 5,
+      "harvest_records": [
+        {
+          "cell": 33,
+          "channel0_counterfactual_admitted_request": 0.78,
+          "channel0_immediate_opportunity": 0.032904109784535,
+          "channel0_local_fair_share": 0.032904109784535,
+          "channel0_opportunity_positive_but_selected_other": true,
+          "channel0_preference_probability": 0.23480224609375,
+          "effective_harvest_preference_q": [
+            3847,
+            4407,
+            4471,
+            3659
+          ],
+          "gathered": [
+            0.0,
+            0.0,
+            0.0,
+            0.025039060041308403
+          ],
+          "keyed_channel_draw": 0.9443112771448415,
+          "keyed_draw_reconstructs_unconstrained_request": true,
+          "local_resources": [
+            0.230328768491745,
+            0.5560886859893799,
+            0.3294738531112671,
+            0.17527341842651367
+          ],
+          "preference_probability": [
+            0.23480224609375,
+            0.26898193359375,
+            0.27288818359375,
+            0.22332763671875
+          ],
+          "raw_harvest_storage_room": [
+            1.1517845392227173,
+            0.891257107257843,
+            0.8029942512512207,
+            1.2566699981689453
+          ],
+          "requested_after_storage_room": [
+            0.0,
+            0.0,
+            0.0,
+            0.7800000309944153
+          ],
+          "resolution_failure_reason": 0,
+          "resolution_success": true,
+          "resource_affinity_q": [
+            3847,
+            4407,
+            4471,
+            3659
+          ],
+          "same_cell_harvester_count": 7,
+          "selected_channel": 3,
+          "selected_channel0": false,
+          "selected_channel_from_probability_draw": 3,
+          "source_entity_id": 65,
+          "storage_rejected": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "submit_tick": 46,
+          "unconstrained_requested": [
+            0.0,
+            0.0,
+            0.0,
+            0.7800000309944153
+          ]
+        },
+        {
+          "cell": 33,
+          "channel0_counterfactual_admitted_request": 0.78,
+          "channel0_immediate_opportunity": 0.017919307405298405,
+          "channel0_local_fair_share": 0.017919307405298405,
+          "channel0_opportunity_positive_but_selected_other": true,
+          "channel0_preference_probability": 0.23480224609375,
+          "effective_harvest_preference_q": [
+            3847,
+            4407,
+            4471,
+            3659
+          ],
+          "gathered": [
+            0.0,
+            0.0,
+            0.03265691176056862,
+            0.0
+          ],
+          "keyed_channel_draw": 0.6210280162561894,
+          "keyed_draw_reconstructs_unconstrained_request": true,
+          "local_resources": [
+            0.19711238145828247,
+            0.5845190286636353,
+            0.3592260479927063,
+            0.18151026964187622
+          ],
+          "preference_probability": [
+            0.23480224609375,
+            0.26898193359375,
+            0.27288818359375,
+            0.22332763671875
+          ],
+          "raw_harvest_storage_room": [
+            1.1517845392227173,
+            0.891257107257843,
+            0.8029942512512207,
+            1.2566699981689453
+          ],
+          "requested_after_storage_room": [
+            0.0,
+            0.0,
+            0.7800000309944153,
+            0.0
+          ],
+          "resolution_failure_reason": 0,
+          "resolution_success": true,
+          "resource_affinity_q": [
+            3847,
+            4407,
+            4471,
+            3659
+          ],
+          "same_cell_harvester_count": 11,
+          "selected_channel": 2,
+          "selected_channel0": false,
+          "selected_channel_from_probability_draw": 2,
+          "source_entity_id": 65,
+          "storage_rejected": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "submit_tick": 47,
+          "unconstrained_requested": [
+            0.0,
+            0.0,
+            0.7800000309944153,
+            0.0
+          ]
+        },
+        {
+          "cell": 33,
+          "channel0_counterfactual_admitted_request": 0.78,
+          "channel0_immediate_opportunity": 0.015736559672015055,
+          "channel0_local_fair_share": 0.015736559672015055,
+          "channel0_opportunity_positive_but_selected_other": true,
+          "channel0_preference_probability": 0.23480224609375,
+          "effective_harvest_preference_q": [
+            3847,
+            4407,
+            4471,
+            3659
+          ],
+          "gathered": [
+            0.0,
+            0.0,
+            0.02239328622817993,
+            0.0
+          ],
+          "keyed_channel_draw": 0.6014801958088052,
+          "keyed_draw_reconstructs_unconstrained_request": true,
+          "local_resources": [
+            0.22031183540821075,
+            0.503331184387207,
+            0.31350600719451904,
+            0.2258489727973938
+          ],
+          "preference_probability": [
+            0.23480224609375,
+            0.26898193359375,
+            0.27288818359375,
+            0.22332763671875
+          ],
+          "raw_harvest_storage_room": [
+            1.1517845392227173,
+            0.891257107257843,
+            0.8029942512512207,
+            1.2566699981689453
+          ],
+          "requested_after_storage_room": [
+            0.0,
+            0.0,
+            0.7800000309944153,
+            0.0
+          ],
+          "resolution_failure_reason": 0,
+          "resolution_success": true,
+          "resource_affinity_q": [
+            3847,
+            4407,
+            4471,
+            3659
+          ],
+          "same_cell_harvester_count": 14,
+          "selected_channel": 2,
+          "selected_channel0": false,
+          "selected_channel_from_probability_draw": 2,
+          "source_entity_id": 65,
+          "storage_rejected": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "submit_tick": 52,
+          "unconstrained_requested": [
+            0.0,
+            0.0,
+            0.7800000309944153,
+            0.0
+          ]
+        },
+        {
+          "cell": 33,
+          "channel0_counterfactual_admitted_request": 0.78,
+          "channel0_immediate_opportunity": 0.02042336336203984,
+          "channel0_local_fair_share": 0.02042336336203984,
+          "channel0_opportunity_positive_but_selected_other": true,
+          "channel0_preference_probability": 0.23480224609375,
+          "effective_harvest_preference_q": [
+            3847,
+            4407,
+            4471,
+            3659
+          ],
+          "gathered": [
+            0.0,
+            0.0,
+            0.012839621864259243,
+            0.0
+          ],
+          "keyed_channel_draw": 0.636978590414257,
+          "keyed_draw_reconstructs_unconstrained_request": true,
+          "local_resources": [
+            0.28592708706855774,
+            0.47538676857948303,
+            0.17975470423698425,
+            0.28361913561820984
+          ],
+          "preference_probability": [
+            0.23480224609375,
+            0.26898193359375,
+            0.27288818359375,
+            0.22332763671875
+          ],
+          "raw_harvest_storage_room": [
+            1.1517845392227173,
+            0.891257107257843,
+            0.8029942512512207,
+            1.2566699981689453
+          ],
+          "requested_after_storage_room": [
+            0.0,
+            0.0,
+            0.7800000309944153,
+            0.0
+          ],
+          "resolution_failure_reason": 0,
+          "resolution_success": true,
+          "resource_affinity_q": [
+            3847,
+            4407,
+            4471,
+            3659
+          ],
+          "same_cell_harvester_count": 14,
+          "selected_channel": 2,
+          "selected_channel0": false,
+          "selected_channel_from_probability_draw": 2,
+          "source_entity_id": 65,
+          "storage_rejected": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "submit_tick": 55,
+          "unconstrained_requested": [
+            0.0,
+            0.0,
+            0.7800000309944153,
+            0.0
+          ]
+        },
+        {
+          "cell": 33,
+          "channel0_counterfactual_admitted_request": 0.78,
+          "channel0_immediate_opportunity": 0.01799052767455578,
+          "channel0_local_fair_share": 0.01799052767455578,
+          "channel0_opportunity_positive_but_selected_other": true,
+          "channel0_preference_probability": 0.23480224609375,
+          "effective_harvest_preference_q": [
+            3847,
+            4407,
+            4471,
+            3659
+          ],
+          "gathered": [
+            0.0,
+            0.0,
+            0.012217625975608826,
+            0.0
+          ],
+          "keyed_channel_draw": 0.5267789636088589,
+          "keyed_draw_reconstructs_unconstrained_request": true,
+          "local_resources": [
+            0.28784844279289246,
+            0.5134037733078003,
+            0.1954820156097412,
+            0.25871366262435913
+          ],
+          "preference_probability": [
+            0.23480224609375,
+            0.26898193359375,
+            0.27288818359375,
+            0.22332763671875
+          ],
+          "raw_harvest_storage_room": [
+            1.1517845392227173,
+            0.891257107257843,
+            0.8029942512512207,
+            1.2566699981689453
+          ],
+          "requested_after_storage_room": [
+            0.0,
+            0.0,
+            0.7800000309944153,
+            0.0
+          ],
+          "resolution_failure_reason": 0,
+          "resolution_success": true,
+          "resource_affinity_q": [
+            3847,
+            4407,
+            4471,
+            3659
+          ],
+          "same_cell_harvester_count": 16,
+          "selected_channel": 2,
+          "selected_channel0": false,
+          "selected_channel_from_probability_draw": 2,
+          "source_entity_id": 65,
+          "storage_rejected": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "submit_tick": 56,
+          "unconstrained_requested": [
+            0.0,
+            0.0,
+            0.7800000309944153,
+            0.0
+          ]
+        }
+      ],
+      "max_realized_vs_converted0_error": 0.0,
+      "max_whole_tick_store_error": 0.0,
+      "seed": 66100103,
+      "source_entity_id": 65
+    },
+    {
+      "T_frozen_exact": true,
+      "branch_record_count": 24,
+      "harvest_record_count": 3,
+      "harvest_records": [
+        {
+          "cell": 33,
+          "channel0_counterfactual_admitted_request": 0.78,
+          "channel0_immediate_opportunity": 0.026316547766327858,
+          "channel0_local_fair_share": 0.026316547766327858,
+          "channel0_opportunity_positive_but_selected_other": true,
+          "channel0_preference_probability": 0.235595703125,
+          "effective_harvest_preference_q": [
+            3860,
+            2998,
+            4357,
+            5169
+          ],
+          "gathered": [
+            0.0,
+            0.0,
+            0.0,
+            0.024210836738348007
+          ],
+          "keyed_channel_draw": 0.8328765822400562,
+          "keyed_draw_reconstructs_unconstrained_request": true,
+          "local_resources": [
+            0.21053238213062286,
+            0.437136709690094,
+            0.4328453838825226,
+            0.19368669390678406
+          ],
+          "preference_probability": [
+            0.235595703125,
+            0.1829833984375,
+            0.26593017578125,
+            0.31549072265625
+          ],
+          "raw_harvest_storage_room": [
+            1.1982686519622803,
+            1.6137973070144653,
+            1.2157355546951294,
+            0.9827304482460022
+          ],
+          "requested_after_storage_room": [
+            0.0,
+            0.0,
+            0.0,
+            0.7800000309944153
+          ],
+          "resolution_failure_reason": 0,
+          "resolution_success": true,
+          "resource_affinity_q": [
+            3859,
+            2998,
+            4356,
+            5171
+          ],
+          "same_cell_harvester_count": 8,
+          "selected_channel": 3,
+          "selected_channel0": false,
+          "selected_channel_from_probability_draw": 3,
+          "source_entity_id": 65,
+          "storage_rejected": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "submit_tick": 23,
+          "unconstrained_requested": [
+            0.0,
+            0.0,
+            0.0,
+            0.7800000309944153
+          ]
+        },
+        {
+          "cell": 33,
+          "channel0_counterfactual_admitted_request": 0.78,
+          "channel0_immediate_opportunity": 0.024309405258723667,
+          "channel0_local_fair_share": 0.024309405258723667,
+          "channel0_opportunity_positive_but_selected_other": false,
+          "channel0_preference_probability": 0.235595703125,
+          "effective_harvest_preference_q": [
+            3860,
+            2998,
+            4358,
+            5168
+          ],
+          "gathered": [
+            0.02430940605700016,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "keyed_channel_draw": 0.1710243065144199,
+          "keyed_draw_reconstructs_unconstrained_request": true,
+          "local_resources": [
+            0.17016583681106567,
+            0.5008028149604797,
+            0.5103445053100586,
+            0.17323292791843414
+          ],
+          "preference_probability": [
+            0.235595703125,
+            0.1829833984375,
+            0.2659912109375,
+            0.3154296875
+          ],
+          "raw_harvest_storage_room": [
+            1.1982686519622803,
+            1.6137973070144653,
+            1.2157355546951294,
+            0.9827304482460022
+          ],
+          "requested_after_storage_room": [
+            0.7800000309944153,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "resolution_failure_reason": 0,
+          "resolution_success": true,
+          "resource_affinity_q": [
+            3859,
+            2998,
+            4356,
+            5171
+          ],
+          "same_cell_harvester_count": 7,
+          "selected_channel": 0,
+          "selected_channel0": true,
+          "selected_channel_from_probability_draw": 0,
+          "source_entity_id": 65,
+          "storage_rejected": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "submit_tick": 24,
+          "unconstrained_requested": [
+            0.7800000309944153,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "cell": 33,
+          "channel0_counterfactual_admitted_request": 0.78,
+          "channel0_immediate_opportunity": 0.031069392959276836,
+          "channel0_local_fair_share": 0.031069392959276836,
+          "channel0_opportunity_positive_but_selected_other": true,
+          "channel0_preference_probability": 0.235595703125,
+          "effective_harvest_preference_q": [
+            3860,
+            2998,
+            4357,
+            5169
+          ],
+          "gathered": [
+            0.0,
+            0.05595652386546135,
+            0.0,
+            0.0
+          ],
+          "keyed_channel_draw": 0.4148751912660773,
+          "keyed_draw_reconstructs_unconstrained_request": true,
+          "local_resources": [
+            0.186416357755661,
+            0.3357391357421875,
+            0.5856472253799438,
+            0.1998809278011322
+          ],
+          "preference_probability": [
+            0.235595703125,
+            0.1829833984375,
+            0.26593017578125,
+            0.31549072265625
+          ],
+          "raw_harvest_storage_room": [
+            1.1982686519622803,
+            1.6137973070144653,
+            1.2157355546951294,
+            0.9827304482460022
+          ],
+          "requested_after_storage_room": [
+            0.0,
+            0.7800000309944153,
+            0.0,
+            0.0
+          ],
+          "resolution_failure_reason": 0,
+          "resolution_success": true,
+          "resource_affinity_q": [
+            3859,
+            2998,
+            4356,
+            5171
+          ],
+          "same_cell_harvester_count": 6,
+          "selected_channel": 1,
+          "selected_channel0": false,
+          "selected_channel_from_probability_draw": 1,
+          "source_entity_id": 65,
+          "storage_rejected": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "submit_tick": 25,
+          "unconstrained_requested": [
+            0.0,
+            0.7800000309944153,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "max_realized_vs_converted0_error": 2.421438694000244e-08,
+      "max_whole_tick_store_error": 1.6071279810431216e-10,
+      "seed": 66100107,
+      "source_entity_id": 65
+    }
+  ],
+  "mechanical_contract_passed": 12,
+  "mechanical_contract_total": 12,
+  "mechanical_contracts": {
+    "mandatory_information_value_review_before_scientific_replay": true,
+    "mechanical_consumed_frozen_T_replay_only": true,
+    "no_all32_scientific_replay": true,
+    "no_candidate_fresh": true,
+    "no_environment_resource_movement_preference_affinity_conversion_repricing_change": true,
+    "no_knowledge_readback_causal_claim": true,
+    "no_long_horizon_fitness_claim": true,
+    "observer_does_not_mutate_snapshot_intents_plan_allocator_draw_or_world": true,
+    "opportunity_is_immediate_same_cell_counterfactual_only": true,
+    "production_resolver_called_unchanged_before_observer_derivation": true,
+    "selection_v7_hold": true,
+    "study_local_resolver_wrapper_only": true
+  },
+  "mechanical_harvest_event_count": 8,
+  "next_component": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_INFORMATION_VALUE",
+  "schema": "se-generic-first-newborn-channel0-harvest-allocation-opportunity-observer-preflight-v1",
+  "scientific_all32_runs": 0,
+  "scientific_interpretation_authorized": false,
+  "shared_runtime_change": false,
+  "source_fact_passed": 14,
+  "source_fact_total": 14,
+  "source_facts": {
+    "all_T_frozen_exact": true,
+    "all_branch_records24": true,
+    "all_harvest_events_observer_complete": true,
+    "all_keyed_draws_reconstruct_selected_channel": true,
+    "all_keyed_draws_reconstruct_unconstrained_request": true,
+    "all_request_storage_closure": true,
+    "both_cases_expose_harvest": true,
+    "observer_reads_positive_channel0_opportunity_state": true,
+    "observer_reads_selected_other_with_positive_channel0_opportunity_state": true,
+    "realized_energy_conversion_closure": true,
+    "route_review_exact": true,
+    "two_consumed_frozen_T_cases": true,
+    "v0745_design_review_exact": true,
+    "whole_tick_store_closure": true
+  }
+}

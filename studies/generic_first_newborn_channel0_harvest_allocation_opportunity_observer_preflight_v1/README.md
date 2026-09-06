@@ -1,0 +1,3 @@
+# Generic first-newborn channel0 HARVEST opportunity observer preflight v1
+
+Mechanical-only qualification of the v0.745 passive resolver observer after the v0.746 route re-home. Two already-consumed frozen-T cases are replayed only to prove that local four-channel resources, same-cell contention, contextual preference, keyed exclusive draw, selected channel, storage rejection, gathered amount, and immediate channel0 opportunity can be read without changing the frozen treatment trajectory. No all32 scientific replay, fresh supply, Knowledge/readback interpretation, or intervention is authorized here.

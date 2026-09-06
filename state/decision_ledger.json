@@ -8138,6 +8138,17 @@
         "EVID-SUBJECT-NATURAL-READBACK-GENERATIONAL-DEPTH-ROUTE-ALIGNMENT"
       ],
       "next_p0": "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER"
+    },
+    {
+      "id": "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-OPPORTUNITY-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER",
+      "status": "OBSERVER_MECHANICALLY_QUALIFIED_INFORMATION_VALUE_REVIEW_REQUIRED",
+      "source_doc": "docs/迭代/v0.747_generic_first_newborn_channel0_harvest_allocation_opportunity_observer机械预检.md",
+      "decision": "Accept the re-homed passive resolver observer as mechanically qualified. Do not run the32-source scientific replay automatically. Proceed only to the pre-registered zero-Simulation information-value review; environment/resource, movement sensing, HARVEST preference, affinity, conversion and repricing remain unauthorized.",
+      "evidence_ids": [
+        "EVID-SUBJECT-FIRST-NEWBORN-CHANNEL0-OPPORTUNITY-OBSERVER-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_HARVEST_ALLOCATION_OPPORTUNITY_OBSERVER_INFORMATION_VALUE"
     }
   ]
 }
