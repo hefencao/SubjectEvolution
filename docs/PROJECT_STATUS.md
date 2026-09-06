@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.707 formal assessment 已完成：64个source primary=`50 gross-income-insufficient / 12 gross-sufficient-never-transient / 0 transient-only / 2 policy-ready`；在14个gross-sufficient中12/14(85.7%)始终未形成瞬时1.8，0/14观察到transient-ready后policy前丢失，2/14真正policy-ready。packet receive仅4/64且pre-policy packet readiness loss=0。当前主导观察更像gross inflow到达过于分散而非瞬时crossing后丢失；但2个policy-ready证明energy gate并非绝对不可达。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POLICY_READY_POST_ENERGY_LIFECYCLE_SOURCE_FIRST`，审查两枚source的post-energy lifecycle，不调energy cost。
+v0.708 source review 已拆开两枚policy-ready source：65700112在phase191 exact1.0 parent debit后可严格确认为1次committed direct birth并存活到endpoint；65700101在phase65..70有6个energy-ready policy ticks，却lifetime 0 committed birth并于phase113 energy-depleted。后者fertility / REPRODUCE action / resolution reason未被frozen65700 source-specific序列化，不能再细分。唯一P0：`REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_VS_POST_ENERGY_INFORMATION_VALUE`，先比较rare downstream与dominant upstream的测量收益/样本成本，再决定新fresh。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.707已评估fresh65700：gross-sufficient中12/14从未瞬时ready、0/14 transient-only、2/14 policy-ready；下一节点转向两枚policy-ready source的post-energy lifecycle。
+- `[MAIN-EXP]`：v0.708确认policy-ready后direct reproduction可达但非自动：1/2 committed birth；另一source内部stage不可恢复。下一节点先做upstream-vs-downstream信息价值比较。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

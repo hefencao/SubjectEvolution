@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-RESERVOIR-READBACK",
   "active_task": {
-    "id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL",
-    "status": "COMPLETE_FRESH65700_GROSS_INFLOW_SPREAD_DOMINANT_TWO_POLICY_READY_POST_ENERGY_REVIEW_NEXT",
-    "purpose": "Assess immutable fresh65700 preregistered reserve timing and distinguish reserve-formation spread from transient-ready loss.",
-    "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POLICY_READY_POST_ENERGY_LIFECYCLE_SOURCE_FIRST"
+    "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POLICY_READY_POST_ENERGY_LIFECYCLE_SOURCE_FIRST",
+    "status": "COMPLETE_ONE_POLICY_READY_DIRECT_BIRTH_ONE_ZERO_COMMIT_INTERNAL_STAGE_IRRECOVERABLE_INFORMATION_VALUE_REVIEW_NEXT",
+    "purpose": "Resolve what frozen65700 can establish downstream of the energy gate for its two policy-ready sources.",
+    "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_VS_POST_ENERGY_INFORMATION_VALUE"
   },
-  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POLICY_READY_POST_ENERGY_LIFECYCLE_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POLICY_READY_POST_ENERGY_LIFECYCLE_SOURCE_FIRST"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_VS_POST_ENERGY_INFORMATION_VALUE"
   ],
-  "active_iteration_source": "docs/迭代/v0.707_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_panel正式评估.md",
+  "active_iteration_source": "docs/迭代/v0.708_post_repair_natural_epistemic_readback_first_newborn_policy_ready_post_energy_lifecycle_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-ASSESSMENT"
+    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POLICY-READY-POST-ENERGY-LIFECYCLE-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

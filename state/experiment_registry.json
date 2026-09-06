@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL",
+  "active_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POLICY_READY_POST_ENERGY_LIFECYCLE_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POLICY_READY_POST_ENERGY_LIFECYCLE_SOURCE_FIRST"
+    "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_VS_POST_ENERGY_INFORMATION_VALUE"
   ],
   "experiments": [
     {
@@ -43535,16 +43535,16 @@
     {
       "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POLICY_READY_POST_ENERGY_LIFECYCLE_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PENDING_POLICY_READY_POST_ENERGY_LIFECYCLE_SOURCE_REVIEW",
+      "status": "COMPLETE_ONE_POLICY_READY_DIRECT_BIRTH_ONE_ZERO_COMMIT_INTERNAL_STAGE_IRRECOVERABLE_INFORMATION_VALUE_REVIEW_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Read the two immutable fresh65700 policy-ready sources and production lifecycle seams to determine what can be established about reproduction eligibility/action/acceptance/direct descendants after the energy gate, without rerunning consumed raw.",
       "parent_experiment_id": "ASSESS_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_ENERGY_RESERVE_TIME_PROFILE_PANEL",
-      "source_doc": "docs/迭代/v0.707_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_panel正式评估.md",
+      "source_doc": "docs/迭代/v0.708_post_repair_natural_epistemic_readback_first_newborn_policy_ready_post_energy_lifecycle_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.707_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_panel正式评估.md",
-        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1_assessment/assessment.json",
-        "studies/knowledge_first_newborn_energy_reserve_time_profile_owner_gap_review_v1/review.json"
+        "docs/迭代/v0.708_post_repair_natural_epistemic_readback_first_newborn_policy_ready_post_energy_lifecycle_source-first审查.md",
+        "studies/knowledge_first_newborn_policy_ready_post_energy_lifecycle_review_v1/review.json",
+        "docs/迭代/v0.707_post_repair_natural_epistemic_readback_first_newborn_energy_reserve_time_profile_panel正式评估.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -43554,18 +43554,60 @@
         "No energy or reproduction parameter tuning."
       ],
       "protocol": {
+        "review_canonical_sha256": "5ebc4f78cdec9ed5ab4af2f4e14c72d7bc98c206683e490baa2f5ed007d3bf25",
         "policy_ready_seeds": [
           65700101,
           65700112
         ],
+        "seed65700101_energy_ready_tick_count": 6,
+        "seed65700101_committed_direct_birth_count": 0,
+        "seed65700112_energy_ready_tick_count": 2,
+        "seed65700112_committed_direct_birth_count": 1,
+        "source_fertility_action_resolution_irrecoverable": true,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-ASSESSMENT"
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POLICY-READY-POST-ENERGY-LIFECYCLE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first post-energy lifecycle review of the two policy-ready sources.",
+      "result_summary": "Two policy-ready fresh65700 sources diverge downstream:65700112 commits one direct birth at phase191;65700101 has six energy-ready policy ticks but no committed direct birth and dies energy-depleted at phase113. Frozen artifacts do not serialize source fertility/action/resolution, so its internal failure stage is irrecoverable. Information-value triage precedes any new fresh measurement.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_VS_POST_ENERGY_INFORMATION_VALUE"
+      ]
+    },
+    {
+      "id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_VS_POST_ENERGY_INFORMATION_VALUE",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PENDING_RESERVE_FORMATION_VS_POST_ENERGY_INFORMATION_VALUE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Compare the decision value, sample cost and reconstructibility of measuring dominant reserve-formation timing versus rare post-energy lifecycle stages before allocating another fresh family or intervention.",
+      "parent_experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POLICY_READY_POST_ENERGY_LIFECYCLE_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.708_post_repair_natural_epistemic_readback_first_newborn_policy_ready_post_energy_lifecycle_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.708_post_repair_natural_epistemic_readback_first_newborn_policy_ready_post_energy_lifecycle_source-first审查.md",
+        "studies/knowledge_first_newborn_energy_reserve_time_profile_panel_v1_assessment/assessment.json",
+        "studies/knowledge_first_newborn_policy_ready_post_energy_lifecycle_review_v1/review.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation; fresh65700 remains permanently consumed.",
+        "No new fresh family before sample-cost/information-value comparison.",
+        "Do not tune energy or reproduction parameters.",
+        "Prefer reuse of existing immutable raw and mechanically qualified observers."
+      ],
+      "protocol": {
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POLICY-READY-POST-ENERGY-LIFECYCLE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending information-value triage between dominant upstream reserve formation and rare post-energy lifecycle.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

@@ -7720,6 +7720,17 @@
         "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-RESERVE-TIME-PROFILE-ASSESSMENT"
       ],
       "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POLICY_READY_POST_ENERGY_LIFECYCLE_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POLICY-READY-POST-ENERGY-LIFECYCLE-REVIEW",
+      "experiment_id": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_POLICY_READY_POST_ENERGY_LIFECYCLE_SOURCE_FIRST",
+      "status": "DIRECT_REPRODUCTION_FEASIBLE_ONE_OF_TWO_OTHER_SOURCE_STAGE_IRRECOVERABLE_INFORMATION_VALUE_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.708_post_repair_natural_epistemic_readback_first_newborn_policy_ready_post_energy_lifecycle_source-first审查.md",
+      "decision": "Of the two fresh65700 policy-ready sources, seed65700112 has exact source authority for one committed direct birth while seed65700101 has six energy-ready policy ticks but zero committed births and later energy-depleted death. Frozen raw cannot distinguish fertility/action/resolution stages for the latter. Compare the information value and sampling cost of rare post-energy follow-up against the dominant upstream reserve-formation problem before allocating another fresh family.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POLICY-READY-POST-ENERGY-LIFECYCLE-REVIEW"
+      ],
+      "next_p0": "REVIEW_POST_REPAIR_NATURAL_EPISTEMIC_READBACK_FIRST_NEWBORN_RESERVE_FORMATION_VS_POST_ENERGY_INFORMATION_VALUE"
     }
   ]
 }
