@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PREREGISTRATION",
+  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE",
   "next_experiment_ids": [
-    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE"
   ],
   "experiments": [
     {
@@ -47256,16 +47256,16 @@
     {
       "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE_PREFLIGHT",
+      "status": "COMPLETE_PROCESS_SERIALIZATION_PIPELINE_28_OF_28_TARGET_FREEZE_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically validate the future natural token-content panel runner/serialization path, including source-absent, right-censored and multi-event-per-seed aggregation, before selecting a fresh identity.",
       "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PREREGISTRATION",
-      "source_doc": "docs/迭代/v0.767_natural_horizontal_token_content_effect_panel_preregistration_source-first审查.md",
+      "source_doc": "docs/迭代/v0.768_natural_horizontal_token_content_effect_panel_pipeline机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.768_natural_horizontal_token_content_effect_panel_pipeline机械预检.md",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_pipeline_preflight_v1/preflight.json",
         "docs/迭代/v0.767_natural_horizontal_token_content_effect_panel_preregistration_source-first审查.md",
-        "studies/knowledge_natural_horizontal_token_content_effect_panel_preregistration_review_v1/review.json",
-        "docs/迭代/v0.766_natural_horizontal_token_content_effect_replay机械预检.md",
         "docs/迭代/v0.764_natural_horizontal_epistemic_effect_trace_replay机械预检.md"
       ],
       "exploration_refs": [],
@@ -47279,17 +47279,70 @@
         "No consumed760 rerun, no shared runtime change and no utility/fitness/Selection/V7 inference."
       ],
       "protocol": {
-        "simulation_runs": 0,
+        "preflight_canonical_sha256": "603694f1ab08f51ff4bcbd86271379c2bab6d2f5023a955d9402a6036ef7d5f6",
+        "mechanical_contract_passed": 28,
+        "mechanical_contract_total": 28,
+        "development_seed": 755001,
+        "development_world_steps": 192,
+        "development_f1_record_sha256": "1cf3810b89621be5432a03406308b29c373744102bbac252c089f629fd1c219c",
+        "development_union_l7_source_count": 2,
+        "development_token_source_count": 0,
+        "development_seed_status": "SOURCE_ABSENT",
+        "source_absent_typed": true,
+        "right_censor_typed": true,
+        "multi_event_independent_unit_preserved": true,
+        "raw_classification_forbidden": true,
+        "simulation_runs": 1,
+        "simulation_step_calls": 192,
         "fresh_scientific_runs": 0,
         "consumed_760_reruns": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PREREGISTRATION-REVIEW",
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-REPLAY-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PIPELINE-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending nonfresh runner/pipeline preflight. No fresh identity is selected or authorized.",
+      "result_summary": "Nonfresh process/serialization preflight passes28/28. A separate Python worker runs historical755001 exact192 and preserves the frozen v0.764 F1 record SHA while yielding union-L7=2 but token-primary source=0, typed SOURCE_ABSENT without replacement/extension. Controlled serialization fixtures separately prove right-censor vs evaluable-negative and multiple events within one seed while retaining independent_unit_count=1. Raw schema serializes facts only and performs no ZERO/SPARSE/BROAD classification.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE"
+      ]
+    },
+    {
+      "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE",
+      "type": "TARGET_FREEZE_REVIEW",
+      "status": "PENDING_FRESH_TOKEN_CONTENT_EFFECT_TARGET_FREEZE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Audit a clean fresh32 identity family, source fingerprints and single-use external roots before canonical target freeze for the natural token-content effect panel.",
+      "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE",
+      "source_doc": "docs/迭代/v0.768_natural_horizontal_token_content_effect_panel_pipeline机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.768_natural_horizontal_token_content_effect_panel_pipeline机械预检.md",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_pipeline_preflight_v1/preflight.json",
+        "docs/迭代/v0.767_natural_horizontal_token_content_effect_panel_preregistration_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation freshness/target-freeze review only; do not execute formal raw.",
+        "Never reuse consumed760xxx or any seed identity already present in repository state/results/logs.",
+        "Freeze exact source fingerprints,32 identities, exact192 horizon,6144-step budget,16-worker ceiling, external result/log roots and no-rescue contract before formal execution.",
+        "Require result/log roots absent at freeze and runner dry-run/preflight fingerprints exact.",
+        "Raw execution remains single-use and assessment remains separate; utility/fitness/Selection/V7 remain out of scope."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "consumed_760_reruns": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PIPELINE-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PREREGISTRATION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation fresh identity/target-freeze review. No fresh target or execution is authorized yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

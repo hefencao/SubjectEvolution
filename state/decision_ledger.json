@@ -8394,6 +8394,18 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-ASSESSMENT"
       ],
       "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE",
+      "status": "ACCEPT_PROCESS_SERIALIZATION_PIPELINE_FRESH_TARGET_FREEZE_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.768_natural_horizontal_token_content_effect_panel_pipeline机械预检.md",
+      "decision": "Accept the future runner/serialization pipeline after28/28 contracts. Historical755001 runs exact192 in a separate Python process with frozen F1 SHA and is correctly typed SOURCE_ABSENT for the narrower token-primary source without rescue. Controlled fixtures prove right-censor, true-negative and same-seed multi-event aggregation while remaining excluded from NATURAL_F1. Raw runner contains no effect-breadth classifier. Proceed only to a zero-Simulation fresh identity/target-freeze review; do not execute fresh science yet.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PIPELINE-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PREREGISTRATION-REVIEW"
+      ],
+      "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE"
     }
   ]
 }

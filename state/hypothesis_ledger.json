@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_NATURAL_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE_PREFLIGHT_NEXT",
+      "status": "ACTIVE_NATURAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE"
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE"
       ],
-      "note": "v0.767 freezes a future32×exact192 token-content effect design without choosing fresh identities. Full world seed is the independent unit; token-source and evaluable-followup support must each reach the existing8/32 floor before effect breadth is interpreted. ZERO/SPARSE/BROAD then use all32 seed-level effect support. Next mechanically validate the actual runner/serialization pipeline including source-absent, right-censored and multi-event aggregation."
+      "note": "v0.768 closes the future runner/serialization gap: historical755001 exact192 is typed SOURCE_ABSENT under the narrower token source while preserving the frozen F1 SHA; right-censor, true-negative and multi-event-per-seed aggregation are schema-separated and raw classification is forbidden. Next audit a clean fresh32 identity family and single-use roots before target freeze; no fresh execution yet."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE"
   ],
-  "note": "v0.767 freezes a future32×exact192 token-content effect design without choosing fresh identities. Full world seed is the independent unit; token-source and evaluable-followup support must each reach the existing8/32 floor before effect breadth is interpreted. ZERO/SPARSE/BROAD then use all32 seed-level effect support. Next mechanically validate the actual runner/serialization pipeline including source-absent, right-censored and multi-event aggregation."
+  "note": "v0.768 closes the future runner/serialization gap: historical755001 exact192 is typed SOURCE_ABSENT under the narrower token source while preserving the frozen F1 SHA; right-censor, true-negative and multi-event-per-seed aggregation are schema-separated and raw classification is forbidden. Next audit a clean fresh32 identity family and single-use roots before target freeze; no fresh execution yet."
 }

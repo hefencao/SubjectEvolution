@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.767 已把下一批 natural token-content effect 的**统计解释与执行边界**先冻结，而没有选择fresh identity。独立unit继续是完整 exact192 world-seed trajectory，32个seed、总budget 6144、max-workers 16；同一seed里的多个token events只作相关事件，不能虚增独立N。effect classification前有两道预先冻结的gate：`seed_source_support < 8/32` 则 `TOKEN_SOURCE_BREADTH_REGRESSION`；`seed_evaluable_support < 8/32` 则 `TOKEN_EFFECT_FOLLOWUP_OPPORTUNITY_INSUFFICIENT`。两者都通过后才按all32独立seed的effect support分类：`0=ZERO, 1..7=SPARSE, >=8=BROAD`，阈值直接复用v0.760早已冻结的8/32 breadth floor。right-censored followup不算negative，nonzero addressed content只作diagnostic。v0.767 **12/12 source facts、31/31 contracts PASS**，Simulation/fresh/760-rerun均0。下一 P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE`，先把source-absent、right-censor、multi-event-per-seed aggregation、serialization和process closeout走通，再谈fresh target。
+v0.768 已把future natural token-content effect raw runner的进程/序列化边界机械闭合：historical nonfresh `755001` 在**独立Python process**里完整跑exact192，full F1 SHA与v0.764 frozen baseline exact一致；union-L7仍2，但更窄的token-primary source=0，被类型化为`SOURCE_ABSENT`，不换seed、不延长窗口。显式`CONTROLLED_SERIALIZATION_FIXTURE`又分别闭合了right-censor=`SOURCE_PRESENT_RIGHT_CENSORED_ONLY`、真实evaluable negative=`EVALUABLE_NO_EFFECT`以及同seed两event仍`independent_unit_count=1`的聚合语义；fixture kind与`NATURAL_F1`硬隔离，raw schema也不包含ZERO/SPARSE/BROAD classifier。v0.768 **28/28 contracts PASS**，只运行1个nonfresh development exact192，fresh/760-rerun均0。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE`，先审clean fresh32 identity、source fingerprints与single-use roots，再冻结target；仍不执行formal raw。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.767 已冻结32×exact192的token-content effect统计/执行合同，但fresh identity仍未选择。当前只做future runner/pipeline机械预检；source缺失、followup right-censor和单seed多event必须类型化闭合，raw runner禁止自行分类。
+- `[MAIN-EXP]`：v0.768 已完成future token-content raw runner/process/serialization机械预检28/28；当前进入fresh target freeze review。raw层已能区分SOURCE_ABSENT/right-censor/true negative，并保持单seed为唯一独立unit；fresh identity仍未选择或执行。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

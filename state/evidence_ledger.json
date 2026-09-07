@@ -26234,6 +26234,51 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-ASSESSMENT"
       ],
       "claim_boundary": "Zero-Simulation preregistration-design evidence only. It freezes independent-unit, source/evaluable/effect denominators and no-rescue rules but selects no fresh identity and contains no natural token-content effect, Action/utility, fitness, Selection or V7 result."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "PROCESS_SERIALIZATION_PIPELINE_MECHANICALLY_QUALIFIED_28_OF_28",
+      "source_doc": "docs/迭代/v0.768_natural_horizontal_token_content_effect_panel_pipeline机械预检.md",
+      "simulation_runs": 1,
+      "simulation_step_calls": 192,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "603694f1ab08f51ff4bcbd86271379c2bab6d2f5023a955d9402a6036ef7d5f6",
+        "mechanical_contract_passed": 28,
+        "mechanical_contract_total": 28,
+        "development_seed": 755001,
+        "development_seed_is_historical_nonfresh": true,
+        "development_f1_record_sha256": "1cf3810b89621be5432a03406308b29c373744102bbac252c089f629fd1c219c",
+        "development_union_l7_source_count": 2,
+        "development_token_source_count": 0,
+        "development_seed_status": "SOURCE_ABSENT",
+        "right_censored_fixture_status": "SOURCE_PRESENT_RIGHT_CENSORED_ONLY",
+        "evaluable_negative_fixture_status": "EVALUABLE_NO_EFFECT",
+        "multi_event_fixture_source_event_count": 2,
+        "multi_event_fixture_independent_unit_count": 1,
+        "raw_effect_classification_performed": false,
+        "fresh_identity_selected": false,
+        "fresh_scientific_runs": 0,
+        "consumed_760_reruns": 0,
+        "shared_runtime_change": false,
+        "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.768_natural_horizontal_token_content_effect_panel_pipeline机械预检.md",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_pipeline_preflight_v1/README.md",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_pipeline_preflight_v1/contract.py",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_pipeline_preflight_v1/pipeline_fixture.py",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_pipeline_preflight_v1/preflight.py",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_pipeline_preflight_v1/preflight.json",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_pipeline_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PREREGISTRATION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EFFECT-TRACE-REPLAY-PREFLIGHT"
+      ],
+      "claim_boundary": "Nonfresh mechanical runner/serialization evidence only. Controlled serialization fixtures are schema-separated from NATURAL_F1 and cannot enter scientific denominators. No fresh identity, natural token-content effect, Action/utility, fitness, Selection or V7 claim exists."
     }
   ]
 }
