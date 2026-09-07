@@ -28706,6 +28706,51 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-DESIGN"
       ],
       "claim_boundary": "Zero-Simulation D apparatus evidence only. Qualifies no-screen denominator mechanics, F permutation/identity controls, exact experience identifiability, learned-delta-only clone cut, pre-world activation-token capture instrumentation and six D outcome types. Tiny trace graph is assisted instrument only. Does not qualify natural U0 donor source supply, Learning, competence, carrier prevalence/semantics, transfer, composition, fitness, Selection/V7, fresh panel or new mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-RUNNER-READINESS-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "D_WORLD_TRAINING_RUNNER_PIPELINE_PREFLIGHT_REQUIRED_BEFORE_FORMAL",
+      "source_doc": "docs/迭代/v0.825_compositional_knowledge_donor_source_health_runner_readiness_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "810a0359a408e2f73b6f480a3d9b75871d4ae91cccb21989b8557a3049d9384e",
+        "source_facts": "26/26",
+        "focused_tests": "8/8",
+        "reference_retention_ticks": 24,
+        "old_target_ids_clear_on_next_real_remap_refresh": true,
+        "partner_sampling_counterexample_entity_ids": [
+          101,
+          101,
+          102,
+          101
+        ],
+        "partner_sampling_counterexample_distinct_targets": 2,
+        "prior_D_top_level_outcomes": 6,
+        "future_D_top_level_outcomes": 7,
+        "new_D0R_type": "D0R_HELDOUT_READOUT_NOT_EVALUABLE",
+        "v0304_real_step_reference_only": true,
+        "v0304_randomized_graph_not_U0_authority": true,
+        "selected_route": "NONFRESH_WORLD_TRAINING_RUNNER_PIPELINE_PREFLIGHT",
+        "fresh_identity_selected": false,
+        "training_horizon_selected": false,
+        "formal_support_floor_selected": false,
+        "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_WORLD_TRAINING_RUNNER_PIPELINE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.825_compositional_knowledge_donor_source_health_runner_readiness_source-first审查.md",
+        "studies/knowledge_compositional_donor_source_health_runner_readiness_review_v1/review.json",
+        "studies/knowledge_compositional_donor_source_health_runner_readiness_review_v1/review.py",
+        "studies/knowledge_compositional_donor_source_health_runner_readiness_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-APPARATUS-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-DESIGN"
+      ],
+      "claim_boundary": "Zero-Simulation source-first runner-readiness review. Establishes a readout-opportunity identifiability seam and selects a nonfresh real-world D runner/pipeline preflight. Does not qualify U0 donor Learning, candidate supply, heldout competence, carrier semantics, transfer, composition, fitness, Selection/V7, choose fresh identities/H/support, or admit a new mechanism."
     }
   ]
 }

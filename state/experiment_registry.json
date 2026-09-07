@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_WORLD_TRAINING_RUNNER_PIPELINE",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -50943,15 +50943,16 @@
     {
       "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS_RESULT_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_D_APPARATUS_RESULT_RUNNER_READINESS_REVIEW",
+      "status": "COMPLETE_D_RUNNER_READINESS_REVIEW_NONFRESH_WORLD_PIPELINE_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Determine whether current production/world plumbing can directly support a preregistered E/F D formal runner, or whether a nonfresh world-training runner/pipeline implementation and preflight must come first.",
       "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS",
-      "source_doc": "docs/迭代/v0.824_compositional_knowledge_donor_source_health_apparatus机械预检.md",
+      "source_doc": "docs/迭代/v0.825_compositional_knowledge_donor_source_health_runner_readiness_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.825_compositional_knowledge_donor_source_health_runner_readiness_source-first审查.md",
+        "studies/knowledge_compositional_donor_source_health_runner_readiness_review_v1/review.json",
         "docs/迭代/v0.824_compositional_knowledge_donor_source_health_apparatus机械预检.md",
-        "studies/knowledge_compositional_donor_source_health_apparatus_preflight_v1/preflight.json",
         "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md",
         "docs/迭代/v0.304_general_lifetime_Learning资格结果.md"
       ],
@@ -50963,16 +50964,87 @@
         "Do not use fixed candidate scaffold, forced Action, teacher choice, synthetic reward/value, NGLK/GenomeOrganization/factorized-prior rescue, Selection or V7."
       ],
       "protocol": {
+        "review_canonical_sha256": "810a0359a408e2f73b6f480a3d9b75871d4ae91cccb21989b8557a3049d9384e",
+        "source_facts": "26/26",
+        "focused_tests": "8/8",
+        "working_set_remap_immediate": true,
+        "partner_draw_counterexample": [
+          101,
+          101,
+          102,
+          101
+        ],
+        "D0R_added_for_future_runner": true,
         "simulation_runs": 0,
+        "simulation_step_calls": 0,
         "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "formal_target_frozen": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-APPARATUS-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-RUNNER-READINESS-REVIEW",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+      ],
+      "formal_evidence": false,
+      "result_summary": "v0.825 source review rejects direct formal-D freeze. Reference retention clears real remaps immediately, but production four-draw partner sampling plus detection/noisy energy can make a one-action heldout role surface unevaluable; future D therefore adds D0R before the prior six outcomes. v0.304 provides real-step/write-cut runner precedent only because its randomized graph is assisted. Select a nonfresh U0 real-Simulation.step world-training runner/pipeline preflight before fresh H/source/support.",
+      "next_experiment_ids": [
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_WORLD_TRAINING_RUNNER_PIPELINE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_WORLD_TRAINING_RUNNER_PIPELINE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_NONFRESH_D_WORLD_TRAINING_RUNNER_PIPELINE_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Implement and mechanically exercise a nonfresh E/F D-only runner that keeps U0 empty-graph source authority while using real Simulation.step ordinary observation, policy/intent/SHARE settlement, feedback Learning, episode fixture transitions, heldout clone/cut readout, D0R typing and raw serialization before any formal D target freeze.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.825_compositional_knowledge_donor_source_health_runner_readiness_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.825_compositional_knowledge_donor_source_health_runner_readiness_source-first审查.md",
+        "studies/knowledge_compositional_donor_source_health_runner_readiness_review_v1/review.json",
+        "docs/迭代/v0.824_compositional_knowledge_donor_source_health_apparatus机械预检.md",
+        "studies/knowledge_compositional_donor_source_health_apparatus_preflight_v1/preflight.json",
+        "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md",
+        "docs/迭代/v0.304_general_lifetime_Learning资格结果.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development/nonfresh only; do not choose formal fresh seeds, H or support floor.",
+        "Start from empty ordinary86D U0 and production birth/topology p=.01; no randomized/fixed graph scaffold or candidate-positive source screen.",
+        "Training must call real Simulation.step and may not force Action, candidate, working-set reference, correct target or correct argument.",
+        "Experience history may use only actually executed candidate-route SHARE settlements and ordinary feedback-plasticity writes.",
+        "F training may keep four target identities while only predeclared cue energy/private capacity geometry changes; heldout must use new target entity/subject IDs and ordinary partner observation only.",
+        "Serialize actual partner IDs/masks/noisy energy ratios and working-set surface; design cue values are observer sidecar, not graph-visible truth.",
+        "D0R keeps unevaluable readout sources in denominator. Correct internal candidate without correct one-shot ordinary world outcome is not D competence.",
+        "If one-shot heldout observation support is too sparse for an informative formal D, stop and return to readout/fixture design; no seed/horizon/partner-sample/capacity rescue.",
+        "No A transfer, T/P/R/C, G composition, Selection/V7 or new mechanism admission."
+      ],
+      "protocol": {
+        "development_only": true,
+        "real_Simulation_step_required": true,
+        "future_D_top_level_outcomes": [
+          "D0R_HELDOUT_READOUT_NOT_EVALUABLE",
+          "D0P_PREEXISTING_HELDOUT_COMPETENCE",
+          "D0A_EXPERIENCE_NOT_IDENTIFYING",
+          "D0B_IDENTIFYING_EXPERIENCE_NO_LEARNING_WRITE",
+          "D0C_IDENTIFYING_WRITE_NO_CAUSAL_HELDOUT_COMPETENCE",
+          "D1_COMPETENCE_WITHOUT_COMPETENCE_LINKED_CARRIER",
+          "D2_COMPETENCE_LINKED_CARRIER_READY_FOR_T"
+        ],
+        "fresh_scientific_runs": 0,
+        "formal_target_frozen": false,
         "shared_runtime_change": false
       },
       "development_seeds": [],
       "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-RUNNER-READINESS-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-APPARATUS-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first review of whether D apparatus is ready for formal preregistration or needs a nonfresh world-training runner/pipeline preflight.",
+      "result_summary": "Pending nonfresh real-world D runner/pipeline preflight. Formal D remains blocked until actual observation/episode/Action/settlement/feedback/readout plumbing is executable and D0R-safe.",
       "next_experiment_ids": []
     }
   ]

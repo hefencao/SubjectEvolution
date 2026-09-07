@@ -9069,6 +9069,19 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-DESIGN"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-RUNNER-READINESS-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS_RESULT_SOURCE_FIRST",
+      "status": "SELECT_NONFRESH_WORLD_TRAINING_RUNNER_PIPELINE_BEFORE_FORMAL_D",
+      "source_doc": "docs/迭代/v0.825_compositional_knowledge_donor_source_health_runner_readiness_source-first审查.md",
+      "decision": "Do not preregister formal D directly from the zero-Simulation apparatus. Production entity-reference retention is not the blocker: real target identity remap clears old slots immediately. The actual identifiability seam is ordinary four-draw partner sampling plus detection/noisy energy, which can make a one-action heldout responsibility unevaluable. Extend future D typing with D0R_HELDOUT_READOUT_NOT_EVALUABLE while retaining every source. Reuse v0.304 only as real-Simulation.step/write-cut runner precedent because its randomized founder graph is assisted, not U0 authority. Next build a nonfresh real-world runner/pipeline preflight with no forced Action/candidate/reference; if one-shot heldout support is too sparse, return to readout/fixture design rather than seed/horizon/sample-capacity rescue.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-RUNNER-READINESS-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-APPARATUS-PREFLIGHT",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+      ],
+      "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_WORLD_TRAINING_RUNNER_PIPELINE"
     }
   ]
 }
