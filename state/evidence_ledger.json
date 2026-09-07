@@ -27886,6 +27886,33 @@
         "EVID-SUBJECT-NN-POST86D-LOW-RATE-GRID-RESULT-REVIEW"
       ],
       "claim_boundary": "Fixed nonfresh mechanical identifiability evidence only. It proves all8 graph-independent base motifs see nonzero ordinary-world support and that38 working-set motifs cannot be assigned support from a no-graph source without extra state construction. It does not estimate natural prevalence, actual drive, graph-conditional support, Selection or Knowledge utility."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-GRAPH-CONDITIONAL-ADDRESS-IDENTIFIABILITY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_CONDITIONAL_ADDRESS_EXPOSURE_IDENTIFIABILITY_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "ENTITY_EXOGENOUS16_STATIC_DEAD3_GRAPH_INTERNAL19",
+      "source_doc": "docs/迭代/v0.802_post86d_graph_conditional_address_identifiability_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "028796adcc284900e4e7075472806e8f3c82129e00f76e33f28c0647659255e1",
+        "entity_total": 19,
+        "entity_exogenous_nonstatic": 16,
+        "entity_static_dead": 3,
+        "relation_graph_internal": 9,
+        "objective_item_graph_internal": 10,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_WORKING_SET_FIRST_ACTIVATION_SUPPORT"
+      },
+      "artifacts": [
+        "docs/迭代/v0.802_post86d_graph_conditional_address_identifiability_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_graph_conditional_address_identifiability_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-DIRECT-MOTIF-ADDRESS-EXPOSURE-OBSERVER-PREFLIGHT"
+      ],
+      "claim_boundary": "Source ownership/identifiability only. Static-dead coordinates are ABI invariants, not prevalence estimates; no sampler repair or graph-conditional support is yet qualified."
     }
   ]
 }

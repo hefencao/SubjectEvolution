@@ -8789,6 +8789,18 @@
         "EVID-SUBJECT-NN-POST86D-LOW-RATE-GRID-RESULT-REVIEW"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_CONDITIONAL_ADDRESS_EXPOSURE_IDENTIFIABILITY_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-GRAPH-CONDITIONAL-ADDRESS-IDENTIFIABILITY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_CONDITIONAL_ADDRESS_EXPOSURE_IDENTIFIABILITY_SOURCE_FIRST",
+      "status": "SELECT_ENTITY_FIRST_ACTIVATION_SUPPORT_NO_SAMPLER_CHANGE",
+      "source_doc": "docs/迭代/v0.802_post86d_graph_conditional_address_identifiability_source-first审查.md",
+      "decision": "Separate16 nonstatic entity-working-set motifs from3 structurally dead owner-slot motif instances and19 relation/objective graph-internal motifs. Measure entity first-activation support with detached state before any sampler change, graph-internal treatment or ecology.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-GRAPH-CONDITIONAL-ADDRESS-IDENTIFIABILITY-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-DIRECT-MOTIF-ADDRESS-EXPOSURE-OBSERVER-PREFLIGHT"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_WORKING_SET_FIRST_ACTIVATION_SUPPORT"
     }
   ]
 }

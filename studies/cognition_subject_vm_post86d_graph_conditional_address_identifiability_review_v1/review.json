@@ -1,0 +1,64 @@
+{
+  "canonical_sha256": "028796adcc284900e4e7075472806e8f3c82129e00f76e33f28c0647659255e1",
+  "classification": "GRAPH_CONDITIONAL_ADDRESSES_SPLIT_ENTITY_EXOGENOUS16_STATIC_DEAD3_RELATION_OBJECTIVE_GRAPH_INTERNAL19_ENTITY_FIRST_ACTIVATION_PREFLIGHT_NEXT",
+  "decision": {
+    "address_sampler_change_authorized": false,
+    "new_mechanism_admitted": false,
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_WORKING_SET_FIRST_ACTIVATION_SUPPORT"
+  },
+  "fresh_scientific_runs": 0,
+  "motif_partition": {
+    "entity_exogenous_nonstatic": 16,
+    "entity_static_dead": 3,
+    "entity_total": 19,
+    "graph_internal_total": 19,
+    "objective_item_graph_internal": 10,
+    "relation_graph_internal": 9,
+    "working_set_total": 38
+  },
+  "review_contract_passed": 16,
+  "review_contract_total": 16,
+  "review_contracts": {
+    "do_not_count_relation_objective_as_exogenous": true,
+    "do_not_count_static_dead_as_runtime_failure": true,
+    "entity_first_activation_separable": true,
+    "knowledge_utility_hold": true,
+    "new_mechanism_not_admitted": true,
+    "no_address_sampler_change": true,
+    "no_factorized_prior": true,
+    "no_fresh": true,
+    "no_genome_organization": true,
+    "no_grid_resize": true,
+    "no_known_positive_source_selection": true,
+    "no_nglk": true,
+    "no_shared_runtime_change": true,
+    "relation_objective_natural_cohistory_deferred": true,
+    "selection_hold": true,
+    "zero_simulation": true
+  },
+  "schema": "se-cognition-subject-vm-post86d-graph-conditional-address-identifiability-review-v1",
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_fact_passed": 13,
+  "source_fact_total": 13,
+  "source_facts": {
+    "entity_exogenous_nonstatic_motifs_16": true,
+    "entity_motifs_19": true,
+    "entity_refresh_uses_ordinary_observations": true,
+    "objective_item_motifs_10": true,
+    "objective_items_require_graph_operation": true,
+    "owner_retained_feature_is_present_and_not_observed": true,
+    "owner_slot_forced_current": true,
+    "relation_motifs_9": true,
+    "relation_requires_selected_event_provenance": true,
+    "static_dead_entity_motif_instances_3": true,
+    "v0801_exact": true,
+    "working_set_motifs_38": true,
+    "world_feedback_does_not_create_item": true
+  },
+  "static_dead_coordinate_names": [
+    "entity-reference-0-retained-reference",
+    "entity-reference-0-staleness-fraction"
+  ]
+}

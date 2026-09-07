@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.801 address-exposure preflight 已闭合：exact replay保持46个direct motifs；其中graph-independent base16有8个，在固定7970001×256 ordinary world的 **13,679 active-row contexts** 中 **8/8均有nonzero support**，checkpoint exact parity。其余38个属于entity/relation/objective working-set；production no-graph时早于full input build返回，因此必须记为 **UNIDENTIFIED，不是ZERO**。**13/13 facts、17/17 contracts。** 下一 P0：`REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_CONDITIONAL_ADDRESS_EXPOSURE_IDENTIFIABILITY_SOURCE_FIRST`，先拆working-set producer/bootstrap owner，不synthetic refresh、不加机制。
+v0.802 graph-conditional source review 已闭合：38个working-set motifs拆成 **16 entity外源可测 + 3 static-dead + 9 relation内部历史 + 10 objective-item内部历史**。static-dead来自owner slot0 retained/staleness恒零，但当前不据此改sampler。**13/13 facts、16/16 contracts，Simulation=0。** 下一 P0：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_WORKING_SET_FIRST_ACTIVATION_SUPPORT`，只用detached owner测ordinary partner/owner first-activation support，不造relation/objective历史。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.801 base16 address support **8/8 positive**；38/46 working-set addresses在no-graph source中不可识别。下一步source-first拆graph-conditional producer/bootstrap，不把unknown写成zero。
+- `[MAIN-EXP]`：v0.802 owner audit：16个entity motif可做first-activation外源support，3个static-dead，19个relation/objective需要graph内部历史；下一步只测entity外源support。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
