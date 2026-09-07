@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_INFORMATION_VALUE",
+  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_PIPELINE",
   "next_experiment_ids": [
-    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_PIPELINE"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_DEVELOPMENT_WORLD_OBSERVER"
   ],
   "experiments": [
     {
@@ -48433,16 +48433,16 @@
     {
       "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_PIPELINE",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_U0_SOURCE_HEALTH_PIPELINE_PREFLIGHT",
+      "status": "COMPLETE_U0_ZERO_WORLD_PIPELINE_QUALIFIED_DEVELOPMENT_WORLD_OBSERVER_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically qualify the U0 natural-horizontal Knowledge source-health runner/observer/process contract before any fresh natural-world science.",
       "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_INFORMATION_VALUE",
-      "source_doc": "docs/迭代/v0.785_natural_horizontal_knowledge_u0_source_health_information_value_source-first审查.md",
+      "source_doc": "docs/迭代/v0.786_natural_horizontal_knowledge_u0_source_health_pipeline机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.785_natural_horizontal_knowledge_u0_source_health_information_value_source-first审查.md",
-        "studies/knowledge_natural_horizontal_u0_source_health_information_value_review_v1/review.json",
-        "docs/迭代/v0.784_natural_horizontal_knowledge_u0_config_composition机械预检.md"
+        "docs/迭代/v0.786_natural_horizontal_knowledge_u0_source_health_pipeline机械预检.md",
+        "studies/knowledge_natural_horizontal_u0_source_health_pipeline_preflight_v1/preflight.json",
+        "docs/迭代/v0.785_natural_horizontal_knowledge_u0_source_health_information_value_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -48456,17 +48456,76 @@
         "Do not select fresh family, formal threshold/null, rate changes, alignment mechanism, utility, semantics, fitness, Selection or V7."
       ],
       "protocol": {
+        "preflight_canonical_sha256": "d65e70e211a77ee52ccbf428648a07ef7f4626848f857cce04bf076b80ca9107",
+        "preflight_file_sha256": "4c17bb5aca1752b74f1ac6d759b1965db7cb803f784893ca8ce265cb6b9d2d16",
+        "preflight_source_sha256": "85c3a80c21335966be284d447c64043036b6503f24b8e30c4d45235d74609f10",
+        "source_fact_passed": 16,
+        "source_fact_total": 16,
+        "preflight_contract_passed": 17,
+        "preflight_contract_total": 17,
+        "process_worker_count": 2,
+        "process_atomic": true,
+        "controlled_aligned_w8_w9_w10": [
+          1,
+          1,
+          1
+        ],
+        "controlled_disjoint_w8_w9_w10": [
+          0,
+          0,
+          0
+        ],
         "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_identity_selected": false,
+        "scientific_budget_selected": false,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-SOURCE-HEALTH-INFORMATION-VALUE",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-SOURCE-HEALTH-PIPELINE-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-world U0 pipeline preflight passes16/16 facts and17/17 contracts. The future config remains empty-founder legacy-flat with NGLK/operations prior/readback/GenomeOrganization OFF. Explicit ABI names replace historical width-25 assumptions. Controlled aligned/disjoint fixtures distinguish structural, actual-float and quantized overlap while preserving SubjectVM arrays read-only. Two validate-only subprocess workers close atomically with no Simulation construction or scientific outcome read. Development world observer is next; no natural prevalence or fresh budget is qualified.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_DEVELOPMENT_WORLD_OBSERVER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_DEVELOPMENT_WORLD_OBSERVER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_U0_DEVELOPMENT_WORLD_OBSERVER_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Development-only actual U0 world run to verify production observer timing, no-observer parity, zero-valid W0-W10 serialization and worker closeout before any fresh source-health science.",
+      "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_PIPELINE",
+      "source_doc": "docs/迭代/v0.786_natural_horizontal_knowledge_u0_source_health_pipeline机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.786_natural_horizontal_knowledge_u0_source_health_pipeline机械预检.md",
+        "studies/knowledge_natural_horizontal_u0_source_health_pipeline_preflight_v1/preflight.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Use fixed nonfresh development identity only; no freshness audit or candidate family.",
+        "Use exact U0 composition: empty founders, NGLK/operations prior/readback/GenomeOrganization OFF; no random graph initializer.",
+        "Development natural counts are apparatus context only, never prevalence or a pass/fail gate.",
+        "Run fixed horizon chosen before observing stage counts; no extension, seed replacement, run-until-positive or rate rescue.",
+        "Observer must preserve no-observer production state/output identity at the checked boundary and restore all patches.",
+        "Zero at any W-stage is valid; controlled fixture remains the positive typing authority.",
+        "No fresh target, formal threshold/null, mechanism, utility, semantics, fitness, Selection or V7."
+      ],
+      "protocol": {
         "fresh_scientific_runs": 0,
         "fresh_identity_selected": false,
         "scientific_budget_selected": false,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-SOURCE-HEALTH-INFORMATION-VALUE"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-SOURCE-HEALTH-PIPELINE-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending U0 source-health pipeline mechanical/development preflight.",
+      "result_summary": "Pending fixed nonfresh U0 development world observer preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

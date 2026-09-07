@@ -27183,6 +27183,83 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-CONFIG-COMPOSITION-PREFLIGHT"
       ],
       "claim_boundary": "Information-value/design evidence only. Frozen422 contributes opportunity scale, not U0 config/outcome; v0.784 contributes reachability, not prevalence. The review selects a no-gate W0-W10 world-level source-health pipeline preflight and does not qualify natural prevalence, fresh scale, utility, semantics, fitness, Selection, V7, or any mechanism/rate change."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-SOURCE-HEALTH-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_PIPELINE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "U0_ZERO_WORLD_OBSERVER_PROCESS_CONTRACT_QUALIFIED",
+      "source_doc": "docs/迭代/v0.786_natural_horizontal_knowledge_u0_source_health_pipeline机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "d65e70e211a77ee52ccbf428648a07ef7f4626848f857cce04bf076b80ca9107",
+        "preflight_file_sha256": "4c17bb5aca1752b74f1ac6d759b1965db7cb803f784893ca8ce265cb6b9d2d16",
+        "preflight_source_sha256": "85c3a80c21335966be284d447c64043036b6503f24b8e30c4d45235d74609f10",
+        "facts": [
+          16,
+          16
+        ],
+        "contracts": [
+          17,
+          17
+        ],
+        "explicit_abi": {
+          "input_width": 111,
+          "packet_present_port": 86,
+          "token_ports": [
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110
+          ]
+        },
+        "aligned_w8_w9_w10": [
+          1,
+          1,
+          1
+        ],
+        "disjoint_w8_w9_w10": [
+          0,
+          0,
+          0
+        ],
+        "process_worker_count": 2,
+        "process_partial_after_closeout": 0,
+        "simulation_constructed": false,
+        "NGLK_enabled": false,
+        "operations_prior_enabled": false,
+        "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_DEVELOPMENT_WORLD_OBSERVER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.786_natural_horizontal_knowledge_u0_source_health_pipeline机械预检.md",
+        "studies/knowledge_natural_horizontal_u0_source_health_pipeline_preflight_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-SOURCE-HEALTH-INFORMATION-VALUE"
+      ],
+      "claim_boundary": "Mechanical zero-world pipeline authority only. Controlled positive/disjoint records validate W0-W10 typing and process isolation; they are not natural supply. No development-world prevalence, fresh budget, mechanism, utility, semantics, fitness, Selection or V7 is qualified."
     }
   ]
 }

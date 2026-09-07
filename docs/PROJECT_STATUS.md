@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.785 U0 source-health information-value review 已闭合：只借 frozen422 tick1000 前 **1,676 accepted births / 32 worlds** 作为ordinary opportunity scale，不借其random graph、movement/reproduction fixture或outcome；v0.784只提供U0 reachability，不提供prevalence。current111D legacy-flat几何在乐观eligible-host假设下只预期约 **2.25/32 worlds** 有token-address source，mechanical rough anchor也约2.74/32，因此旧A1 `>=8/32` broad gate对U0无效。下一source-health冻结W0→W10完整world-level stage vector、**无pass/fail broad gate**；NGLK/operations prior/rate rescue继续禁止。**15/15 facts、16/16 contracts，Simulation=0。** 下一 P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_PIPELINE`。
+v0.786 U0 source-health zero-world pipeline已闭合：new study-local observer用显式111D ABI names而非旧`width-25`，production birth/pending-token/packet-freeze/delivery/admission/activation seams均存在；controlled aligned fixture W8/W9/W10=1/1/1，disjoint=0/0/0，且observer structural arrays read-only。两个validate-only ProcessPool worker atomic closeout，**Simulation=0 / world-step=0**。**16/16 facts、17/17 contracts。** 下一 P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_DEVELOPMENT_WORLD_OBSERVER`，只允许固定非fresh U0 world验证时序/parity，natural counts仍不得当prevalence。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.785 U0 source-health information-value complete：ordinary机会量下token-address预期本来 sparse（约2–3/32 worlds），因此撤销A1 broad gate；下一节点只预检U0 W0→W10 read-only pipeline，不加搜索辅助。
+- `[MAIN-EXP]`：v0.786 U0 zero-world pipeline complete：W0→W10显式ABI observer与validate-only atomic worker已机械资格化；下一节点只做固定非fresh U0 development world时序/parity，不把counts当prevalence。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

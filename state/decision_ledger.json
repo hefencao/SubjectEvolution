@@ -8611,6 +8611,17 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-CONFIG-COMPOSITION-PREFLIGHT"
       ],
       "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_PIPELINE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-SOURCE-HEALTH-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_PIPELINE",
+      "status": "ACCEPT_ZERO_WORLD_PIPELINE_DEVELOPMENT_WORLD_OBSERVER_NEXT",
+      "source_doc": "docs/迭代/v0.786_natural_horizontal_knowledge_u0_source_health_pipeline机械预检.md",
+      "decision": "Accept the new U0 study-local W0-W10 observer/process contract without importing the old F1 harness or width-25 ABI assumption. Controlled aligned/disjoint fixtures prove structural/float/quantized overlap typing; validate-only ProcessPool proves atomic worker orchestration with no Simulation. Proceed only to a fixed nonfresh development U0 world observer for production timing/parity; natural counts remain apparatus context and zero is valid.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-SOURCE-HEALTH-PIPELINE-PREFLIGHT"
+      ],
+      "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_DEVELOPMENT_WORLD_OBSERVER"
     }
   ]
 }

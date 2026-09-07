@@ -1,0 +1,216 @@
+{
+  "V7_authorized": false,
+  "canonical_sha256": "d65e70e211a77ee52ccbf428648a07ef7f4626848f857cce04bf076b80ca9107",
+  "classification": "U0_SOURCE_HEALTH_ZERO_WORLD_PIPELINE_OBSERVER_PROCESS_CONTRACT_QUALIFIED_DEVELOPMENT_WORLD_OBSERVER_NEXT",
+  "controlled_aligned": {
+    "aligned": true,
+    "fixture": "CONTROLLED_TYPING_ONLY_NOT_NATURAL_SUPPLY",
+    "observer_read_only": true,
+    "overlap": {
+      "actual_float_overlap_mask": [
+        5
+      ],
+      "quantized_overlap_mask": [
+        5
+      ],
+      "receiver_address_mask": [
+        5
+      ],
+      "structural_overlap_mask": [
+        5
+      ]
+    },
+    "receiver_address_mask": [
+      5
+    ],
+    "sender_trace_mask": [
+      5
+    ],
+    "stage": {
+      "controlled_only": true,
+      "ingress_event_count": 1,
+      "physical_event_count": 1,
+      "source_action_count": 1,
+      "stage_counts": {
+        "W0": 1,
+        "W1": 2,
+        "W10": 1,
+        "W2": 1,
+        "W3": 1,
+        "W4": 1,
+        "W5": 1,
+        "W6": 1,
+        "W7": 1,
+        "W8": 1,
+        "W9": 1
+      }
+    }
+  },
+  "controlled_disjoint": {
+    "aligned": false,
+    "fixture": "CONTROLLED_TYPING_ONLY_NOT_NATURAL_SUPPLY",
+    "observer_read_only": true,
+    "overlap": {
+      "actual_float_overlap_mask": [],
+      "quantized_overlap_mask": [],
+      "receiver_address_mask": [
+        6
+      ],
+      "structural_overlap_mask": []
+    },
+    "receiver_address_mask": [
+      6
+    ],
+    "sender_trace_mask": [
+      5
+    ],
+    "stage": {
+      "controlled_only": true,
+      "ingress_event_count": 1,
+      "physical_event_count": 1,
+      "source_action_count": 1,
+      "stage_counts": {
+        "W0": 1,
+        "W1": 2,
+        "W10": 0,
+        "W2": 1,
+        "W3": 1,
+        "W4": 1,
+        "W5": 1,
+        "W6": 1,
+        "W7": 1,
+        "W8": 0,
+        "W9": 0
+      }
+    }
+  },
+  "development_config": {
+    "NGLK_enabled": false,
+    "genome_organization_enabled": false,
+    "initial_entities": 24,
+    "input_presence_probability": 0.0,
+    "input_schema": "legacy-flat-v1",
+    "max_entities": 64,
+    "packet_enabled": true,
+    "readback_enabled": false,
+    "seed": 7860001,
+    "ticks": 1000,
+    "topology_owner_probability": 0.01
+  },
+  "epistemic_abi": {
+    "input_width": 111,
+    "packet_present_port": 86,
+    "token_ports": [
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110
+    ]
+  },
+  "fresh_identity_selected": false,
+  "fresh_scientific_runs": 0,
+  "new_mechanism_admitted": false,
+  "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_DEVELOPMENT_WORLD_OBSERVER",
+  "preflight_contract_passed": 17,
+  "preflight_contract_total": 17,
+  "preflight_contracts": {
+    "controlled_fixture_not_supply": true,
+    "explicit_port_names_not_width_minus25": true,
+    "fresh_identity_unselected": true,
+    "no_broad_gate": true,
+    "no_fixed_scaffold_or_standing_bootstrap": true,
+    "no_nglk": true,
+    "no_operations_prior": true,
+    "no_random_graph_initializer": true,
+    "no_rate_rescue": true,
+    "no_strategy_surgery": true,
+    "observer_study_local_read_only": true,
+    "process_validate_only": true,
+    "production_runtime_unchanged": true,
+    "scientific_budget_unselected": true,
+    "simulation_runs_zero": true,
+    "utility_semantics_fitness_selection_v7_hold": true,
+    "world_steps_zero": true
+  },
+  "process_shell": {
+    "all_scientific_outcome_unread": true,
+    "all_simulation_constructed_false": true,
+    "all_step_calls_zero": true,
+    "atomic_final_dirs": [
+      "worker_0",
+      "worker_1"
+    ],
+    "partial_dirs_after_closeout": [],
+    "positions": [
+      0,
+      1
+    ],
+    "worker_count": 2,
+    "worker_record_sha256": [
+      "d4458662859a466295d22215e6d827cfabf286aee40da019c80d2aa80edf7986",
+      "6139adce48cab9bb081003682b2adf619140481c9327fd349f9b1fa56b9d425b"
+    ]
+  },
+  "production_seam_sha256": {
+    "activation": "872503c51aa6c648e151f2e22831b8708d987e858c2e3a70527a045400f4fb8c",
+    "admission": "491e8868c4037bb79f6c7415414d800fc00091e1c677fac87466eb2add262290",
+    "birth_commit": "759f9a4db252745dcbd7a7ee029ca6aaaf25ed6d935a55bfd1bfc978cad01954",
+    "delivery": "7d60915f63c2e0994470393d735c88c28ece227cff9c0fe0bff64d259e859c47",
+    "packet_freeze": "6c0483567a3114bd8f6cfb7888050514ce0f02a5d2359aa0b9c65921e291d07e",
+    "pending_token": "fbe03f1b290619e44fcd113317ce242975826a25eca72a873f44ccac486e74ce"
+  },
+  "production_seams": {
+    "activation": true,
+    "admission": true,
+    "birth_commit": true,
+    "delivery": true,
+    "packet_freeze": true,
+    "pending_token": true
+  },
+  "schema": "se-knowledge-natural-horizontal-u0-source-health-pipeline-preflight-v1",
+  "selection_qualification": false,
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_fact_passed": 16,
+  "source_fact_total": 16,
+  "source_facts": {
+    "abi111": true,
+    "aligned_reaches_w8_w9_w10": true,
+    "all_production_seams_present": true,
+    "development_scale_only": true,
+    "disjoint_keeps_w8_w9_w10_zero": true,
+    "genome_organization_off": true,
+    "nglk_off": true,
+    "observer_read_only": true,
+    "operations_prior_off": true,
+    "packet_on": true,
+    "process_atomic": true,
+    "process_two_workers": true,
+    "process_zero_simulation": true,
+    "readback_off": true,
+    "u0_config_valid": true,
+    "v0785_exact": true
+  },
+  "world_scientific_scale_selected": false
+}
