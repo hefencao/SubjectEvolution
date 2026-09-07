@@ -28260,6 +28260,50 @@
         "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-RESULT-ATTRIBUTION"
       ],
       "claim_boundary": "Zero-Simulation route selection only. Does not qualify multi-owner accumulation, Selection, Knowledge utility or a new mechanism; 1024x64 planning counts are prospective exposure estimates, not success thresholds."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-GRID-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "U0_CROSS_NODE_MULTI_OWNER_ACCUMULATION_POSITIVE",
+      "source_doc": "docs/迭代/v0.814_post86d_low_rate_multi_owner_accumulation_grid机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "78698a9248c243eec4653f2f67ceaa45974352bf521cf6ea245ce35c0913b210",
+        "births": 65536,
+        "owner_gate_hits": 641,
+        "mutated_births": 576,
+        "changed_births": 457,
+        "lineages_ge2_owner_hits": 136,
+        "lineages_ge3_owner_hits": 23,
+        "lineages_ge4_owner_hits": 5,
+        "final_cross_node_edge_mediated": 8,
+        "cross_node_transition": {
+          "new": 8,
+          "retained": 224,
+          "lost": 0
+        },
+        "new_cross_node_owner_hit_count": {
+          "2": 8
+        },
+        "final_ordinary_action_bootstrap": 22,
+        "final_ordinary_action_cross_edge_bootstrap": 1,
+        "final_ordinary_query_bootstrap": 3,
+        "final_ordinary_query_cross_edge_bootstrap": 0,
+        "prefix16_exact_v0799": true,
+        "same_identity_repeatability_exact": true,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.814_post86d_low_rate_multi_owner_accumulation_grid机械预检.md",
+        "studies/cognition_subject_vm_post86d_low_rate_multi_owner_accumulation_grid_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-MUTATION-IDENTITY-CAPACITY-OPPORTUNITY-IDENTIFIABILITY-REVIEW"
+      ],
+      "claim_boundary": "Zero-world U0 mechanical accumulation evidence only. Supports cross-birth formation of distinct-host input->edge->trace and one ordinary entity-input->Action structural bootstrap at unchanged p=.01. Does not qualify actual drive, candidate emission, query utility, Learning, Knowledge utility, fitness, Selection or a new mechanism."
     }
   ]
 }

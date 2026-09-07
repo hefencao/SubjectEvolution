@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.813 identifiability review已闭合：不改capacity/reproduction/stable-ID mutation RNG，也不把reciprocal founder structure assignment冒充natural de-novo evolution。Selection opportunity路线暂PARK；address/owner reachability已关闭后，主线返回generic compositional innovation。冻结下一 zero-world mechanical shape：**1024 lineages ×64 generations =65536 births，production p=.01**；解析planning约138条lineage有≥2 owner hits、27条≥3。无positive gate、不得扩窗。**16/16 facts、25/25 contracts，Simulation=0。** 下一 P0：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID`。
+v0.814 fixed U0 multi-owner grid已闭合：**1024×64=65536 births、p=.01**，前16 generations exact replay v0.799，same-identity repeat exact。641 owner hits带来136条≥2-hit lineage；首次得到**8条 distinct-host input→edge→trace path**，8/8都恰在lineage第2次owner hit形成，transition=`8 new / 224 retained / 0 lost`。final ordinary Action/query bootstrap=25，其中**1条 ordinary entity-input→Action cross-node witness**；query cross-node仍0。**21/21 facts、25/25 contracts，Simulation=0。** 这关闭“U0独立birth mutation机械上不能跨代组合不同host”的hard-gap，但actual drive/solving/Selection/Knowledge utility均未资格化。下一 P0：`REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID_RESULT_SOURCE_FIRST`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.813 已PARK capacity-confounded Selection interpretation，返回unchanged-p=.01 generic multi-owner accumulation；下一步 fixed1024×64 zero-world grid。
+- `[MAIN-EXP]`：v0.814 unchanged-p=.01 U0已形成8条跨node input→edge→trace并保留1条ordinary→Action cross-node witness；下一步只做result source-review，决定actual-drive/cohistory信息价值。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
