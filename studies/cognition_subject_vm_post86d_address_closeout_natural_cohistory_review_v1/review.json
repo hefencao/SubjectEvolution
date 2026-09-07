@@ -1,0 +1,141 @@
+{
+  "canonical_sha256": "393ab8baf6f3373be41b9d80052f149f75c3ee64e695c9bb1cd8df2afc0a4bba",
+  "classification": "ADDRESS_DIAGNOSTIC_CLOSED_43_OF_46_LEGAL_NONZERO_ROUTES_NATURAL_COHISTORY_128X256_PIPELINE_PREFLIGHT_NEXT",
+  "decision": {
+    "formal_evidence": false,
+    "fresh_identity_selected": false,
+    "new_mechanism_admitted": false,
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_PANEL_PIPELINE",
+    "selected_max_workers": 16,
+    "selected_ticks_per_world": 256,
+    "selected_worlds": 128
+  },
+  "fresh_scientific_runs": 0,
+  "options": {
+    "continue_address_abi_probes": {
+      "decision": "REJECT_LOW_INFORMATION_VALUE",
+      "reason": "43/46 actual motif instances already have legal nonzero routes; remaining 3 dead instances are bounded and do not explain the main natural gap"
+    },
+    "extend_single_world_horizon": {
+      "decision": "REJECT_PRIMARY_STRATEGY",
+      "reason": "single-world population saturates and one lineage supplies too few independent topology-owner opportunities; more ticks do not create independent worlds"
+    },
+    "panel128x256": {
+      "decision": "SELECT_DEVELOPMENT_COHISTORY_SHAPE",
+      "planning_only": {
+        "birth_anchor_total": 5376,
+        "new_formation_expectation_neutral_anchor": 15.09375,
+        "new_formation_world_expectation_neutral_anchor": 14.256661378391371,
+        "owner_hit_expectation_neutral_anchor": 55.453125,
+        "owner_hit_world_expectation_neutral_anchor": 45.18966422416858,
+        "ticks_per_world": 256,
+        "worlds": 128
+      },
+      "reason": "lowest reviewed shape with materially more owner-hit worlds and ~15 neutral-grid formation anchor while retaining a 32768-step bounded cost; no positive count is required"
+    },
+    "panel64x256": {
+      "decision": "DEFER_TOO_THIN_FOR_DOWNSTREAM_RETENTION",
+      "planning_only": {
+        "birth_anchor_total": 2688,
+        "new_formation_expectation_neutral_anchor": 7.546875,
+        "new_formation_world_expectation_neutral_anchor": 7.1283306891956855,
+        "owner_hit_expectation_neutral_anchor": 27.7265625,
+        "owner_hit_world_expectation_neutral_anchor": 22.59483211208429,
+        "ticks_per_world": 256,
+        "worlds": 64
+      }
+    },
+    "panel96x256": {
+      "decision": "DEFER_LOWER_DOWNSTREAM_MARGIN",
+      "planning_only": {
+        "birth_anchor_total": 4032,
+        "new_formation_expectation_neutral_anchor": 11.3203125,
+        "new_formation_world_expectation_neutral_anchor": 10.692496033793528,
+        "owner_hit_expectation_neutral_anchor": 41.58984375,
+        "owner_hit_world_expectation_neutral_anchor": 33.892248168126436,
+        "ticks_per_world": 256,
+        "worlds": 96
+      }
+    }
+  },
+  "planning": {
+    "birth_anchor_per_256tick_world": 42,
+    "candidate_shapes": {
+      "128": {
+        "birth_anchor_total": 5376,
+        "new_formation_expectation_neutral_anchor": 15.09375,
+        "new_formation_world_expectation_neutral_anchor": 14.256661378391371,
+        "owner_hit_expectation_neutral_anchor": 55.453125,
+        "owner_hit_world_expectation_neutral_anchor": 45.18966422416858,
+        "ticks_per_world": 256,
+        "worlds": 128
+      },
+      "64": {
+        "birth_anchor_total": 2688,
+        "new_formation_expectation_neutral_anchor": 7.546875,
+        "new_formation_world_expectation_neutral_anchor": 7.1283306891956855,
+        "owner_hit_expectation_neutral_anchor": 27.7265625,
+        "owner_hit_world_expectation_neutral_anchor": 22.59483211208429,
+        "ticks_per_world": 256,
+        "worlds": 64
+      },
+      "96": {
+        "birth_anchor_total": 4032,
+        "new_formation_expectation_neutral_anchor": 11.3203125,
+        "new_formation_world_expectation_neutral_anchor": 10.692496033793528,
+        "owner_hit_expectation_neutral_anchor": 41.58984375,
+        "owner_hit_world_expectation_neutral_anchor": 33.892248168126436,
+        "ticks_per_world": 256,
+        "worlds": 96
+      }
+    },
+    "neutral_grid_new_formation_rate": 0.0028076171875,
+    "neutral_grid_owner_hit_rate": 0.01031494140625
+  },
+  "review_contract_passed": 22,
+  "review_contract_total": 22,
+  "review_contracts": {
+    "all_births_unconditional_denominator": true,
+    "all_worlds_unconditional_denominator": true,
+    "fresh_identity_not_selected": true,
+    "neutral_grid_rate_planning_only_not_ecology_prevalence": true,
+    "no_factorized_prior": true,
+    "no_genome_organization": true,
+    "no_horizon_extension": true,
+    "no_knowledge_utility_claim": true,
+    "no_new_mechanism": true,
+    "no_nglk": true,
+    "no_positive_source_prefilter": true,
+    "no_rate_change": true,
+    "no_seed_replacement": true,
+    "no_selection_treatment": true,
+    "ordinary86d_knowledge_off_required": true,
+    "pipeline_preflight_before_panel": true,
+    "production_p001_fixed": true,
+    "single_world_birth_count_planning_only_not_fixed_denominator": true,
+    "zero_drive_valid": true,
+    "zero_formation_valid": true,
+    "zero_simulation_review": true,
+    "zero_transmission_valid": true
+  },
+  "schema": "se-cognition-subject-vm-post86d-address-closeout-natural-cohistory-review-v1",
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_fact_passed": 12,
+  "source_fact_total": 12,
+  "source_facts": {
+    "address_legal_nonzero_routes_43_of_46": true,
+    "dead_address_instances_bounded_3_of_46": true,
+    "existing_observer_tracks_full_funnel": true,
+    "neutral_grid_new_formation_46_of_16384": true,
+    "neutral_grid_owner_probability_p001": true,
+    "panel128_cost_32768_world_steps": true,
+    "panel128_no_success_gate": true,
+    "single_world_birth_anchor_42": true,
+    "single_world_owner_supply_zero": true,
+    "v0797_exact": true,
+    "v0799_exact": true,
+    "v0806_exact": true
+  }
+}

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_ADDRESS_CONTROLLED_REACHABILITY",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ADDRESS_REACHABILITY_CLOSEOUT_NATURAL_COHISTORY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_ADDRESS_REACHABILITY_CLOSEOUT_NATURAL_COHISTORY_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_PANEL_PIPELINE"
   ],
   "experiments": [
     {
@@ -49619,15 +49619,16 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ADDRESS_REACHABILITY_CLOSEOUT_NATURAL_COHISTORY_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_ADDRESS_REACHABILITY_CLOSEOUT_NATURAL_COHISTORY_REVIEW",
+      "status": "COMPLETE_ADDRESS_DIAGNOSTIC_CLOSED_128X256_COHISTORY_PIPELINE_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Close the post-86D direct-motif address-reachability diagnostic and decide the minimum-cost natural same-trajectory formation→actual-drive→retention measurement without result-driven mutation or address rescue.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_ADDRESS_CONTROLLED_REACHABILITY",
-      "source_doc": "docs/迭代/v0.806_post86d_graph_internal_controlled19_address_reachability机械预检.md",
+      "source_doc": "docs/迭代/v0.807_post86d_address_closeout_natural_cohistory_information_value_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.807_post86d_address_closeout_natural_cohistory_information_value_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_address_closeout_natural_cohistory_review_v1/review.json",
         "docs/迭代/v0.806_post86d_graph_internal_controlled19_address_reachability机械预检.md",
-        "studies/cognition_subject_vm_post86d_graph_internal_controlled19_reachability_preflight_v1/preflight.json",
         "docs/迭代/v0.799_post86d_low_rate_neutral_birth_supply_grid机械预检.md",
         "docs/迭代/v0.797_post86d_formation_drive_retention_observer机械预检.md"
       ],
@@ -49640,17 +49641,68 @@
         "No NGLK, GenomeOrganization, factorized prior, seed selection, fresh, Selection treatment or Knowledge utility qualification in the review."
       ],
       "protocol": {
+        "review_canonical_sha256": "393ab8baf6f3373be41b9d80052f149f75c3ee64e695c9bb1cd8df2afc0a4bba",
+        "source_fact_passed": 12,
+        "source_fact_total": 12,
+        "review_contract_passed": 22,
+        "review_contract_total": 22,
+        "selected_worlds": 128,
+        "selected_ticks_per_world": 256,
+        "selected_max_workers": 16,
+        "fresh_identity_selected": false,
         "simulation_runs": 0,
-        "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
         "new_mechanism_admitted": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-POST86D-GRAPH-INTERNAL-CONTROLLED19-REACHABILITY",
-        "EVID-SUBJECT-NN-POST86D-GRAPH-INTERNAL-ADDRESS-REACHABILITY-REVIEW"
+        "EVID-SUBJECT-NN-POST86D-ADDRESS-CLOSEOUT-NATURAL-COHISTORY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first address closeout and natural cohistory information-value review.",
+      "result_summary": "Zero-Simulation review closes the direct-motif ABI/address diagnostic: 43/46 observed direct motif instances have an existing legal nonzero route and 3/46 are bounded structural dead-address inefficiency. The unresolved authority is natural same-trajectory formation→actual-drive→retention/transmission. Select a bounded 128×256 development cohistory panel shape only; neutral-grid rates and the single-world birth count are planning anchors, not ecology prevalence or success gates. Pipeline preflight is required before panel identities/execution.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_PANEL_PIPELINE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_PANEL_PIPELINE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_NATURAL_COHISTORY_PANEL_PIPELINE_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically qualify the fixed multiworker ordinary86D natural cohistory panel runner and FormationDriveRetentionObserver serialization before any 128-world development execution.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ADDRESS_REACHABILITY_CLOSEOUT_NATURAL_COHISTORY_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.807_post86d_address_closeout_natural_cohistory_information_value_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.807_post86d_address_closeout_natural_cohistory_information_value_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_address_closeout_natural_cohistory_review_v1/review.json",
+        "docs/迭代/v0.797_post86d_formation_drive_retention_observer机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development-only nonfresh identities; no fresh family.",
+        "Ordinary86D Knowledge OFF, production topology owner p=0.01, NGLK/GenomeOrganization/factorized prior OFF.",
+        "Use existing FormationDriveRetentionObserver without shared runtime changes.",
+        "Preflight multiworker/atomic closeout on a small fixed identity set only; zero downstream counts are valid.",
+        "Close all Simulation owners before atomic partial→final.",
+        "Do not select/replace panel sources from outcomes.",
+        "Do not execute the full 128×256 panel until the pipeline preflight is canonical."
+      ],
+      "protocol": {
+        "selected_panel_worlds": 128,
+        "selected_ticks_per_world": 256,
+        "selected_max_workers": 16,
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-ADDRESS-CLOSEOUT-NATURAL-COHISTORY-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-GRAPH-INTERNAL-CONTROLLED19-REACHABILITY"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending development-only multiworker cohistory runner preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

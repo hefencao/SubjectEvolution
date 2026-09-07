@@ -8849,6 +8849,18 @@
         "EVID-SUBJECT-NN-POST86D-GRAPH-INTERNAL-ADDRESS-REACHABILITY-REVIEW"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ADDRESS_REACHABILITY_CLOSEOUT_NATURAL_COHISTORY_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-ADDRESS-CLOSEOUT-NATURAL-COHISTORY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ADDRESS_REACHABILITY_CLOSEOUT_NATURAL_COHISTORY_SOURCE_FIRST",
+      "status": "SELECT_128X256_DEVELOPMENT_COHISTORY_PIPELINE_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.807_post86d_address_closeout_natural_cohistory_information_value_source-first审查.md",
+      "decision": "Stop extending the direct-motif ABI/address audit. Existing evidence gives legal nonzero routes for 43/46 observed motif instances, with only three bounded dead-address instances. Select a bounded 128-world ×256-tick development cohistory shape because independent world count, not post-hoc horizon extension or mutation-rate rescue, is the lowest-debt way to expose production p=.01 formation→actual-drive→retention/transmission. Require a small fixed nonfresh multiworker pipeline preflight before panel execution; no positive gate, fresh identity or mechanism.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-ADDRESS-CLOSEOUT-NATURAL-COHISTORY-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-GRAPH-INTERNAL-CONTROLLED19-REACHABILITY"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_PANEL_PIPELINE"
     }
   ]
 }

@@ -28029,6 +28029,39 @@
         "EVID-SUBJECT-NN-POST86D-GRAPH-INTERNAL-ADDRESS-REACHABILITY-REVIEW"
       ],
       "claim_boundary": "Controlled owner-level reachability only. It proves exact19 relation/objective ABI coordinates can be nonzero, not that natural graphs generate the required history or receive actual drive."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-ADDRESS-CLOSEOUT-NATURAL-COHISTORY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ADDRESS_REACHABILITY_CLOSEOUT_NATURAL_COHISTORY_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "ADDRESS_DIAGNOSTIC_CLOSED_NATURAL_COHISTORY_128X256_PIPELINE_PREFLIGHT_SELECTED",
+      "source_doc": "docs/迭代/v0.807_post86d_address_closeout_natural_cohistory_information_value_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "393ab8baf6f3373be41b9d80052f149f75c3ee64e695c9bb1cd8df2afc0a4bba",
+        "source_fact_passed": 12,
+        "source_fact_total": 12,
+        "review_contract_passed": 22,
+        "review_contract_total": 22,
+        "address_legal_route_instances": 43,
+        "address_dead_instances": 3,
+        "selected_worlds": 128,
+        "selected_ticks_per_world": 256,
+        "selected_max_workers": 16,
+        "fresh_identity_selected": false,
+        "new_mechanism_admitted": false,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_PANEL_PIPELINE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.807_post86d_address_closeout_natural_cohistory_information_value_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_address_closeout_natural_cohistory_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-GRAPH-INTERNAL-CONTROLLED19-REACHABILITY"
+      ],
+      "claim_boundary": "Information-value/design evidence only. It closes further ABI/address probing as low-value and selects only a development cohistory panel shape plus pipeline preflight. Planning rates do not qualify ecology prevalence, formation, drive, selection or transmission. No fresh identity or mechanism is selected."
     }
   ]
 }

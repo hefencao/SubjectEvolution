@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_ADDRESS_CONTROLLED_REACHABILITY",
-    "status": "COMPLETE_EXACT19_REACHABLE_ADDRESS_CLOSEOUT_REVIEW_NEXT",
-    "purpose": "Close remaining controlled relation/objective ABI reachability and return the unresolved question to natural same-trajectory cognition formation/drive/retention.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ADDRESS_REACHABILITY_CLOSEOUT_NATURAL_COHISTORY_SOURCE_FIRST"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ADDRESS_REACHABILITY_CLOSEOUT_NATURAL_COHISTORY_SOURCE_FIRST",
+    "status": "COMPLETE_ADDRESS_DIAGNOSTIC_CLOSED_128X256_COHISTORY_PIPELINE_PREFLIGHT_NEXT",
+    "purpose": "Close post-86D address diagnostics and select the minimum bounded natural same-trajectory formation→drive→retention measurement shape.",
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_PANEL_PIPELINE"
   },
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_ADDRESS_CONTROLLED_REACHABILITY",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ADDRESS_REACHABILITY_CLOSEOUT_NATURAL_COHISTORY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_ADDRESS_REACHABILITY_CLOSEOUT_NATURAL_COHISTORY_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_PANEL_PIPELINE"
   ],
-  "active_iteration_source": "docs/迭代/v0.806_post86d_graph_internal_controlled19_address_reachability机械预检.md",
+  "active_iteration_source": "docs/迭代/v0.807_post86d_address_closeout_natural_cohistory_information_value_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-NN-POST86D-GRAPH-INTERNAL-CONTROLLED19-REACHABILITY"
+    "DEC-SUBJECT-NN-POST86D-ADDRESS-CLOSEOUT-NATURAL-COHISTORY-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -163,7 +163,8 @@
     "DEC-SUBJECT-NN-POST86D-ENTITY-FIRST-ACTIVATION-SUPPORT",
     "DEC-SUBJECT-NN-POST86D-ENTITY-RETENTION-HISTORY-SUPPORT",
     "DEC-SUBJECT-NN-POST86D-GRAPH-INTERNAL-ADDRESS-REACHABILITY-REVIEW",
-    "DEC-SUBJECT-NN-POST86D-GRAPH-INTERNAL-CONTROLLED19-REACHABILITY"
+    "DEC-SUBJECT-NN-POST86D-GRAPH-INTERNAL-CONTROLLED19-REACHABILITY",
+    "DEC-SUBJECT-NN-POST86D-ADDRESS-CLOSEOUT-NATURAL-COHISTORY-REVIEW"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
