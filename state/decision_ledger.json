@@ -8430,6 +8430,18 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-RAW-EXECUTION"
       ],
       "next_p0": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-ASSESSMENT",
+      "experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL",
+      "status": "ACCEPT_FORMAL_ZERO_LOCALIZE_UPSTREAM_TOKEN_CONTENT_ACTIVATION_SOURCE_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.771_natural_horizontal_token_content_effect_panel正式评估.md",
+      "decision": "Accept the preregistered all32 effect breadth as ZERO because source24/32 and evaluable24/32 both exceed the frozen8/32 gates. Preserve the result as a real negative, but localize its mechanism upstream: all45 admitted token-address events have zero addressed content and zero direct token contribution, while presence/all-ingress still causes non-direct effects in5 source seeds and4 followup seeds. Do not rescue by rerun, larger panel, horizon, forced content/address or rate tuning. Next perform a zero-Simulation source-first sender→packet→receiver→address-overlap attribution review.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-RAW-EXECUTION"
+      ],
+      "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_ACTIVATION_ZERO_ATTRIBUTION_SOURCE_FIRST"
     }
   ]
 }

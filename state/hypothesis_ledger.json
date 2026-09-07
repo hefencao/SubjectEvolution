@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_NATURAL_TOKEN_CONTENT_EFFECT_RAW_COMPLETE_ASSESSMENT_NEXT",
+      "status": "ACTIVE_NATURAL_TOKEN_CONTENT_ACTIVATION_ZERO_ATTRIBUTION_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL"
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_ACTIVATION_ZERO_ATTRIBUTION_SOURCE_FIRST"
       ],
-      "note": "v0.770 consumes fresh76900 exactly once:32/32 exact192 complete,0 partial/error/rescue. Raw facts are24 source-support seeds,24 evaluable seeds,0 effect-support seeds and45 evaluable events, but classification remains withheld by contract until independent assessment validates both8/32 gates and all identities. Event_sha scope defect is provenance-only and raw is unmodified."
+      "note": "v0.771 independently assesses immutable fresh76900. Source24/32 and evaluable24/32 both pass the frozen8/32 gates, so effect breadth is formally ZERO at0/32. The negative is upstream-localized because content_active/direct token contribution are0/45, while presence/all-ingress has non-direct support in5 source seeds and4 followup seeds. Next distinguish sender payload, delivery/copy preservation, receiver ingress and payload-address overlap without rerunning fresh76900 or forcing content."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_ACTIVATION_ZERO_ATTRIBUTION_SOURCE_FIRST"
   ],
-  "note": "v0.770 consumes fresh76900 exactly once:32/32 exact192 complete,0 partial/error/rescue. Raw facts are24 source-support seeds,24 evaluable seeds,0 effect-support seeds and45 evaluable events, but classification remains withheld by contract until independent assessment validates both8/32 gates and all identities. Event_sha scope defect is provenance-only and raw is unmodified."
+  "note": "v0.771 independently assesses immutable fresh76900. Source24/32 and evaluable24/32 both pass the frozen8/32 gates, so effect breadth is formally ZERO at0/32. The negative is upstream-localized because content_active/direct token contribution are0/45, while presence/all-ingress has non-direct support in5 source seeds and4 followup seeds. Next distinguish sender payload, delivery/copy preservation, receiver ingress and payload-address overlap without rerunning fresh76900 or forcing content."
 }

@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL",
-    "status": "COMPLETE_FRESH76900_RAW_32_OF_32_ASSESSMENT_NEXT",
-    "purpose": "Consume the frozen fresh76900 target once and close immutable raw facts without scientific breadth classification.",
-    "next_p0": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL"
+    "id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL",
+    "status": "COMPLETE_FORMAL_ZERO_CONTENT_ACTIVATION_ATTRIBUTION_NEXT",
+    "purpose": "Independently classify immutable fresh76900 token-content effect breadth and localize the zero without changing the preregistered gate.",
+    "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_ACTIVATION_ZERO_ATTRIBUTION_SOURCE_FIRST"
   },
-  "active_experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL",
+  "active_experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL",
   "next_experiment_ids": [
-    "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_ACTIVATION_ZERO_ATTRIBUTION_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.770_natural_horizontal_token_content_effect_panel_raw执行.md",
+  "active_iteration_source": "docs/迭代/v0.771_natural_horizontal_token_content_effect_panel正式评估.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,8 +109,8 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-TARGET-FREEZE",
-    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-RAW-CLOSEOUT"
+    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-RAW-CLOSEOUT",
+    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-ASSESSMENT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -123,7 +123,6 @@
     "minimum_han_characters": 80
   },
   "recent_decision_ids": [
-    "DEC-SUBJECT-NATURAL-READBACK-GENERATIONAL-DEPTH-ROUTE-ALIGNMENT",
     "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-OPPORTUNITY-OBSERVER-PREFLIGHT",
     "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-INFORMATION-VALUE",
     "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-OBSERVER-PANEL-PREFLIGHT",
@@ -147,7 +146,8 @@
     "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PREREGISTRATION-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PIPELINE-PREFLIGHT",
     "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-TARGET-FREEZE",
-    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-RAW-CLOSEOUT"
+    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-RAW-CLOSEOUT",
+    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-ASSESSMENT"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -584,13 +584,14 @@
       "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_REPLAY",
       "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PREREGISTRATION",
       "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE",
-      "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE"
+      "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE",
+      "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL"
     ],
     "context_docs": [
+      "docs/迭代/v0.771_natural_horizontal_token_content_effect_panel正式评估.md",
+      "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/assessment.json",
+      "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL.md",
       "docs/迭代/v0.770_natural_horizontal_token_content_effect_panel_raw执行.md",
-      "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/raw_closeout.json",
-      "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/target.json",
-      "docs/迭代/v0.769_natural_horizontal_token_content_effect_target冻结.md",
       "docs/迭代/v0.767_natural_horizontal_token_content_effect_panel_preregistration_source-first审查.md"
     ],
     "paused_nodes": [

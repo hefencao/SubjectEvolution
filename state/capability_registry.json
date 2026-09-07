@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "NATURAL_TOKEN_CONTENT_FRESH76900_RAW_COMPLETE_ASSESSMENT_NEXT",
+      "status": "NATURAL_TOKEN_CONTENT_EFFECT_ZERO_CONTENT_ACTIVATION_ATTRIBUTION_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "Fresh76900 natural token-content panel has executed exactly once under the frozen32xexact192 target and mechanically closed32/32 with no partial/error/rescue. Raw facts are source support24, evaluable24 and effect-support0 seeds across45 evaluable token events; formal breadth classification remains intentionally pending independent assessment. A redundant event SHA scope defect is provenance-only and normalized payload integrity is anchored by seed aggregate/raw canonical.",
+      "claim": "Natural same-generation token-address sources are broad enough for assessment (24/32) and immediate followup is equally available (24/32), but fresh76900 formally classifies presence-preserving token-content effect breadth as ZERO at0/32. All45 admitted events have zero addressed token content/direct contribution, while presence/all-ingress has non-direct support in5 source seeds and4 next-world seeds; the current bottleneck is therefore localized upstream to natural content activation/opportunity rather than established nonzero-content propagation failure.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1646,7 +1646,9 @@
         "docs/迭代/v0.767_natural_horizontal_token_content_effect_panel_preregistration_source-first审查.md",
         "docs/迭代/v0.768_natural_horizontal_token_content_effect_panel_pipeline机械预检.md",
         "docs/迭代/v0.769_natural_horizontal_token_content_effect_target冻结.md",
-        "docs/迭代/v0.770_natural_horizontal_token_content_effect_panel_raw执行.md"
+        "docs/迭代/v0.770_natural_horizontal_token_content_effect_panel_raw执行.md",
+        "docs/迭代/v0.771_natural_horizontal_token_content_effect_panel正式评估.md",
+        "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1798,7 +1800,8 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PREREGISTRATION-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PIPELINE-PREFLIGHT",
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-TARGET-FREEZE",
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-RAW-EXECUTION"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-RAW-EXECUTION",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-ASSESSMENT"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
@@ -1923,7 +1926,10 @@
         "v0.767 freezes all32 seed-level token-content effect classification with source/evaluable gates at the preexisting8/32 breadth floor. Event multiplicity is support only; no fresh identity is selected until runner/pipeline preflight closes.",
         "v0.768 qualifies only runner/serialization mechanics on historical755001 plus schema-separated controlled fixtures. Fresh target identity/root audit remains required and raw assessment is still forbidden before canonical target freeze.",
         "v0.769 freezes fresh76900101..76900132 only as a single-use32xexact192 target after strict corrected digit-boundary freshness audit; no candidate outcome exists before the sole post-canonical raw invocation, and the scratch over-escaped regex result has no authority.",
-        "v0.770 permanently consumes fresh76900101..76900132 in one32xexact192 raw invocation. Raw source/evaluable/effect counts are not a scientific breadth classification until independent assessment; event_sha covers pre-normalization payload only while normalized event integrity is anchored by seed aggregate/raw canonical."
+        "v0.770 permanently consumes fresh76900101..76900132 in one32xexact192 raw invocation. Raw source/evaluable/effect counts are not a scientific breadth classification until independent assessment; event_sha covers pre-normalization payload only while normalized event integrity is anchored by seed aggregate/raw canonical.",
+        "v0.771 formally classifies fresh76900 token-content effect breadth ZERO only after source/evaluable gates pass24/32 each;0/32 Wilson95 upper is10.72%.",
+        "The ZERO is dose-zero dominated: content_active and direct token input contribution are0/45 natural token-address events. It must not be interpreted as proof that naturally delivered nonzero token content cannot propagate; sender/payload/receiver/address-overlap attribution is next.",
+        "Presence/all-ingress remains causally nonzero in5/32 source seeds and4/32 immediate-followup seeds, so whole packet ingress failure is not supported."
       ]
     },
     {

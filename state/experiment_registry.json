@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL",
+  "active_experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL",
   "next_experiment_ids": [
-    "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_ACTIVATION_ZERO_ATTRIBUTION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -47440,18 +47440,19 @@
     {
       "id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL",
       "type": "FORMAL_ASSESSMENT",
-      "status": "PENDING_INDEPENDENT_FRESH76900_TOKEN_CONTENT_EFFECT_ASSESSMENT",
+      "status": "COMPLETE_FRESH76900_TOKEN_CONTENT_EFFECT_ZERO_CONTENT_ACTIVATION_ATTRIBUTION_NEXT",
       "evidence_class": "FORMAL_ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Independently validate immutable fresh76900 raw identity and apply the preregistered source/evaluable gates and seed-level effect breadth classification without rerunning or modifying raw.",
       "parent_experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL",
-      "source_doc": "docs/迭代/v0.770_natural_horizontal_token_content_effect_panel_raw执行.md",
+      "source_doc": "docs/迭代/v0.771_natural_horizontal_token_content_effect_panel正式评估.md",
       "context_docs": [
-        "docs/迭代/v0.770_natural_horizontal_token_content_effect_panel_raw执行.md",
+        "docs/迭代/v0.771_natural_horizontal_token_content_effect_panel正式评估.md",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/assessment.json",
+        "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL.md",
         "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/raw_closeout.json",
         "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/target.json",
-        "docs/迭代/v0.767_natural_horizontal_token_content_effect_panel_preregistration_source-first审查.md",
-        "docs/迭代/v0.769_natural_horizontal_token_content_effect_target冻结.md"
+        "docs/迭代/v0.767_natural_horizontal_token_content_effect_panel_preregistration_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -47466,18 +47467,78 @@
         "target_canonical_sha256": "bfcaae08cd6d951124c9e0febd2e9963aa67ab0a2b2fbfe945ea82f5b4f7c8a4",
         "raw_canonical_sha256": "a1834042f38cd3e60b35442522c8351cd6f068a6f779e1a5c97eb5fe2b18e8d6",
         "raw_closeout_canonical_sha256": "5af9dd24fa399fdd96065f52d9dd695502f87915b2783add21bcf6782953eca6",
+        "seed_manifest_sha256": "84b0568e96f6fd5c54f118be59cc69ae7cf1deb3a1eadc3dbc8edb4db7d836e5",
+        "assessment_canonical_sha256": "2496def9c12a319d84b6501e0b547efb6e6bc4d4fbd5972371dfb988597eabca",
+        "assessment_file_sha256": "62a2292976939bbbd8bb2e1fa1159bcc31af4209f2696bb42cff148d9b77be3b",
         "independent_source_count": 32,
         "breadth_floor": 8,
-        "formal_assessment_invocation_count": 0,
+        "source_support": 24,
+        "source_gate_passed": true,
+        "evaluable_support": 24,
+        "followup_gate_passed": true,
+        "effect_support": 0,
+        "effect_breadth": "ZERO",
+        "effect_zero_wilson95_upper": 0.1071791982550706,
+        "conditional_effect_zero_of24_wilson95_upper": 0.13797620467498017,
+        "token_source_event_count": 45,
+        "content_active_event_count": 0,
+        "content_active_seed_count": 0,
+        "direct_nonzero_token_input_contribution_event_count": 0,
+        "all_ingress_source_non_direct_positive_seed_count": 5,
+        "all_ingress_followup_non_direct_positive_seed_count": 4,
+        "localization": "ADDRESSED_TOKEN_CONTENT_ACTIVATION_ABSENT_WITH_PRESENCE_ALL_INGRESS_SUPPORT",
+        "formal_assessment_invocation_count": 1,
         "fresh_reruns": 0,
+        "raw_modified": false,
         "shared_runtime_change": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-RAW-EXECUTION",
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-TARGET-FREEZE"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-ASSESSMENT"
       ],
       "formal_evidence": true,
-      "result_summary": "Pending independent assessment after canonical raw closeout. Raw counts exist but ZERO/SPARSE/BROAD is intentionally not yet assigned.",
+      "result_summary": "Both preregistered8/32 gates pass (source24/32,evaluable24/32), so all32 seed-level token-content effect breadth is formally ZERO at0/32. Mechanistic diagnostics localize that ZERO upstream: content_active and direct token input contribution are0/45 despite valid token-address nodes, while all-ingress/presence support remains nonzero in5 source seeds and4 next-world seeds. This is dose-zero-dominated evidence, not proof that naturally delivered nonzero token content cannot propagate.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_ACTIVATION_ZERO_ATTRIBUTION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_ACTIVATION_ZERO_ATTRIBUTION_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_ZERO_SIMULATION_TOKEN_CONTENT_ACTIVATION_ATTRIBUTION",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Localize why all45 natural token-address events had zero addressed token-content activation before considering any new observer, mechanism or fresh panel.",
+      "parent_experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL",
+      "source_doc": "docs/迭代/v0.771_natural_horizontal_token_content_effect_panel正式评估.md",
+      "context_docs": [
+        "docs/迭代/v0.771_natural_horizontal_token_content_effect_panel正式评估.md",
+        "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL.md",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/assessment.json",
+        "docs/KNOWLEDGE_ARCHITECTURE.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation/read-only source review first; never rerun fresh76900.",
+        "Separate sender packet token payload supply, delivery/copy preservation, receiver ingress projection and payload-address coordinate overlap.",
+        "Do not reinterpret the formal ZERO or add post-hoc content-active eligibility to v0.769.",
+        "No forced nonzero token, preplanted address, seed/horizon/rate rescue, semantic adapter or second cognition owner.",
+        "If current frozen/raw/code authority cannot distinguish a layer, admit only the minimum development-only observer preflight before any later fresh design.",
+        "Utility/fitness/semantic correctness/Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "formal_effect_breadth_remains": "ZERO"
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-ASSESSMENT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending source-first attribution of zero natural addressed token-content activation; no new mechanism or fresh execution is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

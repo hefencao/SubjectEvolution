@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.770 已永久消费 fresh76900101..76900132：唯一 formal invocation 以16 workers完成 **32/32 exact192**，总6144 world steps，0 partial、0 nonempty stderr、无rerun/resume/rescue。raw identity为 `a1834042…`，raw facts为 token-source seed **24/32**、evaluable **24/32**、effect-support **0/32**，45个token events全部evaluable且raw positive=0；但 raw runner/closeout 明确 `ZERO/SPARSE/BROAD classification=false`，下一独立assessor才拥有分类权。closeout同时发现redundant `event_sha256`在`normalize_event`追加derived `right_censored`之前计算；45/45 pre-normalization SHA均可复原，最终normalized event完整性由seed aggregate SHA+raw canonical锚定，external raw零修改，不构成rerun理由。下一 P0：`ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL`。
+v0.771 已独立评估 immutable fresh76900：token-source **24/32** 与 evaluable **24/32** 均通过冻结的8/32 gate，因此 all32 seed-level presence-preserving token-content effect breadth 正式为 **ZERO=0/32**（Wilson95 upper **10.72%**）。关键机制定位是45/45 admitted token-address events 的 `content_active=false` 且 direct token contribution=0；所以该 ZERO 是 **addressed token-content dose-zero dominated**，不能解释成“自然非零content进入后无法传播”。同一LIVE capture的all-ingress/presence cut仍在5/32 source seeds、4/32 next-world seeds有non-direct support，排除了整个packet ingress完全失效的粗解释。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_ACTIVATION_ZERO_ATTRIBUTION_SOURCE_FIRST`，只读区分sender payload→delivery/copy→receiver ingress→payload/address overlap；fresh76900永久禁止rerun。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.770 fresh76900 raw已32/32单次完成并永久consumed；raw source/evaluable/effect-support为24/24/0 seeds，但正式breadth分类仍等待独立assessment。event SHA scope缺陷已作为provenance记录，raw未修改。
+- `[MAIN-EXP]`：v0.771 已正式给 fresh76900 分类：source/evaluable两gate均24/32 PASS，token-content effect breadth=ZERO 0/32；但content-active/direct contribution均0/45，negative被上游定位到natural token-content activation/opportunity。presence/all-ingress仍有5/32→4/32 seed support，下一步只做source-first attribution。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

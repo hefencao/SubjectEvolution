@@ -1,0 +1,148 @@
+{
+  "V7_authorized": false,
+  "assessment_contract_passed": 15,
+  "assessment_contract_total": 15,
+  "assessment_contracts": {
+    "all32_independent_seed_units": true,
+    "all_event_integrity_exact": true,
+    "breadth_floor_exact8": true,
+    "classification_owned_by_assessment": true,
+    "effect_breadth_interpretable_only_after_gates": true,
+    "event_counts_not_independent": true,
+    "followup_gate_applied_second": true,
+    "fresh_family_never_rerun": true,
+    "manifest_exact": true,
+    "raw_closeout_exact": true,
+    "raw_exact": true,
+    "raw_not_modified": true,
+    "source_gate_applied_first": true,
+    "target_exact": true,
+    "utility_fitness_selection_v7_hold": true
+  },
+  "assessor_source_sha256": "3e4ea3dfeed8e39898c21e9f7de3ce0b5bc043fe65112032b11fd0ca700f2cb8",
+  "breadth_floor": 8,
+  "canonical_sha256": "2496def9c12a319d84b6501e0b547efb6e6bc4d4fbd5972371dfb988597eabca",
+  "classification": "NATURAL_TOKEN_CONTENT_EFFECT_ZERO_ADDRESSED_TOKEN_CONTENT_ACTIVATION_ABSENT_WITH_PRESENCE_ALL_INGRESS_SUPPORT",
+  "diagnostics": {
+    "all_ingress_followup_non_direct_positive_event_count": 4,
+    "all_ingress_followup_non_direct_positive_seed_count": 4,
+    "all_ingress_followup_non_direct_positive_seeds": [
+      76900106,
+      76900119,
+      76900123,
+      76900129
+    ],
+    "all_ingress_source_non_direct_positive_event_count": 5,
+    "all_ingress_source_non_direct_positive_seed_count": 5,
+    "all_ingress_source_non_direct_positive_seeds": [
+      76900106,
+      76900119,
+      76900123,
+      76900126,
+      76900129
+    ],
+    "content_active_event_count": 0,
+    "content_active_seed_count": 0,
+    "content_active_seeds": [],
+    "direct_nonzero_input_contribution_event_count": 0,
+    "direct_nonzero_input_contribution_seed_count": 0,
+    "evaluable_event_count": 45,
+    "event_multiplicity_is_independent_n": false,
+    "positive_primary_event_count": 0,
+    "right_censored_event_count": 0,
+    "token_followup_action_positive_event_count": 0,
+    "token_followup_non_direct_positive_event_count": 0,
+    "token_followup_non_direct_positive_seed_count": 0,
+    "token_source_action_positive_event_count": 0,
+    "token_source_event_count": 45,
+    "token_source_same_world_non_direct_positive_event_count": 0,
+    "token_source_same_world_non_direct_positive_seed_count": 0
+  },
+  "effect_breadth": {
+    "classification": "ZERO",
+    "classification_interpretable": true,
+    "denominator": 32,
+    "support": 0
+  },
+  "event_integrity": {
+    "all_actual_sequence_exact": true,
+    "all_events_evaluable": true,
+    "all_followup_boundary_exact": true,
+    "all_live_replay_exact": true,
+    "all_token_sources_have_direct_token_node": true,
+    "all_token_sources_have_same_boundary_internal_capture": true,
+    "no_right_censor": true
+  },
+  "fitness_effect_qualified": false,
+  "followup_gate": {
+    "denominator": 32,
+    "passed": true,
+    "support": 24,
+    "threshold": 8
+  },
+  "formal_assessment_invocation_count": 1,
+  "fresh_scientific_reruns": 0,
+  "interpretation_boundary": {
+    "V7_authorized": false,
+    "addressed_nonzero_token_content_activation_observed": false,
+    "fitness_effect_qualified": false,
+    "immediate_followup_opportunity_qualified": true,
+    "natural_token_content_causal_penetration_qualified": false,
+    "natural_token_content_effect_breadth": "ZERO",
+    "natural_token_source_breadth_qualified": true,
+    "nonzero_token_content_transfer_sensitivity_identified": false,
+    "presence_all_ingress_next_world_support_observed": true,
+    "presence_all_ingress_non_direct_support_observed": true,
+    "selection_qualification": false,
+    "semantic_correctness_qualified": false,
+    "utility_qualified": false,
+    "zero_effect_is_dose_zero_dominated": true
+  },
+  "localization": "ADDRESSED_TOKEN_CONTENT_ACTIVATION_ABSENT_WITH_PRESENCE_ALL_INGRESS_SUPPORT",
+  "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_ACTIVATION_ZERO_ATTRIBUTION_SOURCE_FIRST",
+  "raw_canonical_sha256": "a1834042f38cd3e60b35442522c8351cd6f068a6f779e1a5c97eb5fe2b18e8d6",
+  "raw_closeout_canonical_sha256": "5af9dd24fa399fdd96065f52d9dd695502f87915b2783add21bcf6782953eca6",
+  "raw_file_sha256": "e0d14faeab923839d78100cc75a4d2d0d49eaf479055a35a74a4f9d5e6b038e9",
+  "raw_modified": false,
+  "schema": "se-knowledge-natural-horizontal-token-content-effect-assessment-v1",
+  "scientific_conclusion": "The preregistered source and followup gates pass, so the all32 seed-level token-content effect breadth is formally ZERO. However, every admitted natural token-source event has zero addressed token input value and zero direct token input contribution; therefore the ZERO result is localized upstream to addressed token-content activation/opportunity and does not identify the response of the graph to naturally delivered nonzero token content. The positive all-ingress support with token content inactive shows that packet presence can still causally penetrate the graph in a minority of seeds.",
+  "seed_manifest_sha256": "84b0568e96f6fd5c54f118be59cc69ae7cf1deb3a1eadc3dbc8edb4db7d836e5",
+  "selection_qualification": false,
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "source_count": 32,
+  "source_gate": {
+    "denominator": 32,
+    "passed": true,
+    "support": 24,
+    "threshold": 8
+  },
+  "target_sha256": "bfcaae08cd6d951124c9e0febd2e9963aa67ab0a2b2fbfe945ea82f5b4f7c8a4",
+  "uncertainty": {
+    "content_active_seed_support_wilson95": [
+      0.0,
+      0.1071791982550706
+    ],
+    "event_zero_45_wilson95_diagnostic_only_not_independent": [
+      0.0,
+      0.07865159873288836
+    ],
+    "seed_effect_support_all32_wilson95": [
+      0.0,
+      0.1071791982550706
+    ],
+    "seed_effect_support_conditional_evaluable_wilson95": [
+      1.3877787807814457e-17,
+      0.13797620467498017
+    ],
+    "seed_evaluable_support_wilson95": [
+      0.5789344100575552,
+      0.8674759908149096
+    ],
+    "seed_source_support_wilson95": [
+      0.5789344100575552,
+      0.8674759908149096
+    ]
+  },
+  "utility_qualified": false
+}

@@ -26393,6 +26393,59 @@
       "claim_boundary": "Immutable fresh raw execution/closeout only. Counts are recorded without formal ZERO/SPARSE/BROAD interpretation. Redundant event_sha is pre-normalization scoped; normalized event payload is integrity-bound by seed aggregate and raw canonical. No utility, fitness, semantic correctness, Selection or V7 claim.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_token_content_effect_panel_v1",
       "report_sha256": "e0d14faeab923839d78100cc75a4d2d0d49eaf479055a35a74a4f9d5e6b038e9"
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-ASSESSMENT",
+      "experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "status": "FRESH76900_EFFECT_ZERO_CONTENT_ACTIVATION_ABSENT_PRESENCE_SUPPORT_NONZERO",
+      "source_doc": "docs/迭代/v0.771_natural_horizontal_token_content_effect_panel正式评估.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "target_canonical_sha256": "bfcaae08cd6d951124c9e0febd2e9963aa67ab0a2b2fbfe945ea82f5b4f7c8a4",
+        "raw_canonical_sha256": "a1834042f38cd3e60b35442522c8351cd6f068a6f779e1a5c97eb5fe2b18e8d6",
+        "raw_closeout_canonical_sha256": "5af9dd24fa399fdd96065f52d9dd695502f87915b2783add21bcf6782953eca6",
+        "assessment_canonical_sha256": "2496def9c12a319d84b6501e0b547efb6e6bc4d4fbd5972371dfb988597eabca",
+        "assessment_file_sha256": "62a2292976939bbbd8bb2e1fa1159bcc31af4209f2696bb42cff148d9b77be3b",
+        "seed_manifest_sha256": "84b0568e96f6fd5c54f118be59cc69ae7cf1deb3a1eadc3dbc8edb4db7d836e5",
+        "source_count": 32,
+        "breadth_floor": 8,
+        "seed_source_support": 24,
+        "seed_evaluable_support": 24,
+        "seed_effect_support": 0,
+        "effect_breadth": "ZERO",
+        "effect_zero_wilson95_upper": 0.1071791982550706,
+        "conditional_effect_zero_of24_wilson95_upper": 0.13797620467498017,
+        "token_source_event_count": 45,
+        "evaluable_event_count": 45,
+        "right_censored_event_count": 0,
+        "content_active_event_count": 0,
+        "content_active_seed_count": 0,
+        "direct_nonzero_token_input_contribution_event_count": 0,
+        "all_ingress_source_non_direct_positive_seed_count": 5,
+        "all_ingress_followup_non_direct_positive_seed_count": 4,
+        "localization": "ADDRESSED_TOKEN_CONTENT_ACTIVATION_ABSENT_WITH_PRESENCE_ALL_INGRESS_SUPPORT",
+        "formal_assessment_invocation_count": 1,
+        "fresh_reruns": 0,
+        "raw_modified": false,
+        "utility_qualified": false,
+        "fitness_effect_qualified": false,
+        "semantic_correctness_qualified": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_ACTIVATION_ZERO_ATTRIBUTION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.771_natural_horizontal_token_content_effect_panel正式评估.md",
+        "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL.md",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/assessment.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-RAW-EXECUTION"
+      ],
+      "claim_boundary": "Formal ZERO breadth only after source/evaluable gates pass. The negative is dose-zero dominated because addressed token content is inactive0/45; it does not establish failure of naturally delivered nonzero token content to propagate. Presence/all-ingress support remains nonzero. No utility/fitness/semantic/Selection/V7 claim."
     }
   ]
 }
