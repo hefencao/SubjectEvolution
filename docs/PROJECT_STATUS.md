@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.799 low-rate neutral birth grid 已机械闭合：fixed16,384 births、production `p=0.01` 得到169 owner hits、156 topology-mutated births、122 net changes；**46次new direct input→trace formation**，326 retained、0 lost，final仍46/1024。same-identity repeat exact，neutral variant retention824/833。关键边界是 final46 formations全部为direct same-node，edge-mediated仍0，因此只资格化basic low-rate supply，不等于general composition。**13/13 facts、17/17 contracts、Simulation=0。** 下一 P0：`REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID_RESULT_SOURCE_FIRST`。
+v0.800 result review 已闭合：46个direct motifs已资格化basic low-rate structural supply；edge-mediated=0在仅11条multi-hit lineages、max2 nodes的窗口下保持 **UNDEREXPOSED_NOT_NEGATIVE**，禁止结果后扩grid。当前更上游的是flat address是否在ordinary86D contexts中有nonzero exposure。**10/10 facts、15/15 contracts、Simulation=0。** 下一 P0：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_MOTIF_ADDRESS_EXPOSURE_OBSERVER`，exact replay grid addresses + fixed nonfresh world input support，只做compatibility，不植入structure、不声称actual drive。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.799 fixed low-rate grid complete：basic direct input→trace supply positive且neutral retention高，但edge-mediated composition未出现。下一步source-first解释该边界，暂不进ecology/新机制。
+- `[MAIN-EXP]`：v0.800 basic direct supply positive；edge-mediated zero underexposed。下一步先测frozen direct motif flat address与ordinary86D nonzero input support兼容性，不扩grid、不进ecology。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

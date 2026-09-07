@@ -8766,6 +8766,17 @@
         "EVID-SUBJECT-NN-POST86D-LOW-RATE-NEUTRAL-BIRTH-SUPPLY-GRID-PREFLIGHT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-LOW-RATE-GRID-RESULT-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID_RESULT_SOURCE_FIRST",
+      "status": "SELECT_DIRECT_MOTIF_ADDRESS_EXPOSURE_NO_GRID_SCALING_OR_ECOLOGY",
+      "source_doc": "docs/迭代/v0.800_post86d_low_rate_grid_result_direct_motif_drive_boundary_source-first审查.md",
+      "decision": "Treat low-rate direct motif formation as basic supply positive, but edge-mediated zero as underexposed rather than negative. Do not resize the grid or promote mutation/organization priors. Next replay the exact frozen grid addresses and compare them with read-only ordinary86D nonzero input support in a fixed nonfresh world; do not inject structures or claim actual drive.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-GRID-RESULT-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_MOTIF_ADDRESS_EXPOSURE_OBSERVER"
     }
   ]
 }

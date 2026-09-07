@@ -27823,6 +27823,37 @@
         "EVID-SUBJECT-NN-POST86D-FDR-INFORMATION-VALUE-REVIEW"
       ],
       "claim_boundary": "Zero-world fixed-identity mechanical supply evidence only. It shows production p=0.01 can generate and neutrally retain basic direct input→trace motifs; it does not establish edge-mediated/general composition, actual world drive, ecological prevalence, fitness/Selection or Knowledge utility."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-LOW-RATE-GRID-RESULT-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "DIRECT_FORMATION_BASIC_SUPPLY_POSITIVE_EDGE_ZERO_UNDEREXPOSED_ADDRESS_SUPPORT_NEXT",
+      "source_doc": "docs/迭代/v0.800_post86d_low_rate_grid_result_direct_motif_drive_boundary_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "cb532149d044338126ee06e0bf74132330975ceec275b44a63e09ab4b4d64a9d",
+        "review_file_sha256": "4c1d517da4f4220bda673ec20d90fac0462f3f2d8af302e74e3aca7530b48d32",
+        "new_direct_formations": 46,
+        "final_direct_formations": 46,
+        "edge_mediated_formations": 0,
+        "lineages_ge2_owner_hits": 11,
+        "max_nodes": 2,
+        "edge_zero_interpreted_as_failure": false,
+        "grid_resize_selected": false,
+        "ecology_selected": false,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_MOTIF_ADDRESS_EXPOSURE_OBSERVER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.800_post86d_low_rate_grid_result_direct_motif_drive_boundary_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_low_rate_grid_result_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-NEUTRAL-BIRTH-SUPPLY-GRID-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation result interpretation only. It prioritizes address exposure over edge scaling; it does not establish natural cohistory, actual drive, ecology, Selection, Knowledge utility or a missing mechanism."
     }
   ]
 }

@@ -1,0 +1,67 @@
+{
+  "canonical_sha256": "cb532149d044338126ee06e0bf74132330975ceec275b44a63e09ab4b4d64a9d",
+  "classification": "BASIC_DIRECT_FORMATION_SUPPLY_QUALIFIED_EDGE_MEDIATED_ZERO_UNDERSPUN_ADDRESS_EXPOSURE_BEFORE_EDGE_SCALING_OR_ECOLOGY",
+  "decision": {
+    "ecology_authorized": false,
+    "fresh_science_authorized": false,
+    "new_mechanism_admitted": false,
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_MOTIF_ADDRESS_EXPOSURE_OBSERVER"
+  },
+  "fresh_scientific_runs": 0,
+  "options": {
+    "enable_nglk_or_organization": {
+      "decision": "REJECT_NO_MECHANISM_ADMISSION",
+      "reason": "basic supply is already positive and edge zero has not isolated a missing owner"
+    },
+    "fixed_address_exposure_observer": {
+      "decision": "SELECT",
+      "natural_cohistory_claim": false,
+      "reason": "compare exact frozen-grid direct motif flat addresses against read-only ordinary86D nonzero input support before any structural injection or ecology"
+    },
+    "ordinary_ecology_now": {
+      "decision": "DEFER",
+      "reason": "formed direct motifs still have unknown ordinary input-address exposure; ecology would conflate address drive with retention/selection"
+    },
+    "scale_grid_until_edge_path_positive": {
+      "decision": "REJECT_OUTCOME_DRIVEN_SCALE",
+      "reason": "edge-mediated zero currently underexposed; increasing births/generations after outcome would turn measurement into rescue"
+    }
+  },
+  "review_contract_passed": 15,
+  "review_contract_total": 15,
+  "review_contracts": {
+    "address_support_not_actual_drive": true,
+    "checkpoint_parity_required_next": true,
+    "fixed_nonfresh_world_only_next": true,
+    "knowledge_utility_hold": true,
+    "no_factorized_prior": true,
+    "no_fresh": true,
+    "no_genome_organization": true,
+    "no_grid_resize": true,
+    "no_nglk": true,
+    "no_rate_change": true,
+    "no_shared_runtime_change": true,
+    "no_structural_injection_into_world": true,
+    "selection_hold": true,
+    "zero_address_support_valid": true,
+    "zero_simulation": true
+  },
+  "schema": "se-cognition-subject-vm-post86d-low-rate-grid-result-review-v1",
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_fact_passed": 10,
+  "source_fact_total": 10,
+  "source_facts": {
+    "edge_mediated_final_zero": true,
+    "fixed_births_16384": true,
+    "flat_input_address_owner_remains_generic": true,
+    "formation_loss_zero": true,
+    "max_nodes_two": true,
+    "multi_hit_lineages_sparse": true,
+    "new_direct_formation_positive": true,
+    "one_node_expression_toggle_per_birth_owner": true,
+    "owner_hits_observed": true,
+    "v0799_exact": true
+  }
+}
