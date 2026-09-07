@@ -26569,6 +26569,51 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-ASSESSMENT"
       ],
       "claim_boundary": "Information-value/design evidence only. It selects a future fixed32 exact192 measurement scale but no fresh identity, natural overlap prevalence, quantization/address causal intervention, utility, fitness, Selection or V7 result."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PIPELINE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "TARGET_DRIVEN_PROCESS_ISOLATED_ATOMIC_JOINT_OVERLAP_RAW_PIPELINE_30_OF_30",
+      "source_doc": "docs/迭代/v0.775_natural_horizontal_token_payload_address_overlap_panel_pipeline机械预检.md",
+      "simulation_runs": 1,
+      "simulation_step_calls": 192,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "00e45b3458efb14d75fafafad099e643876e8b57cbb97ed73cf947715a40939b",
+        "mechanical_contract_passed": 30,
+        "mechanical_contract_total": 30,
+        "development_seed": 755001,
+        "development_f1_record_sha256": "1cf3810b89621be5432a03406308b29c373744102bbac252c089f629fd1c219c",
+        "process_isolated_worker": true,
+        "atomic_partial_to_final": true,
+        "repo_relative_source_identity": true,
+        "development_ingress_event_count": 9,
+        "development_token_address_source_event_count": 0,
+        "source_absence_valid": true,
+        "bounded_token_coordinate_masks": 24,
+        "post_quantization_identity_join_exact": true,
+        "controlled_all32_raw_schema_validated": true,
+        "raw_scientific_assessment_performed": false,
+        "raw_zero_sparse_broad_classification_performed": false,
+        "future_formal_source_count": 32,
+        "future_formal_maximum_world_steps": 6144,
+        "fresh_identity_selected": false,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PREREGISTRATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.775_natural_horizontal_token_payload_address_overlap_panel_pipeline机械预检.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_panel_pipeline_preflight_v1/preflight.json",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_panel_pipeline_preflight_v1/contract.py",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_panel_pipeline_preflight_v1/run_panel.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-INFORMATION-VALUE-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-OBSERVER-PREFLIGHT"
+      ],
+      "claim_boundary": "Historical/nonfresh mechanical pipeline evidence only. It qualifies the actual target-driven worker/process/serialization/atomic-closeout apparatus and source-absence typing, but does not select fresh identities, estimate natural joint-overlap prevalence, classify ZERO/SPARSE/BROAD, or qualify semantics, utility, fitness, Selection or V7."
     }
   ]
 }

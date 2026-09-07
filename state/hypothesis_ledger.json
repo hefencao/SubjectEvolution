@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PIPELINE_PREFLIGHT_NEXT",
+      "status": "ACTIVE_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PREREGISTRATION_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,7 +2804,7 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PIPELINE"
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PREREGISTRATION"
       ],
       "note": "v0.774 rejects reuse/multiplication of consumed fresh760/fresh76900 for missing same-packet masks and selects only a future fixed32 exact192 joint-overlap diagnostic scale. Token-address source supply is broad in both fresh families23/32 and24/32. Actual historical worker/process/raw-schema preflight must pass before any fresh identity is selected; no intervention is admitted."
     },
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PIPELINE"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PREREGISTRATION"
   ],
   "note": "v0.774 rejects reuse/multiplication of consumed fresh760/fresh76900 for missing same-packet masks and selects only a future fixed32 exact192 joint-overlap diagnostic scale. Token-address source supply is broad in both fresh families23/32 and24/32. Actual historical worker/process/raw-schema preflight must pass before any fresh identity is selected; no intervention is admitted."
 }

@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.774 零Simulation信息价值审查确认：fresh760与fresh76900分别有23/32、24/32 token-address source support，但两份 consumed raw 都没有同一packet的sender-float/quantized/address joint mask；historical755001 的content率也不能跨cohort相乘补足。因而一次新的joint measurement有不可替代价值。选择未来 **fresh32×exact192** planning scale（6144 steps,16 workers），保持既有8/32与ZERO/SPARSE/BROAD直接可比；按较低prior Wilson下界，n32拿到>=8 token sources概率仍99.984%，0/32 upper仍10.72%。当前不选fresh identity。下一 P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PIPELINE`。
+v0.775 已把 joint-overlap observer 变成 future formal 会真正使用的 target-driven worker/process/raw pipeline：historical755001 通过独立 worker exact192，F1 SHA保持 `1cf3810b…`，atomic partial→final、post-quantization identity join、bounded24 masks、source-absent typing与32-source raw aggregate均机械闭合，**30/30 PASS**。historical source absence仍是合法结果，9个 ingress完整序列化且0个token-address source；controlled all32只验证serialization，不进入自然denominator。runner不硬编码future seeds，source identity改为repo-relative path+SHA；fresh identity仍未选择、fresh runs=0。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PREREGISTRATION`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.774 判定新的32×exact192 joint-overlap measurement信息价值为正，但只冻结planning scale；fresh identity仍未选择，先机械预检actual worker/process/raw schema。
+- `[MAIN-EXP]`：v0.775 actual target→independent worker→atomic seed/raw pipeline机械通过；下一步先做零Simulation preregistration review，冻结source gate/overlap attribution/assessment order与freshness边界，再选择fresh identity。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

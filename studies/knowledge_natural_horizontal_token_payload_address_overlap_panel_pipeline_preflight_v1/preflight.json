@@ -1,0 +1,1901 @@
+{
+  "V7_authorized": false,
+  "canonical_sha256": "00e45b3458efb14d75fafafad099e643876e8b57cbb97ed73cf947715a40939b",
+  "classification": "TARGET_DRIVEN_PROCESS_ISOLATED_ATOMIC_JOINT_OVERLAP_RAW_PIPELINE_MECHANICALLY_QUALIFIED_FRESH_PREREGISTRATION_REVIEW_NEXT",
+  "contract_passed": 30,
+  "contract_total": 30,
+  "contracts": {
+    "controlled_all32_raw_aggregate_exact": true,
+    "controlled_quantization_erasure_typed": true,
+    "controlled_quantized_overlap_typed": true,
+    "controlled_records_schema_separated": true,
+    "controlled_sender_zero_typed": true,
+    "controlled_source_absent_typed": true,
+    "controlled_support_disjoint_typed": true,
+    "development_panel_outer_process_success": true,
+    "development_target_fresh_identity_unselected": true,
+    "development_target_historical755001_only": true,
+    "fresh760_and_fresh76900_reruns_zero": true,
+    "fresh_scientific_runs_zero": true,
+    "future_formal_identity_not_selected_by_preflight": true,
+    "future_formal_scale_remains32_exact192": true,
+    "historical_ingress_still_serialized_when_source_absent": true,
+    "historical_source_absence_valid": true,
+    "raw_runner_no_resume_or_rescue": true,
+    "raw_runner_performs_no_scientific_assessment": true,
+    "raw_runner_performs_no_zero_sparse_broad": true,
+    "raw_single_source_exact": true,
+    "shared_runtime_change_false": true,
+    "utility_fitness_selection_v7_hold": true,
+    "worker_atomic_partial_to_final": true,
+    "worker_exact192_complete": true,
+    "worker_f1_record_exact_v0759": true,
+    "worker_masks_bounded24": true,
+    "worker_observer_call_counts_exact": true,
+    "worker_post_quantization_join_exact": true,
+    "worker_runs_in_distinct_python_process": true,
+    "worker_stdout_nonempty_stderr_empty": true
+  },
+  "controlled_serialization": {
+    "raw32": {
+      "V7_authorized": false,
+      "canonical_sha256": "ae67e033a96234a60bb4f43169adc8d6b03622e73810ce56f1e56c938cb29fbd",
+      "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+      "identity_kind": "CONTROLLED_SERIALIZATION_ONLY",
+      "independent_unit_count": 32,
+      "ingress_event_count": 32,
+      "quantization_erased_address_overlap_seed_count": 6,
+      "quantized_payload_address_overlap_seed_count": 6,
+      "quantized_payload_nonzero_source_seed_count": 12,
+      "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-raw-v1",
+      "scientific_assessment_performed": false,
+      "seed_records": [
+        {
+          "events": [
+            {
+              "event_sha256": "353040c723196e3a0253de373d6f45ee9927211df15aeaf7984ae4b79eda9709",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000100,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [],
+              "receiver_entity_id": 700000100,
+              "receiver_subject_id": 600000100,
+              "receiver_token_address_mask": [],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991001,
+              "sender_float_address_overlap_mask": [],
+              "sender_float_nonzero_mask": [],
+              "source_action_event_id": 800000100,
+              "source_subject_id": 500000100,
+              "tick": 117
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "a6a88ee4042de3bcf1a07612f3ee635750313e9083c27e780c44a059d732f47b",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": false,
+          "same_packet_sender_float_address_overlap_any": false,
+          "same_packet_sender_float_nonzero_any": false,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991001,
+          "sender_float_address_overlap_event_count": 0,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": false,
+          "token_address_source_event_count": 0,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "4f428d30a988fb974fd43e33925f759e773b6bf8807b695146beae948236ff22",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000101,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [],
+              "receiver_entity_id": 700000101,
+              "receiver_subject_id": 600000101,
+              "receiver_token_address_mask": [
+                1
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991002,
+              "sender_float_address_overlap_mask": [],
+              "sender_float_nonzero_mask": [],
+              "source_action_event_id": 800000101,
+              "source_subject_id": 500000101,
+              "tick": 118
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "01ecb229e37c214a6d86894a14a75ebd28de06f536a15d64bbb9df1e7297e274",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": false,
+          "same_packet_sender_float_address_overlap_any": false,
+          "same_packet_sender_float_nonzero_any": false,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991002,
+          "sender_float_address_overlap_event_count": 0,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "fd1d3c464ce8886bb98752e1d2cffb77930ba7ac0f4af56d8687dd478cba0a12",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000102,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [
+                2
+              ],
+              "receiver_entity_id": 700000102,
+              "receiver_subject_id": 600000102,
+              "receiver_token_address_mask": [
+                3
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991003,
+              "sender_float_address_overlap_mask": [],
+              "sender_float_nonzero_mask": [
+                2
+              ],
+              "source_action_event_id": 800000102,
+              "source_subject_id": 500000102,
+              "tick": 119
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "4037989559682cb27e65d76479a6a3da521eb1a8e22ec5823b861c22454ea1bd",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": true,
+          "same_packet_sender_float_address_overlap_any": false,
+          "same_packet_sender_float_nonzero_any": true,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991003,
+          "sender_float_address_overlap_event_count": 0,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "eae132db5e8d04d4e3bea0639a2f0032852dd0b54aa60adf19bc939ad3cf3ece",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000103,
+              "quantization_lost_address_overlap_mask": [
+                4
+              ],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [],
+              "receiver_entity_id": 700000103,
+              "receiver_subject_id": 600000103,
+              "receiver_token_address_mask": [
+                4
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991004,
+              "sender_float_address_overlap_mask": [
+                4
+              ],
+              "sender_float_nonzero_mask": [
+                4
+              ],
+              "source_action_event_id": 800000103,
+              "source_subject_id": 500000103,
+              "tick": 120
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 1,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "9612e5739ac582e93fae20607cf0bd21647570e76d568d4d4c333f4d4b9b3db7",
+          "same_packet_quantization_erased_address_overlap_any": true,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": false,
+          "same_packet_sender_float_address_overlap_any": true,
+          "same_packet_sender_float_nonzero_any": true,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991004,
+          "sender_float_address_overlap_event_count": 1,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "7aea5344792c8fef8b15f2f865e47d79ed153852f8a4f2ddc19f63d28d00dd24",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000104,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [
+                5
+              ],
+              "quantized_payload_nonzero_mask": [
+                5
+              ],
+              "receiver_entity_id": 700000104,
+              "receiver_subject_id": 600000104,
+              "receiver_token_address_mask": [
+                5
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991005,
+              "sender_float_address_overlap_mask": [
+                5
+              ],
+              "sender_float_nonzero_mask": [
+                5
+              ],
+              "source_action_event_id": 800000104,
+              "source_subject_id": 500000104,
+              "tick": 121
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 1,
+          "record_sha256": "6292add0ba93dc8a48135149e0a7d9b64abba74157f6e2fbf0d79842eb0898b5",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": true,
+          "same_packet_quantized_payload_nonzero_any": true,
+          "same_packet_sender_float_address_overlap_any": true,
+          "same_packet_sender_float_nonzero_any": true,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991005,
+          "sender_float_address_overlap_event_count": 1,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "c8a9d6cc68094655705dc1aff3a38fceacfdc9eed329a57ea71d2b825b4059fb",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000105,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [],
+              "receiver_entity_id": 700000105,
+              "receiver_subject_id": 600000105,
+              "receiver_token_address_mask": [],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991006,
+              "sender_float_address_overlap_mask": [],
+              "sender_float_nonzero_mask": [],
+              "source_action_event_id": 800000105,
+              "source_subject_id": 500000105,
+              "tick": 122
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "e633ccb71f80ac51ce4188b6f03489506b5ad6255c804fd54c4de12c900e88a3",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": false,
+          "same_packet_sender_float_address_overlap_any": false,
+          "same_packet_sender_float_nonzero_any": false,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991006,
+          "sender_float_address_overlap_event_count": 0,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": false,
+          "token_address_source_event_count": 0,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "b0767edc1c3e387eb207adab9201499f470a8254f6e15ad23c799491a6768759",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000106,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [],
+              "receiver_entity_id": 700000106,
+              "receiver_subject_id": 600000106,
+              "receiver_token_address_mask": [
+                1
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991007,
+              "sender_float_address_overlap_mask": [],
+              "sender_float_nonzero_mask": [],
+              "source_action_event_id": 800000106,
+              "source_subject_id": 500000106,
+              "tick": 123
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "d9392987d95e1428a23f01001d06c939afcee68df8194457da46df3ee8871c63",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": false,
+          "same_packet_sender_float_address_overlap_any": false,
+          "same_packet_sender_float_nonzero_any": false,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991007,
+          "sender_float_address_overlap_event_count": 0,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "9c8fe8ffbc35565e91f551153666131443615559a74fb8829fc22a7682f02f3d",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000107,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [
+                2
+              ],
+              "receiver_entity_id": 700000107,
+              "receiver_subject_id": 600000107,
+              "receiver_token_address_mask": [
+                3
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991008,
+              "sender_float_address_overlap_mask": [],
+              "sender_float_nonzero_mask": [
+                2
+              ],
+              "source_action_event_id": 800000107,
+              "source_subject_id": 500000107,
+              "tick": 124
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "a739240fb8e30ce1409431cd8e164e571159e73b5b46f9d6910c995d678dea34",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": true,
+          "same_packet_sender_float_address_overlap_any": false,
+          "same_packet_sender_float_nonzero_any": true,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991008,
+          "sender_float_address_overlap_event_count": 0,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "c91fbddf2af2bb4a3377e329171acc4d8e84962cee0df8dd4aba619c0b93455d",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000108,
+              "quantization_lost_address_overlap_mask": [
+                4
+              ],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [],
+              "receiver_entity_id": 700000108,
+              "receiver_subject_id": 600000108,
+              "receiver_token_address_mask": [
+                4
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991009,
+              "sender_float_address_overlap_mask": [
+                4
+              ],
+              "sender_float_nonzero_mask": [
+                4
+              ],
+              "source_action_event_id": 800000108,
+              "source_subject_id": 500000108,
+              "tick": 125
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 1,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "f06bafa3ad1a63d48ae6c59b83093513a4eb8b918da4bf6d6b431375735c9318",
+          "same_packet_quantization_erased_address_overlap_any": true,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": false,
+          "same_packet_sender_float_address_overlap_any": true,
+          "same_packet_sender_float_nonzero_any": true,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991009,
+          "sender_float_address_overlap_event_count": 1,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "de2c264e50e30c0013c536d629135cb65f4494aba7d707c067090d7c079d4f83",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000109,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [
+                5
+              ],
+              "quantized_payload_nonzero_mask": [
+                5
+              ],
+              "receiver_entity_id": 700000109,
+              "receiver_subject_id": 600000109,
+              "receiver_token_address_mask": [
+                5
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991010,
+              "sender_float_address_overlap_mask": [
+                5
+              ],
+              "sender_float_nonzero_mask": [
+                5
+              ],
+              "source_action_event_id": 800000109,
+              "source_subject_id": 500000109,
+              "tick": 126
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 1,
+          "record_sha256": "0be06edd8be12ddead39c51f6a69aebf55806f9fce4d414c018d7d057c87fc2f",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": true,
+          "same_packet_quantized_payload_nonzero_any": true,
+          "same_packet_sender_float_address_overlap_any": true,
+          "same_packet_sender_float_nonzero_any": true,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991010,
+          "sender_float_address_overlap_event_count": 1,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "68017c130e839a75d3cc129a27c36738408778522eceb3279913303dbf149f94",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000110,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [],
+              "receiver_entity_id": 700000110,
+              "receiver_subject_id": 600000110,
+              "receiver_token_address_mask": [],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991011,
+              "sender_float_address_overlap_mask": [],
+              "sender_float_nonzero_mask": [],
+              "source_action_event_id": 800000110,
+              "source_subject_id": 500000110,
+              "tick": 127
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "75b8efccbd82f0a077ac7f18b07635c2f0c9921bab115f71e95c367502d0f367",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": false,
+          "same_packet_sender_float_address_overlap_any": false,
+          "same_packet_sender_float_nonzero_any": false,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991011,
+          "sender_float_address_overlap_event_count": 0,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": false,
+          "token_address_source_event_count": 0,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "d9e1e85f048e30b1aeca86fd6f06cf63a324c660cfe1a279fc5906f9e89e2344",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000111,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [],
+              "receiver_entity_id": 700000111,
+              "receiver_subject_id": 600000111,
+              "receiver_token_address_mask": [
+                1
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991012,
+              "sender_float_address_overlap_mask": [],
+              "sender_float_nonzero_mask": [],
+              "source_action_event_id": 800000111,
+              "source_subject_id": 500000111,
+              "tick": 128
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "ffcf1230d31a7a79ce94585082b475cc9c01a3d93d3a287131dde2ee585382c0",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": false,
+          "same_packet_sender_float_address_overlap_any": false,
+          "same_packet_sender_float_nonzero_any": false,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991012,
+          "sender_float_address_overlap_event_count": 0,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "7efa007853a85240f2f38170792fd26eb39789535b7bdde8af522def2355f23b",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000112,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [
+                2
+              ],
+              "receiver_entity_id": 700000112,
+              "receiver_subject_id": 600000112,
+              "receiver_token_address_mask": [
+                3
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991013,
+              "sender_float_address_overlap_mask": [],
+              "sender_float_nonzero_mask": [
+                2
+              ],
+              "source_action_event_id": 800000112,
+              "source_subject_id": 500000112,
+              "tick": 129
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "f9fd2a0d9b8f4cc773ec8e2cf1dc4a07cfceb38d00c10e9a5321c201cc207df9",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": true,
+          "same_packet_sender_float_address_overlap_any": false,
+          "same_packet_sender_float_nonzero_any": true,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991013,
+          "sender_float_address_overlap_event_count": 0,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "522f404c3cb1d963fe3c1f171056b592fe79a35558d5bfbab9f21bc801cffc6f",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000113,
+              "quantization_lost_address_overlap_mask": [
+                4
+              ],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [],
+              "receiver_entity_id": 700000113,
+              "receiver_subject_id": 600000113,
+              "receiver_token_address_mask": [
+                4
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991014,
+              "sender_float_address_overlap_mask": [
+                4
+              ],
+              "sender_float_nonzero_mask": [
+                4
+              ],
+              "source_action_event_id": 800000113,
+              "source_subject_id": 500000113,
+              "tick": 130
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 1,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "752298dbede2d4a5a8c8778ca90d7dc3645faa0f226a36607c1460aa75e9642f",
+          "same_packet_quantization_erased_address_overlap_any": true,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": false,
+          "same_packet_sender_float_address_overlap_any": true,
+          "same_packet_sender_float_nonzero_any": true,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991014,
+          "sender_float_address_overlap_event_count": 1,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "407a49236ac63b9e9b1697fe1697febdbc286e49f7d6d8c0505cf61f50299762",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000114,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [
+                5
+              ],
+              "quantized_payload_nonzero_mask": [
+                5
+              ],
+              "receiver_entity_id": 700000114,
+              "receiver_subject_id": 600000114,
+              "receiver_token_address_mask": [
+                5
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991015,
+              "sender_float_address_overlap_mask": [
+                5
+              ],
+              "sender_float_nonzero_mask": [
+                5
+              ],
+              "source_action_event_id": 800000114,
+              "source_subject_id": 500000114,
+              "tick": 131
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 1,
+          "record_sha256": "0cea35cafd8942fe9e0731991c8587ec00cc1d330a756cbb397e9ac77743408d",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": true,
+          "same_packet_quantized_payload_nonzero_any": true,
+          "same_packet_sender_float_address_overlap_any": true,
+          "same_packet_sender_float_nonzero_any": true,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991015,
+          "sender_float_address_overlap_event_count": 1,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "d34795e9dae0ac30391d143a183a6f853d513310a1dd13d3a1faa7423542621b",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000115,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [],
+              "receiver_entity_id": 700000115,
+              "receiver_subject_id": 600000115,
+              "receiver_token_address_mask": [],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991016,
+              "sender_float_address_overlap_mask": [],
+              "sender_float_nonzero_mask": [],
+              "source_action_event_id": 800000115,
+              "source_subject_id": 500000115,
+              "tick": 132
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "d980ce24d4dbc444f74d0e9be1731bad8fb229290e00bf6514373f8689ff9db7",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": false,
+          "same_packet_sender_float_address_overlap_any": false,
+          "same_packet_sender_float_nonzero_any": false,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991016,
+          "sender_float_address_overlap_event_count": 0,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": false,
+          "token_address_source_event_count": 0,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "a154e7c543cf20b1a8337a30b0c23c480be43d76b0b5c1aeb5a5b7fd0adf5270",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000116,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [],
+              "receiver_entity_id": 700000116,
+              "receiver_subject_id": 600000116,
+              "receiver_token_address_mask": [
+                1
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991017,
+              "sender_float_address_overlap_mask": [],
+              "sender_float_nonzero_mask": [],
+              "source_action_event_id": 800000116,
+              "source_subject_id": 500000116,
+              "tick": 133
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "145666e5a8b1f0575d8494198b316000569fac5919e24d4176d13e0bdfb4e15e",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": false,
+          "same_packet_sender_float_address_overlap_any": false,
+          "same_packet_sender_float_nonzero_any": false,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991017,
+          "sender_float_address_overlap_event_count": 0,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "dba0788750ea3f01cb9442ca7efb4cdae46302d5cb5ef7aa85a28579c90abd0d",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000117,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [
+                2
+              ],
+              "receiver_entity_id": 700000117,
+              "receiver_subject_id": 600000117,
+              "receiver_token_address_mask": [
+                3
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991018,
+              "sender_float_address_overlap_mask": [],
+              "sender_float_nonzero_mask": [
+                2
+              ],
+              "source_action_event_id": 800000117,
+              "source_subject_id": 500000117,
+              "tick": 134
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "9ec269a417d56b696ba3b017353f0b351e19417978fe7c4095fa2449bce08c9c",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": true,
+          "same_packet_sender_float_address_overlap_any": false,
+          "same_packet_sender_float_nonzero_any": true,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991018,
+          "sender_float_address_overlap_event_count": 0,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "eff0da0ba720ce79c7a9bb6a48cbf49707299c68fa2067e3f17bc6cd0ea65d89",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000118,
+              "quantization_lost_address_overlap_mask": [
+                4
+              ],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [],
+              "receiver_entity_id": 700000118,
+              "receiver_subject_id": 600000118,
+              "receiver_token_address_mask": [
+                4
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991019,
+              "sender_float_address_overlap_mask": [
+                4
+              ],
+              "sender_float_nonzero_mask": [
+                4
+              ],
+              "source_action_event_id": 800000118,
+              "source_subject_id": 500000118,
+              "tick": 135
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 1,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "55526db383be7b49e4c5e067265e4ac58c31d3cef6a63bedaea13eb74e0d65a9",
+          "same_packet_quantization_erased_address_overlap_any": true,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": false,
+          "same_packet_sender_float_address_overlap_any": true,
+          "same_packet_sender_float_nonzero_any": true,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991019,
+          "sender_float_address_overlap_event_count": 1,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "b0f773f1fe4e8767ad82c0c9bbddcbb5e4573a9421b3b950cbddbab6feba7764",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000119,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [
+                5
+              ],
+              "quantized_payload_nonzero_mask": [
+                5
+              ],
+              "receiver_entity_id": 700000119,
+              "receiver_subject_id": 600000119,
+              "receiver_token_address_mask": [
+                5
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991020,
+              "sender_float_address_overlap_mask": [
+                5
+              ],
+              "sender_float_nonzero_mask": [
+                5
+              ],
+              "source_action_event_id": 800000119,
+              "source_subject_id": 500000119,
+              "tick": 136
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 1,
+          "record_sha256": "ac2b81642ab119b8e9ed4d477ff0620e1d8755896f72840e6d70d0896bb609ea",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": true,
+          "same_packet_quantized_payload_nonzero_any": true,
+          "same_packet_sender_float_address_overlap_any": true,
+          "same_packet_sender_float_nonzero_any": true,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991020,
+          "sender_float_address_overlap_event_count": 1,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "56af10e1851601fac28cfff6bb57618308e715953bd0b4d6526ad25c5fcc116c",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000120,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [],
+              "receiver_entity_id": 700000120,
+              "receiver_subject_id": 600000120,
+              "receiver_token_address_mask": [],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991021,
+              "sender_float_address_overlap_mask": [],
+              "sender_float_nonzero_mask": [],
+              "source_action_event_id": 800000120,
+              "source_subject_id": 500000120,
+              "tick": 137
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "80572e03601f37d91e2e531b7f0ce1d012f6b6711330484839067cac35c57307",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": false,
+          "same_packet_sender_float_address_overlap_any": false,
+          "same_packet_sender_float_nonzero_any": false,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991021,
+          "sender_float_address_overlap_event_count": 0,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": false,
+          "token_address_source_event_count": 0,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "d039925b6d3a68982e9aedf2ada31453c19102e0b24f9c74a7692de9716c46e8",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000121,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [],
+              "receiver_entity_id": 700000121,
+              "receiver_subject_id": 600000121,
+              "receiver_token_address_mask": [
+                1
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991022,
+              "sender_float_address_overlap_mask": [],
+              "sender_float_nonzero_mask": [],
+              "source_action_event_id": 800000121,
+              "source_subject_id": 500000121,
+              "tick": 138
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "8434914c3946695ef84ad277853553e58a87ffa70b77f7f31711432d41a5fd8d",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": false,
+          "same_packet_sender_float_address_overlap_any": false,
+          "same_packet_sender_float_nonzero_any": false,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991022,
+          "sender_float_address_overlap_event_count": 0,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "166b29410b3a17308047d9d35b3dc116ec563ccebf6215c2cefc60ed94b3bc57",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000122,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [
+                2
+              ],
+              "receiver_entity_id": 700000122,
+              "receiver_subject_id": 600000122,
+              "receiver_token_address_mask": [
+                3
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991023,
+              "sender_float_address_overlap_mask": [],
+              "sender_float_nonzero_mask": [
+                2
+              ],
+              "source_action_event_id": 800000122,
+              "source_subject_id": 500000122,
+              "tick": 139
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "b1d796df12ae3d742eed8ebed5a80a5b292516adaa2c8a362d602de689f6497a",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": true,
+          "same_packet_sender_float_address_overlap_any": false,
+          "same_packet_sender_float_nonzero_any": true,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991023,
+          "sender_float_address_overlap_event_count": 0,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "f8c7352b59da3339eaf7388d94d4faf438ecdc3c02111bf7dfcd8019e74dab03",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000123,
+              "quantization_lost_address_overlap_mask": [
+                4
+              ],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [],
+              "receiver_entity_id": 700000123,
+              "receiver_subject_id": 600000123,
+              "receiver_token_address_mask": [
+                4
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991024,
+              "sender_float_address_overlap_mask": [
+                4
+              ],
+              "sender_float_nonzero_mask": [
+                4
+              ],
+              "source_action_event_id": 800000123,
+              "source_subject_id": 500000123,
+              "tick": 140
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 1,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "0966bc7a20f8cd6ec52c26d66deb3dbaaaa7be342c2bc25fa6899fd8d0460297",
+          "same_packet_quantization_erased_address_overlap_any": true,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": false,
+          "same_packet_sender_float_address_overlap_any": true,
+          "same_packet_sender_float_nonzero_any": true,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991024,
+          "sender_float_address_overlap_event_count": 1,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "1283e4cfaacdc44b7f85cbc16edff5c1c928e47fde929912761eb8b0a27cdd67",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000124,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [
+                5
+              ],
+              "quantized_payload_nonzero_mask": [
+                5
+              ],
+              "receiver_entity_id": 700000124,
+              "receiver_subject_id": 600000124,
+              "receiver_token_address_mask": [
+                5
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991025,
+              "sender_float_address_overlap_mask": [
+                5
+              ],
+              "sender_float_nonzero_mask": [
+                5
+              ],
+              "source_action_event_id": 800000124,
+              "source_subject_id": 500000124,
+              "tick": 141
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 1,
+          "record_sha256": "fcc23dddfa81b019c2b5d3768b98edb542d02d906ecbceabe0efe08d4107b932",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": true,
+          "same_packet_quantized_payload_nonzero_any": true,
+          "same_packet_sender_float_address_overlap_any": true,
+          "same_packet_sender_float_nonzero_any": true,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991025,
+          "sender_float_address_overlap_event_count": 1,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "f9a3bca912826834c9d5e3d35daafb82f6f0dd0fb080deb732c28ea0a28d89fc",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000125,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [],
+              "receiver_entity_id": 700000125,
+              "receiver_subject_id": 600000125,
+              "receiver_token_address_mask": [],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991026,
+              "sender_float_address_overlap_mask": [],
+              "sender_float_nonzero_mask": [],
+              "source_action_event_id": 800000125,
+              "source_subject_id": 500000125,
+              "tick": 142
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "215e033c84a609d3b898beb77f865171888deea84836a15ca04232a608c06ab3",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": false,
+          "same_packet_sender_float_address_overlap_any": false,
+          "same_packet_sender_float_nonzero_any": false,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991026,
+          "sender_float_address_overlap_event_count": 0,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": false,
+          "token_address_source_event_count": 0,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "14e536d5088d7f82dc7a0b05fa51c07eb39cc66e457363e59d55f6e904b283f9",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000126,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [],
+              "receiver_entity_id": 700000126,
+              "receiver_subject_id": 600000126,
+              "receiver_token_address_mask": [
+                1
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991027,
+              "sender_float_address_overlap_mask": [],
+              "sender_float_nonzero_mask": [],
+              "source_action_event_id": 800000126,
+              "source_subject_id": 500000126,
+              "tick": 143
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "7e20621c40767e6df507f83759585dac838dbe6c386e00ae2b7f1960ab1f5d02",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": false,
+          "same_packet_sender_float_address_overlap_any": false,
+          "same_packet_sender_float_nonzero_any": false,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991027,
+          "sender_float_address_overlap_event_count": 0,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "2434981e9d41820011945cc5a93bced857903fd141a2ab2b9fd1f864c228bcf8",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000127,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [
+                2
+              ],
+              "receiver_entity_id": 700000127,
+              "receiver_subject_id": 600000127,
+              "receiver_token_address_mask": [
+                3
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991028,
+              "sender_float_address_overlap_mask": [],
+              "sender_float_nonzero_mask": [
+                2
+              ],
+              "source_action_event_id": 800000127,
+              "source_subject_id": 500000127,
+              "tick": 144
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "561040c38eafe9c7a705f912fa98dd24b9549fd67167662b44915ffe88e4900f",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": true,
+          "same_packet_sender_float_address_overlap_any": false,
+          "same_packet_sender_float_nonzero_any": true,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991028,
+          "sender_float_address_overlap_event_count": 0,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "c465c535a8e9b6882548d0bf69b799d33beebe03fc27df86fe195ccc4becbd48",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000128,
+              "quantization_lost_address_overlap_mask": [
+                4
+              ],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [],
+              "receiver_entity_id": 700000128,
+              "receiver_subject_id": 600000128,
+              "receiver_token_address_mask": [
+                4
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991029,
+              "sender_float_address_overlap_mask": [
+                4
+              ],
+              "sender_float_nonzero_mask": [
+                4
+              ],
+              "source_action_event_id": 800000128,
+              "source_subject_id": 500000128,
+              "tick": 145
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 1,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "844191a26049f1a7d2aeb149b95af7638ff17261bf25d4ac3e9e93fa9bdc522e",
+          "same_packet_quantization_erased_address_overlap_any": true,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": false,
+          "same_packet_sender_float_address_overlap_any": true,
+          "same_packet_sender_float_nonzero_any": true,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991029,
+          "sender_float_address_overlap_event_count": 1,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "6fc67d539d8a981c7b748f7053af23ebf76c4dadb3d0953e672c16a490b7714f",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000129,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [
+                5
+              ],
+              "quantized_payload_nonzero_mask": [
+                5
+              ],
+              "receiver_entity_id": 700000129,
+              "receiver_subject_id": 600000129,
+              "receiver_token_address_mask": [
+                5
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991030,
+              "sender_float_address_overlap_mask": [
+                5
+              ],
+              "sender_float_nonzero_mask": [
+                5
+              ],
+              "source_action_event_id": 800000129,
+              "source_subject_id": 500000129,
+              "tick": 146
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 1,
+          "record_sha256": "94442e38a1a8b08c2264e30df9e43093fa5f1c27b1eaf48418560e89e466fdb0",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": true,
+          "same_packet_quantized_payload_nonzero_any": true,
+          "same_packet_sender_float_address_overlap_any": true,
+          "same_packet_sender_float_nonzero_any": true,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991030,
+          "sender_float_address_overlap_event_count": 1,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "bd5abcbaf5c2ec0a16629dcfb6133fc0189e2acafca9aca4fe9662223d670c11",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000130,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [],
+              "receiver_entity_id": 700000130,
+              "receiver_subject_id": 600000130,
+              "receiver_token_address_mask": [],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991031,
+              "sender_float_address_overlap_mask": [],
+              "sender_float_nonzero_mask": [],
+              "source_action_event_id": 800000130,
+              "source_subject_id": 500000130,
+              "tick": 147
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "db204ec71b3a83eb23b6146d7cce0b6fae69beab5f760cc32424aa93ad610fee",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": false,
+          "same_packet_sender_float_address_overlap_any": false,
+          "same_packet_sender_float_nonzero_any": false,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991031,
+          "sender_float_address_overlap_event_count": 0,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": false,
+          "token_address_source_event_count": 0,
+          "zero_sparse_broad_classification_performed": false
+        },
+        {
+          "events": [
+            {
+              "event_sha256": "ba83d43a9c07318d59439896f8e7dbe531f3b4347afb8fb07b1e262b491b7568",
+              "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+              "physical_signal_event_id": 900000131,
+              "quantization_lost_address_overlap_mask": [],
+              "quantized_payload_address_overlap_mask": [],
+              "quantized_payload_nonzero_mask": [],
+              "receiver_entity_id": 700000131,
+              "receiver_subject_id": 600000131,
+              "receiver_token_address_mask": [
+                1
+              ],
+              "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+              "seed": 991032,
+              "sender_float_address_overlap_mask": [],
+              "sender_float_nonzero_mask": [],
+              "source_action_event_id": 800000131,
+              "source_subject_id": 500000131,
+              "tick": 148
+            }
+          ],
+          "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+          "independent_unit_count": 1,
+          "ingress_event_count": 1,
+          "quantization_erased_address_overlap_event_count": 0,
+          "quantized_payload_address_overlap_event_count": 0,
+          "record_sha256": "9c447a0a54cdd2618ff5b9139365e3b75f6df92352f0ad1c9d6d49501958065a",
+          "same_packet_quantization_erased_address_overlap_any": false,
+          "same_packet_quantized_payload_address_overlap_any": false,
+          "same_packet_quantized_payload_nonzero_any": false,
+          "same_packet_sender_float_address_overlap_any": false,
+          "same_packet_sender_float_nonzero_any": false,
+          "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+          "scientific_assessment_performed": false,
+          "seed": 991032,
+          "sender_float_address_overlap_event_count": 0,
+          "stage_summary": {
+            "controlled_serialization_only": true
+          },
+          "token_address_ingress_any": true,
+          "token_address_source_event_count": 1,
+          "zero_sparse_broad_classification_performed": false
+        }
+      ],
+      "selection_qualification": false,
+      "sender_float_address_overlap_seed_count": 12,
+      "sender_float_nonzero_source_seed_count": 18,
+      "source_count": 32,
+      "target_sha256": "c1d8e9f594ba5589217ebc9a1badd2255130a9b1be8492db2d5e86ee4fe94ecf",
+      "token_address_source_event_count": 25,
+      "token_address_source_seed_count": 25,
+      "total_world_steps": 6144,
+      "world_steps_per_source": 192,
+      "zero_sparse_broad_classification_performed": false
+    },
+    "single_patterns": {
+      "quantization_erased": {
+        "events": [
+          {
+            "event_sha256": "8a9bffc1c6e4310e0c13abaf8923d9308ce8d6f58093f3caf774cd41d5a52377",
+            "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+            "physical_signal_event_id": 900000004,
+            "quantization_lost_address_overlap_mask": [
+              4
+            ],
+            "quantized_payload_address_overlap_mask": [],
+            "quantized_payload_nonzero_mask": [],
+            "receiver_entity_id": 700000004,
+            "receiver_subject_id": 600000004,
+            "receiver_token_address_mask": [
+              4
+            ],
+            "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+            "seed": 990004,
+            "sender_float_address_overlap_mask": [
+              4
+            ],
+            "sender_float_nonzero_mask": [
+              4
+            ],
+            "source_action_event_id": 800000004,
+            "source_subject_id": 500000004,
+            "tick": 21
+          }
+        ],
+        "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+        "independent_unit_count": 1,
+        "ingress_event_count": 1,
+        "quantization_erased_address_overlap_event_count": 1,
+        "quantized_payload_address_overlap_event_count": 0,
+        "record_sha256": "e6a82a68c85202ce5b30dbfd8cc918ca31473d48e1ea3c1b13b74660fec1db0e",
+        "same_packet_quantization_erased_address_overlap_any": true,
+        "same_packet_quantized_payload_address_overlap_any": false,
+        "same_packet_quantized_payload_nonzero_any": false,
+        "same_packet_sender_float_address_overlap_any": true,
+        "same_packet_sender_float_nonzero_any": true,
+        "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+        "scientific_assessment_performed": false,
+        "seed": 990004,
+        "sender_float_address_overlap_event_count": 1,
+        "stage_summary": {
+          "controlled_serialization_only": true
+        },
+        "token_address_ingress_any": true,
+        "token_address_source_event_count": 1,
+        "zero_sparse_broad_classification_performed": false
+      },
+      "quantized_overlap": {
+        "events": [
+          {
+            "event_sha256": "721e8057473cad453412faef0139eda0a01ada65ea3cf68a1f73a05fccf2922b",
+            "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+            "physical_signal_event_id": 900000005,
+            "quantization_lost_address_overlap_mask": [],
+            "quantized_payload_address_overlap_mask": [
+              5
+            ],
+            "quantized_payload_nonzero_mask": [
+              5
+            ],
+            "receiver_entity_id": 700000005,
+            "receiver_subject_id": 600000005,
+            "receiver_token_address_mask": [
+              5
+            ],
+            "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+            "seed": 990005,
+            "sender_float_address_overlap_mask": [
+              5
+            ],
+            "sender_float_nonzero_mask": [
+              5
+            ],
+            "source_action_event_id": 800000005,
+            "source_subject_id": 500000005,
+            "tick": 22
+          }
+        ],
+        "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+        "independent_unit_count": 1,
+        "ingress_event_count": 1,
+        "quantization_erased_address_overlap_event_count": 0,
+        "quantized_payload_address_overlap_event_count": 1,
+        "record_sha256": "feb8757ee1aefa5f217d23e72578c34d369bd958915f6f6f1b3f3fcab63daf9b",
+        "same_packet_quantization_erased_address_overlap_any": false,
+        "same_packet_quantized_payload_address_overlap_any": true,
+        "same_packet_quantized_payload_nonzero_any": true,
+        "same_packet_sender_float_address_overlap_any": true,
+        "same_packet_sender_float_nonzero_any": true,
+        "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+        "scientific_assessment_performed": false,
+        "seed": 990005,
+        "sender_float_address_overlap_event_count": 1,
+        "stage_summary": {
+          "controlled_serialization_only": true
+        },
+        "token_address_ingress_any": true,
+        "token_address_source_event_count": 1,
+        "zero_sparse_broad_classification_performed": false
+      },
+      "sender_zero": {
+        "events": [
+          {
+            "event_sha256": "8fc45ca34c85dfde02e5f695ccbf25c4412829c8c0a88f2b651228dc1ef8bc6a",
+            "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+            "physical_signal_event_id": 900000002,
+            "quantization_lost_address_overlap_mask": [],
+            "quantized_payload_address_overlap_mask": [],
+            "quantized_payload_nonzero_mask": [],
+            "receiver_entity_id": 700000002,
+            "receiver_subject_id": 600000002,
+            "receiver_token_address_mask": [
+              1
+            ],
+            "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+            "seed": 990002,
+            "sender_float_address_overlap_mask": [],
+            "sender_float_nonzero_mask": [],
+            "source_action_event_id": 800000002,
+            "source_subject_id": 500000002,
+            "tick": 19
+          }
+        ],
+        "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+        "independent_unit_count": 1,
+        "ingress_event_count": 1,
+        "quantization_erased_address_overlap_event_count": 0,
+        "quantized_payload_address_overlap_event_count": 0,
+        "record_sha256": "e2bd7573a704c306811e74c503909466abca1535ed70d77ecc16ca9c003dc530",
+        "same_packet_quantization_erased_address_overlap_any": false,
+        "same_packet_quantized_payload_address_overlap_any": false,
+        "same_packet_quantized_payload_nonzero_any": false,
+        "same_packet_sender_float_address_overlap_any": false,
+        "same_packet_sender_float_nonzero_any": false,
+        "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+        "scientific_assessment_performed": false,
+        "seed": 990002,
+        "sender_float_address_overlap_event_count": 0,
+        "stage_summary": {
+          "controlled_serialization_only": true
+        },
+        "token_address_ingress_any": true,
+        "token_address_source_event_count": 1,
+        "zero_sparse_broad_classification_performed": false
+      },
+      "source_absent": {
+        "events": [
+          {
+            "event_sha256": "2958850d099aae8f0df5100bebece1380f033cbc7c760ca1e132a44cabd5b4fe",
+            "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+            "physical_signal_event_id": 900000001,
+            "quantization_lost_address_overlap_mask": [],
+            "quantized_payload_address_overlap_mask": [],
+            "quantized_payload_nonzero_mask": [],
+            "receiver_entity_id": 700000001,
+            "receiver_subject_id": 600000001,
+            "receiver_token_address_mask": [],
+            "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+            "seed": 990001,
+            "sender_float_address_overlap_mask": [],
+            "sender_float_nonzero_mask": [],
+            "source_action_event_id": 800000001,
+            "source_subject_id": 500000001,
+            "tick": 18
+          }
+        ],
+        "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+        "independent_unit_count": 1,
+        "ingress_event_count": 1,
+        "quantization_erased_address_overlap_event_count": 0,
+        "quantized_payload_address_overlap_event_count": 0,
+        "record_sha256": "58e5ce1bf2bb04f7a4b2f6eb66e1597d08243309a578e702ef1da6d6b5d88e87",
+        "same_packet_quantization_erased_address_overlap_any": false,
+        "same_packet_quantized_payload_address_overlap_any": false,
+        "same_packet_quantized_payload_nonzero_any": false,
+        "same_packet_sender_float_address_overlap_any": false,
+        "same_packet_sender_float_nonzero_any": false,
+        "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+        "scientific_assessment_performed": false,
+        "seed": 990001,
+        "sender_float_address_overlap_event_count": 0,
+        "stage_summary": {
+          "controlled_serialization_only": true
+        },
+        "token_address_ingress_any": false,
+        "token_address_source_event_count": 0,
+        "zero_sparse_broad_classification_performed": false
+      },
+      "support_disjoint": {
+        "events": [
+          {
+            "event_sha256": "2bced92b825660f6c369a11716dcd94deddbff4132e776a10723224c88ecde29",
+            "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+            "physical_signal_event_id": 900000003,
+            "quantization_lost_address_overlap_mask": [],
+            "quantized_payload_address_overlap_mask": [],
+            "quantized_payload_nonzero_mask": [
+              2
+            ],
+            "receiver_entity_id": 700000003,
+            "receiver_subject_id": 600000003,
+            "receiver_token_address_mask": [
+              3
+            ],
+            "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-event-v1",
+            "seed": 990003,
+            "sender_float_address_overlap_mask": [],
+            "sender_float_nonzero_mask": [
+              2
+            ],
+            "source_action_event_id": 800000003,
+            "source_subject_id": 500000003,
+            "tick": 20
+          }
+        ],
+        "fixture_kind": "CONTROLLED_SERIALIZATION_ONLY",
+        "independent_unit_count": 1,
+        "ingress_event_count": 1,
+        "quantization_erased_address_overlap_event_count": 0,
+        "quantized_payload_address_overlap_event_count": 0,
+        "record_sha256": "fd6d216876aa7716cd0b7afd559d5f1c2f8b63f28b795ee0a5e9687464053b65",
+        "same_packet_quantization_erased_address_overlap_any": false,
+        "same_packet_quantized_payload_address_overlap_any": false,
+        "same_packet_quantized_payload_nonzero_any": true,
+        "same_packet_sender_float_address_overlap_any": false,
+        "same_packet_sender_float_nonzero_any": true,
+        "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-seed-v1",
+        "scientific_assessment_performed": false,
+        "seed": 990003,
+        "sender_float_address_overlap_event_count": 0,
+        "stage_summary": {
+          "controlled_serialization_only": true
+        },
+        "token_address_ingress_any": true,
+        "token_address_source_event_count": 1,
+        "zero_sparse_broad_classification_performed": false
+      }
+    }
+  },
+  "development_seed": 755001,
+  "development_seed_is_historical_nonfresh": true,
+  "development_target_contract": {
+    "fixture_kind": "NATURAL_F1",
+    "fresh_identity_selected": false,
+    "identity_kind": "HISTORICAL_NONFRESH_DEVELOPMENT",
+    "phase_steps_per_source": 192,
+    "source_count": 1,
+    "source_identity_sha256": "53aaacff8e667919d3c189a86e365a8e9553d02a9cd69844d9eb7dd56f266400"
+  },
+  "development_worker": {
+    "distinct_python_worker_verified": true,
+    "f1_record_sha256": "1cf3810b89621be5432a03406308b29c373744102bbac252c089f629fd1c219c",
+    "ingress_event_count": 9,
+    "stage_summary": {
+      "delivered_packet_count": 10,
+      "delivered_payload_matches_frozen_by_source_action_count": 10,
+      "delivered_quantized_nonzero_packet_count": 4,
+      "frozen_packet_count": 36,
+      "frozen_quantized_nonzero_coordinate_count": 16,
+      "frozen_quantized_nonzero_packet_count": 13,
+      "graph_ingress_record_count": 9,
+      "graph_payload_matches_ingress_by_physical_event_count": 9,
+      "graph_records_with_payload_address_overlap": 0,
+      "graph_records_with_token_address": 0,
+      "ingress_packet_count": 9,
+      "ingress_payload_matches_delivery_by_physical_event_count": 9,
+      "ingress_quantized_nonzero_packet_count": 4,
+      "packets_with_any_quantization_lost_nonzero_coordinate": 7,
+      "quantization_lost_nonzero_coordinate_count": 10,
+      "sender_float_nonzero_coordinate_count": 26,
+      "sender_float_nonzero_packet_count": 18,
+      "sender_nonzero_but_frozen_fully_zero_packet_count": 5,
+      "unique_delivery_physical_event_ids": 10,
+      "unique_freeze_source_action_ids": 36,
+      "unique_graph_physical_event_ids": 9,
+      "unique_ingress_physical_event_ids": 9
+    },
+    "stderr_empty": true,
+    "stdout_nonempty": true,
+    "token_address_ingress_any": false,
+    "token_address_source_event_count": 0,
+    "world_steps": 192
+  },
+  "fitness_effect_qualified": false,
+  "fresh_identity_selected": false,
+  "fresh_scientific_runs": 0,
+  "future_formal_maximum_world_steps": 6144,
+  "future_formal_source_count": 32,
+  "natural_overlap_prevalence_qualified": false,
+  "new_mechanism_admitted": false,
+  "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PREREGISTRATION",
+  "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-panel-pipeline-preflight-v1",
+  "selection_qualification": false,
+  "shared_runtime_change": false,
+  "simulation_runs": 1,
+  "simulation_step_calls": 192,
+  "utility_qualified": false
+}

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_INFORMATION_VALUE",
+  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PIPELINE",
   "next_experiment_ids": [
-    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PIPELINE"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PREREGISTRATION"
   ],
   "experiments": [
     {
@@ -47672,16 +47672,17 @@
     {
       "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PIPELINE",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_FUTURE_JOINT_OVERLAP_PANEL_PIPELINE_PREFLIGHT",
+      "status": "COMPLETE_TARGET_DRIVEN_PROCESS_ISOLATED_ATOMIC_RAW_PIPELINE_30_OF_30_PREREGISTRATION_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically validate the future process-isolated exact192 joint sender/quantization/receiver-address overlap raw worker and serialization before any fresh identity selection.",
       "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_INFORMATION_VALUE",
-      "source_doc": "docs/迭代/v0.774_natural_horizontal_token_payload_address_overlap_information_value_source-first审查.md",
+      "source_doc": "docs/迭代/v0.775_natural_horizontal_token_payload_address_overlap_panel_pipeline机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.775_natural_horizontal_token_payload_address_overlap_panel_pipeline机械预检.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_panel_pipeline_preflight_v1/preflight.json",
         "docs/迭代/v0.774_natural_horizontal_token_payload_address_overlap_information_value_source-first审查.md",
-        "studies/knowledge_natural_horizontal_token_payload_address_overlap_information_value_review_v1/review.json",
-        "studies/knowledge_natural_horizontal_token_payload_address_overlap_observer_preflight_v1/preflight.py"
+        "docs/迭代/v0.773_natural_horizontal_token_payload_address_overlap_observer机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -47693,15 +47694,79 @@
         "No shared runtime change, utility/fitness/Selection/V7."
       ],
       "protocol": {
+        "preflight_canonical_sha256": "00e45b3458efb14d75fafafad099e643876e8b57cbb97ed73cf947715a40939b",
+        "mechanical_contract_passed": 30,
+        "mechanical_contract_total": 30,
+        "development_seed": 755001,
+        "development_world_steps": 192,
+        "development_f1_record_sha256": "1cf3810b89621be5432a03406308b29c373744102bbac252c089f629fd1c219c",
+        "development_ingress_event_count": 9,
+        "development_token_address_source_event_count": 0,
+        "development_source_absent_typed": true,
+        "process_isolated_worker": true,
+        "atomic_partial_to_final": true,
+        "bounded_token_coordinate_masks": 24,
+        "repo_relative_source_identity": true,
+        "controlled_all32_raw_schema_validated": true,
+        "raw_classification_forbidden": true,
+        "future_formal_source_count": 32,
+        "future_formal_maximum_world_steps": 6144,
+        "fresh_identity_selected": false,
+        "simulation_runs": 1,
+        "simulation_step_calls": 192,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-INFORMATION-VALUE-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-PIPELINE-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Actual target-driven future runner path passes30/30 on historical755001: outer panel launches an independent Python worker, exact192 preserves frozen F1 identity, post-quantization packet joins remain exact, bounded24 sender/quantized/address masks serialize through atomic partial-to-final and raw closeout, and source absence is valid with9 ingress events but0 token-address sources. Schema-separated controlled records validate all32 aggregation only. No future fresh identity is selected and raw owns no ZERO/SPARSE/BROAD classification.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PREREGISTRATION"
+      ]
+    },
+    {
+      "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PREREGISTRATION",
+      "type": "PREREGISTRATION_REVIEW",
+      "status": "PENDING_JOINT_OVERLAP_PANEL_PREREGISTRATION_REVIEW_BEFORE_FRESH_IDENTITY",
+      "evidence_class": "PREREGISTRATION_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Freeze the future all32 exact192 joint sender/quantization/receiver-address estimands, source gate, attribution reporting, freshness audit and independent assessment order before any fresh identity selection or target freeze.",
+      "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PIPELINE",
+      "source_doc": "docs/迭代/v0.775_natural_horizontal_token_payload_address_overlap_panel_pipeline机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.775_natural_horizontal_token_payload_address_overlap_panel_pipeline机械预检.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_panel_pipeline_preflight_v1/preflight.json",
+        "docs/迭代/v0.774_natural_horizontal_token_payload_address_overlap_information_value_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation preregistration review only; no fresh identity selection or execution yet.",
+        "Freeze all32 independent seed units, exact192 horizon and source gate before any candidate-family audit.",
+        "Source support <8/32 must withhold overlap breadth; event multiplicity is never independent n.",
+        "Keep sender-zero, support-disjoint, quantization-erased and quantized-overlap facts distinguishable without turning them into semantic labels.",
+        "Raw closeout and independent scientific assessment remain separate owners.",
+        "No consumed fresh760/fresh76900 rerun, seed replacement, horizon/source-pool extension, run-until-positive, forced token/address or parameter rescue.",
+        "Utility, semantic correctness, fitness, Selection and V7 remain HOLD."
+      ],
+      "protocol": {
+        "future_source_count": 32,
+        "phase_steps_per_source": 192,
+        "maximum_world_steps": 6144,
+        "breadth_floor": 8,
+        "fresh_identity_selected": false,
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-INFORMATION-VALUE-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-PIPELINE-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending historical development pipeline preflight; fresh identity remains unselected.",
+      "result_summary": "Pending zero-Simulation preregistration review; actual runner is mechanically qualified but no fresh family/seed identities are selected.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
