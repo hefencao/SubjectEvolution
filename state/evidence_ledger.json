@@ -27672,6 +27672,46 @@
         "EVID-SUBJECT-KNOWLEDGE-U0-NONZERO-THOUGHT-TOKEN-INTERNAL-DRIVE-OBSERVER"
       ],
       "claim_boundary": "Route/information-value evidence only. It closes further Knowledge source-health sampling and returns the unresolved drive/address composition problem to generic post-86D cognition; no mechanism or production default is authorized."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-COMPOSITIONAL-DRIVE-EVOLVABILITY-BOUNDARY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "CAPACITY_HARD_GAP_NOT_IDENTIFIED_INNOVATION_DRIVE_SPARSE_SELECTION_GRADIENT_UNQUALIFIED",
+      "source_doc": "docs/迭代/v0.796_post86d_generic_subjectvm_compositional_drive_evolvability_boundary_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "d4224d373a470c2b2ed73fc84069048bce007c453eb09d795dad3e4ad516431e",
+        "review_file_sha256": "41fe62a1c4f59b3d1e5f9d5c215633866d9c5c0c799d58a3f588ede18fa70fcd",
+        "review_source_sha256": "a8a685bb9affb0abae31b1d32cd7ee327452c1e161b277d93b7c57005155a5e0",
+        "source_fact_passed": 18,
+        "source_fact_total": 18,
+        "review_contract_passed": 15,
+        "review_contract_total": 15,
+        "representation_hard_capacity_gap_identified": false,
+        "graph_multi_input_composition_possible_via_nodes_edges": true,
+        "innovation_drive_alignment_sparse_supported": true,
+        "innovation_mechanism_missing_identified": false,
+        "stable_general_positive_selection_gradient_supported": false,
+        "context_dependent_structure_environment_effect_supported": true,
+        "u0_input_width": 86,
+        "u0_trace_width": 24,
+        "u0_nglk": false,
+        "u0_genome_organization": false,
+        "one_birth_same_host_input_trace_sparse_planning": 0.0005011724137931035,
+        "planning_is_formal_incidence": false,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_OBSERVER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.796_post86d_generic_subjectvm_compositional_drive_evolvability_boundary_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_compositional_drive_evolvability_boundary_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-U0-INTERNAL-DRIVE-ROUTE-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation source/authority evidence only. It separates capacity, innovation geometry and selection uncertainty. The one-birth IID number is planning-only, not natural prevalence. It does not authorize NGLK/factorized prior/bias-retention/GenomeOrganization/new binder, fresh science, fitness/Selection or V7."
     }
   ]
 }

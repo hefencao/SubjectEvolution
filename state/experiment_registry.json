@@ -2,7 +2,7 @@
   "format_version": 1,
   "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_OBSERVER"
   ],
   "experiments": [
     {
@@ -49023,18 +49023,18 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_POST86D_GENERIC_COMPOSITION_EVOLVABILITY_BOUNDARY_REVIEW",
+      "status": "COMPLETE_CAPACITY_HARD_GAP_NOT_IDENTIFIED_INNOVATION_SPARSE_SELECTION_UNQUALIFIED_OBSERVER_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Reassess the current post-86D generic SubjectVM representation/drive/innovation boundary after Knowledge U0 exposed flat-address mismatch, separating existing substrates from true missing general capability before new engineering or experiment.",
       "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_ATTRIBUTION",
-      "source_doc": "docs/迭代/v0.795_u0_internal_drive_information_value_and_route_source-first重审.md",
+      "source_doc": "docs/迭代/v0.796_post86d_generic_subjectvm_compositional_drive_evolvability_boundary_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.796_post86d_generic_subjectvm_compositional_drive_evolvability_boundary_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_compositional_drive_evolvability_boundary_review_v1/review.json",
         "docs/迭代/v0.795_u0_internal_drive_information_value_and_route_source-first重审.md",
-        "studies/knowledge_u0_internal_drive_information_value_route_review_v1/review.json",
         "docs/迭代/v0.603_generic_subject_vm_unassisted_architecture_authority_source-first审查.md",
-        "docs/迭代/v0.604_generic_subject_vm_semantic_ingress_capacity_and_horizontal_knowledge_realign_source-first审查.md",
-        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md"
+        "docs/迭代/v0.465_production_f1_intervention_debt_substrate_gradient_scale_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -49047,16 +49047,80 @@
         "No fresh, shared runtime change, utility, fitness, Selection or V7 in this review."
       ],
       "protocol": {
-        "simulation_runs": 0,
+        "review_canonical_sha256": "d4224d373a470c2b2ed73fc84069048bce007c453eb09d795dad3e4ad516431e",
+        "review_file_sha256": "41fe62a1c4f59b3d1e5f9d5c215633866d9c5c0c799d58a3f588ede18fa70fcd",
+        "review_source_sha256": "a8a685bb9affb0abae31b1d32cd7ee327452c1e161b277d93b7c57005155a5e0",
+        "source_fact_passed": 18,
+        "source_fact_total": 18,
+        "review_contract_passed": 15,
+        "review_contract_total": 15,
+        "representation_hard_capacity_gap_identified": false,
+        "innovation_drive_alignment_sparse_supported": true,
+        "innovation_mechanism_missing_identified": false,
+        "stable_general_positive_selection_gradient_supported": false,
+        "ordinary_u0_input_width": 86,
+        "trace_width": 24,
+        "max_expressed_nodes": 8,
+        "max_expressed_edges": 8,
+        "knowledge_enabled": false,
+        "nglk_enabled": false,
+        "genome_organization_enabled": false,
         "fresh_scientific_runs": 0,
+        "simulation_runs": 0,
         "shared_runtime_change": false,
         "new_mechanism_admitted": false
       },
       "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-U0-INTERNAL-DRIVE-ROUTE-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-COMPOSITIONAL-DRIVE-EVOLVABILITY-BOUNDARY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation post-86D source review passes18/18 facts and15/15 contracts. Production nodes already compose direct input, recall, feedback and incoming-edge contributions in one accumulator, so a hard representation-capacity gap is not identified. U0 legacy-flat addressing plus independent input/trace host draws and the v0.794 zero-selected-input trace host support sparse innovation/drive alignment, but the missing-mechanism conclusion is not identified. v0.465 independently keeps stable general positive cognition selection gradient unqualified with context-dependent sign, so sparse supply cannot be uniquely attributed to mutation/development. Next observe all-birth formation→actual drive→retention/transmission in ordinary86D Knowledge-OFF U0 before any mechanism or selection treatment.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_OBSERVER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_OBSERVER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_NONFRESH_86D_FORMATION_DRIVE_RETENTION_OBSERVER_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically qualify a passive ordinary86D Knowledge-OFF U0 observer that separates all-birth structural formation, first-activation actual drive/nonzero trace, fixed-boundary survival/reproduction opportunity, and whole-node transmission before any selection-gradient contrast.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.796_post86d_generic_subjectvm_compositional_drive_evolvability_boundary_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.796_post86d_generic_subjectvm_compositional_drive_evolvability_boundary_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_compositional_drive_evolvability_boundary_review_v1/review.json",
+        "docs/迭代/v0.794_u0_nonzero_ThoughtToken_internal_drive_observer机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Use fixed nonfresh development identity only; no fresh family.",
+        "Knowledge OFF, NGLK OFF, GenomeOrganization OFF, legacy-flat input schema; do not activate factorized prior, bias, retention or period to create positives.",
+        "F0 denominator is every accepted birth; never preselect trace-bearing or driven entities.",
+        "Use existing birth commit and production activation contribution-trace seams; observer must not write graph/world state or duplicate owner calls.",
+        "Keep formation F0-F3, dynamic drive D0-D3 and retention/transmission R0-R2 typed separately.",
+        "Selection treatment/fitness qualification is out of scope; low retention is only a lifecycle/selection candidate until a later causal contrast.",
+        "Require baseline/observer checkpoint parity before any development prevalence or future information-value decision."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "fresh_identity_selected": false,
+        "selection_treatment_selected": false,
+        "knowledge_enabled": false,
+        "nglk_enabled": false,
+        "genome_organization_enabled": false,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-COMPOSITIONAL-DRIVE-EVOLVABILITY-BOUNDARY-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-U0-INTERNAL-DRIVE-ROUTE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation post-86D generic composition/evolvability boundary review.",
+      "result_summary": "Pending fixed-nonfresh mechanical observer preflight; no prevalence or selection claim yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

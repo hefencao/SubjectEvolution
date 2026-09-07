@@ -1,0 +1,164 @@
+{
+  "V7_authorized": false,
+  "canonical_sha256": "d4224d373a470c2b2ed73fc84069048bce007c453eb09d795dad3e4ad516431e",
+  "capacity_review": {
+    "graph_multi_input_composition_possible_via_nodes_edges": true,
+    "max_expressed_edges": 8,
+    "max_expressed_nodes": 8,
+    "node_accumulator_adds_direct_input": true,
+    "node_accumulator_adds_edges": true,
+    "node_accumulator_adds_feedback": true,
+    "node_accumulator_adds_recall": true,
+    "node_accumulator_starts_from_bias": true,
+    "node_has_one_direct_input_address": true,
+    "ordinary_input_width": 86,
+    "representation_hard_capacity_gap_identified": false,
+    "trace_width": 24
+  },
+  "classification": "REPRESENTATION_HARD_CAPACITY_GAP_NOT_IDENTIFIED_INNOVATION_DRIVE_ALIGNMENT_SPARSE_GENERAL_SELECTION_GRADIENT_UNQUALIFIED_FORMATION_DRIVE_RETENTION_OBSERVER_NEXT",
+  "fresh_scientific_runs": 0,
+  "heredity_review": {
+    "genome_organization_default_admission": false,
+    "new_linkage_duplication_owner_admitted": false,
+    "new_whole_node_gene_needed": false,
+    "nglk_default_admission": false,
+    "v0603_existing_empty_founder_genesis": true,
+    "v0603_whole_edge_heredity_exists": true,
+    "v0603_whole_node_heredity_exists": true
+  },
+  "innovation_review": {
+    "edge_expression_probability": 0.65,
+    "edge_routing_probability": 0.65,
+    "feedback_plasticity_enabled": true,
+    "genome_organization_enabled": false,
+    "independent_input_trace_host_draws_when_nglk_off": true,
+    "innovation_drive_alignment_sparse_supported": true,
+    "innovation_mechanism_missing_identified": false,
+    "input_host_draw_stream": 91,
+    "nglk_enabled": false,
+    "node_bias_probability": 0.0,
+    "node_expression_probability": 0.65,
+    "node_input_probability": 0.65,
+    "node_input_schema": "legacy-flat-v1",
+    "node_output_probability": 0.65,
+    "node_period_probability": 0.0,
+    "node_retention_probability": 0.0,
+    "node_trace_probability": 0.65,
+    "one_birth_same_host_input_trace_planning_range": {
+      "eight_expressed_hosts_sparse": 0.0005281250000000001,
+      "eight_hosts_and_non_disabled_input_trace": 0.0005011724137931035,
+      "formal_incidence_authority": false,
+      "note": "one-step IID planning only; inherited accumulation and ecology make it non-prevalence",
+      "one_expressed_host_upper": 0.0042250000000000005
+    },
+    "topology_owner_probability": 0.01,
+    "trace_host_draw_stream": 601,
+    "v0794_node_value_nonzero": 0,
+    "v0794_one_trace_host": true,
+    "v0794_records_with_other_nonzero_row_input": 150,
+    "v0794_selected_input_nonzero": 0,
+    "v0794_trace_records": 150
+  },
+  "new_mechanism_admitted": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_OBSERVER",
+  "next_observer_contract": {
+    "bias_retention_period_promotion": false,
+    "fresh_identity_needed_for_preflight": false,
+    "genome_organization_enabled": false,
+    "interpretation_rules": {
+      "D3_present_R_low": "lifecycle/selection retention becomes a live explanation, but still requires causal contrast",
+      "F2_low": "innovation/formation supply is limiting; no selection claim",
+      "F2_present_D1_low": "address/drive coactivation geometry is limiting",
+      "R2_present": "formation and transmission supply exist; only then review a true selection-gradient discriminator"
+    },
+    "knowledge_enabled": false,
+    "layers": {
+      "D0_row_opportunity": "at first ordinary activation, trace-host row has any nonzero external/context input",
+      "D1_selected_drive": "selected direct input value or incoming-edge contribution nonzero",
+      "D2_node_value": "trace host node value nonzero",
+      "D3_trace_output": "trace contribution/ThoughtToken nonzero",
+      "F0_birth": "all accepted births; unconditional denominator",
+      "F1_graph": "child has >=1 expressed node",
+      "F2_trace_affordance": "child has >=1 expressed nonzero-gated trace node",
+      "F3_drive_structure": "trace host has active direct input and/or valid incoming expressed edge",
+      "R0_survival": "same entity/locus persists to a fixed prospective age boundary",
+      "R1_reproduction_opportunity": "same entity reaches ordinary REPRODUCE eligibility/attempt",
+      "R2_transmission": "accepted child inherits the same whole-node trace/input structural locus"
+    },
+    "nglk_enabled": false,
+    "profile": "ORDINARY_86D_KNOWLEDGE_OFF_U0",
+    "schema_factorized_input_prior_enabled": false,
+    "selection_treatment_in_this_next_step": false
+  },
+  "review_contract_passed": 15,
+  "review_contract_total": 15,
+  "review_contracts": {
+    "formation_and_retention_are_separate_layers": true,
+    "future_selection_contrast_requires_D3_supply": true,
+    "innovation_geometry_not_equated_to_missing_owner": true,
+    "knowledge_source_health_not_reopened": true,
+    "next_preflight_is_86d_knowledge_off": true,
+    "no_bias_retention_period_promotion": true,
+    "no_factorized_prior_promotion": true,
+    "no_fresh": true,
+    "no_genome_organization_promotion": true,
+    "no_new_binder_or_semantic_port": true,
+    "no_nglk_promotion": true,
+    "representation_capacity_not_declared_insufficient": true,
+    "selection_gradient_not_assumed_positive": true,
+    "selection_v7_hold": true,
+    "zero_simulation_source_review": true
+  },
+  "schema": "se-cognition-subject-vm-post86d-compositional-drive-evolvability-boundary-review-v1",
+  "scientific_conclusion": "Current post-86D U0 does not show a hard representation-capacity failure: direct input, recall, feedback and incoming edges compose in the same node accumulator and bounded multi-node/edge structure exists. The active evidence instead supports sparse innovation/drive alignment: input and trace choose independent hosts under NGLK-off, legacy-flat addressing is role-neutral but sparse, and v0.794 observed a trace host selecting a zero input while many other row inputs were nonzero. However, a stable general positive cognition selection gradient has not been qualified and context-dependent sign is supported. Therefore sparse natural supply cannot yet be attributed uniquely to mutation/development. Observe formation->drive->retention in ordinary86D Knowledge-OFF U0 before any mechanism or true selection-gradient treatment.",
+  "selection_qualification": false,
+  "selection_review": {
+    "interpretation": "A sparse U0 phenotype cannot by itself distinguish slow innovation from failure of ordinary ecology to retain formed partial capability. Existing evidence does not qualify a stable general cognition selection gradient.",
+    "selection_qualification": false,
+    "v0465_context_dependent_structure_environment_effect_supported": true,
+    "v0465_stable_general_positive_selection_gradient_supported": false
+  },
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_fact_passed": 18,
+  "source_fact_total": 18,
+  "source_facts": {
+    "activation_composes_direct_and_edge_drive": true,
+    "activation_supports_additional_recall_feedback_drive": true,
+    "context_dependent_effect_supported": true,
+    "input_trace_host_draws_independent": true,
+    "no_new_mechanism_needed_for_next_observer": true,
+    "ordinary_u0_input_width86": true,
+    "stable_general_selection_gradient_not_qualified": true,
+    "u0_genome_org_off": true,
+    "u0_legacy_flat_input": true,
+    "u0_max8nodes8edges": true,
+    "u0_nglk_off": true,
+    "u0_trace_width24": true,
+    "v0465_exact": true,
+    "v0603_exact": true,
+    "v0794_exact": true,
+    "v0794_selected_input_zero_with_other_input_available": true,
+    "v0795_exact": true,
+    "whole_locus_heredity_already_exists": true
+  },
+  "source_identity": [
+    {
+      "path": "studies/knowledge_u0_internal_drive_information_value_route_review_v1/review.json",
+      "sha256": "ce791dd806c25bc0fa05f0d833b51e921ae64ffbcb8c3411df7c980d8a4cbcaa"
+    },
+    {
+      "path": "studies/knowledge_u0_nonzero_thought_token_internal_drive_observer_preflight_v1/preflight.json",
+      "sha256": "cc07b6e5b15a9fd72f47b72dd216b3d85ee70da20136592f6429774ece72d001"
+    },
+    {
+      "path": "studies/d1z_subject_vm_production_f1_intervention_debt_substrate_gradient_scale_review_v1/review.json",
+      "sha256": "d80604def4027bec70bdc3a7a3c008302704b9b9eeba5055278bc3dda60c1702"
+    },
+    {
+      "path": "studies/cognition_subject_vm_unassisted_architecture_authority_review_v1/review.json",
+      "sha256": "e9a087a6dbf3a39519cbd616721691e24174ab3f6f2610b7960b67b5025c841b"
+    }
+  ]
+}

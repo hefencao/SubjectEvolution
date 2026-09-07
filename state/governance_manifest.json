@@ -29,15 +29,15 @@
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
     "id": "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST",
-    "status": "PENDING_POST86D_GENERIC_COMPOSITION_EVOLVABILITY_BOUNDARY_REVIEW",
-    "purpose": "Reassess current post-86D generic SubjectVM composition/evolvability after closing Knowledge source-health sampling.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST"
+    "status": "COMPLETE_CAPACITY_HARD_GAP_NOT_IDENTIFIED_INNOVATION_SPARSE_SELECTION_UNQUALIFIED_OBSERVER_NEXT",
+    "purpose": "Separate post-86D SubjectVM representation capacity, innovation/drive geometry and ecological retention before any new mechanism admission.",
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_OBSERVER"
   },
   "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_OBSERVER"
   ],
-  "active_iteration_source": "docs/迭代/v0.795_u0_internal_drive_information_value_and_route_source-first重审.md",
+  "active_iteration_source": "docs/迭代/v0.796_post86d_generic_subjectvm_compositional_drive_evolvability_boundary_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,8 +109,8 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-COMPOSITION-REVIEW",
-    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-CONFIG-COMPOSITION-PREFLIGHT"
+    "DEC-SUBJECT-KNOWLEDGE-U0-INTERNAL-DRIVE-ROUTE-REVIEW",
+    "DEC-SUBJECT-NN-POST86D-COMPOSITIONAL-DRIVE-EVOLVABILITY-BOUNDARY-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -157,7 +157,8 @@
     "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-ALIGNMENT-ENRICHMENT-INFORMATION-VALUE-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-UNASSISTED-BASELINE-AUTHORITY-NONREGRESSION",
     "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-COMPOSITION-REVIEW",
-    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-CONFIG-COMPOSITION-PREFLIGHT"
+    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-CONFIG-COMPOSITION-PREFLIGHT",
+    "DEC-SUBJECT-NN-POST86D-COMPOSITIONAL-DRIVE-EVOLVABILITY-BOUNDARY-REVIEW"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -608,13 +609,15 @@
       "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_LOCAL_SUPPORT_DISJOINT_ATTRIBUTION_SOURCE_FIRST",
       "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_ALIGNMENT_ENRICHMENT_INFORMATION_VALUE",
       "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_AUTHORITY_NONREGRESSION",
-      "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_COMPOSITION_SOURCE_FIRST"
+      "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_COMPOSITION_SOURCE_FIRST",
+      "REVIEW_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_ATTRIBUTION"
     ],
     "context_docs": [
-      "docs/迭代/v0.784_natural_horizontal_knowledge_u0_config_composition机械预检.md",
-      "studies/knowledge_natural_horizontal_u0_config_composition_preflight_v1/preflight.json",
-      "docs/迭代/v0.783_natural_horizontal_knowledge_u0_composition_source-first审查.md",
-      "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md"
+      "docs/迭代/v0.796_post86d_generic_subjectvm_compositional_drive_evolvability_boundary_source-first审查.md",
+      "studies/cognition_subject_vm_post86d_compositional_drive_evolvability_boundary_review_v1/review.json",
+      "docs/迭代/v0.795_u0_internal_drive_information_value_and_route_source-first重审.md",
+      "docs/迭代/v0.603_generic_subject_vm_unassisted_architecture_authority_source-first审查.md",
+      "docs/迭代/v0.465_production_f1_intervention_debt_substrate_gradient_scale_source-first审查.md"
     ],
     "paused_nodes": [
       {

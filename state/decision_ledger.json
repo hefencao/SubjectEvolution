@@ -8721,6 +8721,18 @@
         "EVID-SUBJECT-KNOWLEDGE-U0-INTERNAL-DRIVE-ROUTE-REVIEW"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-COMPOSITIONAL-DRIVE-EVOLVABILITY-BOUNDARY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST",
+      "status": "SELECT_86D_FORMATION_DRIVE_RETENTION_OBSERVER_NO_MECHANISM_OR_SELECTION_TREATMENT",
+      "source_doc": "docs/迭代/v0.796_post86d_generic_subjectvm_compositional_drive_evolvability_boundary_source-first审查.md",
+      "decision": "Do not interpret sparse post-86D U0 content as a hard representation or mutation-owner failure. Existing graph capacity can combine direct and edge/recall/feedback drive; innovation/drive alignment is sparse, while a stable general positive cognition selection gradient remains unqualified. Select only a fixed-nonfresh ordinary86D Knowledge-OFF formation→drive→retention observer preflight with all accepted births as the denominator. No NGLK, factorized prior, bias/retention, GenomeOrganization, fresh identity or selection treatment is admitted.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-COMPOSITIONAL-DRIVE-EVOLVABILITY-BOUNDARY-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-U0-INTERNAL-DRIVE-ROUTE-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_OBSERVER"
     }
   ]
 }

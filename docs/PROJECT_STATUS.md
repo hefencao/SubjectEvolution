@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.795 路线information-value重审已闭合：继续增加Knowledge worlds只会估计已知flat-address/drive mismatch频率，不能改变架构决策；packet transport/ingress已存在，Knowledge natural utility继续HOLD。当前问题正式归还 **post-86D generic SubjectVM composition/evolvability**，而不是继续Knowledge transport或提升assisted prior。**14/14 facts、14/14 contracts、3/3 focused，Simulation=0。** 下一 P0：`REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST`。
+v0.796 post-86D generic review 已闭合：production node accumulator本来就能组合direct input、recall、feedback与incoming edge，因此当前**未识别representation hard-capacity gap**；NGLK-OFF下input/trace host独立抽样、legacy-flat binding与v0.794 zero-selected-input证据支持 **innovation/drive alignment稀疏**，但v0.465又明确没有资格化稳定一般positive selection gradient，所以不能把稀疏自然供给唯一归因于mutation/development。**18/18 facts、15/15 contracts，Simulation=0。** 下一 P0：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_OBSERVER`，在普通86D Knowledge-OFF U0中先分开formation→actual drive→retention/transmission，不加机制、不跑fresh。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.795 Knowledge source-health stage closed：transport存在、content blocker属于generic cognition。Knowledge utility HOLD，主线切回post-86D composition/evolvability。
+- `[MAIN-EXP]`：v0.796 generic composition/evolvability boundary complete：capacity hard gap未识别；innovation/drive稀疏与selection-gradient未资格必须分开，下一步做86D formation→drive→retention observer。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
