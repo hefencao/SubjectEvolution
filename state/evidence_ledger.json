@@ -28393,6 +28393,47 @@
         "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-RESULT-REVIEW"
       ],
       "claim_boundary": "Zero-Simulation synthetic fresh-zero current-U0 functional replay only. Supports endpoint transfer and exact edge mediation, not natural input dosage/cohistory, Action manifestation, Knowledge utility, fitness, Selection or a new mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-U0-FUNCTIONAL-REPLAY-RESULT-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_FUNCTIONAL_REPLAY_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "ORDINARY_CONTEXT_FOUR_ARM_REPLAY_SELECTED_BEFORE_NATURAL_COHISTORY",
+      "source_doc": "docs/迭代/v0.817_post86d_u0_all_endpoint_functional_replay_result_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "85b27369b36a5ad2fd0468925b8ca47bb0dddcdcdd7e2be6308b9f778828c618",
+        "functional_endpoints": 159,
+        "cross_node_pairs": 8,
+        "ordinary_cross_pairs": 5,
+        "graph_internal_pairs_deferred": 3,
+        "ordinary_source_ports": [
+          12,
+          22,
+          29,
+          38
+        ],
+        "ordinary_nonzero_context_counts": {
+          "12": 13613,
+          "22": 10099,
+          "29": 1992,
+          "38": 4356
+        },
+        "context_seed": 7970001,
+        "context_ticks": 256,
+        "context_values_persisted_in_old_artifacts": false,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY"
+      },
+      "artifacts": [
+        "docs/迭代/v0.817_post86d_u0_all_endpoint_functional_replay_result_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_u0_functional_replay_result_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-U0-ALL-ENDPOINT-FUNCTIONAL-REPLAY-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation information-value review only. Selects a fixed nonfresh ordinary-context four-arm replay before any natural joint-drive panel. Does not qualify ordinary-context mediation, natural cohistory, policy manifestation, Knowledge utility, fitness, Selection or a new mechanism."
     }
   ]
 }

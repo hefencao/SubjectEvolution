@@ -1,0 +1,185 @@
+{
+  "schema": "subjectevolution-post86d-u0-functional-replay-result-review-v1",
+  "classification": "FUNCTIONAL_HARD_GAP_CLOSED_ORDINARY_CONTEXT_SEQUENCE_REPLAY_SELECTED_BEFORE_NATURAL_COHISTORY",
+  "source_facts": {
+    "v816_canonical_exact": true,
+    "all1024_replayed": true,
+    "functional_endpoints_159": true,
+    "cross_pairs_8_of_8_functional": true,
+    "cross_pairs_8_of_8_edge_mediated": true,
+    "ordinary_cross_pairs_5": true,
+    "graph_internal_cross_pairs_3": true,
+    "ordinary_ports_exact": true,
+    "ordinary_delay_geometry_exact": true,
+    "ordinary_support_exact": true,
+    "fixed_context_seed_horizon": true,
+    "fixed_context_checkpoint_parity": true,
+    "frozen_context_artifacts_are_counts_not_sequences": true,
+    "natural_panel_capacity_identity_confounding_already_known": true
+  },
+  "source_fact_passed": 14,
+  "source_fact_total": 14,
+  "review_contracts": {
+    "source_first_zero_simulation": true,
+    "do_not_infer_natural_joint_drive_from_synthetic_impulse": true,
+    "do_not_repeat_unit_impulse_or_expand_grid": true,
+    "do_not_jump_directly_to_new_natural_panel": true,
+    "reuse_preexisting_fixed_nonfresh_context_identity": true,
+    "context_identity_precedes_v0814_result": true,
+    "record_actual_context_values_not_only_nonzero_counts": true,
+    "preserve_stable_entity_tick_order": true,
+    "ordinary_context_surface_base_plus_entity_only": true,
+    "relation_objective_graph_internal_context_not_synthesized": true,
+    "replay_all5_ordinary_cross_pairs": true,
+    "no_functional_outcome_prefilter": true,
+    "four_arm_context_input_edge_counterfactual": true,
+    "pair_intact_with_exact_source_target_edge_cut": true,
+    "source_input_cut_preserves_other_context_coordinates": true,
+    "difference_in_differences_identifies_input_via_edge": true,
+    "support_delay0_and_delay1": true,
+    "fresh_zero_endpoint_dynamic_state_per_context_sequence": true,
+    "report_all_sequence_denominator_and_source_positive_subset": true,
+    "graph_internal3_deferred_separately": true,
+    "no_structure_injection_into_world": true,
+    "no_selection_or_capacity_change": true,
+    "no_nglk_genome_org_factorized_prior": true,
+    "knowledge_utility_hold": true,
+    "new_mechanism_not_admitted": true,
+    "next_is_mechanical_context_replay_preflight": true
+  },
+  "review_contract_passed": 26,
+  "review_contract_total": 26,
+  "ordinary_cross_pairs": [
+    {
+      "delay": 1,
+      "edge_cut_target_max_abs_effect": 0.0,
+      "edge_indices": [
+        14
+      ],
+      "edge_mediated": true,
+      "edge_mediation_max_abs_delta": 0.006016926374286413,
+      "endpoint": 148,
+      "functional_target_transfer": true,
+      "input_name": "entity-reference-3-retained-reference",
+      "input_port": 38,
+      "intact_target_max_abs_effect": 0.006016926374286413,
+      "source_class": "ordinary-entity",
+      "source_node": 15,
+      "target_node": 4,
+      "trace_family": "item",
+      "trace_port": 6
+    },
+    {
+      "delay": 1,
+      "edge_cut_target_max_abs_effect": 0.0,
+      "edge_indices": [
+        10
+      ],
+      "edge_mediated": true,
+      "edge_mediation_max_abs_delta": 0.0007115657790564001,
+      "endpoint": 498,
+      "functional_target_transfer": true,
+      "input_name": "entity-reference-1-present",
+      "input_port": 22,
+      "intact_target_max_abs_effect": 0.0007115657790564001,
+      "source_class": "ordinary-entity",
+      "source_node": 10,
+      "target_node": 0,
+      "trace_family": "entity",
+      "trace_port": 0
+    },
+    {
+      "delay": 0,
+      "edge_cut_target_max_abs_effect": 0.0,
+      "edge_indices": [
+        9
+      ],
+      "edge_mediated": true,
+      "edge_mediation_max_abs_delta": 0.0036653056740760803,
+      "endpoint": 602,
+      "functional_target_transfer": true,
+      "input_name": "retained-policy-state-0",
+      "input_port": 12,
+      "intact_target_max_abs_effect": 0.0036653056740760803,
+      "source_class": "ordinary-base",
+      "source_node": 1,
+      "target_node": 12,
+      "trace_family": "entity",
+      "trace_port": 1
+    },
+    {
+      "delay": 1,
+      "edge_cut_target_max_abs_effect": 0.0,
+      "edge_indices": [
+        8,
+        10
+      ],
+      "edge_mediated": true,
+      "edge_mediation_max_abs_delta": 0.00361672998405993,
+      "endpoint": 615,
+      "functional_target_transfer": true,
+      "input_name": "entity-reference-3-retained-reference",
+      "input_port": 38,
+      "intact_target_max_abs_effect": 0.00361672998405993,
+      "source_class": "ordinary-entity",
+      "source_node": 13,
+      "target_node": 1,
+      "trace_family": "entity",
+      "trace_port": 4
+    },
+    {
+      "delay": 1,
+      "edge_cut_target_max_abs_effect": 0.0,
+      "edge_indices": [
+        13
+      ],
+      "edge_mediated": true,
+      "edge_mediation_max_abs_delta": 0.005039960611611605,
+      "endpoint": 970,
+      "functional_target_transfer": true,
+      "input_name": "entity-reference-2-observed-current",
+      "input_port": 29,
+      "intact_target_max_abs_effect": 0.005039960611611605,
+      "source_class": "ordinary-entity",
+      "source_node": 11,
+      "target_node": 8,
+      "trace_family": "action",
+      "trace_port": 12
+    }
+  ],
+  "ordinary_source_nonzero_context_counts": {
+    "12": 13613,
+    "22": 10099,
+    "29": 1992,
+    "38": 4356
+  },
+  "ordinary_delay_counts": {
+    "0": 1,
+    "1": 4
+  },
+  "graph_internal_pair_count": 3,
+  "context_authority": {
+    "seed": 7970001,
+    "ticks": 256,
+    "row_contexts": 13679,
+    "checkpoint_exact_parity": true,
+    "stored_values": "COUNTS_ONLY_REQUIRES_NEW_RECORDER"
+  },
+  "route_review": {
+    "direct_natural_joint_drive_panel": "DEFER_CONFOUNDED_BY_STRUCTURE_SUPPLY_IDENTITY_CAPACITY_AND_INTERNAL_HISTORY",
+    "infer_from_support_counts_plus_unit_impulse": "REJECT_MISSING_CONCURRENT_CONTEXT_AND_TIME_SEQUENCE",
+    "scalar_only_natural_dose_ladder": "REJECT_TOO_WEAK_DOES_NOT_TEST_CONCURRENT_INPUT_OR_DELAY_STATE",
+    "all1024_ordinary_context_cross_product": "DEFER_UNNECESSARY_GRAPH_INTERNAL_SEMANTICS_MIXING",
+    "all5_ordinary_cross_pair_context_sequence_replay": "SELECT_FOUR_ARM_INPUT_X_EDGE_CAUSAL_REPLAY",
+    "more_structure_grid_or_assistance": "REJECT_RESULT_DRIFT"
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "new_mechanism_admitted": false,
+  "selection_status": "PARKED",
+  "knowledge_utility": "HOLD",
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY",
+  "canonical_sha256": "85b27369b36a5ad2fd0468925b8ca47bb0dddcdcdd7e2be6308b9f778828c618"
+}

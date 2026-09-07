@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.816 all-endpoint current-U0 functional replay已闭合：**1024/1024 endpoints**全部进入fresh-zero 8-tick full24D replay，266个active-input treatments中165个functional，**159/1024 endpoints**有input→trace effect，最大effect≈`0.2531024`。v0.814的8条distinct-host cross-node pair **8/8 functional，8/8 exact edge-mediated**；切断同pair全部parallel edges后target effect均归零。known same-node/delay0/delay1/edge-cut fixtures全部通过，NGLK/GenomeOrganization/factorized prior仍OFF，Simulation=0。该结果关闭“结构只纸面连通/production edge不执行”的hard gap，但synthetic impulse不是ordinary natural dosage/cohistory。下一 P0：`REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_FUNCTIONAL_REPLAY_RESULT_SOURCE_FIRST`，先比较ordinary-context dosage replay与新natural panel的信息价值，不直接付ecology成本。
+v0.817 source-first review已闭合：v0.816 的 **159/1024 functional endpoints + 8/8 exact cross-node edge mediation** 足以关闭current-U0 structural/activation hard gap，但旧ordinary exposure artifacts只保存nonzero counts，没有逐stable-entity/tick actual value sequence，因此不能把“自然coordinate曾非零 + unit impulse positive”拼成natural joint-drive。直接新natural panel又会重新混入structure supply、stable-ID mutation与birth-order/capacity、graph-internal history。下一 P0：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY`，固定复用早于v0.814的 `7970001×256` ordinary86D context，记录真实base+entity时序，对5条ordinary cross pairs做 `context / source-input-cut / edge-cut / both-cut` 四臂replay；graph-internal3单列defer。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.816 已机械资格化 all1024 current-U0 functional transfer 与8/8 exact edge mediation；下一步只做source-first result review，不直接进入natural panel或Selection。
+- `[MAIN-EXP]`：v0.817 已选择 fixed7970001 ordinary-context 四臂 causal replay；不直接开natural panel，不扩grid，不启assistance，Selection继续PARK。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
