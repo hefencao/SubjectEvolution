@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.778 已永久消费 frozen fresh77000：唯一一次 top-level invocation 完成 **32/32 exact192、6144/6144 steps、16 workers、0 partial、0 nonempty stderr、无 rerun/resume**。机械 closeout 逐 seed 重算 event/seed/result/F1 identity，并从 immutable raw 重建 stage counts：S0 token-address source **23/32**、sender-float nonzero **19/32**、quantized payload nonzero **18/32**、sender/address overlap **0/32**、S3 quantized/address overlap **0/32**；339 ingress /45 token-address source events。RAW 仍不分类。下一 P0：`ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL`，只读应用 v0.776 frozen source gate与S3 breadth合同。
+v0.779 已正式评估 immutable fresh77000：S0 token-address source **23/32 >= 8/32**，source gate PASS；S3 quantized-payload/address overlap **0/32**，按 outcome 前冻结的 all32 breadth 合同正式分类为 **ZERO**（Wilson95 upper≈10.72%）。exclusive deepest-stage=`9 no-source / 4 sender-zero / 19 sender-nonzero-address-disjoint / 0 all-erased / 0 S3`，首个 hard cutoff 在 quantization 前的 S1→S2。45个 source events 中 sender/address same-packet overlap仍0，但 cohort-wide sender/address coordinate unions相交 **20/24**，故不是 global vocabulary 分裂，而是 local same-packet co-alignment 未出现。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_LOCAL_SUPPORT_DISJOINT_ATTRIBUTION_SOURCE_FIRST`，先审查生成/遗传/credit ownership 与稀疏几何，不调参数。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.778 fresh77000 raw complete且永久 consumed；32/32 provenance机械闭合，下一节点只做 immutable raw independent assessment，禁止rerun/resume或raw修改。
+- `[MAIN-EXP]`：v0.779 fresh77000 independent assessment complete：S0 PASS、S3 ZERO，定位到 quantization 前的 same-packet local sender/address support disjoint；下一节点只做 zero-Simulation source-first attribution review。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

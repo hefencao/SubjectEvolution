@@ -8526,6 +8526,18 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-TARGET-FREEZE"
       ],
       "next_p0": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-ASSESSMENT",
+      "experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL",
+      "status": "ACCEPT_S3_ZERO_LOCAL_SUPPORT_DISJOINT_SOURCE_FIRST_ATTRIBUTION_NEXT",
+      "source_doc": "docs/迭代/v0.779_natural_horizontal_token_payload_address_overlap_panel正式评估.md",
+      "decision": "Accept fresh77000 S3 breadth as formally ZERO because the preregistered S0 token-address source gate passes23/32. Localize the first observed cutoff to S1→S2:19/32 seeds have sender-float nonzero content yet0/32 have same-packet sender/address overlap; quantization erasure cannot explain a pre-existing S2 zero. Reject global coordinate-vocabulary disjointness because sender/address cohort unions intersect20/24. Do not infer the mechanism; review sparse geometry, structural anticorrelation and cross-entity co-evolution/credit ownership before any new measurement or parameter change.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-RAW-EXECUTION"
+      ],
+      "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_LOCAL_SUPPORT_DISJOINT_ATTRIBUTION_SOURCE_FIRST"
     }
   ]
 }

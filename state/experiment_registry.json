@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL",
+  "active_experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL",
   "next_experiment_ids": [
-    "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_LOCAL_SUPPORT_DISJOINT_ATTRIBUTION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -47932,17 +47932,18 @@
     {
       "id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL",
       "type": "ASSESSMENT",
-      "status": "PENDING_IMMUTABLE_FRESH77000_JOINT_OVERLAP_ASSESSMENT",
+      "status": "COMPLETE_FRESH77000_S0_PASS_S3_ZERO_LOCAL_SUPPORT_DISJOINT_BEFORE_QUANTIZATION_SOURCE_FIRST_NEXT",
       "evidence_class": "ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Independently verify immutable fresh77000 raw against the v0.776/v0.777 contract, apply the frozen S0 source gate, classify all32 S3 breadth, and localize the deepest observed joint-dose stage without rerunning formal worlds.",
       "parent_experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL",
-      "source_doc": "docs/迭代/v0.778_natural_horizontal_token_payload_address_overlap_panel_raw执行.md",
+      "source_doc": "docs/迭代/v0.779_natural_horizontal_token_payload_address_overlap_panel正式评估.md",
       "context_docs": [
-        "docs/迭代/v0.778_natural_horizontal_token_payload_address_overlap_panel_raw执行.md",
+        "docs/迭代/v0.779_natural_horizontal_token_payload_address_overlap_panel正式评估.md",
+        "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_panel_v1/assessment.json",
         "studies/knowledge_natural_horizontal_token_payload_address_overlap_panel_v1/raw_closeout.json",
-        "docs/迭代/v0.776_natural_horizontal_token_payload_address_overlap_panel_preregistration_source-first审查.md",
-        "studies/knowledge_natural_horizontal_token_payload_address_overlap_panel_v1/target.json"
+        "docs/迭代/v0.776_natural_horizontal_token_payload_address_overlap_panel_preregistration_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -47954,15 +47955,84 @@
         "Do not change quantization/address/mutation/packet/environment parameters; utility/semantic/fitness/Selection/V7 remain HOLD."
       ],
       "protocol": {
+        "assessment_canonical_sha256": "3991adfc1b51fb96134b70b3619d59732db2c24852a123f85539695d0f9ceddd",
+        "assessment_file_sha256": "ff37410bd1a620a31eb52dcc679a2feca0cd511cfd234532d8b6a33e62f53ca6",
+        "assessor_source_sha256": "5af2dbdae8757d16a2ac0b48c00b19ebc597ae6ca3762cbd583c089b59d390ec",
+        "assessment_contract_passed": 18,
+        "assessment_contract_total": 18,
+        "source_count": 32,
+        "breadth_floor": 8,
+        "S0_token_address_source_seed_count": 23,
+        "S1_sender_float_nonzero_seed_count": 19,
+        "S2_sender_float_address_overlap_seed_count": 0,
+        "quantized_payload_nonzero_seed_count": 18,
+        "S3_quantized_payload_address_overlap_seed_count": 0,
+        "quantization_erased_address_overlap_seed_count": 0,
+        "source_gate_passed": true,
+        "primary_breadth": "ZERO",
+        "S3_zero_of32_wilson95_upper": 0.1071791982550706,
+        "exclusive_deepest_stage_counts": {
+          "NO_TOKEN_ADDRESS_SOURCE": 9,
+          "QUANTIZED_PAYLOAD_ADDRESS_OVERLAP_PRESENT": 0,
+          "SENDER_ADDRESS_OVERLAP_ALL_ERASED_BEFORE_QUANTIZED_OVERLAP": 0,
+          "SENDER_FLOAT_NONZERO_ADDRESS_DISJOINT": 19,
+          "TOKEN_ADDRESS_SOURCE_SENDER_FLOAT_ZERO": 4
+        },
+        "global_sender_address_union_intersection_count": 20,
+        "global_quantized_address_union_intersection_count": 16,
+        "localization": "SAME_PACKET_SENDER_FLOAT_ADDRESS_SUPPORT_DISJOINT_BEFORE_QUANTIZATION",
+        "formal_assessment_invocation_count": 1,
+        "simulation_runs": 0,
+        "fresh_scientific_reruns": 0,
+        "raw_modified": false,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-RAW-EXECUTION",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-ASSESSMENT"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Independent immutable-raw assessment passes18/18. The frozen S0 source gate passes23/32, making the all32 S3 primary interpretable; S3 is0/32 and formally ZERO (Wilson95 upper10.72%). Exclusive deepest-stage counts are9/4/19/0/0: all19 sender-nonzero source seeds stop before sender-float/address same-packet overlap. Cohort-wide sender/address coordinate unions still intersect20/24, so the observed gap is local same-packet co-alignment before quantization, not global vocabulary disjointness or quantization erasure; its mechanism remains unidentified.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_LOCAL_SUPPORT_DISJOINT_ATTRIBUTION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_LOCAL_SUPPORT_DISJOINT_ATTRIBUTION_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_LOCAL_SUPPORT_DISJOINT_SOURCE_FIRST_ATTRIBUTION",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Determine why natural sender-token coordinate support and natural receiver token-address support fail to co-align on the same physical packet despite broad cohort-wide coordinate compatibility, before any new measurement or parameter/mechanism change.",
+      "parent_experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL",
+      "source_doc": "docs/迭代/v0.779_natural_horizontal_token_payload_address_overlap_panel正式评估.md",
+      "context_docs": [
+        "docs/迭代/v0.779_natural_horizontal_token_payload_address_overlap_panel正式评估.md",
+        "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_panel_v1/assessment.json",
+        "docs/迭代/v0.776_natural_horizontal_token_payload_address_overlap_panel_preregistration_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation/read-only source review first; never rerun fresh77000.",
+        "Inspect production ownership of sender token coordinate generation, receiver heritable token-address generation, inheritance/mutation and available learning/selection credit before proposing changes.",
+        "Separate sparse local geometry/chance, structural sender-address anticorrelation and missing cross-entity co-evolution/credit coupling; do not collapse them into one cause from the observed zero.",
+        "Cohort-wide coordinate-union overlap is support that vocabularies are globally compatible, not evidence of same-packet causal overlap.",
+        "Do not change quantization scale/clip, address presence/mutation rate, packet/mutation rate, horizon, environment, or force content/address to rescue the zero.",
+        "Utility, semantics, fitness, Selection and V7 remain HOLD."
+      ],
+      "protocol": {
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-ASSESSMENT",
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-RAW-EXECUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending independent read-only assessment of immutable fresh77000 raw.",
+      "result_summary": "Pending zero-Simulation source/code/geometry attribution of the fresh77000 local same-packet support-disjoint gap.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

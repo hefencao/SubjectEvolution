@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "JOINT_TOKEN_PAYLOAD_ADDRESS_OVERLAP_FRESH77000_RAW_COMPLETE_ASSESSMENT_NEXT",
+      "status": "JOINT_TOKEN_PAYLOAD_ADDRESS_OVERLAP_S3_ZERO_LOCAL_SUPPORT_DISJOINT_SOURCE_FIRST_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "Fresh77000 has been permanently consumed in one complete32×exact192 run. Immutable raw shows token-address source23/32, sender-float nonzero19/32, quantized payload nonzero18/32, sender/address overlap0/32 and quantized/address overlap0/32. These are raw facts only until the independent v0.776-gated assessment.",
+      "claim": "Fresh77000 formally qualifies natural token-address source breadth at23/32 but joint quantized-payload/address overlap breadth is ZERO at0/32. The first observed cutoff is before quantization:19/32 sender-nonzero seeds have0 same-packet sender/address overlap, while cohort-wide coordinate unions overlap20/24. The local co-alignment mechanism remains unidentified and requires source-first review.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1655,7 +1655,9 @@
         "docs/迭代/v0.775_natural_horizontal_token_payload_address_overlap_panel_pipeline机械预检.md",
         "docs/迭代/v0.776_natural_horizontal_token_payload_address_overlap_panel_preregistration_source-first审查.md",
         "docs/迭代/v0.777_natural_horizontal_token_payload_address_overlap_target冻结.md",
-        "docs/迭代/v0.778_natural_horizontal_token_payload_address_overlap_panel_raw执行.md"
+        "docs/迭代/v0.778_natural_horizontal_token_payload_address_overlap_panel_raw执行.md",
+        "docs/迭代/v0.779_natural_horizontal_token_payload_address_overlap_panel正式评估.md",
+        "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1815,7 +1817,8 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-PIPELINE-PREFLIGHT",
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-PREREGISTRATION-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-TARGET-FREEZE",
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-RAW-EXECUTION"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-RAW-EXECUTION",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-ASSESSMENT"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
@@ -1952,7 +1955,8 @@
         "v0.775 qualifies only the actual target-driven process/serialization apparatus on historical755001. It selects no fresh identity and gives no natural overlap prevalence, semantic correctness, utility, fitness, Selection or V7 claim.",
         "v0.776 freezes interpretation/freshness contracts only. Fresh family selection, natural overlap prevalence, graph effect, semantics, utility, fitness, Selection and V7 remain unqualified.",
         "v0.777 only selects/freeze a clean fresh77000 target; candidate jobs remain zero. Natural overlap prevalence, graph effect, semantic correctness, utility, fitness, Selection and V7 remain unqualified until later nodes.",
-        "v0.778 permanently consumes fresh77000 in one32xexact192 raw invocation. Raw S0=23/32, sender-float nonzero19/32, quantized nonzero18/32 and sender/address plus quantized/address overlap0/32 remain uninterpreted until the independent frozen-gate assessment; rerun/rescue/raw mutation are forbidden."
+        "v0.778 permanently consumes fresh77000 in one32xexact192 raw invocation. Raw S0=23/32, sender-float nonzero19/32, quantized nonzero18/32 and sender/address plus quantized/address overlap0/32 remain uninterpreted until the independent frozen-gate assessment; rerun/rescue/raw mutation are forbidden.",
+        "v0.779 formally classifies fresh77000 S3 joint payload/address breadth ZERO after S0=23/32 passes. The earliest cutoff is S1→S2 local same-packet support alignment; quantization erasure and globally disjoint coordinate vocabularies are not supported explanations. Sparse chance, structural anticorrelation and missing co-evolution/credit remain unresolved; no parameter rescue or utility/Selection/V7 authority follows."
       ]
     },
     {
