@@ -28126,6 +28126,34 @@
         "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-PANEL-PIPELINE-PREFLIGHT"
       ],
       "claim_boundary": "Prospective development preregistration only. It freezes execution identities/shape/apparatus and contains no Simulation outcome, prevalence, selection or capability evidence."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-RAW-CLOSEOUT",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL_RAW",
+      "evidence_class": "RAW_CLOSEOUT",
+      "status": "RAW_INTEGRITY_COMPLETE_ASSESSMENT_NEXT",
+      "source_doc": "docs/迭代/v0.810_post86d_natural_cohistory_development_raw收口.md",
+      "simulation_runs": 128,
+      "simulation_step_calls": 32768,
+      "formal": false,
+      "findings": {
+        "closeout_canonical_sha256": "7c9aa83cb1b9ec22d3d86de50cf88977e27c9e5183245249763a7e42fda7194a",
+        "result_record_set_sha256": "f0fb2564f5dcd78f736b6ca73d9a9aad3ac719550abeec15835dd8f0387d2bfe",
+        "world_count": 128,
+        "ticks_per_world": 256,
+        "final_count": 128,
+        "partial_count": 0,
+        "scientific_distribution_aggregated": false,
+        "next_component": "ASSESS_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.810_post86d_natural_cohistory_development_raw收口.md",
+        "studies/cognition_subject_vm_post86d_natural_cohistory_development_raw_closeout_v1/closeout.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-PANEL-PREREG"
+      ],
+      "claim_boundary": "Execution/integrity evidence only. It confirms exact frozen development raw completion and schema integrity but intentionally contains no scientific distribution or capability interpretation."
     }
   ]
 }

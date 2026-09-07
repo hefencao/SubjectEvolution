@@ -8885,6 +8885,18 @@
         "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-PANEL-PIPELINE-PREFLIGHT"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL_RAW"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-RAW-CLOSEOUT",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL_RAW",
+      "status": "RAW_INTEGRITY_COMPLETE_ASSESS_IMMUTABLE_PANEL_NEXT",
+      "source_doc": "docs/迭代/v0.810_post86d_natural_cohistory_development_raw收口.md",
+      "decision": "Accept the exact once-executed 128×256 development raw as integrity-complete. Do not rerun or modify it. Next independently aggregate the immutable funnel distribution; raw node itself carries no scientific assessment.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-RAW-CLOSEOUT",
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-PANEL-PREREG"
+      ],
+      "next_p0": "ASSESS_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL"
     }
   ]
 }
