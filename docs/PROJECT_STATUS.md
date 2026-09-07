@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.781 Zero-Simulation information-value review 发现：fresh77000 的 actual sender-content overlap把 **structural trace-port alignment** 与 state-dependent sender activation混在一起，而 consumed raw/F1 artifacts没有 event-time sender structural trace mask，无法事后拆分。现有 packet-freeze seam 已有 sender rows + SubjectVM storage，可 study-local 只读复制 `expressed && trace_gate!=0 && trace_port∈[0,23]` 的24D structural mask并沿既有packet identity join receiver address。literal actual-content repeat在当前geometry下约需≥5 overlap seeds才进入one-sided ≤5% enrichment tail，但低结果仍结构混淆。**18/18 facts、17/17 contracts PASS，Simulation=0。** 因此不冻结future N/identity；下一 P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_STRUCTURAL_ALIGNMENT_OBSERVER`，先historical nonfresh验证L1 structural support→L2 structural overlap→actual→quantized分层。
+v0.782 authority non-regression review 发现 Knowledge fresh77000 再次把历史 A1 assisted F1 substrate静默当成 natural baseline：runner直接消费 fixed8 carrier、0.75×3 standing bootstrap、NGLK ON、frozen expression/output morphology 与 inherited-strategy neutralization。项目早在v0.465/v0.603已规定这些只能是A1 control/treatment，U0必须empty founder + generic de-novo topology/trace + NGLK OFF + no scaffold/bootstrap/strategy surgery。**fresh77000/v0.779 的S0=23/32、S3=0/32 ZERO数值完全保留，但external validity降为A1-assisted conditional；v0.780 sparse-geometry诊断保留，NGLK反驳U0 owner-gap的权重撤回。12/12 facts、19/19 contracts PASS，Simulation=0。** 原structural observer暂停；下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_COMPOSITION_SOURCE_FIRST`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.781 information-value review complete：existing raw缺sender structural trace mask，直接重复actual-content panel仍混淆；下一节点只做historical nonfresh structural-alignment observer preflight，不选fresh N/identity。
+- `[MAIN-EXP]`：v0.782 external-validity authority已恢复：fresh77000保留为A1-assisted conditional evidence，NGLK/fixed8/standing bootstrap不再拥有U0 natural authority；原assisted observer暂停，先做U0 Knowledge composition source review。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

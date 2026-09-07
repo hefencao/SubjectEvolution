@@ -144,3 +144,15 @@ fresh77000 现在把这一歧义拆开：
 `REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_LOCAL_SUPPORT_DISJOINT_ATTRIBUTION_SOURCE_FIRST`
 
 下一单元必须保持 Zero-Simulation/read-only，优先审查 production sender-coordinate、receiver-address-coordinate 的生成/遗传/credit ownership，再评估 frozen raw 上的稀疏几何信息价值。只有定位 local disjointness owner 后，才讨论是否需要新 observer、measurement 或一般性架构调整。
+
+## 10. v0.782 external-validity authority overlay
+
+后续 authority non-regression review发现，本 result 的 frozen runner直接调用 F1 `_run_arm()`，而该路径使用 fixed8 carrier、0.75×3 standing bootstrap、NGLK ON、frozen node/edge expression morphology 和 inherited-strategy neutralization。这些都已由长期 U0/A1 authority 明确归类为 **A1 assisted search/source-health substrate**。
+
+因此本文件前述 raw identity、S0=23/32、S3=0/32、`ZERO` classification、deepest-stage与post-hoc geometry全部保持不变；但 external-validity scope收紧为：
+
+> **conditional on the frozen A1-assisted F1 substrate**。
+
+它不再拥有“U0 unassisted natural Subject Graph 的 joint payload/address breadth为ZERO”的 authority。v0.780 的 sparse-geometry/anti-correlation诊断仍可在A1条件下使用，但 NGLK 不得作为反驳 U0 hereditary/search-geometry gap 的正面证据。一般 natural Knowledge 下一步必须先恢复 empty-founder + generic topology/trace + NGLK-OFF + no-standing-bootstrap/no-strategy-surgery 的 U0 composition。
+
+Authority review：`docs/迭代/v0.782_natural_horizontal_knowledge_unassisted_baseline_authority_recovery_source-first审查.md`。

@@ -8562,6 +8562,19 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-LOCAL-SUPPORT-DISJOINT-ATTRIBUTION-REVIEW"
       ],
       "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_STRUCTURAL_ALIGNMENT_OBSERVER"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-UNASSISTED-BASELINE-AUTHORITY-NONREGRESSION",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_AUTHORITY_NONREGRESSION",
+      "status": "RESTORE_U0_AUTHORITY_PAUSE_ASSISTED_OBSERVER",
+      "source_doc": "docs/迭代/v0.782_natural_horizontal_knowledge_unassisted_baseline_authority_recovery_source-first审查.md",
+      "decision": "Preserve fresh77000/v0.779 S0=23/32 and S3=0/32 ZERO exactly, but reclassify the result as conditional on the A1-assisted F1 substrate. NGLK is role-neutral but was admitted to repair a specific F1 node-local co-location bottleneck and has already been demoted by long-term authority to a labeled assisted evolvability treatment/control. Current fresh77000 also uses fixed8, standing0.75x3 and inherited-strategy surgery. Withdraw NGLK as positive U0 evidence, retain v0.780 sparse-geometry diagnostics only conditionally, pause the F1 structural observer, and review U0 Knowledge composition before any new fresh or mechanism.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-UNASSISTED-BASELINE-AUTHORITY-NONREGRESSION",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-ALIGNMENT-ENRICHMENT-INFORMATION-VALUE-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-ASSESSMENT"
+      ],
+      "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_COMPOSITION_SOURCE_FIRST"
     }
   ]
 }

@@ -26922,6 +26922,58 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-LOCAL-SUPPORT-DISJOINT-ATTRIBUTION-REVIEW"
       ],
       "claim_boundary": "Information-value/design evidence only. It shows the missing authority is event-time sender structural trace support and selects only a historical nonfresh study-local observer preflight. It does not freeze a future sample size or permutation null, select a fresh identity, qualify alignment enrichment, or admit a mechanism/parameter change/utility/semantics/fitness/Selection/V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-UNASSISTED-BASELINE-AUTHORITY-NONREGRESSION",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_AUTHORITY_NONREGRESSION",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FRESH77000_A1_ASSISTED_SCOPE_CORRECTED_U0_AUTHORITY_RESTORED",
+      "source_doc": "docs/迭代/v0.782_natural_horizontal_knowledge_unassisted_baseline_authority_recovery_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "a3fd0a23745941defa9bdacb24ccf3b2067aa09e688c7e21cfcfed35b9a6608a",
+        "review_file_sha256": "541c57835b75425961458b9027812e95d12b86ba47b86f2528293edcf495dad4",
+        "review_source_sha256": "7d1b593d6b0b40fb1d63f80ba3ed3e1d283d6ad5e918e69b2fc0c72d4af8280e",
+        "source_fact_passed": 12,
+        "source_fact_total": 12,
+        "review_contract_passed": 19,
+        "review_contract_total": 19,
+        "fresh77000_S0_support": 23,
+        "fresh77000_S3_support": 0,
+        "fresh77000_S3_classification": "ZERO",
+        "fresh77000_numeric_result_retained": true,
+        "fresh77000_external_validity": "A1_ASSISTED_F1_CONDITIONAL_NOT_U0_UNASSISTED_NATURAL",
+        "F1_fixed8_scaffold": true,
+        "F1_standing_bootstrap_generations": 3,
+        "F1_standing_topology_owner_probability": 0.75,
+        "F1_NGLK_enabled": true,
+        "F1_strategy_neutralization": true,
+        "F1_morphology_expression_frozen": true,
+        "NGLK_role_neutral": true,
+        "NGLK_unassisted_baseline_authority": false,
+        "NGLK_disposition": "DEFAULT_OFF_A1_EVOLVABILITY_TREATMENT_CONTROL",
+        "v0780_sparse_geometry_retained_A1_conditional": true,
+        "v0780_hard_owner_gap_claim_withheld_for_U0": true,
+        "v0781_structural_mask_gap_retained": true,
+        "assisted_structural_observer_paused": true,
+        "U0_NGLK_enabled": false,
+        "U0_fixed_scaffold": false,
+        "U0_standing_bootstrap": false,
+        "U0_strategy_surgery": false,
+        "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_COMPOSITION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.782_natural_horizontal_knowledge_unassisted_baseline_authority_recovery_source-first审查.md",
+        "studies/knowledge_natural_horizontal_unassisted_baseline_authority_review_v1/review.json",
+        "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-ALIGNMENT-ENRICHMENT-INFORMATION-VALUE-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-ASSESSMENT"
+      ],
+      "claim_boundary": "External-validity authority correction only. It preserves all fresh77000 formal raw/numeric results but limits them to the assisted F1 substrate. It does not establish the U0 outcome, delete NGLK, qualify an alternative runner, admit a new mechanism, select fresh identities, utility, semantics, fitness, Selection or V7."
     }
   ]
 }

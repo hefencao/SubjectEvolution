@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_ALIGNMENT_ENRICHMENT_INFORMATION_VALUE",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_AUTHORITY_NONREGRESSION",
   "next_experiment_ids": [
-    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_STRUCTURAL_ALIGNMENT_OBSERVER"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_COMPOSITION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -48120,13 +48120,13 @@
       "result_summary": "Zero-Simulation information-value review passes18/18 facts and17/17 contracts. Consumed fresh77000 does not serialize event-time sender structural trace-port support, and F1 records retain only topology accounting, so the frozen zero cannot separate structural port alignment from state-dependent sender activation. The existing packet-freeze seam can study-locally copy a24D structural sender mask from expressed/nonzero-gated node_trace_port fields and join it to receiver token addresses without runtime writes. Repeating the old actual-content fresh panel is not the lowest-debt next action; no future N, fresh identity, formal null, parameter change or mechanism is selected. Historical nonfresh structural-observer preflight is next.",
       "development_seeds": [],
       "next_experiment_ids": [
-        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_STRUCTURAL_ALIGNMENT_OBSERVER"
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_AUTHORITY_NONREGRESSION"
       ]
     },
     {
       "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_STRUCTURAL_ALIGNMENT_OBSERVER",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_HISTORICAL_NONFRESH_STRUCTURAL_ALIGNMENT_OBSERVER_PREFLIGHT",
+      "status": "PAUSED_A1_ASSISTED_AUTHORITY_REGRESSION_U0_COMPOSITION_REQUIRED",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically validate a study-local observer that records sender structural trace-port support and joins it to receiver token-address support before actual float/quantized content, using historical nonfresh development only.",
@@ -48151,14 +48151,119 @@
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
         "fresh_identity_selected": false,
-        "shared_runtime_change": false
+        "shared_runtime_change": false,
+        "paused_before_execution": true,
+        "pause_reason": "A1_ASSISTED_F1_NOT_U0_NATURAL_AUTHORITY",
+        "resume_requires_u0_compatible_runner": true
       },
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-ALIGNMENT-ENRICHMENT-INFORMATION-VALUE-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-LOCAL-SUPPORT-DISJOINT-ATTRIBUTION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending historical development-only structural-alignment observer preflight.",
+      "result_summary": "Paused before execution by v0.782 authority non-regression review. The structural-mask observer idea remains mechanically useful, but the originally selected F1 runner is A1-assisted (fixed8, standing0.75x3, NGLK ON, strategy surgery) and cannot establish U0 natural alignment authority. Resume only by re-homing the observer onto a separately qualified U0-compatible Knowledge runner.",
+      "development_seeds": [],
+      "next_experiment_ids": []
+    },
+    {
+      "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_AUTHORITY_NONREGRESSION",
+      "type": "AUTHORITY_REVIEW",
+      "status": "COMPLETE_A1_SCOPE_CORRECTED_U0_KNOWLEDGE_COMPOSITION_NEXT",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Restore the existing U0/A1 external-validity non-regression authority after discovering that fresh77000 natural-horizontal Knowledge reused the assisted F1 scaffold/NGLK/standing-bootstrap/strategy-surgery substrate.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_ALIGNMENT_ENRICHMENT_INFORMATION_VALUE",
+      "source_doc": "docs/迭代/v0.782_natural_horizontal_knowledge_unassisted_baseline_authority_recovery_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.782_natural_horizontal_knowledge_unassisted_baseline_authority_recovery_source-first审查.md",
+        "studies/knowledge_natural_horizontal_unassisted_baseline_authority_review_v1/review.json",
+        "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL.md",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
+        "docs/迭代/v0.603_generic_subject_vm_unassisted_architecture_authority_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Preserve fresh77000 raw/target/assessment identities and numerical S0/S3 classification exactly; correct external-validity scope only.",
+        "Treat fixed8, standing0.75x3, NGLK ON and inherited-strategy neutralization as A1 assistance under the existing long-term authority.",
+        "Do not use NGLK role-neutrality as evidence that it belongs to U0; keep it default-off as a labeled evolvability treatment/control.",
+        "Pause the selected F1 structural-alignment observer before execution; do not pay additional A1 measurement debt as natural authority.",
+        "Return the general Knowledge line to empty-founder generic topology/trace, NGLK OFF, no fixed standing bootstrap/copy and no strategy surgery before a new world/fresh claim.",
+        "No new alignment mechanism, rate/horizon rescue, fresh identity, Selection or V7."
+      ],
+      "protocol": {
+        "review_canonical_sha256": "a3fd0a23745941defa9bdacb24ccf3b2067aa09e688c7e21cfcfed35b9a6608a",
+        "review_file_sha256": "541c57835b75425961458b9027812e95d12b86ba47b86f2528293edcf495dad4",
+        "review_source_sha256": "7d1b593d6b0b40fb1d63f80ba3ed3e1d283d6ad5e918e69b2fc0c72d4af8280e",
+        "source_fact_passed": 12,
+        "source_fact_total": 12,
+        "review_contract_passed": 19,
+        "review_contract_total": 19,
+        "fresh77000_formal_zero_retained": true,
+        "fresh77000_external_validity": "A1_ASSISTED_F1_CONDITIONAL_NOT_U0_UNASSISTED_NATURAL",
+        "v0780_sparse_geometry_retained_conditionally": true,
+        "v0780_nglk_positive_u0_evidence_withheld": true,
+        "v0781_structural_mask_gap_retained": true,
+        "assisted_structural_observer_paused": true,
+        "NGLK_disposition": "DEFAULT_OFF_A1_EVOLVABILITY_TREATMENT_CONTROL",
+        "U0_NGLK_enabled": false,
+        "U0_fixed8_scaffold": false,
+        "U0_standing_bootstrap": false,
+        "U0_strategy_surgery": false,
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "fresh77000_reruns": 0,
+        "shared_runtime_change": false,
+        "new_mechanism_admitted": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-ALIGNMENT-ENRICHMENT-INFORMATION-VALUE-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-UNASSISTED-BASELINE-AUTHORITY-NONREGRESSION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Authority non-regression review passes12/12 facts and19/19 contracts. NGLK is role-neutral but was admitted to repair an F1 same-node co-location bottleneck and later demoted by project authority to an A1 evolvability treatment; current fresh77000 additionally uses fixed8, standing0.75x3, frozen expression/output morphology and inherited-strategy surgery. v0.779 S0=23/32 and S3=0/32 ZERO remain exact but are A1-assisted conditional evidence, not U0 natural authority. v0.780 sparse-geometry support remains conditional while its use of NGLK against a U0 owner gap is withheld. The assisted structural observer is paused; U0 Knowledge composition review is next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_COMPOSITION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_COMPOSITION_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_U0_KNOWLEDGE_BASELINE_COMPOSITION_SOURCE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Separate ordinary F1 world/physical transport owners from assisted cognition substrate and define the minimum U0-compatible natural-horizontal Knowledge composition before any mechanical observer, world execution or fresh identity.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_AUTHORITY_NONREGRESSION",
+      "source_doc": "docs/迭代/v0.782_natural_horizontal_knowledge_unassisted_baseline_authority_recovery_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.782_natural_horizontal_knowledge_unassisted_baseline_authority_recovery_source-first审查.md",
+        "studies/knowledge_natural_horizontal_unassisted_baseline_authority_review_v1/review.json",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
+        "docs/迭代/v0.551_current-observed_entity_targeted_move_social_unassisted_unified_topology_genesis机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation/source/config review first; no fresh identity or world execution.",
+        "Start from true empty SubjectVM and already-qualified generic de-novo topology/trace owners; NGLK OFF.",
+        "No fixed8 scaffold, standing high-rate bootstrap/structural copy, inherited-strategy neutralization or diagnostic-supply fixture.",
+        "Audit F1 world/environment/physical signalling ownership separately; reuse only ordinary role-neutral transport semantics that do not require A1 cognition assistance.",
+        "Keep Knowledge packet/SignalEvent/receiver ingress only if they compose without semantic/task selectors and without changing the U0 graph genesis/search contract.",
+        "Do not select source count, horizon, fresh family, formal null, parameter changes or new mechanism in this review.",
+        "Utility, semantics, fitness, Selection and V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "fresh_identity_selected": false,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-UNASSISTED-BASELINE-AUTHORITY-NONREGRESSION",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-ASSESSMENT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending U0 natural-horizontal Knowledge baseline composition source/config review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

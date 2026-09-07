@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_ALIGNMENT_ENRICHMENT_INFORMATION_VALUE",
-    "status": "COMPLETE_STRUCTURAL_MASK_IRRECOVERABLE_DEVELOPMENT_OBSERVER_PREFLIGHT_NEXT",
-    "purpose": "Review whether another fresh alignment assay adds identifiable information and localize the missing measurement authority before selecting any fresh scale or mechanism.",
-    "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_STRUCTURAL_ALIGNMENT_OBSERVER"
+    "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_AUTHORITY_NONREGRESSION",
+    "status": "COMPLETE_A1_SCOPE_CORRECTED_U0_KNOWLEDGE_COMPOSITION_NEXT",
+    "purpose": "Restore unassisted U0 external-validity authority after identifying NGLK/fixed8/standing-bootstrap/strategy-surgery assistance in the fresh77000 Knowledge runner.",
+    "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_COMPOSITION_SOURCE_FIRST"
   },
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_ALIGNMENT_ENRICHMENT_INFORMATION_VALUE",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_AUTHORITY_NONREGRESSION",
   "next_experiment_ids": [
-    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_STRUCTURAL_ALIGNMENT_OBSERVER"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_COMPOSITION_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.781_natural_horizontal_token_payload_address_alignment_enrichment_information_value_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.782_natural_horizontal_knowledge_unassisted_baseline_authority_recovery_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,8 +109,8 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-LOCAL-SUPPORT-DISJOINT-ATTRIBUTION-REVIEW",
-    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-ALIGNMENT-ENRICHMENT-INFORMATION-VALUE-REVIEW"
+    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-ALIGNMENT-ENRICHMENT-INFORMATION-VALUE-REVIEW",
+    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-UNASSISTED-BASELINE-AUTHORITY-NONREGRESSION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -154,7 +154,8 @@
     "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-RAW-CLOSEOUT",
     "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-ASSESSMENT",
     "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-LOCAL-SUPPORT-DISJOINT-ATTRIBUTION-REVIEW",
-    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-ALIGNMENT-ENRICHMENT-INFORMATION-VALUE-REVIEW"
+    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-ALIGNMENT-ENRICHMENT-INFORMATION-VALUE-REVIEW",
+    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-UNASSISTED-BASELINE-AUTHORITY-NONREGRESSION"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -602,13 +603,15 @@
       "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_TARGET_FREEZE",
       "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL",
       "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL",
-      "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_LOCAL_SUPPORT_DISJOINT_ATTRIBUTION_SOURCE_FIRST"
+      "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_LOCAL_SUPPORT_DISJOINT_ATTRIBUTION_SOURCE_FIRST",
+      "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_ALIGNMENT_ENRICHMENT_INFORMATION_VALUE"
     ],
     "context_docs": [
-      "docs/迭代/v0.781_natural_horizontal_token_payload_address_alignment_enrichment_information_value_source-first审查.md",
-      "studies/knowledge_natural_horizontal_token_payload_address_alignment_enrichment_information_value_review_v1/review.json",
-      "docs/迭代/v0.780_natural_horizontal_token_payload_address_local_support_disjoint_attribution_source-first审查.md",
-      "docs/迭代/v0.779_natural_horizontal_token_payload_address_overlap_panel正式评估.md"
+      "docs/迭代/v0.782_natural_horizontal_knowledge_unassisted_baseline_authority_recovery_source-first审查.md",
+      "studies/knowledge_natural_horizontal_unassisted_baseline_authority_review_v1/review.json",
+      "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL.md",
+      "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
+      "docs/迭代/v0.603_generic_subject_vm_unassisted_architecture_authority_source-first审查.md"
     ],
     "paused_nodes": [
       {
@@ -622,6 +625,12 @@
         "status": "SUPERSEDED_BY_V0746_GENERIC_LIFECYCLE_REHOME_NEVER_EXECUTE",
         "resume_gate": "NEVER_EXECUTE_SUPERSEDED_KNOWLEDGE_NAMED_NODE",
         "reason": "v0.746 confirms the estimand is generic first-newborn carrier viability after v0.679; use the generic re-homed preflight with the same mechanical contract instead."
+      },
+      {
+        "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_STRUCTURAL_ALIGNMENT_OBSERVER",
+        "status": "PAUSED_A1_ASSISTED_AUTHORITY_REGRESSION_U0_COMPOSITION_REQUIRED",
+        "resume_gate": "REHOME_ONTO_SEPARATELY_QUALIFIED_U0_COMPATIBLE_KNOWLEDGE_RUNNER",
+        "reason": "v0.782 found the originally selected F1 runner is A1-assisted via fixed8, standing0.75x3, NGLK ON and strategy surgery. Preserve the observer idea but do not execute it as natural authority until U0 Knowledge composition is qualified."
       }
     ],
     "exploration_refs": [],
