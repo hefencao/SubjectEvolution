@@ -9106,6 +9106,18 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-WORLD-RUNNER-PREFLIGHT"
       ],
       "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_READOUT"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-BALANCED-PAIRED-SWAP-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_READOUT",
+      "status": "ACCEPT_F_BALANCED_PAIRED_SWAP_MECHANICS_REVIEW_D_READINESS_NEXT",
+      "source_doc": "docs/迭代/v0.828_compositional_knowledge_F_balanced_paired_swap_readout机械预检.md",
+      "decision": "Accept the v0.827 balanced 2x2 paired-swap F readout as mechanically viable under current production observation and resource-v11 physics. On a fixed 2048-context nonfresh grid at sensor quality 1.0, actual partner sampling+detection gives 27.6855% common-mask support, close to the 28.4225% analytic contract. All non-Y contrasts and both swap orientations keep exact identity/mask surfaces. Private storage capacity remains invisible through working-set and pre-mask candidate residuals yet changes ordinary world settlement from zero to ~0.1 progress. Do not freeze formal D or use the development rate as a support floor; next review whether a bounded full E/F training-pipeline smoke is still required before formal preregistration.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-BALANCED-PAIRED-SWAP-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-HELDOUT-CARDINALITY-REVIEW"
+      ],
+      "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_RESULT_SOURCE_FIRST"
     }
   ]
 }

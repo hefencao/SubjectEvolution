@@ -1,0 +1,103 @@
+{
+  "schema": "se-knowledge-compositional-donor-source-health-f-balanced-paired-swap-preflight-v1",
+  "status": "F_BALANCED_2X2_PAIRED_SWAP_READOUT_MECHANICALLY_QUALIFIED_REVIEW_NEXT",
+  "source_facts": {
+    "v0827_selected_balanced_2x2_paired_swap": true,
+    "four_new_identities_preserved": true,
+    "all_three_nonY_contrasts_preserved": true,
+    "both_swap_orientations_preserved": true,
+    "one_world_action_per_arm_preserved": true,
+    "ordinary_observation_only_preserved": true,
+    "actual_support_grid_is_nonfresh_development": true,
+    "orientation_identity_mask_exact": true,
+    "three_contrasts_identity_mask_exact": true,
+    "reference_quality_actual_common_mask_support_over_20_percent": true,
+    "reference_quality_actual_common_mask_support_under_sampling_only_upper_bound": true,
+    "production_rng_matches_analytic_reference_within_4_points": true,
+    "quality_curve_monotone": true,
+    "quality_curve_not_formal_selector": true,
+    "capacity_twin_total_budget_exact": true,
+    "capacity_twin_pre_mask_residual_exact": true,
+    "capacity_twin_working_set_exact": true,
+    "private_capacity_changes_only_world_settlement": true,
+    "fresh_formal_target_unfrozen": true,
+    "shared_runtime_change_zero": true
+  },
+  "source_fact_passed": 20,
+  "source_fact_total": 20,
+  "actual_common_mask_audit": {
+    "development_context_schema": "128 sequential run seeds x 16 ticks each",
+    "development_seed_start": 828000,
+    "development_run_seed_count": 128,
+    "development_ticks_per_seed": 16,
+    "development_contexts": 2048,
+    "reference_sensor_quality": 1.0,
+    "channel_loss": 0.15,
+    "support_contexts": 567,
+    "empirical_detection_adjusted_common_mask_fraction": 0.27685546875,
+    "empirical_detection_adjusted_common_mask_percent": 27.685546875,
+    "analytic_reference_fraction": 0.2842251790885535,
+    "analytic_reference_percent": 28.422517908855347,
+    "empirical_vs_analytic_absolute_error": 0.007369710338553492,
+    "orientation_identity_mask_exact_all_contexts": true,
+    "three_contrasts_identity_mask_exact_all_contexts": true,
+    "missing_cue_entries_zero_in_both_orientations": true,
+    "quality_curve_fraction": {
+      "0.10": 0.00412151881420475,
+      "0.25": 0.024301612630506453,
+      "0.50": 0.08793279797287007,
+      "0.75": 0.17823617862654317,
+      "1.00": 0.2842251790885535,
+      "1.25": 0.3633592440176802,
+      "1.50": 0.3633592440176802,
+      "2.00": 0.3633592440176802
+    },
+    "quality_curve_is_monotone": true,
+    "quality_curve_is_observer_only_not_formal_gate": true,
+    "formal_source_must_use_its_actual_sensor_quality_and_D0R": true
+  },
+  "hidden_capacity_nonleakage_audit": {
+    "hidden_target_row": 1,
+    "hidden_raw_coordinate": 2,
+    "common_store": 0.29,
+    "request": 0.1,
+    "neutral_target_capacity": [
+      1.2,
+      1.2,
+      1.2,
+      1.2
+    ],
+    "hidden_target_capacity": [
+      1.3919342466438056,
+      1.3919342466438056,
+      0.6241972600685827,
+      1.3919342466438056
+    ],
+    "total_capacity_budget_exact": true,
+    "pre_mask_residual_neutral": [
+      true,
+      0.1899999976158142
+    ],
+    "pre_mask_residual_hidden": [
+      true,
+      0.1899999976158142
+    ],
+    "pre_mask_residual_exact_alias": true,
+    "working_set_capacity_only_twin_exact": true,
+    "neutral_world_progress": 0.0,
+    "hidden_world_progress": 0.10000000149011612,
+    "private_capacity_changes_settlement_only": true
+  },
+  "selected_route": "ACCEPT_BALANCED_2X2_PAIRED_SWAP_READOUT_MECHANICS_REVIEW_FORMAL_D_READINESS_NEXT",
+  "development_only": true,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "formal_target_frozen": false,
+  "training_horizon_selected": false,
+  "formal_support_floor_selected": false,
+  "shared_runtime_change": false,
+  "claim_boundary": "Nonfresh mechanical paired-swap readout evidence only. It establishes that ordinary production partner sampling plus detection yields nontrivial common A/B mask support at a neutral reference sensor quality, that the same identity/mask surface is exact across all cue/capacity swap orientations and non-Y contrasts, and that private target storage capacity remains aliased through working-set and pre-mask candidate residuals while changing only world settlement. It does not freeze a formal support floor, qualify donor Learning/competence/carrier formation, transfer, G composition, fitness, Selection/V7, or admit a new mechanism.",
+  "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_RESULT_SOURCE_FIRST",
+  "canonical_sha256": "979f9a0d7dd8670257d254849152d75eab036bb8e39015ea272cb507e281a833"
+}

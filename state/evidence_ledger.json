@@ -28839,6 +28839,51 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-DESIGN"
       ],
       "claim_boundary": "Zero-Simulation source-first F readout-cardinality review. Selects a balanced 2x2 cue-class paired-swap heldout because it preserves genuine target selection and identity/slot swap controls while greatly reducing sampling-only D0R exposure without increasing ordinary representation/capacity/action budget. Does not establish actual detection-adjusted support, donor Learning/competence/carrier formation, transfer, composition, fitness, Selection/V7, fresh H/support, or a new mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-BALANCED-PAIRED-SWAP-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_READOUT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "F_BALANCED_PAIRED_SWAP_READOUT_MECHANICALLY_QUALIFIED",
+      "source_doc": "docs/迭代/v0.828_compositional_knowledge_F_balanced_paired_swap_readout机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "979f9a0d7dd8670257d254849152d75eab036bb8e39015ea272cb507e281a833",
+        "source_facts": "20/20",
+        "focused_tests": "7/7",
+        "development_contexts": 2048,
+        "reference_sensor_quality": 1.0,
+        "channel_loss": 0.15,
+        "empirical_detection_adjusted_common_mask_percent": 27.685546875,
+        "analytic_reference_percent": 28.422517908855347,
+        "empirical_vs_analytic_absolute_error": 0.007369710338553492,
+        "orientation_identity_mask_exact_all_contexts": true,
+        "three_contrasts_identity_mask_exact_all_contexts": true,
+        "quality_curve_observer_only": true,
+        "capacity_pre_mask_residual_exact_alias": true,
+        "capacity_working_set_exact_alias": true,
+        "neutral_world_progress": 0.0,
+        "hidden_world_progress": 0.10000000149011612,
+        "actual_formal_support_qualified": false,
+        "fresh_identity_selected": false,
+        "training_horizon_selected": false,
+        "formal_support_floor_selected": false,
+        "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.828_compositional_knowledge_F_balanced_paired_swap_readout机械预检.md",
+        "studies/knowledge_compositional_donor_source_health_f_balanced_paired_swap_preflight_v1/preflight.json",
+        "studies/knowledge_compositional_donor_source_health_f_balanced_paired_swap_preflight_v1/preflight.py",
+        "studies/knowledge_compositional_donor_source_health_f_balanced_paired_swap_preflight_v1/test_preflight.py",
+        "studies/knowledge_compositional_donor_source_health_f_balanced_paired_swap_preflight_v1/README.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-HELDOUT-CARDINALITY-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-WORLD-RUNNER-PREFLIGHT"
+      ],
+      "claim_boundary": "Nonfresh mechanical F paired-swap readout evidence. Establishes nontrivial ordinary detection-adjusted common-mask support at a neutral development reference quality, exact mask neutrality across swap/contrast arms, and current resource-v11 private-capacity pre-action nonleakage with settlement-only effect. Does not qualify formal support, donor Learning/competence/carrier formation, transfer, G composition, fitness, Selection/V7, or a new mechanism."
     }
   ]
 }
