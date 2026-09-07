@@ -26029,6 +26029,67 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
       ],
       "claim_boundary": "Zero-Simulation effect-identifiability design evidence only. It selects a nonintervening capture plus offline replay apparatus; it does not establish natural causal effect, utility, fitness, inherited maturation, Selection or V7 and does not authorize rerunning consumed760xxx."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EFFECT-TRACE-REPLAY-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_TRACE_REPLAY",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "NONFRESH_EXACT192_SELECTIVE_TRACE_PURE_REPLAY_MECHANICALLY_QUALIFIED_26_OF_26",
+      "source_doc": "docs/迭代/v0.764_natural_horizontal_epistemic_effect_trace_replay机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 384,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "1a5c1b6ca76e615ed136bfd55e79d27b704a49a17edd0b67d3bcebe5e4a9afe9",
+        "mechanical_contract_passed": 26,
+        "mechanical_contract_total": 26,
+        "development_seed": 755001,
+        "development_seed_is_nonfresh": true,
+        "baseline_observed_exact": true,
+        "capture_count": 8,
+        "world_capture_count": 4,
+        "internal_capture_count": 4,
+        "natural_l7_development_source_count": 2,
+        "followup_available_count": 2,
+        "followup_censored_count": 0,
+        "followup_ticks": [
+          [
+            7,
+            8
+          ],
+          [
+            82,
+            83
+          ]
+        ],
+        "live_node_replay_exact_all": true,
+        "live_action_replay_exact_all": true,
+        "actual_state_chain_exact": true,
+        "pregraph_hidden_state_transition": false,
+        "observer_composition_defect_attributed": true,
+        "observer_composition_repair": "union effect rows only at SubjectVMRuntime.activate and restore caller-visible contribution trace",
+        "development_followup_non_direct_max_deltas": [
+          0.1082529709674418,
+          0.059274040162563324
+        ],
+        "fresh_scientific_runs": 0,
+        "consumed_760_reruns": 0,
+        "shared_runtime_change": false,
+        "natural_effect_qualification": false,
+        "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_PANEL_PREREGISTRATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.764_natural_horizontal_epistemic_effect_trace_replay机械预检.md",
+        "studies/knowledge_natural_horizontal_effect_trace_replay_preflight_v1/README.md",
+        "studies/knowledge_natural_horizontal_effect_trace_replay_preflight_v1/preflight.py",
+        "studies/knowledge_natural_horizontal_effect_trace_replay_preflight_v1/preflight.json",
+        "studies/knowledge_natural_horizontal_effect_trace_replay_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EFFECT-QUALIFICATION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-ASSESSMENT"
+      ],
+      "claim_boundary": "Nonfresh mechanical apparatus evidence only. The two development effect-positive followups demonstrate identifiability and cannot be used as natural effect prevalence, presence-vs-token evidence, utility, fitness, Selection or V7 support. No fresh family is selected or executed."
     }
   ]
 }

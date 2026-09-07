@@ -8343,6 +8343,18 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
       ],
       "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_TRACE_REPLAY"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EFFECT-TRACE-REPLAY-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_TRACE_REPLAY",
+      "status": "ACCEPT_SELECTIVE_TRACE_PURE_REPLAY_MECHANICS_PREREGISTRATION_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.764_natural_horizontal_epistemic_effect_trace_replay机械预检.md",
+      "decision": "Accept the natural-L7 selective capture plus offline pure ingress-cut replay apparatus after26/26 nonfresh contracts, exact baseline/capture F1 parity, exact LIVE reconstruction and exact immediate-next-world stable-entity state chain. Record the initial23/24 state-gap as an observer-composition artifact caused by competing F1 trace-row selectors, not a production hidden-state defect. Preserve the executor-level trace-row union/caller-surface restoration contract. Do not promote the two development-positive followups to natural effect support; run a zero-Simulation fresh effect-panel preregistration review next.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EFFECT-TRACE-REPLAY-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EFFECT-QUALIFICATION-REVIEW"
+      ],
+      "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_PANEL_PREREGISTRATION"
     }
   ]
 }

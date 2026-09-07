@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_NATURAL_HORIZONTAL_EFFECT_TRACE_REPLAY_PREFLIGHT_NEXT",
+      "status": "ACTIVE_NATURAL_HORIZONTAL_EFFECT_FRESH_PREREGISTRATION_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_TRACE_REPLAY"
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_PANEL_PREREGISTRATION"
       ],
-      "note": "v0.763 selects dynamic natural-L7 initial-world-activation capture plus offline pure ingress-cut replay; existing trace is replay material, not causal evidence. Nonfresh exact-F1 preflight next; no new fresh panel yet."
+      "note": "v0.764 nonfresh exact192 effect apparatus passes26/26 with exact F1 neutrality, exact LIVE replay and exact immediate-next-world state-chain join. The initial23/24 gap was caused by observer trace-row competition with F1 modulation capture and was repaired study-locally at the executor boundary. Development2/2 positive followups are apparatus-only; zero-Simulation fresh effect preregistration review is next."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_TRACE_REPLAY"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_PANEL_PREREGISTRATION"
   ],
-  "note": "v0.763 selects dynamic natural-L7 initial-world-activation capture plus offline pure ingress-cut replay; existing trace is replay material, not causal evidence. Nonfresh exact-F1 preflight next; no new fresh panel yet."
+  "note": "v0.764 qualifies selective natural-L7 trace/pure replay mechanics on nonfresh755001 without shared runtime changes or consumed760 reruns. Fresh effect prevalence remains unmeasured; preregistration review next."
 }
