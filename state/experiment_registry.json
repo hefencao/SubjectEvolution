@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_ESTIMAND",
+  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_REPLAY",
   "next_experiment_ids": [
-    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_REPLAY"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PREREGISTRATION"
   ],
   "experiments": [
     {
@@ -47141,15 +47141,16 @@
     {
       "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_REPLAY",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_TOKEN_CONTENT_ONLY_REPLAY_EXTENSION",
+      "status": "COMPLETE_PRESENCE_PRESERVING_TOKEN_CONTENT_REPLAY_25_OF_25_PREREGISTRATION_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically validate the v0.764 offline replay with packet presence preserved and only token-coordinate ports87..110 cut, without rerunning fresh science or rebuilding the F1 capture apparatus.",
       "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_ESTIMAND",
-      "source_doc": "docs/迭代/v0.765_natural_horizontal_token_content_effect_estimand线路重审.md",
+      "source_doc": "docs/迭代/v0.766_natural_horizontal_token_content_effect_replay机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.766_natural_horizontal_token_content_effect_replay机械预检.md",
+        "studies/knowledge_natural_horizontal_token_content_effect_replay_preflight_v1/preflight.json",
         "docs/迭代/v0.765_natural_horizontal_token_content_effect_estimand线路重审.md",
-        "studies/knowledge_natural_horizontal_token_content_effect_review_v1/review.json",
         "docs/迭代/v0.764_natural_horizontal_epistemic_effect_trace_replay机械预检.md",
         "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md"
       ],
@@ -47162,17 +47163,72 @@
         "No production/runtime writeback, shared runtime change, utility/fitness/Selection/V7 inference or consumed760 rerun."
       ],
       "protocol": {
+        "preflight_canonical_sha256": "f429d499d18e4fa08a83fb1a50f8588af96f2bbe3eabbea950f7d0181c6f2c9d",
+        "mechanical_contract_passed": 25,
+        "mechanical_contract_total": 25,
         "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "component_activation_calls": 7,
+        "packet_presence_live": 1.0,
+        "packet_presence_token_cut": 1.0,
+        "packet_presence_all_ingress_cut": 0.0,
+        "live_token_nonzero_coordinates": 24,
+        "token_cut_nonzero_coordinates": 0,
+        "source_same_world_non_direct_max_delta": 0.0,
+        "followup_non_direct_max_delta": 0.01740412600338459,
+        "source_action_potential_max_delta": 0.03480830788612366,
+        "followup_action_potential_max_delta": 0.01740412600338459,
         "fresh_scientific_runs": 0,
         "consumed_760_reruns": 0,
-        "shared_runtime_change": false
+        "shared_runtime_change": false,
+        "natural_token_content_effect_qualified": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-ESTIMAND-REVIEW",
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EFFECT-TRACE-REPLAY-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-REPLAY-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending minimal nonfresh token-content replay extension. No fresh execution is authorized.",
+      "result_summary": "Component/nonfresh preflight passes25/25. LIVE and token-content-cut offline replay match independent execute_activation reference at source, same-boundary internal cognition and immediate-next-world propagation. The selected counterfactual preserves packet presence at1 while zeroing only ports87..110; the older all-ingress cut drops presence to0. The fixed historical token fixture shows next-world non-direct delta only as apparatus dynamic-range evidence, not natural prevalence.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PREREGISTRATION"
+      ]
+    },
+    {
+      "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PREREGISTRATION",
+      "type": "PREREGISTRATION_REVIEW",
+      "status": "PENDING_NATURAL_TOKEN_CONTENT_EFFECT_PANEL_PREREGISTRATION_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Freeze the independent-unit, natural token-source, followup/censoring, classification, budget and no-rescue contract before selecting any new fresh natural token-content effect family.",
+      "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_REPLAY",
+      "source_doc": "docs/迭代/v0.766_natural_horizontal_token_content_effect_replay机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.766_natural_horizontal_token_content_effect_replay机械预检.md",
+        "studies/knowledge_natural_horizontal_token_content_effect_replay_preflight_v1/preflight.json",
+        "docs/迭代/v0.765_natural_horizontal_token_content_effect_estimand线路重审.md",
+        "docs/迭代/v0.762_natural_horizontal_exposure_panel正式评估.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation preregistration review only; no fresh family selection or execution.",
+        "Keep full world-seed trajectory as the independent source unit and freeze all32/source-present/followup-available denominators before outcome.",
+        "Source admission must use actual ingress plus token-coordinate address only, never effect/Action/fitness or nonzero-content postselection.",
+        "Freeze right-censoring, exact non-direct next-world primary, Action support, classification thresholds, horizon, budget, process isolation and no-rescue rules before fresh target selection.",
+        "Do not reuse or rerun consumed760xxx and do not infer utility/fitness/Selection/V7."
+      ],
+      "protocol": {
+        "mechanical_preflight_canonical_sha256": "f429d499d18e4fa08a83fb1a50f8588af96f2bbe3eabbea950f7d0181c6f2c9d",
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-REPLAY-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-ESTIMAND-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation natural token-content effect panel preregistration review. No fresh identity is selected or authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

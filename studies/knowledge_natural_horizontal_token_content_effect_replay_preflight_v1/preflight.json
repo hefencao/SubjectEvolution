@@ -1,0 +1,82 @@
+{
+  "canonical_sha256": "f429d499d18e4fa08a83fb1a50f8588af96f2bbe3eabbea950f7d0181c6f2c9d",
+  "classification": "PRESENCE_PRESERVING_TOKEN_CONTENT_ONLY_REPLAY_EXTENSION_MECHANICALLY_QUALIFIED_FRESH_PREREGISTRATION_REVIEW_NEXT",
+  "component_activation_calls": 7,
+  "consumed_760_reruns": 0,
+  "contract_passed": 25,
+  "contract_total": 25,
+  "contracts": {
+    "all_ingress_cut_is_distinct_and_removes_presence": true,
+    "all_ingress_source_replay_matches_reference_action_potentials": true,
+    "all_ingress_source_replay_matches_reference_execution_state": true,
+    "consumed_760_reruns_zero": true,
+    "direct_token_node_is_identified": true,
+    "fixture_uses_outcome_free_fixed_token_structural_supply": true,
+    "followup_non_direct_field_is_computable": true,
+    "followup_replay_action_matches_reference": true,
+    "followup_replay_carries_only_cut_state_and_matches_reference": true,
+    "fresh_scientific_runs_zero": true,
+    "live_source_replay_exact_action_potentials": true,
+    "live_source_replay_exact_state": true,
+    "production_packet_ingress_has_nonzero_token_content": true,
+    "production_packet_ingress_has_presence_one": true,
+    "reference_component_does_not_require_simulation": true,
+    "same_boundary_token_cut_replay_matches_reference_action": true,
+    "same_boundary_token_cut_replay_matches_reference_state": true,
+    "shared_runtime_change_false": true,
+    "token_content_changes_direct_source_response": true,
+    "token_cut_preserves_presence_exact": true,
+    "token_cut_zeroes_only_token_coordinates": true,
+    "token_source_replay_matches_reference_action_potentials": true,
+    "token_source_replay_matches_reference_execution_state": true,
+    "utility_fitness_selection_v7_hold": true,
+    "v0764_capture_apparatus_not_rerun": true
+  },
+  "counterfactual_contract": {
+    "all_cut_token_nonzero": 0,
+    "all_ingress_cut_presence": 0.0,
+    "live_presence": 1.0,
+    "live_token_nonzero": 24,
+    "token_cut_presence": 1.0,
+    "token_cut_token_nonzero": 0
+  },
+  "fitness_effect_qualified": false,
+  "fixture": {
+    "followup_tick": 7,
+    "internal_cognition_ordinal": 2,
+    "mechanical_supply_seed": 628001,
+    "packet_presence": 1.0,
+    "selected_token": {
+      "entity_id": 62800200007,
+      "gate": -0.019062772393226624,
+      "node": 4,
+      "port": 102,
+      "row": 70,
+      "source_index": 6,
+      "subject_id": 628001100007,
+      "token_coordinate": 15
+    },
+    "source_tick": 6,
+    "token_nonzero_coordinate_count": 24
+  },
+  "fresh_scientific_runs": 0,
+  "natural_token_content_effect_qualified": false,
+  "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PREREGISTRATION",
+  "replay": {
+    "direct_presence_nodes": [],
+    "direct_token_nodes": [
+      4
+    ],
+    "followup_action_potential_max_delta": 0.01740412600338459,
+    "followup_non_direct_max_delta": 0.01740412600338459,
+    "internal_action_potential_max_delta": 0.03480830788612366,
+    "source_action_potential_max_delta": 0.03480830788612366,
+    "source_same_world_non_direct_max_delta": 0.0
+  },
+  "schema": "se-knowledge-natural-horizontal-token-content-effect-replay-preflight-v1",
+  "selection_v7_authorized": false,
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "utility_qualified": false
+}

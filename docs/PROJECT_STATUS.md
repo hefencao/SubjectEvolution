@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.765 已在 v0.764 mechanical pass 后重新审查整条 horizontal Knowledge 实验线，而不是直接冻结fresh effect panel。关键修正是：25D ingress 的 port86 是 `packet-present`，ports87..110 才是24D sender ThoughtToken；v0.764 的 all-ingress cut 同时删除两者，因此positive不能区分“收到包这个事实”与“发送者内容被receiver graph使用”。这已经不是小统计细节：v0.762 natural token-coordinate coexposure本身已有 **23/32、37 events**，v0.632 controlled token content `T↔-T` 又是 **16/16**。所以 fresh union-L7/all-ingress primary 被DEFER，下一 estimand 改为 **preserve port86, cut only ports87..110** 的 natural token-content causality。Action-potential/同random draw Action只作support，utility/fitness继续后置。v0.765 zero-Simulation review为 **14/14 source facts、25/25 contracts PASS**；下一 P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_REPLAY`，只验证这个offline replay mask扩展，不选fresh identity。
+v0.766 已把 v0.765 选定的 **presence-preserving token-content cut** 机械闭合：复用既有outcome-free token structural fixture，不运行Simulation；LIVE、token-cut和all-ingress三种input明确分离（presence `1 / 1 / 0`，LIVE token 24/24 nonzero，两个cut token均0）。更重要的是offline replay不是自证：source world、same-boundary internal cognition、immediate-next-world三stage都逐项 exact 匹配独立 `execute_activation()` reference。固定fixture上source same-world non-direct delta=0，但next-world non-direct delta≈**0.0174041**，说明content effect可经过内部/retained传播后出现在非direct node；该positive只证明apparatus动态范围，不计natural prevalence。v0.766 **25/25 contracts PASS**，Simulation/fresh/760-rerun均0。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PREREGISTRATION`，先冻结独立unit、natural token source、followup/censoring、classification、budget/no-rescue规则，不在review中选fresh identity。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.765 重审后已阻止从v0.764直接进入fresh all-ingress effect panel；当前只推进 presence-preserving 的 natural token-content offline replay preflight。v0.764 capture apparatus继续复用，不重复exact192/F1 neutrality，也不重复760xxx；Action/utility不提前成为primary。
+- `[MAIN-EXP]`：v0.766 已完成presence-preserving token-content replay机械预检25/25；当前进入natural token-content fresh panel的zero-Simulation preregistration review。固定fixture positive不作natural support；不重复v0.764 F1 apparatus、不重复760xxx，fresh identity仍未选择。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

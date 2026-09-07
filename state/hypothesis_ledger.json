@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_NATURAL_TOKEN_CONTENT_EFFECT_REPLAY_PREFLIGHT_NEXT",
+      "status": "ACTIVE_NATURAL_TOKEN_CONTENT_EFFECT_PREREGISTRATION_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_REPLAY"
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PREREGISTRATION"
       ],
-      "note": "v0.765 re-review after v0.764 separates packet-presence from structured sender content. The previous fresh union-L7/all-ingress primary is deferred because ports86..110 cut conflates both variables. Natural token-coordinate coexposure already reaches23/32 fresh sources and controlled token content sensitivity is16/16. Next validate a presence-preserving ports87..110 token-content-only offline replay extension; Action remains support and utility/fitness/Selection/V7 remain held."
+      "note": "v0.766 closes the only new mechanical freedom from v0.765: presence-preserving token-content replay is25/25 exact against component reference execution through source, same-boundary internal cognition and immediate-next-world propagation. The fixed token fixture is apparatus-only. Next freeze the natural fresh-panel statistical/execution contract zero-Simulation; no fresh identity yet."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_REPLAY"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PREREGISTRATION"
   ],
-  "note": "v0.765 re-review after v0.764 separates packet-presence from structured sender content. The previous fresh union-L7/all-ingress primary is deferred because ports86..110 cut conflates both variables. Natural token-coordinate coexposure already reaches23/32 fresh sources and controlled token content sensitivity is16/16. Next validate a presence-preserving ports87..110 token-content-only offline replay extension; Action remains support and utility/fitness/Selection/V7 remain held."
+  "note": "v0.766 closes the only new mechanical freedom from v0.765: presence-preserving token-content replay is25/25 exact against component reference execution through source, same-boundary internal cognition and immediate-next-world propagation. The fixed token fixture is apparatus-only. Next freeze the natural fresh-panel statistical/execution contract zero-Simulation; no fresh identity yet."
 }

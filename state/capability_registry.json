@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "NATURAL_TOKEN_CONTENT_CAUSAL_ESTIMAND_SELECTED_NONFRESH_PREFLIGHT_NEXT",
+      "status": "NATURAL_TOKEN_CONTENT_REPLAY_MECHANICALLY_QUALIFIED_PREREGISTRATION_REVIEW_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "The shared ThoughtToken packet, physical delivery, receiver-local epistemic ingress and heritable111D address profile have broad same-generation natural coexposure (30/32), including natural token-coordinate coexposure in23/32 fresh sources. v0.764 qualifies selective capture/offline replay mechanics, while v0.765 narrows the next causal question to actual24D sender content with packet presence preserved. Natural token-content effect, Action manifestation, utility, fitness, inherited readback maturation, Selection and V7 remain unqualified.",
+      "claim": "Natural same-generation packet/token coexposure is broad enough to study (union30/32; token-address23/32). v0.764 qualifies selective natural-F1 capture/state-chain replay, v0.765 isolates sender content from packet presence, and v0.766 mechanically proves a presence-preserving ports87..110 token-content cut against independent SubjectVM reference execution. Natural token-content effect prevalence, Action manifestation, utility, fitness, inherited readback maturation, Selection and V7 remain unqualified.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1641,7 +1641,8 @@
         "docs/迭代/v0.762_natural_horizontal_exposure_panel正式评估.md",
         "docs/迭代/v0.763_natural_horizontal_epistemic_effect_qualification_source-first审查.md",
         "docs/迭代/v0.764_natural_horizontal_epistemic_effect_trace_replay机械预检.md",
-        "docs/迭代/v0.765_natural_horizontal_token_content_effect_estimand线路重审.md"
+        "docs/迭代/v0.765_natural_horizontal_token_content_effect_estimand线路重审.md",
+        "docs/迭代/v0.766_natural_horizontal_token_content_effect_replay机械预检.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1788,7 +1789,8 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-ASSESSMENT",
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EFFECT-QUALIFICATION-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EFFECT-TRACE-REPLAY-PREFLIGHT",
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-ESTIMAND-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-ESTIMAND-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-REPLAY-PREFLIGHT"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
@@ -1908,7 +1910,8 @@
         "v0.762 formally qualifies natural same-generation epistemic exposure as BROAD: L7=30/32 with L0-L6=32/32 and no preregistered breadth bottleneck. Event intensity remains sparse (87 L7 events; median2/source), so broad source support must not be read as frequent per-tick flow. Natural immediate graph effect and downstream utility remain unqualified.",
         "v0.763 selects selective initial-world-activation contribution capture plus pure two-activation ingress-cut replay as the lowest-risk natural effect assay. Existing staged trace can be final ordered-microstep output, so source/follow-up capture must intercept internal_microstep=false SubjectVMRuntime.activate directly. Direct input contribution remains support, not causal primary; consumed760xxx cannot be rerun.",
         "v0.764 mechanically qualifies the natural-L7 effect assay only on historical development seed755001. Two development followups are effect-positive but are not natural prevalence; a new fresh effect panel requires separate preregistration. The initial apparent cross-world hidden-state gap was an observer trace-row composition artifact, not production state evidence.",
-        "v0.765 re-review defers a fresh union-L7 all-ingress effect primary because ports86..110 cut conflates packet presence with24D content. Natural token-address coexposure is23/32; next authority is a presence-preserving token-content-only replay preflight, not fresh execution or utility."
+        "v0.765 re-review defers a fresh union-L7 all-ingress effect primary because ports86..110 cut conflates packet presence with24D content. Natural token-address coexposure is23/32; next authority is a presence-preserving token-content-only replay preflight, not fresh execution or utility.",
+        "v0.766 mechanically validates token-content-only replay with port86 preserved and exact source/internal/followup reference matching. The fixed-fixture positive is apparatus-only; fresh natural token-content prevalence remains unmeasured."
       ]
     },
     {
