@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.759 已以 **32/32 mechanical contracts PASS** 资格化 exact192 Knowledge-ON pipeline：真实 F1 harness 每run各调用1次111D operations standing/ecological profile，owner保持`0.75/0.01`、presence=`0.65`、later readback disabled；baseline与stable-ID layered observer的完整F1 record SHA exact一致。production SIGNAL commit与packet freeze均为190次，正确对应2个无SIGNAL phase；delivery/receiver admission与graph activation均192次。历史nonfresh seed `755001` 在apparatus demonstration中得到 L3=36、L4=10、L5=9、L6 addressed entity-ticks=2126、L7 same-receiver coexposure=2，但这些数字仍不是natural prevalence。下一 P0：`PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL`，现在才允许审计并冻结全新32-seed family、exact target与外部result root；fresh execution仍未授权。
+v0.760 已完成首个 fresh natural horizontal exposure panel 预注册：outcome-blind world seeds **760101..760132** 在 canonical `e486c714` 上32/32 collision-clear；每source exact192 steps，all-32 unconditional denominator，总budget **6144 world steps**。target `41e896d53d8abe49a33260f8ba6ae183d67be7876487fe585597e2478625fc12` 冻结 L0-L7、L7 BROAD≥8/32 / SPARSE1..7 / ZERO0、lower-layer bottleneck attribution、12个source fingerprints、single-use result/log roots和process-isolated raw runner。target freeze时result/log roots均absent，fresh Simulation/world steps仍0。下一 P0：`EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL`；只有本prereg canonical后才允许一次 `run-panel --max-workers 16`，raw阶段只做32/32 completeness +6144-step closeout，scientific breadth必须等独立assessor。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.759 已关闭 exact F1 config/observer apparatus 风险，且development trajectory证明L7 observer确实能捕获真实共暴露。当前进入fresh identity audit + immutable preregistration；仍不得运行fresh、调rate或按结果换seed。
+- `[MAIN-EXP]`：v0.760 已把fresh identity、target fingerprint、single-use roots与no-rescue合同全部冻结在outcome之前。当前只剩一次raw execution；失败/negative source都不得replacement/resume/extension，raw commit不得提前解释BROAD/SPARSE/ZERO。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

@@ -8293,6 +8293,19 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-IMMEDIATE-HORIZONTAL-FLOW-OBSERVER-PREFLIGHT"
       ],
       "next_p0": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
+      "status": "FREEZE_FRESH760101_760132_EXACT192_SINGLE_USE_RAW_NEXT",
+      "source_doc": "docs/迭代/v0.760_natural_horizontal_exposure_panel预注册.md",
+      "decision": "Freeze fresh world seeds760101..760132 as32 unconditional exact192 F1 source trajectories, total6144 world steps. Freeze target/source fingerprints, external result/log roots, L0-L7 aggregation, L7 BROAD/SPARSE/ZERO and lower-layer bottleneck rules before outcome. Authorize exactly one process-isolated raw run-panel invocation only after this preregistration is canonical; raw execution must not classify direction and no failed/negative source may be replaced or extended.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-PREREGISTRATION",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PIPELINE-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-DESIGN-REVIEW"
+      ],
+      "next_p0": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL"
     }
   ]
 }

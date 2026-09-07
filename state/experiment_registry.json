@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL_PIPELINE",
+  "active_experiment_id": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
   "next_experiment_ids": [
-    "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL"
+    "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL"
   ],
   "experiments": [
     {
@@ -46604,17 +46604,17 @@
     {
       "id": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
       "type": "PREREGISTRATION",
-      "status": "PENDING_FRESH_IDENTITY_AUDIT_AND_TARGET_FREEZE",
+      "status": "COMPLETE_FRESH760101_760132_TARGET_FROZEN_RAW_EXECUTION_NEXT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Audit and freeze a fresh32-seed exact192-phase natural horizontal epistemic exposure target after the layered exact-harness pipeline is mechanically qualified.",
       "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL_PIPELINE",
-      "source_doc": "docs/迭代/v0.759_natural_horizontal_exposure_panel_pipeline机械预检.md",
+      "source_doc": "docs/迭代/v0.760_natural_horizontal_exposure_panel预注册.md",
       "context_docs": [
+        "docs/迭代/v0.760_natural_horizontal_exposure_panel预注册.md",
+        "studies/knowledge_natural_horizontal_exposure_panel_v1/target.json",
         "docs/迭代/v0.759_natural_horizontal_exposure_panel_pipeline机械预检.md",
-        "studies/knowledge_natural_horizontal_exposure_pipeline_preflight_v1/preflight.json",
-        "docs/迭代/v0.758_natural_horizontal_exposure_panel_source-first设计.md",
-        "docs/迭代/v0.757_epistemic_address_profile_composition机械预检.md"
+        "docs/迭代/v0.758_natural_horizontal_exposure_panel_source-first设计.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -46629,24 +46629,150 @@
         "Later readback, utility/fitness, Selection/V7 remain out of scope."
       ],
       "protocol": {
+        "target_canonical_sha256": "41e896d53d8abe49a33260f8ba6ae183d67be7876487fe585597e2478625fc12",
+        "target_file_sha256": "412275f99dd4d89df892b766ff1339fba5ed45209d77db97328083bc009f1817",
+        "baseline": "e486c714739a2ba50edaaa184dc74d354d795451",
+        "fresh_seed_start": 760101,
+        "fresh_seed_end": 760132,
         "source_count": 32,
         "phase_steps_per_source": 192,
         "maximum_world_step_budget": 6144,
         "breadth_floor": 8,
-        "fresh_identity_selected": false,
-        "fresh_execution_authorized": false,
-        "simulation_runs": 0,
-        "fresh_scientific_runs": 0,
+        "source_fingerprint_count": 12,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_exposure_panel_v1",
+        "log_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_exposure_panel_v1-logs",
+        "result_root_absent_at_freeze": true,
+        "log_root_absent_at_freeze": true,
+        "fresh_identity_clear_on_baseline": true,
+        "fresh_execution_before_canonical_preregistration": 0,
+        "runner_max_workers_allowed": [
+          0,
+          16
+        ],
+        "fresh_execution_authorized_after_canonical_preregistration": true,
         "shared_runtime_change": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PIPELINE-PREFLIGHT",
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-DESIGN-REVIEW",
-        "EVID-SUBJECT-KNOWLEDGE-EPISTEMIC-ADDRESS-PROFILE-COMPOSITION-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending fresh identity audit and immutable target freeze; no fresh execution authorized.",
-      "development_seeds": [],
+      "result_summary": "Fresh world-seed family760101..760132 is frozen outcome-blind against canonical baseline e486c714. Exact horizon is192 steps/source, all32 unconditional denominator, maximum6144 world steps, with v0.758 L0-L7 and BROAD/SPARSE/ZERO plus bottleneck contracts frozen before outcome. Single-use process-isolated runner, external result/log roots and12 source fingerprints are frozen in target41e896d5; both roots were absent at freeze and fresh execution count remained zero. Raw runner does not assess breadth or bottlenecks and may execute only after this preregistration is canonical.",
+      "development_seeds": [
+        760101,
+        760102,
+        760103,
+        760104,
+        760105,
+        760106,
+        760107,
+        760108,
+        760109,
+        760110,
+        760111,
+        760112,
+        760113,
+        760114,
+        760115,
+        760116,
+        760117,
+        760118,
+        760119,
+        760120,
+        760121,
+        760122,
+        760123,
+        760124,
+        760125,
+        760126,
+        760127,
+        760128,
+        760129,
+        760130,
+        760131,
+        760132
+      ],
+      "next_experiment_ids": [
+        "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL"
+      ]
+    },
+    {
+      "id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
+      "type": "RAW_EXECUTION",
+      "status": "PENDING_SINGLE_USE_FRESH_RAW_EXECUTION",
+      "evidence_class": "RAW_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Execute the frozen32-source exact192 natural horizontal exposure panel exactly once with the preregistered process-isolated raw runner, without scientific breadth/bottleneck assessment.",
+      "parent_experiment_id": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
+      "source_doc": "docs/迭代/v0.760_natural_horizontal_exposure_panel预注册.md",
+      "context_docs": [
+        "docs/迭代/v0.760_natural_horizontal_exposure_panel预注册.md",
+        "studies/knowledge_natural_horizontal_exposure_panel_v1/target.json",
+        "studies/knowledge_natural_horizontal_exposure_panel_v1/run_panel.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Invoke run-panel exactly once after canonical preregistration.",
+        "Use only frozen seeds760101..760132; no replacement or extension.",
+        "Use exact frozen result/log roots and --max-workers 16 or0 only.",
+        "Any child failure halts the panel; no automatic resume/rerun/overwrite.",
+        "Require32/32 final seed artifacts,0 partials and exact6144 world steps before raw closeout.",
+        "Raw unit records completeness and hashes only; do not classify L7 breadth or bottleneck direction.",
+        "Do not run assessor until raw closeout is canonical.",
+        "No later readback, mutation rescue, utility/fitness, Selection/V7."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "41e896d53d8abe49a33260f8ba6ae183d67be7876487fe585597e2478625fc12",
+        "source_count": 32,
+        "phase_steps_per_source": 192,
+        "maximum_world_step_budget": 6144,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_exposure_panel_v1",
+        "log_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_exposure_panel_v1-logs",
+        "formal_invocation_limit": 1,
+        "assessment_in_raw": false,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-PREREGISTRATION",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PIPELINE-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending one single-use frozen raw panel invocation; no outcome has been observed.",
+      "development_seeds": [
+        760101,
+        760102,
+        760103,
+        760104,
+        760105,
+        760106,
+        760107,
+        760108,
+        760109,
+        760110,
+        760111,
+        760112,
+        760113,
+        760114,
+        760115,
+        760116,
+        760117,
+        760118,
+        760119,
+        760120,
+        760121,
+        760122,
+        760123,
+        760124,
+        760125,
+        760126,
+        760127,
+        760128,
+        760129,
+        760130,
+        760131,
+        760132
+      ],
       "next_experiment_ids": []
     }
   ]

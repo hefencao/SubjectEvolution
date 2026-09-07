@@ -25823,6 +25823,50 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-IMMEDIATE-HORIZONTAL-FLOW-OBSERVER-PREFLIGHT"
       ],
       "claim_boundary": "Nonfresh exact-harness mechanical evidence only. Development L0-L7 counts demonstrate observer and pipeline visibility but are not natural prevalence, breadth classification, causal utility or Selection evidence. Fresh identities/execution remain unauthorized until preregistration."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FRESH760101_760132_EXACT192_TARGET_FROZEN_SINGLE_USE_RAW_NEXT",
+      "source_doc": "docs/迭代/v0.760_natural_horizontal_exposure_panel预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "target_canonical_sha256": "41e896d53d8abe49a33260f8ba6ae183d67be7876487fe585597e2478625fc12",
+        "target_file_sha256": "412275f99dd4d89df892b766ff1339fba5ed45209d77db97328083bc009f1817",
+        "baseline": "e486c714739a2ba50edaaa184dc74d354d795451",
+        "fresh_seed_range": [
+          760101,
+          760132
+        ],
+        "source_count": 32,
+        "phase_steps_per_source": 192,
+        "maximum_world_step_budget": 6144,
+        "breadth_floor": 8,
+        "source_fingerprint_count": 12,
+        "result_root_absent_at_freeze": true,
+        "log_root_absent_at_freeze": true,
+        "fresh_identity_clear_on_baseline": true,
+        "fresh_execution_before_canonical_preregistration": 0,
+        "raw_assessment_forbidden": true,
+        "next_component": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.760_natural_horizontal_exposure_panel预注册.md",
+        "studies/knowledge_natural_horizontal_exposure_panel_v1/target.json",
+        "studies/knowledge_natural_horizontal_exposure_panel_v1/README.md",
+        "studies/knowledge_natural_horizontal_exposure_panel_v1/contract.py",
+        "studies/knowledge_natural_horizontal_exposure_panel_v1/preregister.py",
+        "studies/knowledge_natural_horizontal_exposure_panel_v1/run_panel.py",
+        "studies/knowledge_natural_horizontal_exposure_panel_v1/test_preregistration.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PIPELINE-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-DESIGN-REVIEW"
+      ],
+      "claim_boundary": "Fresh preregistration evidence only. It freezes identities, apparatus fingerprints, exact budget, layered estimand, classification and single-use roots before any fresh execution. It contains no natural outcome, prevalence, bottleneck, utility, Selection or V7 evidence."
     }
   ]
 }
