@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE"
+    "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL"
   ],
   "experiments": [
     {
@@ -47311,17 +47311,19 @@
     },
     {
       "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE",
-      "type": "TARGET_FREEZE_REVIEW",
-      "status": "PENDING_FRESH_TOKEN_CONTENT_EFFECT_TARGET_FREEZE_REVIEW",
-      "evidence_class": "SOURCE_REVIEW",
+      "type": "PREREGISTRATION_REVIEW",
+      "status": "COMPLETE_FRESH76900_TOKEN_CONTENT_EFFECT_TARGET_FROZEN_SINGLE_USE_RAW_EXECUTION_NEXT",
+      "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Audit a clean fresh32 identity family, source fingerprints and single-use external roots before canonical target freeze for the natural token-content effect panel.",
       "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE",
-      "source_doc": "docs/迭代/v0.768_natural_horizontal_token_content_effect_panel_pipeline机械预检.md",
+      "source_doc": "docs/迭代/v0.769_natural_horizontal_token_content_effect_target冻结.md",
       "context_docs": [
-        "docs/迭代/v0.768_natural_horizontal_token_content_effect_panel_pipeline机械预检.md",
-        "studies/knowledge_natural_horizontal_token_content_effect_panel_pipeline_preflight_v1/preflight.json",
-        "docs/迭代/v0.767_natural_horizontal_token_content_effect_panel_preregistration_source-first审查.md"
+        "docs/迭代/v0.769_natural_horizontal_token_content_effect_target冻结.md",
+        "studies/knowledge_natural_horizontal_token_content_effect_target_freeze_review_v1/review.json",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/target.json",
+        "studies/knowledge_natural_horizontal_token_content_effect_target_freeze_review_v1/fresh_identity_audit.json",
+        "docs/迭代/v0.768_natural_horizontal_token_content_effect_panel_pipeline机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -47332,17 +47334,72 @@
         "Raw execution remains single-use and assessment remains separate; utility/fitness/Selection/V7 remain out of scope."
       ],
       "protocol": {
-        "simulation_runs": 0,
+        "review_canonical_sha256": "8690f6eaadc6dd6421c0a24b6ea236854ff833153393e7aa7df4a7012b8128ca",
+        "target_canonical_sha256": "bfcaae08cd6d951124c9e0febd2e9963aa67ab0a2b2fbfe945ea82f5b4f7c8a4",
+        "target_file_sha256": "5137bf4dd37981f61a41c0f36c2295e2ef055d749fc4617aa1dce4fb6ed4dd26",
+        "target_source_identity_count": 21,
+        "candidate_family": "76900xxx",
+        "fresh_seed_range": [
+          76900101,
+          76900132
+        ],
+        "worlds": 32,
+        "phase_steps_per_source": 192,
+        "maximum_total_world_steps": 6144,
+        "breadth_floor": 8,
+        "candidate_jobs_executed": 0,
         "fresh_scientific_runs": 0,
-        "consumed_760_reruns": 0,
+        "formal_execution_authorized_after_canonical_only": true,
         "shared_runtime_change": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PIPELINE-PREFLIGHT",
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PREREGISTRATION-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-TARGET-FREEZE"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation fresh identity/target-freeze review. No fresh target or execution is authorized yet.",
+      "result_summary": "Strict pre-design audit selects the first corrected clean eight-digit family76900101..76900132 with zero exact-token hits across canonical/other worktree/external results/Git history/filenames. The formal token-only extractor, process runner,32x192 budget,21 source identities and absent single-use result/log roots are frozen at target bfcaae08...; no candidate world has executed.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL"
+      ]
+    },
+    {
+      "id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL",
+      "type": "RAW_EXECUTION",
+      "status": "PENDING_SINGLE_USE_FRESH76900_TOKEN_CONTENT_EFFECT_RAW_EXECUTION",
+      "evidence_class": "RAW_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Consume the frozen fresh76900 exact32 token-content effect target exactly once and close raw facts without scientific classification.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE",
+      "source_doc": "docs/迭代/v0.769_natural_horizontal_token_content_effect_target冻结.md",
+      "context_docs": [
+        "docs/迭代/v0.769_natural_horizontal_token_content_effect_target冻结.md",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/target.json",
+        "studies/knowledge_natural_horizontal_token_content_effect_target_freeze_review_v1/review.json",
+        "docs/迭代/v0.768_natural_horizontal_token_content_effect_panel_pipeline机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Execute the frozen76900101..76900132 family exactly once only after v0.769 is canonical.",
+        "No rerun/resume/seed replacement/horizon extension or rate rescue.",
+        "Raw collection records source/evaluable/effect facts but does not classify ZERO/SPARSE/BROAD.",
+        "If the single invocation fails after roots are created, close it as apparatus failure; do not retry the same family.",
+        "Assessment remains separate; utility/fitness/Selection/V7 remain out of scope."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "bfcaae08cd6d951124c9e0febd2e9963aa67ab0a2b2fbfe945ea82f5b4f7c8a4",
+        "source_count": 32,
+        "phase_steps_per_source": 192,
+        "maximum_total_world_steps": 6144,
+        "max_workers": 16,
+        "formal_invocation_count": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-TARGET-FREEZE"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Pending sole post-canonical raw invocation. No fresh76900 outcome exists yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE",
-    "status": "COMPLETE_PROCESS_SERIALIZATION_PIPELINE_28_OF_28_TARGET_FREEZE_REVIEW_NEXT",
-    "purpose": "Mechanically validate process-isolated natural token-content raw collection and typed source/evaluable/event aggregation before any fresh target selection.",
-    "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE"
+    "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE",
+    "status": "COMPLETE_FRESH76900_TARGET_FROZEN_SINGLE_USE_RAW_EXECUTION_NEXT",
+    "purpose": "Freeze strict-clean fresh32 identity, formal token-only extractor/runner fingerprints and single-use roots without executing candidate outcomes.",
+    "next_p0": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL"
   },
-  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE"
+    "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL"
   ],
-  "active_iteration_source": "docs/迭代/v0.768_natural_horizontal_token_content_effect_panel_pipeline机械预检.md",
+  "active_iteration_source": "docs/迭代/v0.769_natural_horizontal_token_content_effect_target冻结.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,8 +109,8 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PREREGISTRATION-REVIEW",
-    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PIPELINE-PREFLIGHT"
+    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PIPELINE-PREFLIGHT",
+    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-TARGET-FREEZE"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -123,7 +123,6 @@
     "minimum_han_characters": 80
   },
   "recent_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-RESIDUAL-RESERVE-BUDGET-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-POST-CONVERSION-CHANNEL0-HARVEST-ALLOCATION-OPPORTUNITY-IDENTIFIABILITY",
     "DEC-SUBJECT-NATURAL-READBACK-GENERATIONAL-DEPTH-ROUTE-ALIGNMENT",
     "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-OPPORTUNITY-OBSERVER-PREFLIGHT",
@@ -147,7 +146,8 @@
     "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-ESTIMAND-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-REPLAY-PREFLIGHT",
     "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PREREGISTRATION-REVIEW",
-    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PIPELINE-PREFLIGHT"
+    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PIPELINE-PREFLIGHT",
+    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-TARGET-FREEZE"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -582,13 +582,15 @@
       "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_TRACE_REPLAY",
       "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_ESTIMAND",
       "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_REPLAY",
-      "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PREREGISTRATION"
+      "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PREREGISTRATION",
+      "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE"
     ],
     "context_docs": [
-      "docs/迭代/v0.768_natural_horizontal_token_content_effect_panel_pipeline机械预检.md",
-      "studies/knowledge_natural_horizontal_token_content_effect_panel_pipeline_preflight_v1/preflight.json",
-      "docs/迭代/v0.767_natural_horizontal_token_content_effect_panel_preregistration_source-first审查.md",
-      "docs/迭代/v0.764_natural_horizontal_epistemic_effect_trace_replay机械预检.md"
+      "docs/迭代/v0.769_natural_horizontal_token_content_effect_target冻结.md",
+      "studies/knowledge_natural_horizontal_token_content_effect_target_freeze_review_v1/review.json",
+      "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/target.json",
+      "studies/knowledge_natural_horizontal_token_content_effect_target_freeze_review_v1/fresh_identity_audit.json",
+      "docs/迭代/v0.768_natural_horizontal_token_content_effect_panel_pipeline机械预检.md"
     ],
     "paused_nodes": [
       {

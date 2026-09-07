@@ -8406,6 +8406,18 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PREREGISTRATION-REVIEW"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-TARGET-FREEZE",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE",
+      "status": "FREEZE_FRESH76900_EXACT32_TARGET_SINGLE_USE_RAW_NEXT",
+      "source_doc": "docs/迭代/v0.769_natural_horizontal_token_content_effect_target冻结.md",
+      "decision": "Accept the corrected strict pre-design freshness audit and freeze76900101..76900132 as one indivisible fresh32 exact192 family. Pin the formal token-only effect extractor, process runner,21 source identities,6144-step budget, existing8/32 interpretation floor and absent single-use result/log roots. The initial over-escaped scratch regex is discarded and has no authority. Execute raw only after this target-freeze commit is canonical; no rerun/rescue and no raw ZERO/SPARSE/BROAD classification.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PIPELINE-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-TARGET-FREEZE"
+      ],
+      "next_p0": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL"
     }
   ]
 }

@@ -26279,6 +26279,58 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EFFECT-TRACE-REPLAY-PREFLIGHT"
       ],
       "claim_boundary": "Nonfresh mechanical runner/serialization evidence only. Controlled serialization fixtures are schema-separated from NATURAL_F1 and cannot enter scientific denominators. No fresh identity, natural token-content effect, Action/utility, fitness, Selection or V7 claim exists."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-TARGET-FREEZE",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FRESH76900_EXACT32_TOKEN_CONTENT_EFFECT_TARGET_FROZEN",
+      "source_doc": "docs/迭代/v0.769_natural_horizontal_token_content_effect_target冻结.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "8690f6eaadc6dd6421c0a24b6ea236854ff833153393e7aa7df4a7012b8128ca",
+        "source_fact_passed": 18,
+        "source_fact_total": 18,
+        "contract_passed": 27,
+        "contract_total": 27,
+        "fresh_seed_range": [
+          76900101,
+          76900132
+        ],
+        "source_count": 32,
+        "phase_steps_per_source": 192,
+        "maximum_world_step_budget": 6144,
+        "breadth_floor": 8,
+        "target_canonical_sha256": "bfcaae08cd6d951124c9e0febd2e9963aa67ab0a2b2fbfe945ea82f5b4f7c8a4",
+        "target_file_sha256": "5137bf4dd37981f61a41c0f36c2295e2ef055d749fc4617aa1dce4fb6ed4dd26",
+        "target_source_identity_count": 21,
+        "freshness_current_hits": 0,
+        "freshness_other_worktree_hits": 0,
+        "freshness_external_results_hits": 0,
+        "freshness_history_hits": 0,
+        "freshness_filename_hits": 0,
+        "candidate_jobs_executed": 0,
+        "fresh_scientific_runs": 0,
+        "consumed_760_reruns": 0,
+        "shared_runtime_change": false,
+        "next_component": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.769_natural_horizontal_token_content_effect_target冻结.md",
+        "studies/knowledge_natural_horizontal_token_content_effect_target_freeze_review_v1/review.json",
+        "studies/knowledge_natural_horizontal_token_content_effect_target_freeze_review_v1/fresh_identity_audit.json",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/target.json",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/effect.py",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/contract.py",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/run_panel.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PIPELINE-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PREREGISTRATION-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation target-freeze evidence only. It authorizes one post-canonical raw invocation of fresh76900 but contains no natural token-content effect, Action/utility, fitness, Selection or V7 result."
     }
   ]
 }

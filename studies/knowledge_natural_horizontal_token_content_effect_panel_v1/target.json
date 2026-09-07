@@ -1,0 +1,222 @@
+{
+  "all_source_unconditional_denominator": 32,
+  "baseline_ref": "86473179832ff4b863d8b193cda1a652c31bfe10",
+  "breadth_floor": 8,
+  "canonical_sha256": "bfcaae08cd6d951124c9e0febd2e9963aa67ab0a2b2fbfe945ea82f5b4f7c8a4",
+  "claim_boundary": {
+    "V7_authorized": false,
+    "action_not_primary": true,
+    "all_ingress_not_primary": true,
+    "fitness_effect_qualified": false,
+    "natural_token_content_effect_not_yet_observed": true,
+    "selection_qualified": false,
+    "utility_qualified": false
+  },
+  "classification_contract": {
+    "classification_owned_by_independent_assessment_not_raw_runner": true,
+    "effect_broad": "after both gates, seed_effect_support >=8/32",
+    "effect_sparse": "after both gates, seed_effect_support in1..7/32",
+    "effect_zero": "after both gates, seed_effect_support ==0/32",
+    "event_counts_are_not_independent_n": true,
+    "followup_opportunity": "seed_evaluable_support <8/32 => TOKEN_EFFECT_FOLLOWUP_OPPORTUNITY_INSUFFICIENT; withhold effect breadth",
+    "source_regression": "seed_source_support <8/32 => TOKEN_SOURCE_BREADTH_REGRESSION; withhold effect breadth"
+  },
+  "evidence_class": "PREREGISTRATION",
+  "followup_contract": {
+    "horizon_extension_on_censor": false,
+    "identity": "same stable receiver entity immediate next world activation",
+    "inside_fixed_horizon_only": true,
+    "replacement_on_censor": false,
+    "right_censor_is_not_negative": true
+  },
+  "fresh_execution_before_canonical_target": 0,
+  "freshness_authority": {
+    "audit_file_sha256": "a298ce3f45ef6a3d050a69d8da81498c76b9100fb9883465b356e9e223eb5d95",
+    "audit_path": "studies/knowledge_natural_horizontal_token_content_effect_target_freeze_review_v1/fresh_identity_audit.json",
+    "candidate_family": "76900xxx",
+    "candidate_outcome_reads": 0,
+    "pre_design_exact_token_clean": true
+  },
+  "independent_source_unit": "FULL_EXACT_F1_WORLD_SEED_TRAJECTORY",
+  "log_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_token_content_effect_panel_v1-logs",
+  "log_root_absent_at_freeze": true,
+  "maximum_total_world_steps": 6144,
+  "no_rescue": [
+    "no seed replacement",
+    "no source-pool extension",
+    "no run-until-positive",
+    "no horizon extension beyond exact192",
+    "no packet/address/mutation-rate tuning",
+    "no forced SIGNAL/receiver/target",
+    "no preplanted token address",
+    "no utility/fitness/Selection/V7 gate"
+  ],
+  "parent_contracts": {
+    "v0767_canonical_sha256": "ed5051ec68ad8cc3f56cf0e1d1dee1e986a21b3b143774648f80a4a4a81eabe7",
+    "v0768_canonical_sha256": "603694f1ab08f51ff4bcbd86271379c2bab6d2f5023a955d9402a6036ef7d5f6"
+  },
+  "phase_steps_per_source": 192,
+  "primary_estimand": {
+    "cut": "preserve port86 packet presence; zero only source-world ports87..110 token content",
+    "event_effect": "exact nonzero next-world node-state delta after excluding source graph nodes directly addressed to token ports87..110",
+    "next_world": "carry only counterfactual prior node state; keep all actual next-world exogenous inputs unchanged",
+    "same_boundary_internal_cognition": "carry token-cut node state and continue cutting ports87..110 on same-world internal activations",
+    "seed_effect_support": "at least one evaluable event with positive primary event effect",
+    "seed_evaluable_support": "at least one uncensored natural token source event",
+    "seed_source_support": "at least one natural token source event"
+  },
+  "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_token_content_effect_panel_v1",
+  "result_root_absent_at_freeze": true,
+  "runner_contract": {
+    "assessment_separate_after_raw_canonical": true,
+    "max_workers_allowed": [
+      0,
+      16
+    ],
+    "one_fresh_python_process_per_seed": true,
+    "partial_to_final_atomic_seed_closeout": true,
+    "raw_execution_does_not_classify_zero_sparse_broad": true,
+    "single_top_level_raw_invocation": true,
+    "single_use_log_root": true,
+    "single_use_result_root": true,
+    "worker_count_scientific_identity": false
+  },
+  "schema": "se-knowledge-natural-horizontal-token-content-effect-panel-target-v1",
+  "seeds": [
+    76900101,
+    76900102,
+    76900103,
+    76900104,
+    76900105,
+    76900106,
+    76900107,
+    76900108,
+    76900109,
+    76900110,
+    76900111,
+    76900112,
+    76900113,
+    76900114,
+    76900115,
+    76900116,
+    76900117,
+    76900118,
+    76900119,
+    76900120,
+    76900121,
+    76900122,
+    76900123,
+    76900124,
+    76900125,
+    76900126,
+    76900127,
+    76900128,
+    76900129,
+    76900130,
+    76900131,
+    76900132
+  ],
+  "source_contract": {
+    "content_active_is_diagnostic_only": true,
+    "natural_token_source": "before effect readout: immediate epistemic ingress present on an active receiver with at least one expressed nonzero-gated token-coordinate input address on ports87..110",
+    "presence_only_l7_excluded": true,
+    "source_admission_requires_nonzero_content": false,
+    "source_admission_uses_effect": false
+  },
+  "source_count": 32,
+  "source_identity": [
+    {
+      "path": "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/effect.py",
+      "sha256": "b7d46f30022d149155c8c7f33eb5e14206a8b04188e3245bc6b5be9f173a8542"
+    },
+    {
+      "path": "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/contract.py",
+      "sha256": "bd5b335f01a70c4711de899b20d5cf11b79f03b3c6735e5801520e4bcbb9cbd8"
+    },
+    {
+      "path": "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/run_panel.py",
+      "sha256": "5a3665779736ebde0509184916ade161b7691be0f6327ada9f12896d5c4614cd"
+    },
+    {
+      "path": "studies/knowledge_natural_horizontal_token_content_effect_target_freeze_review_v1/review.py",
+      "sha256": "db20fe9fae05a8f5c0da437690d4373d5aea4165e2690c8f94bc6a333f1a83a9"
+    },
+    {
+      "path": "studies/knowledge_natural_horizontal_token_content_effect_target_freeze_review_v1/fresh_identity_audit.json",
+      "sha256": "a298ce3f45ef6a3d050a69d8da81498c76b9100fb9883465b356e9e223eb5d95"
+    },
+    {
+      "path": "studies/knowledge_natural_horizontal_token_content_effect_panel_preregistration_review_v1/review.json",
+      "sha256": "f08b11c76f7e15b0811ef3e63a38d592437418b0be1134fa481699f217910781"
+    },
+    {
+      "path": "studies/knowledge_natural_horizontal_token_content_effect_panel_pipeline_preflight_v1/preflight.json",
+      "sha256": "9ebe9aa1ce00a221cbaedcf8be87291398e4819878ecce467d858e248036cd12"
+    },
+    {
+      "path": "studies/knowledge_natural_horizontal_token_content_effect_panel_pipeline_preflight_v1/contract.py",
+      "sha256": "7bd9b5aa0682a187d95935ca83a5a983e4878e8d76cad7a467b87188d4ebff23"
+    },
+    {
+      "path": "studies/knowledge_natural_horizontal_effect_trace_replay_preflight_v1/preflight.py",
+      "sha256": "4c6feb1ac7b2c5b7c53fca0a95eb6e98235f34df60a86540721cdc6e7dc7bf4f"
+    },
+    {
+      "path": "studies/knowledge_natural_horizontal_token_content_effect_replay_preflight_v1/preflight.py",
+      "sha256": "c827257909570fbe79b692aabee9256305a0e2d0fa6f69b99b36d0b1caf6d809"
+    },
+    {
+      "path": "studies/knowledge_epistemic_address_profile_composition_preflight_v1/preflight.py",
+      "sha256": "50c124d0919566e9bb2be4e6fadcaf84034bdcabf9dab835f2556abc25ae1dd7"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1.py",
+      "sha256": "56a7d2665b7d44bdf04786542aeccb28f541fe5d65119de70ea16758ef27c417"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "11bd9aee39f0e9b917654684007eedda7f986d65682d7193dd42ea9a3a4c88bd"
+    },
+    {
+      "path": "src/se/runtime/signalling.py",
+      "sha256": "6c0483567a3114bd8f6cfb7888050514ce0f02a5d2359aa0b9c65921e291d07e"
+    },
+    {
+      "path": "src/se/runtime/subject_vm_activation.py",
+      "sha256": "872503c51aa6c648e151f2e22831b8708d987e858c2e3a70527a045400f4fb8c"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "0ab35fd523f201bccd8946066612d2b417bb8f655a1140108d56b9c8c8450183"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "fbe03f1b290619e44fcd113317ce242975826a25eca72a873f44ccac486e74ce"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "18044dd34f8433a16474557578929eaf17e8865f867d6e2b5c07d36f77e71b8c"
+    },
+    {
+      "path": "src/se/information.py",
+      "sha256": "7d60915f63c2e0994470393d735c88c28ece227cff9c0fe0bff64d259e859c47"
+    },
+    {
+      "path": "src/se/knowledge/epistemic.py",
+      "sha256": "491e8868c4037bb79f6c7415414d800fc00091e1c677fac87466eb2add262290"
+    },
+    {
+      "path": "src/se/knowledge/epistemic_packet.py",
+      "sha256": "0cc123f7df27ec2ca745f4ec1f3ca9560207ba3ff5c8f67921df976183f5a131"
+    }
+  ],
+  "study_id": "SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-V1",
+  "support_estimands": [
+    "same-world non-direct token-content delta",
+    "source/followup Action-potential delta",
+    "direct token input contribution count",
+    "content-active diagnostic",
+    "all-ingress replay under same LIVE capture as diagnostic only",
+    "per-seed evaluable/positive event intensity"
+  ]
+}

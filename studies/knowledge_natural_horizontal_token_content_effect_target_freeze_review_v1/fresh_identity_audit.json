@@ -1,0 +1,22 @@
+{
+  "schema": "se-fresh76900-natural-horizontal-token-content-effect-identity-audit-v1",
+  "candidate_family": "76900xxx",
+  "seed_range": [76900101, 76900132],
+  "candidate_seed_count": 32,
+  "candidate_seed_width_digits": 8,
+  "pre_design_baseline_ref": "86473179832ff4b863d8b193cda1a652c31bfe10",
+  "current_canonical_worktree_exact_integer_token_hits": 0,
+  "other_persistent_worktree_exact_integer_token_hits": 0,
+  "external_results_exact_integer_token_hits": 0,
+  "git_history_broader_prefix_change_commits_checked": 20,
+  "git_history_exact_integer_token_hits": 0,
+  "filename_exact_token_hits": 0,
+  "result_root_absent": true,
+  "log_root_absent": true,
+  "candidate_seed_config_construction_valid": true,
+  "simulation_runs_during_audit": 0,
+  "simulation_step_calls_during_audit": 0,
+  "audit_method": "Pre-design strict exact-token audit. Current canonical checkout, the other persistent SubjectEvolution worktree and external SubjectEvolution-results were scanned with true digit-boundary regex over the complete fixed 32-seed range. Git history used conservative pickaxe substring 76900 to identify 20 broader-prefix change commits, then exact digit-boundary candidate-range matching over those patches. Filenames were checked separately. No candidate outcome or F1 trajectory was read.",
+  "instrumentation_note": "An initial scratch probe over-escaped the digit-boundary expression and therefore produced false substring matches inside floating-point values. That scratch result was discarded before identity selection. The corrected true (?<!\\d)...(?!\\d) audit above is the freshness authority.",
+  "audit_note": "No 76900101..76900132 Simulation was constructed or executed. Candidate values enter tracked repository content only after this corrected pre-design audit completed."
+}
