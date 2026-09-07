@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_NATURAL_TOKEN_CONTENT_ACTIVATION_ZERO_ATTRIBUTION_NEXT",
+      "status": "ACTIVE_NATURAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_OBSERVER_PREFLIGHT_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_ACTIVATION_ZERO_ATTRIBUTION_SOURCE_FIRST"
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_OBSERVER"
       ],
-      "note": "v0.771 independently assesses immutable fresh76900. Source24/32 and evaluable24/32 both pass the frozen8/32 gates, so effect breadth is formally ZERO at0/32. The negative is upstream-localized because content_active/direct token contribution are0/45, while presence/all-ingress has non-direct support in5 source seeds and4 followup seeds. Next distinguish sender payload, delivery/copy preservation, receiver ingress and payload-address overlap without rerunning fresh76900 or forcing content."
+      "note": "v0.772 keeps the fresh76900 formal ZERO but rejects generic accepted-payload transport corruption: damage=0 and codec/sidecar/Knowledge ingress/port projection preserve values. Frozen fresh events omit full24 payload support, so sender-full-zero vs payload/address-support-disjoint remains unidentifiable. Next mechanically preflight a development-only overlap observer; no fresh or mechanism change."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_ACTIVATION_ZERO_ATTRIBUTION_SOURCE_FIRST"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_OBSERVER"
   ],
-  "note": "v0.771 independently assesses immutable fresh76900. Source24/32 and evaluable24/32 both pass the frozen8/32 gates, so effect breadth is formally ZERO at0/32. The negative is upstream-localized because content_active/direct token contribution are0/45, while presence/all-ingress has non-direct support in5 source seeds and4 followup seeds. Next distinguish sender payload, delivery/copy preservation, receiver ingress and payload-address overlap without rerunning fresh76900 or forcing content."
+  "note": "v0.772 keeps the fresh76900 formal ZERO but rejects generic accepted-payload transport corruption: damage=0 and codec/sidecar/Knowledge ingress/port projection preserve values. Frozen fresh events omit full24 payload support, so sender-full-zero vs payload/address-support-disjoint remains unidentifiable. Next mechanically preflight a development-only overlap observer; no fresh or mechanism change."
 }

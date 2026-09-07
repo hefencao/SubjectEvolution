@@ -26446,6 +26446,42 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-RAW-EXECUTION"
       ],
       "claim_boundary": "Formal ZERO breadth only after source/evaluable gates pass. The negative is dose-zero dominated because addressed token content is inactive0/45; it does not establish failure of naturally delivered nonzero token content to propagate. Presence/all-ingress support remains nonzero. No utility/fitness/semantic/Selection/V7 claim."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-ACTIVATION-ZERO-ATTRIBUTION-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_ACTIVATION_ZERO_ATTRIBUTION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "TRANSPORT_VALUE_PRESERVING_SENDER_ZERO_VS_PAYLOAD_ADDRESS_DISJOINT_UNIDENTIFIABLE",
+      "source_doc": "docs/迭代/v0.772_natural_horizontal_token_content_activation_zero_attribution_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "6282cc238995283140a68142d7f6cb26395b73fa8510b9d0c61583eb1ae5257d",
+        "source_fact_passed": 20,
+        "source_fact_total": 20,
+        "review_contract_passed": 14,
+        "review_contract_total": 14,
+        "classification": "FRESH76900_CONTENT_ZERO_TRANSPORT_VALUE_PRESERVING_SENDER_FULL_ZERO_VS_PAYLOAD_ADDRESS_DISJOINT_UNIDENTIFIABLE_DEVELOPMENT_OVERLAP_OBSERVER_NEXT",
+        "transport_value_preserving": true,
+        "current_f1_packet_damage_zero": true,
+        "controlled_nonzero_token_reaches_receiver_ingress": true,
+        "fresh_full24_payload_authority_absent": true,
+        "sender_full24_zero_open": true,
+        "payload_address_support_disjoint_open": true,
+        "unique_owner_identified": false,
+        "formal_effect_breadth_remains": "ZERO",
+        "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_OBSERVER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.772_natural_horizontal_token_content_activation_zero_attribution_source-first审查.md",
+        "studies/knowledge_natural_horizontal_token_content_activation_zero_attribution_review_v1/review.json",
+        "studies/knowledge_natural_horizontal_token_content_activation_zero_attribution_review_v1/review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-ASSESSMENT"
+      ],
+      "claim_boundary": "Source/code identifiability review only. It rejects generic accepted-payload value corruption but cannot distinguish full sender-token zero from payload/address coordinate-support disjointness in frozen fresh76900. No fresh, utility, fitness, semantic correctness, Selection or V7 claim."
     }
   ]
 }

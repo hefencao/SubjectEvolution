@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_ACTIVATION_ZERO_ATTRIBUTION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_ACTIVATION_ZERO_ATTRIBUTION_SOURCE_FIRST"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_OBSERVER"
   ],
   "experiments": [
     {
@@ -47506,18 +47506,17 @@
     {
       "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_ACTIVATION_ZERO_ATTRIBUTION_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_ZERO_SIMULATION_TOKEN_CONTENT_ACTIVATION_ATTRIBUTION",
+      "status": "COMPLETE_TRANSPORT_VALUE_PRESERVING_SENDER_ZERO_VS_PAYLOAD_ADDRESS_DISJOINT_UNIDENTIFIABLE_OBSERVER_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Localize why all45 natural token-address events had zero addressed token-content activation before considering any new observer, mechanism or fresh panel.",
       "parent_experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL",
-      "source_doc": "docs/迭代/v0.771_natural_horizontal_token_content_effect_panel正式评估.md",
+      "source_doc": "docs/迭代/v0.772_natural_horizontal_token_content_activation_zero_attribution_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.771_natural_horizontal_token_content_effect_panel正式评估.md",
+        "docs/迭代/v0.772_natural_horizontal_token_content_activation_zero_attribution_source-first审查.md",
+        "studies/knowledge_natural_horizontal_token_content_activation_zero_attribution_review_v1/review.json",
         "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL.md",
-        "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/assessment.json",
-        "docs/KNOWLEDGE_ARCHITECTURE.md",
-        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md"
+        "docs/迭代/v0.771_natural_horizontal_token_content_effect_panel正式评估.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -47529,16 +47528,65 @@
         "Utility/fitness/semantic correctness/Selection/V7 remain HOLD."
       ],
       "protocol": {
+        "review_canonical_sha256": "6282cc238995283140a68142d7f6cb26395b73fa8510b9d0c61583eb1ae5257d",
+        "source_fact_passed": 20,
+        "source_fact_total": 20,
+        "review_contract_passed": 14,
+        "review_contract_total": 14,
+        "unique_owner_identified": false,
+        "transport_value_preserving": true,
+        "fresh_full24_payload_authority_absent": true,
+        "sender_full24_zero_open": true,
+        "payload_address_support_disjoint_open": true,
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
         "formal_effect_breadth_remains": "ZERO"
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-ASSESSMENT"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-ACTIVATION-ZERO-ATTRIBUTION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first attribution of zero natural addressed token-content activation; no new mechanism or fresh execution is authorized.",
+      "result_summary": "Zero-Simulation source review rejects accepted-payload transport/copy/projection corruption for current F1 and confirms fresh76900 did not persist full24 payload support. The remaining fork is sender full24 token zero versus nonzero payload support disjoint from receiver token-address support; no unique owner is identified.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_OBSERVER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_OBSERVER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_DEVELOPMENT_PAYLOAD_ADDRESS_OVERLAP_OBSERVER_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically validate a study-local observer that joins sender token support, packet/ingress payload support and receiver token-address support on the same physical packet without changing production semantics.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_ACTIVATION_ZERO_ATTRIBUTION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.772_natural_horizontal_token_content_activation_zero_attribution_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.772_natural_horizontal_token_content_activation_zero_attribution_source-first审查.md",
+        "studies/knowledge_natural_horizontal_token_content_activation_zero_attribution_review_v1/review.json",
+        "studies/knowledge_natural_immediate_horizontal_flow_observer_preflight_v1/preflight.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development-only/nonfresh observer preflight; no fresh identity or fresh execution.",
+        "Production owners must each execute exactly once; observer only copies values after existing seams.",
+        "Record sender/frozen/receiver 24D nonzero masks and receiver token-address coordinate mask keyed by physical signal identity/stable receiver/tick.",
+        "Controlled nonzero payload fixture must remain schema-separated from natural development.",
+        "No forced token/address in natural development denominator; no semantic interpretation, utility/fitness/Selection/V7.",
+        "No shared runtime change."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-ACTIVATION-ZERO-ATTRIBUTION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending development-only payload×address overlap observer preflight; no fresh panel or mechanism is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

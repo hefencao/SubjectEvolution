@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.771 已独立评估 immutable fresh76900：token-source **24/32** 与 evaluable **24/32** 均通过冻结的8/32 gate，因此 all32 seed-level presence-preserving token-content effect breadth 正式为 **ZERO=0/32**（Wilson95 upper **10.72%**）。关键机制定位是45/45 admitted token-address events 的 `content_active=false` 且 direct token contribution=0；所以该 ZERO 是 **addressed token-content dose-zero dominated**，不能解释成“自然非零content进入后无法传播”。同一LIVE capture的all-ingress/presence cut仍在5/32 source seeds、4/32 next-world seeds有non-direct support，排除了整个packet ingress完全失效的粗解释。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_ACTIVATION_ZERO_ATTRIBUTION_SOURCE_FIRST`，只读区分sender payload→delivery/copy→receiver ingress→payload/address overlap；fresh76900永久禁止rerun。
+v0.772 已完成零Simulation source attribution：当前F1 accepted packet路径的codec/sidecar/Information delivery/Knowledge store+ingress/25D graph projection均保持payload坐标值，packet damage=0，且历史controlled positive已经证明nonzero token可到receiver ingress，因此generic transport corruption被排除。fresh76900却只持久化receiver实际address坐标的零值诊断，没有完整24D sender/receiver payload mask，所以仍无法区分 **sender full24 token全零** 与 **sender有非零payload但receiver token-address support不相交**。v0.771 formal ZERO保持不变。下一 P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_OBSERVER`，development-only、study-local、无fresh/shared runtime change。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.771 已正式给 fresh76900 分类：source/evaluable两gate均24/32 PASS，token-content effect breadth=ZERO 0/32；但content-active/direct contribution均0/45，negative被上游定位到natural token-content activation/opportunity。presence/all-ingress仍有5/32→4/32 seed support，下一步只做source-first attribution。
+- `[MAIN-EXP]`：v0.772 排除accepted-payload transport/copy/projection一般性丢值，但fresh raw没有完整24D payload mask，sender-full-zero与payload/address-support-disjoint仍不可区分；下一步只机械预检development overlap observer，不消耗fresh。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
