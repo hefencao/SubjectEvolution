@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.776 零Simulation preregistration review 已冻结 future fresh32×exact192 joint-overlap scientific contract：先以 `token_address_source_seed_count>=8/32` 作为source gate；通过后以 all32 `quantized_payload_address_overlap_seed_count` 为primary，固定 `ZERO=0 / SPARSE=1..7 / BROAD>=8`。归因层保持 S0 address source → S1 sender-float nonzero → S2 sender/address overlap → S3 quantized/address overlap；quantization-erasure是非互斥diagnostic，同时每个seed另有一个互斥deepest-stage category。**20/20 source facts、40/40 contracts PASS**。fresh identity仍未选择。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_TARGET_FREEZE`。
+v0.777 已在任何 candidate identity 写入 tracked content 前完成严格多表面 freshness audit，并选择第一个测试且整族 clean 的 `77000101..77000132`；current checkout / other worktree / external results / filenames / Git history exact hits均0，future result/log roots在freeze时均absent，audit阶段Simulation=0。fresh32×exact192 target现已冻结：15个repo-relative source SHA、6144-step ceiling、16-worker single-use runner、v0.776 source gate与S3 all32 breadth合同均锁定。**22/22 source facts、27/27 contracts PASS**；candidate jobs仍0。下一 P0：`EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL`，只能在v0.777 canonical后单次消费该family。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.776 已冻结all32 joint-dose source gate、primary breadth、hierarchical attribution、freshness audit与no-rescue contract；下一步才允许做fresh family audit与single-use target freeze，仍不得执行candidate world。
+- `[MAIN-EXP]`：v0.777 fresh77000 target freeze complete；下一节点只做single-use raw execution，raw仍不分类，任何失败后禁止同family自动rerun/resume。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

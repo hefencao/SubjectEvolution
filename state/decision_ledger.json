@@ -8502,6 +8502,18 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-PIPELINE-PREFLIGHT"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_TARGET_FREEZE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-TARGET-FREEZE",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_TARGET_FREEZE",
+      "status": "ACCEPT_FRESH77000_TARGET_FREEZE_SINGLE_USE_RAW_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.777_natural_horizontal_token_payload_address_overlap_target冻结.md",
+      "decision": "Accept77000101..77000132 as the first tested complete clean post76900 family after the pre-design multi-surface exact-token audit. Freeze target9a863d01... with15 repo-relative source identities, exact32×192 budget, v0.776 scientific contract and absent single-use roots. Authorize exactly one raw invocation only after this node is canonical; do not rerun/resume the family or perform scientific classification in the raw runner.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-TARGET-FREEZE",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-PREREGISTRATION-REVIEW"
+      ],
+      "next_p0": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL"
     }
   ]
 }

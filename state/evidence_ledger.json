@@ -26665,6 +26665,54 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-INFORMATION-VALUE-REVIEW"
       ],
       "claim_boundary": "Preregistration/source-review authority only. No fresh identity is selected and no Simulation runs. The review fixes source gate, stage attribution, primary breadth, freshness/no-rescue and assessment order; it does not establish natural overlap prevalence, causal graph response, semantics, utility, fitness, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-TARGET-FREEZE",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_TARGET_FREEZE",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FRESH77000_JOINT_OVERLAP_TARGET_FROZEN_ZERO_SIMULATION",
+      "source_doc": "docs/迭代/v0.777_natural_horizontal_token_payload_address_overlap_target冻结.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "9057b35fa86f6d346b0ffdd6ede07d62691b55265e134e06567e05cc5fc8f6f1",
+        "target_canonical_sha256": "9a863d0158e71c6ba1efe050c8b2d0ad1e292e4e4b156596ac69e11ab000f7f4",
+        "target_file_sha256": "c20352a836fa094331592f639af769a934835056482b1f70a2377f9ddb9297d5",
+        "target_source_identity_count": 15,
+        "candidate_family": "77000xxx",
+        "fresh_seed_range": [
+          77000101,
+          77000132
+        ],
+        "source_count": 32,
+        "phase_steps_per_source": 192,
+        "maximum_world_steps": 6144,
+        "breadth_floor": 8,
+        "freshness_current_canonical_hits": 0,
+        "freshness_other_worktree_hits": 0,
+        "freshness_external_results_hits": 0,
+        "freshness_git_history_hits": 0,
+        "freshness_filename_hits": 0,
+        "result_root_absent": true,
+        "log_root_absent": true,
+        "candidate_jobs_executed": 0,
+        "fresh_scientific_runs": 0,
+        "formal_execution_authorized_after_canonical_only": true,
+        "shared_runtime_change": false,
+        "next_component": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.777_natural_horizontal_token_payload_address_overlap_target冻结.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_target_freeze_review_v1/review.json",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_panel_v1/target.json",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_target_freeze_review_v1/fresh_identity_audit.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-PREREGISTRATION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-PIPELINE-PREFLIGHT"
+      ],
+      "claim_boundary": "Freshness/target-freeze authority only. The family is clean and the target/runner/scientific contract are frozen, but no candidate Simulation has run and no natural joint-overlap prevalence, graph effect, semantics, utility, fitness, Selection or V7 claim exists."
     }
   ]
 }

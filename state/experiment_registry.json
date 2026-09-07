@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PREREGISTRATION",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_TARGET_FREEZE",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_TARGET_FREEZE"
+    "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL"
   ],
   "experiments": [
     {
@@ -47795,15 +47795,18 @@
     {
       "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_TARGET_FREEZE",
       "type": "PREREGISTRATION_REVIEW",
-      "status": "PENDING_FRESH32_JOINT_OVERLAP_IDENTITY_AUDIT_AND_TARGET_FREEZE",
+      "status": "COMPLETE_FRESH77000_JOINT_OVERLAP_TARGET_FROZEN_SINGLE_USE_RAW_EXECUTION_NEXT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Select the first clean fresh32 identity family only after strict multi-surface freshness audit, then freeze exact source fingerprints, target contract and absent single-use external roots without executing any candidate world.",
       "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PREREGISTRATION",
-      "source_doc": "docs/迭代/v0.776_natural_horizontal_token_payload_address_overlap_panel_preregistration_source-first审查.md",
+      "source_doc": "docs/迭代/v0.777_natural_horizontal_token_payload_address_overlap_target冻结.md",
       "context_docs": [
+        "docs/迭代/v0.777_natural_horizontal_token_payload_address_overlap_target冻结.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_target_freeze_review_v1/review.json",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_panel_v1/target.json",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_target_freeze_review_v1/fresh_identity_audit.json",
         "docs/迭代/v0.776_natural_horizontal_token_payload_address_overlap_panel_preregistration_source-first审查.md",
-        "studies/knowledge_natural_horizontal_token_payload_address_overlap_panel_preregistration_review_v1/review.json",
         "docs/迭代/v0.775_natural_horizontal_token_payload_address_overlap_panel_pipeline机械预检.md"
       ],
       "exploration_refs": [],
@@ -47817,21 +47820,95 @@
         "No parameter rescue, utility, semantics, fitness, Selection or V7 inference."
       ],
       "protocol": {
+        "review_canonical_sha256": "9057b35fa86f6d346b0ffdd6ede07d62691b55265e134e06567e05cc5fc8f6f1",
+        "target_canonical_sha256": "9a863d0158e71c6ba1efe050c8b2d0ad1e292e4e4b156596ac69e11ab000f7f4",
+        "target_file_sha256": "c20352a836fa094331592f639af769a934835056482b1f70a2377f9ddb9297d5",
+        "target_source_identity_count": 15,
+        "candidate_family": "77000xxx",
+        "fresh_seed_range": [
+          77000101,
+          77000132
+        ],
         "source_count": 32,
         "phase_steps_per_source": 192,
         "maximum_world_steps": 6144,
         "breadth_floor": 8,
-        "fresh_identity_selected": false,
+        "max_workers": 16,
+        "freshness_current_hits": 0,
+        "freshness_other_worktree_hits": 0,
+        "freshness_external_results_hits": 0,
+        "freshness_git_history_hits": 0,
+        "freshness_filename_hits": 0,
+        "git_history_broader_prefix_commits_checked": 18,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_token_payload_address_overlap_panel_v1",
+        "log_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_token_payload_address_overlap_panel_v1-logs",
+        "result_root_absent_at_freeze": true,
+        "log_root_absent_at_freeze": true,
         "candidate_jobs_executed": 0,
-        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "formal_execution_authorized_after_canonical_only": true,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-PREREGISTRATION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-TARGET-FREEZE"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Strict pre-design audit selects the first tested post76900 whole family77000101..77000132 with zero exact-token hits across current canonical checkout, other persistent worktree, external results, Git history and filenames. Exact32×192 target freezes15 repo-relative source identities, v0.776 S0→S3 scientific contract, the v0.775 target-driven runner and absent single-use result/log roots. Candidate jobs and Simulation remain zero; raw execution is authorized only after this target-freeze node is canonical.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL"
+      ]
+    },
+    {
+      "id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL",
+      "type": "RAW_EXECUTION",
+      "status": "PENDING_FRESH77000_SINGLE_USE_RAW_EXECUTION_AFTER_CANONICAL_TARGET_FREEZE",
+      "evidence_class": "RAW_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Consume the frozen fresh77000 exact32 joint sender/quantization/receiver-address target exactly once and close raw facts without source-gate or ZERO/SPARSE/BROAD interpretation.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_TARGET_FREEZE",
+      "source_doc": "docs/迭代/v0.777_natural_horizontal_token_payload_address_overlap_target冻结.md",
+      "context_docs": [
+        "docs/迭代/v0.777_natural_horizontal_token_payload_address_overlap_target冻结.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_panel_v1/target.json",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_target_freeze_review_v1/review.json",
+        "docs/迭代/v0.775_natural_horizontal_token_payload_address_overlap_panel_pipeline机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Execute only after v0.777 target freeze is canonical on main.",
+        "Invoke the frozen77000101..77000132 target exactly once with the frozen v0.775 target-driven runner and max-workers16.",
+        "No rerun/resume, seed replacement, source-pool extension, horizon extension, run-until-positive or parameter rescue.",
+        "If the single invocation fails after result/log roots are created, close as apparatus failure and never retry the same family.",
+        "Raw writes sender/quantized/address facts only; it must not apply the S0 gate or classify ZERO/SPARSE/BROAD.",
+        "Assessment remains a separate post-raw-canonical node; utility, semantics, fitness, Selection and V7 remain HOLD."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "9a863d0158e71c6ba1efe050c8b2d0ad1e292e4e4b156596ac69e11ab000f7f4",
+        "target_file_sha256": "c20352a836fa094331592f639af769a934835056482b1f70a2377f9ddb9297d5",
+        "fresh_seed_range": [
+          77000101,
+          77000132
+        ],
+        "source_count": 32,
+        "phase_steps_per_source": 192,
+        "maximum_world_steps": 6144,
+        "max_workers": 16,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_token_payload_address_overlap_panel_v1",
+        "log_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_token_payload_address_overlap_panel_v1-logs",
+        "formal_invocation_limit": 1,
+        "automatic_rerun_or_resume": false,
+        "raw_classification_forbidden": true,
+        "candidate_jobs_executed": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-PREREGISTRATION-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-TARGET-FREEZE"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending freshness audit and target freeze. Scientific and runner contracts are frozen; no candidate family/seed identity has been selected yet.",
+      "result_summary": "Pending the sole post-canonical raw invocation; no77000 candidate world has executed yet.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
