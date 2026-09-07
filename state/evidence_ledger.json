@@ -26614,6 +26614,57 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-OBSERVER-PREFLIGHT"
       ],
       "claim_boundary": "Historical/nonfresh mechanical pipeline evidence only. It qualifies the actual target-driven worker/process/serialization/atomic-closeout apparatus and source-absence typing, but does not select fresh identities, estimate natural joint-overlap prevalence, classify ZERO/SPARSE/BROAD, or qualify semantics, utility, fitness, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-PREREGISTRATION-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PREREGISTRATION",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FRESH32_EXACT192_JOINT_OVERLAP_PREREGISTRATION_CONTRACT_FROZEN",
+      "source_doc": "docs/迭代/v0.776_natural_horizontal_token_payload_address_overlap_panel_preregistration_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "9b6e406b0aca1feb6fa53464096b41150edcc766a346079ae6871804e9dd97ed",
+        "source_fact_passed": 20,
+        "source_fact_total": 20,
+        "contract_passed": 40,
+        "contract_total": 40,
+        "source_count": 32,
+        "phase_steps_per_source": 192,
+        "maximum_world_steps": 6144,
+        "breadth_floor": 8,
+        "source_gate_metric": "token_address_source_seed_count",
+        "source_gate_threshold": 8,
+        "primary_metric": "quantized_payload_address_overlap_seed_count",
+        "primary_zero": "0/32",
+        "primary_sparse": "1..7/32",
+        "primary_broad": ">=8/32",
+        "stage_chain": [
+          "S0_TOKEN_ADDRESS_SOURCE",
+          "S1_SENDER_FLOAT_NONZERO",
+          "S2_SENDER_FLOAT_ADDRESS_OVERLAP",
+          "S3_QUANTIZED_PAYLOAD_ADDRESS_OVERLAP"
+        ],
+        "exclusive_deepest_stage_count": 5,
+        "quantization_erasure_nonexclusive": true,
+        "fresh_identity_selected": false,
+        "fresh_scientific_runs": 0,
+        "consumed_760_reruns": 0,
+        "consumed_76900_reruns": 0,
+        "shared_runtime_change": false,
+        "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_TARGET_FREEZE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.776_natural_horizontal_token_payload_address_overlap_panel_preregistration_source-first审查.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_panel_preregistration_review_v1/review.json",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_panel_preregistration_review_v1/review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-PIPELINE-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-INFORMATION-VALUE-REVIEW"
+      ],
+      "claim_boundary": "Preregistration/source-review authority only. No fresh identity is selected and no Simulation runs. The review fixes source gate, stage attribution, primary breadth, freshness/no-rescue and assessment order; it does not establish natural overlap prevalence, causal graph response, semantics, utility, fitness, Selection or V7."
     }
   ]
 }

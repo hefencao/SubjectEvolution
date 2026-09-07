@@ -8490,6 +8490,18 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-INFORMATION-VALUE-REVIEW"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PREREGISTRATION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-PREREGISTRATION-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PREREGISTRATION",
+      "status": "ACCEPT_FRESH32_EXACT192_JOINT_OVERLAP_CONTRACT_TARGET_FREEZE_NEXT",
+      "source_doc": "docs/迭代/v0.776_natural_horizontal_token_payload_address_overlap_panel_preregistration_source-first审查.md",
+      "decision": "Freeze all32 exact192 joint-overlap interpretation before identity selection: require token-address source support>=8/32 before interpreting primary all32 quantized-payload/address overlap breadth; classify primary ZERO0/SPARSE1..7/BROAD>=8 only in an independent assessor. Preserve hierarchical sender/address stages, nonexclusive quantization-erasure diagnostics and exactly one deepest-stage category per seed. Proceed to zero-Simulation freshness audit/target freeze only; do not execute candidate worlds or tune parameters.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-PREREGISTRATION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-PIPELINE-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_TARGET_FREEZE"
     }
   ]
 }

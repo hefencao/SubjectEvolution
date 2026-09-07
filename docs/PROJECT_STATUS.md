@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.775 已把 joint-overlap observer 变成 future formal 会真正使用的 target-driven worker/process/raw pipeline：historical755001 通过独立 worker exact192，F1 SHA保持 `1cf3810b…`，atomic partial→final、post-quantization identity join、bounded24 masks、source-absent typing与32-source raw aggregate均机械闭合，**30/30 PASS**。historical source absence仍是合法结果，9个 ingress完整序列化且0个token-address source；controlled all32只验证serialization，不进入自然denominator。runner不硬编码future seeds，source identity改为repo-relative path+SHA；fresh identity仍未选择、fresh runs=0。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PREREGISTRATION`。
+v0.776 零Simulation preregistration review 已冻结 future fresh32×exact192 joint-overlap scientific contract：先以 `token_address_source_seed_count>=8/32` 作为source gate；通过后以 all32 `quantized_payload_address_overlap_seed_count` 为primary，固定 `ZERO=0 / SPARSE=1..7 / BROAD>=8`。归因层保持 S0 address source → S1 sender-float nonzero → S2 sender/address overlap → S3 quantized/address overlap；quantization-erasure是非互斥diagnostic，同时每个seed另有一个互斥deepest-stage category。**20/20 source facts、40/40 contracts PASS**。fresh identity仍未选择。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_TARGET_FREEZE`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.775 actual target→independent worker→atomic seed/raw pipeline机械通过；下一步先做零Simulation preregistration review，冻结source gate/overlap attribution/assessment order与freshness边界，再选择fresh identity。
+- `[MAIN-EXP]`：v0.776 已冻结all32 joint-dose source gate、primary breadth、hierarchical attribution、freshness audit与no-rescue contract；下一步才允许做fresh family audit与single-use target freeze，仍不得执行candidate world。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
