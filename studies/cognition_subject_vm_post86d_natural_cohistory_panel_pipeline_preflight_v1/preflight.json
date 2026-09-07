@@ -1,0 +1,169 @@
+{
+  "canonical_sha256": "cb088b41548f0f05f162226cafb3c5de647368b7f8ffeaf600763977a7a7a934",
+  "classification": "POST86D_NATURAL_COHISTORY_MULTIWORKER_PIPELINE_ATOMIC_ZERO_VALID_QUALIFIED_DEVELOPMENT_PANEL_PREREG_NEXT",
+  "development_max_workers": 4,
+  "development_seeds": [
+    8080001,
+    8080002,
+    8080003,
+    8080004
+  ],
+  "development_ticks": 64,
+  "fresh_scientific_runs": 0,
+  "manifest": {
+    "canonical_sha256": "1e05a321ddd7ea9cc3ad76be2da9ba98f4d8ac49d234b087265570b6dfe858ae",
+    "final_count": 4,
+    "fresh": false,
+    "max_workers": 4,
+    "partial_count": 0,
+    "partials": [],
+    "schema": "se-post86d-natural-cohistory-panel-raw-manifest-v1",
+    "scientific_assessment_performed": false,
+    "seeds": [
+      8080001,
+      8080002,
+      8080003,
+      8080004
+    ],
+    "ticks_per_world": 64,
+    "worker_count": 4,
+    "workers": [
+      {
+        "births": 21,
+        "canonical_sha256": "557cd172a478cf7ec2885249446c86ea4f9c26023082506c6d141b21ed797d0b",
+        "final_dir": "seed_8080001",
+        "seed": 8080001,
+        "state_sha256": "8ca0714a6c446ebca1cf26f9213cc93a44cf4f43c39b77cf33b165ab0d9cf84e"
+      },
+      {
+        "births": 26,
+        "canonical_sha256": "fed0d66f231c5885c804f291feb0c9a2fd6470b848ddb0ec7a1fc8ee0c20c4f6",
+        "final_dir": "seed_8080002",
+        "seed": 8080002,
+        "state_sha256": "cd3fb46132c5defceb6d6a36cfb82c2cf0aef0fde79a02d057c5593b244eb0a9"
+      },
+      {
+        "births": 23,
+        "canonical_sha256": "90744b73f363d9aaf9863c4b7fd690adce018a25043777be08e9bea37c3a176c",
+        "final_dir": "seed_8080003",
+        "seed": 8080003,
+        "state_sha256": "a34262bd36786c5b2e516701639db39554bbbf53e61e020a2846b944f0a21d0b"
+      },
+      {
+        "births": 18,
+        "canonical_sha256": "83a7ec29db55f93dbaa134f4d0cdb5cdc7f1d456c53e07d64173cda472365c70",
+        "final_dir": "seed_8080004",
+        "seed": 8080004,
+        "state_sha256": "81dc54cac6155e7c6b1df9e604f480544aa7218f75d6205a9684de931eeae0c0"
+      }
+    ]
+  },
+  "new_mechanism_admitted": false,
+  "next_component": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL",
+  "preflight_contract_passed": 21,
+  "preflight_contract_total": 21,
+  "preflight_contracts": {
+    "all_births_unconditional_denominator": true,
+    "close_flush_before_atomic_publish": true,
+    "development_only_nonfresh": true,
+    "existing_observer_only": true,
+    "full_panel_requires_separate_prereg": true,
+    "no_factorized_prior": true,
+    "no_genome_organization": true,
+    "no_horizon_extension": true,
+    "no_knowledge_utility_claim": true,
+    "no_new_mechanism": true,
+    "no_nglk": true,
+    "no_outcome_seed_selection": true,
+    "no_selection_treatment": true,
+    "no_shared_runtime_change": true,
+    "ordinary86d_knowledge_off": true,
+    "partial_to_final_atomic": true,
+    "preflight_not_full128_panel": true,
+    "production_p001_unchanged": true,
+    "zero_drive_valid": true,
+    "zero_formation_valid": true,
+    "zero_transmission_valid": true
+  },
+  "schema": "se-cognition-subject-vm-post86d-natural-cohistory-panel-pipeline-preflight-v1",
+  "scientific_assessment_performed": false,
+  "shared_runtime_change": false,
+  "simulation_runs": 4,
+  "simulation_step_calls": 256,
+  "source_fact_passed": 14,
+  "source_fact_total": 14,
+  "source_facts": {
+    "assessment_false_all": true,
+    "assistance_off_all": true,
+    "final4_partial0": true,
+    "fixed64_ticks": true,
+    "fixed_nonfresh_seed_count4": true,
+    "fresh_false_all": true,
+    "full_funnel_serialized": true,
+    "knowledge_off_all": true,
+    "observer_birth_denominator_exact": true,
+    "observer_join_miss_zero": true,
+    "ordinary86d_all": true,
+    "processpool_workers4": true,
+    "production_p001_all": true,
+    "zero_valid_serialization": true
+  },
+  "world_summaries": [
+    {
+      "accepted_parent_birth_count": 3,
+      "birth_count": 21,
+      "births": 21,
+      "candidate_activated_birth_count": 0,
+      "formation_birth_count": 0,
+      "input_edge_driven_birth_count": 0,
+      "mutated_births": 0,
+      "nonzero_trace_birth_count": 0,
+      "reproduce_attempt_birth_count": 3,
+      "seed": 8080001,
+      "transmission_events_from_formed_parents": 0,
+      "transmission_events_preserving_affordance": 0
+    },
+    {
+      "accepted_parent_birth_count": 3,
+      "birth_count": 26,
+      "births": 26,
+      "candidate_activated_birth_count": 0,
+      "formation_birth_count": 0,
+      "input_edge_driven_birth_count": 0,
+      "mutated_births": 1,
+      "nonzero_trace_birth_count": 0,
+      "reproduce_attempt_birth_count": 3,
+      "seed": 8080002,
+      "transmission_events_from_formed_parents": 0,
+      "transmission_events_preserving_affordance": 0
+    },
+    {
+      "accepted_parent_birth_count": 3,
+      "birth_count": 23,
+      "births": 23,
+      "candidate_activated_birth_count": 0,
+      "formation_birth_count": 0,
+      "input_edge_driven_birth_count": 0,
+      "mutated_births": 0,
+      "nonzero_trace_birth_count": 0,
+      "reproduce_attempt_birth_count": 3,
+      "seed": 8080003,
+      "transmission_events_from_formed_parents": 0,
+      "transmission_events_preserving_affordance": 0
+    },
+    {
+      "accepted_parent_birth_count": 2,
+      "birth_count": 18,
+      "births": 18,
+      "candidate_activated_birth_count": 0,
+      "formation_birth_count": 0,
+      "input_edge_driven_birth_count": 0,
+      "mutated_births": 0,
+      "nonzero_trace_birth_count": 0,
+      "reproduce_attempt_birth_count": 2,
+      "seed": 8080004,
+      "transmission_events_from_formed_parents": 0,
+      "transmission_events_preserving_affordance": 0
+    }
+  ]
+}
