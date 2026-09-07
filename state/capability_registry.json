@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "JOINT_TOKEN_PAYLOAD_ADDRESS_OVERLAP_FRESH77000_TARGET_FROZEN_RAW_EXECUTION_NEXT",
+      "status": "JOINT_TOKEN_PAYLOAD_ADDRESS_OVERLAP_FRESH77000_RAW_COMPLETE_ASSESSMENT_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "The all32 exact192 joint-dose scientific and actual-runner contracts are frozen, and pre-design freshness audit has selected clean whole family77000101..77000132 with target9a863d01.... No candidate world has executed; natural post-quantization payload/address overlap prevalence remains unobserved until the single-use raw run and independent assessment.",
+      "claim": "Fresh77000 has been permanently consumed in one complete32×exact192 run. Immutable raw shows token-address source23/32, sender-float nonzero19/32, quantized payload nonzero18/32, sender/address overlap0/32 and quantized/address overlap0/32. These are raw facts only until the independent v0.776-gated assessment.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1654,7 +1654,8 @@
         "docs/迭代/v0.774_natural_horizontal_token_payload_address_overlap_information_value_source-first审查.md",
         "docs/迭代/v0.775_natural_horizontal_token_payload_address_overlap_panel_pipeline机械预检.md",
         "docs/迭代/v0.776_natural_horizontal_token_payload_address_overlap_panel_preregistration_source-first审查.md",
-        "docs/迭代/v0.777_natural_horizontal_token_payload_address_overlap_target冻结.md"
+        "docs/迭代/v0.777_natural_horizontal_token_payload_address_overlap_target冻结.md",
+        "docs/迭代/v0.778_natural_horizontal_token_payload_address_overlap_panel_raw执行.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1813,7 +1814,8 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-INFORMATION-VALUE-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-PIPELINE-PREFLIGHT",
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-PREREGISTRATION-REVIEW",
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-TARGET-FREEZE"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-TARGET-FREEZE",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-RAW-EXECUTION"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
@@ -1949,7 +1951,8 @@
         "v0.774 rejects multiplying historical quantized-content rates by fresh token-address rates: same-packet joint overlap is the estimand and requires one new joint measurement if pursued.",
         "v0.775 qualifies only the actual target-driven process/serialization apparatus on historical755001. It selects no fresh identity and gives no natural overlap prevalence, semantic correctness, utility, fitness, Selection or V7 claim.",
         "v0.776 freezes interpretation/freshness contracts only. Fresh family selection, natural overlap prevalence, graph effect, semantics, utility, fitness, Selection and V7 remain unqualified.",
-        "v0.777 only selects/freeze a clean fresh77000 target; candidate jobs remain zero. Natural overlap prevalence, graph effect, semantic correctness, utility, fitness, Selection and V7 remain unqualified until later nodes."
+        "v0.777 only selects/freeze a clean fresh77000 target; candidate jobs remain zero. Natural overlap prevalence, graph effect, semantic correctness, utility, fitness, Selection and V7 remain unqualified until later nodes.",
+        "v0.778 permanently consumes fresh77000 in one32xexact192 raw invocation. Raw S0=23/32, sender-float nonzero19/32, quantized nonzero18/32 and sender/address plus quantized/address overlap0/32 remain uninterpreted until the independent frozen-gate assessment; rerun/rescue/raw mutation are forbidden."
       ]
     },
     {

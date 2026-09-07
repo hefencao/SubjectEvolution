@@ -8514,6 +8514,18 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-PREREGISTRATION-REVIEW"
       ],
       "next_p0": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-RAW-CLOSEOUT",
+      "experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL",
+      "status": "ACCEPT_FRESH77000_RAW_CLOSEOUT_INDEPENDENT_ASSESSMENT_NEXT",
+      "source_doc": "docs/迭代/v0.778_natural_horizontal_token_payload_address_overlap_panel_raw执行.md",
+      "decision": "Accept the sole frozen fresh77000 invocation as complete immutable raw evidence:32/32 exact192,6144 steps,0 partial/stderr and no rerun/rescue. Preserve raw S0=23/32, sender-nonzero=19/32, quantized-nonzero=18/32 and both sender/address and quantized/address overlap=0/32 as uninterpreted facts. Move only to independent read-only assessment; never rerun fresh77000 or alter raw/parameters.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-RAW-EXECUTION",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-TARGET-FREEZE"
+      ],
+      "next_p0": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL"
     }
   ]
 }

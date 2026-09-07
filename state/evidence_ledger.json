@@ -26713,6 +26713,62 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-PIPELINE-PREFLIGHT"
       ],
       "claim_boundary": "Freshness/target-freeze authority only. The family is clean and the target/runner/scientific contract are frozen, but no candidate Simulation has run and no natural joint-overlap prevalence, graph effect, semantics, utility, fitness, Selection or V7 claim exists."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-RAW-EXECUTION",
+      "experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL",
+      "evidence_class": "RAW_EXECUTION",
+      "status": "FRESH77000_RAW_COMPLETE_32_OF_32_ASSESSMENT_PENDING",
+      "source_doc": "docs/迭代/v0.778_natural_horizontal_token_payload_address_overlap_panel_raw执行.md",
+      "simulation_runs": 32,
+      "simulation_step_calls": 6144,
+      "formal": true,
+      "findings": {
+        "target_canonical_sha256": "9a863d0158e71c6ba1efe050c8b2d0ad1e292e4e4b156596ac69e11ab000f7f4",
+        "raw_canonical_sha256": "c78e454771176180ddd91fd7d22b1571d3851ddb2e149ba2f7f611daa64f3fbc",
+        "raw_file_sha256": "e168a99325e3a83b3006649745aab09750e01a2e25a3e17849885d8cadd0dd3a",
+        "execution_canonical_sha256": "a99869fcbb583b2656ea57fd540e482e43f482be45d9cd0e24ac7a8c7c0853aa",
+        "execution_file_sha256": "95852bb31ea05b36cb129e03bbc4e0be0327abde5fbfc4a84332de7d4d8b9fb0",
+        "raw_closeout_canonical_sha256": "34bfb501fd2fe96cd431707f4436b8c4ed6f216a3d0447d74efd21785227e2c6",
+        "seed_manifest_sha256": "5ef6355105b5d500b004f7b6c6a448249b08fadcbdbe3e91b0c5d17087bee391",
+        "source_count": 32,
+        "completed_source_count": 32,
+        "partial_source_count": 0,
+        "world_steps": 6144,
+        "formal_invocation_count": 1,
+        "max_workers": 16,
+        "nonempty_stderr": 0,
+        "automatic_rerun_or_resume": false,
+        "raw_fact_counts": {
+          "ingress_event_count": 339,
+          "quantization_erased_address_overlap_seed_count": 0,
+          "quantized_payload_address_overlap_seed_count": 0,
+          "quantized_payload_nonzero_source_seed_count": 18,
+          "sender_float_address_overlap_seed_count": 0,
+          "sender_float_nonzero_source_seed_count": 19,
+          "token_address_source_event_count": 45,
+          "token_address_source_seed_count": 23
+        },
+        "raw_stage_monotonicity_valid": true,
+        "external_raw_payload_modified_during_closeout": false,
+        "scientific_assessment_performed": false,
+        "zero_sparse_broad_classification_performed": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.778_natural_horizontal_token_payload_address_overlap_panel_raw执行.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_panel_v1/raw_closeout.json",
+        "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_token_payload_address_overlap_panel_v1/raw.json",
+        "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_token_payload_address_overlap_panel_v1/execution.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-TARGET-FREEZE"
+      ],
+      "claim_boundary": "Immutable fresh raw execution/closeout only. Stage counts are recorded without applying the frozen S0 source gate or formal ZERO/SPARSE/BROAD interpretation. No unique causal owner, semantic correctness, utility, fitness, Selection or V7 claim.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_token_payload_address_overlap_panel_v1",
+      "report_sha256": "e168a99325e3a83b3006649745aab09750e01a2e25a3e17849885d8cadd0dd3a"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_TARGET_FREEZE",
+  "active_experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL"
+    "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL"
   ],
   "experiments": [
     {
@@ -47863,17 +47863,17 @@
     {
       "id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL",
       "type": "RAW_EXECUTION",
-      "status": "PENDING_FRESH77000_SINGLE_USE_RAW_EXECUTION_AFTER_CANONICAL_TARGET_FREEZE",
+      "status": "COMPLETE_FRESH77000_RAW_32_OF_32_ASSESSMENT_NEXT",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Consume the frozen fresh77000 exact32 joint sender/quantization/receiver-address target exactly once and close raw facts without source-gate or ZERO/SPARSE/BROAD interpretation.",
       "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_TARGET_FREEZE",
-      "source_doc": "docs/迭代/v0.777_natural_horizontal_token_payload_address_overlap_target冻结.md",
+      "source_doc": "docs/迭代/v0.778_natural_horizontal_token_payload_address_overlap_panel_raw执行.md",
       "context_docs": [
-        "docs/迭代/v0.777_natural_horizontal_token_payload_address_overlap_target冻结.md",
+        "docs/迭代/v0.778_natural_horizontal_token_payload_address_overlap_panel_raw执行.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_panel_v1/raw_closeout.json",
         "studies/knowledge_natural_horizontal_token_payload_address_overlap_panel_v1/target.json",
-        "studies/knowledge_natural_horizontal_token_payload_address_overlap_target_freeze_review_v1/review.json",
-        "docs/迭代/v0.775_natural_horizontal_token_payload_address_overlap_panel_pipeline机械预检.md"
+        "docs/迭代/v0.777_natural_horizontal_token_payload_address_overlap_target冻结.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -47887,28 +47887,82 @@
       "protocol": {
         "target_canonical_sha256": "9a863d0158e71c6ba1efe050c8b2d0ad1e292e4e4b156596ac69e11ab000f7f4",
         "target_file_sha256": "c20352a836fa094331592f639af769a934835056482b1f70a2377f9ddb9297d5",
-        "fresh_seed_range": [
-          77000101,
-          77000132
-        ],
+        "raw_canonical_sha256": "c78e454771176180ddd91fd7d22b1571d3851ddb2e149ba2f7f611daa64f3fbc",
+        "raw_file_sha256": "e168a99325e3a83b3006649745aab09750e01a2e25a3e17849885d8cadd0dd3a",
+        "execution_canonical_sha256": "a99869fcbb583b2656ea57fd540e482e43f482be45d9cd0e24ac7a8c7c0853aa",
+        "execution_file_sha256": "95852bb31ea05b36cb129e03bbc4e0be0327abde5fbfc4a84332de7d4d8b9fb0",
+        "raw_closeout_canonical_sha256": "34bfb501fd2fe96cd431707f4436b8c4ed6f216a3d0447d74efd21785227e2c6",
+        "seed_manifest_sha256": "5ef6355105b5d500b004f7b6c6a448249b08fadcbdbe3e91b0c5d17087bee391",
         "source_count": 32,
+        "completed_source_count": 32,
+        "partial_source_count": 0,
         "phase_steps_per_source": 192,
-        "maximum_world_steps": 6144,
-        "max_workers": 16,
-        "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_token_payload_address_overlap_panel_v1",
-        "log_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_token_payload_address_overlap_panel_v1-logs",
-        "formal_invocation_limit": 1,
+        "total_world_steps": 6144,
+        "max_workers_requested": 16,
+        "max_workers_resolved": 16,
+        "formal_invocation_count": 1,
         "automatic_rerun_or_resume": false,
-        "raw_classification_forbidden": true,
-        "candidate_jobs_executed": 0,
+        "nonempty_stderr": 0,
+        "raw_fact_counts": {
+          "ingress_event_count": 339,
+          "quantization_erased_address_overlap_seed_count": 0,
+          "quantized_payload_address_overlap_seed_count": 0,
+          "quantized_payload_nonzero_source_seed_count": 18,
+          "sender_float_address_overlap_seed_count": 0,
+          "sender_float_nonzero_source_seed_count": 19,
+          "token_address_source_event_count": 45,
+          "token_address_source_seed_count": 23
+        },
+        "scientific_assessment_performed": false,
+        "zero_sparse_broad_classification_performed": false,
+        "external_raw_payload_modified_during_closeout": false,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-TARGET-FREEZE",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-RAW-EXECUTION"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Fresh77000 was consumed exactly once:32/32 exact192 worlds finalized,0 partial,0 nonempty stderr,6144 total steps and no rerun/rescue. Immutable raw records S0 token-address source23/32, sender-float nonzero19/32, quantized payload nonzero18/32, sender/address overlap0/32 and quantized/address overlap0/32; raw closeout verifies provenance but performs no S0 gate or ZERO/SPARSE/BROAD classification.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL"
+      ]
+    },
+    {
+      "id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL",
+      "type": "ASSESSMENT",
+      "status": "PENDING_IMMUTABLE_FRESH77000_JOINT_OVERLAP_ASSESSMENT",
+      "evidence_class": "ASSESSMENT",
+      "new_mechanism": false,
+      "purpose": "Independently verify immutable fresh77000 raw against the v0.776/v0.777 contract, apply the frozen S0 source gate, classify all32 S3 breadth, and localize the deepest observed joint-dose stage without rerunning formal worlds.",
+      "parent_experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL",
+      "source_doc": "docs/迭代/v0.778_natural_horizontal_token_payload_address_overlap_panel_raw执行.md",
+      "context_docs": [
+        "docs/迭代/v0.778_natural_horizontal_token_payload_address_overlap_panel_raw执行.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_panel_v1/raw_closeout.json",
+        "docs/迭代/v0.776_natural_horizontal_token_payload_address_overlap_panel_preregistration_source-first审查.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_panel_v1/target.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Read immutable fresh77000 raw only; never rerun/resume/replace any77000 seed.",
+        "Verify target/raw/execution/closeout identity before applying scientific gates.",
+        "Apply frozen S0 token-address source breadth gate >=8/32 before interpreting S3 breadth.",
+        "If S0 passes, classify all32 S3 quantized-payload/address overlap as ZERO=0, SPARSE=1..7, BROAD>=8 exactly as v0.776 froze.",
+        "Keep quantization-erased-at-address as a nonexclusive diagnostic and report an exclusive deepest-stage seed partition separately.",
+        "Do not change quantization/address/mutation/packet/environment parameters; utility/semantic/fitness/Selection/V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-TARGET-FREEZE"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-RAW-EXECUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending the sole post-canonical raw invocation; no77000 candidate world has executed yet.",
+      "result_summary": "Pending independent read-only assessment of immutable fresh77000 raw.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
