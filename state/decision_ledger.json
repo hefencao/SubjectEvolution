@@ -8699,6 +8699,17 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-DUAL-ZERO-SOURCE-ATTRIBUTION"
       ],
       "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_OBSERVER"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-U0-NONZERO-THOUGHT-TOKEN-INTERNAL-DRIVE-OBSERVER",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_OBSERVER",
+      "status": "ACCEPT_INTERNAL_DRIVE_ATTRIBUTION_REVIEW_INFORMATION_VALUE_NEXT",
+      "source_doc": "docs/迭代/v0.794_u0_nonzero_thought_token_internal_drive_observer机械预检.md",
+      "decision": "Accept the fixed-nonfresh observer as mechanically identifying address/drive mismatch: the trace host has a valid nonzero trace gate and a single input port, but that port is zero in all150 records while the same rows contain other nonzero inputs; no edge/bias drive compensates. Do not promote an assisted prior. Review whether more nonfresh worlds add decision value before returning to generic representation boundary.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-U0-NONZERO-THOUGHT-TOKEN-INTERNAL-DRIVE-OBSERVER"
+      ],
+      "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_ATTRIBUTION"
     }
   ]
 }

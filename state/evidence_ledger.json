@@ -27611,6 +27611,39 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FRESH77100-SOURCE-HEALTH-ASSESSMENT"
       ],
       "claim_boundary": "Source/route attribution only. It downgrades W3 zero from hard mechanism evidence and selects nonfresh internal-drive attribution for W4; no assisted mechanism or production default is authorized."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-U0-NONZERO-THOUGHT-TOKEN-INTERNAL-DRIVE-OBSERVER",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_OBSERVER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "TRACE_HOST_DRIVE_MISMATCH_MECHANICALLY_ATTRIBUTED",
+      "source_doc": "docs/迭代/v0.794_u0_nonzero_thought_token_internal_drive_observer机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 512,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "c44992fa2e030bf7fd931a2224c8dd70d4de018c6970088bd934afc645c3e119",
+        "checkpoint_exact_parity": true,
+        "trace_node_records": 150,
+        "unique_trace_hosts": 1,
+        "input_port_counts": {
+          "80": 150
+        },
+        "all_rows_have_other_nonzero_input": true,
+        "selected_input_zero_with_other_input_nonzero": true,
+        "nonzero_selected_input_records": 0,
+        "nonzero_incoming_edge_records": 0,
+        "nonzero_node_value_records": 0,
+        "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_ATTRIBUTION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.794_u0_nonzero_thought_token_internal_drive_observer机械预检.md",
+        "studies/knowledge_u0_nonzero_thought_token_internal_drive_observer_preflight_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-DUAL-ZERO-SOURCE-ATTRIBUTION"
+      ],
+      "claim_boundary": "Fixed nonfresh mechanical attribution only. It identifies one natural development trace host whose flat-selected ordinary input is inactive despite other nonzero row inputs; it does not estimate fresh prevalence or authorize a search prior/mechanism."
     }
   ]
 }

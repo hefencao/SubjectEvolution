@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_OBSERVER",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_ATTRIBUTION",
   "next_experiment_ids": [
-    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_OBSERVER"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_ATTRIBUTION"
   ],
   "experiments": [
     {
@@ -48917,16 +48917,16 @@
     {
       "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_OBSERVER",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_NONFRESH_INTERNAL_DRIVE_OBSERVER",
+      "status": "COMPLETE_TRACE_HOST_SELECTED_INPUT_ZERO_OTHER_ROW_INPUT_NONZERO_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Qualify a read-only observer on fixed nonfresh v0.787 U0 world that decomposes trace-host input/edge/accumulator/node-value/token contribution without changing config or outcome.",
       "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_DUAL_ZERO_SOURCE_FIRST_ATTRIBUTION",
-      "source_doc": "docs/迭代/v0.793_natural_horizontal_knowledge_u0_dual_zero_source_first归因重审.md",
+      "source_doc": "docs/迭代/v0.794_u0_nonzero_thought_token_internal_drive_observer机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.793_natural_horizontal_knowledge_u0_dual_zero_source_first归因重审.md",
-        "studies/knowledge_natural_horizontal_u0_dual_zero_source_attribution_review_v1/review.json",
-        "docs/迭代/v0.787_natural_horizontal_knowledge_u0_source_health_development_world_observer机械预检.md"
+        "docs/迭代/v0.794_u0_nonzero_thought_token_internal_drive_observer机械预检.md",
+        "studies/knowledge_u0_nonzero_thought_token_internal_drive_observer_preflight_v1/preflight.json",
+        "docs/迭代/v0.793_natural_horizontal_knowledge_u0_dual_zero_source_first归因重审.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -48938,17 +48938,77 @@
         "No shared runtime change or mechanism admission."
       ],
       "protocol": {
-        "simulation_runs": 0,
+        "preflight_canonical_sha256": "c44992fa2e030bf7fd931a2224c8dd70d4de018c6970088bd934afc645c3e119",
+        "preflight_file_sha256": "cc07b6e5b15a9fd72f47b72dd216b3d85ee70da20136592f6429774ece72d001",
+        "source_fact_passed": 15,
+        "source_fact_total": 15,
+        "preflight_contract_passed": 15,
+        "preflight_contract_total": 15,
+        "development_seed": 7870001,
+        "development_ticks": 256,
+        "checkpoint_exact_parity": true,
+        "trace_node_records": 150,
+        "unique_trace_hosts": 1,
+        "input_port_counts": {
+          "80": 150
+        },
+        "trace_records_with_any_row_nonzero_input": 150,
+        "trace_records_with_zero_selected_input_but_other_nonzero_input": 150,
+        "trace_nodes_with_nonzero_input_value": 0,
+        "trace_nodes_with_nonzero_incoming_edge": 0,
+        "trace_nodes_with_nonzero_node_value": 0,
+        "simulation_runs": 2,
+        "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-DUAL-ZERO-SOURCE-ATTRIBUTION"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-DUAL-ZERO-SOURCE-ATTRIBUTION",
+        "EVID-SUBJECT-KNOWLEDGE-U0-NONZERO-THOUGHT-TOKEN-INTERNAL-DRIVE-OBSERVER"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending fixed-nonfresh internal-drive observer preflight.",
+      "result_summary": "Fixed nonfresh seed7870001 observer is checkpoint-exact invisible. All150 trace-host activation records come from one inherited host with nonzero trace gate and input port80; selected input is zero in150/150 while every row has other nonzero inputs, and incoming-edge/bias/accumulator/node-value/trace-contribution are all zero. This mechanically identifies a generic address/drive composition mismatch in the development trajectory, not a token/transport failure.",
       "development_seeds": [
         7870001
       ],
+      "next_experiment_ids": [
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_ATTRIBUTION"
+      ]
+    },
+    {
+      "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_ATTRIBUTION",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_INTERNAL_DRIVE_INFORMATION_VALUE_AND_ROUTE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Decide whether fixed-nonfresh trace-host drive attribution already justifies returning to generic internal compositional representation boundary, or whether any additional nonfresh source-health observation has unique decision value.",
+      "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_OBSERVER",
+      "source_doc": "docs/迭代/v0.794_u0_nonzero_thought_token_internal_drive_observer机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.794_u0_nonzero_thought_token_internal_drive_observer机械预检.md",
+        "studies/knowledge_u0_nonzero_thought_token_internal_drive_observer_preflight_v1/preflight.json",
+        "docs/迭代/v0.793_natural_horizontal_knowledge_u0_dual_zero_source_first归因重审.md",
+        "docs/迭代/v0.603_generic_subject_vm_unassisted_architecture_authority_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation/source-first only.",
+        "Do not treat one development host as fresh prevalence.",
+        "Do not enable NGLK, schema-factorized operations, bias/retention or semantic selectors to make content positive.",
+        "Compare marginal value of more development worlds against existing source/code evidence for wide-ABI composition geometry.",
+        "If no new decision boundary requires prevalence, return route to generic internal compositional representation review.",
+        "No fresh, shared runtime change, utility, fitness, Selection or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-U0-NONZERO-THOUGHT-TOKEN-INTERNAL-DRIVE-OBSERVER"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation information-value/route review.",
+      "development_seeds": [],
       "next_experiment_ids": []
     }
   ]
