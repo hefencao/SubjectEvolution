@@ -28613,6 +28613,59 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
       ],
       "claim_boundary": "Zero-Simulation information-value review only. Selects E/F donor source-health as the earliest unqualified scientific layer before T/P/R/C. Does not qualify donor competence, transferable ThoughtToken semantics/content, transfer, persistence/retrieval, composition, fitness, Selection, choose fresh identities/support gates, or admit a new mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-DESIGN",
+      "experiment_id": "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH",
+      "evidence_class": "DESIGN",
+      "status": "U0_ALL_DONOR_GRAPH_REACHABLE_POSITIVE_SHARE_DONOR_SOURCE_HEALTH_DESIGN_COMPLETE",
+      "source_doc": "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "design_canonical_sha256": "d0ae3142865dcf1f34855646dc74061d2133207ffccc87ef4c4a103cd6a1d8d3",
+        "mechanical_basis_canonical_sha256": "44a62df91a4399286a37d4a40484c924ff0204a7879619ea2053765ce894a532",
+        "mechanical_source_facts": "11/11",
+        "focused_tests": "6/6",
+        "u0_input_width": 86,
+        "topology_owner_probability": 0.01,
+        "legacy_flat": true,
+        "NGLK": false,
+        "GenomeOrganization": false,
+        "all_prospective_donors_retained": true,
+        "candidate_positive_screen": false,
+        "assisted_scaffold": false,
+        "historical_negative_argument_resolver_feasibility_preserved": true,
+        "historical_negative_argument_graph_reachability_superseded": true,
+        "selected_fixture_direction": "positive target-to-proposer SHARE",
+        "hidden_assignments": 16,
+        "candidate_pairs_per_assignment": 16,
+        "all_hidden_assignments_pre_mask_aliased": true,
+        "all_hidden_assignments_unique_positive_commit": true,
+        "component_cuts_exact_zero": true,
+        "common_target_raw_store": 0.29,
+        "experience_identifiability": "exact consistent hidden-hypothesis count",
+        "D2_interpretation": "COMPETENCE_LINKED_CARRIER_READY_FOR_T_NOT_SEMANTIC_TRANSFER",
+        "fresh_identity_selected": false,
+        "training_horizon_selected": false,
+        "formal_support_floor_selected": false,
+        "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS"
+      },
+      "artifacts": [
+        "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md",
+        "studies/knowledge_compositional_donor_source_health_design_v1/design.json",
+        "studies/knowledge_compositional_donor_source_health_design_v1/mechanical_basis.json",
+        "studies/knowledge_compositional_donor_source_health_design_v1/design.py",
+        "studies/knowledge_compositional_donor_source_health_design_v1/mechanical_basis.py",
+        "studies/knowledge_compositional_donor_source_health_design_v1/test_design.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-APPARATUS-RESULT-REVIEW",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-POST86D-U0-ORDINARY-CONTEXT-CROSS-NODE-REPLAY-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-run D-only design/mechanical evidence. Supports an unassisted all-donor denominator, a current graph-candidate-reachable positive SHARE E/F/G physics basis, exact experience-identifiability typing and a competence-linked-carrier D2 definition. Does not qualify natural candidate supply, donor Learning/competence/token formation, transfer, persistence/retrieval, composition, fitness, Selection/V7, or a new mechanism."
     }
   ]
 }

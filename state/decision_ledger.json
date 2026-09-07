@@ -9045,6 +9045,18 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-APPARATUS-PREFLIGHT"
       ],
       "next_p0": "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-DESIGN",
+      "experiment_id": "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH",
+      "status": "SELECT_U0_ALL_DONOR_POSITIVE_SHARE_D_APPARATUS_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md",
+      "decision": "Keep D on the unassisted ordinary86D U0 all-donor denominator: missing candidate/experience opportunity remains typed source-health and cannot be screened away or repaired by a fixed carrier. Preserve v0.821 resolver/packet/persistence mechanics but supersede its future negative-argument graph-reachability extrapolation, because current graph candidate formation selects only positive argument ports. Use the existing positive target→proposer parameterized SHARE with private storage-capacity/reserve physics for E/F/G. Classify experience with exact observer-only hidden-hypothesis consistency; require learned-delta-causal heldout competence plus a same-activation learned-state-dependent pending ThoughtToken for D2, without claiming receiver-portable semantics. Preflight this apparatus before freezing fresh H/panel/support.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-DESIGN",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-APPARATUS-RESULT-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS"
     }
   ]
 }

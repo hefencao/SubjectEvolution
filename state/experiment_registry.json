@@ -1,9 +1,7 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS_RESULT_SOURCE_FIRST",
-  "next_experiment_ids": [
-    "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH"
-  ],
+  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS",
+  "next_experiment_ids": [],
   "experiments": [
     {
       "id": "SG-55",
@@ -50839,38 +50837,97 @@
     {
       "id": "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH",
       "type": "DESIGN",
-      "status": "PENDING_DONOR_SOURCE_HEALTH_DESIGN",
+      "status": "COMPLETE_U0_ALL_DONOR_POSITIVE_SHARE_DONOR_SOURCE_HEALTH_DESIGN_PREFLIGHT_NEXT",
       "evidence_class": "DESIGN",
       "new_mechanism": false,
       "purpose": "Design the minimum E/F-only donor source-health qualification that tests whether existing ordinary lifetime Learning yields held-out responsibility competence and nonzero ordinary graph-produced transferable ThoughtToken content before any A transfer or G composition panel.",
       "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.822_compositional_horizontal_knowledge_transfer_apparatus_result_source-first审查.md",
+      "source_doc": "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md",
       "context_docs": [
+        "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md",
+        "studies/knowledge_compositional_donor_source_health_design_v1/design.json",
+        "studies/knowledge_compositional_donor_source_health_design_v1/mechanical_basis.json",
         "docs/迭代/v0.822_compositional_horizontal_knowledge_transfer_apparatus_result_source-first审查.md",
-        "studies/knowledge_compositional_transfer_apparatus_result_review_v1/review.json",
         "docs/迭代/v0.304_general_lifetime_Learning资格结果.md",
-        "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md"
+        "docs/迭代/v0.818_post86d_u0_ordinary_context_cross_node_replay机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
-        "Design D only: no A transfer/reuse, washout, G composition or Selection/V7.",
-        "Reuse existing ordinary lifetime Learning and ordinary graph-produced ThoughtToken; no X/Y-specific learner, decoder, teacher, semantic port or correct-answer scaffold.",
-        "E and F both require fixed training horizon plus pre/post held-out one-shot clones with identity reassignment and Learning write/learned-state cut.",
-        "Source absence is valid; no run-until-success, seed replacement or horizon extension.",
-        "Do not freeze fresh formal identities/support floor until design/mechanical identifiability is closed."
+        "D only: no A transfer/reuse, washout, G composition or Selection/V7.",
+        "Keep every prospectively declared ordinary86D U0 donor; no candidate-positive screen, fixed/random founder scaffold, run-until-success, seed replacement or horizon extension.",
+        "Reuse existing ordinary lifetime Learning and ordinary graph-produced ThoughtToken; no X/Y-specific learner, decoder, teacher, value, semantic port or correct-answer scaffold.",
+        "Use graph-reachable positive parameterized SHARE target-to-proposer physics; historical negative-argument resolver feasibility is not graph-candidate reachability.",
+        "Experience identifiability is observer-only exact hidden-hypothesis consistency, never a training or source selector.",
+        "D2 means competence-linked carrier ready for T, not receiver-portable X/Y semantics.",
+        "Do not freeze fresh identities, training horizon or formal support floor until the D apparatus preflight closes."
       ],
       "protocol": {
+        "design_canonical_sha256": "d0ae3142865dcf1f34855646dc74061d2133207ffccc87ef4c4a103cd6a1d8d3",
+        "mechanical_basis_canonical_sha256": "44a62df91a4399286a37d4a40484c924ff0204a7879619ea2053765ce894a532",
+        "mechanical_source_facts": "11/11",
+        "focused_design_tests_passed": 6,
+        "starting_profile": "ordinary86D / legacy-flat / topology-owner-p=.01 / NGLK-OFF / GenomeOrganization-OFF / empty-graph-U0",
+        "all_prospective_donors_retained": true,
+        "candidate_positive_screen": false,
+        "assisted_founder_scaffold": false,
+        "fixture_direction": "positive parameterized SHARE target-to-proposer",
+        "common_target_raw_store": 0.29,
+        "experience_identifiability": "consistent_hidden_hypothesis_count == 1",
+        "D2_status": "COMPETENCE_LINKED_CARRIER_READY_FOR_T",
         "simulation_runs": 0,
+        "simulation_step_calls": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "development_seeds": [],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-APPARATUS-RESULT-REVIEW",
-        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-NN-POST86D-U0-ORDINARY-CONTEXT-CROSS-NODE-REPLAY-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-DESIGN"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending E/F donor source-health design.",
+      "result_summary": "v0.823 keeps the D donor-source denominator on unassisted ordinary86D U0 rather than screening/scaffolding candidate-capable donors. It corrects a prior reachability extrapolation: negative parameterized SHARE is resolver-valid but not current graph-candidate reachable; the selected replacement is existing positive target→proposer SHARE with private storage-capacity/reserve physics. Zero-Simulation mechanics give 11/11 facts, all16 hidden Y×X assignments pre-mask aliased, one positive cell and exact target/argument/both cuts. E learns raw-coordinate X; F learns an identity/slot-permuted neutral energy-ratio cue Y. Exact observer-only experience identifiability separates insufficient experience from Learning failure. D2 is learned-delta-causal heldout competence plus a same-activation learned-state-dependent pending ThoughtToken, not semantic transfer.",
+      "next_experiment_ids": [
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_DONOR_SOURCE_HEALTH_APPARATUS_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically close the E/F D-only U0 all-donor runner, hidden-fixture/heldout permutation, exact experience-identifiability observer, learned-delta causal clone/readout and pre-settlement competence-linked ThoughtToken capture before choosing any fresh D panel.",
+      "parent_experiment_id": "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH",
+      "source_doc": "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md",
+      "context_docs": [
+        "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md",
+        "studies/knowledge_compositional_donor_source_health_design_v1/design.json",
+        "studies/knowledge_compositional_donor_source_health_design_v1/mechanical_basis.json",
+        "docs/迭代/v0.304_general_lifetime_Learning资格结果.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No fresh identities, formal support floor or outcome-dependent training horizon.",
+        "Fail if the runner screens candidate-positive donors, injects a fixed/random scaffold, or removes source-absent outcomes.",
+        "Fail if hidden X/Y capacity, concrete identity, slot or correct answer reaches the graph as semantic input.",
+        "Fail if learned-delta cut changes nonlearned pre-activation state or readout writes back to the authoritative donor.",
+        "Fail if ThoughtToken is captured after world settlement or D2 can be assigned without learned-state-dependent heldout competence.",
+        "No A transfer, G composition, NGLK/GenomeOrganization/factorized-prior rescue, Selection or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "formal_target_frozen": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-DESIGN"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending nonfresh/mechanical D apparatus preflight. No fresh panel or training horizon has been selected.",
       "next_experiment_ids": []
     }
   ]

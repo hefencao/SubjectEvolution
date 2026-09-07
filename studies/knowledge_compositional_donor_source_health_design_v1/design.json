@@ -1,0 +1,110 @@
+{
+  "schema": "se-knowledge-compositional-donor-source-health-design-v1",
+  "status": "DONOR_SOURCE_HEALTH_DESIGN_COMPLETE_MECHANICAL_PREFLIGHT_NEXT",
+  "question": "Under prospectively retained U0 donors, can ordinary lifetime Learning acquire E raw-coordinate responsibility and F cue-target responsibility, manifest on identity-reassigned heldout decisions, and place a learned-state-dependent ordinary 24D ThoughtToken carrier on that same decision activation?",
+  "scientific_layer": "D_ONLY_DONOR_SOURCE_HEALTH",
+  "u0_starting_structure": {
+    "input_width": 86,
+    "input_schema": "objective-entity-relation-objective-item-feedback-input-ports-v1",
+    "topology_owner_probability": 0.01,
+    "input_address_mutation_schema": "legacy-flat-v1",
+    "NGLK_enabled": false,
+    "GenomeOrganization_enabled": false,
+    "initial_state": "SubjectVMRuntime.initialize empty graph",
+    "structure_generation": "production inherit_births + ordinary topology mutation owner only",
+    "dynamic_and_learned_state_at_task_entry": "fresh-zero",
+    "candidate_positive_screen": false,
+    "fixed_or_random_founder_scaffold": false,
+    "outcome_conditioned_source_selection": false
+  },
+  "fixture": {
+    "action": "parameterized SHARE",
+    "direction": "positive argument: selected target is physical source, donor/proposer is receiver",
+    "raw_argument_coordinates": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "common_target_raw_store": 0.29,
+    "request_amount_basis": "positive graph-produced candidate argument; no negative argument required",
+    "hidden_physics": "target storage-capacity/reserve geometry; all neural/candidate pre-action surfaces exclude target capacity",
+    "E": {
+      "responsibility": "X = one of four role-neutral raw-resource coordinates",
+      "visible_target_ambiguity": 1,
+      "hidden_axis": "which target raw coordinate has below-neutral storage capacity and therefore shareable stock above reserve",
+      "heldout": "new target entity/subject identity; same hidden X; no X label"
+    },
+    "F": {
+      "responsibility": "Y = one of four neutral target energy-ratio cues",
+      "cue_values": [
+        0.2,
+        0.4,
+        0.6,
+        0.8
+      ],
+      "fixed_raw_coordinate": "predeclared role-neutral raw coordinate, balanced across future sources",
+      "hidden_axis": "which cue-bearing target has below-neutral capacity on the fixed raw coordinate",
+      "training_slot_schedule": "hidden-Y-independent balanced cue-to-logical-slot permutations; concrete entity/subject IDs replaced",
+      "heldout": "new entity/subject IDs plus a predeclared unseen/permuted cue-to-slot assignment"
+    },
+    "future_G_compatibility": "same physics yields one positive outer-product cell (cue Y, raw coordinate X); D does not execute G"
+  },
+  "training": {
+    "horizon_rule": "one bounded horizon H frozen before any fresh outcome; no extension",
+    "all_prospective_donors_retained": true,
+    "run_until_success": false,
+    "seed_or_donor_replacement": false,
+    "correct_choice_teacher": false,
+    "semantic_reward_or_value": false,
+    "ordinary_settlement_feedback_only": true,
+    "world_consequence_fields": [
+      "success",
+      "resource_delta",
+      "internal_resource_delta",
+      "energy_cost"
+    ],
+    "learning_owner": "existing ordinary feedback-plasticity only"
+  },
+  "experience_identifiability": {
+    "observer_only": true,
+    "hidden_hypothesis_space": 4,
+    "rule": "Replay only the donor's actually executed E/F choice and ordinary success/failure history against all four hidden hypotheses. The number of hypotheses still consistent with that history is the exact experience-identifiability count; it never changes policy, training, donor selection or horizon.",
+    "informative_experience": "consistent_hidden_hypothesis_count == 1",
+    "no_arbitrary_choice_coverage_threshold": true
+  },
+  "heldout_readout": {
+    "pretraining_clone": "one heldout one-world-action readout before training",
+    "posttraining_intact_clone": "same readout contract from trained authoritative donor",
+    "posttraining_learned_delta_cut_clone": "exact trained clone with acquired node_learned_bias_delta and edge_learned_forward_gate_delta zeroed before the heldout activation; all other pre-activation state preserved",
+    "common_random_key": true,
+    "max_world_actions_per_readout_clone": 1,
+    "readout_feedback_writes": false,
+    "readout_never_writes_back_authoritative_donor": true,
+    "preexisting_competence_is_acquisition_evidence": false
+  },
+  "carrier_readout": {
+    "surface": "pending ordinary graph-produced 24D ThoughtToken on the exact post-training heldout activation",
+    "captured_before_world_settlement": true,
+    "D2_requires_nonzero_intact_token": true,
+    "D2_requires_token_diff_vs_learned_delta_cut": true,
+    "D2_requires_same_activation_learning_causal_correct_candidate": true,
+    "semantic_decode_required_in_D": false,
+    "interpretation": "COMPETENCE_LINKED_CARRIER_READY_FOR_T only; D does not claim the token already has receiver-portable X/Y semantics"
+  },
+  "typed_outcomes": {
+    "D0P_PREEXISTING_HELDOUT_COMPETENCE": "pretraining heldout already solves the responsibility; acquisition not identified",
+    "D0A_EXPERIENCE_NOT_IDENTIFYING": "training history leaves >1 hidden responsibility hypothesis consistent",
+    "D0B_IDENTIFYING_EXPERIENCE_NO_LEARNING_WRITE": "experience identifies the hidden responsibility but no ordinary learned write occurs",
+    "D0C_IDENTIFYING_WRITE_NO_CAUSAL_HELDOUT_COMPETENCE": "identifying experience and writes occur, but post heldout competence is not learned-delta causal",
+    "D1_COMPETENCE_WITHOUT_COMPETENCE_LINKED_CARRIER": "learned-delta-causal heldout competence exists but nonzero learned-state-dependent pending token does not",
+    "D2_COMPETENCE_LINKED_CARRIER_READY_FOR_T": "learned-delta-causal heldout competence and a nonzero learned-state-dependent pending token co-occur"
+  },
+  "claim_boundary": "D-only controlled source-health design. No donor-positive selection, assisted scaffold, fresh panel, support floor, A transfer/reuse, packet delivery, persistent retrieval, G composition, fitness, Selection/V7 or new mechanism.",
+  "fresh_scientific_runs": 0,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS",
+  "canonical_sha256": "d0ae3142865dcf1f34855646dc74061d2133207ffccc87ef4c4a103cd6a1d8d3"
+}

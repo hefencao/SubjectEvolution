@@ -1,0 +1,200 @@
+{
+  "schema": "se-knowledge-compositional-donor-source-health-mechanical-basis-v1",
+  "status": "POSITIVE_SHARE_U0_COMPATIBLE_DONOR_FIXTURE_MECHANICALLY_IDENTIFIED",
+  "source_facts": {
+    "positive_argument_candidate_reachable": true,
+    "positive_SHARE_means_target_to_proposer": true,
+    "all_16_hidden_assignments_pre_mask_residual_alias": true,
+    "all_16_hidden_assignments_unique_positive_commit": true,
+    "all_16_hidden_assignments_component_cuts_exact_zero": true,
+    "common_store_below_neutral_reserve": true,
+    "common_store_above_hidden_low_reserve": true,
+    "hidden_capacity_absent_from_entity_reference_float_features": true,
+    "hidden_capacity_absent_from_ordinary86D_port_names": true,
+    "entity_energy_ratio_is_visible_neutral_role_cue": true,
+    "stable_entity_identity_absent_from_float_feature_names": true
+  },
+  "source_fact_passed": 11,
+  "source_fact_total": 11,
+  "hidden_assignments": {
+    "Y0_X0": {
+      "positive_indices": [
+        0
+      ],
+      "expected_index": 0,
+      "intact_progress": 0.10000000149011612,
+      "target_cut_progress": 0.0,
+      "argument_cut_progress": 0.0,
+      "both_cut_progress": 0.0
+    },
+    "Y0_X1": {
+      "positive_indices": [
+        1
+      ],
+      "expected_index": 1,
+      "intact_progress": 0.10000000149011612,
+      "target_cut_progress": 0.0,
+      "argument_cut_progress": 0.0,
+      "both_cut_progress": 0.0
+    },
+    "Y0_X2": {
+      "positive_indices": [
+        2
+      ],
+      "expected_index": 2,
+      "intact_progress": 0.10000000149011612,
+      "target_cut_progress": 0.0,
+      "argument_cut_progress": 0.0,
+      "both_cut_progress": 0.0
+    },
+    "Y0_X3": {
+      "positive_indices": [
+        3
+      ],
+      "expected_index": 3,
+      "intact_progress": 0.10000000149011612,
+      "target_cut_progress": 0.0,
+      "argument_cut_progress": 0.0,
+      "both_cut_progress": 0.0
+    },
+    "Y1_X0": {
+      "positive_indices": [
+        4
+      ],
+      "expected_index": 4,
+      "intact_progress": 0.10000000149011612,
+      "target_cut_progress": 0.0,
+      "argument_cut_progress": 0.0,
+      "both_cut_progress": 0.0
+    },
+    "Y1_X1": {
+      "positive_indices": [
+        5
+      ],
+      "expected_index": 5,
+      "intact_progress": 0.10000000149011612,
+      "target_cut_progress": 0.0,
+      "argument_cut_progress": 0.0,
+      "both_cut_progress": 0.0
+    },
+    "Y1_X2": {
+      "positive_indices": [
+        6
+      ],
+      "expected_index": 6,
+      "intact_progress": 0.10000000149011612,
+      "target_cut_progress": 0.0,
+      "argument_cut_progress": 0.0,
+      "both_cut_progress": 0.0
+    },
+    "Y1_X3": {
+      "positive_indices": [
+        7
+      ],
+      "expected_index": 7,
+      "intact_progress": 0.10000000149011612,
+      "target_cut_progress": 0.0,
+      "argument_cut_progress": 0.0,
+      "both_cut_progress": 0.0
+    },
+    "Y2_X0": {
+      "positive_indices": [
+        8
+      ],
+      "expected_index": 8,
+      "intact_progress": 0.10000000149011612,
+      "target_cut_progress": 0.0,
+      "argument_cut_progress": 0.0,
+      "both_cut_progress": 0.0
+    },
+    "Y2_X1": {
+      "positive_indices": [
+        9
+      ],
+      "expected_index": 9,
+      "intact_progress": 0.10000000149011612,
+      "target_cut_progress": 0.0,
+      "argument_cut_progress": 0.0,
+      "both_cut_progress": 0.0
+    },
+    "Y2_X2": {
+      "positive_indices": [
+        10
+      ],
+      "expected_index": 10,
+      "intact_progress": 0.10000000149011612,
+      "target_cut_progress": 0.0,
+      "argument_cut_progress": 0.0,
+      "both_cut_progress": 0.0
+    },
+    "Y2_X3": {
+      "positive_indices": [
+        11
+      ],
+      "expected_index": 11,
+      "intact_progress": 0.10000000149011612,
+      "target_cut_progress": 0.0,
+      "argument_cut_progress": 0.0,
+      "both_cut_progress": 0.0
+    },
+    "Y3_X0": {
+      "positive_indices": [
+        12
+      ],
+      "expected_index": 12,
+      "intact_progress": 0.10000000149011612,
+      "target_cut_progress": 0.0,
+      "argument_cut_progress": 0.0,
+      "both_cut_progress": 0.0
+    },
+    "Y3_X1": {
+      "positive_indices": [
+        13
+      ],
+      "expected_index": 13,
+      "intact_progress": 0.10000000149011612,
+      "target_cut_progress": 0.0,
+      "argument_cut_progress": 0.0,
+      "both_cut_progress": 0.0
+    },
+    "Y3_X2": {
+      "positive_indices": [
+        14
+      ],
+      "expected_index": 14,
+      "intact_progress": 0.10000000149011612,
+      "target_cut_progress": 0.0,
+      "argument_cut_progress": 0.0,
+      "both_cut_progress": 0.0
+    },
+    "Y3_X3": {
+      "positive_indices": [
+        15
+      ],
+      "expected_index": 15,
+      "intact_progress": 0.10000000149011612,
+      "target_cut_progress": 0.0,
+      "argument_cut_progress": 0.0,
+      "both_cut_progress": 0.0
+    }
+  },
+  "common_target_raw_store": 0.29,
+  "request": 0.1,
+  "reserve_fraction": 0.25,
+  "neutral_channel_capacity": 1.2,
+  "hidden_low_channel_capacity": 0.6241972600685827,
+  "minimum_intact_progress": 0.10000000149011612,
+  "positive_token_candidate": {
+    "emitted_candidates": 1,
+    "action": 4,
+    "target_slot": 3,
+    "argument_coordinate": 2,
+    "argument_value": 0.10000000149011612
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "claim_boundary": "Zero-Simulation mechanical basis only. Proves current positive graph-token candidate ABI can reach the existing parameterized SHARE conjunction and that private storage capacity can hide a unique E/F/G responsibility behind aliased pre-mask facts. It does not prove U0 donor candidate supply, learning, competence, token formation, transfer or composition.",
+  "canonical_sha256": "44a62df91a4399286a37d4a40484c924ff0204a7879619ea2053765ce894a532"
+}

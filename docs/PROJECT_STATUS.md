@@ -4,25 +4,24 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留会改变当前决策的紧凑摘要。稳定治理锚点：`SG-11G4 / 12b18282`。
 
 ## 1. 当前主任务
-v0.822 已完成 v0.821 apparatus result 的 source-first 信息价值审查：**17/17 source facts PASS，0 Simulation、0 fresh science**。结论不是直接冻结完整capstone，而是先进入 `D donor source-health`。
+v0.823 已完成 compositional Knowledge 的 **D donor source-health设计**，仍为 **0 Simulation / 0 fresh science / 0 shared-runtime change**。D不再筛选candidate-positive donor，也不固定“会解题”的graph scaffold；prospective denominator保持 ordinary86D / legacy-flat / topology owner p=.01 / NGLK OFF / GenomeOrganization OFF 的U0 empty-graph→ordinary birth/topology路径，candidate/exposure不足本身就是合法source-health结果。
 
-关键原因：v0.304 已经资格化 generic ordinary lifetime Learning，但其冻结panel是14/16可评估、5/14 identified，不能外推为新的E/F responsibility一定产生held-out donor competence，更不能外推为会形成可发送的ordinary graph-produced ThoughtToken。另一方面，v0.632 的received-token immediate causal penetration已ROBUST，token-content support **16/16**，因此forced-token/T-only作为下一实验主要会重复downstream sufficiency并绕过donor formation。
+本轮同时修正v0.820/v0.821的一项graph-reachability外推：negative parameterized SHARE能被resolver/finalizer处理，但当前graph candidate argument只能从positive token形成，因此未来E/F/G改用现有 **positive target→proposer SHARE**。target私有storage-capacity/reserve作为hidden physics，所有visible raw store固定0.29；11/11机械事实证明16种hidden `(Y,X)` 下pre-mask alias、唯一positive cell与target/argument/both cut exact0，同时positive ThoughtToken可真实形成该candidate。
 
 ## 2. 当前接受边界
-v0.821仍只关闭apparatus：G hidden-answer aliasing、production SHARE one-action conjunction/component cuts、presence-preserving packet-content cut、same-A dual persistent provenance、8-arm clone isolation与R0/C0 typing均机械成立。v0.822进一步只选择科学顺序，不资格化任何D/T/P/R/C能力。
+E学习4个raw coordinate中的X；F用现有中性`energy-ratio` cue定义跨entity/slot的Y，并要求training/heldout做identity与cue-slot permutation。经验是否足以识别responsibility不靠任意coverage门，而由observer-only `consistent_hidden_hypothesis_count == 1` exact判定。
 
-当前拒绝直接支付 `32 independent worlds × 8 post-training receiver arms` 的完整capstone成本，因为若D很稀疏，最终0会混合“无learning opportunity / 无held-out competence / competence无transferable token / T-P-R-C downstream fail”。D source absent必须作为正式denominator结果保留，禁止通过seed/horizon replacement补positive donor。
+D的正终点严格为 `D2_COMPETENCE_LINKED_CARRIER_READY_FOR_T`：post-training heldout正确candidate必须对learned-delta cut有必要依赖，并在**同一activation、world settlement前**产生nonzero且相对cut改变的ordinary 24D ThoughtToken。它只表示“learned competence与可发送carrier耦合”，不表示receiver已经能解释X/Y；receiver-portable semantics仍属于后续T。
 
 ## 3. 下一动作
-下一唯一P0：`DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH`。
+下一唯一P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS`。
 
-只设计E/F donor source-health：复用existing ordinary lifetime Learning；E/F都要固定training horizon、training前后held-out one-shot clone、held-out identity reassignment与Learning write/learned-state cut；区分D0无competence、D1 competence但无transferable ThoughtToken、D2 transferable-content ready。设计/机械可识别性关闭前，不选fresh family，不设formal support floor，不启动A transfer/G composition。
+只机械闭合D runner/fixture/clone/cut/token-capture与typed outcome：U0 all-donor无screen、E/F hidden/heldout不泄漏、experience-identifiability只读、pre/post/learned-cut common-key readout隔离、最多one world action且不回写authoritative donor。完成前仍不选fresh family、training horizon、formal support floor，也不启动A transfer/G composition。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.822选择D-first，明确FULL capstone、forced-token/T-only、P/R-only与返回generic cognition都不是下一最高信息价值路线。
+- `[MAIN-EXP]`：v0.823 D-only设计完成；design canonical `d0ae3142…`，mechanical basis `44a62df9…`，focused 6/6。
 - `[ENGINEERING]`：无shared runtime修改；版本仍0.290.0。
-- `[EVOLVE-SUBJECT]`：无新认知机制准入；D设计必须复用existing Learning/ThoughtToken owners。
-- `[EVOLVE-ENV]`：无环境语义变更。
-- `[BRANCH-EXP]`：无新竞争HOLD分支。
-- `[PARAM-EXP]`：当前无参数探索分支。
-- `[DOC-GOV]`：无治理变更。
+- `[EVOLVE-SUBJECT]`：未新增signed-argument、X/Y learner/decoder/selector或其它窄能力；继续复用existing Learning/ThoughtToken/candidate/SHARE owners。
+- `[EVOLVE-ENV]`：无环境语义变更；hidden capacity只作controlled ordinary physics fixture。
+- `[BRANCH-EXP]` / `[PARAM-EXP]`：当前无新竞争探索。
+- `[DOC-GOV]`：无治理规则变更；仅同步当前authority/state。
