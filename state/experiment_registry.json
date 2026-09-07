@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_OBSERVER",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_INFORMATION_VALUE",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_INFORMATION_VALUE"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PIPELINE"
   ],
   "experiments": [
     {
@@ -47618,16 +47618,16 @@
     {
       "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_INFORMATION_VALUE",
       "type": "INFORMATION_VALUE_REVIEW",
-      "status": "PENDING_TOKEN_PAYLOAD_ADDRESS_OVERLAP_INFORMATION_VALUE_REVIEW",
+      "status": "COMPLETE_FRESH32_EXACT192_JOINT_OVERLAP_INFORMATION_POSITIVE_PIPELINE_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Compare sender content supply, quantization loss and post-quantized payload×receiver-address overlap starvation before any fresh measurement or mechanism change.",
       "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_OBSERVER",
-      "source_doc": "docs/迭代/v0.773_natural_horizontal_token_payload_address_overlap_observer机械预检.md",
+      "source_doc": "docs/迭代/v0.774_natural_horizontal_token_payload_address_overlap_information_value_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.774_natural_horizontal_token_payload_address_overlap_information_value_source-first审查.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_information_value_review_v1/review.json",
         "docs/迭代/v0.773_natural_horizontal_token_payload_address_overlap_observer机械预检.md",
-        "studies/knowledge_natural_horizontal_token_payload_address_overlap_observer_preflight_v1/preflight.json",
-        "docs/迭代/v0.772_natural_horizontal_token_content_activation_zero_attribution_source-first审查.md",
         "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL.md"
       ],
       "exploration_refs": [],
@@ -47640,15 +47640,68 @@
         "No forced token/address and no utility/fitness/Selection/V7 inference."
       ],
       "protocol": {
+        "review_canonical_sha256": "49f334dbf323f6c2fdb34666bcbbe1febcbc2566027114f9e5f8938961f29d49",
+        "source_fact_passed": 15,
+        "source_fact_total": 15,
+        "review_contract_passed": 15,
+        "review_contract_total": 15,
+        "future_source_count": 32,
+        "phase_steps_per_source": 192,
+        "maximum_world_steps": 6144,
+        "max_workers_planned": 16,
+        "breadth_floor": 8,
+        "fresh760_token_source_support": 23,
+        "fresh76900_token_source_support": 24,
+        "probability_ge8_n32_at_lower_wilson": 0.9998364761086017,
+        "zero_of32_wilson95_upper": 0.1071791982550706,
+        "fresh_identity_selected": false,
+        "simulation_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-INFORMATION-VALUE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation review finds joint same-packet sender/quantization/address masks irrecoverable from consumed fresh760 and fresh76900 and rejects cross-cohort multiplication. Two independent fresh families show broad token-address source supply23/32 and24/32, supporting a future fixed32 exact192 joint-overlap diagnostic after actual pipeline preflight. No fresh identity or intervention is selected.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PIPELINE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PIPELINE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_FUTURE_JOINT_OVERLAP_PANEL_PIPELINE_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically validate the future process-isolated exact192 joint sender/quantization/receiver-address overlap raw worker and serialization before any fresh identity selection.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_INFORMATION_VALUE",
+      "source_doc": "docs/迭代/v0.774_natural_horizontal_token_payload_address_overlap_information_value_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.774_natural_horizontal_token_payload_address_overlap_information_value_source-first审查.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_information_value_review_v1/review.json",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_observer_preflight_v1/preflight.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Historical nonfresh development only; no candidate fresh identity or execution.",
+        "Use the v0.773 observer core and preserve exact F1 record parity.",
+        "Validate atomic partial-to-final and process-isolated worker with bounded event masks.",
+        "Raw worker must serialize facts only and perform no ZERO/SPARSE/BROAD or intervention classification.",
+        "Source absence is valid; no replacement, extension, forced token/address or parameter rescue.",
+        "No shared runtime change, utility/fitness/Selection/V7."
+      ],
+      "protocol": {
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-OBSERVER-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-INFORMATION-VALUE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending information-value review; no fresh target or mechanism is authorized.",
+      "result_summary": "Pending historical development pipeline preflight; fresh identity remains unselected.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

@@ -8466,6 +8466,18 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-ACTIVATION-ZERO-ATTRIBUTION-REVIEW"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_INFORMATION_VALUE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-INFORMATION-VALUE-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_INFORMATION_VALUE",
+      "status": "SELECT_FUTURE_FRESH32_JOINT_OVERLAP_DIAGNOSTIC_PIPELINE_PREFLIGHT_BEFORE_IDENTITY",
+      "source_doc": "docs/迭代/v0.774_natural_horizontal_token_payload_address_overlap_information_value_source-first审查.md",
+      "decision": "Existing consumed fresh raw cannot reconstruct same-packet sender-float/quantized/address joint masks, and historical rates cannot be multiplied into a fresh joint estimate. Select a future fixed32 exact192 joint-overlap diagnostic as the lowest-debt directly comparable measurement, but first mechanically preflight the actual process/serialization pipeline. Do not select fresh identities or change quantization/address/trace/packet parameters yet.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-INFORMATION-VALUE-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-OBSERVER-PREFLIGHT"
+      ],
+      "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PIPELINE"
     }
   ]
 }

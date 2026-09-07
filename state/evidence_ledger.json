@@ -26530,6 +26530,45 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-ACTIVATION-ZERO-ATTRIBUTION-REVIEW"
       ],
       "claim_boundary": "Development mechanical observer evidence only. It demonstrates natural sender nonzero content and real quantization-to-zero plus exact post-quantization joins, but historical755001 has no token-address ingress opportunity and cannot estimate natural overlap prevalence or explain fresh76900 directly."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-INFORMATION-VALUE-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_INFORMATION_VALUE",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FRESH32_JOINT_OVERLAP_MEASUREMENT_INFORMATION_VALUE_POSITIVE_PIPELINE_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.774_natural_horizontal_token_payload_address_overlap_information_value_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "49f334dbf323f6c2fdb34666bcbbe1febcbc2566027114f9e5f8938961f29d49",
+        "source_fact_passed": 15,
+        "source_fact_total": 15,
+        "review_contract_passed": 15,
+        "review_contract_total": 15,
+        "future_source_count": 32,
+        "world_steps_per_source": 192,
+        "maximum_world_steps": 6144,
+        "breadth_floor": 8,
+        "fresh760_token_source_support": 23,
+        "fresh76900_token_source_support": 24,
+        "probability_ge8_n32_at_lower_wilson": 0.9998364761086017,
+        "zero_of32_wilson95_upper": 0.1071791982550706,
+        "existing_fresh_joint_mask_authority_irrecoverable": true,
+        "cross_cohort_rate_multiplication_rejected": true,
+        "fresh_identity_selected": false,
+        "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PIPELINE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.774_natural_horizontal_token_payload_address_overlap_information_value_source-first审查.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_information_value_review_v1/review.json",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_information_value_review_v1/review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-ASSESSMENT"
+      ],
+      "claim_boundary": "Information-value/design evidence only. It selects a future fixed32 exact192 measurement scale but no fresh identity, natural overlap prevalence, quantization/address causal intervention, utility, fitness, Selection or V7 result."
     }
   ]
 }

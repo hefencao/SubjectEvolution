@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.773 已机械闭合 sender-float→quantized-payload→delivery→receiver-ingress→token-address overlap observer，30/30 PASS，historical755001 exact192 F1 SHA与v0.759完全一致。并修正v0.772过宽措辞：**float→int16 quantization本身是lossy owner**，post-quantization transport才是exact value-preserving。development中36个frozen packets有18个sender-float nonzero、13个quantized-nonzero；26个sender nonzero coordinates有10个被量化成0，5个packet从非零float变成整包量化零。10 delivery/9 ingress的post-quantized mask全部exact join；但9个ingress恰好0 token-address opportunity，不能当prevalence。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_INFORMATION_VALUE`。
+v0.774 零Simulation信息价值审查确认：fresh760与fresh76900分别有23/32、24/32 token-address source support，但两份 consumed raw 都没有同一packet的sender-float/quantized/address joint mask；historical755001 的content率也不能跨cohort相乘补足。因而一次新的joint measurement有不可替代价值。选择未来 **fresh32×exact192** planning scale（6144 steps,16 workers），保持既有8/32与ZERO/SPARSE/BROAD直接可比；按较低prior Wilson下界，n32拿到>=8 token sources概率仍99.984%，0/32 upper仍10.72%。当前不选fresh identity。下一 P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL_PIPELINE`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.773 overlap observer30/30 qualified：natural sender可产生nonzero token，quantization会真实稀疏/清零部分content，之后delivery→ingress mask exact；historical receiver token-address opportunity为0仅属development。下一步先审信息价值，不直接开fresh或改量化/地址参数。
+- `[MAIN-EXP]`：v0.774 判定新的32×exact192 joint-overlap measurement信息价值为正，但只冻结planning scale；fresh identity仍未选择，先机械预检actual worker/process/raw schema。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
