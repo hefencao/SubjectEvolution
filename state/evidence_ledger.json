@@ -26186,6 +26186,54 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PIPELINE-PREFLIGHT"
       ],
       "claim_boundary": "Component/nonfresh replay mechanics only. The positive fixed-fixture downstream delta demonstrates apparatus dynamic range and is not natural token-content prevalence, Action/utility/fitness, Selection or V7 evidence."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PREREGISTRATION-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PREREGISTRATION",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FRESH32_EXACT192_TOKEN_CONTENT_EFFECT_CONTRACT_SELECTED_PIPELINE_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.767_natural_horizontal_token_content_effect_panel_preregistration_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "ed5051ec68ad8cc3f56cf0e1d1dee1e986a21b3b143774648f80a4a4a81eabe7",
+        "source_fact_passed": 12,
+        "source_fact_total": 12,
+        "contract_passed": 31,
+        "contract_total": 31,
+        "future_source_count": 32,
+        "phase_steps_per_source": 192,
+        "maximum_world_step_budget": 6144,
+        "max_workers": 16,
+        "independent_unit": "FULL_EXACT_F1_SEED_TRAJECTORY",
+        "breadth_floor": 8,
+        "source_regression_gate": "seed_source_support <8/32",
+        "followup_opportunity_gate": "seed_evaluable_support <8/32",
+        "effect_zero": "0/32",
+        "effect_sparse": "1..7/32",
+        "effect_broad": ">=8/32",
+        "event_multiplicity_is_independent_n": false,
+        "right_censoring_is_negative": false,
+        "fresh_identity_selected": false,
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "consumed_760_reruns": 0,
+        "shared_runtime_change": false,
+        "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.767_natural_horizontal_token_content_effect_panel_preregistration_source-first审查.md",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_preregistration_review_v1/README.md",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_preregistration_review_v1/review.py",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_preregistration_review_v1/review.json",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_preregistration_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-REPLAY-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-ASSESSMENT"
+      ],
+      "claim_boundary": "Zero-Simulation preregistration-design evidence only. It freezes independent-unit, source/evaluable/effect denominators and no-rescue rules but selects no fresh identity and contains no natural token-content effect, Action/utility, fitness, Selection or V7 result."
     }
   ]
 }

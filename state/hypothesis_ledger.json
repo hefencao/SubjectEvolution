@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_NATURAL_TOKEN_CONTENT_EFFECT_PREREGISTRATION_REVIEW_NEXT",
+      "status": "ACTIVE_NATURAL_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE_PREFLIGHT_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PREREGISTRATION"
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE"
       ],
-      "note": "v0.766 closes the only new mechanical freedom from v0.765: presence-preserving token-content replay is25/25 exact against component reference execution through source, same-boundary internal cognition and immediate-next-world propagation. The fixed token fixture is apparatus-only. Next freeze the natural fresh-panel statistical/execution contract zero-Simulation; no fresh identity yet."
+      "note": "v0.767 freezes a future32×exact192 token-content effect design without choosing fresh identities. Full world seed is the independent unit; token-source and evaluable-followup support must each reach the existing8/32 floor before effect breadth is interpreted. ZERO/SPARSE/BROAD then use all32 seed-level effect support. Next mechanically validate the actual runner/serialization pipeline including source-absent, right-censored and multi-event aggregation."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PREREGISTRATION"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE"
   ],
-  "note": "v0.766 closes the only new mechanical freedom from v0.765: presence-preserving token-content replay is25/25 exact against component reference execution through source, same-boundary internal cognition and immediate-next-world propagation. The fixed token fixture is apparatus-only. Next freeze the natural fresh-panel statistical/execution contract zero-Simulation; no fresh identity yet."
+  "note": "v0.767 freezes a future32×exact192 token-content effect design without choosing fresh identities. Full world seed is the independent unit; token-source and evaluable-followup support must each reach the existing8/32 floor before effect breadth is interpreted. ZERO/SPARSE/BROAD then use all32 seed-level effect support. Next mechanically validate the actual runner/serialization pipeline including source-absent, right-censored and multi-event aggregation."
 }

@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.766 已把 v0.765 选定的 **presence-preserving token-content cut** 机械闭合：复用既有outcome-free token structural fixture，不运行Simulation；LIVE、token-cut和all-ingress三种input明确分离（presence `1 / 1 / 0`，LIVE token 24/24 nonzero，两个cut token均0）。更重要的是offline replay不是自证：source world、same-boundary internal cognition、immediate-next-world三stage都逐项 exact 匹配独立 `execute_activation()` reference。固定fixture上source same-world non-direct delta=0，但next-world non-direct delta≈**0.0174041**，说明content effect可经过内部/retained传播后出现在非direct node；该positive只证明apparatus动态范围，不计natural prevalence。v0.766 **25/25 contracts PASS**，Simulation/fresh/760-rerun均0。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PREREGISTRATION`，先冻结独立unit、natural token source、followup/censoring、classification、budget/no-rescue规则，不在review中选fresh identity。
+v0.767 已把下一批 natural token-content effect 的**统计解释与执行边界**先冻结，而没有选择fresh identity。独立unit继续是完整 exact192 world-seed trajectory，32个seed、总budget 6144、max-workers 16；同一seed里的多个token events只作相关事件，不能虚增独立N。effect classification前有两道预先冻结的gate：`seed_source_support < 8/32` 则 `TOKEN_SOURCE_BREADTH_REGRESSION`；`seed_evaluable_support < 8/32` 则 `TOKEN_EFFECT_FOLLOWUP_OPPORTUNITY_INSUFFICIENT`。两者都通过后才按all32独立seed的effect support分类：`0=ZERO, 1..7=SPARSE, >=8=BROAD`，阈值直接复用v0.760早已冻结的8/32 breadth floor。right-censored followup不算negative，nonzero addressed content只作diagnostic。v0.767 **12/12 source facts、31/31 contracts PASS**，Simulation/fresh/760-rerun均0。下一 P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL_PIPELINE`，先把source-absent、right-censor、multi-event-per-seed aggregation、serialization和process closeout走通，再谈fresh target。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.766 已完成presence-preserving token-content replay机械预检25/25；当前进入natural token-content fresh panel的zero-Simulation preregistration review。固定fixture positive不作natural support；不重复v0.764 F1 apparatus、不重复760xxx，fresh identity仍未选择。
+- `[MAIN-EXP]`：v0.767 已冻结32×exact192的token-content effect统计/执行合同，但fresh identity仍未选择。当前只做future runner/pipeline机械预检；source缺失、followup right-censor和单seed多event必须类型化闭合，raw runner禁止自行分类。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
