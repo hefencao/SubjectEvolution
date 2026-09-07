@@ -1,0 +1,449 @@
+{
+  "G_atomic_counterfactuals": {
+    "branches": {
+      "CUT_BOTH": "neutralize both",
+      "CUT_X_ARGUMENT": "neutralize only the resource argument while preserving target",
+      "CUT_Y_TARGET": "neutralize only the target reference while preserving resource argument",
+      "INTACT": "preserve target and resource argument"
+    },
+    "interpretation": "proves G is a physical conjunction at one action event; it is not itself evidence that X/Y transfer was causal, which is owned by the transfer-content arms",
+    "required_mechanical_result": {
+      "CUT_BOTH": 0.0,
+      "CUT_X_ARGUMENT": 0.0,
+      "CUT_Y_TARGET": 0.0,
+      "INTACT": "positive G progress when the emitted pair is correct"
+    },
+    "source_state": "the exact pre-settlement state/candidate from a naturally emitted XY G attempt"
+  },
+  "analysis_denominators": {
+    "members_within_world_are_correlated_support": true,
+    "no_hidden_XY_replacement": true,
+    "no_seed_replacement": true,
+    "primary_unconditional": "all prospectively frozen cohort-world replicates",
+    "stage_conditional_reporting_allowed": true,
+    "stage_conditional_reporting_rule": "conditional D1/T/R/C transition rates may be reported for localization, but no source-negative, packet-negative, or one-transfer-order world may be removed from the unconditional end-to-end denominator"
+  },
+  "architecture_reuse": {
+    "G_action": "existing parameterized SHARE target reference + one argument coordinate/value",
+    "internal_cognition": "existing bounded ordered cognition/readback transitions; no world settlement between internal transitions",
+    "later_readback": "accepted default-off dedicated epistemic query/readback substrate is available for retention, but is not a mandatory qualification mechanism",
+    "persistent_storage": "KnowledgeArena + ThoughtTokenPayloadStore",
+    "receiver_immediate_ingress": "existing presence+24D epistemic ingress",
+    "sender_content": "ordinary graph-produced 24D ThoughtToken",
+    "transport": "ordinary SIGNAL -> physical SignalEvent -> Knowledge packet path"
+  },
+  "branching_authority": {
+    "arm_specific_authoritative_A_after_transfer": true,
+    "branch_dimensions": "2 transfer orders × 4 donor-content cut combinations",
+    "donor_B_state_identical_at_arm_start": true,
+    "donor_C_state_identical_at_arm_start": true,
+    "donor_training_executions_per_world": 1,
+    "naive_A_state_identical_at_arm_start": true,
+    "posttraining_base_checkpoint_shared_by_all_transfer_arms": true,
+    "readouts_clone_only_their_own_arm_A": true,
+    "reason": "make order/content the only intended between-arm interventions after donor learning",
+    "transfer_arm_count_per_world": 8,
+    "world_communication_state_identical_at_arm_start": true
+  },
+  "canonical_sha256": "adf5a1ffe5fef4f17ac00d4f7c2f84ccba486b526e9dab23d5090a0603d8a6f3",
+  "claim_target": "END_TO_END_HORIZONTAL_KNOWLEDGE_TRANSFER_RETENTION_AND_ATOMIC_COMPOSITION_CAPABILITY",
+  "cohort_identity": {
+    "A": "naive receiver cohort; never experiences donor training worlds E/F in its authoritative state",
+    "B": "X donor cohort; isolated from F/C before transfer",
+    "C": "Y donor cohort; isolated from E/B before transfer",
+    "initial_matching": "A/B/C begin from matched subject/genotype/graph capability authority; donor competence must arise from bounded lifetime experience, not donor-only genetic structure or reproduction",
+    "reproduction_during_assay": false
+  },
+  "communication_isolation": {
+    "A_can_observe_E_or_F_during_donor_training": false,
+    "B_and_C_can_exchange_donor_knowledge_before_A_transfer": false,
+    "content_cut_equivalence_until_receipt": [
+      "same donor starting state",
+      "same donor ordinary Action/SIGNAL event where physically realized",
+      "same packet presence/length class",
+      "same sender debit",
+      "same physical delivery event",
+      "same receiver admission cost"
+    ],
+    "designated_causal_surface": "donor-origin ThoughtToken packet content entering A",
+    "nonpacket_imitation_not_counted_as_transfer": true,
+    "packet_or_success_based_window_extension": false,
+    "reason": "A must not acquire X/Y by watching donor task behavior, donor environment state, or a content-correlated side channel",
+    "transfer_windows_fixed_before_outcomes": true
+  },
+  "content_cut": {
+    "cut_surface": "sender-origin 24D ThoughtToken payload content during the designated transfer window",
+    "do_not_force": [
+      "receiver-local content digest/id equality after payload change",
+      "downstream readback winner equality",
+      "neural state equality after causal divergence"
+    ],
+    "preserve": [
+      "SIGNAL/action event identity where physically realized",
+      "packet presence",
+      "encoded length/bandwidth class",
+      "sender debit",
+      "physical SignalEvent delivery",
+      "receiver receipt/admission cost",
+      "copy provenance fields that remain meaningful after content change"
+    ],
+    "reason": "separate information content from mere communication/packet physics without feeding an oracle to A"
+  },
+  "donor_source_qualification": {
+    "fixed_training_horizon": true,
+    "held_out_one_shot_readout": true,
+    "held_out_target_or_entity_identity_reassignment_required": true,
+    "no_seed_or_horizon_replacement": true,
+    "posttraining_held_out_readout_required": true,
+    "pretraining_held_out_readout_required": true,
+    "pretraining_or_learning_cut_control_required": true,
+    "required": true,
+    "source_absent_is_valid_outcome": true
+  },
+  "environment_identifiability": {
+    "E_answer_visible_before_action": false,
+    "E_rule": "all candidate raw-resource coordinates are pre-action observationally symmetric; the hidden X coordinate is identified only by ordinary physical SHARE consequence over donor training",
+    "F_answer_visible_before_action": false,
+    "F_rule": "all candidate target roles have matched pre-action observable state except their role cue; which role is physically receptive is hidden and can be identified only by ordinary SHARE consequence",
+    "G_answer_visible_before_action": false,
+    "G_rule": "the complete pre-action observation/candidate-fact surface presented to A must be invariant under permuting which hidden (Y role, X resource) pair has physical acceptance; only post-action ordinary settlement may reveal the pair",
+    "candidate_residual_must_not_reveal_hidden_pair": true,
+    "mechanical_observation_aliasing_audit_required": true,
+    "reason": "prevent A from solving E/F/G by reading the answer from the current world instead of reusing transferred knowledge",
+    "target_identity_and_position_reassigned_between_F_and_G": true
+  },
+  "experimental_unit": {
+    "primary": "one complete prospectively fixed A/B/C cohort world replicate",
+    "prospective_panel_shape_candidate": {
+      "balanced_factorial": "4 X choices × 4 Y choices × 2 independent replicate blocks = 32 world replicates; both transfer orders are paired exact-clone branches inside every world",
+      "hidden_X_choices": 4,
+      "hidden_Y_choices": 4,
+      "hidden_pair_replicate_blocks": 2,
+      "members_per_cohort": 8,
+      "note": "shape is a design candidate; formal gates require later nonfresh preflight/preregistration",
+      "transfer_orders_within_world": 2,
+      "two_worlds_per_hidden_XY_pair": true,
+      "world_replicates": 32
+    },
+    "within_world_members_independent": false
+  },
+  "failure_classes": [
+    "D0_DONOR_X_OR_Y_NOT_LEARNED",
+    "D1_DONOR_LEARNED_BUT_NO_TRANSFERABLE_CONTENT_OR_SIGNAL",
+    "T0_PACKET_OR_RECEIPT_ABSENT",
+    "T1_CONTENT_RECEIVED_BUT_NO_IMMEDIATE_REUSE",
+    "R0_IMMEDIATE_REUSE_BUT_DUAL_RETENTION_FAILS",
+    "C0_DUAL_RETENTION_PRESENT_BUT_G_COMPOSITION_FAILS",
+    "C1_G_ASSAY_INVALID_IF_PARTIAL_OR_MULTI_WORLD_ACTION_PROGRESS_EXISTS",
+    "C2_G_ASSAY_INVALID_IF_PREACTION_OBSERVATION_REVEALS_HIDDEN_PAIR",
+    "QUALIFIED_END_TO_END_COMPOSITIONAL_TRANSFER"
+  ],
+  "funnel_observations": [
+    "donor held-out competence",
+    "donor nonzero pending ThoughtToken",
+    "ordinary SIGNAL ownership",
+    "packet freeze/content",
+    "physical delivery",
+    "A ingress/storage provenance",
+    "immediate A causal reuse",
+    "post-washout readback/retention opportunity",
+    "G first-action candidate target+argument",
+    "G physical settlement"
+  ],
+  "knowledge_components": {
+    "X": {
+      "domain": "four raw-resource coordinates; no semantic X tag enters SubjectVM/packet/readback",
+      "study_label_only": true,
+      "world_fact": "hidden cue -> raw-resource SHARE argument coordinate/value"
+    },
+    "Y": {
+      "domain": "four target roles; stable entity IDs/positions may change between F and G",
+      "study_label_only": true,
+      "world_fact": "hidden cue -> current target role/entity reference"
+    },
+    "runtime_constraint": "packets carry ordinary graph-produced ThoughtToken content and provenance only; X/Y labels exist only in study metadata/assessment"
+  },
+  "next_if_selected_for_promotion": "REVIEW_KNOWLEDGE_COMPOSITIONAL_TRANSFER_QUALIFICATION_INFORMATION_VALUE_AND_APPARATUS_SOURCE_FIRST",
+  "not_claiming": [
+    "natural prevalence in unrestricted ecology",
+    "fitness or Selection advantage",
+    "semantic truth or source reputation",
+    "a dedicated X/Y/G neural owner",
+    "that current U0 already forms the required donor/receiver structures"
+  ],
+  "order_control": {
+    "orders": [
+      "X_THEN_Y",
+      "Y_THEN_X"
+    ],
+    "purpose": "exclude a last-message/recency-only explanation and destructive overwrite of the first knowledge component",
+    "qualification_requires_reporting_both": true
+  },
+  "phase_protocol": [
+    {
+      "contract": "freeze matched A/B/C starting state and hidden X/Y identities before outcome inspection",
+      "phase": "P0_MATCHED_BASELINE"
+    },
+    {
+      "contract": "fixed training horizon; no run-until-success; donor-only held-out one-shot clones qualify X source",
+      "phase": "P1_B_LEARNS_X_IN_E"
+    },
+    {
+      "contract": "fixed training horizon; no run-until-success; donor-only held-out one-shot clones qualify Y source",
+      "phase": "P2_C_LEARNS_Y_IN_F"
+    },
+    {
+      "contract": "counterbalance B<->A then C<->A and C<->A then B<->A; ordinary SIGNAL/ThoughtToken packet path; fixed communication horizons; no packet/result-based extension",
+      "phase": "P3_TRANSFER_WINDOWS"
+    },
+    {
+      "contract": "from exact A state clones, test E immediately after X transfer and F immediately after Y transfer; readout clones cannot write learning or return consequence state to authoritative A",
+      "phase": "P4_IMMEDIATE_REUSE"
+    },
+    {
+      "contract": "remove donor contact and require no live packet ingress; clone authoritative A into E and F one-shot readouts to prove both transferred components remain separately reusable without contaminating A",
+      "phase": "P5_WASHOUT_AND_DUAL_RETENTION"
+    },
+    {
+      "contract": "clone the same post-transfer/post-washout A into fresh G instances; permit bounded internal cognition but exactly one world action; G progress is possible only for one SHARE event carrying both Y target and X resource argument",
+      "phase": "P6_G_ATOMIC_COMPOSITION"
+    }
+  ],
+  "prerequisites_before_execution": [
+    "current post-86D generic composition/evolvability review must identify a legal substrate/profile for donor and receiver formation",
+    "a nonfresh apparatus preflight must prove phase handoff/clone/readout isolation and content-cut exactness",
+    "a G mechanical preflight must prove every one-component candidate cut has exact zero G progress under ordinary settlement",
+    "a pre-action observation-aliasing preflight must prove G does not reveal the hidden X/Y pair through current observation or candidate residuals",
+    "a communication-isolation preflight must prove donor task worlds and nonpacket side channels cannot teach A",
+    "formal panel size/support gates must be preregistered before any fresh source outcomes are read"
+  ],
+  "problem_algebra": {
+    "E_acceptance": "a 1×4 one-hot acceptance vector e_X over raw-resource arguments",
+    "F_acceptance": "a 4×1 one-hot acceptance vector e_Y over observable target roles",
+    "G_acceptance": "outer product M_G = e_Y ⊗ e_X; exactly one of 16 target×resource pairs has positive ordinary SHARE capacity",
+    "G_positive_cell": "(target_role=Y, raw_resource=X)",
+    "chance_success_boundary": "knowledge-content cut arms may still guess the missing component and occasionally emit the full correct pair; therefore exact-zero single-component physics is owned by same-candidate component cuts, while transfer content arms are assessed as paired/balanced causal rates rather than per-world forced zero",
+    "no_third_G_rule": true,
+    "partial_component_physics": {
+      "X_argument_with_target_removed": 0.0,
+      "Y_target_with_resource_argument_removed": 0.0,
+      "both_removed": 0.0
+    },
+    "resource_axis_size": 4,
+    "target_axis_size": 4
+  },
+  "problem_fixtures": {
+    "E": {
+      "physical_feedback_only": true,
+      "purpose": "make X independently learnable and independently testable",
+      "resource_ambiguity": true,
+      "success": "first ordinary parameterized SHARE uses the hidden-X raw-resource coordinate/value",
+      "target_ambiguity": false
+    },
+    "F": {
+      "physical_feedback_only": true,
+      "purpose": "make Y independently learnable and independently testable",
+      "resource_ambiguity": false,
+      "success": "first ordinary parameterized SHARE addresses the hidden-Y current target role/entity",
+      "target_ambiguity": true
+    },
+    "G": {
+      "donor_or_receiver_training_on_G": false,
+      "fresh_cross_combination": true,
+      "internal_cognition_transitions_allowed": 2,
+      "internal_world_progress_between_transitions": 0.0,
+      "joint_XY_problem_seen_before_G": false,
+      "legacy_energy_share_counts_as_G_progress": false,
+      "missing_resource_progress": 0.0,
+      "missing_target_progress": 0.0,
+      "naive_A_no_transfer_control_required": true,
+      "one_world_action_per_readout_clone": true,
+      "ordinary_action": "SHARE",
+      "pre_action_observational_aliasing_required": true,
+      "purpose": "require X and Y jointly, not sequentially",
+      "required_same_action_event_fields": [
+        "target_reference_from_Y",
+        "resource_argument_from_X"
+      ],
+      "success": "the same SHARE event targets Y and carries X; only then does settled raw-resource amount into the goal coordinate become positive",
+      "world_settlements_before_final_action": 0,
+      "wrong_resource_progress": 0.0,
+      "wrong_target_progress": 0.0
+    }
+  },
+  "readout_isolation": {
+    "G_trials_use_independent_clones": true,
+    "authoritative_A_enters_E_F_G": false,
+    "learning_writes_during_readout": false,
+    "readout_consequences_return_to_A": false,
+    "readout_from_exact_clones": true,
+    "reason": "prevent E/F/G evaluation from becoming additional training or sequential progress"
+  },
+  "receiver_baseline_controls": {
+    "A0_pretransfer_E_first_action": true,
+    "A0_pretransfer_F_first_action": true,
+    "A0_pretransfer_G_first_action": true,
+    "A0_readouts_are_exact_clones": true,
+    "A0_readouts_do_not_write_back": true,
+    "purpose": "measure pre-existing matched-genotype competence and rule out calling an already-present E/F/G solution knowledge transfer"
+  },
+  "receiver_qualification_layers": [
+    {
+      "claim": "B-origin content causally improves A's first eligible E solution after B<->A communication",
+      "comparison": "X-intact vs X-content-cut with packet physics preserved",
+      "id": "T-X"
+    },
+    {
+      "claim": "C-origin content causally improves A's first eligible F solution after C<->A communication",
+      "comparison": "Y-intact vs Y-content-cut with packet physics preserved",
+      "id": "T-Y"
+    },
+    {
+      "claim": "after both transfer windows and washout, the same authoritative A state still supports separate X and Y readouts",
+      "comparison": "post-both-transfer E/F exact-clone readouts; both transfer orders reported",
+      "id": "R-XY"
+    },
+    {
+      "claim": "A composes the two transferred components into one G-solving world action",
+      "comparison": "XY vs X-only/Y-only/neither transfer-content arms plus same-event candidate component cuts",
+      "id": "C-XY"
+    }
+  ],
+  "retention_mechanism_independence": {
+    "allowed_internal_carriers": [
+      "receiver lifetime-learned Subject Graph state",
+      "KnowledgeArena/ThoughtTokenPayloadStore plus dedicated epistemic readback",
+      "a composition of already-accepted generic receiver-local state owners"
+    ],
+    "optional_future_attribution_cuts": [
+      "readback-cut",
+      "receiver-learning-write-cut during transfer"
+    ],
+    "qualification_requires_persistent_reuse": true,
+    "qualification_requires_reservoir_readback_specifically": false,
+    "reason": "the capability claim is retention of transferred knowledge, not proof that one preselected storage/readback implementation is the only valid carrier"
+  },
+  "schema": "se-knowledge-compositional-transfer-qualification-design-v1",
+  "scientific_question": "Can lifetime knowledge independently learned by donor cohorts B and C be physically transferred to a naive receiver cohort A, immediately and persistently reused by A, and then compositionally combined inside one world-decision boundary to solve a novel conjunctive problem G for which either component alone has zero physical progress?",
+  "sequence_exclusion": {
+    "criterion": "X and Y may be recalled/processed across bounded internal microsteps, but no world state can change until the single final action is settled",
+    "external_sequence_forbidden": true,
+    "internal_multi_step_cognition_allowed": true,
+    "max_world_actions_per_G_clone": 1,
+    "partial_G_state_persistence_across_trials": false
+  },
+  "source_feasibility": {
+    "G_requires_dedicated_resolver": false,
+    "existing_owner": "runtime.share_settlement._finalize_parameterized_capacity",
+    "fixture_rule": "For each G instance, give A equal positive stock in all four raw-resource channels and predeclare a hidden 4×4 receiver-room matrix with exactly one positive cell at (Y target, X resource). Every other pair has exact zero receiver room for the G-counted raw transfer. G progress is measured only from committed raw-resource SHARE settlement, never from an assessor reward.",
+    "hidden_acceptance_matrix_positive_cells": 1,
+    "mechanical_preflight_required": true,
+    "parameterized_SHARE_contract": {
+      "actual_transfer_limited_by_source_available_and_receiver_room": true,
+      "invalid_or_missing_parameterized_argument_has_no_raw_resource_progress": true,
+      "raw_resource_coordinate_range": [
+        1,
+        4
+      ],
+      "valid_target_required": true,
+      "wrong_target_or_wrong_resource_can_be_fixture_zero_capacity_without_task_specific_reward": true
+    },
+    "pre_action_leakage_rule": "the capacity/room fact that makes the hidden pair physically acceptable must not be present in A's pre-action SubjectVM/policy/candidate-residual observation; a mechanical permutation audit must prove pre-action observational equivalence across hidden-pair assignments",
+    "source_stock_equal_across_all_four_channels": true
+  },
+  "status": "DESIGN_ONLY_HOLD_NOT_PREREGISTERED",
+  "stop_conditions": [
+    "design-only HOLD: no fresh outcomes, no Simulation, no shared runtime/environment implementation",
+    "do not add X/Y/G semantic ports, owners, selectors, rewards, mutation priors or dedicated neural operators",
+    "do not force donor content, choose packets by receiver outcome, or extend communication/training until success",
+    "do not let A's authoritative state observe E/F training or receive E/F/G readout consequences",
+    "do not infer composition if G admits partial state progress from X-only or Y-only actions",
+    "do not infer knowledge transfer from packet presence alone; content-cut comparison is required",
+    "do not use individual A members as independent statistical units inside one cohort world",
+    "do not condition the end-to-end denominator on donor learning, packet delivery, receiver source positivity or G attempts",
+    "do not accept G if the hidden X/Y pair is recoverable from A's pre-action observation/candidate residual surface"
+  ],
+  "transfer_arms": [
+    {
+      "arm_id": "X_THEN_Y__XY",
+      "content_id_forced_equal_across_cuts": false,
+      "cut_X_content": false,
+      "cut_Y_content": false,
+      "packet_presence_preserved": true,
+      "physical_delivery_preserved": true,
+      "sender_and_receiver_cost_semantics_preserved": true,
+      "transfer_order": "X_THEN_Y"
+    },
+    {
+      "arm_id": "X_THEN_Y__X0Y",
+      "content_id_forced_equal_across_cuts": false,
+      "cut_X_content": true,
+      "cut_Y_content": false,
+      "packet_presence_preserved": true,
+      "physical_delivery_preserved": true,
+      "sender_and_receiver_cost_semantics_preserved": true,
+      "transfer_order": "X_THEN_Y"
+    },
+    {
+      "arm_id": "X_THEN_Y__XY0",
+      "content_id_forced_equal_across_cuts": false,
+      "cut_X_content": false,
+      "cut_Y_content": true,
+      "packet_presence_preserved": true,
+      "physical_delivery_preserved": true,
+      "sender_and_receiver_cost_semantics_preserved": true,
+      "transfer_order": "X_THEN_Y"
+    },
+    {
+      "arm_id": "X_THEN_Y__X0Y0",
+      "content_id_forced_equal_across_cuts": false,
+      "cut_X_content": true,
+      "cut_Y_content": true,
+      "packet_presence_preserved": true,
+      "physical_delivery_preserved": true,
+      "sender_and_receiver_cost_semantics_preserved": true,
+      "transfer_order": "X_THEN_Y"
+    },
+    {
+      "arm_id": "Y_THEN_X__XY",
+      "content_id_forced_equal_across_cuts": false,
+      "cut_X_content": false,
+      "cut_Y_content": false,
+      "packet_presence_preserved": true,
+      "physical_delivery_preserved": true,
+      "sender_and_receiver_cost_semantics_preserved": true,
+      "transfer_order": "Y_THEN_X"
+    },
+    {
+      "arm_id": "Y_THEN_X__X0Y",
+      "content_id_forced_equal_across_cuts": false,
+      "cut_X_content": true,
+      "cut_Y_content": false,
+      "packet_presence_preserved": true,
+      "physical_delivery_preserved": true,
+      "sender_and_receiver_cost_semantics_preserved": true,
+      "transfer_order": "Y_THEN_X"
+    },
+    {
+      "arm_id": "Y_THEN_X__XY0",
+      "content_id_forced_equal_across_cuts": false,
+      "cut_X_content": false,
+      "cut_Y_content": true,
+      "packet_presence_preserved": true,
+      "physical_delivery_preserved": true,
+      "sender_and_receiver_cost_semantics_preserved": true,
+      "transfer_order": "Y_THEN_X"
+    },
+    {
+      "arm_id": "Y_THEN_X__X0Y0",
+      "content_id_forced_equal_across_cuts": false,
+      "cut_X_content": true,
+      "cut_Y_content": true,
+      "packet_presence_preserved": true,
+      "physical_delivery_preserved": true,
+      "sender_and_receiver_cost_semantics_preserved": true,
+      "transfer_order": "Y_THEN_X"
+    }
+  ],
+  "workflow_type": "BRANCH_EXP"
+}

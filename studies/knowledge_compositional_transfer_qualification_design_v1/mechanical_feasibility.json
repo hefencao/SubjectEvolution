@@ -1,0 +1,49 @@
+{
+  "canonical_sha256": "331ea1513cf4615818f7d2a4872c209d20a671bedd6972af430e8c2203c1f0f5",
+  "claim_boundary": "No-Simulation mechanical feasibility only. It proves existing parameterized SHARE can implement the atomic G conjunction without a new resolver and that the current pre-mask candidate residual source does not read target room. It does not prove full pre-action observational aliasing, learning, transfer, retention, or composition.",
+  "component_cuts": {
+    "CUT_BOTH": 0.0,
+    "CUT_X_ARGUMENT_KEEP_Y_TARGET": 0.0,
+    "CUT_Y_TARGET_KEEP_X_ARGUMENT": 0.0,
+    "INTACT": 0.5
+  },
+  "hidden_X_resource_coordinate": 2,
+  "hidden_Y_target_role": 3,
+  "proposer_stock": "equal positive stock in all four raw channels",
+  "raw_progress_by_pair": {
+    "target0_resource1": 0.0,
+    "target0_resource2": 0.0,
+    "target0_resource3": 0.0,
+    "target0_resource4": 0.0,
+    "target1_resource1": 0.0,
+    "target1_resource2": 0.0,
+    "target1_resource3": 0.0,
+    "target1_resource4": 0.0,
+    "target2_resource1": 0.0,
+    "target2_resource2": 0.0,
+    "target2_resource3": 0.0,
+    "target2_resource4": 0.0,
+    "target3_resource1": 0.0,
+    "target3_resource2": 0.25,
+    "target3_resource3": 0.0,
+    "target3_resource4": 0.0
+  },
+  "receiver_room": "one positive hidden Y×X cell; other15 cells zero",
+  "schema": "se-knowledge-compositional-transfer-g-share-mechanical-feasibility-v1",
+  "simulation_runs": 0,
+  "source_fact_passed": 10,
+  "source_fact_total": 10,
+  "source_facts": {
+    "X_only_component_cut_zero": true,
+    "Y_only_component_cut_zero": true,
+    "all16_target_resource_pairs_evaluated": true,
+    "candidate_residual_source_does_not_call_store_capacity": true,
+    "candidate_residual_source_does_not_read_target_room": true,
+    "exactly_one_pair_has_positive_raw_progress": true,
+    "intact_pair_positive": true,
+    "neither_component_cut_zero": true,
+    "no_simulation_constructed": true,
+    "positive_pair_is_hidden_YX": true
+  },
+  "status": "BRANCH_EXP_HOLD_MECHANICAL_ONLY"
+}
