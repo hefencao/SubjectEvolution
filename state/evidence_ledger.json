@@ -28350,6 +28350,49 @@
         "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-GRID-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation source review. Admits an unconditional all1024 current-U0 functional replay preflight. Does not infer joint natural drive, utility, fitness, Selection, or authorize assisted profile reuse."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-U0-ALL-ENDPOINT-FUNCTIONAL-REPLAY-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_CROSS_NODE_FUNCTIONAL_REPLAY",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "CURRENT_U0_FUNCTIONAL_TRANSFER_AND_EDGE_MEDIATION_POSITIVE",
+      "source_doc": "docs/迭代/v0.816_post86d_u0_all_endpoint_functional_replay机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "e83c5639f92e0ab987aa9357b3ad9d6e77f6ce09c3680c9c350f5a3d00b58052",
+        "endpoint_count": 1024,
+        "input_treatment_count": 266,
+        "functional_endpoint_count": 159,
+        "functional_input_treatment_count": 165,
+        "nonzero_input_to_trace_entry_count": 170,
+        "max_abs_full24d_effect": 0.2531024217605591,
+        "cross_node_pair_count": 8,
+        "cross_node_functional_count": 8,
+        "cross_node_edge_mediated_count": 8,
+        "source_classes": {
+          "ordinary-base": 1,
+          "ordinary-entity": 4,
+          "graph-item": 2,
+          "graph-relation": 1
+        },
+        "target_families": {
+          "action": 2,
+          "entity": 4,
+          "item": 1,
+          "query": 1
+        },
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_FUNCTIONAL_REPLAY_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.816_post86d_u0_all_endpoint_functional_replay机械预检.md",
+        "studies/cognition_subject_vm_post86d_u0_all_endpoint_functional_replay_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-RESULT-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation synthetic fresh-zero current-U0 functional replay only. Supports endpoint transfer and exact edge mediation, not natural input dosage/cohistory, Action manifestation, Knowledge utility, fitness, Selection or a new mechanism."
     }
   ]
 }

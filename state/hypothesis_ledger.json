@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_POST86D_U0_ALL_ENDPOINT_FUNCTIONAL_REPLAY_NEXT",
+      "status": "ACTIVE_POST86D_U0_FUNCTIONAL_REPLAY_POSITIVE_RESULT_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_CROSS_NODE_FUNCTIONAL_REPLAY"
+        "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_FUNCTIONAL_REPLAY_RESULT_SOURCE_FIRST"
       ],
-      "note": "v0.774 rejects reuse/multiplication of consumed fresh760/fresh76900 for missing same-packet masks and selects only a future fixed32 exact192 joint-overlap diagnostic scale. Token-address source supply is broad in both fresh families23/32 and24/32. Actual historical worker/process/raw-schema preflight must pass before any fresh identity is selected; no intervention is admitted."
+      "note": "v0.816 closes current-U0 all-endpoint functional execution/edge mediation as a hard gap:159/1024 endpoints functional and all8 cross-node pairs edge-mediated under exact replay. Synthetic impulse does not prove natural dose/cohistory. Next source-first review must compare ordinary-context dosage replay with a new natural panel before any further ecology or mechanism change."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_CROSS_NODE_FUNCTIONAL_REPLAY"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_FUNCTIONAL_REPLAY_RESULT_SOURCE_FIRST"
   ],
   "note": "v0.774 rejects reuse/multiplication of consumed fresh760/fresh76900 for missing same-packet masks and selects only a future fixed32 exact192 joint-overlap diagnostic scale. Token-address source supply is broad in both fresh families23/32 and24/32. Actual historical worker/process/raw-schema preflight must pass before any fresh identity is selected; no intervention is admitted."
 }

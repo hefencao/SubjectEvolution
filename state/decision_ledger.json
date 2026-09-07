@@ -8957,6 +8957,18 @@
         "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-GRID-PREFLIGHT"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_CROSS_NODE_FUNCTIONAL_REPLAY"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-U0-ALL-ENDPOINT-FUNCTIONAL-REPLAY-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_CROSS_NODE_FUNCTIONAL_REPLAY",
+      "status": "ACCEPT_FUNCTIONAL_REPLAY_SOURCE_REVIEW_BEFORE_NATURAL_PANEL",
+      "source_doc": "docs/迭代/v0.816_post86d_u0_all_endpoint_functional_replay机械预检.md",
+      "decision": "Accept all1024 current-U0 functional replay and8/8 exact cross-node edge mediation as closing a structural/activation hard gap. Do not jump directly to a natural joint-drive panel: first review whether detached ordinary-context dosage replay can separate realistic input magnitude/sign/timing compatibility from natural cohistory/opportunity confounds. Keep Selection PARKED and Knowledge utility HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-U0-ALL-ENDPOINT-FUNCTIONAL-REPLAY-PREFLIGHT",
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-RESULT-REVIEW"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_FUNCTIONAL_REPLAY_RESULT_SOURCE_FIRST"
     }
   ]
 }

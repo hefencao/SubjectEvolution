@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.815 source review已闭合：exact v0.814 8条cross-node endpoint分为**5 ordinary / 3 graph-internal**，target family=`Action2/entity4/item1/query1`，delay=`0×1 / 1×7`。ordinary source只涉及ports12/22/29/38，冻结nonfresh自然support分别**13613/10099/1992/4356**；production contribution trace已有per-edge transmission，shared runtime无observer缺口。历史8-tick replay pattern可复用但assisted config不可继承。**18/18 facts、26/26 contracts，Simulation=0。** 下一 P0：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_CROSS_NODE_FUNCTIONAL_REPLAY`，必须all1024、current U0、fresh-zero、full24D、replay-only exact edge cut。
+v0.816 all-endpoint current-U0 functional replay已闭合：**1024/1024 endpoints**全部进入fresh-zero 8-tick full24D replay，266个active-input treatments中165个functional，**159/1024 endpoints**有input→trace effect，最大effect≈`0.2531024`。v0.814的8条distinct-host cross-node pair **8/8 functional，8/8 exact edge-mediated**；切断同pair全部parallel edges后target effect均归零。known same-node/delay0/delay1/edge-cut fixtures全部通过，NGLK/GenomeOrganization/factorized prior仍OFF，Simulation=0。该结果关闭“结构只纸面连通/production edge不执行”的hard gap，但synthetic impulse不是ordinary natural dosage/cohistory。下一 P0：`REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_FUNCTIONAL_REPLAY_RESULT_SOURCE_FIRST`，先比较ordinary-context dosage replay与新natural panel的信息价值，不直接付ecology成本。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.815 已准入 all1024 current-U0 edge-cut functional replay；不扩grid、不筛8个positive、不进入Selection。
+- `[MAIN-EXP]`：v0.816 已机械资格化 all1024 current-U0 functional transfer 与8/8 exact edge mediation；下一步只做source-first result review，不直接进入natural panel或Selection。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

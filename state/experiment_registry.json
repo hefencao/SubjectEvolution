@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_CROSS_NODE_FUNCTIONAL_REPLAY",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_CROSS_NODE_FUNCTIONAL_REPLAY"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_FUNCTIONAL_REPLAY_RESULT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -50482,17 +50482,16 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_CROSS_NODE_FUNCTIONAL_REPLAY",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_ALL_ENDPOINT_U0_EDGE_CUT_FUNCTIONAL_REPLAY",
+      "status": "COMPLETE_FUNCTIONAL_TRANSFER_AND_EDGE_MEDIATION_POSITIVE_RESULT_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Qualify exact fixed1024 U0 endpoint snapshot/restore and 8-tick full24D input impulse replay with replay-only exact source-target edge cuts.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.815_post86d_low_rate_multi_owner_accumulation_result_source-first审查.md",
+      "source_doc": "docs/迭代/v0.816_post86d_u0_all_endpoint_functional_replay机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.815_post86d_low_rate_multi_owner_accumulation_result_source-first审查.md",
-        "studies/cognition_subject_vm_post86d_low_rate_multi_owner_result_review_v1/review.json",
-        "docs/迭代/v0.814_post86d_low_rate_multi_owner_accumulation_grid机械预检.md",
-        "docs/迭代/v0.571_generic_subject_vm_evolved_structure_functional_replay_recorder机械预检.md"
+        "docs/迭代/v0.816_post86d_u0_all_endpoint_functional_replay机械预检.md",
+        "studies/cognition_subject_vm_post86d_u0_all_endpoint_functional_replay_v1/preflight.json",
+        "docs/迭代/v0.815_post86d_low_rate_multi_owner_accumulation_result_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -50504,6 +50503,16 @@
         "Simulation=0, fresh=0, no shared runtime change, Selection PARKED, Knowledge utility HOLD."
       ],
       "protocol": {
+        "preflight_canonical_sha256": "e83c5639f92e0ab987aa9357b3ad9d6e77f6ce09c3680c9c350f5a3d00b58052",
+        "all_endpoints": 1024,
+        "input_treatments": 266,
+        "functional_endpoints": 159,
+        "functional_input_treatments": 165,
+        "nonzero_input_trace_entries": 170,
+        "max_abs_full24d_effect": 0.2531024217605591,
+        "cross_node_pairs": 8,
+        "functional_cross_node_pairs": 8,
+        "edge_mediated_cross_node_pairs": 8,
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
@@ -50511,10 +50520,48 @@
       "development_seeds": [],
       "evidence_ids": [
         "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-RESULT-REVIEW",
-        "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-GRID-PREFLIGHT"
+        "EVID-SUBJECT-NN-POST86D-U0-ALL-ENDPOINT-FUNCTIONAL-REPLAY-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending all1024 current-U0 endpoint functional replay preflight.",
+      "result_summary": "All1024 current-U0 endpoints were replayed from fresh-zero state. 159/1024 endpoints and 165/266 active-input treatments show functional input->trace transfer; all8 distinct-host cross-node pairs are functional and 8/8 exact source-target edge cuts remove the target effect. This closes a structural/activation/edge-mediation hard gap only; natural dosage/cohistory, utility, fitness and Selection remain unqualified.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_FUNCTIONAL_REPLAY_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_FUNCTIONAL_REPLAY_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_FUNCTIONAL_REPLAY_RESULT_INFORMATION_VALUE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Interpret the current-U0 all-endpoint functional replay result and choose the lowest-debt next assay before any new natural joint-drive panel.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_CROSS_NODE_FUNCTIONAL_REPLAY",
+      "source_doc": "docs/迭代/v0.816_post86d_u0_all_endpoint_functional_replay机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.816_post86d_u0_all_endpoint_functional_replay机械预检.md",
+        "studies/cognition_subject_vm_post86d_u0_all_endpoint_functional_replay_v1/preflight.json",
+        "docs/迭代/v0.815_post86d_low_rate_multi_owner_accumulation_result_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Simulation=0/source-first review first.",
+        "Do not infer natural joint drive from synthetic impulse replay.",
+        "Compare ordinary-context dosage replay against a new natural cohistory panel before paying ecology/freshness cost.",
+        "Do not extend generations/rate or enable NGLK/GenomeOrganization/factorized prior.",
+        "Selection remains PARKED; Knowledge utility remains HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-U0-ALL-ENDPOINT-FUNCTIONAL-REPLAY-PREFLIGHT",
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-RESULT-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending source-first result review after all1024 current-U0 functional replay and exact edge mediation qualification.",
       "next_experiment_ids": []
     }
   ]
