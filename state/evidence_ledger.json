@@ -29021,6 +29021,47 @@
         "EVID-SUBJECT-NN-POST86D-U0-ALL-ENDPOINT-FUNCTIONAL-REPLAY-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation source-timing review. Selects a pre-existing task-semantics-free multi-hit U0 exposure stratum for conditional D capability qualification. It does not screen on E/F capability/results, estimate natural prevalence, qualify Learning/transfer/composition, choose a formal panel/H/support floor, or admit a new mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-MULTI-HIT-U0-SOURCE-BINDING-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_MULTI_HIT_U0_SOURCE_BINDING",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "MULTI_HIT_U0_SOURCE_BINDING_MECHANICALLY_QUALIFIED",
+      "source_doc": "docs/迭代/v0.832_compositional_knowledge_multi_hit_U0_source_binding机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "cd7ac16ba15a2a231c8533433ba1220163e0f29afa5d49f96e17c5ec57674364",
+        "source_facts": "21/21",
+        "focused_tests": "8/8",
+        "eligible_lineages": 136,
+        "empty_node_sources": 17,
+        "zero_edge_sources": 36,
+        "structural_arrays_exact": true,
+        "nonstructural_fresh_runtime_exact": true,
+        "learned_delta_arrays_zero": true,
+        "node_state_zero": true,
+        "identity_rebound_to_current_world": true,
+        "owner_validation_passed": true,
+        "simulation_objects_constructed": 1,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "formal_target_frozen": false,
+        "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_MULTI_HIT_U0_SOURCE_BINDING_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.832_compositional_knowledge_multi_hit_U0_source_binding机械预检.md",
+        "studies/knowledge_compositional_donor_multi_hit_u0_source_binding_preflight_v1/preflight.json",
+        "studies/knowledge_compositional_donor_multi_hit_u0_source_binding_preflight_v1/preflight.py",
+        "studies/knowledge_compositional_donor_multi_hit_u0_source_binding_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-TIMING-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-GRID-PREFLIGHT",
+        "EVID-SUBJECT-NN-POST86D-U0-ALL-ENDPOINT-FUNCTIONAL-REPLAY-PREFLIGHT"
+      ],
+      "claim_boundary": "Nonfresh source-binding evidence only. Exact 136-source structural binding with fresh current nonstructural state; does not run E/F Learning, qualify operation/candidate competence, estimate prevalence, freeze formal H/support, transfer knowledge, compose G, or admit a mechanism."
     }
   ]
 }

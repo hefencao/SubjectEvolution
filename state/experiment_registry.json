@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_MULTI_HIT_U0_SOURCE_BINDING",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_MULTI_HIT_U0_SOURCE_BINDING_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -51327,20 +51327,18 @@
     {
       "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_MULTI_HIT_U0_SOURCE_BINDING",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_MULTI_HIT_U0_SOURCE_BINDING_PREFLIGHT",
+      "status": "COMPLETE_EXACT_MULTI_HIT_U0_SOURCE_BINDING_RESULT_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Bind every frozen v0.814 lineage with topology_owner_hits>=2 into the current resource-v11 D Simulation while preserving exact U0 structure and resetting dynamic/learned state, without reading E/F task outcomes.",
       "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_SMOKE_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.831_compositional_knowledge_donor_source_timing_multi_hit_U0_source-first审查.md",
+      "source_doc": "docs/迭代/v0.832_compositional_knowledge_multi_hit_U0_source_binding机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.832_compositional_knowledge_multi_hit_U0_source_binding机械预检.md",
+        "studies/knowledge_compositional_donor_multi_hit_u0_source_binding_preflight_v1/preflight.json",
         "docs/迭代/v0.831_compositional_knowledge_donor_source_timing_multi_hit_U0_source-first审查.md",
-        "studies/knowledge_compositional_donor_source_timing_review_v1/review.json",
         "docs/迭代/v0.814_post86d_low_rate_multi_owner_accumulation_grid机械预检.md",
-        "studies/cognition_subject_vm_post86d_low_rate_multi_owner_accumulation_grid_v1/preflight.json",
-        "docs/迭代/v0.816_post86d_u0_all_endpoint_functional_replay机械预检.md",
-        "studies/cognition_subject_vm_post86d_u0_all_endpoint_functional_replay_v1/preflight.json",
-        "docs/迭代/v0.828_compositional_knowledge_F_balanced_paired_swap_readout机械预检.md"
+        "docs/迭代/v0.816_post86d_u0_all_endpoint_functional_replay机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -51353,17 +51351,31 @@
         "No T/P/R/C, G composition, fitness or Selection/V7."
       ],
       "protocol": {
-        "source_authority": "v0.814 exact 1024x64 U0 lineage grid",
-        "eligibility": "topology_owner_hits >= 2 only",
-        "expected_eligible_lineages": 136,
-        "all_eligible_lineages_retained": true,
-        "current_resource_physics": "resource-v11",
-        "ordinary86D": true,
-        "legacy_flat": true,
-        "NGLK_enabled": false,
-        "GenomeOrganization_enabled": false,
-        "factorized_prior": false,
-        "task_entry_dynamic_learned_state": "fresh-zero",
+        "preflight_canonical_sha256": "cd7ac16ba15a2a231c8533433ba1220163e0f29afa5d49f96e17c5ec57674364",
+        "source_facts": "21/21",
+        "focused_tests": "8/8",
+        "eligible_lineages": 136,
+        "eligible_nodes_hist": {
+          "0": 17,
+          "1": 52,
+          "2": 63,
+          "3": 2,
+          "4": 2
+        },
+        "eligible_edges_hist": {
+          "0": 36,
+          "1": 50,
+          "2": 46,
+          "3": 2,
+          "4": 2
+        },
+        "structural_arrays_exact": true,
+        "nonstructural_fresh_runtime_exact": true,
+        "learned_delta_zero": true,
+        "node_state_zero": true,
+        "identity_rebound_to_current_world": true,
+        "Simulation_objects_constructed": 1,
+        "Simulation_step_calls": 0,
         "fresh_scientific_runs": 0,
         "formal_target_frozen": false,
         "shared_runtime_change": false
@@ -51372,10 +51384,58 @@
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-TIMING-REVIEW",
         "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-GRID-PREFLIGHT",
-        "EVID-SUBJECT-NN-POST86D-U0-ALL-ENDPOINT-FUNCTIONAL-REPLAY-PREFLIGHT"
+        "EVID-SUBJECT-NN-POST86D-U0-ALL-ENDPOINT-FUNCTIONAL-REPLAY-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-MULTI-HIT-U0-SOURCE-BINDING-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending nonfresh exact source-binding preflight. No E/F task outcome may enter source eligibility.",
+      "result_summary": "v0.832 exactly replays v0.814 owner-hit and structural authority, obtains all and only 136 lineages with topology_owner_hits>=2, and binds 136/136 structures onto fresh current resource-v11 donor bodies. Structural arrays remain exact; all nonstructural snapshot arrays remain exactly at fresh current-runtime baseline, including zero learned deltas and node state. Identity is role-neutrally rebound to current world ownership. No Simulation.step, E/F training, task-result screen or formal parameter freeze occurred. 17/136 sources remain zero-node and 36/136 zero-edge, confirming the stratum is exposure-based rather than graph-positive screening.",
+      "next_experiment_ids": [
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_MULTI_HIT_U0_SOURCE_BINDING_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_MULTI_HIT_U0_SOURCE_BINDING_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_MULTI_HIT_U0_SOURCE_BINDING_RESULT_SOURCE_FIRST_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review the exact 136-source multi-hit U0 binding result and freeze the next formal-D source/task assignment, training horizon and evaluability/support contract without screening empty or task-negative sources.",
+      "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_MULTI_HIT_U0_SOURCE_BINDING",
+      "source_doc": "docs/迭代/v0.832_compositional_knowledge_multi_hit_U0_source_binding机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.832_compositional_knowledge_multi_hit_U0_source_binding机械预检.md",
+        "studies/knowledge_compositional_donor_multi_hit_u0_source_binding_preflight_v1/preflight.json",
+        "docs/迭代/v0.831_compositional_knowledge_donor_source_timing_multi_hit_U0_source-first审查.md",
+        "docs/迭代/v0.830_compositional_knowledge_donor_source_health_end_to_end_nonfresh_smoke.md",
+        "docs/迭代/v0.828_compositional_knowledge_F_balanced_paired_swap_readout机械预检.md",
+        "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-fresh source-first review; do not run the 136-source formal D while contract parameters are being selected.",
+        "All 136 multi-hit sources remain in authority; do not filter the 17 empty-node or 36 zero-edge endpoints.",
+        "Do not use candidate emission, E/F experience, Learning write, heldout competence, token positivity or D outcome to choose sources or task assignment.",
+        "Decide whether E and F use paired clones of the same source structure or disjoint source bodies before formal freeze; source assignment must be outcome-blind.",
+        "Training horizon H and D0R/evaluability/support rules must be frozen before fresh execution and cannot be extended after outcome.",
+        "Do not add NGLK, GenomeOrganization, operation decoder changes, Goal/Knowledge side controllers or task-specific observation hooks.",
+        "No T/P/R/C, G composition, fitness or Selection/V7 in this review."
+      ],
+      "protocol": {
+        "eligible_sources": 136,
+        "empty_node_sources": 17,
+        "zero_edge_sources": 36,
+        "source_binding_exact": true,
+        "fresh_scientific_runs": 0,
+        "formal_target_frozen": false,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-MULTI-HIT-U0-SOURCE-BINDING-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-TIMING-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending source-first review of formal D source/task assignment and fixed H/support contract after exact multi-hit source binding.",
       "next_experiment_ids": []
     }
   ]

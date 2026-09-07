@@ -1,0 +1,1316 @@
+{
+  "schema": "se-knowledge-compositional-donor-multi-hit-u0-source-binding-preflight-v1",
+  "status": "MULTI_HIT_U0_SOURCE_BINDING_MECHANICALLY_QUALIFIED_RESULT_REVIEW_NEXT",
+  "source_facts": {
+    "v0814_exact_final_structure_replayed": true,
+    "v0814_exact_owner_hit_vector_replayed": true,
+    "v0814_owner_hit_hist_exact": true,
+    "eligibility_is_owner_hits_ge2_only": true,
+    "eligible_lineage_count_exact_136": true,
+    "all_eligible_lineages_retained": true,
+    "eligibility_contains_no_task_result_input": true,
+    "same_source_authority_as_v0816": true,
+    "current_D_world_uses_ordinary86D": true,
+    "current_D_world_uses_legacy_flat": true,
+    "current_D_world_preserves_p001": true,
+    "current_D_world_assistance_off": true,
+    "structural_arrays_byte_exact_after_binding": true,
+    "world_body_identity_is_rebound_not_frozen_task_label": true,
+    "owner_validation_passes_after_identity_rebind": true,
+    "nonstructural_state_remains_fresh_runtime_exact": true,
+    "learned_deltas_fresh_zero": true,
+    "dynamic_node_state_fresh_zero": true,
+    "no_Simulation_step_or_EF_training": true,
+    "formal_panel_H_support_unselected": true,
+    "shared_runtime_change_zero": true
+  },
+  "source_fact_passed": 21,
+  "source_fact_total": 21,
+  "source_authority": {
+    "lineages": 1024,
+    "generations": 64,
+    "eligibility_owner_hits_at_least": 2,
+    "eligible_lineages": 136,
+    "eligible_endpoint_indices": [
+      3,
+      19,
+      27,
+      31,
+      42,
+      56,
+      71,
+      75,
+      80,
+      87,
+      115,
+      117,
+      118,
+      128,
+      131,
+      133,
+      137,
+      138,
+      148,
+      150,
+      196,
+      206,
+      210,
+      219,
+      236,
+      240,
+      247,
+      248,
+      264,
+      285,
+      296,
+      300,
+      302,
+      313,
+      352,
+      355,
+      360,
+      365,
+      369,
+      370,
+      373,
+      383,
+      399,
+      406,
+      409,
+      410,
+      413,
+      429,
+      430,
+      431,
+      441,
+      442,
+      449,
+      463,
+      466,
+      469,
+      475,
+      481,
+      482,
+      484,
+      489,
+      492,
+      498,
+      504,
+      508,
+      530,
+      531,
+      536,
+      548,
+      550,
+      558,
+      566,
+      569,
+      576,
+      577,
+      590,
+      592,
+      601,
+      602,
+      612,
+      615,
+      623,
+      638,
+      644,
+      645,
+      651,
+      656,
+      662,
+      666,
+      683,
+      696,
+      708,
+      709,
+      712,
+      713,
+      714,
+      721,
+      725,
+      742,
+      753,
+      763,
+      783,
+      785,
+      792,
+      798,
+      801,
+      811,
+      816,
+      819,
+      831,
+      842,
+      849,
+      850,
+      855,
+      857,
+      863,
+      870,
+      872,
+      873,
+      875,
+      892,
+      899,
+      901,
+      904,
+      915,
+      927,
+      930,
+      942,
+      947,
+      948,
+      970,
+      974,
+      991,
+      1010,
+      1011,
+      1015
+    ],
+    "eligible_endpoint_indices_sha256": "50344fd2ba2e3bca55d64704870784b7228e0752854abac01c7d02a2f6904588",
+    "eligible_owner_hits_sha256": "822db783b599aa5ff3479ead11041fda15590e42e1b1be40099e125919cf256d",
+    "all_owner_hits_sha256": "eee28828def58612b040b83d977df3c86df8a89cf1267641d5c51e138f50ea77",
+    "all_structural_sha256": "45ae21b9fdc9c1620071ab2976615b8a7dd788f082fb09e8276d148f98d27315",
+    "eligible_structure_sha256": "7c9f57876b2fa91181fa25dd993cf8626dce395c45947d40ff7b072d5534a1d6",
+    "eligible_expressed_hist": {
+      "nodes": {
+        "0": 17,
+        "1": 52,
+        "2": 63,
+        "3": 2,
+        "4": 2
+      },
+      "edges": {
+        "0": 36,
+        "1": 50,
+        "2": 46,
+        "3": 2,
+        "4": 2
+      }
+    }
+  },
+  "binding": {
+    "count": 136,
+    "backend": "cpu",
+    "input_width": 86,
+    "input_address_schema": "legacy-flat-v1",
+    "topology_owner_probability": 0.01,
+    "NGLK_enabled": false,
+    "GenomeOrganization_enabled": false,
+    "legacy_knowledge_enabled": false,
+    "differentiation_enabled": false,
+    "source_structural_sha256": "7c9f57876b2fa91181fa25dd993cf8626dce395c45947d40ff7b072d5534a1d6",
+    "bound_structural_sha256": "7c9f57876b2fa91181fa25dd993cf8626dce395c45947d40ff7b072d5534a1d6",
+    "structural_arrays_exact": true,
+    "nonstructural_snapshot_unchanged_from_fresh_runtime": true,
+    "learned_delta_arrays_zero": true,
+    "node_state_zero": true,
+    "current_world_identity_rebound": true,
+    "owner_validation_passed": true,
+    "simulation_step_calls": 0,
+    "bindings": [
+      {
+        "endpoint": 3,
+        "owner_hits": 3,
+        "source_entity_id": 7990065539,
+        "source_subject_id": 17990065539,
+        "bound_entity_id": 1,
+        "bound_subject_id": 1000000000
+      },
+      {
+        "endpoint": 19,
+        "owner_hits": 3,
+        "source_entity_id": 7990065555,
+        "source_subject_id": 17990065555,
+        "bound_entity_id": 2,
+        "bound_subject_id": 1000000002
+      },
+      {
+        "endpoint": 27,
+        "owner_hits": 2,
+        "source_entity_id": 7990065563,
+        "source_subject_id": 17990065563,
+        "bound_entity_id": 3,
+        "bound_subject_id": 1000000004
+      },
+      {
+        "endpoint": 31,
+        "owner_hits": 2,
+        "source_entity_id": 7990065567,
+        "source_subject_id": 17990065567,
+        "bound_entity_id": 4,
+        "bound_subject_id": 1000000006
+      },
+      {
+        "endpoint": 42,
+        "owner_hits": 2,
+        "source_entity_id": 7990065578,
+        "source_subject_id": 17990065578,
+        "bound_entity_id": 5,
+        "bound_subject_id": 1000000008
+      },
+      {
+        "endpoint": 56,
+        "owner_hits": 2,
+        "source_entity_id": 7990065592,
+        "source_subject_id": 17990065592,
+        "bound_entity_id": 6,
+        "bound_subject_id": 1000000010
+      },
+      {
+        "endpoint": 71,
+        "owner_hits": 2,
+        "source_entity_id": 7990065607,
+        "source_subject_id": 17990065607,
+        "bound_entity_id": 7,
+        "bound_subject_id": 1000000012
+      },
+      {
+        "endpoint": 75,
+        "owner_hits": 2,
+        "source_entity_id": 7990065611,
+        "source_subject_id": 17990065611,
+        "bound_entity_id": 8,
+        "bound_subject_id": 1000000014
+      },
+      {
+        "endpoint": 80,
+        "owner_hits": 2,
+        "source_entity_id": 7990065616,
+        "source_subject_id": 17990065616,
+        "bound_entity_id": 9,
+        "bound_subject_id": 1000000016
+      },
+      {
+        "endpoint": 87,
+        "owner_hits": 2,
+        "source_entity_id": 7990065623,
+        "source_subject_id": 17990065623,
+        "bound_entity_id": 10,
+        "bound_subject_id": 1000000018
+      },
+      {
+        "endpoint": 115,
+        "owner_hits": 3,
+        "source_entity_id": 7990065651,
+        "source_subject_id": 17990065651,
+        "bound_entity_id": 11,
+        "bound_subject_id": 1000000020
+      },
+      {
+        "endpoint": 117,
+        "owner_hits": 2,
+        "source_entity_id": 7990065653,
+        "source_subject_id": 17990065653,
+        "bound_entity_id": 12,
+        "bound_subject_id": 1000000022
+      },
+      {
+        "endpoint": 118,
+        "owner_hits": 2,
+        "source_entity_id": 7990065654,
+        "source_subject_id": 17990065654,
+        "bound_entity_id": 13,
+        "bound_subject_id": 1000000024
+      },
+      {
+        "endpoint": 128,
+        "owner_hits": 3,
+        "source_entity_id": 7990065664,
+        "source_subject_id": 17990065664,
+        "bound_entity_id": 14,
+        "bound_subject_id": 1000000026
+      },
+      {
+        "endpoint": 131,
+        "owner_hits": 2,
+        "source_entity_id": 7990065667,
+        "source_subject_id": 17990065667,
+        "bound_entity_id": 15,
+        "bound_subject_id": 1000000028
+      },
+      {
+        "endpoint": 133,
+        "owner_hits": 2,
+        "source_entity_id": 7990065669,
+        "source_subject_id": 17990065669,
+        "bound_entity_id": 16,
+        "bound_subject_id": 1000000030
+      },
+      {
+        "endpoint": 137,
+        "owner_hits": 2,
+        "source_entity_id": 7990065673,
+        "source_subject_id": 17990065673,
+        "bound_entity_id": 17,
+        "bound_subject_id": 1000000032
+      },
+      {
+        "endpoint": 138,
+        "owner_hits": 3,
+        "source_entity_id": 7990065674,
+        "source_subject_id": 17990065674,
+        "bound_entity_id": 18,
+        "bound_subject_id": 1000000034
+      },
+      {
+        "endpoint": 148,
+        "owner_hits": 4,
+        "source_entity_id": 7990065684,
+        "source_subject_id": 17990065684,
+        "bound_entity_id": 19,
+        "bound_subject_id": 1000000036
+      },
+      {
+        "endpoint": 150,
+        "owner_hits": 3,
+        "source_entity_id": 7990065686,
+        "source_subject_id": 17990065686,
+        "bound_entity_id": 20,
+        "bound_subject_id": 1000000038
+      },
+      {
+        "endpoint": 196,
+        "owner_hits": 3,
+        "source_entity_id": 7990065732,
+        "source_subject_id": 17990065732,
+        "bound_entity_id": 21,
+        "bound_subject_id": 1000000040
+      },
+      {
+        "endpoint": 206,
+        "owner_hits": 2,
+        "source_entity_id": 7990065742,
+        "source_subject_id": 17990065742,
+        "bound_entity_id": 22,
+        "bound_subject_id": 1000000042
+      },
+      {
+        "endpoint": 210,
+        "owner_hits": 2,
+        "source_entity_id": 7990065746,
+        "source_subject_id": 17990065746,
+        "bound_entity_id": 23,
+        "bound_subject_id": 1000000044
+      },
+      {
+        "endpoint": 219,
+        "owner_hits": 2,
+        "source_entity_id": 7990065755,
+        "source_subject_id": 17990065755,
+        "bound_entity_id": 24,
+        "bound_subject_id": 1000000046
+      },
+      {
+        "endpoint": 236,
+        "owner_hits": 2,
+        "source_entity_id": 7990065772,
+        "source_subject_id": 17990065772,
+        "bound_entity_id": 25,
+        "bound_subject_id": 1000000048
+      },
+      {
+        "endpoint": 240,
+        "owner_hits": 2,
+        "source_entity_id": 7990065776,
+        "source_subject_id": 17990065776,
+        "bound_entity_id": 26,
+        "bound_subject_id": 1000000050
+      },
+      {
+        "endpoint": 247,
+        "owner_hits": 2,
+        "source_entity_id": 7990065783,
+        "source_subject_id": 17990065783,
+        "bound_entity_id": 27,
+        "bound_subject_id": 1000000052
+      },
+      {
+        "endpoint": 248,
+        "owner_hits": 2,
+        "source_entity_id": 7990065784,
+        "source_subject_id": 17990065784,
+        "bound_entity_id": 28,
+        "bound_subject_id": 1000000054
+      },
+      {
+        "endpoint": 264,
+        "owner_hits": 2,
+        "source_entity_id": 7990065800,
+        "source_subject_id": 17990065800,
+        "bound_entity_id": 29,
+        "bound_subject_id": 1000000056
+      },
+      {
+        "endpoint": 285,
+        "owner_hits": 2,
+        "source_entity_id": 7990065821,
+        "source_subject_id": 17990065821,
+        "bound_entity_id": 30,
+        "bound_subject_id": 1000000058
+      },
+      {
+        "endpoint": 296,
+        "owner_hits": 2,
+        "source_entity_id": 7990065832,
+        "source_subject_id": 17990065832,
+        "bound_entity_id": 31,
+        "bound_subject_id": 1000000060
+      },
+      {
+        "endpoint": 300,
+        "owner_hits": 3,
+        "source_entity_id": 7990065836,
+        "source_subject_id": 17990065836,
+        "bound_entity_id": 32,
+        "bound_subject_id": 1000000062
+      },
+      {
+        "endpoint": 302,
+        "owner_hits": 2,
+        "source_entity_id": 7990065838,
+        "source_subject_id": 17990065838,
+        "bound_entity_id": 33,
+        "bound_subject_id": 1000000064
+      },
+      {
+        "endpoint": 313,
+        "owner_hits": 2,
+        "source_entity_id": 7990065849,
+        "source_subject_id": 17990065849,
+        "bound_entity_id": 34,
+        "bound_subject_id": 1000000066
+      },
+      {
+        "endpoint": 352,
+        "owner_hits": 2,
+        "source_entity_id": 7990065888,
+        "source_subject_id": 17990065888,
+        "bound_entity_id": 35,
+        "bound_subject_id": 1000000068
+      },
+      {
+        "endpoint": 355,
+        "owner_hits": 3,
+        "source_entity_id": 7990065891,
+        "source_subject_id": 17990065891,
+        "bound_entity_id": 36,
+        "bound_subject_id": 1000000070
+      },
+      {
+        "endpoint": 360,
+        "owner_hits": 2,
+        "source_entity_id": 7990065896,
+        "source_subject_id": 17990065896,
+        "bound_entity_id": 37,
+        "bound_subject_id": 1000000072
+      },
+      {
+        "endpoint": 365,
+        "owner_hits": 3,
+        "source_entity_id": 7990065901,
+        "source_subject_id": 17990065901,
+        "bound_entity_id": 38,
+        "bound_subject_id": 1000000074
+      },
+      {
+        "endpoint": 369,
+        "owner_hits": 2,
+        "source_entity_id": 7990065905,
+        "source_subject_id": 17990065905,
+        "bound_entity_id": 39,
+        "bound_subject_id": 1000000076
+      },
+      {
+        "endpoint": 370,
+        "owner_hits": 3,
+        "source_entity_id": 7990065906,
+        "source_subject_id": 17990065906,
+        "bound_entity_id": 40,
+        "bound_subject_id": 1000000078
+      },
+      {
+        "endpoint": 373,
+        "owner_hits": 2,
+        "source_entity_id": 7990065909,
+        "source_subject_id": 17990065909,
+        "bound_entity_id": 41,
+        "bound_subject_id": 1000000080
+      },
+      {
+        "endpoint": 383,
+        "owner_hits": 2,
+        "source_entity_id": 7990065919,
+        "source_subject_id": 17990065919,
+        "bound_entity_id": 42,
+        "bound_subject_id": 1000000082
+      },
+      {
+        "endpoint": 399,
+        "owner_hits": 2,
+        "source_entity_id": 7990065935,
+        "source_subject_id": 17990065935,
+        "bound_entity_id": 43,
+        "bound_subject_id": 1000000084
+      },
+      {
+        "endpoint": 406,
+        "owner_hits": 2,
+        "source_entity_id": 7990065942,
+        "source_subject_id": 17990065942,
+        "bound_entity_id": 44,
+        "bound_subject_id": 1000000086
+      },
+      {
+        "endpoint": 409,
+        "owner_hits": 2,
+        "source_entity_id": 7990065945,
+        "source_subject_id": 17990065945,
+        "bound_entity_id": 45,
+        "bound_subject_id": 1000000088
+      },
+      {
+        "endpoint": 410,
+        "owner_hits": 2,
+        "source_entity_id": 7990065946,
+        "source_subject_id": 17990065946,
+        "bound_entity_id": 46,
+        "bound_subject_id": 1000000090
+      },
+      {
+        "endpoint": 413,
+        "owner_hits": 2,
+        "source_entity_id": 7990065949,
+        "source_subject_id": 17990065949,
+        "bound_entity_id": 47,
+        "bound_subject_id": 1000000092
+      },
+      {
+        "endpoint": 429,
+        "owner_hits": 2,
+        "source_entity_id": 7990065965,
+        "source_subject_id": 17990065965,
+        "bound_entity_id": 48,
+        "bound_subject_id": 1000000094
+      },
+      {
+        "endpoint": 430,
+        "owner_hits": 2,
+        "source_entity_id": 7990065966,
+        "source_subject_id": 17990065966,
+        "bound_entity_id": 49,
+        "bound_subject_id": 1000000096
+      },
+      {
+        "endpoint": 431,
+        "owner_hits": 2,
+        "source_entity_id": 7990065967,
+        "source_subject_id": 17990065967,
+        "bound_entity_id": 50,
+        "bound_subject_id": 1000000098
+      },
+      {
+        "endpoint": 441,
+        "owner_hits": 2,
+        "source_entity_id": 7990065977,
+        "source_subject_id": 17990065977,
+        "bound_entity_id": 51,
+        "bound_subject_id": 1000000100
+      },
+      {
+        "endpoint": 442,
+        "owner_hits": 2,
+        "source_entity_id": 7990065978,
+        "source_subject_id": 17990065978,
+        "bound_entity_id": 52,
+        "bound_subject_id": 1000000102
+      },
+      {
+        "endpoint": 449,
+        "owner_hits": 2,
+        "source_entity_id": 7990065985,
+        "source_subject_id": 17990065985,
+        "bound_entity_id": 53,
+        "bound_subject_id": 1000000104
+      },
+      {
+        "endpoint": 463,
+        "owner_hits": 2,
+        "source_entity_id": 7990065999,
+        "source_subject_id": 17990065999,
+        "bound_entity_id": 54,
+        "bound_subject_id": 1000000106
+      },
+      {
+        "endpoint": 466,
+        "owner_hits": 4,
+        "source_entity_id": 7990066002,
+        "source_subject_id": 17990066002,
+        "bound_entity_id": 55,
+        "bound_subject_id": 1000000108
+      },
+      {
+        "endpoint": 469,
+        "owner_hits": 2,
+        "source_entity_id": 7990066005,
+        "source_subject_id": 17990066005,
+        "bound_entity_id": 56,
+        "bound_subject_id": 1000000110
+      },
+      {
+        "endpoint": 475,
+        "owner_hits": 3,
+        "source_entity_id": 7990066011,
+        "source_subject_id": 17990066011,
+        "bound_entity_id": 57,
+        "bound_subject_id": 1000000112
+      },
+      {
+        "endpoint": 481,
+        "owner_hits": 2,
+        "source_entity_id": 7990066017,
+        "source_subject_id": 17990066017,
+        "bound_entity_id": 58,
+        "bound_subject_id": 1000000114
+      },
+      {
+        "endpoint": 482,
+        "owner_hits": 2,
+        "source_entity_id": 7990066018,
+        "source_subject_id": 17990066018,
+        "bound_entity_id": 59,
+        "bound_subject_id": 1000000116
+      },
+      {
+        "endpoint": 484,
+        "owner_hits": 2,
+        "source_entity_id": 7990066020,
+        "source_subject_id": 17990066020,
+        "bound_entity_id": 60,
+        "bound_subject_id": 1000000118
+      },
+      {
+        "endpoint": 489,
+        "owner_hits": 2,
+        "source_entity_id": 7990066025,
+        "source_subject_id": 17990066025,
+        "bound_entity_id": 61,
+        "bound_subject_id": 1000000120
+      },
+      {
+        "endpoint": 492,
+        "owner_hits": 2,
+        "source_entity_id": 7990066028,
+        "source_subject_id": 17990066028,
+        "bound_entity_id": 62,
+        "bound_subject_id": 1000000122
+      },
+      {
+        "endpoint": 498,
+        "owner_hits": 2,
+        "source_entity_id": 7990066034,
+        "source_subject_id": 17990066034,
+        "bound_entity_id": 63,
+        "bound_subject_id": 1000000124
+      },
+      {
+        "endpoint": 504,
+        "owner_hits": 2,
+        "source_entity_id": 7990066040,
+        "source_subject_id": 17990066040,
+        "bound_entity_id": 64,
+        "bound_subject_id": 1000000126
+      },
+      {
+        "endpoint": 508,
+        "owner_hits": 2,
+        "source_entity_id": 7990066044,
+        "source_subject_id": 17990066044,
+        "bound_entity_id": 65,
+        "bound_subject_id": 1000000128
+      },
+      {
+        "endpoint": 530,
+        "owner_hits": 2,
+        "source_entity_id": 7990066066,
+        "source_subject_id": 17990066066,
+        "bound_entity_id": 66,
+        "bound_subject_id": 1000000130
+      },
+      {
+        "endpoint": 531,
+        "owner_hits": 2,
+        "source_entity_id": 7990066067,
+        "source_subject_id": 17990066067,
+        "bound_entity_id": 67,
+        "bound_subject_id": 1000000132
+      },
+      {
+        "endpoint": 536,
+        "owner_hits": 3,
+        "source_entity_id": 7990066072,
+        "source_subject_id": 17990066072,
+        "bound_entity_id": 68,
+        "bound_subject_id": 1000000134
+      },
+      {
+        "endpoint": 548,
+        "owner_hits": 2,
+        "source_entity_id": 7990066084,
+        "source_subject_id": 17990066084,
+        "bound_entity_id": 69,
+        "bound_subject_id": 1000000136
+      },
+      {
+        "endpoint": 550,
+        "owner_hits": 2,
+        "source_entity_id": 7990066086,
+        "source_subject_id": 17990066086,
+        "bound_entity_id": 70,
+        "bound_subject_id": 1000000138
+      },
+      {
+        "endpoint": 558,
+        "owner_hits": 2,
+        "source_entity_id": 7990066094,
+        "source_subject_id": 17990066094,
+        "bound_entity_id": 71,
+        "bound_subject_id": 1000000140
+      },
+      {
+        "endpoint": 566,
+        "owner_hits": 2,
+        "source_entity_id": 7990066102,
+        "source_subject_id": 17990066102,
+        "bound_entity_id": 72,
+        "bound_subject_id": 1000000142
+      },
+      {
+        "endpoint": 569,
+        "owner_hits": 2,
+        "source_entity_id": 7990066105,
+        "source_subject_id": 17990066105,
+        "bound_entity_id": 73,
+        "bound_subject_id": 1000000144
+      },
+      {
+        "endpoint": 576,
+        "owner_hits": 2,
+        "source_entity_id": 7990066112,
+        "source_subject_id": 17990066112,
+        "bound_entity_id": 74,
+        "bound_subject_id": 1000000146
+      },
+      {
+        "endpoint": 577,
+        "owner_hits": 2,
+        "source_entity_id": 7990066113,
+        "source_subject_id": 17990066113,
+        "bound_entity_id": 75,
+        "bound_subject_id": 1000000148
+      },
+      {
+        "endpoint": 590,
+        "owner_hits": 2,
+        "source_entity_id": 7990066126,
+        "source_subject_id": 17990066126,
+        "bound_entity_id": 76,
+        "bound_subject_id": 1000000150
+      },
+      {
+        "endpoint": 592,
+        "owner_hits": 2,
+        "source_entity_id": 7990066128,
+        "source_subject_id": 17990066128,
+        "bound_entity_id": 77,
+        "bound_subject_id": 1000000152
+      },
+      {
+        "endpoint": 601,
+        "owner_hits": 2,
+        "source_entity_id": 7990066137,
+        "source_subject_id": 17990066137,
+        "bound_entity_id": 78,
+        "bound_subject_id": 1000000154
+      },
+      {
+        "endpoint": 602,
+        "owner_hits": 2,
+        "source_entity_id": 7990066138,
+        "source_subject_id": 17990066138,
+        "bound_entity_id": 79,
+        "bound_subject_id": 1000000156
+      },
+      {
+        "endpoint": 612,
+        "owner_hits": 2,
+        "source_entity_id": 7990066148,
+        "source_subject_id": 17990066148,
+        "bound_entity_id": 80,
+        "bound_subject_id": 1000000158
+      },
+      {
+        "endpoint": 615,
+        "owner_hits": 5,
+        "source_entity_id": 7990066151,
+        "source_subject_id": 17990066151,
+        "bound_entity_id": 81,
+        "bound_subject_id": 1000000160
+      },
+      {
+        "endpoint": 623,
+        "owner_hits": 2,
+        "source_entity_id": 7990066159,
+        "source_subject_id": 17990066159,
+        "bound_entity_id": 82,
+        "bound_subject_id": 1000000162
+      },
+      {
+        "endpoint": 638,
+        "owner_hits": 2,
+        "source_entity_id": 7990066174,
+        "source_subject_id": 17990066174,
+        "bound_entity_id": 83,
+        "bound_subject_id": 1000000164
+      },
+      {
+        "endpoint": 644,
+        "owner_hits": 2,
+        "source_entity_id": 7990066180,
+        "source_subject_id": 17990066180,
+        "bound_entity_id": 84,
+        "bound_subject_id": 1000000166
+      },
+      {
+        "endpoint": 645,
+        "owner_hits": 2,
+        "source_entity_id": 7990066181,
+        "source_subject_id": 17990066181,
+        "bound_entity_id": 85,
+        "bound_subject_id": 1000000168
+      },
+      {
+        "endpoint": 651,
+        "owner_hits": 2,
+        "source_entity_id": 7990066187,
+        "source_subject_id": 17990066187,
+        "bound_entity_id": 86,
+        "bound_subject_id": 1000000170
+      },
+      {
+        "endpoint": 656,
+        "owner_hits": 2,
+        "source_entity_id": 7990066192,
+        "source_subject_id": 17990066192,
+        "bound_entity_id": 87,
+        "bound_subject_id": 1000000172
+      },
+      {
+        "endpoint": 662,
+        "owner_hits": 2,
+        "source_entity_id": 7990066198,
+        "source_subject_id": 17990066198,
+        "bound_entity_id": 88,
+        "bound_subject_id": 1000000174
+      },
+      {
+        "endpoint": 666,
+        "owner_hits": 2,
+        "source_entity_id": 7990066202,
+        "source_subject_id": 17990066202,
+        "bound_entity_id": 89,
+        "bound_subject_id": 1000000176
+      },
+      {
+        "endpoint": 683,
+        "owner_hits": 2,
+        "source_entity_id": 7990066219,
+        "source_subject_id": 17990066219,
+        "bound_entity_id": 90,
+        "bound_subject_id": 1000000178
+      },
+      {
+        "endpoint": 696,
+        "owner_hits": 2,
+        "source_entity_id": 7990066232,
+        "source_subject_id": 17990066232,
+        "bound_entity_id": 91,
+        "bound_subject_id": 1000000180
+      },
+      {
+        "endpoint": 708,
+        "owner_hits": 2,
+        "source_entity_id": 7990066244,
+        "source_subject_id": 17990066244,
+        "bound_entity_id": 92,
+        "bound_subject_id": 1000000182
+      },
+      {
+        "endpoint": 709,
+        "owner_hits": 2,
+        "source_entity_id": 7990066245,
+        "source_subject_id": 17990066245,
+        "bound_entity_id": 93,
+        "bound_subject_id": 1000000184
+      },
+      {
+        "endpoint": 712,
+        "owner_hits": 2,
+        "source_entity_id": 7990066248,
+        "source_subject_id": 17990066248,
+        "bound_entity_id": 94,
+        "bound_subject_id": 1000000186
+      },
+      {
+        "endpoint": 713,
+        "owner_hits": 2,
+        "source_entity_id": 7990066249,
+        "source_subject_id": 17990066249,
+        "bound_entity_id": 95,
+        "bound_subject_id": 1000000188
+      },
+      {
+        "endpoint": 714,
+        "owner_hits": 2,
+        "source_entity_id": 7990066250,
+        "source_subject_id": 17990066250,
+        "bound_entity_id": 96,
+        "bound_subject_id": 1000000190
+      },
+      {
+        "endpoint": 721,
+        "owner_hits": 2,
+        "source_entity_id": 7990066257,
+        "source_subject_id": 17990066257,
+        "bound_entity_id": 97,
+        "bound_subject_id": 1000000192
+      },
+      {
+        "endpoint": 725,
+        "owner_hits": 2,
+        "source_entity_id": 7990066261,
+        "source_subject_id": 17990066261,
+        "bound_entity_id": 98,
+        "bound_subject_id": 1000000194
+      },
+      {
+        "endpoint": 742,
+        "owner_hits": 2,
+        "source_entity_id": 7990066278,
+        "source_subject_id": 17990066278,
+        "bound_entity_id": 99,
+        "bound_subject_id": 1000000196
+      },
+      {
+        "endpoint": 753,
+        "owner_hits": 3,
+        "source_entity_id": 7990066289,
+        "source_subject_id": 17990066289,
+        "bound_entity_id": 100,
+        "bound_subject_id": 1000000198
+      },
+      {
+        "endpoint": 763,
+        "owner_hits": 2,
+        "source_entity_id": 7990066299,
+        "source_subject_id": 17990066299,
+        "bound_entity_id": 101,
+        "bound_subject_id": 1000000200
+      },
+      {
+        "endpoint": 783,
+        "owner_hits": 3,
+        "source_entity_id": 7990066319,
+        "source_subject_id": 17990066319,
+        "bound_entity_id": 102,
+        "bound_subject_id": 1000000202
+      },
+      {
+        "endpoint": 785,
+        "owner_hits": 4,
+        "source_entity_id": 7990066321,
+        "source_subject_id": 17990066321,
+        "bound_entity_id": 103,
+        "bound_subject_id": 1000000204
+      },
+      {
+        "endpoint": 792,
+        "owner_hits": 2,
+        "source_entity_id": 7990066328,
+        "source_subject_id": 17990066328,
+        "bound_entity_id": 104,
+        "bound_subject_id": 1000000206
+      },
+      {
+        "endpoint": 798,
+        "owner_hits": 2,
+        "source_entity_id": 7990066334,
+        "source_subject_id": 17990066334,
+        "bound_entity_id": 105,
+        "bound_subject_id": 1000000208
+      },
+      {
+        "endpoint": 801,
+        "owner_hits": 3,
+        "source_entity_id": 7990066337,
+        "source_subject_id": 17990066337,
+        "bound_entity_id": 106,
+        "bound_subject_id": 1000000210
+      },
+      {
+        "endpoint": 811,
+        "owner_hits": 2,
+        "source_entity_id": 7990066347,
+        "source_subject_id": 17990066347,
+        "bound_entity_id": 107,
+        "bound_subject_id": 1000000212
+      },
+      {
+        "endpoint": 816,
+        "owner_hits": 2,
+        "source_entity_id": 7990066352,
+        "source_subject_id": 17990066352,
+        "bound_entity_id": 108,
+        "bound_subject_id": 1000000214
+      },
+      {
+        "endpoint": 819,
+        "owner_hits": 2,
+        "source_entity_id": 7990066355,
+        "source_subject_id": 17990066355,
+        "bound_entity_id": 109,
+        "bound_subject_id": 1000000216
+      },
+      {
+        "endpoint": 831,
+        "owner_hits": 2,
+        "source_entity_id": 7990066367,
+        "source_subject_id": 17990066367,
+        "bound_entity_id": 110,
+        "bound_subject_id": 1000000218
+      },
+      {
+        "endpoint": 842,
+        "owner_hits": 2,
+        "source_entity_id": 7990066378,
+        "source_subject_id": 17990066378,
+        "bound_entity_id": 111,
+        "bound_subject_id": 1000000220
+      },
+      {
+        "endpoint": 849,
+        "owner_hits": 2,
+        "source_entity_id": 7990066385,
+        "source_subject_id": 17990066385,
+        "bound_entity_id": 112,
+        "bound_subject_id": 1000000222
+      },
+      {
+        "endpoint": 850,
+        "owner_hits": 2,
+        "source_entity_id": 7990066386,
+        "source_subject_id": 17990066386,
+        "bound_entity_id": 113,
+        "bound_subject_id": 1000000224
+      },
+      {
+        "endpoint": 855,
+        "owner_hits": 2,
+        "source_entity_id": 7990066391,
+        "source_subject_id": 17990066391,
+        "bound_entity_id": 114,
+        "bound_subject_id": 1000000226
+      },
+      {
+        "endpoint": 857,
+        "owner_hits": 2,
+        "source_entity_id": 7990066393,
+        "source_subject_id": 17990066393,
+        "bound_entity_id": 115,
+        "bound_subject_id": 1000000228
+      },
+      {
+        "endpoint": 863,
+        "owner_hits": 2,
+        "source_entity_id": 7990066399,
+        "source_subject_id": 17990066399,
+        "bound_entity_id": 116,
+        "bound_subject_id": 1000000230
+      },
+      {
+        "endpoint": 870,
+        "owner_hits": 3,
+        "source_entity_id": 7990066406,
+        "source_subject_id": 17990066406,
+        "bound_entity_id": 117,
+        "bound_subject_id": 1000000232
+      },
+      {
+        "endpoint": 872,
+        "owner_hits": 2,
+        "source_entity_id": 7990066408,
+        "source_subject_id": 17990066408,
+        "bound_entity_id": 118,
+        "bound_subject_id": 1000000234
+      },
+      {
+        "endpoint": 873,
+        "owner_hits": 4,
+        "source_entity_id": 7990066409,
+        "source_subject_id": 17990066409,
+        "bound_entity_id": 119,
+        "bound_subject_id": 1000000236
+      },
+      {
+        "endpoint": 875,
+        "owner_hits": 3,
+        "source_entity_id": 7990066411,
+        "source_subject_id": 17990066411,
+        "bound_entity_id": 120,
+        "bound_subject_id": 1000000238
+      },
+      {
+        "endpoint": 892,
+        "owner_hits": 2,
+        "source_entity_id": 7990066428,
+        "source_subject_id": 17990066428,
+        "bound_entity_id": 121,
+        "bound_subject_id": 1000000240
+      },
+      {
+        "endpoint": 899,
+        "owner_hits": 2,
+        "source_entity_id": 7990066435,
+        "source_subject_id": 17990066435,
+        "bound_entity_id": 122,
+        "bound_subject_id": 1000000242
+      },
+      {
+        "endpoint": 901,
+        "owner_hits": 2,
+        "source_entity_id": 7990066437,
+        "source_subject_id": 17990066437,
+        "bound_entity_id": 123,
+        "bound_subject_id": 1000000244
+      },
+      {
+        "endpoint": 904,
+        "owner_hits": 2,
+        "source_entity_id": 7990066440,
+        "source_subject_id": 17990066440,
+        "bound_entity_id": 124,
+        "bound_subject_id": 1000000246
+      },
+      {
+        "endpoint": 915,
+        "owner_hits": 2,
+        "source_entity_id": 7990066451,
+        "source_subject_id": 17990066451,
+        "bound_entity_id": 125,
+        "bound_subject_id": 1000000248
+      },
+      {
+        "endpoint": 927,
+        "owner_hits": 2,
+        "source_entity_id": 7990066463,
+        "source_subject_id": 17990066463,
+        "bound_entity_id": 126,
+        "bound_subject_id": 1000000250
+      },
+      {
+        "endpoint": 930,
+        "owner_hits": 2,
+        "source_entity_id": 7990066466,
+        "source_subject_id": 17990066466,
+        "bound_entity_id": 127,
+        "bound_subject_id": 1000000252
+      },
+      {
+        "endpoint": 942,
+        "owner_hits": 2,
+        "source_entity_id": 7990066478,
+        "source_subject_id": 17990066478,
+        "bound_entity_id": 128,
+        "bound_subject_id": 1000000254
+      },
+      {
+        "endpoint": 947,
+        "owner_hits": 2,
+        "source_entity_id": 7990066483,
+        "source_subject_id": 17990066483,
+        "bound_entity_id": 129,
+        "bound_subject_id": 1000000256
+      },
+      {
+        "endpoint": 948,
+        "owner_hits": 2,
+        "source_entity_id": 7990066484,
+        "source_subject_id": 17990066484,
+        "bound_entity_id": 130,
+        "bound_subject_id": 1000000258
+      },
+      {
+        "endpoint": 970,
+        "owner_hits": 2,
+        "source_entity_id": 7990066506,
+        "source_subject_id": 17990066506,
+        "bound_entity_id": 131,
+        "bound_subject_id": 1000000260
+      },
+      {
+        "endpoint": 974,
+        "owner_hits": 2,
+        "source_entity_id": 7990066510,
+        "source_subject_id": 17990066510,
+        "bound_entity_id": 132,
+        "bound_subject_id": 1000000262
+      },
+      {
+        "endpoint": 991,
+        "owner_hits": 2,
+        "source_entity_id": 7990066527,
+        "source_subject_id": 17990066527,
+        "bound_entity_id": 133,
+        "bound_subject_id": 1000000264
+      },
+      {
+        "endpoint": 1010,
+        "owner_hits": 2,
+        "source_entity_id": 7990066546,
+        "source_subject_id": 17990066546,
+        "bound_entity_id": 134,
+        "bound_subject_id": 1000000266
+      },
+      {
+        "endpoint": 1011,
+        "owner_hits": 2,
+        "source_entity_id": 7990066547,
+        "source_subject_id": 17990066547,
+        "bound_entity_id": 135,
+        "bound_subject_id": 1000000268
+      },
+      {
+        "endpoint": 1015,
+        "owner_hits": 2,
+        "source_entity_id": 7990066551,
+        "source_subject_id": 17990066551,
+        "bound_entity_id": 136,
+        "bound_subject_id": 1000000270
+      }
+    ]
+  },
+  "simulation_objects_constructed": 1,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "formal_target_frozen": false,
+  "formal_panel_size_selected": false,
+  "training_horizon_selected": false,
+  "formal_support_floor_selected": false,
+  "shared_runtime_change": false,
+  "claim_boundary": "Nonfresh source-binding preflight only. It reconstructs the pre-D v0.814 U0 owner-hit/structural authority, selects all and only the 136 lineages with at least two role-neutral topology-owner hits, and copies their structural arrays exactly onto fresh current resource-v11 donor bodies while leaving all nonstructural, dynamic and learned runtime state at the fresh baseline. It does not inspect E/F task outcomes, run Learning, qualify candidate/operation competence, estimate natural prevalence, choose a formal panel/H/support floor, qualify Knowledge transfer/G composition, or admit a mechanism.",
+  "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_MULTI_HIT_U0_SOURCE_BINDING_RESULT_SOURCE_FIRST",
+  "canonical_sha256": "cd7ac16ba15a2a231c8533433ba1220163e0f29afa5d49f96e17c5ec57674364"
+}
