@@ -27142,6 +27142,47 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-COMPOSITION-REVIEW"
       ],
       "claim_boundary": "Mechanical reachability/typing only. The fixed4096 all-identity birth grid proves U0 generic topology can reach epistemic token addresses with NGLK/operations prior OFF, but7/4096 is not a natural-world prevalence estimate. Controlled masks/packet typing are not supply. No world scale, fresh identity, utility, semantics, fitness, Selection, V7 or mechanism is qualified."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-SOURCE-HEALTH-INFORMATION-VALUE",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_INFORMATION_VALUE",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "U0_SOURCE_HEALTH_SPARSE_EXPECTATION_NO_BROAD_GATE_PIPELINE_PREFLIGHT_SELECTED",
+      "source_doc": "docs/迭代/v0.785_natural_horizontal_knowledge_u0_source_health_information_value_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "4524d3e5d8b132e267750961858d91cde99dba98308cd8a2199c0087d124c22a",
+        "review_file_sha256": "c7631ff6893c0ed60404d3592f18b27f178bae265c652944e8a0ee378976c57b",
+        "review_source_sha256": "75d583a9702349aed39fe748b1f383be0f2dc74d1664d325f67f0e2c6f26071f",
+        "source_fact_passed": 15,
+        "source_fact_total": 15,
+        "review_contract_passed": 16,
+        "review_contract_total": 16,
+        "frozen422_opportunity_births": 1676,
+        "frozen422_source_count": 32,
+        "frozen422_config_or_outcome_reused": false,
+        "input_abi_width": 111,
+        "token_coordinate_count": 24,
+        "legacy_flat_choices_with_disabled": 112,
+        "optimistic_expected_world_support": 2.2522667899472424,
+        "mechanical_rough_expected_world_support": 2.741224622627157,
+        "broad_gate": null,
+        "independent_unit": "COMPLETE_NATURAL_U0_WORLD_TRAJECTORY",
+        "NGLK_enabled": false,
+        "schema_factorized_operations_enabled": false,
+        "fresh_identity_selected": false,
+        "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_PIPELINE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.785_natural_horizontal_knowledge_u0_source_health_information_value_source-first审查.md",
+        "studies/knowledge_natural_horizontal_u0_source_health_information_value_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-CONFIG-COMPOSITION-PREFLIGHT"
+      ],
+      "claim_boundary": "Information-value/design evidence only. Frozen422 contributes opportunity scale, not U0 config/outcome; v0.784 contributes reachability, not prevalence. The review selects a no-gate W0-W10 world-level source-health pipeline preflight and does not qualify natural prevalence, fresh scale, utility, semantics, fitness, Selection, V7, or any mechanism/rate change."
     }
   ]
 }

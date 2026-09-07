@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.784 U0 mechanical preflight 已在 **0 world steps** 下闭合：固定全量4096 parent→child identity grid从true empty parents出发，不筛positive；generic birth后33有node、19有edge、20有active input、25有trace、19有output，并有 **7/4096** child在 `legacy-flat-v1`、presence=0、NGLK OFF、operations prior OFF条件下机械形成 active epistemic token address。NGLK accounting exact 0；current ABI显式解析为presence port86 + token ports87..110，24D packet/ingress与read-only structural observer controlled typing也闭合。**21/21 facts、17/17 contracts，Simulation=0。** 7/4096仅是reachability，不是natural prevalence。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_INFORMATION_VALUE`。
+v0.785 U0 source-health information-value review 已闭合：只借 frozen422 tick1000 前 **1,676 accepted births / 32 worlds** 作为ordinary opportunity scale，不借其random graph、movement/reproduction fixture或outcome；v0.784只提供U0 reachability，不提供prevalence。current111D legacy-flat几何在乐观eligible-host假设下只预期约 **2.25/32 worlds** 有token-address source，mechanical rough anchor也约2.74/32，因此旧A1 `>=8/32` broad gate对U0无效。下一source-health冻结W0→W10完整world-level stage vector、**无pass/fail broad gate**；NGLK/operations prior/rate rescue继续禁止。**15/15 facts、16/16 contracts，Simulation=0。** 下一 P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_PIPELINE`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.784 U0 mechanical preflight complete：empty-founder generic birth在NGLK/operations prior均OFF时已机械产生非零epistemic-address reachability（7/4096，全量固定grid），但不把该比率当natural prevalence；下一节点审查U0 world source-health信息价值。
+- `[MAIN-EXP]`：v0.785 U0 source-health information-value complete：ordinary机会量下token-address预期本来 sparse（约2–3/32 worlds），因此撤销A1 broad gate；下一节点只预检U0 W0→W10 read-only pipeline，不加搜索辅助。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

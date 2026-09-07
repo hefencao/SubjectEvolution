@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_CONFIG_COMPOSITION",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_INFORMATION_VALUE",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_INFORMATION_VALUE"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_PIPELINE"
   ],
   "experiments": [
     {
@@ -48371,15 +48371,17 @@
     {
       "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_INFORMATION_VALUE",
       "type": "INFORMATION_VALUE_REVIEW",
-      "status": "PENDING_U0_SOURCE_HEALTH_INFORMATION_VALUE_REVIEW",
+      "status": "COMPLETE_U0_SPARSE_SOURCE_HEALTH_INFORMATION_POSITIVE_PIPELINE_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Determine the lowest-debt natural-world U0 source-health measurement for horizontal Knowledge after mechanical reachability is proven but sparse, using existing unassisted-world authority and opportunity/birth scales without adding search assistance.",
       "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_CONFIG_COMPOSITION",
-      "source_doc": "docs/迭代/v0.784_natural_horizontal_knowledge_u0_config_composition机械预检.md",
+      "source_doc": "docs/迭代/v0.785_natural_horizontal_knowledge_u0_source_health_information_value_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.785_natural_horizontal_knowledge_u0_source_health_information_value_source-first审查.md",
+        "studies/knowledge_natural_horizontal_u0_source_health_information_value_review_v1/review.json",
         "docs/迭代/v0.784_natural_horizontal_knowledge_u0_config_composition机械预检.md",
-        "studies/knowledge_natural_horizontal_u0_config_composition_preflight_v1/preflight.json",
+        "docs/迭代/v0.552_current-observed_entity_targeted_move_social_unassisted_ecological_topology_supply_budget_source-first审查.md",
         "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md"
       ],
       "exploration_refs": [],
@@ -48393,18 +48395,78 @@
         "Do not admit a new alignment mechanism, world scale or fresh family in this review."
       ],
       "protocol": {
+        "review_canonical_sha256": "4524d3e5d8b132e267750961858d91cde99dba98308cd8a2199c0087d124c22a",
+        "review_file_sha256": "c7631ff6893c0ed60404d3592f18b27f178bae265c652944e8a0ee378976c57b",
+        "review_source_sha256": "75d583a9702349aed39fe748b1f383be0f2dc74d1664d325f67f0e2c6f26071f",
+        "source_fact_passed": 15,
+        "source_fact_total": 15,
+        "review_contract_passed": 16,
+        "review_contract_total": 16,
+        "opportunity_scale_births": 1676,
+        "opportunity_scale_sources": 32,
+        "opportunity_scale_only": true,
+        "development_ticks_candidate": 1000,
+        "development_initial_entities_candidate": 24,
+        "development_max_entities_candidate": 64,
+        "scientific_budget_selected": false,
+        "broad_gate": null,
+        "independent_unit": "COMPLETE_NATURAL_U0_WORLD_TRAJECTORY",
+        "NGLK_enabled": false,
+        "schema_factorized_operations_enabled": false,
+        "fresh_identity_selected": false,
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
-        "world_scientific_scale_selected": false,
-        "fresh_identity_selected": false,
-        "shared_runtime_change": false
+        "shared_runtime_change": false,
+        "new_mechanism_admitted": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-CONFIG-COMPOSITION-PREFLIGHT",
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-COMPOSITION-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-SOURCE-HEALTH-INFORMATION-VALUE"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation U0 natural-world source-health information-value review.",
+      "result_summary": "Zero-Simulation information-value review passes15/15 source facts and16/16 contracts. Frozen422 contributes only an auditable ordinary accepted-birth opportunity scale of1676 across32 worlds; its graph/config/outcome are excluded. Under current111D legacy-flat geometry the optimistic U0 token-address planning expectation is only about2.25/32 world supports, with v0.784 mechanical reachability giving a similarly sparse rough anchor. Therefore the old A1 >=8/32 broad gate is invalid for U0. The next source-health primary is the complete W0-W10 world-level stage vector with no pass/fail breadth gate; NGLK, operations prior and rate rescue remain forbidden.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_PIPELINE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_PIPELINE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_U0_SOURCE_HEALTH_PIPELINE_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically qualify the U0 natural-horizontal Knowledge source-health runner/observer/process contract before any fresh natural-world science.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_INFORMATION_VALUE",
+      "source_doc": "docs/迭代/v0.785_natural_horizontal_knowledge_u0_source_health_information_value_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.785_natural_horizontal_knowledge_u0_source_health_information_value_source-first审查.md",
+        "studies/knowledge_natural_horizontal_u0_source_health_information_value_review_v1/review.json",
+        "docs/迭代/v0.784_natural_horizontal_knowledge_u0_config_composition机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No fresh identity and no formal natural-world outcome.",
+        "U0 config only: empty founders, NGLK OFF, schema-factorized operations OFF, readback OFF, GenomeOrganization OFF.",
+        "No random/fixed graph initializer, standing bootstrap, strategy surgery or outcome/source selector.",
+        "Development scale may use24 initial/max64/1000 ticks only as opportunity-scale apparatus; it is not a scientific budget.",
+        "Observer must be study-local/read-only and preserve no-observer execution identity at the production state/output boundary.",
+        "Record W0-W10 typing/joins without a pass/fail broad gate.",
+        "Controlled fixture may validate packet/alignment typing only and cannot count as natural support.",
+        "Do not select fresh family, formal threshold/null, rate changes, alignment mechanism, utility, semantics, fitness, Selection or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "fresh_identity_selected": false,
+        "scientific_budget_selected": false,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-SOURCE-HEALTH-INFORMATION-VALUE"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending U0 source-health pipeline mechanical/development preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
