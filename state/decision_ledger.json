@@ -8306,6 +8306,18 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-DESIGN-REVIEW"
       ],
       "next_p0": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-RAW-CLOSEOUT",
+      "experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
+      "status": "ACCEPT_RAW_COMPLETENESS_ASSESS_IMMUTABLE_RAW_NEXT",
+      "source_doc": "docs/迭代/v0.761_natural_horizontal_exposure_panel_raw执行.md",
+      "decision": "Accept fresh760101..760132 raw execution as mechanically complete and permanently consumed:32/32 final,0 partial,6144/6144 steps,one formal invocation,zero nonempty stderr and exact target/seed/observer/F1 digests. Do not interpret source_flags/layer_counts in this unit. Run an independent assessor only after this raw closeout is canonical; no rerun, replacement, horizon/rate rescue or Selection/V7 action is authorized.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-RAW-EXECUTION",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-PREREGISTRATION"
+      ],
+      "next_p0": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL"
     }
   ]
 }

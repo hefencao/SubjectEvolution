@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
+  "active_experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL"
+    "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL"
   ],
   "experiments": [
     {
@@ -46700,16 +46700,17 @@
     {
       "id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
       "type": "RAW_EXECUTION",
-      "status": "PENDING_SINGLE_USE_FRESH_RAW_EXECUTION",
+      "status": "COMPLETE_RAW_32_OF_32_6144_OF_6144_ASSESSMENT_NOT_RUN",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Execute the frozen32-source exact192 natural horizontal exposure panel exactly once with the preregistered process-isolated raw runner, without scientific breadth/bottleneck assessment.",
       "parent_experiment_id": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
-      "source_doc": "docs/迭代/v0.760_natural_horizontal_exposure_panel预注册.md",
+      "source_doc": "docs/迭代/v0.761_natural_horizontal_exposure_panel_raw执行.md",
       "context_docs": [
+        "docs/迭代/v0.761_natural_horizontal_exposure_panel_raw执行.md",
+        "studies/knowledge_natural_horizontal_exposure_panel_v1/raw_closeout.json",
         "docs/迭代/v0.760_natural_horizontal_exposure_panel预注册.md",
-        "studies/knowledge_natural_horizontal_exposure_panel_v1/target.json",
-        "studies/knowledge_natural_horizontal_exposure_panel_v1/run_panel.py"
+        "studies/knowledge_natural_horizontal_exposure_panel_v1/target.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -46724,21 +46725,115 @@
       ],
       "protocol": {
         "target_canonical_sha256": "41e896d53d8abe49a33260f8ba6ae183d67be7876487fe585597e2478625fc12",
+        "raw_canonical_sha256": "2508a74d542930c713ed6b447019386fd7c80082a9c115080399e7ca59ad119c",
+        "raw_closeout_canonical_sha256": "2c3248448920acfae1e5c63457b1e44bb7f3b758006bdcee06ff179276df79c1",
+        "seed_manifest_sha256": "bab9b0e9b6a9d7e593bd906c71f7b90a6462614019d30c2e36e4b6e4e57673d9",
         "source_count": 32,
+        "completed_source_count": 32,
+        "partial_source_count": 0,
         "phase_steps_per_source": 192,
-        "maximum_world_step_budget": 6144,
-        "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_exposure_panel_v1",
-        "log_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_exposure_panel_v1-logs",
-        "formal_invocation_limit": 1,
-        "assessment_in_raw": false,
+        "world_steps_observed": 6144,
+        "world_step_budget": 6144,
+        "requested_max_workers": 16,
+        "resolved_max_workers": 16,
+        "formal_invocation_count": 1,
+        "nonempty_stderr_log_count": 0,
+        "scientific_assessment_performed": false,
+        "breadth_classification_performed": false,
+        "bottleneck_classification_performed": false,
+        "science_payload_interpreted": false,
+        "automatic_resume_rerun_overwrite": false,
+        "fresh_family_consumed": true,
         "shared_runtime_change": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-PREREGISTRATION",
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PIPELINE-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-RAW-EXECUTION"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Fresh760101..760132 single-use raw execution completed exactly once:32/32 final,0 partial,6144/6144 world steps,16/16 workers,32 observer and F1 artifacts,0 nonempty stderr. Raw canonical SHA2508a74d and seed manifest bab9b0e9 are mechanically closed. source_flags/layer_counts were treated as opaque and no breadth/bottleneck assessment was performed. The fresh family is permanently consumed; independent assessment is next.",
+      "development_seeds": [
+        760101,
+        760102,
+        760103,
+        760104,
+        760105,
+        760106,
+        760107,
+        760108,
+        760109,
+        760110,
+        760111,
+        760112,
+        760113,
+        760114,
+        760115,
+        760116,
+        760117,
+        760118,
+        760119,
+        760120,
+        760121,
+        760122,
+        760123,
+        760124,
+        760125,
+        760126,
+        760127,
+        760128,
+        760129,
+        760130,
+        760131,
+        760132
+      ],
+      "next_experiment_ids": [
+        "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL"
+      ]
+    },
+    {
+      "id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
+      "type": "ASSESSMENT",
+      "status": "PENDING_IMMUTABLE_RAW_SCIENTIFIC_ASSESSMENT",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "new_mechanism": false,
+      "purpose": "Assess the immutable fresh760101..760132 raw L0-L7 natural horizontal exposure panel under the v0.760 preregistered all32 denominators, breadth thresholds and bottleneck rules without rerunning any source.",
+      "parent_experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
+      "source_doc": "docs/迭代/v0.761_natural_horizontal_exposure_panel_raw执行.md",
+      "context_docs": [
+        "docs/迭代/v0.761_natural_horizontal_exposure_panel_raw执行.md",
+        "studies/knowledge_natural_horizontal_exposure_panel_v1/raw_closeout.json",
+        "docs/迭代/v0.760_natural_horizontal_exposure_panel预注册.md",
+        "docs/迭代/v0.758_natural_horizontal_exposure_panel_source-first设计.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Consume only the immutable raw root and frozen target; never rerun/resume/rewrite any760xxx source.",
+        "Verify target/raw/seed-manifest identity before reading scientific fields.",
+        "Use all32 sources as the unconditional denominator; never drop zero/negative sources.",
+        "Compute L0-L7 source support and event totals exactly from frozen source_flags/layer_counts.",
+        "Classify L7 only as BROAD>=8/32, SPARSE1..7/32 or ZERO0/32; validity is separate from positivity.",
+        "Apply only preregistered lower-layer bottleneck attribution.",
+        "Report global L6 address supply separately from same-receiver L7 alignment; split presence/token address families.",
+        "Assessment writes once and may not modify raw/target or tune rates/horizon.",
+        "No utility/fitness/Selection/V7 conclusion from exposure alone."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "41e896d53d8abe49a33260f8ba6ae183d67be7876487fe585597e2478625fc12",
+        "raw_canonical_sha256": "2508a74d542930c713ed6b447019386fd7c80082a9c115080399e7ca59ad119c",
+        "seed_manifest_sha256": "bab9b0e9b6a9d7e593bd906c71f7b90a6462614019d30c2e36e4b6e4e57673d9",
+        "source_count": 32,
+        "breadth_floor": 8,
+        "fresh_family_consumed": true,
+        "simulation_runs": 0,
+        "fresh_scientific_reruns": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-RAW-EXECUTION",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending one single-use frozen raw panel invocation; no outcome has been observed.",
+      "result_summary": "Pending independent scientific assessment of immutable fresh raw; no breadth or bottleneck direction has yet been read.",
       "development_seeds": [
         760101,
         760102,

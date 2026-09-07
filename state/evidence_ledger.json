@@ -25867,6 +25867,55 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-DESIGN-REVIEW"
       ],
       "claim_boundary": "Fresh preregistration evidence only. It freezes identities, apparatus fingerprints, exact budget, layered estimand, classification and single-use roots before any fresh execution. It contains no natural outcome, prevalence, bottleneck, utility, Selection or V7 evidence."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-RAW-EXECUTION",
+      "experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
+      "evidence_class": "FORMAL_RAW_EXECUTION",
+      "status": "COMPLETE_RAW_32_OF_32_ASSESSMENT_NOT_RUN",
+      "source_doc": "docs/迭代/v0.761_natural_horizontal_exposure_panel_raw执行.md",
+      "simulation_runs": 32,
+      "simulation_step_calls": 6144,
+      "formal": true,
+      "findings": {
+        "target_canonical_sha256": "41e896d53d8abe49a33260f8ba6ae183d67be7876487fe585597e2478625fc12",
+        "raw_canonical_sha256": "2508a74d542930c713ed6b447019386fd7c80082a9c115080399e7ca59ad119c",
+        "raw_closeout_canonical_sha256": "2c3248448920acfae1e5c63457b1e44bb7f3b758006bdcee06ff179276df79c1",
+        "seed_manifest_sha256": "bab9b0e9b6a9d7e593bd906c71f7b90a6462614019d30c2e36e4b6e4e57673d9",
+        "source_count": 32,
+        "completed_source_count": 32,
+        "partial_source_count": 0,
+        "requested_max_workers": 16,
+        "resolved_max_workers": 16,
+        "total_world_steps": 6144,
+        "maximum_total_world_steps": 6144,
+        "budget_respected": true,
+        "stdout_log_count": 32,
+        "stderr_log_count": 32,
+        "nonempty_stderr_log_count": 0,
+        "formal_panel_invocation_count": 1,
+        "automatic_rerun_resume_overwrite": false,
+        "scientific_assessment_performed": false,
+        "breadth_classification_performed": false,
+        "bottleneck_classification_performed": false,
+        "science_payload_interpreted": false,
+        "fresh_family_consumed": true,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.761_natural_horizontal_exposure_panel_raw执行.md",
+        "studies/knowledge_natural_horizontal_exposure_panel_v1/raw_closeout.json",
+        "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_exposure_panel_v1/execution.json",
+        "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_exposure_panel_v1/raw.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-PREREGISTRATION"
+      ],
+      "claim_boundary": "Mechanical formal raw execution evidence only. It establishes exact fresh identity,32/32 completeness,6144-step budget, canonical record/observer/F1 integrity and no-rescue execution. It deliberately does not interpret L0-L7 source flags/counts or classify breadth/bottleneck; natural prevalence, utility, Selection and V7 remain unqualified.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_exposure_panel_v1",
+      "raw_record_identity_manifest_sha256": "bab9b0e9b6a9d7e593bd906c71f7b90a6462614019d30c2e36e4b6e4e57673d9"
     }
   ]
 }

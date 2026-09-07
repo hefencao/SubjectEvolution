@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_NATURAL_HORIZONTAL_FRESH32_RAW_EXECUTION_NEXT",
+      "status": "ACTIVE_NATURAL_HORIZONTAL_IMMUTABLE_RAW_ASSESSMENT_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL"
+        "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL"
       ],
-      "note": "v0.760 freezes outcome-blind fresh760101..760132, exact192/source,6144 total steps, target/source fingerprints and single-use roots. No fresh outcome observed. One raw panel invocation next; assessment remains separate."
+      "note": "v0.761 fresh760101..760132 raw is mechanically complete32/32 at6144/6144 steps and permanently consumed. Raw science fields remain uninterpreted; independent frozen assessment is next."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL"
+    "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL"
   ],
-  "note": "v0.760 freezes outcome-blind fresh760101..760132, exact192/source,6144 total steps, target/source fingerprints and single-use roots. No fresh outcome observed. One raw panel invocation next; assessment remains separate."
+  "note": "v0.761 fresh760101..760132 raw is mechanically complete32/32 at6144/6144 steps and permanently consumed. Raw science fields remain uninterpreted; independent frozen assessment is next."
 }
