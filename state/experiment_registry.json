@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
+  "active_experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
   "next_experiment_ids": [
-    "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_QUALIFICATION"
   ],
   "experiments": [
     {
@@ -46793,17 +46793,18 @@
     {
       "id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
       "type": "ASSESSMENT",
-      "status": "PENDING_IMMUTABLE_RAW_SCIENTIFIC_ASSESSMENT",
+      "status": "COMPLETE_NATURAL_HORIZONTAL_EXPOSURE_BROAD_NO_BREADTH_BOTTLENECK_EFFECT_REVIEW_NEXT",
       "evidence_class": "FORMAL_ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Assess the immutable fresh760101..760132 raw L0-L7 natural horizontal exposure panel under the v0.760 preregistered all32 denominators, breadth thresholds and bottleneck rules without rerunning any source.",
       "parent_experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
-      "source_doc": "docs/迭代/v0.761_natural_horizontal_exposure_panel_raw执行.md",
+      "source_doc": "docs/迭代/v0.762_natural_horizontal_exposure_panel正式评估.md",
       "context_docs": [
+        "docs/迭代/v0.762_natural_horizontal_exposure_panel正式评估.md",
+        "studies/knowledge_natural_horizontal_exposure_panel_v1/assessment.json",
         "docs/迭代/v0.761_natural_horizontal_exposure_panel_raw执行.md",
-        "studies/knowledge_natural_horizontal_exposure_panel_v1/raw_closeout.json",
         "docs/迭代/v0.760_natural_horizontal_exposure_panel预注册.md",
-        "docs/迭代/v0.758_natural_horizontal_exposure_panel_source-first设计.md"
+        "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -46821,19 +46822,62 @@
         "target_canonical_sha256": "41e896d53d8abe49a33260f8ba6ae183d67be7876487fe585597e2478625fc12",
         "raw_canonical_sha256": "2508a74d542930c713ed6b447019386fd7c80082a9c115080399e7ca59ad119c",
         "seed_manifest_sha256": "bab9b0e9b6a9d7e593bd906c71f7b90a6462614019d30c2e36e4b6e4e57673d9",
+        "assessment_canonical_sha256": "9a1f8b5094e12b2765318f4b8171bd127adf396372d5ecbf042e3d8b38e8bc41",
+        "assessment_file_sha256": "ee071f7c643f539e37ebb03571019d1125241e6bb04adc995b3b48f317e82f66",
+        "assessor_source_sha256": "6d659648970323f393cea376a7fe252955a7b8cdf0979c13799484da471a6d76",
+        "assessment_contract_passed": 15,
+        "assessment_contract_total": 15,
         "source_count": 32,
         "breadth_floor": 8,
-        "fresh_family_consumed": true,
+        "layer_source_support": {
+          "L0_ACTIVE": 32,
+          "L1_PENDING_TOKEN": 32,
+          "L2_SIGNAL_TARGET": 32,
+          "L3_PACKET_FROZEN": 32,
+          "L4_PHYSICAL_DELIVERY": 32,
+          "L5_RECEIVER_COMMIT": 32,
+          "L6_ADDRESS_SUPPLY": 32,
+          "L7_RECEIVER_COEXPOSURE": 30
+        },
+        "layer_event_totals": {
+          "L0_ACTIVE": 277305,
+          "L1_PENDING_TOKEN": 35813,
+          "L2_SIGNAL_TARGET": 3354,
+          "L3_PACKET_FROZEN": 1203,
+          "L4_PHYSICAL_DELIVERY": 391,
+          "L5_RECEIVER_COMMIT": 328,
+          "L6_ADDRESS_SUPPLY": 63772,
+          "L7_RECEIVER_COEXPOSURE": 87
+        },
+        "family_support": {
+          "L6_presence_address": 32,
+          "L6_token_address": 32,
+          "L7_presence_coexposure": 26,
+          "L7_token_coexposure": 23
+        },
+        "transition_ratios": {
+          "L2_to_L3": 0.35867620751341683,
+          "L3_to_L4": 0.3250207813798836,
+          "L4_to_L5": 0.8388746803069054,
+          "L5_to_L7": 0.2652439024390244
+        },
+        "l7_classification": "BROAD",
+        "bottleneck_classification": "NO_BREADTH_BOTTLENECK",
+        "natural_exposure_qualified": true,
+        "utility_qualified": false,
+        "fitness_effect_qualified": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
         "simulation_runs": 0,
         "fresh_scientific_reruns": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-RAW-EXECUTION",
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-PREREGISTRATION"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-ASSESSMENT"
       ],
-      "formal_evidence": false,
-      "result_summary": "Pending independent scientific assessment of immutable fresh raw; no breadth or bottleneck direction has yet been read.",
+      "formal_evidence": true,
+      "result_summary": "Immutable fresh760xxx assessment passes15/15. L0-L6 each support32/32 sources and L7 same-receiver coexposure supports30/32, so the preregistered classification is BROAD with NO_BREADTH_BOTTLENECK. Event totals still attenuate3354 valid targets→1203 packet freezes→391 deliveries→328 commits→87 coexposures; this is intensity loss, not source breadth failure. Presence-address coexposure supports26/32 and token-address23/32. Natural same-generation exposure is qualified, but natural causal graph effect, utility, fitness, inherited maturation, Selection and V7 remain unqualified.",
       "development_seeds": [
         760101,
         760102,
@@ -46868,6 +46912,52 @@
         760131,
         760132
       ],
+      "next_experiment_ids": [
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_QUALIFICATION"
+      ]
+    },
+    {
+      "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_QUALIFICATION",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_NATURAL_HORIZONTAL_EFFECT_IDENTIFIABILITY_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review how to identify the immediate causal effect of naturally occurring L7 epistemic coexposures on the receiver Subject Graph now that exposure breadth is qualified.",
+      "parent_experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
+      "source_doc": "docs/迭代/v0.762_natural_horizontal_exposure_panel正式评估.md",
+      "context_docs": [
+        "docs/迭代/v0.762_natural_horizontal_exposure_panel正式评估.md",
+        "studies/knowledge_natural_horizontal_exposure_panel_v1/assessment.json",
+        "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md",
+        "docs/迭代/v0.755_natural_immediate_horizontal_epistemic_flow_observer机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation/source-first review first; do not launch another fresh panel merely because exposure is broad.",
+        "Audit existing production activation/contribution traces for direct natural-ingress effect identifiability before inventing counterfactual machinery.",
+        "If a counterfactual is needed, prefer study-local read-only replay on the same pre-activation state; no writeback to node state, plasticity, eligibility, Knowledge or RNG.",
+        "Do not select sources by future effect magnitude; natural L7 exposure may define the event, not effect positivity.",
+        "Keep the physical production trajectory and packet sender/transport cost unchanged; do not compare divergent worlds as an immediate effect assay.",
+        "Do not increase packet/address rates or horizon; exposure breadth is already qualified.",
+        "Utility/fitness/inherited maturation/Selection/V7 remain out of scope until natural immediate effect is identifiable."
+      ],
+      "protocol": {
+        "natural_exposure_source_support": 30,
+        "natural_exposure_source_count": 32,
+        "natural_exposure_classification": "BROAD",
+        "controlled_immediate_penetration_preexisting": true,
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-RAW-EXECUTION",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending source-first identifiability review; natural exposure is broad but natural immediate graph effect has not yet been qualified.",
+      "development_seeds": [],
       "next_experiment_ids": []
     }
   ]

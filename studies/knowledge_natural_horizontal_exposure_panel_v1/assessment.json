@@ -1,0 +1,1017 @@
+{
+  "schema": "se-knowledge-natural-horizontal-exposure-assessment-v1",
+  "assessor_source_sha256": "6d659648970323f393cea376a7fe252955a7b8cdf0979c13799484da471a6d76",
+  "target_sha256": "41e896d53d8abe49a33260f8ba6ae183d67be7876487fe585597e2478625fc12",
+  "raw_canonical_sha256": "2508a74d542930c713ed6b447019386fd7c80082a9c115080399e7ca59ad119c",
+  "seed_manifest_sha256": "bab9b0e9b6a9d7e593bd906c71f7b90a6462614019d30c2e36e4b6e4e57673d9",
+  "assessment_contracts": {
+    "raw_closeout_exact": true,
+    "target_exact": true,
+    "raw_exact": true,
+    "manifest_exact": true,
+    "all32_sources_used": true,
+    "all32_unconditional_denominator": true,
+    "breadth_floor_exact8": true,
+    "no_fresh_rerun": true,
+    "full_budget": true,
+    "graph_calls_exact6144": true,
+    "delivery_calls_exact6144": true,
+    "receive_calls_exact6144": true,
+    "signal_freeze_call_identity": true,
+    "commit_ingress_identity": true,
+    "selection_v7_still_out": true
+  },
+  "assessment_contract_passed": 15,
+  "assessment_contract_total": 15,
+  "source_count": 32,
+  "breadth_floor": 8,
+  "layer_stats": {
+    "L0_ACTIVE": {
+      "source_support": 32,
+      "source_rate": 1.0,
+      "event_total": 277305,
+      "per_source_count": {
+        "min": 7836,
+        "median": 8757.5,
+        "max": 9510
+      }
+    },
+    "L1_PENDING_TOKEN": {
+      "source_support": 32,
+      "source_rate": 1.0,
+      "event_total": 35813,
+      "per_source_count": {
+        "min": 1023,
+        "median": 1113.5,
+        "max": 1309
+      }
+    },
+    "L2_SIGNAL_TARGET": {
+      "source_support": 32,
+      "source_rate": 1.0,
+      "event_total": 3354,
+      "per_source_count": {
+        "min": 84,
+        "median": 103.0,
+        "max": 125
+      }
+    },
+    "L3_PACKET_FROZEN": {
+      "source_support": 32,
+      "source_rate": 1.0,
+      "event_total": 1203,
+      "per_source_count": {
+        "min": 25,
+        "median": 37.5,
+        "max": 51
+      }
+    },
+    "L4_PHYSICAL_DELIVERY": {
+      "source_support": 32,
+      "source_rate": 1.0,
+      "event_total": 391,
+      "per_source_count": {
+        "min": 5,
+        "median": 12.0,
+        "max": 21
+      }
+    },
+    "L5_RECEIVER_COMMIT": {
+      "source_support": 32,
+      "source_rate": 1.0,
+      "event_total": 328,
+      "per_source_count": {
+        "min": 4,
+        "median": 10.5,
+        "max": 17
+      }
+    },
+    "L6_ADDRESS_SUPPLY": {
+      "source_support": 32,
+      "source_rate": 1.0,
+      "event_total": 63772,
+      "per_source_count": {
+        "min": 707,
+        "median": 2021.0,
+        "max": 2712
+      }
+    },
+    "L7_RECEIVER_COEXPOSURE": {
+      "source_support": 30,
+      "source_rate": 0.9375,
+      "event_total": 87,
+      "per_source_count": {
+        "min": 0,
+        "median": 2.0,
+        "max": 7
+      }
+    }
+  },
+  "family_support": {
+    "L6_presence_address": 32,
+    "L6_token_address": 32,
+    "L7_presence_coexposure": 26,
+    "L7_token_coexposure": 23
+  },
+  "extra_event_totals": {
+    "L5_ingress_rows": 328,
+    "L6_presence_address_entity_ticks": 34511,
+    "L6_token_address_entity_ticks": 31548,
+    "L7_presence_coexposed": 55,
+    "L7_token_coexposed": 37,
+    "graph_call_count": 6144,
+    "signal_commit_call_count": 6058,
+    "freeze_call_count": 6058,
+    "delivery_call_count": 6144,
+    "receive_call_count": 6144
+  },
+  "transition_ratios": {
+    "L2_to_L3_packet_freeze_event_ratio": 0.35867620751341683,
+    "L3_to_L4_delivery_event_ratio": 0.3250207813798836,
+    "L4_to_L5_commit_event_ratio": 0.8388746803069054,
+    "L5_to_L7_same_receiver_alignment_ratio": 0.2652439024390244
+  },
+  "l7_classification": "BROAD",
+  "bottleneck_classification": "NO_BREADTH_BOTTLENECK",
+  "classification": "NATURAL_HORIZONTAL_EXPOSURE_BROAD_NO_BREADTH_BOTTLENECK",
+  "source_rows": [
+    {
+      "seed": 760101,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 8519,
+        "L1_PENDING_TOKEN": 1091,
+        "L2_SIGNAL_TARGET": 113,
+        "L3_PACKET_FROZEN": 36,
+        "L4_PHYSICAL_DELIVERY": 7,
+        "L5_RECEIVER_COMMIT": 5,
+        "L6_ADDRESS_SUPPLY": 2169,
+        "L7_RECEIVER_COEXPOSURE": 3
+      },
+      "presence_address_entity_ticks": 1429,
+      "token_address_entity_ticks": 740,
+      "presence_coexposed": 1,
+      "token_coexposed": 2
+    },
+    {
+      "seed": 760102,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 8594,
+        "L1_PENDING_TOKEN": 1120,
+        "L2_SIGNAL_TARGET": 84,
+        "L3_PACKET_FROZEN": 40,
+        "L4_PHYSICAL_DELIVERY": 14,
+        "L5_RECEIVER_COMMIT": 12,
+        "L6_ADDRESS_SUPPLY": 2353,
+        "L7_RECEIVER_COEXPOSURE": 3
+      },
+      "presence_address_entity_ticks": 1439,
+      "token_address_entity_ticks": 914,
+      "presence_coexposed": 3,
+      "token_coexposed": 0
+    },
+    {
+      "seed": 760103,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 8822,
+        "L1_PENDING_TOKEN": 1145,
+        "L2_SIGNAL_TARGET": 95,
+        "L3_PACKET_FROZEN": 36,
+        "L4_PHYSICAL_DELIVERY": 10,
+        "L5_RECEIVER_COMMIT": 9,
+        "L6_ADDRESS_SUPPLY": 2061,
+        "L7_RECEIVER_COEXPOSURE": 3
+      },
+      "presence_address_entity_ticks": 1030,
+      "token_address_entity_ticks": 1031,
+      "presence_coexposed": 1,
+      "token_coexposed": 2
+    },
+    {
+      "seed": 760104,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 8499,
+        "L1_PENDING_TOKEN": 1136,
+        "L2_SIGNAL_TARGET": 113,
+        "L3_PACKET_FROZEN": 41,
+        "L4_PHYSICAL_DELIVERY": 12,
+        "L5_RECEIVER_COMMIT": 11,
+        "L6_ADDRESS_SUPPLY": 1992,
+        "L7_RECEIVER_COEXPOSURE": 2
+      },
+      "presence_address_entity_ticks": 788,
+      "token_address_entity_ticks": 1460,
+      "presence_coexposed": 0,
+      "token_coexposed": 2
+    },
+    {
+      "seed": 760105,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 8290,
+        "L1_PENDING_TOKEN": 1136,
+        "L2_SIGNAL_TARGET": 97,
+        "L3_PACKET_FROZEN": 42,
+        "L4_PHYSICAL_DELIVERY": 18,
+        "L5_RECEIVER_COMMIT": 17,
+        "L6_ADDRESS_SUPPLY": 1905,
+        "L7_RECEIVER_COEXPOSURE": 7
+      },
+      "presence_address_entity_ticks": 1066,
+      "token_address_entity_ticks": 936,
+      "presence_coexposed": 5,
+      "token_coexposed": 3
+    },
+    {
+      "seed": 760106,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 7836,
+        "L1_PENDING_TOKEN": 1091,
+        "L2_SIGNAL_TARGET": 91,
+        "L3_PACKET_FROZEN": 51,
+        "L4_PHYSICAL_DELIVERY": 16,
+        "L5_RECEIVER_COMMIT": 12,
+        "L6_ADDRESS_SUPPLY": 2398,
+        "L7_RECEIVER_COEXPOSURE": 6
+      },
+      "presence_address_entity_ticks": 1410,
+      "token_address_entity_ticks": 1128,
+      "presence_coexposed": 3,
+      "token_coexposed": 4
+    },
+    {
+      "seed": 760107,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 8223,
+        "L1_PENDING_TOKEN": 1028,
+        "L2_SIGNAL_TARGET": 106,
+        "L3_PACKET_FROZEN": 41,
+        "L4_PHYSICAL_DELIVERY": 17,
+        "L5_RECEIVER_COMMIT": 14,
+        "L6_ADDRESS_SUPPLY": 2428,
+        "L7_RECEIVER_COEXPOSURE": 4
+      },
+      "presence_address_entity_ticks": 1385,
+      "token_address_entity_ticks": 1043,
+      "presence_coexposed": 3,
+      "token_coexposed": 1
+    },
+    {
+      "seed": 760108,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 8701,
+        "L1_PENDING_TOKEN": 1038,
+        "L2_SIGNAL_TARGET": 102,
+        "L3_PACKET_FROZEN": 39,
+        "L4_PHYSICAL_DELIVERY": 13,
+        "L5_RECEIVER_COMMIT": 10,
+        "L6_ADDRESS_SUPPLY": 2688,
+        "L7_RECEIVER_COEXPOSURE": 3
+      },
+      "presence_address_entity_ticks": 1467,
+      "token_address_entity_ticks": 1221,
+      "presence_coexposed": 2,
+      "token_coexposed": 1
+    },
+    {
+      "seed": 760109,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": false
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 9510,
+        "L1_PENDING_TOKEN": 1047,
+        "L2_SIGNAL_TARGET": 113,
+        "L3_PACKET_FROZEN": 31,
+        "L4_PHYSICAL_DELIVERY": 8,
+        "L5_RECEIVER_COMMIT": 6,
+        "L6_ADDRESS_SUPPLY": 1734,
+        "L7_RECEIVER_COEXPOSURE": 0
+      },
+      "presence_address_entity_ticks": 978,
+      "token_address_entity_ticks": 756,
+      "presence_coexposed": 0,
+      "token_coexposed": 0
+    },
+    {
+      "seed": 760110,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 9377,
+        "L1_PENDING_TOKEN": 1254,
+        "L2_SIGNAL_TARGET": 90,
+        "L3_PACKET_FROZEN": 25,
+        "L4_PHYSICAL_DELIVERY": 7,
+        "L5_RECEIVER_COMMIT": 7,
+        "L6_ADDRESS_SUPPLY": 1463,
+        "L7_RECEIVER_COEXPOSURE": 2
+      },
+      "presence_address_entity_ticks": 480,
+      "token_address_entity_ticks": 983,
+      "presence_coexposed": 0,
+      "token_coexposed": 2
+    },
+    {
+      "seed": 760111,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 8913,
+        "L1_PENDING_TOKEN": 1164,
+        "L2_SIGNAL_TARGET": 93,
+        "L3_PACKET_FROZEN": 33,
+        "L4_PHYSICAL_DELIVERY": 10,
+        "L5_RECEIVER_COMMIT": 8,
+        "L6_ADDRESS_SUPPLY": 1838,
+        "L7_RECEIVER_COEXPOSURE": 2
+      },
+      "presence_address_entity_ticks": 1393,
+      "token_address_entity_ticks": 650,
+      "presence_coexposed": 2,
+      "token_coexposed": 0
+    },
+    {
+      "seed": 760112,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 8752,
+        "L1_PENDING_TOKEN": 1164,
+        "L2_SIGNAL_TARGET": 113,
+        "L3_PACKET_FROZEN": 37,
+        "L4_PHYSICAL_DELIVERY": 13,
+        "L5_RECEIVER_COMMIT": 10,
+        "L6_ADDRESS_SUPPLY": 1731,
+        "L7_RECEIVER_COEXPOSURE": 3
+      },
+      "presence_address_entity_ticks": 872,
+      "token_address_entity_ticks": 859,
+      "presence_coexposed": 3,
+      "token_coexposed": 0
+    },
+    {
+      "seed": 760113,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 8949,
+        "L1_PENDING_TOKEN": 1222,
+        "L2_SIGNAL_TARGET": 114,
+        "L3_PACKET_FROZEN": 37,
+        "L4_PHYSICAL_DELIVERY": 14,
+        "L5_RECEIVER_COMMIT": 12,
+        "L6_ADDRESS_SUPPLY": 2485,
+        "L7_RECEIVER_COEXPOSURE": 2
+      },
+      "presence_address_entity_ticks": 1577,
+      "token_address_entity_ticks": 908,
+      "presence_coexposed": 2,
+      "token_coexposed": 0
+    },
+    {
+      "seed": 760114,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 7945,
+        "L1_PENDING_TOKEN": 1086,
+        "L2_SIGNAL_TARGET": 108,
+        "L3_PACKET_FROZEN": 45,
+        "L4_PHYSICAL_DELIVERY": 16,
+        "L5_RECEIVER_COMMIT": 15,
+        "L6_ADDRESS_SUPPLY": 1107,
+        "L7_RECEIVER_COEXPOSURE": 3
+      },
+      "presence_address_entity_ticks": 579,
+      "token_address_entity_ticks": 528,
+      "presence_coexposed": 2,
+      "token_coexposed": 1
+    },
+    {
+      "seed": 760115,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 9196,
+        "L1_PENDING_TOKEN": 1114,
+        "L2_SIGNAL_TARGET": 98,
+        "L3_PACKET_FROZEN": 28,
+        "L4_PHYSICAL_DELIVERY": 9,
+        "L5_RECEIVER_COMMIT": 8,
+        "L6_ADDRESS_SUPPLY": 707,
+        "L7_RECEIVER_COEXPOSURE": 2
+      },
+      "presence_address_entity_ticks": 435,
+      "token_address_entity_ticks": 272,
+      "presence_coexposed": 0,
+      "token_coexposed": 2
+    },
+    {
+      "seed": 760116,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 8346,
+        "L1_PENDING_TOKEN": 1055,
+        "L2_SIGNAL_TARGET": 99,
+        "L3_PACKET_FROZEN": 38,
+        "L4_PHYSICAL_DELIVERY": 12,
+        "L5_RECEIVER_COMMIT": 12,
+        "L6_ADDRESS_SUPPLY": 1460,
+        "L7_RECEIVER_COEXPOSURE": 2
+      },
+      "presence_address_entity_ticks": 758,
+      "token_address_entity_ticks": 702,
+      "presence_coexposed": 0,
+      "token_coexposed": 2
+    },
+    {
+      "seed": 760117,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 7932,
+        "L1_PENDING_TOKEN": 1077,
+        "L2_SIGNAL_TARGET": 98,
+        "L3_PACKET_FROZEN": 35,
+        "L4_PHYSICAL_DELIVERY": 14,
+        "L5_RECEIVER_COMMIT": 13,
+        "L6_ADDRESS_SUPPLY": 2481,
+        "L7_RECEIVER_COEXPOSURE": 2
+      },
+      "presence_address_entity_ticks": 1319,
+      "token_address_entity_ticks": 1162,
+      "presence_coexposed": 1,
+      "token_coexposed": 1
+    },
+    {
+      "seed": 760118,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 8171,
+        "L1_PENDING_TOKEN": 1113,
+        "L2_SIGNAL_TARGET": 110,
+        "L3_PACKET_FROZEN": 38,
+        "L4_PHYSICAL_DELIVERY": 12,
+        "L5_RECEIVER_COMMIT": 11,
+        "L6_ADDRESS_SUPPLY": 2063,
+        "L7_RECEIVER_COEXPOSURE": 4
+      },
+      "presence_address_entity_ticks": 1366,
+      "token_address_entity_ticks": 697,
+      "presence_coexposed": 3,
+      "token_coexposed": 1
+    },
+    {
+      "seed": 760119,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 7875,
+        "L1_PENDING_TOKEN": 1023,
+        "L2_SIGNAL_TARGET": 99,
+        "L3_PACKET_FROZEN": 38,
+        "L4_PHYSICAL_DELIVERY": 17,
+        "L5_RECEIVER_COMMIT": 11,
+        "L6_ADDRESS_SUPPLY": 1684,
+        "L7_RECEIVER_COEXPOSURE": 2
+      },
+      "presence_address_entity_ticks": 705,
+      "token_address_entity_ticks": 1089,
+      "presence_coexposed": 1,
+      "token_coexposed": 2
+    },
+    {
+      "seed": 760120,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 7909,
+        "L1_PENDING_TOKEN": 1050,
+        "L2_SIGNAL_TARGET": 103,
+        "L3_PACKET_FROZEN": 42,
+        "L4_PHYSICAL_DELIVERY": 14,
+        "L5_RECEIVER_COMMIT": 13,
+        "L6_ADDRESS_SUPPLY": 1283,
+        "L7_RECEIVER_COEXPOSURE": 2
+      },
+      "presence_address_entity_ticks": 877,
+      "token_address_entity_ticks": 406,
+      "presence_coexposed": 1,
+      "token_coexposed": 1
+    },
+    {
+      "seed": 760121,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 8307,
+        "L1_PENDING_TOKEN": 1135,
+        "L2_SIGNAL_TARGET": 102,
+        "L3_PACKET_FROZEN": 39,
+        "L4_PHYSICAL_DELIVERY": 17,
+        "L5_RECEIVER_COMMIT": 12,
+        "L6_ADDRESS_SUPPLY": 1262,
+        "L7_RECEIVER_COEXPOSURE": 2
+      },
+      "presence_address_entity_ticks": 691,
+      "token_address_entity_ticks": 690,
+      "presence_coexposed": 2,
+      "token_coexposed": 0
+    },
+    {
+      "seed": 760122,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 8835,
+        "L1_PENDING_TOKEN": 1238,
+        "L2_SIGNAL_TARGET": 125,
+        "L3_PACKET_FROZEN": 34,
+        "L4_PHYSICAL_DELIVERY": 5,
+        "L5_RECEIVER_COMMIT": 4,
+        "L6_ADDRESS_SUPPLY": 1821,
+        "L7_RECEIVER_COEXPOSURE": 1
+      },
+      "presence_address_entity_ticks": 951,
+      "token_address_entity_ticks": 870,
+      "presence_coexposed": 1,
+      "token_coexposed": 0
+    },
+    {
+      "seed": 760123,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 8782,
+        "L1_PENDING_TOKEN": 1120,
+        "L2_SIGNAL_TARGET": 104,
+        "L3_PACKET_FROZEN": 34,
+        "L4_PHYSICAL_DELIVERY": 10,
+        "L5_RECEIVER_COMMIT": 9,
+        "L6_ADDRESS_SUPPLY": 2712,
+        "L7_RECEIVER_COEXPOSURE": 2
+      },
+      "presence_address_entity_ticks": 1191,
+      "token_address_entity_ticks": 1706,
+      "presence_coexposed": 1,
+      "token_coexposed": 1
+    },
+    {
+      "seed": 760124,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 9023,
+        "L1_PENDING_TOKEN": 1081,
+        "L2_SIGNAL_TARGET": 99,
+        "L3_PACKET_FROZEN": 41,
+        "L4_PHYSICAL_DELIVERY": 16,
+        "L5_RECEIVER_COMMIT": 13,
+        "L6_ADDRESS_SUPPLY": 2321,
+        "L7_RECEIVER_COEXPOSURE": 3
+      },
+      "presence_address_entity_ticks": 1143,
+      "token_address_entity_ticks": 1252,
+      "presence_coexposed": 1,
+      "token_coexposed": 2
+    },
+    {
+      "seed": 760125,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 9445,
+        "L1_PENDING_TOKEN": 1151,
+        "L2_SIGNAL_TARGET": 115,
+        "L3_PACKET_FROZEN": 35,
+        "L4_PHYSICAL_DELIVERY": 9,
+        "L5_RECEIVER_COMMIT": 6,
+        "L6_ADDRESS_SUPPLY": 2530,
+        "L7_RECEIVER_COEXPOSURE": 3
+      },
+      "presence_address_entity_ticks": 1305,
+      "token_address_entity_ticks": 1457,
+      "presence_coexposed": 3,
+      "token_coexposed": 1
+    },
+    {
+      "seed": 760126,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 9100,
+        "L1_PENDING_TOKEN": 1071,
+        "L2_SIGNAL_TARGET": 102,
+        "L3_PACKET_FROZEN": 37,
+        "L4_PHYSICAL_DELIVERY": 12,
+        "L5_RECEIVER_COMMIT": 8,
+        "L6_ADDRESS_SUPPLY": 2176,
+        "L7_RECEIVER_COEXPOSURE": 3
+      },
+      "presence_address_entity_ticks": 1643,
+      "token_address_entity_ticks": 725,
+      "presence_coexposed": 2,
+      "token_coexposed": 1
+    },
+    {
+      "seed": 760127,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 9363,
+        "L1_PENDING_TOKEN": 1309,
+        "L2_SIGNAL_TARGET": 118,
+        "L3_PACKET_FROZEN": 40,
+        "L4_PHYSICAL_DELIVERY": 8,
+        "L5_RECEIVER_COMMIT": 6,
+        "L6_ADDRESS_SUPPLY": 2024,
+        "L7_RECEIVER_COEXPOSURE": 2
+      },
+      "presence_address_entity_ticks": 1264,
+      "token_address_entity_ticks": 760,
+      "presence_coexposed": 1,
+      "token_coexposed": 1
+    },
+    {
+      "seed": 760128,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 8802,
+        "L1_PENDING_TOKEN": 1053,
+        "L2_SIGNAL_TARGET": 114,
+        "L3_PACKET_FROZEN": 34,
+        "L4_PHYSICAL_DELIVERY": 10,
+        "L5_RECEIVER_COMMIT": 9,
+        "L6_ADDRESS_SUPPLY": 1923,
+        "L7_RECEIVER_COEXPOSURE": 6
+      },
+      "presence_address_entity_ticks": 1187,
+      "token_address_entity_ticks": 838,
+      "presence_coexposed": 5,
+      "token_coexposed": 2
+    },
+    {
+      "seed": 760129,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 9334,
+        "L1_PENDING_TOKEN": 1269,
+        "L2_SIGNAL_TARGET": 117,
+        "L3_PACKET_FROZEN": 37,
+        "L4_PHYSICAL_DELIVERY": 10,
+        "L5_RECEIVER_COMMIT": 10,
+        "L6_ADDRESS_SUPPLY": 2551,
+        "L7_RECEIVER_COEXPOSURE": 2
+      },
+      "presence_address_entity_ticks": 1353,
+      "token_address_entity_ticks": 1483,
+      "presence_coexposed": 1,
+      "token_coexposed": 1
+    },
+    {
+      "seed": 760130,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 8763,
+        "L1_PENDING_TOKEN": 1025,
+        "L2_SIGNAL_TARGET": 118,
+        "L3_PACKET_FROZEN": 46,
+        "L4_PHYSICAL_DELIVERY": 12,
+        "L5_RECEIVER_COMMIT": 11,
+        "L6_ADDRESS_SUPPLY": 2577,
+        "L7_RECEIVER_COEXPOSURE": 2
+      },
+      "presence_address_entity_ticks": 1129,
+      "token_address_entity_ticks": 1448,
+      "presence_coexposed": 1,
+      "token_coexposed": 1
+    },
+    {
+      "seed": 760131,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": true
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 8134,
+        "L1_PENDING_TOKEN": 1151,
+        "L2_SIGNAL_TARGET": 103,
+        "L3_PACKET_FROZEN": 38,
+        "L4_PHYSICAL_DELIVERY": 21,
+        "L5_RECEIVER_COMMIT": 17,
+        "L6_ADDRESS_SUPPLY": 2018,
+        "L7_RECEIVER_COEXPOSURE": 4
+      },
+      "presence_address_entity_ticks": 997,
+      "token_address_entity_ticks": 1201,
+      "presence_coexposed": 4,
+      "token_coexposed": 0
+    },
+    {
+      "seed": 760132,
+      "source_flags": {
+        "L0_ACTIVE": true,
+        "L1_PENDING_TOKEN": true,
+        "L2_SIGNAL_TARGET": true,
+        "L3_PACKET_FROZEN": true,
+        "L4_PHYSICAL_DELIVERY": true,
+        "L5_RECEIVER_COMMIT": true,
+        "L6_ADDRESS_SUPPLY": true,
+        "L7_RECEIVER_COEXPOSURE": false
+      },
+      "layer_counts": {
+        "L0_ACTIVE": 9058,
+        "L1_PENDING_TOKEN": 1056,
+        "L2_SIGNAL_TARGET": 98,
+        "L3_PACKET_FROZEN": 35,
+        "L4_PHYSICAL_DELIVERY": 8,
+        "L5_RECEIVER_COMMIT": 7,
+        "L6_ADDRESS_SUPPLY": 1827,
+        "L7_RECEIVER_COEXPOSURE": 0
+      },
+      "presence_address_entity_ticks": 304,
+      "token_address_entity_ticks": 1633,
+      "presence_coexposed": 0,
+      "token_coexposed": 0
+    }
+  ],
+  "interpretation_boundary": {
+    "natural_exposure_qualified": true,
+    "same_receiver_coexposure_observed": true,
+    "utility_qualified": false,
+    "fitness_effect_qualified": false,
+    "selection_qualification": false,
+    "V7_authorized": false,
+    "inherited_readback_maturation_qualified": false
+  },
+  "simulation_runs": 0,
+  "fresh_scientific_reruns": 0,
+  "raw_modified": false,
+  "shared_runtime_change": false,
+  "canonical_sha256": "9a1f8b5094e12b2765318f4b8171bd127adf396372d5ecbf042e3d8b38e8bc41"
+}

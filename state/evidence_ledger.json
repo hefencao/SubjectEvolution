@@ -25916,6 +25916,79 @@
       "claim_boundary": "Mechanical formal raw execution evidence only. It establishes exact fresh identity,32/32 completeness,6144-step budget, canonical record/observer/F1 integrity and no-rescue execution. It deliberately does not interpret L0-L7 source flags/counts or classify breadth/bottleneck; natural prevalence, utility, Selection and V7 remain unqualified.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_exposure_panel_v1",
       "raw_record_identity_manifest_sha256": "bab9b0e9b6a9d7e593bd906c71f7b90a6462614019d30c2e36e4b6e4e57673d9"
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-ASSESSMENT",
+      "experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "status": "NATURAL_HORIZONTAL_EXPOSURE_BROAD_NO_BREADTH_BOTTLENECK",
+      "source_doc": "docs/迭代/v0.762_natural_horizontal_exposure_panel正式评估.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "target_canonical_sha256": "41e896d53d8abe49a33260f8ba6ae183d67be7876487fe585597e2478625fc12",
+        "raw_canonical_sha256": "2508a74d542930c713ed6b447019386fd7c80082a9c115080399e7ca59ad119c",
+        "seed_manifest_sha256": "bab9b0e9b6a9d7e593bd906c71f7b90a6462614019d30c2e36e4b6e4e57673d9",
+        "assessment_canonical_sha256": "9a1f8b5094e12b2765318f4b8171bd127adf396372d5ecbf042e3d8b38e8bc41",
+        "assessment_file_sha256": "ee071f7c643f539e37ebb03571019d1125241e6bb04adc995b3b48f317e82f66",
+        "assessor_source_sha256": "6d659648970323f393cea376a7fe252955a7b8cdf0979c13799484da471a6d76",
+        "assessment_contract_passed": 15,
+        "assessment_contract_total": 15,
+        "source_count": 32,
+        "breadth_floor": 8,
+        "layer_source_support": {
+          "L0_ACTIVE": 32,
+          "L1_PENDING_TOKEN": 32,
+          "L2_SIGNAL_TARGET": 32,
+          "L3_PACKET_FROZEN": 32,
+          "L4_PHYSICAL_DELIVERY": 32,
+          "L5_RECEIVER_COMMIT": 32,
+          "L6_ADDRESS_SUPPLY": 32,
+          "L7_RECEIVER_COEXPOSURE": 30
+        },
+        "layer_event_totals": {
+          "L0_ACTIVE": 277305,
+          "L1_PENDING_TOKEN": 35813,
+          "L2_SIGNAL_TARGET": 3354,
+          "L3_PACKET_FROZEN": 1203,
+          "L4_PHYSICAL_DELIVERY": 391,
+          "L5_RECEIVER_COMMIT": 328,
+          "L6_ADDRESS_SUPPLY": 63772,
+          "L7_RECEIVER_COEXPOSURE": 87
+        },
+        "presence_address_source_support": 32,
+        "token_address_source_support": 32,
+        "presence_coexposure_source_support": 26,
+        "token_coexposure_source_support": 23,
+        "presence_coexposure_events": 55,
+        "token_coexposure_events": 37,
+        "l7_union_events": 87,
+        "l7_source_support": 30,
+        "l7_classification": "BROAD",
+        "bottleneck_classification": "NO_BREADTH_BOTTLENECK",
+        "L2_to_L3_packet_freeze_event_ratio": 0.35867620751341683,
+        "L3_to_L4_delivery_event_ratio": 0.3250207813798836,
+        "L4_to_L5_commit_event_ratio": 0.8388746803069054,
+        "L5_to_L7_alignment_event_ratio": 0.2652439024390244,
+        "natural_exposure_qualified": true,
+        "natural_causal_graph_effect_qualified": false,
+        "utility_qualified": false,
+        "fitness_effect_qualified": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "fresh_scientific_reruns": 0,
+        "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_QUALIFICATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.762_natural_horizontal_exposure_panel正式评估.md",
+        "studies/knowledge_natural_horizontal_exposure_panel_v1/assessment.json",
+        "studies/knowledge_natural_horizontal_exposure_panel_v1/assess.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-RAW-EXECUTION"
+      ],
+      "claim_boundary": "Formal assessment qualifies broad natural same-generation receiver coexposure under the preregistered all32 denominator. It establishes exposure breadth, not that each natural packet causally changes the receiver graph, Action, later memory, fitness or Selection. Event-level attenuation remains descriptive and does not override the preregistered source-breadth bottleneck classification."
     }
   ]
 }

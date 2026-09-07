@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_NATURAL_HORIZONTAL_IMMUTABLE_RAW_ASSESSMENT_NEXT",
+      "status": "ACTIVE_NATURAL_HORIZONTAL_EFFECT_IDENTIFIABILITY_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL"
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_QUALIFICATION"
       ],
-      "note": "v0.761 fresh760101..760132 raw is mechanically complete32/32 at6144/6144 steps and permanently consumed. Raw science fields remain uninterpreted; independent frozen assessment is next."
+      "note": "v0.762 qualifies natural horizontal exposure BROAD at30/32 with no breadth bottleneck. The next unresolved layer is whether natural L7 ingress causes a nonzero immediate receiver-graph effect; utility/Selection remain held."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_QUALIFICATION"
   ],
-  "note": "v0.761 fresh760101..760132 raw is mechanically complete32/32 at6144/6144 steps and permanently consumed. Raw science fields remain uninterpreted; independent frozen assessment is next."
+  "note": "v0.762 qualifies natural horizontal exposure BROAD at30/32 with no breadth bottleneck. The next unresolved layer is whether natural L7 ingress causes a nonzero immediate receiver-graph effect; utility/Selection remain held."
 }

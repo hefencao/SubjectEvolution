@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.761 fresh natural horizontal exposure raw 已完成并机械闭环：frozen `760101..760132` **仅执行一次**，`--max-workers 16`，最终 **32/32 final、0 partial、6144/6144 world steps、32 observer details、32 F1 records、0 nonempty stderr**。raw canonical SHA=`2508a74d542930c713ed6b447019386fd7c80082a9c115080399e7ca59ad119c`，seed/observer/F1/opaque-science manifest SHA=`bab9b0e9b6a9d7e593bd906c71f7b90a6462614019d30c2e36e4b6e4e57673d9`。raw closeout只把 `source_flags/layer_counts` 当opaque payload校验hash，`science_payload_interpreted=false`；因此当前**仍没有**BROAD/SPARSE/ZERO或bottleneck方向结论。760xxx已永久consumed。下一 P0：`ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL`，只读immutable raw并按v0.760冻结的all-32 denominator与阈值做一次独立assessment，禁止任何rerun/rescue。
+v0.762 已完成 immutable fresh760xxx 正式评估，**15/15 assessment contracts PASS**。按预注册all-32 denominator，L0–L6均 **32/32**，L7 same-receiver coexposure **30/32（93.75%）**，因此 classification=`BROAD`、bottleneck=`NO_BREADTH_BOTTLENECK`；presence-address coexposure=26/32，token-address=23/32。事件层仍明显衰减：3354 valid targets →1203 packet freezes →391 deliveries →328 receiver commits →87 coexposures，L7逐source median=2、range=0..7，所以当前结论是“**source breadth广，但事件强度仍稀疏**”，不能把30/32误读成高频流。natural same-generation exposure 已正式资格化；但自然packet是否对receiver graph产生非零即时因果效应、以及utility/fitness/Selection均未资格化。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_QUALIFICATION`，先source-first审查现有trace能否识别natural ingress effect，不能再扩seed/调rate/horizon救援已经通过的exposure层。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.761 已关闭fresh raw execution/completeness风险，但刻意尚未读科学方向。当前只剩独立assessor：必须先复验target/raw/manifest，再读取全部32 source，不得筛positive、不得修改raw或重跑760xxx。
+- `[MAIN-EXP]`：v0.762 已把“自然packet与receiver epistemic address是否广泛相遇”从开放问题关闭：30/32 fresh sources有L7 exposure。当前缺口下移到**自然L7事件是否真的改变receiver Subject Graph**；先做zero-Simulation identifiability review，再决定是否需要新causal panel。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

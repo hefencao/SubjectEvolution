@@ -8318,6 +8318,18 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-PREREGISTRATION"
       ],
       "next_p0": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-ASSESSMENT",
+      "experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
+      "status": "QUALIFY_BROAD_NATURAL_HORIZONTAL_EXPOSURE_REVIEW_IMMEDIATE_EFFECT_NEXT",
+      "source_doc": "docs/迭代/v0.762_natural_horizontal_exposure_panel正式评估.md",
+      "decision": "Qualify natural same-generation epistemic receiver exposure as BROAD: L7 support30/32 with L0-L6 each32/32, hence NO_BREADTH_BOTTLENECK under the preregistered rule. Retain event-level attenuation as an efficiency/intensity observation rather than a breadth failure. Stop expanding/tuning the exposure panel. Next review whether naturally occurring L7 events have an identifiable immediate causal effect on the receiver Subject Graph. Do not infer utility, fitness, inherited maturation, Selection or V7.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-RAW-EXECUTION"
+      ],
+      "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_QUALIFICATION"
     }
   ]
 }
