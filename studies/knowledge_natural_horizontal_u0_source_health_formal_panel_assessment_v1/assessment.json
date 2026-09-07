@@ -1,0 +1,312 @@
+{
+  "V7_authorized": false,
+  "assessment_contract_passed": 15,
+  "assessment_contract_total": 15,
+  "assessment_contracts": {
+    "descriptive_wilson_not_gate": true,
+    "dual_zero_not_single_cause_claim": true,
+    "event_counts_support_only": true,
+    "formal_runner_invocations_zero": true,
+    "fresh77100_reruns_zero": true,
+    "no_broad_gate_added": true,
+    "no_nglk_or_operations_rescue": true,
+    "no_rate_horizon_seed_rescue": true,
+    "packet_presence_separated_from_nonzero_content": true,
+    "read_only_immutable_raw": true,
+    "simulation_runs_zero": true,
+    "source_code_attribution_before_mechanism": true,
+    "transport_not_primary_blocker_from_current_evidence": true,
+    "utility_semantics_fitness_selection_v7_hold": true,
+    "world_is_independent_unit": true
+  },
+  "canonical_sha256": "5342f7e78da54aebd4f8c4f00bc018df23b4e514d5f8339358413b0a33c2f8b8",
+  "classification": "U0_NATURAL_SOURCE_HEALTH_ADDRESS_ZERO_AND_NONZERO_CONTENT_ZERO_WITH_GENERIC_GRAPH_TRACE_AND_PHYSICAL_PACKET_TRANSPORT_PRESENT_SOURCE_ATTRIBUTION_NEXT",
+  "content_assessment": {
+    "W5F_sender_float_nonzero_freeze": {
+      "event_count_max": 0,
+      "event_count_median": 0.0,
+      "event_count_min": 0,
+      "event_count_total": 0,
+      "wilson95": [
+        0.0,
+        0.1071791982550706
+      ],
+      "world_fraction": 0.0,
+      "world_support": 0,
+      "world_total": 32
+    },
+    "W5Q_quantized_nonzero_freeze": {
+      "event_count_max": 0,
+      "event_count_median": 0.0,
+      "event_count_min": 0,
+      "event_count_total": 0,
+      "wilson95": [
+        0.0,
+        0.1071791982550706
+      ],
+      "world_fraction": 0.0,
+      "world_support": 0,
+      "world_total": 32
+    },
+    "W5_any_packet_freeze": {
+      "event_count_max": 11,
+      "event_count_median": 0.0,
+      "event_count_min": 0,
+      "event_count_total": 38,
+      "wilson95": [
+        0.15564580497742764,
+        0.45374509425916565
+      ],
+      "world_fraction": 0.28125,
+      "world_support": 9,
+      "world_total": 32
+    },
+    "W6Q_delivered_quantized_nonzero": {
+      "event_count_max": 0,
+      "event_count_median": 0.0,
+      "event_count_min": 0,
+      "event_count_total": 0,
+      "wilson95": [
+        0.0,
+        0.1071791982550706
+      ],
+      "world_fraction": 0.0,
+      "world_support": 0,
+      "world_total": 32
+    },
+    "W7Q_ingress_quantized_nonzero": {
+      "event_count_max": 0,
+      "event_count_median": 0.0,
+      "event_count_min": 0,
+      "event_count_total": 0,
+      "wilson95": [
+        0.0,
+        0.1071791982550706
+      ],
+      "world_fraction": 0.0,
+      "world_support": 0,
+      "world_total": 32
+    }
+  },
+  "demographics": {
+    "accepted_births": {
+      "event_count_max": 62,
+      "event_count_median": 50.0,
+      "event_count_min": 46,
+      "event_count_total": 1629,
+      "wilson95": [
+        0.8928208017449293,
+        1.0
+      ],
+      "world_fraction": 1.0,
+      "world_support": 32,
+      "world_total": 32
+    },
+    "deaths": {
+      "max": 22,
+      "median": 10.0,
+      "min": 6,
+      "total": 349
+    },
+    "final_alive": {
+      "max": 64,
+      "median": 64.0,
+      "min": 64,
+      "total": 2048
+    }
+  },
+  "formal_runner_invocations": 0,
+  "fresh77100_reruns": 0,
+  "independent_unit": "COMPLETE_NATURAL_U0_WORLD_TRAJECTORY",
+  "join_miss_totals": {
+    "delivery_without_freeze": 0,
+    "graph_without_source": 0,
+    "ingress_without_delivery": 0
+  },
+  "new_mechanism_admitted": false,
+  "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_DUAL_ZERO_SOURCE_FIRST_ATTRIBUTION",
+  "raw_closeout_canonical_sha256": "9da10e3494499cc2784b6ba98cebdf6e1e4f4b88d52decc58bcc99c96c8ef937",
+  "raw_tree_manifest_sha256": "b8ff803ffe44a86b5465379e61176680efab1b6e778aaad6a93df12179f98e78",
+  "schema": "se-fresh77100-u0-natural-horizontal-source-health-assessment-v1",
+  "scientific_conclusion": "Current U0 worlds have ample accepted births and nonzero natural generic graph/trace structural support, while active epistemic token-address supply is exactly zero across32 worlds and1629 births. Independently,38 physically frozen packets across9 worlds contain zero sender-float and zero quantized ThoughtToken support, so nonzero content supply is also zero even though packet freeze, physical delivery and receiver ingress occur. W8-W10 therefore cannot be attributed to transport failure: current evidence identifies two upstream zeros—address supply and nonzero ThoughtToken content supply—without ranking their causal priority or authorizing a mechanism.",
+  "selection_qualification": false,
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_count": 32,
+  "source_fact_passed": 19,
+  "source_fact_total": 19,
+  "source_facts": {
+    "all_join_misses_zero": true,
+    "all_worlds_exact1000": true,
+    "closeout_exact": true,
+    "raw32_exact": true,
+    "raw_tree_exact": true,
+    "transport_world_support_nested": true,
+    "w0_all32": true,
+    "w0_births1629": true,
+    "w1_graph_worlds11": true,
+    "w2_subset_w1": true,
+    "w2_trace_worlds10": true,
+    "w3_address_zero32": true,
+    "w4_nonzero_token_zero32": true,
+    "w5_packet_present9_worlds38_events": true,
+    "w5f_sender_float_nonzero_zero": true,
+    "w5q_quantized_nonzero_zero": true,
+    "w6_physical_delivery_present": true,
+    "w7_ingress_present": true,
+    "w8_w9_w10_zero": true
+  },
+  "stage_assessment": {
+    "W0": {
+      "event_count_max": 62,
+      "event_count_median": 50.0,
+      "event_count_min": 46,
+      "event_count_total": 1629,
+      "wilson95": [
+        0.8928208017449293,
+        1.0
+      ],
+      "world_fraction": 1.0,
+      "world_support": 32,
+      "world_total": 32
+    },
+    "W1": {
+      "event_count_max": 4326,
+      "event_count_median": 0.0,
+      "event_count_min": 0,
+      "event_count_total": 13082,
+      "wilson95": [
+        0.20410437924433172,
+        0.5168891202103778
+      ],
+      "world_fraction": 0.34375,
+      "world_support": 11,
+      "world_total": 32
+    },
+    "W10": {
+      "event_count_max": 0,
+      "event_count_median": 0.0,
+      "event_count_min": 0,
+      "event_count_total": 0,
+      "wilson95": [
+        0.0,
+        0.1071791982550706
+      ],
+      "world_fraction": 0.0,
+      "world_support": 0,
+      "world_total": 32
+    },
+    "W2": {
+      "event_count_max": 4326,
+      "event_count_median": 0.0,
+      "event_count_min": 0,
+      "event_count_total": 11738,
+      "wilson95": [
+        0.17952541633609734,
+        0.4856667830095541
+      ],
+      "world_fraction": 0.3125,
+      "world_support": 10,
+      "world_total": 32
+    },
+    "W3": {
+      "event_count_max": 0,
+      "event_count_median": 0.0,
+      "event_count_min": 0,
+      "event_count_total": 0,
+      "wilson95": [
+        0.0,
+        0.1071791982550706
+      ],
+      "world_fraction": 0.0,
+      "world_support": 0,
+      "world_total": 32
+    },
+    "W4": {
+      "event_count_max": 0,
+      "event_count_median": 0.0,
+      "event_count_min": 0,
+      "event_count_total": 0,
+      "wilson95": [
+        0.0,
+        0.1071791982550706
+      ],
+      "world_fraction": 0.0,
+      "world_support": 0,
+      "world_total": 32
+    },
+    "W5": {
+      "event_count_max": 11,
+      "event_count_median": 0.0,
+      "event_count_min": 0,
+      "event_count_total": 38,
+      "wilson95": [
+        0.15564580497742764,
+        0.45374509425916565
+      ],
+      "world_fraction": 0.28125,
+      "world_support": 9,
+      "world_total": 32
+    },
+    "W6": {
+      "event_count_max": 11,
+      "event_count_median": 0.0,
+      "event_count_min": 0,
+      "event_count_total": 30,
+      "wilson95": [
+        0.11023836252604186,
+        0.3875499364924353
+      ],
+      "world_fraction": 0.21875,
+      "world_support": 7,
+      "world_total": 32
+    },
+    "W7": {
+      "event_count_max": 10,
+      "event_count_median": 0.0,
+      "event_count_min": 0,
+      "event_count_total": 28,
+      "wilson95": [
+        0.08889544689565954,
+        0.3530915520137596
+      ],
+      "world_fraction": 0.1875,
+      "world_support": 6,
+      "world_total": 32
+    },
+    "W8": {
+      "event_count_max": 0,
+      "event_count_median": 0.0,
+      "event_count_min": 0,
+      "event_count_total": 0,
+      "wilson95": [
+        0.0,
+        0.1071791982550706
+      ],
+      "world_fraction": 0.0,
+      "world_support": 0,
+      "world_total": 32
+    },
+    "W9": {
+      "event_count_max": 0,
+      "event_count_median": 0.0,
+      "event_count_min": 0,
+      "event_count_total": 0,
+      "wilson95": [
+        0.0,
+        0.1071791982550706
+      ],
+      "world_fraction": 0.0,
+      "world_support": 0,
+      "world_total": 32
+    }
+  },
+  "support_nesting": {
+    "W2_subset_W1": true,
+    "W5_subset_W1": true,
+    "W6_subset_W5": true,
+    "W7_subset_W6": true
+  },
+  "ticks_per_source": 1000
+}

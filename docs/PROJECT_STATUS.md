@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.791 fresh77100 U0 source-health raw已闭合：冻结32×1000 target唯一一次执行完成，32/32 final、32,000 world steps、16 workers、0 partial、无resume/rerun/overwrite；read-only integrity **15/15 facts、12/12 contracts、3/3 focused**，raw tree=`b8ff803f…`。fresh77100永久consumed，raw节点未聚合任何W-stage科学分布。下一 P0：`ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL`。
+v0.792 fresh77100 U0 source-health assessment已闭合：world support W0→W10=`32,11,10,0,0,9,7,6,0,0,0`，accepted births=1,629；38次packet freeze全部sender-float/quantized content为0，而physical delivery/ingress仍真实发生。当前识别为 **address supply ZERO + nonzero ThoughtToken content ZERO，transport present**。**19/19 facts、15/15 contracts、3/3 focused，Simulation=0。** 下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_DUAL_ZERO_SOURCE_FIRST_ATTRIBUTION`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.791 fresh77100 raw complete：唯一一次32×1000执行已完整收口并永久consumed；raw integrity闭合但科学分布尚未聚合。下一节点仅允许immutable raw read-only assessment。
+- `[MAIN-EXP]`：v0.792 fresh77100 assessment complete：U0 natural address与nonzero ThoughtToken content双零，generic graph/trace和packet transport存在。下一节点回到source-first owner/路线归因，禁止为downstream positive恢复assistance。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

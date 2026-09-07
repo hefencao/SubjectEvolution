@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_DUAL_ZERO_SOURCE_FIRST_ATTRIBUTION",
   "next_experiment_ids": [
-    "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_DUAL_ZERO_SOURCE_FIRST_ATTRIBUTION"
   ],
   "experiments": [
     {
@@ -48801,17 +48801,16 @@
     {
       "id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL",
       "type": "FORMAL_ASSESSMENT",
-      "status": "PENDING_FRESH77100_READONLY_SOURCE_HEALTH_ASSESSMENT",
+      "status": "COMPLETE_FRESH77100_DUAL_UPSTREAM_ZERO_SOURCE_ATTRIBUTION_NEXT",
       "evidence_class": "FORMAL_ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Read immutable fresh77100 raw and assess the preregistered descriptive world-level W0-W10 source-health vector plus same-packet content sidecars without rerun or rescue.",
       "parent_experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_RAW",
-      "source_doc": "docs/迭代/v0.791_natural_horizontal_knowledge_u0_source_health_formal_panel_raw执行收口.md",
+      "source_doc": "docs/迭代/v0.792_natural_horizontal_knowledge_u0_source_health_formal_panel正式评估.md",
       "context_docs": [
-        "docs/迭代/v0.791_natural_horizontal_knowledge_u0_source_health_formal_panel_raw执行收口.md",
-        "studies/knowledge_natural_horizontal_u0_source_health_formal_panel_raw_closeout_v1/raw_closeout.json",
-        "docs/迭代/v0.788_natural_horizontal_knowledge_u0_source_health_formal_information_value_source-first审查.md",
-        "docs/迭代/v0.790_natural_horizontal_knowledge_u0_source_health_formal_panel预注册.md"
+        "docs/迭代/v0.792_natural_horizontal_knowledge_u0_source_health_formal_panel正式评估.md",
+        "studies/knowledge_natural_horizontal_u0_source_health_formal_panel_assessment_v1/assessment.json",
+        "docs/迭代/v0.791_natural_horizontal_knowledge_u0_source_health_formal_panel_raw执行收口.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -48823,17 +48822,85 @@
         "Do not infer utility, semantics, fitness, mechanism necessity, Selection or V7 from source-health alone."
       ],
       "protocol": {
+        "assessment_canonical_sha256": "5342f7e78da54aebd4f8c4f00bc018df23b4e514d5f8339358413b0a33c2f8b8",
+        "assessment_file_sha256": "ac9a044beb824ef9d59e4984dd5b7d16b027b40d4f88609f2981a160e713e629",
+        "source_fact_passed": 19,
+        "source_fact_total": 19,
+        "assessment_contract_passed": 15,
+        "assessment_contract_total": 15,
+        "accepted_births": 1629,
+        "world_support": {
+          "W0": 32,
+          "W1": 11,
+          "W10": 0,
+          "W2": 10,
+          "W3": 0,
+          "W4": 0,
+          "W5": 9,
+          "W6": 7,
+          "W7": 6,
+          "W8": 0,
+          "W9": 0
+        },
+        "W5_packet_freeze_events": 38,
+        "W5F_sender_float_nonzero_events": 0,
+        "W5Q_quantized_nonzero_events": 0,
+        "W6_delivery_events": 30,
+        "W7_ingress_events": 28,
+        "join_misses_zero": true,
         "simulation_runs": 0,
         "formal_runner_invocations": 0,
         "fresh77100_reruns": 0,
-        "raw_mutation": false,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FRESH77100-RAW-CLOSEOUT"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FRESH77100-RAW-CLOSEOUT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FRESH77100-SOURCE-HEALTH-ASSESSMENT"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Immutable fresh77100 assessment: W0-W10 world support=32,11,10,0,0,9,7,6,0,0,0 across32x1000 with1629 births. All38 packet freezes have zero sender-float/quantized ThoughtToken content while physical delivery/ingress still occur. Current U0 therefore has two upstream zeros—active token-address supply and nonzero ThoughtToken content supply—without a transport failure diagnosis or mechanism admission.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_DUAL_ZERO_SOURCE_FIRST_ATTRIBUTION"
+      ]
+    },
+    {
+      "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_DUAL_ZERO_SOURCE_FIRST_ATTRIBUTION",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_U0_DUAL_ZERO_SOURCE_FIRST_ATTRIBUTION",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Re-audit experimental route and attribute fresh77100 W3 address-zero and W4/W5F content-zero to existing generic SubjectVM owners/search geometry before any repair.",
+      "parent_experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL",
+      "source_doc": "docs/迭代/v0.792_natural_horizontal_knowledge_u0_source_health_formal_panel正式评估.md",
+      "context_docs": [
+        "docs/迭代/v0.792_natural_horizontal_knowledge_u0_source_health_formal_panel正式评估.md",
+        "studies/knowledge_natural_horizontal_u0_source_health_formal_panel_assessment_v1/assessment.json",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
+        "docs/迭代/v0.602_generic_subject_vm_intervention_debt_architecture_recovery_source-first审查.md",
+        "docs/迭代/v0.603_generic_subject_vm_unassisted_architecture_authority_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation/source/code review first.",
+        "Treat address-zero and nonzero-content-zero as two observations, not one mechanism diagnosis.",
+        "Audit generic address genesis and generic ThoughtToken formation owners separately.",
+        "Do not re-enable NGLK, operations prior, fixed scaffold, standing bootstrap or strategy surgery to make the assay positive.",
+        "Distinguish missing general capability from sparse natural search before mechanism admission.",
+        "Transport W5-W7 is not the primary blocker under current evidence; do not build a second Knowledge router.",
+        "No fresh panel, rate rescue, utility, semantics, fitness, Selection or V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "new_mechanism_admitted": false,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FRESH77100-SOURCE-HEALTH-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending independent read-only fresh77100 source-health assessment.",
+      "result_summary": "Pending zero-Simulation route/owner attribution after fresh77100 dual upstream zero.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
