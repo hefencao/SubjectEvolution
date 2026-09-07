@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.756 已完成 zero-Simulation information-value/source-authority review，并正式**阻断当前profile上的fresh panel**。原因不是v0.755 development的0 address本身，而是发现 Knowledge-ON address profile 没有把已接受机制组合起来：F1 standing bootstrap仍是 **86D + epistemic disabled + legacy-flat**；v0.755 immediate ecological runtime虽已111D，却仍是 **legacy-flat + presence=0**。与此同时，operation-factorized input binding 已FULL接受，generic rate authority已冻结为 standing/ecological owner `0.75/0.01`、presence/address `0.65/0.65`，v0.567 fresh source-health为13/32，v0.626又FULL接受111D epistemic descriptor。下一 P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_ADDRESS_PROFILE_COMPOSITION`，只做nonfresh机械组合；不得提mutation率、预植positive receiver或消费fresh。
+v0.757 已以 **26/26 mechanical contracts PASS** 关闭 Knowledge-ON address-profile composition debt：Knowledge-OFF F1 exact不变，v0.755 packet/Information physics exact不变；standing/ecological 均机械组合为 **111D + `schema-factorized-operations-v1` + presence/address `0.65/0.65` + owner `0.75/0.01`**，later readback继续disabled。复用v0.563历史nonfresh 4096-identity grid时，standing有280个child最终带epistemic address（presence128/token152），ecological有3个（presence2/token1）；39个ecological owner hit全部是standing子集且0 topology mismatch。上述计数仅证明mechanical reachability，不是natural prevalence。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_PREREGISTRATION`，先0-Simulation冻结fresh身份、分层denominator/censoring与no-rescue合同，fresh执行仍未授权。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.756 以17/17 source facts、15/15 contracts把v0.755的0 address重新定位为**activation/profile composition debt**，不是network/mutation negative。fresh horizontal science保持BLOCK；下一单元只把accepted111D descriptor + operations schema +既有generic rates正确组合到Knowledge-ON standing/ecological profile。
+- `[MAIN-EXP]`：v0.757 已把accepted111D descriptor、operations binding与既有generic rates正确组合到Knowledge-ON standing/ecological profile，且不改shared runtime/F1 defaults。当前进入fresh natural horizontal panel的source-first preregistration review；mechanical fixed-grid counts禁止解释为population prevalence。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

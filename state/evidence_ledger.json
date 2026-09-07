@@ -25689,6 +25689,52 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING"
       ],
       "claim_boundary": "Zero-Simulation source/profile review only. It identifies a Knowledge-ON activation-composition mismatch and blocks fresh science. It does not establish natural epistemic-address prevalence, network failure, mutation-rate insufficiency, utility/fitness benefit, Selection/V7 or any shared runtime intervention."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-EPISTEMIC-ADDRESS-PROFILE-COMPOSITION-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_ADDRESS_PROFILE_COMPOSITION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "ACCEPTED_111D_OPERATION_FACTORIZED_KNOWLEDGE_ON_ADDRESS_PROFILE_MECHANICALLY_COMPOSED",
+      "source_doc": "docs/迭代/v0.757_epistemic_address_profile_composition机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "d59c0af94346631b2d544b932dd8c79a2031015c30a3436e5e3c06ebd3ce953f",
+        "mechanical_contract_passed": 26,
+        "mechanical_contract_total": 26,
+        "standing_identity_count": 4096,
+        "standing_owner_hits": 3059,
+        "standing_any_epistemic_address": 280,
+        "standing_presence_address": 128,
+        "standing_token_address": 152,
+        "ecological_identity_count": 4096,
+        "ecological_owner_hits": 39,
+        "ecological_any_epistemic_address": 3,
+        "ecological_presence_address": 2,
+        "ecological_token_address": 1,
+        "owner_subset_violations": 0,
+        "topology_identity_mismatches": 0,
+        "knowledge_off_f1_exact": true,
+        "packet_information_physics_exact_v0755": true,
+        "standing_operations_profile": true,
+        "ecological_operations_profile": true,
+        "fresh_scientific_runs": 0,
+        "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_PREREGISTRATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.757_epistemic_address_profile_composition机械预检.md",
+        "studies/knowledge_epistemic_address_profile_composition_preflight_v1/README.md",
+        "studies/knowledge_epistemic_address_profile_composition_preflight_v1/preflight.py",
+        "studies/knowledge_epistemic_address_profile_composition_preflight_v1/preflight.json",
+        "studies/knowledge_epistemic_address_profile_composition_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-FLOW-INFORMATION-VALUE-ADDRESS-PROFILE",
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING"
+      ],
+      "claim_boundary": "Nonfresh mechanical composition evidence only. Fixed historical identity counts prove accepted standing/ecological111D operations profiles can reach epistemic addresses; they are not natural population prevalence. Fresh execution, utility, later readback, mutation-rate changes, Selection and V7 remain unauthorized."
     }
   ]
 }

@@ -1,0 +1,121 @@
+{
+  "canonical_sha256": "d59c0af94346631b2d544b932dd8c79a2031015c30a3436e5e3c06ebd3ce953f",
+  "classification": "ACCEPTED_111D_OPERATION_FACTORIZED_KNOWLEDGE_ON_ADDRESS_PROFILE_MECHANICALLY_COMPOSED_FRESH_PREREGISTRATION_REVIEW_NEXT",
+  "ecological_diff_from_v0755_immediate": {
+    "topology_evolution.node_input_address_mutation_schema": [
+      "legacy-flat-v1",
+      "schema-factorized-operations-v1"
+    ],
+    "topology_evolution.node_input_presence_probability": [
+      0.0,
+      0.65
+    ]
+  },
+  "ecological_profile": {
+    "address_probability": 0.65,
+    "address_schema": "schema-factorized-operations-v1",
+    "aggregate": {
+      "node_input_address_mutations": 1,
+      "node_input_address_suppressed_by_presence": 19,
+      "node_input_address_unbound_noops": 0,
+      "node_input_mutations": 34,
+      "node_input_presence_mutations": 33,
+      "owner_hits": 39
+    },
+    "disable_probability": 0.0,
+    "epistemic_ingress_enabled": true,
+    "identity_count": 4096,
+    "input_width": 111,
+    "owner_probability": 0.01,
+    "presence_probability": 0.65,
+    "profile": "ecological",
+    "reuses_v0563_fixed_nonfresh_identity_grid": true,
+    "subjects_with_any_epistemic_address": 3,
+    "subjects_with_presence_address": 2,
+    "subjects_with_token_address": 1
+  },
+  "fresh_scientific_runs": 0,
+  "mechanical_contract_passed": 26,
+  "mechanical_contract_total": 26,
+  "mechanical_contracts": {
+    "ecological_candidate_only_changes_two_address_profile_fields": true,
+    "ecological_fixed_grid_reaches_epistemic_root": true,
+    "ecological_operations_schema": true,
+    "ecological_owner001": true,
+    "ecological_owner_hits_subset_of_standing": true,
+    "ecological_presence_address065": true,
+    "ecological_presence_and_token_both_reachable": true,
+    "ecological_width111": true,
+    "fixed_grid_is_nonfresh_historical_v0563_grid": true,
+    "fresh_scientific_runs_zero": true,
+    "knowledge_off_f1_config_exact_unchanged": true,
+    "knowledge_on_information_physics_exact_v0755": true,
+    "knowledge_on_packet_config_exact_v0755": true,
+    "later_readback_disabled": true,
+    "operations_disable_q_zero": true,
+    "shared_owner_hits_have_exact_topology_identity": true,
+    "shared_runtime_change_false": true,
+    "simulation_world_steps_zero": true,
+    "standing_candidate_only_adds_epistemic_ingress_and_two_address_profile_fields": true,
+    "standing_fixed_grid_reaches_epistemic_root": true,
+    "standing_operations_schema": true,
+    "standing_owner075": true,
+    "standing_presence_address065": true,
+    "standing_presence_and_token_both_reachable": true,
+    "standing_width111": true,
+    "utility_selection_v7_unread": true
+  },
+  "new_mechanism_admitted": false,
+  "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_PREREGISTRATION",
+  "schema": "se-knowledge-epistemic-address-profile-composition-preflight-v1",
+  "selection_v7_authorized": false,
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "standing_diff_from_current_f1": {
+    "activation.epistemic_ingress.enabled": [
+      false,
+      true
+    ],
+    "activation.epistemic_ingress.schema": [
+      "disabled",
+      "received-thought-token-epistemic-ingress-v1"
+    ],
+    "topology_evolution.node_input_address_mutation_schema": [
+      "legacy-flat-v1",
+      "schema-factorized-operations-v1"
+    ],
+    "topology_evolution.node_input_presence_probability": [
+      0.0,
+      0.65
+    ]
+  },
+  "standing_profile": {
+    "address_probability": 0.65,
+    "address_schema": "schema-factorized-operations-v1",
+    "aggregate": {
+      "node_input_address_mutations": 355,
+      "node_input_address_suppressed_by_presence": 1265,
+      "node_input_address_unbound_noops": 354,
+      "node_input_mutations": 2321,
+      "node_input_presence_mutations": 1966,
+      "owner_hits": 3059
+    },
+    "disable_probability": 0.0,
+    "epistemic_ingress_enabled": true,
+    "identity_count": 4096,
+    "input_width": 111,
+    "owner_probability": 0.75,
+    "presence_probability": 0.65,
+    "profile": "standing",
+    "reuses_v0563_fixed_nonfresh_identity_grid": true,
+    "subjects_with_any_epistemic_address": 280,
+    "subjects_with_presence_address": 128,
+    "subjects_with_token_address": 152
+  },
+  "subset_identity": {
+    "ecological_owner_hits": 39,
+    "owner_subset_violations": 0,
+    "topology_identity_mismatches": 0
+  }
+}

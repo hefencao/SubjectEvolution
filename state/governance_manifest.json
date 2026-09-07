@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_INFORMATION_VALUE",
-    "status": "COMPLETE_FRESH_BLOCKED_ADDRESS_PROFILE_COMPOSITION_PREFLIGHT_NEXT",
-    "purpose": "Determine whether fresh same-generation horizontal Knowledge qualification is identifiable under the current accepted address-supply authority.",
-    "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_ADDRESS_PROFILE_COMPOSITION"
+    "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_ADDRESS_PROFILE_COMPOSITION",
+    "status": "COMPLETE_ACCEPTED_111D_OPERATIONS_PROFILE_COMPOSED_FRESH_PREREGISTRATION_REVIEW_NEXT",
+    "purpose": "Mechanically close the Knowledge-ON epistemic address-profile composition debt before any fresh natural horizontal qualification.",
+    "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_PREREGISTRATION"
   },
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_INFORMATION_VALUE",
+  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_ADDRESS_PROFILE_COMPOSITION",
   "next_experiment_ids": [
-    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_ADDRESS_PROFILE_COMPOSITION"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_PREREGISTRATION"
   ],
-  "active_iteration_source": "docs/迭代/v0.756_natural_immediate_horizontal_flow_information_value_and_address_profile_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.757_epistemic_address_profile_composition机械预检.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-FLOW-INFORMATION-VALUE-ADDRESS-PROFILE"
+    "DEC-SUBJECT-KNOWLEDGE-EPISTEMIC-ADDRESS-PROFILE-COMPOSITION-PREFLIGHT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -122,7 +122,6 @@
     "minimum_han_characters": 80
   },
   "recent_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-CAUSAL-PANEL-INFORMATION-VALUE",
     "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-ENERGY-CONVERSION-CAP-DOWNSTREAM-OUTFLOW-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-INFORMATION-VALUE",
     "DEC-SUBJECT-KNOWLEDGE-FIRST-NEWBORN-PACKET-SENDER-COST-MEDIATION-PREFLIGHT",
@@ -145,7 +144,8 @@
     "DEC-SUBJECT-FIRST-NEWBORN-CHANNEL0-ROUTE-HARD-STOP",
     "DEC-SUBJECT-KNOWLEDGE-UNIFIED-REENTRY-SAME-GENERATION-IMMEDIATE-FLOW",
     "DEC-SUBJECT-KNOWLEDGE-NATURAL-IMMEDIATE-HORIZONTAL-FLOW-OBSERVER-PREFLIGHT",
-    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-FLOW-INFORMATION-VALUE-ADDRESS-PROFILE"
+    "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-FLOW-INFORMATION-VALUE-ADDRESS-PROFILE",
+    "DEC-SUBJECT-KNOWLEDGE-EPISTEMIC-ADDRESS-PROFILE-COMPOSITION-PREFLIGHT"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -569,14 +569,14 @@
       "REVIEW_GENERIC_FIRST_NEWBORN_CHANNEL0_OBSERVER_MIXED_OWNER_ROUTE_HARD_STOP",
       "REVIEW_UNIFIED_SUBJECT_GRAPH_KNOWLEDGE_REENTRY_AFTER_GENERIC_LIFECYCLE_SPLIT",
       "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_OBSERVER",
-      "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_INFORMATION_VALUE"
+      "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_INFORMATION_VALUE",
+      "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_ADDRESS_PROFILE_COMPOSITION"
     ],
     "context_docs": [
+      "docs/迭代/v0.757_epistemic_address_profile_composition机械预检.md",
+      "studies/knowledge_epistemic_address_profile_composition_preflight_v1/preflight.json",
       "docs/迭代/v0.756_natural_immediate_horizontal_flow_information_value_and_address_profile_source-first审查.md",
-      "studies/knowledge_natural_immediate_horizontal_flow_information_value_review_v1/review.json",
-      "docs/迭代/v0.755_natural_immediate_horizontal_epistemic_flow_observer机械预检.md",
-      "docs/迭代/v0.562_generic_subject_vm_input_binding_operation_rate_authority_source-first审查.md",
-      "docs/迭代/v0.626_post_86d_epistemic_heritable_input_addressability工程实现.md"
+      "docs/迭代/v0.755_natural_immediate_horizontal_epistemic_flow_observer机械预检.md"
     ],
     "paused_nodes": [
       {

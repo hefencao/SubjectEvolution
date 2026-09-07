@@ -8252,6 +8252,20 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING"
       ],
       "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_ADDRESS_PROFILE_COMPOSITION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-EPISTEMIC-ADDRESS-PROFILE-COMPOSITION-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_ADDRESS_PROFILE_COMPOSITION",
+      "status": "ACCEPT_PROFILE_COMPOSITION_REVIEW_FRESH_PREREGISTRATION_NEXT",
+      "source_doc": "docs/迭代/v0.757_epistemic_address_profile_composition机械预检.md",
+      "decision": "Accept the nonfresh Knowledge-ON address-profile composition preflight. Reuse the FULL-accepted111D epistemic descriptor, schema-factorized-operations-v1, existing standing/ecological owner0.75/0.01 and presence/address0.65/0.65 rates. Knowledge-OFF F1 and v0.755 packet/information physics remain exact; fixed-grid standing/ecological reachability is nonzero with exact shared-owner proposal identity. Proceed only to a zero-Simulation fresh preregistration review; do not infer natural prevalence or change rates.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-EPISTEMIC-ADDRESS-PROFILE-COMPOSITION-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-FLOW-INFORMATION-VALUE-ADDRESS-PROFILE",
+        "EVID-SUBJECT-NN-INPUT-BINDING-OPERATION-ECOLOGICAL-SOURCE-HEALTH-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING"
+      ],
+      "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_PREREGISTRATION"
     }
   ]
 }
