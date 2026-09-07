@@ -14,7 +14,7 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.818 ordinary-context replay已闭合：固定 nonfresh `7970001×256` recorder对 production checkpoint **exact neutral**，保存66条stable-entity sequence / 13679 row-contexts 的actual base16+entity30 values。对v0.815预先冻结的5条ordinary cross-node paths做全330 pair-sequences四臂replay；其中266个sequence source实际非零，**266/266有target input effect，266/266都有 exact input-via-edge difference-of-differences mediation**，source-zero64无假阳性。由此 current-U0 ordinary input magnitude/sign/concurrency/time compatibility也不再是hard gap，但它仍是detached structure×context composition，不是natural cohistory或Selection。下一 P0：`REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY_RESULT_SOURCE_FIRST`，先判断是否还有值得做的底层probe，再决定graph-internal cohistory、natural coexistence或更高层Learning/Knowledge路线。
+v0.819 source review已闭合：v0.818的266/266 actual ordinary-context input effect + exact edge mediation使generic post-86D cognition作为Knowledge前置诊断达到当前信息饱和；继续natural cohistory会重新混入identity/birth-order/capacity等已知混淆。主线返回horizontal Knowledge。下一 P0：`DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_QUALIFICATION`，正式化B在E学X→A仅经真实packet后立即用X、C在F学Y→同一A立即用Y、随后G只允许一次atomic `(target_X, action_Y)`产生进度，X-only/Y-only/sequential单独使用均exact zero progress；不新增X/Y专用learner/router/reward，不启NGLK/GenomeOrganization/factorized prior。
 
 ## 4. 类型化任务进度树
 - `[MAIN-EXP]`：v0.818 已资格化5条ordinary U0 cross paths在actual ordinary context sequence下266/266 source-positive exact input-via-edge mediation；下一步先做source-first路线收口，不直接开natural panel。

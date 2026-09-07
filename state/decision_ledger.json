@@ -8993,6 +8993,20 @@
         "EVID-SUBJECT-NN-POST86D-U0-FUNCTIONAL-REPLAY-RESULT-REVIEW"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-REENTRY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY_RESULT_SOURCE_FIRST",
+      "status": "RETURN_TO_COMPOSITIONAL_HORIZONTAL_KNOWLEDGE_DESIGN",
+      "source_doc": "docs/迭代/v0.819_post86d_u0_ordinary_context_result_knowledge_reentry_source-first审查.md",
+      "decision": "Stop the generic cognition prerequisite branch as the next route. v0.818 closes the currently decision-relevant U0 structural/activation/ordinary-context hard gaps, while further natural cohistory would mainly reintroduce known opportunity confounds. Design a controlled B learns X in E -> A immediate reuse, C learns Y in F -> same A immediate reuse, then G atomic target-X × action-Y composition qualification. Existing lifetime Learning, physical transport and epistemic ingress must be reused; no task-specific mechanism or assisted search rescue is admitted.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-REENTRY-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-U0-ORDINARY-CONTEXT-CROSS-NODE-REPLAY-PREFLIGHT",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
+      ],
+      "next_p0": "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_QUALIFICATION"
     }
   ]
 }

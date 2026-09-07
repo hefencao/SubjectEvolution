@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY_RESULT_SOURCE_FIRST"
+    "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_QUALIFICATION"
   ],
   "experiments": [
     {
@@ -50633,16 +50633,17 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY_RESULT_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_ORDINARY_CONTEXT_REPLAY_RESULT_SOURCE_REVIEW",
+      "status": "COMPLETE_GENERIC_COGNITION_PREREQUISITE_SATURATED_KNOWLEDGE_DESIGN_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Interpret v0.818 ordinary-context four-arm mediation and decide whether any further low-level cognition assay has higher information value than returning to natural cohistory, graph-internal history, or higher-level Learning/Knowledge qualification.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY",
-      "source_doc": "docs/迭代/v0.818_post86d_u0_ordinary_context_cross_node_replay机械预检.md",
+      "source_doc": "docs/迭代/v0.819_post86d_u0_ordinary_context_result_knowledge_reentry_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.819_post86d_u0_ordinary_context_result_knowledge_reentry_source-first审查.md",
+        "studies/knowledge_compositional_transfer_reentry_review_v1/review.json",
         "docs/迭代/v0.818_post86d_u0_ordinary_context_cross_node_replay机械预检.md",
-        "studies/cognition_subject_vm_post86d_u0_ordinary_context_cross_node_replay_v1/preflight.json",
-        "docs/迭代/v0.817_post86d_u0_all_endpoint_functional_replay_result_source-first审查.md"
+        "docs/迭代/v0.795_u0_internal_drive_information_value_and_route_source-first重审.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -50653,17 +50654,59 @@
         "Compare remaining graph-internal cohistory, natural coexistence, and higher-level capability value before another low-level probe."
       ],
       "protocol": {
+        "review_canonical_sha256": "ae09ed17355da0bf01ecf424a5f11321ea07c30987a5eb85d6b3016b3e3cfaca",
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "selected_route": "COMPOSITIONAL_HORIZONTAL_KNOWLEDGE_QUALIFICATION_DESIGN"
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-U0-ORDINARY-CONTEXT-CROSS-NODE-REPLAY-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-REENTRY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "v0.819 stops the generic cognition prerequisite branch after v0.818 actual ordinary-context mediation: 266/266 source-positive pair-sequences show target input effect and exact input-via-edge mediation. Existing ordinary lifetime Learning, role-neutral transport and robust received-token causal penetration are sufficient to return to Knowledge capability design. Next formalizes B/E/X, C/F/Y and same-A G/XY with atomic target×action progress and exact single-component-zero controls; no new mechanism.",
+      "next_experiment_ids": [
+        "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_QUALIFICATION"
+      ]
+    },
+    {
+      "id": "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_QUALIFICATION",
+      "type": "DESIGN",
+      "status": "PENDING_COMPOSITIONAL_KNOWLEDGE_TRANSFER_QUALIFICATION_DESIGN",
+      "evidence_class": "DESIGN",
+      "new_mechanism": false,
+      "purpose": "Design a controlled capability qualification where B learns X in E and transfers it to A for immediate E use, C learns Y in F and transfers it to the same A for immediate F use, then A must solve G via an atomic target-X × action-Y joint transition with exact zero progress under either component alone.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.819_post86d_u0_ordinary_context_result_knowledge_reentry_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.819_post86d_u0_ordinary_context_result_knowledge_reentry_source-first审查.md",
+        "studies/knowledge_compositional_transfer_reentry_review_v1/review.json",
+        "docs/迭代/v0.304_general_lifetime_Learning资格结果.md",
+        "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md",
+        "docs/KNOWLEDGE_ARCHITECTURE.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No X/Y-specific learner/router/decoder/value/selector.",
+        "Use existing lifetime Learning and real physical epistemic packets only.",
+        "A immediate-use evidence must precede A own task feedback write.",
+        "Evaluation branches must not contaminate the main A state used for G.",
+        "G progress must be atomic joint target×action; X-only and Y-only exact zero progress.",
+        "No NGLK/GenomeOrganization/factorized prior rescue and no fresh execution during design."
+      ],
+      "protocol": {
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-POST86D-U0-ORDINARY-CONTEXT-CROSS-NODE-REPLAY-PREFLIGHT",
-        "EVID-SUBJECT-NN-POST86D-U0-FUNCTIONAL-REPLAY-RESULT-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-REENTRY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first closeout/information-value review after actual ordinary-context input-via-edge mediation is mechanically positive on all source-positive pair-sequences.",
+      "result_summary": "Pending source/code grounded compositional Knowledge qualification design.",
       "next_experiment_ids": []
     }
   ]
