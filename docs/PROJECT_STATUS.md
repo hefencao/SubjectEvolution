@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.814 fixed U0 multi-owner grid已闭合：**1024×64=65536 births、p=.01**，前16 generations exact replay v0.799，same-identity repeat exact。641 owner hits带来136条≥2-hit lineage；首次得到**8条 distinct-host input→edge→trace path**，8/8都恰在lineage第2次owner hit形成，transition=`8 new / 224 retained / 0 lost`。final ordinary Action/query bootstrap=25，其中**1条 ordinary entity-input→Action cross-node witness**；query cross-node仍0。**21/21 facts、25/25 contracts，Simulation=0。** 这关闭“U0独立birth mutation机械上不能跨代组合不同host”的hard-gap，但actual drive/solving/Selection/Knowledge utility均未资格化。下一 P0：`REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID_RESULT_SOURCE_FIRST`。
+v0.815 source review已闭合：exact v0.814 8条cross-node endpoint分为**5 ordinary / 3 graph-internal**，target family=`Action2/entity4/item1/query1`，delay=`0×1 / 1×7`。ordinary source只涉及ports12/22/29/38，冻结nonfresh自然support分别**13613/10099/1992/4356**；production contribution trace已有per-edge transmission，shared runtime无observer缺口。历史8-tick replay pattern可复用但assisted config不可继承。**18/18 facts、26/26 contracts，Simulation=0。** 下一 P0：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_CROSS_NODE_FUNCTIONAL_REPLAY`，必须all1024、current U0、fresh-zero、full24D、replay-only exact edge cut。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.814 unchanged-p=.01 U0已形成8条跨node input→edge→trace并保留1条ordinary→Action cross-node witness；下一步只做result source-review，决定actual-drive/cohistory信息价值。
+- `[MAIN-EXP]`：v0.815 已准入 all1024 current-U0 edge-cut functional replay；不扩grid、不筛8个positive、不进入Selection。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

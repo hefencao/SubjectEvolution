@@ -28304,6 +28304,52 @@
         "EVID-SUBJECT-NN-POST86D-MUTATION-IDENTITY-CAPACITY-OPPORTUNITY-IDENTIFIABILITY-REVIEW"
       ],
       "claim_boundary": "Zero-world U0 mechanical accumulation evidence only. Supports cross-birth formation of distinct-host input->edge->trace and one ordinary entity-input->Action structural bootstrap at unchanged p=.01. Does not qualify actual drive, candidate emission, query utility, Learning, Knowledge utility, fitness, Selection or a new mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-RESULT-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "ALL1024_CURRENT_U0_EDGE_CUT_REPLAY_ADMITTED_NEXT",
+      "source_doc": "docs/迭代/v0.815_post86d_low_rate_multi_owner_accumulation_result_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "6c882eb6e5509b3933cba2379425d422a1d2c2a3ad7ad384787fa42fdd08507e",
+        "all_endpoints": 1024,
+        "cross_endpoints": 8,
+        "source_classes": {
+          "ordinary": 5,
+          "graph_internal": 3
+        },
+        "target_families": {
+          "action": 2,
+          "entity": 4,
+          "item": 1,
+          "query": 1
+        },
+        "delay_counts": {
+          "0": 1,
+          "1": 7
+        },
+        "ordinary_source_ports": {
+          "12": 13613,
+          "22": 10099,
+          "29": 1992,
+          "38": 4356
+        },
+        "production_per_edge_contribution_trace": true,
+        "historical_delay01_replay_pattern_qualified": true,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_CROSS_NODE_FUNCTIONAL_REPLAY"
+      },
+      "artifacts": [
+        "docs/迭代/v0.815_post86d_low_rate_multi_owner_accumulation_result_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_low_rate_multi_owner_result_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-GRID-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation source review. Admits an unconditional all1024 current-U0 functional replay preflight. Does not infer joint natural drive, utility, fitness, Selection, or authorize assisted profile reuse."
     }
   ]
 }

@@ -1,0 +1,334 @@
+{
+  "canonical_sha256": "6c882eb6e5509b3933cba2379425d422a1d2c2a3ad7ad384787fa42fdd08507e",
+  "classification": "U0_MULTI_OWNER_CROSS_NODE_STRUCTURAL_ACCUMULATION_POSITIVE_ORDINARY_SOURCE_EXPOSURE_POSITIVE_ALL_ENDPOINT_EDGE_CUT_FUNCTIONAL_REPLAY_NEXT",
+  "decision": {
+    "all_endpoints": 1024,
+    "cross_pair_edge_cut": "cut all parallel expressed edges for the exact distinct-host source-target pair in replay only",
+    "current_u0_config_required": true,
+    "input_treatment": "endpoint-active-input-port tick0 binary impulse versus zero control",
+    "knowledge_utility_qualified": false,
+    "new_mechanism_admitted": false,
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_CROSS_NODE_FUNCTIONAL_REPLAY",
+    "replay_ticks": 8,
+    "selection_qualified": false,
+    "shared_runtime_change": false,
+    "trace_surface": "full24D"
+  },
+  "endpoint_catalog": {
+    "all_endpoint_count": 1024,
+    "cross_endpoint_count": 8,
+    "cross_endpoints": [
+      {
+        "lineage": 148,
+        "owner_hits": 4,
+        "pairs": [
+          {
+            "delay": 1,
+            "edge_indices": [
+              14
+            ],
+            "input_name": "entity-reference-3-retained-reference",
+            "input_port": 38,
+            "ordinary_source": true,
+            "parallel_edge_count": 1,
+            "source_class": "ordinary-entity",
+            "source_node": 15,
+            "source_period": 1,
+            "source_phase": 2,
+            "target_node": 4,
+            "target_period": 1,
+            "target_phase": 0,
+            "trace_family": "item",
+            "trace_port": 6
+          }
+        ]
+      },
+      {
+        "lineage": 248,
+        "owner_hits": 2,
+        "pairs": [
+          {
+            "delay": 1,
+            "edge_indices": [
+              5
+            ],
+            "input_name": "objective-item-1-world-feedback-age-fraction",
+            "input_port": 71,
+            "ordinary_source": false,
+            "parallel_edge_count": 1,
+            "source_class": "graph-item",
+            "source_node": 5,
+            "source_period": 1,
+            "source_phase": 3,
+            "target_node": 11,
+            "target_period": 1,
+            "target_phase": 2,
+            "trace_family": "action",
+            "trace_port": 8
+          }
+        ]
+      },
+      {
+        "lineage": 498,
+        "owner_hits": 2,
+        "pairs": [
+          {
+            "delay": 1,
+            "edge_indices": [
+              10
+            ],
+            "input_name": "entity-reference-1-present",
+            "input_port": 22,
+            "ordinary_source": true,
+            "parallel_edge_count": 1,
+            "source_class": "ordinary-entity",
+            "source_node": 10,
+            "source_period": 1,
+            "source_phase": 3,
+            "target_node": 0,
+            "target_period": 1,
+            "target_phase": 3,
+            "trace_family": "entity",
+            "trace_port": 0
+          }
+        ]
+      },
+      {
+        "lineage": 602,
+        "owner_hits": 2,
+        "pairs": [
+          {
+            "delay": 0,
+            "edge_indices": [
+              9
+            ],
+            "input_name": "retained-policy-state-0",
+            "input_port": 12,
+            "ordinary_source": true,
+            "parallel_edge_count": 1,
+            "source_class": "ordinary-base",
+            "source_node": 1,
+            "source_period": 1,
+            "source_phase": 1,
+            "target_node": 12,
+            "target_period": 1,
+            "target_phase": 3,
+            "trace_family": "entity",
+            "trace_port": 1
+          }
+        ]
+      },
+      {
+        "lineage": 615,
+        "owner_hits": 5,
+        "pairs": [
+          {
+            "delay": 1,
+            "edge_indices": [
+              8,
+              10
+            ],
+            "input_name": "entity-reference-3-retained-reference",
+            "input_port": 38,
+            "ordinary_source": true,
+            "parallel_edge_count": 2,
+            "source_class": "ordinary-entity",
+            "source_node": 13,
+            "source_period": 1,
+            "source_phase": 2,
+            "target_node": 1,
+            "target_period": 1,
+            "target_phase": 3,
+            "trace_family": "entity",
+            "trace_port": 4
+          }
+        ]
+      },
+      {
+        "lineage": 683,
+        "owner_hits": 2,
+        "pairs": [
+          {
+            "delay": 1,
+            "edge_indices": [
+              3
+            ],
+            "input_name": "relation-reference-0-target-slot-1",
+            "input_port": 54,
+            "ordinary_source": false,
+            "parallel_edge_count": 1,
+            "source_class": "graph-relation",
+            "source_node": 1,
+            "source_period": 1,
+            "source_phase": 1,
+            "target_node": 2,
+            "target_period": 1,
+            "target_phase": 2,
+            "trace_family": "entity",
+            "trace_port": 1
+          }
+        ]
+      },
+      {
+        "lineage": 816,
+        "owner_hits": 2,
+        "pairs": [
+          {
+            "delay": 1,
+            "edge_indices": [
+              9
+            ],
+            "input_name": "objective-item-2-world-feedback-present",
+            "input_port": 76,
+            "ordinary_source": false,
+            "parallel_edge_count": 1,
+            "source_class": "graph-item",
+            "source_node": 10,
+            "source_period": 1,
+            "source_phase": 3,
+            "target_node": 4,
+            "target_period": 1,
+            "target_phase": 2,
+            "trace_family": "query",
+            "trace_port": 20
+          }
+        ]
+      },
+      {
+        "lineage": 970,
+        "owner_hits": 2,
+        "pairs": [
+          {
+            "delay": 1,
+            "edge_indices": [
+              13
+            ],
+            "input_name": "entity-reference-2-observed-current",
+            "input_port": 29,
+            "ordinary_source": true,
+            "parallel_edge_count": 1,
+            "source_class": "ordinary-entity",
+            "source_node": 11,
+            "source_period": 1,
+            "source_phase": 3,
+            "target_node": 8,
+            "target_period": 1,
+            "target_phase": 1,
+            "trace_family": "action",
+            "trace_port": 12
+          }
+        ]
+      }
+    ],
+    "cross_pair_count": 8,
+    "delay_counts": {
+      "0": 1,
+      "1": 7
+    },
+    "final_structure_sha256": "45ae21b9fdc9c1620071ab2976615b8a7dd788f082fb09e8276d148f98d27315",
+    "ordinary_input_port_endpoint_counts": {
+      "12": 1,
+      "22": 1,
+      "29": 1,
+      "38": 2
+    },
+    "owner_hits_sha256": "eee28828def58612b040b83d977df3c86df8a89cf1267641d5c51e138f50ea77",
+    "source_class_counts": {
+      "graph-item": 2,
+      "graph-relation": 1,
+      "ordinary-base": 1,
+      "ordinary-entity": 4
+    },
+    "target_family_counts": {
+      "action": 2,
+      "entity": 4,
+      "item": 1,
+      "query": 1
+    }
+  },
+  "fresh_scientific_runs": 0,
+  "options": {
+    "all1024_current_u0_endpoint_edge_cut_replay": {
+      "decision": "SELECT",
+      "reason": "preserves the unconditional endpoint set, reuses qualified snapshot/replay semantics, handles delay0/1, and can distinguish structural reachability from actual edge-mediated transfer without touching ecology or shared runtime"
+    },
+    "extend_zero_world_grid_beyond64": {
+      "decision": "REJECT_RESULT_RESCUE",
+      "reason": "the fixed64 window already closed the mechanical cross-birth composition question; extending after a positive would estimate a new prevalence rather than answer the current drive gap"
+    },
+    "inject_only_the8_positive_endpoints_into_world": {
+      "decision": "REJECT_AS_NATURAL_AUTHORITY",
+      "reason": "conditioning on the eight formed structures would convert de-novo prevalence into assisted standing replay; a positive endpoint may be a control but cannot be the primary sample"
+    },
+    "ordinary_context_cross_product_replay": {
+      "decision": "DEFER_AFTER_FUNCTIONAL_REPLAY",
+      "reason": "all four ordinary source ports already have independent natural nonzero support; first establish exact endpoint/path functional transfer and edge mediation with the cheaper controlled replay"
+    },
+    "repeat_or_extend_natural_128x256_panel": {
+      "decision": "REJECT_AS_NEXT",
+      "reason": "v0.812 already showed short-world transmission/Selection opportunity is birth-order/capacity confounded; repeating the same shallow lineage geometry does not identify cross-node execution"
+    }
+  },
+  "ordinary_source_natural_support": {
+    "12": 13613,
+    "22": 10099,
+    "29": 1992,
+    "38": 4356
+  },
+  "review_contract_passed": 26,
+  "review_contract_total": 26,
+  "review_contracts": {
+    "all1024_endpoints_next": true,
+    "current_u0_config_next_not_historical_assisted_cfg": true,
+    "edge_cut_is_replay_only_counterfactual": true,
+    "fixed8_ticks_from_max8_nodes_delay01_period1": true,
+    "fresh_zero_dynamic_restore_next": true,
+    "full24d_trace_next": true,
+    "historical_replay_pattern_reused_but_assisted_cfg_not_reused": true,
+    "knowledge_utility_hold": true,
+    "no_factorized_prior": true,
+    "no_genome_organization": true,
+    "no_grid_extension": true,
+    "no_new_mechanism": true,
+    "no_new_world": true,
+    "no_nglk": true,
+    "no_positive_endpoint_selection_for_next_primary": true,
+    "no_rate_change": true,
+    "no_shared_runtime_change": true,
+    "ordinary_and_graph_internal_sources_reported_separately": true,
+    "ordinary_context_exposure_not_called_joint_drive": true,
+    "parallel_edges_between_same_source_target_cut_together": true,
+    "preflight_before_any_ecology": true,
+    "selection_opportunity_parked": true,
+    "synthetic_impulse_is_functional_control_not_natural_prevalence": true,
+    "zero_edge_mediation_valid": true,
+    "zero_functional_transfer_valid": true,
+    "zero_simulation_source_review": true
+  },
+  "schema": "se-cognition-subject-vm-post86d-low-rate-multi-owner-result-review-v1",
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_fact_passed": 18,
+  "source_fact_total": 18,
+  "source_facts": {
+    "all_relevant_ordinary_ports_have_natural_nonzero_support": true,
+    "current_profile_is_u0_legacy_flat_unassisted": true,
+    "entity_first_activation_and_history_authorities_exact": true,
+    "historical_replay_handles_delay0_delay1": true,
+    "historical_snapshot_roundtrip_exact": true,
+    "port12_base_support_13613": true,
+    "port22_entity_support_10099": true,
+    "port29_entity_support_1992": true,
+    "port38_history_support_4356": true,
+    "production_contribution_trace_has_per_edge_transmission": true,
+    "v0814_all1024_final_endpoints": true,
+    "v0814_cross_endpoints8": true,
+    "v0814_cross_pairs8": true,
+    "v0814_delay_geometry_1zero_7one": true,
+    "v0814_exact": true,
+    "v0814_ordinary_cross_ports_exact": true,
+    "v0814_source_classes_5ordinary_3graph_internal": true,
+    "v0814_target_family_counts": true
+  }
+}

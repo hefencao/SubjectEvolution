@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "KNOWLEDGE_HOLD_POST86D_MULTI_OWNER_ACCUMULATION_RESULT_REVIEW_NEXT",
+      "status": "KNOWLEDGE_HOLD_POST86D_U0_ALL_ENDPOINT_FUNCTIONAL_REPLAY_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "Unassisted U0 at unchanged p=.01 now mechanically accumulates distinct-host input→edge→trace structure across births: fixed1024x64 produced8 cross-node paths, all first appearing on owner-hit2, plus one ordinary entity-input→Action cross-node bootstrap. This closes inability-to-compose-across-births as a hard mechanical gap, but actual drive, candidate/query use, Knowledge utility and Selection remain unqualified; source-first result review is next.",
+      "claim": "v0.814 mechanically closes cross-birth host composition as a hard U0 gap. v0.815 confirms5/8 cross-node endpoints use ordinary sources whose four coordinates all have independent natural nonzero support; per-edge production observability already exists. Next replay all1024 endpoints under current U0 with full24D and edge-cut counterfactual. Natural joint drive, Knowledge utility and Selection remain unqualified.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1692,7 +1692,8 @@
         "docs/迭代/v0.811_post86d_natural_cohistory_development_panel正式评估.md",
         "docs/迭代/v0.812_post86d_natural_cohistory_mutation_identity_birth_order_capacity_attribution_source-first审查.md",
         "docs/迭代/v0.813_post86d_mutation_identity_capacity_opportunity_identifiability_multi_owner_return_source-first审查.md",
-        "docs/迭代/v0.814_post86d_low_rate_multi_owner_accumulation_grid机械预检.md"
+        "docs/迭代/v0.814_post86d_low_rate_multi_owner_accumulation_grid机械预检.md",
+        "docs/迭代/v0.815_post86d_low_rate_multi_owner_accumulation_result_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1873,7 +1874,8 @@
         "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-ASSESSMENT",
         "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-RESULT-ATTRIBUTION",
         "EVID-SUBJECT-NN-POST86D-MUTATION-IDENTITY-CAPACITY-OPPORTUNITY-IDENTIFIABILITY-REVIEW",
-        "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-GRID-PREFLIGHT"
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-GRID-PREFLIGHT",
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-RESULT-REVIEW"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [

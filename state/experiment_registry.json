@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_CROSS_NODE_FUNCTIONAL_REPLAY"
   ],
   "experiments": [
     {
@@ -50424,17 +50424,17 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID_RESULT_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_MULTI_OWNER_ACCUMULATION_RESULT_REVIEW",
+      "status": "COMPLETE_ALL1024_U0_EDGE_CUT_FUNCTIONAL_REPLAY_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Interpret the fixed U0 multi-owner accumulation result and decide the lowest-debt next actual-drive/cohistory measurement without scaling or adding assistance.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID",
-      "source_doc": "docs/迭代/v0.814_post86d_low_rate_multi_owner_accumulation_grid机械预检.md",
+      "source_doc": "docs/迭代/v0.815_post86d_low_rate_multi_owner_accumulation_result_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.815_post86d_low_rate_multi_owner_accumulation_result_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_low_rate_multi_owner_result_review_v1/review.json",
         "docs/迭代/v0.814_post86d_low_rate_multi_owner_accumulation_grid机械预检.md",
-        "studies/cognition_subject_vm_post86d_low_rate_multi_owner_accumulation_grid_v1/preflight.json",
-        "docs/迭代/v0.813_post86d_mutation_identity_capacity_opportunity_identifiability_multi_owner_return_source-first审查.md",
-        "docs/迭代/v0.800_post86d_low_rate_grid_result_direct_motif_drive_boundary_source-first审查.md"
+        "docs/迭代/v0.571_generic_subject_vm_evolved_structure_functional_replay_recorder机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -50445,6 +50445,25 @@
         "Selection opportunity remains PARKED; Knowledge utility remains HOLD."
       ],
       "protocol": {
+        "review_canonical_sha256": "6c882eb6e5509b3933cba2379425d422a1d2c2a3ad7ad384787fa42fdd08507e",
+        "all_endpoints": 1024,
+        "cross_endpoints": 8,
+        "ordinary_source_cross_endpoints": 5,
+        "graph_internal_cross_endpoints": 3,
+        "delay0_pairs": 1,
+        "delay1_pairs": 7,
+        "ordinary_source_ports": [
+          12,
+          22,
+          29,
+          38
+        ],
+        "ordinary_source_nonzero_context_counts": {
+          "12": 13613,
+          "22": 10099,
+          "29": 1992,
+          "38": 4356
+        },
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
@@ -50452,10 +50471,50 @@
       "development_seeds": [],
       "evidence_ids": [
         "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-GRID-PREFLIGHT",
-        "EVID-SUBJECT-NN-POST86D-MUTATION-IDENTITY-CAPACITY-OPPORTUNITY-IDENTIFIABILITY-REVIEW"
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-RESULT-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first interpretation of fixed U0 cross-node accumulation result.",
+      "result_summary": "Source-first review confirms8 exact U0 cross-node endpoints split5 ordinary/3 graph-internal, with delays1x0+7x1. All four ordinary source ports have independent frozen nonfresh natural nonzero support. Production contribution trace already exposes per-edge source/target/delay/source-value/bounded-contribution; historical snapshot/replay mechanics cover delay0/1 but used an assisted profile. Next preflight must replay all1024 endpoints under current U0, full24D, fresh-zero, with replay-only exact source-target edge cuts; no positive prefilter or natural prevalence claim.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_CROSS_NODE_FUNCTIONAL_REPLAY"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_CROSS_NODE_FUNCTIONAL_REPLAY",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_ALL_ENDPOINT_U0_EDGE_CUT_FUNCTIONAL_REPLAY",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Qualify exact fixed1024 U0 endpoint snapshot/restore and 8-tick full24D input impulse replay with replay-only exact source-target edge cuts.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.815_post86d_low_rate_multi_owner_accumulation_result_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.815_post86d_low_rate_multi_owner_accumulation_result_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_low_rate_multi_owner_result_review_v1/review.json",
+        "docs/迭代/v0.814_post86d_low_rate_multi_owner_accumulation_grid机械预检.md",
+        "docs/迭代/v0.571_generic_subject_vm_evolved_structure_functional_replay_recorder机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Replay all1024 endpoints; no positive/mutation/cross-node prefilter.",
+        "Current U0 config only; do not reuse assisted F1/schema-factorized profile.",
+        "Fresh-zero dynamic/learned state and fixed8 ticks.",
+        "Full24D trace; exact source-target parallel edges cut together in replay only.",
+        "Zero transfer/mediation valid.",
+        "Simulation=0, fresh=0, no shared runtime change, Selection PARKED, Knowledge utility HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-RESULT-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-GRID-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending all1024 current-U0 endpoint functional replay preflight.",
       "next_experiment_ids": []
     }
   ]

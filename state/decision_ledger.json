@@ -8945,6 +8945,18 @@
         "EVID-SUBJECT-NN-POST86D-MUTATION-IDENTITY-CAPACITY-OPPORTUNITY-IDENTIFIABILITY-REVIEW"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-RESULT-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID_RESULT_SOURCE_FIRST",
+      "status": "SELECT_ALL1024_CURRENT_U0_EDGE_CUT_FUNCTIONAL_REPLAY",
+      "source_doc": "docs/迭代/v0.815_post86d_low_rate_multi_owner_accumulation_result_source-first审查.md",
+      "decision": "Do not extend the64-generation grid, rerun shallow natural ecology, or inject only the8 positive endpoints as natural authority. Replay all1024 fixed U0 endpoints from fresh-zero dynamic state for8 ticks under current legacy-flat unassisted config; use full24D trace and replay-only cuts of all parallel edges for each exact distinct-host source-target pair. Ordinary source exposure is already independently positive; graph-internal sources remain separate.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-RESULT-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-GRID-PREFLIGHT"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_CROSS_NODE_FUNCTIONAL_REPLAY"
     }
   ]
 }
