@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.786 U0 source-health zero-world pipeline已闭合：new study-local observer用显式111D ABI names而非旧`width-25`，production birth/pending-token/packet-freeze/delivery/admission/activation seams均存在；controlled aligned fixture W8/W9/W10=1/1/1，disjoint=0/0/0，且observer structural arrays read-only。两个validate-only ProcessPool worker atomic closeout，**Simulation=0 / world-step=0**。**16/16 facts、17/17 contracts。** 下一 P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_DEVELOPMENT_WORLD_OBSERVER`，只允许固定非fresh U0 world验证时序/parity，natural counts仍不得当prevalence。
+v0.787 fixed nonfresh U0 development world observer已闭合：seed7870001、256 ticks 的baseline/observed pair trusted full-checkpoint state SHA exact相同，observer对生产语义不可见；44 accepted births下记录W1=315、W2=151、W3 token-address=0、W4 nonzero pending token=0、W5 packet freeze=3、W6 delivery=1、W7 ingress=1、W8-W10=0，join miss=0。这些counts只属apparatus context；W5>0不代表nonzero content，W3=0也不能当prevalence。**16/16 facts、17/17 contracts、3/3 focused。** 下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_INFORMATION_VALUE`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.786 U0 zero-world pipeline complete：W0→W10显式ABI observer与validate-only atomic worker已机械资格化；下一节点只做固定非fresh U0 development world时序/parity，不把counts当prevalence。
+- `[MAIN-EXP]`：v0.787 fixed nonfresh U0 development observer complete：baseline/observed full-checkpoint exact parity；自然走通birth/graph/trace/packet/delivery/admission，但W3/W4/W8-W10为0只算apparatus context。下一节点审fresh formal信息价值，不扩窗救positive。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

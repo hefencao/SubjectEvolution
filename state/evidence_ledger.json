@@ -27260,6 +27260,71 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-SOURCE-HEALTH-INFORMATION-VALUE"
       ],
       "claim_boundary": "Mechanical zero-world pipeline authority only. Controlled positive/disjoint records validate W0-W10 typing and process isolation; they are not natural supply. No development-world prevalence, fresh budget, mechanism, utility, semantics, fitness, Selection or V7 is qualified."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-DEVELOPMENT-WORLD-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_DEVELOPMENT_WORLD_OBSERVER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "U0_DEVELOPMENT_WORLD_OBSERVER_CHECKPOINT_EXACT_PARITY",
+      "source_doc": "docs/迭代/v0.787_natural_horizontal_knowledge_u0_source_health_development_world_observer机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 512,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "ab8db1055d6c3c5a243925f9ede1ffeda727614c17159764d0c29efc651666cf",
+        "preflight_file_sha256": "eac1dfd814915b222058ae455c22083532d61493ae65a8183edde84809c38c73",
+        "preflight_source_sha256": "b97711910b026f00228c8e9b7f74fd001c94c3cc1d913dc3e188cf798f8f2fc3",
+        "source_fact_passed": 16,
+        "source_fact_total": 16,
+        "preflight_contract_passed": 17,
+        "preflight_contract_total": 17,
+        "development_seed": 7870001,
+        "ticks": 256,
+        "checkpoint_exact_parity": true,
+        "checkpoint_state_sha256": "3a4b5e513c33186c1b298d65c3ff29cd4f997423ca34e0a1235ffb044640a71d",
+        "stage_counts": {
+          "W0": 44,
+          "W1": 315,
+          "W10": 0,
+          "W2": 151,
+          "W3": 0,
+          "W4": 0,
+          "W5": 3,
+          "W6": 1,
+          "W7": 1,
+          "W8": 0,
+          "W9": 0
+        },
+        "world_support": {
+          "W0": true,
+          "W1": true,
+          "W10": false,
+          "W2": true,
+          "W3": false,
+          "W4": false,
+          "W5": true,
+          "W6": true,
+          "W7": true,
+          "W8": false,
+          "W9": false
+        },
+        "join_misses": {
+          "delivery_without_freeze": 0,
+          "graph_without_source": 0,
+          "ingress_without_delivery": 0
+        },
+        "counts_are_prevalence": false,
+        "fresh_scientific_runs": 0,
+        "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_INFORMATION_VALUE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.787_natural_horizontal_knowledge_u0_source_health_development_world_observer机械预检.md",
+        "studies/knowledge_natural_horizontal_u0_source_health_development_world_observer_preflight_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-SOURCE-HEALTH-PIPELINE-PREFLIGHT"
+      ],
+      "claim_boundary": "Fixed nonfresh development apparatus evidence only. It proves observer production timing and full semantic-state invisibility; its W0-W10 counts do not estimate U0 prevalence. W3/W8-W10 zero cannot authorize search assistance, rate changes, mechanisms, utility, semantics, fitness, Selection or V7."
     }
   ]
 }
