@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "U0_FRESH77100_SOURCE_HEALTH_TARGET_FROZEN_RAW_NEXT",
+      "status": "U0_FRESH77100_RAW_COMPLETE_ASSESSMENT_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "The first-clean fresh77100 descriptive U0 source-health target is prospectively frozen at32x1000 with exact preflighted runner identity, single-use external root, no breadth gate and same-packet content sidecars. No candidate world has executed yet; natural prevalence remains unqualified until raw execution and independent assessment.",
+      "claim": "Fresh77100 U0 source-health raw is complete and immutable after the sole frozen32x1000 execution:32/32 final,32000 world steps,0 partial and15/15 integrity facts. Scientific W0-W10 prevalence/source-health remains unqualified until independent assessment; no raw-stage aggregation or result-driven rescue has occurred.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1668,7 +1668,8 @@
         "docs/迭代/v0.787_natural_horizontal_knowledge_u0_source_health_development_world_observer机械预检.md",
         "docs/迭代/v0.788_natural_horizontal_knowledge_u0_source_health_formal_information_value_source-first审查.md",
         "docs/迭代/v0.789_natural_horizontal_knowledge_u0_source_health_formal_panel_pipeline机械预检.md",
-        "docs/迭代/v0.790_natural_horizontal_knowledge_u0_source_health_formal_panel预注册.md"
+        "docs/迭代/v0.790_natural_horizontal_knowledge_u0_source_health_formal_panel预注册.md",
+        "docs/迭代/v0.791_natural_horizontal_knowledge_u0_source_health_formal_panel_raw执行收口.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1989,7 +1990,8 @@
         "v0.787 fixed development seed7870001 is not prevalence authority. W3=0 and W8-W10=0 cannot trigger NGLK/operations prior/rate rescue; W5=3 with W4=0 demonstrates packet freeze does not imply nonzero token content.",
         "v0.788 selects only a prospective descriptive formal shape. It does not assume frozen422 birth mass transfers to current U0 and does not use desired W3/W8-W10 positives to choose budget; fresh target/execution remain blocked until runner preflight.",
         "v0.789 development workers are apparatus evidence only; their downstream zeros are not U0 prevalence. Formal freshness/target/outcome remain absent and NGLK/operations prior/rate rescue stay excluded.",
-        "fresh77100 target freeze is not a result. Candidate outcomes are zero at v0.790; only one post-canonical raw invocation is authorized and no result-driven rescue or post-hoc gate may be added."
+        "fresh77100 target freeze is not a result. Candidate outcomes are zero at v0.790; only one post-canonical raw invocation is authorized and no result-driven rescue or post-hoc gate may be added.",
+        "v0.791 raw closeout is integrity authority only: scientific_distribution_aggregated=false. Fresh77100 is permanently consumed; only read-only independent assessment may interpret W0-W10 and W5F/W5Q/W6Q/W7Q."
       ]
     },
     {

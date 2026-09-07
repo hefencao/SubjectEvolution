@@ -1,0 +1,259 @@
+{
+  "V7_authorized": false,
+  "canonical_sha256": "9da10e3494499cc2784b6ba98cebdf6e1e4f4b88d52decc58bcc99c96c8ef937",
+  "classification": "FRESH77100_RAW_COMPLETE32_OF32_IMMUTABLE_ASSESSMENT_SEPARATE_NEXT",
+  "closeout_contract_passed": 12,
+  "closeout_contract_total": 12,
+  "closeout_contracts": {
+    "assessment_next_only": true,
+    "fresh77100_no_rerun": true,
+    "no_rate_or_config_change": true,
+    "no_run_until_positive": true,
+    "no_runner_invocation": true,
+    "no_scientific_classification": true,
+    "no_seed_replacement": true,
+    "no_simulation": true,
+    "no_stage_distribution_aggregation": true,
+    "no_window_extension": true,
+    "raw_closeout_readonly": true,
+    "utility_semantics_fitness_selection_v7_hold": true
+  },
+  "execution": {
+    "automatic_resume_rerun_overwrite": false,
+    "canonical_sha256": "cdc3d03ec6c24d87ed486ad515959710870342d4cc44d7424c3b51a0641d1f78",
+    "completed_source_count": 32,
+    "expected_source_count": 32,
+    "partial_source_count": 0,
+    "requested_max_workers": 16,
+    "resolved_max_workers": 16,
+    "schema": "se-u0-natural-horizontal-source-health-execution-v1",
+    "scientific_assessment_performed": false,
+    "target_sha256": "358d71bc3b64f59df67e9a431aa34aa1f09b865f442d030af5f00bb5cb6c964b",
+    "world_steps_observed": 32000
+  },
+  "execution_file_sha256": "12393634a434d138b6914a5a2bda762da309eb847eead21b08c71c1a6f6773e5",
+  "formal_runner_invocations": 0,
+  "fresh77100_permanently_consumed": true,
+  "next_component": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL",
+  "raw_tree_manifest_sha256": "b8ff803ffe44a86b5465379e61176680efab1b6e778aaad6a93df12179f98e78",
+  "schema": "se-fresh77100-u0-natural-horizontal-source-health-raw-closeout-v1",
+  "scientific_assessment_performed": false,
+  "scientific_distribution_aggregated": false,
+  "seed_raw_manifest": [
+    {
+      "file_sha256": "5f693c73f3ad9b6f52766f36c23d1cdc23267afc81e101dbc3fad0f1a706f5ae",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100101/seed_raw.json",
+      "record_sha256": "cc308c7b803e3f1de062692515bd7d905871a21b77d858551eb04b92c8c89d13",
+      "seed": 77100101
+    },
+    {
+      "file_sha256": "8ac51d63acc93b5d17af7b3b795aaecc21e22c413b4f7678ef759d424b279178",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100102/seed_raw.json",
+      "record_sha256": "0e66b221ee8c8ce0211efc89edfc1f5a206c893cc27016001e408c73f7f2ea8e",
+      "seed": 77100102
+    },
+    {
+      "file_sha256": "b83516cc6fc9872451720b9accaeeb5c33c35dc5ea4cb4f2143357ddd5d5043a",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100103/seed_raw.json",
+      "record_sha256": "4ee9312af5057e10b20b2d29f67465d2c2a7a20451bf6e67f712e412bc567f0f",
+      "seed": 77100103
+    },
+    {
+      "file_sha256": "6d313858247edc27dbb2d40a268c6191d40224ea93bdb182a18badc0fdf615ae",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100104/seed_raw.json",
+      "record_sha256": "bbff457c1f0e6ae0b5468c9f41d368882b82d1ba5c164ee196015fa46a0c9fb7",
+      "seed": 77100104
+    },
+    {
+      "file_sha256": "649ff9d738f8a73f1cb9ebe1c712043578da37dbbe9fa290e8de7902121d3f25",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100105/seed_raw.json",
+      "record_sha256": "966fbfa65a62029e26b1437a4027fb2dcd48fb0baa8a463545264f3d7f20d2b3",
+      "seed": 77100105
+    },
+    {
+      "file_sha256": "f77af52174c3e7ddea602938970b47b7803f2add3f3fc832940f7e3538f82853",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100106/seed_raw.json",
+      "record_sha256": "ad79da6a5e301adaa3ae689bdc404944314bc539bf18decc0217509e6636a62c",
+      "seed": 77100106
+    },
+    {
+      "file_sha256": "209ca9cb1ec87569fcceef95071022b3750bc3294073b44ea1fbd9aa3982f747",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100107/seed_raw.json",
+      "record_sha256": "35a905bd4201cbcd22e81984e572d44ead3437a75cfcc1db787be39ee8d54beb",
+      "seed": 77100107
+    },
+    {
+      "file_sha256": "c83d9d8f70cfea86104283fc09e443d5c0705846ea4277a24c7127abfff98cad",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100108/seed_raw.json",
+      "record_sha256": "b16376668e3e540cce6099bbef130b840fc97233369047878ad6f3211f74a15b",
+      "seed": 77100108
+    },
+    {
+      "file_sha256": "ce97ba0d760e5a5c84bee21e9eac992e133c6f004436195e1c36f9669df7d258",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100109/seed_raw.json",
+      "record_sha256": "938ad521f14a37d1e8cb36a08e506b286d3c208ab6f06b544d82a59ef3fb2590",
+      "seed": 77100109
+    },
+    {
+      "file_sha256": "d95ead27d1bfa8478f4474fdde4754bb616247d2dd85c0bcced1061826dc88c3",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100110/seed_raw.json",
+      "record_sha256": "f75cabb933111ef7202b576024c462b8003f6fb14b6feb4aaae584a533442f2c",
+      "seed": 77100110
+    },
+    {
+      "file_sha256": "c7f66b3ed5deffc587ba9201e00865a0ce79e9608c902ca1907b109e6fd6f06d",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100111/seed_raw.json",
+      "record_sha256": "f1e3d8146862ce790a70aad3028026c3ffe81b18917c1a48b42d70c99ad76f0e",
+      "seed": 77100111
+    },
+    {
+      "file_sha256": "889bf7e5a6318a54869be9d555025f8d029837e590f414af417b432c30684602",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100112/seed_raw.json",
+      "record_sha256": "fe16237288c2ffd12b03eb01becfd62d07cd899f813c3b49cd8bf3381b636347",
+      "seed": 77100112
+    },
+    {
+      "file_sha256": "d883844163b737f9f8b9bdf5ddd613041a819e71c472166e933849cca2722a68",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100113/seed_raw.json",
+      "record_sha256": "8d10e5225bb4e69235f613ccddedf8563635a718893aa2d11e99d28e2659fad6",
+      "seed": 77100113
+    },
+    {
+      "file_sha256": "ed5f055018bd35ebae967709b10be6f1424029fe504a8d301a70db73a3f2ee53",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100114/seed_raw.json",
+      "record_sha256": "6992253102875e33bd356dac24b67859ea171de90c4c41ac6ac82164e6161a51",
+      "seed": 77100114
+    },
+    {
+      "file_sha256": "3e27b4fa1fb9ff5f924c5b3402c0951f87bfe5f1f00084764258faca4eb12b40",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100115/seed_raw.json",
+      "record_sha256": "21215332d43e75b8d8172a63363a578d1c2a6e84892a591184c5500a69ffb7fc",
+      "seed": 77100115
+    },
+    {
+      "file_sha256": "2da8d7f431eb48a97154437cab678872f282641fad005427294a6f1fab26aafe",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100116/seed_raw.json",
+      "record_sha256": "b9942ccda85d008dbe99eb17ff6aa02b86bfecf466bb9dab4e7a2c7c7d942a66",
+      "seed": 77100116
+    },
+    {
+      "file_sha256": "516ae72deb47baedbc7b33093cc505e379779fb35812cd77fe4b4a86ce451fab",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100117/seed_raw.json",
+      "record_sha256": "9319a2ce233e4f7b71ad7fe9c346de58d7ea87ce742e026029523488417226d6",
+      "seed": 77100117
+    },
+    {
+      "file_sha256": "e0b14b1d3895bdaca5b72e55569eb508478d579435fb571968e896c55daeb681",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100118/seed_raw.json",
+      "record_sha256": "80d8619fdcbab64d7ad9798903149bc3fce72f8b7e52d3bf9ec06aacdedc6c33",
+      "seed": 77100118
+    },
+    {
+      "file_sha256": "458b07b7c651f6da997d2f73b73bc9452cc695864bb2e7c8fdde6157bb269677",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100119/seed_raw.json",
+      "record_sha256": "3617a854dab80369f0ba068ee9fd2cca20ae3b5a92471a9addd9924f8b4e3837",
+      "seed": 77100119
+    },
+    {
+      "file_sha256": "7db36b5a1328a3d6d417bc70f31931edec79e6d6d86c47edb47caa552b5404c0",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100120/seed_raw.json",
+      "record_sha256": "ea115cb45d3a871186609b78888c15504716e7859f3f4a94fd73ee034f9efa95",
+      "seed": 77100120
+    },
+    {
+      "file_sha256": "0cc0316052ea68dac85ce229a0da1363824d67ba6fa0d3fd546056d34a173a06",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100121/seed_raw.json",
+      "record_sha256": "94fb0024b38cf3f5260737fb5d2c20e629bd6e84101553e653bd2155345152f3",
+      "seed": 77100121
+    },
+    {
+      "file_sha256": "864379238306745465824d29ac4c623bf64db9bc0f5663b3c4b4b4789dcb8a6c",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100122/seed_raw.json",
+      "record_sha256": "3400417872bcd5fbb604aed63854dd7075a652f37641575c349508bc19948c9b",
+      "seed": 77100122
+    },
+    {
+      "file_sha256": "3ba611f6486216274555ecdde1d2034c429bb8bf2b5b60096079b5b5d55956da",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100123/seed_raw.json",
+      "record_sha256": "758428daa7bd9dbc7d3622b5dae82d26d7fa9a807de20dfad10cb5fe08bed38b",
+      "seed": 77100123
+    },
+    {
+      "file_sha256": "4164f05bc729d8aa1ce142b49b3257a02fb83d772815beeca21d2b58d20ef38b",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100124/seed_raw.json",
+      "record_sha256": "cb59818c1475405cc229e26a07f488b98f2eda8512801988b184a47dc4711337",
+      "seed": 77100124
+    },
+    {
+      "file_sha256": "3c6f8342ed7ce22903ff68c807b5088ba0fa52aa3ce00610553862c96b1059e9",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100125/seed_raw.json",
+      "record_sha256": "8c844bc2e22cb8603686d8377ce57d02ab3ed2d1d68fc8802e0191c6f8f34225",
+      "seed": 77100125
+    },
+    {
+      "file_sha256": "ab9d64566680f2886d6d0704d7a520e37fff34b84e327b4a56a3d0162537dcf2",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100126/seed_raw.json",
+      "record_sha256": "09f54e70e5541f4311b93059bb04357de9248f54f761af5077a9b149433a6e61",
+      "seed": 77100126
+    },
+    {
+      "file_sha256": "9b5adb8b7ca22191b3ce2d1ecbab13993ccea6ed639072faee045bb2533f4247",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100127/seed_raw.json",
+      "record_sha256": "ac3a9f3176259610799fd073c22da9813d7f6d62d03793bbe5a67cf52d2df0cb",
+      "seed": 77100127
+    },
+    {
+      "file_sha256": "28fcd9e6ca7e2877143b9c3d3a920a26a43e96821a14fc73f5e5d47efe0e321e",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100128/seed_raw.json",
+      "record_sha256": "3ad1a9794118019767e0ce4647b1dbac4a6f40dd9e32c0d800d3fe999f60f199",
+      "seed": 77100128
+    },
+    {
+      "file_sha256": "75e6500d4567032b89c93419849bbf2129f681d4828adb7a936bc6b27694c30c",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100129/seed_raw.json",
+      "record_sha256": "6d811796ca26d4ab1ae40b001a9665aeeee14e4b33d5460e4a7b44b3ce8df0a3",
+      "seed": 77100129
+    },
+    {
+      "file_sha256": "b38e6b1e451cd378c84aa2bafef70a9b4858ce926f9c7d32dcb85d71aa74819d",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100130/seed_raw.json",
+      "record_sha256": "ccdb7bd5640fb6fa06b5940cf88f7554b0eb5a73b5ec90671b0240ebe071e490",
+      "seed": 77100130
+    },
+    {
+      "file_sha256": "016ace09ae5060e6c6d4363025c96491b88e1cbbbe7467507d1714ee9c03a187",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100131/seed_raw.json",
+      "record_sha256": "8bb9ce1b78eb591bc142c17f589f085f84b9452d5b98b8f20d99c6c7590c35cb",
+      "seed": 77100131
+    },
+    {
+      "file_sha256": "1fd3773097bbb0b316889c1ca841b6dccf059d6bc552d96b10c7d73c0efe8977",
+      "path": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/seed_77100132/seed_raw.json",
+      "record_sha256": "3784cb263c18eba5d59508f2da067342fc30da39b53dbe4e0658e5b2a36b91b3",
+      "seed": 77100132
+    }
+  ],
+  "selection_qualification": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_fact_passed": 15,
+  "source_fact_total": 15,
+  "source_facts": {
+    "all_final_dirs_present": true,
+    "all_seed_mechanical_contracts": true,
+    "assessment_separate": true,
+    "auto_rerun_false": true,
+    "completed32": true,
+    "execution_assessment_false": true,
+    "execution_canonical_valid": true,
+    "execution_target_exact": true,
+    "fresh77100_permanently_consumed": true,
+    "partial0": true,
+    "scientific_distribution_not_aggregated": true,
+    "seed_identity_exact": true,
+    "target_exact": true,
+    "workers16": true,
+    "world_steps32000": true
+  },
+  "target_sha256": "358d71bc3b64f59df67e9a431aa34aa1f09b865f442d030af5f00bb5cb6c964b"
+}

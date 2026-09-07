@@ -8666,6 +8666,17 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FRESH77100-PREREGISTRATION"
       ],
       "next_p0": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_RAW"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FRESH77100-RAW-CLOSEOUT",
+      "experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_RAW",
+      "status": "ACCEPT_IMMUTABLE_RAW_ASSESSMENT_NEXT_NO_RERUN",
+      "source_doc": "docs/迭代/v0.791_natural_horizontal_knowledge_u0_source_health_formal_panel_raw执行收口.md",
+      "decision": "Accept fresh77100 raw as mechanically complete and immutable after the sole frozen32x1000 invocation and15/15+12/12 read-only closeout. Permanently consume the family. Do not aggregate science in raw closeout; proceed only to independent read-only W0-W10/content-sidecar assessment with no gate/rescue/rerun.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FRESH77100-RAW-CLOSEOUT"
+      ],
+      "next_p0": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL"
     }
   ]
 }

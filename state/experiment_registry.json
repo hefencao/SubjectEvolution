@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL",
+  "active_experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_RAW"
+    "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL"
   ],
   "experiments": [
     {
@@ -48744,16 +48744,17 @@
     {
       "id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_RAW",
       "type": "RAW_EXECUTION",
-      "status": "PENDING_FRESH77100_SINGLE_USE_RAW_EXECUTION",
+      "status": "COMPLETE_FRESH77100_RAW32_OF32_IMMUTABLE_ASSESSMENT_NEXT",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Execute the frozen fresh7710032x1000 U0 source-health target exactly once and close out raw completeness/identity without scientific interpretation.",
       "parent_experiment_id": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL",
-      "source_doc": "docs/迭代/v0.790_natural_horizontal_knowledge_u0_source_health_formal_panel预注册.md",
+      "source_doc": "docs/迭代/v0.791_natural_horizontal_knowledge_u0_source_health_formal_panel_raw执行收口.md",
       "context_docs": [
-        "docs/迭代/v0.790_natural_horizontal_knowledge_u0_source_health_formal_panel预注册.md",
-        "studies/knowledge_natural_horizontal_u0_source_health_formal_panel_preregistration_v1/preregistration.json",
-        "studies/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/target.json"
+        "docs/迭代/v0.791_natural_horizontal_knowledge_u0_source_health_formal_panel_raw执行收口.md",
+        "studies/knowledge_natural_horizontal_u0_source_health_formal_panel_raw_closeout_v1/raw_closeout.json",
+        "studies/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/target.json",
+        "docs/迭代/v0.790_natural_horizontal_knowledge_u0_source_health_formal_panel预注册.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -48765,17 +48766,74 @@
         "No parameter/rate/NGLK/operations/readback/GenomeOrganization changes."
       ],
       "protocol": {
-        "formal_invocations": 0,
+        "formal_invocations": 1,
         "fresh_family": "77100xxx",
         "single_use": true,
         "max_workers": 16,
+        "target_sha256": "358d71bc3b64f59df67e9a431aa34aa1f09b865f442d030af5f00bb5cb6c964b",
+        "execution_canonical_sha256": "cdc3d03ec6c24d87ed486ad515959710870342d4cc44d7424c3b51a0641d1f78",
+        "completed_source_count": 32,
+        "world_steps_observed": 32000,
+        "partial_source_count": 0,
+        "raw_tree_manifest_sha256": "b8ff803ffe44a86b5465379e61176680efab1b6e778aaad6a93df12179f98e78",
+        "raw_closeout_canonical_sha256": "9da10e3494499cc2784b6ba98cebdf6e1e4f4b88d52decc58bcc99c96c8ef937",
+        "source_fact_passed": 15,
+        "source_fact_total": 15,
+        "closeout_contract_passed": 12,
+        "closeout_contract_total": 12,
+        "scientific_assessment_performed": false,
+        "scientific_distribution_aggregated": false,
+        "automatic_resume_rerun_overwrite": false,
+        "fresh77100_permanently_consumed": true,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FRESH77100-PREREGISTRATION"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FRESH77100-PREREGISTRATION",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FRESH77100-RAW-CLOSEOUT"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Frozen fresh77100 raw executed exactly once:32/32 final,32000/32000 world steps,16 workers,0 partial,exact target,automatic resume/rerun/overwrite false. Read-only closeout passes15/15 integrity facts and12/12 contracts with raw tree manifest b8ff803f...; no W-stage distribution was aggregated or classified. Fresh77100 is permanently consumed and assessment is separate next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL"
+      ]
+    },
+    {
+      "id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL",
+      "type": "FORMAL_ASSESSMENT",
+      "status": "PENDING_FRESH77100_READONLY_SOURCE_HEALTH_ASSESSMENT",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "new_mechanism": false,
+      "purpose": "Read immutable fresh77100 raw and assess the preregistered descriptive world-level W0-W10 source-health vector plus same-packet content sidecars without rerun or rescue.",
+      "parent_experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_RAW",
+      "source_doc": "docs/迭代/v0.791_natural_horizontal_knowledge_u0_source_health_formal_panel_raw执行收口.md",
+      "context_docs": [
+        "docs/迭代/v0.791_natural_horizontal_knowledge_u0_source_health_formal_panel_raw执行收口.md",
+        "studies/knowledge_natural_horizontal_u0_source_health_formal_panel_raw_closeout_v1/raw_closeout.json",
+        "docs/迭代/v0.788_natural_horizontal_knowledge_u0_source_health_formal_information_value_source-first审查.md",
+        "docs/迭代/v0.790_natural_horizontal_knowledge_u0_source_health_formal_panel预注册.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Read-only immutable fresh77100 raw only; Simulation and formal runner invocation=0.",
+        "Verify v0.791 raw-closeout canonical/tree manifest before aggregation.",
+        "Primary is complete-world W0-W10 support vector and counts; births/events remain correlated support only.",
+        "Report W5F/W5Q/W6Q/W7Q separately so packet existence cannot masquerade as nonzero content.",
+        "No post-hoc broad/pass gate, seed replacement, horizon extension, rate/config rescue or rerun.",
+        "Do not infer utility, semantics, fitness, mechanism necessity, Selection or V7 from source-health alone."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "formal_runner_invocations": 0,
+        "fresh77100_reruns": 0,
+        "raw_mutation": false,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FRESH77100-RAW-CLOSEOUT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending sole post-canonical fresh77100 raw invocation.",
+      "result_summary": "Pending independent read-only fresh77100 source-health assessment.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

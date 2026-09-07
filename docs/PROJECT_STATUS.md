@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.790 fresh77100 U0 source-health prereg已闭合：pre-design strict audit确认首个候选整族`77100101..77100132`在current HEAD、另一persistent worktree、external results、filename和Git-history exact-token均0 hit，随后立即停止family搜索。32×1000、24/64、exact U0、W0-W10 + W5F/W5Q/W6Q/W7Q、no broad gate/zero-valid、runner SHA与single-use result root均已冻结；target=`358d71bc…`。**16/16 facts、19/19 contracts、3/3 focused，Simulation=0。** 下一 P0：`EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_RAW`，只能post-canonical调用一次。
+v0.791 fresh77100 U0 source-health raw已闭合：冻结32×1000 target唯一一次执行完成，32/32 final、32,000 world steps、16 workers、0 partial、无resume/rerun/overwrite；read-only integrity **15/15 facts、12/12 contracts、3/3 focused**，raw tree=`b8ff803f…`。fresh77100永久consumed，raw节点未聚合任何W-stage科学分布。下一 P0：`ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.790 fresh77100 target frozen：首个候选family strict freshness全clean，32×1000 exact-U0 target/runner/root/zero-valid schema已冻结且candidate runs=0。下一节点仅允许single-use max-workers16 raw invocation。
+- `[MAIN-EXP]`：v0.791 fresh77100 raw complete：唯一一次32×1000执行已完整收口并永久consumed；raw integrity闭合但科学分布尚未聚合。下一节点仅允许immutable raw read-only assessment。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
