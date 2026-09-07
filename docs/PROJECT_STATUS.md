@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.789 U0 future formal runner preflight已闭合：2个固定nonfresh seeds×64 ticks以2 workers完整执行，2/2 final、0 partial、128/128 steps，W0-W10 + W5F/W5Q/W6Q/W7Q zero-valid raw schema和assessment separation闭合。preflight提前修掉两个fresh风险：**close/flush必须先于partial→final rename**；random tempfile绝对路径不得进入target canonical，改为冻结/验证stable result-root basename。**16/16 facts、17/17 contracts、3/3 focused。** 下一 P0：`PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL`，fresh仍未执行。
+v0.790 fresh77100 U0 source-health prereg已闭合：pre-design strict audit确认首个候选整族`77100101..77100132`在current HEAD、另一persistent worktree、external results、filename和Git-history exact-token均0 hit，随后立即停止family搜索。32×1000、24/64、exact U0、W0-W10 + W5F/W5Q/W6Q/W7Q、no broad gate/zero-valid、runner SHA与single-use result root均已冻结；target=`358d71bc…`。**16/16 facts、19/19 contracts、3/3 focused，Simulation=0。** 下一 P0：`EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_RAW`，只能post-canonical调用一次。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.789 future formal runner complete：2-worker atomic raw/zero-valid schema已机械资格化，close-before-rename与stable target-root identity已修正。下一节点prospective freshness audit +32×1000 target freeze；candidate尚未执行。
+- `[MAIN-EXP]`：v0.790 fresh77100 target frozen：首个候选family strict freshness全clean，32×1000 exact-U0 target/runner/root/zero-valid schema已冻结且candidate runs=0。下一节点仅允许single-use max-workers16 raw invocation。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

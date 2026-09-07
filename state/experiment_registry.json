@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_PIPELINE",
+  "active_experiment_id": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL",
   "next_experiment_ids": [
-    "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL"
+    "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_RAW"
   ],
   "experiments": [
     {
@@ -48683,16 +48683,17 @@
     {
       "id": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL",
       "type": "PREREGISTRATION",
-      "status": "PENDING_U0_SOURCE_HEALTH_FORMAL_PREREGISTRATION",
+      "status": "COMPLETE_FRESH77100_TARGET_FROZEN_RAW_EXECUTION_NEXT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Prospectively audit the first clean fresh identity family and freeze the single-use32x1000 U0 natural-horizontal Knowledge source-health target before any candidate world executes.",
       "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_PIPELINE",
-      "source_doc": "docs/迭代/v0.789_natural_horizontal_knowledge_u0_source_health_formal_panel_pipeline机械预检.md",
+      "source_doc": "docs/迭代/v0.790_natural_horizontal_knowledge_u0_source_health_formal_panel预注册.md",
       "context_docs": [
-        "docs/迭代/v0.789_natural_horizontal_knowledge_u0_source_health_formal_panel_pipeline机械预检.md",
-        "studies/knowledge_natural_horizontal_u0_source_health_formal_panel_pipeline_preflight_v1/preflight.json",
-        "docs/迭代/v0.788_natural_horizontal_knowledge_u0_source_health_formal_information_value_source-first审查.md"
+        "docs/迭代/v0.790_natural_horizontal_knowledge_u0_source_health_formal_panel预注册.md",
+        "studies/knowledge_natural_horizontal_u0_source_health_formal_panel_preregistration_v1/preregistration.json",
+        "studies/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/target.json",
+        "docs/迭代/v0.789_natural_horizontal_knowledge_u0_source_health_formal_panel_pipeline机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -48705,17 +48706,76 @@
         "Raw execution only after clean prereg canonical and only once; assessment remains separate."
       ],
       "protocol": {
+        "preregistration_canonical_sha256": "423d9aeab3632b36deb3f397b3cfa36768cabb5411ea5f74274eb15d721e1b22",
+        "preregistration_file_sha256": "9b8b74499fa276310d76b12c2f60ddf171de0d8b7dbfa32e14f73921486a019b",
+        "target_sha256": "358d71bc3b64f59df67e9a431aa34aa1f09b865f442d030af5f00bb5cb6c964b",
+        "target_file_sha256": "15fd1b62e42570ff497fa91753fa51453721cfd3211fffa2a6bd62560528c14c",
+        "runner_sha256": "fc8bfed27f8dc17aed1fe4a94fd26867100f7c4010b83868287422ea63584db3",
+        "fresh_family": "77100xxx",
+        "seed_range": [
+          77100101,
+          77100132
+        ],
+        "source_count": 32,
+        "ticks_per_source": 1000,
+        "initial_entities": 24,
+        "max_entities": 64,
+        "max_workers": 16,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1",
+        "result_root_absent_at_freeze": true,
+        "broad_gate": null,
+        "zero_positive_valid": true,
+        "candidate_outcome_reads": 0,
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
-        "fresh_identity_selected": false,
-        "formal_target_frozen": false,
+        "single_use_runner_invocations_authorized": 1
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FORMAL-PANEL-PIPELINE-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FRESH77100-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Prospective first-clean fresh77100 family77100101..77100132 is frozen for a single-use descriptive32x1000 U0 source-health panel after strict pre-design audit with zero current/other-worktree/external/history/filename exact-token hits. Target freezes exact U0, no broad gate, zero-positive-valid W0-W10 plus W5F/W5Q/W6Q/W7Q, runner SHA and absent single-use external result root. Preregistration executes0 candidate Simulations/outcome reads. Only one post-canonical raw run_panel invocation at max_workers16 is authorized; assessment remains separate.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_RAW"
+      ]
+    },
+    {
+      "id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_RAW",
+      "type": "RAW_EXECUTION",
+      "status": "PENDING_FRESH77100_SINGLE_USE_RAW_EXECUTION",
+      "evidence_class": "RAW_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Execute the frozen fresh7710032x1000 U0 source-health target exactly once and close out raw completeness/identity without scientific interpretation.",
+      "parent_experiment_id": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL",
+      "source_doc": "docs/迭代/v0.790_natural_horizontal_knowledge_u0_source_health_formal_panel预注册.md",
+      "context_docs": [
+        "docs/迭代/v0.790_natural_horizontal_knowledge_u0_source_health_formal_panel预注册.md",
+        "studies/knowledge_natural_horizontal_u0_source_health_formal_panel_preregistration_v1/preregistration.json",
+        "studies/knowledge_natural_horizontal_u0_source_health_formal_panel_v1/target.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Invoke the frozen run_panel exactly once after clean prereg canonical, max_workers16.",
+        "Before invocation verify target canonical/file SHA, frozen runner SHA and result root absent; this verification must not execute candidate Simulation.",
+        "From first formal root creation fresh77100 is permanently consumed; never rerun/resume/replace/extend regardless of result.",
+        "Raw closeout may verify32/32 completeness, target identities, world-step totals, atomic finals, join integrity and raw schemas only.",
+        "Do not aggregate/classify scientific W-stage support in raw closeout; assessment is separate.",
+        "No parameter/rate/NGLK/operations/readback/GenomeOrganization changes."
+      ],
+      "protocol": {
+        "formal_invocations": 0,
+        "fresh_family": "77100xxx",
+        "single_use": true,
+        "max_workers": 16,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FORMAL-PANEL-PIPELINE-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FRESH77100-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending prospective fresh identity audit and target freeze; no candidate outcome exists.",
+      "result_summary": "Pending sole post-canonical fresh77100 raw invocation.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

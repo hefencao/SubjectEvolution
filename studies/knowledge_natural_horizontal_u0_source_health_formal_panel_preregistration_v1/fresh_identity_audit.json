@@ -1,0 +1,23 @@
+{
+  "schema": "se-fresh77100-u0-natural-horizontal-source-health-identity-audit-v1",
+  "candidate_family": "77100xxx",
+  "seed_range": [77100101, 77100132],
+  "candidate_seed_count": 32,
+  "candidate_seed_width_digits": 8,
+  "pre_design_baseline_ref": "66039eb38d34f91a7e52cfd5f7e8dac4432da93d",
+  "current_canonical_worktree_exact_integer_token_hits": 0,
+  "other_persistent_worktree_exact_integer_token_hits": 0,
+  "other_persistent_worktrees_checked": ["/home/unkloser/projects/SubjectEvolution"],
+  "external_results_exact_integer_token_hits": 0,
+  "git_history_broader_prefix_change_commits_checked": 14,
+  "git_history_exact_integer_token_hits": 0,
+  "filename_exact_token_hits": 0,
+  "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_u0_source_health_formal_panel_v1",
+  "result_root_absent": true,
+  "candidate_seed_config_construction_valid": true,
+  "candidate_seed_config_endpoints_checked": [77100101, 77100132],
+  "simulation_runs_during_audit": 0,
+  "simulation_step_calls_during_audit": 0,
+  "audit_method": "Strict pre-design true digit-boundary audit completed before candidate values entered tracked repository content. The complete fixed range 77100101..77100132 was searched against current HEAD tracked content, the other persistent SubjectEvolution worktree, bounded external SubjectEvolution-results text/path surfaces and filenames. Git history used broader-prefix pickaxe 77100 then exact digit-boundary matching over patches. The future result root was absent. Endpoint U0 config construction was validated without constructing Simulation.",
+  "audit_note": "77100xxx was the first candidate family tested after permanently consumed77000xxx. The complete32-seed family was clean, so search stopped immediately. No per-seed collision skipping, later-family search, candidate outcome read, Simulation construction or world step occurred before selection."
+}
