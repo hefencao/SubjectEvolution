@@ -8744,6 +8744,17 @@
         "EVID-SUBJECT-NN-POST86D-FORMATION-DRIVE-RETENTION-OBSERVER-PREFLIGHT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_INFORMATION_VALUE_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-FDR-INFORMATION-VALUE-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_INFORMATION_VALUE_SOURCE_FIRST",
+      "status": "SELECT_FIXED_LOW_RATE_NEUTRAL_BIRTH_GRID_NO_ECOLOGY_OR_RATE_RESCUE",
+      "source_doc": "docs/迭代/v0.798_post86d_fdr_information_value_low_rate_neutral_birth_grid_source-first审查.md",
+      "decision": "Select a zero-world fixed1024×16 birth-only grid at unchanged production topology owner p=0.01, with p=0 exact-zero control and same-identity repeatability. Keep all births as unconditional denominator and report mutation-hit conditional supply only as decomposition. Do not reuse p=0.75 standing results as low-rate prevalence, do not start ecology, and do not enable NGLK/GenomeOrganization/factorized priors.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-FDR-INFORMATION-VALUE-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID"
     }
   ]
 }

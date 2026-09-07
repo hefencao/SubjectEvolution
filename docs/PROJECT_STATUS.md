@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.797 all-birth formation→drive→retention observer 已机械闭合：普通86D Knowledge-OFF U0下 baseline/observer full checkpoint **exact parity**，17/17 facts、16/16 contracts；零-world production fixture 可读 `input=2 → contribution=1 → node=1 → trace=0.75`。固定 nonfresh `7970001×256` 共42 accepted births，其中34后来尝试REPRODUCE、8成为accepted parent，但 topology accounting 为 **mutated_births=0/42**，所以formation/drive/trace的0/42是**downstream未暴露**，不是composition negative。下一 P0：`REVIEW_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_INFORMATION_VALUE_SOURCE_FIRST`，比较解析 opportunity、fixed nonfresh birth/grid supply 与 ordinary ecology panel 的信息价值；不调p=0.01、不启用NGLK/GenomeOrganization/prior、不跑fresh。
+v0.798 information-value review 已闭合：历史 v0.551 实际执行的是 p=0.75 standing grid，p=0.01 ecological profile明确未执行，因此不能替代 production low-rate supply。已选择 **1024 lineages × 16 generations = 16,384 births** 的 zero-world fixed neutral grid，保持 production topology owner `p=0.01`、NGLK/GenomeOrganization OFF，并附 p=0 exact-zero 与 same-identity repeatability；解析模型单独不足，ordinary ecology在 supply 未知前 defer。**10/10 facts、15/15 contracts、Simulation=0。** 下一 P0：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.797 F→D→R observer mechanically qualified；固定 nonfresh world 的42 births中0 topology mutation，因此 downstream formation未暴露。下一步只做 information-value review，决定最低成本 mutation-opportunity-conditioned measurement。
+- `[MAIN-EXP]`：v0.798 已选择 unchanged p=0.01 的 fixed1024×16 zero-world neutral birth grid；high-rate standing仅control，ecology defer。下一步机械预检 low-rate mutation-conditioned structural supply。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

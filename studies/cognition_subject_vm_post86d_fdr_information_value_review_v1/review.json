@@ -1,0 +1,110 @@
+{
+  "canonical_sha256": "25b2f0581c322eb9dc6084064c31f44d2df908d949cda696c013f1737abd87e3",
+  "classification": "FIXED_LOW_RATE_NEUTRAL_BIRTH_GRID_SELECTED_ANALYTIC_ONLY_INSUFFICIENT_ECOLOGY_PREMATURE_HIGH_RATE_STANDING_CONTROL_ONLY",
+  "decision": {
+    "ecological_panel_authorized": false,
+    "fresh_science_authorized": false,
+    "new_mechanism_admitted": false,
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID",
+    "selection_treatment_authorized": false
+  },
+  "fresh_scientific_runs": 0,
+  "options": {
+    "analytic_opportunity_only": {
+      "cost_rank": 1,
+      "decision": "INSUFFICIENT_ALONE",
+      "identifies_conditional_structural_formation": false,
+      "identifies_ecological_retention": false,
+      "identifies_outer_owner_opportunity": true,
+      "runtime_birth_mutator_executed": false,
+      "simulation_runs": 0,
+      "world_steps": 0
+    },
+    "fixed_low_rate_neutral_birth_grid": {
+      "all_births": 16384,
+      "cost_rank": 2,
+      "decision": "SELECT",
+      "expected_lineages_ge2_owner_hits_planning": 11.195281574418772,
+      "expected_owner_hits_planning": 163.84,
+      "fixed_generations": 16,
+      "fixed_lineages": 1024,
+      "identifies_conditional_structural_formation": true,
+      "identifies_ecological_retention": false,
+      "identifies_neutral_multigeneration_accumulation": true,
+      "identifies_outer_owner_opportunity": true,
+      "production_owner_probability": 0.01,
+      "runtime_birth_mutator_executed": true,
+      "same_identity_repeatability": true,
+      "simulation_runs": 0,
+      "world_steps": 0,
+      "zero_owner_control": true
+    },
+    "historical_high_rate_standing_grid": {
+      "cost_rank": 0,
+      "decision": "EXISTING_CONTROL_ONLY_NOT_REUSE_AS_LOW_RATE_AUTHORITY",
+      "identifies_generic_mutator_can_create_structure": true,
+      "identifies_production_low_rate_supply": false,
+      "owner_probability": 0.75,
+      "runtime_birth_mutator_executed": true,
+      "simulation_runs": 0,
+      "world_steps": 0
+    },
+    "ordinary_ecological_panel": {
+      "confounds_supply_drive_survival_selection_before_supply_is_known": true,
+      "cost_rank": 4,
+      "decision": "DEFER_UNTIL_GRID_SUPPLY_IS_KNOWN",
+      "identifies_conditional_structural_formation": true,
+      "identifies_ecological_retention": true,
+      "identifies_outer_owner_opportunity": true,
+      "runtime_birth_mutator_executed": true,
+      "simulation_runs": "MULTI_SOURCE",
+      "world_steps": "HIGH"
+    }
+  },
+  "review_contract_passed": 15,
+  "review_contract_total": 15,
+  "review_contracts": {
+    "all_birth_denominator_preserved": true,
+    "all_grid_identities_fixed_before_outcome": true,
+    "mutation_hit_conditioning_may_be_reported_but_not_replace_unconditional_denominator": true,
+    "no_factorized_prior": true,
+    "no_fresh_identity": true,
+    "no_genome_organization": true,
+    "no_high_rate_standing_prevalence_claim": true,
+    "no_nglk": true,
+    "no_selection_treatment": true,
+    "no_shared_runtime_change": true,
+    "no_utility_fitness_v7": true,
+    "production_p_0_01_unchanged": true,
+    "same_identity_repeatability_required": true,
+    "zero_owner_control_required": true,
+    "zero_simulation_review": true
+  },
+  "schema": "se-cognition-subject-vm-post86d-fdr-information-value-review-v1",
+  "selected_grid": {
+    "births": 16384,
+    "expected_lineages_ge2_owner_hits_planning": 11.195281574418772,
+    "expected_owner_hits_planning": 163.84,
+    "generations": 16,
+    "lineages": 1024,
+    "planning_values_are_not_outcomes_or_qualification_thresholds": true,
+    "production_owner_probability": 0.01
+  },
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_fact_passed": 10,
+  "source_fact_total": 10,
+  "source_facts": {
+    "historical_high_rate_not_natural_prevalence_authority": true,
+    "v0551_ecological_owner_0_01_not_executed": true,
+    "v0551_exact": true,
+    "v0551_standing_owner_was_0_75": true,
+    "v0797_all_birth_denominator": true,
+    "v0797_checkpoint_exact": true,
+    "v0797_downstream_not_exposed": true,
+    "v0797_exact": true,
+    "v0797_reproduction_opportunity_present": true,
+    "v0797_zero_topology_mutated_births": true
+  }
+}

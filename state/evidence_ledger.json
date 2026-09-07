@@ -27749,6 +27749,40 @@
         "EVID-SUBJECT-NN-POST86D-COMPOSITIONAL-DRIVE-EVOLVABILITY-BOUNDARY-REVIEW"
       ],
       "claim_boundary": "Development-only fixed-nonfresh apparatus evidence. The observer is checkpoint-exact and can read a positive production contribution seam, but seed7970001 had zero topology-mutated births, so 0/42 formation is not evidence against downstream graph composition, mutation mechanism, selection or Knowledge utility."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-FDR-INFORMATION-VALUE-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_INFORMATION_VALUE_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "LOW_RATE_NEUTRAL_BIRTH_GRID_SELECTED_ECOLOGY_DEFERRED",
+      "source_doc": "docs/迭代/v0.798_post86d_fdr_information_value_low_rate_neutral_birth_grid_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "25b2f0581c322eb9dc6084064c31f44d2df908d949cda696c013f1737abd87e3",
+        "review_file_sha256": "0f610e70948e9f823bff4d16a2b2a8929363781cb6a70176430f25caf4b0da40",
+        "v0797_zero_mutated_births": true,
+        "historical_v0551_standing_owner_probability": 0.75,
+        "historical_v0551_ecological_p001_executed": false,
+        "selected_lineages": 1024,
+        "selected_generations": 16,
+        "selected_births": 16384,
+        "production_owner_probability": 0.01,
+        "expected_owner_hits_planning": 163.84,
+        "expected_lineages_ge2_hits_planning": 11.195281574418772,
+        "planning_is_outcome_threshold": false,
+        "ecological_panel_authorized": false,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID"
+      },
+      "artifacts": [
+        "docs/迭代/v0.798_post86d_fdr_information_value_low_rate_neutral_birth_grid_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_fdr_information_value_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-FORMATION-DRIVE-RETENTION-OBSERVER-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation information-value/design evidence only. It selects a fixed low-rate mechanical supply measurement and does not qualify natural prevalence, ecology, fitness/Selection, Knowledge utility or any new mutation/organization mechanism."
     }
   ]
 }
