@@ -26090,6 +26090,54 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-ASSESSMENT"
       ],
       "claim_boundary": "Nonfresh mechanical apparatus evidence only. The two development effect-positive followups demonstrate identifiability and cannot be used as natural effect prevalence, presence-vs-token evidence, utility, fitness, Selection or V7 support. No fresh family is selected or executed."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-ESTIMAND-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_ESTIMAND",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "TOKEN_CONTENT_ONLY_NATURAL_CAUSAL_ESTIMAND_SELECTED_NONFRESH_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.765_natural_horizontal_token_content_effect_estimand线路重审.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "1991ab91461ec5eb2ffed094b78a84ac62b8ec7ef25bf0c25aef7d72c8abbaa2",
+        "source_fact_passed": 14,
+        "source_fact_total": 14,
+        "contract_passed": 25,
+        "contract_total": 25,
+        "selected_estimand": "NATURAL_TOKEN_CONTENT_ONLY_CAUSAL_PENETRATION",
+        "union_all_ingress_primary_deferred": true,
+        "packet_presence_port": 86,
+        "token_content_port_start": 87,
+        "token_content_port_stop_exclusive": 111,
+        "natural_union_l7_source_support": 30,
+        "natural_token_coexposure_source_support": 23,
+        "natural_token_coexposure_events": 37,
+        "controlled_token_support": 16,
+        "controlled_token_content_support": 16,
+        "action_primary_selected": false,
+        "utility_primary_selected": false,
+        "fresh_identity_selected": false,
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "consumed_760_reruns": 0,
+        "shared_runtime_change": false,
+        "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_REPLAY"
+      },
+      "artifacts": [
+        "docs/迭代/v0.765_natural_horizontal_token_content_effect_estimand线路重审.md",
+        "studies/knowledge_natural_horizontal_token_content_effect_review_v1/README.md",
+        "studies/knowledge_natural_horizontal_token_content_effect_review_v1/review.py",
+        "studies/knowledge_natural_horizontal_token_content_effect_review_v1/review.json",
+        "studies/knowledge_natural_horizontal_token_content_effect_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EFFECT-TRACE-REPLAY-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
+      ],
+      "claim_boundary": "Zero-Simulation estimand review only. It selects a presence-preserving natural token-content counterfactual and does not establish natural content effect, Action manifestation, utility, fitness, Selection or V7. No fresh family is selected or executed."
     }
   ]
 }

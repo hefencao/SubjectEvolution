@@ -8355,6 +8355,20 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EFFECT-QUALIFICATION-REVIEW"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_PANEL_PREREGISTRATION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-ESTIMAND-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_ESTIMAND",
+      "status": "DEFER_ALL_INGRESS_FRESH_PRIMARY_SELECT_NATURAL_TOKEN_CONTENT_ONLY_REPLAY_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.765_natural_horizontal_token_content_effect_estimand线路重审.md",
+      "decision": "Do not proceed directly from v0.764 to a fresh union-L7 ports86..110 all-ingress effect panel. That cut conflates packet-presence with24D sender content, while natural token-coordinate coexposure is already23/32 and controlled token content sensitivity is16/16. Select a natural token-address source and preserve port86 while cutting only ports87..110 in offline replay. Keep Action divergence as support and utility/fitness/Selection/V7 later. Validate this narrow replay extension nonfresh before any fresh preregistration.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-ESTIMAND-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EFFECT-TRACE-REPLAY-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
+      ],
+      "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_REPLAY"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_TRACE_REPLAY",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_ESTIMAND",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_PANEL_PREREGISTRATION"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_REPLAY"
   ],
   "experiments": [
     {
@@ -47045,7 +47045,7 @@
     {
       "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_PANEL_PREREGISTRATION",
       "type": "PREREGISTRATION_REVIEW",
-      "status": "PENDING_FRESH_EFFECT_PANEL_PREREGISTRATION_REVIEW",
+      "status": "DEFERRED_AFTER_TOKEN_CONTENT_ESTIMAND_REVIEW",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Freeze the source-first statistical and execution contract for a new fresh natural horizontal epistemic-effect panel after selective trace/pure replay is mechanically qualified.",
@@ -47078,7 +47078,101 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation fresh effect-panel preregistration review. No fresh effect family is selected or authorized yet.",
+      "result_summary": "Deferred before any fresh identity selection: v0.765 re-review found the union-L7 ports86..110 all-ingress cut conflates packet-presence with24D sender content. Retain this route only as a later support/control; natural token-content-only causality is the higher-information primary.",
+      "development_seeds": [],
+      "next_experiment_ids": []
+    },
+    {
+      "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_ESTIMAND",
+      "type": "SOURCE_REVIEW",
+      "status": "COMPLETE_TOKEN_CONTENT_ONLY_CAUSAL_ESTIMAND_NONFRESH_REPLAY_PREFLIGHT_NEXT",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Re-review the post-v0.764 experimental line and choose whether fresh work should measure all-ingress effect, natural sender ThoughtToken content effect, or downstream Action/utility.",
+      "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_TRACE_REPLAY",
+      "source_doc": "docs/迭代/v0.765_natural_horizontal_token_content_effect_estimand线路重审.md",
+      "context_docs": [
+        "docs/迭代/v0.765_natural_horizontal_token_content_effect_estimand线路重审.md",
+        "studies/knowledge_natural_horizontal_token_content_effect_review_v1/review.json",
+        "docs/迭代/v0.764_natural_horizontal_epistemic_effect_trace_replay机械预检.md",
+        "docs/迭代/v0.762_natural_horizontal_exposure_panel正式评估.md",
+        "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation/source-first review only; no fresh family selection or execution.",
+        "Do not promote an all-ingress ports86..110 cut to structured-content evidence because it also removes packet presence.",
+        "Preserve packet presence and all physical receipt/storage/cost state when defining the token-content counterfactual.",
+        "Natural source admission may use ingress plus token-coordinate address ports87..110, but never future effect, Action or fitness.",
+        "Do not condition source admission on the addressed token value being nonzero; report content activity separately.",
+        "Action divergence is support, not the next primary; utility/fitness/Selection/V7 remain out of scope.",
+        "Reuse v0.764 capture/replay apparatus; mechanically validate only the narrower offline token-content cut before any fresh preregistration."
+      ],
+      "protocol": {
+        "review_canonical_sha256": "1991ab91461ec5eb2ffed094b78a84ac62b8ec7ef25bf0c25aef7d72c8abbaa2",
+        "source_fact_passed": 14,
+        "source_fact_total": 14,
+        "contract_passed": 25,
+        "contract_total": 25,
+        "selected_estimand": "NATURAL_TOKEN_CONTENT_ONLY_CAUSAL_PENETRATION",
+        "natural_token_coexposure_source_support": 23,
+        "natural_token_coexposure_source_count": 32,
+        "controlled_token_content_support": 16,
+        "controlled_token_content_source_count": 16,
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "consumed_760_reruns": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EFFECT-TRACE-REPLAY-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-ESTIMAND-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Re-review defers the previously planned fresh union-L7/all-ingress primary because ports86..110 cut conflates packet-presence with24D sender content. Natural token-coordinate coexposure already occurs in23/32 fresh exposure sources and controlled token content sensitivity is16/16. Select a presence-preserving ports87..110 token-content-only causal estimand; keep Action as support and utility/fitness later. No fresh identity is selected.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_REPLAY"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_REPLAY",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_TOKEN_CONTENT_ONLY_REPLAY_EXTENSION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically validate the v0.764 offline replay with packet presence preserved and only token-coordinate ports87..110 cut, without rerunning fresh science or rebuilding the F1 capture apparatus.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_ESTIMAND",
+      "source_doc": "docs/迭代/v0.765_natural_horizontal_token_content_effect_estimand线路重审.md",
+      "context_docs": [
+        "docs/迭代/v0.765_natural_horizontal_token_content_effect_estimand线路重审.md",
+        "studies/knowledge_natural_horizontal_token_content_effect_review_v1/review.json",
+        "docs/迭代/v0.764_natural_horizontal_epistemic_effect_trace_replay机械预检.md",
+        "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Nonfresh/component mechanical validation only; do not select a fresh family.",
+        "Reuse the v0.764 deterministic replay algebra and preserve port86 in the token-content cut.",
+        "Demonstrate that token-only and all-ingress cuts are distinct counterfactuals on a real SubjectVM contribution record.",
+        "Require LIVE exact reconstruction before interpreting any cut.",
+        "No production/runtime writeback, shared runtime change, utility/fitness/Selection/V7 inference or consumed760 rerun."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "consumed_760_reruns": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-ESTIMAND-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EFFECT-TRACE-REPLAY-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending minimal nonfresh token-content replay extension. No fresh execution is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
