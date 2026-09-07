@@ -8587,6 +8587,18 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-UNASSISTED-BASELINE-AUTHORITY-NONREGRESSION"
       ],
       "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_CONFIG_COMPOSITION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-CONFIG-COMPOSITION-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_CONFIG_COMPOSITION",
+      "status": "ACCEPT_U0_MECHANICAL_REACHABILITY_SOURCE_HEALTH_INFORMATION_VALUE_NEXT",
+      "source_doc": "docs/迭代/v0.784_natural_horizontal_knowledge_u0_config_composition机械预检.md",
+      "decision": "Accept the minimum U0 Knowledge composition as mechanically viable without NGLK or schema-factorized operations. A fixed unfiltered4096 empty-parent birth grid produces nonzero generic graph/input/trace/output structure and7 active epistemic token-address children with NGLK accounting exactly zero. Treat the7/4096 count only as reachability, not natural prevalence; do not rescue sparsity with search priors. Review existing U0 natural-world authority and source-health information value before selecting any world scale or fresh identity.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-CONFIG-COMPOSITION-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-COMPOSITION-REVIEW"
+      ],
+      "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_INFORMATION_VALUE"
     }
   ]
 }

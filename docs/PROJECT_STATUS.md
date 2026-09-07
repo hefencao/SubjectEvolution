@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.783 U0 composition source/config review 已确认**无需新机制即可恢复 natural horizontal Knowledge baseline**：以最少研究线附加项的 `configs/mvp_small.json` 作为ordinary semantic shell，只替换 `subject_vm` 为empty-founder-capable generic topology（NGLK OFF、legacy-flat input-address、no operations prior/readback），并打开已接受的25D epistemic ingress；`knowledge`只启用accepted 64-byte epistemic packet。`run/world/environment/entities/information/policy/social/control/...` 全部exact unchanged，ordinary channel loss/noise/delay与policy mutation0.01/0.08保留；candidate `validate_config` PASS。**18/18 facts、16/16 contracts，Simulation=0。** population/horizon/fresh identity均未选择。下一 P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_CONFIG_COMPOSITION`，只做empty-founder/birth/ABI/packet mechanical preflight。
+v0.784 U0 mechanical preflight 已在 **0 world steps** 下闭合：固定全量4096 parent→child identity grid从true empty parents出发，不筛positive；generic birth后33有node、19有edge、20有active input、25有trace、19有output，并有 **7/4096** child在 `legacy-flat-v1`、presence=0、NGLK OFF、operations prior OFF条件下机械形成 active epistemic token address。NGLK accounting exact 0；current ABI显式解析为presence port86 + token ports87..110，24D packet/ingress与read-only structural observer controlled typing也闭合。**21/21 facts、17/17 contracts，Simulation=0。** 7/4096仅是reachability，不是natural prevalence。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_INFORMATION_VALUE`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.783 U0 Knowledge config composition已合法成立且无新mechanism gap；NGLK/operations prior/readback均OFF，ordinary world/physics/policy exact保留。下一节点做Zero-Simulation mechanical preflight，不选fresh规模。
+- `[MAIN-EXP]`：v0.784 U0 mechanical preflight complete：empty-founder generic birth在NGLK/operations prior均OFF时已机械产生非零epistemic-address reachability（7/4096，全量固定grid），但不把该比率当natural prevalence；下一节点审查U0 world source-health信息价值。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

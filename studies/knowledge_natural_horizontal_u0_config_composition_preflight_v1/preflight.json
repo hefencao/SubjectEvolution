@@ -1,0 +1,203 @@
+{
+  "V7_authorized": false,
+  "canonical_sha256": "5cf8e3583f4ce77f1491ec959738818806a8fd3f2d6e52e0e98423f626d5afcc",
+  "classification": "U0_CONFIG_EMPTY_FOUNDER_BIRTH_PACKET_OBSERVER_MECHANICS_QUALIFIED_UNASSISTED_EPISTEMIC_ADDRESS_SUPPLY_NONZERO_BUT_SPARSE_SOURCE_HEALTH_INFORMATION_VALUE_NEXT",
+  "controlled_packet_observer_typing": {
+    "coordinate": 5,
+    "decoded_coordinate_positive": true,
+    "decoded_other_coordinates_zero": true,
+    "fixture_kind": "CONTROLLED_TYPING_ONLY_NOT_NATURAL_SUPPLY",
+    "ingress_present_for_requested_rows": [
+      true,
+      false
+    ],
+    "ingress_value_shape": [
+      2,
+      24
+    ],
+    "observer_read_only": true,
+    "packet_wire_bytes": 64,
+    "payload_nonzero_mask": [
+      5
+    ],
+    "receiver_token_address_mask": [
+      5
+    ],
+    "sidecar_size": 1,
+    "simulation_steps": 0,
+    "structural_address_overlap_mask": [
+      5
+    ],
+    "structural_trace_mask": [
+      5
+    ]
+  },
+  "epistemic_abi": {
+    "input_width": 111,
+    "packet_present_port": 86,
+    "token_port_start": 87,
+    "token_port_stop_inclusive": 110,
+    "token_ports": [
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110
+    ]
+  },
+  "exact_unchanged_sections": {
+    "control": true,
+    "differentiation": true,
+    "entities": true,
+    "environment": true,
+    "functional_modules": true,
+    "information": true,
+    "physiology": true,
+    "policy": true,
+    "run": true,
+    "social": true,
+    "world": true
+  },
+  "fixed_birth_grid": {
+    "child_entity_range": [
+      784100001,
+      784104096
+    ],
+    "child_subject_range": [
+      1784100001,
+      1784104096
+    ],
+    "child_with_any_active_epistemic_token_address": 7,
+    "child_with_any_active_input": 20,
+    "child_with_any_active_output": 19,
+    "child_with_any_active_trace": 25,
+    "child_with_any_expressed_edge": 19,
+    "child_with_any_expressed_node": 33,
+    "grid_kind": "FIXED_ALL_IDENTITY_DEVELOPMENT_GRID_NOT_FRESH_SCIENCE",
+    "grid_size": 4096,
+    "nglk_accounting": {
+      "empty_expressed_births": 0,
+      "enabled_births": 0,
+      "linked_host_births": 0
+    },
+    "parent_entity_range": [
+      784000001,
+      784004096
+    ],
+    "parent_subject_range": [
+      1784000001,
+      1784004096
+    ],
+    "parent_with_any_expressed_node": 0,
+    "selection_or_positive_filter_used": false,
+    "simulation_steps": 0,
+    "topology_evolution_accounting": {
+      "birth_mutation_cost_units": 344,
+      "edge_expression_mutations": 36,
+      "edge_parameter_mutations": 17,
+      "edge_routing_mutations": 13,
+      "expressed_edge_ticks": 0,
+      "expressed_node_ticks": 0,
+      "inherited_births": 4096,
+      "maintenance_batches": 0,
+      "maintenance_cost_units": 0,
+      "maintenance_rows": 0,
+      "mutated_births": 50,
+      "neutralized_edges": 0,
+      "neutralized_excess_edges": 0,
+      "neutralized_excess_nodes": 0,
+      "neutralized_nodes": 0,
+      "node_bias_mutations": 0,
+      "node_expression_mutations": 33,
+      "node_input_address_mutations": 0,
+      "node_input_address_same_noops": 0,
+      "node_input_address_suppressed_by_presence": 0,
+      "node_input_address_unbound_noops": 0,
+      "node_input_mutations": 20,
+      "node_input_presence_mutations": 0,
+      "node_modulation_mutations": 16,
+      "node_operator_mutations": 21,
+      "node_output_mutations": 22,
+      "node_period_mutations": 0,
+      "node_phase_mutations": 23,
+      "node_retention_mutations": 0,
+      "node_trace_mutations": 26,
+      "physical_energy": 0.0
+    }
+  },
+  "fresh_identity_selected": false,
+  "fresh_scientific_runs": 0,
+  "new_mechanism_admitted": false,
+  "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_INFORMATION_VALUE",
+  "preflight_contract_passed": 17,
+  "preflight_contract_total": 17,
+  "preflight_contracts": {
+    "controlled_fixture_not_natural_supply": true,
+    "development_grid_not_fresh_science": true,
+    "explicit_epistemic_abi_names_not_width_minus25_authority": true,
+    "fixed_full_development_grid_no_positive_selection": true,
+    "natural_supply_not_classified_from_mechanical_grid": true,
+    "no_fixed_scaffold_or_standing_bootstrap": true,
+    "no_fresh_identity_selected": true,
+    "no_new_mechanism": true,
+    "no_nglk": true,
+    "no_readback": true,
+    "no_schema_factorized_operations": true,
+    "no_strategy_surgery": true,
+    "no_world_scientific_scale_selected": true,
+    "source_health_information_value_review_before_world": true,
+    "utility_semantics_fitness_selection_v7_hold": true,
+    "zero_simulation_preflight": true,
+    "zero_world_steps": true
+  },
+  "schema": "se-knowledge-natural-horizontal-u0-config-composition-preflight-v1",
+  "selection_qualification": false,
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_fact_passed": 21,
+  "source_fact_total": 21,
+  "source_facts": {
+    "candidate_nonknowledge_sections_exact": true,
+    "controlled_observer_read_only": true,
+    "controlled_structural_address_overlap_exact": true,
+    "empty_parent_grid_exact": true,
+    "epistemic_abi_width111": true,
+    "epistemic_presence_port86": true,
+    "epistemic_readback_off": true,
+    "epistemic_token_ports87_to110": true,
+    "generic_birth_produces_edges": true,
+    "generic_birth_produces_inputs": true,
+    "generic_birth_produces_nodes": true,
+    "generic_birth_produces_outputs": true,
+    "generic_birth_produces_trace": true,
+    "genome_organization_off": true,
+    "legacy_flat_input_address": true,
+    "nglk_never_used": true,
+    "nglk_off": true,
+    "packet_sidecar_and_ingress_typed": true,
+    "packet_wire_bytes64": true,
+    "trace_width24": true,
+    "unassisted_epistemic_token_address_supply_nonzero": true
+  },
+  "world_scientific_scale_selected": false
+}

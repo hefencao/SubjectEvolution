@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_COMPOSITION_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_CONFIG_COMPOSITION",
   "next_experiment_ids": [
-    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_CONFIG_COMPOSITION"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_INFORMATION_VALUE"
   ],
   "experiments": [
     {
@@ -48296,15 +48296,16 @@
     {
       "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_CONFIG_COMPOSITION",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_U0_KNOWLEDGE_CONFIG_COMPOSITION_PREFLIGHT",
+      "status": "COMPLETE_U0_MECHANICS_QUALIFIED_ADDRESS_REACHABILITY_NONZERO_SOURCE_HEALTH_INFO_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically verify the minimum U0 natural-horizontal Knowledge composition using current production config APIs, empty-founder SubjectVM/birth mechanics, exact111D epistemic ingress/24D trace, packet typing and observer read-only seams without world steps or fresh identity.",
       "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_COMPOSITION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.783_natural_horizontal_knowledge_u0_composition_source-first审查.md",
+      "source_doc": "docs/迭代/v0.784_natural_horizontal_knowledge_u0_config_composition机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.784_natural_horizontal_knowledge_u0_config_composition机械预检.md",
+        "studies/knowledge_natural_horizontal_u0_config_composition_preflight_v1/preflight.json",
         "docs/迭代/v0.783_natural_horizontal_knowledge_u0_composition_source-first审查.md",
-        "studies/knowledge_natural_horizontal_u0_composition_review_v1/review.json",
         "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md"
       ],
       "exploration_refs": [],
@@ -48320,6 +48321,78 @@
         "Do not select future population, horizon, source count, fresh family, null, parameter changes or new mechanism."
       ],
       "protocol": {
+        "preflight_canonical_sha256": "5cf8e3583f4ce77f1491ec959738818806a8fd3f2d6e52e0e98423f626d5afcc",
+        "preflight_file_sha256": "96ce8d82fb8f13373b7737cbd202f9bda0425a91707056b8489bd24848482133",
+        "preflight_source_sha256": "2c159f806b17ee784225e83f95c52508ec20f4760f1dc10eea2fd0f3019fffaf",
+        "source_fact_passed": 21,
+        "source_fact_total": 21,
+        "preflight_contract_passed": 17,
+        "preflight_contract_total": 17,
+        "development_grid_size": 4096,
+        "development_grid_positive_filter_used": false,
+        "parent_expressed_node_count": 0,
+        "child_expressed_node_count": 33,
+        "child_expressed_edge_count": 19,
+        "child_active_input_count": 20,
+        "child_active_trace_count": 25,
+        "child_active_output_count": 19,
+        "child_active_epistemic_token_address_count": 7,
+        "mechanical_address_prevalence_authority": false,
+        "NGLK_enabled_births": 0,
+        "operations_prior_enabled": false,
+        "readback_enabled": false,
+        "epistemic_input_width": 111,
+        "packet_present_port": 86,
+        "token_port_start": 87,
+        "token_port_stop": 110,
+        "trace_width": 24,
+        "controlled_fixture_counts_as_natural_supply": false,
+        "observer_read_only": true,
+        "packet_wire_bytes": 64,
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "fresh_identity_selected": false,
+        "world_scientific_scale_selected": false,
+        "shared_runtime_change": false,
+        "new_mechanism_admitted": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-COMPOSITION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-CONFIG-COMPOSITION-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-world-step U0 mechanical preflight passes21/21 facts and17/17 contracts. A fixed all-identity4096 parent→child grid starts from0/4096 expressed-node parents and, under generic legacy-flat topology with NGLK/operations prior/readback OFF, produces33 node-bearing,19 edge-bearing,20 active-input,25 active-trace,19 active-output and7 active-epistemic-token-address children. The7/4096 count is reachability only, not natural prevalence. Explicit current ABI is presence port86 plus token ports87..110; a separate controlled fixture verifies64-byte packet/ingress and read-only structural/address masks without contributing supply. Source-health information-value review is next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_INFORMATION_VALUE"
+      ]
+    },
+    {
+      "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_INFORMATION_VALUE",
+      "type": "INFORMATION_VALUE_REVIEW",
+      "status": "PENDING_U0_SOURCE_HEALTH_INFORMATION_VALUE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Determine the lowest-debt natural-world U0 source-health measurement for horizontal Knowledge after mechanical reachability is proven but sparse, using existing unassisted-world authority and opportunity/birth scales without adding search assistance.",
+      "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_CONFIG_COMPOSITION",
+      "source_doc": "docs/迭代/v0.784_natural_horizontal_knowledge_u0_config_composition机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.784_natural_horizontal_knowledge_u0_config_composition机械预检.md",
+        "studies/knowledge_natural_horizontal_u0_config_composition_preflight_v1/preflight.json",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation/source-history review first; do not select a fresh identity.",
+        "Treat7/4096 only as mechanical reachability and rough planning support, never as natural-world prevalence or an independent-binomial prior.",
+        "Find existing U0 natural-world authority and historical birth/opportunity scales before choosing any new population/horizon.",
+        "Future source-health layers must separate generic graph structure, structural trace support, receiver token-address support, actual ThoughtToken, ordinary SIGNAL/packet formation, delivery/admission and joint dose.",
+        "Independent scientific unit is a complete natural world trajectory; births/events are correlated within-world support only.",
+        "Do not enable NGLK, schema-factorized operations/presence prior, readback, GenomeOrganization, higher topology/address/packet rates or outcome-selected fixtures to increase power.",
+        "Do not admit a new alignment mechanism, world scale or fresh family in this review."
+      ],
+      "protocol": {
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
         "world_scientific_scale_selected": false,
@@ -48327,11 +48400,11 @@
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-COMPOSITION-REVIEW",
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-UNASSISTED-BASELINE-AUTHORITY-NONREGRESSION"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-CONFIG-COMPOSITION-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-COMPOSITION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-world-step mechanical U0 Knowledge composition preflight.",
+      "result_summary": "Pending zero-Simulation U0 natural-world source-health information-value review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
