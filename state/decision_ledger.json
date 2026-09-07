@@ -8279,6 +8279,20 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-IMMEDIATE-HORIZONTAL-FLOW-OBSERVER-PREFLIGHT"
       ],
       "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL_PIPELINE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL_PIPELINE",
+      "status": "ACCEPT_EXACT192_LAYERED_PIPELINE_PREREGISTER_FRESH_TARGET_NEXT",
+      "source_doc": "docs/迭代/v0.759_natural_horizontal_exposure_panel_pipeline机械预检.md",
+      "decision": "Accept the exact192-phase Knowledge-ON pipeline after32/32 mechanical contracts and exact baseline/observer full-record parity. The real F1 harness now composes the accepted111D operations standing/ecological profiles and records stable-ID L0-L7 without intervention. Treat historical seed755001 counts, including two L7 coexposures, only as apparatus demonstration. Proceed to fresh32-seed identity audit and immutable preregistration; do not execute fresh science, tune rates or rescue negatives in this unit.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PIPELINE-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-DESIGN-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-EPISTEMIC-ADDRESS-PROFILE-COMPOSITION-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-IMMEDIATE-HORIZONTAL-FLOW-OBSERVER-PREFLIGHT"
+      ],
+      "next_p0": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL"
     }
   ]
 }

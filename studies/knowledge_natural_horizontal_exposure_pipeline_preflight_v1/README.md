@@ -1,0 +1,3 @@
+# Natural horizontal exposure pipeline preflight v1
+
+v0.759 nonfresh exact-harness mechanical preflight. It runs the full canonical 64-cycle/192-phase F1 intact arm twice on historical development seed `755001`: baseline and study-local layered observer. The harness narrowly composes the v0.757 accepted 111D operation-factorized standing/ecological profiles without exposing epistemic ingress to a Knowledge-OFF intermediate config. The observer records stable-ID L0-L7 natural horizontal funnel events while preserving exact published F1 record identity. Development counts demonstrate apparatus visibility only and are not natural prevalence.

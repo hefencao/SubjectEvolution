@@ -25774,6 +25774,55 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-IMMEDIATE-HORIZONTAL-FLOW-OBSERVER-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation panel-design evidence only. It selects the source unit, horizon, layered denominators and breadth interpretation but does not select fresh identities, execute a natural panel, establish natural prevalence/causal effect/utility, change mutation rates, enable later readback, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL_PIPELINE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "EXACT192_KNOWLEDGE_ON_LAYERED_EXPOSURE_PIPELINE_MECHANICALLY_QUALIFIED",
+      "source_doc": "docs/迭代/v0.759_natural_horizontal_exposure_panel_pipeline机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 384,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "911f32cd9a31c1741283ff0750e8363bced5d1ad1e87379153625cee6a66f44a",
+        "mechanical_contract_passed": 32,
+        "mechanical_contract_total": 32,
+        "development_seed": 755001,
+        "development_seed_is_historical_nonfresh": true,
+        "baseline_record_sha256": "1cf3810b89621be5432a03406308b29c373744102bbac252c089f629fd1c219c",
+        "observed_record_sha256": "1cf3810b89621be5432a03406308b29c373744102bbac252c089f629fd1c219c",
+        "exact_record_parity": true,
+        "standing_profile_calls": 1,
+        "ecological_profile_calls": 1,
+        "standing_owner_probability": 0.75,
+        "ecological_owner_probability": 0.01,
+        "graph_call_count": 192,
+        "signal_commit_call_count": 190,
+        "freeze_call_count": 190,
+        "delivery_call_count": 192,
+        "receive_call_count": 192,
+        "L3_packet_frozen": 36,
+        "L5_receiver_commits": 9,
+        "L6_addressed_entity_ticks": 2126,
+        "L7_coexposed_entity_ticks": 2,
+        "fresh_identity_selected": false,
+        "fresh_scientific_runs": 0,
+        "next_component": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.759_natural_horizontal_exposure_panel_pipeline机械预检.md",
+        "studies/knowledge_natural_horizontal_exposure_pipeline_preflight_v1/README.md",
+        "studies/knowledge_natural_horizontal_exposure_pipeline_preflight_v1/preflight.py",
+        "studies/knowledge_natural_horizontal_exposure_pipeline_preflight_v1/preflight.json",
+        "studies/knowledge_natural_horizontal_exposure_pipeline_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-DESIGN-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-EPISTEMIC-ADDRESS-PROFILE-COMPOSITION-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-IMMEDIATE-HORIZONTAL-FLOW-OBSERVER-PREFLIGHT"
+      ],
+      "claim_boundary": "Nonfresh exact-harness mechanical evidence only. Development L0-L7 counts demonstrate observer and pipeline visibility but are not natural prevalence, breadth classification, causal utility or Selection evidence. Fresh identities/execution remain unauthorized until preregistration."
     }
   ]
 }
