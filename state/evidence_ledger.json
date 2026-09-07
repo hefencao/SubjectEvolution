@@ -28230,6 +28230,36 @@
         "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-ASSESSMENT"
       ],
       "claim_boundary": "Zero-Simulation attribution only. Supports capacity-opportunity confounding between stable-identity mutation placement and late birth order. Does not qualify Selection, general mutation prevalence, heredity failure, Knowledge utility or a new mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-MUTATION-IDENTITY-CAPACITY-OPPORTUNITY-IDENTIFIABILITY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_IDENTIFIABILITY_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "SELECTION_OPPORTUNITY_PARKED_GENERIC_MULTI_OWNER_ACCUMULATION_SELECTED",
+      "source_doc": "docs/迭代/v0.813_post86d_mutation_identity_capacity_opportunity_identifiability_multi_owner_return_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "6d9677c8cdae18025236a1f960ec68d0521e5914956b5f06dde2b4082236a963",
+        "selected_lineages": 1024,
+        "selected_generations": 64,
+        "selected_births": 65536,
+        "owner_probability": 0.01,
+        "expected_ge2_owner_hit_lineages": 137.8549401427615,
+        "expected_ge3_owner_hit_lineages": 27.14858576015058,
+        "reciprocal_structure_assignment": "DEFER_VALID_CONTROLLED_SELECTION_TOOL",
+        "selection_opportunity_route": "PARKED",
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID"
+      },
+      "artifacts": [
+        "docs/迭代/v0.813_post86d_mutation_identity_capacity_opportunity_identifiability_multi_owner_return_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_mutation_identity_capacity_opportunity_identifiability_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-RESULT-ATTRIBUTION"
+      ],
+      "claim_boundary": "Zero-Simulation route selection only. Does not qualify multi-owner accumulation, Selection, Knowledge utility or a new mechanism; 1024x64 planning counts are prospective exposure estimates, not success thresholds."
     }
   ]
 }

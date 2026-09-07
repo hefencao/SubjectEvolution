@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_RESULT_ATTRIBUTION_SOURCE_FIRST",
-    "status": "COMPLETE_OPPORTUNITY_CONFOUNDING_IDENTIFIED_IDENTIFIABILITY_REVIEW_NEXT",
-    "purpose": "Attribute natural cohistory formation/drive/reproduction without converting birth-order capacity opportunity into a cognition or Selection claim.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_IDENTIFIABILITY_SOURCE_FIRST"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_IDENTIFIABILITY_SOURCE_FIRST",
+    "status": "COMPLETE_SELECTION_OPPORTUNITY_PARKED_MULTI_OWNER_ACCUMULATION_NEXT",
+    "purpose": "Resolve mutation-identity/capacity identifiability without changing ecology and return the cognition mainline to generic higher-order formation.",
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_RESULT_ATTRIBUTION_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_IDENTIFIABILITY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_IDENTIFIABILITY_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID"
   ],
-  "active_iteration_source": "docs/迭代/v0.812_post86d_natural_cohistory_mutation_identity_birth_order_capacity_attribution_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.813_post86d_mutation_identity_capacity_opportunity_identifiability_multi_owner_return_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-NN-POST86D-NATURAL-COHISTORY-RESULT-ATTRIBUTION"
+    "DEC-SUBJECT-NN-POST86D-MUTATION-IDENTITY-CAPACITY-OPPORTUNITY-IDENTIFIABILITY-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -656,6 +656,7 @@
     "read_rule": "global roots -> active_path/context_docs -> active source; sibling exploration only when decision-relevant"
   },
   "decision_lineage": [
-    "DEC-SUBJECT-NN-POST86D-NATURAL-COHISTORY-RESULT-ATTRIBUTION"
+    "DEC-SUBJECT-NN-POST86D-NATURAL-COHISTORY-RESULT-ATTRIBUTION",
+    "DEC-SUBJECT-NN-POST86D-MUTATION-IDENTITY-CAPACITY-OPPORTUNITY-IDENTIFIABILITY-REVIEW"
   ]
 }

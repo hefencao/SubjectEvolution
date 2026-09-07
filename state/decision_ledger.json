@@ -8921,6 +8921,18 @@
         "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-ASSESSMENT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_IDENTIFIABILITY_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-MUTATION-IDENTITY-CAPACITY-OPPORTUNITY-IDENTIFIABILITY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_IDENTIFIABILITY_SOURCE_FIRST",
+      "status": "PARK_SELECTION_RETURN_GENERIC_MULTI_OWNER_ACCUMULATION",
+      "source_doc": "docs/迭代/v0.813_post86d_mutation_identity_capacity_opportunity_identifiability_multi_owner_return_source-first审查.md",
+      "decision": "Do not repair capacity, reproduction or stable-identity mutation RNG and do not substitute reciprocal standing-structure Selection for natural de-novo innovation. Park Selection opportunity interpretation. After address/owner reachability closure, return to generic composition with a fixed1024x64 zero-world unchanged-p=.01 multi-owner accumulation grid; no success gate or adaptive extension.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-MUTATION-IDENTITY-CAPACITY-OPPORTUNITY-IDENTIFIABILITY-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-RESULT-ATTRIBUTION"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID"
     }
   ]
 }

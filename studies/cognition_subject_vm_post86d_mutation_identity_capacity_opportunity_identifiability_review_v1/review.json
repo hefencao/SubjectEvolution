@@ -1,0 +1,144 @@
+{
+  "canonical_sha256": "6d9677c8cdae18025236a1f960ec68d0521e5914956b5f06dde2b4082236a963",
+  "classification": "SELECTION_OPPORTUNITY_IDENTIFIABILITY_PARKED_RETURN_GENERIC_MULTI_OWNER_ACCUMULATION_1024X64_PREFLIGHT_NEXT",
+  "decision": {
+    "fresh_selected": false,
+    "new_mechanism_admitted": false,
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID",
+    "selected_births": 65536,
+    "selected_generations": 64,
+    "selected_lineages": 1024,
+    "selection_opportunity_route": "PARKED_AFTER_IDENTIFIABILITY_CONFOUND"
+  },
+  "fresh_scientific_runs": 0,
+  "options": {
+    "change_mutation_rng_to_include_world_seed": {
+      "decision": "REJECT_AS_NEXT",
+      "reason": "stable-identity deterministic mutation is an existing production contract; changing it would alter the mechanism rather than diagnose the current route"
+    },
+    "extend_natural_world_until_bootstrap_positive": {
+      "decision": "REJECT_RESULT_RESCUE",
+      "reason": "would select horizon after observing sparse bootstrap supply and remain entangled with capacity/selection"
+    },
+    "increase_population_cap_or_change_capacity": {
+      "decision": "REJECT",
+      "reason": "changes ecology to rescue a downstream endpoint; does not identify current natural de-novo innovation"
+    },
+    "more_same_256tick_worlds": {
+      "decision": "REJECT_AS_NEXT",
+      "reason": "world contexts diversify but stable identity mutation keys repeat; genotype innovation sampling remains correlated"
+    },
+    "reciprocal_founder_structure_assignment": {
+      "decision": "DEFER_VALID_CONTROLLED_SELECTION_TOOL",
+      "reason": "existing v0.308 mechanics can estimate standing-structure fitness under reciprocal placement, but replaces de-novo mutation timing with controlled founder assignment and therefore cannot answer current natural accumulation question"
+    },
+    "zero_world_1024x64_multi_owner_grid": {
+      "decision": "SELECT",
+      "reason": "unchanged p=.01 and real heredity isolate innovation/accumulation from ecology; 64 generations prospectively gives >130 lineages with >=2 owner hits and >25 with >=3 while remaining a bounded zero-world mechanical window"
+    }
+  },
+  "planning": {
+    "candidate_generation_windows": {
+      "32": {
+        "births": 32768,
+        "expected_lineages_ge2_owner_hits": 41.658967810805166,
+        "expected_lineages_ge3_owner_hits": 4.089289966265028,
+        "expected_lineages_ge4_owner_hits": 0.29437301227108037,
+        "expected_owner_hits_per_lineage": 0.32,
+        "generations": 32,
+        "lineages": 1024
+      },
+      "48": {
+        "births": 49152,
+        "expected_lineages_ge2_owner_hits": 85.41969357817447,
+        "expected_lineages_ge3_owner_hits": 12.67052944405657,
+        "expected_lineages_ge4_owner_hits": 1.4029821370887703,
+        "expected_owner_hits_per_lineage": 0.48,
+        "generations": 48,
+        "lineages": 1024
+      },
+      "64": {
+        "births": 65536,
+        "expected_lineages_ge2_owner_hits": 137.8549401427615,
+        "expected_lineages_ge3_owner_hits": 27.14858576015058,
+        "expected_lineages_ge4_owner_hits": 4.0381683469456675,
+        "expected_owner_hits_per_lineage": 0.64,
+        "generations": 64,
+        "lineages": 1024
+      },
+      "96": {
+        "births": 98304,
+        "expected_lineages_ge2_owner_hits": 255.43950966549005,
+        "expected_lineages_ge3_owner_hits": 73.8991918242383,
+        "expected_lineages_ge4_owner_hits": 16.441986850912826,
+        "expected_owner_hits_per_lineage": 0.96,
+        "generations": 96,
+        "lineages": 1024
+      }
+    },
+    "owner_probability": 0.01,
+    "planning_only": true,
+    "selected": {
+      "births": 65536,
+      "expected_lineages_ge2_owner_hits": 137.8549401427615,
+      "expected_lineages_ge3_owner_hits": 27.14858576015058,
+      "expected_lineages_ge4_owner_hits": 4.0381683469456675,
+      "expected_owner_hits_per_lineage": 0.64,
+      "generations": 64,
+      "lineages": 1024
+    }
+  },
+  "review_contract_passed": 25,
+  "review_contract_total": 25,
+  "review_contracts": {
+    "all65536_births_unconditional_denominator": true,
+    "fresh_not_selected": true,
+    "generations_fixed64": true,
+    "knowledge_utility_hold": true,
+    "lineages_fixed1024": true,
+    "no_capacity_change": true,
+    "no_factorized_prior": true,
+    "no_generation_extension": true,
+    "no_genome_organization": true,
+    "no_mutation_rate_change": true,
+    "no_mutation_rng_change": true,
+    "no_new_owner": true,
+    "no_nglk": true,
+    "no_positive_identity_prefilter": true,
+    "no_reproduction_change": true,
+    "ordinary86d_knowledge_off": true,
+    "p0_exact_zero_control_required": true,
+    "preflight_before_any_ecology_or_selection": true,
+    "production_p001": true,
+    "reciprocal_selection_assignment_not_used_as_denovo_authority": true,
+    "same_identity_repeatability_required": true,
+    "selection_remains_hold": true,
+    "zero_bootstrap_valid": true,
+    "zero_edge_valid": true,
+    "zero_simulation_review": true
+  },
+  "schema": "se-cognition-subject-vm-post86d-mutation-identity-capacity-opportunity-identifiability-review-v1",
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_fact_passed": 16,
+  "source_fact_total": 16,
+  "source_facts": {
+    "address_and_owner_gap_now_not_primary": true,
+    "address_review_was_required_before_edge_scaling": true,
+    "one_outer_hit_has_at_most_one_node_expression_toggle": true,
+    "production_owner_probability_p001": true,
+    "reciprocal_assignment_is_standing_structure_not_denovo_mutation": true,
+    "reciprocal_structure_assignment_mechanics_exist": true,
+    "selected64_births65536": true,
+    "selected64_expected_ge2_above130": true,
+    "selected64_expected_ge3_above25": true,
+    "selected64_expected_ge4_about4": true,
+    "v0799_edge_mediated_zero_underexposed": true,
+    "v0799_exact": true,
+    "v0799_grid_1024x16": true,
+    "v0799_only11_lineages_ge2_hits": true,
+    "v0812_exact": true,
+    "v0812_selection_opportunity_confounded": true
+  }
+}

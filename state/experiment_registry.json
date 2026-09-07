@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_RESULT_ATTRIBUTION_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_IDENTIFIABILITY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_IDENTIFIABILITY_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID"
   ],
   "experiments": [
     {
@@ -50315,18 +50315,18 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_IDENTIFIABILITY_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_IDENTIFIABILITY_REVIEW",
+      "status": "COMPLETE_SELECTION_OPPORTUNITY_PARKED_GENERIC_MULTI_OWNER_ACCUMULATION_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Determine the minimum outcome-blind design that separates stable-identity-keyed mutation phenotype from birth-order/capacity reproduction opportunity without changing production mutation or ecology.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_RESULT_ATTRIBUTION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.812_post86d_natural_cohistory_mutation_identity_birth_order_capacity_attribution_source-first审查.md",
+      "source_doc": "docs/迭代/v0.813_post86d_mutation_identity_capacity_opportunity_identifiability_multi_owner_return_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.813_post86d_mutation_identity_capacity_opportunity_identifiability_multi_owner_return_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_mutation_identity_capacity_opportunity_identifiability_review_v1/review.json",
         "docs/迭代/v0.812_post86d_natural_cohistory_mutation_identity_birth_order_capacity_attribution_source-first审查.md",
-        "studies/cognition_subject_vm_post86d_natural_cohistory_result_attribution_review_v1/review.json",
-        "docs/迭代/v0.305_Selection资格source-first审查.md",
-        "docs/迭代/v0.308_Selection_estimand随机化context可识别性source-first审查.md",
-        "docs/迭代/v0.487_fresh_local_reproduction_acceptance_cooccurrence_funnel预注册.md"
+        "docs/迭代/v0.800_post86d_low_rate_grid_result_direct_motif_drive_boundary_source-first审查.md",
+        "docs/迭代/v0.308_Selection_estimand随机化context可识别性source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -50337,17 +50337,64 @@
         "No NGLK, GenomeOrganization, factorized prior, fresh, Selection qualification, Knowledge utility or new mechanism."
       ],
       "protocol": {
+        "review_canonical_sha256": "6d9677c8cdae18025236a1f960ec68d0521e5914956b5f06dde2b4082236a963",
+        "selected_lineages": 1024,
+        "selected_generations": 64,
+        "selected_births": 65536,
+        "owner_probability": 0.01,
+        "expected_ge2_owner_hit_lineages": 137.8549401427615,
+        "expected_ge3_owner_hit_lineages": 27.14858576015058,
+        "expected_ge4_owner_hit_lineages": 4.0381683469456675,
+        "selection_opportunity_route": "PARKED",
+        "simulation_runs": 0,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-RESULT-ATTRIBUTION",
+        "EVID-SUBJECT-NN-POST86D-MUTATION-IDENTITY-CAPACITY-OPPORTUNITY-IDENTIFIABILITY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Source-first identifiability review parks Selection/opportunity interpretation rather than changing capacity, reproduction or mutation RNG. Existing reciprocal founder-structure assignment is retained as a future standing-structure causal tool but is not used to replace de-novo mutation. With address/owner reachability now closed and natural retention capacity-confounded, the next lowest-debt step is a fixed1024x64 zero-world unchanged-p=.01 multi-owner accumulation grid.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Execute a fixed zero-world 1024-lineage x64-generation production-p=.01 heredity grid to expose multi-owner generic graph accumulation after address and Selection-opportunity confounds have been separated.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_IDENTIFIABILITY_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.813_post86d_mutation_identity_capacity_opportunity_identifiability_multi_owner_return_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.813_post86d_mutation_identity_capacity_opportunity_identifiability_multi_owner_return_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_mutation_identity_capacity_opportunity_identifiability_review_v1/review.json",
+        "docs/迭代/v0.799_post86d_low_rate_neutral_birth_supply_grid机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Exactly1024 lineages x64 generations; do not extend after outcomes.",
+        "Keep production p=.01, ordinary86D, Knowledge/NGLK/GenomeOrganization/factorized-prior OFF.",
+        "All65536 births remain unconditional denominator.",
+        "Include p=0 exact-zero and same-identity repeatability controls.",
+        "Zero edge-mediated or operation-bootstrap supply is valid; no rescue.",
+        "No Simulation/fresh/Selection/Knowledge utility/new mechanism."
+      ],
+      "protocol": {
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-RESULT-ATTRIBUTION",
-        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-ASSESSMENT"
+        "EVID-SUBJECT-NN-POST86D-MUTATION-IDENTITY-CAPACITY-OPPORTUNITY-IDENTIFIABILITY-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-NEUTRAL-BIRTH-SUPPLY-GRID-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first opportunity-identifiability design review.",
+      "result_summary": "Pending fixed low-rate multi-owner mechanical grid.",
       "next_experiment_ids": []
     }
   ]
