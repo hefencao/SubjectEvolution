@@ -28093,6 +28093,39 @@
         "EVID-SUBJECT-NN-POST86D-ADDRESS-CLOSEOUT-NATURAL-COHISTORY-REVIEW"
       ],
       "claim_boundary": "Mechanical pipeline evidence only. The 4×64 development outcomes do not estimate natural formation/drive/transmission and cannot select panel identities. No new mechanism or scientific qualification."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-PANEL-PREREG",
+      "experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL",
+      "evidence_class": "PREREGISTRATION",
+      "status": "EXACT_128_DEVELOPMENT_IDENTITIES_FROZEN_RAW_NEXT",
+      "source_doc": "docs/迭代/v0.809_post86d_natural_cohistory_development_panel预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "prereg_canonical_sha256": "11cd547ebc70ff8cce8b847ff6d169df931d96019861b0922995aec93241e6f5",
+        "target_canonical_sha256": "00c8d9cf348a9e277b6763318d50bbb4a1a4decaa5c031fbefc7c161c89ad0c1",
+        "runner_sha256": "c039eaa3649b775df3e6268f82320c197c66da3901eb0d4f9e2c733f378fcf48",
+        "pipeline_sha256": "c16ee62ea07bf7337e416fe3609264e09530ad532cc62be0ebee032989d9dbd9",
+        "seed_first": 8090001,
+        "seed_last": 8090128,
+        "seed_count": 128,
+        "ticks_per_world": 256,
+        "max_workers": 16,
+        "result_root_name": "post86d_natural_cohistory_v0809_panel",
+        "result_root_absent_preexec": true,
+        "next_component": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL_RAW"
+      },
+      "artifacts": [
+        "docs/迭代/v0.809_post86d_natural_cohistory_development_panel预注册.md",
+        "studies/cognition_subject_vm_post86d_natural_cohistory_development_panel_prereg_v1/prereg.json",
+        "studies/cognition_subject_vm_post86d_natural_cohistory_development_panel_prereg_v1/target.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-PANEL-PIPELINE-PREFLIGHT"
+      ],
+      "claim_boundary": "Prospective development preregistration only. It freezes execution identities/shape/apparatus and contains no Simulation outcome, prevalence, selection or capability evidence."
     }
   ]
 }

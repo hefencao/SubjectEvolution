@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.808 cohistory pipeline preflight已闭合：4×64 development-only、4 workers，**14/14 facts、21/21 contracts**；final=4/partial=0，observer birth denominator exact、join miss=0、zero downstream raw合法。结果只作apparatus context。下一 P0：`PREREGISTER_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL`，先冻结128×256 identities/result root，再执行；不选fresh、不改p=.01。
+v0.809 development panel prereg已闭合：seeds `8090001..8090128`、256 ticks、16 workers、external root与runner/pipeline SHA均在任何panel outcome前冻结，**12/12 facts、22/22 contracts，Simulation=0**。下一 P0：`EXECUTE_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL_RAW`，只执行raw一次，不聚合science、不换seed/扩窗。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.808 natural cohistory multiworker pipeline已机械资格化；下一步 `PREREGISTER_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL` 冻结128×256 development panel后再执行。
+- `[MAIN-EXP]`：v0.809已prospective冻结128×256 development cohistory panel；下一步 exact raw execution once，assessment独立后置。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

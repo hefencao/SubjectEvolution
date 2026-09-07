@@ -8873,6 +8873,18 @@
         "EVID-SUBJECT-NN-POST86D-ADDRESS-CLOSEOUT-NATURAL-COHISTORY-REVIEW"
       ],
       "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-PANEL-PREREG",
+      "experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL",
+      "status": "EXECUTE_EXACT_128X256_DEVELOPMENT_RAW_NEXT",
+      "source_doc": "docs/迭代/v0.809_post86d_natural_cohistory_development_panel预注册.md",
+      "decision": "Freeze seeds8090001..8090128,256 ticks,16 workers, external result root and exact runner/pipeline identities. Execute this development panel raw once after canonical preregistration; no seed replacement, horizon extension, overwrite or assessment in the raw node.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-PANEL-PREREG",
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-PANEL-PIPELINE-PREFLIGHT"
+      ],
+      "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL_RAW"
     }
   ]
 }
