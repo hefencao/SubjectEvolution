@@ -8550,6 +8550,18 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-ASSESSMENT"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_ALIGNMENT_ENRICHMENT_INFORMATION_VALUE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-ALIGNMENT-ENRICHMENT-INFORMATION-VALUE-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_ALIGNMENT_ENRICHMENT_INFORMATION_VALUE",
+      "status": "SELECT_HISTORICAL_STRUCTURAL_ALIGNMENT_OBSERVER_PREFLIGHT_NO_FRESH",
+      "source_doc": "docs/迭代/v0.781_natural_horizontal_token_payload_address_alignment_enrichment_information_value_source-first审查.md",
+      "decision": "Do not repeat the state-dependent actual-content fresh panel yet. Consumed fresh77000 cannot recover event-time sender structural trace-port support, so another low S2 outcome would remain confounded. The existing packet-freeze seam can copy a role-neutral structural sender24D mask without runtime writes. Select only a historical nonfresh observer preflight that separates structural alignment→actual float expression→quantized overlap. Do not freeze future N/null/identity or admit a mechanism.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-ALIGNMENT-ENRICHMENT-INFORMATION-VALUE-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-LOCAL-SUPPORT-DISJOINT-ATTRIBUTION-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_STRUCTURAL_ALIGNMENT_OBSERVER"
     }
   ]
 }

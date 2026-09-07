@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_LOCAL_SUPPORT_DISJOINT_ATTRIBUTION_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_ALIGNMENT_ENRICHMENT_INFORMATION_VALUE",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_ALIGNMENT_ENRICHMENT_INFORMATION_VALUE"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_STRUCTURAL_ALIGNMENT_OBSERVER"
   ],
   "experiments": [
     {
@@ -48067,17 +48067,17 @@
     {
       "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_ALIGNMENT_ENRICHMENT_INFORMATION_VALUE",
       "type": "INFORMATION_VALUE_REVIEW",
-      "status": "PENDING_ALIGNMENT_ENRICHMENT_INFORMATION_VALUE_REVIEW",
+      "status": "COMPLETE_STRUCTURAL_MASK_IRRECOVERABLE_DEVELOPMENT_OBSERVER_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Decide whether a new natural fresh panel can meaningfully test alignment enrichment above a preregistered role-neutral global-coordinate-basis null, given the sparse joint-dose geometry and existing whole-node heredity/NGLK composition, before paying fresh debt or admitting a mechanism.",
       "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_LOCAL_SUPPORT_DISJOINT_ATTRIBUTION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.780_natural_horizontal_token_payload_address_local_support_disjoint_attribution_source-first审查.md",
+      "source_doc": "docs/迭代/v0.781_natural_horizontal_token_payload_address_alignment_enrichment_information_value_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.781_natural_horizontal_token_payload_address_alignment_enrichment_information_value_source-first审查.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_alignment_enrichment_information_value_review_v1/review.json",
         "docs/迭代/v0.780_natural_horizontal_token_payload_address_local_support_disjoint_attribution_source-first审查.md",
-        "studies/knowledge_natural_horizontal_token_payload_address_local_support_disjoint_attribution_review_v1/review.json",
-        "docs/迭代/v0.779_natural_horizontal_token_payload_address_overlap_panel正式评估.md",
-        "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL.md"
+        "docs/迭代/v0.779_natural_horizontal_token_payload_address_overlap_panel正式评估.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -48090,17 +48090,75 @@
         "Utility, semantic correctness, fitness, Selection and V7 remain HOLD."
       ],
       "protocol": {
+        "review_canonical_sha256": "e0f639f03aacab7c1f10ee36776f22df5c77538d1926fe810d38f6fbe8024414",
+        "review_file_sha256": "497c07afb05cdb2713d89c96804271987d2be8417cf2b524a686932a3c73ed74",
+        "review_source_sha256": "8a5793063bc5137834e207aac11e68a6385b13d26dd79d2134601188e020ba12",
+        "source_fact_passed": 18,
+        "source_fact_total": 18,
+        "review_contract_passed": 17,
+        "review_contract_total": 17,
+        "frozen_raw_structural_sender_mask_present": false,
+        "frozen_f1_event_time_topology_present": false,
+        "structural_sender_mask_observer_copy_possible": true,
+        "literal_repeat_sender_seed_alpha05_threshold": 5,
+        "literal_repeat_quantized_seed_alpha05_threshold": 5,
+        "literal_repeat_actual_content_assay_selected": false,
+        "development_structural_alignment_observer_selected": true,
+        "future_source_count_selected": false,
+        "fresh_identity_selected": false,
+        "formal_future_null_frozen": false,
+        "new_mechanism_admitted": false,
+        "simulation_runs": 0,
+        "fresh77000_reruns": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-LOCAL-SUPPORT-DISJOINT-ATTRIBUTION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-ALIGNMENT-ENRICHMENT-INFORMATION-VALUE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation information-value review passes18/18 facts and17/17 contracts. Consumed fresh77000 does not serialize event-time sender structural trace-port support, and F1 records retain only topology accounting, so the frozen zero cannot separate structural port alignment from state-dependent sender activation. The existing packet-freeze seam can study-locally copy a24D structural sender mask from expressed/nonzero-gated node_trace_port fields and join it to receiver token addresses without runtime writes. Repeating the old actual-content fresh panel is not the lowest-debt next action; no future N, fresh identity, formal null, parameter change or mechanism is selected. Historical nonfresh structural-observer preflight is next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_STRUCTURAL_ALIGNMENT_OBSERVER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_STRUCTURAL_ALIGNMENT_OBSERVER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_HISTORICAL_NONFRESH_STRUCTURAL_ALIGNMENT_OBSERVER_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically validate a study-local observer that records sender structural trace-port support and joins it to receiver token-address support before actual float/quantized content, using historical nonfresh development only.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_ALIGNMENT_ENRICHMENT_INFORMATION_VALUE",
+      "source_doc": "docs/迭代/v0.781_natural_horizontal_token_payload_address_alignment_enrichment_information_value_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.781_natural_horizontal_token_payload_address_alignment_enrichment_information_value_source-first审查.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_alignment_enrichment_information_value_review_v1/review.json",
+        "docs/迭代/v0.780_natural_horizontal_token_payload_address_local_support_disjoint_attribution_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Historical nonfresh development only; no fresh identity or fresh execution.",
+        "Read sender structural support only from existing node_expressed/node_trace_gate/node_trace_port at packet freeze; do not write or retarget graph structure.",
+        "Preserve exact production packet ownership and existing source_action_event_id→physical_signal_event_id→receiver graph joins.",
+        "Keep structural support, actual float support and quantized support as distinct typed layers.",
+        "Controlled fixtures may test mask typing only and must remain separate from natural development.",
+        "Verify exact F1 caller-visible record neutrality and no shared runtime change.",
+        "Do not select future source count/null/fresh identity or admit an alignment mechanism from the preflight alone."
+      ],
+      "protocol": {
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
         "fresh_identity_selected": false,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-LOCAL-SUPPORT-DISJOINT-ATTRIBUTION-REVIEW",
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-ASSESSMENT"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-ALIGNMENT-ENRICHMENT-INFORMATION-VALUE-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-LOCAL-SUPPORT-DISJOINT-ATTRIBUTION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation information-value review; no fresh identity or mechanism is selected.",
+      "result_summary": "Pending historical development-only structural-alignment observer preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

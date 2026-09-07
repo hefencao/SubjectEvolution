@@ -26882,6 +26882,46 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-ASSESSMENT"
       ],
       "claim_boundary": "Source/code/geometry attribution only. It preserves the v0.779 formal S3 ZERO but finds the observed0/45 compatible with sparse role-neutral geometry and existing whole-node heredity/NGLK composition. The post-hoc permutation is descriptive, not a formal p-value. No structural anticorrelation, missing hard owner, mechanism, fresh measurement, utility, semantics, fitness, Selection or V7 is qualified."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-ALIGNMENT-ENRICHMENT-INFORMATION-VALUE-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_ALIGNMENT_ENRICHMENT_INFORMATION_VALUE",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "STRUCTURAL_ALIGNMENT_MASK_IRRECOVERABLE_DEVELOPMENT_OBSERVER_PREFLIGHT_SELECTED",
+      "source_doc": "docs/迭代/v0.781_natural_horizontal_token_payload_address_alignment_enrichment_information_value_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "e0f639f03aacab7c1f10ee36776f22df5c77538d1926fe810d38f6fbe8024414",
+        "review_file_sha256": "497c07afb05cdb2713d89c96804271987d2be8417cf2b524a686932a3c73ed74",
+        "review_source_sha256": "8a5793063bc5137834e207aac11e68a6385b13d26dd79d2134601188e020ba12",
+        "source_fact_passed": 18,
+        "source_fact_total": 18,
+        "review_contract_passed": 17,
+        "review_contract_total": 17,
+        "structural_sender_mask_recoverable_from_frozen_artifacts": false,
+        "observer_can_copy_structural_mask_without_runtime_write": true,
+        "literal_repeat_sender_seed_alpha05_threshold": 5,
+        "literal_repeat_sender_seed_threshold_tail": 0.046625,
+        "literal_repeat_quantized_seed_alpha05_threshold": 5,
+        "literal_repeat_quantized_seed_threshold_tail": 0.01976,
+        "literal_repeat_actual_content_assay_adds_unique_structural_information": false,
+        "development_structural_observer_adds_unique_information": true,
+        "fresh_identity_needed_for_observer_preflight": false,
+        "future_source_count_selected": false,
+        "fresh_identity_selected": false,
+        "new_mechanism_admitted": false,
+        "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_STRUCTURAL_ALIGNMENT_OBSERVER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.781_natural_horizontal_token_payload_address_alignment_enrichment_information_value_source-first审查.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_alignment_enrichment_information_value_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-LOCAL-SUPPORT-DISJOINT-ATTRIBUTION-REVIEW"
+      ],
+      "claim_boundary": "Information-value/design evidence only. It shows the missing authority is event-time sender structural trace support and selects only a historical nonfresh study-local observer preflight. It does not freeze a future sample size or permutation null, select a fresh identity, qualify alignment enrichment, or admit a mechanism/parameter change/utility/semantics/fitness/Selection/V7."
     }
   ]
 }
