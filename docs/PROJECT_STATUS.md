@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.803 entity first-activation preflight 已闭合：16个nonstatic entity motifs中 **9/16立即nonzero**，其余7个全部是retained-reference/staleness history features；13,679 row-contexts，checkpoint exact parity。下一 P0：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_RETENTION_HISTORY_SUPPORT`，只让detached entity history跨tick保留，relation/objective仍为空。
+v0.804 entity retention-history preflight 已闭合：v0.803剩余7个retained/staleness motifs在同一固定7970001×256 world中 **7/7全部获得nonzero support**；13,679 row-contexts、66次stable identity reset，relation/objective state保持exact 0，checkpoint exact parity。当前46 direct motifs：24 ordinary/entity-history supported、3 static-dead、19 graph-internal unresolved。下一 P0：`REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_RELATION_OBJECTIVE_ADDRESS_REACHABILITY_SOURCE_FIRST`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.803 entity first-activation support：9/16 immediate，7/16仅需retention/staleness history；下一步只测detached entity history，不进graph-internal cohistory。
+- `[MAIN-EXP]`：v0.804 entity history support 7/7；46 direct motifs中24已有ordinary/entity-history support、3 static-dead、19 graph-internal unresolved。下一步只审relation/objective owner reachability。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

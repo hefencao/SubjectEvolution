@@ -27940,6 +27940,38 @@
         "EVID-SUBJECT-NN-POST86D-GRAPH-CONDITIONAL-ADDRESS-IDENTIFIABILITY-REVIEW"
       ],
       "claim_boundary": "Fixed nonfresh first-activation support only. The7 zero motifs are history-dependent retained/staleness features, not static dead. No natural graph cohistory, actual drive or prevalence is qualified."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-ENTITY-RETENTION-HISTORY-SUPPORT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_RETENTION_HISTORY_SUPPORT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "ENTITY_RETENTION_HISTORY_7_OF_7_SUPPORTED",
+      "source_doc": "docs/迭代/v0.804_post86d_entity_retention_history_support机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 512,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "6c44e0da0bccc9f112bf6ba3cbdc80aaa4436632230227d1839b22cbff84c4e4",
+        "checkpoint_exact_parity": true,
+        "history_target_motifs": 7,
+        "history_supported": 7,
+        "row_contexts": 13679,
+        "stable_identity_resets": 66,
+        "relation_state_final": 0,
+        "objective_valid_final": 0,
+        "ordinary_or_entity_history_supported_direct_motifs_total": 24,
+        "structurally_dead_direct_motifs": 3,
+        "graph_internal_unresolved_direct_motifs": 19,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_RELATION_OBJECTIVE_ADDRESS_REACHABILITY_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.804_post86d_entity_retention_history_support机械预检.md",
+        "studies/cognition_subject_vm_post86d_entity_retention_history_support_preflight_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-ENTITY-FIRST-ACTIVATION-SUPPORT"
+      ],
+      "claim_boundary": "Fixed nonfresh detached entity-history reachability only. It proves7 retained/staleness addresses are mechanically reachable from ordinary partner history without relation/objective state. It does not establish natural graph cohistory, actual drive or prevalence."
     }
   ]
 }

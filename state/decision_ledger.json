@@ -8813,6 +8813,18 @@
         "EVID-SUBJECT-NN-POST86D-GRAPH-CONDITIONAL-ADDRESS-IDENTIFIABILITY-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_RETENTION_HISTORY_SUPPORT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-ENTITY-RETENTION-HISTORY-SUPPORT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_RETENTION_HISTORY_SUPPORT",
+      "status": "SELECT_GRAPH_INTERNAL_RELATION_OBJECTIVE_SOURCE_REVIEW",
+      "source_doc": "docs/迭代/v0.804_post86d_entity_retention_history_support机械预检.md",
+      "decision": "Accept7/7 entity retention-history support and close simple entity-address reachability. Do not change flat sampler. Review the remaining19 relation/objective graph-internal address producer chains source-first before any controlled fixture, natural cohistory panel or mechanism admission.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-ENTITY-RETENTION-HISTORY-SUPPORT",
+        "EVID-SUBJECT-NN-POST86D-ENTITY-FIRST-ACTIVATION-SUPPORT"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_RELATION_OBJECTIVE_ADDRESS_REACHABILITY_SOURCE_FIRST"
     }
   ]
 }
