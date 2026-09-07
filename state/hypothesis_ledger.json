@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "COMPOSITIONAL_KNOWLEDGE_F_BALANCED_PAIRED_SWAP_RESULT_REVIEW_NEXT",
+      "status": "COMPOSITIONAL_KNOWLEDGE_END_TO_END_NONFRESH_D_TRAINING_SMOKE_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_RESULT_SOURCE_FIRST"
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_NONFRESH_TRAINING_SMOKE"
       ],
-      "note": "v0.828 closes the paired-swap readout mechanics: production sampling+detection gives 27.6855% common-mask support at neutral reference quality across 2048 fixed development contexts, swap/contrast masks are exact, and private resource-v11 capacity is invisible pre-action but changes settlement. Formal support and donor Learning remain unqualified; next review whether a bounded full nonfresh E/F training smoke is still needed before fresh D."
+      "note": "v0.829 finds the remaining gap is component composition, not readout cardinality: U0 world training, feedback Learning, clone/cut/token and paired-swap readout have not run on one trajectory. Next one bounded nonfresh smoke accepts any typed outcome and cannot screen for positive Learning."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_NONFRESH_TRAINING_SMOKE"
   ],
-  "note": "v0.828 mechanically qualifies the balanced 2x2 F paired-swap readout without new representation/capacity. The remaining decision is runner/formal readiness, not further readout cardinality tuning; fresh H/support and T/P/R/C/G remain blocked."
+  "note": "v0.829 selects one bounded nonfresh end-to-end D training smoke before formal freeze; no more readout tuning and no positive-source screening."
 }

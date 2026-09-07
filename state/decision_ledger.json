@@ -9118,6 +9118,18 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-HELDOUT-CARDINALITY-REVIEW"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-PAIRED-SWAP-RESULT-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_RESULT_SOURCE_FIRST",
+      "status": "SELECT_BOUNDED_NONFRESH_END_TO_END_D_TRAINING_SMOKE",
+      "source_doc": "docs/迭代/v0.829_compositional_knowledge_F_paired_swap_result_source-first审查.md",
+      "decision": "Do not freeze formal D yet. v0.304 real Learning runner is assisted by randomized graph structure; v0.824 clone/cut/token apparatus is zero-Simulation; v0.826 stopped before a full training loop; v0.828 paired-swap mechanics are zero-training. Select one fixed bounded nonfresh U0 end-to-end smoke that composes ordinary training settlements/feedback with paired-swap pre/post/cut and token capture. Any typed smoke outcome is valid; no positive screening.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-PAIRED-SWAP-RESULT-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-BALANCED-PAIRED-SWAP-PREFLIGHT"
+      ],
+      "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_NONFRESH_TRAINING_SMOKE"
     }
   ]
 }

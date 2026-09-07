@@ -1,0 +1,70 @@
+{
+  "schema": "se-knowledge-compositional-donor-source-health-f-paired-swap-result-review-v1",
+  "status": "SELECT_BOUNDED_NONFRESH_END_TO_END_TRAINING_SMOKE_BEFORE_FORMAL_D",
+  "source_facts": {
+    "v0823_requires_unassisted_U0_all_donor": true,
+    "v0823_training_requires_actual_executed_world_history": true,
+    "v0823_readout_requires_one_world_action": true,
+    "v0824_clone_cut_token_apparatus_qualified": true,
+    "v0824_did_not_run_Simulation": true,
+    "v0826_full_training_runner_not_implemented": true,
+    "v0826_training_loop_not_executed": true,
+    "v0826_resource_v11_U0_fixture_available": true,
+    "v0828_paired_swap_mechanics_qualified": true,
+    "v0828_common_mask_support_nontrivial_reference": true,
+    "v0828_hidden_capacity_nonleakage_closed": true,
+    "v0304_runner_calls_real_Simulation_step": true,
+    "v0304_runner_randomizes_graph_structure": true,
+    "v0304_cannot_be_U0_source_authority": true,
+    "no_existing_node_composes_U0_training_and_new_paired_swap": true,
+    "formal_fresh_family_unselected": true,
+    "formal_H_unselected": true,
+    "formal_support_floor_unselected": true
+  },
+  "source_fact_passed": 18,
+  "source_fact_total": 18,
+  "route_review": {
+    "DIRECT_FORMAL_D_PREREGISTRATION": {
+      "decision": "REJECT_NOW",
+      "reason": "The readout and local apparatus are individually qualified, but no runner has yet composed unassisted U0 formation, actual ordinary training settlements/feedback writes, paired-swap heldout, clone/cut and pre-world token capture in one production trajectory. A fresh negative would remain confounded with study plumbing."
+    },
+    "MORE_READOUT_CARDINALITY_TUNING": {
+      "decision": "REJECT",
+      "reason": "v0.828 already closes the dominant readout exposure and hidden-capacity leakage questions. More cardinality tuning would be observer drift rather than addressing the remaining runner-composition gap."
+    },
+    "REUSE_V0304_AS_FORMAL_D_RUNNER": {
+      "decision": "REJECT_AS_SOURCE_AUTHORITY",
+      "reason": "v0.304 is useful implementation precedent for real Simulation.step and feedback cut, but its explicit randomized_graph_structure assistance violates the v0.823 U0 denominator."
+    },
+    "BOUNDED_NONFRESH_END_TO_END_TRAINING_SMOKE": {
+      "decision": "SELECT",
+      "reason": "This is the minimum layer that can prove the already-qualified components coexist on one U0 production trajectory before fresh freeze. It must use a fixed development identity/budget, retain all donors, run ordinary action arbitration and settlement, serialize actual experience/feedback writes, then exercise pre/post/cut paired-swap readout. It is plumbing evidence, not a Learning prevalence estimate."
+    }
+  },
+  "selected_route": "BOUNDED_NONFRESH_END_TO_END_TRAINING_SMOKE",
+  "next_contract": {
+    "development_only": true,
+    "fixed_predeclared_development_identity_and_budget": true,
+    "unassisted_U0_empty_graph_birth_topology_p_0_01": true,
+    "all_prospective_donors_retained_no_candidate_screen": true,
+    "real_Simulation_step_training_required": true,
+    "no_forced_Action_candidate_reference_or_correct_answer": true,
+    "training_history_only_actual_candidate_route_SHARE_settlements": true,
+    "ordinary_feedback_plasticity_writes_only": true,
+    "paired_swap_readout_from_v0828_exact": true,
+    "pretraining_and_posttraining_intact_cut_common_random": true,
+    "D0R_and_experience_identifiability_serialized": true,
+    "pre_world_pending_24D_token_capture": true,
+    "smoke_success_does_not_qualify_Learning_prevalence": true,
+    "stop_if_runner_needs_task_specific_runtime_or_source_screen": true,
+    "fresh_family_H_support_remain_unselected": true
+  },
+  "fresh_scientific_runs": 0,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "formal_target_frozen": false,
+  "claim_boundary": "Zero-Simulation source-first information-value review. Selects one bounded nonfresh end-to-end D training smoke because the U0 world-training and new paired-swap readout have not yet been composed on one production trajectory. It does not qualify donor Learning/competence/carrier prevalence, transfer, G composition, fitness, Selection/V7, choose fresh H/support, or admit a mechanism.",
+  "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_NONFRESH_TRAINING_SMOKE",
+  "canonical_sha256": "2316be7c836cb340026c5017173a6be79185842e82ab5db2242172098947eec3"
+}

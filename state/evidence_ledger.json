@@ -28884,6 +28884,42 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-WORLD-RUNNER-PREFLIGHT"
       ],
       "claim_boundary": "Nonfresh mechanical F paired-swap readout evidence. Establishes nontrivial ordinary detection-adjusted common-mask support at a neutral development reference quality, exact mask neutrality across swap/contrast arms, and current resource-v11 private-capacity pre-action nonleakage with settlement-only effect. Does not qualify formal support, donor Learning/competence/carrier formation, transfer, G composition, fitness, Selection/V7, or a new mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-PAIRED-SWAP-RESULT-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "END_TO_END_NONFRESH_D_TRAINING_SMOKE_SELECTED_BEFORE_FORMAL",
+      "source_doc": "docs/迭代/v0.829_compositional_knowledge_F_paired_swap_result_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "2316be7c836cb340026c5017173a6be79185842e82ab5db2242172098947eec3",
+        "source_facts": "18/18",
+        "focused_tests": "8/8",
+        "selected_route": "BOUNDED_NONFRESH_END_TO_END_TRAINING_SMOKE",
+        "v0304_randomized_graph_not_U0_authority": true,
+        "v0824_zero_simulation": true,
+        "v0826_full_training_runner_implemented": false,
+        "v0828_training_steps": 0,
+        "fresh_identity_selected": false,
+        "training_horizon_selected": false,
+        "formal_support_floor_selected": false,
+        "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_NONFRESH_TRAINING_SMOKE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.829_compositional_knowledge_F_paired_swap_result_source-first审查.md",
+        "studies/knowledge_compositional_donor_source_health_f_paired_swap_result_review_v1/review.json",
+        "studies/knowledge_compositional_donor_source_health_f_paired_swap_result_review_v1/review.py",
+        "studies/knowledge_compositional_donor_source_health_f_paired_swap_result_review_v1/test_review.py",
+        "studies/knowledge_compositional_donor_source_health_f_paired_swap_result_review_v1/README.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-BALANCED-PAIRED-SWAP-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-APPARATUS-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation information-value review selecting a bounded end-to-end nonfresh D training smoke before formal freeze. Does not qualify donor Learning/competence/carrier prevalence, transfer, G composition, fitness, Selection/V7, choose fresh H/support, or admit a mechanism."
     }
   ]
 }

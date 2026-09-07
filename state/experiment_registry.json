@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_NONFRESH_TRAINING_SMOKE",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -51166,17 +51166,16 @@
     {
       "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_RESULT_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_F_BALANCED_PAIRED_SWAP_RESULT_SOURCE_FIRST_REVIEW",
+      "status": "COMPLETE_SELECT_END_TO_END_NONFRESH_TRAINING_SMOKE",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Review the v0.828 paired-swap mechanics and decide whether the D world-training runner can now be restored, whether one more full nonfresh E/F training-pipeline smoke is required, and what remains before formal fresh target freeze.",
       "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_READOUT",
-      "source_doc": "docs/迭代/v0.828_compositional_knowledge_F_balanced_paired_swap_readout机械预检.md",
+      "source_doc": "docs/迭代/v0.829_compositional_knowledge_F_paired_swap_result_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.829_compositional_knowledge_F_paired_swap_result_source-first审查.md",
+        "studies/knowledge_compositional_donor_source_health_f_paired_swap_result_review_v1/review.json",
         "docs/迭代/v0.828_compositional_knowledge_F_balanced_paired_swap_readout机械预检.md",
-        "studies/knowledge_compositional_donor_source_health_f_balanced_paired_swap_preflight_v1/preflight.json",
-        "docs/迭代/v0.827_compositional_knowledge_F_heldout_cardinality_source-first审查.md",
-        "docs/迭代/v0.825_compositional_knowledge_donor_source_health_runner_readiness_source-first审查.md",
         "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md"
       ],
       "exploration_refs": [],
@@ -51189,7 +51188,10 @@
         "No T/P/R/C, G composition, Selection/V7 or new mechanism admission."
       ],
       "protocol": {
-        "review_scope": "post-v0.828 D runner/formal-readiness information value",
+        "review_canonical_sha256": "2316be7c836cb340026c5017173a6be79185842e82ab5db2242172098947eec3",
+        "source_facts": "18/18",
+        "focused_tests": "8/8",
+        "selected_route": "BOUNDED_NONFRESH_END_TO_END_TRAINING_SMOKE",
         "fresh_scientific_runs": 0,
         "formal_target_frozen": false,
         "shared_runtime_change": false
@@ -51197,10 +51199,64 @@
       "development_seeds": [],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-BALANCED-PAIRED-SWAP-PREFLIGHT",
-        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-HELDOUT-CARDINALITY-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-PAIRED-SWAP-RESULT-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first review after paired-swap readout mechanics closed.",
+      "result_summary": "v0.829 rejects direct formal D because the individually qualified U0 world-training, clone/cut/token apparatus and new paired-swap readout have never been composed in one production trajectory. It selects one bounded nonfresh end-to-end training smoke; smoke outcome may be any typed D source state and must not be screened for positive Learning.",
+      "next_experiment_ids": [
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_NONFRESH_TRAINING_SMOKE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_NONFRESH_TRAINING_SMOKE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_BOUNDED_NONFRESH_END_TO_END_D_TRAINING_SMOKE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Exercise one bounded development-only U0 D trajectory end-to-end through real Simulation.step training, actual SHARE/feedback history, paired-swap pre/post/cut readout and pre-world token capture without source screening or answer forcing.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.829_compositional_knowledge_F_paired_swap_result_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.829_compositional_knowledge_F_paired_swap_result_source-first审查.md",
+        "studies/knowledge_compositional_donor_source_health_f_paired_swap_result_review_v1/review.json",
+        "docs/迭代/v0.828_compositional_knowledge_F_balanced_paired_swap_readout机械预检.md",
+        "docs/迭代/v0.824_compositional_knowledge_donor_source_health_apparatus机械预检.md",
+        "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Development-only fixed identity/budget; no fresh family/H/support floor.",
+        "No randomized/fixed founder graph, candidate-positive donor screen or run-until-positive replacement.",
+        "No forced Action/candidate/reference/correct target/correct argument.",
+        "Training experience must come only from actual ordinary candidate-route SHARE settlements and feedback writes.",
+        "Any typed outcome including no candidate/no identifying experience/no write/D0R is a valid smoke result; do not replace it.",
+        "HALT if a task-specific runtime hook or new cognition/perception mechanism is needed.",
+        "No T/P/R/C, G, Selection/V7."
+      ],
+      "protocol": {
+        "development_only": true,
+        "fixed_predeclared_development_identity_and_budget": true,
+        "unassisted_U0_empty_graph_birth_topology_p_0_01": true,
+        "all_prospective_donors_retained_no_candidate_screen": true,
+        "real_Simulation_step_training_required": true,
+        "no_forced_Action_candidate_reference_or_correct_answer": true,
+        "training_history_only_actual_candidate_route_SHARE_settlements": true,
+        "ordinary_feedback_plasticity_writes_only": true,
+        "paired_swap_readout_from_v0828_exact": true,
+        "pretraining_and_posttraining_intact_cut_common_random": true,
+        "D0R_and_experience_identifiability_serialized": true,
+        "pre_world_pending_24D_token_capture": true,
+        "smoke_success_does_not_qualify_Learning_prevalence": true,
+        "stop_if_runner_needs_task_specific_runtime_or_source_screen": true,
+        "fresh_family_H_support_remain_unselected": true
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-PAIRED-SWAP-RESULT-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-BALANCED-PAIRED-SWAP-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending one bounded end-to-end nonfresh D training smoke.",
       "next_experiment_ids": []
     }
   ]
