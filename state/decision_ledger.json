@@ -8837,6 +8837,18 @@
         "EVID-SUBJECT-NN-POST86D-ENTITY-RETENTION-HISTORY-SUPPORT"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_ADDRESS_CONTROLLED_REACHABILITY"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-GRAPH-INTERNAL-CONTROLLED19-REACHABILITY",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_ADDRESS_CONTROLLED_REACHABILITY",
+      "status": "CLOSE_MECHANICAL_ADDRESS_REACHABILITY_NATURAL_COHISTORY_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.806_post86d_graph_internal_controlled19_address_reachability机械预检.md",
+      "decision": "Accept exact19/19 controlled reachability. Combined43/46 legal support routes make mechanical flat-address inaccessibility an insufficient main explanation. Keep3 dead owner-slot instances as bounded ABI inefficiency; do not change sampler. Review natural same-trajectory formation→drive→retention information value next.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-GRAPH-INTERNAL-CONTROLLED19-REACHABILITY",
+        "EVID-SUBJECT-NN-POST86D-GRAPH-INTERNAL-ADDRESS-REACHABILITY-REVIEW"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ADDRESS_REACHABILITY_CLOSEOUT_NATURAL_COHISTORY_SOURCE_FIRST"
     }
   ]
 }

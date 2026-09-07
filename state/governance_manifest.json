@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_RELATION_OBJECTIVE_ADDRESS_REACHABILITY_SOURCE_FIRST",
-    "status": "COMPLETE_OWNER_GAP_NOT_IDENTIFIED_CONTROLLED19_NEXT",
-    "purpose": "Audit whether remaining relation/objective address classes have existing generic producers before any natural cohistory or mechanism inference.",
-    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_ADDRESS_CONTROLLED_REACHABILITY"
+    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_ADDRESS_CONTROLLED_REACHABILITY",
+    "status": "COMPLETE_EXACT19_REACHABLE_ADDRESS_CLOSEOUT_REVIEW_NEXT",
+    "purpose": "Close remaining controlled relation/objective ABI reachability and return the unresolved question to natural same-trajectory cognition formation/drive/retention.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ADDRESS_REACHABILITY_CLOSEOUT_NATURAL_COHISTORY_SOURCE_FIRST"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_RELATION_OBJECTIVE_ADDRESS_REACHABILITY_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_ADDRESS_CONTROLLED_REACHABILITY",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_ADDRESS_CONTROLLED_REACHABILITY"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_ADDRESS_REACHABILITY_CLOSEOUT_NATURAL_COHISTORY_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.805_post86d_graph_internal_relation_objective_address_reachability_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.806_post86d_graph_internal_controlled19_address_reachability机械预检.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-NN-POST86D-GRAPH-INTERNAL-ADDRESS-REACHABILITY-REVIEW"
+    "DEC-SUBJECT-NN-POST86D-GRAPH-INTERNAL-CONTROLLED19-REACHABILITY"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -162,7 +162,8 @@
     "DEC-SUBJECT-NN-POST86D-GRAPH-CONDITIONAL-ADDRESS-IDENTIFIABILITY-REVIEW",
     "DEC-SUBJECT-NN-POST86D-ENTITY-FIRST-ACTIVATION-SUPPORT",
     "DEC-SUBJECT-NN-POST86D-ENTITY-RETENTION-HISTORY-SUPPORT",
-    "DEC-SUBJECT-NN-POST86D-GRAPH-INTERNAL-ADDRESS-REACHABILITY-REVIEW"
+    "DEC-SUBJECT-NN-POST86D-GRAPH-INTERNAL-ADDRESS-REACHABILITY-REVIEW",
+    "DEC-SUBJECT-NN-POST86D-GRAPH-INTERNAL-CONTROLLED19-REACHABILITY"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -622,9 +623,9 @@
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID_RESULT_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.805_post86d_graph_internal_relation_objective_address_reachability_source-first审查.md",
-      "studies/cognition_subject_vm_post86d_graph_internal_address_reachability_review_v1/review.json",
-      "docs/迭代/v0.804_post86d_entity_retention_history_support机械预检.md"
+      "docs/迭代/v0.806_post86d_graph_internal_controlled19_address_reachability机械预检.md",
+      "studies/cognition_subject_vm_post86d_graph_internal_controlled19_reachability_preflight_v1/preflight.json",
+      "docs/迭代/v0.805_post86d_graph_internal_relation_objective_address_reachability_source-first审查.md"
     ],
     "paused_nodes": [
       {

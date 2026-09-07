@@ -28000,6 +28000,35 @@
         "EVID-SUBJECT-NN-POST86D-ENTITY-RETENTION-HISTORY-SUPPORT"
       ],
       "claim_boundary": "Source ownership evidence only. Existing APIs can produce the relevant relation/objective feature classes, but exact19 coordinate reachability and natural cohistory are not yet qualified."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-GRAPH-INTERNAL-CONTROLLED19-REACHABILITY",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_ADDRESS_CONTROLLED_REACHABILITY",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "GRAPH_INTERNAL_EXACT19_OF19_CONTROLLED_REACHABLE",
+      "source_doc": "docs/迭代/v0.806_post86d_graph_internal_controlled19_address_reachability机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "65f3a24bb109dc60adc214e6640e8aba6661ec329ec311dbfa26c08bb25a5d0c",
+        "graph_internal_target_instances": 19,
+        "graph_internal_reachable": 19,
+        "ordinary_or_entity_history_supported": 24,
+        "structurally_dead_instances": 3,
+        "mechanically_nonzero_route_total": 43,
+        "total_direct_motifs": 46,
+        "natural_cohistory_qualified": false,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ADDRESS_REACHABILITY_CLOSEOUT_NATURAL_COHISTORY_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.806_post86d_graph_internal_controlled19_address_reachability机械预检.md",
+        "studies/cognition_subject_vm_post86d_graph_internal_controlled19_reachability_preflight_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-GRAPH-INTERNAL-ADDRESS-REACHABILITY-REVIEW"
+      ],
+      "claim_boundary": "Controlled owner-level reachability only. It proves exact19 relation/objective ABI coordinates can be nonzero, not that natural graphs generate the required history or receive actual drive."
     }
   ]
 }

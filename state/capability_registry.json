@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "KNOWLEDGE_HOLD_POST86D_GRAPH_INTERNAL_CONTROLLED19_REACHABILITY_NEXT",
+      "status": "KNOWLEDGE_HOLD_POST86D_ADDRESS_REACHABILITY_CLOSEOUT_NATURAL_COHISTORY_REVIEW_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "v0.805 finds existing generic relation and ObjectiveItem producer/owner chains for the remaining19 direct-motif address classes; an owner gap is not identified. Exact19 owner-level reachability is the next mechanical check. Natural graph cohistory and all evolvability/Selection changes remain HOLD.",
+      "claim": "v0.806 closes controlled address reachability for the remaining19 graph-internal motif coordinates:19/19 nonzero through existing owners. Together43/46 direct motifs have legal support routes;3 owner-slot instances are structurally dead but do not explain the broad natural drive gap. Next stop ABI probing unless decision-relevant and review natural same-trajectory formation→drive→retention cohistory.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1683,7 +1683,8 @@
         "docs/迭代/v0.802_post86d_graph_conditional_address_identifiability_source-first审查.md",
         "docs/迭代/v0.803_post86d_entity_working_set_first_activation_support机械预检.md",
         "docs/迭代/v0.804_post86d_entity_retention_history_support机械预检.md",
-        "docs/迭代/v0.805_post86d_graph_internal_relation_objective_address_reachability_source-first审查.md"
+        "docs/迭代/v0.805_post86d_graph_internal_relation_objective_address_reachability_source-first审查.md",
+        "docs/迭代/v0.806_post86d_graph_internal_controlled19_address_reachability机械预检.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",

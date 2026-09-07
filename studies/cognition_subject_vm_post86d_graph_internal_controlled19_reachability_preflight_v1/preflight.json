@@ -1,0 +1,235 @@
+{
+  "canonical_sha256": "65f3a24bb109dc60adc214e6640e8aba6661ec329ec311dbfa26c08bb25a5d0c",
+  "classification": "GRAPH_INTERNAL_19_OF_19_CONTROLLED_ABI_REACHABLE_ADDRESS_MECHANICAL_REACHABILITY_CLOSED_NATURAL_COHISTORY_REVIEW_NEXT",
+  "fresh_scientific_runs": 0,
+  "new_mechanism_admitted": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ADDRESS_REACHABILITY_CLOSEOUT_NATURAL_COHISTORY_SOURCE_FIRST",
+  "preflight_contract_passed": 16,
+  "preflight_contract_total": 16,
+  "preflight_contracts": {
+    "controlled_reachability_not_natural_cohistory": true,
+    "knowledge_utility_hold": true,
+    "new_mechanism_not_admitted": true,
+    "no_factorized_prior": true,
+    "no_fixture_values_fed_to_subject": true,
+    "no_fresh": true,
+    "no_genome_organization": true,
+    "no_grid_resize": true,
+    "no_learning_or_action": true,
+    "no_network_activation": true,
+    "no_nglk": true,
+    "no_prevalence_claim": true,
+    "no_sampler_change": true,
+    "no_shared_runtime_change": true,
+    "per_coordinate_legal_owner_state": true,
+    "selection_hold": true
+  },
+  "reachable_count": 19,
+  "records": [
+    {
+      "category": "relation-working-set",
+      "controlled_value": 1.0,
+      "input_name": "relation-reference-0-source-slot-1",
+      "input_port": 49,
+      "lineage": 18,
+      "node_index": 2,
+      "nonzero": true,
+      "trace_port": 19
+    },
+    {
+      "category": "objective-item-working-set",
+      "controlled_value": 1.0,
+      "input_name": "objective-item-3-item-present",
+      "input_port": 79,
+      "lineage": 115,
+      "node_index": 7,
+      "nonzero": true,
+      "trace_port": 22
+    },
+    {
+      "category": "relation-working-set",
+      "controlled_value": 1.0,
+      "input_name": "relation-reference-0-source-slot-0",
+      "input_port": 48,
+      "lineage": 139,
+      "node_index": 10,
+      "nonzero": true,
+      "trace_port": 5
+    },
+    {
+      "category": "relation-working-set",
+      "controlled_value": 1.0,
+      "input_name": "relation-reference-0-present",
+      "input_port": 46,
+      "lineage": 284,
+      "node_index": 1,
+      "nonzero": true,
+      "trace_port": 19
+    },
+    {
+      "category": "objective-item-working-set",
+      "controlled_value": 0.0416666679084301,
+      "input_name": "objective-item-3-world-feedback-age-fraction",
+      "input_port": 85,
+      "lineage": 322,
+      "node_index": 13,
+      "nonzero": true,
+      "trace_port": 23
+    },
+    {
+      "category": "objective-item-working-set",
+      "controlled_value": 0.44999998807907104,
+      "input_name": "objective-item-2-item-residual",
+      "input_port": 74,
+      "lineage": 369,
+      "node_index": 10,
+      "nonzero": true,
+      "trace_port": 21
+    },
+    {
+      "category": "relation-working-set",
+      "controlled_value": 1.0,
+      "input_name": "relation-reference-0-target-slot-2",
+      "input_port": 55,
+      "lineage": 409,
+      "node_index": 13,
+      "nonzero": true,
+      "trace_port": 21
+    },
+    {
+      "category": "objective-item-working-set",
+      "controlled_value": 1.0,
+      "input_name": "objective-item-1-world-feedback-success",
+      "input_port": 70,
+      "lineage": 500,
+      "node_index": 1,
+      "nonzero": true,
+      "trace_port": 23
+    },
+    {
+      "category": "relation-working-set",
+      "controlled_value": 1.0,
+      "input_name": "relation-reference-0-source-slot-2",
+      "input_port": 50,
+      "lineage": 597,
+      "node_index": 0,
+      "nonzero": true,
+      "trace_port": 0
+    },
+    {
+      "category": "objective-item-working-set",
+      "controlled_value": 0.0833333358168602,
+      "input_name": "objective-item-0-item-age-fraction",
+      "input_port": 61,
+      "lineage": 615,
+      "node_index": 1,
+      "nonzero": true,
+      "trace_port": 10
+    },
+    {
+      "category": "objective-item-working-set",
+      "controlled_value": 1.0,
+      "input_name": "objective-item-2-world-feedback-present",
+      "input_port": 76,
+      "lineage": 721,
+      "node_index": 12,
+      "nonzero": true,
+      "trace_port": 10
+    },
+    {
+      "category": "objective-item-working-set",
+      "controlled_value": 0.550000011920929,
+      "input_name": "objective-item-3-item-residual",
+      "input_port": 81,
+      "lineage": 785,
+      "node_index": 5,
+      "nonzero": true,
+      "trace_port": 16
+    },
+    {
+      "category": "relation-working-set",
+      "controlled_value": 1.0,
+      "input_name": "relation-reference-0-target-slot-4",
+      "input_port": 57,
+      "lineage": 806,
+      "node_index": 0,
+      "nonzero": true,
+      "trace_port": 22
+    },
+    {
+      "category": "relation-working-set",
+      "controlled_value": 1.0,
+      "input_name": "relation-reference-0-target-slot-3",
+      "input_port": 56,
+      "lineage": 812,
+      "node_index": 6,
+      "nonzero": true,
+      "trace_port": 18
+    },
+    {
+      "category": "objective-item-working-set",
+      "controlled_value": 1.0,
+      "input_name": "objective-item-3-item-feasible",
+      "input_port": 80,
+      "lineage": 889,
+      "node_index": 10,
+      "nonzero": true,
+      "trace_port": 6
+    },
+    {
+      "category": "objective-item-working-set",
+      "controlled_value": 0.0833333358168602,
+      "input_name": "objective-item-0-item-age-fraction",
+      "input_port": 61,
+      "lineage": 917,
+      "node_index": 11,
+      "nonzero": true,
+      "trace_port": 14
+    },
+    {
+      "category": "relation-working-set",
+      "controlled_value": 1.0,
+      "input_name": "relation-reference-0-target-slot-1",
+      "input_port": 54,
+      "lineage": 921,
+      "node_index": 7,
+      "nonzero": true,
+      "trace_port": 18
+    },
+    {
+      "category": "objective-item-working-set",
+      "controlled_value": 0.44999998807907104,
+      "input_name": "objective-item-2-item-residual",
+      "input_port": 74,
+      "lineage": 965,
+      "node_index": 5,
+      "nonzero": true,
+      "trace_port": 22
+    },
+    {
+      "category": "relation-working-set",
+      "controlled_value": 1.0,
+      "input_name": "relation-reference-0-source-slot-4",
+      "input_port": 52,
+      "lineage": 991,
+      "node_index": 15,
+      "nonzero": true,
+      "trace_port": 1
+    }
+  ],
+  "schema": "se-cognition-subject-vm-post86d-graph-internal-controlled19-reachability-preflight-v1",
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_fact_passed": 7,
+  "source_fact_total": 7,
+  "source_facts": {
+    "all19_nonzero": true,
+    "current86d_width": true,
+    "exact_target_instances_19": true,
+    "objective_instances_10": true,
+    "relation_instances_9": true,
+    "simulation_zero": true,
+    "uses_production_port_builder": true
+  }
+}
