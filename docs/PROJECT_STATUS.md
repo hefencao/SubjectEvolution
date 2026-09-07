@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.769 已完成 strict fresh identity + formal target freeze。第一次scratch freshness probe因`\d`过转义产生浮点子串误报，结果被完整丢弃；修正为真正digit-boundary后重新扫描，首个完整clean 8位family为 **76900101..76900132**：current canonical/另一个persistent worktree/external results/Git history/filename exact-token hits均0，candidate Simulation=0。formal `effect.py/contract.py/run_panel.py`在签target前先完成controlled composition，随后冻结32×exact192=6144 world-step、既有8/32 source/evaluable/effect interpretation、21个source identities与single-use result/log roots。target canonical **bfcaae08cd6d951124c9e0febd2e9963aa67ab0a2b2fbfe945ea82f5b4f7c8a4**，roots仍absent，fresh jobs=0。下一 P0：`EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL`；只有v0.769 canonical后允许唯一raw invocation，失败后也禁止同family rerun/resume，assessment仍独立。
+v0.770 已永久消费 fresh76900101..76900132：唯一 formal invocation 以16 workers完成 **32/32 exact192**，总6144 world steps，0 partial、0 nonempty stderr、无rerun/resume/rescue。raw identity为 `a1834042…`，raw facts为 token-source seed **24/32**、evaluable **24/32**、effect-support **0/32**，45个token events全部evaluable且raw positive=0；但 raw runner/closeout 明确 `ZERO/SPARSE/BROAD classification=false`，下一独立assessor才拥有分类权。closeout同时发现redundant `event_sha256`在`normalize_event`追加derived `right_censored`之前计算；45/45 pre-normalization SHA均可复原，最终normalized event完整性由seed aggregate SHA+raw canonical锚定，external raw零修改，不构成rerun理由。下一 P0：`ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.769 已冻结 strict-clean fresh76900101..76900132 exact32 target、formal token-only extractor/runner和21个source identities；当前等待唯一 post-canonical raw invocation。没有fresh outcome，raw/assessment继续分离。
+- `[MAIN-EXP]`：v0.770 fresh76900 raw已32/32单次完成并永久consumed；raw source/evaluable/effect-support为24/24/0 seeds，但正式breadth分类仍等待独立assessment。event SHA scope缺陷已作为provenance记录，raw未修改。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

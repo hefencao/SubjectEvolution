@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE",
+  "active_experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL"
+    "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL"
   ],
   "experiments": [
     {
@@ -47366,17 +47366,17 @@
     {
       "id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL",
       "type": "RAW_EXECUTION",
-      "status": "PENDING_SINGLE_USE_FRESH76900_TOKEN_CONTENT_EFFECT_RAW_EXECUTION",
+      "status": "COMPLETE_FRESH76900_RAW_32_OF_32_ASSESSMENT_NEXT",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Consume the frozen fresh76900 exact32 token-content effect target exactly once and close raw facts without scientific classification.",
       "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_TARGET_FREEZE",
-      "source_doc": "docs/迭代/v0.769_natural_horizontal_token_content_effect_target冻结.md",
+      "source_doc": "docs/迭代/v0.770_natural_horizontal_token_content_effect_panel_raw执行.md",
       "context_docs": [
-        "docs/迭代/v0.769_natural_horizontal_token_content_effect_target冻结.md",
+        "docs/迭代/v0.770_natural_horizontal_token_content_effect_panel_raw执行.md",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/raw_closeout.json",
         "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/target.json",
-        "studies/knowledge_natural_horizontal_token_content_effect_target_freeze_review_v1/review.json",
-        "docs/迭代/v0.768_natural_horizontal_token_content_effect_panel_pipeline机械预检.md"
+        "docs/迭代/v0.769_natural_horizontal_token_content_effect_target冻结.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -47388,18 +47388,96 @@
       ],
       "protocol": {
         "target_canonical_sha256": "bfcaae08cd6d951124c9e0febd2e9963aa67ab0a2b2fbfe945ea82f5b4f7c8a4",
+        "raw_canonical_sha256": "a1834042f38cd3e60b35442522c8351cd6f068a6f779e1a5c97eb5fe2b18e8d6",
+        "raw_file_sha256": "e0d14faeab923839d78100cc75a4d2d0d49eaf479055a35a74a4f9d5e6b038e9",
+        "execution_canonical_sha256": "3b67921ad90395577d807ce93d352c9b65dab84462fa2812ad010dc77a1844ed",
+        "execution_file_sha256": "1b8fcfe6229a5f9d3d65f5277608b26fa0ab6455311feafd1bed4158ae90c501",
+        "raw_closeout_canonical_sha256": "5af9dd24fa399fdd96065f52d9dd695502f87915b2783add21bcf6782953eca6",
+        "seed_manifest_sha256": "84b0568e96f6fd5c54f118be59cc69ae7cf1deb3a1eadc3dbc8edb4db7d836e5",
         "source_count": 32,
+        "completed_source_count": 32,
+        "partial_source_count": 0,
         "phase_steps_per_source": 192,
-        "maximum_total_world_steps": 6144,
-        "max_workers": 16,
-        "formal_invocation_count": 0,
+        "total_world_steps": 6144,
+        "max_workers_requested": 16,
+        "max_workers_resolved": 16,
+        "formal_invocation_count": 1,
+        "automatic_rerun_or_resume": false,
+        "nonempty_stderr": 0,
+        "raw_fact_counts": {
+          "seed_source_support_count": 24,
+          "seed_evaluable_support_count": 24,
+          "seed_effect_support_count": 0,
+          "token_source_event_count": 45,
+          "evaluable_event_count": 45,
+          "right_censored_event_count": 0,
+          "positive_event_count": 0
+        },
+        "raw_seed_status_counts": {
+          "SOURCE_ABSENT": 8,
+          "SOURCE_PRESENT_RIGHT_CENSORED_ONLY": 0,
+          "EVALUABLE_NO_EFFECT": 24,
+          "EVALUABLE_EFFECT_PRESENT": 0
+        },
+        "event_sha_scope_defect_observed": true,
+        "event_sha_scope": "PRE_NORMALIZATION_BEFORE_DERIVED_RIGHT_CENSORED",
+        "normalized_event_integrity_authority": "SEED_AGGREGATE_RECORD_SHA_PLUS_TOP_LEVEL_RAW_CANONICAL_SHA",
+        "scientific_assessment_performed": false,
+        "zero_sparse_broad_classification_performed": false,
         "shared_runtime_change": false
       },
       "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-TARGET-FREEZE",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-RAW-EXECUTION"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Fresh76900 was consumed exactly once:32/32 exact192 worlds finalized,0 partial,0 nonempty stderr,6144 total steps, no rerun/rescue. Raw facts are source24/evaluable24/effect-support0 seeds and45/45 evaluable events with0 positive, but raw performs no ZERO/SPARSE/BROAD classification. Closeout also records a redundant event_sha pre-normalization scope defect; all45 historical event SHAs and normalized aggregate/raw integrity chains validate without modifying raw.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL"
+      ]
+    },
+    {
+      "id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL",
+      "type": "FORMAL_ASSESSMENT",
+      "status": "PENDING_INDEPENDENT_FRESH76900_TOKEN_CONTENT_EFFECT_ASSESSMENT",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "new_mechanism": false,
+      "purpose": "Independently validate immutable fresh76900 raw identity and apply the preregistered source/evaluable gates and seed-level effect breadth classification without rerunning or modifying raw.",
+      "parent_experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL",
+      "source_doc": "docs/迭代/v0.770_natural_horizontal_token_content_effect_panel_raw执行.md",
+      "context_docs": [
+        "docs/迭代/v0.770_natural_horizontal_token_content_effect_panel_raw执行.md",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/raw_closeout.json",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/target.json",
+        "docs/迭代/v0.767_natural_horizontal_token_content_effect_panel_preregistration_source-first审查.md",
+        "docs/迭代/v0.769_natural_horizontal_token_content_effect_target冻结.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Read immutable raw only; do not rerun/resume fresh76900 and do not modify result payload.",
+        "Validate target/raw/execution/seed-manifest identities before interpreting counts.",
+        "Apply source support>=8/32 first, evaluable support>=8/32 second, then ZERO=0, SPARSE=1..7, BROAD>=8 using all32 independent seed units.",
+        "Event multiplicity and conditional event rates are support only, never independent n.",
+        "Treat event_sha as pre-normalization scope only; normalized payload authority is seed aggregate+raw canonical.",
+        "No utility/fitness/semantic correctness/Selection/V7 inference regardless of classification."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "bfcaae08cd6d951124c9e0febd2e9963aa67ab0a2b2fbfe945ea82f5b4f7c8a4",
+        "raw_canonical_sha256": "a1834042f38cd3e60b35442522c8351cd6f068a6f779e1a5c97eb5fe2b18e8d6",
+        "raw_closeout_canonical_sha256": "5af9dd24fa399fdd96065f52d9dd695502f87915b2783add21bcf6782953eca6",
+        "independent_source_count": 32,
+        "breadth_floor": 8,
+        "formal_assessment_invocation_count": 0,
+        "fresh_reruns": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-RAW-EXECUTION",
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-TARGET-FREEZE"
       ],
       "formal_evidence": true,
-      "result_summary": "Pending sole post-canonical raw invocation. No fresh76900 outcome exists yet.",
+      "result_summary": "Pending independent assessment after canonical raw closeout. Raw counts exist but ZERO/SPARSE/BROAD is intentionally not yet assigned.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

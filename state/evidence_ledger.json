@@ -26331,6 +26331,68 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-PREREGISTRATION-REVIEW"
       ],
       "claim_boundary": "Zero-Simulation target-freeze evidence only. It authorizes one post-canonical raw invocation of fresh76900 but contains no natural token-content effect, Action/utility, fitness, Selection or V7 result."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-RAW-EXECUTION",
+      "experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL",
+      "evidence_class": "RAW_EXECUTION",
+      "status": "FRESH76900_RAW_COMPLETE_32_OF_32_ASSESSMENT_PENDING",
+      "source_doc": "docs/迭代/v0.770_natural_horizontal_token_content_effect_panel_raw执行.md",
+      "simulation_runs": 32,
+      "simulation_step_calls": 6144,
+      "formal": true,
+      "findings": {
+        "target_canonical_sha256": "bfcaae08cd6d951124c9e0febd2e9963aa67ab0a2b2fbfe945ea82f5b4f7c8a4",
+        "raw_canonical_sha256": "a1834042f38cd3e60b35442522c8351cd6f068a6f779e1a5c97eb5fe2b18e8d6",
+        "raw_file_sha256": "e0d14faeab923839d78100cc75a4d2d0d49eaf479055a35a74a4f9d5e6b038e9",
+        "execution_canonical_sha256": "3b67921ad90395577d807ce93d352c9b65dab84462fa2812ad010dc77a1844ed",
+        "execution_file_sha256": "1b8fcfe6229a5f9d3d65f5277608b26fa0ab6455311feafd1bed4158ae90c501",
+        "raw_closeout_canonical_sha256": "5af9dd24fa399fdd96065f52d9dd695502f87915b2783add21bcf6782953eca6",
+        "seed_manifest_sha256": "84b0568e96f6fd5c54f118be59cc69ae7cf1deb3a1eadc3dbc8edb4db7d836e5",
+        "source_count": 32,
+        "completed_source_count": 32,
+        "partial_source_count": 0,
+        "world_steps": 6144,
+        "formal_invocation_count": 1,
+        "max_workers": 16,
+        "nonempty_stderr": 0,
+        "automatic_rerun_or_resume": false,
+        "raw_fact_counts": {
+          "seed_source_support_count": 24,
+          "seed_evaluable_support_count": 24,
+          "seed_effect_support_count": 0,
+          "token_source_event_count": 45,
+          "evaluable_event_count": 45,
+          "right_censored_event_count": 0,
+          "positive_event_count": 0
+        },
+        "raw_seed_status_counts": {
+          "SOURCE_ABSENT": 8,
+          "SOURCE_PRESENT_RIGHT_CENSORED_ONLY": 0,
+          "EVALUABLE_NO_EFFECT": 24,
+          "EVALUABLE_EFFECT_PRESENT": 0
+        },
+        "event_sha_scope_defect_observed": true,
+        "all_event_pre_normalization_sha_valid": true,
+        "normalized_event_payload_modified_during_closeout": false,
+        "scientific_assessment_performed": false,
+        "zero_sparse_broad_classification_performed": false,
+        "selection_qualification": false,
+        "V7_authorized": false,
+        "next_component": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.770_natural_horizontal_token_content_effect_panel_raw执行.md",
+        "studies/knowledge_natural_horizontal_token_content_effect_panel_v1/raw_closeout.json",
+        "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_token_content_effect_panel_v1/raw.json",
+        "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_token_content_effect_panel_v1/execution.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-TARGET-FREEZE"
+      ],
+      "claim_boundary": "Immutable fresh raw execution/closeout only. Counts are recorded without formal ZERO/SPARSE/BROAD interpretation. Redundant event_sha is pre-normalization scoped; normalized event payload is integrity-bound by seed aggregate and raw canonical. No utility, fitness, semantic correctness, Selection or V7 claim.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_natural_horizontal_token_content_effect_panel_v1",
+      "report_sha256": "e0d14faeab923839d78100cc75a4d2d0d49eaf479055a35a74a4f9d5e6b038e9"
     }
   ]
 }
