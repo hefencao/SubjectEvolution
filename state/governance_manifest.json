@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_FUNCTIONAL_REPLAY_RESULT_SOURCE_FIRST",
-    "status": "COMPLETE_ORDINARY_CONTEXT_FOUR_ARM_REPLAY_NEXT",
-    "purpose": "Review v0.816 and select the lowest-debt actual-context compatibility assay before any new natural cohistory panel.",
-    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY"
+    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY",
+    "status": "COMPLETE_ORDINARY_CONTEXT_INPUT_VIA_EDGE_POSITIVE_RESULT_REVIEW_NEXT",
+    "purpose": "Qualify actual ordinary base/entity context compatibility and exact source-input-via-edge mediation for preselected current-U0 cross-node paths.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY_RESULT_SOURCE_FIRST"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_FUNCTIONAL_REPLAY_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY_RESULT_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.817_post86d_u0_all_endpoint_functional_replay_result_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.818_post86d_u0_ordinary_context_cross_node_replay机械预检.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -643,12 +643,14 @@
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_IDENTIFIABILITY_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID",
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_MULTI_OWNER_ACCUMULATION_GRID_RESULT_SOURCE_FIRST",
-      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_CROSS_NODE_FUNCTIONAL_REPLAY"
+      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_CROSS_NODE_FUNCTIONAL_REPLAY",
+      "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_FUNCTIONAL_REPLAY_RESULT_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.817_post86d_u0_all_endpoint_functional_replay_result_source-first审查.md",
-      "studies/cognition_subject_vm_post86d_u0_functional_replay_result_review_v1/review.json",
-      "docs/迭代/v0.816_post86d_u0_all_endpoint_functional_replay机械预检.md"
+      "docs/迭代/v0.818_post86d_u0_ordinary_context_cross_node_replay机械预检.md",
+      "studies/cognition_subject_vm_post86d_u0_ordinary_context_cross_node_replay_v1/preflight.json",
+      "studies/cognition_subject_vm_post86d_u0_ordinary_context_cross_node_replay_v1/ordinary_contexts.npz",
+      "docs/迭代/v0.817_post86d_u0_all_endpoint_functional_replay_result_source-first审查.md"
     ],
     "paused_nodes": [
       {

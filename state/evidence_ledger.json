@@ -28434,6 +28434,38 @@
         "EVID-SUBJECT-NN-POST86D-U0-ALL-ENDPOINT-FUNCTIONAL-REPLAY-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation information-value review only. Selects a fixed nonfresh ordinary-context four-arm replay before any natural joint-drive panel. Does not qualify ordinary-context mediation, natural cohistory, policy manifestation, Knowledge utility, fitness, Selection or a new mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-U0-ORDINARY-CONTEXT-CROSS-NODE-REPLAY-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "ACTUAL_ORDINARY_CONTEXT_INPUT_VIA_EDGE_MEDIATION_POSITIVE",
+      "source_doc": "docs/迭代/v0.818_post86d_u0_ordinary_context_cross_node_replay机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 512,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "8e243f51592f1a31b9b8774b1c858f5831c64a1cce0940ba2d19accfab4e286a",
+        "context_seed": 7970001,
+        "context_ticks": 256,
+        "context_sequences": 66,
+        "row_contexts": 13679,
+        "pair_sequences": 330,
+        "source_positive_pair_sequences": 266,
+        "input_effect_positive_pair_sequences": 266,
+        "input_via_edge_positive_pair_sequences": 266,
+        "max_input_via_edge_abs_did": 0.0066672079265117645,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.818_post86d_u0_ordinary_context_cross_node_replay机械预检.md",
+        "studies/cognition_subject_vm_post86d_u0_ordinary_context_cross_node_replay_v1/preflight.json",
+        "studies/cognition_subject_vm_post86d_u0_ordinary_context_cross_node_replay_v1/ordinary_contexts.npz"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-U0-FUNCTIONAL-REPLAY-RESULT-REVIEW"
+      ],
+      "claim_boundary": "Fixed nonfresh detached ordinary-context composition only. Supports actual base/entity magnitude-sign-concurrency-time compatibility and exact edge mediation for all source-positive sequences of the5 ordinary cross paths. Does not qualify natural structure-context cohistory, graph-internal history, policy/action manifestation, Knowledge utility, fitness, Selection or a new mechanism."
     }
   ]
 }

@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.817 source-first review已闭合：v0.816 的 **159/1024 functional endpoints + 8/8 exact cross-node edge mediation** 足以关闭current-U0 structural/activation hard gap，但旧ordinary exposure artifacts只保存nonzero counts，没有逐stable-entity/tick actual value sequence，因此不能把“自然coordinate曾非零 + unit impulse positive”拼成natural joint-drive。直接新natural panel又会重新混入structure supply、stable-ID mutation与birth-order/capacity、graph-internal history。下一 P0：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY`，固定复用早于v0.814的 `7970001×256` ordinary86D context，记录真实base+entity时序，对5条ordinary cross pairs做 `context / source-input-cut / edge-cut / both-cut` 四臂replay；graph-internal3单列defer。
+v0.818 ordinary-context replay已闭合：固定 nonfresh `7970001×256` recorder对 production checkpoint **exact neutral**，保存66条stable-entity sequence / 13679 row-contexts 的actual base16+entity30 values。对v0.815预先冻结的5条ordinary cross-node paths做全330 pair-sequences四臂replay；其中266个sequence source实际非零，**266/266有target input effect，266/266都有 exact input-via-edge difference-of-differences mediation**，source-zero64无假阳性。由此 current-U0 ordinary input magnitude/sign/concurrency/time compatibility也不再是hard gap，但它仍是detached structure×context composition，不是natural cohistory或Selection。下一 P0：`REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY_RESULT_SOURCE_FIRST`，先判断是否还有值得做的底层probe，再决定graph-internal cohistory、natural coexistence或更高层Learning/Knowledge路线。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.817 已选择 fixed7970001 ordinary-context 四臂 causal replay；不直接开natural panel，不扩grid，不启assistance，Selection继续PARK。
+- `[MAIN-EXP]`：v0.818 已资格化5条ordinary U0 cross paths在actual ordinary context sequence下266/266 source-positive exact input-via-edge mediation；下一步先做source-first路线收口，不直接开natural panel。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

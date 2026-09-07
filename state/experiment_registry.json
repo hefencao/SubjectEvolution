@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_FUNCTIONAL_REPLAY_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY_RESULT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -50577,16 +50577,17 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_ORDINARY_CONTEXT_FOUR_ARM_CROSS_NODE_REPLAY",
+      "status": "COMPLETE_ORDINARY_CONTEXT_INPUT_VIA_EDGE_POSITIVE_RESULT_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically qualify fixed nonfresh ordinary86D chronological context recording plus all5 ordinary cross-node endpoint four-arm source-input × exact-edge replay before any natural cohistory panel.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_FUNCTIONAL_REPLAY_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.817_post86d_u0_all_endpoint_functional_replay_result_source-first审查.md",
+      "source_doc": "docs/迭代/v0.818_post86d_u0_ordinary_context_cross_node_replay机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.817_post86d_u0_all_endpoint_functional_replay_result_source-first审查.md",
-        "studies/cognition_subject_vm_post86d_u0_functional_replay_result_review_v1/review.json",
-        "docs/迭代/v0.816_post86d_u0_all_endpoint_functional_replay机械预检.md"
+        "docs/迭代/v0.818_post86d_u0_ordinary_context_cross_node_replay机械预检.md",
+        "studies/cognition_subject_vm_post86d_u0_ordinary_context_cross_node_replay_v1/preflight.json",
+        "studies/cognition_subject_vm_post86d_u0_ordinary_context_cross_node_replay_v1/ordinary_contexts.npz",
+        "docs/迭代/v0.817_post86d_u0_all_endpoint_functional_replay_result_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -50599,11 +50600,20 @@
         "NGLK/GenomeOrganization/factorized prior OFF; Selection PARKED; Knowledge utility HOLD."
       ],
       "protocol": {
+        "preflight_canonical_sha256": "8e243f51592f1a31b9b8774b1c858f5831c64a1cce0940ba2d19accfab4e286a",
         "context_seed": 7970001,
         "context_ticks": 256,
+        "context_sequences": 66,
+        "row_contexts": 13679,
+        "context_width": 46,
         "ordinary_cross_pairs": 5,
+        "pair_sequence_denominator": 330,
+        "source_positive_pair_sequences": 266,
+        "input_effect_positive_pair_sequences": 266,
+        "input_via_edge_positive_pair_sequences": 266,
         "four_arm_replay": true,
-        "simulation_runs": "NONFRESH_RECORDER_ONLY",
+        "simulation_runs": 2,
+        "simulation_step_calls": 512,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
@@ -50612,10 +50622,48 @@
       ],
       "evidence_ids": [
         "EVID-SUBJECT-NN-POST86D-U0-FUNCTIONAL-REPLAY-RESULT-REVIEW",
-        "EVID-SUBJECT-NN-POST86D-U0-ALL-ENDPOINT-FUNCTIONAL-REPLAY-PREFLIGHT"
+        "EVID-SUBJECT-NN-POST86D-U0-ORDINARY-CONTEXT-CROSS-NODE-REPLAY-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending fixed nonfresh ordinary-context recorder and four-arm cross-node replay preflight.",
+      "result_summary": "Fixed nonfresh7970001x256 recorder is checkpoint-exact and persists actual base+entity values for66 stable-entity sequences /13679 row-contexts. Across all5 preselected ordinary cross-node pairs and all330 pair-sequences,266 have nonzero source exposure; exactly266 show target input effects and all266 show source-input-via-exact-edge difference-of-differences mediation. Detached composition only; natural structure-context cohistory, graph-internal history, policy manifestation, utility and Selection remain unqualified.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_ORDINARY_CONTEXT_REPLAY_RESULT_SOURCE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Interpret v0.818 ordinary-context four-arm mediation and decide whether any further low-level cognition assay has higher information value than returning to natural cohistory, graph-internal history, or higher-level Learning/Knowledge qualification.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY",
+      "source_doc": "docs/迭代/v0.818_post86d_u0_ordinary_context_cross_node_replay机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.818_post86d_u0_ordinary_context_cross_node_replay机械预检.md",
+        "studies/cognition_subject_vm_post86d_u0_ordinary_context_cross_node_replay_v1/preflight.json",
+        "docs/迭代/v0.817_post86d_u0_all_endpoint_functional_replay_result_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Simulation=0/source-first review first.",
+        "Do not treat detached context×structure replay as natural prevalence or Selection.",
+        "Do not open a new natural panel until v0.812 identity/capacity confounding is accounted for.",
+        "Do not add NGLK/GenomeOrganization/factorized prior or extend mutation grid.",
+        "Compare remaining graph-internal cohistory, natural coexistence, and higher-level capability value before another low-level probe."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-U0-ORDINARY-CONTEXT-CROSS-NODE-REPLAY-PREFLIGHT",
+        "EVID-SUBJECT-NN-POST86D-U0-FUNCTIONAL-REPLAY-RESULT-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending source-first closeout/information-value review after actual ordinary-context input-via-edge mediation is mechanically positive on all source-positive pair-sequences.",
       "next_experiment_ids": []
     }
   ]
