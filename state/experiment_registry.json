@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_QUALIFICATION",
   "next_experiment_ids": [
-    "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_QUALIFICATION"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS"
   ],
   "experiments": [
     {
@@ -50674,27 +50674,87 @@
     {
       "id": "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_QUALIFICATION",
       "type": "DESIGN",
-      "status": "PENDING_COMPOSITIONAL_KNOWLEDGE_TRANSFER_QUALIFICATION_DESIGN",
+      "status": "COMPLETE_EXISTING_SHARE_CONJUNCTION_SELECTED_APPARATUS_PREFLIGHT_NEXT",
       "evidence_class": "DESIGN",
       "new_mechanism": false,
       "purpose": "Design a controlled capability qualification where B learns X in E and transfers it to A for immediate E use, C learns Y in F and transfers it to the same A for immediate F use, then A must solve G via an atomic target-X × action-Y joint transition with exact zero progress under either component alone.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.819_post86d_u0_ordinary_context_result_knowledge_reentry_source-first审查.md",
+      "source_doc": "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md",
       "context_docs": [
+        "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md",
+        "studies/knowledge_compositional_transfer_qualification_design_v1/design.json",
+        "studies/knowledge_compositional_transfer_qualification_design_v1/mechanical_feasibility.json",
         "docs/迭代/v0.819_post86d_u0_ordinary_context_result_knowledge_reentry_source-first审查.md",
-        "studies/knowledge_compositional_transfer_reentry_review_v1/review.json",
         "docs/迭代/v0.304_general_lifetime_Learning资格结果.md",
         "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md",
-        "docs/KNOWLEDGE_ARCHITECTURE.md"
+        "docs/迭代/v0.640_post_86d_dedicated_epistemic_query_readback工程实现.md"
+      ],
+      "exploration_refs": [
+        "branch-exp/knowledge-compositional-transfer-qualification-design@229e487c"
+      ],
+      "stop_conditions": [
+        "No X/Y/G-specific learner/router/decoder/value/selector/semantic port or dedicated world resolver.",
+        "Use existing lifetime Learning, real physical epistemic packets and existing parameterized SHARE only.",
+        "A immediate-use evidence must precede A own task feedback write; all E/F/G readouts branch from exact A state and never write back.",
+        "G is one SHARE world event over target-reference × raw-resource argument; same-candidate removal of either component must yield exact zero physical progress.",
+        "Do not interpret G negative as composition failure unless the same A first passes dual persistence and separate post-washout reuse/retrieval qualification.",
+        "Hidden E/F/G acceptance must be absent from pre-action observation, SubjectVM input and candidate residual.",
+        "No NGLK/GenomeOrganization/factorized-prior rescue; no fresh execution or formal panel sizing during this design."
+      ],
+      "protocol": {
+        "design_canonical_sha256": "09790b09a253acfd342f7a9af7863514b688dbfbad132f757d6db7a6dac39fae",
+        "G_mechanical_feasibility_sha256": "b83957698d11258d938f507cc21083035ee1ac5c79c1b608c961e28ed9a80852",
+        "focused_design_tests_passed": 13,
+        "G_mechanical_source_facts": "10/10",
+        "selected_G_realization": "existing_parameterized_SHARE_target_reference_x_raw_resource_argument",
+        "transfer_orders": [
+          "X_THEN_Y",
+          "Y_THEN_X"
+        ],
+        "content_cut_arms_per_order": 4,
+        "qualification_funnel": [
+          "D",
+          "T",
+          "P",
+          "R",
+          "C"
+        ],
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-REENTRY-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-QUALIFICATION-DESIGN"
+      ],
+      "formal_evidence": false,
+      "result_summary": "v0.820 maps the compositional Knowledge capability onto existing parameterized SHARE rather than a study-only portal: X is a role-neutral raw-resource argument responsibility, Y a current target-role/reference responsibility, and G is one SHARE(target=Y, argument=X) event. Current-parent mechanical rerun evaluates all16 pairs, finds exactly one positive hidden Y×X cell, and yields exact0 for target-cut, argument-cut and dual-cut. The full capability is staged D→T→P→R→C so missing dual persistence/retrieval cannot be mislabeled as composition failure. No fresh science or new mechanism.",
+      "next_experiment_ids": [
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_COMPOSITIONAL_TRANSFER_APPARATUS_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically qualify the nonfresh E/F/G problem fixtures, checkpoint/clone isolation, packet-content cuts, same-A dual persistence/retrieval typing and exactly-one-world-action G path before any fresh compositional Knowledge panel.",
+      "parent_experiment_id": "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_QUALIFICATION",
+      "source_doc": "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md",
+      "context_docs": [
+        "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md",
+        "studies/knowledge_compositional_transfer_qualification_design_v1/design.json",
+        "studies/knowledge_compositional_transfer_qualification_design_v1/mechanical_feasibility.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
-        "No X/Y-specific learner/router/decoder/value/selector.",
-        "Use existing lifetime Learning and real physical epistemic packets only.",
-        "A immediate-use evidence must precede A own task feedback write.",
-        "Evaluation branches must not contaminate the main A state used for G.",
-        "G progress must be atomic joint target×action; X-only and Y-only exact zero progress.",
-        "No NGLK/GenomeOrganization/factorized prior rescue and no fresh execution during design."
+        "No fresh identity or formal support floor.",
+        "No shared runtime/environment mechanism change.",
+        "Fail closed if hidden X/Y acceptance leaks into pre-action subject-visible surfaces.",
+        "Do not require dedicated readback as the only valid retention mechanism.",
+        "Do not proceed to G interpretation if D/T/P/R prerequisites are absent."
       ],
       "protocol": {
         "simulation_runs": 0,
@@ -50703,10 +50763,10 @@
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-REENTRY-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-QUALIFICATION-DESIGN"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source/code grounded compositional Knowledge qualification design.",
+      "result_summary": "Pending nonfresh apparatus preflight.",
       "next_experiment_ids": []
     }
   ]

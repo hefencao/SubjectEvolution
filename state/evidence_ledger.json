@@ -28494,6 +28494,46 @@
         "EVID-SUBJECT-NN-POST86D-U0-ORDINARY-CONTEXT-CROSS-NODE-REPLAY-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation route review. Supports returning from generic cognition prerequisite diagnostics to a controlled compositional Knowledge-transfer qualification design. Does not qualify E/F/G learning, transfer, composition, natural prevalence, fitness, Selection or a new mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-QUALIFICATION-DESIGN",
+      "experiment_id": "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_QUALIFICATION",
+      "evidence_class": "DESIGN",
+      "status": "COMPOSITIONAL_TRANSFER_DESIGN_EXISTING_SHARE_CONJUNCTION_SELECTED",
+      "source_doc": "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "design_canonical_sha256": "09790b09a253acfd342f7a9af7863514b688dbfbad132f757d6db7a6dac39fae",
+        "G_mechanical_feasibility_sha256": "b83957698d11258d938f507cc21083035ee1ac5c79c1b608c961e28ed9a80852",
+        "focused_design_tests": "13/13",
+        "G_mechanical_facts": "10/10",
+        "G_pair_space": 16,
+        "G_positive_pair_count": 1,
+        "G_intact_progress": 0.5,
+        "G_target_cut_progress": 0.0,
+        "G_argument_cut_progress": 0.0,
+        "G_both_cut_progress": 0.0,
+        "selected_realization": "parameterized SHARE target-reference × raw-resource argument",
+        "qualification_funnel": [
+          "D",
+          "T",
+          "P",
+          "R",
+          "C"
+        ],
+        "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS"
+      },
+      "artifacts": [
+        "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md",
+        "studies/knowledge_compositional_transfer_qualification_design_v1/design.json",
+        "studies/knowledge_compositional_transfer_qualification_design_v1/mechanical_feasibility.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-REENTRY-REVIEW"
+      ],
+      "claim_boundary": "Mainline design + zero-Simulation resolver feasibility only. Supports an identifiable existing-owner E/F/G qualification protocol and an exact atomic G conjunction. Does not qualify donor learning, Knowledge transfer, persistence/retrieval, G composition, natural prevalence, fitness, Selection or a new mechanism."
     }
   ]
 }

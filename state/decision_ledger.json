@@ -9007,6 +9007,18 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
       ],
       "next_p0": "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_QUALIFICATION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-QUALIFICATION-DESIGN",
+      "experiment_id": "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_QUALIFICATION",
+      "status": "SELECT_EXISTING_PARAMETERIZED_SHARE_APPARATUS_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md",
+      "decision": "Promote only the decision-relevant responsibilities from branch-exp exploration 229e487c. Refine the v0.819 orthogonal target/action kernel onto existing parameterized SHARE target-reference × raw-resource argument because production settlement already provides the conjunction and exact single-component-zero physics without a portal, task resolver or semantic reward. Stage interpretation D→T→P→R→C: dual persistence/retrieval absence blocks any composition claim. Preflight the apparatus nonfresh before selecting fresh identities or panel gates.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-QUALIFICATION-DESIGN",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-REENTRY-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS"
     }
   ]
 }

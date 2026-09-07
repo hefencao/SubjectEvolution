@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "POST86D_GENERIC_PREREQUISITE_SATURATED_COMPOSITIONAL_KNOWLEDGE_DESIGN_NEXT",
+      "status": "COMPOSITIONAL_KNOWLEDGE_QUALIFICATION_DESIGN_COMPLETE_APPARATUS_PREFLIGHT_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_QUALIFICATION"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS"
   ],
   "note": "v0.774 rejects reuse/multiplication of consumed fresh760/fresh76900 for missing same-packet masks and selects only a future fixed32 exact192 joint-overlap diagnostic scale. Token-address source supply is broad in both fresh families23/32 and24/32. Actual historical worker/process/raw-schema preflight must pass before any fresh identity is selected; no intervention is admitted."
 }
