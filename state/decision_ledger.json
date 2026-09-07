@@ -9082,6 +9082,18 @@
         "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
       ],
       "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_WORLD_TRAINING_RUNNER_PIPELINE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-WORLD-RUNNER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_WORLD_TRAINING_RUNNER_PIPELINE",
+      "status": "HALT_FULL_D_RUNNER_RETURN_F_HELDOUT_READOUT_DESIGN",
+      "source_doc": "docs/迭代/v0.826_compositional_knowledge_donor_source_health_world_runner_heldout_exposure_hard-stop.md",
+      "decision": "Trigger the v0.825 preregistered stop before implementing the full D Learning runner. Current resource-v11 raw-share physics can carry the private fixed-budget storage responsibility with legacy Knowledge/D1 off and ordinary86D U0. However, exhaustive production-sampler layout analysis shows a four-new-target/one-action F heldout can expose the complete required role surface at most 0.3657978967% before channel detection, so sampling alone makes at least 99.6342021033% of readouts D0R. Treat this as assay/readout identifiability, not a Learning negative. Next review F heldout cardinality/readout design; do not rescue with seed/horizon/partner-sample/entity-capacity/forced-reference changes.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-WORLD-RUNNER-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-RUNNER-READINESS-REVIEW"
+      ],
+      "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_HELDOUT_READOUT_CARDINALITY_SOURCE_FIRST"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_WORLD_TRAINING_RUNNER_PIPELINE",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_HELDOUT_READOUT_CARDINALITY_SOURCE_FIRST",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -50996,19 +50996,18 @@
     {
       "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_WORLD_TRAINING_RUNNER_PIPELINE",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_NONFRESH_D_WORLD_TRAINING_RUNNER_PIPELINE_PREFLIGHT",
+      "status": "COMPLETE_HALTED_FOUR_TARGET_ONE_ACTION_HELDOUT_EXPOSURE_DOMINATED_REDESIGN_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Implement and mechanically exercise a nonfresh E/F D-only runner that keeps U0 empty-graph source authority while using real Simulation.step ordinary observation, policy/intent/SHARE settlement, feedback Learning, episode fixture transitions, heldout clone/cut readout, D0R typing and raw serialization before any formal D target freeze.",
       "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.825_compositional_knowledge_donor_source_health_runner_readiness_source-first审查.md",
+      "source_doc": "docs/迭代/v0.826_compositional_knowledge_donor_source_health_world_runner_heldout_exposure_hard-stop.md",
       "context_docs": [
+        "docs/迭代/v0.826_compositional_knowledge_donor_source_health_world_runner_heldout_exposure_hard-stop.md",
+        "studies/knowledge_compositional_donor_source_health_world_training_runner_preflight_v1/preflight.json",
         "docs/迭代/v0.825_compositional_knowledge_donor_source_health_runner_readiness_source-first审查.md",
         "studies/knowledge_compositional_donor_source_health_runner_readiness_review_v1/review.json",
-        "docs/迭代/v0.824_compositional_knowledge_donor_source_health_apparatus机械预检.md",
-        "studies/knowledge_compositional_donor_source_health_apparatus_preflight_v1/preflight.json",
-        "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md",
-        "docs/迭代/v0.304_general_lifetime_Learning资格结果.md"
+        "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -51023,17 +51022,19 @@
         "No A transfer, T/P/R/C, G composition, Selection/V7 or new mechanism admission."
       ],
       "protocol": {
+        "preflight_canonical_sha256": "131ae469a4f5cf99d63a6909f9e33aa5b51ed2a193efcb71b823c92cd2cdc64f",
+        "source_facts": "25/25",
+        "focused_tests": "8/8",
+        "resource_v11_fixture_migrated": true,
+        "enumerated_target_layouts": 6561,
+        "best_complete_surface_percent_upper_bound_before_detection": 0.3657978966620941,
+        "minimum_D0R_percent_from_sampling_alone": 99.63420210333791,
+        "development_Simulation_step_calls": 1,
+        "development_seed": 826001,
+        "development_distinct_visible_targets": 2,
         "development_only": true,
-        "real_Simulation_step_required": true,
-        "future_D_top_level_outcomes": [
-          "D0R_HELDOUT_READOUT_NOT_EVALUABLE",
-          "D0P_PREEXISTING_HELDOUT_COMPETENCE",
-          "D0A_EXPERIENCE_NOT_IDENTIFYING",
-          "D0B_IDENTIFYING_EXPERIENCE_NO_LEARNING_WRITE",
-          "D0C_IDENTIFYING_WRITE_NO_CAUSAL_HELDOUT_COMPETENCE",
-          "D1_COMPETENCE_WITHOUT_COMPETENCE_LINKED_CARRIER",
-          "D2_COMPETENCE_LINKED_CARRIER_READY_FOR_T"
-        ],
+        "full_training_runner_implemented": false,
+        "training_loop_executed": false,
         "fresh_scientific_runs": 0,
         "formal_target_frozen": false,
         "shared_runtime_change": false
@@ -51041,10 +51042,57 @@
       "development_seeds": [],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-RUNNER-READINESS-REVIEW",
-        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-APPARATUS-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-APPARATUS-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-WORLD-RUNNER-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending nonfresh real-world D runner/pipeline preflight. Formal D remains blocked until actual observation/episode/Action/settlement/feedback/readout plumbing is executable and D0R-safe.",
+      "result_summary": "v0.826 triggered the v0.825 preregistered readout-exposure stop before implementing the full D Learning runner. Current resource-v11 raw-share physics validates with legacy Knowledge/D1 off and ordinary86D U0, and the private fixed-budget storage responsibility remains physically expressible. Exhaustive 9^4 four-target layouts show the best possible four-draw complete heldout surface is only 0.3657978967% before channel detection, forcing at least 99.6342021033% D0R from sampling alone. One fixed nonfresh Simulation.step verifies the production observation path only; this is an assay-identifiability halt, not a Learning negative.",
+      "next_experiment_ids": [
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_HELDOUT_READOUT_CARDINALITY_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_HELDOUT_READOUT_CARDINALITY_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_F_HELDOUT_READOUT_CARDINALITY_IDENTIFIABILITY_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review F heldout/readout cardinality after the v0.826 exposure hard stop and choose an identifiable identity-generalization readout without enlarging ordinary86D representation, forcing references, or weakening D0R.",
+      "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_WORLD_TRAINING_RUNNER_PIPELINE",
+      "source_doc": "docs/迭代/v0.826_compositional_knowledge_donor_source_health_world_runner_heldout_exposure_hard-stop.md",
+      "context_docs": [
+        "docs/迭代/v0.826_compositional_knowledge_donor_source_health_world_runner_heldout_exposure_hard-stop.md",
+        "studies/knowledge_compositional_donor_source_health_world_training_runner_preflight_v1/preflight.json",
+        "docs/迭代/v0.825_compositional_knowledge_donor_source_health_runner_readiness_source-first审查.md",
+        "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Source-first / zero-fresh review only; do not choose a formal seed family, training horizon H or support floor.",
+        "Do not rescue the simultaneous four-target assay by increasing partner_samples, entity-reference capacity, heldout world actions, seed/random-key screening, or forced working-set references.",
+        "Reject any readout that exposes hidden Y, correct target, stable-identity answer labels, logical-slot answer labels or a task-specific observation oracle to the Subject Graph/policy.",
+        "Preserve ordinary policy arbitration and world settlement; D competence remains a one-shot ordinary world outcome, not an internal candidate-only score.",
+        "Preserve cross-concrete-identity generalization and retain D0R for true ordinary observation absence.",
+        "If an identifiable F readout requires a new generic perception/representation mechanism, stop for a separate mechanism-admission review rather than implementing it inside this study.",
+        "No T/P/R/C, G composition, Selection/V7 or new cognition owner in this review."
+      ],
+      "protocol": {
+        "review_scope": "F heldout/readout cardinality and ordinary-observation identifiability",
+        "current_simultaneous_four_target_best_surface_percent": 0.3657978966620941,
+        "current_sampling_only_minimum_D0R_percent": 99.63420210333791,
+        "resource_v11_hidden_capacity_fixture_available": true,
+        "ordinary86D_must_remain": true,
+        "fresh_scientific_runs": 0,
+        "formal_target_frozen": false,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-WORLD-RUNNER-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-RUNNER-READINESS-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending source-first redesign review. The current simultaneous four-new-target one-action F heldout is mechanically exposure-dominated; the next unit must recover identifiability without sample/capacity/oracle rescue or a narrow new cognition path.",
       "next_experiment_ids": []
     }
   ]

@@ -4,24 +4,24 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留会改变当前决策的紧凑摘要。稳定治理锚点：`SG-11G4 / 12b18282`。
 
 ## 1. 当前主任务
-v0.825 已完成 compositional Knowledge 的 **D donor source-health runner readiness source-first审查**：**26/26 source facts、8/8 focused tests PASS，0 Simulation、0 `Simulation.step()`、0 fresh science、0 shared-runtime change**，canonical `810a0359…`。
+v0.826 已在 compositional Knowledge 的 **D donor source-health world-training runner preflight** 触发预注册 hard stop：**25/25 source facts、8/8 focused tests PASS，1次固定development `Simulation.step()`、0 fresh science、0 shared-runtime change**，canonical `131ae469…`。
 
-review纠正了一个假阻断并找到一个真实可识别性缺口：24-tick entity-reference retention在旧target真实world remap后不会阻塞heldout，新4个identity下一refresh即可占槽；真正的问题是production `partner_samples=4`为普通随机local draws，单activation可能重复/漏target，且之后还有channel loss/noisy partner energy。固定机械counterexample `seed=1,tick=0` 的4次draw为`[101,101,102,101]`，因此one-action heldout不能假定4-way role surface天然可评估。
+current resource-v11 raw-share physics 已能与 legacy Knowledge OFF、D1 OFF、ordinary linear policy、current ordinary86D U0 SubjectVM 合法组合；private fixed-budget storage responsibility 也能从resource-v9机械fixture迁到v11，总storage budget exact守恒。真正阻断来自F heldout exposure：穷举4个target在9个neighbor cells的全部`9^4=6561`布局后，4次ordinary partner draw形成完整4-target surface的最佳上界仍仅 **0.3657978967%**，因此sampling alone已使至少 **99.6342021033%** readout成为D0R；channel detection只会继续降低support。
 
 ## 2. 当前接受边界
-future D顶层typing从v0.824的六类扩展为 **D0R + D0P/D0A/D0B/D0C/D1/D2**。`D0R_HELDOUT_READOUT_NOT_EVALUABLE`专门承接pre/post/cut heldout observation/working-set support不足；source仍留在prospective denominator，禁止replacement、extension或forced reference。正确internal candidate但未经ordinary policy→world形成正确one-shot outcome，仍不算D competence。
+这是 **assay/readout identifiability hard stop，不是Learning negative**。v0.825的D0R合同继续有效：完整required role surface缺失时source留在denominator，但不能归为D0C。v0.826因此没有继续实现full training loop，也没有选择fresh family/H/support floor。
 
-v0.304可复用real `Simulation.step()`、raw intent/resolution与feedback-write-cut runner mechanics，但它显式`randomize_graph_structure()`，所以不能成为v0.823 empty-graph U0 source authority。future F raw还必须保存实际`partner_entity_id/mask/noisy energy-ratio`，不得把设计cue值当作主体实际观察。
+禁止通过换seed/random key、延长heldout、多看几个world actions、提高`partner_samples`、扩大entity-reference capacity、forced working-set或task-specific observation oracle救当前4-way one-action F。resource-v11 fixture已可用，所以无需新增raw-resource/Knowledge/Subject cognition机制来解释本轮stop。
 
 ## 3. 下一动作
-下一唯一P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_WORLD_TRAINING_RUNNER_PIPELINE`。
+下一唯一P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_HELDOUT_READOUT_CARDINALITY_SOURCE_FIRST`。
 
-只做nonfresh development runner/pipeline：U0 empty graph→ordinary p=.01 topology；real `Simulation.step()`；不force Action/candidate；training仅以实际candidate-route SHARE settlement形成Learning history；四个training target identity持续、episode只轮换role-neutral cue/private capacity；heldout换全新identity；pre/post/cut one-action readout保存actual ordinary observation surface并加入D0R。若one-shot heldout support本身太稀疏，停止并返回readout/fixture design，不选fresh family/H/support floor，也不通过partner-sample/capacity/seed rescue。
+只审F heldout/readout cardinality与ordinary-observation identifiability：比较当前simultaneous 4-way readout与serial identity-generalization等设计，要求保持ordinary86D、ordinary policy/world settlement、跨concrete identity泛化、无hidden-Y/target/reference oracle，并继续保留真正observation absence的D0R。review完成前fresh H/support、T/P/R/C、G composition、Selection/V7继续HOLD。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.825 runner readiness审查完成；下一步nonfresh real-world D runner/pipeline preflight。
+- `[MAIN-EXP]`：v0.826 world-runner preflight按预注册stop提前HALT；下一步F heldout/readout cardinality source-first review。
 - `[ENGINEERING]`：无shared runtime修改；版本仍0.290.0。
-- `[EVOLVE-SUBJECT]`：无新认知机制准入；U0 source与assisted instrument继续严格分离。
-- `[EVOLVE-ENV]`：无shared环境语义变更；E/F hidden fixture仍是controlled study physics。
-- `[BRANCH-EXP]` / `[PARAM-EXP]`：无新竞争探索。
+- `[EVOLVE-SUBJECT]`：无新认知/perception机制准入；禁止为当前F扩大representation或强制reference。
+- `[EVOLVE-ENV]`：无shared环境语义变更；current resource-v11 private-capacity fixture已可复用。
+- `[BRANCH-EXP]` / `[PARAM-EXP]`：当前无新竞争探索。
 - `[DOC-GOV]`：无治理规则变更。

@@ -1,0 +1,270 @@
+{
+  "schema": "se-knowledge-compositional-donor-source-health-world-training-runner-preflight-v1",
+  "status": "HALT_FOUR_TARGET_ONE_ACTION_HELDOUT_READOUT_EXPOSURE_DOMINATED_REDESIGN_NEXT",
+  "source_facts": {
+    "v0825_selected_nonfresh_runner_preflight": true,
+    "v0825_full_role_surface_absence_is_D0R": true,
+    "v0825_heldout_replaces_all_four_target_identities": true,
+    "v0825_max_one_world_action_per_readout": true,
+    "current_v11_u0_config_validates": true,
+    "current_v11_raw_share_available": true,
+    "current_v11_resource_metabolism_and_fixed_storage_active": true,
+    "legacy_knowledge_and_D1_are_off_in_composed_runner": true,
+    "ordinary_policy_and_U0_86D_preserved": true,
+    "U0_topology_owner_probability_preserved": true,
+    "v11_hidden_capacity_preserves_total_budget": true,
+    "v11_hidden_capacity_crosses_reserve_geometry": true,
+    "production_sampler_has_nine_neighbor_cells": true,
+    "production_sampler_retries_self_only_once": true,
+    "all_9pow4_target_layouts_enumerated": true,
+    "best_layout_is_four_distinct_non_donor_cells": true,
+    "best_case_complete_surface_below_half_percent": true,
+    "sampling_alone_forces_over_99_5_percent_D0R": true,
+    "channel_detection_cannot_rescue_sampling_support": true,
+    "real_v11_U0_Simulation_step_executes": true,
+    "development_fixture_changes_only_storage_loci": true,
+    "development_step_does_not_force_action_or_candidate": true,
+    "development_step_result_not_used_as_support_estimate": true,
+    "fresh_formal_target_remains_unfrozen": true,
+    "shared_runtime_change_zero": true
+  },
+  "source_fact_passed": 25,
+  "source_fact_total": 25,
+  "v11_capacity_migration": {
+    "source_config": "studies/d1u_depletion_pressure_terrain_signal_v1/frozen/base/source_config.json",
+    "source_physiology_schema": "transport-metabolism-messenger-tissue-resource-v11",
+    "source_environment_schema": "structured-province-resource-network-v4",
+    "share_schema": "energy-and-raw-resource-need-balanced-v1",
+    "resource_share_amount": 0.12,
+    "resource_metabolism_enabled": true,
+    "fixed_budget_resource_storage_enabled": true,
+    "legacy_knowledge_enabled": false,
+    "legacy_knowledge_learning_enabled": false,
+    "legacy_knowledge_policy_influence_enabled": false,
+    "differentiation_enabled": false,
+    "ordinary_policy_schema": "inherited-linear-policy-v1",
+    "u0_input_width": 86,
+    "u0_topology_owner_probability": 0.01,
+    "storage_gene_start": 293,
+    "neutral_capacity": [
+      1.2,
+      1.2,
+      1.2,
+      1.2
+    ],
+    "hidden_capacity": [
+      1.3919342466438056,
+      1.3919342466438056,
+      0.6241972600685827,
+      1.3919342466438056
+    ],
+    "neutral_total_capacity": 4.8,
+    "hidden_total_capacity": 4.8,
+    "hidden_channel": 2,
+    "common_store": 0.29,
+    "reserve_fraction": 0.25,
+    "neutral_hidden_channel_reserve": 0.3,
+    "hidden_hidden_channel_reserve": 0.15604931501714567,
+    "store_below_neutral_reserve": true,
+    "store_above_hidden_reserve": true,
+    "total_storage_budget_exact": true
+  },
+  "one_action_exposure_bound": {
+    "neighbor_cells": 9,
+    "target_count": 4,
+    "partner_draws": 4,
+    "enumerated_layouts": 6561,
+    "best_layout": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "best_target_probability_per_draw": [
+      0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111
+    ],
+    "complete_surface_probability_upper_bound_before_detection": 0.0036579789666209414,
+    "complete_surface_percent_upper_bound_before_detection": 0.3657978966620941,
+    "minimum_D0R_fraction_from_sampling_alone": 0.9963420210333791,
+    "minimum_D0R_percent_from_sampling_alone": 99.63420210333791,
+    "best_case_readouts_per_complete_surface": 273.37500000000006,
+    "best_layout_places_targets_in_four_distinct_non_donor_cells": true,
+    "channel_detection_can_only_reduce_complete_surface_support": true
+  },
+  "development_world_step": {
+    "development_seed": 826001,
+    "backend": "cpu",
+    "tick_after_step": 1,
+    "sensor_quality_before_step": [
+      0.8045100569725037,
+      1.0195857286453247,
+      0.8499478697776794,
+      0.8160215616226196,
+      1.0598740577697754
+    ],
+    "fixture": {
+      "hidden_row": 3,
+      "hidden_channel": 2,
+      "changed_genotype_cells": [
+        [
+          1,
+          293
+        ],
+        [
+          1,
+          294
+        ],
+        [
+          1,
+          295
+        ],
+        [
+          1,
+          296
+        ],
+        [
+          2,
+          293
+        ],
+        [
+          2,
+          294
+        ],
+        [
+          2,
+          295
+        ],
+        [
+          2,
+          296
+        ],
+        [
+          3,
+          293
+        ],
+        [
+          3,
+          294
+        ],
+        [
+          3,
+          295
+        ],
+        [
+          3,
+          296
+        ],
+        [
+          4,
+          293
+        ],
+        [
+          4,
+          294
+        ],
+        [
+          4,
+          295
+        ],
+        [
+          4,
+          296
+        ]
+      ],
+      "changed_genotype_cell_count": 16,
+      "only_storage_allocation_loci_changed": true,
+      "target_capacities_before_step": [
+        [
+          1.2,
+          1.2,
+          1.2,
+          1.2
+        ],
+        [
+          1.2,
+          1.2,
+          1.2,
+          1.2
+        ],
+        [
+          1.3919342466438056,
+          1.3919342466438056,
+          0.6241972600685827,
+          1.3919342466438056
+        ],
+        [
+          1.2,
+          1.2,
+          1.2,
+          1.2
+        ]
+      ]
+    },
+    "partner_entity_id": [
+      2,
+      0,
+      5,
+      0
+    ],
+    "partner_mask": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "partner_energy": [
+      1.110990285873413,
+      0.0,
+      3.771012783050537,
+      0.0
+    ],
+    "visible_partner_entity_ids": [
+      2,
+      5
+    ],
+    "distinct_visible_partner_entity_ids": 2,
+    "all_four_targets_visible": false,
+    "ordinary_intent_action": 5,
+    "candidate_route": null,
+    "forced_action_or_candidate_used": false,
+    "interpretation": "single fixed development step proves current v11/U0 production observation plumbing is executable; its random visible count is not used as the exposure-rate estimate"
+  },
+  "selected_route": "HALT_FULL_TRAINING_RUNNER_RETURN_F_HELDOUT_READOUT_DESIGN",
+  "stop_reason": "The current F heldout contract requires all four new target identities to form the ordinary role surface in one world-action readout. Exhaustive production-sampler layout analysis gives at most 0.3658% complete surface support before channel detection, so sampling alone makes at least 99.6342% of readouts D0R in the best spatial layout. Continuing the full Learning runner would therefore measure assay exposure failure rather than donor Learning.",
+  "not_a_learning_negative": true,
+  "full_training_runner_implemented": false,
+  "training_loop_executed": false,
+  "development_Simulation_step_calls": 1,
+  "fresh_scientific_runs": 0,
+  "formal_target_frozen": false,
+  "formal_seed_family_selected": false,
+  "training_horizon_selected": false,
+  "formal_support_floor_selected": false,
+  "shared_runtime_change": false,
+  "forbidden_rescues": [
+    "seed replacement or random-key screening",
+    "horizon/readout extension",
+    "increase policy.partner_samples",
+    "increase entity-reference capacity",
+    "study-forced working-set reference",
+    "task-specific observation oracle"
+  ],
+  "next_review_contract": {
+    "scope": "F heldout/readout cardinality and ordinary-observation identifiability only",
+    "must_preserve_one_unified_Subject_Graph": true,
+    "must_preserve_ordinary86D_representation": true,
+    "must_preserve_ordinary_policy_and_world_settlement": true,
+    "must_not_force_target_or_reference": true,
+    "must_not_use_result_dependent_source_selection": true,
+    "must_keep_identity_generalization": true,
+    "must_retain_D0R_for_true_observation_absence": true,
+    "resource_v11_hidden_capacity_fixture_is_available": true,
+    "no_fresh_science": true
+  },
+  "claim_boundary": "Nonfresh D-runner preflight halted at the heldout observation boundary. It proves current resource-v11 physics can represent the private fixed-budget storage-capacity responsibility under a validated legacy-Knowledge-off U0 composition, and proves the current four-target/one-action F readout is exposure-dominated under the production partner sampler. It does not test or reject donor lifetime Learning, heldout competence, carrier formation, transfer, composition, fitness, Selection/V7, or admit any new mechanism.",
+  "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_HELDOUT_READOUT_CARDINALITY_SOURCE_FIRST",
+  "canonical_sha256": "131ae469a4f5cf99d63a6909f9e33aa5b51ed2a193efcb71b823c92cd2cdc64f"
+}

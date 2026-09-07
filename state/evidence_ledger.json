@@ -28751,6 +28751,52 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-DESIGN"
       ],
       "claim_boundary": "Zero-Simulation source-first runner-readiness review. Establishes a readout-opportunity identifiability seam and selects a nonfresh real-world D runner/pipeline preflight. Does not qualify U0 donor Learning, candidate supply, heldout competence, carrier semantics, transfer, composition, fitness, Selection/V7, choose fresh identities/H/support, or admit a new mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-WORLD-RUNNER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_WORLD_TRAINING_RUNNER_PIPELINE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "HALTED_F_HELDOUT_READOUT_EXPOSURE_DOMINATED_BEFORE_FULL_TRAINING_RUNNER",
+      "source_doc": "docs/迭代/v0.826_compositional_knowledge_donor_source_health_world_runner_heldout_exposure_hard-stop.md",
+      "simulation_runs": 1,
+      "simulation_step_calls": 1,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "131ae469a4f5cf99d63a6909f9e33aa5b51ed2a193efcb71b823c92cd2cdc64f",
+        "source_facts": "25/25",
+        "focused_tests": "8/8",
+        "resource_v11_source": "studies/d1u_depletion_pressure_terrain_signal_v1/frozen/base/source_config.json",
+        "resource_v11_fixture_migrated": true,
+        "legacy_knowledge_off": true,
+        "differentiation_D1_off": true,
+        "u0_input_width": 86,
+        "topology_mutation_probability": 0.01,
+        "target_layouts_enumerated": 6561,
+        "best_complete_surface_percent_upper_bound_before_detection": 0.3657978966620941,
+        "minimum_D0R_percent_from_sampling_alone": 99.63420210333791,
+        "best_case_readouts_per_complete_surface": 273.37500000000006,
+        "development_seed": 826001,
+        "development_distinct_visible_targets": 2,
+        "development_step_rate_evidence": false,
+        "full_training_runner_implemented": false,
+        "training_loop_executed": false,
+        "fresh_scientific_runs": 0,
+        "formal_target_frozen": false,
+        "selected_route": "HALT_FULL_TRAINING_RUNNER_RETURN_F_HELDOUT_READOUT_DESIGN",
+        "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_HELDOUT_READOUT_CARDINALITY_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.826_compositional_knowledge_donor_source_health_world_runner_heldout_exposure_hard-stop.md",
+        "studies/knowledge_compositional_donor_source_health_world_training_runner_preflight_v1/README.md",
+        "studies/knowledge_compositional_donor_source_health_world_training_runner_preflight_v1/preflight.json",
+        "studies/knowledge_compositional_donor_source_health_world_training_runner_preflight_v1/preflight.py",
+        "studies/knowledge_compositional_donor_source_health_world_training_runner_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-RUNNER-READINESS-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-DESIGN"
+      ],
+      "claim_boundary": "Nonfresh runner preflight halted at the F heldout observation boundary. It establishes current resource-v11 private-capacity fixture compatibility and a production-sampler upper bound showing the simultaneous four-target one-action readout is D0R-dominated. It does not test or reject donor lifetime Learning, heldout competence, carrier formation/semantics, transfer, composition, fitness, Selection/V7, choose fresh H/support, or admit a new mechanism."
     }
   ]
 }
