@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "COMPOSITIONAL_KNOWLEDGE_END_TO_END_NONFRESH_D_TRAINING_SMOKE_NEXT",
+      "status": "COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_TIMING_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_NONFRESH_TRAINING_SMOKE"
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_SMOKE_RESULT_SOURCE_FIRST"
       ],
-      "note": "v0.829 finds the remaining gap is component composition, not readout cardinality: U0 world training, feedback Learning, clone/cut/token and paired-swap readout have not run on one trajectory. Next one bounded nonfresh smoke accepts any typed outcome and cannot screen for positive Learning."
+      "note": "v0.830 fixed smoke retained first two natural newborns without screening; both were empty-graph at task entry and correctly typed source-absent/D0R through full runner plumbing. Prior v0.814 shows higher-order U0 paths arise after repeated lineage topology-owner hits. Next review prospective natural accumulation timing rather than rerunning for positive first births."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_NONFRESH_TRAINING_SMOKE"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_SMOKE_RESULT_SOURCE_FIRST"
   ],
-  "note": "v0.829 selects one bounded nonfresh end-to-end D training smoke before formal freeze; no more readout tuning and no positive-source screening."
+  "note": "v0.830 closes the end-to-end plumbing smoke with a valid source-absent result. Remaining issue is prospective U0 donor timing/opportunity, not readout mechanics or a need for narrow graph assistance."
 }

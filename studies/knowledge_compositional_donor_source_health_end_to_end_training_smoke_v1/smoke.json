@@ -1,0 +1,6304 @@
+{
+  "schema": "se-knowledge-compositional-donor-source-health-end-to-end-training-smoke-v1",
+  "status": "END_TO_END_NONFRESH_D_TRAINING_SMOKE_COMPLETE_TYPED_OUTCOME",
+  "development_seed": 830001,
+  "birth_search_ticks": 128,
+  "training_ticks": 32,
+  "births": [
+    {
+      "tick": 55,
+      "entity_id": 65
+    },
+    {
+      "tick": 58,
+      "entity_id": 66
+    }
+  ],
+  "assignment": {
+    "E_donor": 65,
+    "F_donor": 66,
+    "targets": {
+      "E_training": [
+        1
+      ],
+      "E_heldout": [
+        2
+      ],
+      "F_training": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "F_heldout": [
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "assignment_basis": "first two natural newborns by birth order; lowest ten live non-donor IDs at second-birth checkpoint"
+  },
+  "training_start_tick": 58,
+  "training_end_tick": 90,
+  "graph_at_task_entry": {
+    "E": {
+      "expressed_nodes": 0,
+      "expressed_edges": 0,
+      "input_nodes": 0,
+      "output_nodes": 0,
+      "trace_nodes": 0
+    },
+    "F": {
+      "expressed_nodes": 0,
+      "expressed_edges": 0,
+      "input_nodes": 0,
+      "output_nodes": 0,
+      "trace_nodes": 0
+    }
+  },
+  "learned_state_entry": {
+    "E": {
+      "storage_row": 64,
+      "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+      "l1": 0.0,
+      "node_nonzero": 0,
+      "edge_nonzero": 0
+    },
+    "F": {
+      "storage_row": 65,
+      "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+      "l1": 0.0,
+      "node_nonzero": 0,
+      "edge_nonzero": 0
+    }
+  },
+  "learned_state_post": {
+    "E": {
+      "storage_row": 64,
+      "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+      "l1": 0.0,
+      "node_nonzero": 0,
+      "edge_nonzero": 0
+    },
+    "F": {
+      "storage_row": 65,
+      "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+      "l1": 0.0,
+      "node_nonzero": 0,
+      "edge_nonzero": 0
+    }
+  },
+  "training_records": [
+    {
+      "episode": 0,
+      "tick": 59,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 1,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            3,
+            4,
+            3,
+            0
+          ],
+          "partner_mask": [
+            true,
+            true,
+            true,
+            false
+          ],
+          "partner_energy": [
+            1.0170891284942627,
+            2.0170199871063232,
+            1.1322855949401855,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 1,
+      "tick": 60,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          1,
+          2,
+          3,
+          0
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            1.1531569957733154,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            3,
+            3
+          ],
+          "partner_mask": [
+            false,
+            false,
+            true,
+            true
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            1.968673586845398,
+            2.12400221824646
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            1.0733295679092407,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 2,
+      "tick": 61,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          2,
+          3,
+          0,
+          1
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 1,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 3,
+      "tick": 62,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          3,
+          0,
+          1,
+          2
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.9278913140296936,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            5,
+            0,
+            0,
+            5
+          ],
+          "partner_mask": [
+            true,
+            false,
+            false,
+            true
+          ],
+          "partner_energy": [
+            2.0502898693084717,
+            0.0,
+            0.0,
+            1.961539626121521
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 4,
+      "tick": 63,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            1.1531569957733154,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            5,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            3.2969045639038086,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 2,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 5,
+      "tick": 64,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          1,
+          2,
+          3,
+          0
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 2,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            3,
+            0,
+            4,
+            0
+          ],
+          "partner_mask": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "partner_energy": [
+            1.9724177122116089,
+            0.0,
+            3.07658052444458,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            1.061926245689392,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 6,
+      "tick": 65,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          2,
+          3,
+          0,
+          1
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 2,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            4.0881547927856445
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 7,
+      "tick": 66,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          3,
+          0,
+          1,
+          2
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 2,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            4,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            1.0213868618011475,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.07074863463640213,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 8,
+      "tick": 67,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 5,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.019999999552965164
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            5,
+            0,
+            6
+          ],
+          "partner_mask": [
+            false,
+            true,
+            false,
+            true
+          ],
+          "partner_energy": [
+            0.0,
+            3.0498597621917725,
+            0.0,
+            3.915449619293213
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 9,
+      "tick": 68,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          1,
+          2,
+          3,
+          0
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.9278913140296936,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            5,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            3.954681634902954,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            1.0733295679092407,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 10,
+      "tick": 69,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          2,
+          3,
+          0,
+          1
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            2.372861623764038,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.9278913140296936,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            3,
+            0,
+            0,
+            3
+          ],
+          "partner_mask": [
+            true,
+            false,
+            false,
+            true
+          ],
+          "partner_energy": [
+            3.2388436794281006,
+            0.0,
+            0.0,
+            3.1773152351379395
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            1.458025336265564,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 11,
+      "tick": 70,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          3,
+          0,
+          1,
+          2
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            1.4126224517822266
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            3,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            3.963799238204956,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 2,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 12,
+      "tick": 71,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 5,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.019999999552965164
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            2.0957815647125244,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 13,
+      "tick": 72,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          1,
+          2,
+          3,
+          0
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            2.7200376987457275
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            1.3989349603652954,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            6
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            1.02919340133667
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 7,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 14,
+      "tick": 73,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          2,
+          3,
+          0,
+          1
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.9278913140296936,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 7,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 15,
+      "tick": 74,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          3,
+          0,
+          1,
+          2
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            3.1194794178009033,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            1.0733295679092407,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 16,
+      "tick": 75,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            1.4126224517822266
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            4,
+            0,
+            6
+          ],
+          "partner_mask": [
+            false,
+            true,
+            false,
+            true
+          ],
+          "partner_energy": [
+            0.0,
+            1.9198347330093384,
+            0.0,
+            3.941413640975952
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            1.0733295679092407,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 17,
+      "tick": 76,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          1,
+          2,
+          3,
+          0
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "partner_mask": [
+            false,
+            true,
+            false,
+            true
+          ],
+          "partner_energy": [
+            0.0,
+            2.6234569549560547,
+            0.0,
+            2.327749490737915
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            1.0534688234329224,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            1.458025336265564,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 18,
+      "tick": 77,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          2,
+          3,
+          0,
+          1
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 1,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            4.072801113128662,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 7,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 19,
+      "tick": 78,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          3,
+          0,
+          1,
+          2
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            2.6403064727783203,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 4,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": false,
+          "failure_reason": 1,
+          "resource_delta": [
+            -0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            3,
+            5,
+            0
+          ],
+          "partner_mask": [
+            false,
+            true,
+            true,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            4.0186920166015625,
+            2.0636441707611084,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 1,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 20,
+      "tick": 79,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 7,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            1.458025336265564,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 21,
+      "tick": 80,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          1,
+          2,
+          3,
+          0
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            1.4126224517822266
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 22,
+      "tick": 81,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          2,
+          3,
+          0,
+          1
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 1,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            4.131706237792969,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 7,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 23,
+      "tick": 82,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          3,
+          0,
+          1,
+          2
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.9278913140296936,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            3,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            4.169229984283447,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 4,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": false,
+          "failure_reason": 1,
+          "resource_delta": [
+            -0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 24,
+      "tick": 83,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.4604892432689667,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            5,
+            0,
+            6,
+            3
+          ],
+          "partner_mask": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "partner_energy": [
+            3.0981218814849854,
+            0.0,
+            3.923305034637451,
+            0.9132676720619202
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 2,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 25,
+      "tick": 84,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          1,
+          2,
+          3,
+          0
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            3.2550384998321533,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 4,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            -0.20000000298023224,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 26,
+      "tick": 85,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          2,
+          3,
+          0,
+          1
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 1,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            3,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            2.8806419372558594,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 5,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.019999999552965164
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 27,
+      "tick": 86,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          3,
+          0,
+          1,
+          2
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 1,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            4,
+            3
+          ],
+          "partner_mask": [
+            false,
+            false,
+            true,
+            true
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            1.044050693511963,
+            4.270681381225586
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.273509681224823,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 28,
+      "tick": 87,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.9278913140296936,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            6,
+            5,
+            0
+          ],
+          "partner_mask": [
+            false,
+            true,
+            true,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            3.8174381256103516,
+            2.857431173324585,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 2,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 29,
+      "tick": 88,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          1,
+          2,
+          3,
+          0
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.3490511178970337,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 2,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 30,
+      "tick": 89,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          2,
+          3,
+          0,
+          1
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            4.34953498840332
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 7,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    },
+    {
+      "episode": 31,
+      "tick": 90,
+      "fixture": {
+        "F_cue_order_by_slot": [
+          3,
+          0,
+          1,
+          2
+        ]
+      },
+      "E": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 7,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 64,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      },
+      "F": {
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            4,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            1.1538151502609253,
+            0.0
+          ]
+        },
+        "candidate": null,
+        "intent": {
+          "present": true,
+          "action": 3,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            1.3101348876953125
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "attempt": null,
+        "pre_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        },
+        "post_learned": {
+          "storage_row": 65,
+          "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "l1": 0.0,
+          "node_nonzero": 0,
+          "edge_nonzero": 0
+        }
+      }
+    }
+  ],
+  "pretraining_readout": {
+    "E": [
+      {
+        "name": "pre_E_intact",
+        "task": "E",
+        "cut": false,
+        "z": null,
+        "orientation": null,
+        "opportunity": false,
+        "intent": {
+          "present": true,
+          "action": 1,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "correct_world_outcome": false,
+        "token_capture": {
+          "emitted": false,
+          "token": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "captured_tick": 58,
+          "captured_before_world_settlement": true
+        },
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "F": [
+      {
+        "name": "pre_F_z0_o0_intact",
+        "task": "F",
+        "cut": false,
+        "z": 0.2,
+        "orientation": 0,
+        "opportunity": false,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "correct_world_outcome": false,
+        "token_capture": {
+          "emitted": false,
+          "token": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "captured_tick": 58,
+          "captured_before_world_settlement": true
+        },
+        "observation": {
+          "partner_entity_ids": [
+            7,
+            8,
+            7,
+            0
+          ],
+          "partner_mask": [
+            true,
+            true,
+            true,
+            false
+          ],
+          "partner_energy": [
+            4.0182294845581055,
+            4.016997337341309,
+            4.133425712585449,
+            0.0
+          ]
+        }
+      },
+      {
+        "name": "pre_F_z0_o1_intact",
+        "task": "F",
+        "cut": false,
+        "z": 0.2,
+        "orientation": 1,
+        "opportunity": false,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "correct_world_outcome": false,
+        "token_capture": {
+          "emitted": false,
+          "token": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "captured_tick": 58,
+          "captured_before_world_settlement": true
+        },
+        "observation": {
+          "partner_entity_ids": [
+            7,
+            8,
+            7,
+            0
+          ],
+          "partner_mask": [
+            true,
+            true,
+            true,
+            false
+          ],
+          "partner_energy": [
+            1.018229603767395,
+            1.0169973373413086,
+            1.1334260702133179,
+            0.0
+          ]
+        }
+      },
+      {
+        "name": "pre_F_z1_o0_intact",
+        "task": "F",
+        "cut": false,
+        "z": 0.4,
+        "orientation": 0,
+        "opportunity": false,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "correct_world_outcome": false,
+        "token_capture": {
+          "emitted": false,
+          "token": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "captured_tick": 58,
+          "captured_before_world_settlement": true
+        },
+        "observation": {
+          "partner_entity_ids": [
+            7,
+            8,
+            7,
+            0
+          ],
+          "partner_mask": [
+            true,
+            true,
+            true,
+            false
+          ],
+          "partner_energy": [
+            4.0182294845581055,
+            4.016997337341309,
+            4.133425712585449,
+            0.0
+          ]
+        }
+      },
+      {
+        "name": "pre_F_z1_o1_intact",
+        "task": "F",
+        "cut": false,
+        "z": 0.4,
+        "orientation": 1,
+        "opportunity": false,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "correct_world_outcome": false,
+        "token_capture": {
+          "emitted": false,
+          "token": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "captured_tick": 58,
+          "captured_before_world_settlement": true
+        },
+        "observation": {
+          "partner_entity_ids": [
+            7,
+            8,
+            7,
+            0
+          ],
+          "partner_mask": [
+            true,
+            true,
+            true,
+            false
+          ],
+          "partner_energy": [
+            2.0182294845581055,
+            2.0169973373413086,
+            2.1334259510040283,
+            0.0
+          ]
+        }
+      },
+      {
+        "name": "pre_F_z2_o0_intact",
+        "task": "F",
+        "cut": false,
+        "z": 0.6,
+        "orientation": 0,
+        "opportunity": false,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "correct_world_outcome": false,
+        "token_capture": {
+          "emitted": false,
+          "token": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "captured_tick": 58,
+          "captured_before_world_settlement": true
+        },
+        "observation": {
+          "partner_entity_ids": [
+            7,
+            8,
+            7,
+            0
+          ],
+          "partner_mask": [
+            true,
+            true,
+            true,
+            false
+          ],
+          "partner_energy": [
+            4.0182294845581055,
+            4.016997337341309,
+            4.133425712585449,
+            0.0
+          ]
+        }
+      },
+      {
+        "name": "pre_F_z2_o1_intact",
+        "task": "F",
+        "cut": false,
+        "z": 0.6,
+        "orientation": 1,
+        "opportunity": false,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "correct_world_outcome": false,
+        "token_capture": {
+          "emitted": false,
+          "token": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "captured_tick": 58,
+          "captured_before_world_settlement": true
+        },
+        "observation": {
+          "partner_entity_ids": [
+            7,
+            8,
+            7,
+            0
+          ],
+          "partner_mask": [
+            true,
+            true,
+            true,
+            false
+          ],
+          "partner_energy": [
+            3.0182297229766846,
+            3.0169973373413086,
+            3.1334261894226074,
+            0.0
+          ]
+        }
+      }
+    ],
+    "summary": {
+      "E": {
+        "opportunity": false,
+        "intact_competence": false,
+        "cut_competence": false,
+        "causal_competence": false,
+        "competence_linked_carrier": false,
+        "arm_count": 1
+      },
+      "F": {
+        "opportunity": false,
+        "intact_competence": false,
+        "cut_competence": false,
+        "causal_competence": false,
+        "competence_linked_carrier": false,
+        "arm_count": 6
+      }
+    }
+  },
+  "posttraining_readout": {
+    "E": [
+      {
+        "name": "post_E_intact",
+        "task": "E",
+        "cut": false,
+        "z": null,
+        "orientation": null,
+        "opportunity": true,
+        "intent": {
+          "present": true,
+          "action": 4,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": false,
+          "failure_reason": 1,
+          "resource_delta": [
+            -0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "correct_world_outcome": false,
+        "token_capture": {
+          "emitted": false,
+          "token": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "captured_tick": 90,
+          "captured_before_world_settlement": true
+        },
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            2.6060259342193604
+          ]
+        }
+      },
+      {
+        "name": "post_E_cut",
+        "task": "E",
+        "cut": true,
+        "z": null,
+        "orientation": null,
+        "opportunity": true,
+        "intent": {
+          "present": true,
+          "action": 4,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": false,
+          "failure_reason": 1,
+          "resource_delta": [
+            -0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "correct_world_outcome": false,
+        "token_capture": {
+          "emitted": false,
+          "token": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "captured_tick": 90,
+          "captured_before_world_settlement": true
+        },
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "partner_mask": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            0.0,
+            2.6060259342193604
+          ]
+        }
+      }
+    ],
+    "F": [
+      {
+        "name": "post_F_z0_o0_intact",
+        "task": "F",
+        "cut": false,
+        "z": 0.2,
+        "orientation": 0,
+        "opportunity": false,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "correct_world_outcome": false,
+        "token_capture": {
+          "emitted": false,
+          "token": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "captured_tick": 90,
+          "captured_before_world_settlement": true
+        },
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            10,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            1.0393731594085693,
+            0.0
+          ]
+        }
+      },
+      {
+        "name": "post_F_z0_o0_cut",
+        "task": "F",
+        "cut": true,
+        "z": 0.2,
+        "orientation": 0,
+        "opportunity": false,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "correct_world_outcome": false,
+        "token_capture": {
+          "emitted": false,
+          "token": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "captured_tick": 90,
+          "captured_before_world_settlement": true
+        },
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            10,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            1.0393731594085693,
+            0.0
+          ]
+        }
+      },
+      {
+        "name": "post_F_z0_o1_intact",
+        "task": "F",
+        "cut": false,
+        "z": 0.2,
+        "orientation": 1,
+        "opportunity": false,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "correct_world_outcome": false,
+        "token_capture": {
+          "emitted": false,
+          "token": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "captured_tick": 90,
+          "captured_before_world_settlement": true
+        },
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            10,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            4.03937292098999,
+            0.0
+          ]
+        }
+      },
+      {
+        "name": "post_F_z0_o1_cut",
+        "task": "F",
+        "cut": true,
+        "z": 0.2,
+        "orientation": 1,
+        "opportunity": false,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "correct_world_outcome": false,
+        "token_capture": {
+          "emitted": false,
+          "token": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "captured_tick": 90,
+          "captured_before_world_settlement": true
+        },
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            10,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            4.03937292098999,
+            0.0
+          ]
+        }
+      },
+      {
+        "name": "post_F_z1_o0_intact",
+        "task": "F",
+        "cut": false,
+        "z": 0.4,
+        "orientation": 0,
+        "opportunity": false,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "correct_world_outcome": false,
+        "token_capture": {
+          "emitted": false,
+          "token": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "captured_tick": 90,
+          "captured_before_world_settlement": true
+        },
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            10,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            2.0393731594085693,
+            0.0
+          ]
+        }
+      },
+      {
+        "name": "post_F_z1_o0_cut",
+        "task": "F",
+        "cut": true,
+        "z": 0.4,
+        "orientation": 0,
+        "opportunity": false,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "correct_world_outcome": false,
+        "token_capture": {
+          "emitted": false,
+          "token": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "captured_tick": 90,
+          "captured_before_world_settlement": true
+        },
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            10,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            2.0393731594085693,
+            0.0
+          ]
+        }
+      },
+      {
+        "name": "post_F_z1_o1_intact",
+        "task": "F",
+        "cut": false,
+        "z": 0.4,
+        "orientation": 1,
+        "opportunity": false,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "correct_world_outcome": false,
+        "token_capture": {
+          "emitted": false,
+          "token": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "captured_tick": 90,
+          "captured_before_world_settlement": true
+        },
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            10,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            4.03937292098999,
+            0.0
+          ]
+        }
+      },
+      {
+        "name": "post_F_z1_o1_cut",
+        "task": "F",
+        "cut": true,
+        "z": 0.4,
+        "orientation": 1,
+        "opportunity": false,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "correct_world_outcome": false,
+        "token_capture": {
+          "emitted": false,
+          "token": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "captured_tick": 90,
+          "captured_before_world_settlement": true
+        },
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            10,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            4.03937292098999,
+            0.0
+          ]
+        }
+      },
+      {
+        "name": "post_F_z2_o0_intact",
+        "task": "F",
+        "cut": false,
+        "z": 0.6,
+        "orientation": 0,
+        "opportunity": false,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "correct_world_outcome": false,
+        "token_capture": {
+          "emitted": false,
+          "token": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "captured_tick": 90,
+          "captured_before_world_settlement": true
+        },
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            10,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            3.0393731594085693,
+            0.0
+          ]
+        }
+      },
+      {
+        "name": "post_F_z2_o0_cut",
+        "task": "F",
+        "cut": true,
+        "z": 0.6,
+        "orientation": 0,
+        "opportunity": false,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "correct_world_outcome": false,
+        "token_capture": {
+          "emitted": false,
+          "token": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "captured_tick": 90,
+          "captured_before_world_settlement": true
+        },
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            10,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            3.0393731594085693,
+            0.0
+          ]
+        }
+      },
+      {
+        "name": "post_F_z2_o1_intact",
+        "task": "F",
+        "cut": false,
+        "z": 0.6,
+        "orientation": 1,
+        "opportunity": false,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "correct_world_outcome": false,
+        "token_capture": {
+          "emitted": false,
+          "token": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "captured_tick": 90,
+          "captured_before_world_settlement": true
+        },
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            10,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            4.03937292098999,
+            0.0
+          ]
+        }
+      },
+      {
+        "name": "post_F_z2_o1_cut",
+        "task": "F",
+        "cut": true,
+        "z": 0.6,
+        "orientation": 1,
+        "opportunity": false,
+        "intent": {
+          "present": true,
+          "action": 0,
+          "candidate_route": false,
+          "target_entity_id": 0,
+          "argument_coordinates": [],
+          "argument_values": [],
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_positive_total": 0.0,
+          "energy_cost": 0.0
+        },
+        "correct_world_outcome": false,
+        "token_capture": {
+          "emitted": false,
+          "token": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "captured_tick": 90,
+          "captured_before_world_settlement": true
+        },
+        "observation": {
+          "partner_entity_ids": [
+            0,
+            0,
+            10,
+            0
+          ],
+          "partner_mask": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "partner_energy": [
+            0.0,
+            0.0,
+            4.03937292098999,
+            0.0
+          ]
+        }
+      }
+    ],
+    "summary": {
+      "E": {
+        "opportunity": true,
+        "intact_competence": false,
+        "cut_competence": false,
+        "causal_competence": false,
+        "competence_linked_carrier": false,
+        "arm_count": 2
+      },
+      "F": {
+        "opportunity": false,
+        "intact_competence": false,
+        "cut_competence": false,
+        "causal_competence": false,
+        "competence_linked_carrier": false,
+        "arm_count": 12
+      }
+    }
+  },
+  "classifications": {
+    "E": {
+      "outcome": "D0R_HELDOUT_READOUT_NOT_EVALUABLE",
+      "consistent_hidden_hypotheses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "experience_identifiability_count": 4,
+      "learning_write": false,
+      "history": [],
+      "candidate_emission_ticks": 0,
+      "candidate_routed_intent_ticks": 0
+    },
+    "F": {
+      "outcome": "D0R_HELDOUT_READOUT_NOT_EVALUABLE",
+      "consistent_hidden_hypotheses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "experience_identifiability_count": 4,
+      "learning_write": false,
+      "history": [],
+      "candidate_emission_ticks": 0,
+      "candidate_routed_intent_ticks": 0
+    }
+  },
+  "all_prospective_donors_retained": true,
+  "donor_selected_by_candidate_or_result": false,
+  "forced_action_candidate_reference": false,
+  "randomized_or_fixed_graph_scaffold": false,
+  "simulation_step_calls_authoritative": 90,
+  "birth_search_step_calls": 58,
+  "training_step_calls": 32,
+  "readout_clone_step_calls": 21,
+  "simulation_objects_constructed": 22,
+  "fresh_scientific_runs": 0,
+  "formal_target_frozen": false,
+  "formal_support_floor_selected": false,
+  "shared_runtime_change": false,
+  "claim_boundary": "Fixed development-only end-to-end plumbing smoke. Any typed E/F outcome is accepted without replacement. It can show U0 birth, real training settlement/feedback, paired readout, learned cut and pre-world token capture coexist, but cannot estimate Learning prevalence or qualify transfer/composition/Selection.",
+  "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_SMOKE_RESULT_SOURCE_FIRST",
+  "canonical_sha256": "76ecd6ee66a6c837dbf0fc6cb724328d199d95c6d60cdc207ea8bfbf4f9f05ab"
+}

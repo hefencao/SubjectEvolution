@@ -28920,6 +28920,59 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-APPARATUS-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation information-value review selecting a bounded end-to-end nonfresh D training smoke before formal freeze. Does not qualify donor Learning/competence/carrier prevalence, transfer, G composition, fitness, Selection/V7, choose fresh H/support, or admit a mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-END-TO-END-NONFRESH-SMOKE",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_NONFRESH_TRAINING_SMOKE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "END_TO_END_D_SMOKE_COMPLETE_SOURCE_ABSENT_TYPED",
+      "source_doc": "docs/迭代/v0.830_compositional_knowledge_donor_source_health_end_to_end_nonfresh_smoke.md",
+      "simulation_runs": 22,
+      "simulation_step_calls": 111,
+      "formal": false,
+      "findings": {
+        "smoke_canonical_sha256": "76ecd6ee66a6c837dbf0fc6cb724328d199d95c6d60cdc207ea8bfbf4f9f05ab",
+        "development_seed": 830001,
+        "births": [
+          {
+            "tick": 55,
+            "entity_id": 65
+          },
+          {
+            "tick": 58,
+            "entity_id": 66
+          }
+        ],
+        "E_task_entry_expressed_nodes": 0,
+        "F_task_entry_expressed_nodes": 0,
+        "E_candidate_emission_ticks": 0,
+        "F_candidate_emission_ticks": 0,
+        "E_experience_identifiability_count": 4,
+        "F_experience_identifiability_count": 4,
+        "E_learning_write": false,
+        "F_learning_write": false,
+        "E_outcome": "D0R_HELDOUT_READOUT_NOT_EVALUABLE",
+        "F_outcome": "D0R_HELDOUT_READOUT_NOT_EVALUABLE",
+        "authoritative_steps": 90,
+        "readout_clone_steps": 21,
+        "post_readout_preworld_capture_arms": 14,
+        "fresh_identity_selected": false,
+        "formal_H_selected": false,
+        "formal_support_floor_selected": false,
+        "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_SMOKE_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.830_compositional_knowledge_donor_source_health_end_to_end_nonfresh_smoke.md",
+        "studies/knowledge_compositional_donor_source_health_end_to_end_training_smoke_v1/smoke.json",
+        "studies/knowledge_compositional_donor_source_health_end_to_end_training_smoke_v1/smoke.py",
+        "studies/knowledge_compositional_donor_source_health_end_to_end_training_smoke_v1/test_smoke.py",
+        "studies/knowledge_compositional_donor_source_health_end_to_end_training_smoke_v1/README.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-PAIRED-SWAP-RESULT-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-BALANCED-PAIRED-SWAP-PREFLIGHT"
+      ],
+      "claim_boundary": "Fixed nonfresh end-to-end runner smoke. Proves source-absent U0 donors can be prospectively retained and typed through real training, heldout clone/cut and pre-world token capture without positive screening. Does not qualify Learning, candidate supply prevalence, carrier semantics, transfer, G composition, fitness, Selection/V7 or formal donor timing."
     }
   ]
 }

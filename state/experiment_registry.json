@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_NONFRESH_TRAINING_SMOKE",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_SMOKE_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -51210,18 +51210,18 @@
     {
       "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_NONFRESH_TRAINING_SMOKE",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_BOUNDED_NONFRESH_END_TO_END_D_TRAINING_SMOKE",
+      "status": "COMPLETE_TYPED_SOURCE_ABSENCE_RUNNER_PLUMBING_CLOSED_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Exercise one bounded development-only U0 D trajectory end-to-end through real Simulation.step training, actual SHARE/feedback history, paired-swap pre/post/cut readout and pre-world token capture without source screening or answer forcing.",
       "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.829_compositional_knowledge_F_paired_swap_result_source-first审查.md",
+      "source_doc": "docs/迭代/v0.830_compositional_knowledge_donor_source_health_end_to_end_nonfresh_smoke.md",
       "context_docs": [
+        "docs/迭代/v0.830_compositional_knowledge_donor_source_health_end_to_end_nonfresh_smoke.md",
+        "studies/knowledge_compositional_donor_source_health_end_to_end_training_smoke_v1/smoke.json",
         "docs/迭代/v0.829_compositional_knowledge_F_paired_swap_result_source-first审查.md",
-        "studies/knowledge_compositional_donor_source_health_f_paired_swap_result_review_v1/review.json",
         "docs/迭代/v0.828_compositional_knowledge_F_balanced_paired_swap_readout机械预检.md",
-        "docs/迭代/v0.824_compositional_knowledge_donor_source_health_apparatus机械预检.md",
-        "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md"
+        "docs/迭代/v0.814_post86d_low_rate_multi_owner_accumulation_grid机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -51234,29 +51234,83 @@
         "No T/P/R/C, G, Selection/V7."
       ],
       "protocol": {
-        "development_only": true,
-        "fixed_predeclared_development_identity_and_budget": true,
-        "unassisted_U0_empty_graph_birth_topology_p_0_01": true,
-        "all_prospective_donors_retained_no_candidate_screen": true,
-        "real_Simulation_step_training_required": true,
-        "no_forced_Action_candidate_reference_or_correct_answer": true,
-        "training_history_only_actual_candidate_route_SHARE_settlements": true,
-        "ordinary_feedback_plasticity_writes_only": true,
-        "paired_swap_readout_from_v0828_exact": true,
-        "pretraining_and_posttraining_intact_cut_common_random": true,
-        "D0R_and_experience_identifiability_serialized": true,
-        "pre_world_pending_24D_token_capture": true,
-        "smoke_success_does_not_qualify_Learning_prevalence": true,
-        "stop_if_runner_needs_task_specific_runtime_or_source_screen": true,
-        "fresh_family_H_support_remain_unselected": true
+        "smoke_canonical_sha256": "76ecd6ee66a6c837dbf0fc6cb724328d199d95c6d60cdc207ea8bfbf4f9f05ab",
+        "development_seed": 830001,
+        "birth_search_ticks": 128,
+        "training_ticks": 32,
+        "births": [
+          {
+            "tick": 55,
+            "entity_id": 65
+          },
+          {
+            "tick": 58,
+            "entity_id": 66
+          }
+        ],
+        "E_outcome": "D0R_HELDOUT_READOUT_NOT_EVALUABLE",
+        "F_outcome": "D0R_HELDOUT_READOUT_NOT_EVALUABLE",
+        "E_candidate_emission_ticks": 0,
+        "F_candidate_emission_ticks": 0,
+        "E_learning_write": false,
+        "F_learning_write": false,
+        "authoritative_step_calls": 90,
+        "readout_clone_step_calls": 21,
+        "simulation_objects_constructed": 22,
+        "fresh_scientific_runs": 0,
+        "formal_target_frozen": false,
+        "shared_runtime_change": false
       },
       "development_seeds": [],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-PAIRED-SWAP-RESULT-REVIEW",
-        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-BALANCED-PAIRED-SWAP-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-BALANCED-PAIRED-SWAP-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-END-TO-END-NONFRESH-SMOKE"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending one bounded end-to-end nonfresh D training smoke.",
+      "result_summary": "Fixed seed830001 end-to-end smoke completed without assistance. First two natural newborns (65@55,66@58) were prospectively bound to E/F and both entered task with zero expressed nodes/edges. Across32 real training ticks each had0 candidate emissions,0 routed candidate intents,0 identifying experience and0 learned writes. All post readout arms executed clone/cut/pre-world token capture; top-level E/F both type D0R due heldout observation opportunity absence. This is source absence/plumbing evidence, not Learning negative. Next review donor source timing against prior natural multi-hit U0 accumulation evidence.",
+      "next_experiment_ids": [
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_SMOKE_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_SMOKE_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_END_TO_END_SMOKE_RESULT_SOURCE_FIRST_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review the v0.830 source-absent end-to-end smoke against prior U0 natural multi-hit lineage accumulation evidence and select a prospective donor timing/source definition before formal D.",
+      "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_NONFRESH_TRAINING_SMOKE",
+      "source_doc": "docs/迭代/v0.830_compositional_knowledge_donor_source_health_end_to_end_nonfresh_smoke.md",
+      "context_docs": [
+        "docs/迭代/v0.830_compositional_knowledge_donor_source_health_end_to_end_nonfresh_smoke.md",
+        "studies/knowledge_compositional_donor_source_health_end_to_end_training_smoke_v1/smoke.json",
+        "docs/迭代/v0.814_post86d_low_rate_multi_owner_accumulation_grid机械预检.md",
+        "docs/迭代/v0.815_post86d_low_rate_multi_owner_accumulation_result_source-first审查.md",
+        "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-fresh source-first review; do not replace seed or re-run v0.830 seeking a graph-positive donor.",
+        "Do not treat first-birth empty graph as Learning failure or as evidence for a new graph mechanism.",
+        "Any natural lineage-accumulation donor proposal must be prospective/outcome-blind and keep all donors, with no candidate-positive screening.",
+        "Do not import NGLK, GenomeOrganization, fixed/random graph scaffolds or assisted mutation profiles.",
+        "Do not freeze formal H/support before donor timing/source identity is reviewed.",
+        "No T/P/R/C, G or Selection/V7."
+      ],
+      "protocol": {
+        "compare_first_birth_vs_natural_lineage_accumulation_vs_assisted_plumbing": true,
+        "reuse_v0814_multi_hit_U0_evidence": true,
+        "fresh_scientific_runs": 0,
+        "formal_target_frozen": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-END-TO-END-NONFRESH-SMOKE",
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-GRID-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending source-first donor timing review after source-absent end-to-end smoke.",
       "next_experiment_ids": []
     }
   ]

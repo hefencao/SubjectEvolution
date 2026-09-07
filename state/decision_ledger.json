@@ -9130,6 +9130,18 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-BALANCED-PAIRED-SWAP-PREFLIGHT"
       ],
       "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_NONFRESH_TRAINING_SMOKE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-END-TO-END-NONFRESH-SMOKE",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_NONFRESH_TRAINING_SMOKE",
+      "status": "ACCEPT_SOURCE_ABSENT_SMOKE_REVIEW_DONOR_TIMING_NEXT",
+      "source_doc": "docs/迭代/v0.830_compositional_knowledge_donor_source_health_end_to_end_nonfresh_smoke.md",
+      "decision": "Accept v0.830 as a valid fixed development smoke result: first two natural newborns were prospectively assigned to E/F, both had empty graphs at task entry, and the complete training/readout/cut/token plumbing executed without assistance. Do not rerun for a positive donor or call zero candidate/write a Learning failure. Review donor source timing against existing p=.01 natural multi-hit lineage accumulation evidence before formal D; first-birth is not automatically the intended U0 task-entry stage.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-END-TO-END-NONFRESH-SMOKE",
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-GRID-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_SMOKE_RESULT_SOURCE_FIRST"
     }
   ]
 }
