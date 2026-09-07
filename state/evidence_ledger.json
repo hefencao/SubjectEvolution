@@ -25735,6 +25735,45 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING"
       ],
       "claim_boundary": "Nonfresh mechanical composition evidence only. Fixed historical identity counts prove accepted standing/ecological111D operations profiles can reach epistemic addresses; they are not natural population prevalence. Fresh execution, utility, later readback, mutation-rate changes, Selection and V7 remain unauthorized."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-DESIGN-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_PREREGISTRATION",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FULL_F1_SEED_TRAJECTORY_LAYERED_EXPOSURE_ESTIMAND_SELECTED",
+      "source_doc": "docs/迭代/v0.758_natural_horizontal_exposure_panel_source-first设计.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "29239a7f644202bb103eff86b3c7838635d4971445e3d656cef995e04937d19d",
+        "source_fact_passed": 10,
+        "source_fact_total": 10,
+        "contract_passed": 16,
+        "contract_total": 16,
+        "selected_source_unit": "FULL_EXACT_F1_SEED_TRAJECTORY",
+        "source_count": 32,
+        "phase_steps_per_source": 192,
+        "maximum_world_step_budget": 6144,
+        "breadth_floor": 8,
+        "all32_unconditional_denominator": true,
+        "layer_count": 8,
+        "fresh_identity_selected": false,
+        "fresh_execution_authorized": false,
+        "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL_PIPELINE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.758_natural_horizontal_exposure_panel_source-first设计.md",
+        "studies/knowledge_natural_horizontal_exposure_panel_design_review_v1/README.md",
+        "studies/knowledge_natural_horizontal_exposure_panel_design_review_v1/review.py",
+        "studies/knowledge_natural_horizontal_exposure_panel_design_review_v1/review.json",
+        "studies/knowledge_natural_horizontal_exposure_panel_design_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-EPISTEMIC-ADDRESS-PROFILE-COMPOSITION-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-IMMEDIATE-HORIZONTAL-FLOW-OBSERVER-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation panel-design evidence only. It selects the source unit, horizon, layered denominators and breadth interpretation but does not select fresh identities, execute a natural panel, establish natural prevalence/causal effect/utility, change mutation rates, enable later readback, Selection or V7."
     }
   ]
 }

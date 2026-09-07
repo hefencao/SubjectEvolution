@@ -1,0 +1,158 @@
+{
+  "apparatus_requirements": {
+    "baseline_vs_observed_exact_record_parity_on_nonfresh_development_seed": true,
+    "exact_f1_run_arm_intact_harness": true,
+    "full_192_phase_steps_no_early_positive_stop": true,
+    "knowledge_on_ecological_profile_from_v0757": true,
+    "knowledge_on_standing_profile_from_v0757": true,
+    "later_readback_disabled": true,
+    "no_fresh_identity_in_pipeline_preflight": true,
+    "observer_calls_each_production_owner_once": true,
+    "packet_information_physics_exact_v0757": true,
+    "record_global_address_supply_separately_from_receiver_alignment": true,
+    "record_per_tick_layer_counts_not_only_totals": true,
+    "record_presence_vs_token_address_family": true,
+    "record_stable_sender_receiver_entity_subject_ids": true,
+    "source_absent_or_zero_layer_is_valid_not_rescued": true,
+    "study_local_observer_only": true
+  },
+  "breadth_floor": 8,
+  "candidate_designs": {
+    "first_epistemic_address_newborn_source": {
+      "decision": "REJECT",
+      "reason": "Conditions away the natural address-supply margin and answers a conditional receiver question instead of whole-flow natural exposure."
+    },
+    "first_positive_packet_or_coexposure_source": {
+      "decision": "REJECT",
+      "reason": "Selects the source from the outcome being estimated and destroys unconditional prevalence."
+    },
+    "full_exact_f1_seed_trajectory": {
+      "decision": "SELECT",
+      "reason": "Seed identity and fixed192-step horizon are outcome-independent; one source contains every sender/transport/receiver/address layer without post-selection."
+    }
+  },
+  "canonical_sha256": "29239a7f644202bb103eff86b3c7838635d4971445e3d656cef995e04937d19d",
+  "classification": "FULL_F1_SEED_TRAJECTORY_LAYERED_HORIZONTAL_EXPOSURE_ESTIMAND_SELECTED_NONFRESH_PIPELINE_PREFLIGHT_NEXT",
+  "classification_contract": {
+    "BROAD": "L7 source support >= 8/32",
+    "INVALID": "frozen source/config/horizon/observer parity or layer-accounting identity fails",
+    "SPARSE": "L7 source support in 1..7/32",
+    "ZERO": "L7 source support = 0/32",
+    "bottleneck_attribution": {
+      "ADDRESS_SUPPLY_LIMITED": "L5 >= 8/32 but L6 address-supply support < 8/32",
+      "NO_BREADTH_BOTTLENECK": "L3,L5,L6,L7 each >= 8/32",
+      "RECIPIENT_ALIGNMENT_LIMITED": "L5 and L6 each >= 8/32 but L7 < 8/32",
+      "SENDER_LIMITED": "L3 packet-frozen source support < 8/32",
+      "TRANSPORT_OR_ADMISSION_LIMITED": "L3 >= 8/32 but L5 receiver-commit support < 8/32"
+    },
+    "note": "Breadth floor is a source-health interpretation threshold, not a run-validity minimum and never triggers seed replacement or horizon extension."
+  },
+  "contract_passed": 16,
+  "contract_total": 16,
+  "contracts": {
+    "all32_is_primary_unconditional_denominator": true,
+    "breadth_floor_does_not_trigger_rescue": true,
+    "classification_has_zero_sparse_broad_without_validity_floor": true,
+    "coexposure_requires_same_graph_activation_receiver_identity": true,
+    "conditional_layer_rates_never_replace_all32_source_rates": true,
+    "fresh_identity_selection_deferred_until_pipeline_preflight": true,
+    "fresh_scientific_runs_zero": true,
+    "global_address_supply_separate_from_receiver_coexposure": true,
+    "horizon_fixed192_before_outcome": true,
+    "one_seed_trajectory_is_one_independent_source": true,
+    "presence_token_address_families_reported_separately": true,
+    "shared_runtime_change_false": true,
+    "simulation_runs_zero": true,
+    "source_count_fixed32": true,
+    "utility_selection_v7_hold": true,
+    "zero_at_any_layer_remains_observable_result": true
+  },
+  "fresh_execution_authorized": false,
+  "fresh_identity_selected": false,
+  "fresh_scientific_runs": 0,
+  "layer_contract": [
+    {
+      "denominator": "all 32 frozen sources",
+      "event_measure": "active entity-ticks",
+      "id": "L0_ACTIVE",
+      "source_measure": "source trajectory executed exact192 F1 phase steps"
+    },
+    {
+      "denominator": "all 32 frozen sources; event rate also reported per active entity-tick",
+      "event_measure": "pending-token emitting rows",
+      "id": "L1_PENDING_TOKEN",
+      "source_measure": "at least one current pending ThoughtToken emission"
+    },
+    {
+      "denominator": "all 32 frozen sources; conditional event rate from L1/eligible SIGNAL context reported separately",
+      "event_measure": "valid-target SIGNAL actor-events presented to packet freeze",
+      "id": "L2_SIGNAL_TARGET",
+      "source_measure": "at least one ordinary SIGNAL actor with a valid direct target"
+    },
+    {
+      "denominator": "all 32 frozen sources; conditional rate per L2 event",
+      "event_measure": "packet-present frozen sidecars",
+      "id": "L3_PACKET_FROZEN",
+      "source_measure": "at least one epistemic packet sidecar frozen"
+    },
+    {
+      "denominator": "all 32 frozen sources; conditional rate per L3 frozen packet",
+      "event_measure": "delivered packet sidecars after ordinary information loss/noise/delay",
+      "id": "L4_PHYSICAL_DELIVERY",
+      "source_measure": "at least one physically delivered SignalEvent carrying an epistemic packet"
+    },
+    {
+      "denominator": "all 32 frozen sources; conditional rate per L4 delivered packet",
+      "event_measure": "committed packet admissions and ingress-present receiver rows",
+      "id": "L5_RECEIVER_COMMIT",
+      "source_measure": "at least one receiver packet commit / immediate ingress"
+    },
+    {
+      "denominator": "all 32 frozen sources; event rate per active entity-tick",
+      "event_measure": "active addressed entity-ticks, split presence vs token-address families",
+      "id": "L6_ADDRESS_SUPPLY",
+      "source_measure": "at least one active entity-tick with a nonzero-gated epistemic input address"
+    },
+    {
+      "denominator": "all 32 frozen sources; conditional alignment rate per L5 ingress event and contextual rate against L6 address supply both reported",
+      "event_measure": "ingress-present + epistemic-address receiver entity-ticks, with stable receiver entity/subject identity",
+      "id": "L7_RECEIVER_COEXPOSURE",
+      "source_measure": "at least one graph activation where immediate ingress is present on a receiver that has a nonzero-gated epistemic input address"
+    }
+  ],
+  "maximum_world_step_budget": 6144,
+  "new_mechanism_admitted": false,
+  "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL_PIPELINE",
+  "no_rescue": [
+    "no seed replacement after any layer outcome",
+    "no source-pool extension after any layer outcome",
+    "no run-until-positive",
+    "no horizon extension beyond exact192 phase steps",
+    "no mutation-rate change",
+    "no preplanted epistemic address",
+    "no forced SIGNAL or receiver target",
+    "no later readback",
+    "no utility/fitness/Selection/V7 gate"
+  ],
+  "phase_steps_per_source": 192,
+  "schema": "se-knowledge-natural-horizontal-exposure-panel-design-review-v1",
+  "selected_source_unit": "FULL_EXACT_F1_SEED_TRAJECTORY",
+  "selection_v7_authorized": false,
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "source_count": 32,
+  "source_fact_passed": 10,
+  "source_fact_total": 10,
+  "source_facts": {
+    "controlled_immediate_graph_penetration_robust": true,
+    "exact_f1_harness_is64_cycles_three_phases": true,
+    "exact_f1_phase_horizon_is192": true,
+    "existing_source_breadth_precedent_is8_of32": true,
+    "fresh_identity_not_selected_in_review": true,
+    "v0755_observer_exact_record_parity": true,
+    "v0755_passive_funnel_observer_mechanically_qualified": true,
+    "v0757_address_profile_composition_qualified": true,
+    "v0757_later_readback_remains_out": true,
+    "v0757_shared_runtime_unchanged": true
+  }
+}

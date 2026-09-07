@@ -8266,6 +8266,19 @@
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_PREREGISTRATION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-DESIGN-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_PREREGISTRATION",
+      "status": "SELECT_FULL192_SEED_TRAJECTORY_LAYERED_ESTIMAND_PIPELINE_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.758_natural_horizontal_exposure_panel_source-first设计.md",
+      "decision": "Use one complete exact192-phase F1 world-seed trajectory as one independent source and preserve all32 sources as the unconditional denominator. Record the same-generation horizontal funnel layer by layer from pending token through receiver coexposure, with global address supply separated from recipient alignment. Interpret L7 breadth as BROAD>=8/32, SPARSE1..7/32 or ZERO0/32; lower-layer breadth only attributes bottlenecks and never authorizes rescue. Defer fresh identity selection until an exact nonfresh pipeline preflight passes.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-DESIGN-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-EPISTEMIC-ADDRESS-PROFILE-COMPOSITION-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-IMMEDIATE-HORIZONTAL-FLOW-OBSERVER-PREFLIGHT"
+      ],
+      "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL_PIPELINE"
     }
   ]
 }

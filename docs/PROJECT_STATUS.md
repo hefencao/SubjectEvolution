@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.757 已以 **26/26 mechanical contracts PASS** 关闭 Knowledge-ON address-profile composition debt：Knowledge-OFF F1 exact不变，v0.755 packet/Information physics exact不变；standing/ecological 均机械组合为 **111D + `schema-factorized-operations-v1` + presence/address `0.65/0.65` + owner `0.75/0.01`**，later readback继续disabled。复用v0.563历史nonfresh 4096-identity grid时，standing有280个child最终带epistemic address（presence128/token152），ecological有3个（presence2/token1）；39个ecological owner hit全部是standing子集且0 topology mismatch。上述计数仅证明mechanical reachability，不是natural prevalence。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_PREREGISTRATION`，先0-Simulation冻结fresh身份、分层denominator/censoring与no-rescue合同，fresh执行仍未授权。
+v0.758 已以 **10/10 source facts、16/16 contracts PASS** 选定 fresh natural horizontal exposure 的可识别估计量，但仍未选择fresh identity。独立source固定为完整 exact F1 seed trajectory：64 cycles ×3 phases = **192 phase steps/source**，目标32 sources，总budget上限6144 world steps；all-32始终是unconditional denominator。漏斗固定为 L0 active → L1 pending token → L2 valid SIGNAL target → L3 packet frozen → L4 physical delivery → L5 receiver commit/ingress → L6 global epistemic-address supply → L7 same-receiver graph coexposure；L7 breadth分类为 BROAD≥8/32、SPARSE=1..7/32、ZERO=0/32，lower layers只做bottleneck attribution，不能触发rescue。下一 P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL_PIPELINE`，先用nonfresh exact-harness验证v0.757 standing composition与逐层observer，fresh family仍不冻结。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.757 已把accepted111D descriptor、operations binding与既有generic rates正确组合到Knowledge-ON standing/ecological profile，且不改shared runtime/F1 defaults。当前进入fresh natural horizontal panel的source-first preregistration review；mechanical fixed-grid counts禁止解释为population prevalence。
+- `[MAIN-EXP]`：v0.758 已把source post-selection风险关闭：不从positive packet/address/coexposure挑source，而用完整192-phase seed trajectory。当前只剩exact F1 apparatus preflight；通过后才允许fresh identity audit/preregistration。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

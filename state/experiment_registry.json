@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_ADDRESS_PROFILE_COMPOSITION",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_PREREGISTRATION",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_PREREGISTRATION"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL_PIPELINE"
   ],
   "experiments": [
     {
@@ -46458,18 +46458,18 @@
     {
       "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_PREREGISTRATION",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_FRESH_NATURAL_HORIZONTAL_PREREGISTRATION_REVIEW",
+      "status": "COMPLETE_FULL_F1_SEED_TRAJECTORY_ESTIMAND_SELECTED_PIPELINE_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Review and freeze an identifiable fresh natural same-generation horizontal epistemic flow panel after the accepted111D operations address profile has been mechanically composed; define outcome-independent source identity, layered denominators and censoring before any fresh execution.",
       "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_ADDRESS_PROFILE_COMPOSITION",
-      "source_doc": "docs/迭代/v0.757_epistemic_address_profile_composition机械预检.md",
+      "source_doc": "docs/迭代/v0.758_natural_horizontal_exposure_panel_source-first设计.md",
       "context_docs": [
+        "docs/迭代/v0.758_natural_horizontal_exposure_panel_source-first设计.md",
+        "studies/knowledge_natural_horizontal_exposure_panel_design_review_v1/review.json",
         "docs/迭代/v0.757_epistemic_address_profile_composition机械预检.md",
-        "studies/knowledge_epistemic_address_profile_composition_preflight_v1/preflight.json",
         "docs/迭代/v0.755_natural_immediate_horizontal_epistemic_flow_observer机械预检.md",
-        "docs/迭代/v0.756_natural_immediate_horizontal_flow_information_value_and_address_profile_source-first审查.md",
-        "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md"
+        "docs/迭代/v0.648_post_86d_natural_epistemic_readback_runtime_request_panel_preregistration_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -46484,18 +46484,85 @@
         "Utility/fitness/Selection/V7 remain out of scope."
       ],
       "protocol": {
+        "review_canonical_sha256": "29239a7f644202bb103eff86b3c7838635d4971445e3d656cef995e04937d19d",
+        "source_fact_passed": 10,
+        "source_fact_total": 10,
+        "contract_passed": 16,
+        "contract_total": 16,
+        "selected_source_unit": "FULL_EXACT_F1_SEED_TRAJECTORY",
+        "source_count": 32,
+        "phase_steps_per_source": 192,
+        "maximum_world_step_budget": 6144,
+        "breadth_floor": 8,
+        "layer_ids": [
+          "L0_ACTIVE",
+          "L1_PENDING_TOKEN",
+          "L2_SIGNAL_TARGET",
+          "L3_PACKET_FROZEN",
+          "L4_PHYSICAL_DELIVERY",
+          "L5_RECEIVER_COMMIT",
+          "L6_ADDRESS_SUPPLY",
+          "L7_RECEIVER_COEXPOSURE"
+        ],
+        "fresh_identity_selected": false,
+        "fresh_execution_authorized": false,
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
-        "shared_runtime_change": false,
-        "fresh_execution_authorized": false,
-        "intervention_authorized": false
+        "shared_runtime_change": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-EPISTEMIC-ADDRESS-PROFILE-COMPOSITION-PREFLIGHT",
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-FLOW-INFORMATION-VALUE-ADDRESS-PROFILE"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-IMMEDIATE-HORIZONTAL-FLOW-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-DESIGN-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation preregistration review; fresh execution is not yet authorized.",
+      "result_summary": "Zero-Simulation panel design selects one complete exact64-cycle/192-phase F1 world-seed trajectory as the independent source unit. All32 frozen sources remain the unconditional denominator. The funnel is frozen as L0 active, L1 pending token, L2 valid SIGNAL target, L3 packet frozen, L4 physical delivery, L5 receiver commit/ingress, L6 global epistemic-address supply, and L7 same-receiver graph coexposure. L7 classification is BROAD>=8/32, SPARSE1..7/32, ZERO0/32; lower-layer breadth labels attribute sender/transport/address/alignment bottlenecks without rescue. Fresh identity selection is deferred until a nonfresh exact-harness pipeline preflight.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL_PIPELINE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL_PIPELINE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_NATURAL_HORIZONTAL_EXPOSURE_PANEL_PIPELINE_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically validate the exact192-phase F1 Knowledge-ON pipeline, including v0.757 standing/ecological address composition and a study-local per-tick layered observer, before any fresh family is selected.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_FLOW_PREREGISTRATION",
+      "source_doc": "docs/迭代/v0.758_natural_horizontal_exposure_panel_source-first设计.md",
+      "context_docs": [
+        "docs/迭代/v0.758_natural_horizontal_exposure_panel_source-first设计.md",
+        "studies/knowledge_natural_horizontal_exposure_panel_design_review_v1/review.json",
+        "docs/迭代/v0.757_epistemic_address_profile_composition机械预检.md",
+        "docs/迭代/v0.755_natural_immediate_horizontal_epistemic_flow_observer机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Nonfresh development/pipeline mechanics only; do not select or execute a fresh family.",
+        "Use exact F1 intact-lifetime-plasticity64-cycle/192-phase harness; no early positive stop.",
+        "Study-local config wrapping must cause the standing bootstrap to use the accepted111D operations profile and formal ecology to use the matching111D ecological profile.",
+        "Packet/Information physics and later-readback-disabled boundary must remain exact to v0.757.",
+        "Observer must call each production owner once and record per-tick stable sender/receiver IDs plus L0-L7 counts.",
+        "Global address supply must be separable from receiver coexposure; presence/token address families must be separable.",
+        "Observed vs unobserved development run must have exact published F1 record parity.",
+        "Zero packet/address/coexposure on the development identity is allowed and cannot trigger a replacement identity.",
+        "No shared runtime change, no mutation-rate rescue, no utility/Selection/V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "fresh_identity_selected": false,
+        "fresh_execution_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-DESIGN-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-EPISTEMIC-ADDRESS-PROFILE-COMPOSITION-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-IMMEDIATE-HORIZONTAL-FLOW-OBSERVER-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending nonfresh exact-harness pipeline preflight; fresh identity remains unselected.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
