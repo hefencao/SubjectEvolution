@@ -2286,13 +2286,13 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_PREFLIGHT_NEXT",
+      "status": "ACTIVE_POST86D_LOW_RATE_DIRECT_FORMATION_POSITIVE_EDGE_COMPOSITION_RESULT_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "LOW_RATE_MUTATION_CONDITIONED_FORMATION_SUPPLY_UNMEASURED_FIXED_GRID_NEXT",
+          "status": "BASIC_DIRECT_INPUT_TRACE_FORMATION_SUPPLY_POSITIVE_EDGE_MEDIATED_COMPOSITION_UNOBSERVED",
           "statement": "Fresh426 final structures do not show port-pair depletion and v0.592 finds no current24D width-dilution defect, but candidate-time token contributions were not persisted. Exposure/coactivation at the operation-emission instant remains the next identifiable gap.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2375,13 +2375,13 @@
             "EVID-SUBJECT-NN-OPERATION-TOKEN-TRACE-PROJECTION-SEARCH-GEOMETRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID"
+            "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID_RESULT_SOURCE_FIRST"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "NO_NEW_OWNER_SUPPORTED_LOW_RATE_SUPPLY_MEASUREMENT_NEXT",
+          "status": "NO_NEW_OWNER_SUPPORTED_BASIC_SUPPLY_POSITIVE_EDGE_ROUTE_UNATTRIBUTED",
           "statement": "The existing trace sampler is fully coordinate-symmetric and existing binder/consumer ABI is present. No new trace-family sampler, selector or binder owner is supported; first observe candidate-time token contributions with existing execution surfaces.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2535,7 +2535,7 @@
             "EVID-SUBJECT-NN-OPERATION-TOKEN-TRACE-PROJECTION-SEARCH-GEOMETRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID"
+            "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID_RESULT_SOURCE_FIRST"
           ]
         },
         {
@@ -2585,7 +2585,7 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "NOT_TESTED_SELECTION_HOLD_UNTIL_LOW_RATE_STRUCTURAL_SUPPLY_KNOWN",
+          "status": "NOT_TESTED_SELECTION_REMAINS_HOLD_NEUTRAL_GRID_ONLY",
           "statement": "Selection remains downstream; shared FULL and a separate activation review must precede fresh ecological supply.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2712,7 +2712,7 @@
             "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW"
           ],
           "next_experiment_ids": [
-            "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID"
+            "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID_RESULT_SOURCE_FIRST"
           ]
         },
         {
@@ -2804,7 +2804,7 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID"
+        "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID_RESULT_SOURCE_FIRST"
       ],
       "note": "v0.774 rejects reuse/multiplication of consumed fresh760/fresh76900 for missing same-packet masks and selects only a future fixed32 exact192 joint-overlap diagnostic scale. Token-address source supply is broad in both fresh families23/32 and24/32. Actual historical worker/process/raw-schema preflight must pass before any fresh identity is selected; no intervention is admitted."
     },
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID_RESULT_SOURCE_FIRST"
   ],
   "note": "v0.774 rejects reuse/multiplication of consumed fresh760/fresh76900 for missing same-packet masks and selects only a future fixed32 exact192 joint-overlap diagnostic scale. Token-address source supply is broad in both fresh families23/32 and24/32. Actual historical worker/process/raw-schema preflight must pass before any fresh identity is selected; no intervention is admitted."
 }

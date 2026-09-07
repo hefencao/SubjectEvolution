@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.798 information-value review 已闭合：历史 v0.551 实际执行的是 p=0.75 standing grid，p=0.01 ecological profile明确未执行，因此不能替代 production low-rate supply。已选择 **1024 lineages × 16 generations = 16,384 births** 的 zero-world fixed neutral grid，保持 production topology owner `p=0.01`、NGLK/GenomeOrganization OFF，并附 p=0 exact-zero 与 same-identity repeatability；解析模型单独不足，ordinary ecology在 supply 未知前 defer。**10/10 facts、15/15 contracts、Simulation=0。** 下一 P0：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID`。
+v0.799 low-rate neutral birth grid 已机械闭合：fixed16,384 births、production `p=0.01` 得到169 owner hits、156 topology-mutated births、122 net changes；**46次new direct input→trace formation**，326 retained、0 lost，final仍46/1024。same-identity repeat exact，neutral variant retention824/833。关键边界是 final46 formations全部为direct same-node，edge-mediated仍0，因此只资格化basic low-rate supply，不等于general composition。**13/13 facts、17/17 contracts、Simulation=0。** 下一 P0：`REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID_RESULT_SOURCE_FIRST`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.798 已选择 unchanged p=0.01 的 fixed1024×16 zero-world neutral birth grid；high-rate standing仅control，ecology defer。下一步机械预检 low-rate mutation-conditioned structural supply。
+- `[MAIN-EXP]`：v0.799 fixed low-rate grid complete：basic direct input→trace supply positive且neutral retention高，但edge-mediated composition未出现。下一步source-first解释该边界，暂不进ecology/新机制。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

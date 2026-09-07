@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_INFORMATION_VALUE_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID_RESULT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -49200,16 +49200,16 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_FIXED_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID",
+      "status": "COMPLETE_LOW_RATE_GRID_SUPPLY_OBSERVED_RESULT_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Execute a fixed zero-world ordinary86D birth-only grid at unchanged production topology owner p=0.01 to separate unconditional birth supply, mutation-owner-hit conditional structural formation and neutral multi-generation accumulation before ecology.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_INFORMATION_VALUE_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.798_post86d_fdr_information_value_low_rate_neutral_birth_grid_source-first审查.md",
+      "source_doc": "docs/迭代/v0.799_post86d_low_rate_neutral_birth_supply_grid机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.798_post86d_fdr_information_value_low_rate_neutral_birth_grid_source-first审查.md",
-        "studies/cognition_subject_vm_post86d_fdr_information_value_review_v1/review.json",
-        "docs/迭代/v0.797_post86d_formation_drive_retention_observer机械预检.md"
+        "docs/迭代/v0.799_post86d_low_rate_neutral_birth_supply_grid机械预检.md",
+        "studies/cognition_subject_vm_post86d_low_rate_neutral_birth_supply_grid_preflight_v1/preflight.json",
+        "docs/迭代/v0.798_post86d_fdr_information_value_low_rate_neutral_birth_grid_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -49221,23 +49221,75 @@
         "Zero mutation hits, zero formation or zero multi-hit lineages are valid outcomes; no seed replacement or rate rescue."
       ],
       "protocol": {
+        "preflight_canonical_sha256": "2e7f02f16f5cfc03c126a0cf0adbd4f775636a91ae142429e15e24cd57051de3",
+        "preflight_file_sha256": "4f63fe26b8469ce0e7ac4f2ca3919ea055ad5f12f7298edeee70ddba983c9820",
+        "source_fact_passed": 13,
+        "source_fact_total": 13,
+        "preflight_contract_passed": 17,
+        "preflight_contract_total": 17,
         "simulation_runs": 0,
         "world_steps": 0,
-        "fixed_lineages": 1024,
-        "fixed_generations": 16,
         "fixed_births": 16384,
-        "topology_owner_probability": 0.01,
-        "zero_control": true,
-        "repeatability_arm": true,
-        "fresh_scientific_runs": 0,
+        "owner_probability": 0.01,
+        "owner_gate_hits": 169,
+        "topology_mutated_births": 156,
+        "net_changed_births": 122,
+        "new_formation_births": 46,
+        "retained_formation_births": 326,
+        "lost_formation_births": 0,
+        "final_formation_lineages": 46,
+        "final_direct_formation_lineages": 46,
+        "lineages_ge2_owner_hits": 11,
+        "retained_variant_exact": 824,
+        "retained_variant_eligible": 833,
+        "repeatability_exact": true,
         "shared_runtime_change": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-POST86D-FDR-INFORMATION-VALUE-REVIEW",
-        "EVID-SUBJECT-NN-POST86D-FORMATION-DRIVE-RETENTION-OBSERVER-PREFLIGHT"
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-NEUTRAL-BIRTH-SUPPLY-GRID-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending fixed low-rate neutral birth supply grid mechanical preflight.",
+      "result_summary": "Fixed zero-world production-p0.01 grid completes16384 births with169 owner hits,156 topology mutated births and122 net structural changes. It records46 new input→trace formations,326 inherited retained formations and0 losses; all46 final formations are direct same-node rather than edge-mediated. Neutral variant retention is824/833 exact and same-identity repeat is exact. This qualifies mechanical low-rate supply only; general composition/ecology remain unassessed.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_LOW_RATE_GRID_RESULT_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Interpret the fixed low-rate neutral birth grid without confusing direct input→trace formation with multi-node composition, and choose the minimum next measurement before ecology or mechanism admission.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID",
+      "source_doc": "docs/迭代/v0.799_post86d_low_rate_neutral_birth_supply_grid机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.799_post86d_low_rate_neutral_birth_supply_grid机械预检.md",
+        "studies/cognition_subject_vm_post86d_low_rate_neutral_birth_supply_grid_preflight_v1/preflight.json",
+        "docs/迭代/v0.798_post86d_fdr_information_value_low_rate_neutral_birth_grid_source-first审查.md",
+        "docs/迭代/v0.796_post86d_generic_subjectvm_compositional_drive_evolvability_boundary_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation/source analysis first.",
+        "Treat46 direct formations as basic supply, not general composition qualification.",
+        "Separate absence of edge-mediated formation from edge capacity failure, owner-hit scale, topology state occupancy and ecological drive.",
+        "Do not increase p, enable NGLK/GenomeOrganization/factorized prior or start fresh from this result.",
+        "Selection/fitness/Knowledge utility remain HOLD until a legitimate drive/retention estimand is selected."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-NEUTRAL-BIRTH-SUPPLY-GRID-PREFLIGHT",
+        "EVID-SUBJECT-NN-POST86D-COMPOSITIONAL-DRIVE-EVOLVABILITY-BOUNDARY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending source-first low-rate grid result review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

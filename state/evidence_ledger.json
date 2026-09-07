@@ -27783,6 +27783,46 @@
         "EVID-SUBJECT-NN-POST86D-FORMATION-DRIVE-RETENTION-OBSERVER-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation information-value/design evidence only. It selects a fixed low-rate mechanical supply measurement and does not qualify natural prevalence, ecology, fitness/Selection, Knowledge utility or any new mutation/organization mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-LOW-RATE-NEUTRAL-BIRTH-SUPPLY-GRID-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "LOW_RATE_NEUTRAL_SUPPLY_MECHANICALLY_COMPLETE_DIRECT_FORMATION_PRESENT_EDGE_MEDIATED_ABSENT",
+      "source_doc": "docs/迭代/v0.799_post86d_low_rate_neutral_birth_supply_grid机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "2e7f02f16f5cfc03c126a0cf0adbd4f775636a91ae142429e15e24cd57051de3",
+        "preflight_file_sha256": "4f63fe26b8469ce0e7ac4f2ca3919ea055ad5f12f7298edeee70ddba983c9820",
+        "fixed_births": 16384,
+        "owner_probability": 0.01,
+        "owner_gate_hits": 169,
+        "topology_mutated_births": 156,
+        "net_changed_births": 122,
+        "lineages_with_owner_hit": 157,
+        "lineages_ge2_owner_hits": 11,
+        "new_formation_births": 46,
+        "retained_formation_births": 326,
+        "lost_formation_births": 0,
+        "final_formation_lineages": 46,
+        "final_direct_formation_lineages": 46,
+        "final_edge_mediated_formation_lineages": 0,
+        "retained_variant_exact": 824,
+        "retained_variant_eligible": 833,
+        "repeatability_exact": true,
+        "zero_control_exact": true,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.799_post86d_low_rate_neutral_birth_supply_grid机械预检.md",
+        "studies/cognition_subject_vm_post86d_low_rate_neutral_birth_supply_grid_preflight_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-FDR-INFORMATION-VALUE-REVIEW"
+      ],
+      "claim_boundary": "Zero-world fixed-identity mechanical supply evidence only. It shows production p=0.01 can generate and neutrally retain basic direct input→trace motifs; it does not establish edge-mediated/general composition, actual world drive, ecological prevalence, fitness/Selection or Knowledge utility."
     }
   ]
 }

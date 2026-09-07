@@ -8755,6 +8755,17 @@
         "EVID-SUBJECT-NN-POST86D-FDR-INFORMATION-VALUE-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-LOW-RATE-NEUTRAL-BIRTH-SUPPLY-GRID-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID",
+      "status": "ACCEPT_LOW_RATE_GRID_RESULT_REVIEW_NO_ECOLOGY_OR_MECHANISM_YET",
+      "source_doc": "docs/迭代/v0.799_post86d_low_rate_neutral_birth_supply_grid机械预检.md",
+      "decision": "Accept the frozen low-rate grid as mechanically complete and deterministic. Preserve the distinction between46 newly formed direct input→trace motifs and zero edge-mediated formations; do not infer general composition or retune p=0.01. Proceed only to source-first result review before deciding whether another zero-world decomposition or ordinary ecological drive observation has higher information value.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-NEUTRAL-BIRTH-SUPPLY-GRID-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID_RESULT_SOURCE_FIRST"
     }
   ]
 }

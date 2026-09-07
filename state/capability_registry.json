@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "KNOWLEDGE_HOLD_GENERIC_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_PREFLIGHT_NEXT",
+      "status": "KNOWLEDGE_HOLD_GENERIC_POST86D_LOW_RATE_GRID_DIRECT_FORMATION_POSITIVE_RESULT_REVIEW_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "Knowledge transport/storage/ingress remains accepted and natural utility stays HOLD. v0.798 selects a zero-world fixed low-rate ordinary86D birth grid at unchanged production p=0.01 to measure mutation-conditioned structural formation before ecology; high-rate standing supply remains control-only and no new mechanism/Selection treatment is admitted.",
+      "claim": "Knowledge transport/storage/ingress remains accepted and natural utility stays HOLD. v0.799 shows unchanged production p=0.01 can generate and neutrally retain basic direct input→trace motifs in a zero-world fixed grid, but edge-mediated composition remains unobserved; result review must separate supply geometry from actual drive/ecological retention before any mechanism or Selection treatment.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1676,7 +1676,8 @@
         "docs/迭代/v0.795_u0_internal_drive_information_value_and_route_source-first重审.md",
         "docs/迭代/v0.796_post86d_generic_subjectvm_compositional_drive_evolvability_boundary_source-first审查.md",
         "docs/迭代/v0.797_post86d_formation_drive_retention_observer机械预检.md",
-        "docs/迭代/v0.798_post86d_fdr_information_value_low_rate_neutral_birth_grid_source-first审查.md"
+        "docs/迭代/v0.798_post86d_fdr_information_value_low_rate_neutral_birth_grid_source-first审查.md",
+        "docs/迭代/v0.799_post86d_low_rate_neutral_birth_supply_grid机械预检.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
