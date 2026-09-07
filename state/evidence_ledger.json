@@ -28577,6 +28577,42 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-QUALIFICATION-DESIGN"
       ],
       "claim_boundary": "Nonfresh mechanical apparatus evidence only. Supports pre-action hidden-pair aliasing, production one-action G settlement, presence-matched packet-content cuts, same-A dual persistent provenance, exact branch isolation and typed retrieval opportunity. Does not qualify donor X/Y learning, natural packet formation/delivery, immediate reuse, persistent retrieval, G composition, fitness, Selection or a new mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-APPARATUS-RESULT-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "DONOR_SOURCE_HEALTH_SELECTED_BEFORE_FULL_CAPSTONE",
+      "source_doc": "docs/迭代/v0.822_compositional_horizontal_knowledge_transfer_apparatus_result_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "caa3bf06a9838ffe2d82adeea33bf879151b8d2a2ca2a32e40c2931d116b7297",
+        "source_facts": "17/17",
+        "selected_route": "D_FIRST_DONOR_SOURCE_HEALTH",
+        "general_learning_evaluable_pairs": "14/16",
+        "general_learning_identified_among_evaluable": "5/14",
+        "immediate_packet_token_content_support": "16/16",
+        "v0821_apparatus_facts": "19/19",
+        "v0821_apparatus_contracts": "16/16",
+        "full_capstone_now": false,
+        "fresh_identity_selected": false,
+        "formal_support_floor_selected": false,
+        "next_component": "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH"
+      },
+      "artifacts": [
+        "docs/迭代/v0.822_compositional_horizontal_knowledge_transfer_apparatus_result_source-first审查.md",
+        "studies/knowledge_compositional_transfer_apparatus_result_review_v1/review.json",
+        "studies/knowledge_compositional_transfer_apparatus_result_review_v1/review.py",
+        "studies/knowledge_compositional_transfer_apparatus_result_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-APPARATUS-PREFLIGHT",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
+      ],
+      "claim_boundary": "Zero-Simulation information-value review only. Selects E/F donor source-health as the earliest unqualified scientific layer before T/P/R/C. Does not qualify donor competence, transferable ThoughtToken semantics/content, transfer, persistence/retrieval, composition, fitness, Selection, choose fresh identities/support gates, or admit a new mechanism."
     }
   ]
 }

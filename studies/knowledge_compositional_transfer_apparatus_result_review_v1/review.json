@@ -1,0 +1,99 @@
+{
+  "canonical_sha256": "caa3bf06a9838ffe2d82adeea33bf879151b8d2a2ca2a32e40c2931d116b7297",
+  "claim_boundary": "Zero-Simulation information-value review only. It selects E/F donor source-health as the next scientific layer because generic Learning and downstream packet/readback substrates do not establish task-responsibility-specific donor competence or transferable content. It does not qualify D, T, P, R, C, choose fresh identities, or alter any mechanism.",
+  "evidence_ids": [
+    "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+    "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT",
+    "EVID-SUBJECT-KNOWLEDGE-POST-86D-DEDICATED-EPISTEMIC-QUERY-READBACK-ENGINEERING",
+    "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-APPARATUS-PREFLIGHT"
+  ],
+  "fresh_scientific_runs": 0,
+  "next_component": "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH",
+  "next_contract": {
+    "E_and_F_both_required": true,
+    "fixed_training_horizon_before_outcomes": true,
+    "heldout_identity_reassignment": true,
+    "heldout_one_shot_before_and_after_training": true,
+    "hidden_choice_axes": {
+      "E_raw_resource_choices": 4,
+      "F_target_role_choices": 4
+    },
+    "learning_write_or_learned_state_cut": true,
+    "must_reuse_existing_lifetime_learning": true,
+    "must_separate": [
+      "D0_NO_LEARNING_OR_HELDOUT_COMPETENCE",
+      "D1_COMPETENCE_WITHOUT_TRANSFERABLE_THOUGHT_TOKEN",
+      "D2_TRANSFERABLE_CONTENT_READY_FOR_T"
+    ],
+    "no_run_until_success": true,
+    "no_seed_replacement": true,
+    "not_yet_freezing": [
+      "fresh formal seed family",
+      "formal support floor",
+      "32-world capstone",
+      "eight receiver transfer arms",
+      "Selection/V7"
+    ],
+    "scope": "D donor source-health only; no A transfer/reuse/composition science",
+    "source_absent_valid": true,
+    "transferable_content_ready_requires": [
+      "held-out donor competence attributable to ordinary lifetime Learning",
+      "nonzero pending ordinary graph-produced 24D ThoughtToken on a bounded donor emission opportunity",
+      "no X/Y semantic label, correct-answer input or task-specific decoder"
+    ]
+  },
+  "route_review": {
+    "D_FIRST_DONOR_SOURCE_HEALTH": {
+      "decision": "SELECT",
+      "information_value": "HIGHEST",
+      "reason": "It tests the earliest unqualified capability surface using the exact E/F responsibilities while reusing already qualified generic Learning. It can distinguish no learning opportunity, learning without held-out competence, competence without a nonzero transferable ThoughtToken, and transferable-content readiness without paying the eight-arm receiver/composition cost."
+    },
+    "FORCED_TOKEN_OR_T_ONLY": {
+      "decision": "REJECT_AS_NEXT",
+      "information_value": "REDUNDANT_WITH_V0632",
+      "reason": "Controlled received-token causal penetration is already ROBUST. Forcing X/Y content would bypass the open donor formation question and could only re-prove downstream sufficiency."
+    },
+    "FULL_CAPSTONE_NOW": {
+      "decision": "REJECT_NOW",
+      "information_value": "LOW_BEFORE_D",
+      "reason": "D is a mandatory upstream stage and current evidence proves only generic Learning capability, not E/F-specific held-out donor competence or transferable-content formation. A 32-world × 8-arm downstream design would mix source-health failure with T/P/R/C before the earliest uncertain stage is localized."
+    },
+    "P_OR_R_ONLY": {
+      "decision": "REJECT_AS_NEXT",
+      "information_value": "PREMATURE",
+      "reason": "v0.821 closes dual-copy persistence mechanically and v0.640 supplies a default-off generic readback substrate, but natural retrieval/use cannot be interpreted until real donor-origin useful content exists in A."
+    },
+    "RETURN_GENERIC_COGNITION": {
+      "decision": "REJECT_AS_NEXT",
+      "information_value": "LOW",
+      "reason": "v0.819 already hard-stopped further generic cognition diagnostics as the current Knowledge prerequisite; v0.821 did not reopen a structural/activation apparatus gap."
+    }
+  },
+  "schema": "se-knowledge-compositional-transfer-apparatus-result-review-v1",
+  "selected_route": "D_FIRST_DONOR_SOURCE_HEALTH",
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_fact_passed": 17,
+  "source_fact_total": 17,
+  "source_facts": {
+    "candidate_full_capstone_has_32_worlds": true,
+    "candidate_full_capstone_has_eight_posttraining_arms_per_world": true,
+    "donor_heldout_readout_required": true,
+    "donor_learning_cut_required": true,
+    "donor_source_absence_is_valid_outcome": true,
+    "donor_source_qualification_is_required_by_design": true,
+    "donor_training_horizon_must_be_fixed": true,
+    "general_learning_claim_not_EF_specific": true,
+    "general_learning_not_universal_source_supply": true,
+    "general_lifetime_learning_is_development_qualified": true,
+    "immediate_panel_does_not_qualify_semantic_reuse": true,
+    "immediate_received_content_penetration_robust": true,
+    "readback_natural_opportunity_not_qualified": true,
+    "readback_substrate_engineering_accepted": true,
+    "v0821_apparatus_contracts_all_pass": true,
+    "v0821_apparatus_facts_all_pass": true,
+    "v0821_world_steps_zero": true
+  },
+  "status": "SOURCE_REVIEW_COMPLETE_DONOR_SOURCE_HEALTH_DESIGN_NEXT"
+}

@@ -9031,6 +9031,20 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-QUALIFICATION-DESIGN"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-APPARATUS-RESULT-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS_RESULT_SOURCE_FIRST",
+      "status": "SELECT_DONOR_SOURCE_HEALTH_BEFORE_FULL_CAPSTONE",
+      "source_doc": "docs/迭代/v0.822_compositional_horizontal_knowledge_transfer_apparatus_result_source-first审查.md",
+      "decision": "Do not freeze the full32-world×8-arm compositional transfer capstone yet. Generic ordinary lifetime Learning is qualified but not universal and does not establish E/F-specific held-out competence or transferable ThoughtToken formation; received-token immediate graph penetration is already ROBUST, making forced-token/T-only redundant as the next question. Select an E/F-only D donor source-health design with fixed training horizon, pre/post held-out identity-reassigned readouts, Learning cut, source-absent-valid denominator and no seed/horizon replacement.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-APPARATUS-RESULT-REVIEW",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-APPARATUS-PREFLIGHT"
+      ],
+      "next_p0": "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH"
     }
   ]
 }

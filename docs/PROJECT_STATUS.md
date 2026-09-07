@@ -4,25 +4,25 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留会改变当前决策的紧凑摘要。稳定治理锚点：`SG-11G4 / 12b18282`。
 
 ## 1. 当前主任务
-v0.821 compositional horizontal Knowledge apparatus 已机械闭合。它没有启动 fresh science，也没有新增 shared runtime/environment mechanism；所有实验器材验证都基于现有 production owner。
+v0.822 已完成 v0.821 apparatus result 的 source-first 信息价值审查：**17/17 source facts PASS，0 Simulation、0 fresh science**。结论不是直接冻结完整capstone，而是先进入 `D donor source-health`。
 
-关键结果：**19/19 source facts、16/16 mechanical contracts、6/6 focused tests PASS**。16种 hidden `(Y,X)` assignment 下，16个候选的 pre-mask residual surface exact identical；每个assignment再从同一prestate做16个独立 one-action counterfactual，production `resolve → finalize_share_capacity → commit_shares` 都只有隐藏 `(Y,X)` 一个正单元，progress=0.5，target-cut / argument-cut / both-cut均exact 0，authoritative store只改变A与对应hidden receiver cell。
+关键原因：v0.304 已经资格化 generic ordinary lifetime Learning，但其冻结panel是14/16可评估、5/14 identified，不能外推为新的E/F responsibility一定产生held-out donor competence，更不能外推为会形成可发送的ordinary graph-produced ThoughtToken。另一方面，v0.632 的received-token immediate causal penetration已ROBUST，token-content support **16/16**，因此forced-token/T-only作为下一实验主要会重复downstream sufficiency并绕过donor formation。
 
 ## 2. 当前接受边界
-presence-preserving packet-content cut 已证明可保持SignalEvent、carrier、source provenance、receiver accounting与energy exact，只改变24D payload。相同A可以同时持有B/C两份distinct donor-origin persistent copies；production immediate ingress仍只保留最后刚收到的一份，因此 `P persistence` 与 `R retrieval/reuse` 必须独立于 `C composition`。8个transfer arms可从同一post-training state exact clone，readout branch修改不会污染authoritative A或siblings；retrieval opportunity observer为只读，缺失时进入R0而不是C0。
+v0.821仍只关闭apparatus：G hidden-answer aliasing、production SHARE one-action conjunction/component cuts、presence-preserving packet-content cut、same-A dual persistent provenance、8-arm clone isolation与R0/C0 typing均机械成立。v0.822进一步只选择科学顺序，不资格化任何D/T/P/R/C能力。
 
-本轮共构造10个tiny Simulation objects用于clone/structural observer，但 **`Simulation.step()`=0、fresh scientific runs=0、world outcome reads=0**。因此这些结果只关闭apparatus，不证明B/C会学X/Y、自然形成/发送有效packet、A会即时复用/长期检索，也不证明G组合、fitness、Selection/V7。
+当前拒绝直接支付 `32 independent worlds × 8 post-training receiver arms` 的完整capstone成本，因为若D很稀疏，最终0会混合“无learning opportunity / 无held-out competence / competence无transferable token / T-P-R-C downstream fail”。D source absent必须作为正式denominator结果保留，禁止通过seed/horizon replacement补positive donor。
 
 ## 3. 下一动作
-下一唯一P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS_RESULT_SOURCE_FIRST`。
+下一唯一P0：`DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH`。
 
-该review先比较信息价值：完整capstone的第一个科学denominator应直接冻结，还是先单独资格化 `D donor learnability/source-health`。不得因为apparatus PASS就直接选fresh family、support floor或32-world panel；也不得用NGLK、GenomeOrganization、factorized prior或X/Y专用learner/router/value/selector救实验。
+只设计E/F donor source-health：复用existing ordinary lifetime Learning；E/F都要固定training horizon、training前后held-out one-shot clone、held-out identity reassignment与Learning write/learned-state cut；区分D0无competence、D1 competence但无transferable ThoughtToken、D2 transferable-content ready。设计/机械可识别性关闭前，不选fresh family，不设formal support floor，不启动A transfer/G composition。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.821机械关闭hidden-answer leakage、production G settlement、packet-content locality、same-A dual persistence、branch isolation与retrieval typing；下一步source-first决定D/T/P/R/C的首个fresh入口。
-- `[ENGINEERING]`：当前无新shared runtime修改；0.290.0保持不变。
-- `[EVOLVE-SUBJECT]`：当前无新认知机制准入。
-- `[EVOLVE-ENV]`：当前无活动环境语义变更。
-- `[BRANCH-EXP]`：旧 compositional-transfer HOLD@229e487c 只保留为v0.820 promotion provenance，不整体merge。
+- `[MAIN-EXP]`：v0.822选择D-first，明确FULL capstone、forced-token/T-only、P/R-only与返回generic cognition都不是下一最高信息价值路线。
+- `[ENGINEERING]`：无shared runtime修改；版本仍0.290.0。
+- `[EVOLVE-SUBJECT]`：无新认知机制准入；D设计必须复用existing Learning/ThoughtToken owners。
+- `[EVOLVE-ENV]`：无环境语义变更。
+- `[BRANCH-EXP]`：无新竞争HOLD分支。
 - `[PARAM-EXP]`：当前无参数探索分支。
-- `[DOC-GOV]`：无新治理变更；继续遵守branch-first、临时clean-main worktree只用于ff-only并及时remove/prune。
+- `[DOC-GOV]`：无治理变更。
