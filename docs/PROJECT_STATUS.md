@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.796 post-86D generic review 已闭合：production node accumulator本来就能组合direct input、recall、feedback与incoming edge，因此当前**未识别representation hard-capacity gap**；NGLK-OFF下input/trace host独立抽样、legacy-flat binding与v0.794 zero-selected-input证据支持 **innovation/drive alignment稀疏**，但v0.465又明确没有资格化稳定一般positive selection gradient，所以不能把稀疏自然供给唯一归因于mutation/development。**18/18 facts、15/15 contracts，Simulation=0。** 下一 P0：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_OBSERVER`，在普通86D Knowledge-OFF U0中先分开formation→actual drive→retention/transmission，不加机制、不跑fresh。
+v0.797 all-birth formation→drive→retention observer 已机械闭合：普通86D Knowledge-OFF U0下 baseline/observer full checkpoint **exact parity**，17/17 facts、16/16 contracts；零-world production fixture 可读 `input=2 → contribution=1 → node=1 → trace=0.75`。固定 nonfresh `7970001×256` 共42 accepted births，其中34后来尝试REPRODUCE、8成为accepted parent，但 topology accounting 为 **mutated_births=0/42**，所以formation/drive/trace的0/42是**downstream未暴露**，不是composition negative。下一 P0：`REVIEW_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_INFORMATION_VALUE_SOURCE_FIRST`，比较解析 opportunity、fixed nonfresh birth/grid supply 与 ordinary ecology panel 的信息价值；不调p=0.01、不启用NGLK/GenomeOrganization/prior、不跑fresh。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.796 generic composition/evolvability boundary complete：capacity hard gap未识别；innovation/drive稀疏与selection-gradient未资格必须分开，下一步做86D formation→drive→retention observer。
+- `[MAIN-EXP]`：v0.797 F→D→R observer mechanically qualified；固定 nonfresh world 的42 births中0 topology mutation，因此 downstream formation未暴露。下一步只做 information-value review，决定最低成本 mutation-opportunity-conditioned measurement。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

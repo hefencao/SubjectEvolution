@@ -27712,6 +27712,43 @@
         "EVID-SUBJECT-KNOWLEDGE-U0-INTERNAL-DRIVE-ROUTE-REVIEW"
       ],
       "claim_boundary": "Zero-Simulation source/authority evidence only. It separates capacity, innovation geometry and selection uncertainty. The one-birth IID number is planning-only, not natural prevalence. It does not authorize NGLK/factorized prior/bias-retention/GenomeOrganization/new binder, fresh science, fitness/Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-FORMATION-DRIVE-RETENTION-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_OBSERVER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "OBSERVER_EXACT_PARITY_ZERO_TOPOLOGY_MUTATION_EXPOSURE_DOWNSTREAM_NOT_IDENTIFIED",
+      "source_doc": "docs/迭代/v0.797_post86d_formation_drive_retention_observer机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 512,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "b995afad00dc93d5a4c6374724d0c2d056877e3641408c8f9adb4994dbbce6a3",
+        "preflight_file_sha256": "abbf8a1eafd1695a17b700df8fd625253f41171a0b585dd0ff0794a237bcbfc4",
+        "observer_source_sha256": "a0b7aff473891e06bb6948bc0f179710494ebd8fe113a964abf3c15b98eddad3",
+        "checkpoint_exact_parity": true,
+        "accepted_births": 42,
+        "topology_inherited_births": 42,
+        "topology_mutated_births": 0,
+        "formation_births": 0,
+        "input_edge_driven_births": 0,
+        "nonzero_trace_births": 0,
+        "reproduce_attempt_births": 34,
+        "accepted_parent_births": 8,
+        "mechanical_fixture_input_contribution": 1.0,
+        "mechanical_fixture_trace_token": 0.75,
+        "fresh_scientific_runs": 0,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_INFORMATION_VALUE_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.797_post86d_formation_drive_retention_observer机械预检.md",
+        "studies/cognition_subject_vm_post86d_formation_drive_retention_observer_preflight_v1/preflight.json",
+        "studies/cognition_subject_vm_post86d_formation_drive_retention_observer_preflight_v1/observer.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-COMPOSITIONAL-DRIVE-EVOLVABILITY-BOUNDARY-REVIEW"
+      ],
+      "claim_boundary": "Development-only fixed-nonfresh apparatus evidence. The observer is checkpoint-exact and can read a positive production contribution seam, but seed7970001 had zero topology-mutated births, so 0/42 formation is not evidence against downstream graph composition, mutation mechanism, selection or Knowledge utility."
     }
   ]
 }

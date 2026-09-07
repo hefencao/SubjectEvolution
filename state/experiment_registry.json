@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_OBSERVER",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_OBSERVER"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_INFORMATION_VALUE_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -49084,16 +49084,16 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_OBSERVER",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_NONFRESH_86D_FORMATION_DRIVE_RETENTION_OBSERVER_PREFLIGHT",
+      "status": "COMPLETE_OBSERVER_PARITY_QUALIFIED_ZERO_TOPOLOGY_MUTATION_EXPOSURE_INFORMATION_VALUE_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically qualify a passive ordinary86D Knowledge-OFF U0 observer that separates all-birth structural formation, first-activation actual drive/nonzero trace, fixed-boundary survival/reproduction opportunity, and whole-node transmission before any selection-gradient contrast.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.796_post86d_generic_subjectvm_compositional_drive_evolvability_boundary_source-first审查.md",
+      "source_doc": "docs/迭代/v0.797_post86d_formation_drive_retention_observer机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.796_post86d_generic_subjectvm_compositional_drive_evolvability_boundary_source-first审查.md",
-        "studies/cognition_subject_vm_post86d_compositional_drive_evolvability_boundary_review_v1/review.json",
-        "docs/迭代/v0.794_u0_nonzero_ThoughtToken_internal_drive_observer机械预检.md"
+        "docs/迭代/v0.797_post86d_formation_drive_retention_observer机械预检.md",
+        "studies/cognition_subject_vm_post86d_formation_drive_retention_observer_preflight_v1/preflight.json",
+        "docs/迭代/v0.796_post86d_generic_subjectvm_compositional_drive_evolvability_boundary_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -49106,21 +49106,79 @@
         "Require baseline/observer checkpoint parity before any development prevalence or future information-value decision."
       ],
       "protocol": {
-        "simulation_runs": 0,
+        "development_seed": 7970001,
+        "development_ticks": 256,
+        "simulation_runs": 2,
+        "simulation_step_calls": 512,
         "fresh_scientific_runs": 0,
-        "fresh_identity_selected": false,
-        "selection_treatment_selected": false,
+        "checkpoint_exact_parity": true,
+        "source_fact_passed": 17,
+        "source_fact_total": 17,
+        "preflight_contract_passed": 16,
+        "preflight_contract_total": 16,
+        "accepted_births": 42,
+        "topology_mutated_births": 0,
+        "formation_births": 0,
+        "input_edge_driven_births": 0,
+        "nonzero_trace_births": 0,
+        "reproduce_attempt_births": 34,
+        "accepted_parent_births": 8,
+        "mechanical_positive_fixture": true,
         "knowledge_enabled": false,
         "nglk_enabled": false,
         "genome_organization_enabled": false,
-        "shared_runtime_change": false
+        "selection_treatment_selected": false,
+        "shared_runtime_change": false,
+        "new_mechanism_admitted": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-POST86D-COMPOSITIONAL-DRIVE-EVOLVABILITY-BOUNDARY-REVIEW",
-        "EVID-SUBJECT-KNOWLEDGE-U0-INTERNAL-DRIVE-ROUTE-REVIEW"
+        "EVID-SUBJECT-NN-POST86D-FORMATION-DRIVE-RETENTION-OBSERVER-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending fixed-nonfresh mechanical observer preflight; no prevalence or selection claim yet.",
+      "result_summary": "Fixed nonfresh ordinary86D all-birth observer is checkpoint-exact and mechanically positive-capable. In seed7970001 there are42 accepted births,34 later REPRODUCE-attempt births and8 accepted-parent births, but topology accounting records0 mutated births; therefore F1 formation/drive/trace are all0 without downstream topology exposure. This is apparatus/supply localization, not a composition or selection negative.",
+      "development_seeds": [
+        7970001
+      ],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_INFORMATION_VALUE_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_INFORMATION_VALUE_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_POST86D_FDR_INFORMATION_VALUE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Decide the minimum-cost identifiable next measurement after the qualified all-birth F→D→R observer encountered zero topology-mutation exposure in its fixed nonfresh development world.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_OBSERVER",
+      "source_doc": "docs/迭代/v0.797_post86d_formation_drive_retention_observer机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.797_post86d_formation_drive_retention_observer机械预检.md",
+        "studies/cognition_subject_vm_post86d_formation_drive_retention_observer_preflight_v1/preflight.json",
+        "docs/迭代/v0.796_post86d_generic_subjectvm_compositional_drive_evolvability_boundary_source-first审查.md",
+        "docs/迭代/v0.465_production_f1_intervention_debt_substrate_gradient_scale_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Source/analysis review first; no Simulation until information value is decided.",
+        "Do not increase topology mutation probability, enable NGLK/GenomeOrganization/factorized operations, or select positive identities from outcome.",
+        "Treat seed7970001 zero formation as unexposed downstream geometry because topology mutated_births=0.",
+        "Compare analytic opportunity, fixed nonfresh birth/grid mechanical supply and ordinary ecological panel by identifiability/cost/external validity.",
+        "Fresh, Selection, utility/fitness and V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "new_mechanism_admitted": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-FORMATION-DRIVE-RETENTION-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-NN-POST86D-COMPOSITIONAL-DRIVE-EVOLVABILITY-BOUNDARY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending source-first information-value review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

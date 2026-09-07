@@ -8733,6 +8733,17 @@
         "EVID-SUBJECT-KNOWLEDGE-U0-INTERNAL-DRIVE-ROUTE-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_OBSERVER"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-FORMATION-DRIVE-RETENTION-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_OBSERVER",
+      "status": "ACCEPT_OBSERVER_REVIEW_INFORMATION_VALUE_NO_RATE_OR_MECHANISM_RESCUE",
+      "source_doc": "docs/迭代/v0.797_post86d_formation_drive_retention_observer机械预检.md",
+      "decision": "Accept the ordinary86D all-birth F→D→R observer as mechanically qualified: baseline/observer checkpoints are exact and a zero-world fixture reads positive input→node→trace contribution. Do not interpret natural formation=0/42 as downstream composition failure because topology accounting has mutated_births=0/42. Keep p=0.01, NGLK, GenomeOrganization, factorized prior, fresh science and Selection unchanged; perform source-first information-value review next.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-FORMATION-DRIVE-RETENTION-OBSERVER-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FORMATION_DRIVE_RETENTION_INFORMATION_VALUE_SOURCE_FIRST"
     }
   ]
 }
