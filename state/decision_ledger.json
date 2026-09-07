@@ -8330,6 +8330,19 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-RAW-EXECUTION"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_QUALIFICATION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EFFECT-QUALIFICATION-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_QUALIFICATION",
+      "status": "SELECT_SELECTIVE_WORLD_ACTIVATION_TRACE_PURE_REPLAY_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.763_natural_horizontal_epistemic_effect_qualification_source-first审查.md",
+      "decision": "Do not treat direct input_contribution as natural causal qualification and do not rerun consumed760xxx. Select a study-local apparatus that determines natural L7 rows before graph execution, captures only the authoritative internal_microstep=false world activation plus stable-entity next-world follow-up, and performs deterministic offline LIVE reconstruction followed by an epistemic ports86..110 cut replay under fixed recorded context. Require exact nonfresh F1 parity and exact LIVE reconstruction before any fresh effect preregistration.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EFFECT-QUALIFICATION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
+      ],
+      "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_TRACE_REPLAY"
     }
   ]
 }

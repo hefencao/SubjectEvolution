@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.762 已完成 immutable fresh760xxx 正式评估，**15/15 assessment contracts PASS**。按预注册all-32 denominator，L0–L6均 **32/32**，L7 same-receiver coexposure **30/32（93.75%）**，因此 classification=`BROAD`、bottleneck=`NO_BREADTH_BOTTLENECK`；presence-address coexposure=26/32，token-address=23/32。事件层仍明显衰减：3354 valid targets →1203 packet freezes →391 deliveries →328 receiver commits →87 coexposures，L7逐source median=2、range=0..7，所以当前结论是“**source breadth广，但事件强度仍稀疏**”，不能把30/32误读成高频流。natural same-generation exposure 已正式资格化；但自然packet是否对receiver graph产生非零即时因果效应、以及utility/fitness/Selection均未资格化。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_QUALIFICATION`，先source-first审查现有trace能否识别natural ingress effect，不能再扩seed/调rate/horizon救援已经通过的exposure层。
+v0.763 已完成 natural L7 effect 的 zero-Simulation identifiability review：**12/12 source facts、16/16 design contracts PASS**。现有 activation contribution trace 记录了离线重建所需的node/edge/operator/output代数，但header本身明确`causal_attribution=false`，且v0.627已经排除“`input_value×gate !=0`即因果结果”。另外当前 exact F1 启用了 ordered cognitive microsteps，普通top-level staged trace可能是每row最后一个internal activation，而非L7发生时的首次world activation。当前选择最低风险apparatus：**在graph执行前动态选natural L7 receiver，只截取`SubjectVMRuntime.activate(internal_microstep=false)`首次world activation及同entity下一次world activation，然后离线exact重建LIVE，再只把ports86..110置0做pure ingress-cut replay**。production graph/world/RNG只执行一次；760xxx保持consumed且不补跑trace。下一 P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_TRACE_REPLAY`，先在nonfresh exact F1验证capture neutrality、LIVE replay exactness、stable-entity follow-up与cut传播，未通过前不冻结新fresh causal panel。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.762 已把“自然packet与receiver epistemic address是否广泛相遇”从开放问题关闭：30/32 fresh sources有L7 exposure。当前缺口下移到**自然L7事件是否真的改变receiver Subject Graph**；先做zero-Simulation identifiability review，再决定是否需要新causal panel。
+- `[MAIN-EXP]`：v0.763 已把effect assay从“full Simulation clone或直接看input contribution”收敛到 selective world-activation capture + offline pure replay。当前先验证apparatus，不重复760xxx、不扩exposure panel、不提前进入utility。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

@@ -1,0 +1,110 @@
+{
+  "apparatus_requirements": {
+    "action_delta_support_only_not_primary": true,
+    "baseline_vs_capture_exact_f1_record_parity": true,
+    "capture_initial_world_activation_not_final_microstep": true,
+    "capture_volume_scales_with_l7_and_followup_not_all_active_rows": true,
+    "delay0_edges_use_counterfactual_current_source_state": true,
+    "delay_positive_edges_use_counterfactual_previous_source_state": true,
+    "dynamic_l7_row_selection_before_effect": true,
+    "full_pre_activation_node_state_snapshot_for_selected_rows": true,
+    "internal_microsteps_never_used_as_source_or_followup_boundary": true,
+    "next_activation_uses_actual_fixed_exogenous_and_parameter_context": true,
+    "no_fresh_panel_before_nonfresh_preflight": true,
+    "no_runtime_writeback_from_replay": true,
+    "no_shared_runtime_change": true,
+    "presence_and_token_address_families_reported_separately": true,
+    "pure_live_replay_exact_before_cut": true,
+    "retained_operators_use_counterfactual_previous_target_state": true,
+    "right_censoring_does_not_trigger_replacement_or_extension": true,
+    "snapshot_node_input_port_for_direct_epistemic_exclusion": true,
+    "snapshot_node_trace_port_and_gate_for_optional_thought_token_support": true,
+    "source_admission_never_reads_future_effect": true,
+    "stable_entity_identity_for_followup": true,
+    "utility_selection_v7_out": true
+  },
+  "candidate_designs": {
+    "clone_full_simulation_at_each_l7_event": {
+      "decision": "HOLD_HIGHER_RISK_FALLBACK",
+      "reason": "A full runtime branch duplicates lifecycle/plasticity/RNG ownership that can be avoided by replaying the deterministic activation algebra offline."
+    },
+    "direct_nonzero_input_contribution": {
+      "decision": "REJECT",
+      "reason": "It mostly restates input_value*input_gate and was explicitly excluded as the v0.627 causal primary."
+    },
+    "dynamic_l7_selective_world_activation_trace_plus_pure_replay": {
+      "decision": "SELECT",
+      "reason": "Capture only the authoritative first world activation for current L7 receivers and their next same-entity world activation, then reconstruct LIVE exactly and replay an ingress-cut counterfactual without executing the runtime twice."
+    },
+    "enable_full_all_subject_trace_on_new_panel": {
+      "decision": "REJECT_AS_PRIMARY_APPARATUS",
+      "reason": "The fresh exposure panel had 277305 active entity-ticks; tracing every active graph is unnecessary when L7 rows are known pre-activation."
+    },
+    "rerun_consumed_760_with_trace": {
+      "decision": "REJECT",
+      "reason": "760101..760132 are permanently consumed; retrospective trace acquisition cannot justify a rerun."
+    }
+  },
+  "canonical_sha256": "3072aa851c97240b28e66572f3e75a3401b5b7284cbefc80859b3ff5f6b9ee78",
+  "classification": "NATURAL_HORIZONTAL_EFFECT_SELECTIVE_WORLD_ACTIVATION_TRACE_PURE_REPLAY_PREFLIGHT_NEXT",
+  "consumed_760_reruns": 0,
+  "contract_passed": 16,
+  "contract_total": 16,
+  "contracts": {
+    "consumed_760_never_rerun": true,
+    "cut_changes_only_current_epistemic_suffix_at_source_activation": true,
+    "existing_trace_is_material_not_causal_result": true,
+    "fresh_scientific_runs_zero": true,
+    "future_context_fixed_to_actual_recorded_values": true,
+    "missing_followup_is_censoring_not_negative_or_replacement": true,
+    "ordered_microstep_trace_ambiguity_explicitly_closed": true,
+    "preflight_before_fresh": true,
+    "primary_excludes_all_direct_epistemic_input_nodes": true,
+    "selected_apparatus_executes_world_graph_once": true,
+    "selected_apparatus_is_effect_blind_at_source_admission": true,
+    "selected_apparatus_preserves_physical_sender_transport_cost": true,
+    "shared_runtime_change_false": true,
+    "simulation_runs_zero": true,
+    "utility_fitness_selection_v7_hold": true,
+    "v0627_downstream_requirement_preserved": true
+  },
+  "design": {
+    "capture_point": "study-local wrapper around SubjectVMRuntime.activate; retain only internal_microstep=False results so ordered cognition cannot replace the initial world activation trace",
+    "capture_rows": "current natural L7 rows union stable-entity rows awaiting their first subsequent world activation",
+    "censoring": "if the receiver has no later world activation inside the frozen horizon, record right-censored; never replace the source or extend the horizon",
+    "next_activation": "carry the cut full node state by stable receiver entity identity to that entity's first later world activation; use the actually recorded later exogenous inputs and graph parameters equally in LIVE/CUT",
+    "offline_cut": "at the source L7 world activation set only input ports86..110 to zero, keep all other recorded exogenous inputs, recall, feedback, graph parameters, execution order and clipping fixed",
+    "offline_live_reconstruction": "pure replay must first reconstruct the recorded LIVE node states and action potentials exactly or the event is invalid",
+    "primary": "exact nonzero delta at the next world activation in node state after excluding every node directly addressed to ports86..110; optionally OR reconstructed ThoughtToken delta when trace-port snapshots are available",
+    "runtime_execution_count": "one authoritative production activation only; observer copies contribution_trace and read-only structural/state snapshots",
+    "source_event": "natural L7 event defined before graph execution: immediate ingress present on an active receiver that has at least one expressed nonzero-gated epistemic input address",
+    "support": "same-tick non-direct node delta, reconstructed action-potential delta, direct epistemic input contribution and presence/token strata"
+  },
+  "fresh_scientific_runs": 0,
+  "natural_exposure_qualified": true,
+  "natural_immediate_effect_qualified": false,
+  "new_mechanism_admitted": false,
+  "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_TRACE_REPLAY",
+  "schema": "se-knowledge-natural-horizontal-effect-qualification-review-v1",
+  "selected_design": "DYNAMIC_L7_SELECTIVE_WORLD_ACTIVATION_TRACE_PLUS_PURE_TWO_ACTIVATION_REPLAY",
+  "selection_v7_authorized": false,
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "source_fact_passed": 12,
+  "source_fact_total": 12,
+  "source_facts": {
+    "activation_trace_records_replay_algebra": true,
+    "consumed_760_raw_has_no_activation_contribution_trace_authority": true,
+    "controlled_immediate_penetration_was_robust": true,
+    "current_exact_f1_uses_ordered_cognitive_microsteps": true,
+    "direct_input_contribution_was_explicitly_rejected_as_primary": true,
+    "fresh_exposure_has_no_breadth_bottleneck": true,
+    "fresh_natural_l7_is_broad_30_of32": true,
+    "observation_row_selection_is_optional_and_read_only": true,
+    "production_appends_epistemic_ports_before_runtime_activate": true,
+    "runtime_activate_exposes_internal_microstep_discriminator": true,
+    "top_level_staged_trace_can_be_final_microstep_not_initial_world_activation": true,
+    "trace_writer_validates_exact_reconstruction_but_denies_causal_authority": true
+  },
+  "utility_qualified": false
+}

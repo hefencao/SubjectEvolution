@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_QUALIFICATION",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_QUALIFICATION"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_TRACE_REPLAY"
   ],
   "experiments": [
     {
@@ -46919,17 +46919,19 @@
     {
       "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_QUALIFICATION",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_NATURAL_HORIZONTAL_EFFECT_IDENTIFIABILITY_REVIEW",
+      "status": "COMPLETE_SELECTIVE_WORLD_ACTIVATION_TRACE_PURE_REPLAY_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Review how to identify the immediate causal effect of naturally occurring L7 epistemic coexposures on the receiver Subject Graph now that exposure breadth is qualified.",
       "parent_experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_IMMEDIATE_HORIZONTAL_EPISTEMIC_EXPOSURE_PANEL",
-      "source_doc": "docs/迭代/v0.762_natural_horizontal_exposure_panel正式评估.md",
+      "source_doc": "docs/迭代/v0.763_natural_horizontal_epistemic_effect_qualification_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.763_natural_horizontal_epistemic_effect_qualification_source-first审查.md",
+        "studies/knowledge_natural_horizontal_effect_qualification_review_v1/review.json",
         "docs/迭代/v0.762_natural_horizontal_exposure_panel正式评估.md",
-        "studies/knowledge_natural_horizontal_exposure_panel_v1/assessment.json",
+        "docs/迭代/v0.627_post_86d_immediate_epistemic_packet_causal_qualification_source-first审查.md",
         "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md",
-        "docs/迭代/v0.755_natural_immediate_horizontal_epistemic_flow_observer机械预检.md"
+        "docs/迭代/v0.161_主体图activation_contribution_trace.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -46942,21 +46944,81 @@
         "Utility/fitness/inherited maturation/Selection/V7 remain out of scope until natural immediate effect is identifiable."
       ],
       "protocol": {
-        "natural_exposure_source_support": 30,
-        "natural_exposure_source_count": 32,
-        "natural_exposure_classification": "BROAD",
-        "controlled_immediate_penetration_preexisting": true,
+        "review_canonical_sha256": "3072aa851c97240b28e66572f3e75a3401b5b7284cbefc80859b3ff5f6b9ee78",
+        "source_fact_passed": 12,
+        "source_fact_total": 12,
+        "contract_passed": 16,
+        "contract_total": 16,
+        "selected_design": "DYNAMIC_L7_SELECTIVE_WORLD_ACTIVATION_TRACE_PLUS_PURE_TWO_ACTIVATION_REPLAY",
+        "ordered_microstep_enabled": true,
+        "ordered_microstep_schema": "bounded-ordered-cognition-operation-budget-v1",
+        "natural_l7_source_support": 30,
+        "natural_l7_source_count": 32,
+        "controlled_penetration_preexisting": "ROBUST",
+        "primary": "next-world-activation non-direct-epistemic node-state exact delta with optional ThoughtToken support after exact replay validation",
+        "source_admission_uses_future_effect": false,
+        "consumed_760_reruns": 0,
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-ASSESSMENT",
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-RAW-EXECUTION",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EFFECT-QUALIFICATION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation review selects dynamic natural-L7 row capture at the authoritative internal_microstep=false world activation plus stable-entity next-world follow-up, followed by deterministic offline LIVE reconstruction and epistemic ports86..110 cut replay. Existing activation contribution trace is sufficient algebraic material but is not itself causal authority; top-level staged traces can reflect final ordered microsteps, so the selected wrapper captures the initial world activation directly. Direct input contribution is support only; primary preserves the v0.627 downstream requirement. Consumed760xxx cannot be rerun. Nonfresh exact-F1 preflight is next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_TRACE_REPLAY"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_TRACE_REPLAY",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_SELECTIVE_TRACE_PURE_REPLAY_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically validate selective natural-L7 initial-world-activation capture and deterministic two-activation ingress-cut replay on a nonfresh exact-F1 trajectory before any new fresh effect panel.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_QUALIFICATION",
+      "source_doc": "docs/迭代/v0.763_natural_horizontal_epistemic_effect_qualification_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.763_natural_horizontal_epistemic_effect_qualification_source-first审查.md",
+        "studies/knowledge_natural_horizontal_effect_qualification_review_v1/review.json",
+        "docs/迭代/v0.759_natural_horizontal_exposure_panel_pipeline机械预检.md",
+        "docs/迭代/v0.627_post_86d_immediate_epistemic_packet_causal_qualification_source-first审查.md",
+        "docs/迭代/v0.161_主体图activation_contribution_trace.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Nonfresh development only; do not use or rerun consumed760xxx and do not select a fresh effect family.",
+        "Run the exact F1 production trajectory once; capture must not execute the graph, policy or RNG a second time.",
+        "Define current L7 rows before effect observation and add only stable-entity pending follow-up rows.",
+        "Capture SubjectVMRuntime.activate only when internal_microstep=false; internal cognition activations are not source/follow-up boundaries.",
+        "Baseline vs capture exact F1 published record parity is mandatory.",
+        "Pure replay must exactly reconstruct LIVE node state and action potentials before any ingress cut is interpreted.",
+        "Ingress cut changes only ports86..110 on the source activation; all other recorded context and parameters remain fixed.",
+        "Follow-up replay carries the cut previous graph state to the same entity first later world activation while fixing later actual exogenous/parameter context.",
+        "Primary excludes every node directly addressed to ports86..110; direct input contribution and Action delta are support only.",
+        "No-follow-up is right censoring, never source replacement or horizon extension.",
+        "No writeback to runtime state, plasticity, eligibility, Knowledge or RNG; shared runtime remains unchanged.",
+        "Utility/fitness/Selection/V7 remain out of scope."
+      ],
+      "protocol": {
+        "development_identity": "nonfresh exact-F1 identity selected study-locally",
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "consumed_760_reruns": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EFFECT-QUALIFICATION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-ASSESSMENT",
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first identifiability review; natural exposure is broad but natural immediate graph effect has not yet been qualified.",
+      "result_summary": "Pending nonfresh exact-F1 selective-capture/pure-replay mechanical preflight. No fresh effect panel is authorized.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

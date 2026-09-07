@@ -1,0 +1,3 @@
+# Natural horizontal epistemic effect qualification review v1
+
+v0.763 zero-Simulation source-first review. Natural same-generation receiver exposure is already BROAD (30/32), so this unit does not expand the exposure panel. It selects a study-local apparatus that dynamically captures only naturally L7-coexposed receiver rows at the authoritative first world activation plus that entity's next world activation, then performs an offline deterministic LIVE reconstruction and an epistemic-input-cut replay. The existing activation contribution trace is treated as replay material, not causal authority. Consumed 760xxx sources are never rerun; a nonfresh exact-F1 preflight is required before any new fresh causal panel.

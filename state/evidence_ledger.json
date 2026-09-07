@@ -25989,6 +25989,46 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-RAW-EXECUTION"
       ],
       "claim_boundary": "Formal assessment qualifies broad natural same-generation receiver coexposure under the preregistered all32 denominator. It establishes exposure breadth, not that each natural packet causally changes the receiver graph, Action, later memory, fitness or Selection. Event-level attenuation remains descriptive and does not override the preregistered source-breadth bottleneck classification."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EFFECT-QUALIFICATION-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_QUALIFICATION",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "SELECTIVE_WORLD_ACTIVATION_TRACE_PURE_REPLAY_SELECTED_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.763_natural_horizontal_epistemic_effect_qualification_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "3072aa851c97240b28e66572f3e75a3401b5b7284cbefc80859b3ff5f6b9ee78",
+        "source_fact_passed": 12,
+        "source_fact_total": 12,
+        "contract_passed": 16,
+        "contract_total": 16,
+        "selected_design": "DYNAMIC_L7_SELECTIVE_WORLD_ACTIVATION_TRACE_PLUS_PURE_TWO_ACTIVATION_REPLAY",
+        "natural_exposure_source_support": 30,
+        "natural_exposure_source_count": 32,
+        "existing_trace_causal_authority": false,
+        "existing_trace_replay_material_sufficient_for_preflight": true,
+        "current_exact_f1_ordered_microsteps": true,
+        "top_level_staged_trace_initial_world_activation_authority": false,
+        "runtime_internal_microstep_discriminator_available": true,
+        "consumed_760_reruns": 0,
+        "fresh_effect_panel_authorized": false,
+        "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_EPISTEMIC_EFFECT_TRACE_REPLAY"
+      },
+      "artifacts": [
+        "docs/迭代/v0.763_natural_horizontal_epistemic_effect_qualification_source-first审查.md",
+        "studies/knowledge_natural_horizontal_effect_qualification_review_v1/README.md",
+        "studies/knowledge_natural_horizontal_effect_qualification_review_v1/review.py",
+        "studies/knowledge_natural_horizontal_effect_qualification_review_v1/review.json",
+        "studies/knowledge_natural_horizontal_effect_qualification_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-EXPOSURE-PANEL-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT"
+      ],
+      "claim_boundary": "Zero-Simulation effect-identifiability design evidence only. It selects a nonintervening capture plus offline replay apparatus; it does not establish natural causal effect, utility, fitness, inherited maturation, Selection or V7 and does not authorize rerunning consumed760xxx."
     }
   ]
 }
