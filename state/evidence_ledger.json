@@ -28666,6 +28666,46 @@
         "EVID-SUBJECT-NN-POST86D-U0-ORDINARY-CONTEXT-CROSS-NODE-REPLAY-PREFLIGHT"
       ],
       "claim_boundary": "Zero-run D-only design/mechanical evidence. Supports an unassisted all-donor denominator, a current graph-candidate-reachable positive SHARE E/F/G physics basis, exact experience-identifiability typing and a competence-linked-carrier D2 definition. Does not qualify natural candidate supply, donor Learning/competence/token formation, transfer, persistence/retrieval, composition, fitness, Selection/V7, or a new mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-APPARATUS-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "D_DONOR_SOURCE_HEALTH_APPARATUS_MECHANICALLY_QUALIFIED",
+      "source_doc": "docs/迭代/v0.824_compositional_knowledge_donor_source_health_apparatus机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "5aca823ffcd948288d64fd20d499a6241166bbbb375f2b475e7888c91ae65faa",
+        "source_facts": "32/32",
+        "focused_tests": "8/8",
+        "prospective_denominator_result_parameters": 0,
+        "F_cue_slot_balanced": true,
+        "F_heldout_permutation_unseen": true,
+        "F_heldout_entity_ids_disjoint": true,
+        "experience_identifiability_exact": true,
+        "learned_cut_authority_unchanged": true,
+        "nonlearned_snapshot_arrays_preserved": 65,
+        "activation_token_width": 24,
+        "activation_token_captured_before_world_settlement": true,
+        "typed_D_outcomes": 6,
+        "simulation_objects_constructed": 0,
+        "fresh_identity_selected": false,
+        "training_horizon_selected": false,
+        "formal_support_floor_selected": false,
+        "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.824_compositional_knowledge_donor_source_health_apparatus机械预检.md",
+        "studies/knowledge_compositional_donor_source_health_apparatus_preflight_v1/preflight.json",
+        "studies/knowledge_compositional_donor_source_health_apparatus_preflight_v1/preflight.py",
+        "studies/knowledge_compositional_donor_source_health_apparatus_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-DESIGN"
+      ],
+      "claim_boundary": "Zero-Simulation D apparatus evidence only. Qualifies no-screen denominator mechanics, F permutation/identity controls, exact experience identifiability, learned-delta-only clone cut, pre-world activation-token capture instrumentation and six D outcome types. Tiny trace graph is assisted instrument only. Does not qualify natural U0 donor source supply, Learning, competence, carrier prevalence/semantics, transfer, composition, fitness, Selection/V7, fresh panel or new mechanism."
     }
   ]
 }

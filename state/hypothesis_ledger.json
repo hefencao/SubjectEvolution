@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS_PREFLIGHT_NEXT",
+      "status": "COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_RUNNER_READINESS_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS"
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS_RESULT_SOURCE_FIRST"
       ],
-      "note": "v0.823 keeps D on U0 all-donor source health, replaces the future graph-facing negative SHARE fixture with positive target-to-proposer SHARE, and separates exact experience identifiability, Learning-causal heldout competence and competence-linked carrier readiness. No fresh D panel is frozen."
+      "note": "v0.824 closes D apparatus mechanics only. Next decide whether current production/world plumbing directly supports formal E/F D or needs a nonfresh runner/pipeline preflight; no fresh H/source/support is frozen."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS_RESULT_SOURCE_FIRST"
   ],
   "note": "v0.822 source-first review accepts v0.821 apparatus closure but rejects direct full-capstone freeze. v0.304 proves generic ordinary lifetime Learning, not E/F-specific held-out competence or transferable ThoughtToken formation; v0.632 makes forced-token/T-only redundant. Next designs D-only E/F donor source-health with fixed horizon, held-out identity reassignment, Learning cut and source-absent-valid denominator; no fresh identity/support floor yet."
 }

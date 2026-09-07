@@ -9057,6 +9057,18 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-APPARATUS-RESULT-REVIEW"
       ],
       "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-APPARATUS-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS",
+      "status": "ACCEPT_D_APPARATUS_REVIEW_RUNNER_READINESS_BEFORE_FRESH",
+      "source_doc": "docs/迭代/v0.824_compositional_knowledge_donor_source_health_apparatus机械预检.md",
+      "decision": "Accept v0.824 as mechanically closing the D source-health instrumentation: prospective U0 donor denominator cannot screen on candidate/results; F cue/slot/identity controls and E heldout identity are explicit; exact experience identifiability separates exposure from Learning; learned-delta cut preserves all nonlearned state and authority; activation token can be snapshotted pre-world; D outcomes are ordered. Do not infer that a real world-training runner already exists. Review production/world plumbing source-first and insert a nonfresh runner/pipeline preflight before formal D if needed.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-APPARATUS-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-DESIGN"
+      ],
+      "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS_RESULT_SOURCE_FIRST"
     }
   ]
 }

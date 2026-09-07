@@ -4,24 +4,24 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留会改变当前决策的紧凑摘要。稳定治理锚点：`SG-11G4 / 12b18282`。
 
 ## 1. 当前主任务
-v0.823 已完成 compositional Knowledge 的 **D donor source-health设计**，仍为 **0 Simulation / 0 fresh science / 0 shared-runtime change**。D不再筛选candidate-positive donor，也不固定“会解题”的graph scaffold；prospective denominator保持 ordinary86D / legacy-flat / topology owner p=.01 / NGLK OFF / GenomeOrganization OFF 的U0 empty-graph→ordinary birth/topology路径，candidate/exposure不足本身就是合法source-health结果。
+v0.824 已完成 compositional Knowledge 的 **D donor source-health apparatus机械预检**：**32/32 source facts、8/8 focused tests PASS，0 Simulation、0 `Simulation.step()`、0 fresh science、0 shared-runtime change**，canonical `5aca823f…`。
 
-本轮同时修正v0.820/v0.821的一项graph-reachability外推：negative parameterized SHARE能被resolver/finalizer处理，但当前graph candidate argument只能从positive token形成，因此未来E/F/G改用现有 **positive target→proposer SHARE**。target私有storage-capacity/reserve作为hidden physics，所有visible raw store固定0.29；11/11机械事实证明16种hidden `(Y,X)` 下pre-mask alias、唯一positive cell与target/argument/both cut exact0，同时positive ThoughtToken可真实形成该candidate。
+preflight把未来D raw解释所需的关键仪器固定下来：prospective denominator API只有`count`参数，不能candidate/result筛source；F四个中性energy-ratio cue在4个logical slots上完整轮换，heldout采用训练中未出现的permutation且entity IDs全新；experience用exact `consistent_hidden_hypothesis_count`判是否已唯一可识别；learned-delta cut只清node/edge acquired learned arrays并保持65个其它snapshot arrays exact；activation 24D token可在world settlement前只读复制；D0P/D0A/D0B/D0C/D1/D2分类顺序已机器化。
 
 ## 2. 当前接受边界
-E学习4个raw coordinate中的X；F用现有中性`energy-ratio` cue定义跨entity/slot的Y，并要求training/heldout做identity与cue-slot permutation。经验是否足以识别responsibility不靠任意coverage门，而由observer-only `consistent_hidden_hypothesis_count == 1` exact判定。
+U0 donor authority仍保持ordinary86D / legacy-flat / topology owner p=.01 / NGLK OFF / GenomeOrganization OFF / no scaffold / all donors retained。preflight中的tiny expressed trace node只用于验证token capture仪器，明确属于assisted mechanical control，不能作为U0 source supply证据。
 
-D的正终点严格为 `D2_COMPETENCE_LINKED_CARRIER_READY_FOR_T`：post-training heldout正确candidate必须对learned-delta cut有必要依赖，并在**同一activation、world settlement前**产生nonzero且相对cut改变的ordinary 24D ThoughtToken。它只表示“learned competence与可发送carrier耦合”，不表示receiver已经能解释X/Y；receiver-portable semantics仍属于后续T。
+v0.823 positive target→proposer SHARE basis继续11/11成立；旧negative argument只保留resolver-level历史机械证据，不再作为future graph candidate realization。D2仍只叫 `COMPETENCE_LINKED_CARRIER_READY_FOR_T`，不代表receiver-portable X/Y semantics。
 
 ## 3. 下一动作
-下一唯一P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS`。
+下一唯一P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS_RESULT_SOURCE_FIRST`。
 
-只机械闭合D runner/fixture/clone/cut/token-capture与typed outcome：U0 all-donor无screen、E/F hidden/heldout不泄漏、experience-identifiability只读、pre/post/learned-cut common-key readout隔离、最多one world action且不回写authoritative donor。完成前仍不选fresh family、training horizon、formal support floor，也不启动A transfer/G composition。
+review只决定一个问题：现有production/world plumbing是否已经足以直接冻结formal D，还是必须先做一个真实E/F world-training runner/pipeline preflight。若episode reset、hidden capacity/cue placement、ordinary candidate→settlement→feedback、pre/post/cut heldout readout或raw serialization仍需study-side新接缝，则先runner/pipeline；不得因mechanics PASS就跳过这一层，也不得用forced Action/fixed candidate/teacher/reward省掉它。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.823 D-only设计完成；design canonical `d0ae3142…`，mechanical basis `44a62df9…`，focused 6/6。
+- `[MAIN-EXP]`：v0.824 D apparatus机械闭合；下一步source-first审runner readiness。
 - `[ENGINEERING]`：无shared runtime修改；版本仍0.290.0。
-- `[EVOLVE-SUBJECT]`：未新增signed-argument、X/Y learner/decoder/selector或其它窄能力；继续复用existing Learning/ThoughtToken/candidate/SHARE owners。
-- `[EVOLVE-ENV]`：无环境语义变更；hidden capacity只作controlled ordinary physics fixture。
-- `[BRANCH-EXP]` / `[PARAM-EXP]`：当前无新竞争探索。
-- `[DOC-GOV]`：无治理规则变更；仅同步当前authority/state。
+- `[EVOLVE-SUBJECT]`：无新认知机制准入；U0 source与assisted instrument继续严格分离。
+- `[EVOLVE-ENV]`：无shared环境语义变更；E/F hidden fixture仍是controlled study physics。
+- `[BRANCH-EXP]` / `[PARAM-EXP]`：无新竞争探索。
+- `[DOC-GOV]`：无治理规则变更。

@@ -1,0 +1,191 @@
+{
+  "schema": "se-knowledge-compositional-donor-source-health-apparatus-preflight-v1",
+  "status": "D_DONOR_SOURCE_HEALTH_APPARATUS_MECHANICALLY_QUALIFIED_RESULT_REVIEW_NEXT",
+  "source_facts": {
+    "design_identity_exact": true,
+    "positive_share_basis_11_of_11": true,
+    "U0_ordinary86D": true,
+    "U0_p001_legacy_flat": true,
+    "U0_assistance_off": true,
+    "prospective_denominator_has_no_result_or_candidate_parameter": true,
+    "all_prospective_donors_retained": true,
+    "training_cue_slot_coverage_balanced": true,
+    "heldout_permutation_not_training_permutation": true,
+    "heldout_entity_ids_disjoint": true,
+    "hidden_y_absent_from_visible_assignment_signature": true,
+    "hidden_y_visible_surface_alias": true,
+    "each_hidden_y_maps_to_one_distinct_private_source": true,
+    "E_heldout_identity_disjoint": true,
+    "empty_history_is_not_identifying": true,
+    "one_failure_is_not_identifying": true,
+    "three_failures_identify_remaining_hypothesis": true,
+    "one_success_identifies_hypothesis": true,
+    "contradictory_history_fail_closed": true,
+    "learned_cut_authority_unchanged": true,
+    "learned_cut_intact_clone_exact": true,
+    "learned_cut_nonlearned_state_exact": true,
+    "learned_cut_only_acquired_arrays_zero": true,
+    "activation_token_capture_nonzero_24D": true,
+    "activation_token_capture_copy_before_any_world_settlement": true,
+    "runtime_pending_publication_precedes_activation_return": true,
+    "no_Simulation_step": true,
+    "typed_outcomes_exactly_six": true,
+    "D2_label_does_not_claim_semantic_transfer": true,
+    "fresh_family_not_selected": true,
+    "training_horizon_not_selected": true,
+    "formal_support_floor_not_selected": true
+  },
+  "source_fact_passed": 32,
+  "source_fact_total": 32,
+  "u0_source_contract": {
+    "input_width": 86,
+    "topology_owner_probability": 0.01,
+    "input_address_mutation_schema": "legacy-flat-v1",
+    "NGLK_enabled": false,
+    "GenomeOrganization_enabled": false,
+    "knowledge_epistemic_training_assistance": false,
+    "candidate_positive_screen": false,
+    "fixed_or_random_founder_scaffold": false,
+    "prospective_denominator_function_parameters": [
+      "count"
+    ]
+  },
+  "F_training_cue_order_by_slot": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      2,
+      3,
+      0
+    ],
+    [
+      2,
+      3,
+      0,
+      1
+    ],
+    [
+      3,
+      0,
+      1,
+      2
+    ]
+  ],
+  "F_heldout_cue_order_by_slot": [
+    1,
+    3,
+    0,
+    2
+  ],
+  "F_cue_slot_coverage": {
+    "0": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "1": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "2": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "3": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "F_training_entity_ids": [
+    8240000001,
+    8240000003,
+    8240000005,
+    8240000007,
+    8240000101,
+    8240000103,
+    8240000105,
+    8240000107,
+    8240000201,
+    8240000203,
+    8240000205,
+    8240000207,
+    8240000301,
+    8240000303,
+    8240000305,
+    8240000307
+  ],
+  "F_heldout_entity_ids": [
+    8240000901,
+    8240000903,
+    8240000905,
+    8240000907
+  ],
+  "experience_identifiability_examples": {
+    "none": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "one_failure": [
+      1,
+      2,
+      3
+    ],
+    "three_distinct_failures": [
+      3
+    ],
+    "one_success": [
+      2
+    ],
+    "contradictory": []
+  },
+  "learned_cut_clone_audit": {
+    "authority_unchanged": true,
+    "intact_clone_exact": true,
+    "cut_nonlearned_snapshot_exact": true,
+    "cut_learned_arrays_zero": true,
+    "authority_learned_arrays_remain_nonzero": true,
+    "nonlearned_snapshot_array_count": 65
+  },
+  "activation_token_capture_audit": {
+    "mechanical_only_assisted_graph_fixture": true,
+    "token_emitted": true,
+    "captured_token_nonzero": true,
+    "captured_width": 24,
+    "capture_is_copy": true,
+    "runtime_activate_publishes_pending_before_return": true,
+    "world_settlement_invoked": false,
+    "Simulation_step_called": false
+  },
+  "typed_outcome_fixture": {
+    "preexisting": "D0P_PREEXISTING_HELDOUT_COMPETENCE",
+    "not_identifying": "D0A_EXPERIENCE_NOT_IDENTIFYING",
+    "no_write": "D0B_IDENTIFYING_EXPERIENCE_NO_LEARNING_WRITE",
+    "no_causal_competence": "D0C_IDENTIFYING_WRITE_NO_CAUSAL_HELDOUT_COMPETENCE",
+    "competence_no_carrier": "D1_COMPETENCE_WITHOUT_COMPETENCE_LINKED_CARRIER",
+    "ready_for_T": "D2_COMPETENCE_LINKED_CARRIER_READY_FOR_T"
+  },
+  "mechanical_basis_canonical_sha256": null,
+  "simulation_objects_constructed": 0,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "formal_target_frozen": false,
+  "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_APPARATUS_RESULT_SOURCE_FIRST",
+  "claim_boundary": "Zero-Simulation D-apparatus preflight. Qualifies an all-donor U0 denominator API, identity/slot-neutral F cue schedule, exact experience-identifiability observer, learned-delta-only clone cut, pre-world 24D activation-token snapshot, and six typed D outcomes. The tiny token graph is explicitly assisted mechanical instrumentation only. No natural U0 donor candidate supply, Learning, heldout competence, carrier prevalence, transfer semantics, G composition, fresh panel, fitness, Selection/V7 or new mechanism is qualified.",
+  "canonical_sha256": "5aca823ffcd948288d64fd20d499a6241166bbbb375f2b475e7888c91ae65faa"
+}
