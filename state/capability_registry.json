@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "KNOWLEDGE_HOLD_POST86D_GRAPH_INTERNAL_ADDRESS_REACHABILITY_REVIEW_NEXT",
+      "status": "KNOWLEDGE_HOLD_POST86D_GRAPH_INTERNAL_CONTROLLED19_REACHABILITY_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "v0.804 shows all7 entity retained/staleness motif addresses are reachable from ordinary partner history with exact world parity and no relation/objective state. Of46 direct motifs,24 now have ordinary/entity-history address support,3 are structurally dead owner-slot instances, and19 require graph-internal relation/objective history. Review those owner chains next; no sampler or evolvability mechanism is admitted.",
+      "claim": "v0.805 finds existing generic relation and ObjectiveItem producer/owner chains for the remaining19 direct-motif address classes; an owner gap is not identified. Exact19 owner-level reachability is the next mechanical check. Natural graph cohistory and all evolvability/Selection changes remain HOLD.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1682,7 +1682,8 @@
         "docs/迭代/v0.801_post86d_direct_motif_address_exposure_observer机械预检.md",
         "docs/迭代/v0.802_post86d_graph_conditional_address_identifiability_source-first审查.md",
         "docs/迭代/v0.803_post86d_entity_working_set_first_activation_support机械预检.md",
-        "docs/迭代/v0.804_post86d_entity_retention_history_support机械预检.md"
+        "docs/迭代/v0.804_post86d_entity_retention_history_support机械预检.md",
+        "docs/迭代/v0.805_post86d_graph_internal_relation_objective_address_reachability_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",

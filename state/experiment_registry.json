@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_RETENTION_HISTORY_SUPPORT",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_RELATION_OBJECTIVE_ADDRESS_REACHABILITY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_RELATION_OBJECTIVE_ADDRESS_REACHABILITY_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_ADDRESS_CONTROLLED_REACHABILITY"
   ],
   "experiments": [
     {
@@ -49518,16 +49518,16 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_RELATION_OBJECTIVE_ADDRESS_REACHABILITY_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_GRAPH_INTERNAL_RELATION_OBJECTIVE_REACHABILITY_REVIEW",
+      "status": "COMPLETE_OWNER_GAP_NOT_IDENTIFIED_CONTROLLED19_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Determine whether the remaining9 relation and10 objective-item motif addresses are mechanically reachable through existing generic recall/relation/objective owner chains or whether a true owner gap remains before any natural cohistory experiment.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_RETENTION_HISTORY_SUPPORT",
-      "source_doc": "docs/迭代/v0.804_post86d_entity_retention_history_support机械预检.md",
+      "source_doc": "docs/迭代/v0.805_post86d_graph_internal_relation_objective_address_reachability_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.804_post86d_entity_retention_history_support机械预检.md",
-        "studies/cognition_subject_vm_post86d_entity_retention_history_support_preflight_v1/preflight.json",
-        "docs/迭代/v0.802_post86d_graph_conditional_address_identifiability_source-first审查.md"
+        "docs/迭代/v0.805_post86d_graph_internal_relation_objective_address_reachability_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_graph_internal_address_reachability_review_v1/review.json",
+        "docs/迭代/v0.804_post86d_entity_retention_history_support机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -49538,6 +49538,15 @@
         "No sampler change, NGLK, GenomeOrganization, factorized prior, fresh, Selection, Knowledge utility or V7."
       ],
       "protocol": {
+        "review_canonical_sha256": "8f0dba5b5c4138ccc6d2ac08763e22e1648889280ab23e243858334bfdb5eba2",
+        "source_fact_passed": 14,
+        "source_fact_total": 14,
+        "review_contract_passed": 16,
+        "review_contract_total": 16,
+        "relation_motifs": 9,
+        "objective_item_motifs": 10,
+        "owner_gap_identified": false,
+        "natural_cohistory_qualified": false,
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false,
@@ -49545,10 +49554,49 @@
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-POST86D-ENTITY-RETENTION-HISTORY-SUPPORT",
-        "EVID-SUBJECT-NN-POST86D-ENTITY-FIRST-ACTIVATION-SUPPORT"
+        "EVID-SUBJECT-NN-POST86D-GRAPH-INTERNAL-ADDRESS-REACHABILITY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first graph-internal relation/objective address reachability review.",
+      "result_summary": "Zero-Simulation source review finds existing generic producer/owner chains for all9 relation and10 ObjectiveItem motif address classes: recalled relation provenance can populate relation neural one-hots, and graph-emitted operations/candidates plus ordinary feedback can populate ObjectiveItem facts. Natural graph cohistory remains unqualified, but an owner gap is not identified. Next use a controlled zero-Simulation fixture to prove exact19-coordinate mechanical reachability; no sampler/mechanism/fresh/Selection is admitted.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_ADDRESS_CONTROLLED_REACHABILITY"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_ADDRESS_CONTROLLED_REACHABILITY",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_GRAPH_INTERNAL_19_COORDINATE_CONTROLLED_REACHABILITY",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Use existing owner APIs in a zero-Simulation controlled fixture to make each of the9 relation and10 ObjectiveItem coordinates hit by v0.799 direct motifs nonzero, proving ABI reachability without natural-cohistory claims.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_RELATION_OBJECTIVE_ADDRESS_REACHABILITY_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.805_post86d_graph_internal_relation_objective_address_reachability_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.805_post86d_graph_internal_relation_objective_address_reachability_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_graph_internal_address_reachability_review_v1/review.json",
+        "docs/迭代/v0.804_post86d_entity_retention_history_support机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Simulation=0; owner-level fixture only.",
+        "Use only existing stable entity/relation/item provenance APIs.",
+        "Cover the exact19 motif instances/names from v0.799, not a hand-picked subset.",
+        "Do not feed fixture values into a learning/acting SubjectVM.",
+        "Controlled reachability is not natural cohistory or prevalence.",
+        "No sampler change, NGLK, GenomeOrganization, factorized prior, fresh, Selection or Knowledge utility."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-GRAPH-INTERNAL-ADDRESS-REACHABILITY-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-ENTITY-RETENTION-HISTORY-SUPPORT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending exact19 controlled owner-level reachability preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

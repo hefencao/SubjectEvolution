@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.804 entity retention-history preflight 已闭合：v0.803剩余7个retained/staleness motifs在同一固定7970001×256 world中 **7/7全部获得nonzero support**；13,679 row-contexts、66次stable identity reset，relation/objective state保持exact 0，checkpoint exact parity。当前46 direct motifs：24 ordinary/entity-history supported、3 static-dead、19 graph-internal unresolved。下一 P0：`REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_RELATION_OBJECTIVE_ADDRESS_REACHABILITY_SOURCE_FIRST`。
+v0.805 graph-internal source review 已闭合：剩余 **9 relation + 10 ObjectiveItem** 地址均已有generic producer/owner链，当前未识别owner gap；natural graph cohistory仍未资格化。**14/14 facts、16/16 contracts，Simulation=0。** 下一 P0：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_ADDRESS_CONTROLLED_REACHABILITY`，Simulation=0逐一验证19个目标coordinate机械可达，不作为network输入。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.804 entity history support 7/7；46 direct motifs中24已有ordinary/entity-history support、3 static-dead、19 graph-internal unresolved。下一步只审relation/objective owner reachability。
+- `[MAIN-EXP]`：v0.805 relation/objective owner audit：剩余19个address classes已有generic owner链，owner gap未识别；下一步只做Simulation=0 exact19 controlled reachability。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

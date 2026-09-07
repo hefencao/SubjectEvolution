@@ -27972,6 +27972,34 @@
         "EVID-SUBJECT-NN-POST86D-ENTITY-FIRST-ACTIVATION-SUPPORT"
       ],
       "claim_boundary": "Fixed nonfresh detached entity-history reachability only. It proves7 retained/staleness addresses are mechanically reachable from ordinary partner history without relation/objective state. It does not establish natural graph cohistory, actual drive or prevalence."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-GRAPH-INTERNAL-ADDRESS-REACHABILITY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_RELATION_OBJECTIVE_ADDRESS_REACHABILITY_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "GRAPH_INTERNAL_OWNER_CHAINS_PRESENT_OWNER_GAP_NOT_IDENTIFIED",
+      "source_doc": "docs/迭代/v0.805_post86d_graph_internal_relation_objective_address_reachability_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "8f0dba5b5c4138ccc6d2ac08763e22e1648889280ab23e243858334bfdb5eba2",
+        "relation_motifs": 9,
+        "objective_item_motifs": 10,
+        "relation_owner_chain_present": true,
+        "objective_owner_chain_present": true,
+        "owner_gap_identified": false,
+        "natural_cohistory_qualified": false,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_ADDRESS_CONTROLLED_REACHABILITY"
+      },
+      "artifacts": [
+        "docs/迭代/v0.805_post86d_graph_internal_relation_objective_address_reachability_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_graph_internal_address_reachability_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-ENTITY-RETENTION-HISTORY-SUPPORT"
+      ],
+      "claim_boundary": "Source ownership evidence only. Existing APIs can produce the relevant relation/objective feature classes, but exact19 coordinate reachability and natural cohistory are not yet qualified."
     }
   ]
 }

@@ -8825,6 +8825,18 @@
         "EVID-SUBJECT-NN-POST86D-ENTITY-FIRST-ACTIVATION-SUPPORT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_RELATION_OBJECTIVE_ADDRESS_REACHABILITY_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-GRAPH-INTERNAL-ADDRESS-REACHABILITY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_RELATION_OBJECTIVE_ADDRESS_REACHABILITY_SOURCE_FIRST",
+      "status": "SELECT_CONTROLLED19_REACHABILITY_NO_MECHANISM",
+      "source_doc": "docs/迭代/v0.805_post86d_graph_internal_relation_objective_address_reachability_source-first审查.md",
+      "decision": "Do not infer a relation/objective owner gap. Existing generic owner chains are present; run only a zero-Simulation exact19-coordinate controlled reachability fixture before returning to natural graph cohistory/selection questions.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-GRAPH-INTERNAL-ADDRESS-REACHABILITY-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-ENTITY-RETENTION-HISTORY-SUPPORT"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_GRAPH_INTERNAL_ADDRESS_CONTROLLED_REACHABILITY"
     }
   ]
 }
