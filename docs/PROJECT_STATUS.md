@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.779 已正式评估 immutable fresh77000：S0 token-address source **23/32 >= 8/32**，source gate PASS；S3 quantized-payload/address overlap **0/32**，按 outcome 前冻结的 all32 breadth 合同正式分类为 **ZERO**（Wilson95 upper≈10.72%）。exclusive deepest-stage=`9 no-source / 4 sender-zero / 19 sender-nonzero-address-disjoint / 0 all-erased / 0 S3`，首个 hard cutoff 在 quantization 前的 S1→S2。45个 source events 中 sender/address same-packet overlap仍0，但 cohort-wide sender/address coordinate unions相交 **20/24**，故不是 global vocabulary 分裂，而是 local same-packet co-alignment 未出现。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_LOCAL_SUPPORT_DISJOINT_ATTRIBUTION_SOURCE_FIRST`，先审查生成/遗传/credit ownership 与稀疏几何，不调参数。
+v0.780 Zero-Simulation source/code/geometry review 已完成：sender coordinate由 `node_trace_port`、receiver coordinate由 `node_input_port`拥有；二者同属 whole-node heritable allele，two-parent recombination整node继承，current F1又启用NGLK同-node birth mutation host，因此**不支持“缺少硬遗传组织owner”**。coordinate identity仍由不同role-neutral draws产生，lifetime learning只调input/trace gates而不retarget ports。对frozen45 source events做全局24D basis permutation诊断，sender-overlap=0在192个affine permutations中占 **9.90%**、200k固定RNG permutations中占 **11.83%**（mean≈2.09 events）；因此当前0/45仍可由sparse local geometry合理产生，未识别structural anticorrelation。**20/20 facts、25/25 contracts PASS，Simulation=0，不准入新机制。** 下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_ALIGNMENT_ENRICHMENT_INFORMATION_VALUE`，先评估新fresh alignment-enrichment measurement是否值得。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.779 fresh77000 independent assessment complete：S0 PASS、S3 ZERO，定位到 quantization 前的 same-packet local sender/address support disjoint；下一节点只做 zero-Simulation source-first attribution review。
+- `[MAIN-EXP]`：v0.780 source-first attribution complete：sparse local geometry仍可解释0 overlap，existing whole-node heredity+NGLK否定“硬owner缺失”简化解释；下一节点先做alignment-enrichment information-value review，不新增机制。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

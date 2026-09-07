@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_LOCAL_SUPPORT_DISJOINT_ATTRIBUTION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_LOCAL_SUPPORT_DISJOINT_ATTRIBUTION_SOURCE_FIRST"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_ALIGNMENT_ENRICHMENT_INFORMATION_VALUE"
   ],
   "experiments": [
     {
@@ -48001,17 +48001,17 @@
     {
       "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_LOCAL_SUPPORT_DISJOINT_ATTRIBUTION_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_LOCAL_SUPPORT_DISJOINT_SOURCE_FIRST_ATTRIBUTION",
+      "status": "COMPLETE_SPARSE_GEOMETRY_PLAUSIBLE_NO_HARD_OWNER_GAP_ALIGNMENT_ENRICHMENT_INFORMATION_VALUE_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Determine why natural sender-token coordinate support and natural receiver token-address support fail to co-align on the same physical packet despite broad cohort-wide coordinate compatibility, before any new measurement or parameter/mechanism change.",
       "parent_experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL",
-      "source_doc": "docs/迭代/v0.779_natural_horizontal_token_payload_address_overlap_panel正式评估.md",
+      "source_doc": "docs/迭代/v0.780_natural_horizontal_token_payload_address_local_support_disjoint_attribution_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.780_natural_horizontal_token_payload_address_local_support_disjoint_attribution_source-first审查.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_local_support_disjoint_attribution_review_v1/review.json",
         "docs/迭代/v0.779_natural_horizontal_token_payload_address_overlap_panel正式评估.md",
-        "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL.md",
-        "studies/knowledge_natural_horizontal_token_payload_address_overlap_panel_v1/assessment.json",
-        "docs/迭代/v0.776_natural_horizontal_token_payload_address_overlap_panel_preregistration_source-first审查.md"
+        "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -48023,16 +48023,84 @@
         "Utility, semantics, fitness, Selection and V7 remain HOLD."
       ],
       "protocol": {
+        "review_canonical_sha256": "db201d112920129989079d5ec65eae6247a93d6ee544614978fe2237f2df6bf8",
+        "review_file_sha256": "c8421542a3a84060553d206a432ebffc7b85485326f2b6bd4e992a80f9f22d6e",
+        "review_source_sha256": "68b0eda1d2e8adc6361f64eb69de63e44e6cedd18e2c86df9bbc56a3137a62cf",
+        "source_fact_passed": 20,
+        "source_fact_total": 20,
+        "review_contract_passed": 25,
+        "review_contract_total": 25,
+        "sender_token_coordinate_owner": "SUBJECT_VM_NODE_TRACE_PORT",
+        "receiver_token_coordinate_owner": "SUBJECT_VM_NODE_INPUT_PORT",
+        "whole_node_heritable_transceiver_composition_possible": true,
+        "two_parent_whole_node_recombination": true,
+        "nglk_enabled_in_current_f1": true,
+        "genome_organization_enabled_in_current_f1": false,
+        "coordinate_identity_draws_distinct": true,
+        "lifetime_coordinate_retarget_learning_owner_present": false,
+        "explicit_cross_entity_coordinate_match_owner_present": false,
+        "affine_global_basis_sender_zero_fraction": 0.09895833333333333,
+        "monte_carlo_global_basis_sender_zero_fraction": 0.11828,
+        "monte_carlo_global_basis_sender_overlap_mean": 2.08633,
+        "monte_carlo_global_basis_quantized_zero_fraction": 0.196255,
+        "basis_permutation_formal_p_value_authority": false,
+        "structural_anticorrelation_identified": false,
+        "hard_missing_heritable_alignment_owner_supported": false,
+        "mechanism_admission": "NO_NEW_MECHANISM",
+        "fresh_measurement_admission": "NOT_YET_INFORMATION_VALUE_REVIEW_FIRST",
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
+        "fresh77000_reruns": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-ASSESSMENT",
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-RAW-EXECUTION"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-LOCAL-SUPPORT-DISJOINT-ATTRIBUTION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation source/code/geometry attribution of the fresh77000 local same-packet support-disjoint gap.",
+      "result_summary": "Zero-Simulation source/code/geometry review passes20/20 facts and25/25 contracts. Sender node_trace_port and receiver node_input_port are whole-node heritable fields, two-parent recombination preserves the whole node and current F1 enables NGLK same-node birth mutation covariance; therefore a hard missing heritable alignment owner is not supported. Coordinate identities still use distinct role-neutral draws and lifetime learning does not retarget ports. Post-hoc global receiver-basis permutations preserve frozen event/seed geometry and yield sender-overlap zero in9.90% of the full192 affine family and11.83% of200k fixed-RNG permutations, so fresh77000 0/45 remains plausible under sparse local geometry and does not identify structural anticorrelation. No mechanism or fresh panel is admitted before information-value review.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_ALIGNMENT_ENRICHMENT_INFORMATION_VALUE"
+      ]
+    },
+    {
+      "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_ALIGNMENT_ENRICHMENT_INFORMATION_VALUE",
+      "type": "INFORMATION_VALUE_REVIEW",
+      "status": "PENDING_ALIGNMENT_ENRICHMENT_INFORMATION_VALUE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Decide whether a new natural fresh panel can meaningfully test alignment enrichment above a preregistered role-neutral global-coordinate-basis null, given the sparse joint-dose geometry and existing whole-node heredity/NGLK composition, before paying fresh debt or admitting a mechanism.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_LOCAL_SUPPORT_DISJOINT_ATTRIBUTION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.780_natural_horizontal_token_payload_address_local_support_disjoint_attribution_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.780_natural_horizontal_token_payload_address_local_support_disjoint_attribution_source-first审查.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_local_support_disjoint_attribution_review_v1/review.json",
+        "docs/迭代/v0.779_natural_horizontal_token_payload_address_overlap_panel正式评估.md",
+        "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation/read-only information-value review first; never rerun fresh77000.",
+        "Keep v0.779 formal S3 ZERO unchanged and keep v0.780 basis-permutation diagnostic post-hoc/descriptive only.",
+        "If proposing a future enrichment assay, preregister a cohort-level role-neutral null that preserves event/seed clustering and mask geometry; do not treat token events as independent samples.",
+        "Compare expected information/power of fixed32 exact192 against fresh debt and alternative read-only authority before selecting any identity.",
+        "Do not raise input/trace/address/presence/packet/mutation rates or force coordinate matching to improve assay power.",
+        "Do not admit lifetime port retargeting, hard coordinate matcher, GenomeOrganization activation or other new mechanism from this review alone.",
+        "Utility, semantic correctness, fitness, Selection and V7 remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "fresh_identity_selected": false,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-LOCAL-SUPPORT-DISJOINT-ATTRIBUTION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-ASSESSMENT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation information-value review; no fresh identity or mechanism is selected.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

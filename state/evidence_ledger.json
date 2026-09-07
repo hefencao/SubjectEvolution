@@ -26834,6 +26834,54 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-RAW-EXECUTION"
       ],
       "claim_boundary": "Formal all32 joint-overlap breadth is ZERO after the frozen S0 gate passes. The earliest observed cutoff is sender-float/address same-packet support overlap before quantization; cohort-wide coordinate vocabularies are not globally disjoint. This does not identify whether local disjointness is sparse chance, structural anticorrelation or missing co-evolution/credit, and gives no graph-response, semantic, utility, fitness, Selection or V7 authority."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-LOCAL-SUPPORT-DISJOINT-ATTRIBUTION-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_LOCAL_SUPPORT_DISJOINT_ATTRIBUTION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "SPARSE_GEOMETRY_PLAUSIBLE_NO_STRUCTURAL_ANTICORRELATION_OR_HARD_OWNER_GAP_IDENTIFIED",
+      "source_doc": "docs/迭代/v0.780_natural_horizontal_token_payload_address_local_support_disjoint_attribution_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "db201d112920129989079d5ec65eae6247a93d6ee544614978fe2237f2df6bf8",
+        "review_file_sha256": "c8421542a3a84060553d206a432ebffc7b85485326f2b6bd4e992a80f9f22d6e",
+        "review_source_sha256": "68b0eda1d2e8adc6361f64eb69de63e44e6cedd18e2c86df9bbc56a3137a62cf",
+        "source_fact_passed": 20,
+        "source_fact_total": 20,
+        "review_contract_passed": 25,
+        "review_contract_total": 25,
+        "sender_token_coordinate_owner": "SUBJECT_VM_NODE_TRACE_PORT",
+        "receiver_token_coordinate_owner": "SUBJECT_VM_NODE_INPUT_PORT",
+        "node_input_and_trace_whole_node_heritable": true,
+        "two_parent_whole_node_recombination": true,
+        "nglk_same_node_host_enabled": true,
+        "genome_organization_current_f1_enabled": false,
+        "coordinate_identity_draws_distinct": true,
+        "lifetime_input_port_retarget_learning": false,
+        "lifetime_trace_port_retarget_learning": false,
+        "explicit_cross_entity_match_owner": false,
+        "affine_sender_zero_fraction": 0.09895833333333333,
+        "monte_carlo_sender_zero_fraction": 0.11828,
+        "monte_carlo_sender_overlap_mean": 2.08633,
+        "monte_carlo_quantized_zero_fraction": 0.196255,
+        "basis_permutation_formal_p_value_authority": false,
+        "sparse_geometry_plausible": true,
+        "structural_anticorrelation_identified": false,
+        "hard_missing_heritable_alignment_owner_supported": false,
+        "mechanism_admission": "NO_NEW_MECHANISM",
+        "fresh_measurement_admission": "NOT_YET_INFORMATION_VALUE_REVIEW_FIRST",
+        "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_ALIGNMENT_ENRICHMENT_INFORMATION_VALUE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.780_natural_horizontal_token_payload_address_local_support_disjoint_attribution_source-first审查.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_local_support_disjoint_attribution_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-ASSESSMENT"
+      ],
+      "claim_boundary": "Source/code/geometry attribution only. It preserves the v0.779 formal S3 ZERO but finds the observed0/45 compatible with sparse role-neutral geometry and existing whole-node heredity/NGLK composition. The post-hoc permutation is descriptive, not a formal p-value. No structural anticorrelation, missing hard owner, mechanism, fresh measurement, utility, semantics, fitness, Selection or V7 is qualified."
     }
   ]
 }
