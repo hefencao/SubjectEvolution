@@ -8633,6 +8633,17 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-DEVELOPMENT-WORLD-OBSERVER-PREFLIGHT"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_INFORMATION_VALUE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FORMAL-INFORMATION-VALUE",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_INFORMATION_VALUE",
+      "status": "SELECT_DESCRIPTIVE32X1000_FORMAL_RUNNER_PREFLIGHT_NO_GATE",
+      "source_doc": "docs/迭代/v0.788_natural_horizontal_knowledge_u0_source_health_formal_information_value_source-first审查.md",
+      "decision": "A prospective fresh U0 source-health panel is worth running as a fixed32-world x1000-tick descriptive W0-W10 measurement with zero-positive-valid reporting and no broad gate. Do not predeclare current-U0 birth mass; W0 measures it. Add W5F/W5Q/W6Q/W7Q same-packet content sidecars so packet freeze/delivery/admission cannot masquerade as nonzero token content. Preflight the exact future multiprocess/serialization runner before any fresh identity audit or target freeze.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FORMAL-INFORMATION-VALUE"
+      ],
+      "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_PIPELINE"
     }
   ]
 }

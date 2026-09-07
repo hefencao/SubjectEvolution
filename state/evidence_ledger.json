@@ -27325,6 +27325,51 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-SOURCE-HEALTH-PIPELINE-PREFLIGHT"
       ],
       "claim_boundary": "Fixed nonfresh development apparatus evidence only. It proves observer production timing and full semantic-state invisibility; its W0-W10 counts do not estimate U0 prevalence. W3/W8-W10 zero cannot authorize search assistance, rate changes, mechanisms, utility, semantics, fitness, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FORMAL-INFORMATION-VALUE",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_INFORMATION_VALUE",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "U0_FRESH_SOURCE_HEALTH_FORMAL_INFORMATION_POSITIVE_NO_GATE",
+      "source_doc": "docs/迭代/v0.788_natural_horizontal_knowledge_u0_source_health_formal_information_value_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "b88b568cfb3c6141402964b025df1ced9433f3a9986ad9e125670cde31cc7b97",
+        "review_file_sha256": "816f7857d1fa30f4c38c35da46477eca2c7b4a3621ebcc7cd72bdec01741e97c",
+        "review_source_sha256": "ba8833639ebae85227c1025bae8ea96c06d0d0b9726dbfdbe60b2f0fc9fdc9f5",
+        "source_fact_passed": 16,
+        "source_fact_total": 16,
+        "review_contract_passed": 17,
+        "review_contract_total": 17,
+        "prospective_shape": {
+          "worlds": 32,
+          "ticks": 1000,
+          "initial_entities": 24,
+          "max_entities": 64
+        },
+        "current_u0_birth_denominator_predeclared": false,
+        "broad_gate": null,
+        "zero_positive_valid": true,
+        "required_same_packet_sidecars": {
+          "W5F_sender_float_nonzero_freeze": "same frozen packet sender24D float support nonzero",
+          "W5Q_quantized_nonzero_freeze": "same frozen packet quantized payload support nonzero",
+          "W5_any_packet_freeze": "any accepted packet sidecar frozen",
+          "W6Q_delivered_quantized_nonzero": "physically delivered packet with quantized nonzero payload",
+          "W7Q_ingress_quantized_nonzero": "admitted ingress packet with quantized nonzero payload"
+        },
+        "fresh_identity_selected": false,
+        "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_PIPELINE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.788_natural_horizontal_knowledge_u0_source_health_formal_information_value_source-first审查.md",
+        "studies/knowledge_natural_horizontal_u0_source_health_formal_information_value_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-DEVELOPMENT-WORLD-OBSERVER-PREFLIGHT"
+      ],
+      "claim_boundary": "Information-value/design evidence only. It selects a descriptive fixed32x1000 future formal shape and same-packet content sidecars, but does not select fresh identities, freeze a target, execute formal worlds, qualify prevalence, utility, semantics, fitness, mechanism, Selection or V7."
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_DEVELOPMENT_WORLD_OBSERVER",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_INFORMATION_VALUE",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_INFORMATION_VALUE"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_PIPELINE"
   ],
   "experiments": [
     {
@@ -48561,15 +48561,16 @@
     {
       "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_INFORMATION_VALUE",
       "type": "INFORMATION_VALUE_REVIEW",
-      "status": "PENDING_U0_SOURCE_HEALTH_FORMAL_INFORMATION_VALUE_REVIEW",
+      "status": "COMPLETE_U0_FRESH_FORMAL_INFORMATION_POSITIVE_PIPELINE_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Decide whether a prospective fresh U0 natural-horizontal Knowledge source-health formal panel is information-positive, and if so identify its lowest-debt world-level primary and budget authority without power rescue.",
       "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_DEVELOPMENT_WORLD_OBSERVER",
-      "source_doc": "docs/迭代/v0.787_natural_horizontal_knowledge_u0_source_health_development_world_observer机械预检.md",
+      "source_doc": "docs/迭代/v0.788_natural_horizontal_knowledge_u0_source_health_formal_information_value_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.788_natural_horizontal_knowledge_u0_source_health_formal_information_value_source-first审查.md",
+        "studies/knowledge_natural_horizontal_u0_source_health_formal_information_value_review_v1/review.json",
         "docs/迭代/v0.787_natural_horizontal_knowledge_u0_source_health_development_world_observer机械预检.md",
-        "studies/knowledge_natural_horizontal_u0_source_health_development_world_observer_preflight_v1/preflight.json",
         "docs/迭代/v0.785_natural_horizontal_knowledge_u0_source_health_information_value_source-first审查.md"
       ],
       "exploration_refs": [],
@@ -48583,17 +48584,74 @@
         "No formal threshold/null, mechanism, utility, semantics, fitness, Selection or V7 until separately admitted."
       ],
       "protocol": {
+        "review_canonical_sha256": "b88b568cfb3c6141402964b025df1ced9433f3a9986ad9e125670cde31cc7b97",
+        "review_file_sha256": "816f7857d1fa30f4c38c35da46477eca2c7b4a3621ebcc7cd72bdec01741e97c",
+        "review_source_sha256": "ba8833639ebae85227c1025bae8ea96c06d0d0b9726dbfdbe60b2f0fc9fdc9f5",
+        "source_fact_passed": 16,
+        "source_fact_total": 16,
+        "review_contract_passed": 17,
+        "review_contract_total": 17,
+        "prospective_source_count": 32,
+        "prospective_ticks_per_source": 1000,
+        "prospective_initial_entities": 24,
+        "prospective_max_entities": 64,
+        "current_u0_birth_denominator_predeclared": false,
+        "broad_gate": null,
+        "zero_positive_valid": true,
+        "same_packet_content_sidecars_required": true,
+        "fresh_identity_selected": false,
+        "target_frozen": false,
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
-        "fresh_identity_selected": false,
-        "scientific_budget_selected": false,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-DEVELOPMENT-WORLD-OBSERVER-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-DEVELOPMENT-WORLD-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FORMAL-INFORMATION-VALUE"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation formal information-value review after exact-parity U0 development observer preflight.",
+      "result_summary": "Zero-Simulation information-value review passes16/16 facts and17/17 contracts. A fresh U0 source-health panel is information-positive as a descriptive complete-world W0-W10 measurement, not as a positive-power test. Prospective shape is32 independent worlds x1000 ticks at24/64 population with no broad gate and zero-positive-valid interpretation. Current accepted-birth denominator is intentionally not preregistered; W0 measures it. Formal raw must add W5F/W5Q/W6Q/W7Q same-packet content sidecars so packet existence is not confused with nonzero content. Fresh identity/target remain unselected until formal runner preflight.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_PIPELINE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_PIPELINE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_U0_SOURCE_HEALTH_FORMAL_PANEL_PIPELINE_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically qualify the future fixed32x1000 U0 source-health formal ProcessPool/serialization/atomic runner and same-packet content sidecars before any fresh identity freeze.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_INFORMATION_VALUE",
+      "source_doc": "docs/迭代/v0.788_natural_horizontal_knowledge_u0_source_health_formal_information_value_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.788_natural_horizontal_knowledge_u0_source_health_formal_information_value_source-first审查.md",
+        "studies/knowledge_natural_horizontal_u0_source_health_formal_information_value_review_v1/review.json",
+        "studies/knowledge_natural_horizontal_u0_source_health_development_world_observer_preflight_v1/preflight.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No fresh identity or formal32x1000 execution in this preflight.",
+        "Future config must remain exact U0; NGLK/operations prior/readback/GenomeOrganization OFF and no random graph bootstrap.",
+        "Mechanically exercise future worker/process/atomic serialization on fixed nonfresh development sources only.",
+        "Raw schema must preserve W0-W10 world-level counts/support plus W5F/W5Q/W6Q/W7Q same-packet content sidecars.",
+        "All downstream zero values are valid records and never trigger extension/replacement.",
+        "Do not predeclare a current-U0 accepted-birth denominator or derive budget from desired positives.",
+        "No utility, semantics, fitness, mechanism, Selection or V7 assessment."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "fresh_identity_selected": false,
+        "target_frozen": false,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FORMAL-INFORMATION-VALUE"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending fixed nonfresh future formal runner pipeline preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

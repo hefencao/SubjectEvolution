@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.787 fixed nonfresh U0 development world observer已闭合：seed7870001、256 ticks 的baseline/observed pair trusted full-checkpoint state SHA exact相同，observer对生产语义不可见；44 accepted births下记录W1=315、W2=151、W3 token-address=0、W4 nonzero pending token=0、W5 packet freeze=3、W6 delivery=1、W7 ingress=1、W8-W10=0，join miss=0。这些counts只属apparatus context；W5>0不代表nonzero content，W3=0也不能当prevalence。**16/16 facts、17/17 contracts、3/3 focused。** 下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_INFORMATION_VALUE`。
+v0.788 U0 formal information-value review已闭合：fresh source-health有价值，但作为**32 worlds ×1000 ticks 的描述性完整W0→W10测量**，不是要求positive的power test。当前U0 accepted-birth denominator不预声明，W0在formal中直接测；无broad gate、zero-positive valid。v0.787暴露的packet/content歧义被纳入formal schema：新增W5F/W5Q/W6Q/W7Q same-packet sidecars，防止zero-content packet冒充知识内容。**16/16 facts、17/17 contracts，Simulation=0。** 下一 P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_PIPELINE`，fresh identity仍未选择。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.787 fixed nonfresh U0 development observer complete：baseline/observed full-checkpoint exact parity；自然走通birth/graph/trace/packet/delivery/admission，但W3/W4/W8-W10为0只算apparatus context。下一节点审fresh formal信息价值，不扩窗救positive。
+- `[MAIN-EXP]`：v0.788 formal information-value complete：选择描述性32×1000 U0 source-health shape，无breadth gate，W0直接测current birth opportunity，并要求W5F/W5Q/W6Q/W7Q同包内容sidecar。下一节点只机械预检future formal runner，fresh尚未冻结。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
