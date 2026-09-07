@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_ATTRIBUTION",
-    "status": "PENDING_INTERNAL_DRIVE_INFORMATION_VALUE_AND_ROUTE_REVIEW",
-    "purpose": "Decide whether more source-health observation is useful or route should return to generic internal compositional representation boundary.",
-    "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_ATTRIBUTION"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST",
+    "status": "PENDING_POST86D_GENERIC_COMPOSITION_EVOLVABILITY_BOUNDARY_REVIEW",
+    "purpose": "Reassess current post-86D generic SubjectVM composition/evolvability after closing Knowledge source-health sampling.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST"
   },
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_ATTRIBUTION",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_ATTRIBUTION"
+    "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.794_u0_nonzero_thought_token_internal_drive_observer机械预检.md",
+  "active_iteration_source": "docs/迭代/v0.795_u0_internal_drive_information_value_and_route_source-first重审.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"

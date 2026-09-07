@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_ATTRIBUTION",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_ATTRIBUTION"
+    "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -48977,17 +48977,17 @@
     {
       "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_ATTRIBUTION",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_INTERNAL_DRIVE_INFORMATION_VALUE_AND_ROUTE_REVIEW",
+      "status": "COMPLETE_KNOWLEDGE_STAGE_CLOSED_GENERIC_POST86D_COMPOSITION_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Decide whether fixed-nonfresh trace-host drive attribution already justifies returning to generic internal compositional representation boundary, or whether any additional nonfresh source-health observation has unique decision value.",
       "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_OBSERVER",
-      "source_doc": "docs/迭代/v0.794_u0_nonzero_thought_token_internal_drive_observer机械预检.md",
+      "source_doc": "docs/迭代/v0.795_u0_internal_drive_information_value_and_route_source-first重审.md",
       "context_docs": [
+        "docs/迭代/v0.795_u0_internal_drive_information_value_and_route_source-first重审.md",
+        "studies/knowledge_u0_internal_drive_information_value_route_review_v1/review.json",
         "docs/迭代/v0.794_u0_nonzero_thought_token_internal_drive_observer机械预检.md",
-        "studies/knowledge_u0_nonzero_thought_token_internal_drive_observer_preflight_v1/preflight.json",
-        "docs/迭代/v0.793_natural_horizontal_knowledge_u0_dual_zero_source_first归因重审.md",
-        "docs/迭代/v0.603_generic_subject_vm_unassisted_architecture_authority_source-first审查.md"
+        "docs/迭代/v0.604_generic_subject_vm_semantic_ingress_capacity_and_horizontal_knowledge_realign_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -48999,15 +48999,64 @@
         "No fresh, shared runtime change, utility, fitness, Selection or V7."
       ],
       "protocol": {
+        "review_canonical_sha256": "4257d78ce963d733d3d3fb7df6703fd54ae2d3776893139c553adc7ec30aeeaa",
+        "review_file_sha256": "ce791dd806c25bc0fa05f0d833b51e921ae64ffbcb8c3411df7c980d8a4cbcaa",
+        "source_fact_passed": 14,
+        "source_fact_total": 14,
+        "review_contract_passed": 14,
+        "review_contract_total": 14,
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-U0-NONZERO-THOUGHT-TOKEN-INTERNAL-DRIVE-OBSERVER"
+        "EVID-SUBJECT-KNOWLEDGE-U0-NONZERO-THOUGHT-TOKEN-INTERNAL-DRIVE-OBSERVER",
+        "EVID-SUBJECT-KNOWLEDGE-U0-INTERNAL-DRIVE-ROUTE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation information-value/route review.",
+      "result_summary": "Zero-Simulation information-value review closes the Knowledge source-health stage. More Knowledge worlds would only estimate frequency of an already-observed generic flat-address/drive mismatch and would not change architecture decisions. Packet transport remains present; natural utility stays HOLD. Route returns to post-86D generic SubjectVM composition/evolvability rather than promoting NGLK, factorized operations or intrinsic components.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_POST86D_GENERIC_COMPOSITION_EVOLVABILITY_BOUNDARY_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Reassess the current post-86D generic SubjectVM representation/drive/innovation boundary after Knowledge U0 exposed flat-address mismatch, separating existing substrates from true missing general capability before new engineering or experiment.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_ATTRIBUTION",
+      "source_doc": "docs/迭代/v0.795_u0_internal_drive_information_value_and_route_source-first重审.md",
+      "context_docs": [
+        "docs/迭代/v0.795_u0_internal_drive_information_value_and_route_source-first重审.md",
+        "studies/knowledge_u0_internal_drive_information_value_route_review_v1/review.json",
+        "docs/迭代/v0.603_generic_subject_vm_unassisted_architecture_authority_source-first审查.md",
+        "docs/迭代/v0.604_generic_subject_vm_semantic_ingress_capacity_and_horizontal_knowledge_realign_source-first审查.md",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation/source/code review first.",
+        "Do not reopen the already-completed462D echo-bus migration as if current fact base were still462D.",
+        "Audit current86D ordinary fact boundary and optional25D evidence block separately.",
+        "Distinguish static flat input binding, graph edge composition, whole-node heredity, GenomeOrganization and default-off search priors by owner.",
+        "Do not promote NGLK/schema-factorized operations/bias/retention from Knowledge outcome.",
+        "Determine whether the active gap is representation, innovation/search geometry, selection gradient, or a combination before mechanism admission.",
+        "No fresh, shared runtime change, utility, fitness, Selection or V7 in this review."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "new_mechanism_admitted": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-U0-INTERNAL-DRIVE-ROUTE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-Simulation post-86D generic composition/evolvability boundary review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.794 fixed-nonfresh internal-drive observer已闭合：baseline/observed full-checkpoint exact parity；150/150 trace-host activations来自同一host，trace gate非零、input port80固定，但selected input value始终0，而150/150同一row存在其它非零input；edge/bias/accumulator/node-value/trace contribution全0。**15/15 facts、15/15 contracts、3/3 focused。** 这是generic address/drive composition mismatch的机械证据，不是prevalence。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_ATTRIBUTION`。
+v0.795 路线information-value重审已闭合：继续增加Knowledge worlds只会估计已知flat-address/drive mismatch频率，不能改变架构决策；packet transport/ingress已存在，Knowledge natural utility继续HOLD。当前问题正式归还 **post-86D generic SubjectVM composition/evolvability**，而不是继续Knowledge transport或提升assisted prior。**14/14 facts、14/14 contracts、3/3 focused，Simulation=0。** 下一 P0：`REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.794 internal-drive observer complete：trace host连接到inactive普通port，虽然同row有其它nonzero inputs；token zero已定位到generic drive/address composition。下一步先审更多sample是否有决策价值。
+- `[MAIN-EXP]`：v0.795 Knowledge source-health stage closed：transport存在、content blocker属于generic cognition。Knowledge utility HOLD，主线切回post-86D composition/evolvability。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

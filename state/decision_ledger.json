@@ -8710,6 +8710,17 @@
         "EVID-SUBJECT-KNOWLEDGE-U0-NONZERO-THOUGHT-TOKEN-INTERNAL-DRIVE-OBSERVER"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_ATTRIBUTION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-U0-INTERNAL-DRIVE-ROUTE-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_ATTRIBUTION",
+      "status": "PAUSE_KNOWLEDGE_RETURN_POST86D_GENERIC_COMPOSITION_REVIEW",
+      "source_doc": "docs/迭代/v0.795_u0_internal_drive_information_value_and_route_source-first重审.md",
+      "decision": "Stop expanding Knowledge source-health panels. Transport/ingress are already present and current nonzero-content blocker belongs upstream to generic graph composition/evolvability. Keep Knowledge natural utility HOLD and return to post-86D generic SubjectVM boundary review without promoting assisted priors.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-U0-INTERNAL-DRIVE-ROUTE-REVIEW"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST"
     }
   ]
 }

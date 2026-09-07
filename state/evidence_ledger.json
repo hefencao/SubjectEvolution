@@ -27644,6 +27644,34 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-DUAL-ZERO-SOURCE-ATTRIBUTION"
       ],
       "claim_boundary": "Fixed nonfresh mechanical attribution only. It identifies one natural development trace host whose flat-selected ordinary input is inactive despite other nonzero row inputs; it does not estimate fresh prevalence or authorize a search prior/mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-U0-INTERNAL-DRIVE-ROUTE-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_ATTRIBUTION",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "KNOWLEDGE_SOURCE_HEALTH_STAGE_CLOSED_GENERIC_COGNITION_ROUTE_NEXT",
+      "source_doc": "docs/迭代/v0.795_u0_internal_drive_information_value_and_route_source-first重审.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "4257d78ce963d733d3d3fb7df6703fd54ae2d3776893139c553adc7ec30aeeaa",
+        "more_nonfresh_worlds_selected": false,
+        "more_fresh_selected": false,
+        "knowledge_transport_reopened": false,
+        "factorized_operations_promoted": false,
+        "nglk_promoted": false,
+        "knowledge_utility": "HOLD",
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST_86D_COMPOSITIONAL_DRIVE_EVOLVABILITY_BOUNDARY_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.795_u0_internal_drive_information_value_and_route_source-first重审.md",
+        "studies/knowledge_u0_internal_drive_information_value_route_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-U0-NONZERO-THOUGHT-TOKEN-INTERNAL-DRIVE-OBSERVER"
+      ],
+      "claim_boundary": "Route/information-value evidence only. It closes further Knowledge source-health sampling and returns the unresolved drive/address composition problem to generic post-86D cognition; no mechanism or production default is authorized."
     }
   ]
 }
