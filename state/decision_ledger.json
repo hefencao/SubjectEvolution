@@ -9019,6 +9019,18 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-REENTRY-REVIEW"
       ],
       "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-APPARATUS-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS",
+      "status": "ACCEPT_MECHANICAL_APPARATUS_SOURCE_REVIEW_BEFORE_FRESH",
+      "source_doc": "docs/迭代/v0.821_compositional_horizontal_knowledge_transfer_apparatus机械预检.md",
+      "decision": "Accept v0.821 as closing the current experiment-apparatus blockers: hidden Y×X acceptance is pre-action aliased, production SHARE finalization/commit preserves the atomic conjunction and exact component-zero controls, packet-content cuts are physical-presence matched, same-A dual donor provenance persists, clone/readout state is isolated, and retrieval opportunity has its own R0 failure type. Do not freeze or execute a fresh capstone yet. Review information value source-first and decide whether D donor learnability/source-health must be qualified first.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-APPARATUS-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-QUALIFICATION-DESIGN"
+      ],
+      "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS_RESULT_SOURCE_FIRST"
     }
   ]
 }

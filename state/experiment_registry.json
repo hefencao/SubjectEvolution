@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_QUALIFICATION",
+  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS",
   "next_experiment_ids": [
-    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS_RESULT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -50737,16 +50737,16 @@
     {
       "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_COMPOSITIONAL_TRANSFER_APPARATUS_PREFLIGHT",
+      "status": "COMPLETE_MECHANICAL_APPARATUS_QUALIFIED_SOURCE_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically qualify the nonfresh E/F/G problem fixtures, checkpoint/clone isolation, packet-content cuts, same-A dual persistence/retrieval typing and exactly-one-world-action G path before any fresh compositional Knowledge panel.",
       "parent_experiment_id": "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_QUALIFICATION",
-      "source_doc": "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md",
+      "source_doc": "docs/迭代/v0.821_compositional_horizontal_knowledge_transfer_apparatus机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md",
-        "studies/knowledge_compositional_transfer_qualification_design_v1/design.json",
-        "studies/knowledge_compositional_transfer_qualification_design_v1/mechanical_feasibility.json"
+        "docs/迭代/v0.821_compositional_horizontal_knowledge_transfer_apparatus机械预检.md",
+        "studies/knowledge_compositional_transfer_apparatus_preflight_v1/preflight.json",
+        "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -50757,16 +50757,71 @@
         "Do not proceed to G interpretation if D/T/P/R prerequisites are absent."
       ],
       "protocol": {
+        "preflight_canonical_sha256": "befa7a16a21cf51573dcb1e300a75ad5c73fbba12001bc4dbebe7f8a9b34c33b",
+        "source_facts": "19/19",
+        "mechanical_contracts": "16/16",
+        "focused_tests_passed": 6,
+        "hidden_assignments": 16,
+        "candidate_pairs_per_assignment": 16,
+        "production_finalize_commit_unique_positive_all_assignments": true,
+        "G_intact_progress": 0.5,
+        "G_target_cut_progress": 0.0,
+        "G_argument_cut_progress": 0.0,
+        "G_both_cut_progress": 0.0,
+        "same_A_persistent_donor_copies": 2,
+        "transfer_arm_clones": 8,
+        "simulation_instances_constructed": 10,
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-QUALIFICATION-DESIGN",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-APPARATUS-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "v0.821 closes the nonfresh apparatus blockers without world science. Across all16 hidden Y×X assignments, all16 one-action candidates have identical pre-mask residual surfaces; production resolve→finalize_share_capacity→commit_shares yields exactly one positive hidden pair at0.5 and exact0 for target/argument/both cuts, with only A and the hidden receiver cell changing. Presence-preserving packet-content cuts keep SignalEvent/carrier/provenance/receiver accounting and energy exact while changing only payload; the same A persistently holds two donor-origin copies even though immediate ingress is last-only; eight transfer arms clone one common post-training state exactly and readout mutations stay isolated. Retrieval-opportunity absence is typed R0 rather than composition failure. No donor learning, fresh transfer/reuse or composition capability is yet qualified.",
+      "next_experiment_ids": [
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_APPARATUS_RESULT_INFORMATION_VALUE_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Interpret v0.821 apparatus closure and choose the lowest-debt scientific entry into D/T/P/R/C before any fresh compositional Knowledge preregistration.",
+      "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS",
+      "source_doc": "docs/迭代/v0.821_compositional_horizontal_knowledge_transfer_apparatus机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.821_compositional_horizontal_knowledge_transfer_apparatus机械预检.md",
+        "studies/knowledge_compositional_transfer_apparatus_preflight_v1/preflight.json",
+        "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md",
+        "docs/迭代/v0.304_general_lifetime_Learning资格结果.md",
+        "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Simulation=0/source-first information-value review first.",
+        "Do not choose a fresh seed family, support floor or 32-world capstone merely because apparatus passed.",
+        "Separate donor learnability/source-health from later transfer, persistence/retrieval and composition stages.",
+        "Reuse existing ordinary lifetime Learning and physical packet evidence; do not add X/Y-specific learner/router/value/selector.",
+        "Keep NGLK/GenomeOrganization/factorized-prior rescue and Selection/V7 out of this decision."
+      ],
+      "protocol": {
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-QUALIFICATION-DESIGN"
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-APPARATUS-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending nonfresh apparatus preflight.",
+      "result_summary": "Pending source-first review of v0.821 apparatus closure and the next scientific denominator.",
       "next_experiment_ids": []
     }
   ]

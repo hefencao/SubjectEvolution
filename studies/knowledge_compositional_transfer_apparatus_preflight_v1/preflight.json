@@ -1,0 +1,857 @@
+{
+  "G_hidden_pair_aliasing_and_atomicity": {
+    "candidate_pairs_per_assignment": 16,
+    "candidate_residual_signatures_identical_across_hidden_assignments": true,
+    "component_cuts": {
+      "CUT_BOTH": 0.0,
+      "CUT_X_ARGUMENT_KEEP_Y_TARGET": 0.0,
+      "CUT_Y_TARGET_KEEP_X_ARGUMENT": 0.0,
+      "INTACT": 0.5
+    },
+    "component_cuts_exact_zero": true,
+    "entity_reference_feature_names": [
+      "present",
+      "observed-current",
+      "objective-fact-present",
+      "energy-ratio",
+      "retained-reference",
+      "staleness-fraction"
+    ],
+    "hidden_assignments": 16,
+    "one_positive_cell_tracks_hidden_pair_for_all_assignments": true,
+    "positive_cells": {
+      "Y0_X1": [
+        "target0_resource1"
+      ],
+      "Y0_X2": [
+        "target0_resource2"
+      ],
+      "Y0_X3": [
+        "target0_resource3"
+      ],
+      "Y0_X4": [
+        "target0_resource4"
+      ],
+      "Y1_X1": [
+        "target1_resource1"
+      ],
+      "Y1_X2": [
+        "target1_resource2"
+      ],
+      "Y1_X3": [
+        "target1_resource3"
+      ],
+      "Y1_X4": [
+        "target1_resource4"
+      ],
+      "Y2_X1": [
+        "target2_resource1"
+      ],
+      "Y2_X2": [
+        "target2_resource2"
+      ],
+      "Y2_X3": [
+        "target2_resource3"
+      ],
+      "Y2_X4": [
+        "target2_resource4"
+      ],
+      "Y3_X1": [
+        "target3_resource1"
+      ],
+      "Y3_X2": [
+        "target3_resource2"
+      ],
+      "Y3_X3": [
+        "target3_resource3"
+      ],
+      "Y3_X4": [
+        "target3_resource4"
+      ]
+    },
+    "production_finalize_commit": {
+      "all16_finalize_commit_unique_positive": true,
+      "all_hidden_assignments": {
+        "Y0_X1": {
+          "all_trial_raw_totals": [
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected_index": 0,
+          "positive_changed_cells": [
+            [
+              0,
+              0,
+              -0.5
+            ],
+            [
+              1,
+              0,
+              0.5
+            ]
+          ],
+          "positive_indices": [
+            0
+          ],
+          "positive_raw_total": 0.5
+        },
+        "Y0_X2": {
+          "all_trial_raw_totals": [
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected_index": 1,
+          "positive_changed_cells": [
+            [
+              0,
+              1,
+              -0.5
+            ],
+            [
+              1,
+              1,
+              0.5
+            ]
+          ],
+          "positive_indices": [
+            1
+          ],
+          "positive_raw_total": 0.5
+        },
+        "Y0_X3": {
+          "all_trial_raw_totals": [
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected_index": 2,
+          "positive_changed_cells": [
+            [
+              0,
+              2,
+              -0.5
+            ],
+            [
+              1,
+              2,
+              0.5
+            ]
+          ],
+          "positive_indices": [
+            2
+          ],
+          "positive_raw_total": 0.5
+        },
+        "Y0_X4": {
+          "all_trial_raw_totals": [
+            0.0,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected_index": 3,
+          "positive_changed_cells": [
+            [
+              0,
+              3,
+              -0.5
+            ],
+            [
+              1,
+              3,
+              0.5
+            ]
+          ],
+          "positive_indices": [
+            3
+          ],
+          "positive_raw_total": 0.5
+        },
+        "Y1_X1": {
+          "all_trial_raw_totals": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected_index": 4,
+          "positive_changed_cells": [
+            [
+              0,
+              0,
+              -0.5
+            ],
+            [
+              2,
+              0,
+              0.5
+            ]
+          ],
+          "positive_indices": [
+            4
+          ],
+          "positive_raw_total": 0.5
+        },
+        "Y1_X2": {
+          "all_trial_raw_totals": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected_index": 5,
+          "positive_changed_cells": [
+            [
+              0,
+              1,
+              -0.5
+            ],
+            [
+              2,
+              1,
+              0.5
+            ]
+          ],
+          "positive_indices": [
+            5
+          ],
+          "positive_raw_total": 0.5
+        },
+        "Y1_X3": {
+          "all_trial_raw_totals": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected_index": 6,
+          "positive_changed_cells": [
+            [
+              0,
+              2,
+              -0.5
+            ],
+            [
+              2,
+              2,
+              0.5
+            ]
+          ],
+          "positive_indices": [
+            6
+          ],
+          "positive_raw_total": 0.5
+        },
+        "Y1_X4": {
+          "all_trial_raw_totals": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected_index": 7,
+          "positive_changed_cells": [
+            [
+              0,
+              3,
+              -0.5
+            ],
+            [
+              2,
+              3,
+              0.5
+            ]
+          ],
+          "positive_indices": [
+            7
+          ],
+          "positive_raw_total": 0.5
+        },
+        "Y2_X1": {
+          "all_trial_raw_totals": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected_index": 8,
+          "positive_changed_cells": [
+            [
+              0,
+              0,
+              -0.5
+            ],
+            [
+              3,
+              0,
+              0.5
+            ]
+          ],
+          "positive_indices": [
+            8
+          ],
+          "positive_raw_total": 0.5
+        },
+        "Y2_X2": {
+          "all_trial_raw_totals": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected_index": 9,
+          "positive_changed_cells": [
+            [
+              0,
+              1,
+              -0.5
+            ],
+            [
+              3,
+              1,
+              0.5
+            ]
+          ],
+          "positive_indices": [
+            9
+          ],
+          "positive_raw_total": 0.5
+        },
+        "Y2_X3": {
+          "all_trial_raw_totals": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected_index": 10,
+          "positive_changed_cells": [
+            [
+              0,
+              2,
+              -0.5
+            ],
+            [
+              3,
+              2,
+              0.5
+            ]
+          ],
+          "positive_indices": [
+            10
+          ],
+          "positive_raw_total": 0.5
+        },
+        "Y2_X4": {
+          "all_trial_raw_totals": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected_index": 11,
+          "positive_changed_cells": [
+            [
+              0,
+              3,
+              -0.5
+            ],
+            [
+              3,
+              3,
+              0.5
+            ]
+          ],
+          "positive_indices": [
+            11
+          ],
+          "positive_raw_total": 0.5
+        },
+        "Y3_X1": {
+          "all_trial_raw_totals": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected_index": 12,
+          "positive_changed_cells": [
+            [
+              0,
+              0,
+              -0.5
+            ],
+            [
+              4,
+              0,
+              0.5
+            ]
+          ],
+          "positive_indices": [
+            12
+          ],
+          "positive_raw_total": 0.5
+        },
+        "Y3_X2": {
+          "all_trial_raw_totals": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5,
+            0.0,
+            0.0
+          ],
+          "expected_index": 13,
+          "positive_changed_cells": [
+            [
+              0,
+              1,
+              -0.5
+            ],
+            [
+              4,
+              1,
+              0.5
+            ]
+          ],
+          "positive_indices": [
+            13
+          ],
+          "positive_raw_total": 0.5
+        },
+        "Y3_X3": {
+          "all_trial_raw_totals": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5,
+            0.0
+          ],
+          "expected_index": 14,
+          "positive_changed_cells": [
+            [
+              0,
+              2,
+              -0.5
+            ],
+            [
+              4,
+              2,
+              0.5
+            ]
+          ],
+          "positive_indices": [
+            14
+          ],
+          "positive_raw_total": 0.5
+        },
+        "Y3_X4": {
+          "all_trial_raw_totals": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5
+          ],
+          "expected_index": 15,
+          "positive_changed_cells": [
+            [
+              0,
+              3,
+              -0.5
+            ],
+            [
+              4,
+              3,
+              0.5
+            ]
+          ],
+          "positive_indices": [
+            15
+          ],
+          "positive_raw_total": 0.5
+        }
+      },
+      "authoritative_changed_cells_are_only_A_and_hidden_receiver_cell": true,
+      "component_cut_raw_totals": {
+        "CUT_BOTH": 0.0,
+        "CUT_X_ARGUMENT_KEEP_Y_TARGET": 0.0,
+        "CUT_Y_TARGET_KEEP_X_ARGUMENT": 0.0,
+        "INTACT": 0.5
+      },
+      "component_cuts_exact_zero_after_commit": true
+    },
+    "residual_reference": [
+      [
+        true,
+        1.5
+      ],
+      [
+        true,
+        1.5
+      ],
+      [
+        true,
+        1.5
+      ],
+      [
+        true,
+        1.5
+      ],
+      [
+        true,
+        1.5
+      ],
+      [
+        true,
+        1.5
+      ],
+      [
+        true,
+        1.5
+      ],
+      [
+        true,
+        1.5
+      ],
+      [
+        true,
+        1.5
+      ],
+      [
+        true,
+        1.5
+      ],
+      [
+        true,
+        1.5
+      ],
+      [
+        true,
+        1.5
+      ],
+      [
+        true,
+        1.5
+      ],
+      [
+        true,
+        1.5
+      ],
+      [
+        true,
+        1.5
+      ],
+      [
+        true,
+        1.5
+      ]
+    ],
+    "target_private_resource_store_absent_from_entity_reference_features": true,
+    "target_private_resource_store_neural_ports": []
+  },
+  "branch_clone_isolation": {
+    "branch_count": 8,
+    "common_posttraining_state_exact_at_arm_start": true,
+    "knowledge_clone_distinct_objects": true,
+    "mutating_readout_branch_does_not_change_authoritative_base": true,
+    "mutating_readout_branch_does_not_change_sibling": true,
+    "simulation_steps": 0,
+    "subject_vm_clone_distinct_objects": true
+  },
+  "canonical_sha256": "befa7a16a21cf51573dcb1e300a75ad5c73fbba12001bc4dbebe7f8a9b34c33b",
+  "claim_boundary": "Nonfresh apparatus qualification only. It supports hidden-pair pre-action residual aliasing, exact G conjunction, presence-preserving packet-content cuts, same-A dual persistent provenance, branch/readout isolation and typed retention/retrieval failure semantics. It does not show donors learn X/Y, natural packets carry them, A reuses them, or G composition succeeds in a fresh cohort world.",
+  "classification": "COMPOSITIONAL_KNOWLEDGE_APPARATUS_MECHANICALLY_QUALIFIED_SOURCE_REVIEW_BEFORE_FRESH_PREREGISTRATION",
+  "fresh_scientific_runs": 0,
+  "funnel_classifier": {
+    "composition_fail": "C0_DUAL_REUSE_PRESENT_BUT_G_COMPOSITION_FAILS",
+    "donor_absent": "D0_DONOR_X_OR_Y_NOT_LEARNED",
+    "opportunity_absent": "R0_DUAL_CONTENT_PERSISTED_BUT_GENERIC_RETRIEVAL_OPPORTUNITY_ABSENT",
+    "persistence_fail": "P0_IMMEDIATE_REUSE_PRESENT_BUT_BOTH_DONOR_CONTENTS_NOT_PERSISTED_IN_SAME_A",
+    "qualified": "QUALIFIED_END_TO_END_COMPOSITIONAL_TRANSFER",
+    "reuse_fail": "R1_RETRIEVAL_OPPORTUNITY_PRESENT_BUT_DUAL_SEPARATE_REUSE_FAILS",
+    "transfer_fail": "T1_CONTENT_RECEIVED_BUT_NO_IMMEDIATE_REUSE"
+  },
+  "mechanical_contract_passed": 16,
+  "mechanical_contract_total": 16,
+  "mechanical_contracts": {
+    "G_world_actions_per_readout_clone": 1,
+    "authoritative_A_readout_writeback_forbidden": true,
+    "bounded_internal_cognition_may_precede_G_world_action": true,
+    "content_cut_is_presence_preserving_not_packet_removal": true,
+    "dedicated_readback_not_mandatory_carrier": true,
+    "dual_persistence_and_retrieval_are_separate_from_composition": true,
+    "existing_parameterized_SHARE_only_for_G": true,
+    "next_is_source_review_not_fresh_execution": true,
+    "no_formal_support_floor_selected": true,
+    "no_fresh_identity_selected": true,
+    "no_new_subject_or_world_mechanism": true,
+    "no_nglk_genome_organization_factorized_prior_rescue": true,
+    "no_shared_runtime_change": true,
+    "nonfresh_mechanical_only": true,
+    "source_absent_and_stage_failures_are_typed_not_replaced": true,
+    "two_transfer_orders_remain_required": true
+  },
+  "new_mechanism_admitted": false,
+  "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS_RESULT_SOURCE_FIRST",
+  "packet_content_cut_locality": {
+    "cut_payload_zero": true,
+    "live_payload_nonzero": true,
+    "only_payload_bytes_differ_at_transport_sidecar": true,
+    "packet_presence_exact": true,
+    "packet_source_action_exact": true,
+    "packet_source_subject_exact": true,
+    "pending_event_ids_exact": true,
+    "pending_receive_tick_exact": true,
+    "physical_signal_provenance_exact": true,
+    "received_carrier_values_exact": true,
+    "received_event_ids_exact": true,
+    "receiver_energy_exact": true,
+    "receiver_stats_exact": true,
+    "source_provenance_exact": true,
+    "stored_payload_differs": true
+  },
+  "retrieval_opportunity_observer": {
+    "dedicated_readback_required_for_design_qualification": false,
+    "observer_reads_only_existing_structural_fields": true,
+    "observer_state_exact_before_after": true,
+    "opportunity_absence_is_typed_not_composition_negative": true,
+    "query_path_count": 0,
+    "request_path_count": 0
+  },
+  "same_A_dual_persistence": {
+    "B_committed": true,
+    "C_committed": true,
+    "active_copy_count": 2,
+    "current_immediate_ingress_is_only_last_C": true,
+    "distinct_donor_sources": true,
+    "distinct_local_contents": true,
+    "distinct_physical_events": true,
+    "distinct_source_actions": true,
+    "first_B_copy_survives_after_C": true,
+    "payloads_clone_exact": true,
+    "persistent_state_clone_exact": true,
+    "same_A_holder_two_copies": true
+  },
+  "schema": "se-knowledge-compositional-transfer-apparatus-preflight-v1",
+  "shared_runtime_change": false,
+  "simulation_instances_constructed": 10,
+  "simulation_step_calls": 0,
+  "source_fact_passed": 19,
+  "source_fact_total": 19,
+  "source_facts": {
+    "G_all16_hidden_assignments_have_identical_pre_mask_residual_surface": true,
+    "G_authoritative_commit_changes_only_source_and_hidden_receiver_cell": true,
+    "G_full_commit_component_cuts_exact_zero": true,
+    "G_full_finalize_commit_all16_unique_positive": true,
+    "G_hidden_positive_cell_tracks_YX_for_all16_assignments": true,
+    "G_single_component_cuts_exact_zero": true,
+    "G_target_private_resource_store_absent_from_entity_reference_neural_features": true,
+    "composition_failure_only_exists_after_reuse_stage": true,
+    "eight_transfer_arms_clone_common_posttraining_state_exactly": true,
+    "first_copy_survives_second_reception_while_immediate_ingress_is_last_only": true,
+    "packet_cut_changes_payload_content": true,
+    "packet_cut_preserves_physical_event_identity": true,
+    "packet_cut_preserves_presence_source_and_carrier": true,
+    "packet_cut_preserves_receiver_accounting_and_energy": true,
+    "persistent_epistemic_state_clones_exactly": true,
+    "readout_branch_mutation_isolated_from_authoritative_A_and_siblings": true,
+    "retrieval_opportunity_absence_has_distinct_R0_type": true,
+    "retrieval_opportunity_observer_is_read_only": true,
+    "same_A_can_persist_two_distinct_donor_origin_copies": true
+  },
+  "status": "MECHANICAL_APPARATUS_COMPLETE_SOURCE_REVIEW_NEXT"
+}

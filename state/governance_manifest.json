@@ -28,14 +28,14 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_QUALIFICATION",
-    "status": "COMPLETE_EXISTING_SHARE_CONJUNCTION_SELECTED_APPARATUS_PREFLIGHT_NEXT",
-    "purpose": "Design a controlled end-to-end horizontal Knowledge qualification over existing production owners, separating donor learning, immediate transfer, same-A persistence/retrieval and atomic composition.",
-    "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS"
+    "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS",
+    "status": "COMPLETE_MECHANICAL_APPARATUS_QUALIFIED_SOURCE_REVIEW_NEXT",
+    "purpose": "Close nonfresh E/F/G apparatus identifiability, physical packet-content cut, same-A persistence/retrieval typing, clone isolation and one-action G settlement before fresh science.",
+    "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS_RESULT_SOURCE_FIRST"
   },
-  "active_experiment_id": "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_QUALIFICATION",
+  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS",
   "next_experiment_ids": [
-    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS_RESULT_SOURCE_FIRST"
   ],
   "active_iteration_source": "docs/迭代/v0.819_post86d_u0_ordinary_context_result_knowledge_reentry_source-first审查.md",
   "hard_blocks": [
@@ -646,13 +646,13 @@
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_CROSS_NODE_FUNCTIONAL_REPLAY",
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ALL_ENDPOINT_FUNCTIONAL_REPLAY_RESULT_SOURCE_FIRST",
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_U0_ORDINARY_CONTEXT_CROSS_NODE_REPLAY_RESULT_SOURCE_FIRST",
-      "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_QUALIFICATION"
+      "DESIGN_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_QUALIFICATION",
+      "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_TRANSFER_APPARATUS"
     ],
     "context_docs": [
+      "docs/迭代/v0.821_compositional_horizontal_knowledge_transfer_apparatus机械预检.md",
+      "studies/knowledge_compositional_transfer_apparatus_preflight_v1/preflight.json",
       "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md",
-      "studies/knowledge_compositional_transfer_qualification_design_v1/design.json",
-      "studies/knowledge_compositional_transfer_qualification_design_v1/mechanical_feasibility.json",
-      "docs/迭代/v0.819_post86d_u0_ordinary_context_result_knowledge_reentry_source-first审查.md",
       "docs/迭代/v0.304_general_lifetime_Learning资格结果.md",
       "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md"
     ],
@@ -676,9 +676,7 @@
         "reason": "v0.782 found the originally selected F1 runner is A1-assisted via fixed8, standing0.75x3, NGLK ON and strategy surgery. Preserve the observer idea but do not execute it as natural authority until U0 Knowledge composition is qualified."
       }
     ],
-    "exploration_refs": [
-      "branch-exp/knowledge-compositional-transfer-qualification-design@229e487c"
-    ],
+    "exploration_refs": [],
     "read_rule": "global roots -> active_path/context_docs -> active source; sibling exploration only when decision-relevant"
   },
   "decision_lineage": [
