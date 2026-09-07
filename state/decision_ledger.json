@@ -8801,6 +8801,18 @@
         "EVID-SUBJECT-NN-POST86D-DIRECT-MOTIF-ADDRESS-EXPOSURE-OBSERVER-PREFLIGHT"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_WORKING_SET_FIRST_ACTIVATION_SUPPORT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-ENTITY-FIRST-ACTIVATION-SUPPORT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_WORKING_SET_FIRST_ACTIVATION_SUPPORT",
+      "status": "SELECT_ENTITY_RETENTION_HISTORY_SUPPORT",
+      "source_doc": "docs/迭代/v0.803_post86d_entity_working_set_first_activation_support机械预检.md",
+      "decision": "Accept9/16 immediate entity support and classify the remaining7 as entity retention/staleness history features. Test only detached entity-history reachability across the same fixed world before relation/objective cohistory or any sampler/mechanism change.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-ENTITY-FIRST-ACTIVATION-SUPPORT",
+        "EVID-SUBJECT-NN-POST86D-GRAPH-CONDITIONAL-ADDRESS-IDENTIFIABILITY-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_RETENTION_HISTORY_SUPPORT"
     }
   ]
 }

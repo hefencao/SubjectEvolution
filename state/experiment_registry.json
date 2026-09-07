@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_CONDITIONAL_ADDRESS_EXPOSURE_IDENTIFIABILITY_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_WORKING_SET_FIRST_ACTIVATION_SUPPORT",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_WORKING_SET_FIRST_ACTIVATION_SUPPORT"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_RETENTION_HISTORY_SUPPORT"
   ],
   "experiments": [
     {
@@ -49412,16 +49412,16 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_WORKING_SET_FIRST_ACTIVATION_SUPPORT",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_ENTITY_WORKING_SET_FIRST_ACTIVATION_SUPPORT",
+      "status": "COMPLETE_ENTITY_FIRST_ACTIVATION_9_OF_16_HISTORY7_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Measure first-activation support for the16 nonstatic entity-working-set motif addresses from ordinary owner/partner observations using detached working-set state without writing Simulation.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_CONDITIONAL_ADDRESS_EXPOSURE_IDENTIFIABILITY_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.802_post86d_graph_conditional_address_identifiability_source-first审查.md",
+      "source_doc": "docs/迭代/v0.803_post86d_entity_working_set_first_activation_support机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.802_post86d_graph_conditional_address_identifiability_source-first审查.md",
-        "studies/cognition_subject_vm_post86d_graph_conditional_address_identifiability_review_v1/review.json",
-        "docs/迭代/v0.801_post86d_direct_motif_address_exposure_observer机械预检.md"
+        "docs/迭代/v0.803_post86d_entity_working_set_first_activation_support机械预检.md",
+        "studies/cognition_subject_vm_post86d_entity_first_activation_support_preflight_v1/preflight.json",
+        "docs/迭代/v0.802_post86d_graph_conditional_address_identifiability_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -49432,17 +49432,70 @@
         "No structure injection, known-positive source selection, fresh, Selection or mechanism rescue."
       ],
       "protocol": {
-        "simulation_runs": 0,
+        "preflight_canonical_sha256": "175b2fd626064cdc06f4a7df5d32e6fac0a2fffda77b688a0dddb5faee2a331d",
+        "source_fact_passed": 11,
+        "source_fact_total": 11,
+        "preflight_contract_passed": 16,
+        "preflight_contract_total": 16,
+        "entity_nonstatic_motifs": 16,
+        "first_activation_supported": 9,
+        "history_dependent_zero": 7,
+        "row_contexts": 13679,
+        "checkpoint_exact_parity": true,
+        "simulation_runs": 2,
+        "simulation_step_calls": 512,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-POST86D-GRAPH-CONDITIONAL-ADDRESS-IDENTIFIABILITY-REVIEW",
-        "EVID-SUBJECT-NN-POST86D-DIRECT-MOTIF-ADDRESS-EXPOSURE-OBSERVER-PREFLIGHT"
+        "EVID-SUBJECT-NN-POST86D-ENTITY-FIRST-ACTIVATION-SUPPORT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending detached first-activation entity working-set support preflight.",
-      "development_seeds": [],
+      "result_summary": "Detached first-activation entity preflight preserves checkpoint exact parity across13,679 row-contexts. Nine of16 nonstatic entity motif addresses are nonzero on immediate ordinary owner/partner refresh. The remaining7 are exclusively retained-reference/staleness features, which are expected zero without prior entity history. Next persist only detached entity observation history across ticks; relation/objective state remains absent.",
+      "development_seeds": [
+        7970001
+      ],
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_RETENTION_HISTORY_SUPPORT"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_RETENTION_HISTORY_SUPPORT",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_ENTITY_RETENTION_HISTORY_SUPPORT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Measure whether the7 first-activation-zero entity retained/staleness motif addresses become nonzero under ordinary partner appearance/disappearance when only detached entity working-set history persists across ticks.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_WORKING_SET_FIRST_ACTIVATION_SUPPORT",
+      "source_doc": "docs/迭代/v0.803_post86d_entity_working_set_first_activation_support机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.803_post86d_entity_working_set_first_activation_support机械预检.md",
+        "studies/cognition_subject_vm_post86d_entity_first_activation_support_preflight_v1/preflight.json",
+        "docs/迭代/v0.802_post86d_graph_conditional_address_identifiability_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Fixed nonfresh seed7970001 and256 ticks.",
+        "Persist only detached entity observation history for stable row/entity identity; reset on row identity change/death.",
+        "Do not record relation references, objective items or candidate results.",
+        "Observer must preserve full checkpoint parity.",
+        "No structure injection, sampler change, fresh, Selection or mechanism rescue."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-ENTITY-FIRST-ACTIVATION-SUPPORT",
+        "EVID-SUBJECT-NN-POST86D-GRAPH-CONDITIONAL-ADDRESS-IDENTIFIABILITY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending detached entity retention-history support preflight.",
+      "development_seeds": [
+        7970001
+      ],
       "next_experiment_ids": []
     }
   ]

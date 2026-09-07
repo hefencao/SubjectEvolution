@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.802 graph-conditional source review 已闭合：38个working-set motifs拆成 **16 entity外源可测 + 3 static-dead + 9 relation内部历史 + 10 objective-item内部历史**。static-dead来自owner slot0 retained/staleness恒零，但当前不据此改sampler。**13/13 facts、16/16 contracts，Simulation=0。** 下一 P0：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_WORKING_SET_FIRST_ACTIVATION_SUPPORT`，只用detached owner测ordinary partner/owner first-activation support，不造relation/objective历史。
+v0.803 entity first-activation preflight 已闭合：16个nonstatic entity motifs中 **9/16立即nonzero**，其余7个全部是retained-reference/staleness history features；13,679 row-contexts，checkpoint exact parity。下一 P0：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_RETENTION_HISTORY_SUPPORT`，只让detached entity history跨tick保留，relation/objective仍为空。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.802 owner audit：16个entity motif可做first-activation外源support，3个static-dead，19个relation/objective需要graph内部历史；下一步只测entity外源support。
+- `[MAIN-EXP]`：v0.803 entity first-activation support：9/16 immediate，7/16仅需retention/staleness history；下一步只测detached entity history，不进graph-internal cohistory。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

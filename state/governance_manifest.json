@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_CONDITIONAL_ADDRESS_EXPOSURE_IDENTIFIABILITY_SOURCE_FIRST",
-    "status": "COMPLETE_ENTITY_EXOGENOUS16_STATIC_DEAD3_GRAPH_INTERNAL19_PREFLIGHT_NEXT",
-    "purpose": "Split graph-conditional direct-motif address producers and isolate first-activation exogenous entity support before deeper graph-internal cohistory.",
-    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_WORKING_SET_FIRST_ACTIVATION_SUPPORT"
+    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_WORKING_SET_FIRST_ACTIVATION_SUPPORT",
+    "status": "COMPLETE_ENTITY_FIRST_ACTIVATION_9_OF_16_HISTORY7_NEXT",
+    "purpose": "Separate immediate entity feature support from retention-history support using detached state with exact world parity.",
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_RETENTION_HISTORY_SUPPORT"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_CONDITIONAL_ADDRESS_EXPOSURE_IDENTIFIABILITY_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_WORKING_SET_FIRST_ACTIVATION_SUPPORT",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_WORKING_SET_FIRST_ACTIVATION_SUPPORT"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ENTITY_RETENTION_HISTORY_SUPPORT"
   ],
-  "active_iteration_source": "docs/迭代/v0.802_post86d_graph_conditional_address_identifiability_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.803_post86d_entity_working_set_first_activation_support机械预检.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-NN-POST86D-GRAPH-CONDITIONAL-ADDRESS-IDENTIFIABILITY-REVIEW"
+    "DEC-SUBJECT-NN-POST86D-ENTITY-FIRST-ACTIVATION-SUPPORT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -159,7 +159,8 @@
     "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-CONFIG-COMPOSITION-PREFLIGHT",
     "DEC-SUBJECT-NN-POST86D-COMPOSITIONAL-DRIVE-EVOLVABILITY-BOUNDARY-REVIEW",
     "DEC-SUBJECT-NN-POST86D-DIRECT-MOTIF-ADDRESS-EXPOSURE-OBSERVER-PREFLIGHT",
-    "DEC-SUBJECT-NN-POST86D-GRAPH-CONDITIONAL-ADDRESS-IDENTIFIABILITY-REVIEW"
+    "DEC-SUBJECT-NN-POST86D-GRAPH-CONDITIONAL-ADDRESS-IDENTIFIABILITY-REVIEW",
+    "DEC-SUBJECT-NN-POST86D-ENTITY-FIRST-ACTIVATION-SUPPORT"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -619,9 +620,9 @@
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID_RESULT_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.802_post86d_graph_conditional_address_identifiability_source-first审查.md",
-      "studies/cognition_subject_vm_post86d_graph_conditional_address_identifiability_review_v1/review.json",
-      "docs/迭代/v0.801_post86d_direct_motif_address_exposure_observer机械预检.md"
+      "docs/迭代/v0.803_post86d_entity_working_set_first_activation_support机械预检.md",
+      "studies/cognition_subject_vm_post86d_entity_first_activation_support_preflight_v1/preflight.json",
+      "docs/迭代/v0.802_post86d_graph_conditional_address_identifiability_source-first审查.md"
     ],
     "paused_nodes": [
       {

@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "KNOWLEDGE_HOLD_POST86D_ENTITY_FIRST_ACTIVATION_SUPPORT_NEXT",
+      "status": "KNOWLEDGE_HOLD_POST86D_ENTITY_RETENTION_HISTORY_SUPPORT_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "v0.802 splits graph-conditional direct-motif addresses into16 nonstatic entity features driven by ordinary owner/partner observations,3 motif instances on structurally constant-zero owner-slot features, and19 relation/objective features requiring graph-internal history. Test detached entity first-activation support next; no address sampler or evolvability mechanism is admitted.",
+      "claim": "v0.803 finds9/16 nonstatic entity motif addresses are immediately supported; the other7 are exclusively retained/staleness features requiring prior partner history. Test detached entity-history reachability next; relation/objective graph-internal history and all evolvability mechanisms remain HOLD.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1680,7 +1680,8 @@
         "docs/迭代/v0.799_post86d_low_rate_neutral_birth_supply_grid机械预检.md",
         "docs/迭代/v0.800_post86d_low_rate_grid_result_direct_motif_drive_boundary_source-first审查.md",
         "docs/迭代/v0.801_post86d_direct_motif_address_exposure_observer机械预检.md",
-        "docs/迭代/v0.802_post86d_graph_conditional_address_identifiability_source-first审查.md"
+        "docs/迭代/v0.802_post86d_graph_conditional_address_identifiability_source-first审查.md",
+        "docs/迭代/v0.803_post86d_entity_working_set_first_activation_support机械预检.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
