@@ -9094,6 +9094,18 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-RUNNER-READINESS-REVIEW"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_HELDOUT_READOUT_CARDINALITY_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-HELDOUT-CARDINALITY-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_HELDOUT_READOUT_CARDINALITY_SOURCE_FIRST",
+      "status": "SELECT_F_BALANCED_2X2_PAIRED_SWAP_READOUT_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.827_compositional_knowledge_F_heldout_cardinality_source-first审查.md",
+      "decision": "Replace the exposure-dominated simultaneous four-distinct-target F heldout with a four-target balanced 2x2 cue-class paired-swap readout. Preserve four fresh identities, ordinary86D, partner_samples=4, owner+4 capacity and one world action per clone. For each hidden Y, predeclare all three Y-vs-Z contrast families and both swap orientations over fixed identity partitions; competence must follow the Y cue across the swap, so fixed identity/slot preference cannot pass both orientations. This raises the best sampling-only support upper bound from 0.3658% to 36.3359% without making target choice trivial. Do not freeze formal D yet; first preflight actual detection-adjusted common-mask support and hidden-physics nonleakage.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-HELDOUT-CARDINALITY-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-WORLD-RUNNER-PREFLIGHT"
+      ],
+      "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_READOUT"
     }
   ]
 }

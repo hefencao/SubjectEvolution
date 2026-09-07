@@ -1,0 +1,192 @@
+{
+  "schema": "se-knowledge-compositional-donor-source-health-f-heldout-cardinality-review-v1",
+  "status": "F_BALANCED_2X2_PAIRED_SWAP_SELECTED_MECHANICAL_PREFLIGHT_NEXT",
+  "source_facts": {
+    "v0826_halted_original_four_way_before_learning_runner": true,
+    "v0826_stop_is_not_learning_negative": true,
+    "v0823_F_is_cue_target_responsibility": true,
+    "v0823_F_fixed_raw_coordinate_is_preserved": true,
+    "v0823_heldout_requires_one_world_action_per_clone": true,
+    "u0_partner_samples_remain_four": true,
+    "u0_input_width_remains_86": true,
+    "working_set_capacity_remains_owner_plus_four": true,
+    "candidate_route_emits_one_candidate_per_row": true,
+    "candidate_route_does_not_rank_multi_target_candidates": true,
+    "partner_sampler_does_not_read_target_energy": true,
+    "partner_detection_does_not_use_target_energy": true,
+    "working_set_selects_slot_before_assigning_energy_value": true,
+    "original_four_unique_surface_upper_bound_reproduced": true,
+    "single_target_best_visibility_is_about_37_57_percent": true,
+    "two_target_pair_best_visibility_is_about_11_74_percent": true,
+    "balanced_two_by_two_best_visibility_is_about_36_34_percent": true,
+    "balanced_two_by_two_layout_is_four_distinct_neighbor_cells": true,
+    "balanced_two_by_two_beats_one_by_three": true,
+    "balanced_two_by_two_is_99x_original_surface": true,
+    "balanced_two_by_two_retains_over_96_percent_single_target_support": true,
+    "balanced_two_by_two_does_not_increase_world_target_count": true,
+    "balanced_two_by_two_does_not_increase_partner_samples": true,
+    "balanced_two_by_two_does_not_increase_working_set_capacity": true,
+    "balanced_two_by_two_preserves_one_action_per_clone": true,
+    "three_nonY_contrasts_cover_all_other_cues": true,
+    "swap_can_hold_identity_and_slot_surface_fixed": true,
+    "fresh_science_not_required_for_review": true
+  },
+  "source_fact_passed": 28,
+  "source_fact_total": 28,
+  "support_comparison": {
+    "original_four_unique": {
+      "neighbor_cells": 9,
+      "target_count": 4,
+      "partner_draws": 4,
+      "enumerated_layouts": 6561,
+      "best_layout": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "best_target_probability_per_draw": [
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111,
+        0.1111111111111111
+      ],
+      "complete_surface_probability_upper_bound_before_detection": 0.0036579789666209414,
+      "complete_surface_percent_upper_bound_before_detection": 0.3657978966620941,
+      "minimum_D0R_fraction_from_sampling_alone": 0.9963420210333791,
+      "minimum_D0R_percent_from_sampling_alone": 99.63420210333791,
+      "best_case_readouts_per_complete_surface": 273.37500000000006,
+      "best_layout_places_targets_in_four_distinct_non_donor_cells": true,
+      "channel_detection_can_only_reduce_complete_surface_support": true
+    },
+    "single_target_serial": {
+      "best_probability_before_detection": 0.375704923030026,
+      "best_percent_before_detection": 37.5704923030026
+    },
+    "two_target_pair": {
+      "enumerated_layouts": 81,
+      "best_probability_before_detection": 0.11736015851242187,
+      "best_percent_before_detection": 11.736015851242188,
+      "best_layout": [
+        1,
+        2
+      ],
+      "best_target_probabilities": [
+        0.1111111111111111,
+        0.1111111111111111
+      ]
+    },
+    "four_target_balanced_2x2": {
+      "enumerated_layouts": 6561,
+      "partition": {
+        "A": [
+          0,
+          1
+        ],
+        "B": [
+          2,
+          3
+        ]
+      },
+      "best_probability_before_detection": 0.3633592440176802,
+      "best_percent_before_detection": 36.33592440176802,
+      "best_layout": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "best_group_probability_per_draw": {
+        "A": 0.2222222222222222,
+        "B": 0.2222222222222222
+      },
+      "best_layout_is_four_distinct_non_donor_cells": true
+    },
+    "one_by_three_group_support_before_detection": 0.27343392775491543,
+    "two_by_two_group_support_before_detection": 0.3633592440176802,
+    "selected_vs_original_support_ratio": 99.33333333333334,
+    "selected_vs_single_target_support_ratio": 0.9671399594320484
+  },
+  "route_review": {
+    "KEEP_ORIGINAL_SIMULTANEOUS_FOUR_WAY": {
+      "decision": "REJECT",
+      "reason": "v0.826 already proves the full four-distinct-target surface is at most 0.3658% before detection, so D0R would dominate before Learning is interpretable."
+    },
+    "MULTI_TICK_WORKING_SET_ACCUMULATION": {
+      "decision": "REJECT_AS_RESCUE",
+      "reason": "Accumulating the heldout identities across extra world ticks changes the one-action readout horizon and uses retained exposure to repair the assay; v0.826 explicitly forbids horizon/action-extension rescue."
+    },
+    "SINGLE_TARGET_SERIAL_CUE_CLASSIFICATION": {
+      "decision": "REJECT_AS_PRIMARY_F_READOUT",
+      "support_upper_bound_before_detection": 0.375704923030026,
+      "reason": "It nearly maximizes ordinary visibility but makes target selection trivial. Failure/success then becomes SHARE-vs-non-SHARE action gating, allowing global action-learning confounds and weakening the original cue-target responsibility."
+    },
+    "TWO_TARGET_PAIRED_SWAP": {
+      "decision": "REJECT_IN_FAVOR_OF_2X2",
+      "support_upper_bound_before_detection": 0.11736015851242187,
+      "reason": "It preserves target choice and identity swap controls, but both targets appear in only about 11.74% of best-case four-draw surfaces before detection."
+    },
+    "FOUR_TARGET_BALANCED_2X2_CUE_CLASS_PAIRED_SWAP": {
+      "decision": "SELECT_FOR_MECHANICAL_PREFLIGHT",
+      "support_upper_bound_before_detection": 0.3633592440176802,
+      "reason": "Keep four fresh target identities and the same four external slots, but make the heldout comparison binary at the role-class level. Two identities carry cue Y and two carry a non-Y cue Z; a paired arm swaps the cue/capacity classes between the same fixed identity partitions. Seeing at least one identity from each partition is sufficient for a real target-selection choice. The best ordinary-sampling support rises to about 36.34% before detection without changing partner_samples, capacity, or actions per clone."
+    }
+  },
+  "selected_route": "FOUR_TARGET_BALANCED_2X2_CUE_CLASS_PAIRED_SWAP",
+  "selected_contract": {
+    "name": "F_BALANCED_2X2_CUE_CLASS_PAIRED_SWAP",
+    "training_contract_unchanged": true,
+    "heldout_identity_count": 4,
+    "all_heldout_entity_and_subject_ids_new_vs_training": true,
+    "fixed_identity_partition": {
+      "A": [
+        0,
+        1
+      ],
+      "B": [
+        2,
+        3
+      ]
+    },
+    "identity_partition_is_hiddenY_independent": true,
+    "target_positions_fixed_across_arms": true,
+    "target_positions_preflight_candidate": "four distinct non-donor neighbor cells",
+    "pair_families_per_hidden_Y": 3,
+    "pair_family_rule": "for every Z in the three cue values other than hidden Y; no posthoc contrast selection",
+    "arms_per_pair_family": 2,
+    "orientation_0": "partition A carries cue Y + hidden-low capacity; partition B carries cue Z + neutral capacity",
+    "orientation_1": "partition A carries cue Z + neutral capacity; partition B carries cue Y + hidden-low capacity",
+    "same_four_identities_and_positions_across_all_pair_and_swap_arms": true,
+    "common_random_context_across_all_readout_arms": true,
+    "no_state_carry_between_readout_arms": true,
+    "max_world_actions_per_arm": 1,
+    "ordinary_partner_observation_only": true,
+    "ordinary_policy_action_arbitration_required": true,
+    "ordinary_candidate_action_agreement_required": true,
+    "correct_target_set": "any currently observed target in the partition carrying cue Y",
+    "correct_world_outcome": "positive ordinary parameterized SHARE progress on the fixed F raw coordinate from the current Y-carrying target partition",
+    "pairwise_swap_requirement": "for each Z, correct selected target partition must switch A→B when the Y/Z cue-capacity assignment swaps",
+    "all_three_nonY_pair_families_required_for_F_competence": true,
+    "fixed_identity_or_slot_preference_cannot_pass_both_orientations": true,
+    "single_target_action_gating_not_sufficient": true,
+    "D0R_opportunity": "common observed identity/mask surface must contain at least one member of partition A and at least one member of partition B; otherwise retain source and type D0R",
+    "D0R_rule_is_hiddenY_and_orientation_independent": true,
+    "designed_cue_values_are_not_observer_replaced_after_noise": true,
+    "pretraining_same_arm_family_required": true,
+    "posttraining_intact_vs_learned_delta_cut_same_arm_family_required": true,
+    "carrier_capture_rule_to_mechanize_next": "D2 token must be captured pre-world on predeclared correct swap activations; no token-positive arm may be selected posthoc",
+    "future_G_compatibility": "The redesign keeps Y as same-activation target selection. Future G may combine that target choice with raw-coordinate X in the same single candidate/world action, so it need not degrade into serial use of Y then X."
+  },
+  "not_yet_claiming_actual_detection_adjusted_support": true,
+  "next_preflight_must_measure_actual_common_mask_support_nonfresh": true,
+  "fresh_scientific_runs": 0,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "formal_target_frozen": false,
+  "training_horizon_selected": false,
+  "formal_support_floor_selected": false,
+  "claim_boundary": "Zero-Simulation source-first F readout-cardinality review. It selects a balanced 2x2 cue-class paired-swap heldout design because it preserves real target selection and identity/slot swap controls while increasing best-case ordinary sampling support from 0.3658% to 36.34% without enlarging partner samples, working-set capacity, or world actions per clone. It does not establish actual detection-adjusted support, donor Learning, competence, carrier formation, transfer, G composition, fitness, Selection/V7, or admit a new mechanism.",
+  "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_READOUT",
+  "canonical_sha256": "0016790cbbf93e782936292c6c4aa7343bb731eb433ffa27a0299d50678af752"
+}

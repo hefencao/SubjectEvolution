@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "COMPOSITIONAL_KNOWLEDGE_F_HELDOUT_READOUT_CARDINALITY_REVIEW_NEXT",
+      "status": "COMPOSITIONAL_KNOWLEDGE_F_BALANCED_PAIRED_SWAP_READOUT_PREFLIGHT_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_HELDOUT_READOUT_CARDINALITY_SOURCE_FIRST"
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_READOUT"
       ],
-      "note": "v0.826 migrated the private storage responsibility onto current resource-v11 production physics but triggered the preregistered D0R stop: exhaustive four-target layouts give only 0.3658% best complete one-action surface before detection, so the full Learning runner is halted as assay-identifiability, not Learning failure. Next review F heldout/readout cardinality without sample/capacity/oracle rescue."
+      "note": "v0.827 replaces the mechanically D0R-dominated four-distinct-target F heldout with a four-target balanced 2x2 cue-class paired-swap readout. The best sampling-only support upper bound rises from 0.3658% to 36.3359% without increasing ordinary86D, partner samples, working-set capacity or actions; all three non-Y contrasts and both cue/capacity swap orientations remain mandatory. Next preflight actual detection-adjusted common-mask support and pre-action nonleakage before any formal D freeze."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_HELDOUT_READOUT_CARDINALITY_SOURCE_FIRST"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_READOUT"
   ],
-  "note": "v0.826 stops the D world-training runner before full implementation because the current simultaneous four-new-target one-action F readout is mechanically D0R-dominated (best complete surface 0.3658% before detection). Current resource-v11 hidden-capacity physics remains available; next redesigns F heldout/readout identifiability without changing ordinary86D exposure or forcing references."
+  "note": "v0.827 selects a balanced 2x2 paired-swap F readout after the v0.826 D0R hard stop. It preserves genuine target selection and future same-action X×Y composition while improving the sampling-only support upper bound ~99x. Actual detection-adjusted support remains unqualified; next is nonfresh preflight, with fresh H/support and T/P/R/C/G still blocked."
 }

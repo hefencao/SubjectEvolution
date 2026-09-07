@@ -28797,6 +28797,48 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-DESIGN"
       ],
       "claim_boundary": "Nonfresh runner preflight halted at the F heldout observation boundary. It establishes current resource-v11 private-capacity fixture compatibility and a production-sampler upper bound showing the simultaneous four-target one-action readout is D0R-dominated. It does not test or reject donor lifetime Learning, heldout competence, carrier formation/semantics, transfer, composition, fitness, Selection/V7, choose fresh H/support, or admit a new mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-HELDOUT-CARDINALITY-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_HELDOUT_READOUT_CARDINALITY_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "F_BALANCED_2X2_PAIRED_SWAP_SELECTED_FOR_NONFRESH_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.827_compositional_knowledge_F_heldout_cardinality_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "0016790cbbf93e782936292c6c4aa7343bb731eb433ffa27a0299d50678af752",
+        "source_facts": "28/28",
+        "focused_tests": "9/9",
+        "selected_route": "FOUR_TARGET_BALANCED_2X2_CUE_CLASS_PAIRED_SWAP",
+        "original_four_way_best_surface_percent_before_detection": 0.3657978966620941,
+        "single_target_best_surface_percent_before_detection": 37.5704923030026,
+        "two_target_pair_best_surface_percent_before_detection": 11.736015851242188,
+        "balanced_2x2_best_surface_percent_before_detection": 36.33592440176802,
+        "selected_vs_original_support_ratio": 99.33333333333334,
+        "all_three_nonY_contrasts_required": true,
+        "both_swap_orientations_required": true,
+        "target_choice_remains_nontrivial": true,
+        "future_G_same_action_conjunction_preserved": true,
+        "actual_detection_adjusted_support_qualified": false,
+        "fresh_identity_selected": false,
+        "training_horizon_selected": false,
+        "formal_support_floor_selected": false,
+        "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_READOUT"
+      },
+      "artifacts": [
+        "docs/迭代/v0.827_compositional_knowledge_F_heldout_cardinality_source-first审查.md",
+        "studies/knowledge_compositional_donor_source_health_f_heldout_cardinality_review_v1/review.json",
+        "studies/knowledge_compositional_donor_source_health_f_heldout_cardinality_review_v1/review.py",
+        "studies/knowledge_compositional_donor_source_health_f_heldout_cardinality_review_v1/test_review.py",
+        "studies/knowledge_compositional_donor_source_health_f_heldout_cardinality_review_v1/README.md"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-WORLD-RUNNER-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-DESIGN"
+      ],
+      "claim_boundary": "Zero-Simulation source-first F readout-cardinality review. Selects a balanced 2x2 cue-class paired-swap heldout because it preserves genuine target selection and identity/slot swap controls while greatly reducing sampling-only D0R exposure without increasing ordinary representation/capacity/action budget. Does not establish actual detection-adjusted support, donor Learning/competence/carrier formation, transfer, composition, fitness, Selection/V7, fresh H/support, or a new mechanism."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_HELDOUT_READOUT_CARDINALITY_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_READOUT",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -51054,16 +51054,17 @@
     {
       "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_HELDOUT_READOUT_CARDINALITY_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_F_HELDOUT_READOUT_CARDINALITY_IDENTIFIABILITY_REVIEW",
+      "status": "COMPLETE_BALANCED_2X2_PAIRED_SWAP_SELECTED_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Review F heldout/readout cardinality after the v0.826 exposure hard stop and choose an identifiable identity-generalization readout without enlarging ordinary86D representation, forcing references, or weakening D0R.",
       "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_WORLD_TRAINING_RUNNER_PIPELINE",
-      "source_doc": "docs/迭代/v0.826_compositional_knowledge_donor_source_health_world_runner_heldout_exposure_hard-stop.md",
+      "source_doc": "docs/迭代/v0.827_compositional_knowledge_F_heldout_cardinality_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.827_compositional_knowledge_F_heldout_cardinality_source-first审查.md",
+        "studies/knowledge_compositional_donor_source_health_f_heldout_cardinality_review_v1/review.json",
         "docs/迭代/v0.826_compositional_knowledge_donor_source_health_world_runner_heldout_exposure_hard-stop.md",
         "studies/knowledge_compositional_donor_source_health_world_training_runner_preflight_v1/preflight.json",
-        "docs/迭代/v0.825_compositional_knowledge_donor_source_health_runner_readiness_source-first审查.md",
         "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md"
       ],
       "exploration_refs": [],
@@ -51077,11 +51078,20 @@
         "No T/P/R/C, G composition, Selection/V7 or new cognition owner in this review."
       ],
       "protocol": {
-        "review_scope": "F heldout/readout cardinality and ordinary-observation identifiability",
-        "current_simultaneous_four_target_best_surface_percent": 0.3657978966620941,
-        "current_sampling_only_minimum_D0R_percent": 99.63420210333791,
-        "resource_v11_hidden_capacity_fixture_available": true,
-        "ordinary86D_must_remain": true,
+        "review_canonical_sha256": "0016790cbbf93e782936292c6c4aa7343bb731eb433ffa27a0299d50678af752",
+        "source_facts": "28/28",
+        "focused_tests": "9/9",
+        "selected_route": "FOUR_TARGET_BALANCED_2X2_CUE_CLASS_PAIRED_SWAP",
+        "original_complete_surface_percent_upper_bound_before_detection": 0.3657978966620941,
+        "selected_complete_surface_percent_upper_bound_before_detection": 36.33592440176802,
+        "selected_vs_original_support_ratio": 99.33333333333334,
+        "selected_vs_single_target_support_ratio": 0.9671399594320484,
+        "pair_families_per_hidden_Y": 3,
+        "arms_per_pair_family": 2,
+        "ordinary86D_unchanged": true,
+        "partner_samples_unchanged": true,
+        "working_set_capacity_unchanged": true,
+        "max_world_actions_per_arm": 1,
         "fresh_scientific_runs": 0,
         "formal_target_frozen": false,
         "shared_runtime_change": false
@@ -51089,10 +51099,60 @@
       "development_seeds": [],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-WORLD-RUNNER-PREFLIGHT",
-        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-RUNNER-READINESS-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-RUNNER-READINESS-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-HELDOUT-CARDINALITY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first redesign review. The current simultaneous four-new-target one-action F heldout is mechanically exposure-dominated; the next unit must recover identifiability without sample/capacity/oracle rescue or a narrow new cognition path.",
+      "result_summary": "v0.827 selects a four-target balanced 2x2 cue-class paired-swap F heldout readout. It preserves one-shot target selection, four new identities, ordinary86D, four partner samples and owner+4 capacity while raising the best sampling-only support upper bound from 0.3658% to 36.3359%. Three predeclared non-Y contrasts and two cue/capacity swap orientations per contrast prevent fixed identity/slot preference from passing. Actual detection-adjusted common-mask support remains unqualified and must be measured nonfresh before formal D.",
+      "next_experiment_ids": [
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_READOUT"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_BALANCED_PAIRED_SWAP_READOUT",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_NONFRESH_F_BALANCED_PAIRED_SWAP_READOUT_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically exercise the v0.827 balanced 2x2 paired-swap F heldout on current ordinary observation and resource-v11 physics, measuring actual detection-adjusted common-mask support and checking that cue/capacity swaps do not leak hidden Y before world settlement.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_F_HELDOUT_READOUT_CARDINALITY_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.827_compositional_knowledge_F_heldout_cardinality_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.827_compositional_knowledge_F_heldout_cardinality_source-first审查.md",
+        "studies/knowledge_compositional_donor_source_health_f_heldout_cardinality_review_v1/review.json",
+        "docs/迭代/v0.826_compositional_knowledge_donor_source_health_world_runner_heldout_exposure_hard-stop.md",
+        "studies/knowledge_compositional_donor_source_health_world_training_runner_preflight_v1/preflight.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Nonfresh development only; do not choose formal fresh family, H or support floor.",
+        "Do not increase partner_samples, working-set capacity, readout world actions or reference forcing.",
+        "All three non-Y contrasts and both swap orientations must be predeclared; no posthoc contrast/arm selection.",
+        "Common-mask opportunity must be defined without hidden Y and require at least one observed identity from each fixed partition.",
+        "Reject if cue/private-capacity reassignment changes any pre-action surface other than the intended ordinary visible energy cue; hidden storage capacity must remain private until settlement.",
+        "If actual detection-adjusted support remains too sparse, return to readout design rather than seed/horizon/capacity rescue.",
+        "No donor Learning formal panel, T/P/R/C, G composition, Selection/V7 or new cognition mechanism."
+      ],
+      "protocol": {
+        "selected_readout": "F_BALANCED_2X2_CUE_CLASS_PAIRED_SWAP",
+        "pair_families_per_hidden_Y": 3,
+        "arms_per_pair_family": 2,
+        "same_four_new_identities_and_positions_across_arms": true,
+        "common_random_context": true,
+        "max_world_actions_per_arm": 1,
+        "measure_actual_detection_adjusted_common_mask_support": true,
+        "verify_hidden_physics_pre_action_nonleakage": true,
+        "fresh_scientific_runs": 0,
+        "formal_target_frozen": false,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-HELDOUT-CARDINALITY-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-WORLD-RUNNER-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending nonfresh balanced 2x2 paired-swap readout preflight. Formal D remains blocked until actual common-mask support and pre-action nonleakage are mechanically established.",
       "next_experiment_ids": []
     }
   ]
