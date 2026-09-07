@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "TOKEN_CONTENT_EFFECT_ZERO_PAYLOAD_ADDRESS_OVERLAP_IDENTIFIABILITY_NEXT",
+      "status": "TOKEN_PAYLOAD_ADDRESS_OVERLAP_OBSERVER_QUALIFIED_INFORMATION_VALUE_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "Fresh76900 formally remains token-content effect ZERO, while v0.772 rejects generic accepted-payload transport/copy/projection corruption and localizes the unresolved cause to sender full24 token zero versus payload-nonzero/receiver-address support disjointness. Frozen fresh raw lacks the full24 masks needed to distinguish them; a development-only observer is next.",
+      "claim": "Fresh76900 formal token-content effect remains ZERO. v0.773 mechanically separates sender float support, float→int16 quantization loss, post-quantization packet/receiver support and receiver token-address support. Historical755001 naturally has sender-nonzero content18/36 and quantized-nonzero13/36, with5 packets fully zeroed by quantization; post-quantization masks join exactly, while its receiver ingress has0 token-address opportunity. Fresh overlap prevalence remains unmeasured.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1649,7 +1649,8 @@
         "docs/迭代/v0.770_natural_horizontal_token_content_effect_panel_raw执行.md",
         "docs/迭代/v0.771_natural_horizontal_token_content_effect_panel正式评估.md",
         "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL.md",
-        "docs/迭代/v0.772_natural_horizontal_token_content_activation_zero_attribution_source-first审查.md"
+        "docs/迭代/v0.772_natural_horizontal_token_content_activation_zero_attribution_source-first审查.md",
+        "docs/迭代/v0.773_natural_horizontal_token_payload_address_overlap_observer机械预检.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1803,7 +1804,8 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-TARGET-FREEZE",
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-RAW-EXECUTION",
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-ASSESSMENT",
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-ACTIVATION-ZERO-ATTRIBUTION-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-ACTIVATION-ZERO-ATTRIBUTION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-OBSERVER-PREFLIGHT"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
@@ -1933,7 +1935,9 @@
         "The ZERO is dose-zero dominated: content_active and direct token input contribution are0/45 natural token-address events. It must not be interpreted as proof that naturally delivered nonzero token content cannot propagate; sender/payload/receiver/address-overlap attribution is next.",
         "Presence/all-ingress remains causally nonzero in5/32 source seeds and4/32 immediate-followup seeds, so whole packet ingress failure is not supported.",
         "v0.772 confirms current F1 accepted-packet codec/sidecar/Knowledge ingress/25D projection are value-preserving with packet damage exactly zero; generic transport corruption is not the remaining explanation.",
-        "Fresh76900 did not persist full24 sender/receiver payload masks, so sender-full-zero and payload/address-coordinate-support-disjoint explanations remain observationally equivalent; no unique owner may be claimed before a study-local overlap observer."
+        "Fresh76900 did not persist full24 sender/receiver payload masks, so sender-full-zero and payload/address-coordinate-support-disjoint explanations remain observationally equivalent; no unique owner may be claimed before a study-local overlap observer.",
+        "v0.773 qualifies v0.772: float→int16 token quantization is intentionally lossy near zero and naturally removes10 of26 sender-nonzero coordinates in historical755001, fully zeroing5 of18 sender-nonzero frozen packets. Only the post-quantization sidecar→delivery→Knowledge→ingress→port path is exact value-preserving.",
+        "Historical755001 contains13/36 naturally frozen packets with quantized nonzero content but0/9 receiver ingress records with token-address opportunity; this is development evidence only and does not identify fresh76900 overlap prevalence."
       ]
     },
     {

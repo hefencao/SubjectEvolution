@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_NATURAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_OBSERVER_PREFLIGHT_NEXT",
+      "status": "ACTIVE_TOKEN_PAYLOAD_ADDRESS_OVERLAP_INFORMATION_VALUE_REVIEW_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_OBSERVER"
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_INFORMATION_VALUE"
       ],
-      "note": "v0.772 keeps the fresh76900 formal ZERO but rejects generic accepted-payload transport corruption: damage=0 and codec/sidecar/Knowledge ingress/port projection preserve values. Frozen fresh events omit full24 payload support, so sender-full-zero vs payload/address-support-disjoint remains unidentifiable. Next mechanically preflight a development-only overlap observer; no fresh or mechanism change."
+      "note": "v0.773 mechanically separates sender float support, quantization loss, receiver payload support and token-address overlap with exact F1 neutrality. Historical755001 has18/36 sender-nonzero frozen packets,13/36 quantized-nonzero,10 lost coordinates and5 packets fully zeroed by quantization; post-quantization joins are exact, but0/9 ingress records have token-address opportunity. Review information value before fresh measurement; v0.772 broad value-preserving language is narrowed to post-quantization transport."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_OBSERVER"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_INFORMATION_VALUE"
   ],
-  "note": "v0.772 keeps the fresh76900 formal ZERO but rejects generic accepted-payload transport corruption: damage=0 and codec/sidecar/Knowledge ingress/port projection preserve values. Frozen fresh events omit full24 payload support, so sender-full-zero vs payload/address-support-disjoint remains unidentifiable. Next mechanically preflight a development-only overlap observer; no fresh or mechanism change."
+  "note": "v0.773 mechanically separates sender float support, quantization loss, receiver payload support and token-address overlap with exact F1 neutrality. Historical755001 has18/36 sender-nonzero frozen packets,13/36 quantized-nonzero,10 lost coordinates and5 packets fully zeroed by quantization; post-quantization joins are exact, but0/9 ingress records have token-address opportunity. Review information value before fresh measurement; v0.772 broad value-preserving language is narrowed to post-quantization transport."
 }

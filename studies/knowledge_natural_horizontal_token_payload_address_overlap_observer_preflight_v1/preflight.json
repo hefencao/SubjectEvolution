@@ -1,0 +1,132 @@
+{
+  "V7_authorized": false,
+  "canonical_sha256": "4fd7d465b0b03c3171306601ae317269777799ac6dc12780fe2e3c5a67a62ef7",
+  "classification": "SENDER_FLOAT_TO_QUANTIZED_PAYLOAD_TO_RECEIVER_ADDRESS_OVERLAP_OBSERVER_MECHANICALLY_QUALIFIED_INFORMATION_VALUE_REVIEW_NEXT",
+  "controlled_fixture": {
+    "address_mask": [
+      15
+    ],
+    "coordinate": 15,
+    "fixture_kind": "CONTROLLED_MASK_TYPING_ONLY",
+    "nonzero_quantized_mask": [
+      15
+    ],
+    "nonzero_sender_mask": [
+      15
+    ],
+    "overlap_count": 1,
+    "overlap_mask": [
+      15
+    ],
+    "quantization_zero_example": true,
+    "selected_token": {
+      "entity_id": 62800200007,
+      "gate": -0.019062772393226624,
+      "node": 4,
+      "port": 102,
+      "row": 70,
+      "source_index": 6,
+      "subject_id": 628001100007,
+      "token_coordinate": 15
+    },
+    "tiny_quantized_nonzero": false,
+    "tiny_sender_nonzero": true
+  },
+  "development_record_sha256": "1cf3810b89621be5432a03406308b29c373744102bbac252c089f629fd1c219c",
+  "development_seed": 755001,
+  "development_seed_is_historical_nonfresh": true,
+  "expected_v0759_record_sha256": "1cf3810b89621be5432a03406308b29c373744102bbac252c089f629fd1c219c",
+  "fitness_effect_qualified": false,
+  "fresh76900_reruns": 0,
+  "fresh_scientific_runs": 0,
+  "harness": {
+    "all_operations": true,
+    "all_presence065": true,
+    "all_readback_disabled": true,
+    "all_width111": true,
+    "ecological_call_count": 1,
+    "ecological_owner_values": [
+      0.01
+    ],
+    "profile_call_count": 2,
+    "standing_call_count": 1,
+    "standing_owner_values": [
+      0.75
+    ]
+  },
+  "mechanical_contract_passed": 30,
+  "mechanical_contract_total": 30,
+  "mechanical_contracts": {
+    "controlled_fixture_schema_separate": true,
+    "controlled_nonzero_payload_overlap_exact_one": true,
+    "controlled_quantization_zero_case_detected": true,
+    "controlled_token_address_selected": true,
+    "delivered_masks_join_back_to_frozen": true,
+    "delivery_packet_nonzero": true,
+    "delivery_physical_event_ids_unique": true,
+    "exact192_record_complete": true,
+    "freeze_pending_call_identity": true,
+    "freeze_source_action_ids_unique": true,
+    "fresh76900_reruns_zero": true,
+    "fresh_scientific_runs_zero": true,
+    "frozen_packet_nonzero": true,
+    "graph_masks_join_to_ingress": true,
+    "harness_operations_profile": true,
+    "harness_presence065": true,
+    "harness_readback_disabled": true,
+    "harness_width111": true,
+    "historical_development_seed755001_only": true,
+    "ingress_masks_join_to_delivery": true,
+    "ingress_packet_nonzero": true,
+    "ingress_physical_event_ids_unique": true,
+    "natural_development_unforced": true,
+    "observer_delivery_once_per_world_tick": true,
+    "observer_full_f1_record_exact_v0759": true,
+    "observer_graph_once_per_world_tick": true,
+    "observer_receive_once_per_world_tick": true,
+    "shared_runtime_change_false": true,
+    "standing_and_ecological_profiles_called": true,
+    "utility_fitness_selection_v7_unread": true
+  },
+  "natural_overlap_prevalence_qualified": false,
+  "natural_summary": {
+    "delivered_packet_count": 10,
+    "delivered_payload_matches_frozen_by_source_action_count": 10,
+    "delivered_quantized_nonzero_packet_count": 4,
+    "frozen_packet_count": 36,
+    "frozen_quantized_nonzero_coordinate_count": 16,
+    "frozen_quantized_nonzero_packet_count": 13,
+    "graph_ingress_record_count": 9,
+    "graph_payload_matches_ingress_by_physical_event_count": 9,
+    "graph_records_with_payload_address_overlap": 0,
+    "graph_records_with_token_address": 0,
+    "ingress_packet_count": 9,
+    "ingress_payload_matches_delivery_by_physical_event_count": 9,
+    "ingress_quantized_nonzero_packet_count": 4,
+    "packets_with_any_quantization_lost_nonzero_coordinate": 7,
+    "quantization_lost_nonzero_coordinate_count": 10,
+    "sender_float_nonzero_coordinate_count": 26,
+    "sender_float_nonzero_packet_count": 18,
+    "sender_nonzero_but_frozen_fully_zero_packet_count": 5,
+    "unique_delivery_physical_event_ids": 10,
+    "unique_freeze_source_action_ids": 36,
+    "unique_graph_physical_event_ids": 9,
+    "unique_ingress_physical_event_ids": 9
+  },
+  "new_mechanism_admitted": false,
+  "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_INFORMATION_VALUE",
+  "observer_call_counts": {
+    "delivery": 192,
+    "freeze": 190,
+    "graph": 192,
+    "pending": 190,
+    "receive": 192
+  },
+  "observer_detail_sha256": "e647cac017c3c5783b1dbc413ed59d3cf4d2c058e6ea158d19533090482651e5",
+  "schema": "se-knowledge-natural-horizontal-token-payload-address-overlap-observer-preflight-v1",
+  "selection_qualification": false,
+  "shared_runtime_change": false,
+  "simulation_runs": 1,
+  "simulation_step_calls": 192,
+  "utility_qualified": false
+}

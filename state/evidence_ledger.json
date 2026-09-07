@@ -26482,6 +26482,54 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-ASSESSMENT"
       ],
       "claim_boundary": "Source/code identifiability review only. It rejects generic accepted-payload value corruption but cannot distinguish full sender-token zero from payload/address coordinate-support disjointness in frozen fresh76900. No fresh, utility, fitness, semantic correctness, Selection or V7 claim."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_OBSERVER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "PAYLOAD_ADDRESS_OVERLAP_OBSERVER_MECHANICALLY_QUALIFIED_30_OF_30",
+      "source_doc": "docs/迭代/v0.773_natural_horizontal_token_payload_address_overlap_observer机械预检.md",
+      "simulation_runs": 1,
+      "simulation_step_calls": 192,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "4fd7d465b0b03c3171306601ae317269777799ac6dc12780fe2e3c5a67a62ef7",
+        "mechanical_contract_passed": 30,
+        "mechanical_contract_total": 30,
+        "development_seed": 755001,
+        "development_record_sha256": "1cf3810b89621be5432a03406308b29c373744102bbac252c089f629fd1c219c",
+        "frozen_packet_count": 36,
+        "sender_float_nonzero_packet_count": 18,
+        "frozen_quantized_nonzero_packet_count": 13,
+        "sender_float_nonzero_coordinate_count": 26,
+        "frozen_quantized_nonzero_coordinate_count": 16,
+        "quantization_lost_nonzero_coordinate_count": 10,
+        "packets_with_any_quantization_lost_nonzero_coordinate": 7,
+        "sender_nonzero_but_frozen_fully_zero_packet_count": 5,
+        "delivered_packet_count": 10,
+        "delivered_quantized_nonzero_packet_count": 4,
+        "ingress_packet_count": 9,
+        "ingress_quantized_nonzero_packet_count": 4,
+        "graph_records_with_token_address": 0,
+        "graph_records_with_payload_address_overlap": 0,
+        "controlled_overlap_count": 1,
+        "controlled_quantization_zero_detected": true,
+        "post_quantization_delivery_mask_exact": true,
+        "post_quantization_ingress_mask_exact": true,
+        "natural_overlap_prevalence_qualified": false,
+        "fresh_scientific_runs": 0,
+        "fresh76900_reruns": 0,
+        "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_INFORMATION_VALUE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.773_natural_horizontal_token_payload_address_overlap_observer机械预检.md",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_observer_preflight_v1/preflight.json",
+        "studies/knowledge_natural_horizontal_token_payload_address_overlap_observer_preflight_v1/preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-ACTIVATION-ZERO-ATTRIBUTION-REVIEW"
+      ],
+      "claim_boundary": "Development mechanical observer evidence only. It demonstrates natural sender nonzero content and real quantization-to-zero plus exact post-quantization joins, but historical755001 has no token-address ingress opportunity and cannot estimate natural overlap prevalence or explain fresh76900 directly."
     }
   ]
 }

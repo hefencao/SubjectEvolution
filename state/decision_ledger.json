@@ -8454,6 +8454,18 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-ASSESSMENT"
       ],
       "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_OBSERVER"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_OBSERVER",
+      "status": "ACCEPT_OVERLAP_OBSERVER_INFORMATION_VALUE_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.773_natural_horizontal_token_payload_address_overlap_observer机械预检.md",
+      "decision": "Accept the study-local sender-float→quantized-payload→receiver-ingress→token-address overlap observer after30/30 contracts and exact v0.759 F1 parity. Correct v0.772 terminology: post-quantization transport is value-preserving, while float→int16 quantization is a real content-sparsification owner. Historical755001 shows18/36 sender-nonzero packets,13/36 quantized-nonzero and5 fully zeroed by quantization, but no receiver token-address ingress opportunity. Review information value before any fresh measurement or parameter change.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-ACTIVATION-ZERO-ATTRIBUTION-REVIEW"
+      ],
+      "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_INFORMATION_VALUE"
     }
   ]
 }

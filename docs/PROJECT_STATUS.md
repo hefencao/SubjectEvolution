@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.772 已完成零Simulation source attribution：当前F1 accepted packet路径的codec/sidecar/Information delivery/Knowledge store+ingress/25D graph projection均保持payload坐标值，packet damage=0，且历史controlled positive已经证明nonzero token可到receiver ingress，因此generic transport corruption被排除。fresh76900却只持久化receiver实际address坐标的零值诊断，没有完整24D sender/receiver payload mask，所以仍无法区分 **sender full24 token全零** 与 **sender有非零payload但receiver token-address support不相交**。v0.771 formal ZERO保持不变。下一 P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_OBSERVER`，development-only、study-local、无fresh/shared runtime change。
+v0.773 已机械闭合 sender-float→quantized-payload→delivery→receiver-ingress→token-address overlap observer，30/30 PASS，historical755001 exact192 F1 SHA与v0.759完全一致。并修正v0.772过宽措辞：**float→int16 quantization本身是lossy owner**，post-quantization transport才是exact value-preserving。development中36个frozen packets有18个sender-float nonzero、13个quantized-nonzero；26个sender nonzero coordinates有10个被量化成0，5个packet从非零float变成整包量化零。10 delivery/9 ingress的post-quantized mask全部exact join；但9个ingress恰好0 token-address opportunity，不能当prevalence。下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_INFORMATION_VALUE`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.772 排除accepted-payload transport/copy/projection一般性丢值，但fresh raw没有完整24D payload mask，sender-full-zero与payload/address-support-disjoint仍不可区分；下一步只机械预检development overlap observer，不消耗fresh。
+- `[MAIN-EXP]`：v0.773 overlap observer30/30 qualified：natural sender可产生nonzero token，quantization会真实稀疏/清零部分content，之后delivery→ingress mask exact；historical receiver token-address opportunity为0仅属development。下一步先审信息价值，不直接开fresh或改量化/地址参数。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
