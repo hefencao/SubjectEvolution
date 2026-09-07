@@ -8575,6 +8575,18 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-ASSESSMENT"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_COMPOSITION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-COMPOSITION-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_COMPOSITION_SOURCE_FIRST",
+      "status": "SELECT_MINIMUM_U0_CONFIG_COMPOSITION_MECHANICAL_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.783_natural_horizontal_knowledge_u0_composition_source-first审查.md",
+      "decision": "Accept the minimum U0 configuration composition candidate: ordinary mvp_small semantic shell + generic de-novo SubjectVM topology with NGLK/GenomeOrganization/readback OFF + accepted immediate epistemic packet/25D ingress. Preserve legacy-flat input addressing and do not enable schema-factorized operations or a production presence prior merely to increase Knowledge supply. Keep all non-knowledge world/physics/policy sections exact. This closes the need for a new architecture mechanism at config level; run only a zero-world-step mechanical preflight next and keep scientific scale/fresh identity unselected.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-COMPOSITION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-UNASSISTED-BASELINE-AUTHORITY-NONREGRESSION"
+      ],
+      "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_CONFIG_COMPOSITION"
     }
   ]
 }

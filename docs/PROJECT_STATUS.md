@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.782 authority non-regression review 发现 Knowledge fresh77000 再次把历史 A1 assisted F1 substrate静默当成 natural baseline：runner直接消费 fixed8 carrier、0.75×3 standing bootstrap、NGLK ON、frozen expression/output morphology 与 inherited-strategy neutralization。项目早在v0.465/v0.603已规定这些只能是A1 control/treatment，U0必须empty founder + generic de-novo topology/trace + NGLK OFF + no scaffold/bootstrap/strategy surgery。**fresh77000/v0.779 的S0=23/32、S3=0/32 ZERO数值完全保留，但external validity降为A1-assisted conditional；v0.780 sparse-geometry诊断保留，NGLK反驳U0 owner-gap的权重撤回。12/12 facts、19/19 contracts PASS，Simulation=0。** 原structural observer暂停；下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_COMPOSITION_SOURCE_FIRST`。
+v0.783 U0 composition source/config review 已确认**无需新机制即可恢复 natural horizontal Knowledge baseline**：以最少研究线附加项的 `configs/mvp_small.json` 作为ordinary semantic shell，只替换 `subject_vm` 为empty-founder-capable generic topology（NGLK OFF、legacy-flat input-address、no operations prior/readback），并打开已接受的25D epistemic ingress；`knowledge`只启用accepted 64-byte epistemic packet。`run/world/environment/entities/information/policy/social/control/...` 全部exact unchanged，ordinary channel loss/noise/delay与policy mutation0.01/0.08保留；candidate `validate_config` PASS。**18/18 facts、16/16 contracts，Simulation=0。** population/horizon/fresh identity均未选择。下一 P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_CONFIG_COMPOSITION`，只做empty-founder/birth/ABI/packet mechanical preflight。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.782 external-validity authority已恢复：fresh77000保留为A1-assisted conditional evidence，NGLK/fixed8/standing bootstrap不再拥有U0 natural authority；原assisted observer暂停，先做U0 Knowledge composition source review。
+- `[MAIN-EXP]`：v0.783 U0 Knowledge config composition已合法成立且无新mechanism gap；NGLK/operations prior/readback均OFF，ordinary world/physics/policy exact保留。下一节点做Zero-Simulation mechanical preflight，不选fresh规模。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_AUTHORITY_NONREGRESSION",
+  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_COMPOSITION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_COMPOSITION_SOURCE_FIRST"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_CONFIG_COMPOSITION"
   ],
   "experiments": [
     {
@@ -48230,17 +48230,17 @@
     {
       "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_COMPOSITION_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_U0_KNOWLEDGE_BASELINE_COMPOSITION_SOURCE_REVIEW",
+      "status": "COMPLETE_U0_CONFIG_COMPOSITION_VALID_MECHANICAL_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Separate ordinary F1 world/physical transport owners from assisted cognition substrate and define the minimum U0-compatible natural-horizontal Knowledge composition before any mechanical observer, world execution or fresh identity.",
       "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_AUTHORITY_NONREGRESSION",
-      "source_doc": "docs/迭代/v0.782_natural_horizontal_knowledge_unassisted_baseline_authority_recovery_source-first审查.md",
+      "source_doc": "docs/迭代/v0.783_natural_horizontal_knowledge_u0_composition_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.783_natural_horizontal_knowledge_u0_composition_source-first审查.md",
+        "studies/knowledge_natural_horizontal_u0_composition_review_v1/review.json",
         "docs/迭代/v0.782_natural_horizontal_knowledge_unassisted_baseline_authority_recovery_source-first审查.md",
-        "studies/knowledge_natural_horizontal_unassisted_baseline_authority_review_v1/review.json",
-        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
-        "docs/迭代/v0.551_current-observed_entity_targeted_move_social_unassisted_unified_topology_genesis机械预检.md"
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -48253,17 +48253,85 @@
         "Utility, semantics, fitness, Selection and V7 remain HOLD."
       ],
       "protocol": {
+        "review_canonical_sha256": "e5e5def923802d83701cb441e3e96c1e0c255dcfd9be05d0b278fe35636bc61b",
+        "review_file_sha256": "67aceac9b884d18f7665fada969de8c41cd7289637675f36acfb646535a2b572",
+        "review_source_sha256": "a8bacf04426de6c0376357f2d4339981673d2dce144e862dd3364e3762440f34",
+        "source_fact_passed": 18,
+        "source_fact_total": 18,
+        "review_contract_passed": 16,
+        "review_contract_total": 16,
+        "base_shell": "configs/mvp_small.json",
+        "candidate_validate_config_passed": true,
+        "ordinary_nonknowledge_sections_exact": true,
+        "U0_NGLK_enabled": false,
+        "U0_genome_organization_enabled": false,
+        "U0_epistemic_readback_enabled": false,
+        "U0_input_address_schema": "legacy-flat-v1",
+        "U0_input_presence_probability": 0.0,
+        "schema_factorized_operations_treatment_enabled": false,
+        "base_input_width": 86,
+        "epistemic_input_width": 111,
+        "trace_width": 24,
+        "packet_enabled": true,
+        "ordinary_information_physics_exact": true,
+        "ordinary_policy_exact": true,
+        "ordinary_entities_exact": true,
+        "world_scientific_scale_selected": false,
+        "fresh_identity_selected": false,
+        "simulation_runs": 0,
+        "shared_runtime_change": false,
+        "new_mechanism_admitted": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-UNASSISTED-BASELINE-AUTHORITY-NONREGRESSION",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-COMPOSITION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation source/config review passes18/18 facts and16/16 contracts. The accepted horizontal epistemic packet and immediate25D ingress compose directly with an unassisted generic SubjectVM over the least-coupled ordinary mvp_small shell. NGLK, GenomeOrganization, readback and schema-factorized operations are OFF; generic topology remains legacy-flat with ordinary de-novo morphology/trace/output/edge mutation. All non-knowledge world/environment/entities/information/policy/social/control sections remain exact and production validate_config passes. The mvp population/horizon are not selected as science budget. No mechanism gap is identified; mechanical U0 preflight is next.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_CONFIG_COMPOSITION"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_CONFIG_COMPOSITION",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_U0_KNOWLEDGE_CONFIG_COMPOSITION_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically verify the minimum U0 natural-horizontal Knowledge composition using current production config APIs, empty-founder SubjectVM/birth mechanics, exact111D epistemic ingress/24D trace, packet typing and observer read-only seams without world steps or fresh identity.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_UNASSISTED_BASELINE_COMPOSITION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.783_natural_horizontal_knowledge_u0_composition_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.783_natural_horizontal_knowledge_u0_composition_source-first审查.md",
+        "studies/knowledge_natural_horizontal_u0_composition_review_v1/review.json",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation.step/world execution; no fresh identity.",
+        "Use mvp_small only as ordinary semantic config shell; do not treat its population/horizon as selected scientific budget.",
+        "Only subject_vm and knowledge may differ from the ordinary shell; information/world/environment/entities/policy/social/control remain exact.",
+        "U0 SubjectVM must remain NGLK OFF, GenomeOrganization OFF, no fixed scaffold, no standing bootstrap/copy and no strategy surgery.",
+        "Keep input address owner legacy-flat-v1 with presence probability0; schema-factorized operations remains an explicit non-U0 treatment.",
+        "Enable only accepted epistemic packet and immediate ingress; readback and legacy knowledge routers remain OFF.",
+        "Mechanical empty-founder/birth tests may use stable identities but no outcome/source/diagnostic selector.",
+        "Controlled packet fixtures may test typing only and cannot qualify natural supply.",
+        "Do not select future population, horizon, source count, fresh family, null, parameter changes or new mechanism."
+      ],
+      "protocol": {
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
+        "world_scientific_scale_selected": false,
         "fresh_identity_selected": false,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-UNASSISTED-BASELINE-AUTHORITY-NONREGRESSION",
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-PAYLOAD-ADDRESS-OVERLAP-PANEL-ASSESSMENT"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-COMPOSITION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-UNASSISTED-BASELINE-AUTHORITY-NONREGRESSION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending U0 natural-horizontal Knowledge baseline composition source/config review.",
+      "result_summary": "Pending zero-world-step mechanical U0 Knowledge composition preflight.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
