@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL_RAW",
-    "status": "COMPLETE_RAW_INTEGRITY_ASSESSMENT_NEXT",
-    "purpose": "Close exact development raw integrity while keeping scientific aggregation separate.",
-    "next_p0": "ASSESS_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL"
+    "id": "ASSESS_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL",
+    "status": "COMPLETE_COHISTORY_ASSESSMENT_SOURCE_ATTRIBUTION_NEXT",
+    "purpose": "Assess immutable natural cohistory development raw and separate formation, actual drive, graph-internal cohistory and reproduction/transmission authority.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_RESULT_ATTRIBUTION_SOURCE_FIRST"
   },
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL_RAW",
+  "active_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL",
   "next_experiment_ids": [
-    "ASSESS_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_RESULT_ATTRIBUTION_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.810_post86d_natural_cohistory_development_raw收口.md",
+  "active_iteration_source": "docs/迭代/v0.811_post86d_natural_cohistory_development_panel正式评估.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,7 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-RAW-CLOSEOUT"
+    "DEC-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-ASSESSMENT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -167,7 +167,8 @@
     "DEC-SUBJECT-NN-POST86D-ADDRESS-CLOSEOUT-NATURAL-COHISTORY-REVIEW",
     "DEC-SUBJECT-NN-POST86D-NATURAL-COHISTORY-PANEL-PIPELINE-PREFLIGHT",
     "DEC-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-PANEL-PREREG",
-    "DEC-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-RAW-CLOSEOUT"
+    "DEC-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-RAW-CLOSEOUT",
+    "DEC-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-ASSESSMENT"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",

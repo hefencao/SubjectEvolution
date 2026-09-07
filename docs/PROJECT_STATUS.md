@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.810 raw closeout已闭合：128×256 development raw **128/128 final、partial=0**，target/manifest/receipt/seed/config/observer integrity **14/14 facts、12/12 contracts**；record-set SHA=`f0fb2564…`，尚未聚合science。下一 P0：`ASSESS_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL`，只读immutable raw第一次汇总formation→drive→trace→reproduction/transmission。
+v0.811 cohistory assessment已闭合：5725 births、55 mutated births/42 worlds、18 direct formations/18 worlds；18/18 activated，**5/18 actual drive+trace**。11个graph-internal relation/ObjectiveItem-addressed motifs为0 drive；15/18 formed newborn共203次REPRODUCE intent但0 accepted parent，而overall有1294 accepted-parent newborns。mutation draw由stable identity keyed，18 formations仅5个unique mutation keys。**16/16 facts、20/20 contracts。** 下一 P0：`REVIEW_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_RESULT_ATTRIBUTION_SOURCE_FIRST`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.810 exact128×256 development raw已integrity-close且未assessment；下一步独立只读 funnel assessment。
+- `[MAIN-EXP]`：v0.811 natural cohistory：basic direct formation positive、actual drive context-dependent；graph-internal drive与formed accepted-parent供给为当前未归因断点。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

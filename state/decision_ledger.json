@@ -8897,6 +8897,18 @@
         "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-PANEL-PREREG"
       ],
       "next_p0": "ASSESS_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-ASSESSMENT",
+      "experiment_id": "ASSESS_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL",
+      "status": "SOURCE_FIRST_ATTRIBUTION_BEFORE_SELECTION_OR_MECHANISM",
+      "source_doc": "docs/迭代/v0.811_post86d_natural_cohistory_development_panel正式评估.md",
+      "decision": "Treat natural basic direct formation as positive and actual drive as context-dependent for observed repeated genotype patterns. Do not treat graph-internal drive zero as owner failure, formed accepted-parent zero as negative selection, or transmission zero as inheritance failure. Perform source-first attribution before choosing another experiment.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-ASSESSMENT",
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-RAW-CLOSEOUT"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_RESULT_ATTRIBUTION_SOURCE_FIRST"
     }
   ]
 }

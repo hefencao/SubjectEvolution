@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL_RAW",
+  "active_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL",
   "next_experiment_ids": [
-    "ASSESS_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_RESULT_ATTRIBUTION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -50078,16 +50078,16 @@
     {
       "id": "ASSESS_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL",
       "type": "ASSESSMENT",
-      "status": "PENDING_DEVELOPMENT_COHISTORY_ASSESSMENT",
+      "status": "COMPLETE_BASIC_FORMATION_POSITIVE_CONTEXT_DRIVE_POSITIVE_GRAPH_INTERNAL_DRIVE_ZERO_FORMED_PARENT_ZERO_ATTRIBUTION_NEXT",
       "evidence_class": "DEVELOPMENT_ASSESSMENT",
       "new_mechanism": false,
       "purpose": "Independently aggregate the immutable 128×256 development raw and locate the natural formation→actual-drive→trace→retention/transmission funnel break.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL_RAW",
-      "source_doc": "docs/迭代/v0.810_post86d_natural_cohistory_development_raw收口.md",
+      "source_doc": "docs/迭代/v0.811_post86d_natural_cohistory_development_panel正式评估.md",
       "context_docs": [
-        "docs/迭代/v0.810_post86d_natural_cohistory_development_raw收口.md",
-        "studies/cognition_subject_vm_post86d_natural_cohistory_development_raw_closeout_v1/closeout.json",
-        "docs/迭代/v0.809_post86d_natural_cohistory_development_panel预注册.md"
+        "docs/迭代/v0.811_post86d_natural_cohistory_development_panel正式评估.md",
+        "studies/cognition_subject_vm_post86d_natural_cohistory_development_assessment_v1/assessment.json",
+        "docs/迭代/v0.810_post86d_natural_cohistory_development_raw收口.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -50098,8 +50098,23 @@
         "No Selection treatment, Knowledge utility, fresh or mechanism admission in assessment."
       ],
       "protocol": {
+        "assessment_canonical_sha256": "c67a131571f588c0447a7f9df357193c0c2220d8b60f438241b7fa215984c8b8",
+        "accepted_births": 5725,
+        "unique_birth_mutation_identity_keys": 1786,
+        "mutated_births": 55,
+        "mutated_world_support": 42,
+        "formation_births": 18,
+        "formation_world_support": 18,
+        "formed_unique_mutation_identity_keys": 5,
+        "formed_activated": 18,
+        "formed_driven": 5,
+        "formed_nonzero_trace": 5,
+        "formed_reproduce_attempt_births": 15,
+        "formed_reproduce_attempts_total": 203,
+        "formed_accepted_parent_births": 0,
+        "overall_accepted_parent_birth_count": 1294,
+        "transmission_events": 0,
         "simulation_runs": 0,
-        "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "development_seeds": [
@@ -50234,10 +50249,48 @@
       ],
       "evidence_ids": [
         "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-RAW-CLOSEOUT",
-        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-PANEL-PREREG"
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending independent immutable-raw assessment.",
+      "result_summary": "Immutable128×256 development assessment:5725 births;55 topology-mutated births in42 worlds;18 direct formations in18 worlds;18/18 activated;5/18 actual drive+trace. Eleven graph-internal relation/ObjectiveItem-addressed formed motifs had zero drive despite controlled owner reachability. Fifteen formed newborns made203 REPRODUCE attempts but0 became accepted parents while overall accepted-parent supply was positive in all128 worlds. Stable-identity-keyed mutation means18 formed births represent only5 unique mutation keys. Source-first attribution is required before selection/mechanism claims.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_RESULT_ATTRIBUTION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_RESULT_ATTRIBUTION_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_COHISTORY_RESULT_ATTRIBUTION_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Attribute graph-internal drive zero and formed accepted-parent zero while respecting stable-identity mutation correlation, then select the lowest-debt next measurement.",
+      "parent_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL",
+      "source_doc": "docs/迭代/v0.811_post86d_natural_cohistory_development_panel正式评估.md",
+      "context_docs": [
+        "docs/迭代/v0.811_post86d_natural_cohistory_development_panel正式评估.md",
+        "studies/cognition_subject_vm_post86d_natural_cohistory_development_assessment_v1/assessment.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation/source-first review first.",
+        "Treat world contexts as independent but mutation genotype draws as stable-identity correlated.",
+        "Do not call graph-internal drive zero an owner gap.",
+        "Do not call formed accepted-parent zero negative selection without failure-reason/capacity authority.",
+        "Do not call transmission zero inheritance failure because formed accepted-parent supply is zero.",
+        "No NGLK/GenomeOrganization/factorized prior/rate change/fresh/Selection/Knowledge utility/new mechanism."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-ASSESSMENT",
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-RAW-CLOSEOUT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending source-first attribution and route selection.",
       "next_experiment_ids": []
     }
   ]

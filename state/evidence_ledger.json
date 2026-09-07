@@ -28154,6 +28154,42 @@
         "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-PANEL-PREREG"
       ],
       "claim_boundary": "Execution/integrity evidence only. It confirms exact frozen development raw completion and schema integrity but intentionally contains no scientific distribution or capability interpretation."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-ASSESSMENT",
+      "experiment_id": "ASSESS_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL",
+      "evidence_class": "DEVELOPMENT_ASSESSMENT",
+      "status": "BASIC_FORMATION_POSITIVE_CONTEXT_DRIVE_POSITIVE_GRAPH_INTERNAL_DRIVE_ZERO_FORMED_PARENT_ZERO",
+      "source_doc": "docs/迭代/v0.811_post86d_natural_cohistory_development_panel正式评估.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "assessment_canonical_sha256": "c67a131571f588c0447a7f9df357193c0c2220d8b60f438241b7fa215984c8b8",
+        "accepted_births": 5725,
+        "mutated_births": 55,
+        "mutated_world_support": 42,
+        "formation_births": 18,
+        "formation_world_support": 18,
+        "formed_unique_mutation_identity_keys": 5,
+        "formed_driven": 5,
+        "graph_internal_formed": 11,
+        "graph_internal_driven": 0,
+        "formed_reproduce_attempt_births": 15,
+        "formed_reproduce_attempts_total": 203,
+        "formed_accepted_parent_births": 0,
+        "overall_accepted_parent_birth_count": 1294,
+        "transmission_events": 0,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_RESULT_ATTRIBUTION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.811_post86d_natural_cohistory_development_panel正式评估.md",
+        "studies/cognition_subject_vm_post86d_natural_cohistory_development_assessment_v1/assessment.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-RAW-CLOSEOUT"
+      ],
+      "claim_boundary": "Development assessment only. Supports basic direct formation and context-dependent actual drive for observed repeated mutation patterns. Does not qualify general genotype prevalence, negative selection, inheritance failure, Knowledge utility or a new mechanism."
     }
   ]
 }

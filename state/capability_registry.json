@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "KNOWLEDGE_HOLD_POST86D_COHISTORY_ASSESSMENT_NEXT",
+      "status": "KNOWLEDGE_HOLD_POST86D_COHISTORY_RESULT_ATTRIBUTION_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "The exact 128×256 development cohistory raw is complete and integrity-closed without scientific aggregation. Independent assessment is next; Knowledge utility remains HOLD.",
+      "claim": "Development cohistory shows natural basic direct formation and context-dependent actual drive, but graph-internal relation/ObjectiveItem drive is absent in11 observed formed cases and formed accepted-parent supply is0 despite203 attempts. Mutation draws are stable-identity correlated across worlds. Source-first attribution is required before selection or mechanism claims; Knowledge utility remains HOLD.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1688,7 +1688,8 @@
         "docs/迭代/v0.807_post86d_address_closeout_natural_cohistory_information_value_source-first审查.md",
         "docs/迭代/v0.808_post86d_natural_cohistory_panel_pipeline机械预检.md",
         "docs/迭代/v0.809_post86d_natural_cohistory_development_panel预注册.md",
-        "docs/迭代/v0.810_post86d_natural_cohistory_development_raw收口.md"
+        "docs/迭代/v0.810_post86d_natural_cohistory_development_raw收口.md",
+        "docs/迭代/v0.811_post86d_natural_cohistory_development_panel正式评估.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1865,7 +1866,8 @@
         "EVID-SUBJECT-NN-POST86D-ADDRESS-CLOSEOUT-NATURAL-COHISTORY-REVIEW",
         "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-PANEL-PIPELINE-PREFLIGHT",
         "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-PANEL-PREREG",
-        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-RAW-CLOSEOUT"
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-RAW-CLOSEOUT",
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-ASSESSMENT"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
