@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_TIMING_REVIEW_NEXT",
+      "status": "COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_SOURCE_BINDING_PREFLIGHT_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_SMOKE_RESULT_SOURCE_FIRST"
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_MULTI_HIT_U0_SOURCE_BINDING"
       ],
-      "note": "v0.830 fixed smoke retained first two natural newborns without screening; both were empty-graph at task entry and correctly typed source-absent/D0R through full runner plumbing. Prior v0.814 shows higher-order U0 paths arise after repeated lineage topology-owner hits. Next review prospective natural accumulation timing rather than rerunning for positive first births."
+      "note": "v0.831 separates first-birth structural underexposure from E/F Learning. It selects the pre-D v0.814 topology_owner_hits>=2 generic U0 stratum (136/1024, all retained, no task/candidate/outcome screening) and next mechanically binds those exact structures to current resource-v11 D physics with fresh-zero dynamic/learned state. Operation-ABI redesign remains unjustified until an exposed source reaches task information but fails at operation emission."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_SOURCE_HEALTH_END_TO_END_SMOKE_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_MULTI_HIT_U0_SOURCE_BINDING"
   ],
-  "note": "v0.830 closes the end-to-end plumbing smoke with a valid source-absent result. Remaining issue is prospective U0 donor timing/opportunity, not readout mechanics or a need for narrow graph assistance."
+  "note": "v0.831 selects frozen v0.814 >=2-hit generic U0 source exposure as a conditional D stratum after v0.830 first-birth empty-graph smoke. All 136 eligible lineages remain; no E/F task/result screen. Next is exact source binding only; fresh panel/H/support remain unfrozen."
 }

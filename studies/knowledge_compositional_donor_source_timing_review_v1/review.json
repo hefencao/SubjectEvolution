@@ -1,0 +1,79 @@
+{
+  "schema": "se-knowledge-compositional-donor-source-timing-review-v1",
+  "status": "SELECT_FROZEN_GENERIC_MULTI_HIT_U0_EXPOSURE_STRATUM_SOURCE_BINDING_NEXT",
+  "source_facts": {
+    "v0830_fixed_first_two_births_empty_graph": true,
+    "v0830_no_candidate_or_learning_write": true,
+    "v0830_no_positive_replacement": true,
+    "v0814_fixed_1024x64": true,
+    "v0814_U0_unassisted": true,
+    "v0814_all_births_unconditional": true,
+    "v0814_owner_hits_641": true,
+    "v0814_lineages_ge1_hits_476": true,
+    "v0814_lineages_ge2_hits_136": true,
+    "v0814_lineages_ge3_hits_23": true,
+    "v0814_all_cross_node_first_form_on_second_hit": true,
+    "v0814_multi_hit_gate_predates_D_design": true,
+    "multi_hit_gate_is_task_semantics_free": true,
+    "v0816_all1024_functional_without_positive_prefilter": true,
+    "v0816_cross_node_edge_mediation_8_of_8": true,
+    "v0816_restores_same_v0814_owner_hit_authority": true,
+    "fresh_D_family_unselected": true,
+    "formal_H_unselected": true,
+    "formal_support_floor_unselected": true
+  },
+  "source_fact_passed": 19,
+  "source_fact_total": 19,
+  "route_review": {
+    "FIRST_NEWBORN_ALL_DONOR_FORMAL": {
+      "decision": "REJECT_AS_NEXT",
+      "reason": "v0.830 shows the fixed first two newborns can enter the task before any topology-owner hit and therefore with empty graphs. Repeating more seeds would primarily estimate first-birth mutation supply, not isolate E/F Learning."
+    },
+    "RERUN_FIRST_NEWBORN_UNTIL_GRAPH_POSITIVE": {
+      "decision": "REJECT",
+      "reason": "This is explicit outcome/source replacement and violates the all-donor contract."
+    },
+    "ASSISTED_FIXED_OR_RANDOM_GRAPH_DONORS": {
+      "decision": "REJECT",
+      "reason": "Would replace the U0 capability under test with a scaffold/randomized graph, reproducing the v0.304 assistance boundary."
+    },
+    "UNCONDITIONAL_ALL1024_64GEN_D_TASK": {
+      "decision": "DEFER_AS_PRIMARY",
+      "reason": "Scientifically clean but 689/1024 frozen endpoints are still empty and the Learning estimand would remain dominated by generic structural exposure. Preserve this denominator as source-prevalence authority rather than paying the full D task on every endpoint now."
+    },
+    "FROZEN_GENERIC_MULTI_HIT_U0_EXPOSURE_STRATUM": {
+      "decision": "SELECT",
+      "reason": "Use the already-frozen, pre-D, role-neutral condition topology_owner_hits>=2 from the v0.814 64-generation U0 lineage grid. All 136 qualifying lineages remain in the stratum; no Action/target/argument/candidate/Learning result enters eligibility. The claim is explicitly conditional on generic multi-hit structural exposure, not natural prevalence."
+    }
+  },
+  "selected_route": "FROZEN_GENERIC_MULTI_HIT_U0_EXPOSURE_STRATUM",
+  "selected_contract": {
+    "source_authority": "v0.814 exact 1024x64 U0 lineage grid",
+    "eligibility": "topology_owner_hits >= 2 only",
+    "eligible_lineages": 136,
+    "all_eligible_lineages_retained": true,
+    "no_candidate_action_target_argument_or_D_outcome_screen": true,
+    "structure_origin": "production inheritance + topology-owner p=.01 only",
+    "ordinary86D": true,
+    "legacy_flat": true,
+    "NGLK": false,
+    "GenomeOrganization": false,
+    "factorized_prior": false,
+    "task_entry_dynamic_and_learned_state": "fresh-zero",
+    "claim_scope": "D capability conditional on generic multi-hit U0 structural exposure",
+    "does_not_claim_first_birth_or_natural_prevalence": true,
+    "next_preflight": "bind exact frozen eligible endpoints into current resource-v11 D Simulation while preserving structural bytes and resetting dynamic/learned state; verify no task-result filtering before panel design",
+    "formal_panel_size_not_selected": true,
+    "fresh_family_not_selected": true,
+    "H_not_selected": true,
+    "support_floor_not_selected": true
+  },
+  "fresh_scientific_runs": 0,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "formal_target_frozen": false,
+  "claim_boundary": "Zero-Simulation donor-timing source review. Selects a pre-existing generic multi-hit U0 exposure stratum for conditional D capability qualification because first-birth donors can be structurally unexposed. It does not screen on E/F candidate/task outcomes, qualify Learning/transfer/composition, estimate natural prevalence, choose formal panel/H/support, or admit a mechanism.",
+  "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_MULTI_HIT_U0_SOURCE_BINDING",
+  "canonical_sha256": "975617bc2d5ff2be61d1533dae33d7d96bff0a2a5703cb66309e7e21d0f26f6a"
+}
