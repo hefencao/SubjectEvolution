@@ -8777,6 +8777,18 @@
         "EVID-SUBJECT-NN-POST86D-LOW-RATE-GRID-RESULT-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_MOTIF_ADDRESS_EXPOSURE_OBSERVER"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-DIRECT-MOTIF-ADDRESS-EXPOSURE-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_MOTIF_ADDRESS_EXPOSURE_OBSERVER",
+      "status": "ACCEPT_PARTIAL_ADDRESS_EXPOSURE_REVIEW_GRAPH_CONDITIONAL_OWNERS_NEXT",
+      "source_doc": "docs/迭代/v0.801_post86d_direct_motif_address_exposure_observer机械预检.md",
+      "decision": "Accept base16 support result8/8 with checkpoint parity, but do not fabricate a full86D exposure matrix in a no-graph world. Keep38 entity/relation/objective working-set addresses unidentified and perform source-first producer/bootstrap review before any controlled treatment or ecology.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-DIRECT-MOTIF-ADDRESS-EXPOSURE-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-GRID-RESULT-REVIEW"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_CONDITIONAL_ADDRESS_EXPOSURE_IDENTIFIABILITY_SOURCE_FIRST"
     }
   ]
 }

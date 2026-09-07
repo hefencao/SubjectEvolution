@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.800 result review 已闭合：46个direct motifs已资格化basic low-rate structural supply；edge-mediated=0在仅11条multi-hit lineages、max2 nodes的窗口下保持 **UNDEREXPOSED_NOT_NEGATIVE**，禁止结果后扩grid。当前更上游的是flat address是否在ordinary86D contexts中有nonzero exposure。**10/10 facts、15/15 contracts、Simulation=0。** 下一 P0：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_MOTIF_ADDRESS_EXPOSURE_OBSERVER`，exact replay grid addresses + fixed nonfresh world input support，只做compatibility，不植入structure、不声称actual drive。
+v0.801 address-exposure preflight 已闭合：exact replay保持46个direct motifs；其中graph-independent base16有8个，在固定7970001×256 ordinary world的 **13,679 active-row contexts** 中 **8/8均有nonzero support**，checkpoint exact parity。其余38个属于entity/relation/objective working-set；production no-graph时早于full input build返回，因此必须记为 **UNIDENTIFIED，不是ZERO**。**13/13 facts、17/17 contracts。** 下一 P0：`REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_CONDITIONAL_ADDRESS_EXPOSURE_IDENTIFIABILITY_SOURCE_FIRST`，先拆working-set producer/bootstrap owner，不synthetic refresh、不加机制。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.800 basic direct supply positive；edge-mediated zero underexposed。下一步先测frozen direct motif flat address与ordinary86D nonzero input support兼容性，不扩grid、不进ecology。
+- `[MAIN-EXP]`：v0.801 base16 address support **8/8 positive**；38/46 working-set addresses在no-graph source中不可识别。下一步source-first拆graph-conditional producer/bootstrap，不把unknown写成zero。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。

@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID_RESULT_SOURCE_FIRST",
-    "status": "COMPLETE_DIRECT_MOTIF_ADDRESS_EXPOSURE_SELECTED_EDGE_ZERO_UNDEREXPOSED",
-    "purpose": "Interpret low-rate neutral structural supply and select the next identifiable formation→drive boundary without result-driven scale rescue.",
-    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_MOTIF_ADDRESS_EXPOSURE_OBSERVER"
+    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_MOTIF_ADDRESS_EXPOSURE_OBSERVER",
+    "status": "COMPLETE_BASE16_SUPPORTED_GRAPH_CONDITIONAL_UNIDENTIFIED_REVIEW_NEXT",
+    "purpose": "Qualify direct-motif flat-address support without structural injection and preserve graph-conditional working-set inputs as unknown when no graph builds them.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_CONDITIONAL_ADDRESS_EXPOSURE_IDENTIFIABILITY_SOURCE_FIRST"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_MOTIF_ADDRESS_EXPOSURE_OBSERVER",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_MOTIF_ADDRESS_EXPOSURE_OBSERVER"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_CONDITIONAL_ADDRESS_EXPOSURE_IDENTIFIABILITY_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.800_post86d_low_rate_grid_result_direct_motif_drive_boundary_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.801_post86d_direct_motif_address_exposure_observer机械预检.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -109,8 +109,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-NN-POST86D-LOW-RATE-NEUTRAL-BIRTH-SUPPLY-GRID-PREFLIGHT",
-    "DEC-SUBJECT-NN-POST86D-LOW-RATE-GRID-RESULT-REVIEW"
+    "DEC-SUBJECT-NN-POST86D-DIRECT-MOTIF-ADDRESS-EXPOSURE-OBSERVER-PREFLIGHT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -158,7 +157,8 @@
     "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-UNASSISTED-BASELINE-AUTHORITY-NONREGRESSION",
     "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-COMPOSITION-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-CONFIG-COMPOSITION-PREFLIGHT",
-    "DEC-SUBJECT-NN-POST86D-COMPOSITIONAL-DRIVE-EVOLVABILITY-BOUNDARY-REVIEW"
+    "DEC-SUBJECT-NN-POST86D-COMPOSITIONAL-DRIVE-EVOLVABILITY-BOUNDARY-REVIEW",
+    "DEC-SUBJECT-NN-POST86D-DIRECT-MOTIF-ADDRESS-EXPOSURE-OBSERVER-PREFLIGHT"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -618,9 +618,9 @@
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID_RESULT_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.800_post86d_low_rate_grid_result_direct_motif_drive_boundary_source-first审查.md",
-      "studies/cognition_subject_vm_post86d_low_rate_grid_result_review_v1/review.json",
-      "docs/迭代/v0.799_post86d_low_rate_neutral_birth_supply_grid机械预检.md"
+      "docs/迭代/v0.801_post86d_direct_motif_address_exposure_observer机械预检.md",
+      "studies/cognition_subject_vm_post86d_direct_motif_address_exposure_observer_preflight_v1/preflight.json",
+      "docs/迭代/v0.800_post86d_low_rate_grid_result_direct_motif_drive_boundary_source-first审查.md"
     ],
     "paused_nodes": [
       {

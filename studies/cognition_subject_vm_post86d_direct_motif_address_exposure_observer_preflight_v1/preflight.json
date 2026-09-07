@@ -1,0 +1,477 @@
+{
+  "V7_authorized": false,
+  "base_motif_supported_count": 8,
+  "baseline": {
+    "alive": 64,
+    "births": 42,
+    "config_sha256": "dca22f55206c75623ddccbc8b79e19795221edac12fb201c1f46b75a74c0c887",
+    "deaths": 2,
+    "observer": null,
+    "state_sha256": "e058ff1a4671db15fecce05e1b531aba546ddb4ad2cdb426af1c55d9b0f8790c",
+    "tick": 256
+  },
+  "canonical_sha256": "31231da8cec8f68ac80e89781786a5cf4a9ff58439542d7d49ab9299b9167685",
+  "classification": "POST86D_DIRECT_MOTIF_ADDRESS_EXPOSURE_PARTIALLY_IDENTIFIABLE_BASE16_8_OF_8_SUPPORTED_GRAPH_CONDITIONAL_38_OF_46_UNIDENTIFIED_REVIEW_NEXT",
+  "fresh_scientific_runs": 0,
+  "graph_conditional_unidentified_count": 38,
+  "grid_replay": {
+    "category_counts": {
+      "base-objective-world": 8,
+      "entity-working-set": 19,
+      "objective-item-working-set": 10,
+      "relation-working-set": 9
+    },
+    "final_structure_sha256": "b40e83842543bbd8bfc8d6f836061b88a2855b4dc41c083b5c0f955512d2fcc1",
+    "motif_count": 46,
+    "motifs": [
+      {
+        "category": "base-objective-world",
+        "input_name": "signal-1",
+        "input_port": 9,
+        "lineage": 12,
+        "node_index": 13,
+        "trace_port": 8
+      },
+      {
+        "category": "relation-working-set",
+        "input_name": "relation-reference-0-source-slot-1",
+        "input_port": 49,
+        "lineage": 18,
+        "node_index": 2,
+        "trace_port": 19
+      },
+      {
+        "category": "entity-working-set",
+        "input_name": "entity-reference-0-retained-reference",
+        "input_port": 20,
+        "lineage": 63,
+        "node_index": 5,
+        "trace_port": 13
+      },
+      {
+        "category": "objective-item-working-set",
+        "input_name": "objective-item-3-item-present",
+        "input_port": 79,
+        "lineage": 115,
+        "node_index": 7,
+        "trace_port": 22
+      },
+      {
+        "category": "relation-working-set",
+        "input_name": "relation-reference-0-source-slot-0",
+        "input_port": 48,
+        "lineage": 139,
+        "node_index": 10,
+        "trace_port": 5
+      },
+      {
+        "category": "entity-working-set",
+        "input_name": "entity-reference-4-staleness-fraction",
+        "input_port": 45,
+        "lineage": 150,
+        "node_index": 7,
+        "trace_port": 16
+      },
+      {
+        "category": "entity-working-set",
+        "input_name": "entity-reference-1-staleness-fraction",
+        "input_port": 27,
+        "lineage": 244,
+        "node_index": 5,
+        "trace_port": 15
+      },
+      {
+        "category": "relation-working-set",
+        "input_name": "relation-reference-0-present",
+        "input_port": 46,
+        "lineage": 284,
+        "node_index": 1,
+        "trace_port": 19
+      },
+      {
+        "category": "entity-working-set",
+        "input_name": "entity-reference-4-retained-reference",
+        "input_port": 44,
+        "lineage": 285,
+        "node_index": 10,
+        "trace_port": 17
+      },
+      {
+        "category": "entity-working-set",
+        "input_name": "entity-reference-0-staleness-fraction",
+        "input_port": 21,
+        "lineage": 297,
+        "node_index": 12,
+        "trace_port": 10
+      },
+      {
+        "category": "entity-working-set",
+        "input_name": "entity-reference-1-energy-ratio",
+        "input_port": 25,
+        "lineage": 313,
+        "node_index": 9,
+        "trace_port": 9
+      },
+      {
+        "category": "objective-item-working-set",
+        "input_name": "objective-item-3-world-feedback-age-fraction",
+        "input_port": 85,
+        "lineage": 322,
+        "node_index": 13,
+        "trace_port": 23
+      },
+      {
+        "category": "entity-working-set",
+        "input_name": "entity-reference-0-present",
+        "input_port": 16,
+        "lineage": 330,
+        "node_index": 12,
+        "trace_port": 23
+      },
+      {
+        "category": "entity-working-set",
+        "input_name": "entity-reference-3-present",
+        "input_port": 34,
+        "lineage": 352,
+        "node_index": 2,
+        "trace_port": 20
+      },
+      {
+        "category": "objective-item-working-set",
+        "input_name": "objective-item-2-item-residual",
+        "input_port": 74,
+        "lineage": 369,
+        "node_index": 10,
+        "trace_port": 21
+      },
+      {
+        "category": "entity-working-set",
+        "input_name": "entity-reference-4-objective-fact-present",
+        "input_port": 42,
+        "lineage": 381,
+        "node_index": 9,
+        "trace_port": 16
+      },
+      {
+        "category": "relation-working-set",
+        "input_name": "relation-reference-0-target-slot-2",
+        "input_port": 55,
+        "lineage": 409,
+        "node_index": 13,
+        "trace_port": 21
+      },
+      {
+        "category": "entity-working-set",
+        "input_name": "entity-reference-2-observed-current",
+        "input_port": 29,
+        "lineage": 471,
+        "node_index": 1,
+        "trace_port": 3
+      },
+      {
+        "category": "base-objective-world",
+        "input_name": "signal-1",
+        "input_port": 9,
+        "lineage": 497,
+        "node_index": 6,
+        "trace_port": 17
+      },
+      {
+        "category": "objective-item-working-set",
+        "input_name": "objective-item-1-world-feedback-success",
+        "input_port": 70,
+        "lineage": 500,
+        "node_index": 1,
+        "trace_port": 23
+      },
+      {
+        "category": "base-objective-world",
+        "input_name": "retained-policy-state-2",
+        "input_port": 14,
+        "lineage": 542,
+        "node_index": 5,
+        "trace_port": 4
+      },
+      {
+        "category": "entity-working-set",
+        "input_name": "entity-reference-1-observed-current",
+        "input_port": 23,
+        "lineage": 578,
+        "node_index": 2,
+        "trace_port": 14
+      },
+      {
+        "category": "relation-working-set",
+        "input_name": "relation-reference-0-source-slot-2",
+        "input_port": 50,
+        "lineage": 597,
+        "node_index": 0,
+        "trace_port": 0
+      },
+      {
+        "category": "entity-working-set",
+        "input_name": "entity-reference-1-retained-reference",
+        "input_port": 26,
+        "lineage": 614,
+        "node_index": 9,
+        "trace_port": 15
+      },
+      {
+        "category": "objective-item-working-set",
+        "input_name": "objective-item-0-item-age-fraction",
+        "input_port": 61,
+        "lineage": 615,
+        "node_index": 1,
+        "trace_port": 10
+      },
+      {
+        "category": "entity-working-set",
+        "input_name": "entity-reference-1-retained-reference",
+        "input_port": 26,
+        "lineage": 662,
+        "node_index": 12,
+        "trace_port": 4
+      },
+      {
+        "category": "base-objective-world",
+        "input_name": "signal-1",
+        "input_port": 9,
+        "lineage": 672,
+        "node_index": 11,
+        "trace_port": 2
+      },
+      {
+        "category": "entity-working-set",
+        "input_name": "entity-reference-0-objective-fact-present",
+        "input_port": 18,
+        "lineage": 686,
+        "node_index": 15,
+        "trace_port": 6
+      },
+      {
+        "category": "base-objective-world",
+        "input_name": "uncertainty-mean",
+        "input_port": 11,
+        "lineage": 713,
+        "node_index": 13,
+        "trace_port": 9
+      },
+      {
+        "category": "objective-item-working-set",
+        "input_name": "objective-item-2-world-feedback-present",
+        "input_port": 76,
+        "lineage": 721,
+        "node_index": 12,
+        "trace_port": 10
+      },
+      {
+        "category": "objective-item-working-set",
+        "input_name": "objective-item-3-item-residual",
+        "input_port": 81,
+        "lineage": 785,
+        "node_index": 5,
+        "trace_port": 16
+      },
+      {
+        "category": "relation-working-set",
+        "input_name": "relation-reference-0-target-slot-4",
+        "input_port": 57,
+        "lineage": 806,
+        "node_index": 0,
+        "trace_port": 22
+      },
+      {
+        "category": "relation-working-set",
+        "input_name": "relation-reference-0-target-slot-3",
+        "input_port": 56,
+        "lineage": 812,
+        "node_index": 6,
+        "trace_port": 18
+      },
+      {
+        "category": "entity-working-set",
+        "input_name": "entity-reference-1-staleness-fraction",
+        "input_port": 27,
+        "lineage": 861,
+        "node_index": 11,
+        "trace_port": 19
+      },
+      {
+        "category": "entity-working-set",
+        "input_name": "entity-reference-2-present",
+        "input_port": 28,
+        "lineage": 872,
+        "node_index": 6,
+        "trace_port": 2
+      },
+      {
+        "category": "base-objective-world",
+        "input_name": "signal-2",
+        "input_port": 10,
+        "lineage": 873,
+        "node_index": 6,
+        "trace_port": 11
+      },
+      {
+        "category": "objective-item-working-set",
+        "input_name": "objective-item-3-item-feasible",
+        "input_port": 80,
+        "lineage": 889,
+        "node_index": 10,
+        "trace_port": 6
+      },
+      {
+        "category": "entity-working-set",
+        "input_name": "entity-reference-0-staleness-fraction",
+        "input_port": 21,
+        "lineage": 892,
+        "node_index": 6,
+        "trace_port": 18
+      },
+      {
+        "category": "objective-item-working-set",
+        "input_name": "objective-item-0-item-age-fraction",
+        "input_port": 61,
+        "lineage": 917,
+        "node_index": 11,
+        "trace_port": 14
+      },
+      {
+        "category": "relation-working-set",
+        "input_name": "relation-reference-0-target-slot-1",
+        "input_port": 54,
+        "lineage": 921,
+        "node_index": 7,
+        "trace_port": 18
+      },
+      {
+        "category": "base-objective-world",
+        "input_name": "body-energy-ratio",
+        "input_port": 1,
+        "lineage": 926,
+        "node_index": 8,
+        "trace_port": 3
+      },
+      {
+        "category": "entity-working-set",
+        "input_name": "entity-reference-1-present",
+        "input_port": 22,
+        "lineage": 948,
+        "node_index": 13,
+        "trace_port": 6
+      },
+      {
+        "category": "objective-item-working-set",
+        "input_name": "objective-item-2-item-residual",
+        "input_port": 74,
+        "lineage": 965,
+        "node_index": 5,
+        "trace_port": 22
+      },
+      {
+        "category": "base-objective-world",
+        "input_name": "signal-2",
+        "input_port": 10,
+        "lineage": 967,
+        "node_index": 9,
+        "trace_port": 20
+      },
+      {
+        "category": "entity-working-set",
+        "input_name": "entity-reference-3-staleness-fraction",
+        "input_port": 39,
+        "lineage": 988,
+        "node_index": 12,
+        "trace_port": 7
+      },
+      {
+        "category": "relation-working-set",
+        "input_name": "relation-reference-0-source-slot-4",
+        "input_port": 52,
+        "lineage": 991,
+        "node_index": 15,
+        "trace_port": 1
+      }
+    ]
+  },
+  "new_mechanism_admitted": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_CONDITIONAL_ADDRESS_EXPOSURE_IDENTIFIABILITY_SOURCE_FIRST",
+  "observed": {
+    "alive": 64,
+    "births": 42,
+    "config_sha256": "dca22f55206c75623ddccbc8b79e19795221edac12fb201c1f46b75a74c0c887",
+    "deaths": 2,
+    "observer": {
+      "calls": 256,
+      "nonzero_counts": [
+        13679,
+        13679,
+        13679,
+        13679,
+        13679,
+        13679,
+        13679,
+        13679,
+        4606,
+        3067,
+        1552,
+        13679,
+        13613,
+        12839,
+        13333,
+        13613
+      ],
+      "ports_nonzero_at_least_once": 16,
+      "row_contexts": 13679
+    },
+    "state_sha256": "e058ff1a4671db15fecce05e1b531aba546ddb4ad2cdb426af1c55d9b0f8790c",
+    "tick": 256
+  },
+  "preflight_contract_passed": 17,
+  "preflight_contract_total": 17,
+  "preflight_contracts": {
+    "address_support_not_actual_drive": true,
+    "base16_support_only_is_identified": true,
+    "graph_conditional_38_not_claimed_supported": true,
+    "graph_conditional_38_not_filled_with_synthetic_zero": true,
+    "graph_conditional_identifiability_review_required": true,
+    "knowledge_utility_hold": true,
+    "no_factorized_prior": true,
+    "no_fresh": true,
+    "no_genome_organization": true,
+    "no_horizon_extension": true,
+    "no_natural_cohistory_claim": true,
+    "no_nglk": true,
+    "no_seed_replacement": true,
+    "no_shared_runtime_change": true,
+    "no_structural_injection": true,
+    "selection_hold": true,
+    "zero_base_support_would_have_been_valid": true
+  },
+  "schema": "se-cognition-subject-vm-post86d-direct-motif-address-exposure-observer-preflight-v1",
+  "selection_qualification": false,
+  "shared_runtime_change": false,
+  "simulation_runs": 2,
+  "simulation_step_calls": 512,
+  "source_fact_passed": 13,
+  "source_fact_total": 13,
+  "source_facts": {
+    "base16_all_ports_seen_nonzero": true,
+    "base16_motif_count_8": true,
+    "base_motifs_supported_8_of_8": true,
+    "baseline_state_exact_v0797": true,
+    "category_counts_exact": true,
+    "checkpoint_exact_parity": true,
+    "fixed_world_horizon_256": true,
+    "fixed_world_seed_7970001": true,
+    "full_working_set_refresh_is_graph_conditional": true,
+    "graph_conditional_motif_count_38": true,
+    "grid_direct_motif_count_46": true,
+    "grid_replay_final_sha_exact": true,
+    "no_graph_precedes_full_input_build": true
+  },
+  "source_identifiability_audit": {
+    "no_graph_returns_before_input_builder": true,
+    "working_set_refresh_precedes_full_input_builder": true
+  }
+}

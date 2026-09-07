@@ -27854,6 +27854,38 @@
         "EVID-SUBJECT-NN-POST86D-LOW-RATE-NEUTRAL-BIRTH-SUPPLY-GRID-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation result interpretation only. It prioritizes address exposure over edge scaling; it does not establish natural cohistory, actual drive, ecology, Selection, Knowledge utility or a missing mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-DIRECT-MOTIF-ADDRESS-EXPOSURE-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_MOTIF_ADDRESS_EXPOSURE_OBSERVER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "BASE16_SUPPORTED_GRAPH_CONDITIONAL_INPUTS_UNIDENTIFIED",
+      "source_doc": "docs/迭代/v0.801_post86d_direct_motif_address_exposure_observer机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 512,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "31231da8cec8f68ac80e89781786a5cf4a9ff58439542d7d49ab9299b9167685",
+        "checkpoint_exact_parity": true,
+        "grid_direct_motifs": 46,
+        "base16_motifs": 8,
+        "base16_supported": 8,
+        "graph_conditional_motifs": 38,
+        "entity_working_set_motifs": 19,
+        "relation_working_set_motifs": 9,
+        "objective_item_working_set_motifs": 10,
+        "active_row_contexts": 13679,
+        "full86d_no_graph_observation_identifiable": false,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_CONDITIONAL_ADDRESS_EXPOSURE_IDENTIFIABILITY_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.801_post86d_direct_motif_address_exposure_observer机械预检.md",
+        "studies/cognition_subject_vm_post86d_direct_motif_address_exposure_observer_preflight_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-GRID-RESULT-REVIEW"
+      ],
+      "claim_boundary": "Fixed nonfresh mechanical identifiability evidence only. It proves all8 graph-independent base motifs see nonzero ordinary-world support and that38 working-set motifs cannot be assigned support from a no-graph source without extra state construction. It does not estimate natural prevalence, actual drive, graph-conditional support, Selection or Knowledge utility."
     }
   ]
 }

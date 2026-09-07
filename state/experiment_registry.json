@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_MOTIF_ADDRESS_EXPOSURE_OBSERVER",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_MOTIF_ADDRESS_EXPOSURE_OBSERVER"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_CONDITIONAL_ADDRESS_EXPOSURE_IDENTIFIABILITY_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -49305,17 +49305,17 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_MOTIF_ADDRESS_EXPOSURE_OBSERVER",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_DIRECT_MOTIF_ADDRESS_EXPOSURE_OBSERVER",
+      "status": "COMPLETE_BASE16_SUPPORTED_GRAPH_CONDITIONAL_UNIDENTIFIED_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Compare exact frozen-grid final direct-motif flat input addresses with read-only nonzero ordinary86D input support in a fixed nonfresh world, without structural injection or natural-cohistory claim.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_LOW_RATE_NEUTRAL_BIRTH_SUPPLY_GRID_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.800_post86d_low_rate_grid_result_direct_motif_drive_boundary_source-first审查.md",
+      "source_doc": "docs/迭代/v0.801_post86d_direct_motif_address_exposure_observer机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.801_post86d_direct_motif_address_exposure_observer机械预检.md",
+        "studies/cognition_subject_vm_post86d_direct_motif_address_exposure_observer_preflight_v1/preflight.json",
         "docs/迭代/v0.800_post86d_low_rate_grid_result_direct_motif_drive_boundary_source-first审查.md",
-        "studies/cognition_subject_vm_post86d_low_rate_grid_result_review_v1/review.json",
-        "docs/迭代/v0.799_post86d_low_rate_neutral_birth_supply_grid机械预检.md",
-        "docs/迭代/v0.797_post86d_formation_drive_retention_observer机械预检.md"
+        "docs/迭代/v0.799_post86d_low_rate_neutral_birth_supply_grid机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -49327,17 +49327,73 @@
         "No fresh, ecology selection contrast, fitness, Knowledge utility or V7."
       ],
       "protocol": {
-        "simulation_runs": 0,
+        "preflight_canonical_sha256": "31231da8cec8f68ac80e89781786a5cf4a9ff58439542d7d49ab9299b9167685",
+        "source_fact_passed": 13,
+        "source_fact_total": 13,
+        "preflight_contract_passed": 17,
+        "preflight_contract_total": 17,
+        "development_seed": 7970001,
+        "development_ticks": 256,
+        "grid_direct_motifs": 46,
+        "base16_motifs": 8,
+        "base16_supported": 8,
+        "graph_conditional_motifs": 38,
+        "row_contexts": 13679,
+        "checkpoint_exact_parity": true,
+        "simulation_runs": 2,
+        "simulation_step_calls": 512,
         "fresh_scientific_runs": 0,
         "structural_injection": false,
-        "shared_runtime_change": false
+        "shared_runtime_change": false,
+        "new_mechanism_admitted": false
       },
       "evidence_ids": [
         "EVID-SUBJECT-NN-POST86D-LOW-RATE-GRID-RESULT-REVIEW",
-        "EVID-SUBJECT-NN-POST86D-LOW-RATE-NEUTRAL-BIRTH-SUPPLY-GRID-PREFLIGHT"
+        "EVID-SUBJECT-NN-POST86D-DIRECT-MOTIF-ADDRESS-EXPOSURE-OBSERVER-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending fixed nonfresh address-support observer preflight.",
+      "result_summary": "Fixed-nonfresh preflight exact-replays the46 v0.799 direct motifs and preserves full checkpoint parity. Eight motifs bind graph-independent base16 ports and all8 have nonzero support across13,679 active-row contexts. The remaining38 bind entity/relation/objective working-set ports; production returns before full input construction when no graph exists, so these are unidentified rather than zero. Next perform source-first graph-conditional input-owner identifiability review; no mechanism, grid resize, fresh or Selection is admitted.",
+      "development_seeds": [
+        7970001
+      ],
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_CONDITIONAL_ADDRESS_EXPOSURE_IDENTIFIABILITY_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_GRAPH_CONDITIONAL_ADDRESS_EXPOSURE_IDENTIFIABILITY_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_GRAPH_CONDITIONAL_ADDRESS_EXPOSURE_IDENTIFIABILITY_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Separate entity/relation/objective working-set input producers and determine which graph-conditional motif addresses have exogenous support, graph-internal bootstrap dependence, or require natural cohistory before any causal treatment.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_MOTIF_ADDRESS_EXPOSURE_OBSERVER",
+      "source_doc": "docs/迭代/v0.801_post86d_direct_motif_address_exposure_observer机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.801_post86d_direct_motif_address_exposure_observer机械预检.md",
+        "studies/cognition_subject_vm_post86d_direct_motif_address_exposure_observer_preflight_v1/preflight.json",
+        "docs/迭代/v0.800_post86d_low_rate_grid_result_direct_motif_drive_boundary_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation/source review first.",
+        "Do not count the38 graph-conditional motifs as zero or supported without owner authority.",
+        "Distinguish ordinary world/partner observations from graph-produced relation/objective-item state.",
+        "Do not select a known-positive graph source as a natural prevalence sample.",
+        "No NGLK/GenomeOrganization/factorized prior/grid resize/fresh/Selection/utility/fitness/V7."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false,
+        "new_mechanism_admitted": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-DIRECT-MOTIF-ADDRESS-EXPOSURE-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-GRID-RESULT-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending source-first graph-conditional address-exposure identifiability review.",
       "development_seeds": [],
       "next_experiment_ids": []
     }
