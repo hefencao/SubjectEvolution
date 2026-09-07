@@ -8688,6 +8688,17 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FRESH77100-SOURCE-HEALTH-ASSESSMENT"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_DUAL_ZERO_SOURCE_FIRST_ATTRIBUTION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-DUAL-ZERO-SOURCE-ATTRIBUTION",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_DUAL_ZERO_SOURCE_FIRST_ATTRIBUTION",
+      "status": "SELECT_NONFRESH_INTERNAL_DRIVE_OBSERVER_NO_ASSISTED_RESCUE",
+      "source_doc": "docs/迭代/v0.793_natural_horizontal_knowledge_u0_dual_zero_source_first归因重审.md",
+      "decision": "Do not interpret fresh W3=0 as a hard address mechanism failure because it is compatible with sparse legacy-flat search. Treat W4/W5F=0 as the active attribution question: whether existing ordinary input/edge drive reaches trace hosts. Keep NGLK, operations prior and default-off intrinsic components out of U0; use fixed nonfresh read-only observer next.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-DUAL-ZERO-SOURCE-ATTRIBUTION"
+      ],
+      "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_OBSERVER"
     }
   ]
 }

@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_DUAL_ZERO_SOURCE_FIRST_ATTRIBUTION",
-    "status": "PENDING_U0_DUAL_ZERO_SOURCE_FIRST_ATTRIBUTION",
-    "purpose": "Re-audit experimental route and generic SubjectVM owners behind fresh77100 address/content dual zero before any repair.",
-    "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_DUAL_ZERO_SOURCE_FIRST_ATTRIBUTION"
+    "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_OBSERVER",
+    "status": "PENDING_NONFRESH_INTERNAL_DRIVE_OBSERVER",
+    "purpose": "Attribute U0 zero ThoughtToken content to existing trace-host drive geometry using fixed nonfresh read-only observer.",
+    "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_OBSERVER"
   },
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_DUAL_ZERO_SOURCE_FIRST_ATTRIBUTION",
+  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_OBSERVER",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_DUAL_ZERO_SOURCE_FIRST_ATTRIBUTION"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_OBSERVER"
   ],
-  "active_iteration_source": "docs/迭代/v0.792_natural_horizontal_knowledge_u0_source_health_formal_panel正式评估.md",
+  "active_iteration_source": "docs/迭代/v0.793_natural_horizontal_knowledge_u0_dual_zero_source_first归因重审.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"

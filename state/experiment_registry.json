@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_DUAL_ZERO_SOURCE_FIRST_ATTRIBUTION",
+  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_OBSERVER",
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_DUAL_ZERO_SOURCE_FIRST_ATTRIBUTION"
+    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_OBSERVER"
   ],
   "experiments": [
     {
@@ -48867,17 +48867,16 @@
     {
       "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_DUAL_ZERO_SOURCE_FIRST_ATTRIBUTION",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_U0_DUAL_ZERO_SOURCE_FIRST_ATTRIBUTION",
+      "status": "COMPLETE_ADDRESS_ZERO_SPARSE_CONTENT_DRIVE_ATTRIBUTION_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Re-audit experimental route and attribute fresh77100 W3 address-zero and W4/W5F content-zero to existing generic SubjectVM owners/search geometry before any repair.",
       "parent_experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL",
-      "source_doc": "docs/迭代/v0.792_natural_horizontal_knowledge_u0_source_health_formal_panel正式评估.md",
+      "source_doc": "docs/迭代/v0.793_natural_horizontal_knowledge_u0_dual_zero_source_first归因重审.md",
       "context_docs": [
+        "docs/迭代/v0.793_natural_horizontal_knowledge_u0_dual_zero_source_first归因重审.md",
+        "studies/knowledge_natural_horizontal_u0_dual_zero_source_attribution_review_v1/review.json",
         "docs/迭代/v0.792_natural_horizontal_knowledge_u0_source_health_formal_panel正式评估.md",
-        "studies/knowledge_natural_horizontal_u0_source_health_formal_panel_assessment_v1/assessment.json",
-        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
-        "docs/迭代/v0.602_generic_subject_vm_intervention_debt_architecture_recovery_source-first审查.md",
         "docs/迭代/v0.603_generic_subject_vm_unassisted_architecture_authority_source-first审查.md"
       ],
       "exploration_refs": [],
@@ -48891,17 +48890,65 @@
         "No fresh panel, rate rescue, utility, semantics, fitness, Selection or V7."
       ],
       "protocol": {
+        "review_canonical_sha256": "2dccbad8f07bc509436614fdc608d45d08c919f3aa55de7e9f95cd3f38aa5383",
+        "review_file_sha256": "3329ca61a07ef3a7b4be6fdcd096ba96794329dd1336b3e9367c5d229224c57e",
+        "source_fact_passed": 18,
+        "source_fact_total": 18,
+        "review_contract_passed": 17,
+        "review_contract_total": 17,
+        "fresh_births": 1629,
+        "optimistic_address_zero_probability": 0.10325579465934201,
+        "mechanical_anchor_zero_probability": 0.06164783843866573,
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
-        "new_mechanism_admitted": false,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FRESH77100-SOURCE-HEALTH-ASSESSMENT"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FRESH77100-SOURCE-HEALTH-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-DUAL-ZERO-SOURCE-ATTRIBUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending zero-Simulation route/owner attribution after fresh77100 dual upstream zero.",
+      "result_summary": "Source-first route review finds fresh77100 W3=0 compatible with already-known sparse legacy-flat address search, so it is not a hard address-mechanism failure. W4/W5F=0 instead requires generic node-drive→trace attribution. Qualified bias/period/retention remain default-off treatments; NGLK/operations prior remain assisted. Select only fixed nonfresh v0.787 read-only internal-drive observer.",
       "development_seeds": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_OBSERVER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_OBSERVER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_NONFRESH_INTERNAL_DRIVE_OBSERVER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Qualify a read-only observer on fixed nonfresh v0.787 U0 world that decomposes trace-host input/edge/accumulator/node-value/token contribution without changing config or outcome.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_DUAL_ZERO_SOURCE_FIRST_ATTRIBUTION",
+      "source_doc": "docs/迭代/v0.793_natural_horizontal_knowledge_u0_dual_zero_source_first归因重审.md",
+      "context_docs": [
+        "docs/迭代/v0.793_natural_horizontal_knowledge_u0_dual_zero_source_first归因重审.md",
+        "studies/knowledge_natural_horizontal_u0_dual_zero_source_attribution_review_v1/review.json",
+        "docs/迭代/v0.787_natural_horizontal_knowledge_u0_source_health_development_world_observer机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Fixed nonfresh seed7870001 only; no fresh identity.",
+        "Exact v0.783 U0 config; no NGLK/operations prior/bias/retention activation.",
+        "Observer read-only; baseline/observed full-checkpoint state SHA exact parity required.",
+        "Record trace-host drive decomposition only; do not force nonzero input/token.",
+        "Fixed development horizon only; no extension or seed replacement based on result.",
+        "No shared runtime change or mechanism admission."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-DUAL-ZERO-SOURCE-ATTRIBUTION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending fixed-nonfresh internal-drive observer preflight.",
+      "development_seeds": [
+        7870001
+      ],
       "next_experiment_ids": []
     }
   ]

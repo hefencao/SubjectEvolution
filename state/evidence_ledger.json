@@ -27584,6 +27584,33 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FRESH77100-RAW-CLOSEOUT"
       ],
       "claim_boundary": "Formal descriptive source-health evidence only. It identifies natural address supply and nonzero ThoughtToken content as both zero under current U0 while generic graph/trace and packet transport are present. It does not establish why either zero occurs or require a mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-DUAL-ZERO-SOURCE-ATTRIBUTION",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_DUAL_ZERO_SOURCE_FIRST_ATTRIBUTION",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "ADDRESS_ZERO_SPARSE_CONTENT_DRIVE_ATTRIBUTION_SELECTED",
+      "source_doc": "docs/迭代/v0.793_natural_horizontal_knowledge_u0_dual_zero_source_first归因重审.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "2dccbad8f07bc509436614fdc608d45d08c919f3aa55de7e9f95cd3f38aa5383",
+        "optimistic_address_zero_probability": 0.10325579465934201,
+        "mechanical_anchor_zero_probability": 0.06164783843866573,
+        "bias_period_retention_u0_off": true,
+        "nglk_assisted_only": true,
+        "operations_prior_assisted_only": true,
+        "next_component": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_OBSERVER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.793_natural_horizontal_knowledge_u0_dual_zero_source_first归因重审.md",
+        "studies/knowledge_natural_horizontal_u0_dual_zero_source_attribution_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FRESH77100-SOURCE-HEALTH-ASSESSMENT"
+      ],
+      "claim_boundary": "Source/route attribution only. It downgrades W3 zero from hard mechanism evidence and selects nonfresh internal-drive attribution for W4; no assisted mechanism or production default is authorized."
     }
   ]
 }

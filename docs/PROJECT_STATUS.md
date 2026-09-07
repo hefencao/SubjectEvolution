@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.792 fresh77100 U0 source-health assessment已闭合：world support W0→W10=`32,11,10,0,0,9,7,6,0,0,0`，accepted births=1,629；38次packet freeze全部sender-float/quantized content为0，而physical delivery/ingress仍真实发生。当前识别为 **address supply ZERO + nonzero ThoughtToken content ZERO，transport present**。**19/19 facts、15/15 contracts、3/3 focused，Simulation=0。** 下一 P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_DUAL_ZERO_SOURCE_FIRST_ATTRIBUTION`。
+v0.793 路线/owner重审已闭合：fresh77100 W3=0 与 legacy-flat sparse search相容（乐观IID pooled zero≈10.3%，机械粗锚≈6.2%），不能升级hard address defect；W4/W5F=0才是当前高价值断点，指向generic trace-host node-drive组合。bias/period/retention是已资格化但default-off treatment，NGLK/operations仍属assisted。**18/18 facts、17/17 contracts、3/3 focused，Simulation=0。** 下一 P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_U0_NONZERO_THOUGHT_TOKEN_INTERNAL_DRIVE_OBSERVER`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.792 fresh77100 assessment complete：U0 natural address与nonzero ThoughtToken content双零，generic graph/trace和packet transport存在。下一节点回到source-first owner/路线归因，禁止为downstream positive恢复assistance。
+- `[MAIN-EXP]`：v0.793 route review complete：address-zero降级为sparse-search-compatible observation；active question改为generic node-drive→trace content formation。下一节点仅固定nonfresh read-only attribution。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
