@@ -27370,6 +27370,60 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-DEVELOPMENT-WORLD-OBSERVER-PREFLIGHT"
       ],
       "claim_boundary": "Information-value/design evidence only. It selects a descriptive fixed32x1000 future formal shape and same-packet content sidecars, but does not select fresh identities, freeze a target, execute formal worlds, qualify prevalence, utility, semantics, fitness, mechanism, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FORMAL-PANEL-PIPELINE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_PIPELINE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "U0_FORMAL_RUNNER_MULTIPROCESS_ATOMIC_ZERO_VALID_QUALIFIED",
+      "source_doc": "docs/迭代/v0.789_natural_horizontal_knowledge_u0_source_health_formal_panel_pipeline机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 128,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "6356bbf48d727f93e4faa20d591d963264515fd253b0d64b62da74e6db950e6a",
+        "preflight_file_sha256": "4e3717ae2cac8a52deb5e569be4abbc6c3f3d7b08a2e0a4086ae1c102430faab",
+        "runner_sha256": "fc8bfed27f8dc17aed1fe4a94fd26867100f7c4010b83868287422ea63584db3",
+        "source_fact_passed": 16,
+        "source_fact_total": 16,
+        "preflight_contract_passed": 17,
+        "preflight_contract_total": 17,
+        "development_execution": {
+          "automatic_resume_rerun_overwrite": false,
+          "canonical_sha256": "9f1793db2cab86b129c92846e26edd19d0fdb61a11a84fe7680a30ede645b4e2",
+          "completed_source_count": 2,
+          "expected_source_count": 2,
+          "partial_source_count": 0,
+          "requested_max_workers": 16,
+          "resolved_max_workers": 2,
+          "schema": "se-u0-natural-horizontal-source-health-execution-v1",
+          "scientific_assessment_performed": false,
+          "target_sha256": "4b270386741e1ae21f6fed4759b57fe239eee8de01c7f7a118eae76b7c2567a0",
+          "world_steps_observed": 128
+        },
+        "content_sidecars": [
+          "W5_any_packet_freeze",
+          "W5F_sender_float_nonzero_freeze",
+          "W5Q_quantized_nonzero_freeze",
+          "W6Q_delivered_quantized_nonzero",
+          "W7Q_ingress_quantized_nonzero"
+        ],
+        "lifecycle_repairs": [
+          "close_flush_before_atomic_rename",
+          "stable_result_root_basename_not_temp_absolute_path_in_target_canonical"
+        ],
+        "fresh_identity_selected": false,
+        "next_component": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.789_natural_horizontal_knowledge_u0_source_health_formal_panel_pipeline机械预检.md",
+        "studies/knowledge_natural_horizontal_u0_source_health_formal_panel_pipeline_preflight_v1/preflight.json",
+        "studies/knowledge_natural_horizontal_u0_source_health_formal_panel_pipeline_preflight_v1/run_panel.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FORMAL-INFORMATION-VALUE"
+      ],
+      "claim_boundary": "Mechanical/development runner authority only. Two nonfresh64-tick worlds qualify future raw orchestration and zero-valid schema; their scientific counts are not prevalence. Fresh identities/target/outcomes remain absent until separate preregistration."
     }
   ]
 }

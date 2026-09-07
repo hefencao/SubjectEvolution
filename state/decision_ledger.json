@@ -8644,6 +8644,17 @@
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FORMAL-INFORMATION-VALUE"
       ],
       "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_PIPELINE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FORMAL-PANEL-PIPELINE",
+      "experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_PIPELINE",
+      "status": "ACCEPT_FORMAL_RUNNER_PREREGISTRATION_NEXT",
+      "source_doc": "docs/迭代/v0.789_natural_horizontal_knowledge_u0_source_health_formal_panel_pipeline机械预检.md",
+      "decision": "Accept the future U0 descriptive source-health runner after two-worker nonfresh mechanical preflight. Raw schema freezes W0-W10 plus W5F/W5Q/W6Q/W7Q and accepts all-zero downstream records. Close/flush now precedes atomic rename and target identity no longer depends on random tempfile parent paths. Proceed to prospective first-clean fresh identity audit/target freeze; do not execute candidates during preregistration.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FORMAL-PANEL-PIPELINE-PREFLIGHT"
+      ],
+      "next_p0": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL"
     }
   ]
 }

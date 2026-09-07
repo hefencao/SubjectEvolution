@@ -28,16 +28,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_INFORMATION_VALUE",
-    "status": "COMPLETE_U0_FRESH_FORMAL_INFORMATION_POSITIVE_PIPELINE_PREFLIGHT_NEXT",
-    "purpose": "Decide whether prospective fresh U0 source-health is information-positive without positive-power feedback and define the lowest-debt descriptive design.",
-    "next_p0": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_PIPELINE"
+    "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_PIPELINE",
+    "status": "COMPLETE_U0_FORMAL_RUNNER_QUALIFIED_PREREGISTRATION_NEXT",
+    "purpose": "Qualify future U0 source-health formal ProcessPool/serialization/atomic runner and content sidecars without fresh execution.",
+    "next_p0": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL"
   },
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_INFORMATION_VALUE",
+  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_PIPELINE",
   "next_experiment_ids": [
-    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_PIPELINE"
+    "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL"
   ],
-  "active_iteration_source": "docs/迭代/v0.788_natural_horizontal_knowledge_u0_source_health_formal_information_value_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.789_natural_horizontal_knowledge_u0_source_health_formal_panel_pipeline机械预检.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"

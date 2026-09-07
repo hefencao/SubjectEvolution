@@ -1,0 +1,324 @@
+{
+  "V7_authorized": false,
+  "canonical_sha256": "6356bbf48d727f93e4faa20d591d963264515fd253b0d64b62da74e6db950e6a",
+  "classification": "U0_FORMAL_SOURCE_HEALTH_FUTURE_RUNNER_MULTIPROCESS_ATOMIC_ZERO_VALID_QUALIFIED_PREREGISTRATION_NEXT",
+  "controlled_schema": {
+    "aligned_nonzero": {
+      "content_sidecars": {
+        "W5F_sender_float_nonzero_freeze": 1,
+        "W5Q_quantized_nonzero_freeze": 1,
+        "W5_any_packet_freeze": 1,
+        "W6Q_delivered_quantized_nonzero": 1,
+        "W7Q_ingress_quantized_nonzero": 1
+      },
+      "stage_counts": {
+        "W0": 1,
+        "W1": 1,
+        "W10": 1,
+        "W2": 1,
+        "W3": 1,
+        "W4": 1,
+        "W5": 1,
+        "W6": 1,
+        "W7": 1,
+        "W8": 1,
+        "W9": 1
+      }
+    },
+    "all_downstream_zero": {
+      "content_sidecars": {
+        "W5F_sender_float_nonzero_freeze": 0,
+        "W5Q_quantized_nonzero_freeze": 0,
+        "W5_any_packet_freeze": 0,
+        "W6Q_delivered_quantized_nonzero": 0,
+        "W7Q_ingress_quantized_nonzero": 0
+      },
+      "stage_counts": {
+        "W0": 0,
+        "W1": 0,
+        "W10": 0,
+        "W2": 0,
+        "W3": 0,
+        "W4": 0,
+        "W5": 0,
+        "W6": 0,
+        "W7": 0,
+        "W8": 0,
+        "W9": 0
+      }
+    },
+    "fixture": "CONTROLLED_SERIALIZATION_ONLY_NOT_NATURAL_SUPPLY",
+    "zero_content_transport": {
+      "content_sidecars": {
+        "W5F_sender_float_nonzero_freeze": 0,
+        "W5Q_quantized_nonzero_freeze": 0,
+        "W5_any_packet_freeze": 1,
+        "W6Q_delivered_quantized_nonzero": 0,
+        "W7Q_ingress_quantized_nonzero": 0
+      },
+      "stage_counts": {
+        "W0": 0,
+        "W1": 0,
+        "W10": 0,
+        "W2": 0,
+        "W3": 0,
+        "W4": 0,
+        "W5": 1,
+        "W6": 1,
+        "W7": 1,
+        "W8": 0,
+        "W9": 0
+      }
+    }
+  },
+  "development_execution": {
+    "automatic_resume_rerun_overwrite": false,
+    "canonical_sha256": "9f1793db2cab86b129c92846e26edd19d0fdb61a11a84fe7680a30ede645b4e2",
+    "completed_source_count": 2,
+    "expected_source_count": 2,
+    "partial_source_count": 0,
+    "requested_max_workers": 16,
+    "resolved_max_workers": 2,
+    "schema": "se-u0-natural-horizontal-source-health-execution-v1",
+    "scientific_assessment_performed": false,
+    "target_sha256": "4b270386741e1ae21f6fed4759b57fe239eee8de01c7f7a118eae76b7c2567a0",
+    "world_steps_observed": 128
+  },
+  "development_records": [
+    {
+      "V7_authorized": false,
+      "call_counts": {
+        "birth": 16,
+        "delivery": 64,
+        "freeze": 64,
+        "graph": 64,
+        "receive": 64
+      },
+      "content_sidecars": {
+        "W5F_sender_float_nonzero_freeze": 0,
+        "W5Q_quantized_nonzero_freeze": 0,
+        "W5_any_packet_freeze": 0,
+        "W6Q_delivered_quantized_nonzero": 0,
+        "W7Q_ingress_quantized_nonzero": 0
+      },
+      "content_support": {
+        "W5F_sender_float_nonzero_freeze": false,
+        "W5Q_quantized_nonzero_freeze": false,
+        "W5_any_packet_freeze": false,
+        "W6Q_delivered_quantized_nonzero": false,
+        "W7Q_ingress_quantized_nonzero": false
+      },
+      "final_alive": 41,
+      "ingress_event_record_count": 0,
+      "join_misses": {
+        "delivery_without_freeze": 0,
+        "graph_without_source": 0,
+        "ingress_without_delivery": 0
+      },
+      "physical_event_record_count": 0,
+      "record_sha256": "4c24f53c1bde6d14e31ec113f62f05a96c1d3376fe29edcaf7af1a739fc2f16d",
+      "run_until_positive": false,
+      "schema": "se-u0-natural-horizontal-source-health-seed-raw-v1",
+      "scientific_assessment_performed": false,
+      "seed": 7890001,
+      "seed_replacement_used": false,
+      "selection_qualification": false,
+      "source_action_record_count": 0,
+      "stage_counts": {
+        "W0": 18,
+        "W1": 0,
+        "W10": 0,
+        "W2": 0,
+        "W3": 0,
+        "W4": 0,
+        "W5": 0,
+        "W6": 0,
+        "W7": 0,
+        "W8": 0,
+        "W9": 0
+      },
+      "stage_support": {
+        "W0": true,
+        "W1": false,
+        "W10": false,
+        "W2": false,
+        "W3": false,
+        "W4": false,
+        "W5": false,
+        "W6": false,
+        "W7": false,
+        "W8": false,
+        "W9": false
+      },
+      "target_sha256": "4b270386741e1ae21f6fed4759b57fe239eee8de01c7f7a118eae76b7c2567a0",
+      "total_births": 18,
+      "total_deaths": 1,
+      "window_extension_used": false,
+      "world_steps": 64
+    },
+    {
+      "V7_authorized": false,
+      "call_counts": {
+        "birth": 13,
+        "delivery": 64,
+        "freeze": 63,
+        "graph": 64,
+        "receive": 64
+      },
+      "content_sidecars": {
+        "W5F_sender_float_nonzero_freeze": 0,
+        "W5Q_quantized_nonzero_freeze": 0,
+        "W5_any_packet_freeze": 0,
+        "W6Q_delivered_quantized_nonzero": 0,
+        "W7Q_ingress_quantized_nonzero": 0
+      },
+      "content_support": {
+        "W5F_sender_float_nonzero_freeze": false,
+        "W5Q_quantized_nonzero_freeze": false,
+        "W5_any_packet_freeze": false,
+        "W6Q_delivered_quantized_nonzero": false,
+        "W7Q_ingress_quantized_nonzero": false
+      },
+      "final_alive": 39,
+      "ingress_event_record_count": 0,
+      "join_misses": {
+        "delivery_without_freeze": 0,
+        "graph_without_source": 0,
+        "ingress_without_delivery": 0
+      },
+      "physical_event_record_count": 0,
+      "record_sha256": "62b9d7b674282904b20ea15a310e3ac76a7a35a5c64e5db1fec6a9b39cefcaa9",
+      "run_until_positive": false,
+      "schema": "se-u0-natural-horizontal-source-health-seed-raw-v1",
+      "scientific_assessment_performed": false,
+      "seed": 7890002,
+      "seed_replacement_used": false,
+      "selection_qualification": false,
+      "source_action_record_count": 0,
+      "stage_counts": {
+        "W0": 15,
+        "W1": 0,
+        "W10": 0,
+        "W2": 0,
+        "W3": 0,
+        "W4": 0,
+        "W5": 0,
+        "W6": 0,
+        "W7": 0,
+        "W8": 0,
+        "W9": 0
+      },
+      "stage_support": {
+        "W0": true,
+        "W1": false,
+        "W10": false,
+        "W2": false,
+        "W3": false,
+        "W4": false,
+        "W5": false,
+        "W6": false,
+        "W7": false,
+        "W8": false,
+        "W9": false
+      },
+      "target_sha256": "4b270386741e1ae21f6fed4759b57fe239eee8de01c7f7a118eae76b7c2567a0",
+      "total_births": 15,
+      "total_deaths": 0,
+      "window_extension_used": false,
+      "world_steps": 64
+    }
+  ],
+  "development_target": {
+    "U0": {
+      "NGLK_enabled": false,
+      "genome_organization_enabled": false,
+      "input_presence_probability": 0.0,
+      "input_schema": "legacy-flat-v1",
+      "random_graph_initializer": false,
+      "readback_enabled": false,
+      "schema_factorized_operations_enabled": false,
+      "standing_bootstrap": false,
+      "strategy_surgery": false
+    },
+    "V7_authorized": false,
+    "broad_gate": null,
+    "canonical_sha256": "4b270386741e1ae21f6fed4759b57fe239eee8de01c7f7a118eae76b7c2567a0",
+    "content_sidecars": [
+      "W5_any_packet_freeze",
+      "W5F_sender_float_nonzero_freeze",
+      "W5Q_quantized_nonzero_freeze",
+      "W6Q_delivered_quantized_nonzero",
+      "W7Q_ingress_quantized_nonzero"
+    ],
+    "current_u0_birth_denominator_predeclared": false,
+    "independent_unit": "COMPLETE_NATURAL_U0_WORLD_TRAJECTORY",
+    "initial_entities": 24,
+    "max_entities": 64,
+    "no_run_until_positive": true,
+    "no_seed_replacement": true,
+    "no_window_extension": true,
+    "primary": "FULL_W0_TO_W10_WORLD_LEVEL_SUPPORT_VECTOR_AND_EVENT_COUNTS_NO_PASS_FAIL_GATE",
+    "result_root_name": "result",
+    "schema": "se-u0-natural-horizontal-source-health-target-v1",
+    "scientific_assessment_performed": false,
+    "seeds": [
+      7890001,
+      7890002
+    ],
+    "selection_qualification": false,
+    "source_count": 2,
+    "ticks_per_source": 64,
+    "zero_positive_valid": true
+  },
+  "formal_target_frozen": false,
+  "fresh_identity_selected": false,
+  "fresh_scientific_runs": 0,
+  "new_mechanism_admitted": false,
+  "next_component": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL",
+  "preflight_contract_passed": 17,
+  "preflight_contract_total": 17,
+  "preflight_contracts": {
+    "atomic_no_rerun": true,
+    "development_only": true,
+    "formal32x1000_not_executed": true,
+    "fresh_identity_unselected": true,
+    "no_birth_denominator": true,
+    "no_broad_gate": true,
+    "no_genome_organization": true,
+    "no_nglk": true,
+    "no_operations_prior": true,
+    "no_random_graph": true,
+    "no_rate_rescue": true,
+    "no_readback": true,
+    "raw_assessment_separate": true,
+    "same_packet_sidecars_frozen": true,
+    "target_not_frozen": true,
+    "utility_semantics_fitness_selection_v7_hold": true,
+    "zero_positive_valid": true
+  },
+  "schema": "se-u0-natural-horizontal-source-health-formal-panel-pipeline-preflight-v1",
+  "selection_qualification": false,
+  "shared_runtime_change": false,
+  "simulation_runs": 2,
+  "simulation_step_calls": 128,
+  "source_fact_passed": 16,
+  "source_fact_total": 16,
+  "source_facts": {
+    "atomic_final_complete": true,
+    "content_schema_complete": true,
+    "controlled_all_zero_serializable": true,
+    "controlled_zero_content_distinguished": true,
+    "delivery_calls_exact": true,
+    "development_fixed64": true,
+    "development_seed_count2": true,
+    "graph_calls_exact": true,
+    "joins_exact": true,
+    "no_fresh_identity": true,
+    "raw_assessment_false": true,
+    "receive_calls_exact": true,
+    "review_exact": true,
+    "stage_schema_complete": true,
+    "two_worker_parallel": true,
+    "zero_valid_records": true
+  }
+}

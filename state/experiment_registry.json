@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_INFORMATION_VALUE",
+  "active_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_PIPELINE",
   "next_experiment_ids": [
-    "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_PIPELINE"
+    "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL"
   ],
   "experiments": [
     {
@@ -48619,16 +48619,16 @@
     {
       "id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_PIPELINE",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_U0_SOURCE_HEALTH_FORMAL_PANEL_PIPELINE_PREFLIGHT",
+      "status": "COMPLETE_U0_FORMAL_RUNNER_QUALIFIED_PREREGISTRATION_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically qualify the future fixed32x1000 U0 source-health formal ProcessPool/serialization/atomic runner and same-packet content sidecars before any fresh identity freeze.",
       "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_INFORMATION_VALUE",
-      "source_doc": "docs/迭代/v0.788_natural_horizontal_knowledge_u0_source_health_formal_information_value_source-first审查.md",
+      "source_doc": "docs/迭代/v0.789_natural_horizontal_knowledge_u0_source_health_formal_panel_pipeline机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.788_natural_horizontal_knowledge_u0_source_health_formal_information_value_source-first审查.md",
-        "studies/knowledge_natural_horizontal_u0_source_health_formal_information_value_review_v1/review.json",
-        "studies/knowledge_natural_horizontal_u0_source_health_development_world_observer_preflight_v1/preflight.json"
+        "docs/迭代/v0.789_natural_horizontal_knowledge_u0_source_health_formal_panel_pipeline机械预检.md",
+        "studies/knowledge_natural_horizontal_u0_source_health_formal_panel_pipeline_preflight_v1/preflight.json",
+        "docs/迭代/v0.788_natural_horizontal_knowledge_u0_source_health_formal_information_value_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -48641,17 +48641,81 @@
         "No utility, semantics, fitness, mechanism, Selection or V7 assessment."
       ],
       "protocol": {
-        "simulation_runs": 0,
-        "fresh_scientific_runs": 0,
+        "preflight_canonical_sha256": "6356bbf48d727f93e4faa20d591d963264515fd253b0d64b62da74e6db950e6a",
+        "preflight_file_sha256": "4e3717ae2cac8a52deb5e569be4abbc6c3f3d7b08a2e0a4086ae1c102430faab",
+        "runner_sha256": "fc8bfed27f8dc17aed1fe4a94fd26867100f7c4010b83868287422ea63584db3",
+        "source_fact_passed": 16,
+        "source_fact_total": 16,
+        "preflight_contract_passed": 17,
+        "preflight_contract_total": 17,
+        "development_seeds": [
+          7890001,
+          7890002
+        ],
+        "development_ticks": 64,
+        "development_simulation_runs": 2,
+        "development_world_steps": 128,
+        "resolved_workers": 2,
+        "atomic_partial_count": 0,
+        "same_packet_content_sidecars": [
+          "W5_any_packet_freeze",
+          "W5F_sender_float_nonzero_freeze",
+          "W5Q_quantized_nonzero_freeze",
+          "W6Q_delivered_quantized_nonzero",
+          "W7Q_ingress_quantized_nonzero"
+        ],
         "fresh_identity_selected": false,
-        "target_frozen": false,
+        "formal_target_frozen": false,
+        "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FORMAL-INFORMATION-VALUE"
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FORMAL-INFORMATION-VALUE",
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FORMAL-PANEL-PIPELINE-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending fixed nonfresh future formal runner pipeline preflight.",
+      "result_summary": "Future fixed32x1000 U0 source-health runner is mechanically qualified on two fixed nonfresh64-tick workers:16/16 facts,17/17 contracts,2/2 final,0 partial,128 exact steps,raw assessment false. W0-W10 and W5F/W5Q/W6Q/W7Q schemas serialize zero-valid records. Preflight found and repaired two apparatus-only lifecycle issues before fresh use: all Simulation owners must close/flush before partial-to-final rename, and random tempfile absolute paths must not enter canonical target identity; result-root basename is now frozen/verified instead. Fresh identity and formal target remain unselected.",
+      "development_seeds": [],
+      "next_experiment_ids": [
+        "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL"
+      ]
+    },
+    {
+      "id": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL",
+      "type": "PREREGISTRATION",
+      "status": "PENDING_U0_SOURCE_HEALTH_FORMAL_PREREGISTRATION",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Prospectively audit the first clean fresh identity family and freeze the single-use32x1000 U0 natural-horizontal Knowledge source-health target before any candidate world executes.",
+      "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_PIPELINE",
+      "source_doc": "docs/迭代/v0.789_natural_horizontal_knowledge_u0_source_health_formal_panel_pipeline机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.789_natural_horizontal_knowledge_u0_source_health_formal_panel_pipeline机械预检.md",
+        "studies/knowledge_natural_horizontal_u0_source_health_formal_panel_pipeline_preflight_v1/preflight.json",
+        "docs/迭代/v0.788_natural_horizontal_knowledge_u0_source_health_formal_information_value_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Preregistration only: Simulation/world execution=0.",
+        "Prospectively audit candidate fresh family against Git tracked path/content and bounded external result path/text before writing selected identity into target.",
+        "Stop at first clean family; do not search alternatives after selection and never inspect candidate outcomes.",
+        "Freeze32 sources x1000 ticks,24/64 population, exact U0 config, no broad gate, zero-positive-valid W0-W10 + W5F/W5Q/W6Q/W7Q, runner SHA and single-use result root.",
+        "Formal result root must be absent at target freeze.",
+        "No seed replacement, window extension, run-until-positive, parameter/rate changes, NGLK/operations prior/readback/GenomeOrganization.",
+        "Raw execution only after clean prereg canonical and only once; assessment remains separate."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "fresh_identity_selected": false,
+        "formal_target_frozen": false,
+        "shared_runtime_change": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-U0-FORMAL-PANEL-PIPELINE-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending prospective fresh identity audit and target freeze; no candidate outcome exists.",
       "development_seeds": [],
       "next_experiment_ids": []
     }

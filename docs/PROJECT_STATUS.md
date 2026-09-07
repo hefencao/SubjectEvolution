@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.788 U0 formal information-value review已闭合：fresh source-health有价值，但作为**32 worlds ×1000 ticks 的描述性完整W0→W10测量**，不是要求positive的power test。当前U0 accepted-birth denominator不预声明，W0在formal中直接测；无broad gate、zero-positive valid。v0.787暴露的packet/content歧义被纳入formal schema：新增W5F/W5Q/W6Q/W7Q same-packet sidecars，防止zero-content packet冒充知识内容。**16/16 facts、17/17 contracts，Simulation=0。** 下一 P0：`PREFLIGHT_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL_PIPELINE`，fresh identity仍未选择。
+v0.789 U0 future formal runner preflight已闭合：2个固定nonfresh seeds×64 ticks以2 workers完整执行，2/2 final、0 partial、128/128 steps，W0-W10 + W5F/W5Q/W6Q/W7Q zero-valid raw schema和assessment separation闭合。preflight提前修掉两个fresh风险：**close/flush必须先于partial→final rename**；random tempfile绝对路径不得进入target canonical，改为冻结/验证stable result-root basename。**16/16 facts、17/17 contracts、3/3 focused。** 下一 P0：`PREREGISTER_UNIFIED_SUBJECT_GRAPH_NATURAL_HORIZONTAL_KNOWLEDGE_U0_SOURCE_HEALTH_FORMAL_PANEL`，fresh仍未执行。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.788 formal information-value complete：选择描述性32×1000 U0 source-health shape，无breadth gate，W0直接测current birth opportunity，并要求W5F/W5Q/W6Q/W7Q同包内容sidecar。下一节点只机械预检future formal runner，fresh尚未冻结。
+- `[MAIN-EXP]`：v0.789 future formal runner complete：2-worker atomic raw/zero-valid schema已机械资格化，close-before-rename与stable target-root identity已修正。下一节点prospective freshness audit +32×1000 target freeze；candidate尚未执行。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
