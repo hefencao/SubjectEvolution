@@ -8909,6 +8909,18 @@
         "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-RAW-CLOSEOUT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_RESULT_ATTRIBUTION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-NATURAL-COHISTORY-RESULT-ATTRIBUTION",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_RESULT_ATTRIBUTION_SOURCE_FIRST",
+      "status": "IDENTIFIABILITY_REVIEW_BEFORE_SELECTION_OR_MECHANISM",
+      "source_doc": "docs/迭代/v0.812_post86d_natural_cohistory_mutation_identity_birth_order_capacity_attribution_source-first审查.md",
+      "decision": "Accept natural basic formation and context-dependent drive, but reject interpreting formed accepted-parent/transmission zero as negative Selection or heredity failure. Stable-identity mutation keys are mechanically coupled to birth ordinal while capacity acceptance sharply decays with birth order; the observed formation keys are all late and capacity-starved. U0 already mechanically forms ordinary-input Action/query bootstrap motifs, so do not change mutation/network/ecology. Review outcome-blind mutation-identity × opportunity identifiability next.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-RESULT-ATTRIBUTION",
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-ASSESSMENT"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_IDENTIFIABILITY_SOURCE_FIRST"
     }
   ]
 }

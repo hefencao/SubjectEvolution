@@ -28190,6 +28190,46 @@
         "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-RAW-CLOSEOUT"
       ],
       "claim_boundary": "Development assessment only. Supports basic direct formation and context-dependent actual drive for observed repeated mutation patterns. Does not qualify general genotype prevalence, negative selection, inheritance failure, Knowledge utility or a new mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-RESULT-ATTRIBUTION",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_RESULT_ATTRIBUTION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_CONFOUNDING_IDENTIFIED",
+      "source_doc": "docs/迭代/v0.812_post86d_natural_cohistory_mutation_identity_birth_order_capacity_attribution_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "e4c023fcb924b4b438b26de0d470d1fe1da0b1d773a9865ed007f7e88fbcba4b",
+        "accepted_births": 5725,
+        "unique_mutation_identity_keys": 1786,
+        "owner_gate_rows": 57,
+        "owner_gate_unique_keys": 18,
+        "formation_births": 18,
+        "formation_unique_keys": 5,
+        "early_gate_le18": {
+          "rows": 30,
+          "accepted_parent": 7,
+          "formations": 0
+        },
+        "late_gate_gt18": {
+          "rows": 27,
+          "accepted_parent": 0,
+          "formations": 18
+        },
+        "formed_reproduce_attempts": 203,
+        "u0_mechanical_bootstrap_motifs": 9,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_IDENTIFIABILITY_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.812_post86d_natural_cohistory_mutation_identity_birth_order_capacity_attribution_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_natural_cohistory_result_attribution_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-ASSESSMENT"
+      ],
+      "claim_boundary": "Zero-Simulation attribution only. Supports capacity-opportunity confounding between stable-identity mutation placement and late birth order. Does not qualify Selection, general mutation prevalence, heredity failure, Knowledge utility or a new mechanism."
     }
   ]
 }

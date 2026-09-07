@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_RESULT_ATTRIBUTION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_RESULT_ATTRIBUTION_SOURCE_FIRST"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_IDENTIFIABILITY_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -50260,15 +50260,18 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_RESULT_ATTRIBUTION_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_COHISTORY_RESULT_ATTRIBUTION_REVIEW",
+      "status": "COMPLETE_MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_CONFOUNDING_IDENTIFIED",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Attribute graph-internal drive zero and formed accepted-parent zero while respecting stable-identity mutation correlation, then select the lowest-debt next measurement.",
       "parent_experiment_id": "ASSESS_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_DEVELOPMENT_PANEL",
-      "source_doc": "docs/迭代/v0.811_post86d_natural_cohistory_development_panel正式评估.md",
+      "source_doc": "docs/迭代/v0.812_post86d_natural_cohistory_mutation_identity_birth_order_capacity_attribution_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.812_post86d_natural_cohistory_mutation_identity_birth_order_capacity_attribution_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_natural_cohistory_result_attribution_review_v1/review.json",
         "docs/迭代/v0.811_post86d_natural_cohistory_development_panel正式评估.md",
-        "studies/cognition_subject_vm_post86d_natural_cohistory_development_assessment_v1/assessment.json"
+        "docs/迭代/v0.799_post86d_low_rate_neutral_birth_supply_grid机械预检.md",
+        "docs/迭代/v0.487_fresh_local_reproduction_acceptance_cooccurrence_funnel预注册.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -50280,17 +50283,71 @@
         "No NGLK/GenomeOrganization/factorized prior/rate change/fresh/Selection/Knowledge utility/new mechanism."
       ],
       "protocol": {
+        "review_canonical_sha256": "e4c023fcb924b4b438b26de0d470d1fe1da0b1d773a9865ed007f7e88fbcba4b",
+        "accepted_births": 5725,
+        "unique_mutation_identity_keys": 1786,
+        "owner_gate_rows": 57,
+        "owner_gate_unique_keys": 18,
+        "formation_births": 18,
+        "formation_unique_keys": 5,
+        "formed_reproduce_attempts": 203,
+        "early_gate_le18_rows": 30,
+        "early_gate_le18_accepted_parent": 7,
+        "early_gate_le18_formations": 0,
+        "late_gate_gt18_rows": 27,
+        "late_gate_gt18_accepted_parent": 0,
+        "late_gate_gt18_formations": 18,
+        "u0_mechanical_bootstrap_motifs": 9,
+        "simulation_runs": 0,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-ASSESSMENT",
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-RESULT-ATTRIBUTION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Source-first attribution closes the apparent formed-parent/transmission zero as an opportunity-identifiability problem: final REPRODUCE intents already pass ordinary eligibility; capacity acceptance falls sharply with birth order; all18 formations occur on five deterministic stable-identity mutation keys at ordinals20/21/28/31, while early gate-hit births have accepted-parent supply but no formation. U0 low-rate grid already contains9 ordinary-input Action/query bootstrap motifs, so no cognition/mutation rescue is admitted.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_POST86D_MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_IDENTIFIABILITY_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_IDENTIFIABILITY_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_IDENTIFIABILITY_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Determine the minimum outcome-blind design that separates stable-identity-keyed mutation phenotype from birth-order/capacity reproduction opportunity without changing production mutation or ecology.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_RESULT_ATTRIBUTION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.812_post86d_natural_cohistory_mutation_identity_birth_order_capacity_attribution_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.812_post86d_natural_cohistory_mutation_identity_birth_order_capacity_attribution_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_natural_cohistory_result_attribution_review_v1/review.json",
+        "docs/迭代/v0.305_Selection资格source-first审查.md",
+        "docs/迭代/v0.308_Selection_estimand随机化context可识别性source-first审查.md",
+        "docs/迭代/v0.487_fresh_local_reproduction_acceptance_cooccurrence_funnel预注册.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Simulation=0/source-first review first.",
+        "Do not change production mutation RNG, population cap, reproduction threshold or capacity arbitration.",
+        "Do not condition primary estimand on realized reproduction opportunity.",
+        "Compare identity-preserving/whole-structure reciprocal placement or recoding designs before any execution.",
+        "No NGLK, GenomeOrganization, factorized prior, fresh, Selection qualification, Knowledge utility or new mechanism."
+      ],
+      "protocol": {
         "simulation_runs": 0,
         "fresh_scientific_runs": 0,
         "shared_runtime_change": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-ASSESSMENT",
-        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-RAW-CLOSEOUT"
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-RESULT-ATTRIBUTION",
+        "EVID-SUBJECT-NN-POST86D-NATURAL-COHISTORY-DEVELOPMENT-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first attribution and route selection.",
+      "result_summary": "Pending source-first opportunity-identifiability design review.",
       "next_experiment_ids": []
     }
   ]

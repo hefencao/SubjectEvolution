@@ -1,0 +1,199 @@
+{
+  "birth_order_capacity_audit": {
+    "accepted_gate_identity_keys": [
+      [
+        3,
+        37,
+        1000000060
+      ],
+      [
+        3,
+        38,
+        1000000061
+      ],
+      [
+        16,
+        30,
+        1000000053
+      ],
+      [
+        16,
+        32,
+        1000000055
+      ]
+    ],
+    "bins": {
+      "ord11_20": {
+        "accepted_parent_births": 379,
+        "accepted_parent_rate": 0.29609375,
+        "accepted_rate_among_attempt_births": 0.34643510054844606,
+        "births": 1280,
+        "formation_births": 7,
+        "reproduce_attempt_births": 1094
+      },
+      "ord1_10": {
+        "accepted_parent_births": 719,
+        "accepted_parent_rate": 0.56171875,
+        "accepted_rate_among_attempt_births": 0.6334801762114537,
+        "births": 1280,
+        "formation_births": 0,
+        "reproduce_attempt_births": 1135
+      },
+      "ord21_30": {
+        "accepted_parent_births": 132,
+        "accepted_parent_rate": 0.103125,
+        "accepted_rate_among_attempt_births": 0.12511848341232226,
+        "births": 1280,
+        "formation_births": 4,
+        "reproduce_attempt_births": 1055
+      },
+      "ord31_40": {
+        "accepted_parent_births": 53,
+        "accepted_parent_rate": 0.04140625,
+        "accepted_rate_among_attempt_births": 0.052947052947052944,
+        "births": 1280,
+        "formation_births": 7,
+        "reproduce_attempt_births": 1001
+      },
+      "ord41_60": {
+        "accepted_parent_births": 11,
+        "accepted_parent_rate": 0.01818181818181818,
+        "accepted_rate_among_attempt_births": 0.034055727554179564,
+        "births": 605,
+        "formation_births": 0,
+        "reproduce_attempt_births": 323
+      }
+    },
+    "early_gate_le18": {
+      "accepted": 7,
+      "formations": 0,
+      "rows": 30
+    },
+    "formation_identity_keys": [
+      [
+        14,
+        52,
+        1000000075
+      ],
+      [
+        17,
+        44,
+        1000000067
+      ],
+      [
+        24,
+        45,
+        1000000068
+      ],
+      [
+        24,
+        55,
+        1000000078
+      ],
+      [
+        28,
+        55,
+        1000000078
+      ]
+    ],
+    "late_gate_gt18": {
+      "accepted": 0,
+      "formations": 18,
+      "rows": 27
+    }
+  },
+  "canonical_sha256": "e4c023fcb924b4b438b26de0d470d1fe1da0b1d773a9865ed007f7e88fbcba4b",
+  "classification": "NATURAL_COHISTORY_FORMATION_PRESENT_DRIVE_CONTEXT_DEPENDENT_TRANSMISSION_CAPACITY_UNEXPOSED_STABLE_ID_MUTATION_BY_BIRTH_ORDER_OPPORTUNITY_CONFOUNDED_IDENTIFIABILITY_REVIEW_NEXT",
+  "decision": {
+    "fresh_selected": false,
+    "new_mechanism_admitted": false,
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_IDENTIFIABILITY_SOURCE_FIRST",
+    "selection_qualified": false,
+    "shared_runtime_change": false
+  },
+  "fresh_scientific_runs": 0,
+  "options": {
+    "add_nglk_factorized_prior_or_rate": {
+      "decision": "REJECT",
+      "reason": "v0.799 U0 already forms nine ordinary-input Action/query bootstrap motifs at unchanged p=.01; current panel has too few independent mutation keys to make zero bootstrap surprising"
+    },
+    "interpret_transmission_zero_as_heredity_or_selection_failure": {
+      "decision": "REJECT",
+      "reason": "formed final REPRODUCE intents are already ordinary eligibility-qualified and formation keys occupy capacity-starved late birth ordinals"
+    },
+    "raise_population_cap_or_lower_reproduction_gate": {
+      "decision": "REJECT_AS_RESULT_RESCUE",
+      "reason": "would change the ecology to expose a preferred endpoint rather than identify the existing owner interaction"
+    },
+    "repeat_more_same_short_worlds": {
+      "decision": "REJECT_AS_IMMEDIATE_NEXT",
+      "reason": "world seed changes ecological context but stable entity/subject identity sequences repeat; genotype mutation draws are not exchangeable independent replicas"
+    },
+    "selection_opportunity_identifiability_review": {
+      "decision": "SELECT",
+      "reason": "first separate deterministic mutation-key placement from birth-order/capacity opportunity using existing owner semantics before changing network or ecology"
+    }
+  },
+  "review_contract_passed": 24,
+  "review_contract_total": 24,
+  "review_contracts": {
+    "birth_order_not_conditioned_away_from_primary_future_estimand": true,
+    "capacity_opportunity_treated_as_post_eligibility_owner": true,
+    "drive_zero_not_claimed": true,
+    "formation_zero_not_claimed": true,
+    "formed_reproduction_zero_not_negative_selection": true,
+    "immutable_raw_read_only": true,
+    "knowledge_utility_hold": true,
+    "new_mechanism_not_admitted": true,
+    "next_step_identifiability_review_before_any_counterfactual": true,
+    "no_factorized_prior": true,
+    "no_fresh": true,
+    "no_genome_organization": true,
+    "no_mutation_rate_change": true,
+    "no_new_selector": true,
+    "no_nglk": true,
+    "no_population_cap_change": true,
+    "no_reproduction_threshold_change": true,
+    "no_rerun_v0809": true,
+    "selection_hold": true,
+    "stable_identity_determinism_not_called_runtime_bug": true,
+    "transmission_zero_not_heredity_failure": true,
+    "v0799_bootstrap_rate_planning_only": true,
+    "world_replicates_not_counted_as_independent_genotype_draws": true,
+    "zero_simulation_review": true
+  },
+  "schema": "se-cognition-subject-vm-post86d-natural-cohistory-result-attribution-review-v1",
+  "shared_runtime_change": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "source_fact_passed": 19,
+  "source_fact_total": 19,
+  "source_facts": {
+    "early_gate_le18_has_accepted_no_formation": true,
+    "entity_ids_restart_from_one_per_world": true,
+    "formation_keys_all_birth_ordinal_ge20": true,
+    "formation_rows_18_unique_keys_5": true,
+    "formed_attempt_births_15": true,
+    "formed_reproduce_attempts_203": true,
+    "independent_resolver_capacity_is_post_eligibility_reject": true,
+    "late_gate_gt18_has_formation_no_accepted": true,
+    "mutation_identity_seed_excludes_run_seed": true,
+    "owner_gate_rows_57": true,
+    "owner_gate_unique_keys_18": true,
+    "policy_reproduce_gate_matches_resolver_requirement": true,
+    "raw_birth_count_5725": true,
+    "raw_unique_mutation_identity_keys_1786": true,
+    "raw_world_count_128": true,
+    "subject_ids_restart_fixed_namespace_per_world": true,
+    "u0_bootstrap_motifs_mechanically_present_9": true,
+    "v0799_low_rate_u0_exact": true,
+    "v0811_assessment_exact": true
+  },
+  "u0_bootstrap_supply": {
+    "claim": "mechanical planning anchor only; not ecological prevalence",
+    "low_rate_grid_births": 16384,
+    "new_direct_formations": 46,
+    "ordinary_input_action_or_query_bootstrap_motifs": 9,
+    "planning_expectation_at_1786_unique_keys": 0.9810791015625
+  }
+}

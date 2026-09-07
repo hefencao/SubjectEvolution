@@ -14,10 +14,10 @@ controlled source-found fixture只验证source-selection时序/observer wiring�
 两项engineering repair均FULL validated，combined pipeline也已机械闭合，因此线性engineering lineage具备ff-only promotion资格。
 
 ## 3. 下一动作
-v0.811 cohistory assessment已闭合：5725 births、55 mutated births/42 worlds、18 direct formations/18 worlds；18/18 activated，**5/18 actual drive+trace**。11个graph-internal relation/ObjectiveItem-addressed motifs为0 drive；15/18 formed newborn共203次REPRODUCE intent但0 accepted parent，而overall有1294 accepted-parent newborns。mutation draw由stable identity keyed，18 formations仅5个unique mutation keys。**16/16 facts、20/20 contracts。** 下一 P0：`REVIEW_GENERIC_SUBJECT_VM_POST86D_NATURAL_COHISTORY_RESULT_ATTRIBUTION_SOURCE_FIRST`。
+v0.812 source-first attribution已闭合：v0.809 的57个 topology-owner gate rows只有18个unique mutation keys；ordinal≤18的30个gate rows有**7 accepted parent / 0 formation**，ordinal>18的27个gate rows则是**18 formation / 0 accepted parent**。accepted-parent率随birth order从前10个newborn的56.2%降到31–40位的4.1%；final REPRODUCE intent已经通过energy/fertility gate，因此formed transmission zero属于capacity-opportunity未暴露，不能叫negative Selection或heredity failure。v0.799 U0 mechanical grid同时已有9个ordinary-input→Action/query bootstrap motifs，故不准入NGLK/factorized prior/rate rescue。**19/19 facts、24/24 contracts，Simulation=0。** 下一 P0：`REVIEW_GENERIC_SUBJECT_VM_POST86D_MUTATION_IDENTITY_BIRTH_ORDER_CAPACITY_OPPORTUNITY_IDENTIFIABILITY_SOURCE_FIRST`。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.811 natural cohistory：basic direct formation positive、actual drive context-dependent；graph-internal drive与formed accepted-parent供给为当前未归因断点。
+- `[MAIN-EXP]`：v0.812 已把formed-parent/transmission zero定位为stable-identity mutation placement × birth-order capacity opportunity可识别性问题；不再把它当 cognition/Selection negative。下一步只审 outcome-blind opportunity identifiability。
 - `[ENGINEERING]`：0.289.0/0.290.0 两项repair均FULL validated；v0.654 handoff后线性engineering chain具备ff-only promotion资格。
 - `[EVOLVE-SUBJECT]`：当前无新认知机制准入；两项repair都只修shared correctness。
 - `[EVOLVE-ENV]`：当前无活动环境语义变更。
