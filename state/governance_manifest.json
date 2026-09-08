@@ -29,16 +29,16 @@
   ],
   "active_research_line": "SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY",
   "active_task": {
-    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL",
-    "status": "COMPLETE_ALL8_FOUNDER_ON_LEARNED_WRITE_CUT_MECHANICS_QUALIFIED_EXECUTION_NEXT",
-    "purpose": "Qualify the learned-write persistence cut without disabling the original feedback-plasticity opportunity or cost batch.",
-    "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
+    "id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL",
+    "status": "COMPLETE_ALL8_LEARNED_WRITE_CUT_FUNNEL_COUNT_CAUSAL_NULL_CONTENT_VALUE_OPEN",
+    "purpose": "Freeze the strong learned-write cut causal null for sender funnel counts while leaving payload-value causality open.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL_RESULT_SOURCE_FIRST"
   },
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
+    "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL_RESULT_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.923_integrated_sender_content_learned_write_causal_panel机械预检.md",
+  "active_iteration_source": "docs/迭代/v0.924_integrated_sender_content_learned_write_causal_panel执行结果.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -114,7 +114,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-WRITE-CUT-PREFLIGHT"
+    "DEC-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-WRITE-CAUSAL-PANEL"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -251,12 +251,13 @@
       "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL",
       "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL",
       "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST",
-      "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
+      "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL",
+      "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
     ],
     "context_docs": [
-      "docs/迭代/v0.923_integrated_sender_content_learned_write_causal_panel机械预检.md",
-      "studies/knowledge_integrated_sender_content_learned_write_causal_panel_preflight_v1/preflight.json",
-      "docs/迭代/v0.922_integrated_sender_content_learned_causality_source-first审查.md"
+      "docs/迭代/v0.924_integrated_sender_content_learned_write_causal_panel执行结果.md",
+      "studies/knowledge_integrated_sender_content_learned_write_causal_panel_v1/result.json",
+      "docs/迭代/v0.923_integrated_sender_content_learned_write_causal_panel机械预检.md"
     ],
     "paused_nodes": [
       {
@@ -346,5 +347,5 @@
     "DEC-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-CONTENT-GATED-OPERATION-READBACK"
   ],
   "active_decision_id": "DEC-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-CONTENT-GATED-OPERATION-READBACK",
-  "active_experiment_source_doc": "docs/迭代/v0.923_integrated_sender_content_learned_write_causal_panel机械预检.md"
+  "active_experiment_source_doc": "docs/迭代/v0.924_integrated_sender_content_learned_write_causal_panel执行结果.md"
 }

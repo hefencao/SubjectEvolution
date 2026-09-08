@@ -10253,6 +10253,18 @@
         "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-WRITE-CUT-PREFLIGHT"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-WRITE-CAUSAL-PANEL",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL",
+      "status": "LEARNED_WRITE_FUNNEL_COUNT_CAUSAL_NULL_CONTENT_IDENTITY_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.924_integrated_sender_content_learned_write_causal_panel执行结果.md",
+      "decision": "Accept the all8 causal null for funnel counts: removing persistent learned state does not change natural nonzero carrier/SIGNAL/packet/delivery/ingress counts despite thousands of prospective writer updates. Do not infer payload-value identity; review a stricter all8 content comparison next.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-WRITE-CUT-PREFLIGHT",
+        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-WRITE-CAUSAL-PANEL"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL_RESULT_SOURCE_FIRST"
     }
   ]
 }

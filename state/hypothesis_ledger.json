@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_INTEGRATED_SENDER_CONTENT_ALL8_LEARNED_WRITE_CAUSAL_EXECUTION_NEXT",
-      "question": "Does persistent local learned state causally alter the natural carrier/SIGNAL/packet/physical-ingress funnel when feedback-plasticity opportunity and cost remain active?",
+      "status": "ACTIVE_INTEGRATED_SENDER_LEARNED_WRITE_FUNNEL_NULL_CONTENT_IDENTITY_REVIEW_NEXT",
+      "question": "Although persistent learned writes are causally null for sender funnel counts, do they alter same-event 24D ThoughtToken or int16 packet payload values under the same all8 founder-ON panel?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
+        "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL_RESULT_SOURCE_FIRST"
       ],
-      "note": "v0.923 qualifies the study cut. Execute all8 founder-ON intact/cut fixed256. The cut runs the original writer and restores only persistent learned arrays; no source selection, founder/rate tuning or default change."
+      "note": "v0.924 cut is strong (4999 prospective targets, L1~12.70) yet all natural sender funnel counts and demography are intact/cut exact. Do not repeat count panels or call co-location Knowledge. Review all8 same-event content identity next; default remains OFF."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6349,7 +6349,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
+    "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL_RESULT_SOURCE_FIRST"
   ],
   "note": "v0.914 admits default-off shared implementation of role-neutral founder initialization. Default-on production activation remains unqualified; implementation must separate genesis accounting from birth mutation and pass FULL."
 }

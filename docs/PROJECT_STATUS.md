@@ -8,13 +8,15 @@
 
 ## 1. 当前任务
 
-v0.923已资格化all8 learned-write causal cut：study cut调用原feedback-plasticity writer，保留routing/modulation/update opportunity/L1/cost batch，只恢复node/edge persistent learned arrays。fake-writer probe **11/11 facts、17/17 contracts**。
+v0.924完成全部8 founder-ON intact/cut causal panel。cut不是弱干预：原writer执行2048次、prospective updated targets 4999、prospective L1≈12.70，但persistent learned node/edge L1被压到0。
 
-下一执行固定8 seed、两臂都founder ON，比较learning-intact vs learned-write-cut；不挑3个co-location winner。
+结果却是sender漏斗**逐pair计数完全不变**：pending float-nonzero 16708/16708、SIGNAL+nonzero 1841/1841、quantized packet 70/70、delivery/ingress126/103均一致，demography也完全一致。因此v0.921的19个learned-state packet co-location不是funnel-level causal effect。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL`
+尚未测量的是intact/cut同一token或packet的**内容值identity**。
 
-next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL`
+active experiment：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL`
+
+next：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL_RESULT_SOURCE_FIRST`
 
 ## 2. 当前网络结构
 
@@ -42,7 +44,7 @@ next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_L
 
 ## 4. 下一动作
 
-执行`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL`全部16 arms /4096 steps。cut arm final learned node/edge L1必须为0，但prospective writer accounting/cost仍应存在；比较natural nonzero carrier、SIGNAL、quantized packet与physical ingress是否因persistent learned state改变。
+零Simulation审查v0.924 count-null。若继续，下一测量必须是全部8 seed的same-event 24D ThoughtToken / int16 packet payload identity；不得重复漏斗计数或挑co-location seed。
 
 ## 5. 类型化任务进度树
 

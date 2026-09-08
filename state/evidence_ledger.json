@@ -32604,6 +32604,43 @@
         "studies/knowledge_integrated_sender_content_learned_write_causal_panel_preflight_v1/test_preflight.py"
       ],
       "claim_boundary": "Mechanical cut qualification only; no world result or learned-causal sender-content claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-WRITE-CAUSAL-PANEL",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL",
+      "evidence_class": "DEVELOPMENT",
+      "status": "LEARNED_WRITE_CAUSAL_NULL_ON_FUNNEL_COUNTS_CONTENT_VALUE_OPEN",
+      "source_doc": "docs/迭代/v0.924_integrated_sender_content_learned_write_causal_panel执行结果.md",
+      "simulation_runs": 16,
+      "simulation_step_calls": 4096,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "230db536379032731e50affedd5f842ec5fdf52662faf8811a1a3bfce4cc2065",
+        "execution_contracts": "13/13",
+        "cut_writer_calls": 2048.0,
+        "cut_prospective_updated_nodes": 2183.0,
+        "cut_prospective_updated_edges": 2816.0,
+        "cut_prospective_l1": 12.700115378676417,
+        "intact_node_l1": 12.160828918189452,
+        "cut_node_l1": 0.0,
+        "intact_edge_l1": 11.760185166039491,
+        "cut_edge_l1": 0.0,
+        "pending_float_nonzero_equal": true,
+        "signal_pending_nonzero_equal": true,
+        "packet_quantized_nonzero_equal": true,
+        "physical_delivery_equal": true,
+        "receiver_ingress_equal": true,
+        "payload_value_identity_measured": false,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.924_integrated_sender_content_learned_write_causal_panel执行结果.md",
+        "studies/knowledge_integrated_sender_content_learned_write_causal_panel_v1/result.json",
+        "studies/knowledge_integrated_sender_content_learned_write_causal_panel_v1/run.py",
+        "studies/knowledge_integrated_sender_content_learned_write_causal_panel_v1/panel.py",
+        "studies/knowledge_integrated_sender_content_learned_write_causal_panel_v1/test_result.py"
+      ],
+      "claim_boundary": "Persistent learned writes are causally null for natural sender funnel presence/count under this fixed all8 panel. Content-value identity is not measured, so no claim that Learning cannot alter token/payload values."
     }
   ]
 }
