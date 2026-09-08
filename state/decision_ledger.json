@@ -10067,6 +10067,17 @@
         "EVID-SUBJECT-KNOWLEDGE-INTEGRATED-SENDER-EMISSION-BOUNDARY-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_CONFIG_COMPOSITION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-INTEGRATED-SENDER-CONTENT-CONFIG-COMPOSITION",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_CONFIG_COMPOSITION",
+      "status": "INTEGRATED_CONFIG_QUALIFIED_LESS_SELECTED_WORLD_OBSERVER_NEXT",
+      "source_doc": "docs/迭代/v0.908_integrated_natural_sender_content_config_composition机械预检.md",
+      "decision": "Accept exact config composition. Do not return to ci5148/receiver local maturation or add sender semantics; next measure natural pending-token -> final SIGNAL -> packet-freeze -> nonzero-content funnel in an ordinary integrated world, without requiring current SHARE/coord23 roles.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-INTEGRATED-SENDER-CONTENT-CONFIG-COMPOSITION"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER"
     }
   ]
 }

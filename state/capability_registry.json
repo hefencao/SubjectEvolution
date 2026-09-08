@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "PHYSICAL_RECEIVER_REUSE_POSITIVE_INTEGRATED_AUTONOMOUS_SENDER_CONTENT_COOCCURRENCE_OPEN",
+      "status": "INTEGRATED_CURRENT_FULL_SUPPORT_PACKET_CONFIG_QUALIFIED_NATURAL_SENDER_CONTENT_OBSERVER_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "Physical receiver-side learned-content reuse is positive. Natural ordinary SIGNAL packet freeze/delivery already exists, and current component donors carry learned nonzero content; their integrated co-occurrence in one ordinary policy/body/SubjectGraph source remains open.",
+      "claim": "Receiver-side physical learned-content reuse is positive, natural ordinary SIGNAL packet transport exists historically, and current-full-support Learning/topology now composes exactly with accepted packet/111D ingress under unchanged ordinary world/policy/information. Natural learned/nonzero sender-content co-occurrence remains open.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1501,7 +1501,8 @@
         "docs/PARTITIONED_SUBJECT_GRAPH_VM.md",
         "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL.md",
         "docs/迭代/v0.906_dual_wire_physical_receiver_content_causal_readback机械预检.md",
-        "docs/迭代/v0.907_physical_receiver_result_and_autonomous_sender_emission_boundary_source-first审查.md"
+        "docs/迭代/v0.907_physical_receiver_result_and_autonomous_sender_emission_boundary_source-first审查.md",
+        "docs/迭代/v0.908_integrated_natural_sender_content_config_composition机械预检.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
@@ -1513,18 +1514,19 @@
         "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-CONTENT-GATED-OPERATION-READBACK",
         "EVID-SUBJECT-KNOWLEDGE-TRANSFER-ROUTE-GENERALITY-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-PHYSICAL-RECEIVER-CONTENT-CAUSAL-READBACK",
-        "EVID-SUBJECT-KNOWLEDGE-INTEGRATED-SENDER-EMISSION-BOUNDARY-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-INTEGRATED-SENDER-EMISSION-BOUNDARY-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-INTEGRATED-SENDER-CONTENT-CONFIG-COMPOSITION"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
+        "Integrated config compatibility is qualified; natural nonzero or learned-dependent sender content is not yet observed under this profile.",
         "Receiver-side physical content causality is positive; autonomous learned sender co-occurrence is unqualified.",
         "Historical natural sender packet freeze exists but historical sender content was zero.",
         "Current learned donors are component-level and do not freeze ordinary policy/body.",
         "Fixed descendant results qualify reachability/composability, not natural prevalence.",
         "Shared24D operation basis portability remains unqualified.",
         "Dedicated epistemic readback remains parked.",
-        "Feedback/plasticity ecological cost and Selection remain HOLD.",
-        "No sender module/NGLK/GenomeOrganization repair is admitted."
+        "Feedback/plasticity ecological cost and Selection remain HOLD; no sender module/NGLK/GenomeOrganization repair is admitted."
       ]
     },
     {

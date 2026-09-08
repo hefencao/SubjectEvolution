@@ -1,0 +1,2 @@
+from studies.knowledge_integrated_sender_content_current_full_support_config_composition_v1.preflight import build_preflight,validate_preflight
+def test_preflight():validate_preflight(build_preflight())

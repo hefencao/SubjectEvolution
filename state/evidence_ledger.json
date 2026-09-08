@@ -31916,6 +31916,41 @@
         "studies/knowledge_integrated_sender_emission_boundary_review_v1/test_review.py"
       ],
       "claim_boundary": "Sender SIGNAL/packet mechanism exists naturally and learned nonzero carrier exists in component donors; autonomous learned sender co-occurrence remains unqualified. No new mechanism is admitted."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-INTEGRATED-SENDER-CONTENT-CONFIG-COMPOSITION",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_CONFIG_COMPOSITION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "INTEGRATED_CURRENT_FULL_SUPPORT_PACKET_CONFIG_COMPOSITION_QUALIFIED",
+      "source_doc": "docs/迭代/v0.908_integrated_natural_sender_content_config_composition机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "078549b51f2716c7daa48b20a30761f50a727541828363bcc1822e25d447d33f",
+        "source_facts": "22/22",
+        "contracts": "15/15",
+        "base_input_width": 86,
+        "full_input_width": 111,
+        "trace_width": 24,
+        "topology_owner_p": 0.01,
+        "feedback_ingress_owner_p": 0.01,
+        "feedback_plasticity_owner_p": 0.01,
+        "packet_send_cost_64B": 1.14,
+        "packet_receive_cost_64B": 0.64,
+        "current_full_support_diff_paths": [
+          "activation.epistemic_ingress.enabled",
+          "activation.epistemic_ingress.schema"
+        ],
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.908_integrated_natural_sender_content_config_composition机械预检.md",
+        "studies/knowledge_integrated_sender_content_current_full_support_config_composition_v1/preflight.json",
+        "studies/knowledge_integrated_sender_content_current_full_support_config_composition_v1/preflight.py",
+        "studies/knowledge_integrated_sender_content_current_full_support_config_composition_v1/test_preflight.py"
+      ],
+      "claim_boundary": "Zero-Simulation integrated config compatibility only. No natural sender-content co-occurrence, receiver prevalence, cross-basis portability or Selection claim."
     }
   ]
 }
