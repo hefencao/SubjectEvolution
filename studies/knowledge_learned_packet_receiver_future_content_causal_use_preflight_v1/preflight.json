@@ -1,0 +1,119 @@
+{
+  "schema": "se-learned-packet-receiver-future-content-causal-use-preflight-v1",
+  "status": "FIXED_V0930_RECEIVER_FUTURE_CONTENT_CAUSAL_USE_MECHANICS_QUALIFIED_EXECUTION_NEXT",
+  "v0959_sha256": "9e4864fd4dc354397e5128c12f4edda2fae317fa8100bdc38709a27dbb15ffd8",
+  "v0930_sha256": "dff5336a6f27bf400c321fbddf48c1b9c74744e2e4936f4d58b56b873d5fb16a",
+  "source_facts": {
+    "v0959_route_review_exact": true,
+    "v0930_result_exact": true,
+    "fixed_seeds_exact": true,
+    "v0930_changed_packets_exact12": true,
+    "v0930_changed_delivered_exact6": true,
+    "frozen_six_action_events_exact": true,
+    "v0930_first_response_output_null_retained": true,
+    "observer_hooks_install": true,
+    "observer_hooks_restore": true,
+    "stable_identity_resolver_finds_moved_row": true,
+    "stable_identity_resolver_ignores_reused_old_row": true,
+    "subject_remap_fails_closed": true,
+    "float32_signed_zero_is_exactly_observable": true,
+    "synthetic_strict_later_divergence_detected": true,
+    "same_world_microsteps_finish_inside_outer_graph_call": true
+  },
+  "source_fact_passed": 15,
+  "source_fact_total": 15,
+  "preflight_contracts": {
+    "zero_simulation": true,
+    "zero_simulation_steps": true,
+    "same_v0930_eight_seeds": true,
+    "same_256_tick_horizon": true,
+    "same_payload_q_only_substitution": true,
+    "fixed_changed_delivered_denominator_six": true,
+    "no_result_conditioned_event_selection": true,
+    "first_response_output_null_not_reclassified": true,
+    "first_new_endpoint_is_post_graph_internal_state": true,
+    "immediate_internal_state_checked_before_delayed_label": true,
+    "strict_later_requires_later_world_tick": true,
+    "same_tick_cognition_microsteps_not_future": true,
+    "stable_entity_and_subject_identity_required": true,
+    "row_reuse_not_identity": true,
+    "death_remap_or_horizon_are_censoring_not_negative": true,
+    "primary_internal_field_is_full_node_state": true,
+    "learned_and_eligibility_fields_secondary": true,
+    "float32_comparison_is_bit_exact": true,
+    "no_coordinate_equality_or_semantic_gate": true,
+    "no_protocol_founder_or_address_overlap_gate": true,
+    "no_shared_runtime_change": true,
+    "no_rate_founder_nglk_genome_two_parent_environment_change": true,
+    "production_default_unchanged": true,
+    "execution_separate": true
+  },
+  "preflight_contract_passed": 24,
+  "preflight_contract_total": 24,
+  "design": {
+    "seeds": [
+      916101,
+      916102,
+      916103,
+      916104,
+      916105,
+      916106,
+      916107,
+      916108
+    ],
+    "ticks": 256,
+    "arms": [
+      "learning-intact-live",
+      "learning-intact-cut-payload-substituted"
+    ],
+    "cut_lookup": "reuse v0.930 learned-write-cut all-packet lookup",
+    "fixed_target_action_events_by_seed": {
+      "916103": [
+        545460846605
+      ],
+      "916104": [
+        343597383724,
+        880468295706,
+        949187772460,
+        966367641619
+      ],
+      "916107": [
+        927712935997
+      ]
+    },
+    "fixed_primary_denominator": 6,
+    "hierarchy": [
+      "preserve frozen v0.930 first-response output null",
+      "check same first-response full node_state for previously unobserved immediate internal mediation",
+      "if immediate node_state exact, check matched strict-later world-tick same-receiver node_state"
+    ],
+    "strict_later": "tick > first_response.tick for same stable receiver entity_id + subject_id",
+    "primary_dynamic_field": "node_state full array, float32 bit-exact",
+    "secondary_dynamic_fields": [
+      "node_learned_bias_delta",
+      "edge_learned_forward_gate_delta",
+      "node_eligibility_value",
+      "node_eligibility_fast_value",
+      "eligibility_value",
+      "eligibility_fast_value",
+      "node_policy_eligibility_value",
+      "node_policy_eligibility_fast_value",
+      "edge_policy_eligibility_value",
+      "edge_policy_eligibility_fast_value"
+    ],
+    "secondary_outputs": [
+      "action_potentials",
+      "pending_token",
+      "pending_emitted",
+      "stable receiver lifecycle status"
+    ],
+    "censoring": "dead/absent/remapped receiver or no strict-later activation by tick256 is right-censored, not effect-negative and not horizon-extension authority"
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE",
+  "claim_boundary": "Mechanical observer qualification only. It does not rerun v0.930, establish receiver content use, alter the frozen first-response null, require literal coordinate alignment, or authorize any network/ecology/default change.",
+  "canonical_sha256": "e39a335f92f390e433278cbdc7874137826f05bc7b171a34d543fca9104c49e9"
+}

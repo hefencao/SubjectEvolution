@@ -1491,18 +1491,16 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "KNOWLEDGE_PARKED_UPSTREAM_GENERIC_SUBJECTVM_FOUNDER_PROVISIONING_DESIGN_ACTIVE",
-      "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "Physical learned-content receiver reuse and natural sender timing/transport remain positive, but integrated Knowledge is parked behind a more general SubjectVM provisioning issue: BODY/policy founders start with heritable genotype variation while SubjectVM founders are structurally empty and natural worlds reach only very shallow generations. No mutation rate is promoted; role-neutral founder structural initialization is now a generic cognition architecture design question.",
+      "status": "ACTIVE_LEARNED_CAUSAL_PACKET_DELIVERY_RECEIVER_INTERNAL_USE_UNRESOLVED",
+      "maturity_level": "L2_DEVELOPMENT_SUPPORTED_PARTIAL_CHAIN",
+      "claim": "The unified Knowledge line now has natural ordinary-Learning-dependent packet value changes and physical delivery to real receivers. The rare direct same-coordinate input→trace protocol is diagnostic rather than a mandatory architecture gate. Immediate receiver output mediation is null on the frozen v0.930 denominator; first-response internal and strict-later same-receiver causal use are the active unresolved arrow.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
-        "docs/PARTITIONED_SUBJECT_GRAPH_VM.md",
-        "docs/KNOWLEDGE_ARCHITECTURE.md",
-        "docs/迭代/v0.906_dual_wire_physical_receiver_content_causal_readback机械预检.md",
-        "docs/迭代/v0.909_integrated_natural_sender_content_development_observer机械预检.md",
-        "docs/迭代/v0.910_natural_depth_subject_graph_source_supply_mismatch_source-first审查.md",
-        "docs/迭代/v0.911_role_neutral_subjectvm_founder_development_supply_source-first审查.md"
+        "docs/迭代/v0.959_protocol_joint_route_reassessment_source-first审查.md",
+        "docs/迭代/v0.960_learned_packet_receiver_future_content_causal_use机械预检.md",
+        "docs/迭代/v0.927_integrated_sender_content_value_identity_causal_panel执行结果.md",
+        "docs/迭代/v0.930_integrated_learned_packet_content_mediation_panel执行结果.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
@@ -1511,18 +1509,20 @@
         "EVID-SUBJECT-KNOWLEDGE-INTEGRATED-NATURAL-SENDER-CONTENT-DEVELOPMENT-OBSERVER",
         "EVID-SUBJECT-VM-NATURAL-DEPTH-SOURCE-SUPPLY-MISMATCH-REVIEW",
         "EVID-SUBJECT-VM-NATURAL-DEPTH-SUPPLY-CALIBRATION-PARAM-HOLD",
-        "EVID-SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY-REVIEW"
+        "EVID-SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY-REVIEW",
+        "EVID-SUBJECT-VM-PROTOCOL-JOINT-ROUTE-REASSESSMENT",
+        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-VALUE-IDENTITY-CAUSAL-PANEL",
+        "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PANEL",
+        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-FUTURE-CONTENT-CAUSAL-USE-PREFLIGHT"
       ],
-      "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
+      "emergence_role": "Active horizontal information-reuse chain: sender lifetime Learning can alter real transmitted bytes; the next unresolved capability is representation-neutral receiver internal use, not literal coordinate matching or generic founder provisioning.",
       "limits": [
-        "Knowledge local source/receiver maturation remains PARKED while generic founder provisioning is reviewed.",
-        "U0 true-empty founder remains the unassisted science baseline and must stay available with any future initializer OFF.",
-        "PARAM exploration is HOLD important evidence; no 16x/32x/64x production rate is selected.",
-        "Historical standing/fixed/random founder bootstrap remains assisted control only.",
-        "Role-neutral founder initializer is design-only; no shared runtime/default change is admitted.",
-        "NGLK/GenomeOrganization/two-parent remain unactivated by this evidence.",
-        "Shared24D operation-basis portability remains unqualified.",
-        "Fitness/Selection remain HOLD."
+        "Founder-ON remains a research opt-in/assisted substrate and production/default remains OFF; it is not U0 authority.",
+        "v0.930 freezes six delivered learned-changed packet events but first receiver output response is exact null.",
+        "First-response internal node_state and strict-later same-receiver causal use are not yet executed/qualified.",
+        "Direct same-coordinate input→trace protocol is a diagnostic sufficient motif, not a mandatory Knowledge architecture gate.",
+        "No NGLK/GenomeOrganization/two-parent/rate/environment change is authorized by current Knowledge evidence.",
+        "No semantic correctness, reusable task competence, fitness or Selection qualification follows from packet-value causality alone."
       ]
     },
     {

@@ -33844,6 +33844,49 @@
         "studies/cognition_protocol_joint_route_reassessment_v1/test_review.py"
       ],
       "claim_boundary": "Route correction only. No receiver future effect, utility, fitness, Selection, U0 production authority, ecological-depth causality or new mechanism is claimed."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-FUTURE-CONTENT-CAUSAL-USE-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "FIXED_V0930_RECEIVER_FUTURE_CONTENT_CAUSAL_USE_MECHANICS_QUALIFIED_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.960_learned_packet_receiver_future_content_causal_use机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "e39a335f92f390e433278cbdc7874137826f05bc7b171a34d543fca9104c49e9",
+        "source_facts": "15/15",
+        "preflight_contracts": "24/24",
+        "fixed_seeds": [
+          916101,
+          916102,
+          916103,
+          916104,
+          916105,
+          916106,
+          916107,
+          916108
+        ],
+        "fixed_changed_delivered_denominator": 6,
+        "first_response_output_null_preserved": true,
+        "stable_entity_subject_tracking": true,
+        "row_reuse_safe": true,
+        "subject_remap_fail_closed": true,
+        "first_response_internal_state_new_endpoint": true,
+        "strict_later_world_tick_only": true,
+        "right_censoring_not_negative": true,
+        "shared_runtime_change": false,
+        "default_change": false,
+        "next_component": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.960_learned_packet_receiver_future_content_causal_use机械预检.md",
+        "studies/knowledge_learned_packet_receiver_future_content_causal_use_preflight_v1/preflight.json",
+        "studies/knowledge_learned_packet_receiver_future_content_causal_use_preflight_v1/instrument.py",
+        "studies/knowledge_learned_packet_receiver_future_content_causal_use_preflight_v1/test_preflight.py"
+      ],
+      "claim_boundary": "Mechanical observer qualification only. No Simulation, receiver-use result, semantic Knowledge claim, coordinate-alignment requirement, network mechanism change or default activation."
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_PROTOCOL_LEARNING_JOINT_SUPPLY_SCALE_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE"
+    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE"
   ],
   "experiments": [
     {
@@ -59352,13 +59352,15 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE",
       "type": "PREFLIGHT",
-      "status": "PLANNED_FIXED_V0930_STRICT_LATER_RECEIVER_CONTENT_CAUSAL_USE_MECHANICAL_PREFLIGHT",
+      "status": "COMPLETE_FIXED_V0930_RECEIVER_FUTURE_CONTENT_CAUSAL_USE_MECHANICS_QUALIFIED_EXECUTION_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically qualify a study-local observer that reuses the fixed v0.930 LIVE versus learned-write-cut payload-substituted worlds and measures strict-later same-receiver SubjectVM state divergence after the already-frozen first-response null, without coordinate-equality requirements or horizon expansion.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_PROTOCOL_LEARNING_JOINT_SUPPLY_SCALE_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.959_protocol_joint_route_reassessment_source-first审查.md",
+      "source_doc": "docs/迭代/v0.960_learned_packet_receiver_future_content_causal_use机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.960_learned_packet_receiver_future_content_causal_use机械预检.md",
+        "studies/knowledge_learned_packet_receiver_future_content_causal_use_preflight_v1/preflight.json",
         "docs/迭代/v0.959_protocol_joint_route_reassessment_source-first审查.md",
         "docs/迭代/v0.930_integrated_learned_packet_content_mediation_panel执行结果.md",
         "studies/knowledge_integrated_learned_packet_content_mediation_panel_v1/result.json",
@@ -59391,7 +59393,8 @@
         "ticks": 256,
         "fixed_changed_delivered_denominator": 6,
         "simulation_runs_authorized": 0,
-        "production_default_change_authorized": false
+        "production_default_change_authorized": false,
+        "preflight_sha256": "e39a335f92f390e433278cbdc7874137826f05bc7b171a34d543fca9104c49e9"
       },
       "development_seeds": [
         916101,
@@ -59405,10 +59408,76 @@
       ],
       "evidence_ids": [
         "EVID-SUBJECT-VM-PROTOCOL-JOINT-ROUTE-REASSESSMENT",
+        "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PANEL",
+        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-FUTURE-CONTENT-CAUSAL-USE-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation observer preflight passes 15/15 source facts and 24/24 contracts. Stable entity+subject identity follows receiver across row reuse, remap fails closed, and the endpoint hierarchy preserves the frozen first-response output null while distinguishing previously unobserved immediate internal node_state mediation from strict-later world-tick state divergence.",
+      "next_experiment_ids": [
+        "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE"
+      ]
+    },
+    {
+      "id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE",
+      "type": "DEVELOPMENT",
+      "status": "PLANNED_FIXED_V0930_RECEIVER_FUTURE_CONTENT_CAUSAL_USE_EXECUTION",
+      "evidence_class": "DEVELOPMENT",
+      "new_mechanism": false,
+      "purpose": "Replay the fixed v0.930 all8 LIVE versus payload-substituted worlds with the qualified stable-receiver observer, preserving the frozen six learned-changed delivered packet denominator and distinguishing immediate internal node-state mediation from strict-later retained-state mediation.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE",
+      "source_doc": "docs/迭代/v0.960_learned_packet_receiver_future_content_causal_use机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.960_learned_packet_receiver_future_content_causal_use机械预检.md",
+        "studies/knowledge_learned_packet_receiver_future_content_causal_use_preflight_v1/preflight.json",
+        "docs/迭代/v0.930_integrated_learned_packet_content_mediation_panel执行结果.md",
+        "studies/knowledge_integrated_learned_packet_content_mediation_panel_v1/result.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Use only seeds916101..916108 and 256 ticks.",
+        "Reuse the exact v0.930 learned-write-cut payload_q substitution; no new intervention.",
+        "Primary denominator remains the six frozen learned-changed delivered first-response events.",
+        "Preserve v0.930 first-response output null as a replay contract; measure first-response internal node_state before assigning a delayed label.",
+        "Strict-later requires tick > first-response tick and exact stable receiver entity+subject identity.",
+        "Dead/remapped/horizon-censored events are not negative and never authorize replacement or extension.",
+        "No coordinate equality/address-overlap/protocol-founder gate and no shared runtime/rate/founder/NGLK/GenomeOrganization/two-parent/environment/default change."
+      ],
+      "protocol": {
+        "source_first": false,
+        "v0960_sha256": "e39a335f92f390e433278cbdc7874137826f05bc7b171a34d543fca9104c49e9",
+        "v0930_sha256": "dff5336a6f27bf400c321fbddf48c1b9c74744e2e4936f4d58b56b873d5fb16a",
+        "seeds": [
+          916101,
+          916102,
+          916103,
+          916104,
+          916105,
+          916106,
+          916107,
+          916108
+        ],
+        "ticks": 256,
+        "fixed_changed_delivered_denominator": 6,
+        "simulation_runs_authorized": 24,
+        "simulation_step_calls_authorized": 6144,
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [
+        916101,
+        916102,
+        916103,
+        916104,
+        916105,
+        916106,
+        916107,
+        916108
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-FUTURE-CONTENT-CAUSAL-USE-PREFLIGHT",
         "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PANEL"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned mechanical preflight only; no replay authorized in this node.",
+      "result_summary": "Planned exact fixed-v0.930 replay with added read-only receiver internal-state observer.",
       "next_experiment_ids": []
     }
   ]

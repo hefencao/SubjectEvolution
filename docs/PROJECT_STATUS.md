@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.959实验线路重审已完成：v0.957的direct epistemic-input→same-coordinate trace protocol × Learning-ready joint不能继续作为Knowledge mandatory gate。它是一个已证明functional的诊断用充分motif，但供给极稀；768 founders按既有planning reference观测zero并不异常。task-neutral founder-ON shallow worlds在median generation3已经形成92个ever generic joint和33个ever learned entities，因此“ordinary ecology太浅导致一般Learning不能形成”也未被支持。当前主线返回v0.927/v0.930已有的learned-causal packet bytes：固定6个真实delivered changed packets，补测第一次response之后同一receiver的representation-neutral future SubjectVM因果分叉。
+v0.960 receiver future causal-use机械预检已完成：不再追direct coordinate protocol supply，而是复用v0.930已经冻结的6个真实delivered learned-causal packets，测量内容是否进入同一stable receiver的内部Subject Graph dynamics。observer按entity+subject稳定身份跨row reuse跟踪；first-response output null继续保留，新增层次先检查first-response完整`node_state`，再检查`tick > first_response.tick`的strict-later state。dead/remap/horizon均right-censored，不算negative。preflight 15/15 facts、24/24 contracts，Simulation=0。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_PROTOCOL_LEARNING_JOINT_SUPPLY_SCALE_SOURCE_FIRST`
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE`
 
-next：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE`
+next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE`
 
 ## 2. 当前网络结构
 
@@ -28,19 +28,20 @@ next：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_F
 | 层 | 当前判断 | 处置 |
 |---|---|---|
 | parameterized operation / local Learning mechanics | component-level positive | CLOSED mechanics |
-| physical learned-content receiver reuse | conditional LIVE/CUT causal positive | POSITIVE conditional reuse |
-| integrated natural learned carrier | blocked upstream by shallow generic source supply | PARK |
-| low-rate empty-founder de-novo supply | generation-depth mismatch confirmed | MISMATCH IDENTIFIED |
-| static mutation-rate repair | supply/churn tradeoff, no winner | PARAM HOLD |
+| natural Learning → packet numeric content | v0.927 causal positive，12 changed packets | POSITIVE |
+| learned-changed packet physical delivery | v0.930 中6个到达real receiver并形成first response | POSITIVE |
+| receiver first-response output mediation | v0.930 LIVE/CUT exact null | CLOSED immediate-output null |
+| receiver internal / strict-later content use | v0.960 observer已mechanically qualified，尚未执行 | **ACTIVE** |
+| direct same-coordinate input→trace protocol | functional/heritable diagnostic motif，但不是Knowledge mandatory gate | REFERENCE / PARK |
+| shallow generic Learning supply | founder-ON median g3已有92 ever-joint、33 ever-learned | NOT current root blocker |
 | U0 true-empty founder | scientific unassisted genesis baseline | MUST REMAIN |
-| role-neutral founder structural initialization | 0.291.0 shared implementation fresh FULL 64/64，298 core files / 5 shards，default-off accepted | ENGINEERING ACCEPTED |
-| production/default activation | no scientific estimand/result yet | NOT ADMITTED |
-| two-parent / GenomeOrganization / NGLK | not required for first provisioning | DEFER/OFF |
+| role-neutral founder structural initialization | shared implementation accepted，research opt-in，default-off | ASSISTED SUBSTRATE |
+| NGLK / GenomeOrganization / two-parent | 当前Knowledge证据不授权激活或调参 | OFF / DEFER |
 | fitness / Selection | unqualified | HOLD |
 
 ## 4. 下一动作
 
-机械预检 `PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE`：复用v0.930固定8 seeds、同256 ticks和既有payload_q substitution，只增加strict-later stable receiver state observer。不得要求literal coordinate overlap，不得扩horizon/seed，不得把direct protocol motif写回mandatory gate；right-censored source不算negative。
+执行固定v0.930 all8 / 256-tick LIVE vs learned-write-cut-payload-substituted replay，只增加v0.960 read-only observer。primary denominator固定6个delivered learned-changed events。先保留旧first-response output null并测first-response internal `node_state`；若仍exact，再看strict-later同一stable receiver `node_state`。不得扩seed/horizon，不得用coordinate overlap/protocol founder筛source，不得改网络、founder、rate、NGLK、GenomeOrganization、two-parent、环境或default。
 
 ## 5. 类型化任务进度树
 
