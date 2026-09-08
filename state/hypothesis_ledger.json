@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FOUNDER_INITIALIZATION_TASK_NEUTRAL_PAIRED_SMALL_WORLD_EXECUTION_NEXT",
-      "question": "Under the frozen 8-seed paired shallow small-world panel, does founder ON improve generic structure/Learning supply while keeping ordinary inherited structural stability, physical cost and demography acceptable relative to OFF?",
+      "status": "ACTIVE_FOUNDER_INITIALIZATION_PAIRED_PANEL_RESULT_SOURCE_FIRST_REVIEW_NEXT",
+      "question": "Does the fixed paired evidence justify scientific activation/default-on, given founder ON yields generic joint in8/8 and actual Learning in4/8 while exact heredity remains high and topology cost rises from near-zero OFF?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL"
+        "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST"
       ],
-      "note": "v0.917 qualifies the exact paired apparatus only. Execute all16 arms at fixed256 ticks; no task-specific gates, rate tuning, seed replacement, horizon extension or forced generation. Default remains OFF pending result review."
+      "note": "v0.918 fixed panel is complete without seed/horizon adaptation. Default remains OFF. Source-first review must weigh generic supply/Learning against exact heredity, topology cost and demography; Knowledge/task outcomes and rate tuning remain forbidden."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6323,7 +6323,7 @@
         "EVID-SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY-REVIEW"
       ],
       "existing_mechanisms_inadequate_reason": "Current production gives BODY/policy founders stable-ID-keyed heritable genotype variation but SubjectVM founders have no expressed morphology/plasticity. Current low mutation needs much deeper lineage maturation than natural small worlds provide; static high mutation can force supply but causes substantial ongoing structural churn. A1 bootstrap, recombination and GenomeOrganization do not own the missing t=0 provisioning role.",
-      "next_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL",
+      "next_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST",
       "evidence_ids": [
         "EVID-SUBJECT-VM-NATURAL-DEPTH-SUPPLY-CALIBRATION-PARAM-HOLD",
         "EVID-SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY-REVIEW",
@@ -6332,9 +6332,10 @@
         "EVID-SUBJECT-VM-FOUNDER-INITIALIZATION-IMPLEMENTATION-ADMISSION",
         "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-STRUCTURAL-INITIALIZATION-ENGINEERING",
         "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-SOURCE-FIRST-REVIEW",
-        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-PAIRED-PANEL-PREFLIGHT"
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-PAIRED-PANEL-PREFLIGHT",
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-PAIRED-PANEL-EXECUTION"
       ],
-      "priority": "P0_FIXED_TASK_NEUTRAL_PAIRED_SMALL_WORLD_EXECUTION",
+      "priority": "P0_PAIRED_PANEL_RESULT_SOURCE_FIRST_REVIEW",
       "note": "0.291.0 shared implementation is FULL-validated accepted default-off. v0.916 admits one task-neutral OFF/ON paired small-world measurement only; default-on remains unqualified and no Knowledge/task metric may select activation."
     }
   ],
@@ -6347,7 +6348,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL"
+    "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST"
   ],
   "note": "v0.914 admits default-off shared implementation of role-neutral founder initialization. Default-on production activation remains unqualified; implementation must separate genesis accounting from birth mutation and pass FULL."
 }

@@ -32341,6 +32341,47 @@
         "studies/cognition_subjectvm_founder_activation_paired_development_panel_preflight_v1/test_preflight.py"
       ],
       "claim_boundary": "Mechanical preflight only; freezes task-neutral paired execution and metrics. No panel outcome, default-on, cognition, Knowledge, fitness or Selection claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-PAIRED-PANEL-EXECUTION",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL",
+      "evidence_class": "DEVELOPMENT",
+      "status": "FIXED_TASK_NEUTRAL_PAIRED_SMALL_WORLD_PANEL_EXECUTED_RESULT_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.918_role_neutral_subjectvm_founder_activation_paired_panel执行结果.md",
+      "simulation_runs": 16,
+      "simulation_step_calls": 4096,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "3b62b3a5725c7c1090df75c1430c25878bf16751e71021f3977d3091b2d1866d",
+        "execution_contracts": "10/10",
+        "off_initial_joint_total": 0,
+        "on_initial_joint_total": 30,
+        "off_ever_joint_entities_total": 0,
+        "on_ever_joint_entities_total": 92,
+        "off_ever_learned_entities_total": 0,
+        "on_ever_learned_entities_total": 33,
+        "pairs_on_ever_learned_gt_off": 4,
+        "on_structural_retention_median": 0.9777777777777777,
+        "off_structural_retention_median": 1.0,
+        "off_topology_energy_total": 0.027578125,
+        "on_topology_energy_total": 2.1793984374999997,
+        "off_births_total": 354,
+        "on_births_total": 357,
+        "off_deaths_total": 34,
+        "on_deaths_total": 37,
+        "off_alive_total": 512,
+        "on_alive_total": 512,
+        "default_on_authorized": false,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.918_role_neutral_subjectvm_founder_activation_paired_panel执行结果.md",
+        "studies/cognition_subjectvm_founder_activation_paired_development_panel_v1/result.json",
+        "studies/cognition_subjectvm_founder_activation_paired_development_panel_v1/run.py",
+        "studies/cognition_subjectvm_founder_activation_paired_development_panel_v1/test_result.py",
+        "studies/cognition_subjectvm_founder_activation_paired_development_panel_preflight_v1/panel.py"
+      ],
+      "claim_boundary": "Fixed task-neutral development evidence only. It supports shallow-world generic supply and partial actual Learning under founder ON, but no default-on, Knowledge, fitness, Selection or general cognition claim before source-first review."
     }
   ]
 }

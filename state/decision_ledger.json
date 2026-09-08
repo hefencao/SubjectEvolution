@@ -10181,6 +10181,18 @@
         "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-PAIRED-PANEL-PREFLIGHT"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-PAIRED-PANEL-EXECUTION",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL",
+      "status": "FIXED_PAIRED_PANEL_COMPLETE_SOURCE_FIRST_RESULT_REVIEW_NEXT_DEFAULT_OFF",
+      "source_doc": "docs/迭代/v0.918_role_neutral_subjectvm_founder_activation_paired_panel执行结果.md",
+      "decision": "Freeze the complete 16-arm task-neutral panel without changing default. Founder ON supplies joint structure in all8 pairs and actual learned state in4/8 while retaining high exact heredity and small demography changes; review benefit/cost/stability before any activation decision.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-PAIRED-PANEL-PREFLIGHT",
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-PAIRED-PANEL-EXECUTION"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST"
     }
   ]
 }

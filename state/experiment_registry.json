@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL"
+    "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -56285,15 +56285,16 @@
     {
       "id": "EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL",
       "type": "EXPERIMENT",
-      "status": "PLANNED_FIXED_TASK_NEUTRAL_PAIRED_SMALL_WORLD_PANEL_EXECUTION",
+      "status": "COMPLETE_FIXED_TASK_NEUTRAL_PAIRED_SMALL_WORLD_PANEL_EXECUTED_RESULT_REVIEW_NEXT",
       "evidence_class": "DEVELOPMENT",
       "new_mechanism": false,
       "purpose": "Execute exactly the v0.917 fixed 8-seed OFF/ON 256-tick 24→64 task-neutral panel and report generic supply/Learning/churn/cost without task-specific gates.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL",
-      "source_doc": "docs/迭代/v0.917_role_neutral_subjectvm_founder_activation_paired_panel机械预检.md",
+      "source_doc": "docs/迭代/v0.918_role_neutral_subjectvm_founder_activation_paired_panel执行结果.md",
       "context_docs": [
-        "docs/迭代/v0.917_role_neutral_subjectvm_founder_activation_paired_panel机械预检.md",
-        "studies/cognition_subjectvm_founder_activation_paired_development_panel_preflight_v1/preflight.json"
+        "docs/迭代/v0.918_role_neutral_subjectvm_founder_activation_paired_panel执行结果.md",
+        "studies/cognition_subjectvm_founder_activation_paired_development_panel_v1/result.json",
+        "docs/迭代/v0.917_role_neutral_subjectvm_founder_activation_paired_panel机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -56329,7 +56330,13 @@
         "max_workers": 8,
         "task_neutral_metrics_only": true,
         "default_change_authorized": false,
-        "preflight_sha256": "ce5effd48d009f585a53c05975f4cdbbc6426828370465c4f9311d608d5622ec"
+        "preflight_sha256": "ce5effd48d009f585a53c05975f4cdbbc6426828370465c4f9311d608d5622ec",
+        "execution_complete": true,
+        "execution_contracts": "10/10",
+        "result_sha256": "3b62b3a5725c7c1090df75c1430c25878bf16751e71021f3977d3091b2d1866d",
+        "panel_source_sha256": "c55093b6085965ece442cb2daab78fa60c999976b98bae80a6865d50cf9bf401",
+        "runner_sha256": "ff8f1169322053c85b40fdfb3379d3385f17553e26ebfd349ef4bca11716d914",
+        "default_change": false
       },
       "development_seeds": [
         916101,
@@ -56342,10 +56349,60 @@
         916108
       ],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-PAIRED-PANEL-PREFLIGHT"
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-PAIRED-PANEL-PREFLIGHT",
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-PAIRED-PANEL-EXECUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned fixed development execution only; no outcome or activation claim yet.",
+      "result_summary": "Fixed 8-seed OFF/ON 256-tick 24→64 panel executed all16 arms. OFF had zero joint/learned; ON had joint in 8/8 and actual learned state in 4/8, with 33 ever-learned entities. ON inherited structural retention median 0.9778, final alive equal in aggregate, topology maintenance ~0.272 energy/world. Default remains OFF pending source-first result review.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PLANNED_TASK_NEUTRAL_FOUNDER_ACTIVATION_RESULT_SOURCE_FIRST_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Assess the fixed paired panel supply benefit, actual Learning support, inherited structural stability, physical cost and demography before any default-on decision.",
+      "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL",
+      "source_doc": "docs/迭代/v0.918_role_neutral_subjectvm_founder_activation_paired_panel执行结果.md",
+      "context_docs": [
+        "docs/迭代/v0.918_role_neutral_subjectvm_founder_activation_paired_panel执行结果.md",
+        "studies/cognition_subjectvm_founder_activation_paired_development_panel_v1/result.json",
+        "docs/迭代/v0.916_role_neutral_subjectvm_founder_activation_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero new world execution during result review.",
+        "Default remains OFF during review.",
+        "Do not use Knowledge/SHARE/packet/receiver/fitness outcomes.",
+        "Do not retune founder inner proposals or ordinary mutation rates from panel results.",
+        "Interpret Learning support jointly with structural retention, topology cost and demography.",
+        "U0 true-empty control remains independent authority."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "source_first_only": true,
+        "result_sha256": "3b62b3a5725c7c1090df75c1430c25878bf16751e71021f3977d3091b2d1866d",
+        "default_change_authorized": false,
+        "task_specific_metrics_forbidden": true
+      },
+      "development_seeds": [
+        916101,
+        916102,
+        916103,
+        916104,
+        916105,
+        916106,
+        916107,
+        916108
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-PAIRED-PANEL-EXECUTION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned zero-Simulation source-first result review; no default-on decision yet.",
       "next_experiment_ids": []
     }
   ]

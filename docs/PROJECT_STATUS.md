@@ -8,15 +8,15 @@
 
 ## 1. 当前任务
 
-v0.915 shared founder initializer已FULL-validated default-off accepted；v0.916只准入task-neutral activation measurement。v0.917现已把实际paired apparatus冻结并资格化：8个固定seed `916101..916108`，founder OFF/ON两臂，256 ticks，24→64 entities，共4096 logical world steps。
+v0.918已完整执行v0.917冻结的8-seed OFF/ON task-neutral small-world panel：16/16 arms、4096/4096 steps，无seed替换、无延窗。
 
-preflight **13/13 facts、16/16 contracts**。OFF/ON只允许founder initializer `schema/enabled`两处差异；Knowledge/packet/SHARE/receiver/E/F/fitness/Selection均不属于panel gate。ongoing stability直接在birth边界比较parent/child 41-field structural arrays，避免用mutation计数近似retention。
+结果：OFF 8个world均0 joint/0 learned；ON **8/8**有generic feedback+eligibility joint，累计92个ever-joint entities，**4/8**出现actual learned state、累计33个ever-learned entities。ON exact inherited structural retention中位数0.9778，8/8≥0.9；birth/death aggregate仅354/34→357/37，final alive两臂均512。ON topology maintenance平均约0.272 energy / 256-tick world。
 
-当前default仍OFF。
+这些只说明generic shallow-world supply已明显改变，不等于default-on资格。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL`
+active experiment：`EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL`
 
-next：`EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL`
+next：`REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST`
 
 ## 2. 当前网络结构
 
@@ -44,9 +44,9 @@ next：`EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELO
 
 ## 4. 下一动作
 
-执行v0.917冻结的全部16 arms：8个固定seed × founder OFF/ON，每arm严格256 ticks。不得替换seed、延长窗口、run-until-positive或强迫generation。
+零Simulation source-first审查v0.918结果：比较8/8 joint供给、4/8 actual Learning、约97.8% retention、topology成本和几乎不变的demography，决定是否只准入更广泛task-neutral activation验证、继续default OFF，还是证据已足以支持某种production profile change。
 
-panel只报告generic initial supply、lifetime joint/Learning、ordinary mutation fractions、exact inherited structural retention、topology maintenance cost与secondary demography。执行结束后先做source-first result review；default在review前继续OFF。
+审查期间不得新增world、不得看Knowledge/SHARE/packet结果、不得调founder inner proposal或ordinary mutation rate。
 
 ## 5. 类型化任务进度树
 

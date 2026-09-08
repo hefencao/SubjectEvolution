@@ -125,6 +125,7 @@ def run_arm(root: Path, *, seed: int, founder_on: bool) -> dict[str, Any]:
     try:
         alive0 = np.flatnonzero(np.asarray(sim.entities.alive, dtype=bool))
         initial = _surface(sim.subject_vm, alive0)
+        initial.pop("joint_mask"); initial.pop("learned_mask")
         joint_entities: set[int] = set()
         learned_entities: set[int] = set()
         first_joint_tick: int | None = None
