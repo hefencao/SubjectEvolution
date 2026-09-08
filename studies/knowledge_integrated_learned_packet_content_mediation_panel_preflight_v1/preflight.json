@@ -1,0 +1,87 @@
+{
+  "schema": "se-integrated-learned-packet-content-mediation-panel-preflight-v1",
+  "status": "ALL8_PACKET_CONTENT_MEDIATION_MECHANICS_QUALIFIED_EXECUTION_NEXT",
+  "review_sha256": "c1fd50c4d23a0600487ab510443e00ac473a9f71c309495d9e4da7bb77003c61",
+  "source_facts": {
+    "review_exact": true,
+    "production_freeze_before_emit": true,
+    "sidecar_metadata_preservable": true,
+    "substitution_hook_installs": true,
+    "substitution_hook_restores": true,
+    "receiver_hooks_install": true,
+    "receiver_hooks_restore": true,
+    "response_key_action_event_receiver": true,
+    "response_float_bit_compare_signed_zero": true,
+    "all8_design": true
+  },
+  "source_fact_passed": 10,
+  "source_fact_total": 10,
+  "preflight_contracts": {
+    "zero_simulation": true,
+    "all8_cut_lookup": true,
+    "lookup_contains_all_packet_keys": true,
+    "formal_arms_learning_intact": true,
+    "substitute_all_packet_keys_not_only_divergent": true,
+    "substitution_after_production_freeze": true,
+    "payload_q_only_mutated": true,
+    "sender_cost_action_provenance_preserved": true,
+    "receiver_receipt_cost_ingress_preserved": true,
+    "first_response_key_action_event_receiver": true,
+    "first_response_observer_read_only": true,
+    "response_action_potentials_and_pending_token": true,
+    "first_divergence_primary_later_differences_secondary": true,
+    "no_coordinate_semantic_gate": true,
+    "no_receiver_outcome_selection": true,
+    "no_tuning_default_change": true,
+    "execution_separate": true
+  },
+  "preflight_contract_passed": 17,
+  "preflight_contract_total": 17,
+  "design": {
+    "seeds": [
+      916101,
+      916102,
+      916103,
+      916104,
+      916105,
+      916106,
+      916107,
+      916108
+    ],
+    "ticks": 256,
+    "initial_entities": 24,
+    "max_entities": 64,
+    "stage0_cut_lookup": "run founder-ON learned-write-cut once per seed and freeze all packet payload_q by (tick,sender_entity_id); no event filtering",
+    "arms": [
+      "learning-intact-live-payload",
+      "learning-intact-cut-payload-substituted"
+    ],
+    "substitution_key": [
+      "tick",
+      "sender_entity_id"
+    ],
+    "substitution_scope": "all packet keys, including values identical to live",
+    "substitution_field": "EpistemicPacketSidecarBatch.payload_q only",
+    "primary": "receiver-side graph/policy response divergence attributable to physical packet content after matched receipt",
+    "secondary": [
+      "packet/delivery/ingress accounting exact",
+      "demography"
+    ],
+    "forbidden": [
+      "coordinate-semantic interpretation",
+      "positive-seed selection",
+      "founder/rate/codec retuning",
+      "dedicated readback",
+      "NGLK",
+      "GenomeOrganization",
+      "production default change"
+    ]
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL",
+  "claim_boundary": "Mechanical payload-substitution and receiver-first-response instrumentation only. No mediation world result, semantic Knowledge, receiver competence, fitness or production-default claim.",
+  "canonical_sha256": "fe9c1fd9a5b4ed8a4997b999543b3d34d9462d1e660c174b6405f54a9338ed92"
+}

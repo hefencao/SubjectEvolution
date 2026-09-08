@@ -1,0 +1,2 @@
+from studies.knowledge_integrated_learned_packet_content_mediation_panel_preflight_v1.preflight import build_preflight,validate
+def test_preflight():v=build_preflight();validate(v)

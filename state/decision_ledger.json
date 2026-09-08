@@ -10313,6 +10313,18 @@
         "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-SOURCE-FIRST-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL",
+      "status": "ALL8_PACKET_CONTENT_MEDIATION_EXECUTION_SELECTED",
+      "source_doc": "docs/迭代/v0.929_integrated_learned_packet_content_mediation_panel机械预检.md",
+      "decision": "Execute all8 fixed mediation: build all-key cut payload lookup, then Learning-intact LIVE vs payload-substituted arms; primary is first matched receiver graph response after ingress.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-SOURCE-FIRST-REVIEW",
+        "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PREFLIGHT"
+      ],
+      "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL"
     }
   ]
 }

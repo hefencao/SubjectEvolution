@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.927确认persistent Learning会改变自然packet的数值内容，但不改变packet事件集合。v0.928选择下一步为all8 physical packet-content mediation：两个正式arm都保留local Learning，只在production freeze后把payload_q替换为同seed learned-write-cut lookup，测试receiver是否实际使用这些learned-causal bytes。
+v0.929已资格化all8 physical packet-content mediation：两个正式arm均保留local Learning，仅在freeze后替换payload_q；receiver first-response以action-event+receiver identity匹配。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL_RESULT_SOURCE_FIRST`
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL`
 
-next：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL`
+next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET
 
 ## 4. 下一动作
 
-机械预检`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL`：验证all-key payload substitution只改变payload_q，sender action/cost/provenance与receiver receipt机制保持exact，并冻结read-only receiver-response observer。
+执行`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL`：8 seed × cut lookup/LIVE/substitute，固定256 ticks；primary看matched receipt后的首个receiver graph response。
 
 ## 5. 类型化任务进度树
 

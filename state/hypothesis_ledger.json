@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_PHYSICAL_PACKET_CONTENT_MEDIATION_PREFLIGHT_NEXT",
-      "question": "Do the learned-causal packet bytes identified in v0.927 mediate natural receiver graph/policy behavior when packet content alone is counterfactually substituted?",
+      "status": "ACTIVE_PHYSICAL_PACKET_CONTENT_MEDIATION_EXECUTION_NEXT",
+      "question": "Do learned-causal packet bytes mediate the first natural receiver Subject Graph response when local Learning is intact in both arms?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL"
+        "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL"
       ],
-      "note": "All8 mediation only. Both formal arms retain local Learning; substitute all matched cut payloads after production freeze. No coordinate semantics, receiver outcome selection, tuning or default change."
+      "note": "v0.929 mediation mechanics qualified. Execute all8 fixed cut-lookup/live/substitute stages; payload_q only after freeze, receiver first-response primary, later divergence secondary."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6349,7 +6349,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL"
+    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL"
   ],
   "note": "v0.914 admits default-off shared implementation of role-neutral founder initialization. Default-on production activation remains unqualified; implementation must separate genesis accounting from birth mutation and pass FULL."
 }

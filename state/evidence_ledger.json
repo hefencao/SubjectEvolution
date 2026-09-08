@@ -32765,6 +32765,36 @@
         "studies/knowledge_integrated_learned_packet_content_mediation_source_first_review_v1/test_review.py"
       ],
       "claim_boundary": "Source-first mediation design only. No receiver reuse result, semantic coordinate interpretation, prevalence, fitness or default claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "ALL8_PACKET_CONTENT_MEDIATION_MECHANICS_QUALIFIED_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.929_integrated_learned_packet_content_mediation_panel机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "fe9c1fd9a5b4ed8a4997b999543b3d34d9462d1e660c174b6405f54a9338ed92",
+        "facts": "10/10",
+        "contracts": "17/17",
+        "payload_q_only_substitution": true,
+        "receiver_first_response_key": [
+          "source_action_event_id",
+          "receiver_entity_id"
+        ],
+        "hooks_restore": true,
+        "next_component": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.929_integrated_learned_packet_content_mediation_panel机械预检.md",
+        "studies/knowledge_integrated_learned_packet_content_mediation_panel_preflight_v1/preflight.json",
+        "studies/knowledge_integrated_learned_packet_content_mediation_panel_preflight_v1/instrument.py",
+        "studies/knowledge_integrated_learned_packet_content_mediation_panel_preflight_v1/preflight.py",
+        "studies/knowledge_integrated_learned_packet_content_mediation_panel_preflight_v1/test_preflight.py"
+      ],
+      "claim_boundary": "Mechanical mediation instrumentation only; no receiver effect or semantic Knowledge result."
     }
   ]
 }
