@@ -1,0 +1,430 @@
+{
+  "schema": "se-post86d-full-share-generic-mutation-envelope-result-review-v1",
+  "status": "GENERIC_LOCAL_REACHABILITY_CLOSED_ORDINARY_CONTEXT_SHARE_ROUTE_BRIDGE_SELECTED",
+  "source_facts": {
+    "v0856_exact": true,
+    "three_positive_children": true,
+    "two_positive_sources": true,
+    "all_positive_exact_owner_hits": true,
+    "all_positive_retain_full_triple": true,
+    "all_positive_any_and_all_active": true,
+    "core_SHARE_target_argument_role_hosts_preserved": true,
+    "all_active_inputs_are_ordinary86d_working_set_features": true,
+    "source3426_positive": true,
+    "source5050_positive_two": true,
+    "formal_D_836_zero_attempt_was_upstream_of_learning": true,
+    "no_new_mechanism_admitted": true
+  },
+  "source_fact_passed": 12,
+  "source_fact_total": 12,
+  "positive_mutation_anatomy": [
+    {
+      "source_lineage": 3426,
+      "candidate_index": 5356,
+      "child_entity_id": 8560029932,
+      "owner_hit": true,
+      "structural_triple_retained": true,
+      "functional_any": true,
+      "functional_all_active": true,
+      "core_role_host_identity_preserved": true,
+      "changed_fields": {
+        "node_expressed": 1,
+        "node_operator_id": 1,
+        "node_activation_phase": 2,
+        "node_input_port": 1,
+        "node_input_gate": 1,
+        "node_modulation_gate": 1,
+        "node_trace_port": 1,
+        "node_trace_gate": 1,
+        "edge_expressed": 1,
+        "edge_source": 2,
+        "edge_target": 2,
+        "edge_forward_gate": 1,
+        "edge_delay": 2,
+        "edge_bandwidth": 1,
+        "edge_phase_mask": 1
+      },
+      "before_roles": [
+        {
+          "node": 3,
+          "role": "target",
+          "trace_port": 21,
+          "trace_gate": 0.19732551276683807,
+          "input_port": -1,
+          "input_gate": 0.0,
+          "phase": 3
+        },
+        {
+          "node": 5,
+          "role": "share",
+          "trace_port": 12,
+          "trace_gate": 0.1499592810869217,
+          "input_port": 48,
+          "input_gate": -0.38409218192100525,
+          "phase": 3
+        },
+        {
+          "node": 12,
+          "role": "argument",
+          "trace_port": 16,
+          "trace_gate": 0.10687384754419327,
+          "input_port": -1,
+          "input_gate": 0.0,
+          "phase": 2
+        }
+      ],
+      "after_roles": [
+        {
+          "node": 3,
+          "role": "target",
+          "trace_port": 21,
+          "trace_gate": 0.19732551276683807,
+          "input_port": 21,
+          "input_gate": 0.05803196504712105,
+          "phase": 3
+        },
+        {
+          "node": 5,
+          "role": "share",
+          "trace_port": 12,
+          "trace_gate": 0.1499592810869217,
+          "input_port": 48,
+          "input_gate": -0.38409218192100525,
+          "phase": 0
+        },
+        {
+          "node": 12,
+          "role": "argument",
+          "trace_port": 16,
+          "trace_gate": 0.10687384754419327,
+          "input_port": -1,
+          "input_gate": 0.0,
+          "phase": 2
+        }
+      ],
+      "active_input_ports": [
+        21,
+        44,
+        48
+      ],
+      "active_input_names": [
+        "entity-reference-0-staleness-fraction",
+        "entity-reference-4-retained-reference",
+        "relation-reference-0-source-slot-0"
+      ],
+      "strict_hits": [
+        {
+          "tick": 1,
+          "action_ports": [
+            12
+          ],
+          "target_ports": [
+            21
+          ],
+          "argument_ports": [
+            16
+          ],
+          "share_value": 0.00017153132648672909,
+          "target_values": [
+            0.04603850468993187
+          ],
+          "argument_values": [
+            0.0016387993237003684
+          ]
+        }
+      ]
+    },
+    {
+      "source_lineage": 5050,
+      "candidate_index": 1576,
+      "child_entity_id": 8560034344,
+      "owner_hit": true,
+      "structural_triple_retained": true,
+      "functional_any": true,
+      "functional_all_active": true,
+      "core_role_host_identity_preserved": true,
+      "changed_fields": {
+        "node_expressed": 1,
+        "node_input_port": 1,
+        "node_input_gate": 1,
+        "node_output_port": 1,
+        "node_output_gate": 1,
+        "edge_expressed": 1,
+        "edge_source": 1,
+        "edge_target": 1,
+        "edge_forward_gate": 1,
+        "edge_delay": 1,
+        "edge_bandwidth": 1,
+        "edge_phase_mask": 1
+      },
+      "before_roles": [
+        {
+          "node": 2,
+          "role": "argument",
+          "trace_port": 18,
+          "trace_gate": 0.18934641778469086,
+          "input_port": 59,
+          "input_gate": -0.006910169031471014,
+          "phase": 2
+        },
+        {
+          "node": 3,
+          "role": "target",
+          "trace_port": 19,
+          "trace_gate": -0.10039647668600082,
+          "input_port": 18,
+          "input_gate": 0.0976460725069046,
+          "phase": 2
+        },
+        {
+          "node": 5,
+          "role": "share",
+          "trace_port": 12,
+          "trace_gate": -0.08993152529001236,
+          "input_port": -1,
+          "input_gate": 0.0,
+          "phase": 3
+        }
+      ],
+      "after_roles": [
+        {
+          "node": 2,
+          "role": "argument",
+          "trace_port": 18,
+          "trace_gate": 0.18934641778469086,
+          "input_port": 59,
+          "input_gate": -0.006910169031471014,
+          "phase": 2
+        },
+        {
+          "node": 3,
+          "role": "target",
+          "trace_port": 19,
+          "trace_gate": -0.10039647668600082,
+          "input_port": 58,
+          "input_gate": 0.09922652691602707,
+          "phase": 2
+        },
+        {
+          "node": 5,
+          "role": "share",
+          "trace_port": 12,
+          "trace_gate": -0.08993152529001236,
+          "input_port": -1,
+          "input_gate": 0.0,
+          "phase": 3
+        }
+      ],
+      "active_input_ports": [
+        58,
+        59
+      ],
+      "active_input_names": [
+        "objective-item-0-item-present",
+        "objective-item-0-item-feasible"
+      ],
+      "strict_hits": [
+        {
+          "tick": 2,
+          "action_ports": [
+            12
+          ],
+          "target_ports": [
+            19
+          ],
+          "argument_ports": [
+            18
+          ],
+          "share_value": 0.00016352087550330907,
+          "target_values": [
+            5.177926504984498e-05
+          ],
+          "argument_values": [
+            8.454475027974695e-05
+          ]
+        },
+        {
+          "tick": 5,
+          "action_ports": [
+            12
+          ],
+          "target_ports": [
+            19
+          ],
+          "argument_ports": [
+            18
+          ],
+          "share_value": 2.3377913294098107e-07,
+          "target_values": [
+            2.029514689638745e-07
+          ],
+          "argument_values": [
+            1.8867025630697754e-07
+          ]
+        }
+      ]
+    },
+    {
+      "source_lineage": 5050,
+      "candidate_index": 1625,
+      "child_entity_id": 8560034393,
+      "owner_hit": true,
+      "structural_triple_retained": true,
+      "functional_any": true,
+      "functional_all_active": true,
+      "core_role_host_identity_preserved": true,
+      "changed_fields": {
+        "node_expressed": 1,
+        "node_activation_phase": 1,
+        "node_modulation_gate": 1,
+        "edge_expressed": 1,
+        "edge_source": 1,
+        "edge_target": 1,
+        "edge_forward_gate": 2,
+        "edge_delay": 1,
+        "edge_bandwidth": 2,
+        "edge_phase_mask": 1
+      },
+      "before_roles": [
+        {
+          "node": 2,
+          "role": "argument",
+          "trace_port": 18,
+          "trace_gate": 0.18934641778469086,
+          "input_port": 59,
+          "input_gate": -0.006910169031471014,
+          "phase": 2
+        },
+        {
+          "node": 3,
+          "role": "target",
+          "trace_port": 19,
+          "trace_gate": -0.10039647668600082,
+          "input_port": 18,
+          "input_gate": 0.0976460725069046,
+          "phase": 2
+        },
+        {
+          "node": 5,
+          "role": "share",
+          "trace_port": 12,
+          "trace_gate": -0.08993152529001236,
+          "input_port": -1,
+          "input_gate": 0.0,
+          "phase": 3
+        }
+      ],
+      "after_roles": [
+        {
+          "node": 2,
+          "role": "argument",
+          "trace_port": 18,
+          "trace_gate": 0.18934641778469086,
+          "input_port": 59,
+          "input_gate": -0.006910169031471014,
+          "phase": 2
+        },
+        {
+          "node": 3,
+          "role": "target",
+          "trace_port": 19,
+          "trace_gate": -0.10039647668600082,
+          "input_port": 18,
+          "input_gate": 0.0976460725069046,
+          "phase": 2
+        },
+        {
+          "node": 5,
+          "role": "share",
+          "trace_port": 12,
+          "trace_gate": -0.08993152529001236,
+          "input_port": -1,
+          "input_gate": 0.0,
+          "phase": 3
+        }
+      ],
+      "active_input_ports": [
+        18,
+        59
+      ],
+      "active_input_names": [
+        "entity-reference-0-objective-fact-present",
+        "objective-item-0-item-feasible"
+      ],
+      "strict_hits": [
+        {
+          "tick": 7,
+          "action_ports": [
+            12
+          ],
+          "target_ports": [
+            19
+          ],
+          "argument_ports": [
+            18
+          ],
+          "share_value": 5.908201705651095e-11,
+          "target_values": [
+            2.340037608128398e-10
+          ],
+          "argument_values": [
+            1.934380655654877e-08
+          ]
+        }
+      ]
+    }
+  ],
+  "ordinary_active_input_names": [
+    "entity-reference-0-objective-fact-present",
+    "entity-reference-0-staleness-fraction",
+    "entity-reference-4-retained-reference",
+    "objective-item-0-item-feasible",
+    "objective-item-0-item-present",
+    "relation-reference-0-source-slot-0"
+  ],
+  "options": {
+    "continue_unselected_population_scale": {
+      "decision": "DEFER",
+      "reason": "Local reachability is now positive. More unselected scale mainly refines a rare compound supply rate and does not expose the still-untested Learning layer from v0.836."
+    },
+    "admit_NGLK_or_GenomeOrganization": {
+      "decision": "REJECT_NOT_REQUIRED",
+      "reason": "All three positive children are produced by unchanged independent-field U0 while preserving the pre-existing core SHARE/target/argument role hosts. Linkage is not required for reachability."
+    },
+    "rerun_old_formal_D": {
+      "decision": "REJECT",
+      "reason": "v0.836 raw history remains zero-attempt. New source-conditioned mechanical positives cannot retroactively change that denominator or be substituted into the consumed formal panel."
+    },
+    "ordinary_context_candidate_route_bridge": {
+      "decision": "SELECT",
+      "reason": "The positive children rely only on existing entity/relation/objective-item 86D features. Before any conditional Learning assay, verify that production input composition, reference binding and candidate routing can actually realize their strict SHARE token under ordinary context rather than unit impulses."
+    }
+  },
+  "review_contracts": {
+    "result_conditioned_anatomy_not_prevalence": true,
+    "all_three_positive_children_inspected": true,
+    "core_role_identity_preservation_checked": true,
+    "ordinary_input_semantics_checked": true,
+    "old_formal_D_not_rewritten": true,
+    "no_positive_child_promoted_into_consumed_D": true,
+    "no_more_scale_before_context_bridge": true,
+    "no_NGLK_GenomeOrganization": true,
+    "no_SHARE_specific_forcing": true,
+    "no_Learning_or_world_execution_in_review": true,
+    "ordinary_context_bridge_next": true,
+    "conditional_learning_only_after_bridge": true
+  },
+  "review_contract_passed": 12,
+  "review_contract_total": 12,
+  "decision": {
+    "parameterized_operation_hard_reachability_branch_closed": true,
+    "natural_supply_efficiency_still_open_but_not_current_p0": true,
+    "old_formal_D_rerun_authorized": false,
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE"
+  },
+  "simulation_runs": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE",
+  "canonical_sha256": "47d5ccc2dce46d80afc64e4d86e8e61bc0e85837ae3e3011159736543e5c66f4"
+}

@@ -9460,6 +9460,18 @@
         "EVID-SUBJECT-NN-POST86D-FULL-SHARE-WIDE-ZERO-REVIEW"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_GENERIC_MUTATION_ENVELOPE_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-RESULT-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_GENERIC_MUTATION_ENVELOPE_RESULT_SOURCE_FIRST",
+      "status": "CLOSE_HARD_LOCAL_REACHABILITY_SELECT_ORDINARY_CONTEXT_ROUTE_BRIDGE",
+      "source_doc": "docs/迭代/v0.857_post86d_full_SHARE_generic_mutation_result_source-first审查.md",
+      "decision": "Close the parameterized-operation hard local reachability question: unchanged generic U0 produced three functional full SHARE children while preserving core role hosts, using only ordinary86D-accessible drive/routing geometry. Do not extend unselected scale or admit linkage. Before any conditional Learning experiment, qualify these exact children through production ordinary-context composition, reference binding and candidate routing. Old formal D remains immutable and cannot be rerun/substituted.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-RESULT-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-ENVELOPE"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE"
     }
   ]
 }

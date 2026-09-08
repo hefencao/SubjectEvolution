@@ -30129,6 +30129,41 @@
       ],
       "claim_boundary": "Source-conditioned one-birth local evolvability diagnostic over all five natural full structural sources. Establishes existence of unchanged-generic-mutation paths to functional full SHARE; does not estimate de-novo natural frequency, qualify Knowledge transfer, or authorize selecting these children into formal D.",
       "report_sha256": "5b4609f5890dd8eb23d77104b843e21c5e9faca455e03ef9be246fd22b64bbcd"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-RESULT-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_GENERIC_MUTATION_ENVELOPE_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "HARD_LOCAL_REACHABILITY_CLOSED_ORDINARY_CONTEXT_BRIDGE_SELECTED",
+      "source_doc": "docs/迭代/v0.857_post86d_full_SHARE_generic_mutation_result_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "47d5ccc2dce46d80afc64e4d86e8e61bc0e85837ae3e3011159736543e5c66f4",
+        "positive_children": 3,
+        "positive_sources": 2,
+        "core_role_host_identity_preserved": true,
+        "ordinary_active_input_names": [
+          "entity-reference-0-objective-fact-present",
+          "entity-reference-0-staleness-fraction",
+          "entity-reference-4-retained-reference",
+          "objective-item-0-item-feasible",
+          "objective-item-0-item-present",
+          "relation-reference-0-source-slot-0"
+        ],
+        "old_formal_D_rerun_authorized": false,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.857_post86d_full_SHARE_generic_mutation_result_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_full_share_generic_mutation_envelope_result_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-ENVELOPE"
+      ],
+      "claim_boundary": "Result-conditioned anatomy of the three already-counted v0.856 positives plus source review. Closes local reachability hard-gap interpretation and selects ordinary-context ABI qualification; does not estimate natural frequency, Learning, D, transfer, G, fitness or Selection.",
+      "report_sha256": "1cf9acd80a8252c46a645441e08d1e85ec440a594729e97e2d701d0074677de5"
     }
   ]
 }
