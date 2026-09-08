@@ -10361,6 +10361,18 @@
         "EVID-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-ATTRIBUTION-PREFLIGHT"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-ATTRIBUTION",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
+      "status": "NATURAL_RECEIVER_ADDRESSABILITY_ZERO6_GENERIC_SUPPLY_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.933_natural_receiver_addressability_attribution执行结果.md",
+      "decision": "Classify the six fixed mediation-null cases as upstream addressability: none of the actual receivers has any active epistemic token address at first response. Do not mutate them specifically; review generic natural 111D address supply and packet-receiver coverage.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-ATTRIBUTION-PREFLIGHT",
+        "EVID-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-ATTRIBUTION"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST"
     }
   ]
 }

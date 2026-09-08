@@ -1,0 +1,399 @@
+{
+  "schema": "se-integrated-natural-receiver-addressability-attribution-v1",
+  "status": "FIXED_CHANGED_DELIVERED_RECEIVER_ADDRESSABILITY_ATTRIBUTION_EXECUTED_RESULT_REVIEW_NEXT",
+  "preflight_sha256": "8f890dc93bb78cf1e2402402d297f2a9b3009686829a75baef8f5f9d723a85aa",
+  "runner_sha256": "3889ede78a6dba6072fba6cedfbdc2571004298e379011f0f76c0e43a7b24710",
+  "runs": [
+    {
+      "seed": 916103,
+      "target_actions": [
+        545460846605
+      ],
+      "records": {
+        "545460846605": {
+          "sender_entity_id": 13,
+          "tick": 127,
+          "changed_coordinates": [
+            8
+          ],
+          "live_values": [
+            -308
+          ],
+          "cut_values": [
+            -166
+          ],
+          "row": 31,
+          "receiver_entity_id": 32,
+          "receipt_tick": 128,
+          "signal_event_id": 8465005538590745139,
+          "response_tick": 128,
+          "active_input_addresses": [
+            {
+              "node": 5,
+              "flat_port": 12,
+              "epistemic_coordinate": null,
+              "gate": -0.20221710205078125,
+              "overlaps_changed": false
+            }
+          ],
+          "changed_coordinate_overlap_nodes": 0,
+          "any_epistemic_token_address": false
+        }
+      },
+      "changed_records": {
+        "545460846605": {
+          "sender_entity_id": 13,
+          "tick": 127,
+          "changed_coordinates": [
+            8
+          ],
+          "live_values": [
+            -308
+          ],
+          "cut_values": [
+            -166
+          ]
+        }
+      },
+      "missing_lookup": 0,
+      "pending_unresolved": [],
+      "ticks": 256
+    },
+    {
+      "seed": 916104,
+      "target_actions": [
+        343597383724,
+        880468295706,
+        949187772460,
+        966367641619
+      ],
+      "records": {
+        "343597383724": {
+          "sender_entity_id": 44,
+          "tick": 80,
+          "changed_coordinates": [
+            2
+          ],
+          "live_values": [
+            51
+          ],
+          "cut_values": [
+            137
+          ],
+          "row": 18,
+          "receiver_entity_id": 19,
+          "receipt_tick": 81,
+          "signal_event_id": 14042343020216018729,
+          "response_tick": 81,
+          "active_input_addresses": [
+            {
+              "node": 15,
+              "flat_port": 0,
+              "epistemic_coordinate": null,
+              "gate": -0.2311992347240448,
+              "overlaps_changed": false
+            }
+          ],
+          "changed_coordinate_overlap_nodes": 0,
+          "any_epistemic_token_address": false
+        },
+        "880468295706": {
+          "sender_entity_id": 26,
+          "tick": 205,
+          "changed_coordinates": [
+            2
+          ],
+          "live_values": [
+            10
+          ],
+          "cut_values": [
+            137
+          ],
+          "row": 18,
+          "receiver_entity_id": 19,
+          "receipt_tick": 208,
+          "signal_event_id": 2969189895727238764,
+          "response_tick": 208,
+          "active_input_addresses": [
+            {
+              "node": 15,
+              "flat_port": 0,
+              "epistemic_coordinate": null,
+              "gate": -0.2311992347240448,
+              "overlaps_changed": false
+            }
+          ],
+          "changed_coordinate_overlap_nodes": 0,
+          "any_epistemic_token_address": false
+        },
+        "949187772460": {
+          "sender_entity_id": 44,
+          "tick": 221,
+          "changed_coordinates": [
+            2
+          ],
+          "live_values": [
+            12
+          ],
+          "cut_values": [
+            137
+          ],
+          "row": 18,
+          "receiver_entity_id": 19,
+          "receipt_tick": 222,
+          "signal_event_id": 15612071864286274482,
+          "response_tick": 222,
+          "active_input_addresses": [
+            {
+              "node": 15,
+              "flat_port": 0,
+              "epistemic_coordinate": null,
+              "gate": -0.2311992347240448,
+              "overlaps_changed": false
+            }
+          ],
+          "changed_coordinate_overlap_nodes": 0,
+          "any_epistemic_token_address": false
+        },
+        "966367641619": {
+          "sender_entity_id": 19,
+          "tick": 225,
+          "changed_coordinates": [
+            2
+          ],
+          "live_values": [
+            9
+          ],
+          "cut_values": [
+            137
+          ],
+          "row": 25,
+          "receiver_entity_id": 26,
+          "receipt_tick": 228,
+          "signal_event_id": 5615908022637211919,
+          "response_tick": 228,
+          "active_input_addresses": [
+            {
+              "node": 15,
+              "flat_port": 0,
+              "epistemic_coordinate": null,
+              "gate": -0.2311992347240448,
+              "overlaps_changed": false
+            }
+          ],
+          "changed_coordinate_overlap_nodes": 0,
+          "any_epistemic_token_address": false
+        }
+      },
+      "changed_records": {
+        "343597383724": {
+          "sender_entity_id": 44,
+          "tick": 80,
+          "changed_coordinates": [
+            2
+          ],
+          "live_values": [
+            51
+          ],
+          "cut_values": [
+            137
+          ]
+        },
+        "880468295706": {
+          "sender_entity_id": 26,
+          "tick": 205,
+          "changed_coordinates": [
+            2
+          ],
+          "live_values": [
+            10
+          ],
+          "cut_values": [
+            137
+          ]
+        },
+        "949187772460": {
+          "sender_entity_id": 44,
+          "tick": 221,
+          "changed_coordinates": [
+            2
+          ],
+          "live_values": [
+            12
+          ],
+          "cut_values": [
+            137
+          ]
+        },
+        "966367641619": {
+          "sender_entity_id": 19,
+          "tick": 225,
+          "changed_coordinates": [
+            2
+          ],
+          "live_values": [
+            9
+          ],
+          "cut_values": [
+            137
+          ]
+        }
+      },
+      "missing_lookup": 0,
+      "pending_unresolved": [],
+      "ticks": 256
+    },
+    {
+      "seed": 916107,
+      "target_actions": [
+        927712935997
+      ],
+      "records": {
+        "927712935997": {
+          "sender_entity_id": 61,
+          "tick": 216,
+          "changed_coordinates": [
+            4
+          ],
+          "live_values": [
+            -368
+          ],
+          "cut_values": [
+            -371
+          ],
+          "row": 22,
+          "receiver_entity_id": 54,
+          "receipt_tick": 219,
+          "signal_event_id": 7886366563838666086,
+          "response_tick": 219,
+          "active_input_addresses": [
+            {
+              "node": 15,
+              "flat_port": 14,
+              "epistemic_coordinate": null,
+              "gate": -0.11600963026285172,
+              "overlaps_changed": false
+            }
+          ],
+          "changed_coordinate_overlap_nodes": 0,
+          "any_epistemic_token_address": false
+        }
+      },
+      "changed_records": {
+        "927712935997": {
+          "sender_entity_id": 61,
+          "tick": 216,
+          "changed_coordinates": [
+            4
+          ],
+          "live_values": [
+            -368
+          ],
+          "cut_values": [
+            -371
+          ]
+        }
+      },
+      "missing_lookup": 0,
+      "pending_unresolved": [],
+      "ticks": 256
+    }
+  ],
+  "summary": {
+    "records": 6,
+    "changed_coordinate_overlap_records": 0,
+    "any_epistemic_token_address_records": 0,
+    "no_epistemic_token_address_records": 6,
+    "changed_coordinate_counts": {
+      "8": 1,
+      "2": 4,
+      "4": 1
+    },
+    "receivers": [
+      {
+        "action_event_id": 545460846605,
+        "receiver_entity_id": 32,
+        "changed_coordinates": [
+          8
+        ],
+        "any_epistemic_token_address": false,
+        "overlap_nodes": 0,
+        "active_epistemic_addresses": []
+      },
+      {
+        "action_event_id": 343597383724,
+        "receiver_entity_id": 19,
+        "changed_coordinates": [
+          2
+        ],
+        "any_epistemic_token_address": false,
+        "overlap_nodes": 0,
+        "active_epistemic_addresses": []
+      },
+      {
+        "action_event_id": 880468295706,
+        "receiver_entity_id": 19,
+        "changed_coordinates": [
+          2
+        ],
+        "any_epistemic_token_address": false,
+        "overlap_nodes": 0,
+        "active_epistemic_addresses": []
+      },
+      {
+        "action_event_id": 949187772460,
+        "receiver_entity_id": 19,
+        "changed_coordinates": [
+          2
+        ],
+        "any_epistemic_token_address": false,
+        "overlap_nodes": 0,
+        "active_epistemic_addresses": []
+      },
+      {
+        "action_event_id": 966367641619,
+        "receiver_entity_id": 26,
+        "changed_coordinates": [
+          2
+        ],
+        "any_epistemic_token_address": false,
+        "overlap_nodes": 0,
+        "active_epistemic_addresses": []
+      },
+      {
+        "action_event_id": 927712935997,
+        "receiver_entity_id": 54,
+        "changed_coordinates": [
+          4
+        ],
+        "any_epistemic_token_address": false,
+        "overlap_nodes": 0,
+        "active_epistemic_addresses": []
+      }
+    ]
+  },
+  "execution_contracts": {
+    "three_originating_seeds_complete": true,
+    "all6_fixed_actions_recorded": true,
+    "all_runs_fixed256": true,
+    "zero_missing_lookup": true,
+    "zero_unresolved_target_receipts": true,
+    "all_target_actions_replayed_exact": true,
+    "changed_coords_nonempty_all": true,
+    "no_receiver_selection": true,
+    "read_only_audit": true,
+    "no_receiver_mutation": true,
+    "no_coordinate_semantics": true,
+    "production_default_unchanged": true,
+    "source_review_required": true
+  },
+  "execution_contract_passed": 13,
+  "execution_contract_total": 13,
+  "simulation_runs": 6,
+  "simulation_step_calls": 1536,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST",
+  "claim_boundary": "Fixed six-event structural attribution. Reports whether each actual natural receiver has a live direct SubjectVM input address on its packet changed coordinates at first response. No coordinate semantics, receiver mutation, competence, prevalence, fitness or production-default claim before source-first review.",
+  "canonical_sha256": "4616d4e64f658320434b1d9003cfa4225cb9b5e3251c619d02b109100a8945b4"
+}

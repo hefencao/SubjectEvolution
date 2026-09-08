@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION"
+    "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -57374,15 +57374,16 @@
     {
       "id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
       "type": "EXPERIMENT",
-      "status": "PLANNED_FIXED_CHANGED_DELIVERED_RECEIVER_ADDRESSABILITY_ATTRIBUTION_EXECUTION",
+      "status": "COMPLETE_FIXED_RECEIVER_ADDRESSABILITY_ATTRIBUTION_ZERO6_NATURAL_ADDRESS_SUPPLY_REVIEW_NEXT",
       "evidence_class": "DEVELOPMENT",
       "new_mechanism": false,
       "purpose": "Replay the three originating seeds, reconstruct cut payload lookup and audit the six fixed changed-delivered receivers for direct changed-coordinate epistemic address overlap at first response.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
-      "source_doc": "docs/迭代/v0.932_natural_receiver_addressability_attribution机械预检.md",
+      "source_doc": "docs/迭代/v0.933_natural_receiver_addressability_attribution执行结果.md",
       "context_docs": [
-        "docs/迭代/v0.932_natural_receiver_addressability_attribution机械预检.md",
-        "studies/knowledge_integrated_natural_receiver_addressability_attribution_preflight_v1/preflight.json"
+        "docs/迭代/v0.933_natural_receiver_addressability_attribution执行结果.md",
+        "studies/knowledge_integrated_natural_receiver_addressability_attribution_v1/result.json",
+        "docs/迭代/v0.932_natural_receiver_addressability_attribution机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -57417,7 +57418,13 @@
           ]
         },
         "preflight_sha256": "8f890dc93bb78cf1e2402402d297f2a9b3009686829a75baef8f5f9d723a85aa",
-        "production_default_change_authorized": false
+        "production_default_change_authorized": false,
+        "execution_complete": true,
+        "execution_contracts": "13/13",
+        "result_sha256": "4616d4e64f658320434b1d9003cfa4225cb9b5e3251c619d02b109100a8945b4",
+        "records": 6,
+        "any_epistemic_address": 0,
+        "changed_coordinate_overlap": 0
       },
       "development_seeds": [
         916103,
@@ -57425,10 +57432,59 @@
         916107
       ],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-ATTRIBUTION-PREFLIGHT"
+        "EVID-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-ATTRIBUTION-PREFLIGHT",
+        "EVID-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-ATTRIBUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned fixed structural attribution execution only.",
+      "result_summary": "All six fixed changed-delivered receivers are reproduced. At first response 0/6 has any active epistemic token input address and 0/6 overlaps the changed coordinate. The v0.930 immediate mediation null is therefore attributable upstream to natural receiver addressability for this fixed denominator, not address-present usage.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PLANNED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review existing generic input-address proposal/genesis supply under 111D integrated configuration and select a non-semantic natural receiver addressability prevalence/coverage observer without directed receiver mutation.",
+      "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
+      "source_doc": "docs/迭代/v0.933_natural_receiver_addressability_attribution执行结果.md",
+      "context_docs": [
+        "docs/迭代/v0.933_natural_receiver_addressability_attribution执行结果.md",
+        "studies/knowledge_integrated_natural_receiver_addressability_attribution_v1/result.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero new world execution during review.",
+        "Do not mutate the six failed receivers.",
+        "Do not add an epistemic-specific address owner.",
+        "Use existing generic input-address proposal and founder genesis only.",
+        "Measure address supply/packet-receiver coverage without coordinate semantics.",
+        "No sender/codec/founder rate tuning or default change."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "source_first_only": true,
+        "result_sha256": "4616d4e64f658320434b1d9003cfa4225cb9b5e3251c619d02b109100a8945b4",
+        "fixed_denominator_address_zero": "0/6",
+        "default_change_authorized": false
+      },
+      "development_seeds": [
+        916101,
+        916102,
+        916103,
+        916104,
+        916105,
+        916106,
+        916107,
+        916108
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-ATTRIBUTION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned source-first natural epistemic address supply review.",
       "next_experiment_ids": []
     }
   ]

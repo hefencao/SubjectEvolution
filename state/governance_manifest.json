@@ -29,16 +29,16 @@
   ],
   "active_research_line": "SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY",
   "active_task": {
-    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
-    "status": "COMPLETE_FIXED_CHANGED_DELIVERED_RECEIVER_ADDRESS_AUDIT_QUALIFIED_EXECUTION_NEXT",
-    "purpose": "Qualify fixed changed-delivered natural receiver addressability instrumentation.",
-    "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION"
+    "id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
+    "status": "COMPLETE_FIXED_RECEIVER_ADDRESSABILITY_ATTRIBUTION_ZERO6_NATURAL_ADDRESS_SUPPLY_REVIEW_NEXT",
+    "purpose": "Freeze the six-event receiver addressability attribution before reviewing generic natural address supply.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST"
   },
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION"
+    "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.932_natural_receiver_addressability_attribution机械预检.md",
+  "active_iteration_source": "docs/迭代/v0.933_natural_receiver_addressability_attribution执行结果.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -114,7 +114,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-ATTRIBUTION-PREFLIGHT"
+    "DEC-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-ATTRIBUTION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -260,12 +260,13 @@
       "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL",
       "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL",
       "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST",
-      "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION"
+      "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
+      "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION"
     ],
     "context_docs": [
-      "docs/迭代/v0.932_natural_receiver_addressability_attribution机械预检.md",
-      "studies/knowledge_integrated_natural_receiver_addressability_attribution_preflight_v1/preflight.json",
-      "docs/迭代/v0.931_natural_receiver_addressability_usage_source-first审查.md"
+      "docs/迭代/v0.933_natural_receiver_addressability_attribution执行结果.md",
+      "studies/knowledge_integrated_natural_receiver_addressability_attribution_v1/result.json",
+      "docs/迭代/v0.932_natural_receiver_addressability_attribution机械预检.md"
     ],
     "paused_nodes": [
       {

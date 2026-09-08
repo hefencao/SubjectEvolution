@@ -32894,6 +32894,37 @@
         "studies/knowledge_integrated_natural_receiver_addressability_attribution_preflight_v1/test_preflight.py"
       ],
       "claim_boundary": "Mechanical read-only addressability audit only; no receiver effect or semantic claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-ATTRIBUTION",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
+      "evidence_class": "DEVELOPMENT",
+      "status": "FIXED_CHANGED_DELIVERED_RECEIVER_ADDRESSABILITY_ZERO6",
+      "source_doc": "docs/迭代/v0.933_natural_receiver_addressability_attribution执行结果.md",
+      "simulation_runs": 6,
+      "simulation_step_calls": 1536,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "4616d4e64f658320434b1d9003cfa4225cb9b5e3251c619d02b109100a8945b4",
+        "contracts": "13/13",
+        "records": 6,
+        "any_epistemic_token_address": 0,
+        "changed_coordinate_overlap": 0,
+        "no_epistemic_token_address": 6,
+        "changed_coordinate_counts": {
+          "8": 1,
+          "2": 4,
+          "4": 1
+        },
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.933_natural_receiver_addressability_attribution执行结果.md",
+        "studies/knowledge_integrated_natural_receiver_addressability_attribution_v1/result.json",
+        "studies/knowledge_integrated_natural_receiver_addressability_attribution_v1/run.py",
+        "studies/knowledge_integrated_natural_receiver_addressability_attribution_v1/test_result.py"
+      ],
+      "claim_boundary": "Fixed six-event structural attribution. Immediate mediation null is attributable to absent natural receiver epistemic token addresses in these six cases; no natural prevalence or hard mechanism gap claim."
     }
   ]
 }

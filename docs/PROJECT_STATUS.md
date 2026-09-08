@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.932已资格化固定6个changed-delivered receiver的read-only addressability audit。
+v0.933重现6个learned-changed、已送达receiver事件：6/6 receiver首响应时都没有任何epistemic token input address，因此v0.930 immediate mediation null在该固定分母上归因于natural receiver addressability，而非address-present usage。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION`
+active experiment：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION`
 
-next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION`
+next：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABI
 
 ## 4. 下一动作
 
-执行`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION`：仅916103/104/107，6 runs /1536 steps，输出6个receiver对实际changed coordinates的direct address overlap。
+零Simulation执行`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST`：审现有generic founder/input-address proposal在111D自然world中的epistemic地址供给与实际packet receiver覆盖率；禁止给6个receiver定向补地址。
 
 ## 5. 类型化任务进度树
 
