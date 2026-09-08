@@ -29480,6 +29480,42 @@
       ],
       "claim_boundary": "Zero-world all1024 current-U0 functional token replay. Qualifies single-role and pairwise same-tick mechanical coactivation supply and strict triple zero under fixed synthetic treatments. Does not test natural context, reference binding, task attempts, Learning, transfer, G, utility, fitness, Selection or V7.",
       "report_sha256": "e58b32b0651273951b4932fdba3ba1d20e60276609097f29e57354a43bdb4b14"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-RESULT-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_TOKEN_COACTIVATION_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "PAIRWISE_FUNCTIONAL_POSITIVE_TRIPLE_ZERO_EXACT_COHISTORY_ATTRIBUTION_SELECTED",
+      "source_doc": "docs/迭代/v0.841_post86d_parameterized_operation_token_coactivation_result_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "c96d88de3c262dce11c897b17271550a1d0bdd96105bd1b8105edd29ff956e81",
+        "source_facts": "18/18",
+        "contracts": "22/22",
+        "static_pair_first_generation": {
+          "action_target": 17,
+          "action_argument": 34,
+          "target_argument": 55
+        },
+        "static_triple_first_generation": 108,
+        "action_target_population_drop_transitions": 2,
+        "functional_pair_owner_hit_min": 2,
+        "functional_pair_owner_hit_max": 5,
+        "new_grid_authorized": false,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.841_post86d_parameterized_operation_token_coactivation_result_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_parameterized_operation_token_coactivation_result_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-PREFLIGHT",
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-COHISTORY-GRID-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation source review of frozen structural/functional history. Establishes staggered pair formation, observed population-level structural loss and insufficient final owner-hit counts to calibrate a longer grid. Selects exact128 cohistory attribution; does not test new scaling, binding, task, Learning, transfer, G, fitness, Selection or V7.",
+      "report_sha256": "1defc91f242442f01b777af6bd97f2609912c7d3abf7cb35a63c10df053365db"
     }
   ]
 }

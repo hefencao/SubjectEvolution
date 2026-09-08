@@ -9264,6 +9264,18 @@
         "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-COHISTORY-RESULT-REVIEW"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_TOKEN_COACTIVATION_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-RESULT-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_TOKEN_COACTIVATION_RESULT_SOURCE_FIRST",
+      "status": "SELECT_EXACT128_ROLE_DRIVE_COHISTORY_ATTRIBUTION_BEFORE_NEW_GRID",
+      "source_doc": "docs/迭代/v0.841_post86d_parameterized_operation_token_coactivation_result_source-first审查.md",
+      "decision": "Do not choose a longer U0 grid from the v0.840 triple zero. Existing history shows role pairs emerge at different generations and at least Action+target population count can decline after later mutation; final functional pair witnesses span2-5 owner hits. Select an exact replay of the already-frozen v0.838128-generation history, retaining all1024 structural denominators and testing contemporaneously structurally eligible states for fresh-zero functional maturation. Defer new scale, binding, D and mechanisms.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-RESULT-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-PREFLIGHT"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION"
     }
   ]
 }

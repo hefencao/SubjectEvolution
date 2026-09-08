@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_TOKEN_COACTIVATION_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -51954,16 +51954,16 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_TOKEN_COACTIVATION_RESULT_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_TOKEN_COACTIVATION_TRIPLE_ZERO_SOURCE_FIRST_REVIEW",
+      "status": "COMPLETE_EXACT128_ROLE_DRIVE_COHISTORY_ATTRIBUTION_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Review v0.840 single-role/pairwise functional positives with strict triple zero and decide whether the next generic boundary is sparse cohistory scaling, formation-history/drive coadaptation attribution, or another existing assay before any mechanism or D re-entry.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_TOKEN_COACTIVATION_REPLAY",
-      "source_doc": "docs/迭代/v0.840_post86d_parameterized_operation_token_coactivation_replay机械预检.md",
+      "source_doc": "docs/迭代/v0.841_post86d_parameterized_operation_token_coactivation_result_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.841_post86d_parameterized_operation_token_coactivation_result_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_parameterized_operation_token_coactivation_result_review_v1/review.json",
         "docs/迭代/v0.840_post86d_parameterized_operation_token_coactivation_replay机械预检.md",
-        "studies/cognition_subject_vm_post86d_parameterized_operation_token_coactivation_replay_v1/preflight.json",
-        "docs/迭代/v0.839_post86d_parameterized_operation_cohistory_result_source-first审查.md",
         "docs/迭代/v0.838_post86d_parameterized_operation_role_cohistory_grid机械预检.md"
       ],
       "exploration_refs": [],
@@ -51976,28 +51976,82 @@
         "SHARE-specific zero is descriptive only; D/binding/transfer/G/Selection remain HOLD."
       ],
       "protocol": {
-        "v0840_canonical_sha256": "8b70a5059b0e87e328c9cac02949cab7a665a405ebfd4216a0bf2d124d21c534",
-        "single_role_counts": {
-          "action": 77,
-          "argument": 43,
-          "target": 85
+        "review_canonical_sha256": "c96d88de3c262dce11c897b17271550a1d0bdd96105bd1b8105edd29ff956e81",
+        "source_facts": "18/18",
+        "contracts": "22/22",
+        "static_first_generation": {
+          "action_target": 17,
+          "action_argument": 34,
+          "target_argument": 55,
+          "triple": 108
         },
-        "pairwise_counts": {
-          "action_argument": 2,
-          "action_target": 2,
-          "target_argument": 1
-        },
-        "strict_triple": 0,
+        "action_target_population_drop_transitions": 2,
+        "functional_pair_owner_hit_range": [
+          2,
+          5
+        ],
+        "new_grid_authorized": false,
+        "Simulation_runs": 0,
         "fresh_runs": 0,
         "shared_runtime_change": false
       },
       "development_seeds": [],
       "evidence_ids": [
         "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-PREFLIGHT",
-        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-COHISTORY-RESULT-REVIEW"
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-RESULT-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first interpretation of broad single-role and all-pair functional supply with zero full parameterized token triple.",
+      "result_summary": "v0.841 rejects immediate longer-grid rescue. Static pair roles emerge at generations17/34/55 and triple at108; Action+target population count also drops twice, so cohistory includes formation and loss. Final functional pair witnesses span2-5 owner hits, so no fixed hit threshold is identified. Select exact replay of the already-frozen128-generation history to measure structural formation/loss/reformation versus functional maturation before choosing any new scale or mechanism.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_EXACT128_ROLE_DRIVE_COHISTORY_ATTRIBUTION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Replay the exact frozen v0.8381024x128 U0 history and measure, for each role pair/triple, structural formation/retention/loss/reformation and fresh-zero functional maturation as a function of generation and owner-hit count, without extending the grid.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_TOKEN_COACTIVATION_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.841_post86d_parameterized_operation_token_coactivation_result_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.841_post86d_parameterized_operation_token_coactivation_result_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_parameterized_operation_token_coactivation_result_review_v1/review.json",
+        "docs/迭代/v0.840_post86d_parameterized_operation_token_coactivation_replay机械预检.md",
+        "docs/迭代/v0.838_post86d_parameterized_operation_role_cohistory_grid机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Replay only the exact v0.838 identity family through its already-frozen128 generations; no generation129+ and no new identity grid.",
+        "All1024 lineages remain the structural denominator at every generation.",
+        "Functional replay may be conditioned only on contemporaneous structural pair/triple eligibility, never on future/final positive status; conditioning is attribution, not prevalence.",
+        "Each functional replay restores fresh-zero dynamic/learned state and uses zero plus all-active-input +1 fixed8-tick full24D treatments.",
+        "Record new/retained/lost/reformed structural states and first functional-positive generation/owner-hit count for all three pairs and triple.",
+        "Zero functional maturation is valid; do not inject references, binding, task fixtures, NGLK/GenomeOrganization or ABI changes.",
+        "No Simulation/fresh; D/transfer/G/Selection remain HOLD."
+      ],
+      "protocol": {
+        "v0841_review_canonical_sha256": "c96d88de3c262dce11c897b17271550a1d0bdd96105bd1b8105edd29ff956e81",
+        "v0838_generations": 128,
+        "lineages": 1024,
+        "functional_condition": "contemporaneous structural pair or triple eligibility",
+        "functional_treatments": [
+          "zero",
+          "all-active-inputs-positive-unit-impulse"
+        ],
+        "replay_ticks": 8,
+        "Simulation_runs": 0,
+        "fresh_runs": 0,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-RESULT-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending exact128 zero-world role-drive cohistory attribution; no longer-grid or mechanism admission is authorized.",
       "next_experiment_ids": []
     }
   ]

@@ -1,0 +1,172 @@
+{
+  "schema": "se-post86d-parameterized-operation-token-coactivation-result-review-v1",
+  "status": "PAIRWISE_FUNCTIONAL_SUPPLY_POSITIVE_TRIPLE_ZERO_EXACT_COHISTORY_ATTRIBUTION_NEXT",
+  "source_facts": {
+    "v0838_exact": true,
+    "v0840_exact": true,
+    "single_role_action_positive": true,
+    "single_role_argument_positive": true,
+    "single_role_target_positive": true,
+    "all_three_pair_families_functional_positive": true,
+    "strict_triple_zero": true,
+    "functional_pair_endpoint_sets_disjoint": true,
+    "static_action_target_first17": true,
+    "static_action_argument_first34": true,
+    "static_target_argument_first55": true,
+    "static_triple_first108": true,
+    "structural_action_target_population_count_has_two_losses": true,
+    "other_pair_and_triple_population_counts_have_no_drops": true,
+    "functional_pair_owner_hits_span2_to5": true,
+    "v0838_ge5_owner_hits_nonzero_but_sparse": true,
+    "known_fixture_can_observe_strict_triple": true,
+    "no_mechanism_admitted": true
+  },
+  "source_fact_passed": 18,
+  "source_fact_total": 18,
+  "static_history": {
+    "first_nonzero_generation": {
+      "action_target": 17,
+      "action_argument": 34,
+      "target_argument": 55,
+      "triple": 108
+    },
+    "population_count_drop_transitions": {
+      "action_target": 2,
+      "action_argument": 0,
+      "target_argument": 0,
+      "triple": 0
+    },
+    "final_counts": {
+      "action_target": 19,
+      "action_argument": 9,
+      "target_argument": 9,
+      "triple": 1
+    }
+  },
+  "functional_pair_witnesses": {
+    "action_target": [
+      {
+        "endpoint": 111,
+        "owner_hits": 2,
+        "active_input_ports": [
+          69
+        ],
+        "single_any": true,
+        "all_active": true
+      },
+      {
+        "endpoint": 389,
+        "owner_hits": 4,
+        "active_input_ports": [
+          18,
+          61
+        ],
+        "single_any": true,
+        "all_active": true
+      }
+    ],
+    "action_argument": [
+      {
+        "endpoint": 94,
+        "owner_hits": 5,
+        "active_input_ports": [
+          38,
+          43
+        ],
+        "single_any": false,
+        "all_active": true
+      },
+      {
+        "endpoint": 914,
+        "owner_hits": 3,
+        "active_input_ports": [
+          20,
+          44
+        ],
+        "single_any": false,
+        "all_active": true
+      }
+    ],
+    "target_argument": [
+      {
+        "endpoint": 859,
+        "owner_hits": 4,
+        "active_input_ports": [
+          60
+        ],
+        "single_any": true,
+        "all_active": true
+      }
+    ]
+  },
+  "planning": {
+    "current128_expected_ge5_owner_hits": 9.836815688150047,
+    "current128_actual_exact5_owner_hits": 12,
+    "candidate192_expected_ge5_owner_hits": 45.93308150444908,
+    "candidate256_expected_ge5_owner_hits": 118.7606194408181,
+    "planning_only_not_authorized_extension": true,
+    "reason_not_to_select_length_yet": "functional pair witnesses span2-5 owner hits, so a fixed owner-hit threshold for three-way coactivation is not identified by final-state counts alone"
+  },
+  "options": {
+    "new_longer_generic_grid_now": {
+      "decision": "DEFER",
+      "reason": "A longer new-identity grid could increase sparse opportunity, but v0.840 does not identify how structural pair formation matures into functional coactivation or what owner-hit scale is relevant. Choosing192/256 now would be weakly calibrated after observing triple zero."
+    },
+    "select_five_pair_positive_endpoints_for_D_or_binding": {
+      "decision": "REJECT_AS_PRIMARY",
+      "reason": "The five pair-positive endpoints are diagnostic witnesses from three disjoint pair families, not a D-ready denominator and none has a full token triple."
+    },
+    "force_connect_or_drive_missing_third_role": {
+      "decision": "REJECT_MECHANISM_ASSISTANCE",
+      "reason": "All three single roles and all three pair families already have generic functional supply; forcing the third leg would answer an assisted construction question rather than explain natural cohistory."
+    },
+    "exact128_generation_role_drive_cohistory_attribution": {
+      "decision": "SELECT",
+      "reason": "Replay the already-frozen v0.838 history without extending it. At each generation retain all1024 structural denominator, and functionally replay only contemporaneously pair/triple-eligible structures under fresh-zero all-active mechanical drive. This measures static formation, functional maturation, first-positive generation and owner-hit count without new science/freshness."
+    },
+    "natural_world_or_formal_D_reentry": {
+      "decision": "DEFER",
+      "reason": "Reference binding, task opportunity and natural context remain downstream of a full generic parameterized token; re-entering them now would conflate the current three-way cohistory cutoff."
+    }
+  },
+  "review_contracts": {
+    "replay_exact_v0838_128_generation_family_only": true,
+    "no_generation_extension": true,
+    "all1024_structural_denominator_each_generation": true,
+    "functional_replay_conditioned_only_on_contemporaneous_structural_pair_or_triple_eligibility": true,
+    "conditioning_is_attribution_not_prevalence_primary": true,
+    "fresh_zero_dynamic_restore_each_functional_replay": true,
+    "all_active_input_positive_unit_impulse": true,
+    "zero_control": true,
+    "fixed8_ticks": true,
+    "same_tick_pair_and_triple_typing": true,
+    "record_first_static_generation_and_owner_hits": true,
+    "record_first_functional_generation_and_owner_hits": true,
+    "record_retention_or_loss_across_generations": true,
+    "no_reference_binding": true,
+    "no_task_or_Learning": true,
+    "zero_functional_triple_valid": true,
+    "no_NGLK_or_GenomeOrganization": true,
+    "no_operation_ABI_change": true,
+    "zero_Simulation": true,
+    "zero_fresh": true,
+    "no_shared_runtime_change": true,
+    "D_transfer_G_selection_hold": true
+  },
+  "review_contract_passed": 22,
+  "review_contract_total": 22,
+  "decision": {
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION",
+    "scientific_question": "Across the already-fixed v0.838 128-generation U0 history, how often does contemporaneous structural pair/triple eligibility mature into same-tick functional coactivation, after how many owner hits, and is additional mutation after structural formation associated with functional maturation?",
+    "new_grid_authorized": false,
+    "new_mechanism_admitted": false,
+    "formal_D_reentry": false,
+    "shared_runtime_change": false
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION",
+  "canonical_sha256": "c96d88de3c262dce11c897b17271550a1d0bdd96105bd1b8105edd29ff956e81"
+}

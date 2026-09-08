@@ -4,20 +4,20 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留会改变当前决策的紧凑摘要。稳定治理锚点：`SG-11G4 / 12b18282`。
 
 ## 1. 当前主任务
-v0.840 已完成 exact v0.838 all1024 fresh-zero token coactivation replay。单角色functional supply为 Action77、argument43、target-reference85；all-active treatment下三类pairwise coactivation全部positive：A+arg=2、A+target=2、target+arg=1，但 strict三角色token仍 **0/1024**。
+v0.841 已完成 v0.840 token-coactivation source-first review。v0.838 static role cohistory首次出现：A+target g17、A+argument g34、target+argument g55、triple g108；A+target population count还发生两次下降，证明后续topology mutation会改写已有组合，不是纯累加。
 
-v0.838唯一structural triple lineage94在all-active `[38,43]` 下形成Action+argument pair，但target-reference仍0，直接验证v0.839对port19 undriven host的归因。当前断点是generic三方functional cohistory，而非某个role全局不可驱动或binding失败。
+v0.840 final functional pair witnesses分布在2–5 owner hits，无法据final状态确定full triple需要的hit阈值。192/256代只能作为cost planning，尚未授权新grid。
 
 ## 2. 当前接受边界
-不扩v0.838 128代，不筛pairwise endpoint进D，不注入binding，不启NGLK/GenomeOrganization，不改24D ABI。single-role与pairwise positive说明尚无权从triple0直接承认新binder/organization机制；SHARE triple0仅为描述。
+single-role与全部pairwise functional supply已positive，strict triple仍0。当前优先解释结构formation与functional drive如何跨generation共同成熟/丢失；禁止结果后扩v0.838、筛final5 endpoints、注入binding或承认binder/NGLK/GenomeOrganization/ABI机制。
 
 ## 3. 下一动作
-唯一P0：`REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_TOKEN_COACTIVATION_RESULT_SOURCE_FIRST`。只读v0.840结果，比较稀疏generic cohistory、形成历史/drive共适应与潜在机制缺口，选择最低债下一实验；D/binding/transfer/G/Selection继续HOLD。
+唯一P0：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION`。exact replay已冻结1024×128 history；每代保留1024 structural denominator，对当代structurally pair/triple-eligible states做fresh-zero zero/all-active fixed8-tick functional attribution，记录formation/retention/loss/reformation/first-functional与owner-hit关系。Simulation/fresh=0。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.840 all1024功能replay显示三类pair均positive、full triple zero；下一步source-first归因。
+- `[MAIN-EXP]`：v0.841选择exact128 role-drive cohistory attribution，暂不新开更长grid。
 - `[ENGINEERING]`：无shared runtime修改；0.290.0。
-- `[EVOLVE-SUBJECT]`：不改graph/operation机制；先判functional三方cohistory是否只是稀疏机会。
+- `[EVOLVE-SUBJECT]`：先量化generic formation→drive成熟路径，再决定是否需要更多机会或机制。
 - `[EVOLVE-ENV]`：不改world/resource/sensor。
 - `[BRANCH-EXP]` / `[PARAM-EXP]`：无新竞争探索。
 - `[DOC-GOV]`：无治理变更。
