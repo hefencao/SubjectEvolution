@@ -9714,6 +9714,18 @@
         "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-ASSESSMENT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-DONOR-TARGET-BOOTSTRAP-AUTONOMY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RESULT_SOURCE_FIRST",
+      "status": "SELECT_FROZEN_U0_TARGET_FAMILY_BOOTSTRAP_ATTRIBUTION",
+      "source_doc": "docs/迭代/v0.877_conditional_EF_donor_target_bootstrap_source-first审查.md",
+      "decision": "Treat v2 zero-attempt as a source-qualification/bootstrap-autonomy gap: exact8 all consume ObjectiveItem port19/logical item2 and contain no direct entity-reference trace producer, while targets were ordinarily observed. Do not run a third E/F panel or add a target scaffold. First attribute frozen U0 SHARE+target supply by entity-vs-item target family and bootstrap autonomy.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-DONOR-TARGET-BOOTSTRAP-AUTONOMY-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOTSTRAP_FAMILY_ATTRIBUTION"
     }
   ]
 }

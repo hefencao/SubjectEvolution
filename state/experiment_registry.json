@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOTSTRAP_FAMILY_ATTRIBUTION"
   ],
   "experiments": [
     {
@@ -54096,16 +54096,17 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RESULT_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PLANNED_ZERO_ATTEMPT_D0R_ATTRIBUTION",
+      "status": "COMPLETE_CONTINUATION_CONSUMER_QUALIFIED_BOOTSTRAP_PRODUCER_UNQUALIFIED_TARGET_FAMILY_ATTRIBUTION_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Attribute the complete v2 E/F all-D0R, zero-task-attempt result before any new fresh panel or mechanism admission. Separate heldout readout opportunity from training target/reference formation and Learning layers.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW",
-      "source_doc": "docs/迭代/v0.876_conditional_EF_donor_representation_v2结果收口.md",
+      "source_doc": "docs/迭代/v0.877_conditional_EF_donor_target_bootstrap_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.877_conditional_EF_donor_target_bootstrap_source-first审查.md",
+        "studies/knowledge_compositional_donor_target_bootstrap_source_review_v1/review.json",
         "docs/迭代/v0.876_conditional_EF_donor_representation_v2结果收口.md",
-        "studies/knowledge_compositional_donor_conditional_ef_v2_assessment_closeout_v1/closeout.json",
-        "docs/迭代/v0.875_conditional_EF_donor_representation_panel_v2预注册.md"
+        "docs/迭代/v0.866_post86d_bidirectional_function_address_sequential_accumulation机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -54117,17 +54118,85 @@
         "No transfer/G/Selection until donor representation is actually qualified."
       ],
       "protocol": {
-        "v2_closeout_canonical_sha256": "6b27a23bea5db4d693c9d168bd422044f0a4e8a0041017403c9e1033251a7d51",
-        "assessment_canonical_sha256": "3d0ac97be513a38b9e3757b4216c1c00aef82d136e1bbb6960fc68758ab4cfce",
+        "review_canonical_sha256": "a2a8d70638b122f57436c057d5899831d7e158adab94c76fe0c2450d373b796b",
+        "exact_sources": 8,
+        "E_training_visible_ticks": [
+          28,
+          25,
+          30,
+          28,
+          33,
+          24,
+          28,
+          28
+        ],
+        "F_training_visible_ticks": [
+          83,
+          98,
+          79,
+          102,
+          90,
+          68,
+          82,
+          80
+        ],
+        "E_candidate_ticks": 9,
+        "F_candidate_ticks": 24,
+        "candidate_target_nonzero": 0,
+        "direct_entity_reference_trace_sources": 0,
+        "objective_item_port19_sources": 8,
         "simulation_runs": 0,
-        "simulation_step_calls": 0
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-ASSESSMENT"
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-DONOR-TARGET-BOOTSTRAP-AUTONOMY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned zero-Simulation source-first attribution of v2 D0R/zero-attempt result.",
+      "result_summary": "V2 training targets were ordinarily observed in all8 E/F units, yet all33 emitted candidates retained target_entity_id=0. Exact8 structures contain no direct entity-reference trace port and all use ObjectiveItem port19/logical item2; v0.866 qualified them only with an already-retained item2 target. This is a source-qualification/bootstrap-autonomy gap, not Learning failure or a general architecture hard gap.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOTSTRAP_FAMILY_ATTRIBUTION"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOTSTRAP_FAMILY_ATTRIBUTION",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_FROZEN_U0_TARGET_FAMILY_BOOTSTRAP_ATTRIBUTION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Reuse frozen U0 functional SHARE+target/full-SHARE witnesses to split direct entity-reference versus ObjectiveItem-continuation target families and determine whether bootstrap-autonomous donor source supply already exists before any new fresh E/F panel or mechanism admission.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.877_conditional_EF_donor_target_bootstrap_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.877_conditional_EF_donor_target_bootstrap_source-first审查.md",
+        "studies/knowledge_compositional_donor_target_bootstrap_source_review_v1/review.json",
+        "docs/迭代/v0.854_post86d_wide_same_depth_SHARE_cohistory_grid机械预检.md",
+        "docs/迭代/v0.857_post86d_full_SHARE_generic_mutation_result_source-first审查.md",
+        "docs/迭代/v0.858_post86d_full_SHARE_ordinary_context_candidate_route机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No new identity/world/Simulation.",
+        "Replay/attribute only frozen U0 witness identities and verify replay against historical functional generation/facts.",
+        "Split entity-reference and ObjectiveItem-reference target families; do not rank a semantic winner.",
+        "Do not hand-create target-bearing ObjectiveItems when testing bootstrap autonomy.",
+        "Do not change binder, 24D ABI, NGLK, GenomeOrganization, mutation rate or horizon.",
+        "No E/F/transfer/G/Selection execution."
+      ],
+      "protocol": {
+        "source_review_canonical_sha256": "a2a8d70638b122f57436c057d5899831d7e158adab94c76fe0c2450d373b796b",
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-DONOR-TARGET-BOOTSTRAP-AUTONOMY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned zero-world frozen-U0 attribution; no new source outcome exists.",
       "next_experiment_ids": []
     }
   ]

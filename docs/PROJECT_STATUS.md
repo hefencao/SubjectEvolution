@@ -8,19 +8,22 @@
 
 ## 1. 当前任务
 
-v0.876 已完成fresh-v2 exact8 E/F donor representation panel的raw+独立assessment收口。16/16 raw、2216/2216 logical steps完整；E与F各自完整8-source primary histogram均为 **8/8 D0R**。同时16/16 training unit的task attempt都是0、identifying=0；E/F各7/8出现ordinary learned-state write，但这些write没有task-identifying经验。
+v0.877 已完成 fresh-v2 zero-attempt source-first归因。v2的正式结果仍是 E=8/8 D0R、F=8/8 D0R、16/16 qualifying training attempt=0；本轮进一步确认这不是 sensor exposure=0：E每条source观察training target 24–33 ticks，F为68–102 ticks，但33个actual candidate的 `target_entity_id` 全部为0。
 
-active experiment：`EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW`；next=`REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RESULT_SOURCE_FIRST`。
+exact8结构8/8都只使用 ObjectiveItem port19（logical item2）作为target trace，0/8含direct entity-reference trace ports0..4；而v0.866 native-write qualification本来就在预先已有 item2(target2003) 的context中进行。因此当前最早断点重新定位为 **task-entry target bootstrap source qualification**，不是Learning writer、binder或24D ABI失败。
+
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RESULT_SOURCE_FIRST`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOTSTRAP_FAMILY_ATTRIBUTION`。
 
 ## 2. 当前能力边界
 
 | 层 | 当前判断 | 处置 |
 |---|---|---|
-| exact8 operation→settlement→write→future compute | 已资格化 | ENABLER |
-| v2 execution integrity | 16/16完整，ABI repair有效 | CLOSED |
-| E/F heldout readout | 8/8 D0R both | OPEN attribution |
-| E/F identifying task attempt | 0/16 | **当前最早科学断点** |
-| responsibility Learning / heldout competence / carrier | 未进入判定层 | UNTESTED |
+| exact8 item-continuation→settlement→write→future compute | 已资格化 | ENABLER |
+| ordinary training-target observation | all8 E/F source均非零 | CLOSED sensor-zero |
+| task-entry target bootstrap | exact8无direct entity trace；port19需已有target-bearing item | **当前最早断点 / source qualification OPEN** |
+| E/F identifying task attempt | 0/16 | downstream censored |
+| heldout readout | 8/8 D0R both | separate censor / later |
+| responsibility Learning / competence / carrier | 未进入判定层 | UNTESTED |
 | transfer/G/fitness/Selection | donor未资格化 | HOLD |
 
 ## 3. frozen result identity
@@ -33,4 +36,4 @@ active experiment：`EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REP
 
 ## 4. 下一动作
 
-只做zero-Simulation/source-first结果归因。优先解释training attempt为何在target observation存在时仍为0，并把它与heldout D0R分开；在最早断点明确前不再购买fresh E/F panel，也不准入新decoder/binder/NGLK/GenomeOrganization。
+只重用冻结U0 functional SHARE+target历史做target-family/bootstrap attribution，区分direct entity-reference与ObjectiveItem continuation供给，并检查是否已有无需预装target-bearing item的source。不得购买第三个fresh E/F panel；在U0 supply归因前不准入新binder/decoder/NGLK/GenomeOrganization。

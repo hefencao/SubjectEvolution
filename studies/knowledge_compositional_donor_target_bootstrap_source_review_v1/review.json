@@ -1,0 +1,285 @@
+{
+  "schema": "se-knowledge-compositional-donor-target-bootstrap-source-review-v1",
+  "status": "EXACT8_CONTINUATION_CONSUMER_QUALIFIED_BOOTSTRAP_PRODUCER_UNQUALIFIED_FROZEN_U0_TARGET_FAMILY_ATTRIBUTION_NEXT",
+  "source_facts": {
+    "v0876_closeout_exact": true,
+    "v2_assessment_exact": true,
+    "v0868_exact8_source_authority_exact": true,
+    "v0866_source_qualification_exact": true,
+    "exact8_structural_sources": true,
+    "all8_no_direct_entity_reference_trace_port": true,
+    "all8_objective_item_port19": true,
+    "all8_SHARE12": true,
+    "all8_have_argument_trace": true,
+    "all8_descend_from_v0866_lineage5050": true,
+    "production_item_ports_exact_6_7_19_21": true,
+    "port19_is_logical_item_position2": true,
+    "v0866_operational_context_requires_item2": true,
+    "v0866_target_entity2003": true,
+    "E_all8_training_target_observed": true,
+    "F_all8_training_target_observed": true,
+    "E_candidate_ticks9_all_target0": true,
+    "F_candidate_ticks24_all_target0": true,
+    "all16_training_attempt_zero": true,
+    "item_target_is_immutable_on_update": true,
+    "new_item_target_comes_from_bound_operation_not_observation": true,
+    "item_continuation_requires_retained_logical_item": true,
+    "item_target_requires_live_entity_slot_for_candidate_address": true,
+    "raw_does_not_claim_objective_item_owner_snapshot": true,
+    "zero_new_Simulation": true,
+    "zero_new_identity": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 27,
+  "source_fact_total": 27,
+  "review_contracts": {
+    "v2_result_remains_all_D0R_zero_attempt": true,
+    "D0R_not_reinterpreted_as_learning_failure": true,
+    "target_visibility_separated_from_reference_binding": true,
+    "consumer_qualification_not_bootstrap_autonomy": true,
+    "exact8_source_conditioning_debt_recorded": true,
+    "no_claim_all_ObjectiveItems_absent": true,
+    "no_architecture_hard_gap_from_exact8_only": true,
+    "no_forced_ObjectiveItem_fixture_as_next_science": true,
+    "no_direct_target_scaffold": true,
+    "no_binder_change": true,
+    "no_24D_ABI_change": true,
+    "no_NGLK": true,
+    "no_GenomeOrganization": true,
+    "no_third_EF_panel": true,
+    "no_transfer_G_Selection": true,
+    "next_reuses_frozen_U0_history": true,
+    "next_splits_entity_vs_item_target_family": true,
+    "next_tests_bootstrap_supply_before_new_mechanism": true
+  },
+  "review_contract_passed": 18,
+  "review_contract_total": 18,
+  "structural_source_records": [
+    {
+      "source_ordinal": 0,
+      "parent_candidate_index": 1576,
+      "descendant_index": 686,
+      "active_trace_ports": [
+        18,
+        19,
+        12
+      ],
+      "entity_reference_trace_ports": [],
+      "objective_item_trace_ports": [
+        19
+      ],
+      "share_trace_present": true,
+      "argument_trace_ports": [
+        18
+      ]
+    },
+    {
+      "source_ordinal": 1,
+      "parent_candidate_index": 1576,
+      "descendant_index": 3456,
+      "active_trace_ports": [
+        18,
+        19,
+        12
+      ],
+      "entity_reference_trace_ports": [],
+      "objective_item_trace_ports": [
+        19
+      ],
+      "share_trace_present": true,
+      "argument_trace_ports": [
+        18
+      ]
+    },
+    {
+      "source_ordinal": 2,
+      "parent_candidate_index": 1625,
+      "descendant_index": 1824,
+      "active_trace_ports": [
+        18,
+        19,
+        12
+      ],
+      "entity_reference_trace_ports": [],
+      "objective_item_trace_ports": [
+        19
+      ],
+      "share_trace_present": true,
+      "argument_trace_ports": [
+        18
+      ]
+    },
+    {
+      "source_ordinal": 3,
+      "parent_candidate_index": 1625,
+      "descendant_index": 3263,
+      "active_trace_ports": [
+        18,
+        19,
+        12
+      ],
+      "entity_reference_trace_ports": [],
+      "objective_item_trace_ports": [
+        19
+      ],
+      "share_trace_present": true,
+      "argument_trace_ports": [
+        18
+      ]
+    },
+    {
+      "source_ordinal": 4,
+      "parent_candidate_index": 1625,
+      "descendant_index": 3812,
+      "active_trace_ports": [
+        16,
+        19,
+        12
+      ],
+      "entity_reference_trace_ports": [],
+      "objective_item_trace_ports": [
+        19
+      ],
+      "share_trace_present": true,
+      "argument_trace_ports": [
+        16
+      ]
+    },
+    {
+      "source_ordinal": 5,
+      "parent_candidate_index": 1625,
+      "descendant_index": 5555,
+      "active_trace_ports": [
+        18,
+        19,
+        12
+      ],
+      "entity_reference_trace_ports": [],
+      "objective_item_trace_ports": [
+        19
+      ],
+      "share_trace_present": true,
+      "argument_trace_ports": [
+        18
+      ]
+    },
+    {
+      "source_ordinal": 6,
+      "parent_candidate_index": 3711,
+      "descendant_index": 2614,
+      "active_trace_ports": [
+        18,
+        19,
+        12
+      ],
+      "entity_reference_trace_ports": [],
+      "objective_item_trace_ports": [
+        19
+      ],
+      "share_trace_present": true,
+      "argument_trace_ports": [
+        18
+      ]
+    },
+    {
+      "source_ordinal": 7,
+      "parent_candidate_index": 3711,
+      "descendant_index": 5124,
+      "active_trace_ports": [
+        18,
+        19,
+        12
+      ],
+      "entity_reference_trace_ports": [],
+      "objective_item_trace_ports": [
+        19
+      ],
+      "share_trace_present": true,
+      "argument_trace_ports": [
+        18
+      ]
+    }
+  ],
+  "v2_training_raw_attribution": {
+    "E_visible_training_target_ticks_by_source": [
+      28,
+      25,
+      30,
+      28,
+      33,
+      24,
+      28,
+      28
+    ],
+    "F_visible_training_target_ticks_by_source": [
+      83,
+      98,
+      79,
+      102,
+      90,
+      68,
+      82,
+      80
+    ],
+    "E_candidate_ticks": 9,
+    "F_candidate_ticks": 24,
+    "E_candidate_target_ids": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "F_candidate_target_ids": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "training_attempt_total": 0
+  },
+  "source_conditioning_attribution": {
+    "v0866_upstream_lineage": 5050,
+    "v0866_partial_positive_parents": [
+      1576,
+      1625,
+      3711
+    ],
+    "v0866_operational_context_required_logical_item": 2,
+    "v0866_operational_context_target": 2003,
+    "exact8_target_trace_family": "OBJECTIVE_ITEM_CONTINUATION_PORT19_ONLY",
+    "exact8_direct_entity_reference_trace_supply": 0,
+    "interpretation": "v0.866/v0.868 qualified continuation consumption and native write conditional on an already-retained target-bearing ObjectiveItem. v2 asks for task-entry autonomy from fresh acquired state; that producer precondition was not part of exact8 source qualification."
+  },
+  "claim_boundary": "Source-first attribution only. The exact8 sources are byte-exact continuation consumers whose target trace is ObjectiveItem port19/logical position2 and contain no direct entity-reference trace output. V2 raw proves training targets were ordinarily observed but every emitted candidate retained target_entity_id=0 and all task attempts were zero. Because raw does not persist complete per-tick ObjectiveItem owner snapshots, this review does not claim that no ObjectiveItem ever existed. It establishes a source-qualification gap: target-bootstrap autonomy was not qualified. It does not establish a general SubjectVM architecture hard gap or Learning failure.",
+  "selected_next": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOTSTRAP_FAMILY_ATTRIBUTION",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "canonical_sha256": "a2a8d70638b122f57436c057d5899831d7e158adab94c76fe0c2450d373b796b"
+}
