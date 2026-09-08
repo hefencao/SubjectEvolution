@@ -1,0 +1,3 @@
+from studies.cognition_subjectvm_single_pass_founder_initialization_preflight_v1.preflight import build_preflight,validate_preflight
+
+def test_preflight(): validate_preflight(build_preflight())

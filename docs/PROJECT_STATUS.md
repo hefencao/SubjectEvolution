@@ -18,9 +18,11 @@ v0.911进一步确认founder provisioning不对称：同样24个founder，BODY/p
 
 v0.912已经完成representation设计：不新增41套随机founder先验，也暂不增加第二份latent germline；优先复用现有generic topology/feedback/plasticity owner的inner proposal规则，在t=0只执行一次genesis pass并跳过outer `.01` birth-hit gate。后代立即恢复原`.01` ordinary mutation。下一步只做4096-founder study-local mechanical preflight，检查validity/diversity/heredity/dynamic reset与U0 non-regression。
 
-active experiment：`DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION`
+v0.913 mechanical preflight已positive：4096 founders中2643有node、1733有edge、624具generic I/O、735 learning-ready、175 integrated；2644个structural hashes，平均0.65 node/0.42 edge，容量饱和均0。genesis不改任何non-structural/dynamic state，41-field heredity exact，同identity U0仍empty，post-genesis ordinary rates仍`.01/.01/.01`。下一步先审founder prior强度与physical cost，不立即实现。
 
-next：`PREFLIGHT_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION`
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION`
+
+next：`REVIEW_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_INITIALIZATION_RESULT_SOURCE_FIRST`
 
 ## 2. 当前网络结构
 

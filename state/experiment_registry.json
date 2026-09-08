@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION"
+    "REVIEW_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_INITIALIZATION_RESULT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -55936,16 +55936,16 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PLANNED_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION",
+      "status": "COMPLETE_SINGLE_PASS_MECHANICALLY_QUALIFIED_RESULT_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically emulate one t=0 founder genesis pass reusing current generic owner inner proposal domains and verify valid/diverse heritable structural variation, acquired-state zeroing, U0 non-regression and exact low-rate descendant semantics before any shared implementation.",
       "parent_experiment_id": "DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION",
-      "source_doc": "docs/迭代/v0.912_role_neutral_subjectvm_founder_structural_initialization设计.md",
+      "source_doc": "docs/迭代/v0.913_single_pass_role_neutral_founder_structural_initialization机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.912_role_neutral_subjectvm_founder_structural_initialization设计.md",
-        "studies/cognition_subjectvm_founder_structure_initialization_design_v1/design.json",
-        "docs/迭代/v0.911_role_neutral_subjectvm_founder_development_supply_source-first审查.md"
+        "docs/迭代/v0.913_single_pass_role_neutral_founder_structural_initialization机械预检.md",
+        "studies/cognition_subjectvm_single_pass_founder_initialization_preflight_v1/preflight.json",
+        "docs/迭代/v0.912_role_neutral_subjectvm_founder_structural_initialization设计.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -55962,11 +55962,63 @@
         "simulation_runs": 0,
         "founders": 4096,
         "genesis_passes": 1,
-        "world_steps": 0
+        "artifact_canonical_sha256": "ae09e3d992aa6fc14d2e0929d680eb3b14450ec402e8d95e3e052282091325c1",
+        "with_node": 2643,
+        "with_edge": 1733,
+        "generic_io": 624,
+        "learning_ready": 735,
+        "integrated_generic": 175,
+        "unique_structural_hashes": 2644,
+        "mean_nodes": 0.645263671875,
+        "mean_edges": 0.423095703125,
+        "node_capacity_saturated": 0,
+        "edge_capacity_saturated": 0,
+        "ordinary_outer_rates": [
+          0.01,
+          0.01,
+          0.01
+        ]
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-STRUCTURAL-INITIALIZATION-DESIGN"
+        "EVID-SUBJECT-VM-SINGLE-PASS-FOUNDER-STRUCTURAL-INITIALIZATION-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "One study-local founder genesis pass yields broad but sparse role-neutral standing structural variation without capacity saturation; acquired state remains exact fresh, all41 structural fields inherit exactly, same-ID U0 stays true empty and descendant ordinary mutation rates remain unchanged.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_INITIALIZATION_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_INITIALIZATION_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PLANNED_SINGLE_PASS_FOUNDER_INITIALIZATION_RESULT_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review whether the mechanically positive single-pass founder variation is a defensible generic production initialization prior or an overstrong standing scaffold; quantify generic physical cost/prior strength and decide implementation admission without task outcomes.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION",
+      "source_doc": "docs/迭代/v0.913_single_pass_role_neutral_founder_structural_initialization机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.913_single_pass_role_neutral_founder_structural_initialization机械预检.md",
+        "studies/cognition_subjectvm_single_pass_founder_initialization_preflight_v1/preflight.json",
+        "docs/迭代/v0.912_role_neutral_subjectvm_founder_structural_initialization设计.md",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero new world/birth panel before review.",
+        "Do not tune inner proposal probabilities from 175 integrated positives.",
+        "Compare physical cost and founder-prior semantics task-neutrally.",
+        "U0 true-empty remains mandatory control.",
+        "No implementation until admission review closes."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "artifact_canonical_sha256": "ae09e3d992aa6fc14d2e0929d680eb3b14450ec402e8d95e3e052282091325c1"
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-SINGLE-PASS-FOUNDER-STRUCTURAL-INITIALIZATION-PREFLIGHT"
       ],
       "formal_evidence": false,
       "result_summary": "Planned.",
