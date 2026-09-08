@@ -1,0 +1,5850 @@
+{
+  "schema": "se-knowledge-autonomous-dual-parameter-learned-heldout-identity-readback-v1",
+  "status": "DUAL_PARAMETER_LEARNED_HELDOUT_FULL_CANDIDATE_POSITIVE_REVIEW_NEXT",
+  "source_facts": {
+    "v0897_exact": true,
+    "all19_sources": true,
+    "all_dual_native_write_reproduced": true,
+    "all_parameter_only_realign_exact": true,
+    "heldout_identity_exact": true,
+    "fixed8": true,
+    "zero_new_births": true,
+    "zero_new_feedback": true,
+    "zero_new_learning": true,
+    "zero_Simulation": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 11,
+  "source_fact_total": 11,
+  "preflight_contracts": {
+    "all19_unconditional": true,
+    "dual_parameter_only_from_cut_state": true,
+    "target_and_argument_learned_entries_injected": true,
+    "action_learned_entry_not_injected": true,
+    "edge_learned_entries_not_injected": true,
+    "heldout_same_slot_identity_context": true,
+    "fixed8_strict_later": true,
+    "all_readback_writes_off": true,
+    "primary_requires_full_SHARE_target_coord4_candidate": true,
+    "primary_requires_cut_not_full_same_tick": true,
+    "both_source_directions_preserved": true,
+    "zero_primary_valid": true,
+    "no_EF_rerun_transfer_G_Selection": true
+  },
+  "preflight_contract_passed": 13,
+  "preflight_contract_total": 13,
+  "heldout_context": {
+    "entity_id": 92002,
+    "subject_id": 96002,
+    "logical_slot": 2
+  },
+  "aggregate": {
+    "sources": 19,
+    "target_port_divergence": 19,
+    "argument_port_divergence": 19,
+    "candidate_divergence": 19,
+    "parameter_full_heldout_joint": 19,
+    "cut_full_heldout_joint": 19,
+    "learned_unique_full_heldout_joint": 6
+  },
+  "direction_summary": {
+    "argument-first": {
+      "sources": 11,
+      "unique_joint": 6
+    },
+    "target-first": {
+      "sources": 8,
+      "unique_joint": 0
+    }
+  },
+  "records": [
+    {
+      "direction": "argument-first",
+      "candidate_index": 1061,
+      "entity_id": 8896001061,
+      "subject_id": 18896001061,
+      "target_nodes": [
+        11
+      ],
+      "argument_nodes": [
+        4
+      ],
+      "target_native_deltas": [
+        {
+          "node": 11,
+          "delta": 8.651174994156463e-07
+        }
+      ],
+      "argument_native_deltas": [
+        {
+          "node": 4,
+          "delta": -2.389918165590643e-07
+        }
+      ],
+      "other_native_node_write_count": 1,
+      "native_edge_write_count": 0,
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4,
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018889111233875155
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": true,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          }
+        ],
+        "any_target_port_divergence": true,
+        "any_argument_port_divergence": true,
+        "any_candidate_divergence": true,
+        "any_parameter_full_heldout_joint": true,
+        "any_cut_full_heldout_joint": true,
+        "any_learned_unique_full_heldout_joint": false,
+        "strict_later_unique_joint_ticks": []
+      }
+    },
+    {
+      "direction": "argument-first",
+      "candidate_index": 1611,
+      "entity_id": 8896001611,
+      "subject_id": 18896001611,
+      "target_nodes": [
+        11
+      ],
+      "argument_nodes": [
+        4
+      ],
+      "target_native_deltas": [
+        {
+          "node": 11,
+          "delta": -2.5262668259529164e-06
+        }
+      ],
+      "argument_native_deltas": [
+        {
+          "node": 4,
+          "delta": -2.389918165590643e-07
+        }
+      ],
+      "other_native_node_write_count": 1,
+      "native_edge_write_count": 0,
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4,
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018889111233875155
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": true,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": true
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": true
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": true
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          }
+        ],
+        "any_target_port_divergence": true,
+        "any_argument_port_divergence": true,
+        "any_candidate_divergence": true,
+        "any_parameter_full_heldout_joint": true,
+        "any_cut_full_heldout_joint": true,
+        "any_learned_unique_full_heldout_joint": true,
+        "strict_later_unique_joint_ticks": [
+          2,
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "direction": "argument-first",
+      "candidate_index": 3427,
+      "entity_id": 8896003427,
+      "subject_id": 18896003427,
+      "target_nodes": [
+        11
+      ],
+      "argument_nodes": [
+        4
+      ],
+      "target_native_deltas": [
+        {
+          "node": 11,
+          "delta": -1.2758029015458305e-06
+        }
+      ],
+      "argument_native_deltas": [
+        {
+          "node": 4,
+          "delta": -2.389918165590643e-07
+        }
+      ],
+      "other_native_node_write_count": 1,
+      "native_edge_write_count": 0,
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4,
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018889111233875155
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": true,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": true
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": true
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": true
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          }
+        ],
+        "any_target_port_divergence": true,
+        "any_argument_port_divergence": true,
+        "any_candidate_divergence": true,
+        "any_parameter_full_heldout_joint": true,
+        "any_cut_full_heldout_joint": true,
+        "any_learned_unique_full_heldout_joint": true,
+        "strict_later_unique_joint_ticks": [
+          2,
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "direction": "argument-first",
+      "candidate_index": 4310,
+      "entity_id": 8896004310,
+      "subject_id": 18896004310,
+      "target_nodes": [
+        11
+      ],
+      "argument_nodes": [
+        4
+      ],
+      "target_native_deltas": [
+        {
+          "node": 11,
+          "delta": 8.100303716673807e-07
+        }
+      ],
+      "argument_native_deltas": [
+        {
+          "node": 4,
+          "delta": -2.389918165590643e-07
+        }
+      ],
+      "other_native_node_write_count": 1,
+      "native_edge_write_count": 0,
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4,
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018889111233875155
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": true,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          }
+        ],
+        "any_target_port_divergence": true,
+        "any_argument_port_divergence": true,
+        "any_candidate_divergence": true,
+        "any_parameter_full_heldout_joint": true,
+        "any_cut_full_heldout_joint": true,
+        "any_learned_unique_full_heldout_joint": false,
+        "strict_later_unique_joint_ticks": []
+      }
+    },
+    {
+      "direction": "argument-first",
+      "candidate_index": 4645,
+      "entity_id": 8896004645,
+      "subject_id": 18896004645,
+      "target_nodes": [
+        11
+      ],
+      "argument_nodes": [
+        4
+      ],
+      "target_native_deltas": [
+        {
+          "node": 11,
+          "delta": 2.1330180288714473e-07
+        }
+      ],
+      "argument_native_deltas": [
+        {
+          "node": 4,
+          "delta": -2.389918165590643e-07
+        }
+      ],
+      "other_native_node_write_count": 1,
+      "native_edge_write_count": 0,
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4,
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018889111233875155
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": true,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          }
+        ],
+        "any_target_port_divergence": true,
+        "any_argument_port_divergence": true,
+        "any_candidate_divergence": true,
+        "any_parameter_full_heldout_joint": true,
+        "any_cut_full_heldout_joint": true,
+        "any_learned_unique_full_heldout_joint": false,
+        "strict_later_unique_joint_ticks": []
+      }
+    },
+    {
+      "direction": "argument-first",
+      "candidate_index": 5148,
+      "entity_id": 8896005148,
+      "subject_id": 18896005148,
+      "target_nodes": [
+        11
+      ],
+      "argument_nodes": [
+        4
+      ],
+      "target_native_deltas": [
+        {
+          "node": 11,
+          "delta": -1.918141379064764e-06
+        }
+      ],
+      "argument_native_deltas": [
+        {
+          "node": 4,
+          "delta": -2.389918165590643e-07
+        }
+      ],
+      "other_native_node_write_count": 1,
+      "native_edge_write_count": 0,
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4,
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018889111233875155
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": true,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": true
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": true
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": true
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          }
+        ],
+        "any_target_port_divergence": true,
+        "any_argument_port_divergence": true,
+        "any_candidate_divergence": true,
+        "any_parameter_full_heldout_joint": true,
+        "any_cut_full_heldout_joint": true,
+        "any_learned_unique_full_heldout_joint": true,
+        "strict_later_unique_joint_ticks": [
+          2,
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "direction": "argument-first",
+      "candidate_index": 6024,
+      "entity_id": 8896006024,
+      "subject_id": 18896006024,
+      "target_nodes": [
+        11
+      ],
+      "argument_nodes": [
+        4
+      ],
+      "target_native_deltas": [
+        {
+          "node": 11,
+          "delta": 8.153821795531258e-07
+        }
+      ],
+      "argument_native_deltas": [
+        {
+          "node": 4,
+          "delta": -2.389918165590643e-07
+        }
+      ],
+      "other_native_node_write_count": 1,
+      "native_edge_write_count": 0,
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4,
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018889111233875155
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": true,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          }
+        ],
+        "any_target_port_divergence": true,
+        "any_argument_port_divergence": true,
+        "any_candidate_divergence": true,
+        "any_parameter_full_heldout_joint": true,
+        "any_cut_full_heldout_joint": true,
+        "any_learned_unique_full_heldout_joint": false,
+        "strict_later_unique_joint_ticks": []
+      }
+    },
+    {
+      "direction": "argument-first",
+      "candidate_index": 6384,
+      "entity_id": 8896006384,
+      "subject_id": 18896006384,
+      "target_nodes": [
+        11
+      ],
+      "argument_nodes": [
+        4
+      ],
+      "target_native_deltas": [
+        {
+          "node": 11,
+          "delta": 1.03638376458548e-06
+        }
+      ],
+      "argument_native_deltas": [
+        {
+          "node": 4,
+          "delta": -2.389918165590643e-07
+        }
+      ],
+      "other_native_node_write_count": 1,
+      "native_edge_write_count": 0,
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4,
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018889111233875155
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": true,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          }
+        ],
+        "any_target_port_divergence": true,
+        "any_argument_port_divergence": true,
+        "any_candidate_divergence": true,
+        "any_parameter_full_heldout_joint": true,
+        "any_cut_full_heldout_joint": true,
+        "any_learned_unique_full_heldout_joint": false,
+        "strict_later_unique_joint_ticks": []
+      }
+    },
+    {
+      "direction": "argument-first",
+      "candidate_index": 7336,
+      "entity_id": 8896007336,
+      "subject_id": 18896007336,
+      "target_nodes": [
+        11
+      ],
+      "argument_nodes": [
+        4
+      ],
+      "target_native_deltas": [
+        {
+          "node": 11,
+          "delta": -6.87974420543469e-07
+        }
+      ],
+      "argument_native_deltas": [
+        {
+          "node": 4,
+          "delta": -2.389918165590643e-07
+        }
+      ],
+      "other_native_node_write_count": 1,
+      "native_edge_write_count": 0,
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4,
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018889111233875155
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": true,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": true
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": true
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": true
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          }
+        ],
+        "any_target_port_divergence": true,
+        "any_argument_port_divergence": true,
+        "any_candidate_divergence": true,
+        "any_parameter_full_heldout_joint": true,
+        "any_cut_full_heldout_joint": true,
+        "any_learned_unique_full_heldout_joint": true,
+        "strict_later_unique_joint_ticks": [
+          2,
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "direction": "argument-first",
+      "candidate_index": 7686,
+      "entity_id": 8896007686,
+      "subject_id": 18896007686,
+      "target_nodes": [
+        11
+      ],
+      "argument_nodes": [
+        4
+      ],
+      "target_native_deltas": [
+        {
+          "node": 11,
+          "delta": -9.790113608687534e-07
+        }
+      ],
+      "argument_native_deltas": [
+        {
+          "node": 4,
+          "delta": -2.389918165590643e-07
+        }
+      ],
+      "other_native_node_write_count": 1,
+      "native_edge_write_count": 0,
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4,
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018889111233875155
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": true,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": true
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": true
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": true
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          }
+        ],
+        "any_target_port_divergence": true,
+        "any_argument_port_divergence": true,
+        "any_candidate_divergence": true,
+        "any_parameter_full_heldout_joint": true,
+        "any_cut_full_heldout_joint": true,
+        "any_learned_unique_full_heldout_joint": true,
+        "strict_later_unique_joint_ticks": [
+          2,
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "direction": "argument-first",
+      "candidate_index": 7935,
+      "entity_id": 8896007935,
+      "subject_id": 18896007935,
+      "target_nodes": [
+        11
+      ],
+      "argument_nodes": [
+        4
+      ],
+      "target_native_deltas": [
+        {
+          "node": 11,
+          "delta": -5.994101002215757e-07
+        }
+      ],
+      "argument_native_deltas": [
+        {
+          "node": 4,
+          "delta": -2.389918165590643e-07
+        }
+      ],
+      "other_native_node_write_count": 1,
+      "native_edge_write_count": 0,
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4,
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018889111233875155
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": true,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": true
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": true
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": true
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          }
+        ],
+        "any_target_port_divergence": true,
+        "any_argument_port_divergence": true,
+        "any_candidate_divergence": true,
+        "any_parameter_full_heldout_joint": true,
+        "any_cut_full_heldout_joint": true,
+        "any_learned_unique_full_heldout_joint": true,
+        "strict_later_unique_joint_ticks": [
+          2,
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "direction": "target-first",
+      "candidate_index": 328,
+      "entity_id": 8896008520,
+      "subject_id": 18896008520,
+      "target_nodes": [
+        11
+      ],
+      "argument_nodes": [
+        4
+      ],
+      "target_native_deltas": [
+        {
+          "node": 11,
+          "delta": 4.2155960500167566e-07
+        }
+      ],
+      "argument_native_deltas": [
+        {
+          "node": 4,
+          "delta": 1.6832464311278272e-08
+        }
+      ],
+      "other_native_node_write_count": 1,
+      "native_edge_write_count": 0,
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4,
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888978520408273
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": true,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          }
+        ],
+        "any_target_port_divergence": true,
+        "any_argument_port_divergence": true,
+        "any_candidate_divergence": true,
+        "any_parameter_full_heldout_joint": true,
+        "any_cut_full_heldout_joint": true,
+        "any_learned_unique_full_heldout_joint": false,
+        "strict_later_unique_joint_ticks": []
+      }
+    },
+    {
+      "direction": "target-first",
+      "candidate_index": 2598,
+      "entity_id": 8896010790,
+      "subject_id": 18896010790,
+      "target_nodes": [
+        11
+      ],
+      "argument_nodes": [
+        4
+      ],
+      "target_native_deltas": [
+        {
+          "node": 11,
+          "delta": 4.2155960500167566e-07
+        }
+      ],
+      "argument_native_deltas": [
+        {
+          "node": 4,
+          "delta": 2.6492480742490443e-07
+        }
+      ],
+      "other_native_node_write_count": 1,
+      "native_edge_write_count": 0,
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4,
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888850463554263
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": true,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          }
+        ],
+        "any_target_port_divergence": true,
+        "any_argument_port_divergence": true,
+        "any_candidate_divergence": true,
+        "any_parameter_full_heldout_joint": true,
+        "any_cut_full_heldout_joint": true,
+        "any_learned_unique_full_heldout_joint": false,
+        "strict_later_unique_joint_ticks": []
+      }
+    },
+    {
+      "direction": "target-first",
+      "candidate_index": 3548,
+      "entity_id": 8896011740,
+      "subject_id": 18896011740,
+      "target_nodes": [
+        11
+      ],
+      "argument_nodes": [
+        4
+      ],
+      "target_native_deltas": [
+        {
+          "node": 11,
+          "delta": 4.2155960500167566e-07
+        }
+      ],
+      "argument_native_deltas": [
+        {
+          "node": 4,
+          "delta": 5.706805836780404e-07
+        }
+      ],
+      "other_native_node_write_count": 1,
+      "native_edge_write_count": 0,
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4,
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888692138716578
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": true,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          }
+        ],
+        "any_target_port_divergence": true,
+        "any_argument_port_divergence": true,
+        "any_candidate_divergence": true,
+        "any_parameter_full_heldout_joint": true,
+        "any_cut_full_heldout_joint": true,
+        "any_learned_unique_full_heldout_joint": false,
+        "strict_later_unique_joint_ticks": []
+      }
+    },
+    {
+      "direction": "target-first",
+      "candidate_index": 4847,
+      "entity_id": 8896013039,
+      "subject_id": 18896013039,
+      "target_nodes": [
+        11
+      ],
+      "argument_nodes": [
+        4
+      ],
+      "target_native_deltas": [
+        {
+          "node": 11,
+          "delta": 4.2155960500167566e-07
+        }
+      ],
+      "argument_native_deltas": [
+        {
+          "node": 4,
+          "delta": 4.4608663074541255e-07
+        }
+      ],
+      "other_native_node_write_count": 1,
+      "native_edge_write_count": 0,
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4,
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888756167143583
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": true,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          }
+        ],
+        "any_target_port_divergence": true,
+        "any_argument_port_divergence": true,
+        "any_candidate_divergence": true,
+        "any_parameter_full_heldout_joint": true,
+        "any_cut_full_heldout_joint": true,
+        "any_learned_unique_full_heldout_joint": false,
+        "strict_later_unique_joint_ticks": []
+      }
+    },
+    {
+      "direction": "target-first",
+      "candidate_index": 5281,
+      "entity_id": 8896013473,
+      "subject_id": 18896013473,
+      "target_nodes": [
+        11
+      ],
+      "argument_nodes": [
+        4
+      ],
+      "target_native_deltas": [
+        {
+          "node": 11,
+          "delta": 4.2155960500167566e-07
+        }
+      ],
+      "argument_native_deltas": [
+        {
+          "node": 4,
+          "delta": 5.942142706771847e-07
+        }
+      ],
+      "other_native_node_write_count": 1,
+      "native_edge_write_count": 0,
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4,
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888679333031178
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": true,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          }
+        ],
+        "any_target_port_divergence": true,
+        "any_argument_port_divergence": true,
+        "any_candidate_divergence": true,
+        "any_parameter_full_heldout_joint": true,
+        "any_cut_full_heldout_joint": true,
+        "any_learned_unique_full_heldout_joint": false,
+        "strict_later_unique_joint_ticks": []
+      }
+    },
+    {
+      "direction": "target-first",
+      "candidate_index": 5509,
+      "entity_id": 8896013701,
+      "subject_id": 18896013701,
+      "target_nodes": [
+        11
+      ],
+      "argument_nodes": [
+        4
+      ],
+      "target_native_deltas": [
+        {
+          "node": 11,
+          "delta": 4.2155960500167566e-07
+        }
+      ],
+      "argument_native_deltas": [
+        {
+          "node": 4,
+          "delta": 2.568541503933375e-07
+        }
+      ],
+      "other_native_node_write_count": 1,
+      "native_edge_write_count": 0,
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4,
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888853956013918
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": true,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          }
+        ],
+        "any_target_port_divergence": true,
+        "any_argument_port_divergence": true,
+        "any_candidate_divergence": true,
+        "any_parameter_full_heldout_joint": true,
+        "any_cut_full_heldout_joint": true,
+        "any_learned_unique_full_heldout_joint": false,
+        "strict_later_unique_joint_ticks": []
+      }
+    },
+    {
+      "direction": "target-first",
+      "candidate_index": 6535,
+      "entity_id": 8896014727,
+      "subject_id": 18896014727,
+      "target_nodes": [
+        11
+      ],
+      "argument_nodes": [
+        4
+      ],
+      "target_native_deltas": [
+        {
+          "node": 11,
+          "delta": 4.2155960500167566e-07
+        }
+      ],
+      "argument_native_deltas": [
+        {
+          "node": 4,
+          "delta": -2.380775612209618e-07
+        }
+      ],
+      "other_native_node_write_count": 1,
+      "native_edge_write_count": 0,
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4,
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018889111233875155
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": true,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.2345690691972777e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.2345690691972777e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.2345690691972777e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          }
+        ],
+        "any_target_port_divergence": true,
+        "any_argument_port_divergence": true,
+        "any_candidate_divergence": true,
+        "any_parameter_full_heldout_joint": true,
+        "any_cut_full_heldout_joint": true,
+        "any_learned_unique_full_heldout_joint": false,
+        "strict_later_unique_joint_ticks": []
+      }
+    },
+    {
+      "direction": "target-first",
+      "candidate_index": 7305,
+      "entity_id": 8896015497,
+      "subject_id": 18896015497,
+      "target_nodes": [
+        11
+      ],
+      "argument_nodes": [
+        4
+      ],
+      "target_native_deltas": [
+        {
+          "node": 11,
+          "delta": 4.2155960500167566e-07
+        }
+      ],
+      "argument_native_deltas": [
+        {
+          "node": 4,
+          "delta": -4.541957991932577e-07
+        }
+      ],
+      "other_native_node_write_count": 1,
+      "native_edge_write_count": 0,
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4,
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.001888922299258411
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": true,
+            "cut_full_heldout_joint": true,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  2.3552663819259578e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  2.3552663819259578e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  2.3552663819259578e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "target_port_different": true,
+            "argument_port_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null,
+            "parameter_full_heldout_joint": false,
+            "cut_full_heldout_joint": false,
+            "learned_unique_full_heldout_joint": false
+          }
+        ],
+        "any_target_port_divergence": true,
+        "any_argument_port_divergence": true,
+        "any_candidate_divergence": true,
+        "any_parameter_full_heldout_joint": true,
+        "any_cut_full_heldout_joint": true,
+        "any_learned_unique_full_heldout_joint": false,
+        "strict_later_unique_joint_ticks": []
+      }
+    }
+  ],
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_LEARNED_HELDOUT_IDENTITY_READBACK_RESULT_SOURCE_FIRST",
+  "claim_boundary": "Dual-parameter-learned-only heldout concrete-identity readback. Positive full joint means target+argument learned entries jointly restore a complete parameterized candidate at an unseen concrete identity while Action learned state is cut. It does not establish slot permutation, cue-defined target abstraction, receiver transfer, G, fitness or Selection.",
+  "canonical_sha256": "c35713371dbb9e768cd2e55a83bbf988c7c6015d4e65777b8fd5576736827fd1"
+}

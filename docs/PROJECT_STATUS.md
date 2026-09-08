@@ -30,7 +30,9 @@ v0.896双向各8192 generic descendants进一步把target/argument credit组合�
 
 v0.897 all-19 ordinary writer：同一次coord4 consequence在19/19 source同时产生target+argument learned delta；target-cut只消掉target write且argument 19/19保留，argument-cut反之。dual writer mechanics因此关闭。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_ROLE_NATIVE_WRITER`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_LEARNED_HELDOUT_IDENTITY_READBACK`。
+v0.898 dual-parameter-only heldout readback：19/19 target+argument role token与candidate payload发生causal divergence；其中6/19在heldout entity92002上出现learned-dependent strict-later完整 `SHARE+target+coord4` candidate，cut同tick不完整。6条全部来自argument-first方向。
+
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_LEARNED_HELDOUT_IDENTITY_READBACK`；next=`REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_DONOR_TRANSFER_ROUTE_SOURCE_FIRST`。
 
 ## 2. 当前能力边界
 
@@ -49,7 +51,8 @@ active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAME
 | heldout concrete-identity parameter reuse | target8/11 rebound；argument9/9 modulation | CLOSED same-slot identity |
 | dual target+argument parameter credit | 19 aligned，双向positive，19/19 topology-no-hit | CLOSED supply |
 | dual target+argument learned write | 19/19 simultaneous，独立local cuts选择性归零 | CLOSED mechanics |
-| dual learned heldout joint candidate | 未执行 | **当前最早断点** |
+| dual learned heldout joint candidate | 6/19 learned-dependent full heldout candidate；19/19 dual role/candidate divergence | DONOR POSITIVE |
+| donor→receiver horizontal transfer | 未执行 | **当前最早断点** |
 | E/F donor representation/transfer | 未到层 | HOLD |
 
 ## 3. 当前clean source
@@ -68,4 +71,4 @@ v0.865已证明generic feedback-ingress mutation本身支持ordinary consequence
 
 ## 4. 下一动作
 
-dual parameter learned write已19/19同时positive。下一步从cut state只注入target+argument learned entries，并在heldout identity92002下fixed8 readback，检查完整SHARE+target+coord4 joint candidate。
+donor-side dual parameter representation已有6条learned-dependent heldout full-candidate positive。停止donor mechanics/search，下一步审查existing horizontal Knowledge packet/receiver ingress并准备all-6 transfer。

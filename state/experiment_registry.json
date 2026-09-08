@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_ROLE_NATIVE_WRITER",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_LEARNED_HELDOUT_IDENTITY_READBACK",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_LEARNED_HELDOUT_IDENTITY_READBACK"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_DONOR_TRANSFER_ROUTE_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -55103,16 +55103,17 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_LEARNED_HELDOUT_IDENTITY_READBACK",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PLANNED_DUAL_PARAMETER_LEARNED_HELDOUT_IDENTITY_JOINT_READBACK",
+      "status": "COMPLETE_DONOR_POSITIVE6_TRANSFER_ROUTE_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Inject only target+argument learned entries from the19 dual native writes over cut state and test strict-later full parameterized candidate under heldout concrete identity92002.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_ROLE_NATIVE_WRITER",
-      "source_doc": "docs/迭代/v0.897_autonomous_dual_parameter_role_native_writer机械预检.md",
+      "source_doc": "docs/迭代/v0.898_autonomous_dual_parameter_learned_heldout_identity_readback机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.898_autonomous_dual_parameter_learned_heldout_identity_readback机械预检.md",
+        "studies/knowledge_compositional_donor_autonomous_dual_parameter_learned_heldout_identity_readback_v1/preflight.json",
         "docs/迭代/v0.897_autonomous_dual_parameter_role_native_writer机械预检.md",
-        "studies/knowledge_compositional_donor_autonomous_dual_parameter_role_native_writer_v1/preflight.json",
-        "docs/迭代/v0.895_autonomous_parameter_role_heldout_identity_readback机械预检.md"
+        "docs/KNOWLEDGE_ARCHITECTURE.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -55124,17 +55125,62 @@
         "No E/F/transfer/G/Selection."
       ],
       "protocol": {
+        "preflight_canonical_sha256": "c35713371dbb9e768cd2e55a83bbf988c7c6015d4e65777b8fd5576736827fd1",
         "sources": 19,
+        "target_port_divergence": 19,
+        "argument_port_divergence": 19,
+        "candidate_divergence": 19,
+        "learned_unique_full_heldout_joint": 6,
+        "argument_first_unique_joint": 6,
+        "target_first_unique_joint": 0,
         "heldout_entity_id": 92002,
-        "readback_horizon": 8,
         "simulation_runs": 0
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-NATIVE-WRITER"
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-NATIVE-WRITER",
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-LEARNED-HELDOUT-READBACK"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned dual learned heldout identity joint readback; no result yet.",
+      "result_summary": "All19 dual-parameter-only learned states alter target+argument roles and candidate payload at heldout identity. Six argument-first sources additionally produce strict-later complete SHARE+92002+coord4 candidates at ticks where cut is incomplete. These six are donor-positive; review existing horizontal transfer substrate next.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_DONOR_TRANSFER_ROUTE_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_DONOR_TRANSFER_ROUTE_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PLANNED_DONOR_TRANSFER_ROUTE_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Freeze all six v0.898 donor-positive sources and determine whether existing horizontal Knowledge packet/receiver ingress can transfer their ordinary carrier without task-specific decoding.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_LEARNED_HELDOUT_IDENTITY_READBACK",
+      "source_doc": "docs/迭代/v0.898_autonomous_dual_parameter_learned_heldout_identity_readback机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.898_autonomous_dual_parameter_learned_heldout_identity_readback机械预检.md",
+        "studies/knowledge_compositional_donor_autonomous_dual_parameter_learned_heldout_identity_readback_v1/preflight.json",
+        "docs/KNOWLEDGE_ARCHITECTURE.md",
+        "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL.md",
+        "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Use all six donor-positive sources; no strongest-source selection.",
+        "Do not modify donor Learning result or rerun donor search.",
+        "Prefer existing horizontal packet/ThoughtToken/receiver seams.",
+        "No correct-target/coordinate teacher or task-specific decoder.",
+        "Receiver transfer must use matched carrier cut and heldout readback."
+      ],
+      "protocol": {
+        "donor_positive_sources": 6,
+        "simulation_runs": 0
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-LEARNED-HELDOUT-READBACK"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned source-first transfer route review; no receiver experiment yet.",
       "next_experiment_ids": []
     }
   ]

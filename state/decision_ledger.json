@@ -9957,6 +9957,17 @@
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-NATIVE-WRITER"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_LEARNED_HELDOUT_IDENTITY_READBACK"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-LEARNED-HELDOUT-READBACK",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_LEARNED_HELDOUT_IDENTITY_READBACK",
+      "status": "PROMOTE_SIX_DONOR_POSITIVES_REVIEW_TRANSFER_ROUTE",
+      "source_doc": "docs/迭代/v0.898_autonomous_dual_parameter_learned_heldout_identity_readback机械预检.md",
+      "decision": "Six of19 dual-parameter learned sources show learned-dependent strict-later complete SHARE+heldout-target+coord4 candidates with Action learned state cut; all19 show dual role and candidate divergence. Stop donor mechanics/search and review the existing horizontal Knowledge substrate for all-six donor-to-receiver transfer without a task-specific decoder.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-LEARNED-HELDOUT-READBACK"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_DONOR_TRANSFER_ROUTE_SOURCE_FIRST"
     }
   ]
 }
