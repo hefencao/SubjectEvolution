@@ -31107,6 +31107,35 @@
         "EVID-SUBJECT-KNOWLEDGE-ARGUMENT-ROLE-DRIVE-COACTIVATION-REVIEW"
       ],
       "claim_boundary": "Source-conditioned mechanical local reachability. It closes generic drive/full-function reachability and one ordinary direct candidate route, not natural prevalence, Learning, transfer, G or Selection."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-DIRECT-AUTONOMOUS-OPERATION-LEARNING-COLOCATION-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "ORDINARY_DIRECT_FULL_SOURCE_SELECTED_GENERIC_LEARNING_SURFACE_ENVELOPE_NEXT",
+      "source_doc": "docs/迭代/v0.883_direct_autonomous_operation_learning_colocation_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "787b38058757fa5034adddf64d266ae1009c0de8f4f2c02e02dcb341ee7b3306",
+        "facts": "17/17",
+        "contracts": "13/13",
+        "direct_full_functional_children": 10,
+        "ordinary_no_item_positive_children": 1,
+        "selected_source_entity_id": 8882001771,
+        "selected_source_learning_surface_zero": true,
+        "eligibility_only_partials": 2,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.883_direct_autonomous_operation_learning_colocation_source-first审查.md",
+        "studies/knowledge_compositional_donor_direct_autonomous_operation_learning_colocation_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-ARGUMENT-HOST-DRIVE-MATURATION-ENVELOPE"
+      ],
+      "claim_boundary": "Source-conditioned route selection only. It selects the most downstream-valid existing source; it is not a natural prevalence estimate or Learning result."
     }
   ]
 }

@@ -9786,6 +9786,18 @@
         "EVID-SUBJECT-KNOWLEDGE-ARGUMENT-HOST-DRIVE-MATURATION-ENVELOPE"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-DIRECT-AUTONOMOUS-OPERATION-LEARNING-COLOCATION-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE_RESULT_SOURCE_FIRST",
+      "status": "SELECT_ORDINARY_DIRECT_FULL_SOURCE_FIXED8192_LEARNING_SURFACE_ENVELOPE",
+      "source_doc": "docs/迭代/v0.883_direct_autonomous_operation_learning_colocation_source-first审查.md",
+      "decision": "Stop argument-drive scaling. Select exact source8882001771 because it alone among the ten v0.882 full-functional children already passes production ordinary zero-ObjectiveItem direct binding/candidate; all ten have zero Learning surface. Run one fixed8192 generic descendant envelope and preserve any feedback/eligibility partials for sequential accumulation rather than demanding same-birth completeness.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-ARGUMENT-HOST-DRIVE-MATURATION-ENVELOPE",
+        "EVID-SUBJECT-KNOWLEDGE-DIRECT-AUTONOMOUS-OPERATION-LEARNING-COLOCATION-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE"
     }
   ]
 }

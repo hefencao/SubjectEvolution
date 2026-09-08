@@ -1,0 +1,187 @@
+{
+  "schema": "se-knowledge-direct-autonomous-operation-learning-colocation-review-v1",
+  "status": "ORDINARY_DIRECT_FULL_SOURCE_SELECTED_FIXED8192_GENERIC_LEARNING_SURFACE_ENVELOPE_NEXT",
+  "source_facts": {
+    "v0882_exact": true,
+    "direct_full_functional_children10": true,
+    "all10_learning_surface_zero": true,
+    "ordinary_no_item_positive_exact1": true,
+    "ordinary_positive_identity_exact": true,
+    "source_replay_topology_hit": true,
+    "source_replay_direct_full_structural": true,
+    "source_replay_direct_target_functional": true,
+    "source_replay_direct_full_functional": true,
+    "source_replay_ordinary_no_item_positive": true,
+    "source_replay_learning_surface_zero": true,
+    "eligibility_partial_count2": true,
+    "eligibility_partials_fact_feedback_zero": true,
+    "eligibility_partials_not_direct_full_functional": true,
+    "zero_Simulation": true,
+    "zero_fresh_science": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 17,
+  "source_fact_total": 17,
+  "review_contracts": {
+    "ordinary_production_route_required_for_selected_source": true,
+    "selected_source_not_claimed_natural_prevalence": true,
+    "do_not_promote_eligibility_partial_over_downstream_valid_source": true,
+    "one_generation_learning_surface_probe_before_sequential_extension": true,
+    "fixed8192_next_descendants": true,
+    "zero_joint_valid": true,
+    "partial_feedback_or_eligibility_preserved_for_next_sequential_review": true,
+    "generic_current_full_support_owners_only": true,
+    "no_new_learning_owner": true,
+    "no_argument_target_binder_ABI_change": true,
+    "no_NGLK_GenomeOrganization": true,
+    "no_EF_world_transfer_G_Selection": true,
+    "result_review_after_next_preflight": true
+  },
+  "review_contract_passed": 13,
+  "review_contract_total": 13,
+  "selected_source": {
+    "entity_id": 8882001771,
+    "subject_id": 18882001771,
+    "v0882_source_lineage": 2669,
+    "v0882_parent_candidate_index": 5883,
+    "v0882_candidate_index": 1771,
+    "topology_hit": true,
+    "direct_full_structural": true,
+    "direct_target_functional": true,
+    "direct_full_functional": true,
+    "ordinary_no_item_positive": true,
+    "ordinary_no_item_hits": [
+      {
+        "tick": 0,
+        "target_ports": [
+          2
+        ],
+        "argument_ports": [
+          23
+        ],
+        "bound_entity_id": 2002,
+        "bound_item_id": 0,
+        "candidate": {
+          "action_ids": [
+            4
+          ],
+          "argument_coordinates": [
+            [
+              4
+            ]
+          ],
+          "argument_values": [
+            [
+              0.0018888987833634019
+            ]
+          ],
+          "entity_reference_entity_ids": [
+            2002
+          ],
+          "objective_item_parent_ids": [
+            0
+          ]
+        }
+      }
+    ],
+    "learning_surface": {
+      "any_feedback": false,
+      "fact_causal_feedback": false,
+      "node_eligibility": false,
+      "edge_eligibility": false,
+      "any_eligibility": false,
+      "any_feedback_and_eligibility": false,
+      "fact_feedback_and_eligibility": false
+    },
+    "active_trace_ports": [
+      2,
+      12,
+      23
+    ],
+    "source_rare_parent": {
+      "source_index": 0,
+      "source_lineage": 2669,
+      "source_generation": 25,
+      "source_candidate_index": 5883,
+      "source_kind": "TARGET_FUNCTIONAL_ARGUMENT_ACQUIRED",
+      "source_entity_id": 8870005883,
+      "source_subject_id": 18870005883,
+      "source_nonlearning_exact_old_U0": true,
+      "source_argument_host": {
+        "node": 4,
+        "argument_port": 23,
+        "trace_gate": -0.051855750381946564,
+        "input_port": -1,
+        "input_gate": 0.0,
+        "direct_input_drive": false,
+        "bias": 0.0,
+        "retention": 0.0,
+        "intrinsic_drive": false,
+        "activation_period": 1,
+        "activation_phase": 3,
+        "incoming_edges": [],
+        "incoming_edge_drive": false,
+        "any_structural_drive": false
+      },
+      "source_direct_target_functional": true,
+      "source_direct_full_functional": false,
+      "source_share_argument_functional": false
+    }
+  },
+  "full_functional_supply": {
+    "count": 10,
+    "ordinary_no_item_count": 1,
+    "learning_surface_positive_count": 0
+  },
+  "eligibility_only_partials": [
+    {
+      "source_lineage": 2669,
+      "source_candidate_index": 5883,
+      "candidate_index": 2499,
+      "child_entity_id": 8882002499,
+      "direct_full_structural": false,
+      "direct_target_functional": false,
+      "share_argument_functional": true,
+      "direct_full_functional": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "source_lineage": 2072,
+      "source_candidate_index": 1462,
+      "candidate_index": 4433,
+      "child_entity_id": 8882012625,
+      "direct_full_structural": true,
+      "direct_target_functional": true,
+      "share_argument_functional": false,
+      "direct_full_functional": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    }
+  ],
+  "next_protocol": {
+    "source_entity_id": 8882001771,
+    "descendants": 8192,
+    "purpose": "Preserve ordinary direct-full function while measuring generic fact-feedback and eligibility accumulation. Same-birth joint is not required as a scientific assumption; partial supply is retained for sequential review."
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE",
+  "canonical_sha256": "787b38058757fa5034adddf64d266ae1009c0de8f4f2c02e02dcb341ee7b3306"
+}
