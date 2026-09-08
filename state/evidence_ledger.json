@@ -32675,6 +32675,33 @@
         "studies/knowledge_integrated_sender_content_value_identity_source_first_review_v1/test_review.py"
       ],
       "claim_boundary": "Source-first content-identity design only. Funnel-count causality is null, but same-event token/payload numeric identity remains open; no Knowledge competence or production-default claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-VALUE-IDENTITY-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "ALL8_SAME_EVENT_CONTENT_IDENTITY_INSTRUMENT_QUALIFIED_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.926_integrated_sender_content_value_identity_causal_panel机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "fb363a00f5c64f052d65e8b1425a9843501df619560de3bb811d12c746fb218d",
+        "facts": "11/11",
+        "contracts": "18/18",
+        "float32_bit_exact_signed_zero_probe": true,
+        "packet_int16_exact": true,
+        "hooks_restored": true,
+        "next_component": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.926_integrated_sender_content_value_identity_causal_panel机械预检.md",
+        "studies/knowledge_integrated_sender_content_value_identity_causal_panel_preflight_v1/preflight.json",
+        "studies/knowledge_integrated_sender_content_value_identity_causal_panel_preflight_v1/instrument.py",
+        "studies/knowledge_integrated_sender_content_value_identity_causal_panel_preflight_v1/preflight.py",
+        "studies/knowledge_integrated_sender_content_value_identity_causal_panel_preflight_v1/test_preflight.py"
+      ],
+      "claim_boundary": "Mechanical content recorder/matcher qualification only; no world result or learned-content claim."
     }
   ]
 }

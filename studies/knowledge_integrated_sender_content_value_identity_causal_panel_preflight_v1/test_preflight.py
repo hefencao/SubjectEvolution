@@ -1,0 +1,2 @@
+from studies.knowledge_integrated_sender_content_value_identity_causal_panel_preflight_v1.preflight import build_preflight,validate
+def test_preflight():v=build_preflight();validate(v)

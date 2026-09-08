@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_SAME_EVENT_SENDER_CONTENT_IDENTITY_CAUSAL_PREFLIGHT_NEXT",
-      "question": "Does persistent local learned state change the exact 24D ThoughtToken or quantized packet payload values for the same sender at the same tick, despite leaving sender-funnel counts unchanged?",
+      "status": "ACTIVE_SAME_EVENT_SENDER_CONTENT_IDENTITY_EXECUTION_NEXT",
+      "question": "Does persistent local learned state change exact same-event ThoughtToken or packet payload values under the fixed all8 founder-ON intact/cut panel?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL"
+        "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL"
       ],
-      "note": "v0.924 closes learned causality for funnel counts only. Next all8 same-event assay uses fixed tick+sender keys and exact float32/int16 value identity; no seed selection, repeat count funnel, founder/rate/codec tuning, or default change."
+      "note": "v0.926 exact-content instrument is qualified including float32 signed-zero bit identity. Execute all8 fixed pairs only; no seed/event selection, count-panel repetition, tuning or default change."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6349,7 +6349,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL"
+    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL"
   ],
   "note": "v0.914 admits default-off shared implementation of role-neutral founder initialization. Default-on production activation remains unqualified; implementation must separate genesis accounting from birth mutation and pass FULL."
 }

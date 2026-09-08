@@ -29,16 +29,16 @@
   ],
   "active_research_line": "SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL_RESULT_SOURCE_FIRST",
-    "status": "COMPLETE_ALL8_SAME_EVENT_CONTENT_IDENTITY_CAUSAL_PANEL_SELECTED_AFTER_FUNNEL_COUNT_NULL",
-    "purpose": "Freeze the exact all8 same-event numeric content identity question after the learned-write funnel-count causal null.",
-    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL"
+    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL",
+    "status": "COMPLETE_ALL8_SAME_EVENT_CONTENT_IDENTITY_INSTRUMENT_QUALIFIED_EXECUTION_NEXT",
+    "purpose": "Qualify exact same-event token/payload identity instrumentation after the funnel-count causal null.",
+    "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL"
+    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL"
   ],
-  "active_iteration_source": "docs/迭代/v0.925_integrated_sender_content_value_identity_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.926_integrated_sender_content_value_identity_causal_panel机械预检.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -114,7 +114,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-VALUE-IDENTITY-SOURCE-FIRST-REVIEW"
+    "DEC-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-VALUE-IDENTITY-PREFLIGHT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -253,12 +253,13 @@
       "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL",
       "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL",
-      "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL_RESULT_SOURCE_FIRST"
+      "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL_RESULT_SOURCE_FIRST",
+      "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL"
     ],
     "context_docs": [
-      "docs/迭代/v0.925_integrated_sender_content_value_identity_source-first审查.md",
-      "studies/knowledge_integrated_sender_content_value_identity_source_first_review_v1/review.json",
-      "docs/迭代/v0.924_integrated_sender_content_learned_write_causal_panel执行结果.md"
+      "docs/迭代/v0.926_integrated_sender_content_value_identity_causal_panel机械预检.md",
+      "studies/knowledge_integrated_sender_content_value_identity_causal_panel_preflight_v1/preflight.json",
+      "docs/迭代/v0.925_integrated_sender_content_value_identity_source-first审查.md"
     ],
     "paused_nodes": [
       {

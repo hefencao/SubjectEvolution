@@ -8,13 +8,11 @@
 
 ## 1. 当前任务
 
-v0.924完成全部8 founder-ON intact/cut panel：persistent learned writes被强切断后，sender漏斗计数逐pair完全一致；因此Learning不是当前窗口内“是否形成/发送nonzero carrier”的因果来源。
+v0.926已机械资格化same-event content identity instrument：pending ThoughtToken按float32 bit pattern exact比较，packet按int16 exact比较，固定tick+sender matching，key-set divergence单独报告。
 
-v0.925进一步冻结更严格的same-event内容identity问题：全部8 seed，固定`(tick, sender_entity_id)`匹配，比较24D float32 ThoughtToken exact bits与24D int16 packet payload exact values；key-set divergence单独报告，不按event outcome或历史co-location筛选。
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL`
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL_RESULT_SOURCE_FIRST`
-
-next：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL`
+next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL`
 
 ## 2. 当前网络结构
 
@@ -42,7 +40,7 @@ next：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT
 
 ## 4. 下一动作
 
-机械预检`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL`：只验证all8 same-event content recorder/matcher与exact-value比较合同，不运行world；通过后才执行固定intact/cut panel。
+执行`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL`：全部8 seed、founder ON intact/cut、256 ticks，直接回答Learning是否改变same-event token/payload数值。
 
 ## 5. 类型化任务进度树
 
