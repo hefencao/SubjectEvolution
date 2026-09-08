@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_GENERIC_FEEDBACK_ADDRESS_MATURATION_NEXT",
-      "question": "Can existing role-neutral feedback-ingress mutation align a modulated host to the actual coord4 SHARE consequence address while preserving autonomous operation and post-candidate credit?",
+      "status": "ACTIVE_COORD4_NATIVE_WRITER_NEXT",
+      "question": "Do all four autonomous operation+credit+address aligned sources produce actual learned-delta writes under correct coord4 ordinary SHARE settlement, and do eligibility/address cuts remove them?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_FEEDBACK_ADDRESS_MATURATION_ENVELOPE"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_NATIVE_WRITER_COORD4"
   ],
   "note": "v0.838 mechanically shows generic parameterized-operation three-role coformation can emerge at production p=.01, but only one non-SHARE ObjectiveItem-continuation witness exists. Review actual token/reference functional readiness before any D return; no mechanism admission."
 }

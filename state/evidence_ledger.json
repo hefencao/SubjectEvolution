@@ -31258,6 +31258,44 @@
         "EVID-SUBJECT-KNOWLEDGE-GENERIC-FEEDBACK-ADDRESS-SEARCH-SUPPORT-REVIEW"
       ],
       "claim_boundary": "Zero-birth source-first runtime-credit attribution. It shows candidate-time node credit exists but feedback address is not aligned; it does not establish settlement/write, donor Learning, transfer or natural prevalence."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-FEEDBACK-ADDRESS-MATURATION",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_FEEDBACK_ADDRESS_MATURATION_ENVELOPE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "GENERIC_FEEDBACK_ADDRESS_MATURATION_ALIGNED4_NATIVE_WRITER_NEXT",
+      "source_doc": "docs/迭代/v0.888_autonomous_feedback_address_maturation机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "1bcc0294690e0306caf70cfef0cc9ecf0843059e31e09f6a103875ad04e5579c",
+        "descendants": 8192,
+        "matching_address_structural": 4,
+        "aligned_primary": 4,
+        "aligned_topology_nohit": 4,
+        "aligned_entity_ids": [
+          8888001336,
+          8888003112,
+          8888004201,
+          8888004928
+        ],
+        "candidate_coordinate": 4,
+        "consequence_ports": [
+          19,
+          27
+        ],
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_NATIVE_WRITER_COORD4"
+      },
+      "artifacts": [
+        "docs/迭代/v0.888_autonomous_feedback_address_maturation机械预检.md",
+        "studies/knowledge_compositional_donor_autonomous_feedback_address_maturation_envelope_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-OPERATION-CREDIT-ALIGNMENT-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-GENERIC-FEEDBACK-ADDRESS-SEARCH-SUPPORT-REVIEW"
+      ],
+      "claim_boundary": "Fixed source-conditioned generic address maturation only; no world settlement/write or donor Learning claim."
     }
   ]
 }

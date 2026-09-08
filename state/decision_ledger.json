@@ -9847,6 +9847,17 @@
         "EVID-SUBJECT-KNOWLEDGE-GENERIC-FEEDBACK-ADDRESS-SEARCH-SUPPORT-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_FEEDBACK_ADDRESS_MATURATION_ENVELOPE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-AUTONOMOUS-FEEDBACK-ADDRESS-MATURATION",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_FEEDBACK_ADDRESS_MATURATION_ENVELOPE",
+      "status": "STOP_ADDRESS_SUPPLY_RUN_ALL4_NATIVE_WRITER",
+      "source_doc": "docs/迭代/v0.888_autonomous_feedback_address_maturation机械预检.md",
+      "decision": "Generic feedback-address maturation is positive in four topology-no-hit descendants, all retaining ordinary direct-full operation and candidate-time credit. Stop address supply work and run all4 through the existing native writer using correct coord4/raw-channel3 settlement; do not select a winner or add any address mechanism.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-FEEDBACK-ADDRESS-MATURATION"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_NATIVE_WRITER_COORD4"
     }
   ]
 }

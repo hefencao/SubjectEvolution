@@ -10,9 +10,9 @@
 
 v0.886 已把 autonomous ordinary direct-full operation 与完整 Learning surface 双向顺序组合：96条source同时保持ordinary zero-ObjectiveItem candidate、fact-feedback结构与eligibility结构。
 
-v0.887 对这96条做zero-birth运行态credit审查后确认：**36/96** 在candidate activation后产生nonzero node eligibility，说明credit并非缺失；但 **0/96** 的有效modulated feedback host落在当前coord4 SHARE实际consequence ports `[19,27]`。因此最早断点已经收敛到 **generic feedback consequence-address correspondence**。
+v0.887 对96条joint确认36/96已有candidate后node credit、但0/96命中coord4 consequence ports。v0.888随后从最早clean source8886000093固定8192 descendants，得到 **4条** operation+credit+matching-address aligned source，且4/4 topology-no-hit。generic feedback-address correspondence因此已关闭。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_FEEDBACK_ADDRESS_MATURATION_ENVELOPE`。
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_FEEDBACK_ADDRESS_MATURATION_ENVELOPE`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_NATIVE_WRITER_COORD4`。
 
 ## 2. 当前能力边界
 
@@ -21,8 +21,8 @@ active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SU
 | direct target + argument full operation | ordinary production positive | CLOSED |
 | complete structural Learning surface | bidirectional sequential composition positive | CLOSED supply |
 | candidate-time eligibility | post-candidate node credit 36/96 | POSITIVE |
-| matching consequence feedback address | 0/96 for coord4 ports19/27 | **当前最早断点** |
-| native feedback-plasticity write | 未到层 | NEXT AFTER ADDRESS |
+| matching consequence feedback address | 4 aligned descendants positive | CLOSED supply |
+| native feedback-plasticity write | 未执行 | **当前最早断点** |
 | E/F donor representation/transfer | 未到层 | HOLD |
 
 ## 3. 当前clean source
@@ -41,6 +41,4 @@ v0.865已证明generic feedback-ingress mutation本身支持ordinary consequence
 
 ## 4. 下一动作
 
-固定8192 generic descendants，从 `8886000093` 测试：ordinary candidate保持 + post-candidate任一eligibility + feedback host自然成熟到19/27。
-
-若positive，直接进入使用正确 **coord4 / raw-channel3** production SHARE settlement 的native writer；不回E/F、不强制feedback port、不新增Learning owner。
+address maturation已经4-source positive。下一步四条aligned source全部进入正确 **coord4 / raw-channel3** production SHARE settlement，直接测existing feedback-plasticity native write，并用eligibility-cut/address-cut验证因果；不回E/F、不新增Learning owner。
