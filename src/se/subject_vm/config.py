@@ -202,6 +202,8 @@ SUBJECT_VM_PREDICTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_PREDICTION_SCHEMA = "objective-fact-fixed-topology-prediction-v1"
 SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_TOPOLOGY_EVOLUTION_SCHEMA = "bounded-heritable-graph-structure-v1"
+SUBJECT_VM_FOUNDER_INITIALIZATION_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_FOUNDER_INITIALIZATION_SCHEMA = "role-neutral-single-genesis-pass-v1"
 SUBJECT_VM_INPUT_ADDRESS_MUTATION_LEGACY_FLAT_SCHEMA = "legacy-flat-v1"
 SUBJECT_VM_INPUT_ADDRESS_MUTATION_SCHEMA_TREE_SCHEMA = "schema-factorized-tree-v1"
 SUBJECT_VM_INPUT_ADDRESS_MUTATION_OPERATIONS_SCHEMA = "schema-factorized-operations-v1"
@@ -1380,6 +1382,14 @@ class SubjectVMGenomeOrganizationConfig:
 
 
 @dataclass(frozen=True)
+class SubjectVMFounderInitializationConfig:
+    """Default-off t=0 initialization of existing heritable structural alleles."""
+
+    schema: str = SUBJECT_VM_FOUNDER_INITIALIZATION_DISABLED_SCHEMA
+    enabled: bool = False
+
+
+@dataclass(frozen=True)
 class SubjectVMConfig:
     """Disabled-by-default partitioned graph capacity contract."""
 
@@ -1399,6 +1409,7 @@ class SubjectVMConfig:
     live_write: SubjectVMLiveWriteConfig = SubjectVMLiveWriteConfig()
     evaluation: SubjectVMEvaluationConfig = SubjectVMEvaluationConfig()
     thought_event: SubjectVMThoughtEventConfig = SubjectVMThoughtEventConfig()
+    founder_initialization: SubjectVMFounderInitializationConfig = SubjectVMFounderInitializationConfig()
     topology_evolution: SubjectVMTopologyEvolutionConfig = SubjectVMTopologyEvolutionConfig()
     node_local_mutation_linkage: SubjectVMNodeLocalMutationLinkageConfig = SubjectVMNodeLocalMutationLinkageConfig()
     genome_organization: SubjectVMGenomeOrganizationConfig = SubjectVMGenomeOrganizationConfig()
@@ -2721,6 +2732,21 @@ def _load_genome_organization_config(raw: Any) -> SubjectVMGenomeOrganizationCon
     )
 
 
+def _load_founder_initialization_config(raw: Any) -> SubjectVMFounderInitializationConfig:
+    if raw is None:
+        return SubjectVMFounderInitializationConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.founder_initialization must be an object")
+    allowed = {"schema", "enabled"}
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm.founder_initialization fields: {unknown}")
+    return SubjectVMFounderInitializationConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_FOUNDER_INITIALIZATION_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+    )
+
+
 def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
     """Parse an optional Subject VM section without inventing legacy fields."""
     if raw is None:
@@ -2743,6 +2769,7 @@ def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
         "live_write",
         "evaluation",
         "thought_event",
+        "founder_initialization",
         "topology_evolution",
         "node_local_mutation_linkage",
         "genome_organization",
@@ -2800,6 +2827,7 @@ def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
         live_write=_load_live_write_config(raw.get("live_write")),
         evaluation=_load_evaluation_config(raw.get("evaluation")),
         thought_event=_load_thought_event_config(raw.get("thought_event")),
+        founder_initialization=_load_founder_initialization_config(raw.get("founder_initialization")),
         topology_evolution=_load_topology_evolution_config(raw.get("topology_evolution")),
         node_local_mutation_linkage=_load_node_local_mutation_linkage_config(raw.get("node_local_mutation_linkage")),
         genome_organization=_load_genome_organization_config(raw.get("genome_organization")),
@@ -3859,6 +3887,26 @@ def _validate_topology_evolution(cfg: SubjectVMTopologyEvolutionConfig, *, subje
         raise ValueError("disabled subject_vm topology physical cost requires exact defaults")
 
 
+def _validate_founder_initialization(
+    cfg: SubjectVMFounderInitializationConfig, *, subject_vm: SubjectVMConfig
+) -> None:
+    if cfg.schema != SUBJECT_VM_FOUNDER_INITIALIZATION_SCHEMA or not cfg.enabled:
+        raise ValueError("enabled SubjectVM founder initialization requires the approved schema")
+    if not subject_vm.inherit_structure_on_birth:
+        raise ValueError("SubjectVM founder initialization requires structural heredity")
+    if not subject_vm.topology_evolution.enabled:
+        raise ValueError("SubjectVM founder initialization requires enabled topology evolution")
+    if float(subject_vm.topology_evolution.node_expression_probability) <= 0.0:
+        raise ValueError("SubjectVM founder initialization requires positive node-expression proposal supply")
+
+
+def _validate_disabled_founder_initialization(
+    cfg: SubjectVMFounderInitializationConfig,
+) -> None:
+    if cfg != SubjectVMFounderInitializationConfig():
+        raise ValueError("disabled SubjectVM founder initialization requires exact defaults")
+
+
 def _validate_disabled_topology_evolution(cfg: SubjectVMTopologyEvolutionConfig) -> None:
     if cfg != SubjectVMTopologyEvolutionConfig():
         raise ValueError("disabled subject_vm topology evolution requires exact defaults")
@@ -4261,6 +4309,10 @@ def _validate_disabled_prediction(cfg: SubjectVMPredictionConfig) -> None:
 def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
     """Validate the frozen Stage-1 through Stage-3C-5 contracts."""
     if cfg.enabled:
+        if cfg.founder_initialization.enabled:
+            _validate_founder_initialization(cfg.founder_initialization, subject_vm=cfg)
+        else:
+            _validate_disabled_founder_initialization(cfg.founder_initialization)
         if cfg.topology_evolution.enabled:
             if not cfg.activation_enabled:
                 raise ValueError("subject_vm topology evolution requires active graph execution")
@@ -4530,6 +4582,7 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
     _validate_disabled_live_write(cfg.live_write)
     _validate_disabled_evaluation(cfg.evaluation)
     _validate_disabled_thought_event(cfg.thought_event)
+    _validate_disabled_founder_initialization(cfg.founder_initialization)
     _validate_disabled_topology_evolution(cfg.topology_evolution)
     _validate_disabled_node_local_mutation_linkage(cfg.node_local_mutation_linkage)
     _validate_disabled_genome_organization(cfg.genome_organization)
@@ -4871,6 +4924,16 @@ def _disabled_thought_event_payload(value: Any) -> bool:
         and int(value.get("parent_link_cost_units", 0)) == 0
         and int(value.get("retention_per_event_tick_cost_units", 0)) == 0
         and _disabled_thought_event_recall_payload(value.get("recall"))
+    )
+
+
+def _disabled_founder_initialization_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    return (
+        isinstance(value, Mapping)
+        and value.get("schema") == SUBJECT_VM_FOUNDER_INITIALIZATION_DISABLED_SCHEMA
+        and value.get("enabled") is False
     )
 
 
@@ -5384,6 +5447,10 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
         section.get("thought_event")
     ):
         section.pop("thought_event", None)
+    if isinstance(section, dict) and _disabled_founder_initialization_payload(
+        section.get("founder_initialization")
+    ):
+        section.pop("founder_initialization", None)
     if isinstance(section, dict):
         topology_section = section.get("topology_evolution")
         if isinstance(topology_section, dict) and float(
@@ -5570,6 +5637,8 @@ __all__ = [
     "SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_EVOLUTION_SCHEMA",
+    "SUBJECT_VM_FOUNDER_INITIALIZATION_DISABLED_SCHEMA",
+    "SUBJECT_VM_FOUNDER_INITIALIZATION_SCHEMA",
     "SUBJECT_VM_INPUT_ADDRESS_MUTATION_LEGACY_FLAT_SCHEMA",
     "SUBJECT_VM_INPUT_ADDRESS_MUTATION_SCHEMA_TREE_SCHEMA",
     "SUBJECT_VM_INPUT_ADDRESS_MUTATION_OPERATIONS_SCHEMA",
@@ -5712,6 +5781,7 @@ __all__ = [
     "SubjectVMAssociationConfig",
     "SubjectVMAssociationFactReadPhysicalCostConfig",
     "SubjectVMConfig",
+    "SubjectVMFounderInitializationConfig",
     "SubjectVMGenomeOrganizationConfig",
     "SubjectVMGenomeOrganizationPlaneConfig",
     "SubjectVMGenomeOrganizationMutationConfig",

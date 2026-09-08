@@ -10145,6 +10145,18 @@
         "EVID-SUBJECT-VM-FOUNDER-INITIALIZATION-IMPLEMENTATION-ADMISSION"
       ],
       "next_p0": "IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-FOUNDER-STRUCTURAL-INITIALIZATION-IMPLEMENTATION-VALIDATION",
+      "experiment_id": "IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION",
+      "status": "SHARED_IMPLEMENTATION_FULL_VALIDATED_DEFAULT_OFF_ACCEPTED_ACTIVATION_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.915_role_neutral_subjectvm_founder_structural_initialization工程实现.md",
+      "decision": "Accept the 0.291.0 default-off founder structural initializer as shared engineering after fresh bounded FULL 64/64, 298 core files, 5 shards, zero failure/timeout on the frozen source fingerprint. Keep default OFF and U0 true-empty. Do not promote any Knowledge or fitness claim; next perform a source-first task-neutral scientific activation admission review.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-FOUNDER-INITIALIZATION-IMPLEMENTATION-ADMISSION",
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-STRUCTURAL-INITIALIZATION-ENGINEERING"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST"
     }
   ]
 }

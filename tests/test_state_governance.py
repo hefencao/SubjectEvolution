@@ -3303,10 +3303,15 @@ def test_subject_genome_and_graph_ownership_alignment_keeps_umbrella_hypothesis_
         assert relative in manifest["authority_order"]
         assert (ROOT / relative).is_file()
 
-    # A narrower role-neutral GenomeOrganization substrate may be the active
-    # implementation without promoting the historical latent-owner umbrella.
+    # A narrower admitted role-neutral mechanism may be the active implementation
+    # without promoting the historical latent-owner umbrella.  New mechanisms
+    # are legal only through the generic G005 admission contract; do not encode
+    # the historical active experiment's new_mechanism=False as a global rule.
     active = experiments[manifest["active_experiment_id"]]
-    assert active["new_mechanism"] is False
+    if active["new_mechanism"] is True:
+        admission = active.get("mechanism_admission", {})
+        assert admission.get("unexplained_observation_evidence_ids")
+        assert admission.get("existing_mechanisms_inadequate_reason")
     assert manifest["active_iteration_source"] == active["source_doc"]
     assert manifest["active_iteration_source"].startswith("docs/迭代/v0.")
     assert manifest["active_iteration_source"] not in {genome, graph}

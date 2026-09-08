@@ -75,6 +75,10 @@ from .entity_relation_working_set import (
 )
 from .eligibility import SubjectVMLocalEligibilityUsage
 from .genome_organization import SubjectVMGenomeOrganization
+from .founder_initialization import (
+    SubjectVMFounderInitializationAccounting,
+    initialize_founder_structures,
+)
 from .interaction_event_reception import (
     SubjectVMInteractionEventReceptionOwner,
     SubjectVMInteractionReceptionBatch,
@@ -203,7 +207,8 @@ RUNTIME_SCHEMA_V26 = "se-subject-vm-runtime-v26"
 RUNTIME_SCHEMA_V27 = "se-subject-vm-runtime-v27"
 RUNTIME_SCHEMA_V28 = "se-subject-vm-runtime-v28"
 RUNTIME_SCHEMA_V29 = "se-subject-vm-runtime-v29"
-RUNTIME_SCHEMA = "se-subject-vm-runtime-v30"
+RUNTIME_SCHEMA_V30 = "se-subject-vm-runtime-v30"
+RUNTIME_SCHEMA = "se-subject-vm-runtime-v31"
 
 _EMISSION_CREDIT_SCHEDULING_ACCOUNTING_DEFAULTS = {
     "matched": 0,
@@ -750,6 +755,7 @@ class SubjectVMRuntime:
         evidence_lifecycle_accounting: SubjectVMRecallEvidenceLifecycleAccounting | None = None,
         recall_carry_serial: int = 0,
         eligibility_accounting: SubjectVMEligibilityAccounting | None = None,
+        founder_initialization_accounting: SubjectVMFounderInitializationAccounting | None = None,
         topology_evolution_accounting: SubjectVMTopologyEvolutionAccounting | None = None,
         recombination_accounting: SubjectVMRecombinationAccounting | None = None,
         node_local_mutation_linkage_accounting: SubjectVMNodeLocalMutationLinkageAccounting | None = None,
@@ -847,6 +853,10 @@ class SubjectVMRuntime:
         )
         self.eligibility_accounting = (
             eligibility_accounting or SubjectVMEligibilityAccounting()
+        )
+        self.founder_initialization_accounting = (
+            founder_initialization_accounting
+            or SubjectVMFounderInitializationAccounting()
         )
         self.topology_evolution_accounting = (
             topology_evolution_accounting or SubjectVMTopologyEvolutionAccounting()
@@ -948,12 +958,24 @@ class SubjectVMRuntime:
         active_rows: np.ndarray,
         entity_ids: np.ndarray,
         subject_ids: np.ndarray,
+        run_seed: int | None = None,
     ) -> "SubjectVMRuntime":
         if not cfg.enabled:
             return cls(cfg, entity_capacity, None, restore_mode="disabled")
         storage = SubjectVMStorage(cfg, entity_capacity)
         rows = np.asarray(active_rows, dtype=np.int32)
         storage.initialize_rows(rows, entity_ids[rows], subject_ids[rows])
+        founder_initialization_accounting = SubjectVMFounderInitializationAccounting()
+        if cfg.founder_initialization.enabled:
+            if run_seed is None:
+                raise ValueError("enabled SubjectVM founder initialization requires explicit run_seed")
+            founder_initialization_accounting = initialize_founder_structures(
+                storage,
+                rows=rows,
+                entity_ids=entity_ids[rows],
+                subject_ids=subject_ids[rows],
+                run_seed=int(run_seed),
+            )
         genome_organization = (
             SubjectVMGenomeOrganization(
                 cfg.genome_organization, entity_capacity=entity_capacity,
@@ -1052,6 +1074,7 @@ class SubjectVMRuntime:
             prediction_owner=prediction_owner,
             entity_relation_working_set_owner=entity_relation_working_set_owner,
             restore_mode=mode,
+            founder_initialization_accounting=founder_initialization_accounting,
         )
         return result
 
@@ -4689,6 +4712,7 @@ class SubjectVMRuntime:
             "restore_mode": self.restore_mode,
             "device_contract": self.device_contract.schema,
             "activation_accounting": asdict(self.activation_accounting),
+            "founder_initialization_accounting": asdict(self.founder_initialization_accounting),
             "topology_evolution_accounting": asdict(self.topology_evolution_accounting),
             "feedback_ingress_accounting": asdict(self.feedback_ingress_accounting),
             "feedback_plasticity_accounting": asdict(self.feedback_plasticity_accounting),
@@ -4782,6 +4806,7 @@ class SubjectVMRuntime:
         alive: np.ndarray,
         entity_ids: np.ndarray,
         subject_ids: np.ndarray,
+        run_seed: int | None = None,
     ) -> "SubjectVMRuntime":
         rows = np.flatnonzero(np.asarray(alive, dtype=bool)).astype(np.int32)
         if not cfg.enabled:
@@ -4795,12 +4820,14 @@ class SubjectVMRuntime:
                 active_rows=rows,
                 entity_ids=entity_ids,
                 subject_ids=subject_ids,
+                run_seed=run_seed,
             )
             result.restore_mode = "compatibility-empty-rebuild"
             return result
         schema = payload.get("schema")
         if schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V30,
             RUNTIME_SCHEMA_V29,
             RUNTIME_SCHEMA_V28,
             RUNTIME_SCHEMA_V27,
@@ -4832,7 +4859,7 @@ class SubjectVMRuntime:
             RUNTIME_SCHEMA_V1,
         }:
             raise ValueError("unsupported subject_vm runtime checkpoint schema")
-        if cfg.genome_organization.enabled and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28}:
+        if cfg.genome_organization.enabled and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V30, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28}:
             raise ValueError(
                 "enabled subject_vm genome organization requires a checkpoint carrying hereditary relation state"
             )
@@ -4868,6 +4895,7 @@ class SubjectVMRuntime:
             cfg.thought_event_enabled
             and schema not in {
                 RUNTIME_SCHEMA,
+                RUNTIME_SCHEMA_V30,
                 RUNTIME_SCHEMA_V28,
                 RUNTIME_SCHEMA_V26,
                 RUNTIME_SCHEMA_V25,
@@ -4883,6 +4911,7 @@ class SubjectVMRuntime:
         )
         compatibility_empty_prediction = cfg.prediction.enabled and schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V30,
             RUNTIME_SCHEMA_V29,
             RUNTIME_SCHEMA_V28,
             RUNTIME_SCHEMA_V27,
@@ -4895,7 +4924,7 @@ class SubjectVMRuntime:
         }
         compatibility_empty_entity_relation_working_set = (
             cfg.entity_relation_working_set_enabled
-            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25, RUNTIME_SCHEMA_V24, RUNTIME_SCHEMA_V23}
+            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V30, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25, RUNTIME_SCHEMA_V24, RUNTIME_SCHEMA_V23}
         )
         if schema == RUNTIME_SCHEMA_V1:
             expected_contract = STAGE1_DEVICE_CONTRACT.schema
@@ -4971,6 +5000,17 @@ class SubjectVMRuntime:
                 for key, default in asdict(SubjectVMActivationAccounting()).items()
             }
         )
+        if schema == RUNTIME_SCHEMA and "founder_initialization_accounting" not in payload:
+            raise ValueError(
+                "current subject_vm runtime checkpoint is missing founder_initialization_accounting"
+            )
+        founder_initialization_raw = payload.get("founder_initialization_accounting", {})
+        founder_initialization_accounting = SubjectVMFounderInitializationAccounting(
+            **{
+                key: int(founder_initialization_raw.get(key, default))
+                for key, default in asdict(SubjectVMFounderInitializationAccounting()).items()
+            }
+        )
         topology_evolution_raw = payload.get("topology_evolution_accounting", {})
         topology_evolution_accounting = SubjectVMTopologyEvolutionAccounting(
             **{
@@ -5038,7 +5078,7 @@ class SubjectVMRuntime:
         if (
             cfg.feedback_plasticity.emission_carrier_lifecycle_schema
             == SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_SCHEMA
-            and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25, RUNTIME_SCHEMA_V24}
+            and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V30, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25, RUNTIME_SCHEMA_V24}
         ):
             pending_payload = payload.get("emission_carrier_lifecycle_pending")
             if pending_payload is not None:
@@ -5051,7 +5091,7 @@ class SubjectVMRuntime:
                 )
         staged_candidate_residuals = None
         last_staged_candidate_residuals = None
-        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25}:
+        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V30, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25}:
             for field_name in (
                 "candidate_residual_pending",
                 "candidate_residual_last_staged",
@@ -5072,7 +5112,7 @@ class SubjectVMRuntime:
         staged_emission_carriers = None
         emission_credit_scheduling_accounting = None
         emission_carrier_accounting = None
-        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26}:
+        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V30, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26}:
             for field_name in (
                 "legacy_emission_carrier_pending",
                 "emission_credit_scheduling_accounting",
@@ -5106,7 +5146,7 @@ class SubjectVMRuntime:
                 for key, default in _EMISSION_CARRIER_ACCOUNTING_DEFAULTS.items()
             }
 
-        if schema == RUNTIME_SCHEMA and "epistemic_readback_accounting" not in payload:
+        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V30} and "epistemic_readback_accounting" not in payload:
             raise ValueError(
                 "current subject_vm runtime checkpoint is missing epistemic_readback_accounting"
             )
@@ -5198,6 +5238,7 @@ class SubjectVMRuntime:
         thought_event_recall_accounting = SubjectVMThoughtEventRecallAccounting()
         if cfg.thought_event_recall_enabled and schema in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V30,
             RUNTIME_SCHEMA_V29,
             RUNTIME_SCHEMA_V28,
             RUNTIME_SCHEMA_V27,
@@ -5406,6 +5447,7 @@ class SubjectVMRuntime:
             evidence_lifecycle_accounting=evidence_lifecycle_accounting,
             recall_carry_serial=recall_carry_serial,
             eligibility_accounting=eligibility_accounting,
+            founder_initialization_accounting=founder_initialization_accounting,
             topology_evolution_accounting=topology_evolution_accounting,
             recombination_accounting=recombination_accounting,
             node_local_mutation_linkage_accounting=node_local_mutation_linkage_accounting,
@@ -5468,6 +5510,8 @@ class SubjectVMRuntime:
             ),
             "recall_carry_serial": int(self.recall_carry_serial),
             "eligibility_accounting": asdict(self.eligibility_accounting),
+            "founder_initialization_enabled": self.cfg.founder_initialization.enabled,
+            "founder_initialization_accounting": asdict(self.founder_initialization_accounting),
             "topology_evolution_accounting": asdict(self.topology_evolution_accounting),
             "node_local_mutation_linkage_enabled": self.cfg.node_local_mutation_linkage.enabled,
             "node_local_mutation_linkage_accounting": asdict(
@@ -5586,6 +5630,9 @@ class SubjectVMRuntime:
             eligibility_accounting=SubjectVMEligibilityAccounting(
                 **asdict(self.eligibility_accounting)
             ),
+            founder_initialization_accounting=SubjectVMFounderInitializationAccounting(
+                **asdict(self.founder_initialization_accounting)
+            ),
             topology_evolution_accounting=SubjectVMTopologyEvolutionAccounting(
                 **asdict(self.topology_evolution_accounting)
             ),
@@ -5681,6 +5728,7 @@ __all__ = [
     "RUNTIME_SCHEMA_V27",
     "RUNTIME_SCHEMA_V28",
     "RUNTIME_SCHEMA_V29",
+    "RUNTIME_SCHEMA_V30",
     "STAGE1_DEVICE_CONTRACT",
     "STAGE2_DEVICE_CONTRACT",
     "STAGE3_DEVICE_CONTRACT",

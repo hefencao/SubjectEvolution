@@ -19,6 +19,7 @@ from se.subject_vm.runtime import (
     RUNTIME_SCHEMA_V21,
     RUNTIME_SCHEMA_V28,
     RUNTIME_SCHEMA_V29,
+    RUNTIME_SCHEMA_V30,
 )
 from se.subject_vm.thought_event import SubjectVMThoughtEventRecallAccounting
 
@@ -275,7 +276,7 @@ def test_v29_carried_exact_event_address_roundtrips_and_v28_missing_fields_resto
 
     payload = rt.snapshot_state()
     assert payload is not None
-    assert payload["schema"] == RUNTIME_SCHEMA == "se-subject-vm-runtime-v30"
+    assert payload["schema"] == RUNTIME_SCHEMA == "se-subject-vm-runtime-v31"
     request_payload = payload["carried_recall_request"]["request"]
     assert request_payload["address_event_ids"][0] == int(f["target_ids"][0])
     assert request_payload["address_event_ticks"][0] == p.activation_tick - 1

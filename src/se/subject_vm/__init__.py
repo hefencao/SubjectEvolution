@@ -166,6 +166,8 @@ from .config import (
     subject_vm_candidate_residual_ingress_enabled,
     SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA,
     SUBJECT_VM_TOPOLOGY_EVOLUTION_SCHEMA,
+    SUBJECT_VM_FOUNDER_INITIALIZATION_DISABLED_SCHEMA,
+    SUBJECT_VM_FOUNDER_INITIALIZATION_SCHEMA,
     SUBJECT_VM_INPUT_ADDRESS_MUTATION_LEGACY_FLAT_SCHEMA,
     SUBJECT_VM_INPUT_ADDRESS_MUTATION_SCHEMA_TREE_SCHEMA,
     SUBJECT_VM_INPUT_ADDRESS_MUTATION_OPERATIONS_SCHEMA,
@@ -296,6 +298,7 @@ from .config import (
     SubjectVMFeedbackPlasticityPhysicalCostConfig,
     SubjectVMInteractionEventReceptionConfig,
     SubjectVMPredictionConfig,
+    SubjectVMFounderInitializationConfig,
     SubjectVMTopologyEvolutionConfig,
     SubjectVMNodeLocalMutationLinkageConfig,
     SubjectVMGenomeOrganizationConfig,
@@ -447,6 +450,10 @@ from .eligibility import (
     advance_local_eligibility,
     mark_edge_eligibility,
     mark_node_eligibility,
+)
+from .founder_initialization import (
+    SubjectVMFounderInitializationAccounting,
+    initialize_founder_structures,
 )
 from .lifecycle import (
     SUBJECT_VM_NO_MUTATION_SCHEMA,
@@ -767,6 +774,8 @@ __all__ = [
     "SubjectVMFeedbackPlasticityPhysicalCostConfig",
     "SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_EVOLUTION_SCHEMA",
+    "SUBJECT_VM_FOUNDER_INITIALIZATION_DISABLED_SCHEMA",
+    "SUBJECT_VM_FOUNDER_INITIALIZATION_SCHEMA",
     "SUBJECT_VM_INPUT_ADDRESS_MUTATION_LEGACY_FLAT_SCHEMA",
     "SUBJECT_VM_INPUT_ADDRESS_MUTATION_SCHEMA_TREE_SCHEMA",
     "SUBJECT_VM_INPUT_ADDRESS_MUTATION_OPERATIONS_SCHEMA",
@@ -776,6 +785,9 @@ __all__ = [
     "SUBJECT_VM_GENOME_ORGANIZATION_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_DISABLED_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_SCHEMA",
+    "SubjectVMFounderInitializationConfig",
+    "SubjectVMFounderInitializationAccounting",
+    "initialize_founder_structures",
     "SubjectVMTopologyEvolutionConfig",
     "SubjectVMInputPortDescriptor",
     "sample_schema_factorized_input_port",

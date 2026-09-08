@@ -104,6 +104,7 @@ def initialize_subject_vm_runtime(
         active_rows=active,
         entity_ids=simulation.entities.entity_id,
         subject_ids=simulation.entities.primary_subject_id,
+        run_seed=int(simulation.cfg.run.seed),
     )
     runtime.require_execution_backend(
         simulation.execution_backend, requested_backend=simulation.requested_backend

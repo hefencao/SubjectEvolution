@@ -29,16 +29,16 @@
   ],
   "active_research_line": "SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_INITIALIZATION_RESULT_SOURCE_FIRST",
-    "status": "COMPLETE_DEFAULT_OFF_SHARED_IMPLEMENTATION_ADMITTED",
-    "purpose": "Review prior strength/cost and admit only the generic default-off shared founder lifecycle seam.",
-    "next_p0": "IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION"
+    "id": "IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION",
+    "status": "COMPLETE_SHARED_IMPLEMENTATION_FULL_VALIDATED_DEFAULT_OFF_ACCEPTED",
+    "purpose": "Record the 0.291.0 default-off founder structural initialization shared implementation as FULL-validated engineering while keeping scientific/default activation separate.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_INITIALIZATION_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION",
   "next_experiment_ids": [
-    "IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION"
+    "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.914_single_pass_founder_initialization_implementation_admission_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.915_role_neutral_subjectvm_founder_structural_initialization工程实现.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -114,7 +114,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-VM-FOUNDER-INITIALIZATION-IMPLEMENTATION-ADMISSION"
+    "DEC-SUBJECT-VM-FOUNDER-STRUCTURAL-INITIALIZATION-IMPLEMENTATION-VALIDATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -242,13 +242,13 @@
       "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_DEVELOPMENT_SUPPLY",
       "DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION",
       "PREFLIGHT_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION",
-      "REVIEW_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_INITIALIZATION_RESULT_SOURCE_FIRST"
+      "REVIEW_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_INITIALIZATION_RESULT_SOURCE_FIRST",
+      "IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION"
     ],
     "context_docs": [
-      "docs/迭代/v0.914_single_pass_founder_initialization_implementation_admission_source-first审查.md",
-      "studies/cognition_subjectvm_founder_initialization_admission_review_v1/review.json",
-      "docs/迭代/v0.913_single_pass_role_neutral_founder_structural_initialization机械预检.md",
-      "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md"
+      "docs/迭代/v0.915_role_neutral_subjectvm_founder_structural_initialization工程实现.md",
+      "studies/cognition_subjectvm_founder_initialization_shared_implementation_v1/preflight.json",
+      "docs/迭代/v0.914_single_pass_founder_initialization_implementation_admission_source-first审查.md"
     ],
     "paused_nodes": [
       {

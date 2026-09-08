@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_INITIALIZATION_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION",
   "next_experiment_ids": [
-    "IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION"
+    "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -56033,16 +56033,16 @@
     {
       "id": "IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION",
       "type": "IMPLEMENTATION",
-      "status": "PLANNED_DEFAULT_OFF_SHARED_FOUNDER_INITIALIZATION_IMPLEMENTATION",
+      "status": "COMPLETE_SHARED_IMPLEMENTATION_FULL_VALIDATED_DEFAULT_OFF_ACCEPTED",
       "evidence_class": "ENGINEERING",
       "new_mechanism": true,
       "purpose": "Implement the admitted default-off role-neutral SubjectVM founder structural initialization lifecycle seam with isolated genesis seed/accounting and reuse of existing generic inner proposal semantics; preserve disabled/U0/birth/checkpoint exactness.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_INITIALIZATION_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.914_single_pass_founder_initialization_implementation_admission_source-first审查.md",
+      "source_doc": "docs/迭代/v0.915_role_neutral_subjectvm_founder_structural_initialization工程实现.md",
       "context_docs": [
+        "docs/迭代/v0.915_role_neutral_subjectvm_founder_structural_initialization工程实现.md",
+        "studies/cognition_subjectvm_founder_initialization_shared_implementation_v1/preflight.json",
         "docs/迭代/v0.914_single_pass_founder_initialization_implementation_admission_source-first审查.md",
-        "studies/cognition_subjectvm_founder_initialization_admission_review_v1/review.json",
-        "docs/迭代/v0.913_single_pass_role_neutral_founder_structural_initialization机械预检.md",
         "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md"
       ],
       "exploration_refs": [],
@@ -56059,15 +56059,34 @@
       "protocol": {
         "shared_runtime_change": true,
         "default_enabled": false,
-        "validation_profile": "FULL"
+        "validation_profile": "FULL",
+        "engineering_version": "0.291.0",
+        "runtime_schema_before": "se-subject-vm-runtime-v30",
+        "runtime_schema_after": "se-subject-vm-runtime-v31",
+        "implementation_preflight_sha256": "a0d754269df9dc3ae04593381d91087ac2ef77572f5d78a1cfc0bd11d302a2ca",
+        "focused_adjacent_tests_passed": 48,
+        "implementation_preflight_facts": "18/18",
+        "implementation_preflight_contracts": "10/10",
+        "bounded_full_complete": true,
+        "bounded_full_passed": true,
+        "bounded_full_core_files": 298,
+        "bounded_full_shards": 5,
+        "bounded_full_batches": "64/64",
+        "bounded_full_failed_batches": 0,
+        "bounded_full_timeouts": 0,
+        "bounded_full_source_fingerprint": "60548e62b66f747020d58fdf347be17cc4fef4d40fdd0ca499623c390cd8aa7c",
+        "default_on_authorized": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-FOUNDER-INITIALIZATION-IMPLEMENTATION-ADMISSION"
+        "EVID-SUBJECT-VM-FOUNDER-INITIALIZATION-IMPLEMENTATION-ADMISSION",
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-STRUCTURAL-INITIALIZATION-ENGINEERING"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned.",
-      "next_experiment_ids": [],
+      "result_summary": "0.291.0 default-off role-neutral SubjectVM founder structural initialization is shared-engineering accepted after fresh bounded FULL 64/64 over 298 core files / 5 shards with zero failure/timeout. Genesis uses isolated run-seed+stable-ID identity and existing generic inner proposals, separate accounting, v31 checkpoint with v30 compatibility, U0/disabled exact and acquired state fresh. Default-on scientific activation remains unqualified.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST"
+      ],
       "mechanism_admission": {
         "unexplained_observation_evidence_ids": [
           "EVID-SUBJECT-VM-NATURAL-DEPTH-SOURCE-SUPPLY-MISMATCH-REVIEW",
@@ -56076,6 +56095,52 @@
         ],
         "existing_mechanisms_inadequate_reason": "Current low-rate de-novo SubjectVM birth mutation needs substantially deeper lineage maturation than natural small worlds provide; static high generic mutation can force supply but produces large ongoing structural churn, while A1 bootstrap, recombination and GenomeOrganization do not own the missing t=0 provisioning lifecycle role."
       }
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PLANNED_TASK_NEUTRAL_FOUNDER_ACTIVATION_ADMISSION_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review whether and how the FULL-accepted default-off founder initializer may be scientifically activated using task-neutral natural-depth supply, structural churn and physical-cost estimands before any production/default change.",
+      "parent_experiment_id": "IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION",
+      "source_doc": "docs/迭代/v0.915_role_neutral_subjectvm_founder_structural_initialization工程实现.md",
+      "context_docs": [
+        "docs/迭代/v0.915_role_neutral_subjectvm_founder_structural_initialization工程实现.md",
+        "studies/cognition_subjectvm_founder_initialization_shared_implementation_v1/preflight.json",
+        "docs/迭代/v0.914_single_pass_founder_initialization_implementation_admission_source-first审查.md",
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero world/fitness/Selection execution during source-first review.",
+        "Founder initializer remains default OFF.",
+        "U0 true-empty founder remains mandatory independent control.",
+        "Do not use SHARE, Knowledge, packet or receiver success as the activation gate.",
+        "Do not tune inner proposal probabilities from activation outcomes.",
+        "Primary estimands must be task-neutral generic structure/Learning supply, structural churn/retention and physical cost at natural generation depths 2/4/8.",
+        "Do not enable NGLK, GenomeOrganization, two-parent production activation or Selection as a rescue."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "scientific_activation_authorized": false,
+        "default_change_authorized": false,
+        "review_depths": [
+          2,
+          4,
+          8
+        ],
+        "task_specific_metrics_forbidden": true,
+        "source_first_only": true
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-STRUCTURAL-INITIALIZATION-ENGINEERING"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned source-first admission review only; no scientific activation or default change is authorized.",
+      "next_experiment_ids": []
     }
   ]
 }

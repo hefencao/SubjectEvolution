@@ -1,6 +1,6 @@
 # SubjectEvolution 当前项目状态
 
-版本：**0.290.0**
+版本：**0.291.0**
 
 当前 machine state 唯一入口是 `state/governance_manifest.json` 与 canonical registries。跨迭代功能/价值导航见 `docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md`。
 
@@ -8,54 +8,57 @@
 
 ## 1. 当前任务
 
-v0.909/v0.910已经把 integrated Knowledge zero 上移为 generic SubjectVM source-supply 问题：固定ordinary development world只有44 births、living max generation=2，而current low-rate generic feedback+eligibility joint在机械历史中最早generation28才出现。sender SIGNAL/pending timing与physical packet链本身已有positive，因此Knowledge局部source/receiver maturation继续PARK。
+v0.909/v0.910把Knowledge integrated zero上移为generic SubjectVM supply问题：ordinary small-world只有44 births、living max generation=2，而current low-rate feedback+eligibility joint在机械历史中最早generation28。独立PARAM探索随后证明existing Learning runtime在更强generic supply下能于generation2 world真实write，但uniform rate从16×到64×出现明显持续结构churn，因此**没有production mutation-rate winner**。
 
-独立 `PARAM-EXP` `param-exp/natural-depth-subjectvm-supply@df66061d` 完成task-neutral generation2/4/8 calibration，并登记为 **HOLD + important-evidence**。它证明existing Learning runtime在generic supply足够时可以在generation2 world真实write，但静态uniform mutation rate存在明显supply/churn权衡：16×约16.6%结构change、32×约39.2%、64×约74.4%；没有任何rate被选为production default，探索branch不进入main。
+v0.911确认更基础的founder provisioning不对称：BODY/policy founder在t=0已有可遗传genotype variation；SubjectVM虽然已有41个stable-locus heritable structural fields，fresh founder却始终true-empty。v0.912/v0.913选择并机械资格化“一次role-neutral genesis pass复用现有owner inner proposal”，不新增第二套genome、不写acquired state、U0仍可强制empty。v0.914只准入**default-off shared implementation**，不准入default-on。
 
-v0.911进一步确认founder provisioning不对称：同样24个founder，BODY/policy genotype有3264个非零gene值且24/24 genotype rows unique；current-full-support SubjectVM founder则expressed node/edge、I/O、trace、feedback与plasticity surface全部为0。SubjectVM已经拥有41个stable-locus heritable structural allele fields，后代exact复制它们，而learned/dynamic state不在其中；当前config没有founder/genesis initializer owner。
+当前v0.915 shared implementation已code-complete并通过focused/production-path preflight：
 
-因此当前active问题不再是“继续调mutation rate”，而是**区分U0 true-empty founder scientific baseline与production founder structural-genotype provisioning职责**。U0继续强制empty；任何production initializer都必须作为新的default-off role-neutral mechanism独立设计/准入，不能复用A1 standing/random scaffold，也不能初始化learned state。
+- 新增default-off `SubjectVMFounderInitializationConfig`，无额外概率参数；
+- founder seed = run seed + stable entity/subject identity +独立namespace，不消费Simulation RNG；
+- 只跳过topology / feedback-ingress / feedback-plasticity owner的outer birth-hit gate，inner proposal不变；
+- genesis使用独立accounting，不污染ordinary birth mutation accounting；
+- learned delta、node state、feedback history、runtime eligibility value等acquired state仍fresh；
+- founder OFF时U0仍true-empty，disabled config identity仍兼容；
+- SubjectVM runtime checkpoint从v30推进到**v31**；v30 payload缺新accounting时按0恢复且不重放genesis，v31缺字段fail-closed；
+- 相邻shared regressions **48/48 PASS**；implementation preflight **18/18 facts、10/10 contracts**，production Simulation与direct runtime同seed/stable-ID structural parity。
 
-v0.912已经完成representation设计：不新增41套随机founder先验，也暂不增加第二份latent germline；优先复用现有generic topology/feedback/plasticity owner的inner proposal规则，在t=0只执行一次genesis pass并跳过outer `.01` birth-hit gate。后代立即恢复原`.01` ordinary mutation。下一步只做4096-founder study-local mechanical preflight，检查validity/diversity/heredity/dynamic reset与U0 non-regression。
+当前状态：**0.291.0 shared implementation 已经 fresh bounded FULL 验证并以 default-off engineering accepted；default-on / production scientific activation 仍未准入。**
 
-v0.913 mechanical preflight已positive：4096 founders中2643有node、1733有edge、624具generic I/O、735 learning-ready、175 integrated；2644个structural hashes，平均0.65 node/0.42 edge，容量饱和均0。genesis不改任何non-structural/dynamic state，41-field heredity exact，同identity U0仍empty，post-genesis ordinary rates仍`.01/.01/.01`。下一步先审founder prior强度与physical cost，不立即实现。
+active experiment：`IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION`
 
-v0.914 source-first admission确认该prior仍稀疏/多样，current topology maintenance平均约`2.0e-5 energy/activation`；准入**default-off shared implementation**，但明确拒绝default-on。实现必须新增独立founder initialization accounting，不能把genesis计为ordinary birth mutation；disabled/U0/restore/birth语义必须exact，shared变更需版本推进与bounded FULL。
-
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_INITIALIZATION_RESULT_SOURCE_FIRST`
-
-next：`IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION`
+next：`REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST`；只做task-neutral source-first activation admission review，零Simulation且不改default。
 
 ## 2. 当前网络结构
 
-- 单一统一Subject Graph；4个调度/发育区域，每区4 nodes/4 edges，总容量16/16，区域不是固定语义模块。
-- `SubjectVMStorage.structural_array_names()`定义41个whole-node/whole-edge heritable structural allele fields；single-parent descendants逐字段继承，lifetime learned delta、node state、feedback history与runtime eligibility value不遗传。
-- current founder initialization只建立stable node/edge identity、region/period模板；所有expressed morphology、I/O、trace、feedback与plasticity默认空。
-- BODY/policy的EntityState genotype与此不同：t=0 founder按run seed + stable entity identity生成非零、可遗传genotype variation。这个初始化职责不对称正是当前架构审查对象。
-- ordinary input仍为86D；accepted epistemic suffix为`packet-present + 24D ThoughtToken`，packet-enabled总输入111D。
-- 24D ThoughtToken仍是通用operation ABI；physical packet为role-neutral int16 payload + provenance。
-- `epistemic_readback.enabled=false`，NGLK/GenomeOrganization/two-parent production activation均未由当前证据授权。
+- 单一统一Subject Graph；4个调度/发育region，总容量16 nodes / 16 edges，region不是固定语义模块。
+- `SubjectVMStorage.structural_array_names()`定义41个whole-node/whole-edge heritable fields；single-parent heredity复制这些base alleles，lifetime learned/dynamic state不遗传。
+- 新founder initializer只为现有heritable structural surface提供t=0 role-neutral variation；它不是Knowledge网络、SHARE scaffold或第二套genome。
+- ordinary descendant mutation仍使用原generic low-rate owner；founder genesis与ongoing mutation的生命周期/accounting已分离。
+- ordinary input86D；accepted epistemic suffix为`packet-present + 24D ThoughtToken`，packet-enabled总输入111D。
+- `epistemic_readback.enabled=false`，NGLK/GenomeOrganization/two-parent production activation均未由本机制授权。
 
 ## 3. 当前能力边界
 
 | 层 | 当前判断 | 处置 |
 |---|---|---|
-| parameterized operation / local Learning mechanics | component-level形成、writer、heldout readback均已有positive | CLOSED mechanics |
-| physical learned-content receiver reuse | actual donor LIVE7/7、CUT0/7 through physical receipt/storage/ingress | POSITIVE conditional reuse |
-| natural sender timing/transport | ordinary SIGNAL+pending与packet freeze已自然发生 | POSITIVE mechanics |
-| integrated natural learned carrier | current small-world缺generic Learning substrate/content supply | PARK behind upstream supply |
-| current low-rate U0 de-novo supply | natural generation2 vs generic joint first generation28 | MISMATCH IDENTIFIED |
-| task-neutral mutation-rate repair | high supply can close Learning but creates increasing ongoing churn；无winner | PARAM HOLD, NO PROMOTION |
-| U0 empty founder | 仍是unassisted genesis/external-validity baseline | MUST REMAIN AVAILABLE |
-| production founder structural provisioning | 当前没有owner；41-field heritable surface存在 | ACTIVE ARCHITECTURE DESIGN |
-| two-parent / GenomeOrganization | shared default-off substrate存在，但不能替代first provisioning | DEFER |
-| cross-basis portability / ecological fitness / Selection | 未资格 | HOLD |
+| parameterized operation / local Learning mechanics | component-level positive | CLOSED mechanics |
+| physical learned-content receiver reuse | conditional LIVE/CUT causal positive | POSITIVE conditional reuse |
+| integrated natural learned carrier | blocked upstream by shallow generic source supply | PARK |
+| low-rate empty-founder de-novo supply | generation-depth mismatch confirmed | MISMATCH IDENTIFIED |
+| static mutation-rate repair | supply/churn tradeoff, no winner | PARAM HOLD |
+| U0 true-empty founder | scientific unassisted genesis baseline | MUST REMAIN |
+| role-neutral founder structural initialization | 0.291.0 shared implementation fresh FULL 64/64，298 core files / 5 shards，default-off accepted | ENGINEERING ACCEPTED |
+| production/default activation | no scientific estimand/result yet | NOT ADMITTED |
+| two-parent / GenomeOrganization / NGLK | not required for first provisioning | DEFER/OFF |
+| fitness / Selection | unqualified | HOLD |
 
 ## 4. 下一动作
 
-设计 `DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION`，零world比较两种representation：
+进入独立source-first科学单元 `REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST`。先冻结task-neutral founder-initialization activation estimand，对比true-empty U0与role-neutral founder standing variation在自然generation 2/4/8上的generic graph/Learning supply、结构churn/retention与物理成本。
 
-1. 直接对现有41个heritable structural alleles做t=0 stable-ID-keyed role-neutral initialization；
-2. 额外latent germline/development seed，仅在直接初始化无法满足heredity/recombination/validity时才考虑。
+该review本身授权 **0次Simulation**，default仍OFF；不得使用Knowledge/SHARE/packet/receiver命中率选择founder prior，不得顺带启用NGLK、GenomeOrganization、two-parent或Selection。只有source-first review独立准入后，才设计activation experiment。
 
-设计必须保持：U0 initializer OFF时当前empty-founder exact；不写learned/dynamic state；不保证任何Action/port/motif；无hidden virtual generations；implementation初始default-off。首个mechanical target只看founder variation、validator、exact heredity、dynamic reset与task-neutral natural-depth supply/churn，不看Knowledge competence或fitness。
+## 5. 类型化任务进度树
+
+当前任务类型只表达work unit的主要效果，不承载历史结果：`[MAIN-EXP]`主线科学审查/实验；`[BRANCH-EXP]`竞争探索；`[PARAM-EXP]`参数探索；`[EVOLVE-ENV]`环境语义实现；`[EVOLVE-SUBJECT]`Subject/遗传/SubjectVM语义实现；`[ENGINEERING]`不改变科学模型语义的工程修复；`[DOC-GOV]`文档与治理。当前v0.915属于`[EVOLVE-SUBJECT]`，shared engineering已FULL accepted；下一单元回到`[MAIN-EXP]` source-first scientific activation review。

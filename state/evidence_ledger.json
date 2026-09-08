@@ -32187,6 +32187,45 @@
         "studies/cognition_subjectvm_founder_initialization_admission_review_v1/test_review.py"
       ],
       "claim_boundary": "Admits default-off shared implementation only; no production activation, competence or fitness claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-STRUCTURAL-INITIALIZATION-ENGINEERING",
+      "experiment_id": "IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION",
+      "evidence_class": "ENGINEERING",
+      "status": "SHARED_IMPLEMENTATION_FULL_VALIDATED_DEFAULT_OFF_ACCEPTED",
+      "source_doc": "docs/迭代/v0.915_role_neutral_subjectvm_founder_structural_initialization工程实现.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "engineering_version": "0.291.0",
+        "runtime_schema": "se-subject-vm-runtime-v31",
+        "implementation_preflight_sha256": "a0d754269df9dc3ae04593381d91087ac2ef77572f5d78a1cfc0bd11d302a2ca",
+        "source_facts": "18/18",
+        "contracts": "10/10",
+        "initial_alive": 5000,
+        "nonempty_founders": 3254,
+        "ordinary_birth_accounting_zero": true,
+        "learned_dynamic_state_fresh": true,
+        "U0_disabled_true_empty": true,
+        "focused_adjacent_tests_passed": 48,
+        "bounded_full_complete": true,
+        "bounded_full_passed": true,
+        "bounded_full_core_files": 298,
+        "bounded_full_shards": 5,
+        "bounded_full_batches": 64,
+        "bounded_full_failed_batches": 0,
+        "bounded_full_timeouts": 0,
+        "bounded_full_source_fingerprint": "60548e62b66f747020d58fdf347be17cc4fef4d40fdd0ca499623c390cd8aa7c"
+      },
+      "artifacts": [
+        "docs/迭代/v0.915_role_neutral_subjectvm_founder_structural_initialization工程实现.md",
+        "studies/cognition_subjectvm_founder_initialization_shared_implementation_v1/preflight.json",
+        "studies/cognition_subjectvm_founder_initialization_shared_implementation_v1/preflight.py",
+        "studies/cognition_subjectvm_founder_initialization_shared_implementation_v1/test_preflight.py",
+        "tests/test_subject_vm_founder_initialization_v0915.py"
+      ],
+      "claim_boundary": "Shared engineering mechanics are FULL-validated and accepted default-off only. No production/default activation, cognition, Knowledge, fitness or Selection effect is claimed; scientific activation requires an independent task-neutral source-first review."
     }
   ]
 }

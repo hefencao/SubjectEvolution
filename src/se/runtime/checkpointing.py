@@ -742,6 +742,7 @@ class SimulationCheckpointMixin:
             payload=state.get("subject_vm"), alive=self.entities.alive,
             entity_ids=self.entities.entity_id,
             subject_ids=self.entities.primary_subject_id,
+            run_seed=int(self.cfg.run.seed),
         )
         self.knowledge.restore_state(state["knowledge"])
         self.knowledge.cfg = self.cfg

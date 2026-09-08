@@ -413,6 +413,7 @@ def _mutate_topology_row(
     accounting: SubjectVMTopologyEvolutionAccounting,
     linked_node_host: int | None = None,
     identity_seed_override: int | None = None,
+    force_outer_hit: bool = False,
 ) -> None:
     """Apply SG-06A role-neutral bounded birth mutation to generic graph structure."""
     cfg = storage.cfg.topology_evolution
@@ -423,7 +424,7 @@ def _mutate_topology_row(
         storage, parent_row=parent_row, child_entity_id=child_entity_id,
         child_subject_id=child_subject_id, identity_seed_override=identity_seed_override,
     )
-    if _draw(seed, 80) >= float(cfg.mutation_probability):
+    if not force_outer_hit and _draw(seed, 80) >= float(cfg.mutation_probability):
         return
 
     changed_fields = 0
@@ -693,6 +694,7 @@ def _mutate_feedback_ingress_row(
     accounting: SubjectVMFeedbackIngressAccounting,
     linked_node_host: int | None = None,
     identity_seed_override: int | None = None,
+    force_outer_hit: bool = False,
 ) -> None:
     """Apply FB-I2 bounded identity-derived birth mutation to feedback paths."""
     cfg = storage.cfg.feedback_ingress.evolution
@@ -703,7 +705,7 @@ def _mutate_feedback_ingress_row(
         storage, parent_row=parent_row, child_entity_id=child_entity_id,
         child_subject_id=child_subject_id, identity_seed_override=identity_seed_override,
     )
-    if _draw(seed, 60) >= float(cfg.mutation_probability):
+    if not force_outer_hit and _draw(seed, 60) >= float(cfg.mutation_probability):
         return
     expressed = np.flatnonzero(storage.node_expressed[child_row])
     if expressed.size == 0:
@@ -768,6 +770,7 @@ def _mutate_feedback_plasticity_row(
     accounting: SubjectVMFeedbackPlasticityAccounting,
     linked_node_host: int | None = None,
     identity_seed_override: int | None = None,
+    force_outer_hit: bool = False,
 ) -> None:
     """Mutate only generic local-eligibility participation at birth."""
     cfg = storage.cfg.feedback_plasticity.evolution
@@ -779,7 +782,7 @@ def _mutate_feedback_plasticity_row(
         child_subject_id=child_subject_id, identity_seed_override=identity_seed_override,
     )
     namespace = _MUTATION_NAMESPACE_FEEDBACK_PLASTICITY
-    if _draw(seed, 100, namespace=namespace) >= float(cfg.mutation_probability):
+    if not force_outer_hit and _draw(seed, 100, namespace=namespace) >= float(cfg.mutation_probability):
         return
     changed = False
     expressed_nodes = np.flatnonzero(storage.node_expressed[child_row])
