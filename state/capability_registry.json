@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "DONOR_TARGET_BOOTSTRAP_SOURCE_QUALIFICATION_GAP_FROZEN_U0_ATTRIBUTION_NEXT",
+      "status": "DIRECT_TARGET_BOOTSTRAP_AVAILABLE_DIRECT_FULL_FUNCTIONAL_COMPOSITION_OPEN",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "V2 did not reach donor responsibility Learning. All8 E/F sources observed their training targets, but all33 emitted candidates retained target_entity_id=0. Exact8 source structure is ObjectiveItem-port19 continuation-only with no direct entity-reference trace producer; prior native-write qualification supplied the required item2 target context. Target-bootstrap autonomy is unqualified, not failed globally.",
+      "claim": "Frozen U0 contains direct entity-reference SHARE+target supply: 7/12 functional pairs are direct, and lineage2669 binds a live entity in an ordinary zero-ObjectiveItem context. Thus general target-bootstrap/binder absence is closed. Direct full functional SHARE remains unqualified: one direct full structural source2072 exists but had 0 functional child in its frozen8192 local envelope; existing functional full-SHARE positives are item-family.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1518,7 +1518,8 @@
         "docs/迭代/v0.874_conditional_EF_v1_execution_invalid_source-first审查.md",
         "docs/迭代/v0.875_conditional_EF_donor_representation_panel_v2预注册.md",
         "docs/迭代/v0.876_conditional_EF_donor_representation_v2结果收口.md",
-        "docs/迭代/v0.877_conditional_EF_donor_target_bootstrap_source-first审查.md"
+        "docs/迭代/v0.877_conditional_EF_donor_target_bootstrap_source-first审查.md",
+        "docs/迭代/v0.878_full_SHARE_target_bootstrap_family_attribution机械预检.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
@@ -1546,16 +1547,16 @@
         "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-INVALID-SOURCE-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-PREREGISTRATION",
         "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-ASSESSMENT",
-        "EVID-SUBJECT-KNOWLEDGE-DONOR-TARGET-BOOTSTRAP-AUTONOMY-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-DONOR-TARGET-BOOTSTRAP-AUTONOMY-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-FULL-SHARE-TARGET-BOOTSTRAP-FAMILY-ATTRIBUTION"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
-        "V2 single-use result root/seeds are consumed and cannot be rerun, extended or pooled.",
-        "Exact8 continuation consumption/native write is conditional on a pre-existing target-bearing ObjectiveItem; task-entry target bootstrap autonomy is not qualified.",
-        "V2 raw does not persist complete per-tick ObjectiveItem owner snapshots, so this evidence cannot claim that no ObjectiveItem ever existed.",
-        "The exact8 family is source-conditioned and cannot establish a general U0 architecture hard gap; frozen U0 entity-vs-item target-family attribution comes first.",
-        "No target scaffold, teacher, decoder, binder/24D ABI change, NGLK or GenomeOrganization is admitted.",
-        "Transfer, X/Y->G, fitness, Selection and V7 remain HOLD."
+        "Lineage2669 is a capability counterexample, not a prevalence estimate or complete donor; it lacks qualified full target+argument behavior.",
+        "Lineage2072 one-source local-envelope zero is bounded evidence, not a hard architecture gap.",
+        "Exact8 E/F sources remain consumed and cannot be repaired by retrospective source replacement.",
+        "No target scaffold, new binder/24D ABI, NGLK or GenomeOrganization is admitted.",
+        "Transfer, G, fitness, Selection and V7 remain HOLD until donor representation is actually exposed."
       ]
     },
     {

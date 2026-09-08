@@ -1,0 +1,867 @@
+{
+  "schema": "se-knowledge-compositional-donor-full-share-target-bootstrap-family-attribution-v1",
+  "status": "FROZEN_U0_DIRECT_TARGET_BOOTSTRAP_COUNTEREXAMPLE_POSITIVE_DIRECT_FULL_FUNCTIONAL_SUPPLY_OPEN_RESULT_REVIEW_NEXT",
+  "source_facts": {
+    "v0877_exact": true,
+    "v0854_exact": true,
+    "v0856_exact": true,
+    "frozen_functional_SHARE_target_witnesses12": true,
+    "subset_replay_generation_hist_exact": true,
+    "subset_replay_owner_hit_hist_exact": true,
+    "all_subset_witnesses_recovered": true,
+    "target_family_unambiguous_all12": true,
+    "direct_entity_functional_pair7": true,
+    "objective_item_functional_pair5": true,
+    "ordinary_no_item_context_has_zero_items": true,
+    "bootstrap_autonomous_direct_target_positive": true,
+    "bootstrap_autonomous_direct_target_lineage2669": true,
+    "lineage2669_binds_live_entity_without_item": true,
+    "full_structural_witnesses5": true,
+    "full_structural_direct_entity1": true,
+    "full_structural_direct_entity_lineage2072": true,
+    "lineage2072_direct_full_ports_1_12_16": true,
+    "v0856_lineage2072_owner_hits80": true,
+    "v0856_lineage2072_retained40": true,
+    "v0856_lineage2072_functional0": true,
+    "v0856_functional_full_SHARE_children3": true,
+    "v0856_functional_full_SHARE_all_item_family": true,
+    "no_new_birth_identity": true,
+    "zero_world_Simulation": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 26,
+  "source_fact_total": 26,
+  "preflight_contracts": {
+    "frozen_identity_subset_replay_only": true,
+    "replay_exactness_proven_before_family_claim": true,
+    "entity_item_target_split": true,
+    "mechanical_pair_not_equal_ordinary_bootstrap": true,
+    "ordinary_bootstrap_requires_zero_ObjectiveItems": true,
+    "direct_pair_not_equal_full_donor": true,
+    "single_direct_bootstrap_positive_is_counterexample_not_prevalence": true,
+    "lineage2072_local_envelope_zero_not_hard_gap": true,
+    "item_full_SHARE_positive_does_not_invalidate_direct_pair_supply": true,
+    "no_third_EF_panel": true,
+    "no_target_scaffold": true,
+    "no_binder_or_24D_ABI_change": true,
+    "no_NGLK": true,
+    "no_GenomeOrganization": true,
+    "no_transfer_G_Selection": true,
+    "result_review_next": true
+  },
+  "preflight_contract_passed": 16,
+  "preflight_contract_total": 16,
+  "subset_replay_identity_check": {
+    "functional_lineages": [
+      728,
+      2669,
+      3190,
+      4561,
+      4745,
+      4931,
+      5050,
+      5564,
+      5733,
+      7058,
+      7065,
+      7259
+    ],
+    "generation_histogram": {
+      "25": 1,
+      "164": 1,
+      "178": 1,
+      "196": 1,
+      "200": 1,
+      "207": 1,
+      "224": 1,
+      "229": 1,
+      "234": 1,
+      "241": 1,
+      "248": 1,
+      "250": 1
+    },
+    "expected_generation_histogram": {
+      "25": 1,
+      "164": 1,
+      "178": 1,
+      "196": 1,
+      "200": 1,
+      "207": 1,
+      "224": 1,
+      "229": 1,
+      "234": 1,
+      "241": 1,
+      "248": 1,
+      "250": 1
+    },
+    "owner_hit_histogram": {
+      "2": 2,
+      "3": 3,
+      "4": 3,
+      "5": 2,
+      "6": 1,
+      "8": 1
+    },
+    "expected_owner_hit_histogram": {
+      "2": 2,
+      "3": 3,
+      "4": 3,
+      "5": 2,
+      "6": 1,
+      "8": 1
+    }
+  },
+  "functional_SHARE_target_records": [
+    {
+      "lineage": 728,
+      "first_functional_generation": 178,
+      "first_functional_owner_hits": 2,
+      "target_ports": [
+        3
+      ],
+      "target_family": "DIRECT_ENTITY",
+      "active_trace_ports": [
+        3,
+        12
+      ],
+      "positive_treatments": [
+        {
+          "treatment": "all_active",
+          "tick": 0,
+          "target_ports": [
+            3
+          ],
+          "argument_ports": []
+        }
+      ],
+      "historical_generation_member": true
+    },
+    {
+      "lineage": 2669,
+      "first_functional_generation": 25,
+      "first_functional_owner_hits": 2,
+      "target_ports": [
+        2
+      ],
+      "target_family": "DIRECT_ENTITY",
+      "active_trace_ports": [
+        2,
+        12
+      ],
+      "positive_treatments": [
+        {
+          "treatment": "all_active",
+          "tick": 0,
+          "target_ports": [
+            2
+          ],
+          "argument_ports": []
+        }
+      ],
+      "historical_generation_member": true
+    },
+    {
+      "lineage": 3190,
+      "first_functional_generation": 248,
+      "first_functional_owner_hits": 5,
+      "target_ports": [
+        3
+      ],
+      "target_family": "DIRECT_ENTITY",
+      "active_trace_ports": [
+        3,
+        12
+      ],
+      "positive_treatments": [
+        {
+          "treatment": "all_active",
+          "tick": 5,
+          "target_ports": [
+            3
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "all_active",
+          "tick": 7,
+          "target_ports": [
+            3
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "single:55",
+          "tick": 1,
+          "target_ports": [
+            3
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "single:55",
+          "tick": 3,
+          "target_ports": [
+            3
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "single:55",
+          "tick": 5,
+          "target_ports": [
+            3
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "single:55",
+          "tick": 7,
+          "target_ports": [
+            3
+          ],
+          "argument_ports": []
+        }
+      ],
+      "historical_generation_member": true
+    },
+    {
+      "lineage": 4561,
+      "first_functional_generation": 250,
+      "first_functional_owner_hits": 6,
+      "target_ports": [
+        1
+      ],
+      "target_family": "DIRECT_ENTITY",
+      "active_trace_ports": [
+        1,
+        12,
+        21
+      ],
+      "positive_treatments": [
+        {
+          "treatment": "all_active",
+          "tick": 2,
+          "target_ports": [
+            1
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "all_active",
+          "tick": 4,
+          "target_ports": [
+            1
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "all_active",
+          "tick": 6,
+          "target_ports": [
+            1
+          ],
+          "argument_ports": []
+        }
+      ],
+      "historical_generation_member": true
+    },
+    {
+      "lineage": 4745,
+      "first_functional_generation": 196,
+      "first_functional_owner_hits": 4,
+      "target_ports": [
+        2
+      ],
+      "target_family": "DIRECT_ENTITY",
+      "active_trace_ports": [
+        2,
+        12
+      ],
+      "positive_treatments": [
+        {
+          "treatment": "all_active",
+          "tick": 0,
+          "target_ports": [
+            2
+          ],
+          "argument_ports": []
+        }
+      ],
+      "historical_generation_member": true
+    },
+    {
+      "lineage": 4931,
+      "first_functional_generation": 224,
+      "first_functional_owner_hits": 4,
+      "target_ports": [
+        4
+      ],
+      "target_family": "DIRECT_ENTITY",
+      "active_trace_ports": [
+        4,
+        12
+      ],
+      "positive_treatments": [
+        {
+          "treatment": "all_active",
+          "tick": 0,
+          "target_ports": [
+            4
+          ],
+          "argument_ports": []
+        }
+      ],
+      "historical_generation_member": true
+    },
+    {
+      "lineage": 5050,
+      "first_functional_generation": 207,
+      "first_functional_owner_hits": 3,
+      "target_ports": [
+        19
+      ],
+      "target_family": "OBJECTIVE_ITEM",
+      "active_trace_ports": [
+        12,
+        18,
+        19
+      ],
+      "positive_treatments": [
+        {
+          "treatment": "all_active",
+          "tick": 2,
+          "target_ports": [
+            19
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "all_active",
+          "tick": 5,
+          "target_ports": [
+            19
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "single:18",
+          "tick": 2,
+          "target_ports": [
+            19
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "single:18",
+          "tick": 5,
+          "target_ports": [
+            19
+          ],
+          "argument_ports": []
+        }
+      ],
+      "historical_generation_member": true
+    },
+    {
+      "lineage": 5564,
+      "first_functional_generation": 229,
+      "first_functional_owner_hits": 3,
+      "target_ports": [
+        19
+      ],
+      "target_family": "OBJECTIVE_ITEM",
+      "active_trace_ports": [
+        12,
+        19
+      ],
+      "positive_treatments": [
+        {
+          "treatment": "all_active",
+          "tick": 0,
+          "target_ports": [
+            19
+          ],
+          "argument_ports": []
+        }
+      ],
+      "historical_generation_member": true
+    },
+    {
+      "lineage": 5733,
+      "first_functional_generation": 234,
+      "first_functional_owner_hits": 4,
+      "target_ports": [
+        6
+      ],
+      "target_family": "OBJECTIVE_ITEM",
+      "active_trace_ports": [
+        6,
+        12
+      ],
+      "positive_treatments": [
+        {
+          "treatment": "all_active",
+          "tick": 1,
+          "target_ports": [
+            6
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "all_active",
+          "tick": 3,
+          "target_ports": [
+            6
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "all_active",
+          "tick": 5,
+          "target_ports": [
+            6
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "all_active",
+          "tick": 7,
+          "target_ports": [
+            6
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "single:77",
+          "tick": 1,
+          "target_ports": [
+            6
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "single:77",
+          "tick": 3,
+          "target_ports": [
+            6
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "single:77",
+          "tick": 5,
+          "target_ports": [
+            6
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "single:77",
+          "tick": 7,
+          "target_ports": [
+            6
+          ],
+          "argument_ports": []
+        }
+      ],
+      "historical_generation_member": true
+    },
+    {
+      "lineage": 7058,
+      "first_functional_generation": 164,
+      "first_functional_owner_hits": 8,
+      "target_ports": [
+        7
+      ],
+      "target_family": "OBJECTIVE_ITEM",
+      "active_trace_ports": [
+        7,
+        12
+      ],
+      "positive_treatments": [
+        {
+          "treatment": "all_active",
+          "tick": 0,
+          "target_ports": [
+            7
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "all_active",
+          "tick": 2,
+          "target_ports": [
+            7
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "all_active",
+          "tick": 4,
+          "target_ports": [
+            7
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "all_active",
+          "tick": 6,
+          "target_ports": [
+            7
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "single:41",
+          "tick": 2,
+          "target_ports": [
+            7
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "single:41",
+          "tick": 4,
+          "target_ports": [
+            7
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "single:41",
+          "tick": 6,
+          "target_ports": [
+            7
+          ],
+          "argument_ports": []
+        }
+      ],
+      "historical_generation_member": true
+    },
+    {
+      "lineage": 7065,
+      "first_functional_generation": 200,
+      "first_functional_owner_hits": 3,
+      "target_ports": [
+        2
+      ],
+      "target_family": "DIRECT_ENTITY",
+      "active_trace_ports": [
+        2,
+        12
+      ],
+      "positive_treatments": [
+        {
+          "treatment": "all_active",
+          "tick": 0,
+          "target_ports": [
+            2
+          ],
+          "argument_ports": []
+        }
+      ],
+      "historical_generation_member": true
+    },
+    {
+      "lineage": 7259,
+      "first_functional_generation": 241,
+      "first_functional_owner_hits": 5,
+      "target_ports": [
+        21
+      ],
+      "target_family": "OBJECTIVE_ITEM",
+      "active_trace_ports": [
+        12,
+        21
+      ],
+      "positive_treatments": [
+        {
+          "treatment": "all_active",
+          "tick": 0,
+          "target_ports": [
+            21
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "all_active",
+          "tick": 2,
+          "target_ports": [
+            21
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "all_active",
+          "tick": 4,
+          "target_ports": [
+            21
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "all_active",
+          "tick": 6,
+          "target_ports": [
+            21
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "single:51",
+          "tick": 2,
+          "target_ports": [
+            21
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "single:51",
+          "tick": 4,
+          "target_ports": [
+            21
+          ],
+          "argument_ports": []
+        },
+        {
+          "treatment": "single:51",
+          "tick": 6,
+          "target_ports": [
+            21
+          ],
+          "argument_ports": []
+        }
+      ],
+      "historical_generation_member": true
+    }
+  ],
+  "target_family_counts": {
+    "DIRECT_ENTITY": 7,
+    "OBJECTIVE_ITEM": 5
+  },
+  "ordinary_no_item_direct_probes": [
+    {
+      "lineage": 728,
+      "first_functional_generation": 178,
+      "owner_hits": 2,
+      "ordinary_no_item_hit_count": 0,
+      "ordinary_no_item_hits": [],
+      "bootstrap_autonomous_direct_target": false
+    },
+    {
+      "lineage": 2669,
+      "first_functional_generation": 25,
+      "owner_hits": 2,
+      "ordinary_no_item_hit_count": 1,
+      "ordinary_no_item_hits": [
+        {
+          "tick": 0,
+          "target_ports": [
+            2
+          ],
+          "bound_entity_id": 2002,
+          "bound_item_id": 0,
+          "entity_reference_invalid": false,
+          "objective_item_reference_invalid": false
+        }
+      ],
+      "bootstrap_autonomous_direct_target": true
+    },
+    {
+      "lineage": 3190,
+      "first_functional_generation": 248,
+      "owner_hits": 5,
+      "ordinary_no_item_hit_count": 0,
+      "ordinary_no_item_hits": [],
+      "bootstrap_autonomous_direct_target": false
+    },
+    {
+      "lineage": 4561,
+      "first_functional_generation": 250,
+      "owner_hits": 6,
+      "ordinary_no_item_hit_count": 0,
+      "ordinary_no_item_hits": [],
+      "bootstrap_autonomous_direct_target": false
+    },
+    {
+      "lineage": 4745,
+      "first_functional_generation": 196,
+      "owner_hits": 4,
+      "ordinary_no_item_hit_count": 0,
+      "ordinary_no_item_hits": [],
+      "bootstrap_autonomous_direct_target": false
+    },
+    {
+      "lineage": 4931,
+      "first_functional_generation": 224,
+      "owner_hits": 4,
+      "ordinary_no_item_hit_count": 0,
+      "ordinary_no_item_hits": [],
+      "bootstrap_autonomous_direct_target": false
+    },
+    {
+      "lineage": 7065,
+      "first_functional_generation": 200,
+      "owner_hits": 3,
+      "ordinary_no_item_hit_count": 0,
+      "ordinary_no_item_hits": [],
+      "bootstrap_autonomous_direct_target": false
+    }
+  ],
+  "full_structural_SHARE_records": [
+    {
+      "lineage": 1614,
+      "first_structural_generation": 123,
+      "owner_hits": 5,
+      "active_trace_ports": [
+        7,
+        12,
+        16
+      ],
+      "entity_target_ports": [],
+      "item_target_ports": [
+        7
+      ],
+      "argument_ports": [
+        16
+      ],
+      "target_family": "OBJECTIVE_ITEM"
+    },
+    {
+      "lineage": 1776,
+      "first_structural_generation": 178,
+      "owner_hits": 3,
+      "active_trace_ports": [
+        7,
+        12,
+        23
+      ],
+      "entity_target_ports": [],
+      "item_target_ports": [
+        7
+      ],
+      "argument_ports": [
+        23
+      ],
+      "target_family": "OBJECTIVE_ITEM"
+    },
+    {
+      "lineage": 2072,
+      "first_structural_generation": 156,
+      "owner_hits": 4,
+      "active_trace_ports": [
+        1,
+        12,
+        16
+      ],
+      "entity_target_ports": [
+        1
+      ],
+      "item_target_ports": [],
+      "argument_ports": [
+        16
+      ],
+      "target_family": "DIRECT_ENTITY"
+    },
+    {
+      "lineage": 3426,
+      "first_structural_generation": 251,
+      "owner_hits": 6,
+      "active_trace_ports": [
+        12,
+        16,
+        21
+      ],
+      "entity_target_ports": [],
+      "item_target_ports": [
+        21
+      ],
+      "argument_ports": [
+        16
+      ],
+      "target_family": "OBJECTIVE_ITEM"
+    },
+    {
+      "lineage": 5050,
+      "first_structural_generation": 207,
+      "owner_hits": 3,
+      "active_trace_ports": [
+        12,
+        18,
+        19
+      ],
+      "entity_target_ports": [],
+      "item_target_ports": [
+        19
+      ],
+      "argument_ports": [
+        18
+      ],
+      "target_family": "OBJECTIVE_ITEM"
+    }
+  ],
+  "v0856_functional_full_SHARE_children": [
+    {
+      "source_lineage": 3426,
+      "candidate_index": 5356,
+      "active_trace_ports": [
+        8,
+        12,
+        16,
+        21
+      ],
+      "entity_target_ports": [],
+      "item_target_ports": [
+        21
+      ],
+      "target_family": "OBJECTIVE_ITEM"
+    },
+    {
+      "source_lineage": 5050,
+      "candidate_index": 1576,
+      "active_trace_ports": [
+        12,
+        18,
+        19
+      ],
+      "entity_target_ports": [],
+      "item_target_ports": [
+        19
+      ],
+      "target_family": "OBJECTIVE_ITEM"
+    },
+    {
+      "source_lineage": 5050,
+      "candidate_index": 1625,
+      "active_trace_ports": [
+        12,
+        18,
+        19
+      ],
+      "entity_target_ports": [],
+      "item_target_ports": [
+        19
+      ],
+      "target_family": "OBJECTIVE_ITEM"
+    }
+  ],
+  "direct_full_structural_local_envelope": {
+    "lineage": 2072,
+    "owner_hits": 80,
+    "triple_retained": 40,
+    "functional_any": 0
+  },
+  "interpretation": {
+    "closed": "A general target-bootstrap hard gap is falsified: frozen U0 lineage2669 emits a strict SHARE+direct-entity target pair and binds live entity2002 in an ordinary observed-entity context containing zero ObjectiveItems.",
+    "open": "No bootstrap-autonomous direct full SHARE+target+argument functional source is yet qualified. Frozen lineage2072 provides direct full structure but remained nonfunctional across its fixed v0.856 local envelope; all three v0.856 functional full-SHARE children are ObjectiveItem-target family.",
+    "next_decision": "Review whether the lowest-debt next step is generic sequential composition from direct-target source2669/direct-full source2072 toward argument+Learning substrate, rather than any E/F rerun or new binder."
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "new_identity_count": 0,
+  "shared_runtime_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOTSTRAP_FAMILY_ATTRIBUTION_RESULT_SOURCE_FIRST",
+  "claim_boundary": "Frozen U0 target-family/bootstrap attribution only. Direct entity-reference target formation and ordinary no-ObjectiveItem binding are proven possible by lineage2669, falsifying a general target-bootstrap hard gap. This does not establish natural prevalence, a direct full parameterized SHARE donor, identifying E/F experience, Learning, transfer or Selection. The direct full structural lineage2072 local-envelope zero is one bounded source-conditioned negative and cannot by itself authorize a new mechanism.",
+  "canonical_sha256": "db683326a3af6b104f301f37059c74747cfd37a1065af0ac2f8db37d4f9f9634"
+}

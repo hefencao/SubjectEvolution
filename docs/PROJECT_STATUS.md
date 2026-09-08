@@ -8,23 +8,22 @@
 
 ## 1. 当前任务
 
-v0.877 已完成 fresh-v2 zero-attempt source-first归因。v2的正式结果仍是 E=8/8 D0R、F=8/8 D0R、16/16 qualifying training attempt=0；本轮进一步确认这不是 sensor exposure=0：E每条source观察training target 24–33 ticks，F为68–102 ticks，但33个actual candidate的 `target_entity_id` 全部为0。
+v0.878 已用冻结U0历史关闭“general target bootstrap缺失”解释。v0.854的12条functional SHARE+target中，7条是direct entity-reference、5条是ObjectiveItem continuation；其中lineage2669在**0 ObjectiveItem**的ordinary observed-entity context中直接用port2绑定live entity2002。
 
-exact8结构8/8都只使用 ObjectiveItem port19（logical item2）作为target trace，0/8含direct entity-reference trace ports0..4；而v0.866 native-write qualification本来就在预先已有 item2(target2003) 的context中进行。因此当前最早断点重新定位为 **task-entry target bootstrap source qualification**，不是Learning writer、binder或24D ABI失败。
+但direct full functional SHARE仍未资格化：5条full structural witness中只有lineage2072属于direct entity family（ports `[1,12,16]`），它在v0.856固定8192-child envelope里80次owner hit、40次保留full triple，却0 functional；已有3个functional full-SHARE child全部属于item family。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RESULT_SOURCE_FIRST`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOTSTRAP_FAMILY_ATTRIBUTION`。
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOTSTRAP_FAMILY_ATTRIBUTION`；next=`REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOTSTRAP_FAMILY_ATTRIBUTION_RESULT_SOURCE_FIRST`。
 
 ## 2. 当前能力边界
 
 | 层 | 当前判断 | 处置 |
 |---|---|---|
-| exact8 item-continuation→settlement→write→future compute | 已资格化 | ENABLER |
-| ordinary training-target observation | all8 E/F source均非零 | CLOSED sensor-zero |
-| task-entry target bootstrap | exact8无direct entity trace；port19需已有target-bearing item | **当前最早断点 / source qualification OPEN** |
-| E/F identifying task attempt | 0/16 | downstream censored |
-| heldout readout | 8/8 D0R both | separate censor / later |
-| responsibility Learning / competence / carrier | 未进入判定层 | UNTESTED |
-| transfer/G/fitness/Selection | donor未资格化 | HOLD |
+| ordinary direct entity target bootstrap | lineage2669 positive | **CLOSED hard-gap** |
+| ObjectiveItem continuation target | 已有full functional/write chain | ENABLER |
+| direct target + argument full structure | lineage2072 positive | REACHABLE |
+| direct full functional SHARE | current frozen supply 0 | **OPEN composition/maturation** |
+| E/F identifying task attempt | consumed exact8仍0/16 | 不重跑，等待更自主source资格 |
+| responsibility Learning / transfer/G/Selection | 未到层 | HOLD |
 
 ## 3. frozen result identity
 
@@ -36,4 +35,4 @@ active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPR
 
 ## 4. 下一动作
 
-只重用冻结U0 functional SHARE+target历史做target-family/bootstrap attribution，区分direct entity-reference与ObjectiveItem continuation供给，并检查是否已有无需预装target-bearing item的source。不得购买第三个fresh E/F panel；在U0 supply归因前不准入新binder/decoder/NGLK/GenomeOrganization。
+只比较现有direct source2669与2072的argument/function/Learning substrate与mutation机会，选择最低债的generic sequential accumulation。不得购买第三个fresh E/F panel；direct bootstrap已存在，不准入新binder/target scaffold。

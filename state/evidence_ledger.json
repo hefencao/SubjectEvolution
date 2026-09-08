@@ -30937,6 +30937,44 @@
         "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-FUNCTION-ADDRESS-SEQUENTIAL-ACCUMULATION"
       ],
       "claim_boundary": "Source-first attribution only. Exact8 target-bootstrap autonomy was not qualified; this does not establish absence of all ObjectiveItems, a general SubjectVM architecture hard gap, representation failure or Learning failure."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FULL-SHARE-TARGET-BOOTSTRAP-FAMILY-ATTRIBUTION",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOTSTRAP_FAMILY_ATTRIBUTION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "DIRECT_TARGET_BOOTSTRAP_COUNTEREXAMPLE_POSITIVE_DIRECT_FULL_FUNCTIONAL_SUPPLY_OPEN",
+      "source_doc": "docs/迭代/v0.878_full_SHARE_target_bootstrap_family_attribution机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "db683326a3af6b104f301f37059c74747cfd37a1065af0ac2f8db37d4f9f9634",
+        "facts": "26/26",
+        "contracts": "16/16",
+        "functional_SHARE_target": 12,
+        "direct_entity_pairs": 7,
+        "item_pairs": 5,
+        "ordinary_no_item_bootstrap_positive": [
+          2669
+        ],
+        "direct_full_structural": [
+          2072
+        ],
+        "direct2072_local_owner_hits": 80,
+        "direct2072_local_retained": 40,
+        "direct2072_local_functional": 0,
+        "functional_full_children": 3,
+        "functional_full_direct": 0,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOTSTRAP_FAMILY_ATTRIBUTION_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.878_full_SHARE_target_bootstrap_family_attribution机械预检.md",
+        "studies/knowledge_compositional_donor_full_share_target_bootstrap_family_attribution_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-DONOR-TARGET-BOOTSTRAP-AUTONOMY-REVIEW"
+      ],
+      "claim_boundary": "Frozen U0 mechanical attribution only. Lineage2669 falsifies a general target-bootstrap hard gap but is not a full donor or prevalence estimate; direct full functional SHARE remains unqualified."
     }
   ]
 }
