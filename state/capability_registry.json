@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "DONOR_FLOAT_REPRESENTATION_POSITIVE_PACKET_PRECISION_ALIGNMENT_NEXT",
+      "status": "DONOR_PHYSICAL_CARRIER_POSITIVE_DUAL_ROLE_WIRE_SUPPLY_SPARSE_REVIEW_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "Six autonomous donors possess learned-dependent heldout full-candidate float carriers, but current clip8/int16 packet encoding erases the learned-dependent carrier difference in6/6 sources. Transfer readiness is now bounded by Learning-amplitude versus packet-precision alignment, before receiver cognition.",
+      "claim": "Bounded repeated ordinary Learning naturally amplifies all six donor-positive parameter carriers into physically distinguishable packet content under the unchanged production codec by eight experiences. Target-role content reaches wire in6/6; argument-role content remains weaker and reaches wire in2/6 by128, giving two dual-wire donor sources for source-first transfer-route review.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1540,7 +1540,8 @@
         "docs/迭代/v0.896_autonomous_dual_parameter_credit_sequential_accumulation机械预检.md",
         "docs/迭代/v0.897_autonomous_dual_parameter_role_native_writer机械预检.md",
         "docs/迭代/v0.898_autonomous_dual_parameter_learned_heldout_identity_readback机械预检.md",
-        "docs/迭代/v0.899_donor_transfer_carrier_quantization_boundary_source-first审查.md"
+        "docs/迭代/v0.899_donor_transfer_carrier_quantization_boundary_source-first审查.md",
+        "docs/迭代/v0.900_repeated_experience_carrier_quantization_alignment机械预检.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
@@ -1590,12 +1591,13 @@
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-CREDIT-ACCUMULATION",
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-NATIVE-WRITER",
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-LEARNED-HELDOUT-READBACK",
-        "EVID-SUBJECT-KNOWLEDGE-DONOR-CARRIER-QUANTIZATION-BOUNDARY-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-DONOR-CARRIER-QUANTIZATION-BOUNDARY-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-REPEATED-EXPERIENCE-CARRIER-QUANTIZATION-ALIGNMENT"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
-        "Packet-level learned content is currently zero6/6 despite donor float competence; receiver transfer is not yet interpretable.",
-        "Codec redesign is not admitted until bounded repeated ordinary Learning is tested.",
+        "Only2/6 fixed-budget donors carry both target and argument learned-dependent packet coordinates by128; do not call6/6 dual-role transfer-ready.",
+        "Receiver causal reuse of donor-origin dual content is still untested.",
         "Same-slot identity only; slot permutation/cue abstraction remain open.",
         "G, fitness, Selection and V7 remain HOLD."
       ]

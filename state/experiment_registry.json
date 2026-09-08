@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_DONOR_TRANSFER_ROUTE_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT_RESULT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -55194,16 +55194,16 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PLANNED_FIXED128_REPEATED_EXPERIENCE_CARRIER_ALIGNMENT",
+      "status": "COMPLETE_FIXED128_WIRE6_ROLE_ASYMMETRY_SOURCE_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Run all six donor-positive sources through fixed repeated ordinary coord4 experiences and determine whether accumulated parameter Learning becomes distinguishable under the unchanged production packet codec.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_DONOR_TRANSFER_ROUTE_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.899_donor_transfer_carrier_quantization_boundary_source-first审查.md",
+      "source_doc": "docs/迭代/v0.900_repeated_experience_carrier_quantization_alignment机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.899_donor_transfer_carrier_quantization_boundary_source-first审查.md",
-        "studies/knowledge_compositional_donor_transfer_carrier_quantization_boundary_review_v1/review.json",
-        "docs/迭代/v0.897_autonomous_dual_parameter_role_native_writer机械预检.md"
+        "docs/迭代/v0.900_repeated_experience_carrier_quantization_alignment机械预检.md",
+        "studies/knowledge_compositional_donor_repeated_experience_carrier_quantization_alignment_v1/preflight.json",
+        "docs/迭代/v0.899_donor_transfer_carrier_quantization_boundary_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -55228,14 +55228,99 @@
           128
         ],
         "max_experiences": 128,
-        "simulation_runs": 0
+        "simulation_runs": 0,
+        "artifact_canonical_sha256": "9ea4ff650ca314f0598b731f0d6925dda81a040549227367967b6af9ef3d5e96",
+        "candidate_exact_total": 768,
+        "settlement_success_total": 768,
+        "feedback_routed_total": 768,
+        "write_positive_total": 768,
+        "wire_sources_by_checkpoint": {
+          "1": 0,
+          "2": 0,
+          "4": 2,
+          "8": 6,
+          "16": 6,
+          "32": 6,
+          "64": 6,
+          "128": 6
+        },
+        "target_wire_sources_by_checkpoint": {
+          "1": 0,
+          "2": 0,
+          "4": 2,
+          "8": 6,
+          "16": 6,
+          "32": 6,
+          "64": 6,
+          "128": 6
+        },
+        "argument_wire_sources_by_checkpoint": {
+          "1": 0,
+          "2": 0,
+          "4": 0,
+          "8": 0,
+          "16": 0,
+          "32": 0,
+          "64": 0,
+          "128": 2
+        },
+        "dual_wire_sources_at_128": 2,
+        "dual_wire_candidate_indices": [
+          1611,
+          5148
+        ],
+        "codec_changed": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-DONOR-CARRIER-QUANTIZATION-BOUNDARY-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-DONOR-CARRIER-QUANTIZATION-BOUNDARY-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-REPEATED-EXPERIENCE-CARRIER-QUANTIZATION-ALIGNMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned repeated ordinary experience carrier/codec alignment assay; no result yet.",
+      "result_summary": "Fixed128 repeated ordinary Learning remains operational for all6 donors (768/768 candidate/settlement/feedback/write). Learned-dependent packet content becomes wire-distinguishable in2/6 by4 experiences and6/6 by8 without codec change. Posthoc role attribution shows target port2 drives6/6 early wire differences; argument port23 becomes wire-distinguishable in only2/6 by128, yielding2 dual-wire donors.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_POST86D_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PLANNED_SOURCE_FIRST_ROLE_WIRE_ASYMMETRY_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review the completed fixed128 repeated-experience result and decide whether the two naturally obtained dual-wire donors are sufficient to enter existing physical receiver transfer, or whether argument-role carrier magnitude reveals a generic upstream representation/communication coupling gap.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT",
+      "source_doc": "docs/迭代/v0.900_repeated_experience_carrier_quantization_alignment机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.900_repeated_experience_carrier_quantization_alignment机械预检.md",
+        "studies/knowledge_compositional_donor_repeated_experience_carrier_quantization_alignment_v1/preflight.json",
+        "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md",
+        "docs/迭代/v0.821_compositional_horizontal_knowledge_transfer_apparatus机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero new training/world/fresh runs.",
+        "Do not extend128 or select replacement donors to increase argument-wire count.",
+        "Do not modify packet codec, clip, scale or ABI.",
+        "Do not copy donor learned arrays into receiver or add semantic decoder.",
+        "Treat2/6 dual-wire as observed bounded supply, not as a support threshold failure.",
+        "Receiver transfer remains HOLD until this review chooses the route."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "source_artifact": "9ea4ff650ca314f0598b731f0d6925dda81a040549227367967b6af9ef3d5e96",
+        "dual_wire_sources": [
+          1611,
+          5148
+        ]
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-REPEATED-EXPERIENCE-CARRIER-QUANTIZATION-ALIGNMENT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned source-first review; no new science result yet.",
       "next_experiment_ids": []
     }
   ]

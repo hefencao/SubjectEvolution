@@ -9979,6 +9979,17 @@
         "EVID-SUBJECT-KNOWLEDGE-DONOR-CARRIER-QUANTIZATION-BOUNDARY-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-REPEATED-EXPERIENCE-CARRIER-QUANTIZATION-ALIGNMENT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT",
+      "status": "KEEP_CODEC_REVIEW_DUAL_WIRE_SUPPLY_BEFORE_RECEIVER",
+      "source_doc": "docs/迭代/v0.900_repeated_experience_carrier_quantization_alignment机械预检.md",
+      "decision": "Keep the existing packet codec: repeated ordinary Learning produces wire-distinguishable learned content in all6 donor sources by8 experiences without destabilizing the operation. Do not reinterpret this as6/6 dual-role wire readiness; argument port23 is wire-distinguishable in only2/6 by128. Review whether these two fixed-budget dual-wire donors are sufficient for receiver transfer before any horizon, Learning-rate or codec change.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-REPEATED-EXPERIENCE-CARRIER-QUANTIZATION-ALIGNMENT"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT_RESULT_SOURCE_FIRST"
     }
   ]
 }

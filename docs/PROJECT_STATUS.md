@@ -34,7 +34,9 @@ v0.898 dual-parameter-only heldout readback：19/19 target+argument role token�
 
 v0.899 transfer-route review发现新的上游物理边界：6/6 donor的float learned carrier在fixed8均positive，但production clip8/int16 packet后LIVE与learned-cut payload **6/6完全相同**；最强float差异约9.06e-7，而codec step约2.44e-4（约269×）。receiver暂不执行。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_DONOR_TRANSFER_ROUTE_SOURCE_FIRST`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT`。
+v0.900 fixed repeated-experience alignment：6条donor各执行128次ordinary experience，**768/768 candidate、settlement、feedback、write均保持成功**；wire content在4次为2/6、8次即6/6，之后保持6/6，因此无需改codec。角色诊断显示target port2在8次已6/6上wire，而argument port23到128次仍仅2/6；dual-wire固定为ci1611/ci5148。
+
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT`；next=`REVIEW_GENERIC_SUBJECT_VM_POST86D_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT_RESULT_SOURCE_FIRST`。
 
 ## 2. 当前能力边界
 
@@ -54,8 +56,9 @@ active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER
 | dual target+argument parameter credit | 19 aligned，双向positive，19/19 topology-no-hit | CLOSED supply |
 | dual target+argument learned write | 19/19 simultaneous，独立local cuts选择性归零 | CLOSED mechanics |
 | dual learned heldout joint candidate | 6/19 learned-dependent full heldout candidate；19/19 dual role/candidate divergence | DONOR POSITIVE |
-| packet learned-content encoding | float donor6/6 positive；wire learned-difference0/6 | **当前最早断点** |
-| donor→receiver horizontal transfer | deferred until wire content | HOLD |
+| packet learned-content encoding | repeated Learning后8 experiences即wire6/6；codec不需修改 | CLOSED generic precision gap |
+| dual-role packet carrier | target wire6/6；argument wire2/6@128；dual-wire2/6 | SOURCE REVIEW |
+| donor→receiver horizontal transfer | 两条dual-wire donor已出现；receiver reuse尚未测试 | HOLD pending v0.901 |
 | E/F donor representation/transfer | 未到层 | HOLD |
 
 ## 3. 当前clean source
@@ -74,4 +77,4 @@ v0.865已证明generic feedback-ingress mutation本身支持ordinary consequence
 
 ## 4. 下一动作
 
-donor float representation已有6条positive，但production packet量化把learned-dependent差异6/6抹平。下一步固定1..128 repeated ordinary experiences，先检查Learning累积能否自然跨过现有codec分辨率；receiver与codec修改均暂缓。
+v0.900已证明现有codec无需修改：8次ordinary experience后6/6 donor已有learned-dependent wire content，但argument role仅2/6在128次上wire。下一步只做source-first review，判断固定预算内两条dual-wire donor是否足以进入existing physical receiver transfer；禁止延长128或调codec来凑6/6。
