@@ -1,0 +1,1855 @@
+{
+  "schema": "se-subjectvm-natural-depth-source-supply-stability-v1",
+  "status": "EXISTING_ARM_RETENTION_DIAGNOSTIC_COMPLETE",
+  "lineages_per_arm": 4096,
+  "max_depth": 8,
+  "arms": [
+    {
+      "arm": "CURRENT_1X",
+      "outer_mutation_probabilities": {
+        "topology": 0.01,
+        "feedback_ingress": 0.01,
+        "feedback_plasticity": 0.01
+      },
+      "transitions": [
+        {
+          "from_generation": 0,
+          "to_generation": 1,
+          "structural_exact": 4068,
+          "structural_changed": 28,
+          "node": {
+            "parent_positive": 0,
+            "child_positive": 28,
+            "retained": 0,
+            "lost": 0,
+            "gained": 28
+          },
+          "generic_io": {
+            "parent_positive": 0,
+            "child_positive": 8,
+            "retained": 0,
+            "lost": 0,
+            "gained": 8
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 1,
+          "to_generation": 2,
+          "structural_exact": 4065,
+          "structural_changed": 31,
+          "node": {
+            "parent_positive": 28,
+            "child_positive": 58,
+            "retained": 28,
+            "lost": 0,
+            "gained": 30
+          },
+          "generic_io": {
+            "parent_positive": 8,
+            "child_positive": 12,
+            "retained": 8,
+            "lost": 0,
+            "gained": 4
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 2,
+          "to_generation": 3,
+          "structural_exact": 4073,
+          "structural_changed": 23,
+          "node": {
+            "parent_positive": 58,
+            "child_positive": 79,
+            "retained": 58,
+            "lost": 0,
+            "gained": 21
+          },
+          "generic_io": {
+            "parent_positive": 12,
+            "child_positive": 20,
+            "retained": 12,
+            "lost": 0,
+            "gained": 8
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 3,
+          "to_generation": 4,
+          "structural_exact": 4069,
+          "structural_changed": 27,
+          "node": {
+            "parent_positive": 79,
+            "child_positive": 104,
+            "retained": 79,
+            "lost": 0,
+            "gained": 25
+          },
+          "generic_io": {
+            "parent_positive": 20,
+            "child_positive": 25,
+            "retained": 20,
+            "lost": 0,
+            "gained": 5
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 4,
+          "to_generation": 5,
+          "structural_exact": 4066,
+          "structural_changed": 30,
+          "node": {
+            "parent_positive": 104,
+            "child_positive": 132,
+            "retained": 104,
+            "lost": 0,
+            "gained": 28
+          },
+          "generic_io": {
+            "parent_positive": 25,
+            "child_positive": 33,
+            "retained": 25,
+            "lost": 0,
+            "gained": 8
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 5,
+          "to_generation": 6,
+          "structural_exact": 4066,
+          "structural_changed": 30,
+          "node": {
+            "parent_positive": 132,
+            "child_positive": 160,
+            "retained": 132,
+            "lost": 0,
+            "gained": 28
+          },
+          "generic_io": {
+            "parent_positive": 33,
+            "child_positive": 40,
+            "retained": 33,
+            "lost": 0,
+            "gained": 7
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 6,
+          "to_generation": 7,
+          "structural_exact": 4064,
+          "structural_changed": 32,
+          "node": {
+            "parent_positive": 160,
+            "child_positive": 187,
+            "retained": 160,
+            "lost": 0,
+            "gained": 27
+          },
+          "generic_io": {
+            "parent_positive": 40,
+            "child_positive": 47,
+            "retained": 40,
+            "lost": 0,
+            "gained": 7
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 7,
+          "to_generation": 8,
+          "structural_exact": 4070,
+          "structural_changed": 26,
+          "node": {
+            "parent_positive": 187,
+            "child_positive": 209,
+            "retained": 186,
+            "lost": 1,
+            "gained": 23
+          },
+          "generic_io": {
+            "parent_positive": 47,
+            "child_positive": 54,
+            "retained": 47,
+            "lost": 0,
+            "gained": 7
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        }
+      ],
+      "aggregate_retention": {
+        "generic_io": {
+          "parent_positive_opportunities": 185,
+          "retained": 185,
+          "lost": 0,
+          "gained": 54,
+          "retention_fraction": 1.0
+        },
+        "learning_ready": {
+          "parent_positive_opportunities": 0,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "retention_fraction": null
+        },
+        "integrated": {
+          "parent_positive_opportunities": 0,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "retention_fraction": null
+        }
+      },
+      "structural_changed_births": 227,
+      "structural_change_fraction": 0.006927490234375
+    },
+    {
+      "arm": "UNIFORM_4X",
+      "outer_mutation_probabilities": {
+        "topology": 0.04,
+        "feedback_ingress": 0.04,
+        "feedback_plasticity": 0.04
+      },
+      "transitions": [
+        {
+          "from_generation": 0,
+          "to_generation": 1,
+          "structural_exact": 3982,
+          "structural_changed": 114,
+          "node": {
+            "parent_positive": 0,
+            "child_positive": 114,
+            "retained": 0,
+            "lost": 0,
+            "gained": 114
+          },
+          "generic_io": {
+            "parent_positive": 0,
+            "child_positive": 36,
+            "retained": 0,
+            "lost": 0,
+            "gained": 36
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 1,
+          "to_generation": 2,
+          "structural_exact": 3984,
+          "structural_changed": 112,
+          "node": {
+            "parent_positive": 114,
+            "child_positive": 223,
+            "retained": 114,
+            "lost": 0,
+            "gained": 109
+          },
+          "generic_io": {
+            "parent_positive": 36,
+            "child_positive": 53,
+            "retained": 36,
+            "lost": 0,
+            "gained": 17
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 2,
+          "to_generation": 3,
+          "structural_exact": 3986,
+          "structural_changed": 110,
+          "node": {
+            "parent_positive": 223,
+            "child_positive": 317,
+            "retained": 223,
+            "lost": 0,
+            "gained": 94
+          },
+          "generic_io": {
+            "parent_positive": 53,
+            "child_positive": 86,
+            "retained": 53,
+            "lost": 0,
+            "gained": 33
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 3,
+          "to_generation": 4,
+          "structural_exact": 3968,
+          "structural_changed": 128,
+          "node": {
+            "parent_positive": 317,
+            "child_positive": 421,
+            "retained": 317,
+            "lost": 0,
+            "gained": 104
+          },
+          "generic_io": {
+            "parent_positive": 86,
+            "child_positive": 109,
+            "retained": 86,
+            "lost": 0,
+            "gained": 23
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 4,
+          "to_generation": 5,
+          "structural_exact": 3963,
+          "structural_changed": 133,
+          "node": {
+            "parent_positive": 421,
+            "child_positive": 520,
+            "retained": 421,
+            "lost": 0,
+            "gained": 99
+          },
+          "generic_io": {
+            "parent_positive": 109,
+            "child_positive": 133,
+            "retained": 109,
+            "lost": 0,
+            "gained": 24
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 1,
+            "retained": 0,
+            "lost": 0,
+            "gained": 1
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 1,
+            "retained": 0,
+            "lost": 0,
+            "gained": 1
+          }
+        },
+        {
+          "from_generation": 5,
+          "to_generation": 6,
+          "structural_exact": 3952,
+          "structural_changed": 144,
+          "node": {
+            "parent_positive": 520,
+            "child_positive": 611,
+            "retained": 519,
+            "lost": 1,
+            "gained": 92
+          },
+          "generic_io": {
+            "parent_positive": 133,
+            "child_positive": 157,
+            "retained": 133,
+            "lost": 0,
+            "gained": 24
+          },
+          "learning_ready": {
+            "parent_positive": 1,
+            "child_positive": 3,
+            "retained": 1,
+            "lost": 0,
+            "gained": 2
+          },
+          "integrated": {
+            "parent_positive": 1,
+            "child_positive": 1,
+            "retained": 1,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 6,
+          "to_generation": 7,
+          "structural_exact": 3931,
+          "structural_changed": 165,
+          "node": {
+            "parent_positive": 611,
+            "child_positive": 706,
+            "retained": 609,
+            "lost": 2,
+            "gained": 97
+          },
+          "generic_io": {
+            "parent_positive": 157,
+            "child_positive": 201,
+            "retained": 156,
+            "lost": 1,
+            "gained": 45
+          },
+          "learning_ready": {
+            "parent_positive": 3,
+            "child_positive": 6,
+            "retained": 3,
+            "lost": 0,
+            "gained": 3
+          },
+          "integrated": {
+            "parent_positive": 1,
+            "child_positive": 2,
+            "retained": 1,
+            "lost": 0,
+            "gained": 1
+          }
+        },
+        {
+          "from_generation": 7,
+          "to_generation": 8,
+          "structural_exact": 3940,
+          "structural_changed": 156,
+          "node": {
+            "parent_positive": 706,
+            "child_positive": 796,
+            "retained": 703,
+            "lost": 3,
+            "gained": 93
+          },
+          "generic_io": {
+            "parent_positive": 201,
+            "child_positive": 233,
+            "retained": 200,
+            "lost": 1,
+            "gained": 33
+          },
+          "learning_ready": {
+            "parent_positive": 6,
+            "child_positive": 6,
+            "retained": 6,
+            "lost": 0,
+            "gained": 0
+          },
+          "integrated": {
+            "parent_positive": 2,
+            "child_positive": 2,
+            "retained": 2,
+            "lost": 0,
+            "gained": 0
+          }
+        }
+      ],
+      "aggregate_retention": {
+        "generic_io": {
+          "parent_positive_opportunities": 775,
+          "retained": 773,
+          "lost": 2,
+          "gained": 235,
+          "retention_fraction": 0.9974193548387097
+        },
+        "learning_ready": {
+          "parent_positive_opportunities": 10,
+          "retained": 10,
+          "lost": 0,
+          "gained": 6,
+          "retention_fraction": 1.0
+        },
+        "integrated": {
+          "parent_positive_opportunities": 4,
+          "retained": 4,
+          "lost": 0,
+          "gained": 2,
+          "retention_fraction": 1.0
+        }
+      },
+      "structural_changed_births": 1062,
+      "structural_change_fraction": 0.03240966796875
+    },
+    {
+      "arm": "UNIFORM_16X",
+      "outer_mutation_probabilities": {
+        "topology": 0.16,
+        "feedback_ingress": 0.16,
+        "feedback_plasticity": 0.16
+      },
+      "transitions": [
+        {
+          "from_generation": 0,
+          "to_generation": 1,
+          "structural_exact": 3685,
+          "structural_changed": 411,
+          "node": {
+            "parent_positive": 0,
+            "child_positive": 411,
+            "retained": 0,
+            "lost": 0,
+            "gained": 411
+          },
+          "generic_io": {
+            "parent_positive": 0,
+            "child_positive": 113,
+            "retained": 0,
+            "lost": 0,
+            "gained": 113
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 5,
+            "retained": 0,
+            "lost": 0,
+            "gained": 5
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 3,
+            "retained": 0,
+            "lost": 0,
+            "gained": 3
+          }
+        },
+        {
+          "from_generation": 1,
+          "to_generation": 2,
+          "structural_exact": 3582,
+          "structural_changed": 514,
+          "node": {
+            "parent_positive": 411,
+            "child_positive": 778,
+            "retained": 409,
+            "lost": 2,
+            "gained": 369
+          },
+          "generic_io": {
+            "parent_positive": 113,
+            "child_positive": 233,
+            "retained": 111,
+            "lost": 2,
+            "gained": 122
+          },
+          "learning_ready": {
+            "parent_positive": 5,
+            "child_positive": 17,
+            "retained": 5,
+            "lost": 0,
+            "gained": 12
+          },
+          "integrated": {
+            "parent_positive": 3,
+            "child_positive": 6,
+            "retained": 3,
+            "lost": 0,
+            "gained": 3
+          }
+        },
+        {
+          "from_generation": 2,
+          "to_generation": 3,
+          "structural_exact": 3491,
+          "structural_changed": 605,
+          "node": {
+            "parent_positive": 778,
+            "child_positive": 1108,
+            "retained": 775,
+            "lost": 3,
+            "gained": 333
+          },
+          "generic_io": {
+            "parent_positive": 233,
+            "child_positive": 372,
+            "retained": 232,
+            "lost": 1,
+            "gained": 140
+          },
+          "learning_ready": {
+            "parent_positive": 17,
+            "child_positive": 30,
+            "retained": 16,
+            "lost": 1,
+            "gained": 14
+          },
+          "integrated": {
+            "parent_positive": 6,
+            "child_positive": 15,
+            "retained": 6,
+            "lost": 0,
+            "gained": 9
+          }
+        },
+        {
+          "from_generation": 3,
+          "to_generation": 4,
+          "structural_exact": 3431,
+          "structural_changed": 665,
+          "node": {
+            "parent_positive": 1108,
+            "child_positive": 1404,
+            "retained": 1101,
+            "lost": 7,
+            "gained": 303
+          },
+          "generic_io": {
+            "parent_positive": 372,
+            "child_positive": 486,
+            "retained": 365,
+            "lost": 7,
+            "gained": 121
+          },
+          "learning_ready": {
+            "parent_positive": 30,
+            "child_positive": 71,
+            "retained": 30,
+            "lost": 0,
+            "gained": 41
+          },
+          "integrated": {
+            "parent_positive": 15,
+            "child_positive": 26,
+            "retained": 15,
+            "lost": 0,
+            "gained": 11
+          }
+        },
+        {
+          "from_generation": 4,
+          "to_generation": 5,
+          "structural_exact": 3362,
+          "structural_changed": 734,
+          "node": {
+            "parent_positive": 1404,
+            "child_positive": 1690,
+            "retained": 1401,
+            "lost": 3,
+            "gained": 289
+          },
+          "generic_io": {
+            "parent_positive": 486,
+            "child_positive": 604,
+            "retained": 481,
+            "lost": 5,
+            "gained": 123
+          },
+          "learning_ready": {
+            "parent_positive": 71,
+            "child_positive": 110,
+            "retained": 68,
+            "lost": 3,
+            "gained": 42
+          },
+          "integrated": {
+            "parent_positive": 26,
+            "child_positive": 43,
+            "retained": 25,
+            "lost": 1,
+            "gained": 18
+          }
+        },
+        {
+          "from_generation": 5,
+          "to_generation": 6,
+          "structural_exact": 3316,
+          "structural_changed": 780,
+          "node": {
+            "parent_positive": 1690,
+            "child_positive": 1935,
+            "retained": 1680,
+            "lost": 10,
+            "gained": 255
+          },
+          "generic_io": {
+            "parent_positive": 604,
+            "child_positive": 724,
+            "retained": 594,
+            "lost": 10,
+            "gained": 130
+          },
+          "learning_ready": {
+            "parent_positive": 110,
+            "child_positive": 145,
+            "retained": 105,
+            "lost": 5,
+            "gained": 40
+          },
+          "integrated": {
+            "parent_positive": 43,
+            "child_positive": 55,
+            "retained": 40,
+            "lost": 3,
+            "gained": 15
+          }
+        },
+        {
+          "from_generation": 6,
+          "to_generation": 7,
+          "structural_exact": 3240,
+          "structural_changed": 856,
+          "node": {
+            "parent_positive": 1935,
+            "child_positive": 2132,
+            "retained": 1918,
+            "lost": 17,
+            "gained": 214
+          },
+          "generic_io": {
+            "parent_positive": 724,
+            "child_positive": 872,
+            "retained": 717,
+            "lost": 7,
+            "gained": 155
+          },
+          "learning_ready": {
+            "parent_positive": 145,
+            "child_positive": 203,
+            "retained": 141,
+            "lost": 4,
+            "gained": 62
+          },
+          "integrated": {
+            "parent_positive": 55,
+            "child_positive": 92,
+            "retained": 53,
+            "lost": 2,
+            "gained": 39
+          }
+        },
+        {
+          "from_generation": 7,
+          "to_generation": 8,
+          "structural_exact": 3219,
+          "structural_changed": 877,
+          "node": {
+            "parent_positive": 2132,
+            "child_positive": 2329,
+            "retained": 2123,
+            "lost": 9,
+            "gained": 206
+          },
+          "generic_io": {
+            "parent_positive": 872,
+            "child_positive": 1005,
+            "retained": 865,
+            "lost": 7,
+            "gained": 140
+          },
+          "learning_ready": {
+            "parent_positive": 203,
+            "child_positive": 256,
+            "retained": 196,
+            "lost": 7,
+            "gained": 60
+          },
+          "integrated": {
+            "parent_positive": 92,
+            "child_positive": 125,
+            "retained": 90,
+            "lost": 2,
+            "gained": 35
+          }
+        }
+      ],
+      "aggregate_retention": {
+        "generic_io": {
+          "parent_positive_opportunities": 3404,
+          "retained": 3365,
+          "lost": 39,
+          "gained": 1044,
+          "retention_fraction": 0.9885428907168038
+        },
+        "learning_ready": {
+          "parent_positive_opportunities": 581,
+          "retained": 561,
+          "lost": 20,
+          "gained": 276,
+          "retention_fraction": 0.9655765920826161
+        },
+        "integrated": {
+          "parent_positive_opportunities": 240,
+          "retained": 232,
+          "lost": 8,
+          "gained": 133,
+          "retention_fraction": 0.9666666666666667
+        }
+      },
+      "structural_changed_births": 5442,
+      "structural_change_fraction": 0.16607666015625
+    },
+    {
+      "arm": "UNIFORM_64X_DIAGNOSTIC",
+      "outer_mutation_probabilities": {
+        "topology": 0.64,
+        "feedback_ingress": 0.64,
+        "feedback_plasticity": 0.64
+      },
+      "transitions": [
+        {
+          "from_generation": 0,
+          "to_generation": 1,
+          "structural_exact": 2401,
+          "structural_changed": 1695,
+          "node": {
+            "parent_positive": 0,
+            "child_positive": 1695,
+            "retained": 0,
+            "lost": 0,
+            "gained": 1695
+          },
+          "generic_io": {
+            "parent_positive": 0,
+            "child_positive": 423,
+            "retained": 0,
+            "lost": 0,
+            "gained": 423
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 187,
+            "retained": 0,
+            "lost": 0,
+            "gained": 187
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 61,
+            "retained": 0,
+            "lost": 0,
+            "gained": 61
+          }
+        },
+        {
+          "from_generation": 1,
+          "to_generation": 2,
+          "structural_exact": 1605,
+          "structural_changed": 2491,
+          "node": {
+            "parent_positive": 1695,
+            "child_positive": 2638,
+            "retained": 1646,
+            "lost": 49,
+            "gained": 992
+          },
+          "generic_io": {
+            "parent_positive": 423,
+            "child_positive": 967,
+            "retained": 394,
+            "lost": 29,
+            "gained": 573
+          },
+          "learning_ready": {
+            "parent_positive": 187,
+            "child_positive": 592,
+            "retained": 159,
+            "lost": 28,
+            "gained": 433
+          },
+          "integrated": {
+            "parent_positive": 61,
+            "child_positive": 240,
+            "retained": 50,
+            "lost": 11,
+            "gained": 190
+          }
+        },
+        {
+          "from_generation": 2,
+          "to_generation": 3,
+          "structural_exact": 1127,
+          "structural_changed": 2969,
+          "node": {
+            "parent_positive": 2638,
+            "child_positive": 3173,
+            "retained": 2576,
+            "lost": 62,
+            "gained": 597
+          },
+          "generic_io": {
+            "parent_positive": 967,
+            "child_positive": 1560,
+            "retained": 909,
+            "lost": 58,
+            "gained": 651
+          },
+          "learning_ready": {
+            "parent_positive": 592,
+            "child_positive": 1059,
+            "retained": 508,
+            "lost": 84,
+            "gained": 551
+          },
+          "integrated": {
+            "parent_positive": 240,
+            "child_positive": 579,
+            "retained": 197,
+            "lost": 43,
+            "gained": 382
+          }
+        },
+        {
+          "from_generation": 3,
+          "to_generation": 4,
+          "structural_exact": 871,
+          "structural_changed": 3225,
+          "node": {
+            "parent_positive": 3173,
+            "child_positive": 3522,
+            "retained": 3129,
+            "lost": 44,
+            "gained": 393
+          },
+          "generic_io": {
+            "parent_positive": 1560,
+            "child_positive": 2119,
+            "retained": 1501,
+            "lost": 59,
+            "gained": 618
+          },
+          "learning_ready": {
+            "parent_positive": 1059,
+            "child_positive": 1492,
+            "retained": 923,
+            "lost": 136,
+            "gained": 569
+          },
+          "integrated": {
+            "parent_positive": 579,
+            "child_positive": 983,
+            "retained": 495,
+            "lost": 84,
+            "gained": 488
+          }
+        },
+        {
+          "from_generation": 4,
+          "to_generation": 5,
+          "structural_exact": 699,
+          "structural_changed": 3397,
+          "node": {
+            "parent_positive": 3522,
+            "child_positive": 3716,
+            "retained": 3487,
+            "lost": 35,
+            "gained": 229
+          },
+          "generic_io": {
+            "parent_positive": 2119,
+            "child_positive": 2522,
+            "retained": 2028,
+            "lost": 91,
+            "gained": 494
+          },
+          "learning_ready": {
+            "parent_positive": 1492,
+            "child_positive": 1884,
+            "retained": 1338,
+            "lost": 154,
+            "gained": 546
+          },
+          "integrated": {
+            "parent_positive": 983,
+            "child_positive": 1380,
+            "retained": 862,
+            "lost": 121,
+            "gained": 518
+          }
+        },
+        {
+          "from_generation": 5,
+          "to_generation": 6,
+          "structural_exact": 586,
+          "structural_changed": 3510,
+          "node": {
+            "parent_positive": 3716,
+            "child_positive": 3839,
+            "retained": 3686,
+            "lost": 30,
+            "gained": 153
+          },
+          "generic_io": {
+            "parent_positive": 2522,
+            "child_positive": 2847,
+            "retained": 2446,
+            "lost": 76,
+            "gained": 401
+          },
+          "learning_ready": {
+            "parent_positive": 1884,
+            "child_positive": 2189,
+            "retained": 1708,
+            "lost": 176,
+            "gained": 481
+          },
+          "integrated": {
+            "parent_positive": 1380,
+            "child_positive": 1723,
+            "retained": 1233,
+            "lost": 147,
+            "gained": 490
+          }
+        },
+        {
+          "from_generation": 6,
+          "to_generation": 7,
+          "structural_exact": 550,
+          "structural_changed": 3546,
+          "node": {
+            "parent_positive": 3839,
+            "child_positive": 3928,
+            "retained": 3813,
+            "lost": 26,
+            "gained": 115
+          },
+          "generic_io": {
+            "parent_positive": 2847,
+            "child_positive": 3100,
+            "retained": 2752,
+            "lost": 95,
+            "gained": 348
+          },
+          "learning_ready": {
+            "parent_positive": 2189,
+            "child_positive": 2401,
+            "retained": 1998,
+            "lost": 191,
+            "gained": 403
+          },
+          "integrated": {
+            "parent_positive": 1723,
+            "child_positive": 1994,
+            "retained": 1538,
+            "lost": 185,
+            "gained": 456
+          }
+        },
+        {
+          "from_generation": 7,
+          "to_generation": 8,
+          "structural_exact": 534,
+          "structural_changed": 3562,
+          "node": {
+            "parent_positive": 3928,
+            "child_positive": 3981,
+            "retained": 3910,
+            "lost": 18,
+            "gained": 71
+          },
+          "generic_io": {
+            "parent_positive": 3100,
+            "child_positive": 3274,
+            "retained": 3003,
+            "lost": 97,
+            "gained": 271
+          },
+          "learning_ready": {
+            "parent_positive": 2401,
+            "child_positive": 2651,
+            "retained": 2247,
+            "lost": 154,
+            "gained": 404
+          },
+          "integrated": {
+            "parent_positive": 1994,
+            "child_positive": 2272,
+            "retained": 1827,
+            "lost": 167,
+            "gained": 445
+          }
+        }
+      ],
+      "aggregate_retention": {
+        "generic_io": {
+          "parent_positive_opportunities": 13538,
+          "retained": 13033,
+          "lost": 505,
+          "gained": 3779,
+          "retention_fraction": 0.9626975919633624
+        },
+        "learning_ready": {
+          "parent_positive_opportunities": 9804,
+          "retained": 8881,
+          "lost": 923,
+          "gained": 3574,
+          "retention_fraction": 0.9058547531619747
+        },
+        "integrated": {
+          "parent_positive_opportunities": 6960,
+          "retained": 6202,
+          "lost": 758,
+          "gained": 3030,
+          "retention_fraction": 0.8910919540229885
+        }
+      },
+      "structural_changed_births": 24395,
+      "structural_change_fraction": 0.744476318359375
+    },
+    {
+      "arm": "TOPOLOGY_16X_ONLY",
+      "outer_mutation_probabilities": {
+        "topology": 0.16,
+        "feedback_ingress": 0.01,
+        "feedback_plasticity": 0.01
+      },
+      "transitions": [
+        {
+          "from_generation": 0,
+          "to_generation": 1,
+          "structural_exact": 3685,
+          "structural_changed": 411,
+          "node": {
+            "parent_positive": 0,
+            "child_positive": 411,
+            "retained": 0,
+            "lost": 0,
+            "gained": 411
+          },
+          "generic_io": {
+            "parent_positive": 0,
+            "child_positive": 113,
+            "retained": 0,
+            "lost": 0,
+            "gained": 113
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 1,
+          "to_generation": 2,
+          "structural_exact": 3648,
+          "structural_changed": 448,
+          "node": {
+            "parent_positive": 411,
+            "child_positive": 778,
+            "retained": 409,
+            "lost": 2,
+            "gained": 369
+          },
+          "generic_io": {
+            "parent_positive": 113,
+            "child_positive": 233,
+            "retained": 111,
+            "lost": 2,
+            "gained": 122
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 2,
+          "to_generation": 3,
+          "structural_exact": 3612,
+          "structural_changed": 484,
+          "node": {
+            "parent_positive": 778,
+            "child_positive": 1108,
+            "retained": 775,
+            "lost": 3,
+            "gained": 333
+          },
+          "generic_io": {
+            "parent_positive": 233,
+            "child_positive": 372,
+            "retained": 232,
+            "lost": 1,
+            "gained": 140
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 3,
+          "to_generation": 4,
+          "structural_exact": 3599,
+          "structural_changed": 497,
+          "node": {
+            "parent_positive": 1108,
+            "child_positive": 1404,
+            "retained": 1101,
+            "lost": 7,
+            "gained": 303
+          },
+          "generic_io": {
+            "parent_positive": 372,
+            "child_positive": 486,
+            "retained": 365,
+            "lost": 7,
+            "gained": 121
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 4,
+          "to_generation": 5,
+          "structural_exact": 3574,
+          "structural_changed": 522,
+          "node": {
+            "parent_positive": 1404,
+            "child_positive": 1690,
+            "retained": 1401,
+            "lost": 3,
+            "gained": 289
+          },
+          "generic_io": {
+            "parent_positive": 486,
+            "child_positive": 604,
+            "retained": 481,
+            "lost": 5,
+            "gained": 123
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 5,
+          "to_generation": 6,
+          "structural_exact": 3565,
+          "structural_changed": 531,
+          "node": {
+            "parent_positive": 1690,
+            "child_positive": 1935,
+            "retained": 1680,
+            "lost": 10,
+            "gained": 255
+          },
+          "generic_io": {
+            "parent_positive": 604,
+            "child_positive": 724,
+            "retained": 594,
+            "lost": 10,
+            "gained": 130
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 1,
+            "retained": 0,
+            "lost": 0,
+            "gained": 1
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 6,
+          "to_generation": 7,
+          "structural_exact": 3543,
+          "structural_changed": 553,
+          "node": {
+            "parent_positive": 1935,
+            "child_positive": 2132,
+            "retained": 1918,
+            "lost": 17,
+            "gained": 214
+          },
+          "generic_io": {
+            "parent_positive": 724,
+            "child_positive": 872,
+            "retained": 717,
+            "lost": 7,
+            "gained": 155
+          },
+          "learning_ready": {
+            "parent_positive": 1,
+            "child_positive": 1,
+            "retained": 1,
+            "lost": 0,
+            "gained": 0
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 7,
+          "to_generation": 8,
+          "structural_exact": 3518,
+          "structural_changed": 578,
+          "node": {
+            "parent_positive": 2132,
+            "child_positive": 2329,
+            "retained": 2123,
+            "lost": 9,
+            "gained": 206
+          },
+          "generic_io": {
+            "parent_positive": 872,
+            "child_positive": 1005,
+            "retained": 865,
+            "lost": 7,
+            "gained": 140
+          },
+          "learning_ready": {
+            "parent_positive": 1,
+            "child_positive": 3,
+            "retained": 1,
+            "lost": 0,
+            "gained": 2
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        }
+      ],
+      "aggregate_retention": {
+        "generic_io": {
+          "parent_positive_opportunities": 3404,
+          "retained": 3365,
+          "lost": 39,
+          "gained": 1044,
+          "retention_fraction": 0.9885428907168038
+        },
+        "learning_ready": {
+          "parent_positive_opportunities": 2,
+          "retained": 2,
+          "lost": 0,
+          "gained": 3,
+          "retention_fraction": 1.0
+        },
+        "integrated": {
+          "parent_positive_opportunities": 0,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "retention_fraction": null
+        }
+      },
+      "structural_changed_births": 4024,
+      "structural_change_fraction": 0.122802734375
+    },
+    {
+      "arm": "LEARNING_16X_ONLY",
+      "outer_mutation_probabilities": {
+        "topology": 0.01,
+        "feedback_ingress": 0.16,
+        "feedback_plasticity": 0.16
+      },
+      "transitions": [
+        {
+          "from_generation": 0,
+          "to_generation": 1,
+          "structural_exact": 4068,
+          "structural_changed": 28,
+          "node": {
+            "parent_positive": 0,
+            "child_positive": 28,
+            "retained": 0,
+            "lost": 0,
+            "gained": 28
+          },
+          "generic_io": {
+            "parent_positive": 0,
+            "child_positive": 8,
+            "retained": 0,
+            "lost": 0,
+            "gained": 8
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 1,
+          "to_generation": 2,
+          "structural_exact": 4060,
+          "structural_changed": 36,
+          "node": {
+            "parent_positive": 28,
+            "child_positive": 58,
+            "retained": 28,
+            "lost": 0,
+            "gained": 30
+          },
+          "generic_io": {
+            "parent_positive": 8,
+            "child_positive": 12,
+            "retained": 8,
+            "lost": 0,
+            "gained": 4
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 0,
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 2,
+          "to_generation": 3,
+          "structural_exact": 4065,
+          "structural_changed": 31,
+          "node": {
+            "parent_positive": 58,
+            "child_positive": 79,
+            "retained": 58,
+            "lost": 0,
+            "gained": 21
+          },
+          "generic_io": {
+            "parent_positive": 12,
+            "child_positive": 20,
+            "retained": 12,
+            "lost": 0,
+            "gained": 8
+          },
+          "learning_ready": {
+            "parent_positive": 0,
+            "child_positive": 1,
+            "retained": 0,
+            "lost": 0,
+            "gained": 1
+          },
+          "integrated": {
+            "parent_positive": 0,
+            "child_positive": 1,
+            "retained": 0,
+            "lost": 0,
+            "gained": 1
+          }
+        },
+        {
+          "from_generation": 3,
+          "to_generation": 4,
+          "structural_exact": 4060,
+          "structural_changed": 36,
+          "node": {
+            "parent_positive": 79,
+            "child_positive": 104,
+            "retained": 79,
+            "lost": 0,
+            "gained": 25
+          },
+          "generic_io": {
+            "parent_positive": 20,
+            "child_positive": 25,
+            "retained": 20,
+            "lost": 0,
+            "gained": 5
+          },
+          "learning_ready": {
+            "parent_positive": 1,
+            "child_positive": 3,
+            "retained": 1,
+            "lost": 0,
+            "gained": 2
+          },
+          "integrated": {
+            "parent_positive": 1,
+            "child_positive": 2,
+            "retained": 1,
+            "lost": 0,
+            "gained": 1
+          }
+        },
+        {
+          "from_generation": 4,
+          "to_generation": 5,
+          "structural_exact": 4043,
+          "structural_changed": 53,
+          "node": {
+            "parent_positive": 104,
+            "child_positive": 132,
+            "retained": 104,
+            "lost": 0,
+            "gained": 28
+          },
+          "generic_io": {
+            "parent_positive": 25,
+            "child_positive": 33,
+            "retained": 25,
+            "lost": 0,
+            "gained": 8
+          },
+          "learning_ready": {
+            "parent_positive": 3,
+            "child_positive": 6,
+            "retained": 3,
+            "lost": 0,
+            "gained": 3
+          },
+          "integrated": {
+            "parent_positive": 2,
+            "child_positive": 2,
+            "retained": 2,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 5,
+          "to_generation": 6,
+          "structural_exact": 4039,
+          "structural_changed": 57,
+          "node": {
+            "parent_positive": 132,
+            "child_positive": 160,
+            "retained": 132,
+            "lost": 0,
+            "gained": 28
+          },
+          "generic_io": {
+            "parent_positive": 33,
+            "child_positive": 40,
+            "retained": 33,
+            "lost": 0,
+            "gained": 7
+          },
+          "learning_ready": {
+            "parent_positive": 6,
+            "child_positive": 8,
+            "retained": 6,
+            "lost": 0,
+            "gained": 2
+          },
+          "integrated": {
+            "parent_positive": 2,
+            "child_positive": 2,
+            "retained": 2,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 6,
+          "to_generation": 7,
+          "structural_exact": 4038,
+          "structural_changed": 58,
+          "node": {
+            "parent_positive": 160,
+            "child_positive": 187,
+            "retained": 160,
+            "lost": 0,
+            "gained": 27
+          },
+          "generic_io": {
+            "parent_positive": 40,
+            "child_positive": 47,
+            "retained": 40,
+            "lost": 0,
+            "gained": 7
+          },
+          "learning_ready": {
+            "parent_positive": 8,
+            "child_positive": 9,
+            "retained": 8,
+            "lost": 0,
+            "gained": 1
+          },
+          "integrated": {
+            "parent_positive": 2,
+            "child_positive": 2,
+            "retained": 2,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        {
+          "from_generation": 7,
+          "to_generation": 8,
+          "structural_exact": 4036,
+          "structural_changed": 60,
+          "node": {
+            "parent_positive": 187,
+            "child_positive": 209,
+            "retained": 186,
+            "lost": 1,
+            "gained": 23
+          },
+          "generic_io": {
+            "parent_positive": 47,
+            "child_positive": 54,
+            "retained": 47,
+            "lost": 0,
+            "gained": 7
+          },
+          "learning_ready": {
+            "parent_positive": 9,
+            "child_positive": 12,
+            "retained": 8,
+            "lost": 1,
+            "gained": 4
+          },
+          "integrated": {
+            "parent_positive": 2,
+            "child_positive": 2,
+            "retained": 2,
+            "lost": 0,
+            "gained": 0
+          }
+        }
+      ],
+      "aggregate_retention": {
+        "generic_io": {
+          "parent_positive_opportunities": 185,
+          "retained": 185,
+          "lost": 0,
+          "gained": 54,
+          "retention_fraction": 1.0
+        },
+        "learning_ready": {
+          "parent_positive_opportunities": 27,
+          "retained": 26,
+          "lost": 1,
+          "gained": 13,
+          "retention_fraction": 0.9629629629629629
+        },
+        "integrated": {
+          "parent_positive_opportunities": 9,
+          "retained": 9,
+          "lost": 0,
+          "gained": 2,
+          "retention_fraction": 1.0
+        }
+      },
+      "structural_changed_births": 359,
+      "structural_change_fraction": 0.010955810546875
+    }
+  ],
+  "simulation_runs": 0,
+  "world_steps": 0,
+  "new_arms_added": false,
+  "claim_boundary": "Branch-local retention diagnostic over the same fixed arms and identity geometry. It measures heritable persistence/churn of task-neutral structural categories; it does not promote any rate.",
+  "canonical_sha256": "3b6accd919aac08a152dad7908a1c6d401778d70009be577f2387a049c4c2359"
+}

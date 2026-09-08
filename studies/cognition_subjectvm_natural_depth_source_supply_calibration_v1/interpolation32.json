@@ -1,0 +1,695 @@
+{
+  "schema": "se-subjectvm-natural-depth-32x-interpolation-v1",
+  "status": "SINGLE_BRACKET_INTERPOLATION_COMPLETE",
+  "outer_probability": 0.32,
+  "supply": {
+    "arm": "UNIFORM_32X_INTERPOLATION",
+    "outer_mutation_probabilities": {
+      "topology": 0.32,
+      "feedback_ingress": 0.32,
+      "feedback_plasticity": 0.32
+    },
+    "NGLK": false,
+    "GenomeOrganization": false,
+    "depth_records": [
+      {
+        "generation": 2,
+        "surface": {
+          "lineages": 4096,
+          "with_node": 1451,
+          "with_edge": 975,
+          "with_input": 1003,
+          "with_trace": 986,
+          "with_output": 935,
+          "with_any_feedback": 412,
+          "with_fact_feedback": 275,
+          "with_eligibility": 464,
+          "with_generic_io_carrier": 472,
+          "with_learning_ready": 96,
+          "with_integrated_generic_carrier": 37,
+          "mean_expressed_nodes": 0.394287109375,
+          "mean_expressed_edges": 0.260498046875,
+          "node_capacity_saturated": 0,
+          "edge_capacity_saturated": 0
+        },
+        "accounting": {
+          "topology": {
+            "inherited_births": 8192,
+            "mutated_births": 2282,
+            "node_expression_mutations": 1645,
+            "node_operator_mutations": 1140,
+            "node_phase_mutations": 1119,
+            "node_period_mutations": 0,
+            "node_bias_mutations": 0,
+            "node_input_mutations": 1152,
+            "node_input_presence_mutations": 0,
+            "node_input_address_mutations": 0,
+            "node_input_address_suppressed_by_presence": 0,
+            "node_input_address_unbound_noops": 0,
+            "node_input_address_same_noops": 0,
+            "node_trace_mutations": 1144,
+            "node_output_mutations": 1143,
+            "node_modulation_mutations": 1098,
+            "node_retention_mutations": 0,
+            "edge_expression_mutations": 1656,
+            "edge_routing_mutations": 779,
+            "edge_parameter_mutations": 753,
+            "neutralized_nodes": 15,
+            "neutralized_edges": 10,
+            "neutralized_excess_nodes": 0,
+            "neutralized_excess_edges": 0,
+            "birth_mutation_cost_units": 16946,
+            "maintenance_batches": 0,
+            "maintenance_rows": 0,
+            "expressed_node_ticks": 0,
+            "expressed_edge_ticks": 0,
+            "maintenance_cost_units": 0,
+            "physical_energy": 0.0
+          },
+          "feedback_ingress": {
+            "activation_batches": 0,
+            "activated_rows": 0,
+            "selected_feedback_rows": 0,
+            "selected_prediction_error_rows": 0,
+            "selected_recalled_prediction_error_rows": 0,
+            "active_path_units": 0,
+            "counted_cost_units": 0,
+            "physical_energy": 0.0,
+            "inherited_births": 8192,
+            "mutated_births": 479,
+            "port_mutations": 465,
+            "gate_mutations": 302,
+            "neutralized_excess_paths": 0
+          },
+          "feedback_plasticity": {
+            "inherited_births": 8192,
+            "mutated_births": 523,
+            "node_eligibility_mutations": 402,
+            "edge_eligibility_mutations": 238,
+            "node_temporal_mix_mutations": 0,
+            "edge_temporal_mix_mutations": 0,
+            "disabled_carriers": 3,
+            "activation_rows": 0,
+            "routed_feedback_rows": 0,
+            "modulated_rows": 0,
+            "updated_nodes": 0,
+            "updated_edges": 0,
+            "total_applied_l1_delta": 0.0,
+            "counted_cost_units": 0
+          }
+        }
+      },
+      {
+        "generation": 4,
+        "surface": {
+          "lineages": 4096,
+          "with_node": 2444,
+          "with_edge": 1832,
+          "with_input": 1849,
+          "with_trace": 1823,
+          "with_output": 1704,
+          "with_any_feedback": 1097,
+          "with_fact_feedback": 696,
+          "with_eligibility": 1155,
+          "with_generic_io_carrier": 1062,
+          "with_learning_ready": 386,
+          "with_integrated_generic_carrier": 203,
+          "mean_expressed_nodes": 0.800048828125,
+          "mean_expressed_edges": 0.574951171875,
+          "node_capacity_saturated": 0,
+          "edge_capacity_saturated": 0
+        },
+        "accounting": {
+          "topology": {
+            "inherited_births": 16384,
+            "mutated_births": 4808,
+            "node_expression_mutations": 3387,
+            "node_operator_mutations": 2509,
+            "node_phase_mutations": 2504,
+            "node_period_mutations": 0,
+            "node_bias_mutations": 0,
+            "node_input_mutations": 2534,
+            "node_input_presence_mutations": 0,
+            "node_input_address_mutations": 0,
+            "node_input_address_suppressed_by_presence": 0,
+            "node_input_address_unbound_noops": 0,
+            "node_input_address_same_noops": 0,
+            "node_trace_mutations": 2514,
+            "node_output_mutations": 2537,
+            "node_modulation_mutations": 2455,
+            "node_retention_mutations": 0,
+            "edge_expression_mutations": 3437,
+            "edge_routing_mutations": 1841,
+            "edge_parameter_mutations": 1812,
+            "neutralized_nodes": 55,
+            "neutralized_edges": 45,
+            "neutralized_excess_nodes": 0,
+            "neutralized_excess_edges": 0,
+            "birth_mutation_cost_units": 36958,
+            "maintenance_batches": 0,
+            "maintenance_rows": 0,
+            "expressed_node_ticks": 0,
+            "expressed_edge_ticks": 0,
+            "maintenance_cost_units": 0,
+            "physical_energy": 0.0
+          },
+          "feedback_ingress": {
+            "activation_batches": 0,
+            "activated_rows": 0,
+            "selected_feedback_rows": 0,
+            "selected_prediction_error_rows": 0,
+            "selected_recalled_prediction_error_rows": 0,
+            "active_path_units": 0,
+            "counted_cost_units": 0,
+            "physical_energy": 0.0,
+            "inherited_births": 16384,
+            "mutated_births": 1517,
+            "port_mutations": 1440,
+            "gate_mutations": 973,
+            "neutralized_excess_paths": 0
+          },
+          "feedback_plasticity": {
+            "inherited_births": 16384,
+            "mutated_births": 1506,
+            "node_eligibility_mutations": 1092,
+            "edge_eligibility_mutations": 794,
+            "node_temporal_mix_mutations": 0,
+            "edge_temporal_mix_mutations": 0,
+            "disabled_carriers": 18,
+            "activation_rows": 0,
+            "routed_feedback_rows": 0,
+            "modulated_rows": 0,
+            "updated_nodes": 0,
+            "updated_edges": 0,
+            "total_applied_l1_delta": 0.0,
+            "counted_cost_units": 0
+          }
+        }
+      },
+      {
+        "generation": 8,
+        "surface": {
+          "lineages": 4096,
+          "with_node": 3378,
+          "with_edge": 2845,
+          "with_input": 2862,
+          "with_trace": 2846,
+          "with_output": 2687,
+          "with_any_feedback": 2251,
+          "with_fact_feedback": 1534,
+          "with_eligibility": 2320,
+          "with_generic_io_carrier": 2057,
+          "with_learning_ready": 1119,
+          "with_integrated_generic_carrier": 752,
+          "mean_expressed_nodes": 1.527099609375,
+          "mean_expressed_edges": 1.18310546875,
+          "node_capacity_saturated": 0,
+          "edge_capacity_saturated": 0
+        },
+        "accounting": {
+          "topology": {
+            "inherited_births": 32768,
+            "mutated_births": 9908,
+            "node_expression_mutations": 6797,
+            "node_operator_mutations": 5494,
+            "node_phase_mutations": 5481,
+            "node_period_mutations": 0,
+            "node_bias_mutations": 0,
+            "node_input_mutations": 5538,
+            "node_input_presence_mutations": 0,
+            "node_input_address_mutations": 0,
+            "node_input_address_suppressed_by_presence": 0,
+            "node_input_address_unbound_noops": 0,
+            "node_input_address_same_noops": 0,
+            "node_trace_mutations": 5479,
+            "node_output_mutations": 5520,
+            "node_modulation_mutations": 5498,
+            "node_retention_mutations": 0,
+            "edge_expression_mutations": 6877,
+            "edge_routing_mutations": 4398,
+            "edge_parameter_mutations": 4338,
+            "neutralized_nodes": 271,
+            "neutralized_edges": 266,
+            "neutralized_excess_nodes": 0,
+            "neutralized_excess_edges": 0,
+            "birth_mutation_cost_units": 79574,
+            "maintenance_batches": 0,
+            "maintenance_rows": 0,
+            "expressed_node_ticks": 0,
+            "expressed_edge_ticks": 0,
+            "maintenance_cost_units": 0,
+            "physical_energy": 0.0
+          },
+          "feedback_ingress": {
+            "activation_batches": 0,
+            "activated_rows": 0,
+            "selected_feedback_rows": 0,
+            "selected_prediction_error_rows": 0,
+            "selected_recalled_prediction_error_rows": 0,
+            "active_path_units": 0,
+            "counted_cost_units": 0,
+            "physical_energy": 0.0,
+            "inherited_births": 32768,
+            "mutated_births": 4405,
+            "port_mutations": 4006,
+            "gate_mutations": 2884,
+            "neutralized_excess_paths": 25
+          },
+          "feedback_plasticity": {
+            "inherited_births": 32768,
+            "mutated_births": 4208,
+            "node_eligibility_mutations": 3019,
+            "edge_eligibility_mutations": 2335,
+            "node_temporal_mix_mutations": 0,
+            "edge_temporal_mix_mutations": 0,
+            "disabled_carriers": 71,
+            "activation_rows": 0,
+            "routed_feedback_rows": 0,
+            "modulated_rows": 0,
+            "updated_nodes": 0,
+            "updated_edges": 0,
+            "total_applied_l1_delta": 0.0,
+            "counted_cost_units": 0
+          }
+        }
+      }
+    ]
+  },
+  "stability": {
+    "arm": "UNIFORM_32X_INTERPOLATION",
+    "outer_mutation_probabilities": {
+      "topology": 0.32,
+      "feedback_ingress": 0.32,
+      "feedback_plasticity": 0.32
+    },
+    "transitions": [
+      {
+        "from_generation": 0,
+        "to_generation": 1,
+        "structural_exact": 3272,
+        "structural_changed": 824,
+        "node": {
+          "parent_positive": 0,
+          "child_positive": 824,
+          "retained": 0,
+          "lost": 0,
+          "gained": 824
+        },
+        "generic_io": {
+          "parent_positive": 0,
+          "child_positive": 230,
+          "retained": 0,
+          "lost": 0,
+          "gained": 230
+        },
+        "learning_ready": {
+          "parent_positive": 0,
+          "child_positive": 27,
+          "retained": 0,
+          "lost": 0,
+          "gained": 27
+        },
+        "integrated": {
+          "parent_positive": 0,
+          "child_positive": 12,
+          "retained": 0,
+          "lost": 0,
+          "gained": 12
+        }
+      },
+      {
+        "from_generation": 1,
+        "to_generation": 2,
+        "structural_exact": 2981,
+        "structural_changed": 1115,
+        "node": {
+          "parent_positive": 824,
+          "child_positive": 1451,
+          "retained": 809,
+          "lost": 15,
+          "gained": 642
+        },
+        "generic_io": {
+          "parent_positive": 230,
+          "child_positive": 472,
+          "retained": 218,
+          "lost": 12,
+          "gained": 254
+        },
+        "learning_ready": {
+          "parent_positive": 27,
+          "child_positive": 96,
+          "retained": 26,
+          "lost": 1,
+          "gained": 70
+        },
+        "integrated": {
+          "parent_positive": 12,
+          "child_positive": 37,
+          "retained": 11,
+          "lost": 1,
+          "gained": 26
+        }
+      },
+      {
+        "from_generation": 2,
+        "to_generation": 3,
+        "structural_exact": 2676,
+        "structural_changed": 1420,
+        "node": {
+          "parent_positive": 1451,
+          "child_positive": 1995,
+          "retained": 1436,
+          "lost": 15,
+          "gained": 559
+        },
+        "generic_io": {
+          "parent_positive": 472,
+          "child_positive": 767,
+          "retained": 461,
+          "lost": 11,
+          "gained": 306
+        },
+        "learning_ready": {
+          "parent_positive": 96,
+          "child_positive": 229,
+          "retained": 86,
+          "lost": 10,
+          "gained": 143
+        },
+        "integrated": {
+          "parent_positive": 37,
+          "child_positive": 103,
+          "retained": 31,
+          "lost": 6,
+          "gained": 72
+        }
+      },
+      {
+        "from_generation": 3,
+        "to_generation": 4,
+        "structural_exact": 2434,
+        "structural_changed": 1662,
+        "node": {
+          "parent_positive": 1995,
+          "child_positive": 2444,
+          "retained": 1982,
+          "lost": 13,
+          "gained": 462
+        },
+        "generic_io": {
+          "parent_positive": 767,
+          "child_positive": 1062,
+          "retained": 754,
+          "lost": 13,
+          "gained": 308
+        },
+        "learning_ready": {
+          "parent_positive": 229,
+          "child_positive": 386,
+          "retained": 200,
+          "lost": 29,
+          "gained": 186
+        },
+        "integrated": {
+          "parent_positive": 103,
+          "child_positive": 203,
+          "retained": 89,
+          "lost": 14,
+          "gained": 114
+        }
+      },
+      {
+        "from_generation": 4,
+        "to_generation": 5,
+        "structural_exact": 2267,
+        "structural_changed": 1829,
+        "node": {
+          "parent_positive": 2444,
+          "child_positive": 2795,
+          "retained": 2429,
+          "lost": 15,
+          "gained": 366
+        },
+        "generic_io": {
+          "parent_positive": 1062,
+          "child_positive": 1321,
+          "retained": 1034,
+          "lost": 28,
+          "gained": 287
+        },
+        "learning_ready": {
+          "parent_positive": 386,
+          "child_positive": 579,
+          "retained": 363,
+          "lost": 23,
+          "gained": 216
+        },
+        "integrated": {
+          "parent_positive": 203,
+          "child_positive": 326,
+          "retained": 191,
+          "lost": 12,
+          "gained": 135
+        }
+      },
+      {
+        "from_generation": 5,
+        "to_generation": 6,
+        "structural_exact": 2206,
+        "structural_changed": 1890,
+        "node": {
+          "parent_positive": 2795,
+          "child_positive": 3026,
+          "retained": 2766,
+          "lost": 29,
+          "gained": 260
+        },
+        "generic_io": {
+          "parent_positive": 1321,
+          "child_positive": 1548,
+          "retained": 1290,
+          "lost": 31,
+          "gained": 258
+        },
+        "learning_ready": {
+          "parent_positive": 579,
+          "child_positive": 741,
+          "retained": 535,
+          "lost": 44,
+          "gained": 206
+        },
+        "integrated": {
+          "parent_positive": 326,
+          "child_positive": 441,
+          "retained": 300,
+          "lost": 26,
+          "gained": 141
+        }
+      },
+      {
+        "from_generation": 6,
+        "to_generation": 7,
+        "structural_exact": 2068,
+        "structural_changed": 2028,
+        "node": {
+          "parent_positive": 3026,
+          "child_positive": 3210,
+          "retained": 2998,
+          "lost": 28,
+          "gained": 212
+        },
+        "generic_io": {
+          "parent_positive": 1548,
+          "child_positive": 1802,
+          "retained": 1511,
+          "lost": 37,
+          "gained": 291
+        },
+        "learning_ready": {
+          "parent_positive": 741,
+          "child_positive": 902,
+          "retained": 698,
+          "lost": 43,
+          "gained": 204
+        },
+        "integrated": {
+          "parent_positive": 441,
+          "child_positive": 579,
+          "retained": 412,
+          "lost": 29,
+          "gained": 167
+        }
+      },
+      {
+        "from_generation": 7,
+        "to_generation": 8,
+        "structural_exact": 2012,
+        "structural_changed": 2084,
+        "node": {
+          "parent_positive": 3210,
+          "child_positive": 3378,
+          "retained": 3190,
+          "lost": 20,
+          "gained": 188
+        },
+        "generic_io": {
+          "parent_positive": 1802,
+          "child_positive": 2057,
+          "retained": 1768,
+          "lost": 34,
+          "gained": 289
+        },
+        "learning_ready": {
+          "parent_positive": 902,
+          "child_positive": 1119,
+          "retained": 858,
+          "lost": 44,
+          "gained": 261
+        },
+        "integrated": {
+          "parent_positive": 579,
+          "child_positive": 752,
+          "retained": 548,
+          "lost": 31,
+          "gained": 204
+        }
+      }
+    ],
+    "aggregate_retention": {
+      "generic_io": {
+        "parent_positive_opportunities": 7202,
+        "retained": 7036,
+        "lost": 166,
+        "gained": 2223,
+        "retention_fraction": 0.9769508469869481
+      },
+      "learning_ready": {
+        "parent_positive_opportunities": 2960,
+        "retained": 2766,
+        "lost": 194,
+        "gained": 1313,
+        "retention_fraction": 0.9344594594594594
+      },
+      "integrated": {
+        "parent_positive_opportunities": 1701,
+        "retained": 1582,
+        "lost": 119,
+        "gained": 871,
+        "retention_fraction": 0.9300411522633745
+      }
+    },
+    "structural_changed_births": 12852,
+    "structural_change_fraction": 0.3922119140625
+  },
+  "world": {
+    "arm": "UNIFORM_32X_INTERPOLATION",
+    "outer_probability": 0.32,
+    "baseline": {
+      "tick": 256,
+      "births": 44,
+      "deaths": 4,
+      "alive": 64,
+      "living_max_generation": 2,
+      "living_mean_generation": 0.859375,
+      "topology_mutated_births": 16,
+      "feedback_ingress_mutated_births": 3,
+      "feedback_plasticity_mutated_births": 3,
+      "learned_node_l1": 0.0,
+      "learned_edge_l1": 0.0,
+      "checkpoint_state_sha256": "b1be5e03d92d4beae895283f8403689b7b4eda6825dd9bb1d373edb398cb7186",
+      "checkpoint_config_sha256": "a3d23be585d0db3e4a74aff5636360aa0e756bb8573a782e595e19cee2526a66",
+      "observer": null
+    },
+    "observed": {
+      "tick": 256,
+      "births": 44,
+      "deaths": 4,
+      "alive": 64,
+      "living_max_generation": 2,
+      "living_mean_generation": 0.859375,
+      "topology_mutated_births": 16,
+      "feedback_ingress_mutated_births": 3,
+      "feedback_plasticity_mutated_births": 3,
+      "learned_node_l1": 0.0,
+      "learned_edge_l1": 0.0,
+      "checkpoint_state_sha256": "b1be5e03d92d4beae895283f8403689b7b4eda6825dd9bb1d373edb398cb7186",
+      "checkpoint_config_sha256": "a3d23be585d0db3e4a74aff5636360aa0e756bb8573a782e595e19cee2526a66",
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_FACT_FEEDBACK": 182,
+          "ACTIVE_ELIGIBILITY": 411,
+          "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 0,
+          "ACTIVE_LEARNED_STATE": 0,
+          "PENDING_TOKEN": 1801,
+          "PENDING_FLOAT_NONZERO": 966,
+          "FINAL_SIGNAL": 2064,
+          "FINAL_SIGNAL_PENDING": 216,
+          "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 94,
+          "PACKET_FREEZE": 13,
+          "PACKET_FREEZE_FLOAT_NONZERO": 5,
+          "PACKET_FREEZE_QUANTIZED_NONZERO": 5,
+          "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+          "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+          "PHYSICAL_DELIVERY": 6,
+          "RECEIVER_INGRESS": 5
+        },
+        "stage_unique_sender_entities": {
+          "ACTIVE_FACT_FEEDBACK": 1,
+          "ACTIVE_ELIGIBILITY": 3,
+          "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 0,
+          "ACTIVE_LEARNED_STATE": 0,
+          "PENDING_TOKEN": 11,
+          "PENDING_FLOAT_NONZERO": 6,
+          "FINAL_SIGNAL": 68,
+          "FINAL_SIGNAL_PENDING": 11,
+          "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 6,
+          "PACKET_FREEZE": 8,
+          "PACKET_FREEZE_FLOAT_NONZERO": 3,
+          "PACKET_FREEZE_QUANTIZED_NONZERO": 3,
+          "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+          "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+          "PHYSICAL_DELIVERY": 5,
+          "RECEIVER_INGRESS": 5
+        },
+        "stage_support": {
+          "ACTIVE_FACT_FEEDBACK": true,
+          "ACTIVE_ELIGIBILITY": true,
+          "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": false,
+          "ACTIVE_LEARNED_STATE": false,
+          "PENDING_TOKEN": true,
+          "PENDING_FLOAT_NONZERO": true,
+          "FINAL_SIGNAL": true,
+          "FINAL_SIGNAL_PENDING": true,
+          "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": true,
+          "PACKET_FREEZE": true,
+          "PACKET_FREEZE_FLOAT_NONZERO": true,
+          "PACKET_FREEZE_QUANTIZED_NONZERO": true,
+          "PACKET_FREEZE_SENDER_LEARNED_STATE": false,
+          "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": false,
+          "PHYSICAL_DELIVERY": true,
+          "RECEIVER_INGRESS": true
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 256,
+          "delivery": 256,
+          "receive": 256
+        },
+        "packet_action_records": 13,
+        "physical_event_records": 6,
+        "join_misses": {
+          "delivery_without_freeze": 0,
+          "ingress_without_delivery": 0
+        },
+        "learned_state_is_colocation_not_causal_attribution": true
+      }
+    },
+    "checkpoint_exact_parity": true
+  },
+  "simulation_runs": 2,
+  "adaptive_grid_search": false,
+  "further_interpolation_forbidden_without_mainline_review": true,
+  "claim_boundary": "Branch-local single midpoint between the pre-existing 16x and64x diagnostics. No production promotion or further parameter search is authorized by this artifact.",
+  "canonical_sha256": "a043b32ddde4067225719c7b8c529edafe949c8a9260b34c4556c99b5c8e553c"
+}
