@@ -10565,6 +10565,18 @@
         "EVID-SUBJECT-VM-NATURAL-PROTOCOL-LEARNING-CARRIER-COLOCATION-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
+      "status": "EXECUTE_FIXED4096_DEPTH0_2_4_8_PROTOCOL_LEARNING_JOINT_ACCUMULATION",
+      "source_doc": "docs/迭代/v0.950_hereditary_protocol_learning_joint_depth_accumulation机械预检.md",
+      "decision": "Use the mechanically qualified two-buffer production inheritance harness to execute exactly4096 fixed founder lineages through generation8. Report protocol, fact-Learning-ready and joint independently at depths0/2/4/8 plus per-generation transitions/accounting; accept zero without depth/rate/mechanism rescue.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-LEARNING-CARRIER-COLOCATION-REVIEW",
+        "EVID-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION-PREFLIGHT"
+      ],
+      "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION"
     }
   ]
 }

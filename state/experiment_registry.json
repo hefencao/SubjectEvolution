@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION"
+    "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION"
   ],
   "experiments": [
     {
@@ -58747,16 +58747,16 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PLANNED_FIXED4096_DEPTH2_4_8_PROTOCOL_LEARNING_JOINT_ACCUMULATION_PREFLIGHT",
+      "status": "COMPLETE_FIXED4096_DEPTH0_2_4_8_PROTOCOL_LEARNING_JOINT_ACCUMULATION_QUALIFIED_EXECUTION_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Qualify deterministic all4096 single-parent lineage stepping and checkpoint measurement for protocol×fact-Learning-ready joint accumulation at depths0/2/4/8 under current ecological owners.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.949_natural_protocol_learning_carrier_colocation_source-first审查.md",
+      "source_doc": "docs/迭代/v0.950_hereditary_protocol_learning_joint_depth_accumulation机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.949_natural_protocol_learning_carrier_colocation_source-first审查.md",
-        "studies/cognition_natural_protocol_learning_carrier_colocation_review_v1/review.json",
-        "docs/迭代/v0.945_hereditary_trace_input_protocol_formation_retention机械预检.md"
+        "docs/迭代/v0.950_hereditary_protocol_learning_joint_depth_accumulation机械预检.md",
+        "studies/cognition_hereditary_protocol_learning_joint_depth_accumulation_preflight_v1/preflight.json",
+        "docs/迭代/v0.949_natural_protocol_learning_carrier_colocation_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -58786,14 +58786,70 @@
         "maximum_generations": 8,
         "maximum_births": 32768,
         "review_sha256": "3213d3b016b2507ddae9c629cbbd446c4ad02f118b5bc58e0fc77b9e8eedc33a",
+        "production_default_change_authorized": false,
+        "preflight_sha256": "fcb8626daa7b9ee2764b6c157b952ff64346ef502fac8eab72af42924ad25f71",
+        "planned_execution_births": 32768
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-LEARNING-CARRIER-COLOCATION-REVIEW",
+        "EVID-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "16-lineage two-buffer mechanical probe qualified production single-parent depth stepping, fresh per-generation owner identities, independent protocol/Learning-ready/joint measurements and per-generation accounting. Formal fixed4096 depth0/2/4/8 execution is authorized without rate/schema/targeting changes.",
+      "next_experiment_ids": [
+        "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION"
+      ]
+    },
+    {
+      "id": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
+      "type": "EXPERIMENT",
+      "status": "PLANNED_FIXED4096_DEPTH0_2_4_8_PROTOCOL_LEARNING_JOINT_ACCUMULATION_EXECUTION",
+      "evidence_class": "DEVELOPMENT",
+      "new_mechanism": false,
+      "purpose": "Execute unchanged ecological single-parent lineage accumulation on all4096 fixed founder lineages through generation8 and measure protocol, fact-Learning-ready and their joint at fixed depths0/2/4/8.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
+      "source_doc": "docs/迭代/v0.950_hereditary_protocol_learning_joint_depth_accumulation机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.950_hereditary_protocol_learning_joint_depth_accumulation机械预检.md",
+        "studies/cognition_hereditary_protocol_learning_joint_depth_accumulation_preflight_v1/preflight.json",
+        "docs/迭代/v0.949_natural_protocol_learning_carrier_colocation_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero world Simulation.",
+        "Exactly4096 founder lineages and8 generations.",
+        "Checkpoints exactly0/2/4/8.",
+        "Current ecological p=.01 owner rates only.",
+        "One deterministic same-lineage single-parent child replaces each parent per generation.",
+        "Protocol and fact-Learning-ready measured independently; joint has no positive floor.",
+        "No depth extension, run-until-positive, identity replacement or Selection parent choice.",
+        "No NGLK/GenomeOrganization/schema/rate/targeting/default change.",
+        "No Knowledge success, fitness or Selection gate."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "simulation_step_calls_authorized": 0,
+        "founder_run_seed": 946001,
+        "lineages": 4096,
+        "depth_checkpoints": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "births_per_generation": 4096,
+        "maximum_generations": 8,
+        "maximum_births": 32768,
+        "preflight_sha256": "fcb8626daa7b9ee2764b6c157b952ff64346ef502fac8eab72af42924ad25f71",
         "production_default_change_authorized": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-LEARNING-CARRIER-COLOCATION-REVIEW"
+        "EVID-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned fixed4096 zero-world depth accumulation mechanical preflight.",
+      "result_summary": "Planned fixed4096 zero-world depth accumulation execution.",
       "next_experiment_ids": []
     }
   ]

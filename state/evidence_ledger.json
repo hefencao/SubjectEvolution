@@ -33469,6 +33469,40 @@
         "studies/cognition_natural_protocol_learning_carrier_colocation_review_v1/test_review.py"
       ],
       "claim_boundary": "Zero-world source-first structural colocation review only. Joint0 is not incompatibility evidence and does not authorize linkage/NGLK/GenomeOrganization/schema/rate/targeting/default changes, Knowledge transfer, fitness or Selection claims."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "FIXED4096_DEPTH0_2_4_8_PROTOCOL_LEARNING_JOINT_ACCUMULATION_QUALIFIED_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.950_hereditary_protocol_learning_joint_depth_accumulation机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "fcb8626daa7b9ee2764b6c157b952ff64346ef502fac8eab72af42924ad25f71",
+        "facts": "14/14",
+        "contracts": "21/21",
+        "probe_lineages": 16,
+        "probe_generations": 2,
+        "formal_lineages": 4096,
+        "formal_checkpoints": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "formal_births": 32768,
+        "next_component": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.950_hereditary_protocol_learning_joint_depth_accumulation机械预检.md",
+        "studies/cognition_hereditary_protocol_learning_joint_depth_accumulation_preflight_v1/preflight.json",
+        "studies/cognition_hereditary_protocol_learning_joint_depth_accumulation_preflight_v1/preflight.py",
+        "studies/cognition_hereditary_protocol_learning_joint_depth_accumulation_preflight_v1/instrument.py",
+        "studies/cognition_hereditary_protocol_learning_joint_depth_accumulation_preflight_v1/test_preflight.py"
+      ],
+      "claim_boundary": "Mechanical lineage-depth execution qualification only;16-lineage probe is not prevalence evidence and authorizes no mechanism/rate/schema/targeting/default, Knowledge, fitness or Selection claim."
     }
   ]
 }
