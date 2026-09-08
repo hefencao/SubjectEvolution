@@ -9822,6 +9822,18 @@
         "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-LEARNING-PARTIAL-ACCUMULATION-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-LEARNING-SURFACE-SEQUENTIAL-ACCUMULATION",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION",
+      "status": "CLOSE_BIDIRECTIONAL_LEARNING_SURFACE_COMPOSITION_REVIEW_OPERATIONAL_ALIGNMENT",
+      "source_doc": "docs/迭代/v0.886_bidirectional_learning_surface_sequential_accumulation机械预检.md",
+      "decision": "Both feedback-first and eligibility-first ordinary-birth routes produce complete Learning-surface joint while preserving autonomous ordinary direct-full operation (65 and31 sources). Stop Learning-surface supply experiments. Next replay the frozen96 joints for real pre-candidate eligibility and consequence-address feedback alignment; if aligned, proceed directly to native settlement/write.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-LEARNING-PARTIAL-ACCUMULATION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-LEARNING-SURFACE-SEQUENTIAL-ACCUMULATION"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST"
     }
   ]
 }

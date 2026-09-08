@@ -31195,6 +31195,33 @@
         "EVID-SUBJECT-KNOWLEDGE-DIRECT-AUTONOMOUS-OPERATION-LEARNING-SURFACE-ENVELOPE"
       ],
       "claim_boundary": "Source qualification/route selection only; no new descendants or Learning result."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-LEARNING-SURFACE-SEQUENTIAL-ACCUMULATION",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION_POSITIVE",
+      "source_doc": "docs/迭代/v0.886_bidirectional_learning_surface_sequential_accumulation机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "237c01674724f41b52b1d8fc97222e1b145c84af3cb1f4fec6484c72f136746c",
+        "facts": "14/14",
+        "contracts": "15/15",
+        "feedback_first_joint_ordinary": 65,
+        "eligibility_first_joint_ordinary": 31,
+        "joint_ordinary_total": 96,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.886_bidirectional_learning_surface_sequential_accumulation机械预检.md",
+        "studies/knowledge_compositional_donor_bidirectional_learning_surface_sequential_accumulation_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-LEARNING-PARTIAL-ACCUMULATION-REVIEW"
+      ],
+      "claim_boundary": "Mechanical source-conditioned cross-birth Learning-surface composition. Does not yet prove actual eligibility state, matching feedback consequence, learned write or natural prevalence."
     }
   ]
 }

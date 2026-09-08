@@ -8,20 +8,20 @@
 
 ## 1. 当前任务
 
-v0.885 已冻结clean bidirectional Learning partial sources：feedback-first entity8884000844、eligibility-first entity8884000058。两者都是topology-no-hit、non-Learning structure exact，并保留同一个production ordinary zero-ObjectiveItem direct-full candidate。
+v0.886双向Learning-surface sequential accumulation完成：feedback-first得到65条ordinary joint，eligibility-first得到31条，合计96条`ordinary autonomous direct-full operation + fact-feedback + eligibility` source。两个顺序都positive，Learning surface结构组合已关闭。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE_RESULT_SOURCE_FIRST`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION`。
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION`；next=`REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST`。
 
 ## 2. 当前能力边界
 
 | 层 | 当前判断 | 处置 |
 |---|---|---|
-| autonomous operation | both partial sources exact | POSITIVE |
-| feedback-first partial | clean | READY |
-| eligibility-first partial | clean | READY |
-| cross-birth missing-side acquisition | 未测试 | **当前最早断点** |
-| complete Learning surface + ordinary operation | 未资格化 | OPEN |
-| settlement→write / E/F / transfer | DOWNSTREAM | HOLD |
+| autonomous ordinary operation | positive | CLOSED source-conditioned |
+| complete Learning surface | 96 ordinary joint / both orders | CLOSED composition |
+| pre-candidate effective eligibility | 未归因 | **ACTIVE** |
+| matching consequence feedback address | 未归因 | **ACTIVE** |
+| production settlement→learned write | DOWNSTREAM | NEXT after alignment |
+| E/F transfer/G/Selection | HOLD | HOLD |
 
 ## 3. frozen result identity
 
@@ -33,6 +33,6 @@ active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OP
 
 ## 4. 下一动作
 
-两条clean partial source各固定8192 descendants，测试feedback→eligibility与eligibility→feedback的generic顺序累积，同时要求ordinary direct-full operation保留。0任一方向合法，不扩budget、不换source。
+只重放冻结96条joint source，检查ordinary candidate形成前eligibility是否非零、SHARE coordinate4的真实consequence地址是否有matching feedback host与nonzero modulation。存在aligned source则直接进入native writer seam，不再做Learning-surface供给。
 
-next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION`。
+next=`REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST`。
