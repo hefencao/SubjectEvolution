@@ -36,7 +36,9 @@ v0.899 transfer-route review发现新的上游物理边界：6/6 donor的float l
 
 v0.900 fixed repeated-experience alignment：6条donor各执行128次ordinary experience，**768/768 candidate、settlement、feedback、write均保持成功**；wire content在4次为2/6、8次即6/6，之后保持6/6，因此无需改codec。角色诊断显示target port2在8次已6/6上wire，而argument port23到128次仍仅2/6；dual-wire固定为ci1611/ci5148。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT`；next=`REVIEW_GENERIC_SUBJECT_VM_POST86D_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT_RESULT_SOURCE_FIRST`。
+v0.901 receiver route review：旧v0.632 receiver只负责received-content penetration，不能替代current full-operation reuse；当前两条dual-wire source均为86D/epistemic-off，但accepted epistemic suffix可无runtime改动扩到111D，existing legacy-flat input mutation按当前完整width采样。下一步固定两source×8192 descendants做full-operation+epistemic-address共位供给。
+
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT_RESULT_SOURCE_FIRST`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_EPISTEMIC_ADDRESS_MATURATION`。
 
 ## 2. 当前能力边界
 
@@ -58,7 +60,8 @@ active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_REPEATED_EX
 | dual learned heldout joint candidate | 6/19 learned-dependent full heldout candidate；19/19 dual role/candidate divergence | DONOR POSITIVE |
 | packet learned-content encoding | repeated Learning后8 experiences即wire6/6；codec不需修改 | CLOSED generic precision gap |
 | dual-role packet carrier | target wire6/6；argument wire2/6@128；dual-wire2/6 | SOURCE REVIEW |
-| donor→receiver horizontal transfer | 两条dual-wire donor已出现；receiver reuse尚未测试 | HOLD pending v0.901 |
+| receiver full-operation + epistemic address | accepted111D suffix + existing input mutation mechanically compatible；actual supply未测 | NEXT |
+| donor→receiver horizontal transfer | 两条dual-wire donor已出现；receiver reuse尚未测试 | HOLD pending receiver supply |
 | E/F donor representation/transfer | 未到层 | HOLD |
 
 ## 3. 当前clean source
@@ -77,4 +80,4 @@ v0.865已证明generic feedback-ingress mutation本身支持ordinary consequence
 
 ## 4. 下一动作
 
-v0.900已证明现有codec无需修改：8次ordinary experience后6/6 donor已有learned-dependent wire content，但argument role仅2/6在128次上wire。下一步只做source-first review，判断固定预算内两条dual-wire donor是否足以进入existing physical receiver transfer；禁止延长128或调codec来凑6/6。
+v0.901已选择generic receiver-address maturation：从ci1611/ci5148结构出发，仅启用accepted111D epistemic suffix，existing topology/input mutation各跑固定8192 descendants，检查ordinary full candidate与epistemic token address共位；不复制learned state、不预植coord2/23。

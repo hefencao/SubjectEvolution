@@ -1,0 +1,99 @@
+{
+  "schema": "se-knowledge-receiver-epistemic-address-composition-review-v1",
+  "status": "FULL_OPERATION_RECEIVER_EPISTEMIC_ADDRESS_MATURATION_SELECTED",
+  "source_facts": {
+    "v0900_exact": true,
+    "dual_wire_sources_exact": true,
+    "dual_wire_count2": true,
+    "current_sources_86d_epistemic_off": true,
+    "accepted_epistemic_suffix_validates_to111d": true,
+    "existing_topology_owner_p001": true,
+    "existing_input_owner_p065": true,
+    "legacy_flat_uses_current_input_width": true,
+    "v0630_token_receiver_count16": true,
+    "v0630_selected_coord2_present": true,
+    "v0630_selected_coord23_absent": true,
+    "zero_simulation": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 13,
+  "source_fact_total": 13,
+  "review_contracts": {
+    "receiver_maturation_uses_existing_111d_suffix_only": true,
+    "no_donor_learned_array_copy_to_receiver": true,
+    "no_semantic_decoder": true,
+    "fixed_two_dual_wire_sources": true,
+    "fixed8192_descendants_each": true,
+    "all_descendants_executed_no_run_until": true,
+    "primary_requires_ordinary_full_operation_plus_any_epistemic_token_address": true,
+    "coord2_coord23_overlap_diagnostic_not_mutation_target": true,
+    "zero_supply_valid": true,
+    "no_packet_receiver_execution_in_maturation": true,
+    "no_codec_learning_rate_or_horizon_change": true,
+    "no_EF_G_Selection": true
+  },
+  "review_contract_passed": 12,
+  "review_contract_total": 12,
+  "source_configs": [
+    {
+      "candidate_index": 1611,
+      "entity_id": 8896001611,
+      "old_input_width": 86,
+      "old_epistemic_enabled": false,
+      "new_input_width": 111,
+      "new_epistemic_enabled": true,
+      "topology_probability": 0.01,
+      "node_input_probability": 0.65,
+      "address_schema": "legacy-flat-v1"
+    },
+    {
+      "candidate_index": 5148,
+      "entity_id": 8896005148,
+      "old_input_width": 86,
+      "old_epistemic_enabled": false,
+      "new_input_width": 111,
+      "new_epistemic_enabled": true,
+      "topology_probability": 0.01,
+      "node_input_probability": 0.65,
+      "address_schema": "legacy-flat-v1"
+    }
+  ],
+  "historical_v0630_selected_token_coordinates": [
+    1,
+    17,
+    9,
+    12,
+    13,
+    3,
+    2,
+    18,
+    6,
+    9,
+    13,
+    14,
+    11,
+    13,
+    22,
+    2
+  ],
+  "budget": {
+    "descendants_per_source": 8192,
+    "sources": 2,
+    "total_births": 16384,
+    "approx_epistemic_address_probability_per_birth": 0.0014508928571428574,
+    "approx_expected_epistemic_address_events_per_source": 11.885714285714288
+  },
+  "route_comparison": {
+    "DIRECT_OLD_V0632_RECEIVER_TRANSFER": "REJECT_AS_NEXT_OLD_POOL_PROVES_CONTENT_PENETRATION_NOT_CURRENT_FULL_OPERATION_REUSE",
+    "EXTEND_DONOR_TRAINING_FOR_6OF6_DUAL_WIRE": "REJECT_NO_SUPPORT_THRESHOLD_AND_WOULD_CHASE_SUPPLY",
+    "CHANGE_PACKET_CODEC": "REJECT_V0900_CLOSES_GENERIC_PRECISION_GAP",
+    "GENERIC_FULL_OPERATION_PLUS_EPISTEMIC_ADDRESS_MATURATION": "SELECT"
+  },
+  "simulation_runs": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "new_mechanism": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_EPISTEMIC_ADDRESS_MATURATION",
+  "claim_boundary": "Zero-simulation source-first route review. Existing accepted 111D epistemic suffix plus ordinary topology input-address mutation can compose with the current full-operation donor-derived structure without a new learner/router/decoder. It does not show such receiver structures are supplied or that donor content is reused.",
+  "canonical_sha256": "c5a91fc55d5d57137c3a6b838f87dc51f0a22ba2ec73b423420cfd03682de40d"
+}

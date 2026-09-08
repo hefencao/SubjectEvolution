@@ -31680,6 +31680,40 @@
         "studies/knowledge_compositional_donor_repeated_experience_carrier_quantization_alignment_v1/test_preflight.py"
       ],
       "claim_boundary": "Bounded source-conditioned repeated ordinary Learning naturally makes learned-dependent packet content physically distinguishable under the unchanged production codec. Role-level wire asymmetry is diagnostic: only2/6 carry both target and argument learned-dependent coordinates by128. No receiver reuse, abstract transfer, ecology or Selection claim."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-RECEIVER-EPISTEMIC-ADDRESS-COMPOSITION-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "RECEIVER_FULL_OPERATION_EPISTEMIC_ADDRESS_COMPOSITION_SELECTED",
+      "source_doc": "docs/迭代/v0.901_receiver_epistemic_address_composition_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "c5a91fc55d5d57137c3a6b838f87dc51f0a22ba2ec73b423420cfd03682de40d",
+        "dual_wire_sources": [
+          1611,
+          5148
+        ],
+        "current_source_input_width": 86,
+        "current_source_epistemic_enabled": false,
+        "accepted_input_width_with_epistemic": 111,
+        "topology_mutation_probability": 0.01,
+        "node_input_probability": 0.65,
+        "approx_epistemic_address_probability_per_birth": 0.0014508928571428574,
+        "descendants_per_source_next": 8192,
+        "v0630_selected_coord2": 2,
+        "v0630_selected_coord23": 0,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_EPISTEMIC_ADDRESS_MATURATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.901_receiver_epistemic_address_composition_source-first审查.md",
+        "studies/knowledge_compositional_receiver_epistemic_address_composition_review_v1/review.json",
+        "studies/knowledge_compositional_receiver_epistemic_address_composition_review_v1/review.py",
+        "studies/knowledge_compositional_receiver_epistemic_address_composition_review_v1/test_review.py"
+      ],
+      "claim_boundary": "Zero-simulation route selection. Existing generic topology/input-address owner can address the accepted111D epistemic suffix; actual joint receiver supply and donor-content reuse remain untested."
     }
   ]
 }

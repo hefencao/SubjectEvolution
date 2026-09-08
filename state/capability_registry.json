@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "DONOR_PHYSICAL_CARRIER_POSITIVE_DUAL_ROLE_WIRE_SUPPLY_SPARSE_REVIEW_NEXT",
+      "status": "DUAL_WIRE_DONOR_POSITIVE_RECEIVER_ADDRESS_COMPOSITION_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "Bounded repeated ordinary Learning naturally amplifies all six donor-positive parameter carriers into physically distinguishable packet content under the unchanged production codec by eight experiences. Target-role content reaches wire in6/6; argument-role content remains weaker and reaches wire in2/6 by128, giving two dual-wire donor sources for source-first transfer-route review.",
+      "claim": "Two fixed dual-wire donor sources exist under bounded repeated Learning. The accepted111D epistemic suffix and existing topology input-address mutation are mechanically composable with their full-operation structure without a new decoder or learner; current next gap is actual joint receiver structural supply.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1541,7 +1541,8 @@
         "docs/迭代/v0.897_autonomous_dual_parameter_role_native_writer机械预检.md",
         "docs/迭代/v0.898_autonomous_dual_parameter_learned_heldout_identity_readback机械预检.md",
         "docs/迭代/v0.899_donor_transfer_carrier_quantization_boundary_source-first审查.md",
-        "docs/迭代/v0.900_repeated_experience_carrier_quantization_alignment机械预检.md"
+        "docs/迭代/v0.900_repeated_experience_carrier_quantization_alignment机械预检.md",
+        "docs/迭代/v0.901_receiver_epistemic_address_composition_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
@@ -1592,13 +1593,14 @@
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-NATIVE-WRITER",
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-LEARNED-HELDOUT-READBACK",
         "EVID-SUBJECT-KNOWLEDGE-DONOR-CARRIER-QUANTIZATION-BOUNDARY-REVIEW",
-        "EVID-SUBJECT-KNOWLEDGE-REPEATED-EXPERIENCE-CARRIER-QUANTIZATION-ALIGNMENT"
+        "EVID-SUBJECT-KNOWLEDGE-REPEATED-EXPERIENCE-CARRIER-QUANTIZATION-ALIGNMENT",
+        "EVID-SUBJECT-KNOWLEDGE-RECEIVER-EPISTEMIC-ADDRESS-COMPOSITION-REVIEW"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
-        "Only2/6 fixed-budget donors carry both target and argument learned-dependent packet coordinates by128; do not call6/6 dual-role transfer-ready.",
-        "Receiver causal reuse of donor-origin dual content is still untested.",
-        "Same-slot identity only; slot permutation/cue abstraction remain open.",
+        "Actual full-operation+epistemic-address receiver supply is not yet measured.",
+        "Receiver causal reuse of donor-origin dual content is untested.",
+        "Only2/6 fixed-budget donors are dual-wire by128.",
         "G, fitness, Selection and V7 remain HOLD."
       ]
     },

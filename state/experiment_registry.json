@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_EPISTEMIC_ADDRESS_MATURATION"
   ],
   "experiments": [
     {
@@ -55285,17 +55285,16 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT_RESULT_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PLANNED_SOURCE_FIRST_ROLE_WIRE_ASYMMETRY_REVIEW",
+      "status": "COMPLETE_RECEIVER_ADDRESS_COMPOSITION_SELECTED",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Review the completed fixed128 repeated-experience result and decide whether the two naturally obtained dual-wire donors are sufficient to enter existing physical receiver transfer, or whether argument-role carrier magnitude reveals a generic upstream representation/communication coupling gap.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT",
-      "source_doc": "docs/迭代/v0.900_repeated_experience_carrier_quantization_alignment机械预检.md",
+      "source_doc": "docs/迭代/v0.901_receiver_epistemic_address_composition_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.900_repeated_experience_carrier_quantization_alignment机械预检.md",
-        "studies/knowledge_compositional_donor_repeated_experience_carrier_quantization_alignment_v1/preflight.json",
-        "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md",
-        "docs/迭代/v0.821_compositional_horizontal_knowledge_transfer_apparatus机械预检.md"
+        "docs/迭代/v0.901_receiver_epistemic_address_composition_source-first审查.md",
+        "studies/knowledge_compositional_receiver_epistemic_address_composition_review_v1/review.json",
+        "docs/迭代/v0.900_repeated_experience_carrier_quantization_alignment机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -55313,14 +55312,65 @@
         "dual_wire_sources": [
           1611,
           5148
-        ]
+        ],
+        "review_canonical_sha256": "c5a91fc55d5d57137c3a6b838f87dc51f0a22ba2ec73b423420cfd03682de40d",
+        "receiver_input_width_before": 86,
+        "receiver_input_width_after_epistemic_enable": 111,
+        "descendants_per_source_next": 8192
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-REPEATED-EXPERIENCE-CARRIER-QUANTIZATION-ALIGNMENT"
+        "EVID-SUBJECT-KNOWLEDGE-REPEATED-EXPERIENCE-CARRIER-QUANTIZATION-ALIGNMENT",
+        "EVID-SUBJECT-KNOWLEDGE-RECEIVER-EPISTEMIC-ADDRESS-COMPOSITION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned source-first review; no new science result yet.",
+      "result_summary": "Source-first review rejects codec changes, donor-horizon extension and direct reuse of old v0.632 receivers. Current dual-wire structures are86D/epistemic-off, while the accepted suffix validates to111D and existing legacy-flat input mutation samples the full current input width. Select fixed full-operation+epistemic-address receiver maturation.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_EPISTEMIC_ADDRESS_MATURATION"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_EPISTEMIC_ADDRESS_MATURATION",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_FIXED16384_RECEIVER_ADDRESS_MATURATION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Using the two fixed dual-wire structural sources, enable only the accepted111D epistemic suffix and execute8192 ordinary inherited descendants per source to measure co-location of the existing full operation with an active epistemic token address.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.901_receiver_epistemic_address_composition_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.901_receiver_epistemic_address_composition_source-first审查.md",
+        "studies/knowledge_compositional_receiver_epistemic_address_composition_review_v1/review.json",
+        "docs/迭代/v0.900_repeated_experience_carrier_quantization_alignment机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Fixed sources ci1611 and ci5148 only.",
+        "8192 descendants per source, all execute; no extension/run-until-positive.",
+        "Clear/no-copy donor learned state.",
+        "Only accepted epistemic ingress config addition; no runtime/source mechanism change.",
+        "No coord2/23-targeted mutation; overlap is diagnostic only.",
+        "Primary requires ordinary full candidate plus any epistemic token address.",
+        "Zero supply valid.",
+        "No packet transfer/E/F/G/Selection."
+      ],
+      "protocol": {
+        "sources": [
+          1611,
+          5148
+        ],
+        "descendants_per_source": 8192,
+        "total_births": 16384,
+        "simulation_runs": 0,
+        "epistemic_width": 25,
+        "input_width": 111
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-RECEIVER-EPISTEMIC-ADDRESS-COMPOSITION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned fixed generic receiver address-maturation assay; no result yet.",
       "next_experiment_ids": []
     }
   ]
