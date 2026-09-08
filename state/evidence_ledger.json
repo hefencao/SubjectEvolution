@@ -30236,6 +30236,40 @@
       ],
       "claim_boundary": "Zero-Simulation source/config review. Reclassifies old formal D Learning-layer identifiability and selects a generic profile composition for mechanical qualification. Does not change old raw outcomes, run Learning, qualify new sources, transfer, G, fitness or Selection.",
       "report_sha256": "7abf1e0d0e4de3271a456bc2a2b64f19a1e0b6c85e6300eab66317d147fc584c"
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-CURRENT-FULL-SUPPORT-LEARNING-SUBSTRATE-COMPOSITION",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEARNING_SUBSTRATE_COMPOSITION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "CURRENT_FULL_SUPPORT_TOPOLOGY_NONREGRESSION_LEARNING_SUBSTRATE_JOINT_POSITIVE",
+      "source_doc": "docs/迭代/v0.860_post86d_current_full_support_learning_substrate_composition机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "dbab66d704cfb759ce4bd087040954562e7373d5b36e413eb86c5427a745f948",
+        "facts": "15/15",
+        "contracts": "16/16",
+        "lineages": 1024,
+        "generations": 256,
+        "births": 262144,
+        "topology_trace_exact_all_generations": true,
+        "feedback_ingress_mutated_births": 970,
+        "feedback_plasticity_mutated_births": 898,
+        "ever_any_feedback_and_eligibility": 331,
+        "ever_fact_feedback_and_eligibility": 241,
+        "final_fact_feedback_and_eligibility": 200,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEARNING_SUBSTRATE_COMPOSITION_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.860_post86d_current_full_support_learning_substrate_composition机械预检.md",
+        "studies/knowledge_compositional_donor_current_full_support_learning_substrate_composition_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-LEARNING-SUBSTRATE-SOURCE-PROFILE-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation/nonfresh paired composition over a fixed1024×256 identity history. Establishes exact non-regression of current topology/trace geometry and nonzero generic fact-causal feedback+eligibility structural supply. Does not establish same-source parameterized actuator co-location, Learning writes, knowledge representation, transfer, G, fitness or Selection.",
+      "report_sha256": "bafed2b9f1571571bcb9c91d7add3dfad1a6c30b70736c92d3ab2547e6b91526"
     }
   ]
 }

@@ -1,0 +1,4258 @@
+{
+  "schema": "se-post86d-current-full-support-learning-substrate-composition-v1",
+  "status": "CURRENT_FULL_SUPPORT_COMPOSITION_TOPOLOGY_NONREGRESSION_LEARNING_SUBSTRATE_JOINT_POSITIVE",
+  "source_facts": {
+    "v0859_exact": true,
+    "v0844_exact": true,
+    "same_1024x256_identity_history": true,
+    "current_final_full_structure_exact_v0844": true,
+    "topology_trace_exact_all_generations": true,
+    "topology_trace_final_exact": true,
+    "current_effective_learning_surface_zero_all_generations": true,
+    "current_feedback_ingress_mutations_zero": true,
+    "current_feedback_plasticity_mutations_zero": true,
+    "candidate_feedback_ingress_owner_executed_all_births": true,
+    "candidate_feedback_plasticity_owner_executed_all_births": true,
+    "candidate_learning_surface_classified_every_generation": true,
+    "zero_Simulation": true,
+    "zero_Learning_activation": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 15,
+  "source_fact_total": 15,
+  "preflight_contracts": {
+    "nonfresh_reuse_v0844_identity_history": true,
+    "paired_same_identity_both_arms": true,
+    "current_arm_exact_existing_U0": true,
+    "candidate_topology_config_exact_current": true,
+    "candidate_diff_only_ingress_plasticity_evolution": true,
+    "ecological_owner_probability_p001": true,
+    "ingress_field_probability_existing_anchor": true,
+    "eligibility_probability_existing_anchor": true,
+    "eligibility_disable_existing_anchor": true,
+    "NGLK_off": true,
+    "GenomeOrganization_off": true,
+    "no_result_conditioned_extension": true,
+    "zero_joint_would_be_valid": true,
+    "no_world_or_learning": true,
+    "no_old_formal_D_rerun": true,
+    "result_review_next": true
+  },
+  "preflight_contract_passed": 16,
+  "preflight_contract_total": 16,
+  "config": {
+    "lineages": 1024,
+    "generations": 256,
+    "births_per_arm": 262144,
+    "current_topology_owner_p": 0.01,
+    "candidate_ingress_owner_p": 0.01,
+    "candidate_plasticity_owner_p": 0.01
+  },
+  "candidate_accounting": {
+    "feedback_ingress": {
+      "activation_batches": 0,
+      "activated_rows": 0,
+      "selected_feedback_rows": 0,
+      "selected_prediction_error_rows": 0,
+      "selected_recalled_prediction_error_rows": 0,
+      "active_path_units": 0,
+      "counted_cost_units": 0,
+      "physical_energy": 0.0,
+      "inherited_births": 262144,
+      "mutated_births": 970,
+      "port_mutations": 883,
+      "gate_mutations": 642,
+      "neutralized_excess_paths": 4
+    },
+    "feedback_plasticity": {
+      "inherited_births": 262144,
+      "mutated_births": 898,
+      "node_eligibility_mutations": 636,
+      "edge_eligibility_mutations": 520,
+      "node_temporal_mix_mutations": 0,
+      "edge_temporal_mix_mutations": 0,
+      "disabled_carriers": 15,
+      "activation_rows": 0,
+      "routed_feedback_rows": 0,
+      "modulated_rows": 0,
+      "updated_nodes": 0,
+      "updated_edges": 0,
+      "total_applied_l1_delta": 0.0,
+      "counted_cost_units": 0
+    }
+  },
+  "joint_supply": {
+    "lineages_ever_any_feedback_and_eligibility": 331,
+    "lineages_ever_fact_feedback_and_eligibility": 241,
+    "first_joint_generation_histogram": {
+      "28": 1,
+      "34": 1,
+      "40": 1,
+      "44": 1,
+      "45": 1,
+      "48": 1,
+      "49": 1,
+      "50": 1,
+      "51": 1,
+      "59": 1,
+      "60": 1,
+      "62": 1,
+      "63": 1,
+      "64": 1,
+      "66": 3,
+      "67": 1,
+      "68": 2,
+      "71": 2,
+      "77": 1,
+      "78": 1,
+      "79": 2,
+      "80": 2,
+      "81": 1,
+      "82": 1,
+      "84": 1,
+      "86": 1,
+      "87": 1,
+      "89": 1,
+      "90": 1,
+      "92": 1,
+      "94": 1,
+      "95": 1,
+      "96": 1,
+      "97": 1,
+      "103": 3,
+      "104": 1,
+      "105": 5,
+      "106": 1,
+      "107": 2,
+      "108": 2,
+      "109": 2,
+      "111": 1,
+      "112": 2,
+      "113": 2,
+      "114": 3,
+      "115": 1,
+      "116": 1,
+      "118": 2,
+      "120": 2,
+      "121": 1,
+      "122": 1,
+      "123": 2,
+      "124": 2,
+      "126": 2,
+      "127": 2,
+      "128": 1,
+      "129": 2,
+      "130": 7,
+      "131": 1,
+      "132": 3,
+      "133": 2,
+      "134": 2,
+      "135": 3,
+      "136": 1,
+      "137": 2,
+      "138": 1,
+      "139": 1,
+      "141": 3,
+      "142": 2,
+      "143": 1,
+      "144": 2,
+      "145": 2,
+      "146": 3,
+      "147": 4,
+      "148": 3,
+      "150": 1,
+      "151": 1,
+      "152": 1,
+      "154": 2,
+      "155": 1,
+      "156": 4,
+      "159": 2,
+      "160": 1,
+      "162": 5,
+      "163": 3,
+      "164": 3,
+      "165": 4,
+      "166": 3,
+      "168": 2,
+      "170": 2,
+      "172": 1,
+      "175": 4,
+      "176": 1,
+      "178": 2,
+      "179": 4,
+      "180": 3,
+      "181": 5,
+      "182": 1,
+      "183": 3,
+      "184": 1,
+      "185": 4,
+      "186": 1,
+      "187": 5,
+      "188": 4,
+      "189": 2,
+      "190": 2,
+      "191": 1,
+      "193": 6,
+      "194": 3,
+      "195": 2,
+      "196": 1,
+      "197": 1,
+      "198": 2,
+      "199": 3,
+      "200": 1,
+      "202": 1,
+      "204": 2,
+      "205": 2,
+      "206": 1,
+      "207": 1,
+      "208": 1,
+      "209": 1,
+      "210": 1,
+      "211": 4,
+      "212": 1,
+      "213": 3,
+      "214": 1,
+      "216": 1,
+      "217": 3,
+      "218": 2,
+      "219": 4,
+      "220": 2,
+      "221": 2,
+      "222": 1,
+      "223": 5,
+      "224": 2,
+      "225": 2,
+      "226": 2,
+      "227": 3,
+      "228": 6,
+      "229": 5,
+      "231": 1,
+      "232": 3,
+      "233": 2,
+      "234": 2,
+      "235": 1,
+      "236": 2,
+      "238": 2,
+      "239": 3,
+      "241": 2,
+      "242": 2,
+      "243": 2,
+      "244": 2,
+      "245": 4,
+      "246": 1,
+      "247": 3,
+      "248": 3,
+      "249": 1,
+      "250": 2,
+      "251": 2,
+      "252": 2,
+      "253": 1,
+      "254": 1,
+      "255": 2,
+      "256": 2
+    },
+    "first_fact_joint_generation_histogram": {
+      "28": 1,
+      "34": 1,
+      "40": 1,
+      "45": 1,
+      "49": 1,
+      "50": 1,
+      "51": 1,
+      "59": 1,
+      "62": 1,
+      "63": 1,
+      "64": 1,
+      "66": 2,
+      "68": 2,
+      "71": 1,
+      "79": 1,
+      "80": 2,
+      "81": 1,
+      "84": 1,
+      "86": 1,
+      "87": 1,
+      "89": 1,
+      "90": 1,
+      "94": 1,
+      "95": 1,
+      "96": 1,
+      "97": 1,
+      "103": 3,
+      "104": 1,
+      "105": 3,
+      "106": 1,
+      "107": 2,
+      "108": 1,
+      "111": 1,
+      "112": 1,
+      "114": 1,
+      "118": 2,
+      "120": 1,
+      "121": 1,
+      "122": 1,
+      "123": 1,
+      "124": 1,
+      "127": 2,
+      "128": 1,
+      "129": 1,
+      "130": 4,
+      "132": 3,
+      "133": 1,
+      "134": 2,
+      "135": 2,
+      "137": 2,
+      "138": 1,
+      "139": 1,
+      "142": 1,
+      "143": 1,
+      "144": 2,
+      "145": 1,
+      "146": 1,
+      "147": 2,
+      "148": 3,
+      "151": 2,
+      "152": 1,
+      "154": 5,
+      "156": 2,
+      "159": 1,
+      "160": 2,
+      "162": 3,
+      "163": 5,
+      "165": 3,
+      "166": 2,
+      "168": 2,
+      "170": 1,
+      "172": 1,
+      "175": 3,
+      "176": 1,
+      "178": 1,
+      "179": 3,
+      "180": 3,
+      "181": 3,
+      "182": 1,
+      "183": 3,
+      "184": 1,
+      "185": 1,
+      "186": 2,
+      "187": 4,
+      "188": 2,
+      "189": 1,
+      "190": 2,
+      "191": 1,
+      "193": 5,
+      "194": 1,
+      "196": 1,
+      "198": 1,
+      "199": 2,
+      "200": 1,
+      "202": 1,
+      "203": 1,
+      "204": 2,
+      "205": 1,
+      "206": 1,
+      "207": 3,
+      "209": 1,
+      "210": 1,
+      "211": 1,
+      "212": 1,
+      "213": 1,
+      "214": 2,
+      "217": 2,
+      "218": 2,
+      "219": 2,
+      "220": 1,
+      "221": 2,
+      "222": 1,
+      "223": 3,
+      "224": 3,
+      "225": 1,
+      "226": 2,
+      "227": 3,
+      "228": 6,
+      "229": 2,
+      "232": 1,
+      "233": 2,
+      "234": 1,
+      "235": 1,
+      "236": 1,
+      "238": 2,
+      "239": 3,
+      "240": 1,
+      "241": 2,
+      "242": 2,
+      "243": 1,
+      "244": 2,
+      "245": 5,
+      "247": 1,
+      "248": 2,
+      "249": 2,
+      "250": 1,
+      "251": 3,
+      "252": 1,
+      "253": 2,
+      "254": 1,
+      "255": 2,
+      "256": 2
+    },
+    "final_surface": {
+      "subjects_with_nodes": 833,
+      "subjects_with_any_feedback": 487,
+      "subjects_with_fact_causal_feedback": 322,
+      "subjects_with_node_eligibility": 394,
+      "subjects_with_edge_eligibility": 323,
+      "subjects_with_any_eligibility": 490,
+      "subjects_with_any_feedback_and_eligibility": 314,
+      "subjects_with_fact_feedback_and_eligibility": 200
+    }
+  },
+  "generation_records": [
+    {
+      "generation": 1,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 6,
+        "subjects_with_any_feedback": 0,
+        "subjects_with_fact_causal_feedback": 0,
+        "subjects_with_node_eligibility": 0,
+        "subjects_with_edge_eligibility": 0,
+        "subjects_with_any_eligibility": 0,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 2,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 12,
+        "subjects_with_any_feedback": 0,
+        "subjects_with_fact_causal_feedback": 0,
+        "subjects_with_node_eligibility": 0,
+        "subjects_with_edge_eligibility": 0,
+        "subjects_with_any_eligibility": 0,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 3,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 17,
+        "subjects_with_any_feedback": 0,
+        "subjects_with_fact_causal_feedback": 0,
+        "subjects_with_node_eligibility": 0,
+        "subjects_with_edge_eligibility": 0,
+        "subjects_with_any_eligibility": 0,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 4,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 24,
+        "subjects_with_any_feedback": 0,
+        "subjects_with_fact_causal_feedback": 0,
+        "subjects_with_node_eligibility": 0,
+        "subjects_with_edge_eligibility": 0,
+        "subjects_with_any_eligibility": 0,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 5,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 27,
+        "subjects_with_any_feedback": 0,
+        "subjects_with_fact_causal_feedback": 0,
+        "subjects_with_node_eligibility": 0,
+        "subjects_with_edge_eligibility": 0,
+        "subjects_with_any_eligibility": 0,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 6,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 33,
+        "subjects_with_any_feedback": 1,
+        "subjects_with_fact_causal_feedback": 1,
+        "subjects_with_node_eligibility": 0,
+        "subjects_with_edge_eligibility": 0,
+        "subjects_with_any_eligibility": 0,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 7,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 38,
+        "subjects_with_any_feedback": 3,
+        "subjects_with_fact_causal_feedback": 3,
+        "subjects_with_node_eligibility": 0,
+        "subjects_with_edge_eligibility": 0,
+        "subjects_with_any_eligibility": 0,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 8,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 44,
+        "subjects_with_any_feedback": 3,
+        "subjects_with_fact_causal_feedback": 3,
+        "subjects_with_node_eligibility": 0,
+        "subjects_with_edge_eligibility": 0,
+        "subjects_with_any_eligibility": 0,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 9,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 48,
+        "subjects_with_any_feedback": 3,
+        "subjects_with_fact_causal_feedback": 3,
+        "subjects_with_node_eligibility": 0,
+        "subjects_with_edge_eligibility": 0,
+        "subjects_with_any_eligibility": 0,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 10,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 54,
+        "subjects_with_any_feedback": 4,
+        "subjects_with_fact_causal_feedback": 4,
+        "subjects_with_node_eligibility": 0,
+        "subjects_with_edge_eligibility": 0,
+        "subjects_with_any_eligibility": 0,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 11,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 61,
+        "subjects_with_any_feedback": 5,
+        "subjects_with_fact_causal_feedback": 5,
+        "subjects_with_node_eligibility": 1,
+        "subjects_with_edge_eligibility": 0,
+        "subjects_with_any_eligibility": 1,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 12,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 73,
+        "subjects_with_any_feedback": 6,
+        "subjects_with_fact_causal_feedback": 6,
+        "subjects_with_node_eligibility": 2,
+        "subjects_with_edge_eligibility": 0,
+        "subjects_with_any_eligibility": 2,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 13,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 84,
+        "subjects_with_any_feedback": 6,
+        "subjects_with_fact_causal_feedback": 6,
+        "subjects_with_node_eligibility": 2,
+        "subjects_with_edge_eligibility": 0,
+        "subjects_with_any_eligibility": 2,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 14,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 90,
+        "subjects_with_any_feedback": 8,
+        "subjects_with_fact_causal_feedback": 8,
+        "subjects_with_node_eligibility": 2,
+        "subjects_with_edge_eligibility": 1,
+        "subjects_with_any_eligibility": 3,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 15,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 97,
+        "subjects_with_any_feedback": 8,
+        "subjects_with_fact_causal_feedback": 8,
+        "subjects_with_node_eligibility": 2,
+        "subjects_with_edge_eligibility": 1,
+        "subjects_with_any_eligibility": 3,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 16,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 98,
+        "subjects_with_any_feedback": 9,
+        "subjects_with_fact_causal_feedback": 9,
+        "subjects_with_node_eligibility": 2,
+        "subjects_with_edge_eligibility": 1,
+        "subjects_with_any_eligibility": 3,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 17,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 103,
+        "subjects_with_any_feedback": 11,
+        "subjects_with_fact_causal_feedback": 10,
+        "subjects_with_node_eligibility": 3,
+        "subjects_with_edge_eligibility": 1,
+        "subjects_with_any_eligibility": 4,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 18,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 108,
+        "subjects_with_any_feedback": 11,
+        "subjects_with_fact_causal_feedback": 10,
+        "subjects_with_node_eligibility": 3,
+        "subjects_with_edge_eligibility": 1,
+        "subjects_with_any_eligibility": 4,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 19,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 111,
+        "subjects_with_any_feedback": 12,
+        "subjects_with_fact_causal_feedback": 11,
+        "subjects_with_node_eligibility": 5,
+        "subjects_with_edge_eligibility": 1,
+        "subjects_with_any_eligibility": 6,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 20,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 115,
+        "subjects_with_any_feedback": 14,
+        "subjects_with_fact_causal_feedback": 13,
+        "subjects_with_node_eligibility": 5,
+        "subjects_with_edge_eligibility": 1,
+        "subjects_with_any_eligibility": 6,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 21,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 120,
+        "subjects_with_any_feedback": 14,
+        "subjects_with_fact_causal_feedback": 13,
+        "subjects_with_node_eligibility": 5,
+        "subjects_with_edge_eligibility": 1,
+        "subjects_with_any_eligibility": 6,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 22,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 128,
+        "subjects_with_any_feedback": 14,
+        "subjects_with_fact_causal_feedback": 13,
+        "subjects_with_node_eligibility": 6,
+        "subjects_with_edge_eligibility": 2,
+        "subjects_with_any_eligibility": 8,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 23,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 131,
+        "subjects_with_any_feedback": 15,
+        "subjects_with_fact_causal_feedback": 14,
+        "subjects_with_node_eligibility": 9,
+        "subjects_with_edge_eligibility": 4,
+        "subjects_with_any_eligibility": 12,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 24,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 133,
+        "subjects_with_any_feedback": 15,
+        "subjects_with_fact_causal_feedback": 14,
+        "subjects_with_node_eligibility": 10,
+        "subjects_with_edge_eligibility": 4,
+        "subjects_with_any_eligibility": 13,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 25,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 141,
+        "subjects_with_any_feedback": 15,
+        "subjects_with_fact_causal_feedback": 14,
+        "subjects_with_node_eligibility": 11,
+        "subjects_with_edge_eligibility": 5,
+        "subjects_with_any_eligibility": 15,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 26,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 145,
+        "subjects_with_any_feedback": 15,
+        "subjects_with_fact_causal_feedback": 14,
+        "subjects_with_node_eligibility": 11,
+        "subjects_with_edge_eligibility": 5,
+        "subjects_with_any_eligibility": 15,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 27,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 155,
+        "subjects_with_any_feedback": 16,
+        "subjects_with_fact_causal_feedback": 15,
+        "subjects_with_node_eligibility": 13,
+        "subjects_with_edge_eligibility": 7,
+        "subjects_with_any_eligibility": 17,
+        "subjects_with_any_feedback_and_eligibility": 0,
+        "subjects_with_fact_feedback_and_eligibility": 0
+      }
+    },
+    {
+      "generation": 28,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 160,
+        "subjects_with_any_feedback": 18,
+        "subjects_with_fact_causal_feedback": 16,
+        "subjects_with_node_eligibility": 13,
+        "subjects_with_edge_eligibility": 7,
+        "subjects_with_any_eligibility": 17,
+        "subjects_with_any_feedback_and_eligibility": 1,
+        "subjects_with_fact_feedback_and_eligibility": 1
+      }
+    },
+    {
+      "generation": 29,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 168,
+        "subjects_with_any_feedback": 20,
+        "subjects_with_fact_causal_feedback": 18,
+        "subjects_with_node_eligibility": 13,
+        "subjects_with_edge_eligibility": 7,
+        "subjects_with_any_eligibility": 17,
+        "subjects_with_any_feedback_and_eligibility": 1,
+        "subjects_with_fact_feedback_and_eligibility": 1
+      }
+    },
+    {
+      "generation": 30,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 175,
+        "subjects_with_any_feedback": 22,
+        "subjects_with_fact_causal_feedback": 20,
+        "subjects_with_node_eligibility": 14,
+        "subjects_with_edge_eligibility": 7,
+        "subjects_with_any_eligibility": 18,
+        "subjects_with_any_feedback_and_eligibility": 1,
+        "subjects_with_fact_feedback_and_eligibility": 1
+      }
+    },
+    {
+      "generation": 31,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 177,
+        "subjects_with_any_feedback": 24,
+        "subjects_with_fact_causal_feedback": 21,
+        "subjects_with_node_eligibility": 14,
+        "subjects_with_edge_eligibility": 7,
+        "subjects_with_any_eligibility": 18,
+        "subjects_with_any_feedback_and_eligibility": 1,
+        "subjects_with_fact_feedback_and_eligibility": 1
+      }
+    },
+    {
+      "generation": 32,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 179,
+        "subjects_with_any_feedback": 25,
+        "subjects_with_fact_causal_feedback": 22,
+        "subjects_with_node_eligibility": 15,
+        "subjects_with_edge_eligibility": 7,
+        "subjects_with_any_eligibility": 19,
+        "subjects_with_any_feedback_and_eligibility": 1,
+        "subjects_with_fact_feedback_and_eligibility": 1
+      }
+    },
+    {
+      "generation": 33,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 182,
+        "subjects_with_any_feedback": 25,
+        "subjects_with_fact_causal_feedback": 22,
+        "subjects_with_node_eligibility": 16,
+        "subjects_with_edge_eligibility": 7,
+        "subjects_with_any_eligibility": 20,
+        "subjects_with_any_feedback_and_eligibility": 1,
+        "subjects_with_fact_feedback_and_eligibility": 1
+      }
+    },
+    {
+      "generation": 34,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 188,
+        "subjects_with_any_feedback": 27,
+        "subjects_with_fact_causal_feedback": 24,
+        "subjects_with_node_eligibility": 17,
+        "subjects_with_edge_eligibility": 10,
+        "subjects_with_any_eligibility": 23,
+        "subjects_with_any_feedback_and_eligibility": 2,
+        "subjects_with_fact_feedback_and_eligibility": 2
+      }
+    },
+    {
+      "generation": 35,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 196,
+        "subjects_with_any_feedback": 29,
+        "subjects_with_fact_causal_feedback": 26,
+        "subjects_with_node_eligibility": 18,
+        "subjects_with_edge_eligibility": 11,
+        "subjects_with_any_eligibility": 24,
+        "subjects_with_any_feedback_and_eligibility": 2,
+        "subjects_with_fact_feedback_and_eligibility": 2
+      }
+    },
+    {
+      "generation": 36,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 202,
+        "subjects_with_any_feedback": 31,
+        "subjects_with_fact_causal_feedback": 27,
+        "subjects_with_node_eligibility": 19,
+        "subjects_with_edge_eligibility": 11,
+        "subjects_with_any_eligibility": 25,
+        "subjects_with_any_feedback_and_eligibility": 2,
+        "subjects_with_fact_feedback_and_eligibility": 2
+      }
+    },
+    {
+      "generation": 37,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 207,
+        "subjects_with_any_feedback": 31,
+        "subjects_with_fact_causal_feedback": 27,
+        "subjects_with_node_eligibility": 19,
+        "subjects_with_edge_eligibility": 11,
+        "subjects_with_any_eligibility": 25,
+        "subjects_with_any_feedback_and_eligibility": 2,
+        "subjects_with_fact_feedback_and_eligibility": 2
+      }
+    },
+    {
+      "generation": 38,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 209,
+        "subjects_with_any_feedback": 34,
+        "subjects_with_fact_causal_feedback": 28,
+        "subjects_with_node_eligibility": 20,
+        "subjects_with_edge_eligibility": 11,
+        "subjects_with_any_eligibility": 26,
+        "subjects_with_any_feedback_and_eligibility": 2,
+        "subjects_with_fact_feedback_and_eligibility": 2
+      }
+    },
+    {
+      "generation": 39,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 210,
+        "subjects_with_any_feedback": 34,
+        "subjects_with_fact_causal_feedback": 28,
+        "subjects_with_node_eligibility": 20,
+        "subjects_with_edge_eligibility": 13,
+        "subjects_with_any_eligibility": 28,
+        "subjects_with_any_feedback_and_eligibility": 2,
+        "subjects_with_fact_feedback_and_eligibility": 2
+      }
+    },
+    {
+      "generation": 40,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 214,
+        "subjects_with_any_feedback": 35,
+        "subjects_with_fact_causal_feedback": 29,
+        "subjects_with_node_eligibility": 22,
+        "subjects_with_edge_eligibility": 15,
+        "subjects_with_any_eligibility": 31,
+        "subjects_with_any_feedback_and_eligibility": 3,
+        "subjects_with_fact_feedback_and_eligibility": 3
+      }
+    },
+    {
+      "generation": 41,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 220,
+        "subjects_with_any_feedback": 35,
+        "subjects_with_fact_causal_feedback": 29,
+        "subjects_with_node_eligibility": 22,
+        "subjects_with_edge_eligibility": 15,
+        "subjects_with_any_eligibility": 31,
+        "subjects_with_any_feedback_and_eligibility": 3,
+        "subjects_with_fact_feedback_and_eligibility": 3
+      }
+    },
+    {
+      "generation": 42,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 222,
+        "subjects_with_any_feedback": 35,
+        "subjects_with_fact_causal_feedback": 29,
+        "subjects_with_node_eligibility": 23,
+        "subjects_with_edge_eligibility": 16,
+        "subjects_with_any_eligibility": 32,
+        "subjects_with_any_feedback_and_eligibility": 3,
+        "subjects_with_fact_feedback_and_eligibility": 3
+      }
+    },
+    {
+      "generation": 43,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 226,
+        "subjects_with_any_feedback": 37,
+        "subjects_with_fact_causal_feedback": 30,
+        "subjects_with_node_eligibility": 24,
+        "subjects_with_edge_eligibility": 17,
+        "subjects_with_any_eligibility": 33,
+        "subjects_with_any_feedback_and_eligibility": 3,
+        "subjects_with_fact_feedback_and_eligibility": 3
+      }
+    },
+    {
+      "generation": 44,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 232,
+        "subjects_with_any_feedback": 36,
+        "subjects_with_fact_causal_feedback": 29,
+        "subjects_with_node_eligibility": 25,
+        "subjects_with_edge_eligibility": 19,
+        "subjects_with_any_eligibility": 35,
+        "subjects_with_any_feedback_and_eligibility": 4,
+        "subjects_with_fact_feedback_and_eligibility": 3
+      }
+    },
+    {
+      "generation": 45,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 235,
+        "subjects_with_any_feedback": 38,
+        "subjects_with_fact_causal_feedback": 31,
+        "subjects_with_node_eligibility": 25,
+        "subjects_with_edge_eligibility": 19,
+        "subjects_with_any_eligibility": 35,
+        "subjects_with_any_feedback_and_eligibility": 5,
+        "subjects_with_fact_feedback_and_eligibility": 4
+      }
+    },
+    {
+      "generation": 46,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 241,
+        "subjects_with_any_feedback": 39,
+        "subjects_with_fact_causal_feedback": 31,
+        "subjects_with_node_eligibility": 29,
+        "subjects_with_edge_eligibility": 22,
+        "subjects_with_any_eligibility": 38,
+        "subjects_with_any_feedback_and_eligibility": 5,
+        "subjects_with_fact_feedback_and_eligibility": 4
+      }
+    },
+    {
+      "generation": 47,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 243,
+        "subjects_with_any_feedback": 39,
+        "subjects_with_fact_causal_feedback": 31,
+        "subjects_with_node_eligibility": 30,
+        "subjects_with_edge_eligibility": 24,
+        "subjects_with_any_eligibility": 41,
+        "subjects_with_any_feedback_and_eligibility": 5,
+        "subjects_with_fact_feedback_and_eligibility": 4
+      }
+    },
+    {
+      "generation": 48,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 246,
+        "subjects_with_any_feedback": 42,
+        "subjects_with_fact_causal_feedback": 32,
+        "subjects_with_node_eligibility": 32,
+        "subjects_with_edge_eligibility": 25,
+        "subjects_with_any_eligibility": 43,
+        "subjects_with_any_feedback_and_eligibility": 6,
+        "subjects_with_fact_feedback_and_eligibility": 4
+      }
+    },
+    {
+      "generation": 49,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 247,
+        "subjects_with_any_feedback": 42,
+        "subjects_with_fact_causal_feedback": 32,
+        "subjects_with_node_eligibility": 33,
+        "subjects_with_edge_eligibility": 25,
+        "subjects_with_any_eligibility": 44,
+        "subjects_with_any_feedback_and_eligibility": 7,
+        "subjects_with_fact_feedback_and_eligibility": 5
+      }
+    },
+    {
+      "generation": 50,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 252,
+        "subjects_with_any_feedback": 42,
+        "subjects_with_fact_causal_feedback": 33,
+        "subjects_with_node_eligibility": 35,
+        "subjects_with_edge_eligibility": 28,
+        "subjects_with_any_eligibility": 47,
+        "subjects_with_any_feedback_and_eligibility": 8,
+        "subjects_with_fact_feedback_and_eligibility": 6
+      }
+    },
+    {
+      "generation": 51,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 258,
+        "subjects_with_any_feedback": 45,
+        "subjects_with_fact_causal_feedback": 34,
+        "subjects_with_node_eligibility": 37,
+        "subjects_with_edge_eligibility": 28,
+        "subjects_with_any_eligibility": 49,
+        "subjects_with_any_feedback_and_eligibility": 9,
+        "subjects_with_fact_feedback_and_eligibility": 7
+      }
+    },
+    {
+      "generation": 52,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 259,
+        "subjects_with_any_feedback": 45,
+        "subjects_with_fact_causal_feedback": 34,
+        "subjects_with_node_eligibility": 37,
+        "subjects_with_edge_eligibility": 29,
+        "subjects_with_any_eligibility": 49,
+        "subjects_with_any_feedback_and_eligibility": 9,
+        "subjects_with_fact_feedback_and_eligibility": 7
+      }
+    },
+    {
+      "generation": 53,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 264,
+        "subjects_with_any_feedback": 46,
+        "subjects_with_fact_causal_feedback": 34,
+        "subjects_with_node_eligibility": 39,
+        "subjects_with_edge_eligibility": 31,
+        "subjects_with_any_eligibility": 51,
+        "subjects_with_any_feedback_and_eligibility": 9,
+        "subjects_with_fact_feedback_and_eligibility": 7
+      }
+    },
+    {
+      "generation": 54,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 269,
+        "subjects_with_any_feedback": 47,
+        "subjects_with_fact_causal_feedback": 34,
+        "subjects_with_node_eligibility": 41,
+        "subjects_with_edge_eligibility": 32,
+        "subjects_with_any_eligibility": 54,
+        "subjects_with_any_feedback_and_eligibility": 9,
+        "subjects_with_fact_feedback_and_eligibility": 7
+      }
+    },
+    {
+      "generation": 55,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 274,
+        "subjects_with_any_feedback": 47,
+        "subjects_with_fact_causal_feedback": 34,
+        "subjects_with_node_eligibility": 42,
+        "subjects_with_edge_eligibility": 34,
+        "subjects_with_any_eligibility": 56,
+        "subjects_with_any_feedback_and_eligibility": 9,
+        "subjects_with_fact_feedback_and_eligibility": 7
+      }
+    },
+    {
+      "generation": 56,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 280,
+        "subjects_with_any_feedback": 47,
+        "subjects_with_fact_causal_feedback": 34,
+        "subjects_with_node_eligibility": 43,
+        "subjects_with_edge_eligibility": 35,
+        "subjects_with_any_eligibility": 58,
+        "subjects_with_any_feedback_and_eligibility": 9,
+        "subjects_with_fact_feedback_and_eligibility": 7
+      }
+    },
+    {
+      "generation": 57,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 287,
+        "subjects_with_any_feedback": 48,
+        "subjects_with_fact_causal_feedback": 35,
+        "subjects_with_node_eligibility": 44,
+        "subjects_with_edge_eligibility": 35,
+        "subjects_with_any_eligibility": 59,
+        "subjects_with_any_feedback_and_eligibility": 9,
+        "subjects_with_fact_feedback_and_eligibility": 7
+      }
+    },
+    {
+      "generation": 58,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 290,
+        "subjects_with_any_feedback": 51,
+        "subjects_with_fact_causal_feedback": 36,
+        "subjects_with_node_eligibility": 45,
+        "subjects_with_edge_eligibility": 36,
+        "subjects_with_any_eligibility": 61,
+        "subjects_with_any_feedback_and_eligibility": 9,
+        "subjects_with_fact_feedback_and_eligibility": 7
+      }
+    },
+    {
+      "generation": 59,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 300,
+        "subjects_with_any_feedback": 52,
+        "subjects_with_fact_causal_feedback": 37,
+        "subjects_with_node_eligibility": 46,
+        "subjects_with_edge_eligibility": 36,
+        "subjects_with_any_eligibility": 62,
+        "subjects_with_any_feedback_and_eligibility": 10,
+        "subjects_with_fact_feedback_and_eligibility": 8
+      }
+    },
+    {
+      "generation": 60,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 310,
+        "subjects_with_any_feedback": 53,
+        "subjects_with_fact_causal_feedback": 37,
+        "subjects_with_node_eligibility": 46,
+        "subjects_with_edge_eligibility": 37,
+        "subjects_with_any_eligibility": 63,
+        "subjects_with_any_feedback_and_eligibility": 11,
+        "subjects_with_fact_feedback_and_eligibility": 8
+      }
+    },
+    {
+      "generation": 61,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 313,
+        "subjects_with_any_feedback": 53,
+        "subjects_with_fact_causal_feedback": 37,
+        "subjects_with_node_eligibility": 45,
+        "subjects_with_edge_eligibility": 37,
+        "subjects_with_any_eligibility": 62,
+        "subjects_with_any_feedback_and_eligibility": 11,
+        "subjects_with_fact_feedback_and_eligibility": 8
+      }
+    },
+    {
+      "generation": 62,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 319,
+        "subjects_with_any_feedback": 55,
+        "subjects_with_fact_causal_feedback": 38,
+        "subjects_with_node_eligibility": 46,
+        "subjects_with_edge_eligibility": 37,
+        "subjects_with_any_eligibility": 63,
+        "subjects_with_any_feedback_and_eligibility": 12,
+        "subjects_with_fact_feedback_and_eligibility": 9
+      }
+    },
+    {
+      "generation": 63,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 326,
+        "subjects_with_any_feedback": 56,
+        "subjects_with_fact_causal_feedback": 38,
+        "subjects_with_node_eligibility": 47,
+        "subjects_with_edge_eligibility": 39,
+        "subjects_with_any_eligibility": 65,
+        "subjects_with_any_feedback_and_eligibility": 13,
+        "subjects_with_fact_feedback_and_eligibility": 10
+      }
+    },
+    {
+      "generation": 64,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 331,
+        "subjects_with_any_feedback": 56,
+        "subjects_with_fact_causal_feedback": 37,
+        "subjects_with_node_eligibility": 48,
+        "subjects_with_edge_eligibility": 41,
+        "subjects_with_any_eligibility": 67,
+        "subjects_with_any_feedback_and_eligibility": 14,
+        "subjects_with_fact_feedback_and_eligibility": 11
+      }
+    },
+    {
+      "generation": 65,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 335,
+        "subjects_with_any_feedback": 56,
+        "subjects_with_fact_causal_feedback": 37,
+        "subjects_with_node_eligibility": 50,
+        "subjects_with_edge_eligibility": 41,
+        "subjects_with_any_eligibility": 69,
+        "subjects_with_any_feedback_and_eligibility": 14,
+        "subjects_with_fact_feedback_and_eligibility": 11
+      }
+    },
+    {
+      "generation": 66,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 341,
+        "subjects_with_any_feedback": 58,
+        "subjects_with_fact_causal_feedback": 38,
+        "subjects_with_node_eligibility": 51,
+        "subjects_with_edge_eligibility": 42,
+        "subjects_with_any_eligibility": 70,
+        "subjects_with_any_feedback_and_eligibility": 17,
+        "subjects_with_fact_feedback_and_eligibility": 13
+      }
+    },
+    {
+      "generation": 67,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 350,
+        "subjects_with_any_feedback": 59,
+        "subjects_with_fact_causal_feedback": 38,
+        "subjects_with_node_eligibility": 52,
+        "subjects_with_edge_eligibility": 43,
+        "subjects_with_any_eligibility": 72,
+        "subjects_with_any_feedback_and_eligibility": 18,
+        "subjects_with_fact_feedback_and_eligibility": 13
+      }
+    },
+    {
+      "generation": 68,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 352,
+        "subjects_with_any_feedback": 62,
+        "subjects_with_fact_causal_feedback": 41,
+        "subjects_with_node_eligibility": 54,
+        "subjects_with_edge_eligibility": 44,
+        "subjects_with_any_eligibility": 75,
+        "subjects_with_any_feedback_and_eligibility": 20,
+        "subjects_with_fact_feedback_and_eligibility": 15
+      }
+    },
+    {
+      "generation": 69,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 356,
+        "subjects_with_any_feedback": 62,
+        "subjects_with_fact_causal_feedback": 41,
+        "subjects_with_node_eligibility": 54,
+        "subjects_with_edge_eligibility": 46,
+        "subjects_with_any_eligibility": 76,
+        "subjects_with_any_feedback_and_eligibility": 20,
+        "subjects_with_fact_feedback_and_eligibility": 15
+      }
+    },
+    {
+      "generation": 70,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 364,
+        "subjects_with_any_feedback": 64,
+        "subjects_with_fact_causal_feedback": 43,
+        "subjects_with_node_eligibility": 55,
+        "subjects_with_edge_eligibility": 46,
+        "subjects_with_any_eligibility": 77,
+        "subjects_with_any_feedback_and_eligibility": 20,
+        "subjects_with_fact_feedback_and_eligibility": 15
+      }
+    },
+    {
+      "generation": 71,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 367,
+        "subjects_with_any_feedback": 68,
+        "subjects_with_fact_causal_feedback": 46,
+        "subjects_with_node_eligibility": 59,
+        "subjects_with_edge_eligibility": 48,
+        "subjects_with_any_eligibility": 82,
+        "subjects_with_any_feedback_and_eligibility": 22,
+        "subjects_with_fact_feedback_and_eligibility": 16
+      }
+    },
+    {
+      "generation": 72,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 368,
+        "subjects_with_any_feedback": 72,
+        "subjects_with_fact_causal_feedback": 47,
+        "subjects_with_node_eligibility": 59,
+        "subjects_with_edge_eligibility": 49,
+        "subjects_with_any_eligibility": 83,
+        "subjects_with_any_feedback_and_eligibility": 22,
+        "subjects_with_fact_feedback_and_eligibility": 16
+      }
+    },
+    {
+      "generation": 73,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 371,
+        "subjects_with_any_feedback": 73,
+        "subjects_with_fact_causal_feedback": 48,
+        "subjects_with_node_eligibility": 60,
+        "subjects_with_edge_eligibility": 50,
+        "subjects_with_any_eligibility": 84,
+        "subjects_with_any_feedback_and_eligibility": 22,
+        "subjects_with_fact_feedback_and_eligibility": 16
+      }
+    },
+    {
+      "generation": 74,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 378,
+        "subjects_with_any_feedback": 74,
+        "subjects_with_fact_causal_feedback": 49,
+        "subjects_with_node_eligibility": 60,
+        "subjects_with_edge_eligibility": 50,
+        "subjects_with_any_eligibility": 84,
+        "subjects_with_any_feedback_and_eligibility": 22,
+        "subjects_with_fact_feedback_and_eligibility": 16
+      }
+    },
+    {
+      "generation": 75,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 385,
+        "subjects_with_any_feedback": 75,
+        "subjects_with_fact_causal_feedback": 50,
+        "subjects_with_node_eligibility": 60,
+        "subjects_with_edge_eligibility": 50,
+        "subjects_with_any_eligibility": 84,
+        "subjects_with_any_feedback_and_eligibility": 22,
+        "subjects_with_fact_feedback_and_eligibility": 16
+      }
+    },
+    {
+      "generation": 76,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 392,
+        "subjects_with_any_feedback": 77,
+        "subjects_with_fact_causal_feedback": 52,
+        "subjects_with_node_eligibility": 61,
+        "subjects_with_edge_eligibility": 52,
+        "subjects_with_any_eligibility": 85,
+        "subjects_with_any_feedback_and_eligibility": 22,
+        "subjects_with_fact_feedback_and_eligibility": 16
+      }
+    },
+    {
+      "generation": 77,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 397,
+        "subjects_with_any_feedback": 77,
+        "subjects_with_fact_causal_feedback": 52,
+        "subjects_with_node_eligibility": 65,
+        "subjects_with_edge_eligibility": 54,
+        "subjects_with_any_eligibility": 90,
+        "subjects_with_any_feedback_and_eligibility": 23,
+        "subjects_with_fact_feedback_and_eligibility": 16
+      }
+    },
+    {
+      "generation": 78,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 401,
+        "subjects_with_any_feedback": 80,
+        "subjects_with_fact_causal_feedback": 54,
+        "subjects_with_node_eligibility": 68,
+        "subjects_with_edge_eligibility": 57,
+        "subjects_with_any_eligibility": 94,
+        "subjects_with_any_feedback_and_eligibility": 24,
+        "subjects_with_fact_feedback_and_eligibility": 16
+      }
+    },
+    {
+      "generation": 79,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 403,
+        "subjects_with_any_feedback": 83,
+        "subjects_with_fact_causal_feedback": 55,
+        "subjects_with_node_eligibility": 70,
+        "subjects_with_edge_eligibility": 58,
+        "subjects_with_any_eligibility": 96,
+        "subjects_with_any_feedback_and_eligibility": 26,
+        "subjects_with_fact_feedback_and_eligibility": 17
+      }
+    },
+    {
+      "generation": 80,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 405,
+        "subjects_with_any_feedback": 86,
+        "subjects_with_fact_causal_feedback": 57,
+        "subjects_with_node_eligibility": 73,
+        "subjects_with_edge_eligibility": 59,
+        "subjects_with_any_eligibility": 99,
+        "subjects_with_any_feedback_and_eligibility": 28,
+        "subjects_with_fact_feedback_and_eligibility": 19
+      }
+    },
+    {
+      "generation": 81,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 408,
+        "subjects_with_any_feedback": 87,
+        "subjects_with_fact_causal_feedback": 56,
+        "subjects_with_node_eligibility": 74,
+        "subjects_with_edge_eligibility": 59,
+        "subjects_with_any_eligibility": 100,
+        "subjects_with_any_feedback_and_eligibility": 29,
+        "subjects_with_fact_feedback_and_eligibility": 20
+      }
+    },
+    {
+      "generation": 82,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 412,
+        "subjects_with_any_feedback": 91,
+        "subjects_with_fact_causal_feedback": 60,
+        "subjects_with_node_eligibility": 74,
+        "subjects_with_edge_eligibility": 60,
+        "subjects_with_any_eligibility": 101,
+        "subjects_with_any_feedback_and_eligibility": 30,
+        "subjects_with_fact_feedback_and_eligibility": 20
+      }
+    },
+    {
+      "generation": 83,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 421,
+        "subjects_with_any_feedback": 92,
+        "subjects_with_fact_causal_feedback": 60,
+        "subjects_with_node_eligibility": 75,
+        "subjects_with_edge_eligibility": 62,
+        "subjects_with_any_eligibility": 103,
+        "subjects_with_any_feedback_and_eligibility": 30,
+        "subjects_with_fact_feedback_and_eligibility": 20
+      }
+    },
+    {
+      "generation": 84,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 425,
+        "subjects_with_any_feedback": 95,
+        "subjects_with_fact_causal_feedback": 62,
+        "subjects_with_node_eligibility": 76,
+        "subjects_with_edge_eligibility": 63,
+        "subjects_with_any_eligibility": 105,
+        "subjects_with_any_feedback_and_eligibility": 31,
+        "subjects_with_fact_feedback_and_eligibility": 21
+      }
+    },
+    {
+      "generation": 85,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 426,
+        "subjects_with_any_feedback": 95,
+        "subjects_with_fact_causal_feedback": 64,
+        "subjects_with_node_eligibility": 77,
+        "subjects_with_edge_eligibility": 63,
+        "subjects_with_any_eligibility": 106,
+        "subjects_with_any_feedback_and_eligibility": 31,
+        "subjects_with_fact_feedback_and_eligibility": 21
+      }
+    },
+    {
+      "generation": 86,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 430,
+        "subjects_with_any_feedback": 98,
+        "subjects_with_fact_causal_feedback": 67,
+        "subjects_with_node_eligibility": 79,
+        "subjects_with_edge_eligibility": 65,
+        "subjects_with_any_eligibility": 109,
+        "subjects_with_any_feedback_and_eligibility": 32,
+        "subjects_with_fact_feedback_and_eligibility": 22
+      }
+    },
+    {
+      "generation": 87,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 432,
+        "subjects_with_any_feedback": 99,
+        "subjects_with_fact_causal_feedback": 68,
+        "subjects_with_node_eligibility": 82,
+        "subjects_with_edge_eligibility": 67,
+        "subjects_with_any_eligibility": 113,
+        "subjects_with_any_feedback_and_eligibility": 33,
+        "subjects_with_fact_feedback_and_eligibility": 23
+      }
+    },
+    {
+      "generation": 88,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 435,
+        "subjects_with_any_feedback": 101,
+        "subjects_with_fact_causal_feedback": 68,
+        "subjects_with_node_eligibility": 82,
+        "subjects_with_edge_eligibility": 68,
+        "subjects_with_any_eligibility": 114,
+        "subjects_with_any_feedback_and_eligibility": 33,
+        "subjects_with_fact_feedback_and_eligibility": 23
+      }
+    },
+    {
+      "generation": 89,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 439,
+        "subjects_with_any_feedback": 103,
+        "subjects_with_fact_causal_feedback": 71,
+        "subjects_with_node_eligibility": 83,
+        "subjects_with_edge_eligibility": 71,
+        "subjects_with_any_eligibility": 117,
+        "subjects_with_any_feedback_and_eligibility": 34,
+        "subjects_with_fact_feedback_and_eligibility": 24
+      }
+    },
+    {
+      "generation": 90,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 441,
+        "subjects_with_any_feedback": 109,
+        "subjects_with_fact_causal_feedback": 74,
+        "subjects_with_node_eligibility": 85,
+        "subjects_with_edge_eligibility": 73,
+        "subjects_with_any_eligibility": 120,
+        "subjects_with_any_feedback_and_eligibility": 35,
+        "subjects_with_fact_feedback_and_eligibility": 25
+      }
+    },
+    {
+      "generation": 91,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 448,
+        "subjects_with_any_feedback": 110,
+        "subjects_with_fact_causal_feedback": 75,
+        "subjects_with_node_eligibility": 86,
+        "subjects_with_edge_eligibility": 73,
+        "subjects_with_any_eligibility": 121,
+        "subjects_with_any_feedback_and_eligibility": 35,
+        "subjects_with_fact_feedback_and_eligibility": 25
+      }
+    },
+    {
+      "generation": 92,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 455,
+        "subjects_with_any_feedback": 112,
+        "subjects_with_fact_causal_feedback": 76,
+        "subjects_with_node_eligibility": 89,
+        "subjects_with_edge_eligibility": 75,
+        "subjects_with_any_eligibility": 124,
+        "subjects_with_any_feedback_and_eligibility": 36,
+        "subjects_with_fact_feedback_and_eligibility": 25
+      }
+    },
+    {
+      "generation": 93,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 459,
+        "subjects_with_any_feedback": 116,
+        "subjects_with_fact_causal_feedback": 78,
+        "subjects_with_node_eligibility": 90,
+        "subjects_with_edge_eligibility": 76,
+        "subjects_with_any_eligibility": 125,
+        "subjects_with_any_feedback_and_eligibility": 36,
+        "subjects_with_fact_feedback_and_eligibility": 25
+      }
+    },
+    {
+      "generation": 94,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 461,
+        "subjects_with_any_feedback": 119,
+        "subjects_with_fact_causal_feedback": 80,
+        "subjects_with_node_eligibility": 94,
+        "subjects_with_edge_eligibility": 76,
+        "subjects_with_any_eligibility": 129,
+        "subjects_with_any_feedback_and_eligibility": 37,
+        "subjects_with_fact_feedback_and_eligibility": 26
+      }
+    },
+    {
+      "generation": 95,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 461,
+        "subjects_with_any_feedback": 121,
+        "subjects_with_fact_causal_feedback": 82,
+        "subjects_with_node_eligibility": 97,
+        "subjects_with_edge_eligibility": 80,
+        "subjects_with_any_eligibility": 134,
+        "subjects_with_any_feedback_and_eligibility": 38,
+        "subjects_with_fact_feedback_and_eligibility": 27
+      }
+    },
+    {
+      "generation": 96,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 465,
+        "subjects_with_any_feedback": 122,
+        "subjects_with_fact_causal_feedback": 83,
+        "subjects_with_node_eligibility": 97,
+        "subjects_with_edge_eligibility": 82,
+        "subjects_with_any_eligibility": 136,
+        "subjects_with_any_feedback_and_eligibility": 38,
+        "subjects_with_fact_feedback_and_eligibility": 27
+      }
+    },
+    {
+      "generation": 97,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 466,
+        "subjects_with_any_feedback": 123,
+        "subjects_with_fact_causal_feedback": 83,
+        "subjects_with_node_eligibility": 100,
+        "subjects_with_edge_eligibility": 85,
+        "subjects_with_any_eligibility": 140,
+        "subjects_with_any_feedback_and_eligibility": 39,
+        "subjects_with_fact_feedback_and_eligibility": 28
+      }
+    },
+    {
+      "generation": 98,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 468,
+        "subjects_with_any_feedback": 124,
+        "subjects_with_fact_causal_feedback": 84,
+        "subjects_with_node_eligibility": 101,
+        "subjects_with_edge_eligibility": 86,
+        "subjects_with_any_eligibility": 141,
+        "subjects_with_any_feedback_and_eligibility": 39,
+        "subjects_with_fact_feedback_and_eligibility": 28
+      }
+    },
+    {
+      "generation": 99,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 472,
+        "subjects_with_any_feedback": 126,
+        "subjects_with_fact_causal_feedback": 84,
+        "subjects_with_node_eligibility": 101,
+        "subjects_with_edge_eligibility": 87,
+        "subjects_with_any_eligibility": 141,
+        "subjects_with_any_feedback_and_eligibility": 39,
+        "subjects_with_fact_feedback_and_eligibility": 28
+      }
+    },
+    {
+      "generation": 100,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 473,
+        "subjects_with_any_feedback": 130,
+        "subjects_with_fact_causal_feedback": 87,
+        "subjects_with_node_eligibility": 102,
+        "subjects_with_edge_eligibility": 88,
+        "subjects_with_any_eligibility": 143,
+        "subjects_with_any_feedback_and_eligibility": 39,
+        "subjects_with_fact_feedback_and_eligibility": 28
+      }
+    },
+    {
+      "generation": 101,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 474,
+        "subjects_with_any_feedback": 133,
+        "subjects_with_fact_causal_feedback": 89,
+        "subjects_with_node_eligibility": 103,
+        "subjects_with_edge_eligibility": 88,
+        "subjects_with_any_eligibility": 143,
+        "subjects_with_any_feedback_and_eligibility": 39,
+        "subjects_with_fact_feedback_and_eligibility": 28
+      }
+    },
+    {
+      "generation": 102,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 475,
+        "subjects_with_any_feedback": 135,
+        "subjects_with_fact_causal_feedback": 90,
+        "subjects_with_node_eligibility": 103,
+        "subjects_with_edge_eligibility": 88,
+        "subjects_with_any_eligibility": 143,
+        "subjects_with_any_feedback_and_eligibility": 39,
+        "subjects_with_fact_feedback_and_eligibility": 28
+      }
+    },
+    {
+      "generation": 103,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 480,
+        "subjects_with_any_feedback": 137,
+        "subjects_with_fact_causal_feedback": 92,
+        "subjects_with_node_eligibility": 104,
+        "subjects_with_edge_eligibility": 89,
+        "subjects_with_any_eligibility": 145,
+        "subjects_with_any_feedback_and_eligibility": 42,
+        "subjects_with_fact_feedback_and_eligibility": 31
+      }
+    },
+    {
+      "generation": 104,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 486,
+        "subjects_with_any_feedback": 139,
+        "subjects_with_fact_causal_feedback": 93,
+        "subjects_with_node_eligibility": 105,
+        "subjects_with_edge_eligibility": 90,
+        "subjects_with_any_eligibility": 146,
+        "subjects_with_any_feedback_and_eligibility": 43,
+        "subjects_with_fact_feedback_and_eligibility": 32
+      }
+    },
+    {
+      "generation": 105,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 487,
+        "subjects_with_any_feedback": 144,
+        "subjects_with_fact_causal_feedback": 97,
+        "subjects_with_node_eligibility": 109,
+        "subjects_with_edge_eligibility": 90,
+        "subjects_with_any_eligibility": 150,
+        "subjects_with_any_feedback_and_eligibility": 48,
+        "subjects_with_fact_feedback_and_eligibility": 35
+      }
+    },
+    {
+      "generation": 106,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 492,
+        "subjects_with_any_feedback": 145,
+        "subjects_with_fact_causal_feedback": 98,
+        "subjects_with_node_eligibility": 111,
+        "subjects_with_edge_eligibility": 93,
+        "subjects_with_any_eligibility": 153,
+        "subjects_with_any_feedback_and_eligibility": 49,
+        "subjects_with_fact_feedback_and_eligibility": 36
+      }
+    },
+    {
+      "generation": 107,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 496,
+        "subjects_with_any_feedback": 146,
+        "subjects_with_fact_causal_feedback": 98,
+        "subjects_with_node_eligibility": 114,
+        "subjects_with_edge_eligibility": 94,
+        "subjects_with_any_eligibility": 157,
+        "subjects_with_any_feedback_and_eligibility": 51,
+        "subjects_with_fact_feedback_and_eligibility": 38
+      }
+    },
+    {
+      "generation": 108,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 500,
+        "subjects_with_any_feedback": 147,
+        "subjects_with_fact_causal_feedback": 97,
+        "subjects_with_node_eligibility": 116,
+        "subjects_with_edge_eligibility": 97,
+        "subjects_with_any_eligibility": 160,
+        "subjects_with_any_feedback_and_eligibility": 53,
+        "subjects_with_fact_feedback_and_eligibility": 39
+      }
+    },
+    {
+      "generation": 109,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 503,
+        "subjects_with_any_feedback": 148,
+        "subjects_with_fact_causal_feedback": 97,
+        "subjects_with_node_eligibility": 117,
+        "subjects_with_edge_eligibility": 98,
+        "subjects_with_any_eligibility": 162,
+        "subjects_with_any_feedback_and_eligibility": 55,
+        "subjects_with_fact_feedback_and_eligibility": 39
+      }
+    },
+    {
+      "generation": 110,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 505,
+        "subjects_with_any_feedback": 152,
+        "subjects_with_fact_causal_feedback": 101,
+        "subjects_with_node_eligibility": 119,
+        "subjects_with_edge_eligibility": 97,
+        "subjects_with_any_eligibility": 162,
+        "subjects_with_any_feedback_and_eligibility": 55,
+        "subjects_with_fact_feedback_and_eligibility": 39
+      }
+    },
+    {
+      "generation": 111,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 508,
+        "subjects_with_any_feedback": 153,
+        "subjects_with_fact_causal_feedback": 102,
+        "subjects_with_node_eligibility": 123,
+        "subjects_with_edge_eligibility": 101,
+        "subjects_with_any_eligibility": 167,
+        "subjects_with_any_feedback_and_eligibility": 56,
+        "subjects_with_fact_feedback_and_eligibility": 40
+      }
+    },
+    {
+      "generation": 112,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 514,
+        "subjects_with_any_feedback": 156,
+        "subjects_with_fact_causal_feedback": 103,
+        "subjects_with_node_eligibility": 126,
+        "subjects_with_edge_eligibility": 102,
+        "subjects_with_any_eligibility": 169,
+        "subjects_with_any_feedback_and_eligibility": 58,
+        "subjects_with_fact_feedback_and_eligibility": 41
+      }
+    },
+    {
+      "generation": 113,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 517,
+        "subjects_with_any_feedback": 161,
+        "subjects_with_fact_causal_feedback": 106,
+        "subjects_with_node_eligibility": 128,
+        "subjects_with_edge_eligibility": 102,
+        "subjects_with_any_eligibility": 170,
+        "subjects_with_any_feedback_and_eligibility": 60,
+        "subjects_with_fact_feedback_and_eligibility": 41
+      }
+    },
+    {
+      "generation": 114,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 521,
+        "subjects_with_any_feedback": 168,
+        "subjects_with_fact_causal_feedback": 107,
+        "subjects_with_node_eligibility": 129,
+        "subjects_with_edge_eligibility": 103,
+        "subjects_with_any_eligibility": 171,
+        "subjects_with_any_feedback_and_eligibility": 63,
+        "subjects_with_fact_feedback_and_eligibility": 42
+      }
+    },
+    {
+      "generation": 115,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 524,
+        "subjects_with_any_feedback": 167,
+        "subjects_with_fact_causal_feedback": 106,
+        "subjects_with_node_eligibility": 134,
+        "subjects_with_edge_eligibility": 107,
+        "subjects_with_any_eligibility": 177,
+        "subjects_with_any_feedback_and_eligibility": 64,
+        "subjects_with_fact_feedback_and_eligibility": 42
+      }
+    },
+    {
+      "generation": 116,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 529,
+        "subjects_with_any_feedback": 170,
+        "subjects_with_fact_causal_feedback": 109,
+        "subjects_with_node_eligibility": 137,
+        "subjects_with_edge_eligibility": 111,
+        "subjects_with_any_eligibility": 181,
+        "subjects_with_any_feedback_and_eligibility": 65,
+        "subjects_with_fact_feedback_and_eligibility": 42
+      }
+    },
+    {
+      "generation": 117,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 534,
+        "subjects_with_any_feedback": 172,
+        "subjects_with_fact_causal_feedback": 110,
+        "subjects_with_node_eligibility": 137,
+        "subjects_with_edge_eligibility": 112,
+        "subjects_with_any_eligibility": 182,
+        "subjects_with_any_feedback_and_eligibility": 65,
+        "subjects_with_fact_feedback_and_eligibility": 42
+      }
+    },
+    {
+      "generation": 118,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 537,
+        "subjects_with_any_feedback": 172,
+        "subjects_with_fact_causal_feedback": 111,
+        "subjects_with_node_eligibility": 140,
+        "subjects_with_edge_eligibility": 115,
+        "subjects_with_any_eligibility": 187,
+        "subjects_with_any_feedback_and_eligibility": 67,
+        "subjects_with_fact_feedback_and_eligibility": 44
+      }
+    },
+    {
+      "generation": 119,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 538,
+        "subjects_with_any_feedback": 174,
+        "subjects_with_fact_causal_feedback": 114,
+        "subjects_with_node_eligibility": 140,
+        "subjects_with_edge_eligibility": 115,
+        "subjects_with_any_eligibility": 187,
+        "subjects_with_any_feedback_and_eligibility": 67,
+        "subjects_with_fact_feedback_and_eligibility": 44
+      }
+    },
+    {
+      "generation": 120,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 541,
+        "subjects_with_any_feedback": 178,
+        "subjects_with_fact_causal_feedback": 116,
+        "subjects_with_node_eligibility": 141,
+        "subjects_with_edge_eligibility": 116,
+        "subjects_with_any_eligibility": 188,
+        "subjects_with_any_feedback_and_eligibility": 69,
+        "subjects_with_fact_feedback_and_eligibility": 45
+      }
+    },
+    {
+      "generation": 121,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 544,
+        "subjects_with_any_feedback": 179,
+        "subjects_with_fact_causal_feedback": 116,
+        "subjects_with_node_eligibility": 143,
+        "subjects_with_edge_eligibility": 118,
+        "subjects_with_any_eligibility": 191,
+        "subjects_with_any_feedback_and_eligibility": 70,
+        "subjects_with_fact_feedback_and_eligibility": 46
+      }
+    },
+    {
+      "generation": 122,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 546,
+        "subjects_with_any_feedback": 179,
+        "subjects_with_fact_causal_feedback": 118,
+        "subjects_with_node_eligibility": 144,
+        "subjects_with_edge_eligibility": 122,
+        "subjects_with_any_eligibility": 195,
+        "subjects_with_any_feedback_and_eligibility": 71,
+        "subjects_with_fact_feedback_and_eligibility": 46
+      }
+    },
+    {
+      "generation": 123,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 549,
+        "subjects_with_any_feedback": 181,
+        "subjects_with_fact_causal_feedback": 118,
+        "subjects_with_node_eligibility": 145,
+        "subjects_with_edge_eligibility": 126,
+        "subjects_with_any_eligibility": 198,
+        "subjects_with_any_feedback_and_eligibility": 73,
+        "subjects_with_fact_feedback_and_eligibility": 47
+      }
+    },
+    {
+      "generation": 124,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 556,
+        "subjects_with_any_feedback": 183,
+        "subjects_with_fact_causal_feedback": 119,
+        "subjects_with_node_eligibility": 148,
+        "subjects_with_edge_eligibility": 128,
+        "subjects_with_any_eligibility": 201,
+        "subjects_with_any_feedback_and_eligibility": 75,
+        "subjects_with_fact_feedback_and_eligibility": 48
+      }
+    },
+    {
+      "generation": 125,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 560,
+        "subjects_with_any_feedback": 183,
+        "subjects_with_fact_causal_feedback": 119,
+        "subjects_with_node_eligibility": 149,
+        "subjects_with_edge_eligibility": 130,
+        "subjects_with_any_eligibility": 203,
+        "subjects_with_any_feedback_and_eligibility": 75,
+        "subjects_with_fact_feedback_and_eligibility": 48
+      }
+    },
+    {
+      "generation": 126,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 563,
+        "subjects_with_any_feedback": 186,
+        "subjects_with_fact_causal_feedback": 119,
+        "subjects_with_node_eligibility": 153,
+        "subjects_with_edge_eligibility": 130,
+        "subjects_with_any_eligibility": 207,
+        "subjects_with_any_feedback_and_eligibility": 77,
+        "subjects_with_fact_feedback_and_eligibility": 48
+      }
+    },
+    {
+      "generation": 127,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 568,
+        "subjects_with_any_feedback": 187,
+        "subjects_with_fact_causal_feedback": 121,
+        "subjects_with_node_eligibility": 154,
+        "subjects_with_edge_eligibility": 133,
+        "subjects_with_any_eligibility": 210,
+        "subjects_with_any_feedback_and_eligibility": 78,
+        "subjects_with_fact_feedback_and_eligibility": 49
+      }
+    },
+    {
+      "generation": 128,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 572,
+        "subjects_with_any_feedback": 192,
+        "subjects_with_fact_causal_feedback": 126,
+        "subjects_with_node_eligibility": 156,
+        "subjects_with_edge_eligibility": 134,
+        "subjects_with_any_eligibility": 212,
+        "subjects_with_any_feedback_and_eligibility": 79,
+        "subjects_with_fact_feedback_and_eligibility": 50
+      }
+    },
+    {
+      "generation": 129,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 574,
+        "subjects_with_any_feedback": 195,
+        "subjects_with_fact_causal_feedback": 127,
+        "subjects_with_node_eligibility": 160,
+        "subjects_with_edge_eligibility": 137,
+        "subjects_with_any_eligibility": 216,
+        "subjects_with_any_feedback_and_eligibility": 81,
+        "subjects_with_fact_feedback_and_eligibility": 51
+      }
+    },
+    {
+      "generation": 130,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 575,
+        "subjects_with_any_feedback": 202,
+        "subjects_with_fact_causal_feedback": 130,
+        "subjects_with_node_eligibility": 166,
+        "subjects_with_edge_eligibility": 143,
+        "subjects_with_any_eligibility": 225,
+        "subjects_with_any_feedback_and_eligibility": 88,
+        "subjects_with_fact_feedback_and_eligibility": 55
+      }
+    },
+    {
+      "generation": 131,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 578,
+        "subjects_with_any_feedback": 203,
+        "subjects_with_fact_causal_feedback": 131,
+        "subjects_with_node_eligibility": 169,
+        "subjects_with_edge_eligibility": 146,
+        "subjects_with_any_eligibility": 228,
+        "subjects_with_any_feedback_and_eligibility": 89,
+        "subjects_with_fact_feedback_and_eligibility": 55
+      }
+    },
+    {
+      "generation": 132,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 580,
+        "subjects_with_any_feedback": 206,
+        "subjects_with_fact_causal_feedback": 134,
+        "subjects_with_node_eligibility": 169,
+        "subjects_with_edge_eligibility": 147,
+        "subjects_with_any_eligibility": 229,
+        "subjects_with_any_feedback_and_eligibility": 92,
+        "subjects_with_fact_feedback_and_eligibility": 58
+      }
+    },
+    {
+      "generation": 133,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 585,
+        "subjects_with_any_feedback": 208,
+        "subjects_with_fact_causal_feedback": 135,
+        "subjects_with_node_eligibility": 171,
+        "subjects_with_edge_eligibility": 146,
+        "subjects_with_any_eligibility": 231,
+        "subjects_with_any_feedback_and_eligibility": 94,
+        "subjects_with_fact_feedback_and_eligibility": 59
+      }
+    },
+    {
+      "generation": 134,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 587,
+        "subjects_with_any_feedback": 211,
+        "subjects_with_fact_causal_feedback": 137,
+        "subjects_with_node_eligibility": 174,
+        "subjects_with_edge_eligibility": 149,
+        "subjects_with_any_eligibility": 235,
+        "subjects_with_any_feedback_and_eligibility": 96,
+        "subjects_with_fact_feedback_and_eligibility": 61
+      }
+    },
+    {
+      "generation": 135,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 591,
+        "subjects_with_any_feedback": 214,
+        "subjects_with_fact_causal_feedback": 139,
+        "subjects_with_node_eligibility": 176,
+        "subjects_with_edge_eligibility": 150,
+        "subjects_with_any_eligibility": 236,
+        "subjects_with_any_feedback_and_eligibility": 99,
+        "subjects_with_fact_feedback_and_eligibility": 63
+      }
+    },
+    {
+      "generation": 136,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 592,
+        "subjects_with_any_feedback": 214,
+        "subjects_with_fact_causal_feedback": 140,
+        "subjects_with_node_eligibility": 179,
+        "subjects_with_edge_eligibility": 150,
+        "subjects_with_any_eligibility": 239,
+        "subjects_with_any_feedback_and_eligibility": 100,
+        "subjects_with_fact_feedback_and_eligibility": 63
+      }
+    },
+    {
+      "generation": 137,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 596,
+        "subjects_with_any_feedback": 217,
+        "subjects_with_fact_causal_feedback": 143,
+        "subjects_with_node_eligibility": 181,
+        "subjects_with_edge_eligibility": 150,
+        "subjects_with_any_eligibility": 239,
+        "subjects_with_any_feedback_and_eligibility": 101,
+        "subjects_with_fact_feedback_and_eligibility": 65
+      }
+    },
+    {
+      "generation": 138,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 598,
+        "subjects_with_any_feedback": 217,
+        "subjects_with_fact_causal_feedback": 143,
+        "subjects_with_node_eligibility": 183,
+        "subjects_with_edge_eligibility": 150,
+        "subjects_with_any_eligibility": 241,
+        "subjects_with_any_feedback_and_eligibility": 102,
+        "subjects_with_fact_feedback_and_eligibility": 66
+      }
+    },
+    {
+      "generation": 139,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 601,
+        "subjects_with_any_feedback": 220,
+        "subjects_with_fact_causal_feedback": 145,
+        "subjects_with_node_eligibility": 184,
+        "subjects_with_edge_eligibility": 151,
+        "subjects_with_any_eligibility": 242,
+        "subjects_with_any_feedback_and_eligibility": 103,
+        "subjects_with_fact_feedback_and_eligibility": 67
+      }
+    },
+    {
+      "generation": 140,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 607,
+        "subjects_with_any_feedback": 220,
+        "subjects_with_fact_causal_feedback": 145,
+        "subjects_with_node_eligibility": 185,
+        "subjects_with_edge_eligibility": 154,
+        "subjects_with_any_eligibility": 244,
+        "subjects_with_any_feedback_and_eligibility": 103,
+        "subjects_with_fact_feedback_and_eligibility": 67
+      }
+    },
+    {
+      "generation": 141,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 608,
+        "subjects_with_any_feedback": 223,
+        "subjects_with_fact_causal_feedback": 146,
+        "subjects_with_node_eligibility": 188,
+        "subjects_with_edge_eligibility": 154,
+        "subjects_with_any_eligibility": 247,
+        "subjects_with_any_feedback_and_eligibility": 106,
+        "subjects_with_fact_feedback_and_eligibility": 67
+      }
+    },
+    {
+      "generation": 142,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 609,
+        "subjects_with_any_feedback": 226,
+        "subjects_with_fact_causal_feedback": 147,
+        "subjects_with_node_eligibility": 190,
+        "subjects_with_edge_eligibility": 155,
+        "subjects_with_any_eligibility": 249,
+        "subjects_with_any_feedback_and_eligibility": 108,
+        "subjects_with_fact_feedback_and_eligibility": 68
+      }
+    },
+    {
+      "generation": 143,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 609,
+        "subjects_with_any_feedback": 229,
+        "subjects_with_fact_causal_feedback": 149,
+        "subjects_with_node_eligibility": 192,
+        "subjects_with_edge_eligibility": 157,
+        "subjects_with_any_eligibility": 251,
+        "subjects_with_any_feedback_and_eligibility": 109,
+        "subjects_with_fact_feedback_and_eligibility": 69
+      }
+    },
+    {
+      "generation": 144,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 611,
+        "subjects_with_any_feedback": 230,
+        "subjects_with_fact_causal_feedback": 150,
+        "subjects_with_node_eligibility": 193,
+        "subjects_with_edge_eligibility": 158,
+        "subjects_with_any_eligibility": 253,
+        "subjects_with_any_feedback_and_eligibility": 111,
+        "subjects_with_fact_feedback_and_eligibility": 71
+      }
+    },
+    {
+      "generation": 145,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 615,
+        "subjects_with_any_feedback": 231,
+        "subjects_with_fact_causal_feedback": 150,
+        "subjects_with_node_eligibility": 197,
+        "subjects_with_edge_eligibility": 164,
+        "subjects_with_any_eligibility": 257,
+        "subjects_with_any_feedback_and_eligibility": 113,
+        "subjects_with_fact_feedback_and_eligibility": 72
+      }
+    },
+    {
+      "generation": 146,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 619,
+        "subjects_with_any_feedback": 232,
+        "subjects_with_fact_causal_feedback": 150,
+        "subjects_with_node_eligibility": 199,
+        "subjects_with_edge_eligibility": 165,
+        "subjects_with_any_eligibility": 260,
+        "subjects_with_any_feedback_and_eligibility": 116,
+        "subjects_with_fact_feedback_and_eligibility": 73
+      }
+    },
+    {
+      "generation": 147,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 624,
+        "subjects_with_any_feedback": 236,
+        "subjects_with_fact_causal_feedback": 153,
+        "subjects_with_node_eligibility": 201,
+        "subjects_with_edge_eligibility": 167,
+        "subjects_with_any_eligibility": 263,
+        "subjects_with_any_feedback_and_eligibility": 120,
+        "subjects_with_fact_feedback_and_eligibility": 75
+      }
+    },
+    {
+      "generation": 148,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 625,
+        "subjects_with_any_feedback": 239,
+        "subjects_with_fact_causal_feedback": 156,
+        "subjects_with_node_eligibility": 206,
+        "subjects_with_edge_eligibility": 166,
+        "subjects_with_any_eligibility": 265,
+        "subjects_with_any_feedback_and_eligibility": 122,
+        "subjects_with_fact_feedback_and_eligibility": 77
+      }
+    },
+    {
+      "generation": 149,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 630,
+        "subjects_with_any_feedback": 242,
+        "subjects_with_fact_causal_feedback": 157,
+        "subjects_with_node_eligibility": 207,
+        "subjects_with_edge_eligibility": 167,
+        "subjects_with_any_eligibility": 266,
+        "subjects_with_any_feedback_and_eligibility": 122,
+        "subjects_with_fact_feedback_and_eligibility": 77
+      }
+    },
+    {
+      "generation": 150,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 634,
+        "subjects_with_any_feedback": 246,
+        "subjects_with_fact_causal_feedback": 160,
+        "subjects_with_node_eligibility": 209,
+        "subjects_with_edge_eligibility": 170,
+        "subjects_with_any_eligibility": 269,
+        "subjects_with_any_feedback_and_eligibility": 123,
+        "subjects_with_fact_feedback_and_eligibility": 77
+      }
+    },
+    {
+      "generation": 151,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 636,
+        "subjects_with_any_feedback": 246,
+        "subjects_with_fact_causal_feedback": 160,
+        "subjects_with_node_eligibility": 210,
+        "subjects_with_edge_eligibility": 170,
+        "subjects_with_any_eligibility": 270,
+        "subjects_with_any_feedback_and_eligibility": 124,
+        "subjects_with_fact_feedback_and_eligibility": 79
+      }
+    },
+    {
+      "generation": 152,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 640,
+        "subjects_with_any_feedback": 246,
+        "subjects_with_fact_causal_feedback": 160,
+        "subjects_with_node_eligibility": 214,
+        "subjects_with_edge_eligibility": 171,
+        "subjects_with_any_eligibility": 273,
+        "subjects_with_any_feedback_and_eligibility": 125,
+        "subjects_with_fact_feedback_and_eligibility": 80
+      }
+    },
+    {
+      "generation": 153,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 641,
+        "subjects_with_any_feedback": 247,
+        "subjects_with_fact_causal_feedback": 162,
+        "subjects_with_node_eligibility": 216,
+        "subjects_with_edge_eligibility": 171,
+        "subjects_with_any_eligibility": 275,
+        "subjects_with_any_feedback_and_eligibility": 125,
+        "subjects_with_fact_feedback_and_eligibility": 80
+      }
+    },
+    {
+      "generation": 154,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 645,
+        "subjects_with_any_feedback": 250,
+        "subjects_with_fact_causal_feedback": 166,
+        "subjects_with_node_eligibility": 217,
+        "subjects_with_edge_eligibility": 174,
+        "subjects_with_any_eligibility": 277,
+        "subjects_with_any_feedback_and_eligibility": 127,
+        "subjects_with_fact_feedback_and_eligibility": 85
+      }
+    },
+    {
+      "generation": 155,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 649,
+        "subjects_with_any_feedback": 253,
+        "subjects_with_fact_causal_feedback": 167,
+        "subjects_with_node_eligibility": 218,
+        "subjects_with_edge_eligibility": 175,
+        "subjects_with_any_eligibility": 280,
+        "subjects_with_any_feedback_and_eligibility": 128,
+        "subjects_with_fact_feedback_and_eligibility": 85
+      }
+    },
+    {
+      "generation": 156,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 652,
+        "subjects_with_any_feedback": 261,
+        "subjects_with_fact_causal_feedback": 172,
+        "subjects_with_node_eligibility": 219,
+        "subjects_with_edge_eligibility": 177,
+        "subjects_with_any_eligibility": 282,
+        "subjects_with_any_feedback_and_eligibility": 132,
+        "subjects_with_fact_feedback_and_eligibility": 87
+      }
+    },
+    {
+      "generation": 157,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 655,
+        "subjects_with_any_feedback": 262,
+        "subjects_with_fact_causal_feedback": 173,
+        "subjects_with_node_eligibility": 221,
+        "subjects_with_edge_eligibility": 178,
+        "subjects_with_any_eligibility": 284,
+        "subjects_with_any_feedback_and_eligibility": 132,
+        "subjects_with_fact_feedback_and_eligibility": 87
+      }
+    },
+    {
+      "generation": 158,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 659,
+        "subjects_with_any_feedback": 261,
+        "subjects_with_fact_causal_feedback": 172,
+        "subjects_with_node_eligibility": 222,
+        "subjects_with_edge_eligibility": 178,
+        "subjects_with_any_eligibility": 285,
+        "subjects_with_any_feedback_and_eligibility": 132,
+        "subjects_with_fact_feedback_and_eligibility": 87
+      }
+    },
+    {
+      "generation": 159,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 661,
+        "subjects_with_any_feedback": 268,
+        "subjects_with_fact_causal_feedback": 179,
+        "subjects_with_node_eligibility": 224,
+        "subjects_with_edge_eligibility": 180,
+        "subjects_with_any_eligibility": 289,
+        "subjects_with_any_feedback_and_eligibility": 134,
+        "subjects_with_fact_feedback_and_eligibility": 88
+      }
+    },
+    {
+      "generation": 160,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 662,
+        "subjects_with_any_feedback": 270,
+        "subjects_with_fact_causal_feedback": 180,
+        "subjects_with_node_eligibility": 224,
+        "subjects_with_edge_eligibility": 182,
+        "subjects_with_any_eligibility": 290,
+        "subjects_with_any_feedback_and_eligibility": 135,
+        "subjects_with_fact_feedback_and_eligibility": 89
+      }
+    },
+    {
+      "generation": 161,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 662,
+        "subjects_with_any_feedback": 272,
+        "subjects_with_fact_causal_feedback": 178,
+        "subjects_with_node_eligibility": 224,
+        "subjects_with_edge_eligibility": 182,
+        "subjects_with_any_eligibility": 290,
+        "subjects_with_any_feedback_and_eligibility": 135,
+        "subjects_with_fact_feedback_and_eligibility": 89
+      }
+    },
+    {
+      "generation": 162,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 666,
+        "subjects_with_any_feedback": 278,
+        "subjects_with_fact_causal_feedback": 179,
+        "subjects_with_node_eligibility": 225,
+        "subjects_with_edge_eligibility": 185,
+        "subjects_with_any_eligibility": 293,
+        "subjects_with_any_feedback_and_eligibility": 140,
+        "subjects_with_fact_feedback_and_eligibility": 92
+      }
+    },
+    {
+      "generation": 163,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 669,
+        "subjects_with_any_feedback": 283,
+        "subjects_with_fact_causal_feedback": 184,
+        "subjects_with_node_eligibility": 226,
+        "subjects_with_edge_eligibility": 185,
+        "subjects_with_any_eligibility": 294,
+        "subjects_with_any_feedback_and_eligibility": 143,
+        "subjects_with_fact_feedback_and_eligibility": 96
+      }
+    },
+    {
+      "generation": 164,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 669,
+        "subjects_with_any_feedback": 285,
+        "subjects_with_fact_causal_feedback": 184,
+        "subjects_with_node_eligibility": 226,
+        "subjects_with_edge_eligibility": 187,
+        "subjects_with_any_eligibility": 296,
+        "subjects_with_any_feedback_and_eligibility": 146,
+        "subjects_with_fact_feedback_and_eligibility": 96
+      }
+    },
+    {
+      "generation": 165,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 670,
+        "subjects_with_any_feedback": 290,
+        "subjects_with_fact_causal_feedback": 187,
+        "subjects_with_node_eligibility": 231,
+        "subjects_with_edge_eligibility": 190,
+        "subjects_with_any_eligibility": 302,
+        "subjects_with_any_feedback_and_eligibility": 150,
+        "subjects_with_fact_feedback_and_eligibility": 99
+      }
+    },
+    {
+      "generation": 166,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 674,
+        "subjects_with_any_feedback": 291,
+        "subjects_with_fact_causal_feedback": 188,
+        "subjects_with_node_eligibility": 234,
+        "subjects_with_edge_eligibility": 191,
+        "subjects_with_any_eligibility": 306,
+        "subjects_with_any_feedback_and_eligibility": 153,
+        "subjects_with_fact_feedback_and_eligibility": 101
+      }
+    },
+    {
+      "generation": 167,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 674,
+        "subjects_with_any_feedback": 292,
+        "subjects_with_fact_causal_feedback": 189,
+        "subjects_with_node_eligibility": 234,
+        "subjects_with_edge_eligibility": 192,
+        "subjects_with_any_eligibility": 307,
+        "subjects_with_any_feedback_and_eligibility": 153,
+        "subjects_with_fact_feedback_and_eligibility": 101
+      }
+    },
+    {
+      "generation": 168,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 676,
+        "subjects_with_any_feedback": 294,
+        "subjects_with_fact_causal_feedback": 191,
+        "subjects_with_node_eligibility": 233,
+        "subjects_with_edge_eligibility": 191,
+        "subjects_with_any_eligibility": 305,
+        "subjects_with_any_feedback_and_eligibility": 155,
+        "subjects_with_fact_feedback_and_eligibility": 103
+      }
+    },
+    {
+      "generation": 169,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 676,
+        "subjects_with_any_feedback": 294,
+        "subjects_with_fact_causal_feedback": 191,
+        "subjects_with_node_eligibility": 233,
+        "subjects_with_edge_eligibility": 191,
+        "subjects_with_any_eligibility": 305,
+        "subjects_with_any_feedback_and_eligibility": 155,
+        "subjects_with_fact_feedback_and_eligibility": 103
+      }
+    },
+    {
+      "generation": 170,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 677,
+        "subjects_with_any_feedback": 294,
+        "subjects_with_fact_causal_feedback": 189,
+        "subjects_with_node_eligibility": 236,
+        "subjects_with_edge_eligibility": 192,
+        "subjects_with_any_eligibility": 306,
+        "subjects_with_any_feedback_and_eligibility": 155,
+        "subjects_with_fact_feedback_and_eligibility": 101
+      }
+    },
+    {
+      "generation": 171,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 680,
+        "subjects_with_any_feedback": 294,
+        "subjects_with_fact_causal_feedback": 188,
+        "subjects_with_node_eligibility": 238,
+        "subjects_with_edge_eligibility": 193,
+        "subjects_with_any_eligibility": 308,
+        "subjects_with_any_feedback_and_eligibility": 155,
+        "subjects_with_fact_feedback_and_eligibility": 100
+      }
+    },
+    {
+      "generation": 172,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 679,
+        "subjects_with_any_feedback": 296,
+        "subjects_with_fact_causal_feedback": 190,
+        "subjects_with_node_eligibility": 240,
+        "subjects_with_edge_eligibility": 193,
+        "subjects_with_any_eligibility": 309,
+        "subjects_with_any_feedback_and_eligibility": 156,
+        "subjects_with_fact_feedback_and_eligibility": 101
+      }
+    },
+    {
+      "generation": 173,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 681,
+        "subjects_with_any_feedback": 297,
+        "subjects_with_fact_causal_feedback": 192,
+        "subjects_with_node_eligibility": 242,
+        "subjects_with_edge_eligibility": 195,
+        "subjects_with_any_eligibility": 311,
+        "subjects_with_any_feedback_and_eligibility": 156,
+        "subjects_with_fact_feedback_and_eligibility": 101
+      }
+    },
+    {
+      "generation": 174,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 682,
+        "subjects_with_any_feedback": 298,
+        "subjects_with_fact_causal_feedback": 193,
+        "subjects_with_node_eligibility": 245,
+        "subjects_with_edge_eligibility": 195,
+        "subjects_with_any_eligibility": 314,
+        "subjects_with_any_feedback_and_eligibility": 156,
+        "subjects_with_fact_feedback_and_eligibility": 101
+      }
+    },
+    {
+      "generation": 175,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 682,
+        "subjects_with_any_feedback": 304,
+        "subjects_with_fact_causal_feedback": 195,
+        "subjects_with_node_eligibility": 247,
+        "subjects_with_edge_eligibility": 195,
+        "subjects_with_any_eligibility": 316,
+        "subjects_with_any_feedback_and_eligibility": 160,
+        "subjects_with_fact_feedback_and_eligibility": 103
+      }
+    },
+    {
+      "generation": 176,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 687,
+        "subjects_with_any_feedback": 305,
+        "subjects_with_fact_causal_feedback": 195,
+        "subjects_with_node_eligibility": 248,
+        "subjects_with_edge_eligibility": 198,
+        "subjects_with_any_eligibility": 319,
+        "subjects_with_any_feedback_and_eligibility": 161,
+        "subjects_with_fact_feedback_and_eligibility": 103
+      }
+    },
+    {
+      "generation": 177,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 688,
+        "subjects_with_any_feedback": 305,
+        "subjects_with_fact_causal_feedback": 195,
+        "subjects_with_node_eligibility": 248,
+        "subjects_with_edge_eligibility": 198,
+        "subjects_with_any_eligibility": 319,
+        "subjects_with_any_feedback_and_eligibility": 161,
+        "subjects_with_fact_feedback_and_eligibility": 103
+      }
+    },
+    {
+      "generation": 178,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 691,
+        "subjects_with_any_feedback": 307,
+        "subjects_with_fact_causal_feedback": 196,
+        "subjects_with_node_eligibility": 251,
+        "subjects_with_edge_eligibility": 199,
+        "subjects_with_any_eligibility": 322,
+        "subjects_with_any_feedback_and_eligibility": 163,
+        "subjects_with_fact_feedback_and_eligibility": 104
+      }
+    },
+    {
+      "generation": 179,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 694,
+        "subjects_with_any_feedback": 311,
+        "subjects_with_fact_causal_feedback": 197,
+        "subjects_with_node_eligibility": 254,
+        "subjects_with_edge_eligibility": 200,
+        "subjects_with_any_eligibility": 325,
+        "subjects_with_any_feedback_and_eligibility": 167,
+        "subjects_with_fact_feedback_and_eligibility": 107
+      }
+    },
+    {
+      "generation": 180,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 697,
+        "subjects_with_any_feedback": 313,
+        "subjects_with_fact_causal_feedback": 200,
+        "subjects_with_node_eligibility": 258,
+        "subjects_with_edge_eligibility": 204,
+        "subjects_with_any_eligibility": 330,
+        "subjects_with_any_feedback_and_eligibility": 170,
+        "subjects_with_fact_feedback_and_eligibility": 110
+      }
+    },
+    {
+      "generation": 181,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 702,
+        "subjects_with_any_feedback": 319,
+        "subjects_with_fact_causal_feedback": 203,
+        "subjects_with_node_eligibility": 260,
+        "subjects_with_edge_eligibility": 205,
+        "subjects_with_any_eligibility": 332,
+        "subjects_with_any_feedback_and_eligibility": 174,
+        "subjects_with_fact_feedback_and_eligibility": 111
+      }
+    },
+    {
+      "generation": 182,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 706,
+        "subjects_with_any_feedback": 320,
+        "subjects_with_fact_causal_feedback": 204,
+        "subjects_with_node_eligibility": 261,
+        "subjects_with_edge_eligibility": 205,
+        "subjects_with_any_eligibility": 333,
+        "subjects_with_any_feedback_and_eligibility": 174,
+        "subjects_with_fact_feedback_and_eligibility": 112
+      }
+    },
+    {
+      "generation": 183,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 707,
+        "subjects_with_any_feedback": 323,
+        "subjects_with_fact_causal_feedback": 207,
+        "subjects_with_node_eligibility": 266,
+        "subjects_with_edge_eligibility": 207,
+        "subjects_with_any_eligibility": 336,
+        "subjects_with_any_feedback_and_eligibility": 177,
+        "subjects_with_fact_feedback_and_eligibility": 115
+      }
+    },
+    {
+      "generation": 184,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 710,
+        "subjects_with_any_feedback": 323,
+        "subjects_with_fact_causal_feedback": 208,
+        "subjects_with_node_eligibility": 268,
+        "subjects_with_edge_eligibility": 209,
+        "subjects_with_any_eligibility": 338,
+        "subjects_with_any_feedback_and_eligibility": 178,
+        "subjects_with_fact_feedback_and_eligibility": 116
+      }
+    },
+    {
+      "generation": 185,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 711,
+        "subjects_with_any_feedback": 326,
+        "subjects_with_fact_causal_feedback": 209,
+        "subjects_with_node_eligibility": 270,
+        "subjects_with_edge_eligibility": 212,
+        "subjects_with_any_eligibility": 341,
+        "subjects_with_any_feedback_and_eligibility": 182,
+        "subjects_with_fact_feedback_and_eligibility": 117
+      }
+    },
+    {
+      "generation": 186,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 715,
+        "subjects_with_any_feedback": 327,
+        "subjects_with_fact_causal_feedback": 211,
+        "subjects_with_node_eligibility": 272,
+        "subjects_with_edge_eligibility": 214,
+        "subjects_with_any_eligibility": 345,
+        "subjects_with_any_feedback_and_eligibility": 182,
+        "subjects_with_fact_feedback_and_eligibility": 119
+      }
+    },
+    {
+      "generation": 187,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 718,
+        "subjects_with_any_feedback": 330,
+        "subjects_with_fact_causal_feedback": 214,
+        "subjects_with_node_eligibility": 275,
+        "subjects_with_edge_eligibility": 217,
+        "subjects_with_any_eligibility": 349,
+        "subjects_with_any_feedback_and_eligibility": 187,
+        "subjects_with_fact_feedback_and_eligibility": 123
+      }
+    },
+    {
+      "generation": 188,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 721,
+        "subjects_with_any_feedback": 332,
+        "subjects_with_fact_causal_feedback": 215,
+        "subjects_with_node_eligibility": 275,
+        "subjects_with_edge_eligibility": 221,
+        "subjects_with_any_eligibility": 351,
+        "subjects_with_any_feedback_and_eligibility": 191,
+        "subjects_with_fact_feedback_and_eligibility": 125
+      }
+    },
+    {
+      "generation": 189,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 724,
+        "subjects_with_any_feedback": 338,
+        "subjects_with_fact_causal_feedback": 217,
+        "subjects_with_node_eligibility": 276,
+        "subjects_with_edge_eligibility": 221,
+        "subjects_with_any_eligibility": 352,
+        "subjects_with_any_feedback_and_eligibility": 193,
+        "subjects_with_fact_feedback_and_eligibility": 125
+      }
+    },
+    {
+      "generation": 190,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 727,
+        "subjects_with_any_feedback": 341,
+        "subjects_with_fact_causal_feedback": 218,
+        "subjects_with_node_eligibility": 278,
+        "subjects_with_edge_eligibility": 224,
+        "subjects_with_any_eligibility": 355,
+        "subjects_with_any_feedback_and_eligibility": 195,
+        "subjects_with_fact_feedback_and_eligibility": 125
+      }
+    },
+    {
+      "generation": 191,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 728,
+        "subjects_with_any_feedback": 341,
+        "subjects_with_fact_causal_feedback": 218,
+        "subjects_with_node_eligibility": 279,
+        "subjects_with_edge_eligibility": 227,
+        "subjects_with_any_eligibility": 358,
+        "subjects_with_any_feedback_and_eligibility": 196,
+        "subjects_with_fact_feedback_and_eligibility": 126
+      }
+    },
+    {
+      "generation": 192,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 732,
+        "subjects_with_any_feedback": 341,
+        "subjects_with_fact_causal_feedback": 219,
+        "subjects_with_node_eligibility": 279,
+        "subjects_with_edge_eligibility": 227,
+        "subjects_with_any_eligibility": 358,
+        "subjects_with_any_feedback_and_eligibility": 196,
+        "subjects_with_fact_feedback_and_eligibility": 126
+      }
+    },
+    {
+      "generation": 193,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 735,
+        "subjects_with_any_feedback": 345,
+        "subjects_with_fact_causal_feedback": 225,
+        "subjects_with_node_eligibility": 282,
+        "subjects_with_edge_eligibility": 228,
+        "subjects_with_any_eligibility": 362,
+        "subjects_with_any_feedback_and_eligibility": 202,
+        "subjects_with_fact_feedback_and_eligibility": 131
+      }
+    },
+    {
+      "generation": 194,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 737,
+        "subjects_with_any_feedback": 345,
+        "subjects_with_fact_causal_feedback": 225,
+        "subjects_with_node_eligibility": 284,
+        "subjects_with_edge_eligibility": 232,
+        "subjects_with_any_eligibility": 365,
+        "subjects_with_any_feedback_and_eligibility": 204,
+        "subjects_with_fact_feedback_and_eligibility": 131
+      }
+    },
+    {
+      "generation": 195,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 739,
+        "subjects_with_any_feedback": 347,
+        "subjects_with_fact_causal_feedback": 226,
+        "subjects_with_node_eligibility": 286,
+        "subjects_with_edge_eligibility": 236,
+        "subjects_with_any_eligibility": 368,
+        "subjects_with_any_feedback_and_eligibility": 206,
+        "subjects_with_fact_feedback_and_eligibility": 131
+      }
+    },
+    {
+      "generation": 196,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 743,
+        "subjects_with_any_feedback": 349,
+        "subjects_with_fact_causal_feedback": 228,
+        "subjects_with_node_eligibility": 285,
+        "subjects_with_edge_eligibility": 235,
+        "subjects_with_any_eligibility": 367,
+        "subjects_with_any_feedback_and_eligibility": 207,
+        "subjects_with_fact_feedback_and_eligibility": 132
+      }
+    },
+    {
+      "generation": 197,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 745,
+        "subjects_with_any_feedback": 352,
+        "subjects_with_fact_causal_feedback": 232,
+        "subjects_with_node_eligibility": 288,
+        "subjects_with_edge_eligibility": 237,
+        "subjects_with_any_eligibility": 369,
+        "subjects_with_any_feedback_and_eligibility": 207,
+        "subjects_with_fact_feedback_and_eligibility": 132
+      }
+    },
+    {
+      "generation": 198,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 746,
+        "subjects_with_any_feedback": 353,
+        "subjects_with_fact_causal_feedback": 232,
+        "subjects_with_node_eligibility": 289,
+        "subjects_with_edge_eligibility": 238,
+        "subjects_with_any_eligibility": 371,
+        "subjects_with_any_feedback_and_eligibility": 209,
+        "subjects_with_fact_feedback_and_eligibility": 132
+      }
+    },
+    {
+      "generation": 199,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 747,
+        "subjects_with_any_feedback": 354,
+        "subjects_with_fact_causal_feedback": 232,
+        "subjects_with_node_eligibility": 292,
+        "subjects_with_edge_eligibility": 241,
+        "subjects_with_any_eligibility": 376,
+        "subjects_with_any_feedback_and_eligibility": 212,
+        "subjects_with_fact_feedback_and_eligibility": 133
+      }
+    },
+    {
+      "generation": 200,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 748,
+        "subjects_with_any_feedback": 356,
+        "subjects_with_fact_causal_feedback": 234,
+        "subjects_with_node_eligibility": 295,
+        "subjects_with_edge_eligibility": 243,
+        "subjects_with_any_eligibility": 378,
+        "subjects_with_any_feedback_and_eligibility": 213,
+        "subjects_with_fact_feedback_and_eligibility": 134
+      }
+    },
+    {
+      "generation": 201,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 748,
+        "subjects_with_any_feedback": 358,
+        "subjects_with_fact_causal_feedback": 234,
+        "subjects_with_node_eligibility": 296,
+        "subjects_with_edge_eligibility": 243,
+        "subjects_with_any_eligibility": 379,
+        "subjects_with_any_feedback_and_eligibility": 213,
+        "subjects_with_fact_feedback_and_eligibility": 134
+      }
+    },
+    {
+      "generation": 202,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 752,
+        "subjects_with_any_feedback": 361,
+        "subjects_with_fact_causal_feedback": 237,
+        "subjects_with_node_eligibility": 299,
+        "subjects_with_edge_eligibility": 243,
+        "subjects_with_any_eligibility": 382,
+        "subjects_with_any_feedback_and_eligibility": 214,
+        "subjects_with_fact_feedback_and_eligibility": 135
+      }
+    },
+    {
+      "generation": 203,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 752,
+        "subjects_with_any_feedback": 363,
+        "subjects_with_fact_causal_feedback": 240,
+        "subjects_with_node_eligibility": 300,
+        "subjects_with_edge_eligibility": 243,
+        "subjects_with_any_eligibility": 382,
+        "subjects_with_any_feedback_and_eligibility": 214,
+        "subjects_with_fact_feedback_and_eligibility": 136
+      }
+    },
+    {
+      "generation": 204,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 754,
+        "subjects_with_any_feedback": 365,
+        "subjects_with_fact_causal_feedback": 241,
+        "subjects_with_node_eligibility": 307,
+        "subjects_with_edge_eligibility": 245,
+        "subjects_with_any_eligibility": 388,
+        "subjects_with_any_feedback_and_eligibility": 216,
+        "subjects_with_fact_feedback_and_eligibility": 136
+      }
+    },
+    {
+      "generation": 205,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 755,
+        "subjects_with_any_feedback": 368,
+        "subjects_with_fact_causal_feedback": 242,
+        "subjects_with_node_eligibility": 310,
+        "subjects_with_edge_eligibility": 248,
+        "subjects_with_any_eligibility": 391,
+        "subjects_with_any_feedback_and_eligibility": 218,
+        "subjects_with_fact_feedback_and_eligibility": 137
+      }
+    },
+    {
+      "generation": 206,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 757,
+        "subjects_with_any_feedback": 369,
+        "subjects_with_fact_causal_feedback": 243,
+        "subjects_with_node_eligibility": 311,
+        "subjects_with_edge_eligibility": 247,
+        "subjects_with_any_eligibility": 391,
+        "subjects_with_any_feedback_and_eligibility": 219,
+        "subjects_with_fact_feedback_and_eligibility": 138
+      }
+    },
+    {
+      "generation": 207,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 762,
+        "subjects_with_any_feedback": 371,
+        "subjects_with_fact_causal_feedback": 247,
+        "subjects_with_node_eligibility": 313,
+        "subjects_with_edge_eligibility": 248,
+        "subjects_with_any_eligibility": 392,
+        "subjects_with_any_feedback_and_eligibility": 220,
+        "subjects_with_fact_feedback_and_eligibility": 141
+      }
+    },
+    {
+      "generation": 208,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 765,
+        "subjects_with_any_feedback": 372,
+        "subjects_with_fact_causal_feedback": 247,
+        "subjects_with_node_eligibility": 316,
+        "subjects_with_edge_eligibility": 251,
+        "subjects_with_any_eligibility": 395,
+        "subjects_with_any_feedback_and_eligibility": 221,
+        "subjects_with_fact_feedback_and_eligibility": 141
+      }
+    },
+    {
+      "generation": 209,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 767,
+        "subjects_with_any_feedback": 377,
+        "subjects_with_fact_causal_feedback": 253,
+        "subjects_with_node_eligibility": 316,
+        "subjects_with_edge_eligibility": 251,
+        "subjects_with_any_eligibility": 395,
+        "subjects_with_any_feedback_and_eligibility": 222,
+        "subjects_with_fact_feedback_and_eligibility": 142
+      }
+    },
+    {
+      "generation": 210,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 769,
+        "subjects_with_any_feedback": 377,
+        "subjects_with_fact_causal_feedback": 251,
+        "subjects_with_node_eligibility": 316,
+        "subjects_with_edge_eligibility": 253,
+        "subjects_with_any_eligibility": 397,
+        "subjects_with_any_feedback_and_eligibility": 223,
+        "subjects_with_fact_feedback_and_eligibility": 142
+      }
+    },
+    {
+      "generation": 211,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 772,
+        "subjects_with_any_feedback": 379,
+        "subjects_with_fact_causal_feedback": 250,
+        "subjects_with_node_eligibility": 320,
+        "subjects_with_edge_eligibility": 258,
+        "subjects_with_any_eligibility": 403,
+        "subjects_with_any_feedback_and_eligibility": 227,
+        "subjects_with_fact_feedback_and_eligibility": 141
+      }
+    },
+    {
+      "generation": 212,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 772,
+        "subjects_with_any_feedback": 380,
+        "subjects_with_fact_causal_feedback": 251,
+        "subjects_with_node_eligibility": 322,
+        "subjects_with_edge_eligibility": 257,
+        "subjects_with_any_eligibility": 404,
+        "subjects_with_any_feedback_and_eligibility": 228,
+        "subjects_with_fact_feedback_and_eligibility": 142
+      }
+    },
+    {
+      "generation": 213,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 777,
+        "subjects_with_any_feedback": 383,
+        "subjects_with_fact_causal_feedback": 254,
+        "subjects_with_node_eligibility": 324,
+        "subjects_with_edge_eligibility": 257,
+        "subjects_with_any_eligibility": 406,
+        "subjects_with_any_feedback_and_eligibility": 231,
+        "subjects_with_fact_feedback_and_eligibility": 143
+      }
+    },
+    {
+      "generation": 214,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 779,
+        "subjects_with_any_feedback": 385,
+        "subjects_with_fact_causal_feedback": 256,
+        "subjects_with_node_eligibility": 325,
+        "subjects_with_edge_eligibility": 258,
+        "subjects_with_any_eligibility": 407,
+        "subjects_with_any_feedback_and_eligibility": 232,
+        "subjects_with_fact_feedback_and_eligibility": 145
+      }
+    },
+    {
+      "generation": 215,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 780,
+        "subjects_with_any_feedback": 387,
+        "subjects_with_fact_causal_feedback": 256,
+        "subjects_with_node_eligibility": 326,
+        "subjects_with_edge_eligibility": 259,
+        "subjects_with_any_eligibility": 409,
+        "subjects_with_any_feedback_and_eligibility": 232,
+        "subjects_with_fact_feedback_and_eligibility": 145
+      }
+    },
+    {
+      "generation": 216,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 784,
+        "subjects_with_any_feedback": 388,
+        "subjects_with_fact_causal_feedback": 256,
+        "subjects_with_node_eligibility": 330,
+        "subjects_with_edge_eligibility": 262,
+        "subjects_with_any_eligibility": 413,
+        "subjects_with_any_feedback_and_eligibility": 233,
+        "subjects_with_fact_feedback_and_eligibility": 144
+      }
+    },
+    {
+      "generation": 217,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 785,
+        "subjects_with_any_feedback": 391,
+        "subjects_with_fact_causal_feedback": 257,
+        "subjects_with_node_eligibility": 332,
+        "subjects_with_edge_eligibility": 265,
+        "subjects_with_any_eligibility": 417,
+        "subjects_with_any_feedback_and_eligibility": 236,
+        "subjects_with_fact_feedback_and_eligibility": 146
+      }
+    },
+    {
+      "generation": 218,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 785,
+        "subjects_with_any_feedback": 394,
+        "subjects_with_fact_causal_feedback": 259,
+        "subjects_with_node_eligibility": 333,
+        "subjects_with_edge_eligibility": 265,
+        "subjects_with_any_eligibility": 418,
+        "subjects_with_any_feedback_and_eligibility": 238,
+        "subjects_with_fact_feedback_and_eligibility": 148
+      }
+    },
+    {
+      "generation": 219,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 786,
+        "subjects_with_any_feedback": 396,
+        "subjects_with_fact_causal_feedback": 260,
+        "subjects_with_node_eligibility": 334,
+        "subjects_with_edge_eligibility": 265,
+        "subjects_with_any_eligibility": 420,
+        "subjects_with_any_feedback_and_eligibility": 241,
+        "subjects_with_fact_feedback_and_eligibility": 149
+      }
+    },
+    {
+      "generation": 220,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 790,
+        "subjects_with_any_feedback": 399,
+        "subjects_with_fact_causal_feedback": 261,
+        "subjects_with_node_eligibility": 336,
+        "subjects_with_edge_eligibility": 266,
+        "subjects_with_any_eligibility": 422,
+        "subjects_with_any_feedback_and_eligibility": 243,
+        "subjects_with_fact_feedback_and_eligibility": 150
+      }
+    },
+    {
+      "generation": 221,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 790,
+        "subjects_with_any_feedback": 401,
+        "subjects_with_fact_causal_feedback": 263,
+        "subjects_with_node_eligibility": 338,
+        "subjects_with_edge_eligibility": 268,
+        "subjects_with_any_eligibility": 424,
+        "subjects_with_any_feedback_and_eligibility": 245,
+        "subjects_with_fact_feedback_and_eligibility": 151
+      }
+    },
+    {
+      "generation": 222,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 791,
+        "subjects_with_any_feedback": 403,
+        "subjects_with_fact_causal_feedback": 265,
+        "subjects_with_node_eligibility": 341,
+        "subjects_with_edge_eligibility": 271,
+        "subjects_with_any_eligibility": 426,
+        "subjects_with_any_feedback_and_eligibility": 246,
+        "subjects_with_fact_feedback_and_eligibility": 152
+      }
+    },
+    {
+      "generation": 223,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 794,
+        "subjects_with_any_feedback": 406,
+        "subjects_with_fact_causal_feedback": 265,
+        "subjects_with_node_eligibility": 342,
+        "subjects_with_edge_eligibility": 272,
+        "subjects_with_any_eligibility": 428,
+        "subjects_with_any_feedback_and_eligibility": 250,
+        "subjects_with_fact_feedback_and_eligibility": 154
+      }
+    },
+    {
+      "generation": 224,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 794,
+        "subjects_with_any_feedback": 411,
+        "subjects_with_fact_causal_feedback": 269,
+        "subjects_with_node_eligibility": 343,
+        "subjects_with_edge_eligibility": 273,
+        "subjects_with_any_eligibility": 430,
+        "subjects_with_any_feedback_and_eligibility": 252,
+        "subjects_with_fact_feedback_and_eligibility": 157
+      }
+    },
+    {
+      "generation": 225,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 794,
+        "subjects_with_any_feedback": 412,
+        "subjects_with_fact_causal_feedback": 268,
+        "subjects_with_node_eligibility": 346,
+        "subjects_with_edge_eligibility": 274,
+        "subjects_with_any_eligibility": 432,
+        "subjects_with_any_feedback_and_eligibility": 253,
+        "subjects_with_fact_feedback_and_eligibility": 157
+      }
+    },
+    {
+      "generation": 226,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 794,
+        "subjects_with_any_feedback": 414,
+        "subjects_with_fact_causal_feedback": 269,
+        "subjects_with_node_eligibility": 348,
+        "subjects_with_edge_eligibility": 279,
+        "subjects_with_any_eligibility": 436,
+        "subjects_with_any_feedback_and_eligibility": 255,
+        "subjects_with_fact_feedback_and_eligibility": 159
+      }
+    },
+    {
+      "generation": 227,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 795,
+        "subjects_with_any_feedback": 416,
+        "subjects_with_fact_causal_feedback": 270,
+        "subjects_with_node_eligibility": 351,
+        "subjects_with_edge_eligibility": 281,
+        "subjects_with_any_eligibility": 438,
+        "subjects_with_any_feedback_and_eligibility": 258,
+        "subjects_with_fact_feedback_and_eligibility": 161
+      }
+    },
+    {
+      "generation": 228,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 795,
+        "subjects_with_any_feedback": 421,
+        "subjects_with_fact_causal_feedback": 275,
+        "subjects_with_node_eligibility": 353,
+        "subjects_with_edge_eligibility": 284,
+        "subjects_with_any_eligibility": 440,
+        "subjects_with_any_feedback_and_eligibility": 264,
+        "subjects_with_fact_feedback_and_eligibility": 167
+      }
+    },
+    {
+      "generation": 229,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 798,
+        "subjects_with_any_feedback": 426,
+        "subjects_with_fact_causal_feedback": 279,
+        "subjects_with_node_eligibility": 355,
+        "subjects_with_edge_eligibility": 286,
+        "subjects_with_any_eligibility": 444,
+        "subjects_with_any_feedback_and_eligibility": 269,
+        "subjects_with_fact_feedback_and_eligibility": 169
+      }
+    },
+    {
+      "generation": 230,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 798,
+        "subjects_with_any_feedback": 426,
+        "subjects_with_fact_causal_feedback": 280,
+        "subjects_with_node_eligibility": 355,
+        "subjects_with_edge_eligibility": 286,
+        "subjects_with_any_eligibility": 444,
+        "subjects_with_any_feedback_and_eligibility": 268,
+        "subjects_with_fact_feedback_and_eligibility": 169
+      }
+    },
+    {
+      "generation": 231,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 799,
+        "subjects_with_any_feedback": 427,
+        "subjects_with_fact_causal_feedback": 281,
+        "subjects_with_node_eligibility": 355,
+        "subjects_with_edge_eligibility": 286,
+        "subjects_with_any_eligibility": 444,
+        "subjects_with_any_feedback_and_eligibility": 269,
+        "subjects_with_fact_feedback_and_eligibility": 170
+      }
+    },
+    {
+      "generation": 232,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 798,
+        "subjects_with_any_feedback": 430,
+        "subjects_with_fact_causal_feedback": 281,
+        "subjects_with_node_eligibility": 355,
+        "subjects_with_edge_eligibility": 289,
+        "subjects_with_any_eligibility": 446,
+        "subjects_with_any_feedback_and_eligibility": 272,
+        "subjects_with_fact_feedback_and_eligibility": 170
+      }
+    },
+    {
+      "generation": 233,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 798,
+        "subjects_with_any_feedback": 432,
+        "subjects_with_fact_causal_feedback": 283,
+        "subjects_with_node_eligibility": 355,
+        "subjects_with_edge_eligibility": 288,
+        "subjects_with_any_eligibility": 446,
+        "subjects_with_any_feedback_and_eligibility": 273,
+        "subjects_with_fact_feedback_and_eligibility": 171
+      }
+    },
+    {
+      "generation": 234,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 799,
+        "subjects_with_any_feedback": 434,
+        "subjects_with_fact_causal_feedback": 284,
+        "subjects_with_node_eligibility": 356,
+        "subjects_with_edge_eligibility": 289,
+        "subjects_with_any_eligibility": 447,
+        "subjects_with_any_feedback_and_eligibility": 275,
+        "subjects_with_fact_feedback_and_eligibility": 172
+      }
+    },
+    {
+      "generation": 235,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 799,
+        "subjects_with_any_feedback": 437,
+        "subjects_with_fact_causal_feedback": 288,
+        "subjects_with_node_eligibility": 356,
+        "subjects_with_edge_eligibility": 291,
+        "subjects_with_any_eligibility": 448,
+        "subjects_with_any_feedback_and_eligibility": 276,
+        "subjects_with_fact_feedback_and_eligibility": 174
+      }
+    },
+    {
+      "generation": 236,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 804,
+        "subjects_with_any_feedback": 440,
+        "subjects_with_fact_causal_feedback": 290,
+        "subjects_with_node_eligibility": 361,
+        "subjects_with_edge_eligibility": 292,
+        "subjects_with_any_eligibility": 449,
+        "subjects_with_any_feedback_and_eligibility": 276,
+        "subjects_with_fact_feedback_and_eligibility": 174
+      }
+    },
+    {
+      "generation": 237,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 805,
+        "subjects_with_any_feedback": 442,
+        "subjects_with_fact_causal_feedback": 291,
+        "subjects_with_node_eligibility": 362,
+        "subjects_with_edge_eligibility": 291,
+        "subjects_with_any_eligibility": 449,
+        "subjects_with_any_feedback_and_eligibility": 276,
+        "subjects_with_fact_feedback_and_eligibility": 174
+      }
+    },
+    {
+      "generation": 238,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 806,
+        "subjects_with_any_feedback": 444,
+        "subjects_with_fact_causal_feedback": 291,
+        "subjects_with_node_eligibility": 363,
+        "subjects_with_edge_eligibility": 293,
+        "subjects_with_any_eligibility": 452,
+        "subjects_with_any_feedback_and_eligibility": 278,
+        "subjects_with_fact_feedback_and_eligibility": 174
+      }
+    },
+    {
+      "generation": 239,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 808,
+        "subjects_with_any_feedback": 446,
+        "subjects_with_fact_causal_feedback": 293,
+        "subjects_with_node_eligibility": 367,
+        "subjects_with_edge_eligibility": 295,
+        "subjects_with_any_eligibility": 455,
+        "subjects_with_any_feedback_and_eligibility": 281,
+        "subjects_with_fact_feedback_and_eligibility": 176
+      }
+    },
+    {
+      "generation": 240,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 811,
+        "subjects_with_any_feedback": 447,
+        "subjects_with_fact_causal_feedback": 292,
+        "subjects_with_node_eligibility": 368,
+        "subjects_with_edge_eligibility": 297,
+        "subjects_with_any_eligibility": 457,
+        "subjects_with_any_feedback_and_eligibility": 281,
+        "subjects_with_fact_feedback_and_eligibility": 176
+      }
+    },
+    {
+      "generation": 241,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 814,
+        "subjects_with_any_feedback": 451,
+        "subjects_with_fact_causal_feedback": 295,
+        "subjects_with_node_eligibility": 370,
+        "subjects_with_edge_eligibility": 302,
+        "subjects_with_any_eligibility": 459,
+        "subjects_with_any_feedback_and_eligibility": 283,
+        "subjects_with_fact_feedback_and_eligibility": 177
+      }
+    },
+    {
+      "generation": 242,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 815,
+        "subjects_with_any_feedback": 453,
+        "subjects_with_fact_causal_feedback": 297,
+        "subjects_with_node_eligibility": 373,
+        "subjects_with_edge_eligibility": 303,
+        "subjects_with_any_eligibility": 462,
+        "subjects_with_any_feedback_and_eligibility": 285,
+        "subjects_with_fact_feedback_and_eligibility": 178
+      }
+    },
+    {
+      "generation": 243,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 819,
+        "subjects_with_any_feedback": 457,
+        "subjects_with_fact_causal_feedback": 299,
+        "subjects_with_node_eligibility": 372,
+        "subjects_with_edge_eligibility": 305,
+        "subjects_with_any_eligibility": 463,
+        "subjects_with_any_feedback_and_eligibility": 287,
+        "subjects_with_fact_feedback_and_eligibility": 179
+      }
+    },
+    {
+      "generation": 244,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 822,
+        "subjects_with_any_feedback": 458,
+        "subjects_with_fact_causal_feedback": 300,
+        "subjects_with_node_eligibility": 374,
+        "subjects_with_edge_eligibility": 307,
+        "subjects_with_any_eligibility": 465,
+        "subjects_with_any_feedback_and_eligibility": 289,
+        "subjects_with_fact_feedback_and_eligibility": 181
+      }
+    },
+    {
+      "generation": 245,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 822,
+        "subjects_with_any_feedback": 462,
+        "subjects_with_fact_causal_feedback": 304,
+        "subjects_with_node_eligibility": 376,
+        "subjects_with_edge_eligibility": 309,
+        "subjects_with_any_eligibility": 468,
+        "subjects_with_any_feedback_and_eligibility": 293,
+        "subjects_with_fact_feedback_and_eligibility": 186
+      }
+    },
+    {
+      "generation": 246,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 822,
+        "subjects_with_any_feedback": 462,
+        "subjects_with_fact_causal_feedback": 303,
+        "subjects_with_node_eligibility": 377,
+        "subjects_with_edge_eligibility": 311,
+        "subjects_with_any_eligibility": 470,
+        "subjects_with_any_feedback_and_eligibility": 295,
+        "subjects_with_fact_feedback_and_eligibility": 187
+      }
+    },
+    {
+      "generation": 247,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 823,
+        "subjects_with_any_feedback": 465,
+        "subjects_with_fact_causal_feedback": 306,
+        "subjects_with_node_eligibility": 383,
+        "subjects_with_edge_eligibility": 313,
+        "subjects_with_any_eligibility": 474,
+        "subjects_with_any_feedback_and_eligibility": 298,
+        "subjects_with_fact_feedback_and_eligibility": 188
+      }
+    },
+    {
+      "generation": 248,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 824,
+        "subjects_with_any_feedback": 469,
+        "subjects_with_fact_causal_feedback": 309,
+        "subjects_with_node_eligibility": 386,
+        "subjects_with_edge_eligibility": 314,
+        "subjects_with_any_eligibility": 478,
+        "subjects_with_any_feedback_and_eligibility": 301,
+        "subjects_with_fact_feedback_and_eligibility": 189
+      }
+    },
+    {
+      "generation": 249,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 826,
+        "subjects_with_any_feedback": 475,
+        "subjects_with_fact_causal_feedback": 314,
+        "subjects_with_node_eligibility": 387,
+        "subjects_with_edge_eligibility": 315,
+        "subjects_with_any_eligibility": 480,
+        "subjects_with_any_feedback_and_eligibility": 302,
+        "subjects_with_fact_feedback_and_eligibility": 191
+      }
+    },
+    {
+      "generation": 250,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 826,
+        "subjects_with_any_feedback": 476,
+        "subjects_with_fact_causal_feedback": 315,
+        "subjects_with_node_eligibility": 388,
+        "subjects_with_edge_eligibility": 318,
+        "subjects_with_any_eligibility": 484,
+        "subjects_with_any_feedback_and_eligibility": 304,
+        "subjects_with_fact_feedback_and_eligibility": 192
+      }
+    },
+    {
+      "generation": 251,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 828,
+        "subjects_with_any_feedback": 477,
+        "subjects_with_fact_causal_feedback": 317,
+        "subjects_with_node_eligibility": 390,
+        "subjects_with_edge_eligibility": 319,
+        "subjects_with_any_eligibility": 486,
+        "subjects_with_any_feedback_and_eligibility": 306,
+        "subjects_with_fact_feedback_and_eligibility": 194
+      }
+    },
+    {
+      "generation": 252,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 828,
+        "subjects_with_any_feedback": 479,
+        "subjects_with_fact_causal_feedback": 317,
+        "subjects_with_node_eligibility": 391,
+        "subjects_with_edge_eligibility": 321,
+        "subjects_with_any_eligibility": 487,
+        "subjects_with_any_feedback_and_eligibility": 308,
+        "subjects_with_fact_feedback_and_eligibility": 194
+      }
+    },
+    {
+      "generation": 253,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 829,
+        "subjects_with_any_feedback": 482,
+        "subjects_with_fact_causal_feedback": 319,
+        "subjects_with_node_eligibility": 392,
+        "subjects_with_edge_eligibility": 322,
+        "subjects_with_any_eligibility": 488,
+        "subjects_with_any_feedback_and_eligibility": 309,
+        "subjects_with_fact_feedback_and_eligibility": 196
+      }
+    },
+    {
+      "generation": 254,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 831,
+        "subjects_with_any_feedback": 483,
+        "subjects_with_fact_causal_feedback": 318,
+        "subjects_with_node_eligibility": 393,
+        "subjects_with_edge_eligibility": 322,
+        "subjects_with_any_eligibility": 488,
+        "subjects_with_any_feedback_and_eligibility": 310,
+        "subjects_with_fact_feedback_and_eligibility": 196
+      }
+    },
+    {
+      "generation": 255,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 832,
+        "subjects_with_any_feedback": 485,
+        "subjects_with_fact_causal_feedback": 320,
+        "subjects_with_node_eligibility": 394,
+        "subjects_with_edge_eligibility": 322,
+        "subjects_with_any_eligibility": 489,
+        "subjects_with_any_feedback_and_eligibility": 312,
+        "subjects_with_fact_feedback_and_eligibility": 198
+      }
+    },
+    {
+      "generation": 256,
+      "topology_trace_exact_between_arms": true,
+      "current_learning_surface_zero": true,
+      "candidate_surface": {
+        "subjects_with_nodes": 833,
+        "subjects_with_any_feedback": 487,
+        "subjects_with_fact_causal_feedback": 322,
+        "subjects_with_node_eligibility": 394,
+        "subjects_with_edge_eligibility": 323,
+        "subjects_with_any_eligibility": 490,
+        "subjects_with_any_feedback_and_eligibility": 314,
+        "subjects_with_fact_feedback_and_eligibility": 200
+      }
+    }
+  ],
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "learning_activation_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEARNING_SUBSTRATE_COMPOSITION_RESULT_SOURCE_FIRST",
+  "canonical_sha256": "dbab66d704cfb759ce4bd087040954562e7373d5b36e413eb86c5427a745f948"
+}

@@ -9496,6 +9496,19 @@
         "EVID-SUBJECT-NN-POST86D-FULL-SHARE-ORDINARY-CONTEXT-CANDIDATE-ROUTE"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEARNING_SUBSTRATE_COMPOSITION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-CURRENT-FULL-SUPPORT-LEARNING-SUBSTRATE-COMPOSITION",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEARNING_SUBSTRATE_COMPOSITION",
+      "status": "ACCEPT_COMPOSITION_NONREGRESSION_REVIEW_SAME_SOURCE_COLOCATION_NEXT",
+      "source_doc": "docs/迭代/v0.860_post86d_current_full_support_learning_substrate_composition机械预检.md",
+      "decision": "Accept v0.860 as mechanically qualifying the current full-support profile composition: existing ecological feedback-ingress/plasticity evolution owners can be added without changing any current post-86D topology/trace outcome, and they produce nonzero fact-causal feedback+eligibility supply. Do not call this Learning capability. Before any settlement→feedback→write assay, review accumulated functional boundaries and verify that a parameterized actuator and Learning substrate can co-locate in the same generic source; keep transfer/G/Selection downstream.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-CURRENT-FULL-SUPPORT-LEARNING-SUBSTRATE-COMPOSITION",
+        "EVID-SUBJECT-KNOWLEDGE-LEARNING-SUBSTRATE-SOURCE-PROFILE-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-FULL-SHARE-ORDINARY-CONTEXT-CANDIDATE-ROUTE"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEARNING_SUBSTRATE_COMPOSITION_RESULT_SOURCE_FIRST"
     }
   ]
 }
