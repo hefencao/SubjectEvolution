@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.935已资格化all8 natural epistemic address supply/packet receiver coverage observer。
+v0.936已执行固定8个founder-ON integrated worlds。generic epistemic token address并非全局缺失：14/192 founders有地址，runtime为7728/106248 address row-ticks；103个actual packet receiver首响应中15个有地址，覆盖5/8 worlds。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE`
+active experiment：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE`
 
-next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE`
+next：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE_RESULT_SOURCE_FIRST`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_S
 
 ## 4. 下一动作
 
-执行`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE`：8 worlds /2048 steps，统计founder、runtime active entities与actual packet receivers的token-address自然覆盖率。
+零Simulation审查v0.936：区分总体generic address供给（约7.27% active row-ticks）、actual packet receiver覆盖（15/103）与v0.933固定learned-changed receiver 0/6地址的配对问题。不得从Knowledge结果反向提高input-address概率或定向修改receiver。
 
 ## 5. 类型化任务进度树
 

@@ -32981,6 +32981,40 @@
         "studies/knowledge_integrated_natural_epistemic_address_supply_coverage_preflight_v1/test_preflight.py"
       ],
       "claim_boundary": "Mechanical read-only supply/coverage observer only."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-NATURAL-EPISTEMIC-ADDRESS-SUPPLY-COVERAGE",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE",
+      "evidence_class": "DEVELOPMENT",
+      "status": "ALL8_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_COVERAGE_EXECUTED_RESULT_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.936_natural_epistemic_address_supply_coverage执行结果.md",
+      "simulation_runs": 8,
+      "simulation_step_calls": 2048,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "05efa1900720058f017a058342814fff03557800a3e340acfbe8d7f2411afb66",
+        "execution_contracts": "14/14",
+        "founder_entities": 192,
+        "addressed_founders": 14,
+        "founder_address_fraction": 0.07291666666666667,
+        "active_row_ticks": 106248,
+        "address_row_ticks": 7728,
+        "address_row_tick_fraction": 0.07273548678563362,
+        "ever_address_entities_sum_by_world": 44,
+        "packet_receiver_first_responses": 103,
+        "packet_receiver_with_any_token_address": 15,
+        "packet_receiver_address_fraction": 0.14563106796116504,
+        "receiver_address_positive_worlds": 5,
+        "v0921_receiver_denominator_replay_exact": true,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.936_natural_epistemic_address_supply_coverage执行结果.md",
+        "studies/knowledge_integrated_natural_epistemic_address_supply_coverage_v1/result.json",
+        "studies/knowledge_integrated_natural_epistemic_address_supply_coverage_v1/run.py",
+        "studies/knowledge_integrated_natural_epistemic_address_supply_coverage_v1/test_result.py"
+      ],
+      "claim_boundary": "Fixed all8 task-neutral structural address supply/coverage result. Nonzero supply and receiver coverage do not imply learned-content reuse, coordinate semantics, receiver competence, fitness, Selection or production-default admission."
     }
   ]
 }

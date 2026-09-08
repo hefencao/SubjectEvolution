@@ -1,0 +1,1991 @@
+{
+  "schema": "se-integrated-natural-epistemic-address-supply-coverage-v1",
+  "status": "ALL8_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_COVERAGE_EXECUTED_RESULT_REVIEW_NEXT",
+  "preflight_sha256": "8e683cc0c51a45ae1db89bbcbf71bde8d4fa25ff186aac3d8706dedf666f7671",
+  "baseline_v0921_sha256": "10555bba37758186a7c87d576431584cd30bdefff2fe245baad7c8be4c8ab953",
+  "panel": {
+    "seeds": [
+      916101,
+      916102,
+      916103,
+      916104,
+      916105,
+      916106,
+      916107,
+      916108
+    ],
+    "ticks": 256,
+    "initial_entities": 24,
+    "max_entities": 64,
+    "founder_on": true,
+    "logical_world_steps": 2048
+  },
+  "records": [
+    {
+      "seed": 916101,
+      "ticks": 256,
+      "initial": {
+        "founder_entities": 24,
+        "addressed_founders": 2,
+        "addressed_founder_entity_ids": [
+          15,
+          18
+        ],
+        "coordinate_founder_counts": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "runtime": {
+        "active_row_ticks": 12749,
+        "address_row_ticks": 940,
+        "unique_address_entities": 5,
+        "unique_address_entity_ids": [
+          15,
+          18,
+          28,
+          36,
+          60
+        ],
+        "coordinate_row_ticks": [
+          792,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          148,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "receiver": {
+        "first_responses": 23,
+        "with_any_token_address": 3,
+        "without_token_address": 20,
+        "coordinate_first_response_counts": [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "address_count_distribution": {
+          "0": 20,
+          "1": 3
+        },
+        "records": [
+          {
+            "receiver_entity_id": 5,
+            "source_action_event_id": 133143986201,
+            "receipt_tick": 32,
+            "response_tick": 32,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 31,
+            "source_action_event_id": 249108103180,
+            "receipt_tick": 59,
+            "response_tick": 59,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 25,
+            "source_action_event_id": 425201762338,
+            "receipt_tick": 100,
+            "response_tick": 100,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 48,
+            "source_action_event_id": 554050781198,
+            "receipt_tick": 131,
+            "response_tick": 131,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 51,
+            "source_action_event_id": 566935683106,
+            "receipt_tick": 134,
+            "response_tick": 134,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 32,
+            "source_action_event_id": 605590388777,
+            "receipt_tick": 142,
+            "response_tick": 142,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 53,
+            "source_action_event_id": 609885356037,
+            "receipt_tick": 143,
+            "response_tick": 143,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 42,
+            "source_action_event_id": 618475290669,
+            "receipt_tick": 147,
+            "response_tick": 147,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 41,
+            "source_action_event_id": 661424963616,
+            "receipt_tick": 155,
+            "response_tick": 155,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 4,
+            "source_action_event_id": 755914244140,
+            "receipt_tick": 177,
+            "response_tick": 177,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 15,
+            "source_action_event_id": 820338753572,
+            "receipt_tick": 192,
+            "response_tick": 192,
+            "addresses": [
+              {
+                "node": 3,
+                "coordinate": 0,
+                "flat_port": 87,
+                "gate": -0.18842513859272003
+              }
+            ],
+            "any_token_address": true
+          },
+          {
+            "receiver_entity_id": 26,
+            "source_action_event_id": 854698491953,
+            "receipt_tick": 201,
+            "response_tick": 201,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 48,
+            "source_action_event_id": 876173328398,
+            "receipt_tick": 205,
+            "response_tick": 205,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 32,
+            "source_action_event_id": 880468295721,
+            "receipt_tick": 206,
+            "response_tick": 206,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 60,
+            "source_action_event_id": 889058230300,
+            "receipt_tick": 208,
+            "response_tick": 208,
+            "addresses": [
+              {
+                "node": 3,
+                "coordinate": 0,
+                "flat_port": 87,
+                "gate": -0.18842513859272003
+              }
+            ],
+            "any_token_address": true
+          },
+          {
+            "receiver_entity_id": 5,
+            "source_action_event_id": 897648164917,
+            "receipt_tick": 211,
+            "response_tick": 211,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 32,
+            "source_action_event_id": 910533066793,
+            "receipt_tick": 214,
+            "response_tick": 214,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 15,
+            "source_action_event_id": 914828034084,
+            "receipt_tick": 216,
+            "response_tick": 216,
+            "addresses": [
+              {
+                "node": 3,
+                "coordinate": 0,
+                "flat_port": 87,
+                "gate": -0.18842513859272003
+              }
+            ],
+            "any_token_address": true
+          },
+          {
+            "receiver_entity_id": 7,
+            "source_action_event_id": 949187772459,
+            "receipt_tick": 222,
+            "response_tick": 222,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 26,
+            "source_action_event_id": 992137445425,
+            "receipt_tick": 232,
+            "response_tick": 232,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 49,
+            "source_action_event_id": 1043677052954,
+            "receipt_tick": 245,
+            "response_tick": 245,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 62,
+            "source_action_event_id": 1047972020259,
+            "receipt_tick": 246,
+            "response_tick": 246,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 32,
+            "source_action_event_id": 1052266987561,
+            "receipt_tick": 247,
+            "response_tick": 247,
+            "addresses": [],
+            "any_token_address": false
+          }
+        ],
+        "unresolved_at_end": 0,
+        "duplicate_pending": 0
+      },
+      "births": 43,
+      "deaths": 3,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 916102,
+      "ticks": 256,
+      "initial": {
+        "founder_entities": 24,
+        "addressed_founders": 0,
+        "addressed_founder_entity_ids": [],
+        "coordinate_founder_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "runtime": {
+        "active_row_ticks": 12772,
+        "address_row_ticks": 0,
+        "unique_address_entities": 0,
+        "unique_address_entity_ids": [],
+        "coordinate_row_ticks": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "receiver": {
+        "first_responses": 20,
+        "with_any_token_address": 0,
+        "without_token_address": 20,
+        "coordinate_first_response_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "address_count_distribution": {
+          "0": 20
+        },
+        "records": [
+          {
+            "receiver_entity_id": 12,
+            "source_action_event_id": 94489280530,
+            "receipt_tick": 23,
+            "response_tick": 23,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 25,
+            "source_action_event_id": 300647710728,
+            "receipt_tick": 73,
+            "response_tick": 73,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 25,
+            "source_action_event_id": 343597383711,
+            "receipt_tick": 81,
+            "response_tick": 81,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 40,
+            "source_action_event_id": 373662154780,
+            "receipt_tick": 90,
+            "response_tick": 90,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 39,
+            "source_action_event_id": 429496729628,
+            "receipt_tick": 102,
+            "response_tick": 102,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 25,
+            "source_action_event_id": 459561500680,
+            "receipt_tick": 108,
+            "response_tick": 108,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 25,
+            "source_action_event_id": 472446402568,
+            "receipt_tick": 111,
+            "response_tick": 111,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 12,
+            "source_action_event_id": 532575944722,
+            "receipt_tick": 125,
+            "response_tick": 125,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 33,
+            "source_action_event_id": 558345748504,
+            "receipt_tick": 131,
+            "response_tick": 131,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 45,
+            "source_action_event_id": 562640715801,
+            "receipt_tick": 132,
+            "response_tick": 132,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 31,
+            "source_action_event_id": 597000454169,
+            "receipt_tick": 141,
+            "response_tick": 141,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 24,
+            "source_action_event_id": 682899800113,
+            "receipt_tick": 160,
+            "response_tick": 160,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 61,
+            "source_action_event_id": 734439407655,
+            "receipt_tick": 174,
+            "response_tick": 174,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 48,
+            "source_action_event_id": 828928688141,
+            "receipt_tick": 194,
+            "response_tick": 194,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 31,
+            "source_action_event_id": 880468295705,
+            "receipt_tick": 208,
+            "response_tick": 208,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 1,
+            "source_action_event_id": 914828034109,
+            "receipt_tick": 216,
+            "response_tick": 216,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 53,
+            "source_action_event_id": 1026497183806,
+            "receipt_tick": 240,
+            "response_tick": 240,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 24,
+            "source_action_event_id": 1039382085665,
+            "receipt_tick": 243,
+            "response_tick": 243,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 57,
+            "source_action_event_id": 1043677052941,
+            "receipt_tick": 244,
+            "response_tick": 244,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 3,
+            "source_action_event_id": 1065151889462,
+            "receipt_tick": 249,
+            "response_tick": 249,
+            "addresses": [],
+            "any_token_address": false
+          }
+        ],
+        "unresolved_at_end": 0,
+        "duplicate_pending": 0
+      },
+      "births": 50,
+      "deaths": 10,
+      "alive": 64,
+      "living_max_generation": 4
+    },
+    {
+      "seed": 916103,
+      "ticks": 256,
+      "initial": {
+        "founder_entities": 24,
+        "addressed_founders": 3,
+        "addressed_founder_entity_ids": [
+          5,
+          10,
+          21
+        ],
+        "coordinate_founder_counts": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "runtime": {
+        "active_row_ticks": 13011,
+        "address_row_ticks": 1848,
+        "unique_address_entities": 11,
+        "unique_address_entity_ids": [
+          5,
+          10,
+          21,
+          28,
+          31,
+          41,
+          46,
+          47,
+          59,
+          62,
+          69
+        ],
+        "coordinate_row_ticks": [
+          1157,
+          0,
+          256,
+          435,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "receiver": {
+        "first_responses": 9,
+        "with_any_token_address": 6,
+        "without_token_address": 3,
+        "coordinate_first_response_counts": [
+          3,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "address_count_distribution": {
+          "1": 6,
+          "0": 3
+        },
+        "records": [
+          {
+            "receiver_entity_id": 31,
+            "source_action_event_id": 330712481797,
+            "receipt_tick": 79,
+            "response_tick": 79,
+            "addresses": [
+              {
+                "node": 1,
+                "coordinate": 3,
+                "flat_port": 90,
+                "gate": 0.25501325726509094
+              }
+            ],
+            "any_token_address": true
+          },
+          {
+            "receiver_entity_id": 31,
+            "source_action_event_id": 420906795049,
+            "receipt_tick": 101,
+            "response_tick": 101,
+            "addresses": [
+              {
+                "node": 1,
+                "coordinate": 3,
+                "flat_port": 90,
+                "gate": 0.25501325726509094
+              }
+            ],
+            "any_token_address": true
+          },
+          {
+            "receiver_entity_id": 31,
+            "source_action_event_id": 476741369897,
+            "receipt_tick": 112,
+            "response_tick": 112,
+            "addresses": [
+              {
+                "node": 1,
+                "coordinate": 3,
+                "flat_port": 90,
+                "gate": 0.25501325726509094
+              }
+            ],
+            "any_token_address": true
+          },
+          {
+            "receiver_entity_id": 32,
+            "source_action_event_id": 545460846605,
+            "receipt_tick": 128,
+            "response_tick": 128,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 59,
+            "source_action_event_id": 622770257925,
+            "receipt_tick": 147,
+            "response_tick": 147,
+            "addresses": [
+              {
+                "node": 3,
+                "coordinate": 0,
+                "flat_port": 87,
+                "gate": -0.16705000400543213
+              }
+            ],
+            "any_token_address": true
+          },
+          {
+            "receiver_entity_id": 59,
+            "source_action_event_id": 635655159813,
+            "receipt_tick": 150,
+            "response_tick": 150,
+            "addresses": [
+              {
+                "node": 3,
+                "coordinate": 0,
+                "flat_port": 87,
+                "gate": -0.16705000400543213
+              }
+            ],
+            "any_token_address": true
+          },
+          {
+            "receiver_entity_id": 54,
+            "source_action_event_id": 687194767383,
+            "receipt_tick": 161,
+            "response_tick": 161,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 59,
+            "source_action_event_id": 747324309535,
+            "receipt_tick": 176,
+            "response_tick": 176,
+            "addresses": [
+              {
+                "node": 3,
+                "coordinate": 0,
+                "flat_port": 87,
+                "gate": -0.16705000400543213
+              }
+            ],
+            "any_token_address": true
+          },
+          {
+            "receiver_entity_id": 55,
+            "source_action_event_id": 880468295687,
+            "receipt_tick": 207,
+            "response_tick": 207,
+            "addresses": [],
+            "any_token_address": false
+          }
+        ],
+        "unresolved_at_end": 0,
+        "duplicate_pending": 0
+      },
+      "births": 49,
+      "deaths": 9,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 916104,
+      "ticks": 256,
+      "initial": {
+        "founder_entities": 24,
+        "addressed_founders": 1,
+        "addressed_founder_entity_ids": [
+          20
+        ],
+        "coordinate_founder_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "runtime": {
+        "active_row_ticks": 14143,
+        "address_row_ticks": 675,
+        "unique_address_entities": 4,
+        "unique_address_entity_ids": [
+          20,
+          29,
+          48,
+          65
+        ],
+        "coordinate_row_ticks": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          675,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "receiver": {
+        "first_responses": 10,
+        "with_any_token_address": 0,
+        "without_token_address": 10,
+        "coordinate_first_response_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "address_count_distribution": {
+          "0": 10
+        },
+        "records": [
+          {
+            "receiver_entity_id": 19,
+            "source_action_event_id": 270582939692,
+            "receipt_tick": 64,
+            "response_tick": 64,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 19,
+            "source_action_event_id": 343597383724,
+            "receipt_tick": 81,
+            "response_tick": 81,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 64,
+            "source_action_event_id": 403726925876,
+            "receipt_tick": 95,
+            "response_tick": 95,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 52,
+            "source_action_event_id": 476741369886,
+            "receipt_tick": 112,
+            "response_tick": 112,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 52,
+            "source_action_event_id": 652835029000,
+            "receipt_tick": 153,
+            "response_tick": 153,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 62,
+            "source_action_event_id": 781684047907,
+            "receipt_tick": 183,
+            "response_tick": 183,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 30,
+            "source_action_event_id": 833223655476,
+            "receipt_tick": 195,
+            "response_tick": 195,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 19,
+            "source_action_event_id": 880468295706,
+            "receipt_tick": 208,
+            "response_tick": 208,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 19,
+            "source_action_event_id": 949187772460,
+            "receipt_tick": 222,
+            "response_tick": 222,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 26,
+            "source_action_event_id": 966367641619,
+            "receipt_tick": 228,
+            "response_tick": 228,
+            "addresses": [],
+            "any_token_address": false
+          }
+        ],
+        "unresolved_at_end": 0,
+        "duplicate_pending": 0
+      },
+      "births": 45,
+      "deaths": 5,
+      "alive": 64,
+      "living_max_generation": 2
+    },
+    {
+      "seed": 916105,
+      "ticks": 256,
+      "initial": {
+        "founder_entities": 24,
+        "addressed_founders": 0,
+        "addressed_founder_entity_ids": [],
+        "coordinate_founder_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "runtime": {
+        "active_row_ticks": 13661,
+        "address_row_ticks": 0,
+        "unique_address_entities": 0,
+        "unique_address_entity_ids": [],
+        "coordinate_row_ticks": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "receiver": {
+        "first_responses": 9,
+        "with_any_token_address": 0,
+        "without_token_address": 9,
+        "coordinate_first_response_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "address_count_distribution": {
+          "0": 9
+        },
+        "records": [
+          {
+            "receiver_entity_id": 26,
+            "source_action_event_id": 176093659155,
+            "receipt_tick": 43,
+            "response_tick": 43,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 27,
+            "source_action_event_id": 386547056660,
+            "receipt_tick": 91,
+            "response_tick": 91,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 43,
+            "source_action_event_id": 558345748530,
+            "receipt_tick": 131,
+            "response_tick": 131,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 43,
+            "source_action_event_id": 579820584986,
+            "receipt_tick": 137,
+            "response_tick": 137,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 52,
+            "source_action_event_id": 648540061715,
+            "receipt_tick": 153,
+            "response_tick": 153,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 3,
+            "source_action_event_id": 657129996330,
+            "receipt_tick": 154,
+            "response_tick": 154,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 35,
+            "source_action_event_id": 846108557376,
+            "receipt_tick": 200,
+            "response_tick": 200,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 64,
+            "source_action_event_id": 880468295737,
+            "receipt_tick": 206,
+            "response_tick": 206,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 57,
+            "source_action_event_id": 910533066771,
+            "receipt_tick": 213,
+            "response_tick": 213,
+            "addresses": [],
+            "any_token_address": false
+          }
+        ],
+        "unresolved_at_end": 0,
+        "duplicate_pending": 0
+      },
+      "births": 47,
+      "deaths": 7,
+      "alive": 64,
+      "living_max_generation": 2
+    },
+    {
+      "seed": 916106,
+      "ticks": 256,
+      "initial": {
+        "founder_entities": 24,
+        "addressed_founders": 4,
+        "addressed_founder_entity_ids": [
+          5,
+          6,
+          12,
+          23
+        ],
+        "coordinate_founder_counts": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "runtime": {
+        "active_row_ticks": 13722,
+        "address_row_ticks": 2013,
+        "unique_address_entities": 11,
+        "unique_address_entity_ids": [
+          5,
+          6,
+          12,
+          23,
+          31,
+          34,
+          37,
+          40,
+          50,
+          56,
+          61
+        ],
+        "coordinate_row_ticks": [
+          0,
+          93,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          619,
+          0,
+          0,
+          0,
+          0,
+          643,
+          0,
+          0,
+          0,
+          0,
+          0,
+          658,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "receiver": {
+        "first_responses": 5,
+        "with_any_token_address": 1,
+        "without_token_address": 4,
+        "coordinate_first_response_counts": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "address_count_distribution": {
+          "0": 4,
+          "1": 1
+        },
+        "records": [
+          {
+            "receiver_entity_id": 27,
+            "source_action_event_id": 133143986197,
+            "receipt_tick": 32,
+            "response_tick": 32,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 6,
+            "source_action_event_id": 274877906984,
+            "receipt_tick": 65,
+            "response_tick": 65,
+            "addresses": [
+              {
+                "node": 12,
+                "coordinate": 1,
+                "flat_port": 88,
+                "gate": 0.06863494217395782
+              }
+            ],
+            "any_token_address": true
+          },
+          {
+            "receiver_entity_id": 66,
+            "source_action_event_id": 605590388771,
+            "receipt_tick": 142,
+            "response_tick": 142,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 4,
+            "source_action_event_id": 648540061731,
+            "receipt_tick": 153,
+            "response_tick": 153,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 2,
+            "source_action_event_id": 1030792151081,
+            "receipt_tick": 243,
+            "response_tick": 243,
+            "addresses": [],
+            "any_token_address": false
+          }
+        ],
+        "unresolved_at_end": 0,
+        "duplicate_pending": 0
+      },
+      "births": 45,
+      "deaths": 5,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 916107,
+      "ticks": 256,
+      "initial": {
+        "founder_entities": 24,
+        "addressed_founders": 2,
+        "addressed_founder_entity_ids": [
+          3,
+          9
+        ],
+        "coordinate_founder_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "runtime": {
+        "active_row_ticks": 12797,
+        "address_row_ticks": 1637,
+        "unique_address_entities": 10,
+        "unique_address_entity_ids": [
+          3,
+          9,
+          25,
+          29,
+          33,
+          40,
+          45,
+          49,
+          59,
+          60
+        ],
+        "coordinate_row_ticks": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          667,
+          970,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "receiver": {
+        "first_responses": 8,
+        "with_any_token_address": 2,
+        "without_token_address": 6,
+        "coordinate_first_response_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "address_count_distribution": {
+          "0": 6,
+          "1": 2
+        },
+        "records": [
+          {
+            "receiver_entity_id": 23,
+            "source_action_event_id": 180388626446,
+            "receipt_tick": 44,
+            "response_tick": 44,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 38,
+            "source_action_event_id": 425201762311,
+            "receipt_tick": 102,
+            "response_tick": 102,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 49,
+            "source_action_event_id": 463856467997,
+            "receipt_tick": 109,
+            "response_tick": 109,
+            "addresses": [
+              {
+                "node": 0,
+                "coordinate": 10,
+                "flat_port": 97,
+                "gate": 0.38695409893989563
+              }
+            ],
+            "any_token_address": true
+          },
+          {
+            "receiver_entity_id": 49,
+            "source_action_event_id": 665719930883,
+            "receipt_tick": 156,
+            "response_tick": 156,
+            "addresses": [
+              {
+                "node": 0,
+                "coordinate": 10,
+                "flat_port": 97,
+                "gate": 0.38695409893989563
+              }
+            ],
+            "any_token_address": true
+          },
+          {
+            "receiver_entity_id": 5,
+            "source_action_event_id": 670014898206,
+            "receipt_tick": 157,
+            "response_tick": 157,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 61,
+            "source_action_event_id": 670014898230,
+            "receipt_tick": 158,
+            "response_tick": 158,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 11,
+            "source_action_event_id": 790273982504,
+            "receipt_tick": 187,
+            "response_tick": 187,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 54,
+            "source_action_event_id": 927712935997,
+            "receipt_tick": 219,
+            "response_tick": 219,
+            "addresses": [],
+            "any_token_address": false
+          }
+        ],
+        "unresolved_at_end": 0,
+        "duplicate_pending": 0
+      },
+      "births": 51,
+      "deaths": 11,
+      "alive": 64,
+      "living_max_generation": 2
+    },
+    {
+      "seed": 916108,
+      "ticks": 256,
+      "initial": {
+        "founder_entities": 24,
+        "addressed_founders": 2,
+        "addressed_founder_entity_ids": [
+          1,
+          8
+        ],
+        "coordinate_founder_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "runtime": {
+        "active_row_ticks": 13393,
+        "address_row_ticks": 615,
+        "unique_address_entities": 3,
+        "unique_address_entity_ids": [
+          1,
+          8,
+          32
+        ],
+        "coordinate_row_ticks": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          256,
+          0,
+          0,
+          0,
+          0,
+          0,
+          359
+        ]
+      },
+      "receiver": {
+        "first_responses": 19,
+        "with_any_token_address": 3,
+        "without_token_address": 16,
+        "coordinate_first_response_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        "address_count_distribution": {
+          "0": 16,
+          "1": 3
+        },
+        "records": [
+          {
+            "receiver_entity_id": 34,
+            "source_action_event_id": 146028888089,
+            "receipt_tick": 35,
+            "response_tick": 35,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 27,
+            "source_action_event_id": 180388626446,
+            "receipt_tick": 43,
+            "response_tick": 43,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 30,
+            "source_action_event_id": 231928234005,
+            "receipt_tick": 56,
+            "response_tick": 56,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 4,
+            "source_action_event_id": 300647710748,
+            "receipt_tick": 71,
+            "response_tick": 71,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 32,
+            "source_action_event_id": 300647710721,
+            "receipt_tick": 71,
+            "response_tick": 71,
+            "addresses": [
+              {
+                "node": 13,
+                "coordinate": 23,
+                "flat_port": 110,
+                "gate": 0.14648868143558502
+              }
+            ],
+            "any_token_address": true
+          },
+          {
+            "receiver_entity_id": 32,
+            "source_action_event_id": 390842023937,
+            "receipt_tick": 92,
+            "response_tick": 92,
+            "addresses": [
+              {
+                "node": 13,
+                "coordinate": 23,
+                "flat_port": 110,
+                "gate": 0.14648868143558502
+              }
+            ],
+            "any_token_address": true
+          },
+          {
+            "receiver_entity_id": 32,
+            "source_action_event_id": 571230650369,
+            "receipt_tick": 136,
+            "response_tick": 136,
+            "addresses": [
+              {
+                "node": 13,
+                "coordinate": 23,
+                "flat_port": 110,
+                "gate": 0.14648868143558502
+              }
+            ],
+            "any_token_address": true
+          },
+          {
+            "receiver_entity_id": 65,
+            "source_action_event_id": 790273982498,
+            "receipt_tick": 186,
+            "response_tick": 186,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 45,
+            "source_action_event_id": 807453851687,
+            "receipt_tick": 189,
+            "response_tick": 189,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 4,
+            "source_action_event_id": 811748819001,
+            "receipt_tick": 190,
+            "response_tick": 190,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 31,
+            "source_action_event_id": 833223655437,
+            "receipt_tick": 197,
+            "response_tick": 197,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 31,
+            "source_action_event_id": 893353197581,
+            "receipt_tick": 209,
+            "response_tick": 209,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 12,
+            "source_action_event_id": 906238099526,
+            "receipt_tick": 212,
+            "response_tick": 212,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 73,
+            "source_action_event_id": 927712935961,
+            "receipt_tick": 217,
+            "response_tick": 217,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 31,
+            "source_action_event_id": 936302870589,
+            "receipt_tick": 219,
+            "response_tick": 219,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 11,
+            "source_action_event_id": 936302870593,
+            "receipt_tick": 220,
+            "response_tick": 220,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 13,
+            "source_action_event_id": 1017907249183,
+            "receipt_tick": 238,
+            "response_tick": 238,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 25,
+            "source_action_event_id": 1065151889475,
+            "receipt_tick": 250,
+            "response_tick": 250,
+            "addresses": [],
+            "any_token_address": false
+          },
+          {
+            "receiver_entity_id": 57,
+            "source_action_event_id": 1073741824061,
+            "receipt_tick": 252,
+            "response_tick": 252,
+            "addresses": [],
+            "any_token_address": false
+          }
+        ],
+        "unresolved_at_end": 0,
+        "duplicate_pending": 0
+      },
+      "births": 51,
+      "deaths": 11,
+      "alive": 64,
+      "living_max_generation": 3
+    }
+  ],
+  "summary": {
+    "founder_entities": 192,
+    "addressed_founders": 14,
+    "active_row_ticks": 106248,
+    "address_row_ticks": 7728,
+    "unique_address_entities_sum_by_world": 44,
+    "packet_receiver_first_responses": 103,
+    "packet_receiver_with_any_token_address": 15,
+    "packet_receiver_without_token_address": 88,
+    "coordinate_row_ticks": [
+      1949,
+      93,
+      256,
+      435,
+      0,
+      0,
+      675,
+      0,
+      619,
+      0,
+      667,
+      970,
+      0,
+      643,
+      0,
+      0,
+      0,
+      256,
+      0,
+      806,
+      0,
+      0,
+      0,
+      359
+    ],
+    "receiver_coordinate_first_response_counts": [
+      6,
+      1,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+    ],
+    "births": 381,
+    "deaths": 61,
+    "alive": 512
+  },
+  "execution_contracts": {
+    "all8_complete": true,
+    "all_fixed256": true,
+    "fixed_seed_set": true,
+    "founder_on_all": true,
+    "initial_founder_denominator_192": true,
+    "receiver_counts_replay_v0921": true,
+    "receiver_total_replay_103": true,
+    "receiver_no_pending_at_end": true,
+    "receiver_no_duplicate_pending": true,
+    "no_content_success_gate": true,
+    "no_semantic_coordinate_labels": true,
+    "no_rate_tuning": true,
+    "production_default_unchanged": true,
+    "source_review_required": true
+  },
+  "execution_contract_passed": 14,
+  "execution_contract_total": 14,
+  "simulation_runs": 8,
+  "simulation_step_calls": 2048,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE_RESULT_SOURCE_FIRST",
+  "claim_boundary": "Fixed all8 task-neutral address supply/packet-receiver coverage measurement. It measures generic structural address prevalence and actual receiver coverage only; no learned-content, semantic coordinate, receiver competence, fitness, Selection, rate tuning or production-default claim.",
+  "canonical_sha256": "05efa1900720058f017a058342814fff03557800a3e340acfbe8d7f2411afb66"
+}

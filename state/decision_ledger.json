@@ -10397,6 +10397,18 @@
         "EVID-SUBJECT-VM-NATURAL-EPISTEMIC-ADDRESS-SUPPLY-COVERAGE-PREFLIGHT"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-NATURAL-EPISTEMIC-ADDRESS-SUPPLY-COVERAGE",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE",
+      "status": "NATURAL_ADDRESS_SUPPLY_NONZERO_PACKET_RECEIVER_COVERAGE_NONZERO_SOURCE_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.936_natural_epistemic_address_supply_coverage执行结果.md",
+      "decision": "Freeze the fixed all8 supply result without tuning: generic epistemic addresses occur in7.29% founders and7.27% active row-ticks, while15/103 actual packet receiver first responses have an address. Review the fixed0/6 learned-changed receiver denominator as a pairing/coverage question before any structural change.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-EPISTEMIC-ADDRESS-SUPPLY-COVERAGE-PREFLIGHT",
+        "EVID-SUBJECT-VM-NATURAL-EPISTEMIC-ADDRESS-SUPPLY-COVERAGE"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE_RESULT_SOURCE_FIRST"
     }
   ]
 }
