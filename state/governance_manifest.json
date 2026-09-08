@@ -28,14 +28,14 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FUNCTIONAL_COHISTORY_WIDE_GRID_RESULT_SOURCE_FIRST",
-    "status": "PENDING_FULL_SHARE_ZERO_WIDE_GRID_RESULT_REVIEW",
-    "purpose": "Review all five v0.854 full SHARE structural witnesses, four post-triple mutation opportunities and0/5 conditional uncertainty before selecting replication or role-neutral organization review.",
-    "next_p0": "NONE_UNTIL_SOURCE_FIRST_REVIEW"
+    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_GENERIC_MUTATION_ENVELOPE",
+    "status": "PENDING_ALL5_FIXED40960_GENERIC_ONE_BIRTH_MUTATION_ENVELOPE",
+    "purpose": "Measure one-birth local full-SHARE preserve/destroy/functional reachability from all five frozen sources under unchanged natural generic mutation owner.",
+    "next_p0": "NONE_UNTIL_MUTATION_ENVELOPE"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FUNCTIONAL_COHISTORY_WIDE_GRID_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_GENERIC_MUTATION_ENVELOPE",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.854_post86d_wide_same_depth_SHARE_cohistory_grid机械预检.md",
+  "active_iteration_source": "docs/迭代/v0.855_post86d_full_SHARE_wide_zero_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -139,7 +139,8 @@
     "DEC-SUBJECT-NN-POST86D-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-REVIEW",
     "DEC-SUBJECT-NN-POST86D-SHARE-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-ATTRIBUTION",
     "DEC-SUBJECT-NN-POST86D-SHARE-MUTATION-EVENT-GEOMETRY-REVIEW",
-    "DEC-SUBJECT-NN-POST86D-SHARE-FUNCTIONAL-COHISTORY-WIDE-GRID"
+    "DEC-SUBJECT-NN-POST86D-SHARE-FUNCTIONAL-COHISTORY-WIDE-GRID",
+    "DEC-SUBJECT-NN-POST86D-FULL-SHARE-WIDE-ZERO-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -232,7 +233,8 @@
     "DEC-SUBJECT-NN-POST86D-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-REVIEW",
     "DEC-SUBJECT-NN-POST86D-SHARE-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-ATTRIBUTION",
     "DEC-SUBJECT-NN-POST86D-SHARE-MUTATION-EVENT-GEOMETRY-REVIEW",
-    "DEC-SUBJECT-NN-POST86D-SHARE-FUNCTIONAL-COHISTORY-WIDE-GRID"
+    "DEC-SUBJECT-NN-POST86D-SHARE-FUNCTIONAL-COHISTORY-WIDE-GRID",
+    "DEC-SUBJECT-NN-POST86D-FULL-SHARE-WIDE-ZERO-REVIEW"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -743,13 +745,13 @@
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION",
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FUNCTIONAL_COHISTORY_WIDE_GRID",
-      "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FUNCTIONAL_COHISTORY_WIDE_GRID_RESULT_SOURCE_FIRST"
+      "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FUNCTIONAL_COHISTORY_WIDE_GRID_RESULT_SOURCE_FIRST",
+      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_GENERIC_MUTATION_ENVELOPE"
     ],
     "context_docs": [
-      "docs/迭代/v0.854_post86d_wide_same_depth_SHARE_cohistory_grid机械预检.md",
-      "studies/cognition_subject_vm_post86d_share_functional_cohistory_wide_grid_v1/preflight.json",
-      "docs/迭代/v0.853_post86d_structural_drive_mutation_geometry_source-first审查.md",
-      "docs/迭代/v0.852_post86d_structural_to_functional_cohistory_attribution机械预检.md"
+      "docs/迭代/v0.855_post86d_full_SHARE_wide_zero_source-first审查.md",
+      "studies/cognition_subject_vm_post86d_full_share_zero_result_review_v1/review.json",
+      "docs/迭代/v0.854_post86d_wide_same_depth_SHARE_cohistory_grid机械预检.md"
     ],
     "paused_nodes": [
       {
@@ -810,6 +812,7 @@
     "DEC-SUBJECT-NN-POST86D-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-REVIEW",
     "DEC-SUBJECT-NN-POST86D-SHARE-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-ATTRIBUTION",
     "DEC-SUBJECT-NN-POST86D-SHARE-MUTATION-EVENT-GEOMETRY-REVIEW",
-    "DEC-SUBJECT-NN-POST86D-SHARE-FUNCTIONAL-COHISTORY-WIDE-GRID"
+    "DEC-SUBJECT-NN-POST86D-SHARE-FUNCTIONAL-COHISTORY-WIDE-GRID",
+    "DEC-SUBJECT-NN-POST86D-FULL-SHARE-WIDE-ZERO-REVIEW"
   ]
 }

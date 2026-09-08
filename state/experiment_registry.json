@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FUNCTIONAL_COHISTORY_WIDE_GRID_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_GENERIC_MUTATION_ENVELOPE",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -52793,17 +52793,16 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FUNCTIONAL_COHISTORY_WIDE_GRID_RESULT_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_FULL_SHARE_ZERO_WIDE_GRID_RESULT_REVIEW",
+      "status": "COMPLETE_FULL_SHARE_ZERO_UNCERTAIN_GENERIC_MUTATION_ENVELOPE_SELECTED",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Review the five full SHARE structural witnesses and four post-triple owner-hit events from v0.854, quantify the uncertainty of0/5 functional supply, and choose between an independent wider replication and a role-neutral organization/linkage mechanism-admission review.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FUNCTIONAL_COHISTORY_WIDE_GRID",
-      "source_doc": "docs/迭代/v0.854_post86d_wide_same_depth_SHARE_cohistory_grid机械预检.md",
+      "source_doc": "docs/迭代/v0.855_post86d_full_SHARE_wide_zero_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.854_post86d_wide_same_depth_SHARE_cohistory_grid机械预检.md",
-        "studies/cognition_subject_vm_post86d_share_functional_cohistory_wide_grid_v1/preflight.json",
-        "docs/迭代/v0.853_post86d_structural_drive_mutation_geometry_source-first审查.md",
-        "docs/迭代/v0.852_post86d_structural_to_functional_cohistory_attribution机械预检.md"
+        "docs/迭代/v0.855_post86d_full_SHARE_wide_zero_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_full_share_zero_result_review_v1/review.json",
+        "docs/迭代/v0.854_post86d_wide_same_depth_SHARE_cohistory_grid机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -52815,20 +52814,70 @@
         "No SHARE-specific forcing, no v0.854 scale extension, no NGLK/GenomeOrganization activation, no D/world/transfer/G/Selection."
       ],
       "protocol": {
-        "v0854_canonical_sha256": "f4921393e52c8e24916f88819028abd55f85840117a4c46b1c5a78c66afe601a",
-        "full_share_structural": 5,
-        "full_share_functional": 0,
-        "standing_full_share_post_hits": 4,
-        "target_post_formation_maturation": 2,
+        "review_canonical_sha256": "9f16233c640bddc94ab12d5ed9d7202d523719faf289e6b2c95524596e03be23",
+        "facts": "10/10",
+        "contracts": "13/13",
+        "full_sources": 5,
+        "post_triple_hits": 4,
+        "post_hit_retained": 1,
+        "post_hit_lost": 3,
+        "post_hit_functional": 0,
+        "one_sided_95_upper_probability": 0.4507197283469412,
+        "next_candidate_births": 40960,
         "fresh_runs": 0,
         "shared_runtime_change": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-POST86D-SHARE-FUNCTIONAL-COHISTORY-WIDE-GRID"
+        "EVID-SUBJECT-NN-POST86D-SHARE-FUNCTIONAL-COHISTORY-WIDE-GRID",
+        "EVID-SUBJECT-NN-POST86D-FULL-SHARE-WIDE-ZERO-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending full SHARE wide-grid source-first review.",
+      "result_summary": "Exact identity-only replay of all five v0.854 full SHARE witnesses finds four standing post-triple owner hits: one retains the triple, three destroy it, none becomes functional. The0/5 conditional sample remains statistically weak and population widening to tighten it is expensive. Select an all-five-source, fixed-schedule generic one-birth mutation envelope to test local preserve/mature reachability before linkage/organization admission.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_GENERIC_MUTATION_ENVELOPE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_GENERIC_MUTATION_ENVELOPE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_ALL5_FIXED40960_GENERIC_ONE_BIRTH_MUTATION_ENVELOPE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "From each of all five v0.854 first-full-triple exact source states, run a fixed8192-child identity schedule through unchanged U0 generic birth mutation and measure local triple preserve/destroy/functional maturation reachability.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FUNCTIONAL_COHISTORY_WIDE_GRID_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.855_post86d_full_SHARE_wide_zero_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.855_post86d_full_SHARE_wide_zero_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_full_share_zero_result_review_v1/review.json",
+        "docs/迭代/v0.854_post86d_wide_same_depth_SHARE_cohistory_grid机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Use all five v0.854 full SHARE sources at first full-triple formation; no source cherry-pick.",
+        "8192 candidate child identities per source,40960 total, frozen before outcomes.",
+        "Keep natural topology owner gate p=.01 and generic field probabilities p=.65; do not force owner hit.",
+        "Each candidate is an independent one-birth child from the frozen source; no iterative local search or multi-generation adaptation.",
+        "Report all candidates, owner-hit subset, triple retained/lost and functional full triple; zero maturation valid.",
+        "Claim source-conditioned local evolvability only, not de-novo population rate or natural Knowledge competence.",
+        "No NGLK/GenomeOrganization/SHARE-specific forcing/ABI/D/world/Learning/transfer/G/Selection."
+      ],
+      "protocol": {
+        "source_count": 5,
+        "candidate_children_per_source": 8192,
+        "candidate_births": 40960,
+        "topology_owner_probability": 0.01,
+        "generic_field_probability": 0.65,
+        "natural_owner_gate_forced": false,
+        "identity_entity_base": 8560000000,
+        "identity_subject_base": 18560000000
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-FULL-SHARE-WIDE-ZERO-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending all-five-source generic one-birth mutation envelope.",
       "next_experiment_ids": []
     }
   ]

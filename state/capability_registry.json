@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "CONSUMER_COMPATIBLE_WIDE_FULL_SHARE_ZERO_RESULT_REVIEW_NEXT",
+      "status": "CONSUMER_COMPATIBLE_FULL_SHARE_LOCAL_EVOLVABILITY_ASSAY_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "v0.854 fixed8192x256 U0 grid finds SHARE+target70 structural/12 functional including2 post-formation maturations, SHARE+argument44/5, and full SHARE structural5/functional0 with4 standing post-triple owner-hit opportunities. Later mutation can create pair functionality, but full three-role coactivation remains absent in a broader yet still small conditional sample. Source-first uncertainty/anatomy review is required before any role-neutral linkage/organization admission.",
+      "claim": "v0.855 exact replay of all five v0.854 full SHARE sources finds four standing post-triple owner hits: one retains structure, three destroy it, none becomes functional. Yet0/5 remains statistically weak and pair post-formation maturation exists. An all-five-source generic one-birth mutation envelope is next to distinguish local reachability from sparse natural supply before any linkage/organization admission.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1722,7 +1722,8 @@
         "docs/迭代/v0.851_post86d_consumer_compatible_structural_to_functional_source-first审查.md",
         "docs/迭代/v0.852_post86d_structural_to_functional_cohistory_attribution机械预检.md",
         "docs/迭代/v0.853_post86d_structural_drive_mutation_geometry_source-first审查.md",
-        "docs/迭代/v0.854_post86d_wide_same_depth_SHARE_cohistory_grid机械预检.md"
+        "docs/迭代/v0.854_post86d_wide_same_depth_SHARE_cohistory_grid机械预检.md",
+        "docs/迭代/v0.855_post86d_full_SHARE_wide_zero_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1932,7 +1933,8 @@
         "EVID-SUBJECT-NN-POST86D-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-REVIEW",
         "EVID-SUBJECT-NN-POST86D-SHARE-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-ATTRIBUTION",
         "EVID-SUBJECT-NN-POST86D-SHARE-MUTATION-EVENT-GEOMETRY-REVIEW",
-        "EVID-SUBJECT-NN-POST86D-SHARE-FUNCTIONAL-COHISTORY-WIDE-GRID"
+        "EVID-SUBJECT-NN-POST86D-SHARE-FUNCTIONAL-COHISTORY-WIDE-GRID",
+        "EVID-SUBJECT-NN-POST86D-FULL-SHARE-WIDE-ZERO-REVIEW"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [

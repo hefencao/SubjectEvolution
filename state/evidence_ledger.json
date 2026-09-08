@@ -30059,6 +30059,39 @@
       ],
       "claim_boundary": "Zero-world fixed8192x256 U0 mechanical grid. Establishes broader structural and pair-functional supply, including rare post-formation SHARE+target maturation, while5 full SHARE structural witnesses and4 standing post-hit opportunities remain functionally zero. Does not prove a hard impossibility, qualify linkage/GenomeOrganization, or support D/world/Learning/transfer/Selection.",
       "report_sha256": "af40600e215fd8802422c6b67f6ee817aa626969e34f0348bccdfffd08c603da"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-FULL-SHARE-WIDE-ZERO-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FUNCTIONAL_COHISTORY_WIDE_GRID_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FULL_SHARE_ZERO_UNCERTAIN_LOCAL_MUTATION_ENVELOPE_NEXT",
+      "source_doc": "docs/迭代/v0.855_post86d_full_SHARE_wide_zero_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "9f16233c640bddc94ab12d5ed9d7202d523719faf289e6b2c95524596e03be23",
+        "facts": "10/10",
+        "contracts": "13/13",
+        "full_sources": 5,
+        "post_triple_hits": 4,
+        "retained_after_hit": 1,
+        "lost_after_hit": 3,
+        "functional_after_hit": 0,
+        "one_sided_95_upper_probability": 0.4507197283469412,
+        "zero_samples_for_p0p1_95": 29,
+        "next_candidate_births": 40960,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_GENERIC_MUTATION_ENVELOPE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.855_post86d_full_SHARE_wide_zero_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_full_share_zero_result_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-SHARE-FUNCTIONAL-COHISTORY-WIDE-GRID"
+      ],
+      "claim_boundary": "Read-only exact five-source review. Establishes sparse natural post-triple mutation opportunity with high observed destruction and no functional maturation, while quantifying that0/5 remains highly uncertain. Selects a source-conditioned generic mutation envelope; does not qualify linkage/organization or natural competence.",
+      "report_sha256": "c9e66fd03eef9a0288242529909e607b842cbbe2b556381b759deaabe6c3de00"
     }
   ]
 }

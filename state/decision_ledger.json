@@ -9436,6 +9436,18 @@
         "EVID-SUBJECT-NN-POST86D-SHARE-MUTATION-EVENT-GEOMETRY-REVIEW"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FUNCTIONAL_COHISTORY_WIDE_GRID_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-FULL-SHARE-WIDE-ZERO-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FUNCTIONAL_COHISTORY_WIDE_GRID_RESULT_SOURCE_FIRST",
+      "status": "SELECT_ALL5_GENERIC_ONE_BIRTH_MUTATION_ENVELOPE",
+      "source_doc": "docs/迭代/v0.855_post86d_full_SHARE_wide_zero_source-first审查.md",
+      "decision": "Do not purchase a ~47k-lineage natural grid merely to tighten0/5, and do not admit linkage yet. Use every full SHARE source with a prospectively fixed8192-child identity schedule and unchanged natural generic mutation owner to measure one-birth preserve/destroy/functional maturation reachability.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-FULL-SHARE-WIDE-ZERO-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-SHARE-FUNCTIONAL-COHISTORY-WIDE-GRID"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_GENERIC_MUTATION_ENVELOPE"
     }
   ]
 }
