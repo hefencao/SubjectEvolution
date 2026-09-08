@@ -9880,6 +9880,17 @@
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-LEARNED-ONLY-FUTURE-READBACK"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-CREDIT-BOUNDARY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST",
+      "status": "SELECT_SEQUENTIAL_PARAMETER_ROLE_CREDIT_MATURATION",
+      "source_doc": "docs/迭代/v0.891_autonomous_parameter_credit_boundary_source-first审查.md",
+      "decision": "Do not amplify the Action-only learned effect or invent parameter-specific credit. Frozen generic plasticity already reaches argument and target hosts in topology-identical ordinary-operation descendants. Compose that existing owner with the earliest address-aligned autonomous source using one fixed generic descendant envelope.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-CREDIT-BOUNDARY-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_CREDIT_MATURATION_ENVELOPE"
     }
   ]
 }

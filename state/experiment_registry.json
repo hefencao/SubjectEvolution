@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_CREDIT_MATURATION_ENVELOPE"
   ],
   "experiments": [
     {
@@ -54788,16 +54788,17 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PLANNED_OPERATION_DIVERGENCE_TO_HELDOUT_RESPONSIBILITY_BOUNDARY_REVIEW",
+      "status": "COMPLETE_ACTION_ONLY_LEARNED_EFFECT_PARAMETER_ROLE_GENERIC_CREDIT_SUPPLY_POSITIVE_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Interpret the all4 future operation-token divergence with zero candidate divergence, locate the affected role/readout boundary and select the lowest-debt ordinary heldout-context assay before any new training panel.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK",
-      "source_doc": "docs/迭代/v0.890_autonomous_direct_learned_only_future_causal_readback机械预检.md",
+      "source_doc": "docs/迭代/v0.891_autonomous_parameter_credit_boundary_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.891_autonomous_parameter_credit_boundary_source-first审查.md",
+        "studies/knowledge_compositional_donor_autonomous_parameter_credit_boundary_review_v1/review.json",
         "docs/迭代/v0.890_autonomous_direct_learned_only_future_causal_readback机械预检.md",
-        "studies/knowledge_compositional_donor_autonomous_direct_learned_only_future_readback_v1/preflight.json",
-        "docs/迭代/v0.869_post86d_donor_representation_evidence_boundary_source-first审查.md"
+        "docs/迭代/v0.884_direct_autonomous_full_operation_learning_surface机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -54808,17 +54809,63 @@
         "No E/F rerun/transfer/G/Selection."
       ],
       "protocol": {
-        "v0890_canonical_sha256": "05ca43e9d9a15721241c9ba68abe4dbd7609e540772c0632ce41c507ace6d14a",
-        "sources": 4,
-        "candidate_divergence": 0,
+        "review_canonical_sha256": "f759dd6e2336f396cead02964c1025d9336047577274a527b48103a1dc4e6da1",
+        "v0890_operation_diff_port12_only": 4,
+        "v0884_eligibility_only_sources": 73,
+        "share_role_credit": 18,
+        "target_role_credit": 9,
+        "argument_role_credit": 14,
+        "earliest_argument_candidate_index": 291,
+        "earliest_target_candidate_index": 1896,
         "simulation_runs": 0
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-LEARNED-ONLY-FUTURE-READBACK"
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-LEARNED-ONLY-FUTURE-READBACK",
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-CREDIT-BOUNDARY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned source-first heldout responsibility boundary review.",
+      "result_summary": "The current learned effect is Action-port-only because all4 writer sources have eligibility only on SHARE host. Frozen topology-identical v0.884 descendants already contain 14 argument-role and 9 target-role eligibility witnesses with ordinary candidate preserved, so parameter credit is a generic sequential-composition problem, not a missing owner.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_CREDIT_MATURATION_ENVELOPE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_CREDIT_MATURATION_ENVELOPE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_FIXED8192_PARAMETER_ROLE_CREDIT_MATURATION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "From earliest v0.888 aligned source8888001336, test fixed generic descendants for target/argument role-local candidate-time eligibility while preserving ordinary direct-full operation and matching consequence address.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.891_autonomous_parameter_credit_boundary_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.891_autonomous_parameter_credit_boundary_source-first审查.md",
+        "studies/knowledge_compositional_donor_autonomous_parameter_credit_boundary_review_v1/review.json",
+        "docs/迭代/v0.888_autonomous_feedback_address_maturation机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Single preselected source8888001336; fixed8192 descendants.",
+        "Track target and argument roles symmetrically.",
+        "No forced plasticity flag/gate or feedback address.",
+        "Primary requires ordinary candidate + matching address + post-candidate parameter-role eligibility.",
+        "No world until aligned parameter-credit source exists."
+      ],
+      "protocol": {
+        "source_entity_id": 8888001336,
+        "source_subject_id": 18888001336,
+        "descendants": 8192,
+        "target_trace_port": 2,
+        "argument_trace_port": 23,
+        "simulation_runs": 0
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-CREDIT-BOUNDARY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned fixed generic parameter-role credit maturation; no descendant outcome yet.",
       "next_experiment_ids": []
     }
   ]

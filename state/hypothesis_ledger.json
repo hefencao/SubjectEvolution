@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_HELDOUT_STRUCTURED_RESPONSIBILITY_BOUNDARY_REVIEW_NEXT",
-      "question": "The learned state changes future operation tokens but not matched-context candidate payload. Which ordinary heldout context can identify reusable target/argument responsibility without teacher labels or repeated feedback?",
+      "status": "ACTIVE_PARAMETER_ROLE_CREDIT_COMPOSITION_NEXT",
+      "question": "Can existing generic plasticity co-locate target/argument candidate-time credit with an already autonomous operation and matching consequence feedback address, enabling actual parameter-role learned writes?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_CREDIT_MATURATION_ENVELOPE"
   ],
   "note": "v0.838 mechanically shows generic parameterized-operation three-role coformation can emerge at production p=.01, but only one non-SHARE ObjectiveItem-continuation witness exists. Review actual token/reference functional readiness before any D return; no mechanism admission."
 }

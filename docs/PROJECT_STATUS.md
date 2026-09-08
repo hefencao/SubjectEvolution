@@ -16,7 +16,9 @@ v0.889进一步对四条aligned source全部执行正确coord4/raw-channel3 ordi
 
 v0.890 learned-only strict-later readback：4/4 node state、Action potential、ThoughtToken、operation token出现exact causal divergence，但candidate payload仍0/4 divergence。因此learned state已被未来graph读取，heldout responsibility仍未资格化。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK`；next=`REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST`。
+v0.891进一步把v0.890的learned effect定位为SHARE Action host专属：operation差异4/4只在port12。冻结v0.884的73条eligibility-only descendants却已自然包含argument-role credit 14条、target-role credit 9条，且最早两类witness都保持ordinary direct-full candidate。
+
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_CREDIT_MATURATION_ENVELOPE`。
 
 ## 2. 当前能力边界
 
@@ -28,7 +30,8 @@ active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEAR
 | matching consequence feedback address | 4 aligned descendants positive | CLOSED supply |
 | native feedback-plasticity write | 4/4 positive，双cut 4/4 zero | CLOSED mechanics |
 | learned-state future causal readback | graph/token/operation 4/4 positive | CLOSED mechanics |
-| heldout structured responsibility / candidate manifestation | matched candidate 0/4 divergence | **当前最早断点** |
+| Action-role learned readback | port12-only 4/4 | CLOSED attribution |
+| parameter-role credit × consequence address | generic separate supplies positive | **当前最早断点** |
 | E/F donor representation/transfer | 未到层 | HOLD |
 
 ## 3. 当前clean source
@@ -47,4 +50,4 @@ v0.865已证明generic feedback-ingress mutation本身支持ordinary consequence
 
 ## 4. 下一动作
 
-future compute readback已4-source positive，但matched-context candidate仍不变。下一步只做source-first heldout责任边界审查：定位operation差异与candidate门，选择不含hidden answer的ordinary heldout context；不重复feedback、不放大学习率、不机械回E/F。
+Action-only readback已归因；generic target/argument eligibility supply也已由冻结历史确认。下一步从最早address-aligned source做固定8192 descendants，直接组合parameter-role credit，不新增Learning owner。

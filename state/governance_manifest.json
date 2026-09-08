@@ -30,14 +30,14 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK",
-    "status": "COMPLETE_ALL4_FUTURE_GRAPH_TOKEN_OPERATION_DIVERGENCE_CANDIDATE_ZERO_SOURCE_REVIEW_NEXT",
-    "purpose": "Future compute reads acquired learned state; identify a heldout structured-responsibility assay before any new training panel.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST",
+    "status": "COMPLETE_ACTION_ONLY_LEARNED_EFFECT_PARAMETER_ROLE_GENERIC_CREDIT_SUPPLY_POSITIVE_NEXT",
+    "purpose": "Action-only Learning is attributed; compose existing generic parameter-role credit with the qualified autonomous feedback address.",
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_CREDIT_MATURATION_ENVELOPE"
   },
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_CREDIT_MATURATION_ENVELOPE"
   ],
   "active_iteration_source": "docs/迭代/v0.880_direct_target_sequential_composition_envelope机械预检.md",
   "hard_blocks": [
@@ -207,12 +207,13 @@
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_FEEDBACK_ADDRESS_MATURATION_ENVELOPE",
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_NATIVE_WRITER_COORD4",
-      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK"
+      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK",
+      "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.890_autonomous_direct_learned_only_future_causal_readback机械预检.md",
-      "studies/knowledge_compositional_donor_autonomous_direct_learned_only_future_readback_v1/preflight.json",
-      "docs/迭代/v0.869_post86d_donor_representation_evidence_boundary_source-first审查.md"
+      "docs/迭代/v0.891_autonomous_parameter_credit_boundary_source-first审查.md",
+      "studies/knowledge_compositional_donor_autonomous_parameter_credit_boundary_review_v1/review.json",
+      "docs/迭代/v0.884_direct_autonomous_full_operation_learning_surface机械预检.md"
     ],
     "paused_nodes": [
       {
@@ -290,5 +291,5 @@
     "DEC-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-ROUTE-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-COMPOSITION-ENVELOPE"
   ],
-  "active_decision_id": "DEC-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-LEARNED-ONLY-FUTURE-READBACK"
+  "active_decision_id": "DEC-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-CREDIT-BOUNDARY-REVIEW"
 }

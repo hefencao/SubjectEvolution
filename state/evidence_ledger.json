@@ -31357,6 +31357,36 @@
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-NATIVE-WRITER-COORD4"
       ],
       "claim_boundary": "Learned-only strict-later future computational readback only; no heldout competence, structured donor representation, transfer or natural prevalence claim."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-CREDIT-BOUNDARY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "ACTION_ONLY_LEARNED_EFFECT_PARAMETER_ROLE_GENERIC_CREDIT_SUPPLY_POSITIVE",
+      "source_doc": "docs/迭代/v0.891_autonomous_parameter_credit_boundary_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "f759dd6e2336f396cead02964c1025d9336047577274a527b48103a1dc4e6da1",
+        "v0890_action_port_only_sources": 4,
+        "v0884_eligibility_only_sources": 73,
+        "share_role_credit": 18,
+        "target_role_credit": 9,
+        "argument_role_credit": 14,
+        "target_argument_joint": 0,
+        "earliest_argument_candidate_index": 291,
+        "earliest_target_candidate_index": 1896,
+        "selected_next": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_CREDIT_MATURATION_ENVELOPE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.891_autonomous_parameter_credit_boundary_source-first审查.md",
+        "studies/knowledge_compositional_donor_autonomous_parameter_credit_boundary_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-LEARNED-ONLY-FUTURE-READBACK"
+      ],
+      "claim_boundary": "Zero-birth source-first attribution; generic parameter-role credit reachability is positive but same-source address+parameter-credit and parameter learned write remain unqualified."
     }
   ]
 }
