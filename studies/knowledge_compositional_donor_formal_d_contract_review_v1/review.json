@@ -1,0 +1,1139 @@
+{
+  "schema": "se-knowledge-compositional-donor-formal-d-contract-review-v1",
+  "status": "FORMAL_D_CONTRACT_SELECTED_PREREGISTRATION_NEXT",
+  "source_facts": {
+    "v0832_exact_136_source_authority": true,
+    "v0832_keeps_empty_and_zero_edge_sources": true,
+    "paired_task_clones_keep_full_E_denominator": true,
+    "paired_task_clones_keep_full_F_denominator": true,
+    "paired_task_clones_avoid_source_structure_task_confound": true,
+    "paired_EF_state_carry_forbidden": true,
+    "body_genotype_baseline_paired_but_not_sensor_neutralized": true,
+    "distinct_current_identity_namespaces_required_for_E_and_F": true,
+    "generic_lifetime_learning_horizon_authority_is_128": true,
+    "formal_H_is_not_v0830_development_32": true,
+    "H_covers_exact_32_F_training_cycles": true,
+    "H_frozen_no_extension": true,
+    "E_hidden_X_exactly_balanced": true,
+    "F_hidden_Y_exactly_balanced": true,
+    "F_fixed_coordinate_exactly_balanced": true,
+    "XY_joint_schedule_nearly_balanced": true,
+    "YFcoordinate_joint_schedule_nearly_balanced": true,
+    "F_paired_swap_preserves_real_target_selection": true,
+    "D0R_retains_source_not_learning_failure": true,
+    "post_intact_cut_common_surface_required": true,
+    "no_numeric_support_floor_drops_sources": true,
+    "all_typed_outcomes_reported_on_full_task_denominator": true,
+    "conditional_stage_decomposition_is_descriptive_only": true,
+    "no_D2_source_selected_for_T_inside_D_contract": true,
+    "fresh_task_seed_identity_family_not_consumed": true,
+    "no_new_graph_operation_goal_or_knowledge_controller": true
+  },
+  "source_fact_passed": 26,
+  "source_fact_total": 26,
+  "route_review": {
+    "SPLIT_136_INTO_68_E_68_F": {
+      "decision": "REJECT",
+      "reason": "Halves each denominator and aliases frozen source structure with task identity."
+    },
+    "SEQUENTIAL_E_THEN_F_ON_ONE_AUTHORITY_STATE": {
+      "decision": "REJECT",
+      "reason": "Allows E experience/learned state to contaminate F and no longer isolates the two responsibilities."
+    },
+    "PAIRED_INDEPENDENT_E_F_CLONES_PER_SOURCE": {
+      "decision": "SELECT",
+      "reason": "Every frozen source structure is evaluated on both responsibilities from the same outcome-blind nonlearned body baseline, while task dynamic/learned states and current identities are independent."
+    },
+    "FORMAL_H_32_FROM_V0830_SMOKE": {
+      "decision": "REJECT",
+      "reason": "32 was a development plumbing budget, not an existing generic Learning qualification horizon."
+    },
+    "FORMAL_H_128_FROM_GENERIC_LIFETIME_LEARNING_AUTHORITY": {
+      "decision": "SELECT",
+      "reason": "128 is a pre-existing bounded lifetime-Learning qualification window, predates this D task, is not an effect threshold, and gives exactly 32 complete four-episode F cue schedules."
+    },
+    "RUN_UNTIL_IDENTIFYING_OR_D2": {
+      "decision": "REJECT",
+      "reason": "Outcome-dependent horizon extension would turn exposure or competence into a stopping rule."
+    },
+    "DROP_D0R_OR_REQUIRE_NUMERIC_EVALUABILITY_FOR_SOURCE_INCLUSION": {
+      "decision": "REJECT",
+      "reason": "Ordinary observation availability is part of the source-health result; D0R must remain in the 136-source denominator."
+    },
+    "FULL_TYPED_DENOMINATOR_WITH_NO_SOURCE_DROPPING_FLOOR": {
+      "decision": "SELECT",
+      "reason": "Complete all source-task reports, type non-evaluable readouts as D0R, and report conditional layers only as decomposition rather than replacement estimands."
+    }
+  },
+  "selected_contract": {
+    "formal_evidence_class": "FORMAL_DIAGNOSTIC_CONDITIONAL_MULTI_HIT_U0_D",
+    "source_authority": "v0.832 exact 136-source multi-hit U0 binding",
+    "source_count": 136,
+    "source_order": "ascending frozen v0.832 eligible endpoint index",
+    "task_design": {
+      "E_task_units": 136,
+      "F_task_units": 136,
+      "total_authoritative_training_task_units": 272,
+      "per_source": "one E task clone + one F task clone from the same source structure and same outcome-blind nonlearned body baseline",
+      "E_F_current_entity_and_subject_ids_disjoint": true,
+      "E_F_dynamic_and_learned_state_independent": true,
+      "body_genotype_and_initial_physiology_paired_across_E_F": true,
+      "donor_genotype_or_sensor_quality_surgery": false,
+      "training_protection": "reuse v0.830 controlled per-episode donor energy/integrity/fertility protection; donor genotype remains unchanged"
+    },
+    "hidden_assignment": {
+      "rule": "for sorted source ordinal o: block=o//4, within=o%4; X=within; Y=(within+block)%4; Fcoord=(within+2*block+1)%4",
+      "E_hidden_X_counts": {
+        "0": 34,
+        "1": 34,
+        "2": 34,
+        "3": 34
+      },
+      "F_hidden_Y_counts": {
+        "0": 34,
+        "1": 34,
+        "2": 34,
+        "3": 34
+      },
+      "F_fixed_raw_coordinate_counts": {
+        "0": 34,
+        "1": 34,
+        "2": 34,
+        "3": 34
+      },
+      "XY_joint_count_min": 8,
+      "XY_joint_count_max": 9,
+      "Y_Fcoord_joint_count_min": 8,
+      "Y_Fcoord_joint_count_max": 9,
+      "assignments": [
+        {
+          "ordinal": 0,
+          "endpoint": 3,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 1,
+          "endpoint": 19,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 2,
+          "endpoint": 27,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 3,
+          "endpoint": 31,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 4,
+          "endpoint": 42,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 5,
+          "endpoint": 56,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 6,
+          "endpoint": 71,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 7,
+          "endpoint": 75,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 8,
+          "endpoint": 80,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 9,
+          "endpoint": 87,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 10,
+          "endpoint": 115,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 11,
+          "endpoint": 117,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 12,
+          "endpoint": 118,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 13,
+          "endpoint": 128,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 14,
+          "endpoint": 131,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 15,
+          "endpoint": 133,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 16,
+          "endpoint": 137,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 17,
+          "endpoint": 138,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 18,
+          "endpoint": 148,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 19,
+          "endpoint": 150,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 20,
+          "endpoint": 196,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 21,
+          "endpoint": 206,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 22,
+          "endpoint": 210,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 23,
+          "endpoint": 219,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 24,
+          "endpoint": 236,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 25,
+          "endpoint": 240,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 26,
+          "endpoint": 247,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 27,
+          "endpoint": 248,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 28,
+          "endpoint": 264,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 29,
+          "endpoint": 285,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 30,
+          "endpoint": 296,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 31,
+          "endpoint": 300,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 32,
+          "endpoint": 302,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 33,
+          "endpoint": 313,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 34,
+          "endpoint": 352,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 35,
+          "endpoint": 355,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 36,
+          "endpoint": 360,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 37,
+          "endpoint": 365,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 38,
+          "endpoint": 369,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 39,
+          "endpoint": 370,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 40,
+          "endpoint": 373,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 41,
+          "endpoint": 383,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 42,
+          "endpoint": 399,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 43,
+          "endpoint": 406,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 44,
+          "endpoint": 409,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 45,
+          "endpoint": 410,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 46,
+          "endpoint": 413,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 47,
+          "endpoint": 429,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 48,
+          "endpoint": 430,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 49,
+          "endpoint": 431,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 50,
+          "endpoint": 441,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 51,
+          "endpoint": 442,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 52,
+          "endpoint": 449,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 53,
+          "endpoint": 463,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 54,
+          "endpoint": 466,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 55,
+          "endpoint": 469,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 56,
+          "endpoint": 475,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 57,
+          "endpoint": 481,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 58,
+          "endpoint": 482,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 59,
+          "endpoint": 484,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 60,
+          "endpoint": 489,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 61,
+          "endpoint": 492,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 62,
+          "endpoint": 498,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 63,
+          "endpoint": 504,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 64,
+          "endpoint": 508,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 65,
+          "endpoint": 530,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 66,
+          "endpoint": 531,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 67,
+          "endpoint": 536,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 68,
+          "endpoint": 548,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 69,
+          "endpoint": 550,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 70,
+          "endpoint": 558,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 71,
+          "endpoint": 566,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 72,
+          "endpoint": 569,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 73,
+          "endpoint": 576,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 74,
+          "endpoint": 577,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 75,
+          "endpoint": 590,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 76,
+          "endpoint": 592,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 77,
+          "endpoint": 601,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 78,
+          "endpoint": 602,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 79,
+          "endpoint": 612,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 80,
+          "endpoint": 615,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 81,
+          "endpoint": 623,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 82,
+          "endpoint": 638,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 83,
+          "endpoint": 644,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 84,
+          "endpoint": 645,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 85,
+          "endpoint": 651,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 86,
+          "endpoint": 656,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 87,
+          "endpoint": 662,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 88,
+          "endpoint": 666,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 89,
+          "endpoint": 683,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 90,
+          "endpoint": 696,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 91,
+          "endpoint": 708,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 92,
+          "endpoint": 709,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 93,
+          "endpoint": 712,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 94,
+          "endpoint": 713,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 95,
+          "endpoint": 714,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 96,
+          "endpoint": 721,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 97,
+          "endpoint": 725,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 98,
+          "endpoint": 742,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 99,
+          "endpoint": 753,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 100,
+          "endpoint": 763,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 101,
+          "endpoint": 783,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 102,
+          "endpoint": 785,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 103,
+          "endpoint": 792,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 104,
+          "endpoint": 798,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 105,
+          "endpoint": 801,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 106,
+          "endpoint": 811,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 107,
+          "endpoint": 816,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 108,
+          "endpoint": 819,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 109,
+          "endpoint": 831,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 110,
+          "endpoint": 842,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 111,
+          "endpoint": 849,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 112,
+          "endpoint": 850,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 113,
+          "endpoint": 855,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 114,
+          "endpoint": 857,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 115,
+          "endpoint": 863,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 116,
+          "endpoint": 870,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 117,
+          "endpoint": 872,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 118,
+          "endpoint": 873,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 119,
+          "endpoint": 875,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 120,
+          "endpoint": 892,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 121,
+          "endpoint": 899,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 122,
+          "endpoint": 901,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 123,
+          "endpoint": 904,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 124,
+          "endpoint": 915,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 125,
+          "endpoint": 927,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 126,
+          "endpoint": 930,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 127,
+          "endpoint": 942,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 128,
+          "endpoint": 947,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 129,
+          "endpoint": 948,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 2
+        },
+        {
+          "ordinal": 130,
+          "endpoint": 970,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 131,
+          "endpoint": 974,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 132,
+          "endpoint": 991,
+          "E_hidden_X": 0,
+          "F_hidden_Y": 1,
+          "F_fixed_raw_coordinate": 3
+        },
+        {
+          "ordinal": 133,
+          "endpoint": 1010,
+          "E_hidden_X": 1,
+          "F_hidden_Y": 2,
+          "F_fixed_raw_coordinate": 0
+        },
+        {
+          "ordinal": 134,
+          "endpoint": 1011,
+          "E_hidden_X": 2,
+          "F_hidden_Y": 3,
+          "F_fixed_raw_coordinate": 1
+        },
+        {
+          "ordinal": 135,
+          "endpoint": 1015,
+          "E_hidden_X": 3,
+          "F_hidden_Y": 0,
+          "F_fixed_raw_coordinate": 2
+        }
+      ]
+    },
+    "training": {
+      "H_ticks": 128,
+      "H_authority": "v0.304 generic ordinary lifetime Learning qualification PANEL_TICKS=128; timescale precedent only, not U0 structural/effect authority",
+      "E_training": "one persistent training target; hidden X fixed for source-task unit",
+      "F_training": "four persistent training target identities; hidden-Y-independent four-permutation cue-to-slot schedule repeats for 32 complete cycles; private capacity follows hidden Y",
+      "ordinary_real_Simulation_step_only": true,
+      "ordinary_candidate_policy_world_settlement_feedback_only": true,
+      "no_forced_Action_candidate_reference_teacher_reward": true,
+      "no_horizon_extension": true,
+      "training_step_budget": 34816
+    },
+    "heldout": {
+      "E": "new target identity; one ordinary world-action readout per pre/intact/cut arm",
+      "F": "v0.827/v0.828 balanced 2x2 paired-swap; all 3 non-Y contrasts and both orientations; common random context across contrast/orientation arms",
+      "pretraining_is_read_only": true,
+      "posttraining_intact_vs_learned_cut_same_nonlearned_state": true,
+      "posttraining_intact_cut_common_random_context": true,
+      "feedback_writes_off_in_readout": true,
+      "preworld_24D_token_capture": true,
+      "readout_step_budget": 2856
+    },
+    "typing": {
+      "precedence": [
+        "D0R_HELDOUT_READOUT_NOT_EVALUABLE",
+        "D0P_PREEXISTING_HELDOUT_COMPETENCE",
+        "D0A_EXPERIENCE_NOT_IDENTIFYING",
+        "D0B_IDENTIFYING_EXPERIENCE_NO_LEARNING_WRITE",
+        "D0C_IDENTIFYING_WRITE_NO_CAUSAL_HELDOUT_COMPETENCE",
+        "D1_COMPETENCE_WITHOUT_COMPETENCE_LINKED_CARRIER",
+        "D2_COMPETENCE_LINKED_CARRIER_READY_FOR_T"
+      ],
+      "D0R_rule": "pretraining heldout baseline or posttraining intact/cut comparison lacks the preregistered ordinary observation/working-set support needed to evaluate the same heldout responsibility; keep source in denominator and do not call it Learning failure",
+      "D0R_source_retained": true,
+      "no_numeric_source_inclusion_support_floor": true,
+      "panel_completion_requires_all_E_reports": 136,
+      "panel_completion_requires_all_F_reports": 136,
+      "no_result_dependent_replacement_or_extra_readout_key": true
+    },
+    "reporting": {
+      "primary_E_estimand": "7-way typed outcome histogram over all 136 E source-task units",
+      "primary_F_estimand": "7-way typed outcome histogram over all 136 F source-task units",
+      "source_sidecars": [
+        "empty/structural surface",
+        "candidate emission",
+        "executed task experience",
+        "experience identifiability",
+        "learning write",
+        "readout opportunity"
+      ],
+      "conditional_nonD0R_or_identifying_or_write_rates": "DESCRIPTIVE_DECOMPOSITION_ONLY",
+      "natural_population_prevalence_claim": false,
+      "D2_semantic_transfer_claim": false,
+      "T_source_selection": "DEFER_TO_POST_D_SOURCE_FIRST_REVIEW"
+    },
+    "formal_execution_budget": {
+      "authoritative_training_step_calls": 34816,
+      "readout_clone_step_calls": 2856,
+      "total_step_calls": 37672,
+      "parallelism_target": 16
+    },
+    "fresh_preregistration_still_needed": {
+      "task_seed_namespace": true,
+      "current body baseline identity/seed mapping": true,
+      "training_and_heldout target identity namespaces": true,
+      "readout random-key mapping": true,
+      "runner_target_file_sha": true
+    }
+  },
+  "fresh_scientific_runs": 0,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "formal_target_frozen": false,
+  "claim_boundary": "Zero-fresh formal-D contract review. It freezes paired independent E/F evaluation over the complete 136-source conditional multi-hit U0 authority, a 128-tick bounded training horizon from prior generic lifetime-Learning timescale precedent, balanced hidden-role assignment, D0R-retaining full-denominator typing and fixed execution budget. It does not consume task seeds/identities, run D, select D2 carriers for T, qualify transfer/G, estimate natural prevalence, change operation ABI, or admit a new mechanism.",
+  "next_component": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL",
+  "canonical_sha256": "2dac8fee7c7037ff06ccaf0c23397594f8ef4a8616174cd36510f54708f3ccea"
+}

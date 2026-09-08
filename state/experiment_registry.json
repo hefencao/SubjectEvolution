@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_MULTI_HIT_U0_SOURCE_BINDING_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -51396,19 +51396,19 @@
     {
       "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_MULTI_HIT_U0_SOURCE_BINDING_RESULT_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_MULTI_HIT_U0_SOURCE_BINDING_RESULT_SOURCE_FIRST_REVIEW",
+      "status": "COMPLETE_FORMAL_D_CONTRACT_SELECTED_PREREGISTRATION_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Review the exact 136-source multi-hit U0 binding result and freeze the next formal-D source/task assignment, training horizon and evaluability/support contract without screening empty or task-negative sources.",
       "parent_experiment_id": "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_MULTI_HIT_U0_SOURCE_BINDING",
-      "source_doc": "docs/迭代/v0.832_compositional_knowledge_multi_hit_U0_source_binding机械预检.md",
+      "source_doc": "docs/迭代/v0.833_compositional_knowledge_multi_hit_U0_formal_D_contract_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.833_compositional_knowledge_multi_hit_U0_formal_D_contract_source-first审查.md",
+        "studies/knowledge_compositional_donor_formal_d_contract_review_v1/review.json",
         "docs/迭代/v0.832_compositional_knowledge_multi_hit_U0_source_binding机械预检.md",
-        "studies/knowledge_compositional_donor_multi_hit_u0_source_binding_preflight_v1/preflight.json",
-        "docs/迭代/v0.831_compositional_knowledge_donor_source_timing_multi_hit_U0_source-first审查.md",
-        "docs/迭代/v0.830_compositional_knowledge_donor_source_health_end_to_end_nonfresh_smoke.md",
         "docs/迭代/v0.828_compositional_knowledge_F_balanced_paired_swap_readout机械预检.md",
-        "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md"
+        "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md",
+        "docs/迭代/v0.304_general_lifetime_Learning资格结果.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -51421,10 +51421,37 @@
         "No T/P/R/C, G composition, fitness or Selection/V7 in this review."
       ],
       "protocol": {
-        "eligible_sources": 136,
-        "empty_node_sources": 17,
-        "zero_edge_sources": 36,
-        "source_binding_exact": true,
+        "review_canonical_sha256": "2dac8fee7c7037ff06ccaf0c23397594f8ef4a8616174cd36510f54708f3ccea",
+        "source_facts": "26/26",
+        "focused_tests": "8/8",
+        "source_count": 136,
+        "E_task_units": 136,
+        "F_task_units": 136,
+        "paired_independent_task_clones": true,
+        "H_ticks": 128,
+        "E_hidden_X_counts": {
+          "0": 34,
+          "1": 34,
+          "2": 34,
+          "3": 34
+        },
+        "F_hidden_Y_counts": {
+          "0": 34,
+          "1": 34,
+          "2": 34,
+          "3": 34
+        },
+        "F_fixed_raw_coordinate_counts": {
+          "0": 34,
+          "1": 34,
+          "2": 34,
+          "3": 34
+        },
+        "D0R_retained": true,
+        "numeric_source_inclusion_support_floor": null,
+        "authoritative_training_step_budget": 34816,
+        "readout_step_budget": 2856,
+        "total_step_budget": 37672,
         "fresh_scientific_runs": 0,
         "formal_target_frozen": false,
         "shared_runtime_change": false
@@ -51432,10 +51459,67 @@
       "development_seeds": [],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-MULTI-HIT-U0-SOURCE-BINDING-PREFLIGHT",
-        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-TIMING-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-TIMING-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-CONTRACT-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first review of formal D source/task assignment and fixed H/support contract after exact multi-hit source binding.",
+      "result_summary": "v0.833 freezes the conditional multi-hit U0 formal D contract without consuming fresh task identities. Every one of the 136 frozen sources produces independent E and F task clones from a paired outcome-blind nonlearned body baseline; both tasks keep the full 136-source denominator. H=128 reuses the pre-existing generic lifetime-Learning window only as a bounded timescale precedent. Hidden X/Y/F-coordinate assignments are exactly marginal-balanced. D0R remains in the full denominator with no numeric source-dropping support floor. Fixed budget is 34,816 training + 2,856 readout = 37,672 step calls. Next preregisters fresh task seed/identity namespaces, runner/target SHA and no-resume raw-output contract.",
+      "next_experiment_ids": [
+        "PREREGISTER_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL"
+      ]
+    },
+    {
+      "id": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL",
+      "type": "FORMAL_DIAGNOSTIC",
+      "status": "PENDING_FORMAL_PREREGISTRATION",
+      "evidence_class": "FORMAL_DIAGNOSTIC",
+      "new_mechanism": false,
+      "purpose": "Preregister the fixed 136-source paired E/F conditional multi-hit U0 donor source-health formal: freeze unused task seed/identity namespaces, body-baseline mapping, readout keys, runner/target SHAs, raw finalization and no-resume rules before any execution.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_MULTI_HIT_U0_SOURCE_BINDING_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.833_compositional_knowledge_multi_hit_U0_formal_D_contract_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.833_compositional_knowledge_multi_hit_U0_formal_D_contract_source-first审查.md",
+        "studies/knowledge_compositional_donor_formal_d_contract_review_v1/review.json",
+        "docs/迭代/v0.832_compositional_knowledge_multi_hit_U0_source_binding机械预检.md",
+        "studies/knowledge_compositional_donor_multi_hit_u0_source_binding_preflight_v1/preflight.json",
+        "docs/迭代/v0.828_compositional_knowledge_F_balanced_paired_swap_readout机械预检.md",
+        "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Preregistration only: do not execute any formal source-task unit before target/runner identities and hashes are frozen and validated.",
+        "Use all 136 frozen v0.832 source endpoints for both E and F via independent task clones; no source filtering or task reassignment from graph/candidate/outcome.",
+        "H is exactly128 for every authoritative task clone; no extension, run-until-identifying or result-dependent retry.",
+        "Freeze fresh unused task/body/target/readout-key namespaces before execution; reject collisions rather than replacing after outcome.",
+        "Preserve current resource-v11, ordinary86D, legacy-flat, p=.01 source structure; NGLK, GenomeOrganization, legacy Knowledge assistance and operation ABI changes remain OFF.",
+        "Every task unit must produce a final raw report or explicit execution-invalid record; no partial-to-final promotion until atomic completeness checks pass.",
+        "D0R remains a formal source outcome and never triggers extra readout action/key or source replacement.",
+        "No T/P/R/C, G composition, fitness or Selection/V7 in this formal."
+      ],
+      "protocol": {
+        "source_count": 136,
+        "tasks_per_source": [
+          "E",
+          "F"
+        ],
+        "H_ticks": 128,
+        "source_assignment": "paired independent E/F clones",
+        "D0R_retained": true,
+        "training_step_budget": 34816,
+        "readout_step_budget": 2856,
+        "total_step_budget": 37672,
+        "max_workers_target": 16,
+        "formal_target_frozen": false,
+        "fresh_task_namespace_frozen": false,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-CONTRACT-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-MULTI-HIT-U0-SOURCE-BINDING-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending formal preregistration; no task identity/random namespace has been consumed.",
       "next_experiment_ids": []
     }
   ]

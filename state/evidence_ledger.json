@@ -29062,6 +29062,49 @@
         "EVID-SUBJECT-NN-POST86D-U0-ALL-ENDPOINT-FUNCTIONAL-REPLAY-PREFLIGHT"
       ],
       "claim_boundary": "Nonfresh source-binding evidence only. Exact 136-source structural binding with fresh current nonstructural state; does not run E/F Learning, qualify operation/candidate competence, estimate prevalence, freeze formal H/support, transfer knowledge, compose G, or admit a mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-CONTRACT-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_MULTI_HIT_U0_SOURCE_BINDING_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FORMAL_D_CONTRACT_SELECTED_PREREGISTRATION_NEXT",
+      "source_doc": "docs/迭代/v0.833_compositional_knowledge_multi_hit_U0_formal_D_contract_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "2dac8fee7c7037ff06ccaf0c23397594f8ef4a8616174cd36510f54708f3ccea",
+        "source_facts": "26/26",
+        "focused_tests": "8/8",
+        "source_count": 136,
+        "E_task_units": 136,
+        "F_task_units": 136,
+        "H_ticks": 128,
+        "paired_body_baseline": true,
+        "independent_EF_dynamic_learned_state": true,
+        "balanced_X": "34/34/34/34",
+        "balanced_Y": "34/34/34/34",
+        "balanced_F_coordinate": "34/34/34/34",
+        "D0R_retained": true,
+        "numeric_source_inclusion_support_floor": null,
+        "training_step_budget": 34816,
+        "readout_step_budget": 2856,
+        "total_step_budget": 37672,
+        "fresh_task_namespace_consumed": false,
+        "formal_target_frozen": false,
+        "next_component": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.833_compositional_knowledge_multi_hit_U0_formal_D_contract_source-first审查.md",
+        "studies/knowledge_compositional_donor_formal_d_contract_review_v1/review.json",
+        "studies/knowledge_compositional_donor_formal_d_contract_review_v1/review.py",
+        "studies/knowledge_compositional_donor_formal_d_contract_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-MULTI-HIT-U0-SOURCE-BINDING-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-BALANCED-PAIRED-SWAP-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-fresh formal contract review only. Freezes source/task pairing, H, hidden-role balance, D0R-retaining full-denominator typing and execution budget. It does not consume formal task identities, run D, select transfer carriers, qualify transfer/G, estimate natural prevalence, or change graph/operation mechanisms."
     }
   ]
 }

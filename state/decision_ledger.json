@@ -9168,6 +9168,18 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-TIMING-REVIEW"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_MULTI_HIT_U0_SOURCE_BINDING_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-CONTRACT-REVIEW",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_MULTI_HIT_U0_SOURCE_BINDING_RESULT_SOURCE_FIRST",
+      "status": "SELECT_PAIRED_136_SOURCE_H128_FULL_TYPED_FORMAL_D_PREREGISTRATION",
+      "source_doc": "docs/迭代/v0.833_compositional_knowledge_multi_hit_U0_formal_D_contract_source-first审查.md",
+      "decision": "Use every one of the 136 v0.832 multi-hit U0 sources on both E and F through independent task clones from the same outcome-blind nonlearned body baseline. Freeze H=128 from prior generic lifetime-Learning timescale precedent, not v0.830 development32. Balance hidden X/Y/F-coordinate exactly across sources. Retain D0R in the full task denominators and use no numeric source-dropping support floor. Conditional stage rates are descriptive only. Next preregisters unused task/body/target/readout namespaces and exact runner/target hashes before any formal execution.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-CONTRACT-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-MULTI-HIT-U0-SOURCE-BINDING-PREFLIGHT"
+      ],
+      "next_p0": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL"
     }
   ]
 }
