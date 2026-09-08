@@ -1,7 +1,9 @@
 {
   "format_version": 1,
   "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS_RESULT_SOURCE_FIRST",
-  "next_experiment_ids": [],
+  "next_experiment_ids": [
+    "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -53648,16 +53650,17 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS_RESULT_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_CONDITIONAL_EF_PANEL_PREREG_ROUTE_REVIEW",
+      "status": "COMPLETE_CONDITIONAL_EF_PANEL_CONTRACT_FROZEN_PREREGISTRATION_SELECTED",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Review v0.870 exact-eight apparatus qualification and freeze the lowest-debt source-conditioned E/F donor panel contract: paired body nuisance, task seeds/identity namespaces, H128/readout budget, raw-only typing and execution cost before any authoritative training.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS",
-      "source_doc": "docs/迭代/v0.870_post86d_conditional_EF_donor_representation_apparatus机械预检.md",
+      "source_doc": "docs/迭代/v0.871_post86d_conditional_EF_donor_panel_prereg_route_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.871_post86d_conditional_EF_donor_panel_prereg_route_source-first审查.md",
+        "studies/knowledge_compositional_donor_conditional_ef_panel_prereg_review_v1/review.json",
+        "studies/knowledge_compositional_donor_conditional_ef_panel_prereg_review_v1/fresh_identity_audit.json",
         "docs/迭代/v0.870_post86d_conditional_EF_donor_representation_apparatus机械预检.md",
-        "studies/knowledge_compositional_donor_conditional_ef_representation_apparatus_v1/preflight.json",
-        "docs/迭代/v0.869_post86d_donor_representation_evidence_boundary_source-first审查.md",
         "docs/迭代/v0.833_compositional_knowledge_multi_hit_U0_formal_D_contract_source-first审查.md"
       ],
       "exploration_refs": [],
@@ -53672,20 +53675,106 @@
         "No old formal D rerun or mechanism rescue."
       ],
       "protocol": {
-        "v0870_preflight_canonical_sha256": "1d7417a976178395a30aa4966f8034c0487b94068e98fce9a47a6ac12e43bf0f",
+        "review_canonical_sha256": "f4017b364526ae02e6d02f3ff68b0adfe6de110b783294c43111eaf93447f89a",
+        "facts": "22/22",
+        "contracts": "24/24",
         "exact_sources": 8,
         "task_units": 16,
-        "review_only": true,
-        "simulation_runs": 0,
+        "H": 128,
+        "training_step_calls": 2048,
+        "readout_step_calls": 168,
+        "total_logical_step_calls": 2216,
+        "max_workers": 16,
+        "E_task_seeds": [
+          871310001,
+          871310002,
+          871310003,
+          871310004,
+          871310005,
+          871310006,
+          871310007,
+          871310008
+        ],
+        "F_task_seeds": [
+          871320001,
+          871320002,
+          871320003,
+          871320004,
+          871320005,
+          871320006,
+          871320007,
+          871320008
+        ],
+        "paired_body_baseline_ordinals": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "fresh_seed_audit_all_zero": true,
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_conditional_ef_donor_representation_v1",
+        "simulation_step_calls": 0,
         "fresh_runs": 0,
         "shared_runtime_change": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-APPARATUS"
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-APPARATUS",
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-PANEL-PREREG-ROUTE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending prereg route review; no E/F training result.",
+      "result_summary": "Freeze the exact-eight source-conditioned E/F panel route: reuse old outcome-blind paired resource-v11 body baseline rows0..7, fresh-audited E seeds871310001..008 and F seeds871320001..008, H128, 2216 total logical steps, max-workers16, complete8-source denominator with D0R retained and no support floor. Raw runner cannot classify D; independent assessor required. No task step executed.",
+      "next_experiment_ids": [
+        "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL"
+      ]
+    },
+    {
+      "id": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL",
+      "type": "PREREGISTRATION",
+      "status": "PLANNED_CONDITIONAL_EF_DONOR_PANEL_TARGET_FREEZE",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze the exact-eight conditional E/F donor-representation panel assets, runner/assessor identities, paired body map, audited task seeds/readout keys, fixed2216-step budget and single-use result-root contract; validate-only before execution.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.871_post86d_conditional_EF_donor_panel_prereg_route_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.871_post86d_conditional_EF_donor_panel_prereg_route_source-first审查.md",
+        "studies/knowledge_compositional_donor_conditional_ef_panel_prereg_review_v1/review.json",
+        "studies/knowledge_compositional_donor_conditional_ef_panel_prereg_review_v1/fresh_identity_audit.json",
+        "docs/迭代/v0.870_post86d_conditional_EF_donor_representation_apparatus机械预检.md",
+        "docs/迭代/v0.833_compositional_knowledge_multi_hit_U0_formal_D_contract_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No task step before canonical prereg commit.",
+        "Exact8 source snapshot and paired body mapping frozen.",
+        "Only fresh-audited 16 task seeds allowed.",
+        "H128 and 2216 total logical step budget immutable.",
+        "Runner raw-only; assessor independent.",
+        "Result root creation consumes namespace; resume/retry/source replacement/horizon extension forbidden.",
+        "D0R stays in full8 denominator; no support floor.",
+        "No old formal D namespace or result reuse.",
+        "No transfer/G/Selection."
+      ],
+      "protocol": {
+        "v0871_review_canonical_sha256": "f4017b364526ae02e6d02f3ff68b0adfe6de110b783294c43111eaf93447f89a",
+        "target_frozen": false,
+        "runner_sha256": null,
+        "assessor_sha256": null,
+        "preexec_validate_only": false,
+        "formal_execution_count": 0,
+        "simulation_step_calls": 0
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-PANEL-PREREG-ROUTE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Preregistration planned; target/runner not frozen yet.",
       "next_experiment_ids": []
     }
   ]

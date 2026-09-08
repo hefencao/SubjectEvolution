@@ -30649,6 +30649,41 @@
         "EVID-SUBJECT-KNOWLEDGE-DONOR-REPRESENTATION-EVIDENCE-BOUNDARY-REVIEW"
       ],
       "claim_boundary": "Zero-step exact-source apparatus qualification only. Does not execute H128 E/F training, establish donor representation/prevalence, transfer, G, fitness or Selection."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-PANEL-PREREG-ROUTE-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "CONDITIONAL_EF_PANEL_CONTRACT_FROZEN_PREREGISTRATION_SELECTED",
+      "source_doc": "docs/迭代/v0.871_post86d_conditional_EF_donor_panel_prereg_route_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "f4017b364526ae02e6d02f3ff68b0adfe6de110b783294c43111eaf93447f89a",
+        "facts": "22/22",
+        "contracts": "24/24",
+        "exact_sources": 8,
+        "task_units": 16,
+        "H": 128,
+        "training_steps": 2048,
+        "readout_steps": 168,
+        "total_steps": 2216,
+        "max_workers": 16,
+        "body_pairs_exact": 8,
+        "fresh_task_seeds": 16,
+        "fresh_audit_zero_hits": true,
+        "selected_next": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.871_post86d_conditional_EF_donor_panel_prereg_route_source-first审查.md",
+        "studies/knowledge_compositional_donor_conditional_ef_panel_prereg_review_v1/review.json",
+        "studies/knowledge_compositional_donor_conditional_ef_panel_prereg_review_v1/fresh_identity_audit.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-APPARATUS"
+      ],
+      "claim_boundary": "Prereg-route review only; no E/F task science or donor representation result."
     }
   ]
 }

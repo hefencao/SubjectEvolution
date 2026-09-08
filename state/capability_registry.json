@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "EXACT8_CONDITIONAL_EF_APPARATUS_QUALIFIED_PANEL_PREREG_REVIEW_ACTIVE",
+      "status": "CONDITIONAL_EF_PANEL_CONTRACT_FROZEN_PREREGISTRATION_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "All eight exact current-full-support sources can enter both E/F resource-v11 task fixtures byte-exact with fresh-zero acquired state while retaining functional parameterized SHARE and fact-causal feedback+eligibility. The D fixture/identifiability/cut/carrier/typing apparatus remains mechanically qualified. No H128 donor training has run; paired body/identity/budget preregistration is the active boundary.",
+      "claim": "Exact-eight E/F apparatus is qualified and the source-conditioned donor panel contract is frozen at route level: paired body rows0..7, fresh task identities, H128, fixed2216 steps, full8 denominator and independent raw assessor. No donor training has executed; target/runner freeze is next.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1511,7 +1511,8 @@
         "docs/迭代/v0.867_post86d_native_write_future_causal_readback_source-first审查.md",
         "docs/迭代/v0.868_post86d_native_write_learned_only_future_causal_readback机械预检.md",
         "docs/迭代/v0.869_post86d_donor_representation_evidence_boundary_source-first审查.md",
-        "docs/迭代/v0.870_post86d_conditional_EF_donor_representation_apparatus机械预检.md"
+        "docs/迭代/v0.870_post86d_conditional_EF_donor_representation_apparatus机械预检.md",
+        "docs/迭代/v0.871_post86d_conditional_EF_donor_panel_prereg_route_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
@@ -1532,11 +1533,12 @@
         "EVID-SUBJECT-KNOWLEDGE-NATIVE-WRITE-FUTURE-CAUSAL-READBACK-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-NATIVE-WRITE-LEARNED-ONLY-FUTURE-CAUSAL-READBACK",
         "EVID-SUBJECT-KNOWLEDGE-DONOR-REPRESENTATION-EVIDENCE-BOUNDARY-REVIEW",
-        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-APPARATUS"
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-APPARATUS",
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-PANEL-PREREG-ROUTE-REVIEW"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
-        "v0.870 qualifies exact-eight E/F task entry and apparatus only; donor representation remains untested until a paired-body fixed-H128 source-conditioned panel is preregistered and executed.",
+        "v0.871 freezes the conditional E/F panel route but does not yet freeze runner/target or execute any task outcome.",
         "The eight native writes are conditional local capability evidence, not de-novo natural prevalence.",
         "Observed consequence ports vary with ordinary operation/settlement (including raw and energy SHARE); no fixed semantic port mapping is admitted.",
         "Further local reachability/address search is low value unless future causal readback exposes a new generic gap.",

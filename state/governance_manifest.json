@@ -31,13 +31,15 @@
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
     "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS_RESULT_SOURCE_FIRST",
-    "status": "PENDING_CONDITIONAL_EF_PANEL_PREREG_ROUTE_REVIEW",
-    "purpose": "v0.870 closes exact-source task-entry/apparatus compatibility. Freeze paired body baseline, task identities, H128/readout budget and raw-only D typing before any source-conditioned donor training.",
-    "next_p0": "NONE_UNTIL_REVIEW"
+    "status": "COMPLETE_CONDITIONAL_EF_PANEL_CONTRACT_FROZEN_PREREGISTRATION_SELECTED",
+    "purpose": "Paired body, fresh task identity and fixed H128/2216-step source-conditioned E/F panel contract is selected; freeze target/runner/assessor and validate-only before execution.",
+    "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL"
   },
   "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS_RESULT_SOURCE_FIRST",
-  "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.870_post86d_conditional_EF_donor_representation_apparatus机械预检.md",
+  "next_experiment_ids": [
+    "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL"
+  ],
+  "active_iteration_source": "docs/迭代/v0.871_post86d_conditional_EF_donor_panel_prereg_route_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -180,10 +182,10 @@
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS_RESULT_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.870_post86d_conditional_EF_donor_representation_apparatus机械预检.md",
-      "studies/knowledge_compositional_donor_conditional_ef_representation_apparatus_v1/preflight.json",
-      "docs/迭代/v0.869_post86d_donor_representation_evidence_boundary_source-first审查.md",
-      "docs/迭代/v0.833_compositional_knowledge_multi_hit_U0_formal_D_contract_source-first审查.md"
+      "docs/迭代/v0.871_post86d_conditional_EF_donor_panel_prereg_route_source-first审查.md",
+      "studies/knowledge_compositional_donor_conditional_ef_panel_prereg_review_v1/review.json",
+      "studies/knowledge_compositional_donor_conditional_ef_panel_prereg_review_v1/fresh_identity_audit.json",
+      "docs/迭代/v0.870_post86d_conditional_EF_donor_representation_apparatus机械预检.md"
     ],
     "paused_nodes": [
       {

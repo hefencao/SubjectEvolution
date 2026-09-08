@@ -1,0 +1,495 @@
+{
+  "schema": "se-knowledge-conditional-ef-donor-panel-prereg-review-v1",
+  "status": "CONDITIONAL_EF_PANEL_CONTRACT_FROZEN_PREREGISTRATION_NEXT",
+  "source_facts": {
+    "v0870_exact": true,
+    "v0870_exact8_apparatus_positive": true,
+    "fresh_audit_head_is_v0870_canonical_main": true,
+    "fresh_seed_count_16": true,
+    "fresh_seed_all_surfaces_zero_hit": true,
+    "result_root_absent_at_audit": true,
+    "old_body_asset_file_exact": true,
+    "body_manifest_has_at_least8_rows": true,
+    "all8_body_pairs_exact": true,
+    "body_identity_fields_excluded": true,
+    "hidden_schedule_exact8": true,
+    "E_hidden_marginal_2_each": true,
+    "F_hidden_marginal_2_each": true,
+    "F_coordinate_marginal_2_each": true,
+    "H128_from_prior_generic_authority": true,
+    "training_budget_2048": true,
+    "readout_budget_168": true,
+    "total_budget_2216": true,
+    "single_parallel_wave_16_units": true,
+    "review_only_no_task_steps": true,
+    "old_formal_D_not_rerun": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 22,
+  "source_fact_total": 22,
+  "review_contracts": {
+    "all8_sources_E_and_F_mandatory": true,
+    "paired_outcome_blind_body_per_source": true,
+    "reuse_frozen_old_body_rows0_to7_only": true,
+    "never_copy_body_identity_fields": true,
+    "E_F_task_seed_namespaces_disjoint": true,
+    "task_seeds_fresh_audited_before_registration": true,
+    "single_use_result_root": true,
+    "result_root_creation_consumes_namespace": true,
+    "resume_retry_replacement_forbidden": true,
+    "source_replacement_forbidden": true,
+    "H128_fixed_no_extension": true,
+    "readout_keys_fixed_before_execution": true,
+    "E_readout3_per_source": true,
+    "F_readout18_per_source": true,
+    "D0R_retained_in_all8_denominator": true,
+    "no_numeric_support_floor": true,
+    "raw_runner_no_D_classification": true,
+    "independent_assessor_required": true,
+    "D0R_D0P_D0A_D0B_D0C_D1_D2_precedence_fixed": true,
+    "max_workers16": true,
+    "source_conditioned_not_prevalence": true,
+    "no_NGLK": true,
+    "no_GenomeOrganization": true,
+    "no_transfer_G_Selection": true
+  },
+  "review_contract_passed": 24,
+  "review_contract_total": 24,
+  "fresh_identity_audit": {
+    "schema": "se-knowledge-conditional-ef-donor-panel-fresh-identity-audit-v1",
+    "audit_head": "125107b7e1b2d93fbae91e18a6c1899134851d31",
+    "token_rule": "independent decimal integer token; numeric substrings inside longer decimal tokens do not count",
+    "search_surfaces": [
+      "Git-tracked HEAD path/content",
+      "all Git history patch text reachable from refs",
+      "all current worktree text/path surfaces excluding binary/cache payloads",
+      "/home/unkloser/projects/SubjectEvolution-results text/path surfaces"
+    ],
+    "E_task_seeds": [
+      871310001,
+      871310002,
+      871310003,
+      871310004,
+      871310005,
+      871310006,
+      871310007,
+      871310008
+    ],
+    "F_task_seeds": [
+      871320001,
+      871320002,
+      871320003,
+      871320004,
+      871320005,
+      871320006,
+      871320007,
+      871320008
+    ],
+    "candidate_integer_count": 16,
+    "head_exact_token_hits": 0,
+    "all_history_exact_token_patch_hits": 0,
+    "worktree_exact_token_hits": 0,
+    "external_result_exact_token_content_hits": 0,
+    "external_result_exact_token_path_hits": 0,
+    "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_conditional_ef_donor_representation_v1",
+    "single_use_result_root_absent_at_audit": true,
+    "fresh_task_outcomes_read_during_audit": false,
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "fresh_scientific_runs": 0
+  },
+  "body_pair_records": [
+    {
+      "source_ordinal": 0,
+      "E_seed": 871310001,
+      "F_seed": 871320001,
+      "body_baseline_ordinal": 0,
+      "E_body_sha256": "fec5bbef9a076df27f16585ff56a2d4cfda8994c2b72934a7543d698fd126be2",
+      "F_body_sha256": "fec5bbef9a076df27f16585ff56a2d4cfda8994c2b72934a7543d698fd126be2",
+      "paired_exact": true
+    },
+    {
+      "source_ordinal": 1,
+      "E_seed": 871310002,
+      "F_seed": 871320002,
+      "body_baseline_ordinal": 1,
+      "E_body_sha256": "d5def7fc71d99139ea07b91c8131da190bce4f530537e4af27501a91d5ab6aa0",
+      "F_body_sha256": "d5def7fc71d99139ea07b91c8131da190bce4f530537e4af27501a91d5ab6aa0",
+      "paired_exact": true
+    },
+    {
+      "source_ordinal": 2,
+      "E_seed": 871310003,
+      "F_seed": 871320003,
+      "body_baseline_ordinal": 2,
+      "E_body_sha256": "631f12082e12b9ce9389267e6557e96370bd2881d8beabe37b8663fbc8a96cc6",
+      "F_body_sha256": "631f12082e12b9ce9389267e6557e96370bd2881d8beabe37b8663fbc8a96cc6",
+      "paired_exact": true
+    },
+    {
+      "source_ordinal": 3,
+      "E_seed": 871310004,
+      "F_seed": 871320004,
+      "body_baseline_ordinal": 3,
+      "E_body_sha256": "51b53e4409d89b9968f97f3b8decb7c89c5c5ea0ec43886dbd674b9357b85eb9",
+      "F_body_sha256": "51b53e4409d89b9968f97f3b8decb7c89c5c5ea0ec43886dbd674b9357b85eb9",
+      "paired_exact": true
+    },
+    {
+      "source_ordinal": 4,
+      "E_seed": 871310005,
+      "F_seed": 871320005,
+      "body_baseline_ordinal": 4,
+      "E_body_sha256": "2dc28f484b10a1cf1a2b98236383b25d1d96ba9adecc643accc9991ab742ca62",
+      "F_body_sha256": "2dc28f484b10a1cf1a2b98236383b25d1d96ba9adecc643accc9991ab742ca62",
+      "paired_exact": true
+    },
+    {
+      "source_ordinal": 5,
+      "E_seed": 871310006,
+      "F_seed": 871320006,
+      "body_baseline_ordinal": 5,
+      "E_body_sha256": "1d1a677bd4e9e5891d1efc26cf24fdf2dffd3de73da77efe1415bc61951e2f6c",
+      "F_body_sha256": "1d1a677bd4e9e5891d1efc26cf24fdf2dffd3de73da77efe1415bc61951e2f6c",
+      "paired_exact": true
+    },
+    {
+      "source_ordinal": 6,
+      "E_seed": 871310007,
+      "F_seed": 871320007,
+      "body_baseline_ordinal": 6,
+      "E_body_sha256": "1c21a1faa2074527675809b93f1b14548bcabd30a3a15b975ede1c679b53cb1d",
+      "F_body_sha256": "1c21a1faa2074527675809b93f1b14548bcabd30a3a15b975ede1c679b53cb1d",
+      "paired_exact": true
+    },
+    {
+      "source_ordinal": 7,
+      "E_seed": 871310008,
+      "F_seed": 871320008,
+      "body_baseline_ordinal": 7,
+      "E_body_sha256": "fefbaf1d6bc286776012f980e6a2bf0e679a6b506eb078d8dac703bf57ce0741",
+      "F_body_sha256": "fefbaf1d6bc286776012f980e6a2bf0e679a6b506eb078d8dac703bf57ce0741",
+      "paired_exact": true
+    }
+  ],
+  "hidden_schedule": [
+    {
+      "source_ordinal": 0,
+      "E_hidden_X": 0,
+      "F_hidden_Y": 0,
+      "F_raw_coordinate": 1
+    },
+    {
+      "source_ordinal": 1,
+      "E_hidden_X": 1,
+      "F_hidden_Y": 1,
+      "F_raw_coordinate": 2
+    },
+    {
+      "source_ordinal": 2,
+      "E_hidden_X": 2,
+      "F_hidden_Y": 2,
+      "F_raw_coordinate": 3
+    },
+    {
+      "source_ordinal": 3,
+      "E_hidden_X": 3,
+      "F_hidden_Y": 3,
+      "F_raw_coordinate": 0
+    },
+    {
+      "source_ordinal": 4,
+      "E_hidden_X": 0,
+      "F_hidden_Y": 1,
+      "F_raw_coordinate": 3
+    },
+    {
+      "source_ordinal": 5,
+      "E_hidden_X": 1,
+      "F_hidden_Y": 2,
+      "F_raw_coordinate": 0
+    },
+    {
+      "source_ordinal": 6,
+      "E_hidden_X": 2,
+      "F_hidden_Y": 3,
+      "F_raw_coordinate": 1
+    },
+    {
+      "source_ordinal": 7,
+      "E_hidden_X": 3,
+      "F_hidden_Y": 0,
+      "F_raw_coordinate": 2
+    }
+  ],
+  "task_units": [
+    {
+      "source_ordinal": 0,
+      "task": "E",
+      "task_seed": 871310001,
+      "body_baseline_ordinal": 0,
+      "hidden_assignment": {
+        "source_ordinal": 0,
+        "E_hidden_X": 0,
+        "F_hidden_Y": 0,
+        "F_raw_coordinate": 1
+      },
+      "readout_steps": 3,
+      "training_steps": 128,
+      "logical_steps": 131
+    },
+    {
+      "source_ordinal": 0,
+      "task": "F",
+      "task_seed": 871320001,
+      "body_baseline_ordinal": 0,
+      "hidden_assignment": {
+        "source_ordinal": 0,
+        "E_hidden_X": 0,
+        "F_hidden_Y": 0,
+        "F_raw_coordinate": 1
+      },
+      "readout_steps": 18,
+      "training_steps": 128,
+      "logical_steps": 146
+    },
+    {
+      "source_ordinal": 1,
+      "task": "E",
+      "task_seed": 871310002,
+      "body_baseline_ordinal": 1,
+      "hidden_assignment": {
+        "source_ordinal": 1,
+        "E_hidden_X": 1,
+        "F_hidden_Y": 1,
+        "F_raw_coordinate": 2
+      },
+      "readout_steps": 3,
+      "training_steps": 128,
+      "logical_steps": 131
+    },
+    {
+      "source_ordinal": 1,
+      "task": "F",
+      "task_seed": 871320002,
+      "body_baseline_ordinal": 1,
+      "hidden_assignment": {
+        "source_ordinal": 1,
+        "E_hidden_X": 1,
+        "F_hidden_Y": 1,
+        "F_raw_coordinate": 2
+      },
+      "readout_steps": 18,
+      "training_steps": 128,
+      "logical_steps": 146
+    },
+    {
+      "source_ordinal": 2,
+      "task": "E",
+      "task_seed": 871310003,
+      "body_baseline_ordinal": 2,
+      "hidden_assignment": {
+        "source_ordinal": 2,
+        "E_hidden_X": 2,
+        "F_hidden_Y": 2,
+        "F_raw_coordinate": 3
+      },
+      "readout_steps": 3,
+      "training_steps": 128,
+      "logical_steps": 131
+    },
+    {
+      "source_ordinal": 2,
+      "task": "F",
+      "task_seed": 871320003,
+      "body_baseline_ordinal": 2,
+      "hidden_assignment": {
+        "source_ordinal": 2,
+        "E_hidden_X": 2,
+        "F_hidden_Y": 2,
+        "F_raw_coordinate": 3
+      },
+      "readout_steps": 18,
+      "training_steps": 128,
+      "logical_steps": 146
+    },
+    {
+      "source_ordinal": 3,
+      "task": "E",
+      "task_seed": 871310004,
+      "body_baseline_ordinal": 3,
+      "hidden_assignment": {
+        "source_ordinal": 3,
+        "E_hidden_X": 3,
+        "F_hidden_Y": 3,
+        "F_raw_coordinate": 0
+      },
+      "readout_steps": 3,
+      "training_steps": 128,
+      "logical_steps": 131
+    },
+    {
+      "source_ordinal": 3,
+      "task": "F",
+      "task_seed": 871320004,
+      "body_baseline_ordinal": 3,
+      "hidden_assignment": {
+        "source_ordinal": 3,
+        "E_hidden_X": 3,
+        "F_hidden_Y": 3,
+        "F_raw_coordinate": 0
+      },
+      "readout_steps": 18,
+      "training_steps": 128,
+      "logical_steps": 146
+    },
+    {
+      "source_ordinal": 4,
+      "task": "E",
+      "task_seed": 871310005,
+      "body_baseline_ordinal": 4,
+      "hidden_assignment": {
+        "source_ordinal": 4,
+        "E_hidden_X": 0,
+        "F_hidden_Y": 1,
+        "F_raw_coordinate": 3
+      },
+      "readout_steps": 3,
+      "training_steps": 128,
+      "logical_steps": 131
+    },
+    {
+      "source_ordinal": 4,
+      "task": "F",
+      "task_seed": 871320005,
+      "body_baseline_ordinal": 4,
+      "hidden_assignment": {
+        "source_ordinal": 4,
+        "E_hidden_X": 0,
+        "F_hidden_Y": 1,
+        "F_raw_coordinate": 3
+      },
+      "readout_steps": 18,
+      "training_steps": 128,
+      "logical_steps": 146
+    },
+    {
+      "source_ordinal": 5,
+      "task": "E",
+      "task_seed": 871310006,
+      "body_baseline_ordinal": 5,
+      "hidden_assignment": {
+        "source_ordinal": 5,
+        "E_hidden_X": 1,
+        "F_hidden_Y": 2,
+        "F_raw_coordinate": 0
+      },
+      "readout_steps": 3,
+      "training_steps": 128,
+      "logical_steps": 131
+    },
+    {
+      "source_ordinal": 5,
+      "task": "F",
+      "task_seed": 871320006,
+      "body_baseline_ordinal": 5,
+      "hidden_assignment": {
+        "source_ordinal": 5,
+        "E_hidden_X": 1,
+        "F_hidden_Y": 2,
+        "F_raw_coordinate": 0
+      },
+      "readout_steps": 18,
+      "training_steps": 128,
+      "logical_steps": 146
+    },
+    {
+      "source_ordinal": 6,
+      "task": "E",
+      "task_seed": 871310007,
+      "body_baseline_ordinal": 6,
+      "hidden_assignment": {
+        "source_ordinal": 6,
+        "E_hidden_X": 2,
+        "F_hidden_Y": 3,
+        "F_raw_coordinate": 1
+      },
+      "readout_steps": 3,
+      "training_steps": 128,
+      "logical_steps": 131
+    },
+    {
+      "source_ordinal": 6,
+      "task": "F",
+      "task_seed": 871320007,
+      "body_baseline_ordinal": 6,
+      "hidden_assignment": {
+        "source_ordinal": 6,
+        "E_hidden_X": 2,
+        "F_hidden_Y": 3,
+        "F_raw_coordinate": 1
+      },
+      "readout_steps": 18,
+      "training_steps": 128,
+      "logical_steps": 146
+    },
+    {
+      "source_ordinal": 7,
+      "task": "E",
+      "task_seed": 871310008,
+      "body_baseline_ordinal": 7,
+      "hidden_assignment": {
+        "source_ordinal": 7,
+        "E_hidden_X": 3,
+        "F_hidden_Y": 0,
+        "F_raw_coordinate": 2
+      },
+      "readout_steps": 3,
+      "training_steps": 128,
+      "logical_steps": 131
+    },
+    {
+      "source_ordinal": 7,
+      "task": "F",
+      "task_seed": 871320008,
+      "body_baseline_ordinal": 7,
+      "hidden_assignment": {
+        "source_ordinal": 7,
+        "E_hidden_X": 3,
+        "F_hidden_Y": 0,
+        "F_raw_coordinate": 2
+      },
+      "readout_steps": 18,
+      "training_steps": 128,
+      "logical_steps": 146
+    }
+  ],
+  "budget": {
+    "H": 128,
+    "training_step_calls": 2048,
+    "readout_step_calls": 168,
+    "total_logical_step_calls": 2216,
+    "max_workers": 16
+  },
+  "runtime_estimate": {
+    "old_formal_logical_steps": 37672,
+    "old_formal_units": 272,
+    "old_formal_max_workers": 16,
+    "old_formal_observed_wall_seconds_approx": 81,
+    "new_logical_steps": 2216,
+    "new_units": 16,
+    "new_max_workers": 16,
+    "new_expected_wall_seconds_range": [
+      5,
+      15
+    ]
+  },
+  "selected_next": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL",
+  "simulation_objects_constructed_for_body_pair_audit": 16,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "claim_boundary": "Prereg-route review only. Freezes paired body, fresh task identities, fixed H128/readout budget and raw-only D typing for an exact-eight source-conditioned E/F panel. No task step or donor outcome is executed/read; does not establish E/F representation, prevalence, transfer, G, fitness or Selection.",
+  "canonical_sha256": "f4017b364526ae02e6d02f3ff68b0adfe6de110b783294c43111eaf93447f89a"
+}

@@ -8,28 +8,27 @@
 
 ## 1. 当前任务
 
-v0.870 已机械关闭exact-source→E/F apparatus兼容性：8条current-full-support source分别进入E/F，共16个resource-v11 task entries，全部byte-exact安装、acquired state fresh-zero、functional full SHARE与fact-feedback+eligibility保留；fixture应用后这些条件也不变。旧D apparatus 32/32继续作为authority，old formal D没有重入。
+v0.871 已冻结exact8 source-conditioned E/F donor panel的执行合同：每个source的E/F共享旧frozen body baseline同ordinal；16个task seeds在写入repo前完成HEAD/history/worktree/external-results全表面fresh audit；H128；2048 training +168 readout =2216 logical steps；max-workers16；D0R保留全8 denominator且无support floor；runner raw-only、独立assessor。尚未执行任何task step。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS_RESULT_SOURCE_FIRST`。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS_RESULT_SOURCE_FIRST`；next=`PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL`。
 
 ## 2. 当前功能边界
 
 | 功能层 | 当前判断 | 处置 |
 |---|---|---|
-| operation / Learning write / future compute | source-conditioned已关闭 | ENABLER；不再扩scale |
-| donor E/F responsibility criterion | 已冻结 | ENABLER |
-| exact8 E/F task-entry apparatus | 16/16 zero-step positive | **已关闭** |
-| paired-body + identity + H128 panel contract | 尚未冻结 | **当前最前开放边界** |
-| donor E/F heldout representation | 尚未执行 | 下一科学层 |
-| competence-linked ordinary24D carrier | D2判据已定义 | donor panel同层 |
-| receiver reuse / X/Y→G | donor未资格化 | DOWNSTREAM |
-| ecology / Selection | HOLD | HOLD |
+| operation / write / future compute | source-conditioned已关闭 | ENABLER |
+| exact8 E/F apparatus | 已关闭 | ENABLER |
+| paired-body / fresh identity / H128 budget | route-level已冻结 | ENABLER |
+| runner/target/assessor canonical freeze | 尚未完成 | **当前最前开放边界** |
+| donor E/F heldout representation | 尚未执行 | 下一科学结果 |
+| D2 competence-linked carrier | 判据固定 | donor panel同层 |
+| transfer / G / Selection | donor未资格化 | HOLD |
 
 ## 3. 下一动作
 
-先source-first冻结source-conditioned E/F panel：每个source的E/F必须共享同一outcome-blind body baseline；16个task seed/identity namespace事前固定并collision audit；H128与全部readout预算写死；raw-only assessor保持D0R/D0P/D0A/D0B/D0C/D1/D2 precedence。通过prereg后才执行training。
+建立独立conditional-EF panel study，冻结exact8 source snapshot、body mapping、16 task seeds/readout keys、runner与assessor SHA、single-use result root以及preexec validate-only。canonical prereg之前绝不创建result root或执行task step。
 
-禁止source replacement、run-until-success、旧formal D重跑、结果后扩H/support或提前transfer。
+预计正式执行约5–15秒量级（旧同构formal 37672 steps/272 units/16 workers约81秒；本panel仅16 units/2216 steps），但仍按single-use fresh science治理。
 
 ## 4. 类型化任务进度树
 
