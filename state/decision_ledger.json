@@ -9762,6 +9762,18 @@
         "EVID-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-COMPOSITION-ENVELOPE"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-ARGUMENT-ROLE-DRIVE-COACTIVATION-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST",
+      "status": "SELECT_GENERIC_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE",
+      "source_doc": "docs/迭代/v0.881_argument_role_drive_coactivation_source-first审查.md",
+      "decision": "Historical U0 functional SHARE+argument witnesses are 5/5 ordinarily driven, while all four closest v0.880 direct-full argument hosts are structurally undriven and three target-functional states still have zero SHARE+argument pair. Do not add an argument-specific owner or rerun E/F. Test role-neutral generic drive maturation from all three target-functional rare sources with fixed equal budgets.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-COMPOSITION-ENVELOPE",
+        "EVID-SUBJECT-KNOWLEDGE-ARGUMENT-ROLE-DRIVE-COACTIVATION-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE"
     }
   ]
 }

@@ -1,0 +1,421 @@
+{
+  "schema": "se-knowledge-argument-role-drive-coactivation-review-v1",
+  "status": "ARGUMENT_FUNCTIONAL_WITNESSES_DRIVEN_RARE_DIRECT_FULL_ARGUMENT_HOSTS_UNDRIVEN_GENERIC_DRIVE_MATURATION_NEXT",
+  "source_facts": {
+    "v0854_exact": true,
+    "v0880_exact": true,
+    "historical_functional_argument_lineages_exact5": true,
+    "historical_replay_count5": true,
+    "historical_all_share_argument_functional": true,
+    "historical_argument_hosts_all_direct_input_driven": true,
+    "historical_argument_hosts_all_have_structural_drive": true,
+    "rare_record_count4": true,
+    "rare_all_direct_full_structural": true,
+    "rare_target_functional_records3": true,
+    "rare_all_share_argument_functionally_silent": true,
+    "rare_argument_hosts_all_no_direct_input": true,
+    "rare_argument_hosts_all_no_incoming_edge": true,
+    "rare_argument_hosts_all_zero_intrinsic_drive": true,
+    "rare_argument_hosts_all_structurally_undriven": true,
+    "learning_joint_record_exact1": true,
+    "zero_Simulation": true,
+    "zero_fresh_science": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 19,
+  "source_fact_total": 19,
+  "review_contracts": {
+    "all_frozen_historical_functional_argument_witnesses_compared": true,
+    "all_named_v0880_rare_states_compared": true,
+    "exact_identity_replay_only": true,
+    "argument_drive_classification_role_neutral": true,
+    "drive_includes_input_edge_or_intrinsic_source": true,
+    "same_tick_function_checked_separately_from_structure": true,
+    "phase_only_explanation_not_promoted_when_host_has_no_drive": true,
+    "no_argument_specific_owner": true,
+    "no_forced_input_edge_gate_or_phase": true,
+    "no_NGLK_GenomeOrganization": true,
+    "no_EF_world_transfer_G_Selection": true,
+    "zero_result_would_have_been_valid": true,
+    "generic_drive_maturation_preflight_next": true
+  },
+  "review_contract_passed": 13,
+  "review_contract_total": 13,
+  "historical_functional_argument_records": [
+    {
+      "lineage": 896,
+      "generation": 213,
+      "owner_hits": 5,
+      "active_input_count": 2,
+      "all_active_functional": true,
+      "argument_hosts": [
+        {
+          "node": 11,
+          "argument_port": 18,
+          "trace_gate": 0.7071585059165955,
+          "input_port": 48,
+          "input_gate": -0.12368695437908173,
+          "direct_input_drive": true,
+          "bias": 0.0,
+          "retention": 0.0,
+          "intrinsic_drive": false,
+          "activation_period": 1,
+          "activation_phase": 2,
+          "incoming_edges": [
+            {
+              "edge": 12,
+              "source": 11,
+              "forward_gate": 0.02650601416826248,
+              "delay": 1,
+              "phase_mask": 1
+            },
+            {
+              "edge": 15,
+              "source": 5,
+              "forward_gate": 0.12691621482372284,
+              "delay": 1,
+              "phase_mask": 1
+            }
+          ],
+          "incoming_edge_drive": true,
+          "any_structural_drive": true
+        }
+      ]
+    },
+    {
+      "lineage": 2753,
+      "generation": 227,
+      "owner_hits": 4,
+      "active_input_count": 2,
+      "all_active_functional": true,
+      "argument_hosts": [
+        {
+          "node": 14,
+          "argument_port": 17,
+          "trace_gate": -0.6811360716819763,
+          "input_port": 31,
+          "input_gate": 0.42879122495651245,
+          "direct_input_drive": true,
+          "bias": 0.0,
+          "retention": 0.0,
+          "intrinsic_drive": false,
+          "activation_period": 1,
+          "activation_phase": 1,
+          "incoming_edges": [
+            {
+              "edge": 6,
+              "source": 14,
+              "forward_gate": -0.3996201455593109,
+              "delay": 1,
+              "phase_mask": 1
+            }
+          ],
+          "incoming_edge_drive": true,
+          "any_structural_drive": true
+        }
+      ]
+    },
+    {
+      "lineage": 6397,
+      "generation": 201,
+      "owner_hits": 5,
+      "active_input_count": 2,
+      "all_active_functional": true,
+      "argument_hosts": [
+        {
+          "node": 7,
+          "argument_port": 18,
+          "trace_gate": 0.8879258632659912,
+          "input_port": 56,
+          "input_gate": 0.3361416757106781,
+          "direct_input_drive": true,
+          "bias": 0.0,
+          "retention": 0.0,
+          "intrinsic_drive": false,
+          "activation_period": 1,
+          "activation_phase": 3,
+          "incoming_edges": [
+            {
+              "edge": 11,
+              "source": 7,
+              "forward_gate": 0.03903776407241821,
+              "delay": 1,
+              "phase_mask": 1
+            }
+          ],
+          "incoming_edge_drive": true,
+          "any_structural_drive": true
+        }
+      ]
+    },
+    {
+      "lineage": 6599,
+      "generation": 160,
+      "owner_hits": 2,
+      "active_input_count": 2,
+      "all_active_functional": true,
+      "argument_hosts": [
+        {
+          "node": 13,
+          "argument_port": 17,
+          "trace_gate": -0.16941960155963898,
+          "input_port": 53,
+          "input_gate": -0.535400390625,
+          "direct_input_drive": true,
+          "bias": 0.0,
+          "retention": 0.0,
+          "intrinsic_drive": false,
+          "activation_period": 1,
+          "activation_phase": 0,
+          "incoming_edges": [],
+          "incoming_edge_drive": false,
+          "any_structural_drive": true
+        }
+      ]
+    },
+    {
+      "lineage": 7592,
+      "generation": 41,
+      "owner_hits": 3,
+      "active_input_count": 1,
+      "all_active_functional": true,
+      "argument_hosts": [
+        {
+          "node": 13,
+          "argument_port": 22,
+          "trace_gate": 0.32299989461898804,
+          "input_port": 77,
+          "input_gate": -0.025537176057696342,
+          "direct_input_drive": true,
+          "bias": 0.0,
+          "retention": 0.0,
+          "intrinsic_drive": false,
+          "activation_period": 1,
+          "activation_phase": 2,
+          "incoming_edges": [
+            {
+              "edge": 7,
+              "source": 11,
+              "forward_gate": -0.0033429572358727455,
+              "delay": 1,
+              "phase_mask": 1
+            },
+            {
+              "edge": 8,
+              "source": 13,
+              "forward_gate": -0.2673361599445343,
+              "delay": 1,
+              "phase_mask": 1
+            }
+          ],
+          "incoming_edge_drive": true,
+          "any_structural_drive": true
+        }
+      ]
+    }
+  ],
+  "rare_direct_full_records": [
+    {
+      "kind": "TARGET_FUNCTIONAL_ARGUMENT_ACQUIRED",
+      "source_lineage": 2669,
+      "source_generation": 25,
+      "candidate_index": 5883,
+      "child_entity_id": 8870005883,
+      "child_subject_id": 18870005883,
+      "source_nonlearning_exact": true,
+      "topology_hit": true,
+      "share_argument_structural": true,
+      "direct_full_structural": true,
+      "direct_target_functional": true,
+      "direct_full_functional": false,
+      "share_argument_functional_any": false,
+      "share_argument_functional_all_active": false,
+      "active_input_count": 2,
+      "argument_hosts": [
+        {
+          "node": 4,
+          "argument_port": 23,
+          "trace_gate": -0.051855750381946564,
+          "input_port": -1,
+          "input_gate": 0.0,
+          "direct_input_drive": false,
+          "bias": 0.0,
+          "retention": 0.0,
+          "intrinsic_drive": false,
+          "activation_period": 1,
+          "activation_phase": 3,
+          "incoming_edges": [],
+          "incoming_edge_drive": false,
+          "any_structural_drive": false
+        }
+      ],
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "kind": "TARGET_MATURED_FULL_STRUCTURE",
+      "source_lineage": 2072,
+      "source_generation": 156,
+      "candidate_index": 1462,
+      "child_entity_id": 8870009654,
+      "child_subject_id": 18870009654,
+      "source_nonlearning_exact": true,
+      "topology_hit": true,
+      "share_argument_structural": true,
+      "direct_full_structural": true,
+      "direct_target_functional": true,
+      "direct_full_functional": false,
+      "share_argument_functional_any": false,
+      "share_argument_functional_all_active": false,
+      "active_input_count": 2,
+      "argument_hosts": [
+        {
+          "node": 6,
+          "argument_port": 16,
+          "trace_gate": 0.24831995368003845,
+          "input_port": -1,
+          "input_gate": 0.0,
+          "direct_input_drive": false,
+          "bias": 0.0,
+          "retention": 0.0,
+          "intrinsic_drive": false,
+          "activation_period": 1,
+          "activation_phase": 1,
+          "incoming_edges": [],
+          "incoming_edge_drive": false,
+          "any_structural_drive": false
+        }
+      ],
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "kind": "TARGET_MATURED_FULL_STRUCTURE",
+      "source_lineage": 2072,
+      "source_generation": 156,
+      "candidate_index": 2726,
+      "child_entity_id": 8870010918,
+      "child_subject_id": 18870010918,
+      "source_nonlearning_exact": true,
+      "topology_hit": true,
+      "share_argument_structural": true,
+      "direct_full_structural": true,
+      "direct_target_functional": true,
+      "direct_full_functional": false,
+      "share_argument_functional_any": false,
+      "share_argument_functional_all_active": false,
+      "active_input_count": 2,
+      "argument_hosts": [
+        {
+          "node": 6,
+          "argument_port": 16,
+          "trace_gate": 0.24831995368003845,
+          "input_port": -1,
+          "input_gate": 0.0,
+          "direct_input_drive": false,
+          "bias": 0.0,
+          "retention": 0.0,
+          "intrinsic_drive": false,
+          "activation_period": 1,
+          "activation_phase": 1,
+          "incoming_edges": [],
+          "incoming_edge_drive": false,
+          "any_structural_drive": false
+        }
+      ],
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "kind": "FULL_STRUCTURE_LEARNING_JOINT",
+      "source_lineage": 2072,
+      "source_generation": 156,
+      "candidate_index": 1403,
+      "child_entity_id": 8870009595,
+      "child_subject_id": 18870009595,
+      "source_nonlearning_exact": true,
+      "topology_hit": false,
+      "share_argument_structural": true,
+      "direct_full_structural": true,
+      "direct_target_functional": false,
+      "direct_full_functional": false,
+      "share_argument_functional_any": false,
+      "share_argument_functional_all_active": false,
+      "active_input_count": 2,
+      "argument_hosts": [
+        {
+          "node": 6,
+          "argument_port": 16,
+          "trace_gate": 0.24831995368003845,
+          "input_port": -1,
+          "input_gate": 0.0,
+          "direct_input_drive": false,
+          "bias": 0.0,
+          "retention": 0.0,
+          "intrinsic_drive": false,
+          "activation_period": 1,
+          "activation_phase": 1,
+          "incoming_edges": [],
+          "incoming_edge_drive": false,
+          "any_structural_drive": false
+        }
+      ],
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      }
+    }
+  ],
+  "aggregate": {
+    "historical_functional_argument_witnesses": 5,
+    "historical_argument_hosts": 5,
+    "historical_direct_input_driven_hosts": 5,
+    "historical_any_structural_drive_hosts": 5,
+    "rare_records": 4,
+    "rare_argument_hosts": 4,
+    "rare_direct_input_driven_hosts": 0,
+    "rare_incoming_edge_driven_hosts": 0,
+    "rare_intrinsic_driven_hosts": 0,
+    "rare_any_structural_drive_hosts": 0,
+    "rare_target_functional_records": 3,
+    "rare_share_argument_functional_records": 0,
+    "rare_learning_joint_records": 1
+  },
+  "interpretation_contract": {
+    "supported": "Existing U0 SHARE+argument function is associated with argument hosts that already have ordinary graph drive, while all closest v0.880 direct-full states place the argument trace on structurally undriven hosts.",
+    "not_supported": "This does not establish that argument roles require a dedicated owner, fixed host, forced input, NGLK, GenomeOrganization or ABI change.",
+    "next_question": "Can ordinary current-full-support mutation add or preserve role-neutral drive on these standing argument hosts while retaining direct-target/full structure?"
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE",
+  "canonical_sha256": "829bc22b18c66b3e94ef234190da5930d247bbdf76ff428937f402c47dcee815"
+}

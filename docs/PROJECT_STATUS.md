@@ -8,21 +8,20 @@
 
 ## 1. 当前任务
 
-v0.880 已完成两条direct source各8192 descendants的current-full-support generic sequential envelope。16,384 births中direct-target functional=8150、direct-full structural=8164，且首次出现1个direct-full structural + fact-feedback+eligibility child；但strict direct-full functional仍为 **0**。
+v0.881 已完成argument-role drive/coactivation source-first归因。v0.854全部5条historical functional `SHARE+argument` witness的argument host均有ordinary direct input；相反，v0.880四条closest direct-full record的argument host均无input、无incoming edge、bias=0、retention=0。三条target已functional的rare state仍全部 `SHARE+argument` functional=0，因此当前最早断点从抽象“same-tick coactivation”收紧为 **argument host ordinary drive/coadaptation**。
 
-稀有child把cutoff定位到argument功能驱动：2669-ci5883新增arg23 structure且target仍functional，但argument从未同tick positive；2072-ci1462/2726保留 `[entity1,SHARE12,arg16]` 并让target变functional，argument仍silent。Learning substrate并非不兼容。
-
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE`；next=`REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST`。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE`。
 
 ## 2. 当前能力边界
 
 | 层 | 当前判断 | 处置 |
 |---|---|---|
 | direct target bootstrap/function | abundant/positive | CLOSED |
-| direct target + argument full structure | abundant/positive | CLOSED structure |
-| direct full structure + Learning joint | 1 child positive | COMPATIBLE |
-| argument role same-tick function | rare full structures仍silent | **当前最早断点** |
-| strict direct full functional SHARE | 0/16384 | OPEN |
+| direct target + argument full structure | positive | CLOSED structure |
+| Learning joint compatibility | positive | COMPATIBLE |
+| historical functional argument host drive | 5/5 direct-input driven | POSITIVE reference |
+| closest direct-full argument host drive | 0/4 any structural drive | **当前最早断点** |
+| SHARE+argument / strict direct-full function | rare direct-full states仍0 | OPEN |
 | E/F Learning/transfer | 未到层 | HOLD |
 
 ## 3. frozen result identity
@@ -35,6 +34,6 @@ active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTI
 
 ## 4. 下一动作
 
-只做argument-role drive/coactivation source-first归因，并与既有U0 functional SHARE+argument供给比较；不扩大birth envelope，不回E/F。
+执行固定三source的role-neutral generic drive-maturation envelope：2669-ci5883、2072-ci1462、2072-ci2726全部进入，等预算、0结果合法；只测current-full-support普通birth mutation能否给standing argument host获得任意ordinary drive并保持direct target/full structure。禁止forced host/input/edge、NGLK/GenomeOrganization rescue与E/F重跑。
 
-next=`REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST`。
+next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE`。

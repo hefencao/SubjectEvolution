@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
     "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST"
   ],
@@ -54320,15 +54320,16 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PLANNED_ARGUMENT_ROLE_DRIVE_COACTIVATION_ATTRIBUTION",
+      "status": "COMPLETE_ARGUMENT_HOST_DRIVE_GEOMETRY_ATTRIBUTED_GENERIC_MATURATION_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Attribute argument-role drive/coactivation in rare direct-target/full states from v0.880 using exact structure and zero-world trajectories before any further mutation scale or mechanism.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE",
-      "source_doc": "docs/迭代/v0.880_direct_target_sequential_composition_envelope机械预检.md",
+      "source_doc": "docs/迭代/v0.881_argument_role_drive_coactivation_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.881_argument_role_drive_coactivation_source-first审查.md",
+        "studies/knowledge_compositional_donor_argument_role_drive_coactivation_review_v1/review.json",
         "docs/迭代/v0.880_direct_target_sequential_composition_envelope机械预检.md",
-        "studies/knowledge_compositional_donor_direct_target_sequential_composition_envelope_v1/preflight.json",
         "docs/迭代/v0.854_post86d_wide_same_depth_SHARE_cohistory_grid机械预检.md"
       ],
       "exploration_refs": [],
@@ -54339,15 +54340,64 @@
         "No forced argument/target or ABI changes."
       ],
       "protocol": {
-        "v0880_canonical_sha256": "c176da00136ab675a67c1a22400d29b4b2103c611e211dc9de91944b76bbbe21",
+        "review_canonical_sha256": "829bc22b18c66b3e94ef234190da5930d247bbdf76ff428937f402c47dcee815",
+        "historical_functional_argument_witnesses": 5,
+        "historical_argument_hosts_direct_input_driven": 5,
+        "rare_direct_full_records": 4,
+        "rare_argument_hosts_any_structural_drive": 0,
+        "rare_target_functional_records": 3,
+        "rare_share_argument_functional_records": 0,
+        "rare_learning_joint_records": 1,
         "simulation_runs": 0
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-COMPOSITION-ENVELOPE"
+        "EVID-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-COMPOSITION-ENVELOPE",
+        "EVID-SUBJECT-KNOWLEDGE-ARGUMENT-ROLE-DRIVE-COACTIVATION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned source-first argument drive/coactivation attribution.",
+      "result_summary": "All five historical U0 functional SHARE+argument witnesses place the argument trace on an ordinarily driven host (5/5 direct input), while all four closest v0.880 direct-full records place the argument trace on hosts with no input, incoming edge, bias or retention. Three target-functional rare states still have zero SHARE+argument function. The earliest cutoff is generic argument-host drive/coadaptation, not target bootstrap, Learning owner, phase-only timing or argument ABI.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_FIXED_THREE_SOURCE_GENERIC_DRIVE_MATURATION_ENVELOPE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Test whether current-full-support generic birth mutation can add or preserve ordinary drive on standing argument hosts of three frozen target-functional direct-full sources while preserving direct target/full structure and measuring SHARE+argument/direct-full function.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.881_argument_role_drive_coactivation_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.881_argument_role_drive_coactivation_source-first审查.md",
+        "studies/knowledge_compositional_donor_argument_role_drive_coactivation_review_v1/review.json",
+        "docs/迭代/v0.880_direct_target_sequential_composition_envelope机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Use exactly the three frozen v0.880 target-functional direct-full rare sources; no winner selection.",
+        "Generic current-full-support birth owners only; NGLK/GenomeOrganization OFF.",
+        "Do not force argument host, input port, edge, gate, phase or topology hit.",
+        "No world/Simulation/E/F semantics.",
+        "Zero drive maturation or full-function result is valid; no budget extension/source replacement."
+      ],
+      "protocol": {
+        "source_records": [
+          "2669-ci5883",
+          "2072-ci1462",
+          "2072-ci2726"
+        ],
+        "simulation_runs": 0,
+        "fresh_scientific_runs": 0
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-ARGUMENT-ROLE-DRIVE-COACTIVATION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned fixed three-source zero-world generic drive-maturation envelope.",
       "next_experiment_ids": []
     }
   ]

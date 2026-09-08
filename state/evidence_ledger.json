@@ -31044,6 +31044,37 @@
         "EVID-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-ROUTE-REVIEW"
       ],
       "claim_boundary": "Fixed mechanical envelope only. It localizes the current supply cutoff to full target+argument functional coactivation; it does not establish Learning failure or natural prevalence."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-ARGUMENT-ROLE-DRIVE-COACTIVATION-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "HISTORICAL_ARGUMENT_HOSTS_DRIVEN_RARE_DIRECT_FULL_HOSTS_UNDRIVEN_GENERIC_MATURATION_SELECTED",
+      "source_doc": "docs/迭代/v0.881_argument_role_drive_coactivation_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "829bc22b18c66b3e94ef234190da5930d247bbdf76ff428937f402c47dcee815",
+        "facts": "19/19",
+        "contracts": "13/13",
+        "historical_functional_argument_witnesses": 5,
+        "historical_direct_input_driven_argument_hosts": 5,
+        "rare_records": 4,
+        "rare_any_structural_drive_argument_hosts": 0,
+        "rare_target_functional_records": 3,
+        "rare_share_argument_functional_records": 0,
+        "rare_learning_joint_records": 1,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.881_argument_role_drive_coactivation_source-first审查.md",
+        "studies/knowledge_compositional_donor_argument_role_drive_coactivation_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-COMPOSITION-ENVELOPE"
+      ],
+      "claim_boundary": "Exact frozen-source drive-geometry attribution only. It supports generic host-drive/coadaptation as the earliest current cutoff; it does not establish a dedicated argument mechanism, natural prevalence, actual Learning, transfer, G or Selection."
     }
   ]
 }
