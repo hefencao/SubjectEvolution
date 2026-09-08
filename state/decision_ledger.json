@@ -10373,6 +10373,18 @@
         "EVID-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-ATTRIBUTION"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-NATURAL-EPISTEMIC-ADDRESS-SUPPLY-SOURCE-FIRST-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST",
+      "status": "ALL8_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_COVERAGE_PREFLIGHT_SELECTED",
+      "source_doc": "docs/迭代/v0.934_natural_epistemic_address_supply_source-first审查.md",
+      "decision": "Do not add a receiver-specific or epistemic-specific owner. Measure existing generic 111D address supply across all active entities and actual packet receivers in the fixed8 integrated worlds, with coordinates diagnostic-only.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-ATTRIBUTION",
+        "EVID-SUBJECT-VM-NATURAL-EPISTEMIC-ADDRESS-SUPPLY-SOURCE-FIRST-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE"
     }
   ]
 }

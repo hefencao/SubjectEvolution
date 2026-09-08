@@ -29,16 +29,16 @@
   ],
   "active_research_line": "SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY",
   "active_task": {
-    "id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
-    "status": "COMPLETE_FIXED_RECEIVER_ADDRESSABILITY_ATTRIBUTION_ZERO6_NATURAL_ADDRESS_SUPPLY_REVIEW_NEXT",
-    "purpose": "Freeze the six-event receiver addressability attribution before reviewing generic natural address supply.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST",
+    "status": "COMPLETE_ALL8_GENERIC_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_COVERAGE_OBSERVER_SELECTED",
+    "purpose": "Select generic natural epistemic address supply/receiver coverage measurement after fixed six-event addressability zero.",
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE"
   },
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE"
   ],
-  "active_iteration_source": "docs/迭代/v0.933_natural_receiver_addressability_attribution执行结果.md",
+  "active_iteration_source": "docs/迭代/v0.934_natural_epistemic_address_supply_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -114,7 +114,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-ATTRIBUTION"
+    "DEC-SUBJECT-VM-NATURAL-EPISTEMIC-ADDRESS-SUPPLY-SOURCE-FIRST-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -261,12 +261,13 @@
       "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL",
       "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
-      "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION"
+      "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
+      "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.933_natural_receiver_addressability_attribution执行结果.md",
-      "studies/knowledge_integrated_natural_receiver_addressability_attribution_v1/result.json",
-      "docs/迭代/v0.932_natural_receiver_addressability_attribution机械预检.md"
+      "docs/迭代/v0.934_natural_epistemic_address_supply_source-first审查.md",
+      "studies/knowledge_integrated_natural_epistemic_address_supply_source_first_review_v1/review.json",
+      "docs/迭代/v0.933_natural_receiver_addressability_attribution执行结果.md"
     ],
     "paused_nodes": [
       {

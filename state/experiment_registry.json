@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE"
   ],
   "experiments": [
     {
@@ -57444,15 +57444,16 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PLANNED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_REVIEW",
+      "status": "COMPLETE_ALL8_GENERIC_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_COVERAGE_OBSERVER_SELECTED",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Review existing generic input-address proposal/genesis supply under 111D integrated configuration and select a non-semantic natural receiver addressability prevalence/coverage observer without directed receiver mutation.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
-      "source_doc": "docs/迭代/v0.933_natural_receiver_addressability_attribution执行结果.md",
+      "source_doc": "docs/迭代/v0.934_natural_epistemic_address_supply_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.933_natural_receiver_addressability_attribution执行结果.md",
-        "studies/knowledge_integrated_natural_receiver_addressability_attribution_v1/result.json"
+        "docs/迭代/v0.934_natural_epistemic_address_supply_source-first审查.md",
+        "studies/knowledge_integrated_natural_epistemic_address_supply_source_first_review_v1/review.json",
+        "docs/迭代/v0.933_natural_receiver_addressability_attribution执行结果.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -57467,7 +57468,44 @@
         "simulation_runs_authorized": 0,
         "source_first_only": true,
         "result_sha256": "4616d4e64f658320434b1d9003cfa4225cb9b5e3251c619d02b109100a8945b4",
-        "fixed_denominator_address_zero": "0/6",
+        "design": {
+          "seeds": [
+            916101,
+            916102,
+            916103,
+            916104,
+            916105,
+            916106,
+            916107,
+            916108
+          ],
+          "ticks": 256,
+          "initial_entities": 24,
+          "max_entities": 64,
+          "arms": [
+            "founder-on-integrated-live"
+          ],
+          "primary": [
+            "active_entity_ticks_with_any_epistemic_token_address",
+            "unique_entities_ever_with_epistemic_token_address",
+            "packet_receiver_first_responses",
+            "packet_receiver_first_responses_with_any_epistemic_token_address"
+          ],
+          "secondary": [
+            "epistemic_coordinate_address_counts",
+            "receiver_address_count_distribution",
+            "births",
+            "deaths",
+            "living_max_generation"
+          ],
+          "forbidden": [
+            "packet value divergence as gate",
+            "semantic coordinate labels",
+            "receiver-specific mutation",
+            "rate tuning",
+            "default change"
+          ]
+        },
         "default_change_authorized": false
       },
       "development_seeds": [
@@ -57481,10 +57519,98 @@
         916108
       ],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-ATTRIBUTION"
+        "EVID-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-ATTRIBUTION",
+        "EVID-SUBJECT-VM-NATURAL-EPISTEMIC-ADDRESS-SUPPLY-SOURCE-FIRST-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned source-first natural epistemic address supply review.",
+      "result_summary": "The 111D generic schema-factorized input proposal exposes the epistemic suffix as a normal top-level branch, so fixed 0/6 receiver addressability does not establish a hard mechanism absence. Select an all8 natural address-supply and actual packet-receiver coverage observer without content/semantic success gates.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_ALL8_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_COVERAGE_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Qualify a read-only all8 observer for generic epistemic address supply and actual packet-receiver first-response coverage under the founder-ON integrated config.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.934_natural_epistemic_address_supply_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.934_natural_epistemic_address_supply_source-first审查.md",
+        "studies/knowledge_integrated_natural_epistemic_address_supply_source_first_review_v1/review.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "All8 fixed integrated seeds.",
+        "Founder ON already prequalified; no retuning.",
+        "Read-only structural address observer.",
+        "Measure all active entities and all actual packet receivers, not selected outcomes.",
+        "Any token coordinate address counts equally; no semantic labels.",
+        "Packet content/value is not a gate.",
+        "No receiver mutation or epistemic-specific owner.",
+        "Production default remains OFF."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "preflight_only": true,
+        "review_sha256": "06de15d6fde06fff54f67c180537c1508bfdb2875ee425a1139c3161e8ea84ad",
+        "design": {
+          "seeds": [
+            916101,
+            916102,
+            916103,
+            916104,
+            916105,
+            916106,
+            916107,
+            916108
+          ],
+          "ticks": 256,
+          "initial_entities": 24,
+          "max_entities": 64,
+          "arms": [
+            "founder-on-integrated-live"
+          ],
+          "primary": [
+            "active_entity_ticks_with_any_epistemic_token_address",
+            "unique_entities_ever_with_epistemic_token_address",
+            "packet_receiver_first_responses",
+            "packet_receiver_first_responses_with_any_epistemic_token_address"
+          ],
+          "secondary": [
+            "epistemic_coordinate_address_counts",
+            "receiver_address_count_distribution",
+            "births",
+            "deaths",
+            "living_max_generation"
+          ],
+          "forbidden": [
+            "packet value divergence as gate",
+            "semantic coordinate labels",
+            "receiver-specific mutation",
+            "rate tuning",
+            "default change"
+          ]
+        },
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [
+        916101,
+        916102,
+        916103,
+        916104,
+        916105,
+        916106,
+        916107,
+        916108
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-EPISTEMIC-ADDRESS-SUPPLY-SOURCE-FIRST-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned all8 natural address supply/coverage observer preflight.",
       "next_experiment_ids": []
     }
   ]

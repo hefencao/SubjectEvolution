@@ -32925,6 +32925,38 @@
         "studies/knowledge_integrated_natural_receiver_addressability_attribution_v1/test_result.py"
       ],
       "claim_boundary": "Fixed six-event structural attribution. Immediate mediation null is attributable to absent natural receiver epistemic token addresses in these six cases; no natural prevalence or hard mechanism gap claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-NATURAL-EPISTEMIC-ADDRESS-SUPPLY-SOURCE-FIRST-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "ALL8_GENERIC_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_COVERAGE_OBSERVER_SELECTED",
+      "source_doc": "docs/迭代/v0.934_natural_epistemic_address_supply_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "06de15d6fde06fff54f67c180537c1508bfdb2875ee425a1139c3161e8ea84ad",
+        "facts": "10/10",
+        "contracts": "13/13",
+        "input_width": 111,
+        "top_level_roots": [
+          "base",
+          "entity-reference",
+          "epistemic",
+          "objective-item",
+          "relation-reference"
+        ],
+        "epistemic_ports": "86..110",
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.934_natural_epistemic_address_supply_source-first审查.md",
+        "studies/knowledge_integrated_natural_epistemic_address_supply_source_first_review_v1/review.json",
+        "studies/knowledge_integrated_natural_epistemic_address_supply_source_first_review_v1/review.py",
+        "studies/knowledge_integrated_natural_epistemic_address_supply_source_first_review_v1/test_review.py"
+      ],
+      "claim_boundary": "Source-first supply design only; no natural coverage result, semantic coordinate or mechanism promotion."
     }
   ]
 }

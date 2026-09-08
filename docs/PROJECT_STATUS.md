@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.933重现6个learned-changed、已送达receiver事件：6/6 receiver首响应时都没有任何epistemic token input address，因此v0.930 immediate mediation null在该固定分母上归因于natural receiver addressability，而非address-present usage。
+v0.934确认111D generic input proposal本身包含完整epistemic suffix，当前0/6是natural supply/coverage问题而非硬机制缺失。
 
-active experiment：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION`
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST`
 
-next：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST`
+next：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABIL
 
 ## 4. 下一动作
 
-零Simulation执行`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION_RESULT_SOURCE_FIRST`：审现有generic founder/input-address proposal在111D自然world中的epistemic地址供给与实际packet receiver覆盖率；禁止给6个receiver定向补地址。
+机械预检`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE`：固定8个integrated world，read-only统计全体active entity与所有actual packet receiver的epistemic token address供给/覆盖率。
 
 ## 5. 类型化任务进度树
 
