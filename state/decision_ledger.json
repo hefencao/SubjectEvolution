@@ -9216,6 +9216,18 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-RAW-CLOSEOUT"
       ],
       "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_FORMAL_D_ZERO_TRAINING_ATTEMPT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-FORMAL-D-ZERO-ATTEMPT-SOURCE-ATTRIBUTION",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_FORMAL_D_ZERO_TRAINING_ATTEMPT_SOURCE_FIRST",
+      "status": "SELECT_NEW_GENERIC_U0_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.837_compositional_knowledge_formal_D_zero_attempt_parameterized_operation_coformation_source-first审查.md",
+      "decision": "Do not interpret v0.836 as Learning/representation or24D ABI failure. v0.837 shows candidate-positive formal sources have ordinary target visibility but candidate target=0 and argument disabled; no formal136 source and no frozen v0.814 all1024 endpoint coforms Action+argument+target-reference trace roles. Pairwise role coformation and multi-node U0 accumulation are nonzero, so treat the current cutoff as underexposed generic parameterized-operation role cohistory before admitting a binder. Next preflight a new deterministic1024x128 U0 mechanical grid at p=.01 using a new identity namespace; do not extend v0.814 or rerun D.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-FORMAL-D-ZERO-ATTEMPT-SOURCE-ATTRIBUTION",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-ASSESSMENT"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID"
     }
   ]
 }

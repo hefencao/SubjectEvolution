@@ -28,14 +28,14 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_FORMAL_D_ZERO_TRAINING_ATTEMPT_SOURCE_FIRST",
-    "status": "PENDING_ZERO_TRAINING_ATTEMPT_SOURCE_FIRST_ATTRIBUTION",
-    "purpose": "Read immutable formal D raw/assessment and localize why candidate emission/routed intent never becomes an E/F task attempt, before any training or mechanism change.",
-    "next_p0": "NONE_UNTIL_SOURCE_FIRST_ATTRIBUTION"
+    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID",
+    "status": "PENDING_GENERIC_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID",
+    "purpose": "Freeze a new deterministic zero-world1024x128 U0 grid to measure Action+target-reference+argument trace-role coformation at production p=.01, without extending v0.814 or rerunning formal D.",
+    "next_p0": "NONE_UNTIL_GRID_PREFLIGHT"
   },
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_FORMAL_D_ZERO_TRAINING_ATTEMPT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.836_compositional_knowledge_multi_hit_U0_formal_D正式评估.md",
+  "active_iteration_source": "docs/迭代/v0.837_compositional_knowledge_formal_D_zero_attempt_parameterized_operation_coformation_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -121,7 +121,8 @@
     "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-CONTRACT-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-PREREGISTRATION",
     "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-RAW-CLOSEOUT",
-    "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-ASSESSMENT"
+    "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-ASSESSMENT",
+    "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-FORMAL-D-ZERO-ATTEMPT-SOURCE-ATTRIBUTION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -196,7 +197,8 @@
     "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-CONTRACT-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-PREREGISTRATION",
     "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-RAW-CLOSEOUT",
-    "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-ASSESSMENT"
+    "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-ASSESSMENT",
+    "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-FORMAL-D-ZERO-ATTEMPT-SOURCE-ATTRIBUTION"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -689,14 +691,15 @@
       "PREREGISTER_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL",
       "EXECUTE_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW",
       "ASSESS_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW",
-      "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_FORMAL_D_ZERO_TRAINING_ATTEMPT_SOURCE_FIRST"
+      "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_FORMAL_D_ZERO_TRAINING_ATTEMPT_SOURCE_FIRST",
+      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID"
     ],
     "context_docs": [
+      "docs/迭代/v0.837_compositional_knowledge_formal_D_zero_attempt_parameterized_operation_coformation_source-first审查.md",
+      "studies/knowledge_compositional_formal_d_zero_attempt_source_review_v1/review.json",
       "docs/迭代/v0.836_compositional_knowledge_multi_hit_U0_formal_D正式评估.md",
-      "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/assessment.json",
-      "docs/迭代/v0.835_compositional_knowledge_multi_hit_U0_formal_D_raw执行收口.md",
-      "docs/迭代/v0.834_compositional_knowledge_multi_hit_U0_formal_D预注册.md",
-      "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md"
+      "docs/迭代/v0.814_post86d_low_rate_multi_owner_accumulation_grid机械预检.md",
+      "docs/迭代/v0.813_post86d_mutation_identity_capacity_opportunity_identifiability_multi_owner_return_source-first审查.md"
     ],
     "paused_nodes": [
       {
@@ -739,6 +742,7 @@
     "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-CONTRACT-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-PREREGISTRATION",
     "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-RAW-CLOSEOUT",
-    "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-ASSESSMENT"
+    "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-ASSESSMENT",
+    "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-FORMAL-D-ZERO-ATTEMPT-SOURCE-ATTRIBUTION"
   ]
 }

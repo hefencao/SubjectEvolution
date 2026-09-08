@@ -1,0 +1,305 @@
+{
+  "schema": "se-knowledge-compositional-formal-d-zero-attempt-source-review-v1",
+  "status": "ZERO_ATTEMPT_ATTRIBUTED_TO_PARAMETERIZED_OPERATION_ROLE_COHISTORY_UNDEREXPOSURE_GENERIC_GRID_PREFLIGHT_NEXT",
+  "source_facts": {
+    "formal_E_training_attempt_zero_all_sources": true,
+    "formal_F_training_attempt_zero_all_sources": true,
+    "candidate_positive_sources_have_visible_training_targets": true,
+    "all_formal_candidate_targets_zero": true,
+    "all_formal_candidate_arguments_disabled": true,
+    "formal_136_parameterized_role_triple_zero": true,
+    "v0814_all1024_parameterized_role_triple_zero": true,
+    "v0814_all1024_pairwise_role_coformation_nonzero": true,
+    "v0814_has_multi_node_capacity": true,
+    "v0823_basis_never_claimed_U0_supply": true,
+    "no_operation_ABI_negative": true,
+    "no_learning_negative": true,
+    "no_new_mechanism_admitted": true
+  },
+  "formal_raw_attribution": {
+    "E": {
+      "source_denominator": 136,
+      "candidate_positive_source_count": 6,
+      "candidate_positive_sources": [
+        {
+          "source_ordinal": 3,
+          "source_endpoint": 31,
+          "training_target_visible_ticks": 34,
+          "candidate_ticks": 112,
+          "candidate_route_ticks": 11
+        },
+        {
+          "source_ordinal": 38,
+          "source_endpoint": 369,
+          "candidate_ticks": 126,
+          "candidate_share_ticks": 126,
+          "training_target_visible_ticks": 34,
+          "candidate_route_ticks": 7
+        },
+        {
+          "source_ordinal": 94,
+          "source_endpoint": 713,
+          "training_target_visible_ticks": 31,
+          "candidate_ticks": 128,
+          "candidate_route_ticks": 54
+        },
+        {
+          "source_ordinal": 111,
+          "source_endpoint": 849,
+          "candidate_ticks": 128,
+          "candidate_share_ticks": 128,
+          "training_target_visible_ticks": 31,
+          "candidate_route_ticks": 3
+        },
+        {
+          "source_ordinal": 127,
+          "source_endpoint": 942,
+          "training_target_visible_ticks": 36,
+          "candidate_ticks": 123,
+          "candidate_route_ticks": 28
+        },
+        {
+          "source_ordinal": 131,
+          "source_endpoint": 974,
+          "training_target_visible_ticks": 28,
+          "candidate_ticks": 128
+        }
+      ],
+      "tick_counts": {
+        "training_target_visible_ticks": 4191,
+        "candidate_ticks": 745,
+        "candidate_target_zero_ticks": 745,
+        "candidate_argument_disabled_ticks": 745,
+        "candidate_route_ticks": 103,
+        "route_target_zero_ticks": 103,
+        "route_argument_disabled_ticks": 103,
+        "candidate_share_ticks": 254,
+        "candidate_share_target_visible_ticks": 65
+      },
+      "candidate_action_histogram": {
+        "1": 128,
+        "3": 112,
+        "4": 254,
+        "5": 123,
+        "6": 128
+      },
+      "candidate_route_rejection_histogram": {
+        "wrong_action": 93,
+        "wrong_target": 10
+      }
+    },
+    "F": {
+      "source_denominator": 136,
+      "candidate_positive_source_count": 7,
+      "candidate_positive_sources": [
+        {
+          "source_ordinal": 3,
+          "source_endpoint": 31,
+          "training_target_visible_ticks": 93,
+          "candidate_ticks": 128,
+          "candidate_route_ticks": 9
+        },
+        {
+          "source_ordinal": 38,
+          "source_endpoint": 369,
+          "training_target_visible_ticks": 77,
+          "candidate_ticks": 126,
+          "candidate_share_ticks": 126,
+          "candidate_route_ticks": 15
+        },
+        {
+          "source_ordinal": 48,
+          "source_endpoint": 430,
+          "training_target_visible_ticks": 61,
+          "candidate_ticks": 126,
+          "candidate_route_ticks": 22
+        },
+        {
+          "source_ordinal": 94,
+          "source_endpoint": 713,
+          "candidate_ticks": 128,
+          "candidate_route_ticks": 64,
+          "training_target_visible_ticks": 79
+        },
+        {
+          "source_ordinal": 111,
+          "source_endpoint": 849,
+          "training_target_visible_ticks": 95,
+          "candidate_ticks": 128,
+          "candidate_share_ticks": 128,
+          "candidate_route_ticks": 8
+        },
+        {
+          "source_ordinal": 127,
+          "source_endpoint": 942,
+          "training_target_visible_ticks": 80,
+          "candidate_ticks": 128,
+          "candidate_route_ticks": 27
+        },
+        {
+          "source_ordinal": 131,
+          "source_endpoint": 974,
+          "training_target_visible_ticks": 95,
+          "candidate_ticks": 128
+        }
+      ],
+      "tick_counts": {
+        "training_target_visible_ticks": 11410,
+        "candidate_ticks": 892,
+        "candidate_target_zero_ticks": 892,
+        "candidate_argument_disabled_ticks": 892,
+        "candidate_route_ticks": 145,
+        "route_target_zero_ticks": 145,
+        "route_argument_disabled_ticks": 145,
+        "candidate_share_ticks": 254,
+        "candidate_share_target_visible_ticks": 171
+      },
+      "candidate_action_histogram": {
+        "1": 128,
+        "2": 126,
+        "3": 128,
+        "4": 254,
+        "5": 128,
+        "6": 128
+      },
+      "candidate_route_rejection_histogram": {
+        "wrong_action": 122,
+        "wrong_target": 23
+      }
+    }
+  },
+  "structural_supply": {
+    "formal_136": {
+      "count": 136,
+      "expressed_node_histogram": {
+        "0": 17,
+        "1": 52,
+        "2": 63,
+        "3": 2,
+        "4": 2
+      },
+      "entity_reference_role_sources": 25,
+      "objective_item_reference_role_sources": 21,
+      "action_role_sources": 29,
+      "share_role_sources": 5,
+      "argument_role_sources": 22,
+      "E_legal_argument_role_sources": 16,
+      "action_entity_pair_sources": 1,
+      "action_argument_pair_sources": 2,
+      "entity_argument_pair_sources": 2,
+      "action_argument_entity_triple_sources": 0,
+      "action_argument_target_reference_triple_sources": 0,
+      "share_argument_target_reference_triple_sources": 0,
+      "sources_with_at_least_3_expressed_nodes": 4,
+      "sources_with_at_least_3_distinct_trace_ports": 0
+    },
+    "v0814_all_1024": {
+      "count": 1024,
+      "expressed_node_histogram": {
+        "0": 689,
+        "1": 268,
+        "2": 63,
+        "3": 2,
+        "4": 2
+      },
+      "entity_reference_role_sources": 54,
+      "objective_item_reference_role_sources": 46,
+      "action_role_sources": 69,
+      "share_role_sources": 6,
+      "argument_role_sources": 44,
+      "E_legal_argument_role_sources": 35,
+      "action_entity_pair_sources": 1,
+      "action_argument_pair_sources": 2,
+      "entity_argument_pair_sources": 2,
+      "action_argument_entity_triple_sources": 0,
+      "action_argument_target_reference_triple_sources": 0,
+      "share_argument_target_reference_triple_sources": 0,
+      "sources_with_at_least_3_expressed_nodes": 4,
+      "sources_with_at_least_3_distinct_trace_ports": 0,
+      "by_owner_hits": {
+        "0": {
+          "lineages": 548,
+          "action": 0,
+          "entity_reference": 0,
+          "argument": 0,
+          "triple": 0
+        },
+        "1": {
+          "lineages": 340,
+          "action": 40,
+          "entity_reference": 29,
+          "argument": 22,
+          "triple": 0
+        },
+        "2": {
+          "lineages": 113,
+          "action": 25,
+          "entity_reference": 21,
+          "argument": 17,
+          "triple": 0
+        },
+        "3": {
+          "lineages": 18,
+          "action": 4,
+          "entity_reference": 2,
+          "argument": 3,
+          "triple": 0
+        },
+        "4": {
+          "lineages": 4,
+          "action": 0,
+          "entity_reference": 1,
+          "argument": 2,
+          "triple": 0
+        },
+        "5": {
+          "lineages": 1,
+          "action": 0,
+          "entity_reference": 1,
+          "argument": 0,
+          "triple": 0
+        }
+      },
+      "v0814_structural_sha256": "45ae21b9fdc9c1620071ab2976615b8a7dd788f082fb09e8276d148f98d27315",
+      "v0814_owner_hits_sha256": "eee28828def58612b040b83d977df3c86df8a89cf1267641d5c51e138f50ea77"
+    }
+  },
+  "v0823_mechanical_basis_canonical_sha256": "44a62df91a4399286a37d4a40484c924ff0204a7879619ea2053765ce894a532",
+  "v0823_claim_boundary": "Zero-Simulation mechanical basis only. Proves current positive graph-token candidate ABI can reach the existing parameterized SHARE conjunction and that private storage capacity can hide a unique E/F/G responsibility behind aliased pre-mask facts. It does not prove U0 donor candidate supply, learning, competence, token formation, transfer or composition.",
+  "planning": {
+    "new_generic_grid_candidate_lineages": 1024,
+    "new_generic_grid_candidate_generations": 128,
+    "topology_owner_probability": 0.01,
+    "expected_lineages_ge2_hits_binomial": 375.3722459258012,
+    "expected_lineages_ge3_hits_binomial": 140.77755963046553,
+    "expected_lineages_ge4_hits_binomial": 41.25254120214128,
+    "planning_only_not_success_gate": true,
+    "must_use_new_identity_namespace_not_extend_v0814_family": true,
+    "formal_D_rerun": false
+  },
+  "interpretation": {
+    "earliest_cutoff": "generic U0 parameterized-operation role coformation before task experience",
+    "not_sensor_visibility_cutoff": true,
+    "not_resolver_cutoff": true,
+    "not_learning_or_representation_cutoff": true,
+    "not_24D_operation_ABI_cutoff": true,
+    "all1024_zero_means_formal_multi_hit_stratum_not_unique_cause": true,
+    "pairwise_nonzero_plus_triple_zero_is_compatible_with_sparse_combinatorial_supply": true,
+    "next_question": "Can a prospectively fixed larger generic U0 accumulation window, using a new deterministic identity namespace, naturally coform Action + target-reference + argument trace roles without task screening or assistance?"
+  },
+  "forbidden_rescues": [
+    "rerun fresh83411/83412 formal D",
+    "filter/reuse only candidate-positive or role-positive formal sources",
+    "extend v0.814 exact lineage family after outcome",
+    "force SHARE/target/argument or inject X/Y teacher",
+    "change 24D operation ABI before generic role supply exists",
+    "enable NGLK/GenomeOrganization/factorized prior as result rescue",
+    "add Goal/Knowledge-specific controller"
+  ],
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID",
+  "canonical_sha256": "ef4b827ba21c2b72c161c9653bcaad4497708470c8874bd5328bececd1d05a1e"
+}

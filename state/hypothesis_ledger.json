@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "COMPOSITIONAL_KNOWLEDGE_FORMAL_D_ZERO_ATTEMPT_SOURCE_ATTRIBUTION_NEXT",
+      "status": "GENERIC_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID_PREFLIGHT_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_FORMAL_D_ZERO_TRAINING_ATTEMPT_SOURCE_FIRST"
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID"
       ],
-      "note": "v0.836 formally finds E129 D0R+7 D0A and F132 D0R+4 D0A, with identifying=0 and write=0 for both. More importantly, all136 E and136 F units have training_attempt_count=0, so the experiment never reaches representation formation. Next only localizes candidate→intent→attempt; operation ABI and new mechanisms remain unadmitted."
+      "note": "v0.837 localizes formal zero-attempt upstream of Learning: candidate-positive sources see targets but all emitted candidates have target=0 and no argument. Formal136 and frozen v0.814 all1024 both contain0 Action+argument+target-reference trace-role triples, while pairwise roles and U0 multi-node accumulation exist. Next is a new zero-world generic1024x128 cohistory grid with a new identity namespace, not a D rerun or v0.814 extension."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_FORMAL_D_ZERO_TRAINING_ATTEMPT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID"
   ],
-  "note": "v0.836 formal assessment localizes the current Knowledge donor-D route upstream of representation: all272 task units have zero task attempts, zero identifying experience and zero learned writes. Read-only source-first zero-attempt attribution is next; no fresh or mechanism rescue."
+  "note": "v0.837 attributes the formal D zero-attempt cutoff to absent generic parameterized-operation multi-role structural supply, not to Learning/representation or24D ABI. Next preflights a new fixed generic U0 cohistory grid; fresh formal remains permanently consumed."
 }

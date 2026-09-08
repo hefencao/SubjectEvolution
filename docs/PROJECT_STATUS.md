@@ -4,18 +4,18 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留会改变当前决策的紧凑摘要。稳定治理锚点：`SG-11G4 / 12b18282`。
 
 ## 1. 当前主任务
-v0.836 已完成 **multi-hit U0 formal D正式评估**。完整seven-way primary为：E=`129 D0R +7 D0A`，F=`132 D0R +4 D0A`，D0P/D0B/D0C/D1/D2全部0。descriptive structural-nonempty=119/136，candidate-positive仅E6/F7；identifying=0、write-positive=0。
+v0.837 已完成 formal D **zero-attempt source-first归因**。E6/F7个candidate-positive source确实能发Action（包括各254个SHARE candidate ticks），但所有formal candidate的target均为0、argument均disabled；candidate-positive source又确实有普通training-target可见窗口，因此断点不在sensor/resolver，而在parameterized operation多角色共同形成。
 
-更早且对两个task共同的断点是：全部136 E与136 F的 `training_attempt_count=0`，所以所有unit的experience identifiability仍为4/4 hidden hypotheses consistent。formal尚未到达representation formation，更没有形成24D operation ABI negative。
+结构上，formal136分别有Action29、entity-reference25、argument22，但Action+argument+target-reference triple=0；回放完整v0.814 1024 endpoints仍是0/1024，且>=3 distinct trace ports=0/1024。与此同时三种pairwise role组合均非零、U0已能积累多node/cross-node结构，所以当前首先视为稀疏cohistory/宽度underexposure，不形成binder或24D ABI negative。
 
 ## 2. 当前接受边界
-D0R高说明heldout evaluability仍是独立缺口，但不能解释成Learning失败；即使non-D0R的E7/F4也全部是D0A。当前最早断点是candidate→routed intent→actual ordinary task attempt。禁止fresh rerun、candidate-positive source筛选、H扩展、强制Action、teacher X/Y、operation ABI/NGLK/GenomeOrganization/Goal/Knowledge专用rescue。
+v0.823只证明人工合法24D token可达parameterized SHARE，原本就不证明U0 donor supply；v0.837填补的正是这项缺口。禁止fresh D rerun、筛candidate-positive source、事后延长v0.814、run-until-triple、强制Action/target/argument、teacher X/Y或启用NGLK/GenomeOrganization/factorized prior。
 
 ## 3. 下一动作
-唯一P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_FORMAL_D_ZERO_TRAINING_ATTEMPT_SOURCE_FIRST`。只读immutable raw/assessment，定位candidate-positive的E6/F7为什么没有形成实际E/F SHARE attempt，并区分Action/target/argument、policy routing、observation opportunity与resolver admission。
+唯一P0：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID`。建立新的deterministic identity namespace，事前冻结zero-world U0 `1024×128` generic accumulation grid与role taxonomy；保持production p=.01、ordinary86D legacy-flat和全部assistance OFF。它测structural supply scaling，不是D retry。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.836 formal D已评估；断点在zero training attempt，下一步source-first归因。
+- `[MAIN-EXP]`：v0.837已把zero-attempt定位到parameterized-operation role cohistory supply；下一步generic zero-world grid preflight。
 - `[ENGINEERING]`：无shared runtime修改；0.290.0。
 - `[EVOLVE-SUBJECT]`：不改graph/operation机制；formal继续分层诊断source→experience→write→operation。
 - `[EVOLVE-ENV]`：resource-v11受控fixture复用，donor genotype/sensor quality不做surgery。

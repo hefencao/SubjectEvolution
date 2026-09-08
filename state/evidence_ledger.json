@@ -29295,6 +29295,45 @@
       "claim_boundary": "Formal donor-source-health assessment only. Full-denominator E/F histograms establish zero identifying experience/write and all-source zero task attempts, so representation formation and operation-ABI adequacy remain untested. No transfer/G/fitness/Selection/V7 claim.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_compositional_donor_multi_hit_u0_formal_v1",
       "report_sha256": "8f87a886bf65203d25b15a116e935cd64aa1643c88dc926517c6c8e677084c82"
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-FORMAL-D-ZERO-ATTEMPT-SOURCE-ATTRIBUTION",
+      "experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_FORMAL_D_ZERO_TRAINING_ATTEMPT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FORMAL_ZERO_ATTEMPT_LOCALIZED_TO_GENERIC_PARAMETERIZED_OPERATION_ROLE_COHISTORY_SUPPLY",
+      "source_doc": "docs/迭代/v0.837_compositional_knowledge_formal_D_zero_attempt_parameterized_operation_coformation_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "ef4b827ba21c2b72c161c9653bcaad4497708470c8874bd5328bececd1d05a1e",
+        "source_facts": "13/13",
+        "formal_E_candidate_positive_sources": 6,
+        "formal_F_candidate_positive_sources": 7,
+        "formal_candidate_targets_all_zero": true,
+        "formal_candidate_arguments_all_disabled": true,
+        "formal_136_parameterized_role_triple_sources": 0,
+        "v0814_all1024_parameterized_role_triple_sources": 0,
+        "v0814_pairwise_action_entity": 1,
+        "v0814_pairwise_action_argument": 2,
+        "v0814_pairwise_entity_argument": 2,
+        "v0814_sources_ge3_expressed_nodes": 4,
+        "v0814_sources_ge3_distinct_trace_ports": 0,
+        "sensor_visibility_not_cutoff": true,
+        "resolver_not_reached": true,
+        "learning_representation_not_reached": true,
+        "operation_ABI_negative": false,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID"
+      },
+      "artifacts": [
+        "docs/迭代/v0.837_compositional_knowledge_formal_D_zero_attempt_parameterized_operation_coformation_source-first审查.md",
+        "studies/knowledge_compositional_formal_d_zero_attempt_source_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-ASSESSMENT",
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-GRID-PREFLIGHT"
+      ],
+      "claim_boundary": "Read-only formal/source-structure attribution. Establishes zero parameterized-operation role coformation in formal136 and frozen v0.814 all1024 while pairwise roles are nonzero. Does not test a larger generic formation scale, Learning after informative experience, operation ABI adequacy after complete role supply, transfer, G, fitness, Selection or V7."
     }
   ]
 }

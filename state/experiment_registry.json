@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_FORMAL_D_ZERO_TRAINING_ATTEMPT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -51708,18 +51708,18 @@
     {
       "id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_FORMAL_D_ZERO_TRAINING_ATTEMPT_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_ZERO_TRAINING_ATTEMPT_SOURCE_FIRST_ATTRIBUTION",
+      "status": "COMPLETE_PARAMETERIZED_OPERATION_ROLE_COHISTORY_UNDEREXPOSURE_GENERIC_GRID_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Use immutable formal D raw/assessment to localize the all-source zero training-attempt cutoff across candidate emission, routed intent, task Action/target/argument and ordinary attempt/resolver admission before changing training or mechanisms.",
       "parent_experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW",
-      "source_doc": "docs/迭代/v0.836_compositional_knowledge_multi_hit_U0_formal_D正式评估.md",
+      "source_doc": "docs/迭代/v0.837_compositional_knowledge_formal_D_zero_attempt_parameterized_operation_coformation_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.837_compositional_knowledge_formal_D_zero_attempt_parameterized_operation_coformation_source-first审查.md",
+        "studies/knowledge_compositional_formal_d_zero_attempt_source_review_v1/review.json",
         "docs/迭代/v0.836_compositional_knowledge_multi_hit_U0_formal_D正式评估.md",
-        "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/assessment.json",
-        "docs/迭代/v0.835_compositional_knowledge_multi_hit_U0_formal_D_raw执行收口.md",
-        "docs/迭代/v0.834_compositional_knowledge_multi_hit_U0_formal_D预注册.md",
-        "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md"
+        "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md",
+        "docs/迭代/v0.814_post86d_low_rate_multi_owner_accumulation_grid机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -51731,24 +51731,80 @@
         "If a fixture/observer mismatch is found, repair or redesign only after showing it is not a narrow result-driven capability injection."
       ],
       "protocol": {
-        "source_count_each_task": 136,
+        "review_canonical_sha256": "ef4b827ba21c2b72c161c9653bcaad4497708470c8874bd5328bececd1d05a1e",
+        "source_facts": "13/13",
+        "formal_source_count": 136,
         "formal_E_candidate_positive": 6,
         "formal_F_candidate_positive": 7,
-        "formal_E_identifying": 0,
-        "formal_F_identifying": 0,
-        "formal_E_write_positive": 0,
-        "formal_F_write_positive": 0,
-        "formal_E_training_attempt_positive": 0,
-        "formal_F_training_attempt_positive": 0,
+        "formal_E_candidate_ticks": 745,
+        "formal_F_candidate_ticks": 892,
+        "formal_candidate_targets_all_zero": true,
+        "formal_candidate_arguments_all_disabled": true,
+        "formal_136_parameterized_role_triple": 0,
+        "v0814_all1024_parameterized_role_triple": 0,
+        "v0814_action_entity_pair": 1,
+        "v0814_action_argument_pair": 2,
+        "v0814_entity_argument_pair": 2,
+        "v0814_sources_ge3_nodes": 4,
+        "v0814_sources_ge3_distinct_trace_ports": 0,
+        "new_grid_planning": "1024x128 new deterministic identity namespace only; not v0.814 extension",
         "fresh_runs": 0,
+        "simulation_runs": 0,
         "shared_runtime_change": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-ASSESSMENT"
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-FORMAL-D-ZERO-ATTEMPT-SOURCE-ATTRIBUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending read-only source-first attribution of the candidate→intent→attempt cutoff. Formal raw is immutable and fresh83411/83412 cannot be rerun.",
+      "result_summary": "v0.837 localizes the all-source zero task attempts before Learning/representation. Candidate-positive E6/F7 sources emit Action identities, including SHARE, while every formal candidate has target_entity_id=0 and disabled argument even during ordinary target-visible ticks. Frozen formal136 contains no Action+argument+target-reference trace-role triple; exact replay of all v0.814 1024 endpoints also has0 triples, though each pairwise role combination is nonzero and U0 multi-node capacity exists. Current diagnosis is sparse generic parameterized-operation role cohistory/width supply, not sensor/resolver/Learning or24D ABI failure. Next preflights a new generic U0 cohistory grid; no D rerun.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_GENERIC_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Freeze and execute a new deterministic zero-world generic U0 accumulation grid for natural Action+target-reference+argument trace-role coformation at production topology-owner rate, without extending v0.814 or running D.",
+      "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_FORMAL_D_ZERO_TRAINING_ATTEMPT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.837_compositional_knowledge_formal_D_zero_attempt_parameterized_operation_coformation_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.837_compositional_knowledge_formal_D_zero_attempt_parameterized_operation_coformation_source-first审查.md",
+        "studies/knowledge_compositional_formal_d_zero_attempt_source_review_v1/review.json",
+        "docs/迭代/v0.814_post86d_low_rate_multi_owner_accumulation_grid机械预检.md",
+        "docs/迭代/v0.813_post86d_mutation_identity_capacity_opportunity_identifiability_multi_owner_return_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Use a new deterministic identity namespace; never continue the exact v0.814 lineage family beyond its frozen64 generations.",
+        "Freeze1024 lineages x128 generations before execution; triple zero or positive both close the grid and cannot extend horizon.",
+        "Keep production topology owner p=.01, ordinary86D legacy-flat U0, Knowledge/NGLK/GenomeOrganization/factorized prior OFF.",
+        "No Simulation/ecology, E/F fixture, candidate-positive screening, task outcome, Learning, transfer or G.",
+        "Report full-denominator single-role, pairwise-role, triple-role, distinct-trace-port, node/edge and owner-hit distributions.",
+        "Do not treat a triple-positive structure as task competence or as authority to resume D without a separate source-first review.",
+        "Do not admit a new binder/organization mechanism from a triple-zero result until sparse opportunity/scaling is separately assessed."
+      ],
+      "protocol": {
+        "lineages": 1024,
+        "generations": 128,
+        "births": 131072,
+        "topology_owner_probability": 0.01,
+        "new_identity_namespace_required": true,
+        "extends_v0814_family": false,
+        "Simulation_runs": 0,
+        "fresh_scientific_runs": 0,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-FORMAL-D-ZERO-ATTEMPT-SOURCE-ATTRIBUTION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending zero-world generic role-cohistory preflight; identity namespace and exact executable target remain to be frozen before run.",
       "next_experiment_ids": []
     }
   ]
