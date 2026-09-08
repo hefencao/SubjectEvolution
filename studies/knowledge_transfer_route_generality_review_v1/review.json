@@ -1,0 +1,134 @@
+{
+  "schema": "se-knowledge-transfer-route-generality-review-v1",
+  "status": "ROUTE_REVIEW_COMPLETE_PHYSICAL_PACKET_LAST_MECHANICAL_SEAM_SELECTED",
+  "source_facts": {
+    "v0904_exact": true,
+    "no_src_changes_since_last_runtime_guard": true,
+    "latest_src_commit_is_85a11955": true,
+    "v0904_uses_epistemic_ingress": true,
+    "v0904_dedicated_epistemic_readback_disabled": true,
+    "v0904_NGLK_disabled": true,
+    "v0904_genome_organization_disabled": true,
+    "packet_is_fixed24D": true,
+    "packet_sidecar_has_no_action_target_argument_fields": true,
+    "epistemic_ingress_is_presence_plus24D": true,
+    "base86_plus_epistemic25_equals111": true,
+    "receiver_capacity16_nodes16_edges": true,
+    "receiver_expressed_small_graph": true,
+    "current_receiver_epistemic_addresses_are_structural": true,
+    "feedback_and_plasticity_enabled": true,
+    "feedback_plasticity_physical_cost_not_yet_enabled": true
+  },
+  "source_fact_passed": 16,
+  "source_fact_total": 16,
+  "review_contracts": {
+    "review_zero_world": true,
+    "review_zero_births": true,
+    "review_no_shared_runtime_change": true,
+    "physical_packet_selected_as_last_mechanical_seam": true,
+    "physical_packet_must_reuse_existing_InformationSystem_KnowledgeSystem": true,
+    "physical_packet_must_preserve_live_cut_presence_provenance_cost": true,
+    "no_dedicated_readback_admission": true,
+    "no_semantic_decoder_router_teacher": true,
+    "no_NGLK_genome_organization_rescue": true,
+    "post_physical_stop_local_source_maturation": true,
+    "post_physical_require_less_selected_integrated_reuse_or_shared_basis_robustness_review": true,
+    "current_positive_claim_is_reachability_and_causal_reuse_not_natural_prevalence": true
+  },
+  "review_contract_passed": 12,
+  "review_contract_total": 12,
+  "current_network": {
+    "regions": [
+      [
+        "fast-sensorimotor",
+        4,
+        4,
+        1
+      ],
+      [
+        "persistent-state",
+        4,
+        4,
+        1
+      ],
+      [
+        "delayed-association",
+        4,
+        4,
+        1
+      ],
+      [
+        "integrative-drive",
+        4,
+        4,
+        1
+      ]
+    ],
+    "node_capacity": 16,
+    "edge_capacity": 16,
+    "node_state_width": 2,
+    "max_expressed_nodes": 8,
+    "max_expressed_edges": 8,
+    "base_input_width": 86,
+    "epistemic_input_width": 25,
+    "full_input_width": 111,
+    "thought_token_width": 24,
+    "action_output_count": 8,
+    "entity_reference_token_ports": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "objective_item_reference_token_ports": [
+      6,
+      7,
+      19,
+      21
+    ],
+    "candidate_action_token_ports": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "candidate_argument_token_ports": [
+      16,
+      17,
+      18,
+      22,
+      23
+    ],
+    "receiver_expressed_nodes": 5,
+    "receiver_expressed_edges": 4
+  },
+  "representation_debt": {
+    "source_conditioning": "HIGH_FOR_PREVALENCE_LOW_FOR_MECHANISM_CAUSALITY",
+    "shared_24D_operation_basis": "STRONG_GENERAL_OPERATION_ABI_PRIOR_NOT_TASK_LABEL_BUT_LIMITS_CROSS_BASIS_GENERALITY",
+    "dedicated_epistemic_readback": "PARKED_REFERENCE_NOT_USED_BY_CURRENT_MAINLINE",
+    "repeated_local_descendant_envelopes": "VALID_REACHABILITY_DIAGNOSTIC_NOT_NATURAL_EMERGENCE_EVIDENCE",
+    "SHARE_coord23_focus": "CURRENT_SOURCE_PATH_ONLY_MUST_NOT_BECOME_NEW_RUNTIME_SEMANTICS",
+    "feedback_plasticity_energy_cost": "NOT_CLOSED_FOR_ECOLOGICAL_SELECTION"
+  },
+  "route_decision": {
+    "PHYSICAL_PACKET_CONTENT_CAUSAL_READBACK": "SELECT_AS_LAST_MECHANICAL_SEAM",
+    "MORE_LOCAL_SHARE_COORD23_SOURCE_MATURATION": "REJECT_AFTER_PHYSICAL",
+    "DEDICATED_EPISTEMIC_QUERY_READBACK": "REJECT_AS_MAINLINE_DEPENDENCY",
+    "SEMANTIC_DECODER_OR_KNOWLEDGE_ROUTER": "REJECT",
+    "CHANGE_PACKET_CODEC": "REJECT_V0900_ALREADY_CLOSED",
+    "NGLK_OR_GENOME_ORGANIZATION": "REJECT_NO_HARD_GAP",
+    "POST_PHYSICAL_INTEGRATED_REUSE_OR_SHARED_BASIS_ROBUSTNESS": "REQUIRE_REVIEW"
+  },
+  "simulation_runs": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "new_mechanism": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK",
+  "claim_boundary": "Architecture/route review only. The recent accepted line uses existing generic SubjectGraph, plasticity and epistemic packet substrate; it establishes source-conditioned mechanism reachability and causal reuse, not natural prevalence or cross-basis semantic generality. Physical packet delivery is admitted as the last local mechanical seam, after which more SHARE/coord23 local maturation is parked.",
+  "canonical_sha256": "c7afd4bfc88c03ebd975bc2ae527c19349214f3d200ca2e5253ced88511dbbac"
+}

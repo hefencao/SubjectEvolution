@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_CONTENT_GATED_OPERATION_READBACK",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_KNOWLEDGE_TRANSFER_ROUTE_GENERALITY",
   "next_experiment_ids": [
     "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK"
   ],
@@ -55494,6 +55494,54 @@
       "formal_evidence": false,
       "result_summary": "Fixed direct accepted-suffix readback: on all7 upstream ticks where actual production-quantized donor q23 differs from learned-cut, actual learned content yields a complete SHARE+heldout92002+coord4 receiver candidate, while learned-cut and no-packet yield no candidate. Parameter-only learned state reproduces7/7, isolating parameter-learning responsibility.",
       "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_POST86D_KNOWLEDGE_TRANSFER_ROUTE_GENERALITY"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_KNOWLEDGE_TRANSFER_ROUTE_GENERALITY",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "COMPLETE_PHYSICAL_PACKET_LAST_LOCAL_MECHANICAL_SEAM_SELECTED",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review recent donor-to-receiver experiment generality and current SubjectGraph structure; separate mechanism reachability from natural prevalence and decide whether physical packet is the last justified local seam.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_CONTENT_GATED_OPERATION_READBACK",
+      "source_doc": "docs/迭代/v0.905_knowledge_transfer_route_generality_and_network_structure_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.905_knowledge_transfer_route_generality_and_network_structure_source-first审查.md",
+        "studies/knowledge_transfer_route_generality_review_v1/review.json",
+        "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
+        "docs/PARTITIONED_SUBJECT_GRAPH_VM.md",
+        "docs/迭代/v0.904_dual_wire_receiver_content_gated_operation_readback机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-world/zero-birth review only.",
+        "Audit production runtime history and actual current config, not experiment names.",
+        "Treat fixed descendant envelopes as reachability evidence only.",
+        "Do not admit dedicated epistemic readback, semantic decoder, NGLK or GenomeOrganization.",
+        "Physical packet may proceed only as the last local mechanical seam.",
+        "After physical closure, local SHARE/coord23 source maturation is parked."
+      ],
+      "protocol": {
+        "artifact_canonical_sha256": "c7afd4bfc88c03ebd975bc2ae527c19349214f3d200ca2e5253ced88511dbbac",
+        "source_fact_passed": 16,
+        "source_fact_total": 16,
+        "review_contract_passed": 12,
+        "review_contract_total": 12,
+        "latest_src_commit": "85a11955f0f81a2ec0bcf1bcf5212e1204ab53c6",
+        "v0904_uses_dedicated_epistemic_readback": false,
+        "receiver_expressed_nodes": 5,
+        "receiver_expressed_edges": 4,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-TRANSFER-ROUTE-GENERALITY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Recent v0.8xx→v0.904 progress adds no production src/se mechanism; current mainline uses the unified small SubjectGraph plus ordinary plasticity and role-neutral packet ingress. Source conditioning is strong and shared24D operation basis remains representation debt. Physical packet is retained as the final local mechanical seam; further SHARE/coord23 maturation is parked afterward.",
+      "next_experiment_ids": [
         "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK"
       ]
     },
@@ -55504,9 +55552,11 @@
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Replay the exact actual-learned and learned-cut ci5148 production-quantized payloads through existing physical direct SIGNAL and Knowledge packet receipt/storage/ingress, then test fixed receiver8903012238 heldout candidate with all writes disabled.",
-      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_CONTENT_GATED_OPERATION_READBACK",
-      "source_doc": "docs/迭代/v0.904_dual_wire_receiver_content_gated_operation_readback机械预检.md",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_KNOWLEDGE_TRANSFER_ROUTE_GENERALITY",
+      "source_doc": "docs/迭代/v0.905_knowledge_transfer_route_generality_and_network_structure_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.905_knowledge_transfer_route_generality_and_network_structure_source-first审查.md",
+        "studies/knowledge_transfer_route_generality_review_v1/review.json",
         "docs/迭代/v0.904_dual_wire_receiver_content_gated_operation_readback机械预检.md",
         "studies/knowledge_compositional_dual_wire_receiver_content_gated_operation_readback_v1/preflight.json",
         "docs/迭代/v0.821_compositional_horizontal_knowledge_transfer_apparatus机械预检.md"

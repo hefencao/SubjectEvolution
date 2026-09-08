@@ -8,84 +8,53 @@
 
 ## 1. 当前任务
 
-v0.886 已把 autonomous ordinary direct-full operation 与完整 Learning surface 双向顺序组合：96条source同时保持ordinary zero-ObjectiveItem candidate、fact-feedback结构与eligibility结构。
+v0.904 已证明固定 donor `ci5148` 的**实际ordinary learned ThoughtToken内容**，在production量化后，可以通过accepted 25D epistemic suffix因果控制固定receiver `8903012238` 的heldout完整parameterized operation：在上游q23 LIVE!=CUT的7个fixed ticks中，LIVE 7/7形成`SHARE + heldout92002 + coord4`，learned-cut与no-packet均0/7；parameter-only attribution同样7/7。
 
-v0.887 对96条joint确认36/96已有candidate后node credit、但0/96命中coord4 consequence ports。v0.888随后从最早clean source8886000093固定8192 descendants，得到 **4条** operation+credit+matching-address aligned source，且4/4 topology-no-hit。generic feedback-address correspondence因此已关闭。
+v0.905随后完成线路与网络结构重审。核心结论：
 
-v0.889进一步对四条aligned source全部执行正确coord4/raw-channel3 ordinary settlement：4/4 settlement成功、4/4 feedback routed、4/4 learned node write positive；eligibility-cut与address-cut均4/4 write=0。
+- 最近v0.8xx→v0.904整条accepted research line没有新增production `src/se`机制；从最后一次runtime修改之后253+个commit均为既有机制的study/docs/state组合与因果诊断。
+- 当前主线没有使用dedicated epistemic query/readback、NGLK或GenomeOrganization；它们不是当前positive的必要条件。
+- 近期fixed descendant envelopes高度source-conditioned，只能证明通用owner的reachability/composability，不能外推natural prevalence或生态涌现率。
+- sender/receiver共用固定24D ThoughtToken operation basis是一个强通用ABI先验；不是task标签，但仍是未来cross-basis generality需要单独审查的representation debt。
+- 当前fixed receiver仍是统一Subject Graph中的小图：容量16 nodes/16 edges，实际表达5 nodes/4 edges；没有另建Knowledge专用网络。
 
-v0.890 learned-only strict-later readback：4/4 node state、Action potential、ThoughtToken、operation token出现exact causal divergence，但candidate payload仍0/4 divergence。因此learned state已被未来graph读取，heldout responsibility仍未资格化。
+因此physical packet被保留为**最后一个局部mechanical seam**。一旦physical闭环完成，停止继续围绕当前`SHARE/coord23` source做局部descendant maturation；下一阶段必须回到更少筛选的integrated horizontal reuse，或独立审查shared-24D-basis portability。
 
-v0.891进一步把v0.890的learned effect定位为SHARE Action host专属：operation差异4/4只在port12。冻结v0.884的73条eligibility-only descendants却已自然包含argument-role credit 14条、target-role credit 9条，且最早两类witness都保持ordinary direct-full candidate。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_KNOWLEDGE_TRANSFER_ROUTE_GENERALITY`
 
-v0.892从最早address-aligned source固定8192 descendants得到20条parameter-credit aligned source：target11、argument9，20/20保留ordinary candidate且matching address仍在。
+next：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK`
 
-v0.893 all-20 ordinary writer：target learned delta 11/11、argument learned delta 9/9；local parameter-credit cut分别11/11和9/9归零，candidate/settlement仍保持。
+## 2. 当前网络结构
 
-v0.894 parameter-learned-only strict-later readback进一步证明：target port2与argument port23均20/20按各自role发生causal divergence；target candidate presence 8/11改变，argument candidate 9/9改变，其中7/9发生argument-coordinate presence改变。SHARE Action learned entry保持cut，因此parameter role本身已进入未来candidate。
+- 单一统一Subject Graph，4个调度/发育区域，每区4 nodes/4 edges，总容量16/16；区域不是固定语义模块。
+- 当前receiver实际表达5 nodes/4 edges；topology profile允许最多8 expressed nodes/8 edges。
+- ordinary input 86D；accepted received-token suffix为`packet-present + 24D ThoughtToken`，总输入111D。
+- 24D ThoughtToken提供通用operation ABI：entity reference、ObjectiveItem continuation、8个Action identity与bounded argument roles；stable identity仍在structural sidecar中。
+- local eligibility由实际activation产生；严格更晚的objective/action consequence经feedback ingress进入同一graph，feedback plasticity只写bounded lifetime learned node/edge delta。
+- physical epistemic packet为role-neutral int16 24D payload + provenance，不包含Action/target/argument semantic字段。
+- current mainline `epistemic_readback.enabled=false`，NGLK/GenomeOrganization均disabled。
 
-v0.895 heldout concrete-identity readback保持logical slot与全部neural facts不变，仅将2002/6002替换为92002/96002：target learned state 8/11重新绑定新identity，argument learned state 9/9在新target candidate上继续产生modulation。same-slot identity reuse因此positive。
-
-v0.896双向各8192 generic descendants进一步把target/argument credit组合进同一source：argument-first 11条、target-first 8条，共19条dual-credit；19/19 ordinary candidate + matching address + target/argument post-credit，且19/19 topology-no-hit。
-
-v0.897 all-19 ordinary writer：同一次coord4 consequence在19/19 source同时产生target+argument learned delta；target-cut只消掉target write且argument 19/19保留，argument-cut反之。dual writer mechanics因此关闭。
-
-v0.898 dual-parameter-only heldout readback：19/19 target+argument role token与candidate payload发生causal divergence；其中6/19在heldout entity92002上出现learned-dependent strict-later完整 `SHARE+target+coord4` candidate，cut同tick不完整。6条全部来自argument-first方向。
-
-v0.899 transfer-route review发现新的上游物理边界：6/6 donor的float learned carrier在fixed8均positive，但production clip8/int16 packet后LIVE与learned-cut payload **6/6完全相同**；最强float差异约9.06e-7，而codec step约2.44e-4（约269×）。receiver暂不执行。
-
-v0.900 fixed repeated-experience alignment：6条donor各执行128次ordinary experience，**768/768 candidate、settlement、feedback、write均保持成功**；wire content在4次为2/6、8次即6/6，之后保持6/6，因此无需改codec。角色诊断显示target port2在8次已6/6上wire，而argument port23到128次仍仅2/6；dual-wire固定为ci1611/ci5148。
-
-v0.901 receiver route review：旧v0.632 receiver只负责received-content penetration，不能替代current full-operation reuse；当前两条dual-wire source均为86D/epistemic-off，但accepted epistemic suffix可无runtime改动扩到111D，existing legacy-flat input mutation按当前完整width采样。下一步固定两source×8192 descendants做full-operation+epistemic-address共位供给。
-
-v0.902 fixed16384 receiver maturation：18条child长出epistemic token address，**2条**仍保持fresh-zero ordinary `SHARE+2002+coord4`完整operation（ci1611后代coord12、ci5148后代coord22）。因此结构共位positive；但两条receiver均不读取donor learned-wire coords2/23，full-operation+wire-overlap仍0，physical transfer暂缓。
-
-v0.903第二代fixed16384只得到1条raw learned-wire overlap（coord23），no-packet full-operation+overlap仍0。source attribution却发现该child `8903012238`把coord23接到原SHARE trace port12 host，zero-content时operation只缺SHARE而target/argument保留，因此停止扩birth，改测actual LIVE/CUT content能否恢复完整operation。
-
-v0.904 fixed direct-content readback：ci5148 actual 128-experience learned carrier在q23 LIVE≠CUT的7个ticks上，receiver `8903012238` **7/7恢复完整 SHARE+heldout92002+coord4**；learned-cut与no-packet均7/7无candidate，parameter-only也7/7恢复。receiver content reuse已到candidate层，下一步只验证physical packet链。
-
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_CONTENT_GATED_OPERATION_READBACK`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK`。
-
-## 2. 当前能力边界
+## 3. 当前能力边界
 
 | 层 | 当前判断 | 处置 |
 |---|---|---|
-| direct target + argument full operation | ordinary production positive | CLOSED |
-| complete structural Learning surface | bidirectional sequential composition positive | CLOSED supply |
-| candidate-time eligibility | post-candidate node credit 36/96 | POSITIVE |
-| matching consequence feedback address | 4 aligned descendants positive | CLOSED supply |
-| native feedback-plasticity write | 4/4 positive，双cut 4/4 zero | CLOSED mechanics |
-| learned-state future causal readback | graph/token/operation 4/4 positive | CLOSED mechanics |
-| Action-role learned readback | port12-only 4/4 | CLOSED attribution |
-| parameter-role credit × consequence address | aligned20 positive | CLOSED supply |
-| parameter-role learned write | target11/11 + argument9/9，local cut zero | CLOSED mechanics |
-| parameter-only future manifestation | role token 20/20；target candidate presence 8/11；argument-coordinate presence 7/9 | CLOSED same-context |
-| heldout concrete-identity parameter reuse | target8/11 rebound；argument9/9 modulation | CLOSED same-slot identity |
-| dual target+argument parameter credit | 19 aligned，双向positive，19/19 topology-no-hit | CLOSED supply |
-| dual target+argument learned write | 19/19 simultaneous，独立local cuts选择性归零 | CLOSED mechanics |
-| dual learned heldout joint candidate | 6/19 learned-dependent full heldout candidate；19/19 dual role/candidate divergence | DONOR POSITIVE |
-| packet learned-content encoding | repeated Learning后8 experiences即wire6/6；codec不需修改 | CLOSED generic precision gap |
-| dual-role packet carrier | target wire6/6；argument wire2/6@128；dual-wire2/6 | SOURCE REVIEW |
-| receiver full-operation + epistemic address | fixed16384中2条fresh-zero joint positive | CLOSED supply |
-| learned-content → receiver full operation | actual LIVE7/7 full candidate；cut/no-packet0/7 | DIRECT CAUSAL POSITIVE |
-| physical packet → receiver reuse | same fixed content/receiver尚未走SignalEvent+Knowledge receipt | NEXT |
-| donor→receiver horizontal transfer | 两条dual-wire donor已出现；receiver reuse尚未测试 | HOLD pending receiver supply |
-| E/F donor representation/transfer | 未到层 | HOLD |
-
-## 3. 当前clean source
-
-下一固定source按最早candidate index选择，不按未来结果或credit强度挑winner：
-
-- entity：`8886000093`
-- subject：`18886000093`
-- topology hit：false
-- candidate：`SHARE / entity2002 / coord4`
-- consequence ports：`[19,27]`
-- post-candidate node eligibility L1：`0.023428266867995262`
-- 当前modulated feedback host：node8 / port16
-
-v0.865已证明generic feedback-ingress mutation本身支持ordinary consequence ports，因此不新增地址机制。
+| parameterized operation formation | ordinary direct target+argument positive | CLOSED mechanics |
+| local Learning write/readback | consequence→parameter credit→learned delta→future candidate positive | CLOSED mechanics |
+| concrete-identity heldout reuse | target/argument learned state可绑定新identity | POSITIVE, same-slot only |
+| donor dual-parameter heldout carrier | fixed donor positive，重复ordinary Learning后可进入现有packet codec | DONOR POSITIVE |
+| receiver epistemic-address composition | existing topology mutation可形成full-operation+epistemic address | CLOSED reachability |
+| donor learned content→receiver candidate | direct accepted suffix LIVE7/7、cut/no-packet0/7 | CAUSAL POSITIVE |
+| physical SignalEvent→Knowledge receipt→receiver reuse | 尚未用同一LIVE/CUT payload跑完整物理链 | NEXT |
+| natural prevalence / integrated horizontal reuse | 当前source conditioning过强，尚未资格 | OPEN after physical |
+| cross-basis representation portability | sender/receiver共享固定24D operation basis，尚未独立审查 | OPEN representation debt |
+| ecological Learning/communication cost→fitness/Selection | feedback/plasticity cost与自然供给未完成资格 | HOLD |
 
 ## 4. 下一动作
 
-v0.904已证明actual learned donor content在direct accepted suffix上7/7因果恢复receiver完整heldout candidate。下一步不再做结构搜索，直接用同一LIVE/CUT payload走existing physical SignalEvent→Knowledge receipt/storage→immediate ingress。
+只执行现有physical transport seam：固定donor、receiver与8个carrier ticks，把v0.904相同的actual LIVE/CUT production payload走
+
+`InformationSystem → physical SignalEvent → Knowledge receipt/storage/cost → immediate epistemic ingress → Subject Graph`
+
+primary denominator固定为上游q23 LIVE!=CUT的7 ticks。LIVE/CUT必须保持packet presence、event/provenance、receiver accounting/energy、receiver structure/context一致，只允许payload bytes不同；receiver所有write关闭。
+
+physical结果之后，不再继续当前source局部maturation；先重新审查integrated natural reuse与shared-basis robustness二者的信息价值。

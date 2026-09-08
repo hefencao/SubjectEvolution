@@ -31825,6 +31825,41 @@
         "studies/knowledge_compositional_dual_wire_receiver_content_gated_operation_readback_v1/test_preflight.py"
       ],
       "claim_boundary": "Actual ordinary donor learned ThoughtToken content, after production quantization, causally gates a fixed receiver full heldout parameterized candidate through accepted direct epistemic ingress. Physical SignalEvent/Knowledge receipt is the remaining immediate-transfer boundary."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-TRANSFER-ROUTE-GENERALITY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_KNOWLEDGE_TRANSFER_ROUTE_GENERALITY",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "RECENT_RUNTIME_NARROW_INJECTION_REJECTED_SOURCE_CONDITIONING_AND_SHARED_BASIS_DEBT_RETAINED",
+      "source_doc": "docs/迭代/v0.905_knowledge_transfer_route_generality_and_network_structure_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "c7afd4bfc88c03ebd975bc2ae527c19349214f3d200ca2e5253ced88511dbbac",
+        "source_facts": "16/16",
+        "review_contracts": "12/12",
+        "recent_src_changes_after_85a11955": 0,
+        "receiver_node_capacity": 16,
+        "receiver_edge_capacity": 16,
+        "receiver_expressed_nodes": 5,
+        "receiver_expressed_edges": 4,
+        "ordinary_input_width": 86,
+        "epistemic_suffix_width": 25,
+        "full_input_width": 111,
+        "thought_token_width": 24,
+        "dedicated_epistemic_readback_enabled": false,
+        "NGLK_enabled": false,
+        "GenomeOrganization_enabled": false,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK"
+      },
+      "artifacts": [
+        "docs/迭代/v0.905_knowledge_transfer_route_generality_and_network_structure_source-first审查.md",
+        "studies/knowledge_transfer_route_generality_review_v1/review.json",
+        "studies/knowledge_transfer_route_generality_review_v1/review.py",
+        "studies/knowledge_transfer_route_generality_review_v1/test_review.py"
+      ],
+      "claim_boundary": "Architecture/route review only. Recent accepted results demonstrate source-conditioned mechanism reachability and causal reuse on a shared24D operation ABI, not natural prevalence or cross-basis semantic generality. Physical packet is the final admitted local seam."
     }
   ]
 }
