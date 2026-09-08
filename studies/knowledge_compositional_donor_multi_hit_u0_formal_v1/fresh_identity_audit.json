@@ -1,0 +1,27 @@
+{
+  "schema": "se-fresh-identity-audit-v1",
+  "audit_head": "29f16f2328e7379ef27fd77c8051f2b1ecbd12f9",
+  "token_rule": "independent decimal integer token; numeric substrings inside longer decimal tokens do not count",
+  "search_surfaces": [
+    "Git-tracked HEAD path/content",
+    "all Git history patch text reachable from refs",
+    "all current worktree text/path surfaces excluding binary/cache payloads",
+    "/home/unkloser/projects/SubjectEvolution-results text/path surfaces"
+  ],
+  "body_baseline_seed": 834010001,
+  "E_task_seed_range": [834110001, 834110136],
+  "F_task_seed_range": [834120001, 834120136],
+  "task_seed_count_each": 136,
+  "candidate_integer_count": 273,
+  "head_exact_token_hits": 0,
+  "all_history_exact_token_patch_hits": 0,
+  "worktree_exact_token_hits": 0,
+  "external_result_exact_token_content_hits": 0,
+  "external_result_exact_token_path_hits": 0,
+  "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_compositional_donor_multi_hit_u0_formal_v1",
+  "single_use_result_root_absent_at_audit": true,
+  "fresh_task_outcomes_read_during_audit": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0
+}

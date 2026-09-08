@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_FORMAL_D_PREREGISTRATION_NEXT",
+      "status": "COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_FORMAL_D_RAW_EXECUTION_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREREGISTER_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL"
+        "EXECUTE_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW"
       ],
-      "note": "v0.833 freezes paired full-136 E/F task clones, H=128, balanced hidden assignments and D0R-retaining full-denominator formal reporting. No operation/Goal/Knowledge mechanism change is admitted. Next only preregisters unused task/identity/readout namespaces and exact runner/target hashes before formal execution."
+      "note": "v0.834 freezes the full136×E/F H128 formal D execution identity with audited fresh task namespaces, zero-step paired body baseline, exact post intact/cut observation-surface evaluability, frozen runner/assessor/target SHA and single-use no-resume output. No fresh task has executed and no D outcome exists. No operation/Goal/Knowledge mechanism change is admitted; next only executes the frozen raw target once."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREREGISTER_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL"
+    "EXECUTE_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW"
   ],
-  "note": "v0.833 selects the fixed conditional formal D contract: 136 E +136 F independent paired clones, H128, full D0R denominator, fixed37,672 step budget. Fresh task namespaces are still unconsumed; next is preregistration only."
+  "note": "v0.834 completes formal D preregistration with zero fresh task science. The exact136×E/F H128 target and37,672-step budget are frozen under single-use/no-resume rules; next is the sole raw execution, not mechanism modification or transfer/G."
 }

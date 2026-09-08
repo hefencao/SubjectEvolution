@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL",
+  "active_experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -51471,13 +51471,17 @@
     {
       "id": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL",
       "type": "FORMAL_DIAGNOSTIC",
-      "status": "PENDING_FORMAL_PREREGISTRATION",
+      "status": "COMPLETE_FORMAL_D_TARGET_FROZEN_RAW_EXECUTION_NEXT",
       "evidence_class": "FORMAL_DIAGNOSTIC",
       "new_mechanism": false,
       "purpose": "Preregister the fixed 136-source paired E/F conditional multi-hit U0 donor source-health formal: freeze unused task seed/identity namespaces, body-baseline mapping, readout keys, runner/target SHAs, raw finalization and no-resume rules before any execution.",
       "parent_experiment_id": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_MULTI_HIT_U0_SOURCE_BINDING_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.833_compositional_knowledge_multi_hit_U0_formal_D_contract_source-first审查.md",
+      "source_doc": "docs/迭代/v0.834_compositional_knowledge_multi_hit_U0_formal_D预注册.md",
       "context_docs": [
+        "docs/迭代/v0.834_compositional_knowledge_multi_hit_U0_formal_D预注册.md",
+        "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/target.json",
+        "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/fresh_identity_audit.json",
+        "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/body_baseline_manifest.json",
         "docs/迭代/v0.833_compositional_knowledge_multi_hit_U0_formal_D_contract_source-first审查.md",
         "studies/knowledge_compositional_donor_formal_d_contract_review_v1/review.json",
         "docs/迭代/v0.832_compositional_knowledge_multi_hit_U0_source_binding机械预检.md",
@@ -51509,17 +51513,110 @@
         "readout_step_budget": 2856,
         "total_step_budget": 37672,
         "max_workers_target": 16,
-        "formal_target_frozen": false,
-        "fresh_task_namespace_frozen": false,
-        "shared_runtime_change": false
+        "formal_target_frozen": true,
+        "fresh_task_namespace_frozen": true,
+        "shared_runtime_change": false,
+        "source_snapshot_file_sha256": "86ddbcbb6360b6991f3fb2d53c4fad75bde25810a3768d0aacdb428123cb49d8",
+        "source_endpoint_v0832_array_sha256": "50344fd2ba2e3bca55d64704870784b7228e0752854abac01c7d02a2f6904588",
+        "source_selected_owner_hits_v0832_array_sha256": "822db783b599aa5ff3479ead11041fda15590e42e1b1be40099e125919cf256d",
+        "body_baseline_seed": 834010001,
+        "body_baseline_file_sha256": "4f56c74a48542756f5218d127fc696ba648a4f6d3a3b031d28e30d9b8bf7c744",
+        "body_baseline_Simulation_step_calls": 0,
+        "E_task_seed_range": [
+          834110001,
+          834110136
+        ],
+        "F_task_seed_range": [
+          834120001,
+          834120136
+        ],
+        "fresh_identity_audit_sha256": "8085bf61499f6468508985b5333c2e246f49d29d3aae7000b42c05f4b36b69dd",
+        "task_units_sha256": "1fc425210c0228633d9653cc0f0d52d6abc27ff9bab795e23cda34ce7bc721c8",
+        "readout_keys_sha256": "4a36eaad02485973b2c493b461703e843fe47da6cf85625081ad51ec06aefcaa",
+        "post_intact_cut_observation_surface_exact_match_required": true,
+        "runner_sha256": "ac0cea84cdf614ed55cef67a41a831453c250cc91fa640a7830903e180e38262",
+        "assessor_sha256": "13b26800feaa6cd818297e87c2ab5af77514a004bdcd4276e6dd47fdb61a13b3",
+        "target_canonical_sha256": "c1939a0135ac865d9b1c3134e0e096987c21ea7e1560b6720f3e698c717ed7d4",
+        "target_file_sha256": "43bdbc6f515ac79737e456347ef22d008b77c8b3d5c4798421c0e7ff23b9edc2",
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_compositional_donor_multi_hit_u0_formal_v1",
+        "atomic_partial_to_final": true,
+        "resume_retry_replacement_forbidden": true,
+        "formal_runner_invocations": 0,
+        "fresh_task_simulation_step_calls": 0
       },
       "development_seeds": [],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-CONTRACT-REVIEW",
-        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-MULTI-HIT-U0-SOURCE-BINDING-PREFLIGHT"
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-MULTI-HIT-U0-SOURCE-BINDING-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending formal preregistration; no task identity/random namespace has been consumed.",
+      "result_summary": "v0.834 freezes the complete multi-hit U0 formal D execution identity with zero fresh task science: all136 sources remain paired into E and F, H=128, fixed37,672 logical step budget, audited unused E/F seed namespaces, zero-step paired body baseline, exact readout-key schedule, frozen runner/assessor/target SHA, single-use external root, atomic raw finalization and no-resume/no-replacement rules. Post intact/cut ordinary observation surfaces must exact-match or the source is D0R. Raw execution has not started.",
+      "next_experiment_ids": [
+        "EXECUTE_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW"
+      ]
+    },
+    {
+      "id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW",
+      "type": "FORMAL_DIAGNOSTIC",
+      "status": "PENDING_SINGLE_USE_FORMAL_RAW_EXECUTION",
+      "evidence_class": "FORMAL_DIAGNOSTIC",
+      "new_mechanism": false,
+      "purpose": "Execute exactly once the frozen v0.834 136-source paired E/F H128 formal D raw target, without scientific classification in the runner.",
+      "parent_experiment_id": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL",
+      "source_doc": "docs/迭代/v0.834_compositional_knowledge_multi_hit_U0_formal_D预注册.md",
+      "context_docs": [
+        "docs/迭代/v0.834_compositional_knowledge_multi_hit_U0_formal_D预注册.md",
+        "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/target.json",
+        "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/run_panel.py",
+        "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/assessor.py",
+        "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/preexec.py",
+        "docs/迭代/v0.833_compositional_knowledge_multi_hit_U0_formal_D_contract_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Run only from clean canonical main after zero-step preexec validates exact target/source identities and the single-use result root is absent.",
+        "Invoke the frozen raw runner at most once with --max-workers16; creation of the external result root consumes the namespace even if execution becomes invalid.",
+        "Use exactly all272 frozen task units: E and F for every one of the136 sources, H=128; no source/seed replacement, retry, resume or horizon extension.",
+        "Require every unit to end as atomic final raw or explicit EXECUTION_INVALID; never promote partial output to final.",
+        "Do not classify D outcomes in the runner and do not inspect raw scientific distributions before raw closeout; independent assessor remains a later node.",
+        "D0R never triggers extra action/readout/source. No operation ABI, NGLK, GenomeOrganization, legacy Knowledge assistance, T/P/R/C/G, fitness, Selection or V7 change is allowed."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "c1939a0135ac865d9b1c3134e0e096987c21ea7e1560b6720f3e698c717ed7d4",
+        "target_file_sha256": "43bdbc6f515ac79737e456347ef22d008b77c8b3d5c4798421c0e7ff23b9edc2",
+        "runner_sha256": "ac0cea84cdf614ed55cef67a41a831453c250cc91fa640a7830903e180e38262",
+        "assessor_sha256": "13b26800feaa6cd818297e87c2ab5af77514a004bdcd4276e6dd47fdb61a13b3",
+        "source_count": 136,
+        "task_unit_count": 272,
+        "H_ticks": 128,
+        "E_task_seed_range": [
+          834110001,
+          834110136
+        ],
+        "F_task_seed_range": [
+          834120001,
+          834120136
+        ],
+        "training_step_budget": 34816,
+        "readout_step_budget": 2856,
+        "total_step_budget": 37672,
+        "max_workers": 16,
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_compositional_donor_multi_hit_u0_formal_v1",
+        "resume_retry_replacement_forbidden": true,
+        "raw_runner_performs_D_classification": false,
+        "independent_assessor_required": true,
+        "post_intact_cut_observation_surface_exact_match_required": true,
+        "formal_runner_invocations": 0,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-PREREGISTRATION",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-CONTRACT-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending the sole post-canonical raw invocation. No v0.834 formal task has executed and no D histogram exists.",
       "next_experiment_ids": []
     }
   ]

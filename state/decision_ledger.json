@@ -9180,6 +9180,18 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-MULTI-HIT-U0-SOURCE-BINDING-PREFLIGHT"
       ],
       "next_p0": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL",
+      "status": "FREEZE_FORMAL_D_TARGET_AUTHORIZE_SINGLE_USE_RAW_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.834_compositional_knowledge_multi_hit_U0_formal_D预注册.md",
+      "decision": "Accept v0.834 as preregistration only. Freeze the exact136-source paired E/F H128 target, audited fresh task/body namespaces, zero-step paired body baseline, E/F-local current identities, exact readout schedule, post intact/cut observation-surface equality gate, runner/assessor/target SHAs, atomic raw finalization and single-use no-resume result root. No fresh task science has run. Next may execute the frozen raw runner exactly once only after clean canonical-main preexec; raw execution must not classify D.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-PREREGISTRATION",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-CONTRACT-REVIEW"
+      ],
+      "next_p0": "EXECUTE_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW"
     }
   ]
 }

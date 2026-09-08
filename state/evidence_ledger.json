@@ -29105,6 +29105,77 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-HEALTH-F-BALANCED-PAIRED-SWAP-PREFLIGHT"
       ],
       "claim_boundary": "Zero-fresh formal contract review only. Freezes source/task pairing, H, hidden-role balance, D0R-retaining full-denominator typing and execution budget. It does not consume formal task identities, run D, select transfer carriers, qualify transfer/G, estimate natural prevalence, or change graph/operation mechanisms."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FORMAL_D_TARGET_FROZEN_ZERO_FRESH_RAW_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.834_compositional_knowledge_multi_hit_U0_formal_D预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "source_count": 136,
+        "source_snapshot_file_sha256": "86ddbcbb6360b6991f3fb2d53c4fad75bde25810a3768d0aacdb428123cb49d8",
+        "source_endpoint_v0832_array_sha256": "50344fd2ba2e3bca55d64704870784b7228e0752854abac01c7d02a2f6904588",
+        "source_selected_owner_hits_v0832_array_sha256": "822db783b599aa5ff3479ead11041fda15590e42e1b1be40099e125919cf256d",
+        "zero_node_sources_retained": 17,
+        "zero_edge_sources_retained": 36,
+        "fresh_identity_exact_token_hits": 0,
+        "body_baseline_seed": 834010001,
+        "body_baseline_file_sha256": "4f56c74a48542756f5218d127fc696ba648a4f6d3a3b031d28e30d9b8bf7c744",
+        "body_baseline_constructor_objects": 1,
+        "body_baseline_step_calls": 0,
+        "E_task_seed_range": [
+          834110001,
+          834110136
+        ],
+        "F_task_seed_range": [
+          834120001,
+          834120136
+        ],
+        "hidden_X_balance": "34/34/34/34",
+        "hidden_Y_balance": "34/34/34/34",
+        "F_coordinate_balance": "34/34/34/34",
+        "H_ticks": 128,
+        "training_step_budget": 34816,
+        "readout_step_budget": 2856,
+        "total_step_budget": 37672,
+        "post_intact_cut_observation_surface_exact_match_required": true,
+        "runner_sha256": "ac0cea84cdf614ed55cef67a41a831453c250cc91fa640a7830903e180e38262",
+        "assessor_sha256": "13b26800feaa6cd818297e87c2ab5af77514a004bdcd4276e6dd47fdb61a13b3",
+        "target_canonical_sha256": "c1939a0135ac865d9b1c3134e0e096987c21ea7e1560b6720f3e698c717ed7d4",
+        "target_file_sha256": "43bdbc6f515ac79737e456347ef22d008b77c8b3d5c4798421c0e7ff23b9edc2",
+        "task_units_sha256": "1fc425210c0228633d9653cc0f0d52d6abc27ff9bab795e23cda34ce7bc721c8",
+        "readout_keys_sha256": "4a36eaad02485973b2c493b461703e843fe47da6cf85625081ad51ec06aefcaa",
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_compositional_donor_multi_hit_u0_formal_v1",
+        "single_use_result_root_absent_at_freeze": true,
+        "focused_contract_tests": "8/8",
+        "validate_only_task_units": 272,
+        "validate_only_readout_keys": 2856,
+        "fresh_task_simulations_constructed": 0,
+        "fresh_task_step_calls": 0,
+        "formal_runner_invocations": 0,
+        "next_component": "EXECUTE_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW"
+      },
+      "artifacts": [
+        "docs/迭代/v0.834_compositional_knowledge_multi_hit_U0_formal_D预注册.md",
+        "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/target.json",
+        "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/run_panel.py",
+        "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/assessor.py",
+        "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/preexec.py",
+        "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/fresh_identity_audit.json",
+        "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/source_snapshot.npz",
+        "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/source_snapshot_manifest.json",
+        "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/body_baseline.npz",
+        "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/body_baseline_manifest.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-CONTRACT-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-MULTI-HIT-U0-SOURCE-BINDING-PREFLIGHT"
+      ],
+      "claim_boundary": "Preregistration/apparatus identity only. Freezes a single-use formal raw target with zero fresh task execution. It provides no E/F D outcome, transfer/receiver portability, G composition, fitness, Selection/V7 or graph/operation mechanism evidence."
     }
   ]
 }

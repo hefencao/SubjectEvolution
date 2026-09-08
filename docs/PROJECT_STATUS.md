@@ -4,18 +4,18 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留会改变当前决策的紧凑摘要。稳定治理锚点：`SG-11G4 / 12b18282`。
 
 ## 1. 当前主任务
-v0.833 已完成 **multi-hit U0 formal D contract source-first审查**：26/26 facts、8/8 tests、0 Simulation、0 fresh。formal将对全部136 frozen sources分别建立独立E/F task clone，两个任务都保持完整136 denominator；E/F共享outcome-blind nonlearned body baseline但identity、dynamic与learned state独立。
+v0.834 已完成 **multi-hit U0 formal D preregistration**，但尚未执行formal：136个frozen sources分别拥有完整E/F task unit，H=128，hidden X/Y/F-coordinate exact 34/34/34/34，固定34,816 training +2,856 readout =37,672 logical task step calls。fresh task seeds冻结为E `834110001..834110136`、F `834120001..834120136`；formal runner invocation仍为0。
 
-H正式选择 **128 ticks**，仅复用v0.304 generic lifetime Learning的既有bounded timescale，不继承其assisted graph authority；F正好完成32个4-cycle。X/Y/F-coordinate均exact 34/34/34/34平衡。D0R留在完整denominator，不设会删source的numeric support floor。固定预算34,816 training +2,856 readout =37,672 step calls。
+source snapshot file SHA为`86ddbcbb...49d8`；paired outcome-blind body baseline由audit后的`834010001`做一次zero-step constructor snapshot，body file SHA为`4f56c74a...7c744`，不复制entity/subject/lineage identity。runner/assessor/target canonical分别冻结为`ac0cea84...38262` / `13b26800...a13b3` / `c1939a01...d7d4`。
 
 ## 2. 当前接受边界
-formal source/task/H/support合同已冻结，但fresh task/body/target/readout-key namespace、runner/target SHA尚未冻结。conditional non-D0R/identifying/write rate只能做descriptive decomposition，不能替代E/F各136的7-way typed histogram。D2也不能在D内直接选择transfer donor。当前仍无operation ABI negative。
+formal source/task/H/readout/fresh/root合同已经冻结。post intact/cut必须同时具有required opportunity且普通observation surface exact match，否则D0R并保留在完整136 denominator；禁止额外readout/source补救。raw runner不做D classification，独立assessor才输出E/F各自完整7-way histogram。D2仍只说明donor内部的learned-causal heldout competence + ordinary24D carrier，不证明receiver-portable X/Y语义、transfer或G composition；当前仍无operation ABI negative。
 
 ## 3. 下一动作
-唯一P0：`PREREGISTER_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL`。只冻结未使用task/body/target/readout namespaces、runner/target SHA、raw finalization/no-resume合同并做pre-exec validation；prereg完成前不得formal执行。
+唯一P0：`EXECUTE_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW`。只有canonical clean main上的zero-step pre-exec通过且single-use result root仍不存在后，才允许一次固定`--max-workers 16` raw invocation；禁止resume/retry/seed-source replacement/horizon extension。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.833 formal D合同完成；下一步prereg。
+- `[MAIN-EXP]`：v0.834 formal D prereg完成；下一步single-use raw execution。
 - `[ENGINEERING]`：无shared runtime修改；0.290.0。
 - `[EVOLVE-SUBJECT]`：不改graph/operation机制；formal继续分层诊断source→experience→write→operation。
 - `[EVOLVE-ENV]`：resource-v11受控fixture复用，donor genotype/sensor quality不做surgery。
