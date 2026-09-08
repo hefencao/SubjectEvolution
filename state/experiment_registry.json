@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_HELDOUT_IDENTITY_READBACK",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_CREDIT_SEQUENTIAL_ACCUMULATION",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_CREDIT_SEQUENTIAL_ACCUMULATION"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_ROLE_NATIVE_WRITER"
   ],
   "experiments": [
     {
@@ -55018,15 +55018,16 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_CREDIT_SEQUENTIAL_ACCUMULATION",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PLANNED_BIDIRECTIONAL_DUAL_PARAMETER_CREDIT_ACCUMULATION",
+      "status": "COMPLETE_DUAL_PARAMETER_CREDIT19_NATIVE_WRITER_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "From earliest argument-credit and target-credit aligned sources, test equal-budget generic descendants for acquisition of the missing parameter credit while preserving ordinary candidate and matching feedback address.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_HELDOUT_IDENTITY_READBACK",
-      "source_doc": "docs/迭代/v0.895_autonomous_parameter_role_heldout_identity_readback机械预检.md",
+      "source_doc": "docs/迭代/v0.896_autonomous_dual_parameter_credit_sequential_accumulation机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.895_autonomous_parameter_role_heldout_identity_readback机械预检.md",
-        "docs/迭代/v0.892_autonomous_parameter_role_credit_maturation机械预检.md"
+        "docs/迭代/v0.896_autonomous_dual_parameter_credit_sequential_accumulation机械预检.md",
+        "studies/knowledge_compositional_donor_autonomous_dual_parameter_credit_sequential_accumulation_v1/preflight.json",
+        "docs/迭代/v0.895_autonomous_parameter_role_heldout_identity_readback机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -55037,20 +55038,56 @@
         "No E/F/transfer/G/Selection."
       ],
       "protocol": {
-        "argument_first_candidate_index": 264,
-        "argument_first_entity_id": 8892000264,
-        "target_first_candidate_index": 810,
-        "target_first_entity_id": 8892000810,
-        "descendants_per_source": 8192,
-        "total_descendants": 16384,
+        "preflight_canonical_sha256": "67e306a858f7b86477ade9e235c17df43288c8ec8aa9e67ffa645663491a0ce9",
+        "births": 16384,
+        "argument_first_aligned": 11,
+        "target_first_aligned": 8,
+        "aligned_dual_credit": 19,
+        "aligned_dual_topology_nohit": 19,
         "simulation_runs": 0
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-HELDOUT-IDENTITY-READBACK"
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-HELDOUT-IDENTITY-READBACK",
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-CREDIT-ACCUMULATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned dual parameter-credit sequential accumulation; no descendants yet.",
+      "result_summary": "Bidirectional equal-budget generic accumulation produces19 ordinary operation+matching-address sources with both target and argument post-candidate credit; all19 are topology-no-hit. Run all19 through native writer with independent role cuts.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_ROLE_NATIVE_WRITER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_ROLE_NATIVE_WRITER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_ALL19_DUAL_PARAMETER_NATIVE_WRITER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Run all19 dual-credit aligned sources through one ordinary coord4 consequence and verify simultaneous target+argument learned writes with independent role-local cuts.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_CREDIT_SEQUENTIAL_ACCUMULATION",
+      "source_doc": "docs/迭代/v0.896_autonomous_dual_parameter_credit_sequential_accumulation机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.896_autonomous_dual_parameter_credit_sequential_accumulation机械预检.md",
+        "studies/knowledge_compositional_donor_autonomous_dual_parameter_credit_sequential_accumulation_v1/preflight.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "All19 sources; no winner selection.",
+        "One correct coord4 ordinary settlement/feedback event per arm.",
+        "Target-cut removes only port2 eligibility; argument-cut removes only port23 eligibility.",
+        "Primary requires both target and argument learned delta in native arm.",
+        "No E/F/transfer/G/Selection."
+      ],
+      "protocol": {
+        "sources": 19,
+        "simulation_runs": 0
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-CREDIT-ACCUMULATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned dual parameter native writer; no result yet.",
       "next_experiment_ids": []
     }
   ]

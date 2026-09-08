@@ -9935,6 +9935,17 @@
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-HELDOUT-IDENTITY-READBACK"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_CREDIT_SEQUENTIAL_ACCUMULATION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-CREDIT-ACCUMULATION",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_CREDIT_SEQUENTIAL_ACCUMULATION",
+      "status": "CLOSE_DUAL_CREDIT_SUPPLY_RUN_DUAL_WRITER",
+      "source_doc": "docs/迭代/v0.896_autonomous_dual_parameter_credit_sequential_accumulation机械预检.md",
+      "decision": "Bidirectional generic sequential accumulation yields19 target+argument candidate-time credit sources, all topology-no-hit and operation/address preserving. Stop credit-supply search and run all19 through one ordinary consequence with role-local cuts.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-CREDIT-ACCUMULATION"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_ROLE_NATIVE_WRITER"
     }
   ]
 }
