@@ -20,7 +20,9 @@ v0.891进一步把v0.890的learned effect定位为SHARE Action host专属：oper
 
 v0.892从最早address-aligned source固定8192 descendants得到20条parameter-credit aligned source：target11、argument9，20/20保留ordinary candidate且matching address仍在。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_CREDIT_MATURATION_ENVELOPE`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_NATIVE_WRITER`。
+v0.893 all-20 ordinary writer：target learned delta 11/11、argument learned delta 9/9；local parameter-credit cut分别11/11和9/9归零，candidate/settlement仍保持。
+
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_NATIVE_WRITER`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_LEARNED_ONLY_FUTURE_READBACK`。
 
 ## 2. 当前能力边界
 
@@ -34,7 +36,8 @@ active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_R
 | learned-state future causal readback | graph/token/operation 4/4 positive | CLOSED mechanics |
 | Action-role learned readback | port12-only 4/4 | CLOSED attribution |
 | parameter-role credit × consequence address | aligned20 positive | CLOSED supply |
-| parameter-role learned write | 未执行 | **当前最早断点** |
+| parameter-role learned write | target11/11 + argument9/9，local cut zero | CLOSED mechanics |
+| parameter-only future manifestation | 未执行 | **当前最早断点** |
 | E/F donor representation/transfer | 未到层 | HOLD |
 
 ## 3. 当前clean source
@@ -53,4 +56,4 @@ v0.865已证明generic feedback-ingress mutation本身支持ordinary consequence
 
 ## 4. 下一动作
 
-parameter-role credit已与address同源组合20条。下一步20条全部跑ordinary coord4 native writer，要求learned delta真实落到target/argument host并用local credit cut验证。
+parameter-role native write已20/20按各自role positive且local cut归零。下一步从write-suppressed baseline只注入target/argument learned entries，排除Action learned entry，做strict-later fixed8 readback。

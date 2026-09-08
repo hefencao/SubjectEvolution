@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_PARAMETER_ROLE_NATIVE_WRITER_NEXT",
-      "question": "Do ordinary coord4 consequences write learned deltas onto naturally eligible target/argument hosts, and do local parameter-credit cuts selectively remove those deltas?",
+      "status": "ACTIVE_PARAMETER_LEARNED_ONLY_FUTURE_READBACK_NEXT",
+      "question": "Do isolated target/argument learned entries causally alter strict-later parameter tokens or candidate payloads, independent of any simultaneous Action learned entry?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_NATIVE_WRITER"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_LEARNED_ONLY_FUTURE_READBACK"
   ],
   "note": "v0.838 mechanically shows generic parameterized-operation three-role coformation can emerge at production p=.01, but only one non-SHARE ObjectiveItem-continuation witness exists. Review actual token/reference functional readiness before any D return; no mechanism admission."
 }

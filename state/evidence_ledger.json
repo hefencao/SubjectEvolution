@@ -31414,6 +31414,35 @@
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-CREDIT-BOUNDARY-REVIEW"
       ],
       "claim_boundary": "Fixed generic parameter-credit co-location only; no parameter learned write or heldout competence yet."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-NATIVE-WRITER",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_NATIVE_WRITER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "TARGET11_ARGUMENT9_PARAMETER_NATIVE_WRITE_LOCAL_CUT_ZERO",
+      "source_doc": "docs/迭代/v0.893_autonomous_parameter_role_native_writer机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "16834e7b10c0766f9990f5925b8ed9df8914bca70443e61121cae2188c987681",
+        "sources": 20,
+        "target_sources": 11,
+        "argument_sources": 9,
+        "native_target_write_positive": 11,
+        "native_argument_write_positive": 9,
+        "parameter_cut_target_zero": 11,
+        "parameter_cut_argument_zero": 9,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_LEARNED_ONLY_FUTURE_READBACK"
+      },
+      "artifacts": [
+        "docs/迭代/v0.893_autonomous_parameter_role_native_writer机械预检.md",
+        "studies/knowledge_compositional_donor_autonomous_parameter_role_native_writer_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-CREDIT-MATURATION"
+      ],
+      "claim_boundary": "Source-conditioned parameter-role native learned-write mechanics with local eligibility cuts; no future manifestation or heldout competence yet."
     }
   ]
 }
