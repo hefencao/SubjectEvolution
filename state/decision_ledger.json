@@ -9556,6 +9556,18 @@
         "EVID-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-COUNTERFACTUAL",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL",
+      "status": "ACCEPT_CORRESPONDENCE_LOCALIZATION_REVIEW_GENERIC_ADDRESS_SEARCH_SUPPORT_NEXT",
+      "source_doc": "docs/迭代/v0.864_post86d_SHARE_feedback_address_correspondence_counterfactual机械预检.md",
+      "decision": "Accept the exact two-child paired diagnostic: with graph-derived coordinate2 SHARE candidate, identical production settlement and naturally accumulated prior eligibility, native port20 yields no routed feedback/write while changing only the existing fact-feedback host to port25 yields routed nonzero modulation and node+edge learned write in both children. This localizes the current source-conditioned failure to consequence/address correspondence. Port25 is not uniquely correct and the remap is not an admitted repair; next audit existing generic feedback-address mutation support and supply before considering any mechanism.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-COUNTERFACTUAL"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST"
     }
   ]
 }

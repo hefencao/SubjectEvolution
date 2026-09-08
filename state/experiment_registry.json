@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -53234,17 +53234,17 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PLANNED_EXACT_TWO_CHILD_NATIVE_VS_PORT20_TO25_COUNTERFACTUAL",
+      "status": "COMPLETE_EXACT_TWO_CHILD_NATIVE_ZERO_REMAP_WRITE_POSITIVE_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
-      "purpose": "On both exact v0.862 primary children, compare native feedback port20 against a clone changing only the existing fact-feedback host to port25 while holding ordinary coordinate2 SHARE settlement, context, eligibility, gates, topology and learned-state initial conditions fixed; localize write failure to feedback-address correspondence if possible.",
+      "purpose": "Compare both exact source-conditioned functional SHARE+Learning children under matched production component chains where the only graph structural difference is the existing fact-feedback host address port20 versus preregistered ordinary consequence port25.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.863_post86d_SHARE_settlement_feedback_address_correspondence_source-first审查.md",
+      "source_doc": "docs/迭代/v0.864_post86d_SHARE_feedback_address_correspondence_counterfactual机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.864_post86d_SHARE_feedback_address_correspondence_counterfactual机械预检.md",
+        "studies/knowledge_compositional_donor_share_feedback_address_correspondence_counterfactual_v1/preflight.json",
         "docs/迭代/v0.863_post86d_SHARE_settlement_feedback_address_correspondence_source-first审查.md",
-        "studies/knowledge_compositional_donor_share_feedback_address_correspondence_review_v1/review.json",
-        "docs/迭代/v0.862_post86d_full_SHARE_learning_substrate_colocation_envelope机械预检.md",
-        "docs/迭代/v0.858_post86d_full_SHARE_ordinary_context_candidate_route机械预检.md"
+        "docs/迭代/v0.862_post86d_full_SHARE_learning_substrate_colocation_envelope机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -53258,27 +53258,69 @@
         "No Simulation-scale/fresh/formal/transfer/G/Selection."
       ],
       "protocol": {
-        "review_canonical_sha256": "61c9fa620db26ac0672969c4b2b59541ca6ca68bac67ac34f233bcf5ea8f4d34",
-        "children": [
-          1576,
-          1625
+        "preflight_canonical_sha256": "81cc8e83c8fa05c90b6405cc1fc4e6d975430f81c8ba3d61d5c46e05afcb9046",
+        "facts": "22/22",
+        "contracts": "22/22",
+        "children": 2,
+        "native_write_children": 0,
+        "remap_write_children": 2,
+        "ordinary_nonzero_feedback_ports": [
+          17,
+          25
         ],
-        "arms": [
-          "native",
-          "feedback-address-remap"
-        ],
-        "native_feedback_port": 20,
-        "remap_feedback_port": 25,
-        "argument_coordinate": 2,
-        "same_settlement_required": true,
+        "simulation_runs": 0,
+        "fresh_runs": 0,
         "shared_runtime_change": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-COUNTERFACTUAL"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned controlled correspondence diagnostic; no result yet.",
+      "result_summary": "Across both exact lineage5050 children, graph-derived coordinate2 SHARE candidates and production raw-resource settlements are identical between arms. Native port20 receives no relevant dose and yields0/2 routed,0/2 writes; changing only the existing fact-feedback host to port25 yields2/2 routed and2/2 node+edge learned writes. Ordinary consequence is also visible at port17, so port25 is not claimed uniquely correct; result localizes a generic feedback-address correspondence/search seam, not a repair.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_GENERIC_FEEDBACK_ADDRESS_SEARCH_SUPPORT_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Interpret the exact native-zero/remap-write-positive result without promoting the diagnostic remap. Audit current generic feedback-ingress mutation support and information value: determine whether ordinary fact-address correspondence is already expressible/searchable and whether the remaining gap is supply rate versus missing generic mechanism.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL",
+      "source_doc": "docs/迭代/v0.864_post86d_SHARE_feedback_address_correspondence_counterfactual机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.864_post86d_SHARE_feedback_address_correspondence_counterfactual机械预检.md",
+        "studies/knowledge_compositional_donor_share_feedback_address_correspondence_counterfactual_v1/preflight.json",
+        "docs/迭代/v0.863_post86d_SHARE_settlement_feedback_address_correspondence_source-first审查.md",
+        "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Do not test additional result-selected feedback ports.",
+        "Do not promote port25 as a production mapping or SHARE-specific rule.",
+        "Audit existing generic feedback-port mutation support before any mechanism admission.",
+        "Separate expressivity/support from joint supply/prevalence.",
+        "Prefer static/source-first probability and existing fixed histories before new broad evolution.",
+        "No NGLK/GenomeOrganization unless an independent generic mechanism gap is established.",
+        "Actual donor competence, transfer, G and Selection remain downstream."
+      ],
+      "protocol": {
+        "v0864_preflight_canonical_sha256": "81cc8e83c8fa05c90b6405cc1fc4e6d975430f81c8ba3d61d5c46e05afcb9046",
+        "review_only": true,
+        "simulation_runs": 0,
+        "fresh_runs": 0,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-COUNTERFACTUAL"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending generic feedback-address search/support source review.",
       "next_experiment_ids": []
     }
   ]

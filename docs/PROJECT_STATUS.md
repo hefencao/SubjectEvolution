@@ -8,9 +8,9 @@
 
 ## 1. 当前任务
 
-same-source co-location已机械关闭，并进一步定位到更窄的 correspondence seam：lineage5050两条functional SHARE child在普通context下已有非零prior eligibility，但它们的coordinate2 raw SHARE后果落在feedback port25，而唯一fact-feedback host监听port20。当前最前边界是 **ordinary settlement fact 与 evolved feedback address 是否对应**，actual learned write仍未资格化。
+feedback correspondence已被paired diagnostic因果定位：两条exact functional SHARE child在native port20下均0 route/0 write，而只改同一fact-feedback host到ordinary consequence port25后均由existing writer产生node+edge learned delta；candidate、settlement与prior eligibility matched。当前最前边界是 **现有generic feedback-address evolution是否已有足够role-neutral search/support**，而不是新Learning机制。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE_RESULT_SOURCE_FIRST`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL`。
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL`；next=`REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST`。
 
 ## 2. 当前功能边界
 
@@ -22,21 +22,22 @@ active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBST
 | fact/address/recall | shared component链已足以支撑当前问题 | FOUNDATION/REFERENCE |
 | parameterized operation / binding / world route | hard local reachability已关闭 | ENABLER；停止继续扩scale |
 | feedback ingress + eligibility | same-source functional actuator共位已机械资格化 | ENABLER；不再扩co-location scale |
-| settlement fact ↔ feedback address | exact positives存在20↔25错位 | **当前最前开放边界**；先做单坐标诊断 |
-| ordinary settlement → learned write | correspondence未关闭，尚不可识别 | correspondence后立即测试 |
+| settlement fact ↔ feedback address | paired native-zero/remap-write-positive已定位 | ENABLER/diagnostic；禁止硬编码remap |
+| generic feedback-address search/support | 尚未审查现有mutation支持与joint supply | **当前最前开放边界** |
+| ordinary settlement → learned write | matched correspondence下writer健康；native自然供给仍未识别 | address supply后再做autonomous Learning |
 | donor reusable representation | 未资格化 | DOWNSTREAM，高价值 |
 | receiver reuse / joint composition | 未资格化 | DOWNSTREAM，高价值 |
 | ecology / Selection | Learning前置未关闭 | HOLD |
 
 ## 3. 下一动作
 
-v0.863已确认两条exact child都使用ordinary SHARE coordinate2，真实raw-resource consequence对应`resolution_internal_resource_delta.1 / feedback port25`，但native唯一fact-feedback host监听`resolution_resource_delta.0 / port20`；两条child在首次candidate之前均已有非零node/edge prior eligibility。下一步固定两条child做 native vs **仅node feedback port 20→25** 的matched diagnostic。
+v0.864已完成固定两child native vs 单字段20→25 diagnostic：native为0/2 routed、0/2 write；remap为2/2 routed、2/2 node+edge write。相同ordinary consequence还出现在port17，因此25不是唯一语义地址，remap不能进入production。
 
-该remap只用于定位，不是生产修复。若remap独有write，再转向generic feedback-address correspondence/search；若两arm仍zero，再拆modulation/write seam。fresh prevalence、transfer、G、Selection继续HOLD。
+下一步只读/机械审查既有generic feedback-ingress mutation：端口支持是否role-neutral覆盖普通fact space、单次/多代命中率如何、现有fixed histories是否已足以判断joint supply。若已有表达支持，则问题归类为search/supply而非mechanism gap；fresh prevalence、transfer、G、Selection继续HOLD。
 
 ## 4. 类型化任务进度树
 
-- `[MAIN-EXP]`：当前科学主线只推进 settlement↔feedback-address correspondence → actual Learning。
+- `[MAIN-EXP]`：当前科学主线只推进 generic feedback-address search/support → autonomous actual Learning。
 - `[BRANCH-EXP]`：无需要晋升的竞争科学支线。
 - `[PARAM-EXP]`：无结果救援参数分支。
 - `[EVOLVE-ENV]`：当前不改 world/resource/sensor。

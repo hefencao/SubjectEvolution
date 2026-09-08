@@ -30368,6 +30368,41 @@
         "EVID-SUBJECT-KNOWLEDGE-FULL-SHARE-LEARNING-SUBSTRATE-COLOCATION-ENVELOPE"
       ],
       "claim_boundary": "Source-conditioned read-only/mechanical attribution. Establishes an exact operation-consequence/feedback-address mismatch and existing prior eligibility; does not establish Learning write, natural address prevalence, knowledge representation, transfer, G, fitness or Selection."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-COUNTERFACTUAL",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "NATIVE_ZERO_REMAP_WRITE_POSITIVE_FEEDBACK_CORRESPONDENCE_LOCALIZED",
+      "source_doc": "docs/迭代/v0.864_post86d_SHARE_feedback_address_correspondence_counterfactual机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "81cc8e83c8fa05c90b6405cc1fc4e6d975430f81c8ba3d61d5c46e05afcb9046",
+        "facts": "22/22",
+        "contracts": "22/22",
+        "children": 2,
+        "native_routed": 0,
+        "native_write_children": 0,
+        "remap_routed": 2,
+        "remap_write_children": 2,
+        "native_total_l1": 0.0,
+        "remap_total_l1": 2.5812704819959398e-08,
+        "ordinary_nonzero_feedback_ports": [
+          17,
+          25
+        ],
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.864_post86d_SHARE_feedback_address_correspondence_counterfactual机械预检.md",
+        "studies/knowledge_compositional_donor_share_feedback_address_correspondence_counterfactual_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-REVIEW"
+      ],
+      "claim_boundary": "Controlled component-level source-conditioned localization only. The single address remap restores existing writer behavior but is not a production repair, natural prevalence estimate, unique semantic address, autonomous Learning competence or knowledge result."
     }
   ]
 }
