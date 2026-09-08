@@ -9386,6 +9386,20 @@
         "EVID-SUBJECT-NN-POST86D-OPERATION-CONSUMER-COMPATIBLE-FUNCTIONAL-REPLAY"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST",
+      "status": "SELECT_FROZEN256_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION",
+      "source_doc": "docs/迭代/v0.851_post86d_consumer_compatible_structural_to_functional_source-first审查.md",
+      "decision": "Accept v0.851 as localizing the remaining consumer-compatible boundary to functional coactivation rather than structural cohistory or global SHARE drive. Final structural target pairs overlap functional endpoints841/859, structural argument pairs overlap functional endpoint733, and5/12 structural witnesses can drive SHARE Action, but the only structural full triple lineage81 remains functionally zero. Reject deeper structural scale and sign/gate forcing as current P0; next replay the same frozen256 history only on contemporaneous structural SHARE-eligible states to measure structural-to-functional lag, transient full functional triples and owner-hit exposure.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-SHARE-ROLE-STRUCTURAL-COHISTORY-ATTRIBUTION",
+        "EVID-SUBJECT-NN-POST86D-OPERATION-CONSUMER-COMPATIBLE-FUNCTIONAL-REPLAY",
+        "EVID-SUBJECT-NN-POST86D-TARGET-PARAMETER-NECESSITY-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION"
     }
   ]
 }

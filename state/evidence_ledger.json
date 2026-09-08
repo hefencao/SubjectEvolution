@@ -29890,6 +29890,67 @@
       ],
       "claim_boundary": "Zero-world deterministic replay of the already-frozen v0.844 U0 1024x256 identity/history. Qualifies structural SHARE pair formation, standing-pair owner-hit exposure and one genuine SHARE+target -> full SHARE+target+argument structural conversion. It does not qualify token positivity, candidate/world operation, Learning, D/transfer/G, fitness or Selection, and does not admit a topology/organization mechanism.",
       "report_sha256": "ea20cc818e44f41faa098b680ac7c9c0fa7634b1aa6e083e272edef2db564256"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "STRUCTURAL_AND_LOCAL_FUNCTIONAL_SUPPLY_POSITIVE_FULL_COHISTORY_OPEN",
+      "source_doc": "docs/迭代/v0.851_post86d_consumer_compatible_structural_to_functional_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "c7d5bd63f80c831bfb44d34b0015dbe4f60c5df0aeccf3b7cf622f00562ec224",
+        "source_facts": "16/16",
+        "contracts": "18/18",
+        "structural_witness_count": 12,
+        "structural_target_final": [
+          81,
+          279,
+          501,
+          841,
+          859
+        ],
+        "functional_target": [
+          841,
+          859
+        ],
+        "structural_argument_final": [
+          81,
+          489,
+          733,
+          752
+        ],
+        "functional_argument": [
+          733
+        ],
+        "structural_triple_final": [
+          81
+        ],
+        "functional_triple": [],
+        "functional_share_action_within_structural": [
+          121,
+          279,
+          733,
+          841,
+          859
+        ],
+        "new_grid_authorized": false,
+        "new_mechanism_admitted": false,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.851_post86d_consumer_compatible_structural_to_functional_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_structural_to_functional_cohistory_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-SHARE-ROLE-STRUCTURAL-COHISTORY-ATTRIBUTION",
+        "EVID-SUBJECT-NN-POST86D-OPERATION-CONSUMER-COMPATIBLE-FUNCTIONAL-REPLAY",
+        "EVID-SUBJECT-NN-POST86D-TARGET-PARAMETER-NECESSITY-REVIEW"
+      ],
+      "claim_boundary": "Read-only exact join of v0.850 structural and v0.848/v0.847 mechanical functional evidence. Establishes that structural role supply and local functional drive each exist but full consumer-compatible functional coactivation is not present at the final endpoint. It does not establish historical transient absence, world competence, Learning, D/transfer/G, fitness or Selection, and admits no sign/topology mechanism.",
+      "report_sha256": "a615ae871be38ff337249d3e74533ab7a972d8475f77b9a00ed2504fa0c3d232"
     }
   ]
 }

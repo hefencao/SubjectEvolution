@@ -1,0 +1,143 @@
+{
+  "schema": "se-post86d-structural-to-functional-cohistory-source-review-v1",
+  "status": "STRUCTURAL_COHISTORY_POSITIVE_FUNCTIONAL_DRIVE_COHISTORY_ATTRIBUTION_SELECTED",
+  "source_facts": {
+    "v0850_exact": true,
+    "v0848_exact": true,
+    "v0847_exact": true,
+    "structural_witness_count12": true,
+    "structural_target_final5": true,
+    "structural_argument_final4": true,
+    "structural_triple_final_lineage81": true,
+    "functional_target_exact_841_859": true,
+    "functional_argument_exact_733": true,
+    "functional_triple_zero": true,
+    "target_structural_functional_overlap_exact": true,
+    "argument_structural_functional_overlap_exact": true,
+    "triple_structural_functional_overlap_zero": true,
+    "lineage81_pair_to_triple_structural_positive": true,
+    "lineage81_known_mechanical_functional_zero": true,
+    "no_new_mechanism_admitted": true
+  },
+  "source_fact_passed": 16,
+  "source_fact_total": 16,
+  "final_structural_functional_join": {
+    "structural_witness_lineages": [
+      81,
+      121,
+      272,
+      279,
+      406,
+      489,
+      501,
+      713,
+      733,
+      752,
+      841,
+      859
+    ],
+    "structural_witness_count": 12,
+    "structural_target_final": [
+      81,
+      279,
+      501,
+      841,
+      859
+    ],
+    "structural_argument_final": [
+      81,
+      489,
+      733,
+      752
+    ],
+    "structural_triple_final": [
+      81
+    ],
+    "functional_target_all1024": [
+      841,
+      859
+    ],
+    "functional_argument_all1024": [
+      733
+    ],
+    "functional_triple_all1024": [],
+    "functional_share_action_within_structural_witnesses": [
+      121,
+      279,
+      733,
+      841,
+      859
+    ],
+    "target_structural_functional_overlap": [
+      841,
+      859
+    ],
+    "argument_structural_functional_overlap": [
+      733
+    ],
+    "triple_structural_functional_overlap": []
+  },
+  "lineage81": {
+    "first_share_target_generation": 211,
+    "first_share_target_owner_hits": 3,
+    "first_share_triple_generation": 232,
+    "first_share_triple_owner_hits": 4,
+    "final_functional_triple": false,
+    "v0847_host_summary": {
+      "action_positive": false,
+      "argument_positive": false,
+      "target_positive": false,
+      "strict_triple": false,
+      "strict_SHARE_triple": false,
+      "max_abs_token": 0.041081417351961136
+    }
+  },
+  "options": {
+    "new_deeper_structural_grid": {
+      "decision": "REJECT_CURRENT_P0",
+      "reason": "v0.850 already observes structural full-triple formation and a standing SHARE+target -> full-triple conversion under one ordinary owner mutation; more structural scale does not address the earliest remaining boundary."
+    },
+    "sign_or_gate_forcing": {
+      "decision": "REJECT_MECHANISM",
+      "reason": "Functional target and argument pairs already occur naturally in other structural lineages, so forcing gates/signs would encode a result-shaped repair before measuring frozen-history coactivation."
+    },
+    "frozen256_structural_to_functional_cohistory": {
+      "decision": "SELECT",
+      "reason": "Replay the same v0.844 history and evaluate only contemporaneous structural SHARE pair/triple states under the already-qualified zero/each-active/all-active fixed8 full24D treatments. This preserves the all1024 population denominator while measuring whether functional pairs/triples appear transiently, their structural-to-functional lag, and owner-hit exposure without new births."
+    }
+  },
+  "review_contracts": {
+    "same_v0844_1024x256_history_only_next": true,
+    "all1024_population_denominator": true,
+    "functional_replay_only_contemporaneous_structural_SHARE_eligible": true,
+    "zero_each_and_all_active_treatments": true,
+    "fixed8_ticks_full24D": true,
+    "track_SHARE_action_target_argument_and_triple": true,
+    "track_first_structural_and_first_functional_generation_hits": true,
+    "track_structural_to_functional_generation_lag": true,
+    "track_additional_owner_hits_before_functional": true,
+    "track_functional_retained_lost_reformed": true,
+    "track_post_structural_owner_hit_exposure": true,
+    "zero_functional_triple_valid": true,
+    "no_future_positive_prefilter": true,
+    "no_new_identity_or_generation_extension": true,
+    "no_world_Simulation_or_Learning": true,
+    "no_sign_forcing_or_SHARE_specific_mutation": true,
+    "no_NGLK_GenomeOrganization_binder_ABI": true,
+    "D_transfer_G_selection_hold": true
+  },
+  "review_contract_passed": 18,
+  "review_contract_total": 18,
+  "decision": {
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION",
+    "reason": "Structural consumer-compatible cohistory and pair-to-triple maturation are already positive, while functional pair supply exists on separate lineages and the only structural full triple remains nonfunctional. Measure the full frozen256 structural-to-functional cohistory before any new scale or mechanism.",
+    "new_grid_authorized": false,
+    "new_mechanism_admitted": false
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION",
+  "canonical_sha256": "c7d5bd63f80c831bfb44d34b0015dbe4f60c5df0aeccf3b7cf622f00562ec224"
+}

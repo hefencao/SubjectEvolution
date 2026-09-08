@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -52547,17 +52547,17 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_STRUCTURAL_POSITIVE_FUNCTIONAL_ZERO_DRIVE_COHISTORY_REVIEW",
+      "status": "COMPLETE_STRUCTURAL_POSITIVE_FUNCTIONAL_COHISTORY_ATTRIBUTION_SELECTED",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Review v0.850 positive structural SHARE pair-to-triple maturation against v0.848 functional SHARE single/pair positive but full triple zero and v0.847 lineage81 host-drive attribution; select the lowest-debt structural-to-functional cohistory assay before any new scale or mechanism.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION",
-      "source_doc": "docs/迭代/v0.850_post86d_consumer_compatible_structural_cohistory_attribution机械预检.md",
+      "source_doc": "docs/迭代/v0.851_post86d_consumer_compatible_structural_to_functional_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.851_post86d_consumer_compatible_structural_to_functional_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_structural_to_functional_cohistory_review_v1/review.json",
         "docs/迭代/v0.850_post86d_consumer_compatible_structural_cohistory_attribution机械预检.md",
-        "studies/cognition_subject_vm_post86d_share_role_structural_cohistory_attribution_v1/preflight.json",
-        "docs/迭代/v0.848_post86d_operation_consumer_compatible_functional_replay机械预检.md",
-        "docs/迭代/v0.847_post86d_target_parameter_necessity_source-first审查.md"
+        "docs/迭代/v0.848_post86d_operation_consumer_compatible_functional_replay机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -52569,9 +52569,43 @@
         "No sign forcing, SHARE-specialized mutation, NGLK, GenomeOrganization, binder or ABI change; D/world/Learning/transfer/G/Selection remain HOLD."
       ],
       "protocol": {
-        "v0850_canonical_sha256": "ad53c097dfaed931fdf4d887c1dd51892f83428d736e73276282bde08ea4663a",
-        "v0848_functional_full_triple": 0,
-        "lineage81_structural_pair_to_triple": true,
+        "review_canonical_sha256": "c7d5bd63f80c831bfb44d34b0015dbe4f60c5df0aeccf3b7cf622f00562ec224",
+        "source_facts": "16/16",
+        "contracts": "18/18",
+        "structural_witness_count": 12,
+        "structural_target_final": [
+          81,
+          279,
+          501,
+          841,
+          859
+        ],
+        "functional_target": [
+          841,
+          859
+        ],
+        "structural_argument_final": [
+          81,
+          489,
+          733,
+          752
+        ],
+        "functional_argument": [
+          733
+        ],
+        "structural_triple_final": [
+          81
+        ],
+        "functional_triple": [],
+        "functional_share_action_within_structural": [
+          121,
+          279,
+          733,
+          841,
+          859
+        ],
+        "new_grid_authorized": false,
+        "new_mechanism_admitted": false,
         "fresh_runs": 0,
         "shared_runtime_change": false
       },
@@ -52579,10 +52613,68 @@
       "evidence_ids": [
         "EVID-SUBJECT-NN-POST86D-SHARE-ROLE-STRUCTURAL-COHISTORY-ATTRIBUTION",
         "EVID-SUBJECT-NN-POST86D-OPERATION-CONSUMER-COMPATIBLE-FUNCTIONAL-REPLAY",
+        "EVID-SUBJECT-NN-POST86D-TARGET-PARAMETER-NECESSITY-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Exact final-state join shows structural SHARE roles and functional drive are both partially healthy but do not close on the full triple: target structural5 -> functional2 (841/859), argument structural4 -> functional1 (733), structural triple1 (81) -> functional0, while5/12 structural witnesses can at least drive strict SHARE Action. Select same-history structural-to-functional functional cohistory attribution; no new scale or sign/gate mechanism.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_FROZEN256_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Replay the exact v0.844 1024x256 history and evaluate only contemporaneous structural SHARE pair/triple states under qualified fresh-zero zero/each-active/all-active fixed8 full24D treatments, while retaining all1024 as the population denominator, to measure structural-to-functional lag and post-hit maturation without new births.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.851_post86d_consumer_compatible_structural_to_functional_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.851_post86d_consumer_compatible_structural_to_functional_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_structural_to_functional_cohistory_review_v1/review.json",
+        "docs/迭代/v0.850_post86d_consumer_compatible_structural_cohistory_attribution机械预检.md",
+        "docs/迭代/v0.848_post86d_operation_consumer_compatible_functional_replay机械预检.md",
+        "docs/迭代/v0.847_post86d_target_parameter_necessity_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Replay only exact v0.844 identity/history through generation256; no new identity family or 257+ extension.",
+        "All1024 remain the population denominator every generation; functional compute may be skipped only for states lacking contemporaneous structural SHARE pair/triple eligibility.",
+        "Use fresh-zero dynamic/learned state with zero, each-active-input +1 and all-active-inputs +1, fixed8 ticks and full24D exactly as qualified v0.848.",
+        "Report structural and functional SHARE+target, SHARE+argument and full SHARE triple separately, plus strict SHARE Action within eligible states.",
+        "Record first structural/functional generation and owner hits, generation lag, additional owner hits, functional retention/loss/reformation and post-structural owner-hit exposure.",
+        "No future-final-positive prefilter, reference injection, world Simulation, Learning, D/transfer/G/Selection.",
+        "Zero full functional triple is valid; no sign/gate forcing, SHARE-specific mutation, NGLK, GenomeOrganization, binder or ABI rescue."
+      ],
+      "protocol": {
+        "v0851_review_canonical_sha256": "c7d5bd63f80c831bfb44d34b0015dbe4f60c5df0aeccf3b7cf622f00562ec224",
+        "v0850_structural_canonical_sha256": "ad53c097dfaed931fdf4d887c1dd51892f83428d736e73276282bde08ea4663a",
+        "v0848_functional_canonical_sha256": "e4a3504e72c1d36d9a58728220cdfc46474bb6eb7137ad50faf41706f2b772b7",
+        "lineages": 1024,
+        "generations": 256,
+        "fixed_ticks": 8,
+        "token_width": 24,
+        "functional_replay_treatments": [
+          "zero",
+          "each-active-input",
+          "all-active-inputs"
+        ],
+        "new_identity_births": 0,
+        "Simulation_runs": 0,
+        "fresh_runs": 0,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-SHARE-ROLE-STRUCTURAL-COHISTORY-ATTRIBUTION",
+        "EVID-SUBJECT-NN-POST86D-OPERATION-CONSUMER-COMPATIBLE-FUNCTIONAL-REPLAY",
         "EVID-SUBJECT-NN-POST86D-TARGET-PARAMETER-NECESSITY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first structural-to-functional cohistory review. No new scale or mechanism is admitted by the structural positive alone.",
+      "result_summary": "Pending frozen256 structural-to-functional SHARE cohistory attribution. No new scale, world run or mechanism claim.",
       "next_experiment_ids": []
     }
   ]

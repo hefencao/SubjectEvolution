@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "CONSUMER_COMPATIBLE_STRUCTURAL_COHISTORY_POSITIVE_FUNCTIONAL_DRIVE_REVIEW_NEXT",
+      "status": "CONSUMER_COMPATIBLE_STRUCTURAL_FUNCTIONAL_COHISTORY_ATTRIBUTION_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "v0.850 frozen all1024x256 structural attribution shows consumer-compatible SHARE role cohistory is reachable under U0: SHARE+target appears in6 lineages, SHARE+argument in7, full SHARE+target+argument in1, and lineage81 converts a standing SHARE+target pair at g211/hit3 into the full triple at g232/hit4 after one ordinary owner mutation. The same structural witness remains mechanically nonfunctional, so the earliest open boundary is structural-to-functional drive/sign/temporal coactivation rather than structural scale.",
+      "claim": "v0.851 exact final join shows consumer-compatible structure and functional drive are both partially available: final structural SHARE+target5 includes functional841/859, structural SHARE+argument4 includes functional733, and5/12 structural witnesses can drive strict SHARE Action; however the sole full structural triple81 remains functionally zero. The earliest open boundary is historical structural-to-functional three-role coactivation, to be measured on the same frozen256 history before any new scale or mechanism.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1718,7 +1718,8 @@
         "docs/迭代/v0.847_post86d_target_parameter_necessity_source-first审查.md",
         "docs/迭代/v0.848_post86d_operation_consumer_compatible_functional_replay机械预检.md",
         "docs/迭代/v0.849_post86d_consumer_compatible_cohistory_result_source-first审查.md",
-        "docs/迭代/v0.850_post86d_consumer_compatible_structural_cohistory_attribution机械预检.md"
+        "docs/迭代/v0.850_post86d_consumer_compatible_structural_cohistory_attribution机械预检.md",
+        "docs/迭代/v0.851_post86d_consumer_compatible_structural_to_functional_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1924,7 +1925,8 @@
         "EVID-SUBJECT-NN-POST86D-TARGET-PARAMETER-NECESSITY-REVIEW",
         "EVID-SUBJECT-NN-POST86D-OPERATION-CONSUMER-COMPATIBLE-FUNCTIONAL-REPLAY",
         "EVID-SUBJECT-NN-POST86D-CONSUMER-COMPATIBLE-COHISTORY-RESULT-REVIEW",
-        "EVID-SUBJECT-NN-POST86D-SHARE-ROLE-STRUCTURAL-COHISTORY-ATTRIBUTION"
+        "EVID-SUBJECT-NN-POST86D-SHARE-ROLE-STRUCTURAL-COHISTORY-ATTRIBUTION",
+        "EVID-SUBJECT-NN-POST86D-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-REVIEW"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [

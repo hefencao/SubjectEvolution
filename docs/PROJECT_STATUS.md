@@ -4,16 +4,16 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留会改变当前决策的紧凑摘要。稳定治理锚点：`SG-11G4 / 12b18282`。
 
 ## 1. 当前主任务
-v0.850完成冻结v0.844全1024×256 structural SHARE cohistory：SHARE+target ever=6、SHARE+argument ever=7、full SHARE triple ever=1；两类pair各有5次standing-pair owner-hit。最关键的是lineage81在g211/hit3先形成SHARE+target，g232/hit4经一次普通owner mutation补出argument，形成full structural triple并保留到g256。
+v0.851完成v0.850 structural witness与v0.848 functional replay的exact join：12条structural witness中，final SHARE+target结构5条只有841/859 functional，SHARE+argument结构4条只有733 functional，唯一full structural triple81仍functional zero；同时5/12至少能functional到strict SHARE Action。
 
 ## 2. 当前接受边界
-consumer-compatible三角色**结构cohistory已经positive**，包括真实pair→triple post-hit conversion；因此更深结构grid不再是当前P0。与此同时v0.847/v0.848已知lineage81的full structural triple仍不functional，而其它lineage分别有functional SHARE+target / SHARE+argument，当前断点转到structural→functional drive/sign/temporal co-location。
+结构cohistory与局部drive都已经各自positive，当前不是“结构没形成”或“SHARE整体无drive”。最早未闭合点收紧为**同一历史状态上target+argument+SHARE三role的functional coactivation**。更深结构scale和直接sign/gate forcing都不再是当前P0。
 
 ## 3. 下一动作
-唯一P0：`REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST`。只读v0.850/v0.848/v0.847，先判断是否用同一冻结256历史做structural→functional cohistory attribution；不新增birth scale、不准入sign forcing/SHARE专用mutation/NGLK/GenomeOrganization/ABI，也不回D/world。
+唯一P0：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION`。只重放同一v0.844 1024×256 history，对当代structural SHARE pair/triple states做zero/each/all-active fixed8 full24D functional replay，量化structural→functional lag与owner-hit exposure；0 full functional triple也有效。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.850 structural pair→triple positive；下一步source-first structural→functional review。
+- `[MAIN-EXP]`：v0.851 structural→functional source review完成；下一步frozen256 functional cohistory attribution。
 - `[ENGINEERING]`：无shared runtime修改；0.290.0。
 - `[EVOLVE-SUBJECT]`：机制准入继续HOLD。
 - `[EVOLVE-ENV]`：不改world operator。
