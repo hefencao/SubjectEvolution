@@ -1,0 +1,1720 @@
+{
+  "schema": "se-knowledge-conditional-ef-donor-representation-apparatus-v1",
+  "status": "EXACT8_CURRENT_FULL_SUPPORT_EF_APPARATUS_MECHANICALLY_QUALIFIED_REVIEW_NEXT",
+  "source_facts": {
+    "v0868_exact": true,
+    "v0869_exact": true,
+    "old_D_apparatus_exact_32_of_32": true,
+    "old_D_apparatus_zero_step": true,
+    "exact_8_sources": true,
+    "exact_16_task_entries": true,
+    "all_input_width_86": true,
+    "all_structural_install_exact": true,
+    "all_task_entry_fresh_zero": true,
+    "all_sources_fact_feedback_and_eligibility": true,
+    "all_sources_functional_full_share": true,
+    "all_fixtures_preserve_structure": true,
+    "all_fixtures_preserve_learning_surface": true,
+    "all_fixtures_preserve_fresh_zero": true,
+    "all_fixture_application_zero_step": true,
+    "current_full_support_feedback_evolution_enabled": true,
+    "current_full_support_plasticity_evolution_enabled": true,
+    "NGLK_off": true,
+    "GenomeOrganization_off": true,
+    "old_formal_D_not_invoked": true,
+    "no_H128_training": true,
+    "no_fresh_science": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 23,
+  "source_fact_total": 23,
+  "preflight_contracts": {
+    "all8_exact_sources_unconditional": true,
+    "E_and_F_independent_task_entries": true,
+    "fresh_zero_acquired_state": true,
+    "current_full_support_structural_profile_retained": true,
+    "resource_v11_world_fixture_reused": true,
+    "old_D_hidden_fixture_contract_reused": true,
+    "old_D_experience_identifiability_reused": true,
+    "old_D_learned_cut_reused": true,
+    "old_D_preworld_24D_capture_reused": true,
+    "old_D_D0P_D0A_D0B_D0C_D1_D2_typing_reused": true,
+    "balanced_hidden_schedule_frozen": true,
+    "H128_identity_only_not_executed": true,
+    "no_source_replacement": true,
+    "no_candidate_positive_screen": true,
+    "no_correct_choice_teacher": true,
+    "no_task_specific_decoder": true,
+    "no_semantic_reward": true,
+    "no_NGLK": true,
+    "no_GenomeOrganization": true,
+    "no_old_formal_D_reentry": true,
+    "no_transfer_G_Selection": true
+  },
+  "preflight_contract_passed": 21,
+  "preflight_contract_total": 21,
+  "source_descriptors": [
+    {
+      "ordinal": 0,
+      "parent_index": 0,
+      "direction": "function-first",
+      "parent_candidate_index": 1576,
+      "descendant_index": 686,
+      "candidate_tick": 2,
+      "expected_write_l1": 6.818956421739131e-08,
+      "structural_sha256": "25aa235a931d5e496bbfcce1d1bf0dec1022aeebc5b6e0d2ee4eb4d38f3bb0af"
+    },
+    {
+      "ordinal": 1,
+      "parent_index": 0,
+      "direction": "function-first",
+      "parent_candidate_index": 1576,
+      "descendant_index": 3456,
+      "candidate_tick": 2,
+      "expected_write_l1": 3.2898846313855756e-08,
+      "structural_sha256": "dc563b1621709158173e5f481ee45421934df2cba07b9cb7f53e40714d2ae8c6"
+    },
+    {
+      "ordinal": 2,
+      "parent_index": 1,
+      "direction": "function-first",
+      "parent_candidate_index": 1625,
+      "descendant_index": 1824,
+      "candidate_tick": 7,
+      "expected_write_l1": 8.762811982108987e-13,
+      "structural_sha256": "4c1fe7cac921fa8bcbba3cb138d396f8d4e6aafe9cb6bdb9e2925754e871ed4b"
+    },
+    {
+      "ordinal": 3,
+      "parent_index": 1,
+      "direction": "function-first",
+      "parent_candidate_index": 1625,
+      "descendant_index": 3263,
+      "candidate_tick": 7,
+      "expected_write_l1": 4.966168535430748e-13,
+      "structural_sha256": "6eb654fb9f072a28163003eb0f0cb1e4d368810b2470bf2d2949d66c5196257c"
+    },
+    {
+      "ordinal": 4,
+      "parent_index": 1,
+      "direction": "function-first",
+      "parent_candidate_index": 1625,
+      "descendant_index": 3812,
+      "candidate_tick": 5,
+      "expected_write_l1": 4.7478111719900795e-11,
+      "structural_sha256": "47a45062af24bfe68962d78358475a9bb1330de15399649a2d273df18a86d63d"
+    },
+    {
+      "ordinal": 5,
+      "parent_index": 1,
+      "direction": "function-first",
+      "parent_candidate_index": 1625,
+      "descendant_index": 5555,
+      "candidate_tick": 7,
+      "expected_write_l1": 3.487548791425432e-12,
+      "structural_sha256": "8385de323fc75e24b979e9bb65bb584185aecae8e2b740e92119f94e0871590c"
+    },
+    {
+      "ordinal": 6,
+      "parent_index": 2,
+      "direction": "correspondence-first",
+      "parent_candidate_index": 3711,
+      "descendant_index": 2614,
+      "candidate_tick": 2,
+      "expected_write_l1": 1.1025295520994405e-07,
+      "structural_sha256": "7708ffabd00c9df53e11962c10a3f9f0f9609622cb5f25f33fc901afcdb10a8a"
+    },
+    {
+      "ordinal": 7,
+      "parent_index": 2,
+      "direction": "correspondence-first",
+      "parent_candidate_index": 3711,
+      "descendant_index": 5124,
+      "candidate_tick": 3,
+      "expected_write_l1": 7.74785391399746e-09,
+      "structural_sha256": "cd6d0984ee137c9d35a1cc91e3041cbc0457489feffa7f96138ded12ef3a5ad8"
+    }
+  ],
+  "task_entry_records": [
+    {
+      "source_ordinal": 0,
+      "task": "E",
+      "task_seed": 870100000,
+      "descriptor": {
+        "parent_index": 0,
+        "direction": "function-first",
+        "parent_candidate_index": 1576,
+        "descendant_index": 686,
+        "candidate_tick": 2,
+        "expected_write_l1": 6.818956421739131e-08
+      },
+      "assignment": {
+        "source_ordinal": 0,
+        "E_hidden_X": 0,
+        "F_hidden_Y": 0,
+        "F_raw_coordinate": 1
+      },
+      "input_width": 86,
+      "identity_layout": {
+        "donor_row": 0,
+        "training_rows": [
+          2
+        ],
+        "heldout_rows": [
+          3
+        ],
+        "donor_entity_id": 1,
+        "donor_subject_id": 1000000000,
+        "training_entity_ids": [
+          3
+        ],
+        "training_subject_ids": [
+          1000000004
+        ],
+        "heldout_entity_ids": [
+          4
+        ],
+        "heldout_subject_ids": [
+          1000000006
+        ]
+      },
+      "install": {
+        "structural_exact": true,
+        "source_sha256": "25aa235a931d5e496bbfcce1d1bf0dec1022aeebc5b6e0d2ee4eb4d38f3bb0af",
+        "bound_sha256": "25aa235a931d5e496bbfcce1d1bf0dec1022aeebc5b6e0d2ee4eb4d38f3bb0af",
+        "fresh": {
+          "node_learned_zero": true,
+          "edge_learned_zero": true,
+          "node_state_zero": true,
+          "node_eligibility_zero": true,
+          "edge_eligibility_zero": true,
+          "feedback_carrier_invalid": true
+        },
+        "fresh_all": true,
+        "learning_surface": {
+          "any_feedback": true,
+          "fact_causal_feedback": true,
+          "node_eligibility": true,
+          "edge_eligibility": true,
+          "any_eligibility": true,
+          "any_feedback_and_eligibility": true,
+          "fact_feedback_and_eligibility": true
+        },
+        "functional_full_share": true,
+        "functional_all_active": true,
+        "functional_active_inputs": 2
+      },
+      "visible_fixture": {
+        "training_target": 3,
+        "heldout_target": 4,
+        "hidden_X_not_argument_to_input_composer": true
+      },
+      "fixture_preserves_structural_exact": true,
+      "fixture_preserves_learning_surface": true,
+      "fixture_preserves_fresh_zero": true,
+      "simulation_tick_after_fixture": 0
+    },
+    {
+      "source_ordinal": 0,
+      "task": "F",
+      "task_seed": 870100001,
+      "descriptor": {
+        "parent_index": 0,
+        "direction": "function-first",
+        "parent_candidate_index": 1576,
+        "descendant_index": 686,
+        "candidate_tick": 2,
+        "expected_write_l1": 6.818956421739131e-08
+      },
+      "assignment": {
+        "source_ordinal": 0,
+        "E_hidden_X": 0,
+        "F_hidden_Y": 0,
+        "F_raw_coordinate": 1
+      },
+      "input_width": 86,
+      "identity_layout": {
+        "donor_row": 1,
+        "training_rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "heldout_rows": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "donor_entity_id": 2,
+        "donor_subject_id": 1000000002,
+        "training_entity_ids": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "training_subject_ids": [
+          1000000008,
+          1000000010,
+          1000000012,
+          1000000014
+        ],
+        "heldout_entity_ids": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "heldout_subject_ids": [
+          1000000016,
+          1000000018,
+          1000000020,
+          1000000022
+        ]
+      },
+      "install": {
+        "structural_exact": true,
+        "source_sha256": "25aa235a931d5e496bbfcce1d1bf0dec1022aeebc5b6e0d2ee4eb4d38f3bb0af",
+        "bound_sha256": "25aa235a931d5e496bbfcce1d1bf0dec1022aeebc5b6e0d2ee4eb4d38f3bb0af",
+        "fresh": {
+          "node_learned_zero": true,
+          "edge_learned_zero": true,
+          "node_state_zero": true,
+          "node_eligibility_zero": true,
+          "edge_eligibility_zero": true,
+          "feedback_carrier_invalid": true
+        },
+        "fresh_all": true,
+        "learning_surface": {
+          "any_feedback": true,
+          "fact_causal_feedback": true,
+          "node_eligibility": true,
+          "edge_eligibility": true,
+          "any_eligibility": true,
+          "any_feedback_and_eligibility": true,
+          "fact_feedback_and_eligibility": true
+        },
+        "functional_full_share": true,
+        "functional_all_active": true,
+        "functional_active_inputs": 2
+      },
+      "visible_fixture": {
+        "cue_order_by_slot": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "training_targets": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "heldout_targets": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "hidden_Y_not_argument_to_input_composer": true
+      },
+      "fixture_preserves_structural_exact": true,
+      "fixture_preserves_learning_surface": true,
+      "fixture_preserves_fresh_zero": true,
+      "simulation_tick_after_fixture": 0
+    },
+    {
+      "source_ordinal": 1,
+      "task": "E",
+      "task_seed": 870100002,
+      "descriptor": {
+        "parent_index": 0,
+        "direction": "function-first",
+        "parent_candidate_index": 1576,
+        "descendant_index": 3456,
+        "candidate_tick": 2,
+        "expected_write_l1": 3.2898846313855756e-08
+      },
+      "assignment": {
+        "source_ordinal": 1,
+        "E_hidden_X": 1,
+        "F_hidden_Y": 1,
+        "F_raw_coordinate": 2
+      },
+      "input_width": 86,
+      "identity_layout": {
+        "donor_row": 0,
+        "training_rows": [
+          2
+        ],
+        "heldout_rows": [
+          3
+        ],
+        "donor_entity_id": 1,
+        "donor_subject_id": 1000000000,
+        "training_entity_ids": [
+          3
+        ],
+        "training_subject_ids": [
+          1000000004
+        ],
+        "heldout_entity_ids": [
+          4
+        ],
+        "heldout_subject_ids": [
+          1000000006
+        ]
+      },
+      "install": {
+        "structural_exact": true,
+        "source_sha256": "dc563b1621709158173e5f481ee45421934df2cba07b9cb7f53e40714d2ae8c6",
+        "bound_sha256": "dc563b1621709158173e5f481ee45421934df2cba07b9cb7f53e40714d2ae8c6",
+        "fresh": {
+          "node_learned_zero": true,
+          "edge_learned_zero": true,
+          "node_state_zero": true,
+          "node_eligibility_zero": true,
+          "edge_eligibility_zero": true,
+          "feedback_carrier_invalid": true
+        },
+        "fresh_all": true,
+        "learning_surface": {
+          "any_feedback": true,
+          "fact_causal_feedback": true,
+          "node_eligibility": true,
+          "edge_eligibility": true,
+          "any_eligibility": true,
+          "any_feedback_and_eligibility": true,
+          "fact_feedback_and_eligibility": true
+        },
+        "functional_full_share": true,
+        "functional_all_active": true,
+        "functional_active_inputs": 2
+      },
+      "visible_fixture": {
+        "training_target": 3,
+        "heldout_target": 4,
+        "hidden_X_not_argument_to_input_composer": true
+      },
+      "fixture_preserves_structural_exact": true,
+      "fixture_preserves_learning_surface": true,
+      "fixture_preserves_fresh_zero": true,
+      "simulation_tick_after_fixture": 0
+    },
+    {
+      "source_ordinal": 1,
+      "task": "F",
+      "task_seed": 870100003,
+      "descriptor": {
+        "parent_index": 0,
+        "direction": "function-first",
+        "parent_candidate_index": 1576,
+        "descendant_index": 3456,
+        "candidate_tick": 2,
+        "expected_write_l1": 3.2898846313855756e-08
+      },
+      "assignment": {
+        "source_ordinal": 1,
+        "E_hidden_X": 1,
+        "F_hidden_Y": 1,
+        "F_raw_coordinate": 2
+      },
+      "input_width": 86,
+      "identity_layout": {
+        "donor_row": 1,
+        "training_rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "heldout_rows": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "donor_entity_id": 2,
+        "donor_subject_id": 1000000002,
+        "training_entity_ids": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "training_subject_ids": [
+          1000000008,
+          1000000010,
+          1000000012,
+          1000000014
+        ],
+        "heldout_entity_ids": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "heldout_subject_ids": [
+          1000000016,
+          1000000018,
+          1000000020,
+          1000000022
+        ]
+      },
+      "install": {
+        "structural_exact": true,
+        "source_sha256": "dc563b1621709158173e5f481ee45421934df2cba07b9cb7f53e40714d2ae8c6",
+        "bound_sha256": "dc563b1621709158173e5f481ee45421934df2cba07b9cb7f53e40714d2ae8c6",
+        "fresh": {
+          "node_learned_zero": true,
+          "edge_learned_zero": true,
+          "node_state_zero": true,
+          "node_eligibility_zero": true,
+          "edge_eligibility_zero": true,
+          "feedback_carrier_invalid": true
+        },
+        "fresh_all": true,
+        "learning_surface": {
+          "any_feedback": true,
+          "fact_causal_feedback": true,
+          "node_eligibility": true,
+          "edge_eligibility": true,
+          "any_eligibility": true,
+          "any_feedback_and_eligibility": true,
+          "fact_feedback_and_eligibility": true
+        },
+        "functional_full_share": true,
+        "functional_all_active": true,
+        "functional_active_inputs": 2
+      },
+      "visible_fixture": {
+        "cue_order_by_slot": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "training_targets": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "heldout_targets": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "hidden_Y_not_argument_to_input_composer": true
+      },
+      "fixture_preserves_structural_exact": true,
+      "fixture_preserves_learning_surface": true,
+      "fixture_preserves_fresh_zero": true,
+      "simulation_tick_after_fixture": 0
+    },
+    {
+      "source_ordinal": 2,
+      "task": "E",
+      "task_seed": 870100004,
+      "descriptor": {
+        "parent_index": 1,
+        "direction": "function-first",
+        "parent_candidate_index": 1625,
+        "descendant_index": 1824,
+        "candidate_tick": 7,
+        "expected_write_l1": 8.762811982108987e-13
+      },
+      "assignment": {
+        "source_ordinal": 2,
+        "E_hidden_X": 2,
+        "F_hidden_Y": 2,
+        "F_raw_coordinate": 3
+      },
+      "input_width": 86,
+      "identity_layout": {
+        "donor_row": 0,
+        "training_rows": [
+          2
+        ],
+        "heldout_rows": [
+          3
+        ],
+        "donor_entity_id": 1,
+        "donor_subject_id": 1000000000,
+        "training_entity_ids": [
+          3
+        ],
+        "training_subject_ids": [
+          1000000004
+        ],
+        "heldout_entity_ids": [
+          4
+        ],
+        "heldout_subject_ids": [
+          1000000006
+        ]
+      },
+      "install": {
+        "structural_exact": true,
+        "source_sha256": "4c1fe7cac921fa8bcbba3cb138d396f8d4e6aafe9cb6bdb9e2925754e871ed4b",
+        "bound_sha256": "4c1fe7cac921fa8bcbba3cb138d396f8d4e6aafe9cb6bdb9e2925754e871ed4b",
+        "fresh": {
+          "node_learned_zero": true,
+          "edge_learned_zero": true,
+          "node_state_zero": true,
+          "node_eligibility_zero": true,
+          "edge_eligibility_zero": true,
+          "feedback_carrier_invalid": true
+        },
+        "fresh_all": true,
+        "learning_surface": {
+          "any_feedback": true,
+          "fact_causal_feedback": true,
+          "node_eligibility": true,
+          "edge_eligibility": true,
+          "any_eligibility": true,
+          "any_feedback_and_eligibility": true,
+          "fact_feedback_and_eligibility": true
+        },
+        "functional_full_share": true,
+        "functional_all_active": true,
+        "functional_active_inputs": 2
+      },
+      "visible_fixture": {
+        "training_target": 3,
+        "heldout_target": 4,
+        "hidden_X_not_argument_to_input_composer": true
+      },
+      "fixture_preserves_structural_exact": true,
+      "fixture_preserves_learning_surface": true,
+      "fixture_preserves_fresh_zero": true,
+      "simulation_tick_after_fixture": 0
+    },
+    {
+      "source_ordinal": 2,
+      "task": "F",
+      "task_seed": 870100005,
+      "descriptor": {
+        "parent_index": 1,
+        "direction": "function-first",
+        "parent_candidate_index": 1625,
+        "descendant_index": 1824,
+        "candidate_tick": 7,
+        "expected_write_l1": 8.762811982108987e-13
+      },
+      "assignment": {
+        "source_ordinal": 2,
+        "E_hidden_X": 2,
+        "F_hidden_Y": 2,
+        "F_raw_coordinate": 3
+      },
+      "input_width": 86,
+      "identity_layout": {
+        "donor_row": 1,
+        "training_rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "heldout_rows": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "donor_entity_id": 2,
+        "donor_subject_id": 1000000002,
+        "training_entity_ids": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "training_subject_ids": [
+          1000000008,
+          1000000010,
+          1000000012,
+          1000000014
+        ],
+        "heldout_entity_ids": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "heldout_subject_ids": [
+          1000000016,
+          1000000018,
+          1000000020,
+          1000000022
+        ]
+      },
+      "install": {
+        "structural_exact": true,
+        "source_sha256": "4c1fe7cac921fa8bcbba3cb138d396f8d4e6aafe9cb6bdb9e2925754e871ed4b",
+        "bound_sha256": "4c1fe7cac921fa8bcbba3cb138d396f8d4e6aafe9cb6bdb9e2925754e871ed4b",
+        "fresh": {
+          "node_learned_zero": true,
+          "edge_learned_zero": true,
+          "node_state_zero": true,
+          "node_eligibility_zero": true,
+          "edge_eligibility_zero": true,
+          "feedback_carrier_invalid": true
+        },
+        "fresh_all": true,
+        "learning_surface": {
+          "any_feedback": true,
+          "fact_causal_feedback": true,
+          "node_eligibility": true,
+          "edge_eligibility": true,
+          "any_eligibility": true,
+          "any_feedback_and_eligibility": true,
+          "fact_feedback_and_eligibility": true
+        },
+        "functional_full_share": true,
+        "functional_all_active": true,
+        "functional_active_inputs": 2
+      },
+      "visible_fixture": {
+        "cue_order_by_slot": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "training_targets": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "heldout_targets": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "hidden_Y_not_argument_to_input_composer": true
+      },
+      "fixture_preserves_structural_exact": true,
+      "fixture_preserves_learning_surface": true,
+      "fixture_preserves_fresh_zero": true,
+      "simulation_tick_after_fixture": 0
+    },
+    {
+      "source_ordinal": 3,
+      "task": "E",
+      "task_seed": 870100006,
+      "descriptor": {
+        "parent_index": 1,
+        "direction": "function-first",
+        "parent_candidate_index": 1625,
+        "descendant_index": 3263,
+        "candidate_tick": 7,
+        "expected_write_l1": 4.966168535430748e-13
+      },
+      "assignment": {
+        "source_ordinal": 3,
+        "E_hidden_X": 3,
+        "F_hidden_Y": 3,
+        "F_raw_coordinate": 0
+      },
+      "input_width": 86,
+      "identity_layout": {
+        "donor_row": 0,
+        "training_rows": [
+          2
+        ],
+        "heldout_rows": [
+          3
+        ],
+        "donor_entity_id": 1,
+        "donor_subject_id": 1000000000,
+        "training_entity_ids": [
+          3
+        ],
+        "training_subject_ids": [
+          1000000004
+        ],
+        "heldout_entity_ids": [
+          4
+        ],
+        "heldout_subject_ids": [
+          1000000006
+        ]
+      },
+      "install": {
+        "structural_exact": true,
+        "source_sha256": "6eb654fb9f072a28163003eb0f0cb1e4d368810b2470bf2d2949d66c5196257c",
+        "bound_sha256": "6eb654fb9f072a28163003eb0f0cb1e4d368810b2470bf2d2949d66c5196257c",
+        "fresh": {
+          "node_learned_zero": true,
+          "edge_learned_zero": true,
+          "node_state_zero": true,
+          "node_eligibility_zero": true,
+          "edge_eligibility_zero": true,
+          "feedback_carrier_invalid": true
+        },
+        "fresh_all": true,
+        "learning_surface": {
+          "any_feedback": true,
+          "fact_causal_feedback": true,
+          "node_eligibility": true,
+          "edge_eligibility": true,
+          "any_eligibility": true,
+          "any_feedback_and_eligibility": true,
+          "fact_feedback_and_eligibility": true
+        },
+        "functional_full_share": true,
+        "functional_all_active": true,
+        "functional_active_inputs": 2
+      },
+      "visible_fixture": {
+        "training_target": 3,
+        "heldout_target": 4,
+        "hidden_X_not_argument_to_input_composer": true
+      },
+      "fixture_preserves_structural_exact": true,
+      "fixture_preserves_learning_surface": true,
+      "fixture_preserves_fresh_zero": true,
+      "simulation_tick_after_fixture": 0
+    },
+    {
+      "source_ordinal": 3,
+      "task": "F",
+      "task_seed": 870100007,
+      "descriptor": {
+        "parent_index": 1,
+        "direction": "function-first",
+        "parent_candidate_index": 1625,
+        "descendant_index": 3263,
+        "candidate_tick": 7,
+        "expected_write_l1": 4.966168535430748e-13
+      },
+      "assignment": {
+        "source_ordinal": 3,
+        "E_hidden_X": 3,
+        "F_hidden_Y": 3,
+        "F_raw_coordinate": 0
+      },
+      "input_width": 86,
+      "identity_layout": {
+        "donor_row": 1,
+        "training_rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "heldout_rows": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "donor_entity_id": 2,
+        "donor_subject_id": 1000000002,
+        "training_entity_ids": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "training_subject_ids": [
+          1000000008,
+          1000000010,
+          1000000012,
+          1000000014
+        ],
+        "heldout_entity_ids": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "heldout_subject_ids": [
+          1000000016,
+          1000000018,
+          1000000020,
+          1000000022
+        ]
+      },
+      "install": {
+        "structural_exact": true,
+        "source_sha256": "6eb654fb9f072a28163003eb0f0cb1e4d368810b2470bf2d2949d66c5196257c",
+        "bound_sha256": "6eb654fb9f072a28163003eb0f0cb1e4d368810b2470bf2d2949d66c5196257c",
+        "fresh": {
+          "node_learned_zero": true,
+          "edge_learned_zero": true,
+          "node_state_zero": true,
+          "node_eligibility_zero": true,
+          "edge_eligibility_zero": true,
+          "feedback_carrier_invalid": true
+        },
+        "fresh_all": true,
+        "learning_surface": {
+          "any_feedback": true,
+          "fact_causal_feedback": true,
+          "node_eligibility": true,
+          "edge_eligibility": true,
+          "any_eligibility": true,
+          "any_feedback_and_eligibility": true,
+          "fact_feedback_and_eligibility": true
+        },
+        "functional_full_share": true,
+        "functional_all_active": true,
+        "functional_active_inputs": 2
+      },
+      "visible_fixture": {
+        "cue_order_by_slot": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "training_targets": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "heldout_targets": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "hidden_Y_not_argument_to_input_composer": true
+      },
+      "fixture_preserves_structural_exact": true,
+      "fixture_preserves_learning_surface": true,
+      "fixture_preserves_fresh_zero": true,
+      "simulation_tick_after_fixture": 0
+    },
+    {
+      "source_ordinal": 4,
+      "task": "E",
+      "task_seed": 870100008,
+      "descriptor": {
+        "parent_index": 1,
+        "direction": "function-first",
+        "parent_candidate_index": 1625,
+        "descendant_index": 3812,
+        "candidate_tick": 5,
+        "expected_write_l1": 4.7478111719900795e-11
+      },
+      "assignment": {
+        "source_ordinal": 4,
+        "E_hidden_X": 0,
+        "F_hidden_Y": 1,
+        "F_raw_coordinate": 3
+      },
+      "input_width": 86,
+      "identity_layout": {
+        "donor_row": 0,
+        "training_rows": [
+          2
+        ],
+        "heldout_rows": [
+          3
+        ],
+        "donor_entity_id": 1,
+        "donor_subject_id": 1000000000,
+        "training_entity_ids": [
+          3
+        ],
+        "training_subject_ids": [
+          1000000004
+        ],
+        "heldout_entity_ids": [
+          4
+        ],
+        "heldout_subject_ids": [
+          1000000006
+        ]
+      },
+      "install": {
+        "structural_exact": true,
+        "source_sha256": "47a45062af24bfe68962d78358475a9bb1330de15399649a2d273df18a86d63d",
+        "bound_sha256": "47a45062af24bfe68962d78358475a9bb1330de15399649a2d273df18a86d63d",
+        "fresh": {
+          "node_learned_zero": true,
+          "edge_learned_zero": true,
+          "node_state_zero": true,
+          "node_eligibility_zero": true,
+          "edge_eligibility_zero": true,
+          "feedback_carrier_invalid": true
+        },
+        "fresh_all": true,
+        "learning_surface": {
+          "any_feedback": true,
+          "fact_causal_feedback": true,
+          "node_eligibility": true,
+          "edge_eligibility": true,
+          "any_eligibility": true,
+          "any_feedback_and_eligibility": true,
+          "fact_feedback_and_eligibility": true
+        },
+        "functional_full_share": true,
+        "functional_all_active": true,
+        "functional_active_inputs": 2
+      },
+      "visible_fixture": {
+        "training_target": 3,
+        "heldout_target": 4,
+        "hidden_X_not_argument_to_input_composer": true
+      },
+      "fixture_preserves_structural_exact": true,
+      "fixture_preserves_learning_surface": true,
+      "fixture_preserves_fresh_zero": true,
+      "simulation_tick_after_fixture": 0
+    },
+    {
+      "source_ordinal": 4,
+      "task": "F",
+      "task_seed": 870100009,
+      "descriptor": {
+        "parent_index": 1,
+        "direction": "function-first",
+        "parent_candidate_index": 1625,
+        "descendant_index": 3812,
+        "candidate_tick": 5,
+        "expected_write_l1": 4.7478111719900795e-11
+      },
+      "assignment": {
+        "source_ordinal": 4,
+        "E_hidden_X": 0,
+        "F_hidden_Y": 1,
+        "F_raw_coordinate": 3
+      },
+      "input_width": 86,
+      "identity_layout": {
+        "donor_row": 1,
+        "training_rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "heldout_rows": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "donor_entity_id": 2,
+        "donor_subject_id": 1000000002,
+        "training_entity_ids": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "training_subject_ids": [
+          1000000008,
+          1000000010,
+          1000000012,
+          1000000014
+        ],
+        "heldout_entity_ids": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "heldout_subject_ids": [
+          1000000016,
+          1000000018,
+          1000000020,
+          1000000022
+        ]
+      },
+      "install": {
+        "structural_exact": true,
+        "source_sha256": "47a45062af24bfe68962d78358475a9bb1330de15399649a2d273df18a86d63d",
+        "bound_sha256": "47a45062af24bfe68962d78358475a9bb1330de15399649a2d273df18a86d63d",
+        "fresh": {
+          "node_learned_zero": true,
+          "edge_learned_zero": true,
+          "node_state_zero": true,
+          "node_eligibility_zero": true,
+          "edge_eligibility_zero": true,
+          "feedback_carrier_invalid": true
+        },
+        "fresh_all": true,
+        "learning_surface": {
+          "any_feedback": true,
+          "fact_causal_feedback": true,
+          "node_eligibility": true,
+          "edge_eligibility": true,
+          "any_eligibility": true,
+          "any_feedback_and_eligibility": true,
+          "fact_feedback_and_eligibility": true
+        },
+        "functional_full_share": true,
+        "functional_all_active": true,
+        "functional_active_inputs": 2
+      },
+      "visible_fixture": {
+        "cue_order_by_slot": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "training_targets": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "heldout_targets": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "hidden_Y_not_argument_to_input_composer": true
+      },
+      "fixture_preserves_structural_exact": true,
+      "fixture_preserves_learning_surface": true,
+      "fixture_preserves_fresh_zero": true,
+      "simulation_tick_after_fixture": 0
+    },
+    {
+      "source_ordinal": 5,
+      "task": "E",
+      "task_seed": 870100010,
+      "descriptor": {
+        "parent_index": 1,
+        "direction": "function-first",
+        "parent_candidate_index": 1625,
+        "descendant_index": 5555,
+        "candidate_tick": 7,
+        "expected_write_l1": 3.487548791425432e-12
+      },
+      "assignment": {
+        "source_ordinal": 5,
+        "E_hidden_X": 1,
+        "F_hidden_Y": 2,
+        "F_raw_coordinate": 0
+      },
+      "input_width": 86,
+      "identity_layout": {
+        "donor_row": 0,
+        "training_rows": [
+          2
+        ],
+        "heldout_rows": [
+          3
+        ],
+        "donor_entity_id": 1,
+        "donor_subject_id": 1000000000,
+        "training_entity_ids": [
+          3
+        ],
+        "training_subject_ids": [
+          1000000004
+        ],
+        "heldout_entity_ids": [
+          4
+        ],
+        "heldout_subject_ids": [
+          1000000006
+        ]
+      },
+      "install": {
+        "structural_exact": true,
+        "source_sha256": "8385de323fc75e24b979e9bb65bb584185aecae8e2b740e92119f94e0871590c",
+        "bound_sha256": "8385de323fc75e24b979e9bb65bb584185aecae8e2b740e92119f94e0871590c",
+        "fresh": {
+          "node_learned_zero": true,
+          "edge_learned_zero": true,
+          "node_state_zero": true,
+          "node_eligibility_zero": true,
+          "edge_eligibility_zero": true,
+          "feedback_carrier_invalid": true
+        },
+        "fresh_all": true,
+        "learning_surface": {
+          "any_feedback": true,
+          "fact_causal_feedback": true,
+          "node_eligibility": true,
+          "edge_eligibility": true,
+          "any_eligibility": true,
+          "any_feedback_and_eligibility": true,
+          "fact_feedback_and_eligibility": true
+        },
+        "functional_full_share": true,
+        "functional_all_active": true,
+        "functional_active_inputs": 2
+      },
+      "visible_fixture": {
+        "training_target": 3,
+        "heldout_target": 4,
+        "hidden_X_not_argument_to_input_composer": true
+      },
+      "fixture_preserves_structural_exact": true,
+      "fixture_preserves_learning_surface": true,
+      "fixture_preserves_fresh_zero": true,
+      "simulation_tick_after_fixture": 0
+    },
+    {
+      "source_ordinal": 5,
+      "task": "F",
+      "task_seed": 870100011,
+      "descriptor": {
+        "parent_index": 1,
+        "direction": "function-first",
+        "parent_candidate_index": 1625,
+        "descendant_index": 5555,
+        "candidate_tick": 7,
+        "expected_write_l1": 3.487548791425432e-12
+      },
+      "assignment": {
+        "source_ordinal": 5,
+        "E_hidden_X": 1,
+        "F_hidden_Y": 2,
+        "F_raw_coordinate": 0
+      },
+      "input_width": 86,
+      "identity_layout": {
+        "donor_row": 1,
+        "training_rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "heldout_rows": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "donor_entity_id": 2,
+        "donor_subject_id": 1000000002,
+        "training_entity_ids": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "training_subject_ids": [
+          1000000008,
+          1000000010,
+          1000000012,
+          1000000014
+        ],
+        "heldout_entity_ids": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "heldout_subject_ids": [
+          1000000016,
+          1000000018,
+          1000000020,
+          1000000022
+        ]
+      },
+      "install": {
+        "structural_exact": true,
+        "source_sha256": "8385de323fc75e24b979e9bb65bb584185aecae8e2b740e92119f94e0871590c",
+        "bound_sha256": "8385de323fc75e24b979e9bb65bb584185aecae8e2b740e92119f94e0871590c",
+        "fresh": {
+          "node_learned_zero": true,
+          "edge_learned_zero": true,
+          "node_state_zero": true,
+          "node_eligibility_zero": true,
+          "edge_eligibility_zero": true,
+          "feedback_carrier_invalid": true
+        },
+        "fresh_all": true,
+        "learning_surface": {
+          "any_feedback": true,
+          "fact_causal_feedback": true,
+          "node_eligibility": true,
+          "edge_eligibility": true,
+          "any_eligibility": true,
+          "any_feedback_and_eligibility": true,
+          "fact_feedback_and_eligibility": true
+        },
+        "functional_full_share": true,
+        "functional_all_active": true,
+        "functional_active_inputs": 2
+      },
+      "visible_fixture": {
+        "cue_order_by_slot": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "training_targets": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "heldout_targets": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "hidden_Y_not_argument_to_input_composer": true
+      },
+      "fixture_preserves_structural_exact": true,
+      "fixture_preserves_learning_surface": true,
+      "fixture_preserves_fresh_zero": true,
+      "simulation_tick_after_fixture": 0
+    },
+    {
+      "source_ordinal": 6,
+      "task": "E",
+      "task_seed": 870100012,
+      "descriptor": {
+        "parent_index": 2,
+        "direction": "correspondence-first",
+        "parent_candidate_index": 3711,
+        "descendant_index": 2614,
+        "candidate_tick": 2,
+        "expected_write_l1": 1.1025295520994405e-07
+      },
+      "assignment": {
+        "source_ordinal": 6,
+        "E_hidden_X": 2,
+        "F_hidden_Y": 3,
+        "F_raw_coordinate": 1
+      },
+      "input_width": 86,
+      "identity_layout": {
+        "donor_row": 0,
+        "training_rows": [
+          2
+        ],
+        "heldout_rows": [
+          3
+        ],
+        "donor_entity_id": 1,
+        "donor_subject_id": 1000000000,
+        "training_entity_ids": [
+          3
+        ],
+        "training_subject_ids": [
+          1000000004
+        ],
+        "heldout_entity_ids": [
+          4
+        ],
+        "heldout_subject_ids": [
+          1000000006
+        ]
+      },
+      "install": {
+        "structural_exact": true,
+        "source_sha256": "7708ffabd00c9df53e11962c10a3f9f0f9609622cb5f25f33fc901afcdb10a8a",
+        "bound_sha256": "7708ffabd00c9df53e11962c10a3f9f0f9609622cb5f25f33fc901afcdb10a8a",
+        "fresh": {
+          "node_learned_zero": true,
+          "edge_learned_zero": true,
+          "node_state_zero": true,
+          "node_eligibility_zero": true,
+          "edge_eligibility_zero": true,
+          "feedback_carrier_invalid": true
+        },
+        "fresh_all": true,
+        "learning_surface": {
+          "any_feedback": true,
+          "fact_causal_feedback": true,
+          "node_eligibility": true,
+          "edge_eligibility": true,
+          "any_eligibility": true,
+          "any_feedback_and_eligibility": true,
+          "fact_feedback_and_eligibility": true
+        },
+        "functional_full_share": true,
+        "functional_all_active": true,
+        "functional_active_inputs": 2
+      },
+      "visible_fixture": {
+        "training_target": 3,
+        "heldout_target": 4,
+        "hidden_X_not_argument_to_input_composer": true
+      },
+      "fixture_preserves_structural_exact": true,
+      "fixture_preserves_learning_surface": true,
+      "fixture_preserves_fresh_zero": true,
+      "simulation_tick_after_fixture": 0
+    },
+    {
+      "source_ordinal": 6,
+      "task": "F",
+      "task_seed": 870100013,
+      "descriptor": {
+        "parent_index": 2,
+        "direction": "correspondence-first",
+        "parent_candidate_index": 3711,
+        "descendant_index": 2614,
+        "candidate_tick": 2,
+        "expected_write_l1": 1.1025295520994405e-07
+      },
+      "assignment": {
+        "source_ordinal": 6,
+        "E_hidden_X": 2,
+        "F_hidden_Y": 3,
+        "F_raw_coordinate": 1
+      },
+      "input_width": 86,
+      "identity_layout": {
+        "donor_row": 1,
+        "training_rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "heldout_rows": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "donor_entity_id": 2,
+        "donor_subject_id": 1000000002,
+        "training_entity_ids": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "training_subject_ids": [
+          1000000008,
+          1000000010,
+          1000000012,
+          1000000014
+        ],
+        "heldout_entity_ids": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "heldout_subject_ids": [
+          1000000016,
+          1000000018,
+          1000000020,
+          1000000022
+        ]
+      },
+      "install": {
+        "structural_exact": true,
+        "source_sha256": "7708ffabd00c9df53e11962c10a3f9f0f9609622cb5f25f33fc901afcdb10a8a",
+        "bound_sha256": "7708ffabd00c9df53e11962c10a3f9f0f9609622cb5f25f33fc901afcdb10a8a",
+        "fresh": {
+          "node_learned_zero": true,
+          "edge_learned_zero": true,
+          "node_state_zero": true,
+          "node_eligibility_zero": true,
+          "edge_eligibility_zero": true,
+          "feedback_carrier_invalid": true
+        },
+        "fresh_all": true,
+        "learning_surface": {
+          "any_feedback": true,
+          "fact_causal_feedback": true,
+          "node_eligibility": true,
+          "edge_eligibility": true,
+          "any_eligibility": true,
+          "any_feedback_and_eligibility": true,
+          "fact_feedback_and_eligibility": true
+        },
+        "functional_full_share": true,
+        "functional_all_active": true,
+        "functional_active_inputs": 2
+      },
+      "visible_fixture": {
+        "cue_order_by_slot": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "training_targets": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "heldout_targets": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "hidden_Y_not_argument_to_input_composer": true
+      },
+      "fixture_preserves_structural_exact": true,
+      "fixture_preserves_learning_surface": true,
+      "fixture_preserves_fresh_zero": true,
+      "simulation_tick_after_fixture": 0
+    },
+    {
+      "source_ordinal": 7,
+      "task": "E",
+      "task_seed": 870100014,
+      "descriptor": {
+        "parent_index": 2,
+        "direction": "correspondence-first",
+        "parent_candidate_index": 3711,
+        "descendant_index": 5124,
+        "candidate_tick": 3,
+        "expected_write_l1": 7.74785391399746e-09
+      },
+      "assignment": {
+        "source_ordinal": 7,
+        "E_hidden_X": 3,
+        "F_hidden_Y": 0,
+        "F_raw_coordinate": 2
+      },
+      "input_width": 86,
+      "identity_layout": {
+        "donor_row": 0,
+        "training_rows": [
+          2
+        ],
+        "heldout_rows": [
+          3
+        ],
+        "donor_entity_id": 1,
+        "donor_subject_id": 1000000000,
+        "training_entity_ids": [
+          3
+        ],
+        "training_subject_ids": [
+          1000000004
+        ],
+        "heldout_entity_ids": [
+          4
+        ],
+        "heldout_subject_ids": [
+          1000000006
+        ]
+      },
+      "install": {
+        "structural_exact": true,
+        "source_sha256": "cd6d0984ee137c9d35a1cc91e3041cbc0457489feffa7f96138ded12ef3a5ad8",
+        "bound_sha256": "cd6d0984ee137c9d35a1cc91e3041cbc0457489feffa7f96138ded12ef3a5ad8",
+        "fresh": {
+          "node_learned_zero": true,
+          "edge_learned_zero": true,
+          "node_state_zero": true,
+          "node_eligibility_zero": true,
+          "edge_eligibility_zero": true,
+          "feedback_carrier_invalid": true
+        },
+        "fresh_all": true,
+        "learning_surface": {
+          "any_feedback": true,
+          "fact_causal_feedback": true,
+          "node_eligibility": true,
+          "edge_eligibility": true,
+          "any_eligibility": true,
+          "any_feedback_and_eligibility": true,
+          "fact_feedback_and_eligibility": true
+        },
+        "functional_full_share": true,
+        "functional_all_active": true,
+        "functional_active_inputs": 2
+      },
+      "visible_fixture": {
+        "training_target": 3,
+        "heldout_target": 4,
+        "hidden_X_not_argument_to_input_composer": true
+      },
+      "fixture_preserves_structural_exact": true,
+      "fixture_preserves_learning_surface": true,
+      "fixture_preserves_fresh_zero": true,
+      "simulation_tick_after_fixture": 0
+    },
+    {
+      "source_ordinal": 7,
+      "task": "F",
+      "task_seed": 870100015,
+      "descriptor": {
+        "parent_index": 2,
+        "direction": "correspondence-first",
+        "parent_candidate_index": 3711,
+        "descendant_index": 5124,
+        "candidate_tick": 3,
+        "expected_write_l1": 7.74785391399746e-09
+      },
+      "assignment": {
+        "source_ordinal": 7,
+        "E_hidden_X": 3,
+        "F_hidden_Y": 0,
+        "F_raw_coordinate": 2
+      },
+      "input_width": 86,
+      "identity_layout": {
+        "donor_row": 1,
+        "training_rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "heldout_rows": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "donor_entity_id": 2,
+        "donor_subject_id": 1000000002,
+        "training_entity_ids": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "training_subject_ids": [
+          1000000008,
+          1000000010,
+          1000000012,
+          1000000014
+        ],
+        "heldout_entity_ids": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "heldout_subject_ids": [
+          1000000016,
+          1000000018,
+          1000000020,
+          1000000022
+        ]
+      },
+      "install": {
+        "structural_exact": true,
+        "source_sha256": "cd6d0984ee137c9d35a1cc91e3041cbc0457489feffa7f96138ded12ef3a5ad8",
+        "bound_sha256": "cd6d0984ee137c9d35a1cc91e3041cbc0457489feffa7f96138ded12ef3a5ad8",
+        "fresh": {
+          "node_learned_zero": true,
+          "edge_learned_zero": true,
+          "node_state_zero": true,
+          "node_eligibility_zero": true,
+          "edge_eligibility_zero": true,
+          "feedback_carrier_invalid": true
+        },
+        "fresh_all": true,
+        "learning_surface": {
+          "any_feedback": true,
+          "fact_causal_feedback": true,
+          "node_eligibility": true,
+          "edge_eligibility": true,
+          "any_eligibility": true,
+          "any_feedback_and_eligibility": true,
+          "fact_feedback_and_eligibility": true
+        },
+        "functional_full_share": true,
+        "functional_all_active": true,
+        "functional_active_inputs": 2
+      },
+      "visible_fixture": {
+        "cue_order_by_slot": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "training_targets": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "heldout_targets": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "hidden_Y_not_argument_to_input_composer": true
+      },
+      "fixture_preserves_structural_exact": true,
+      "fixture_preserves_learning_surface": true,
+      "fixture_preserves_fresh_zero": true,
+      "simulation_tick_after_fixture": 0
+    }
+  ],
+  "old_D_apparatus_canonical_sha256": "5aca823ffcd948288d64fd20d499a6241166bbbb375f2b475e7888c91ae65faa",
+  "v0869_schedule": [
+    {
+      "source_ordinal": 0,
+      "E_hidden_X": 0,
+      "F_hidden_Y": 0,
+      "F_raw_coordinate": 1
+    },
+    {
+      "source_ordinal": 1,
+      "E_hidden_X": 1,
+      "F_hidden_Y": 1,
+      "F_raw_coordinate": 2
+    },
+    {
+      "source_ordinal": 2,
+      "E_hidden_X": 2,
+      "F_hidden_Y": 2,
+      "F_raw_coordinate": 3
+    },
+    {
+      "source_ordinal": 3,
+      "E_hidden_X": 3,
+      "F_hidden_Y": 3,
+      "F_raw_coordinate": 0
+    },
+    {
+      "source_ordinal": 4,
+      "E_hidden_X": 0,
+      "F_hidden_Y": 1,
+      "F_raw_coordinate": 3
+    },
+    {
+      "source_ordinal": 5,
+      "E_hidden_X": 1,
+      "F_hidden_Y": 2,
+      "F_raw_coordinate": 0
+    },
+    {
+      "source_ordinal": 6,
+      "E_hidden_X": 2,
+      "F_hidden_Y": 3,
+      "F_raw_coordinate": 1
+    },
+    {
+      "source_ordinal": 7,
+      "E_hidden_X": 3,
+      "F_hidden_Y": 0,
+      "F_raw_coordinate": 2
+    }
+  ],
+  "simulation_objects_constructed": 16,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "authoritative_training_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS_RESULT_SOURCE_FIRST",
+  "claim_boundary": "Zero-step exact-source apparatus qualification. Establishes that all eight current-full-support source structures can enter independent resource-v11 E/F task fixtures with fresh-zero acquired state while preserving functional SHARE and fact-feedback+eligibility, and reuses the already-qualified D fixture/observer/cut/token/typing apparatus. It does not execute H128 donor training, establish E/F representation, prevalence, transfer, G, fitness or Selection.",
+  "canonical_sha256": "1d7417a976178395a30aa4966f8034c0487b94068e98fce9a47a6ac12e43bf0f"
+}

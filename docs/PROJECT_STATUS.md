@@ -8,29 +8,28 @@
 
 ## 1. 当前任务
 
-v0.869 已把“donor representation”从模糊的float/readback概念重新冻结为两个正交heldout responsibility：E跨新target identity学习raw-coordinate责任X，F跨新identity与slot permutation学习cue-defined target责任Y。两者都只从ordinary action→settlement consequence获得experience，hidden X/Y不进入neural input；最高D2还要求learned-delta-causal heldout competence与同activation learned-state-dependent ordinary24D carrier。旧formal D永久不重跑。
+v0.870 已机械关闭exact-source→E/F apparatus兼容性：8条current-full-support source分别进入E/F，共16个resource-v11 task entries，全部byte-exact安装、acquired state fresh-zero、functional full SHARE与fact-feedback+eligibility保留；fixture应用后这些条件也不变。旧D apparatus 32/32继续作为authority，old formal D没有重入。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS`。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS_RESULT_SOURCE_FIRST`。
 
 ## 2. 当前功能边界
 
 | 功能层 | 当前判断 | 处置 |
 |---|---|---|
-| world / lifecycle | 稳定物理底座 | FOUNDATION |
-| Subject Graph compute / generic plasticity | stable core | FOUNDATION |
-| parameterized operation / binding / world route | source-conditioned hard local reachability已关闭 | ENABLER |
-| consequence-address / native write / future compute | 双向sequential + 8/8 write + 8/8 strict-later compute positive | ENABLER；不再扩scale |
-| continuous candidate manifestation | 4/8仅argument value微调 | SUPPORTING；不等于knowledge |
-| donor structured representation | E/F heldout criterion已冻结，尚未执行 | **当前最前开放边界** |
-| competence-linked ordinary24D carrier | D2判据已定义，尚未执行 | donor representation同层 |
-| receiver reuse / X/Y→G | donor未资格化 | DOWNSTREAM，高价值 |
-| ecology / Selection | donor未资格化 | HOLD |
+| operation / Learning write / future compute | source-conditioned已关闭 | ENABLER；不再扩scale |
+| donor E/F responsibility criterion | 已冻结 | ENABLER |
+| exact8 E/F task-entry apparatus | 16/16 zero-step positive | **已关闭** |
+| paired-body + identity + H128 panel contract | 尚未冻结 | **当前最前开放边界** |
+| donor E/F heldout representation | 尚未执行 | 下一科学层 |
+| competence-linked ordinary24D carrier | D2判据已定义 | donor panel同层 |
+| receiver reuse / X/Y→G | donor未资格化 | DOWNSTREAM |
+| ecology / Selection | HOLD | HOLD |
 
 ## 3. 下一动作
 
-先机械资格化 exact8 conditional E/F apparatus，不直接跑H128 training：fresh-zero task entry、balanced hidden schedule、fixture nonleakage、observer-only identifiability、pre/post/cut clone、pre-settlement ThoughtToken capture与D0P/D0A/D0B/D0C/D1/D2 typing必须全部闭合。通过后才决定source-conditioned donor representation panel。
+先source-first冻结source-conditioned E/F panel：每个source的E/F必须共享同一outcome-blind body baseline；16个task seed/identity namespace事前固定并collision audit；H128与全部readout预算写死；raw-only assessor保持D0R/D0P/D0A/D0B/D0C/D1/D2 precedence。通过prereg后才执行training。
 
-禁止重跑旧formal D、只优化SHARE幅度、提前transfer、加入teacher/decoder/NGLK/GenomeOrganization。transfer、G、Selection继续HOLD。
+禁止source replacement、run-until-success、旧formal D重跑、结果后扩H/support或提前transfer。
 
 ## 4. 类型化任务进度树
 

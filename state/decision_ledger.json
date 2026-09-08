@@ -9629,6 +9629,29 @@
         "EVID-SUBJECT-KNOWLEDGE-DONOR-REPRESENTATION-EVIDENCE-BOUNDARY-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-APPARATUS",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS",
+      "status": "ACCEPT_EXACT8_EF_APPARATUS_REVIEW_PANEL_PREREG_NEXT",
+      "source_doc": "docs/迭代/v0.870_post86d_conditional_EF_donor_representation_apparatus机械预检.md",
+      "decision": "Accept v0.870 as closing the source-profile/apparatus boundary: all8 current-full-support structures install byte-exact into E/F resource-v11 tasks with fresh-zero acquired state while retaining functional SHARE and fact-feedback+eligibility; old D apparatus remains exact. Do not run H128 yet. Review and freeze paired body baseline, task seed/identity namespaces, fixed budget and raw-only D typing before source-conditioned execution.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-DONOR-REPRESENTATION-EVIDENCE-BOUNDARY-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-APPARATUS"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-APPARATUS-RESULT-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS_RESULT_SOURCE_FIRST",
+      "status": "REVIEW_CONDITIONAL_EF_PANEL_PREREG_ROUTE",
+      "source_doc": "docs/迭代/v0.870_post86d_conditional_EF_donor_representation_apparatus机械预检.md",
+      "decision": "The active review may only freeze a source-conditioned E/F donor panel contract after v0.870; no H128 science is authorized until body nuisance, identities, budget and assessor are preregistered. Old formal D remains immutable.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-APPARATUS"
+      ],
+      "next_p0": "NONE_UNTIL_REVIEW"
     }
   ]
 }

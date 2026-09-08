@@ -30616,6 +30616,39 @@
         "EVID-SUBJECT-KNOWLEDGE-LEARNING-SUBSTRATE-SOURCE-PROFILE-REVIEW"
       ],
       "claim_boundary": "Source-first representation-boundary review only. Reuses task-neutral E/F responsibility definitions and D typing for an exact-eight source-conditioned apparatus; does not rerun old formal D, establish donor competence/prevalence, transfer, G, fitness or Selection."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-APPARATUS",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "EXACT8_CURRENT_FULL_SUPPORT_EF_APPARATUS_MECHANICALLY_QUALIFIED",
+      "source_doc": "docs/迭代/v0.870_post86d_conditional_EF_donor_representation_apparatus机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "1d7417a976178395a30aa4966f8034c0487b94068e98fce9a47a6ac12e43bf0f",
+        "facts": "23/23",
+        "contracts": "21/21",
+        "exact_sources": 8,
+        "task_entries": 16,
+        "simulation_objects_constructed": 16,
+        "simulation_step_calls": 0,
+        "all_structural_install_exact": true,
+        "all_fresh_zero": true,
+        "all_functional_full_share": true,
+        "all_fact_feedback_and_eligibility": true,
+        "old_D_apparatus_exact": "32/32",
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.870_post86d_conditional_EF_donor_representation_apparatus机械预检.md",
+        "studies/knowledge_compositional_donor_conditional_ef_representation_apparatus_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-DONOR-REPRESENTATION-EVIDENCE-BOUNDARY-REVIEW"
+      ],
+      "claim_boundary": "Zero-step exact-source apparatus qualification only. Does not execute H128 E/F training, establish donor representation/prevalence, transfer, G, fitness or Selection."
     }
   ]
 }
