@@ -1,0 +1,25 @@
+{
+  "schema": "se-knowledge-conditional-ef-v2-fresh-identity-audit-v1",
+  "audit_head": "6ec71c6d1f9e14a0d7db66169d68ad5c4c09e320",
+  "token_rule": "independent decimal integer token; numeric substrings inside longer alphanumeric tokens do not count",
+  "search_surfaces": [
+    "current Git-tracked/worktree text/path surfaces",
+    "all Git history patch text reachable from refs",
+    "/home/unkloser/projects/SubjectEvolution-results content",
+    "/home/unkloser/projects/SubjectEvolution-results paths"
+  ],
+  "E_task_seeds": [874310001,874310002,874310003,874310004,874310005,874310006,874310007,874310008],
+  "F_task_seeds": [874320001,874320002,874320003,874320004,874320005,874320006,874320007,874320008],
+  "candidate_integer_count": 16,
+  "worktree_exact_token_hits": 0,
+  "all_history_exact_token_patch_hits": 0,
+  "external_result_exact_token_content_hits": 0,
+  "external_result_exact_token_path_hits": 0,
+  "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_conditional_ef_donor_representation_v2",
+  "single_use_result_root_absent_at_audit": true,
+  "v1_seeds_reused": false,
+  "fresh_task_outcomes_read_during_audit": false,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0
+}

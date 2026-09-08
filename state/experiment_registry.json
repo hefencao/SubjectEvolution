@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST",
+  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2",
   "next_experiment_ids": [
-    "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
+    "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW"
   ],
   "experiments": [
     {
@@ -53944,16 +53944,17 @@
     {
       "id": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2",
       "type": "PREREGISTRATION",
-      "status": "PLANNED_FRESH_V2_TARGET_FREEZE",
+      "status": "PREREGISTERED_FRESH_V2_EXECUTION_NEXT",
       "evidence_class": "PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze fresh-v2 exact8 E/F panel with corrected F helper ABI, new audited task seeds/root and zero-step helper-ABI preexec guard while preserving v0.872 science.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.874_conditional_EF_v1_execution_invalid_source-first审查.md",
+      "source_doc": "docs/迭代/v0.875_conditional_EF_donor_representation_panel_v2预注册.md",
       "context_docs": [
-        "docs/迭代/v0.874_conditional_EF_v1_execution_invalid_source-first审查.md",
-        "studies/knowledge_compositional_donor_conditional_ef_v1_invalid_source_review_v1/review.json",
-        "studies/knowledge_compositional_donor_conditional_ef_v1_invalid_source_review_v1/fresh_identity_audit.json"
+        "docs/迭代/v0.875_conditional_EF_donor_representation_panel_v2预注册.md",
+        "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v2/target.json",
+        "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v2/fresh_identity_audit.json",
+        "docs/迭代/v0.874_conditional_EF_v1_execution_invalid_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -53966,15 +53967,104 @@
       ],
       "protocol": {
         "v0874_review_canonical_sha256": "9b36f2745484f92e0c3030616e1ed0abe49462f08dc644b371dea52404ed0f42",
-        "target_frozen": false,
-        "simulation_step_calls": 0
+        "target_canonical_sha256": "81cd928845abc6537f449b9134a44017195fb9c69976de8b3c4bd9f365a5e393",
+        "runner_sha256": "8667d7f7741a4a0c4b495fd1d019afece7f01d0b234c5a86a08fdea49930c9ff",
+        "assessor_sha256": "e594b33ef8fe0173dd3106e36976212a4887ff4caf8b1b69deaa7e6d1780e99f",
+        "source_snapshot_sha256": "acd9cdd5d62535d64aa6a5ca3d969da717cca147d9d3c6a2fc1db5c02a8dbd0a",
+        "body_snapshot_sha256": "e1a3e5e825461d1bdba7b87a5362ddf49517ae50ebcf14aaa6fb0989c17e3cc2",
+        "E_task_seeds": [
+          874310001,
+          874310002,
+          874310003,
+          874310004,
+          874310005,
+          874310006,
+          874310007,
+          874310008
+        ],
+        "F_task_seeds": [
+          874320001,
+          874320002,
+          874320003,
+          874320004,
+          874320005,
+          874320006,
+          874320007,
+          874320008
+        ],
+        "canonical_F_key": "F_fixed_raw_coordinate",
+        "F_values": [
+          1,
+          2,
+          3,
+          0,
+          3,
+          0,
+          1,
+          2
+        ],
+        "H": 128,
+        "total_logical_steps": 2216,
+        "max_workers": 16,
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_conditional_ef_donor_representation_v2",
+        "result_root_absent_preexec": true,
+        "helper_ABI_guard_passed": true,
+        "preexec_simulation_step_calls": 0,
+        "execution_count": 0
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-INVALID-SOURCE-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-INVALID-SOURCE-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Fresh-v2 prereg planned; no v2 target or task execution yet.",
+      "result_summary": "Fresh-v2 executable prereg is checksum-frozen with new E/F seeds/root, unchanged exact8 E/F/H128/D science, canonical F_fixed_raw_coordinate unit key and a zero-step helper-ABI guard. No v2 task outcome exists.",
+      "next_experiment_ids": [
+        "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW"
+      ]
+    },
+    {
+      "id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW",
+      "type": "RAW_EXECUTION",
+      "status": "PLANNED_SINGLE_USE_AFTER_CANONICAL_V2_PREREG",
+      "evidence_class": "SOURCE_CONDITIONED_RAW",
+      "new_mechanism": false,
+      "purpose": "Execute exactly once the frozen fresh-v2 16-unit E/F panel and materialize raw only.",
+      "parent_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2",
+      "source_doc": "docs/迭代/v0.875_conditional_EF_donor_representation_panel_v2预注册.md",
+      "context_docs": [
+        "docs/迭代/v0.875_conditional_EF_donor_representation_panel_v2预注册.md",
+        "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v2/target.json",
+        "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v2/run_panel.py",
+        "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v2/assessor.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Run only after v0.875 prereg is canonical main.",
+        "Exactly --max-workers 16 and frozen16 units.",
+        "Result-root creation consumes v2 namespace even if invalid.",
+        "No rerun/resume/seed-source replacement/horizon extension.",
+        "Runner performs no D classification.",
+        "No v1 seed/root/raw reuse or pooling."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "81cd928845abc6537f449b9134a44017195fb9c69976de8b3c4bd9f365a5e393",
+        "runner_sha256": "8667d7f7741a4a0c4b495fd1d019afece7f01d0b234c5a86a08fdea49930c9ff",
+        "assessor_sha256": "e594b33ef8fe0173dd3106e36976212a4887ff4caf8b1b69deaa7e6d1780e99f",
+        "source_count": 8,
+        "task_units": 16,
+        "H": 128,
+        "total_logical_steps": 2216,
+        "max_workers": 16,
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_conditional_ef_donor_representation_v2",
+        "execution_count": 0
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned single-use fresh-v2 raw execution; root absent and no v2 outcome exists.",
       "next_experiment_ids": []
     }
   ]

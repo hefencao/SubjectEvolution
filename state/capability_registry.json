@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "CONDITIONAL_EF_FRESH_V2_ABI_REPAIR_PREREG_NEXT",
+      "status": "CONDITIONAL_EF_FRESH_V2_PREREGISTERED_EXECUTION_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "v1 execution-invalid is isolated to a study-local F assignment-key ABI. A fresh-v2 replacement with new identities/root and unchanged E/F scientific contract is selected; donor structured representation remains untested.",
+      "claim": "A fresh-v2 exact8 E/F donor representation panel is execution-ready with the v1 ABI failure mechanically guarded at zero-step preexec; no v2 outcome exists yet.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1515,7 +1515,8 @@
         "docs/迭代/v0.871_post86d_conditional_EF_donor_panel_prereg_route_source-first审查.md",
         "docs/迭代/v0.872_post86d_conditional_EF_donor_representation_panel预注册.md",
         "docs/迭代/v0.873_conditional_EF_donor_panel_execution_invalid收口.md",
-        "docs/迭代/v0.874_conditional_EF_v1_execution_invalid_source-first审查.md"
+        "docs/迭代/v0.874_conditional_EF_v1_execution_invalid_source-first审查.md",
+        "docs/迭代/v0.875_conditional_EF_donor_representation_panel_v2预注册.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
@@ -1540,7 +1541,8 @@
         "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-PANEL-PREREG-ROUTE-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-PANEL-PREREGISTRATION",
         "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID",
-        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-INVALID-SOURCE-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-INVALID-SOURCE-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-PREREGISTRATION"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [

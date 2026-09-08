@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_CONDITIONAL_EF_FRESH_V2_PREREG_NEXT",
-      "question": "Can a fresh-v2 exact8 E/F panel, changing only the corrected F assignment-key ABI and adding a zero-step guard, complete the frozen donor representation assay?",
+      "status": "ACTIVE_CONDITIONAL_EF_FRESH_V2_EXECUTION_NEXT",
+      "question": "Under the fresh-v2 exact8 E/F panel with corrected/guarded F assignment ABI, which full-denominator D outcomes occur for E and F?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -2804,7 +2804,7 @@
         }
       ],
       "next_experiment_ids": [
-        "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
+        "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW"
       ],
       "note": "v0.866 closes both-order local sequential function/address accumulation and native write reachability:8/8 operational joints write without remap. Future causal readback is now the first unclosed Learning boundary; donor representation/transfer remain downstream."
     },
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
+    "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW"
   ],
   "note": "v0.838 mechanically shows generic parameterized-operation three-role coformation can emerge at production p=.01, but only one non-SHARE ObjectiveItem-continuation witness exists. Review actual token/reference functional readiness before any D return; no mechanism admission."
 }

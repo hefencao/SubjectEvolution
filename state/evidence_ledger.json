@@ -30806,6 +30806,43 @@
         "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID"
       ],
       "claim_boundary": "Zero-simulation invalid-source review only. Selects fresh-v2 execution repair without assessing partial E or changing scientific E/F semantics; no donor representation result."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2",
+      "evidence_class": "PREREGISTRATION",
+      "status": "FRESH_V2_EF_PANEL_PREREGISTERED_EXECUTION_READY",
+      "source_doc": "docs/迭代/v0.875_conditional_EF_donor_representation_panel_v2预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "target_canonical_sha256": "81cd928845abc6537f449b9134a44017195fb9c69976de8b3c4bd9f365a5e393",
+        "runner_sha256": "8667d7f7741a4a0c4b495fd1d019afece7f01d0b234c5a86a08fdea49930c9ff",
+        "assessor_sha256": "e594b33ef8fe0173dd3106e36976212a4887ff4caf8b1b69deaa7e6d1780e99f",
+        "source_count": 8,
+        "task_units": 16,
+        "H": 128,
+        "total_steps": 2216,
+        "max_workers": 16,
+        "helper_ABI_guard": true,
+        "root_absent": true,
+        "next_component": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW"
+      },
+      "artifacts": [
+        "docs/迭代/v0.875_conditional_EF_donor_representation_panel_v2预注册.md",
+        "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v2/target.json",
+        "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v2/fresh_identity_audit.json",
+        "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v2/source_snapshot.npz",
+        "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v2/body_baseline.npz",
+        "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v2/run_panel.py",
+        "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v2/assessor.py",
+        "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v2/preexec.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-INVALID-SOURCE-REVIEW"
+      ],
+      "claim_boundary": "Fresh-v2 executable preregistration only; no v2 E/F task outcome, donor representation, natural prevalence, transfer, G, fitness or Selection result."
     }
   ]
 }
