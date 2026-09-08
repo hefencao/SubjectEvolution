@@ -30,14 +30,14 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST",
-    "status": "COMPLETE_ARGUMENT_HOST_DRIVE_GEOMETRY_ATTRIBUTED_GENERIC_MATURATION_NEXT",
-    "purpose": "Historical functional argument hosts are driven while closest direct-full rare hosts are structurally undriven; test generic role-neutral drive maturation next.",
-    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE"
+    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE",
+    "status": "COMPLETE_GENERIC_DRIVE_MATURATION_DIRECT_FULL_POSITIVE_LEARNING_COLOCATION_REVIEW_NEXT",
+    "purpose": "Argument drive/full function local reachability is positive; stop drive scaling and move to autonomous direct operation × generic Learning-surface composition.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE_RESULT_SOURCE_FIRST"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE_RESULT_SOURCE_FIRST"
   ],
   "active_iteration_source": "docs/迭代/v0.880_direct_target_sequential_composition_envelope机械预检.md",
   "hard_blocks": [
@@ -198,12 +198,13 @@
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOTSTRAP_FAMILY_ATTRIBUTION",
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOTSTRAP_FAMILY_ATTRIBUTION_RESULT_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE",
-      "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST"
+      "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST",
+      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE"
     ],
     "context_docs": [
-      "docs/迭代/v0.881_argument_role_drive_coactivation_source-first审查.md",
-      "studies/knowledge_compositional_donor_argument_role_drive_coactivation_review_v1/review.json",
-      "docs/迭代/v0.880_direct_target_sequential_composition_envelope机械预检.md"
+      "docs/迭代/v0.882_generic_argument_host_drive_maturation机械预检.md",
+      "studies/knowledge_compositional_donor_argument_host_drive_maturation_envelope_v1/preflight.json",
+      "docs/迭代/v0.881_argument_role_drive_coactivation_source-first审查.md"
     ],
     "paused_nodes": [
       {
@@ -281,5 +282,5 @@
     "DEC-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-ROUTE-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-COMPOSITION-ENVELOPE"
   ],
-  "active_decision_id": "DEC-SUBJECT-KNOWLEDGE-ARGUMENT-ROLE-DRIVE-COACTIVATION-REVIEW"
+  "active_decision_id": "DEC-SUBJECT-KNOWLEDGE-ARGUMENT-HOST-DRIVE-MATURATION-ENVELOPE"
 }

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE_RESULT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -54364,16 +54364,16 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PLANNED_FIXED_THREE_SOURCE_GENERIC_DRIVE_MATURATION_ENVELOPE",
+      "status": "COMPLETE_GENERIC_DRIVE_MATURATION_DIRECT_FULL_POSITIVE_LEARNING_COLOCATION_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Test whether current-full-support generic birth mutation can add or preserve ordinary drive on standing argument hosts of three frozen target-functional direct-full sources while preserving direct target/full structure and measuring SHARE+argument/direct-full function.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.881_argument_role_drive_coactivation_source-first审查.md",
+      "source_doc": "docs/迭代/v0.882_generic_argument_host_drive_maturation机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.881_argument_role_drive_coactivation_source-first审查.md",
-        "studies/knowledge_compositional_donor_argument_role_drive_coactivation_review_v1/review.json",
-        "docs/迭代/v0.880_direct_target_sequential_composition_envelope机械预检.md"
+        "docs/迭代/v0.882_generic_argument_host_drive_maturation机械预检.md",
+        "studies/knowledge_compositional_donor_argument_host_drive_maturation_envelope_v1/preflight.json",
+        "docs/迭代/v0.881_argument_role_drive_coactivation_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -54384,20 +54384,63 @@
         "Zero drive maturation or full-function result is valid; no budget extension/source replacement."
       ],
       "protocol": {
-        "source_records": [
+        "preflight_canonical_sha256": "18f4b74e22af878c53b507fed560da16beb74b8007631c342010167bee742fb4",
+        "sources": [
           "2669-ci5883",
           "2072-ci1462",
           "2072-ci2726"
         ],
-        "simulation_runs": 0,
-        "fresh_scientific_runs": 0
+        "births": 24576,
+        "topology_hits": 223,
+        "standing_argument_drive_matured": 76,
+        "share_argument_functional": 17,
+        "direct_full_functional": 10,
+        "ordinary_no_item_direct_full": 1,
+        "fact_feedback_and_eligibility": 0,
+        "simulation_runs": 0
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-ARGUMENT-ROLE-DRIVE-COACTIVATION-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-ARGUMENT-ROLE-DRIVE-COACTIVATION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-ARGUMENT-HOST-DRIVE-MATURATION-ENVELOPE"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned fixed three-source zero-world generic drive-maturation envelope.",
+      "result_summary": "Fixed24,576 generic descendants mature the standing undriven argument host in 76 children, produce 17 SHARE+argument functional and 10 strict direct-full functional children across all three sources, and one production ordinary zero-ObjectiveItem direct-full candidate. No full-functional child has Learning surface; next review should compose generic feedback/eligibility onto the now-autonomous direct route rather than expand argument search.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PLANNED_DIRECT_AUTONOMOUS_OPERATION_LEARNING_SURFACE_COMPOSITION_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review v0.882 direct-full/ordinary-positive sources against Learning-surface partial supply and existing generic sequential accumulation, selecting the lowest-debt direct-source Learning colocation route without further argument-drive scale.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE",
+      "source_doc": "docs/迭代/v0.882_generic_argument_host_drive_maturation机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.882_generic_argument_host_drive_maturation机械预检.md",
+        "studies/knowledge_compositional_donor_argument_host_drive_maturation_envelope_v1/preflight.json",
+        "docs/迭代/v0.866_post86d_bidirectional_function_address_sequential_accumulation机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Do not expand the argument-drive envelope.",
+        "Separate ordinary direct-full candidate qualification from Learning-surface colocation.",
+        "Reuse generic feedback/eligibility owners; no new Learning owner.",
+        "No E/F/world/transfer/G/Selection."
+      ],
+      "protocol": {
+        "v0882_canonical_sha256": "18f4b74e22af878c53b507fed560da16beb74b8007631c342010167bee742fb4",
+        "simulation_runs": 0
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-ARGUMENT-HOST-DRIVE-MATURATION-ENVELOPE"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned source-first direct autonomous operation × Learning-surface composition review.",
       "next_experiment_ids": []
     }
   ]

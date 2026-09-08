@@ -9774,6 +9774,18 @@
         "EVID-SUBJECT-KNOWLEDGE-ARGUMENT-ROLE-DRIVE-COACTIVATION-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-ARGUMENT-HOST-DRIVE-MATURATION-ENVELOPE",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE",
+      "status": "CLOSE_GENERIC_ARGUMENT_DRIVE_REACHABILITY_SELECT_LEARNING_COLOCATION_REVIEW",
+      "source_doc": "docs/迭代/v0.882_generic_argument_host_drive_maturation机械预检.md",
+      "decision": "Generic role-neutral mutation closes local argument-host drive maturation and direct-full function across all three frozen sources, including one ordinary zero-ObjectiveItem production candidate. Stop argument-drive scaling. Next attribute/compose generic feedback+eligibility Learning surface onto the autonomous direct source; do not add argument/Learning-specific owners or rerun E/F.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-ARGUMENT-ROLE-DRIVE-COACTIVATION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-ARGUMENT-HOST-DRIVE-MATURATION-ENVELOPE"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE_RESULT_SOURCE_FIRST"
     }
   ]
 }

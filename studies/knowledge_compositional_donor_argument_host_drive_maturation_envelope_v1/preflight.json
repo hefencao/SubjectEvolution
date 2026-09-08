@@ -1,0 +1,4165 @@
+{
+  "schema": "se-knowledge-argument-host-drive-maturation-envelope-v1",
+  "status": "FIXED24576_GENERIC_ARGUMENT_HOST_DRIVE_MATURATION_COMPLETE_RESULT_REVIEW_NEXT",
+  "source_facts": {
+    "v0881_exact": true,
+    "fixed_three_sources": true,
+    "all_source_nonlearning_exact": true,
+    "all_source_direct_target_functional": true,
+    "all_source_direct_full_nonfunctional": true,
+    "all_source_share_argument_nonfunctional": true,
+    "all_source_argument_hosts_undriven": true,
+    "fixed8192_each": true,
+    "total_births24576": true,
+    "identity_base_preexecution_collision_zero": true,
+    "all_no_topology_nonlearning_exact": true,
+    "current_full_support_feedback_evolution": true,
+    "current_full_support_plasticity_evolution": true,
+    "NGLK_off": true,
+    "GenomeOrganization_off": true,
+    "zero_Simulation": true,
+    "zero_world": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 18,
+  "source_fact_total": 18,
+  "preflight_contracts": {
+    "all_three_sources_unconditional": true,
+    "equal_fixed_budget_no_winner_selection": true,
+    "standing_argument_host_identified_by_stable_node_and_port": true,
+    "drive_definition_role_neutral_input_edge_or_intrinsic": true,
+    "no_specific_input_port_or_edge_required": true,
+    "no_forced_topology_hit": true,
+    "no_forced_host_input_edge_gate_phase": true,
+    "record_drive_gain_and_role_target_loss": true,
+    "functional_replay_only_observer": true,
+    "ordinary_no_item_probe_only_after_direct_full_function": true,
+    "learning_joint_descriptive_not_primary": true,
+    "zero_drive_or_function_valid": true,
+    "no_result_conditioned_extension": true,
+    "no_source_replacement": true,
+    "no_NGLK_GenomeOrganization": true,
+    "no_EF_transfer_G_Selection": true,
+    "result_review_next": true
+  },
+  "preflight_contract_passed": 17,
+  "preflight_contract_total": 17,
+  "identity_contract": {
+    "entity_base": 8882000000,
+    "subject_base": 18882000000,
+    "preexecution_exact_token_collision": 0
+  },
+  "source_records": [
+    {
+      "source_index": 0,
+      "source_lineage": 2669,
+      "source_generation": 25,
+      "source_candidate_index": 5883,
+      "source_kind": "TARGET_FUNCTIONAL_ARGUMENT_ACQUIRED",
+      "source_entity_id": 8870005883,
+      "source_subject_id": 18870005883,
+      "source_nonlearning_exact_old_U0": true,
+      "source_argument_host": {
+        "node": 4,
+        "argument_port": 23,
+        "trace_gate": -0.051855750381946564,
+        "input_port": -1,
+        "input_gate": 0.0,
+        "direct_input_drive": false,
+        "bias": 0.0,
+        "retention": 0.0,
+        "intrinsic_drive": false,
+        "activation_period": 1,
+        "activation_phase": 3,
+        "incoming_edges": [],
+        "incoming_edge_drive": false,
+        "any_structural_drive": false
+      },
+      "source_direct_target_functional": true,
+      "source_direct_full_functional": false,
+      "source_share_argument_functional": false,
+      "candidate_children": 8192,
+      "topology_hit_indices_sha256": "1da84456699b7128a26693c88fa639dbfdc9aed08b266f9f48fc23f678204af7",
+      "topology_hits": 71,
+      "no_topology_hits": 8121,
+      "nonlearning_nohit_exact": 8121,
+      "standing_argument_role_preserved": 8181,
+      "standing_argument_drive_matured": 28,
+      "any_argument_host_driven": 29,
+      "direct_full_structural": 8155,
+      "direct_target_functional": 8162,
+      "share_argument_functional": 9,
+      "direct_full_functional": 3,
+      "ordinary_no_item_direct_full": 1,
+      "drive_matured_direct_target_functional": 16,
+      "drive_matured_share_argument_functional": 9,
+      "drive_matured_direct_full_functional": 3,
+      "topology_hit_argument_role_lost": 11,
+      "topology_hit_direct_target_function_lost": 30,
+      "fact_feedback_and_eligibility": 0,
+      "drive_matured_learning_joint": 0,
+      "drive_maturation_details": [
+        {
+          "candidate_index": 12,
+          "child_entity_id": 8882000012,
+          "child_subject_id": 18882000012,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [
+              {
+                "edge": 5,
+                "source": 11,
+                "forward_gate": -0.3746003806591034,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 569,
+          "child_entity_id": 8882000569,
+          "child_subject_id": 18882000569,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [
+              {
+                "edge": 4,
+                "source": 4,
+                "forward_gate": -0.47280776500701904,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": true,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 747,
+          "child_entity_id": 8882000747,
+          "child_subject_id": 18882000747,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [
+              {
+                "edge": 3,
+                "source": 11,
+                "forward_gate": -0.10822370648384094,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 1093,
+          "child_entity_id": 8882001093,
+          "child_subject_id": 18882001093,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [
+              {
+                "edge": 4,
+                "source": 4,
+                "forward_gate": -0.501571774482727,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 1771,
+          "child_entity_id": 8882001771,
+          "child_subject_id": 18882001771,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": 1,
+            "input_gate": -0.09106505662202835,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": true,
+          "direct_full_functional": true,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 2132,
+          "child_entity_id": 8882002132,
+          "child_subject_id": 18882002132,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": 13,
+            "input_gate": -0.14859600365161896,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [
+              {
+                "edge": 12,
+                "source": 11,
+                "forward_gate": -0.4220561385154724,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": true,
+          "direct_full_functional": true,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 2314,
+          "child_entity_id": 8882002314,
+          "child_subject_id": 18882002314,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [
+              {
+                "edge": 4,
+                "source": 4,
+                "forward_gate": -0.3574998080730438,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 2382,
+          "child_entity_id": 8882002382,
+          "child_subject_id": 18882002382,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [
+              {
+                "edge": 3,
+                "source": 11,
+                "forward_gate": -0.060096900910139084,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 2470,
+          "child_entity_id": 8882002470,
+          "child_subject_id": 18882002470,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": 48,
+            "input_gate": -0.03537638857960701,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 2499,
+          "child_entity_id": 8882002499,
+          "child_subject_id": 18882002499,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [
+              {
+                "edge": 7,
+                "source": 8,
+                "forward_gate": -0.08301838487386703,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": true,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": true,
+            "edge_eligibility": true,
+            "any_eligibility": true,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 2535,
+          "child_entity_id": 8882002535,
+          "child_subject_id": 18882002535,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": 24,
+            "input_gate": 0.3542355000972748,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [
+              {
+                "edge": 4,
+                "source": 8,
+                "forward_gate": -0.2767832279205322,
+                "delay": 0,
+                "phase_mask": 1
+              },
+              {
+                "edge": 12,
+                "source": 8,
+                "forward_gate": -0.49332836270332336,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 2572,
+          "child_entity_id": 8882002572,
+          "child_subject_id": 18882002572,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [
+              {
+                "edge": 13,
+                "source": 8,
+                "forward_gate": 0.4116758108139038,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 2594,
+          "child_entity_id": 8882002594,
+          "child_subject_id": 18882002594,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 13,
+                "source": 8,
+                "forward_gate": -0.627045750617981,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": true,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 2614,
+          "child_entity_id": 8882002614,
+          "child_subject_id": 18882002614,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [
+              {
+                "edge": 5,
+                "source": 8,
+                "forward_gate": -0.09576716274023056,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 3561,
+          "child_entity_id": 8882003561,
+          "child_subject_id": 18882003561,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [
+              {
+                "edge": 4,
+                "source": 8,
+                "forward_gate": -0.2767832279205322,
+                "delay": 0,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": true,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 3679,
+          "child_entity_id": 8882003679,
+          "child_subject_id": 18882003679,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": 84,
+            "input_gate": 0.4447298049926758,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 4240,
+          "child_entity_id": 8882004240,
+          "child_subject_id": 18882004240,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [
+              {
+                "edge": 4,
+                "source": 3,
+                "forward_gate": -0.08703051507472992,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 4795,
+          "child_entity_id": 8882004795,
+          "child_subject_id": 18882004795,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 0,
+            "incoming_edges": [
+              {
+                "edge": 0,
+                "source": 8,
+                "forward_gate": -0.004051795694977045,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": true,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 4991,
+          "child_entity_id": 8882004991,
+          "child_subject_id": 18882004991,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": 19,
+            "input_gate": -0.15497718751430511,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": true,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 4998,
+          "child_entity_id": 8882004998,
+          "child_subject_id": 18882004998,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [
+              {
+                "edge": 4,
+                "source": 1,
+                "forward_gate": -0.2767832279205322,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 5141,
+          "child_entity_id": 8882005141,
+          "child_subject_id": 18882005141,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 4,
+                "source": 8,
+                "forward_gate": -0.2767832279205322,
+                "delay": 0,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 5385,
+          "child_entity_id": 8882005385,
+          "child_subject_id": 18882005385,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 4,
+                "source": 8,
+                "forward_gate": -0.05372530221939087,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 6232,
+          "child_entity_id": 8882006232,
+          "child_subject_id": 18882006232,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": 63,
+            "input_gate": -0.14215712249279022,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 0,
+            "incoming_edges": [
+              {
+                "edge": 13,
+                "source": 11,
+                "forward_gate": 0.3372877240180969,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": true,
+          "direct_full_functional": true,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 6655,
+          "child_entity_id": 8882006655,
+          "child_subject_id": 18882006655,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": 76,
+            "input_gate": 0.030878441408276558,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 6687,
+          "child_entity_id": 8882006687,
+          "child_subject_id": 18882006687,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [
+              {
+                "edge": 6,
+                "source": 4,
+                "forward_gate": 0.4259049892425537,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 7003,
+          "child_entity_id": 8882007003,
+          "child_subject_id": 18882007003,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [
+              {
+                "edge": 4,
+                "source": 4,
+                "forward_gate": -0.20809832215309143,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 7133,
+          "child_entity_id": 8882007133,
+          "child_subject_id": 18882007133,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [
+              {
+                "edge": 4,
+                "source": 8,
+                "forward_gate": -0.2767832279205322,
+                "delay": 0,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 7203,
+          "child_entity_id": 8882007203,
+          "child_subject_id": 18882007203,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [
+              {
+                "edge": 1,
+                "source": 11,
+                "forward_gate": 0.2309340089559555,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        }
+      ],
+      "direct_full_functional_details": [
+        {
+          "candidate_index": 1771,
+          "child_entity_id": 8882001771,
+          "child_subject_id": 18882001771,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": 1,
+            "input_gate": -0.09106505662202835,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "all_argument_hosts": [
+            {
+              "node": 4,
+              "argument_port": 23,
+              "trace_gate": -0.051855750381946564,
+              "input_port": 1,
+              "input_gate": -0.09106505662202835,
+              "direct_input_drive": true,
+              "bias": 0.0,
+              "retention": 0.0,
+              "intrinsic_drive": false,
+              "activation_period": 1,
+              "activation_phase": 3,
+              "incoming_edges": [],
+              "incoming_edge_drive": false,
+              "any_structural_drive": true
+            }
+          ],
+          "direct_function": {
+            "direct_target": true,
+            "direct_full": true,
+            "hits": [
+              {
+                "treatment": "all_active",
+                "tick": 0,
+                "target_ports": [
+                  2
+                ],
+                "argument_ports": [
+                  23
+                ],
+                "direct_target_pair": true,
+                "direct_full": true
+              }
+            ],
+            "active_input_count": 3
+          },
+          "share_argument_functional": true,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          },
+          "ordinary_no_item": {
+            "positive": true,
+            "hits": [
+              {
+                "tick": 0,
+                "target_ports": [
+                  2
+                ],
+                "argument_ports": [
+                  23
+                ],
+                "bound_entity_id": 2002,
+                "bound_item_id": 0,
+                "candidate": {
+                  "action_ids": [
+                    4
+                  ],
+                  "argument_coordinates": [
+                    [
+                      4
+                    ]
+                  ],
+                  "argument_values": [
+                    [
+                      0.0018888987833634019
+                    ]
+                  ],
+                  "entity_reference_entity_ids": [
+                    2002
+                  ],
+                  "objective_item_parent_ids": [
+                    0
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "candidate_index": 2132,
+          "child_entity_id": 8882002132,
+          "child_subject_id": 18882002132,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": 13,
+            "input_gate": -0.14859600365161896,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [
+              {
+                "edge": 12,
+                "source": 11,
+                "forward_gate": -0.4220561385154724,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "all_argument_hosts": [
+            {
+              "node": 4,
+              "argument_port": 23,
+              "trace_gate": -0.051855750381946564,
+              "input_port": 13,
+              "input_gate": -0.14859600365161896,
+              "direct_input_drive": true,
+              "bias": 0.0,
+              "retention": 0.0,
+              "intrinsic_drive": false,
+              "activation_period": 1,
+              "activation_phase": 3,
+              "incoming_edges": [
+                {
+                  "edge": 12,
+                  "source": 11,
+                  "forward_gate": -0.4220561385154724,
+                  "delay": 1,
+                  "phase_mask": 1
+                }
+              ],
+              "incoming_edge_drive": true,
+              "any_structural_drive": true
+            }
+          ],
+          "direct_function": {
+            "direct_target": true,
+            "direct_full": true,
+            "hits": [
+              {
+                "treatment": "all_active",
+                "tick": 0,
+                "target_ports": [
+                  2
+                ],
+                "argument_ports": [
+                  23
+                ],
+                "direct_target_pair": true,
+                "direct_full": true
+              }
+            ],
+            "active_input_count": 3
+          },
+          "share_argument_functional": true,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          },
+          "ordinary_no_item": {
+            "positive": false,
+            "hits": []
+          }
+        },
+        {
+          "candidate_index": 6232,
+          "child_entity_id": 8882006232,
+          "child_subject_id": 18882006232,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 4,
+            "argument_port": 23,
+            "trace_gate": -0.051855750381946564,
+            "input_port": 63,
+            "input_gate": -0.14215712249279022,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 0,
+            "incoming_edges": [
+              {
+                "edge": 13,
+                "source": 11,
+                "forward_gate": 0.3372877240180969,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "all_argument_hosts": [
+            {
+              "node": 4,
+              "argument_port": 23,
+              "trace_gate": -0.051855750381946564,
+              "input_port": 63,
+              "input_gate": -0.14215712249279022,
+              "direct_input_drive": true,
+              "bias": 0.0,
+              "retention": 0.0,
+              "intrinsic_drive": false,
+              "activation_period": 1,
+              "activation_phase": 0,
+              "incoming_edges": [
+                {
+                  "edge": 13,
+                  "source": 11,
+                  "forward_gate": 0.3372877240180969,
+                  "delay": 1,
+                  "phase_mask": 1
+                }
+              ],
+              "incoming_edge_drive": true,
+              "any_structural_drive": true
+            }
+          ],
+          "direct_function": {
+            "direct_target": true,
+            "direct_full": true,
+            "hits": [
+              {
+                "treatment": "all_active",
+                "tick": 0,
+                "target_ports": [
+                  2
+                ],
+                "argument_ports": [
+                  23
+                ],
+                "direct_target_pair": true,
+                "direct_full": true
+              }
+            ],
+            "active_input_count": 3
+          },
+          "share_argument_functional": true,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          },
+          "ordinary_no_item": {
+            "positive": false,
+            "hits": []
+          }
+        }
+      ]
+    },
+    {
+      "source_index": 1,
+      "source_lineage": 2072,
+      "source_generation": 156,
+      "source_candidate_index": 1462,
+      "source_kind": "TARGET_MATURED_FULL_STRUCTURE_A",
+      "source_entity_id": 8870009654,
+      "source_subject_id": 18870009654,
+      "source_nonlearning_exact_old_U0": true,
+      "source_argument_host": {
+        "node": 6,
+        "argument_port": 16,
+        "trace_gate": 0.24831995368003845,
+        "input_port": -1,
+        "input_gate": 0.0,
+        "direct_input_drive": false,
+        "bias": 0.0,
+        "retention": 0.0,
+        "intrinsic_drive": false,
+        "activation_period": 1,
+        "activation_phase": 1,
+        "incoming_edges": [],
+        "incoming_edge_drive": false,
+        "any_structural_drive": false
+      },
+      "source_direct_target_functional": true,
+      "source_direct_full_functional": false,
+      "source_share_argument_functional": false,
+      "candidate_children": 8192,
+      "topology_hit_indices_sha256": "0ca70ab2a8f0af426c3c9d617cfebdc1fa0ca64d8fe650c3c7bcbb570d87b5ff",
+      "topology_hits": 87,
+      "no_topology_hits": 8105,
+      "nonlearning_nohit_exact": 8105,
+      "standing_argument_role_preserved": 8176,
+      "standing_argument_drive_matured": 26,
+      "any_argument_host_driven": 35,
+      "direct_full_structural": 8153,
+      "direct_target_functional": 8152,
+      "share_argument_functional": 5,
+      "direct_full_functional": 5,
+      "ordinary_no_item_direct_full": 0,
+      "drive_matured_direct_target_functional": 14,
+      "drive_matured_share_argument_functional": 4,
+      "drive_matured_direct_full_functional": 4,
+      "topology_hit_argument_role_lost": 16,
+      "topology_hit_direct_target_function_lost": 40,
+      "fact_feedback_and_eligibility": 0,
+      "drive_matured_learning_joint": 0,
+      "drive_maturation_details": [
+        {
+          "candidate_index": 23,
+          "child_entity_id": 8882008215,
+          "child_subject_id": 18882008215,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 21,
+            "input_gate": -0.08009996265172958,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 33,
+          "child_entity_id": 8882008225,
+          "child_subject_id": 18882008225,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 0,
+            "incoming_edges": [
+              {
+                "edge": 7,
+                "source": 6,
+                "forward_gate": 0.005782936699688435,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 150,
+          "child_entity_id": 8882008342,
+          "child_subject_id": 18882008342,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 7,
+                "source": 7,
+                "forward_gate": -0.27759552001953125,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 1240,
+          "child_entity_id": 8882009432,
+          "child_subject_id": 18882009432,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [
+              {
+                "edge": 9,
+                "source": 7,
+                "forward_gate": 0.2914125323295593,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 1360,
+          "child_entity_id": 8882009552,
+          "child_subject_id": 18882009552,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 2,
+            "incoming_edges": [
+              {
+                "edge": 15,
+                "source": 6,
+                "forward_gate": 0.45412835478782654,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 1396,
+          "child_entity_id": 8882009588,
+          "child_subject_id": 18882009588,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 64,
+            "input_gate": -0.045199695974588394,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 1986,
+          "child_entity_id": 8882010178,
+          "child_subject_id": 18882010178,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 38,
+            "input_gate": -0.08536837995052338,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 7,
+                "source": 6,
+                "forward_gate": 0.3123931884765625,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 2049,
+          "child_entity_id": 8882010241,
+          "child_subject_id": 18882010241,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 76,
+            "input_gate": 0.02249564602971077,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 2,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": true,
+          "direct_full_functional": true,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 2288,
+          "child_entity_id": 8882010480,
+          "child_subject_id": 18882010480,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 38,
+            "input_gate": 0.34000423550605774,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 0,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 2655,
+          "child_entity_id": 8882010847,
+          "child_subject_id": 18882010847,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 7,
+                "source": 3,
+                "forward_gate": -0.25133687257766724,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 2748,
+          "child_entity_id": 8882010940,
+          "child_subject_id": 18882010940,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 2,
+                "source": 15,
+                "forward_gate": 0.29411256313323975,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 3097,
+          "child_entity_id": 8882011289,
+          "child_subject_id": 18882011289,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 23,
+            "input_gate": -0.07091894745826721,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 3137,
+          "child_entity_id": 8882011329,
+          "child_subject_id": 18882011329,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 46,
+            "input_gate": 0.027002310380339622,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 7,
+                "source": 6,
+                "forward_gate": 0.0035909577272832394,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": true,
+          "direct_full_functional": true,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 3447,
+          "child_entity_id": 8882011639,
+          "child_subject_id": 18882011639,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [
+              {
+                "edge": 4,
+                "source": 15,
+                "forward_gate": 0.2765032649040222,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 3990,
+          "child_entity_id": 8882012182,
+          "child_subject_id": 18882012182,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 73,
+            "input_gate": -0.3327857553958893,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 4084,
+          "child_entity_id": 8882012276,
+          "child_subject_id": 18882012276,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 4,
+                "source": 3,
+                "forward_gate": -0.09547432512044907,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 4433,
+          "child_entity_id": 8882012625,
+          "child_subject_id": 18882012625,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 2,
+                "source": 7,
+                "forward_gate": -0.5222325325012207,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": true,
+            "any_eligibility": true,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 4456,
+          "child_entity_id": 8882012648,
+          "child_subject_id": 18882012648,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 21,
+            "input_gate": 0.140423983335495,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": true,
+          "direct_full_functional": true,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 4998,
+          "child_entity_id": 8882013190,
+          "child_subject_id": 18882013190,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 67,
+            "input_gate": -0.24564673006534576,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 2,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 5509,
+          "child_entity_id": 8882013701,
+          "child_subject_id": 18882013701,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 78,
+            "input_gate": -0.1110055223107338,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 5815,
+          "child_entity_id": 8882014007,
+          "child_subject_id": 18882014007,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 7,
+                "source": 7,
+                "forward_gate": -0.40564194321632385,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 6471,
+          "child_entity_id": 8882014663,
+          "child_subject_id": 18882014663,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 8,
+                "source": 7,
+                "forward_gate": 0.16131091117858887,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 6653,
+          "child_entity_id": 8882014845,
+          "child_subject_id": 18882014845,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 35,
+            "input_gate": -0.3797540068626404,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [
+              {
+                "edge": 7,
+                "source": 7,
+                "forward_gate": 0.38199228048324585,
+                "delay": 0,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 6681,
+          "child_entity_id": 8882014873,
+          "child_subject_id": 18882014873,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 68,
+            "input_gate": -0.2714901864528656,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 7829,
+          "child_entity_id": 8882016021,
+          "child_subject_id": 18882016021,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 13,
+            "input_gate": 0.2463882863521576,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": true,
+          "direct_full_functional": true,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 7995,
+          "child_entity_id": 8882016187,
+          "child_subject_id": 18882016187,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 46,
+            "input_gate": 0.2943388819694519,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        }
+      ],
+      "direct_full_functional_details": [
+        {
+          "candidate_index": 2049,
+          "child_entity_id": 8882010241,
+          "child_subject_id": 18882010241,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 76,
+            "input_gate": 0.02249564602971077,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 2,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "all_argument_hosts": [
+            {
+              "node": 6,
+              "argument_port": 16,
+              "trace_gate": 0.24831995368003845,
+              "input_port": 76,
+              "input_gate": 0.02249564602971077,
+              "direct_input_drive": true,
+              "bias": 0.0,
+              "retention": 0.0,
+              "intrinsic_drive": false,
+              "activation_period": 1,
+              "activation_phase": 2,
+              "incoming_edges": [],
+              "incoming_edge_drive": false,
+              "any_structural_drive": true
+            }
+          ],
+          "direct_function": {
+            "direct_target": true,
+            "direct_full": true,
+            "hits": [
+              {
+                "treatment": "all_active",
+                "tick": 0,
+                "target_ports": [
+                  1
+                ],
+                "argument_ports": [
+                  16
+                ],
+                "direct_target_pair": true,
+                "direct_full": true
+              }
+            ],
+            "active_input_count": 3
+          },
+          "share_argument_functional": true,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          },
+          "ordinary_no_item": {
+            "positive": false,
+            "hits": []
+          }
+        },
+        {
+          "candidate_index": 2429,
+          "child_entity_id": 8882010621,
+          "child_subject_id": 18882010621,
+          "topology_hit": true,
+          "standing_argument_host": null,
+          "all_argument_hosts": [
+            {
+              "node": 6,
+              "argument_port": 22,
+              "trace_gate": 0.7808711528778076,
+              "input_port": 55,
+              "input_gate": 0.014029943384230137,
+              "direct_input_drive": true,
+              "bias": 0.0,
+              "retention": 0.0,
+              "intrinsic_drive": false,
+              "activation_period": 1,
+              "activation_phase": 1,
+              "incoming_edges": [],
+              "incoming_edge_drive": false,
+              "any_structural_drive": true
+            }
+          ],
+          "direct_function": {
+            "direct_target": true,
+            "direct_full": true,
+            "hits": [
+              {
+                "treatment": "all_active",
+                "tick": 0,
+                "target_ports": [
+                  1
+                ],
+                "argument_ports": [
+                  22
+                ],
+                "direct_target_pair": true,
+                "direct_full": true
+              }
+            ],
+            "active_input_count": 3
+          },
+          "share_argument_functional": true,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          },
+          "ordinary_no_item": {
+            "positive": false,
+            "hits": []
+          }
+        },
+        {
+          "candidate_index": 3137,
+          "child_entity_id": 8882011329,
+          "child_subject_id": 18882011329,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 46,
+            "input_gate": 0.027002310380339622,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 7,
+                "source": 6,
+                "forward_gate": 0.0035909577272832394,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "all_argument_hosts": [
+            {
+              "node": 6,
+              "argument_port": 16,
+              "trace_gate": 0.24831995368003845,
+              "input_port": 46,
+              "input_gate": 0.027002310380339622,
+              "direct_input_drive": true,
+              "bias": 0.0,
+              "retention": 0.0,
+              "intrinsic_drive": false,
+              "activation_period": 1,
+              "activation_phase": 1,
+              "incoming_edges": [
+                {
+                  "edge": 7,
+                  "source": 6,
+                  "forward_gate": 0.0035909577272832394,
+                  "delay": 1,
+                  "phase_mask": 1
+                }
+              ],
+              "incoming_edge_drive": true,
+              "any_structural_drive": true
+            }
+          ],
+          "direct_function": {
+            "direct_target": true,
+            "direct_full": true,
+            "hits": [
+              {
+                "treatment": "all_active",
+                "tick": 0,
+                "target_ports": [
+                  1
+                ],
+                "argument_ports": [
+                  16
+                ],
+                "direct_target_pair": true,
+                "direct_full": true
+              }
+            ],
+            "active_input_count": 3
+          },
+          "share_argument_functional": true,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          },
+          "ordinary_no_item": {
+            "positive": false,
+            "hits": []
+          }
+        },
+        {
+          "candidate_index": 4456,
+          "child_entity_id": 8882012648,
+          "child_subject_id": 18882012648,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 21,
+            "input_gate": 0.140423983335495,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "all_argument_hosts": [
+            {
+              "node": 6,
+              "argument_port": 16,
+              "trace_gate": 0.24831995368003845,
+              "input_port": 21,
+              "input_gate": 0.140423983335495,
+              "direct_input_drive": true,
+              "bias": 0.0,
+              "retention": 0.0,
+              "intrinsic_drive": false,
+              "activation_period": 1,
+              "activation_phase": 1,
+              "incoming_edges": [],
+              "incoming_edge_drive": false,
+              "any_structural_drive": true
+            }
+          ],
+          "direct_function": {
+            "direct_target": true,
+            "direct_full": true,
+            "hits": [
+              {
+                "treatment": "all_active",
+                "tick": 0,
+                "target_ports": [
+                  1
+                ],
+                "argument_ports": [
+                  16
+                ],
+                "direct_target_pair": true,
+                "direct_full": true
+              }
+            ],
+            "active_input_count": 3
+          },
+          "share_argument_functional": true,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          },
+          "ordinary_no_item": {
+            "positive": false,
+            "hits": []
+          }
+        },
+        {
+          "candidate_index": 7829,
+          "child_entity_id": 8882016021,
+          "child_subject_id": 18882016021,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 13,
+            "input_gate": 0.2463882863521576,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "all_argument_hosts": [
+            {
+              "node": 6,
+              "argument_port": 16,
+              "trace_gate": 0.24831995368003845,
+              "input_port": 13,
+              "input_gate": 0.2463882863521576,
+              "direct_input_drive": true,
+              "bias": 0.0,
+              "retention": 0.0,
+              "intrinsic_drive": false,
+              "activation_period": 1,
+              "activation_phase": 1,
+              "incoming_edges": [],
+              "incoming_edge_drive": false,
+              "any_structural_drive": true
+            }
+          ],
+          "direct_function": {
+            "direct_target": true,
+            "direct_full": true,
+            "hits": [
+              {
+                "treatment": "all_active",
+                "tick": 0,
+                "target_ports": [
+                  1
+                ],
+                "argument_ports": [
+                  16
+                ],
+                "direct_target_pair": true,
+                "direct_full": true
+              }
+            ],
+            "active_input_count": 3
+          },
+          "share_argument_functional": true,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          },
+          "ordinary_no_item": {
+            "positive": false,
+            "hits": []
+          }
+        }
+      ]
+    },
+    {
+      "source_index": 1,
+      "source_lineage": 2072,
+      "source_generation": 156,
+      "source_candidate_index": 2726,
+      "source_kind": "TARGET_MATURED_FULL_STRUCTURE_B",
+      "source_entity_id": 8870010918,
+      "source_subject_id": 18870010918,
+      "source_nonlearning_exact_old_U0": true,
+      "source_argument_host": {
+        "node": 6,
+        "argument_port": 16,
+        "trace_gate": 0.24831995368003845,
+        "input_port": -1,
+        "input_gate": 0.0,
+        "direct_input_drive": false,
+        "bias": 0.0,
+        "retention": 0.0,
+        "intrinsic_drive": false,
+        "activation_period": 1,
+        "activation_phase": 1,
+        "incoming_edges": [],
+        "incoming_edge_drive": false,
+        "any_structural_drive": false
+      },
+      "source_direct_target_functional": true,
+      "source_direct_full_functional": false,
+      "source_share_argument_functional": false,
+      "candidate_children": 8192,
+      "topology_hit_indices_sha256": "2b5d2a34dd17f17b1994e2c3ff694348357a511687cdc239cff4c976f7b4cdf6",
+      "topology_hits": 65,
+      "no_topology_hits": 8127,
+      "nonlearning_nohit_exact": 8127,
+      "standing_argument_role_preserved": 8183,
+      "standing_argument_drive_matured": 22,
+      "any_argument_host_driven": 25,
+      "direct_full_structural": 8166,
+      "direct_target_functional": 8164,
+      "share_argument_functional": 3,
+      "direct_full_functional": 2,
+      "ordinary_no_item_direct_full": 0,
+      "drive_matured_direct_target_functional": 11,
+      "drive_matured_share_argument_functional": 3,
+      "drive_matured_direct_full_functional": 2,
+      "topology_hit_argument_role_lost": 9,
+      "topology_hit_direct_target_function_lost": 28,
+      "fact_feedback_and_eligibility": 0,
+      "drive_matured_learning_joint": 0,
+      "drive_maturation_details": [
+        {
+          "candidate_index": 15,
+          "child_entity_id": 8882016399,
+          "child_subject_id": 18882016399,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 5,
+                "source": 4,
+                "forward_gate": 0.01931905373930931,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 317,
+          "child_entity_id": 8882016701,
+          "child_subject_id": 18882016701,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 28,
+            "input_gate": -0.0032448519486933947,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 1178,
+          "child_entity_id": 8882017562,
+          "child_subject_id": 18882017562,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 9,
+                "source": 7,
+                "forward_gate": 0.6301020383834839,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 1349,
+          "child_entity_id": 8882017733,
+          "child_subject_id": 18882017733,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 4,
+                "source": 3,
+                "forward_gate": 0.20005784928798676,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 1460,
+          "child_entity_id": 8882017844,
+          "child_subject_id": 18882017844,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 2,
+                "source": 3,
+                "forward_gate": -0.16687263548374176,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 2306,
+          "child_entity_id": 8882018690,
+          "child_subject_id": 18882018690,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 10,
+            "input_gate": -0.25185897946357727,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 2327,
+          "child_entity_id": 8882018711,
+          "child_subject_id": 18882018711,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 14,
+                "source": 15,
+                "forward_gate": 0.25924813747406006,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 2938,
+          "child_entity_id": 8882019322,
+          "child_subject_id": 18882019322,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 23,
+            "input_gate": 0.2898293733596802,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 13,
+                "source": 6,
+                "forward_gate": -0.05685115605592728,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": true,
+          "direct_full_functional": true,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 3238,
+          "child_entity_id": 8882019622,
+          "child_subject_id": 18882019622,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 0,
+            "incoming_edges": [
+              {
+                "edge": 14,
+                "source": 15,
+                "forward_gate": -0.09185155481100082,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 3413,
+          "child_entity_id": 8882019797,
+          "child_subject_id": 18882019797,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 17,
+            "input_gate": 0.2618904411792755,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": true,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": true,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 3457,
+          "child_entity_id": 8882019841,
+          "child_subject_id": 18882019841,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 9,
+                "source": 15,
+                "forward_gate": 0.8630498647689819,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 3652,
+          "child_entity_id": 8882020036,
+          "child_subject_id": 18882020036,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 8,
+                "source": 1,
+                "forward_gate": 0.21574759483337402,
+                "delay": 0,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 4933,
+          "child_entity_id": 8882021317,
+          "child_subject_id": 18882021317,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 2,
+            "incoming_edges": [
+              {
+                "edge": 5,
+                "source": 15,
+                "forward_gate": 0.3486504554748535,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 6293,
+          "child_entity_id": 8882022677,
+          "child_subject_id": 18882022677,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 28,
+            "input_gate": -0.31429970264434814,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 3,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 6317,
+          "child_entity_id": 8882022701,
+          "child_subject_id": 18882022701,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 51,
+            "input_gate": 0.10059866309165955,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 9,
+                "source": 7,
+                "forward_gate": 0.6775612235069275,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 6455,
+          "child_entity_id": 8882022839,
+          "child_subject_id": 18882022839,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 6,
+                "source": 6,
+                "forward_gate": -0.14238718152046204,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 6501,
+          "child_entity_id": 8882022885,
+          "child_subject_id": 18882022885,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 38,
+            "input_gate": -0.5621923208236694,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [],
+            "incoming_edge_drive": false,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 6946,
+          "child_entity_id": 8882023330,
+          "child_subject_id": 18882023330,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 67,
+            "input_gate": 0.28393876552581787,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 0,
+            "incoming_edges": [
+              {
+                "edge": 11,
+                "source": 15,
+                "forward_gate": 0.021347325295209885,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": true,
+          "direct_full_functional": true,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 6954,
+          "child_entity_id": 8882023338,
+          "child_subject_id": 18882023338,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 8,
+                "source": 3,
+                "forward_gate": 0.3767133951187134,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 7572,
+          "child_entity_id": 8882023956,
+          "child_subject_id": 18882023956,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 1,
+                "source": 7,
+                "forward_gate": 0.07269563525915146,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": false,
+          "direct_target_functional": false,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 7716,
+          "child_entity_id": 8882024100,
+          "child_subject_id": 18882024100,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 9,
+                "source": 6,
+                "forward_gate": 0.09793540090322495,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        },
+        {
+          "candidate_index": 7717,
+          "child_entity_id": 8882024101,
+          "child_subject_id": 18882024101,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": -1,
+            "input_gate": 0.0,
+            "direct_input_drive": false,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 9,
+                "source": 6,
+                "forward_gate": 0.7798414826393127,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "direct_full_structural": true,
+          "direct_target_functional": true,
+          "share_argument_functional": false,
+          "direct_full_functional": false,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          }
+        }
+      ],
+      "direct_full_functional_details": [
+        {
+          "candidate_index": 2938,
+          "child_entity_id": 8882019322,
+          "child_subject_id": 18882019322,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 23,
+            "input_gate": 0.2898293733596802,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 1,
+            "incoming_edges": [
+              {
+                "edge": 13,
+                "source": 6,
+                "forward_gate": -0.05685115605592728,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "all_argument_hosts": [
+            {
+              "node": 6,
+              "argument_port": 16,
+              "trace_gate": 0.24831995368003845,
+              "input_port": 23,
+              "input_gate": 0.2898293733596802,
+              "direct_input_drive": true,
+              "bias": 0.0,
+              "retention": 0.0,
+              "intrinsic_drive": false,
+              "activation_period": 1,
+              "activation_phase": 1,
+              "incoming_edges": [
+                {
+                  "edge": 13,
+                  "source": 6,
+                  "forward_gate": -0.05685115605592728,
+                  "delay": 1,
+                  "phase_mask": 1
+                }
+              ],
+              "incoming_edge_drive": true,
+              "any_structural_drive": true
+            }
+          ],
+          "direct_function": {
+            "direct_target": true,
+            "direct_full": true,
+            "hits": [
+              {
+                "treatment": "all_active",
+                "tick": 0,
+                "target_ports": [
+                  1
+                ],
+                "argument_ports": [
+                  16
+                ],
+                "direct_target_pair": true,
+                "direct_full": true
+              }
+            ],
+            "active_input_count": 3
+          },
+          "share_argument_functional": true,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          },
+          "ordinary_no_item": {
+            "positive": false,
+            "hits": []
+          }
+        },
+        {
+          "candidate_index": 6946,
+          "child_entity_id": 8882023330,
+          "child_subject_id": 18882023330,
+          "topology_hit": true,
+          "standing_argument_host": {
+            "node": 6,
+            "argument_port": 16,
+            "trace_gate": 0.24831995368003845,
+            "input_port": 67,
+            "input_gate": 0.28393876552581787,
+            "direct_input_drive": true,
+            "bias": 0.0,
+            "retention": 0.0,
+            "intrinsic_drive": false,
+            "activation_period": 1,
+            "activation_phase": 0,
+            "incoming_edges": [
+              {
+                "edge": 11,
+                "source": 15,
+                "forward_gate": 0.021347325295209885,
+                "delay": 1,
+                "phase_mask": 1
+              }
+            ],
+            "incoming_edge_drive": true,
+            "any_structural_drive": true
+          },
+          "all_argument_hosts": [
+            {
+              "node": 6,
+              "argument_port": 16,
+              "trace_gate": 0.24831995368003845,
+              "input_port": 67,
+              "input_gate": 0.28393876552581787,
+              "direct_input_drive": true,
+              "bias": 0.0,
+              "retention": 0.0,
+              "intrinsic_drive": false,
+              "activation_period": 1,
+              "activation_phase": 0,
+              "incoming_edges": [
+                {
+                  "edge": 11,
+                  "source": 15,
+                  "forward_gate": 0.021347325295209885,
+                  "delay": 1,
+                  "phase_mask": 1
+                }
+              ],
+              "incoming_edge_drive": true,
+              "any_structural_drive": true
+            }
+          ],
+          "direct_function": {
+            "direct_target": true,
+            "direct_full": true,
+            "hits": [
+              {
+                "treatment": "all_active",
+                "tick": 0,
+                "target_ports": [
+                  1
+                ],
+                "argument_ports": [
+                  16
+                ],
+                "direct_target_pair": true,
+                "direct_full": true
+              }
+            ],
+            "active_input_count": 3
+          },
+          "share_argument_functional": true,
+          "learning_surface": {
+            "any_feedback": false,
+            "fact_causal_feedback": false,
+            "node_eligibility": false,
+            "edge_eligibility": false,
+            "any_eligibility": false,
+            "any_feedback_and_eligibility": false,
+            "fact_feedback_and_eligibility": false
+          },
+          "ordinary_no_item": {
+            "positive": false,
+            "hits": []
+          }
+        }
+      ]
+    }
+  ],
+  "aggregate": {
+    "topology_hits": 223,
+    "standing_argument_role_preserved": 24540,
+    "standing_argument_drive_matured": 76,
+    "any_argument_host_driven": 89,
+    "direct_full_structural": 24474,
+    "direct_target_functional": 24478,
+    "share_argument_functional": 17,
+    "direct_full_functional": 10,
+    "ordinary_no_item_direct_full": 1,
+    "drive_matured_direct_target_functional": 41,
+    "drive_matured_share_argument_functional": 16,
+    "drive_matured_direct_full_functional": 9,
+    "topology_hit_argument_role_lost": 36,
+    "topology_hit_direct_target_function_lost": 98,
+    "fact_feedback_and_eligibility": 0,
+    "drive_matured_learning_joint": 0
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE_RESULT_SOURCE_FIRST",
+  "claim_boundary": "Fixed source-conditioned mechanical role-neutral drive maturation envelope. It tests local generic mutation from standing undriven argument hosts; it does not estimate natural prevalence, force a host/address, or establish actual Learning/transfer/Selection.",
+  "canonical_sha256": "18f4b74e22af878c53b507fed560da16beb74b8007631c342010167bee742fb4"
+}

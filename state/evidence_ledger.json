@@ -31075,6 +31075,38 @@
         "EVID-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-COMPOSITION-ENVELOPE"
       ],
       "claim_boundary": "Exact frozen-source drive-geometry attribution only. It supports generic host-drive/coadaptation as the earliest current cutoff; it does not establish a dedicated argument mechanism, natural prevalence, actual Learning, transfer, G or Selection."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-ARGUMENT-HOST-DRIVE-MATURATION-ENVELOPE",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "GENERIC_ARGUMENT_DRIVE_MATURATION_AND_DIRECT_FULL_FUNCTION_POSITIVE",
+      "source_doc": "docs/迭代/v0.882_generic_argument_host_drive_maturation机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "18f4b74e22af878c53b507fed560da16beb74b8007631c342010167bee742fb4",
+        "facts": "18/18",
+        "contracts": "17/17",
+        "births": 24576,
+        "topology_hits": 223,
+        "standing_argument_drive_matured": 76,
+        "share_argument_functional": 17,
+        "direct_full_functional": 10,
+        "ordinary_no_item_direct_full": 1,
+        "ordinary_positive_entity": 8882001771,
+        "fact_feedback_and_eligibility": 0,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.882_generic_argument_host_drive_maturation机械预检.md",
+        "studies/knowledge_compositional_donor_argument_host_drive_maturation_envelope_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-ARGUMENT-ROLE-DRIVE-COACTIVATION-REVIEW"
+      ],
+      "claim_boundary": "Source-conditioned mechanical local reachability. It closes generic drive/full-function reachability and one ordinary direct candidate route, not natural prevalence, Learning, transfer, G or Selection."
     }
   ]
 }
