@@ -24,7 +24,8 @@
     "docs/迭代/v0.944_hereditary_communication_protocol_formation_source-first审查.md",
     "docs/迭代/v0.945_hereditary_trace_input_protocol_formation_retention机械预检.md",
     "docs/迭代/v0.946_hereditary_trace_input_protocol_formation_retention执行结果.md",
-    "docs/迭代/v0.947_protocol_formation_retention_information_value_source-first审查.md"
+    "docs/迭代/v0.947_protocol_formation_retention_information_value_source-first审查.md",
+    "docs/迭代/v0.948_natural_protocol_founder_functional_causal_transfer执行结果.md"
   ],
   "required_machine_state": [
     "state/capability_registry.json",
@@ -35,16 +36,16 @@
   ],
   "active_research_line": "SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST",
-    "status": "COMPLETE_ALL7_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_REPLAY_SELECTED",
-    "purpose": "Choose the minimal source-conditioned functional replay for all7 naturally formed protocol founders before longer formation/Selection.",
-    "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER"
+    "id": "EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER",
+    "status": "COMPLETE_ALL7_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_EXECUTED_RESULT_REVIEW_NEXT",
+    "purpose": "Record that all7 naturally formed structural protocols are functionally input→trace causal with exact wrong-input controls.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_RESULT_SOURCE_FIRST"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER"
+    "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_RESULT_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.947_protocol_formation_retention_information_value_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.948_natural_protocol_founder_functional_causal_transfer执行结果.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -120,7 +121,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-VM-PROTOCOL-FORMATION-RETENTION-INFORMATION-VALUE-REVIEW"
+    "DEC-SUBJECT-VM-NATURAL-PROTOCOL-FOUNDER-FUNCTIONAL-CAUSAL-TRANSFER"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -133,7 +134,6 @@
     "minimum_han_characters": 80
   },
   "recent_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-HELDOUT-IDENTITY-READBACK",
     "DEC-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-CREDIT-ACCUMULATION",
     "DEC-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-NATIVE-WRITER",
     "DEC-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-LEARNED-HELDOUT-READBACK",
@@ -148,7 +148,8 @@
     "DEC-SUBJECT-VM-HEREDITARY-COMMUNICATION-PROTOCOL-FORMATION-REVIEW",
     "DEC-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION-PREFLIGHT",
     "DEC-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION",
-    "DEC-SUBJECT-VM-PROTOCOL-FORMATION-RETENTION-INFORMATION-VALUE-REVIEW"
+    "DEC-SUBJECT-VM-PROTOCOL-FORMATION-RETENTION-INFORMATION-VALUE-REVIEW",
+    "DEC-SUBJECT-VM-NATURAL-PROTOCOL-FOUNDER-FUNCTIONAL-CAUSAL-TRANSFER"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -265,12 +266,13 @@
       "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_RESULT_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION",
       "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION",
-      "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST"
+      "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST",
+      "EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER"
     ],
     "context_docs": [
-      "docs/迭代/v0.947_protocol_formation_retention_information_value_source-first审查.md",
-      "studies/cognition_protocol_formation_retention_information_value_review_v1/review.json",
-      "docs/迭代/v0.946_hereditary_trace_input_protocol_formation_retention执行结果.md"
+      "docs/迭代/v0.948_natural_protocol_founder_functional_causal_transfer执行结果.md",
+      "studies/cognition_natural_protocol_founder_functional_causal_transfer_v1/result.json",
+      "docs/迭代/v0.947_protocol_formation_retention_information_value_source-first审查.md"
     ],
     "paused_nodes": [
       {
@@ -363,8 +365,9 @@
     "DEC-SUBJECT-VM-HEREDITARY-COMMUNICATION-PROTOCOL-FORMATION-REVIEW",
     "DEC-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION-PREFLIGHT",
     "DEC-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION",
-    "DEC-SUBJECT-VM-PROTOCOL-FORMATION-RETENTION-INFORMATION-VALUE-REVIEW"
+    "DEC-SUBJECT-VM-PROTOCOL-FORMATION-RETENTION-INFORMATION-VALUE-REVIEW",
+    "DEC-SUBJECT-VM-NATURAL-PROTOCOL-FOUNDER-FUNCTIONAL-CAUSAL-TRANSFER"
   ],
-  "active_decision_id": "DEC-SUBJECT-VM-PROTOCOL-FORMATION-RETENTION-INFORMATION-VALUE-REVIEW",
-  "active_experiment_source_doc": "docs/迭代/v0.947_protocol_formation_retention_information_value_source-first审查.md"
+  "active_decision_id": "DEC-SUBJECT-VM-NATURAL-PROTOCOL-FOUNDER-FUNCTIONAL-CAUSAL-TRANSFER",
+  "active_experiment_source_doc": "docs/迭代/v0.948_natural_protocol_founder_functional_causal_transfer执行结果.md"
 }

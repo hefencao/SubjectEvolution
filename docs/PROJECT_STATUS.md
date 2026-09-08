@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.947确认physical receiver content reuse与generic basis-invariant input→trace transfer已有独立positive证据；当前只缺v0.946全部7个自然protocol founder是否functional。下一步用all7 source-conditioned fresh-zero full24D causal replay，不重复physical/world。
+v0.948 exact重放v0.946的7个自然protocol founder，7/7均在fresh-zero状态表现full24D input→trace causal transfer，7/7 wrong-unbound token exact zero。形成仍稀疏，但“形成后只是死结构”已关闭。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST`
+active experiment：`EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER`
 
-next：`EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER`
+next：`REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_RESULT_SOURCE_FIRST`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TR
 
 ## 4. 下一动作
 
-精确重建v0.946 fixed4096 genesis并使用全部7个protocol founder：每个protocol input coord做tick0 unit impulse vs zero，固定8 ticks观察full24D trace trajectory；wrong unbound token必须zero。不按coordinate/response筛选，不重跑physical/world，不改任何机制。
+零Simulation审all7自然protocol founder是否已具备existing feedback/plasticity Learning surface，并结合既有natural learned-packet/SIGNAL证据冻结最小`protocol coordinate learned change × SIGNAL` estimand。不得新增receiver/input/Knowledge机制或按coordinate挑source。
 
 ## 5. 类型化任务进度树
 

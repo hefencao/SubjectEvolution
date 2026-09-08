@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER"
+    "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_RESULT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -58643,17 +58643,17 @@
     {
       "id": "EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER",
       "type": "EXPERIMENT",
-      "status": "PLANNED_ALL7_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER",
+      "status": "COMPLETE_ALL7_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_EXECUTED_RESULT_REVIEW_NEXT",
       "evidence_class": "DEVELOPMENT",
       "new_mechanism": false,
       "purpose": "Replay the fixed4096 founder genesis, select all7 and only the structurally protocol-present founders, and test each founder protocol coordinate for basis-invariant full24D causal input→trace transfer from fresh-zero state.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.947_protocol_formation_retention_information_value_source-first审查.md",
+      "source_doc": "docs/迭代/v0.948_natural_protocol_founder_functional_causal_transfer执行结果.md",
       "context_docs": [
+        "docs/迭代/v0.948_natural_protocol_founder_functional_causal_transfer执行结果.md",
+        "studies/cognition_natural_protocol_founder_functional_causal_transfer_v1/result.json",
         "docs/迭代/v0.947_protocol_formation_retention_information_value_source-first审查.md",
-        "studies/cognition_protocol_formation_retention_information_value_review_v1/review.json",
-        "studies/cognition_hereditary_trace_input_protocol_formation_retention_v1/result.json",
-        "studies/cognition_subject_vm_trace_basis_invariant_transfer_assay_preflight_v1/preflight.json"
+        "docs/迭代/v0.946_hereditary_trace_input_protocol_formation_retention执行结果.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -58674,14 +58674,62 @@
         "expected_protocol_founders": 7,
         "horizon_ticks": 8,
         "review_sha256": "b4d7918ea489e86c9b9ec35fa7386966b8cc937908f78abbdd576212f909d120",
+        "production_default_change_authorized": false,
+        "execution_complete": true,
+        "execution_contracts": "18/18",
+        "result_sha256": "86feae0e6cb98647f2c75727ed55ee287eddaa7bb64fbbd45e13a9174687e5ce",
+        "protocol_founders": 7,
+        "functional_trace_support": 7,
+        "functional_coordinate_support": 7,
+        "wrong_input_exact_zero": 7
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-PROTOCOL-FORMATION-RETENTION-INFORMATION-VALUE-REVIEW",
+        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-FOUNDER-FUNCTIONAL-CAUSAL-TRANSFER"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Exact v0.946 replay. All7 naturally formed protocol founders are full24D input→trace causal from fresh-zero state; all7 wrong-unbound token controls are exact zero. Formation is sparse, but formed protocols are inherited and functional.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PLANNED_PROTOCOL_LEARNING_CARRIER_COLOCATION_ATTRIBUTION",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "After all7 structural protocols are proven functional, inspect whether those exact natural protocol sources already carry feedback/plasticity Learning support and determine the minimum next estimand for actual learned change on the protocol carrier coordinate plus ordinary SIGNAL colocation.",
+      "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER",
+      "source_doc": "docs/迭代/v0.948_natural_protocol_founder_functional_causal_transfer执行结果.md",
+      "context_docs": [
+        "docs/迭代/v0.948_natural_protocol_founder_functional_causal_transfer执行结果.md",
+        "studies/cognition_natural_protocol_founder_functional_causal_transfer_v1/result.json",
+        "docs/迭代/v0.946_hereditary_trace_input_protocol_formation_retention执行结果.md",
+        "docs/迭代/v0.927_integrated_sender_content_value_identity_panel执行结果.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation in source-first review.",
+        "Use all7 natural protocol founders; no coordinate filtering.",
+        "Inspect existing feedback/plasticity/static Learning support before births/world.",
+        "Reuse existing learned-content/SIGNAL evidence rather than adding owners.",
+        "No Knowledge-specific decoder, NGLK, GenomeOrganization, schema/rate/targeting/default change.",
+        "Do not infer natural prevalence from source-conditioned structures."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "source_first_only": true,
+        "result_sha256": "86feae0e6cb98647f2c75727ed55ee287eddaa7bb64fbbd45e13a9174687e5ce",
         "production_default_change_authorized": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-PROTOCOL-FORMATION-RETENTION-INFORMATION-VALUE-REVIEW"
+        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-FOUNDER-FUNCTIONAL-CAUSAL-TRANSFER"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned all7 source-conditioned zero-world functional causal replay.",
+      "result_summary": "Planned source-first protocol×Learning×carrier colocation attribution.",
       "next_experiment_ids": []
     }
   ]

@@ -1,0 +1,434 @@
+{
+  "schema": "se-natural-protocol-founder-functional-causal-transfer-v1",
+  "status": "ALL7_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_EXECUTED_RESULT_REVIEW_NEXT",
+  "review_sha256": "b4d7918ea489e86c9b9ec35fa7386966b8cc937908f78abbdd576212f909d120",
+  "base_v0946_sha256": "372b07c54ec21931f387dfc192d60e675f181d2fa853c0b62b89027a1350319a",
+  "replay": {
+    "run_seed": 946001,
+    "founders": 4096,
+    "protocol_founders": 7,
+    "protocol_coordinate_counts": [
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "exact": true
+  },
+  "summary": {
+    "protocol_founders": 7,
+    "functional_trace_support": 7,
+    "protocol_coordinate_tests": 7,
+    "functional_coordinate_support": 7,
+    "wrong_input_exact_zero": 7,
+    "same_coordinate_trace_component_nonzero": 7
+  },
+  "records": [
+    {
+      "row": 287,
+      "entity_id": 946100287,
+      "subject_id": 946200287,
+      "profile": {
+        "input_coordinates": [
+          0
+        ],
+        "trace_coordinates": [
+          0
+        ],
+        "protocol_coordinates": [
+          0
+        ],
+        "same_node_protocol": [
+          {
+            "node": 5,
+            "coordinate": 0
+          }
+        ],
+        "has_input": true,
+        "has_trace": true,
+        "protocol_present": true,
+        "same_node_protocol_present": true
+      },
+      "wrong_coordinate": 1,
+      "wrong_trace_exact_zero": true,
+      "wrong_node_state_exact_zero": true,
+      "coordinate_results": [
+        {
+          "coordinate": 0,
+          "trace_causal_nonzero": true,
+          "node_state_causal_nonzero": true,
+          "trace_max_abs": 0.02282627858221531,
+          "trace_l1": 0.026710619206056663,
+          "node_state_max_abs": 0.30327078700065613,
+          "same_coordinate_trace_nonzero": true,
+          "trajectory_rank": 1
+        }
+      ],
+      "matched_nodes": [
+        {
+          "node": 5,
+          "coordinate": 0,
+          "operator_id": 1,
+          "input_gate": 0.3034161925315857,
+          "trace_gate": 0.07526698708534241,
+          "retention": 0.0
+        }
+      ]
+    },
+    {
+      "row": 378,
+      "entity_id": 946100378,
+      "subject_id": 946200378,
+      "profile": {
+        "input_coordinates": [
+          1
+        ],
+        "trace_coordinates": [
+          1
+        ],
+        "protocol_coordinates": [
+          1
+        ],
+        "same_node_protocol": [
+          {
+            "node": 9,
+            "coordinate": 1
+          }
+        ],
+        "has_input": true,
+        "has_trace": true,
+        "protocol_present": true,
+        "same_node_protocol_present": true
+      },
+      "wrong_coordinate": 0,
+      "wrong_trace_exact_zero": true,
+      "wrong_node_state_exact_zero": true,
+      "coordinate_results": [
+        {
+          "coordinate": 1,
+          "trace_causal_nonzero": true,
+          "node_state_causal_nonzero": true,
+          "trace_max_abs": 0.04976409301161766,
+          "trace_l1": 0.04976409301161766,
+          "node_state_max_abs": 0.1486884206533432,
+          "same_coordinate_trace_nonzero": true,
+          "trajectory_rank": 1
+        }
+      ],
+      "matched_nodes": [
+        {
+          "node": 9,
+          "coordinate": 1,
+          "operator_id": 3,
+          "input_gate": 0.14870554208755493,
+          "trace_gate": 0.33468708395957947,
+          "retention": 0.0
+        }
+      ]
+    },
+    {
+      "row": 985,
+      "entity_id": 946100985,
+      "subject_id": 946200985,
+      "profile": {
+        "input_coordinates": [
+          0
+        ],
+        "trace_coordinates": [
+          0
+        ],
+        "protocol_coordinates": [
+          0
+        ],
+        "same_node_protocol": [
+          {
+            "node": 15,
+            "coordinate": 0
+          }
+        ],
+        "has_input": true,
+        "has_trace": true,
+        "protocol_present": true,
+        "same_node_protocol_present": true
+      },
+      "wrong_coordinate": 1,
+      "wrong_trace_exact_zero": true,
+      "wrong_node_state_exact_zero": true,
+      "coordinate_results": [
+        {
+          "coordinate": 0,
+          "trace_causal_nonzero": true,
+          "node_state_causal_nonzero": true,
+          "trace_max_abs": 0.0075401305221021175,
+          "trace_l1": 0.0075401305221021175,
+          "node_state_max_abs": 0.0837176963686943,
+          "same_coordinate_trace_nonzero": true,
+          "trajectory_rank": 1
+        }
+      ],
+      "matched_nodes": [
+        {
+          "node": 15,
+          "coordinate": 0,
+          "operator_id": 3,
+          "input_gate": -0.08372075110673904,
+          "trace_gate": -0.09006614983081818,
+          "retention": 0.0
+        }
+      ]
+    },
+    {
+      "row": 2034,
+      "entity_id": 946102034,
+      "subject_id": 946202034,
+      "profile": {
+        "input_coordinates": [
+          23
+        ],
+        "trace_coordinates": [
+          23
+        ],
+        "protocol_coordinates": [
+          23
+        ],
+        "same_node_protocol": [
+          {
+            "node": 10,
+            "coordinate": 23
+          }
+        ],
+        "has_input": true,
+        "has_trace": true,
+        "protocol_present": true,
+        "same_node_protocol_present": true
+      },
+      "wrong_coordinate": 0,
+      "wrong_trace_exact_zero": true,
+      "wrong_node_state_exact_zero": true,
+      "coordinate_results": [
+        {
+          "coordinate": 23,
+          "trace_causal_nonzero": true,
+          "node_state_causal_nonzero": true,
+          "trace_max_abs": 0.006272834725677967,
+          "trace_l1": 0.006272834725677967,
+          "node_state_max_abs": 0.13444824516773224,
+          "same_coordinate_trace_nonzero": true,
+          "trajectory_rank": 1
+        }
+      ],
+      "matched_nodes": [
+        {
+          "node": 10,
+          "coordinate": 23,
+          "operator_id": 0,
+          "input_gate": -0.13444824516773224,
+          "trace_gate": -0.04665612801909447,
+          "retention": 0.0
+        }
+      ]
+    },
+    {
+      "row": 2565,
+      "entity_id": 946102565,
+      "subject_id": 946202565,
+      "profile": {
+        "input_coordinates": [
+          21
+        ],
+        "trace_coordinates": [
+          21
+        ],
+        "protocol_coordinates": [
+          21
+        ],
+        "same_node_protocol": [
+          {
+            "node": 15,
+            "coordinate": 21
+          }
+        ],
+        "has_input": true,
+        "has_trace": true,
+        "protocol_present": true,
+        "same_node_protocol_present": true
+      },
+      "wrong_coordinate": 0,
+      "wrong_trace_exact_zero": true,
+      "wrong_node_state_exact_zero": true,
+      "coordinate_results": [
+        {
+          "coordinate": 21,
+          "trace_causal_nonzero": true,
+          "node_state_causal_nonzero": true,
+          "trace_max_abs": 0.04501591622829437,
+          "trace_l1": 0.04501591622829437,
+          "node_state_max_abs": 0.2299053966999054,
+          "same_coordinate_trace_nonzero": true,
+          "trajectory_rank": 1
+        }
+      ],
+      "matched_nodes": [
+        {
+          "node": 15,
+          "coordinate": 21,
+          "operator_id": 1,
+          "input_gate": 0.22996872663497925,
+          "trace_gate": 0.19580189883708954,
+          "retention": 0.0
+        }
+      ]
+    },
+    {
+      "row": 2630,
+      "entity_id": 946102630,
+      "subject_id": 946202630,
+      "profile": {
+        "input_coordinates": [
+          14
+        ],
+        "trace_coordinates": [
+          14
+        ],
+        "protocol_coordinates": [
+          14
+        ],
+        "same_node_protocol": [
+          {
+            "node": 5,
+            "coordinate": 14
+          }
+        ],
+        "has_input": true,
+        "has_trace": true,
+        "protocol_present": true,
+        "same_node_protocol_present": true
+      },
+      "wrong_coordinate": 0,
+      "wrong_trace_exact_zero": true,
+      "wrong_node_state_exact_zero": true,
+      "coordinate_results": [
+        {
+          "coordinate": 14,
+          "trace_causal_nonzero": true,
+          "node_state_causal_nonzero": true,
+          "trace_max_abs": 0.039192892611026764,
+          "trace_l1": 0.04471641802923898,
+          "node_state_max_abs": 0.1563970148563385,
+          "same_coordinate_trace_nonzero": true,
+          "trajectory_rank": 1
+        }
+      ],
+      "matched_nodes": [
+        {
+          "node": 5,
+          "coordinate": 14,
+          "operator_id": 2,
+          "input_gate": -0.1563970148563385,
+          "trace_gate": -0.2505987286567688,
+          "retention": 0.0
+        }
+      ]
+    },
+    {
+      "row": 3726,
+      "entity_id": 946103726,
+      "subject_id": 946203726,
+      "profile": {
+        "input_coordinates": [
+          6
+        ],
+        "trace_coordinates": [
+          6
+        ],
+        "protocol_coordinates": [
+          6
+        ],
+        "same_node_protocol": [
+          {
+            "node": 12,
+            "coordinate": 6
+          }
+        ],
+        "has_input": true,
+        "has_trace": true,
+        "protocol_present": true,
+        "same_node_protocol_present": true
+      },
+      "wrong_coordinate": 0,
+      "wrong_trace_exact_zero": true,
+      "wrong_node_state_exact_zero": true,
+      "coordinate_results": [
+        {
+          "coordinate": 6,
+          "trace_causal_nonzero": true,
+          "node_state_causal_nonzero": true,
+          "trace_max_abs": 0.016997382044792175,
+          "trace_l1": 0.017365843672694063,
+          "node_state_max_abs": 0.2725871503353119,
+          "same_coordinate_trace_nonzero": true,
+          "trajectory_rank": 1
+        }
+      ],
+      "matched_nodes": [
+        {
+          "node": 12,
+          "coordinate": 6,
+          "operator_id": 1,
+          "input_gate": 0.2726927101612091,
+          "trace_gate": -0.06235577538609505,
+          "retention": 0.0
+        }
+      ]
+    }
+  ],
+  "execution_contracts": {
+    "zero_simulation": true,
+    "zero_world_steps": true,
+    "v0946_replay_exact7": true,
+    "all7_used": true,
+    "all_protocol_coordinates_tested": true,
+    "fresh_zero_clone_per_arm": true,
+    "packet_presence_matched": true,
+    "fixed8_ticks": true,
+    "full24d_trace_primary": true,
+    "literal_same_coordinate_output_not_required": true,
+    "wrong_input_controls_all_exact_zero": true,
+    "no_coordinate_cherry_pick": true,
+    "no_physical_world_rerun": true,
+    "no_learning_writes": true,
+    "zero_is_valid": true,
+    "source_review_required": true,
+    "no_nglk_genome_organization_schema_rate_targeting_change": true,
+    "production_default_unchanged": true
+  },
+  "execution_contract_passed": 18,
+  "execution_contract_total": 18,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_RESULT_SOURCE_FIRST",
+  "claim_boundary": "All7 source-conditioned zero-world causal replay only. Functional support means a naturally formed structural protocol coordinate causally changes the founder full24D trace trajectory from fresh-zero state under matched packet presence. It does not establish natural communication prevalence, learned-content occurrence, semantic correctness, physical sender autonomy, fitness, Selection, or a production-default mechanism.",
+  "canonical_sha256": "86feae0e6cb98647f2c75727ed55ee287eddaa7bb64fbbd45e13a9174687e5ce"
+}

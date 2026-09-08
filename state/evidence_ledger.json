@@ -33384,6 +33384,54 @@
         "studies/cognition_protocol_formation_retention_information_value_review_v1/test_review.py"
       ],
       "claim_boundary": "Source-first information-value review only; all7 replay is source-conditioned and cannot establish prevalence, semantic Knowledge, fitness/Selection, or justify mechanism/rate/schema/targeting/default changes."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-NATURAL-PROTOCOL-FOUNDER-FUNCTIONAL-CAUSAL-TRANSFER",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER",
+      "evidence_class": "DEVELOPMENT",
+      "status": "ALL7_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_POSITIVE",
+      "source_doc": "docs/迭代/v0.948_natural_protocol_founder_functional_causal_transfer执行结果.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "86feae0e6cb98647f2c75727ed55ee287eddaa7bb64fbbd45e13a9174687e5ce",
+        "execution_contracts": "18/18",
+        "protocol_founders": 7,
+        "functional_trace_support": 7,
+        "functional_coordinate_support": 7,
+        "wrong_input_exact_zero": 7,
+        "protocol_rows": [
+          287,
+          378,
+          985,
+          2034,
+          2565,
+          2630,
+          3726
+        ],
+        "protocol_coordinates": [
+          0,
+          1,
+          0,
+          23,
+          21,
+          14,
+          6
+        ],
+        "trace_max_abs_range": [
+          0.006272834725677967,
+          0.04976409301161766
+        ],
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.948_natural_protocol_founder_functional_causal_transfer执行结果.md",
+        "studies/cognition_natural_protocol_founder_functional_causal_transfer_v1/result.json",
+        "studies/cognition_natural_protocol_founder_functional_causal_transfer_v1/run.py",
+        "studies/cognition_natural_protocol_founder_functional_causal_transfer_v1/test_result.py"
+      ],
+      "claim_boundary": "All7 source-conditioned zero-world functional protocol evidence only; no natural communication prevalence, actual Learning content on these carriers, autonomous SIGNAL, semantic correctness, fitness/Selection or production-default claim."
     }
   ]
 }

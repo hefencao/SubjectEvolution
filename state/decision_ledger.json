@@ -10541,6 +10541,18 @@
         "EVID-SUBJECT-VM-PROTOCOL-FORMATION-RETENTION-INFORMATION-VALUE-REVIEW"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-NATURAL-PROTOCOL-FOUNDER-FUNCTIONAL-CAUSAL-TRANSFER",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER",
+      "status": "FORMED_PROTOCOLS_FUNCTIONAL_NEXT_ATTRIBUTION_PROTOCOL_LEARNING_CARRIER_COLOCATION",
+      "source_doc": "docs/迭代/v0.948_natural_protocol_founder_functional_causal_transfer执行结果.md",
+      "decision": "Close the hypothesis that naturally formed matched trace/input protocols are merely nominal: all7 are full24D causal and wrong inputs are zero. Do not add receiver/input mechanisms. Next inspect whether all7 protocol structures also have existing Learning support and how to qualify learned changes on the protocol carrier coordinate with ordinary SIGNAL.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION",
+        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-FOUNDER-FUNCTIONAL-CAUSAL-TRANSFER"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_RESULT_SOURCE_FIRST"
     }
   ]
 }
