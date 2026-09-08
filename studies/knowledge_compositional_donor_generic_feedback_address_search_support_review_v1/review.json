@@ -1,0 +1,264 @@
+{
+  "schema": "se-knowledge-compositional-donor-generic-feedback-address-search-support-review-v1",
+  "status": "GENERIC_ADDRESS_EXPRESSIVITY_POSITIVE_SINGLE_BIRTH_JOINT_SUPPLY_SPARSE_SELECT_BIDIRECTIONAL_SEQUENTIAL_ACCUMULATION",
+  "source_facts": {
+    "v0864_exact": true,
+    "v0862_exact": true,
+    "feedback_evolution_enabled": true,
+    "owner_probability_p001": true,
+    "port_mutation_probability_p065": true,
+    "feedback_width33": true,
+    "choice_count34_including_disable": true,
+    "ordinary_objective_fact_ports_are_inside_support": true,
+    "ports17_and25_inside_role_neutral_support": true,
+    "max_paths2": true,
+    "fixed_5050_envelope_8192": true,
+    "fixed_envelope_port_mutations_observed": true,
+    "fixed_envelope_direct_correspondence_observed": true,
+    "selected_correspondence_child_is_old_identity3711": true,
+    "selected_correspondence_child_port17": true,
+    "selected_correspondence_child_topology_nohit": true,
+    "selected_correspondence_child_learning_surface_positive": true,
+    "selected_correspondence_child_full_structural_share": true,
+    "selected_correspondence_child_nonfunctional": true,
+    "two_old_function_children_disjoint_from_correspondence_child": true,
+    "same_birth_joint_zero_is_expected_under_observed_sparse_product": true,
+    "no_new_identity_search": true,
+    "no_Simulation": true,
+    "no_fresh_science": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 25,
+  "source_fact_total": 25,
+  "review_contracts": {
+    "source_review_only": true,
+    "mutation_support_read_from_current_full_support_config": true,
+    "no_task_or_SHARE_specific_port_sampler": true,
+    "all_feedback_ports_share_one_uniform_discrete_choice_rule": true,
+    "disable_is_symmetric_extra_choice_not_semantic_answer": true,
+    "fixed_old_5050_child_identities_only": true,
+    "no_result_selected_new_feedback_port_test": true,
+    "port25_not_promoted": true,
+    "port17_observation_does_not_authorize_new_remap_test": true,
+    "single_birth_joint_zero_not_interpreted_as_mechanism_failure": true,
+    "next_tests_sequential_accumulation_in_both_orders": true,
+    "function_first_uses_all_two_known_function_children": true,
+    "correspondence_first_uses_all_known_direct_correspondence_children_in_fixed_envelope": true,
+    "next_descendant_budget_fixed_before_outcome": true,
+    "zero_sequential_joint_valid": true,
+    "no_NGLK_or_GenomeOrganization": true,
+    "no_old_formal_D_reentry": true,
+    "transfer_G_Selection_remain_downstream": true
+  },
+  "review_contract_passed": 18,
+  "review_contract_total": 18,
+  "current_feedback_evolution": {
+    "feedback_width": 33,
+    "discrete_choices_including_disable": 34,
+    "mutation_probability": 0.01,
+    "port_mutation_probability": 0.65,
+    "gate_mutation_probability": 0.65,
+    "max_ingress_paths": 2,
+    "ordinary_action_ports": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "ordinary_objective_fact_ports": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "current_relevant_consequence_ports": [
+      17,
+      25
+    ]
+  },
+  "conservative_source5050_sufficient_route_scale": {
+    "expressed_hosts": 3,
+    "exact_one_relevant_port_on_specific_host_per_birth": 6.372549019607842e-05,
+    "either17or25_on_specific_host_per_birth": 0.00012745098039215684,
+    "expected_either_hits_in8192": 1.0440784313725489,
+    "probability_at_least_one_either_in8192_under_uniform_draw_model": 0.6480073454776327,
+    "note": "Conservative sufficient-route calculation only: other modulated hosts can also work, as the fixed envelope actually demonstrates at node3/port17."
+  },
+  "fixed_5050_envelope": {
+    "source_generation": 207,
+    "parent_expressed_nodes": [
+      2,
+      3,
+      5
+    ],
+    "parent_feedback_port_node5": 20,
+    "children": 8192,
+    "topology_owner_hits": 83,
+    "structural_share_triple_children": 8153,
+    "feedback_ingress_accounting_delta": {
+      "inherited_births": 8192,
+      "mutated_births": 60,
+      "port_mutations": 56,
+      "gate_mutations": 38,
+      "neutralized_excess_paths": 0
+    },
+    "node5_port17_children": [],
+    "node5_port25_children": [],
+    "direct_modulated_correspondence_children": [
+      {
+        "candidate_index": 3711,
+        "topology_owner_hit": false,
+        "hosts": [
+          3
+        ],
+        "ports": [
+          17
+        ],
+        "learning_surface": {
+          "any_feedback": true,
+          "fact_causal_feedback": true,
+          "node_eligibility": true,
+          "edge_eligibility": true,
+          "any_eligibility": true,
+          "any_feedback_and_eligibility": true,
+          "fact_feedback_and_eligibility": true
+        },
+        "share_triple_structural": true,
+        "functional_full_share": false,
+        "functional_all_active": false,
+        "active_input_count": 2,
+        "node_records": [
+          {
+            "node": 2,
+            "feedback_port": -1,
+            "feedback_gate": 0.0,
+            "modulation_gate": 0.0,
+            "eligibility_flag": false,
+            "eligibility_gate": 0.0
+          },
+          {
+            "node": 3,
+            "feedback_port": 17,
+            "feedback_gate": 0.125,
+            "modulation_gate": -0.19475647807121277,
+            "eligibility_flag": false,
+            "eligibility_gate": 0.0
+          },
+          {
+            "node": 5,
+            "feedback_port": 20,
+            "feedback_gate": 0.125,
+            "modulation_gate": -0.07820195704698563,
+            "eligibility_flag": true,
+            "eligibility_gate": 0.04263529181480408
+          }
+        ]
+      }
+    ],
+    "selected_correspondence_child": {
+      "candidate_index": 3711,
+      "topology_owner_hit": false,
+      "hosts": [
+        3
+      ],
+      "ports": [
+        17
+      ],
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "share_triple_structural": true,
+      "functional_full_share": false,
+      "functional_all_active": false,
+      "active_input_count": 2,
+      "node_records": [
+        {
+          "node": 2,
+          "feedback_port": -1,
+          "feedback_gate": 0.0,
+          "modulation_gate": 0.0,
+          "eligibility_flag": false,
+          "eligibility_gate": 0.0
+        },
+        {
+          "node": 3,
+          "feedback_port": 17,
+          "feedback_gate": 0.125,
+          "modulation_gate": -0.19475647807121277,
+          "eligibility_flag": false,
+          "eligibility_gate": 0.0
+        },
+        {
+          "node": 5,
+          "feedback_port": 20,
+          "feedback_gate": 0.125,
+          "modulation_gate": -0.07820195704698563,
+          "eligibility_flag": true,
+          "eligibility_gate": 0.04263529181480408
+        }
+      ]
+    }
+  },
+  "joint_supply_diagnostic": {
+    "functional_child_indices": [
+      1576,
+      1625
+    ],
+    "direct_correspondence_child_indices": [
+      3711
+    ],
+    "same_birth_joint_indices": [],
+    "functional_rate": 0.000244140625,
+    "observed_direct_correspondence_rate": 0.0001220703125,
+    "independence_scale_expected_joint_count_in8192": 0.000244140625,
+    "interpretation": "Existing generic owners independently supply function maturation and consequence-address correspondence in the same fixed local envelope, but the observed positives are disjoint. The next information-bearing question is whether these properties can accumulate across births in either order, not whether one birth can hit both by chance."
+  },
+  "selected_next": {
+    "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION",
+    "branches": {
+      "function_first": [
+        1576,
+        1625
+      ],
+      "correspondence_first": [
+        3711
+      ]
+    },
+    "descendants_per_source": 8192,
+    "reason": "Reuse the existing local-envelope scale in both directions. Function-first asks whether correspondence can evolve while function is retained; correspondence-first asks whether topology can mature function while an existing ordinary consequence address is retained. This tests sequential composability without broad de-novo scale expansion."
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION",
+  "claim_boundary": "Source-first generic support and fixed-old-identity supply review. It establishes that current feedback-port evolution already covers ordinary consequence addresses without semantic specialization and that separate function/correspondence positives exist but are disjoint in the old one-birth envelope. It does not establish natural prevalence or successful sequential accumulation yet.",
+  "canonical_sha256": "cbe8759a2920eaacf318e0f155260a8297ff39a0d9b8d68591670114682aee1c"
+}

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION"
   ],
   "experiments": [
     {
@@ -53286,16 +53286,16 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_GENERIC_FEEDBACK_ADDRESS_SEARCH_SUPPORT_REVIEW",
+      "status": "COMPLETE_GENERIC_ADDRESS_EXPRESSIVITY_POSITIVE_SEQUENTIAL_ACCUMULATION_SELECTED",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
-      "purpose": "Interpret the exact native-zero/remap-write-positive result without promoting the diagnostic remap. Audit current generic feedback-ingress mutation support and information value: determine whether ordinary fact-address correspondence is already expressible/searchable and whether the remaining gap is supply rate versus missing generic mechanism.",
+      "purpose": "Audit current full-support generic feedback-port mutation and the already-fixed source5050 local envelope to distinguish address expressivity from joint supply after the v0.864 correspondence localization.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL",
-      "source_doc": "docs/迭代/v0.864_post86d_SHARE_feedback_address_correspondence_counterfactual机械预检.md",
+      "source_doc": "docs/迭代/v0.865_post86d_generic_feedback_address_search_support_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.865_post86d_generic_feedback_address_search_support_source-first审查.md",
+        "studies/knowledge_compositional_donor_generic_feedback_address_search_support_review_v1/review.json",
         "docs/迭代/v0.864_post86d_SHARE_feedback_address_correspondence_counterfactual机械预检.md",
-        "studies/knowledge_compositional_donor_share_feedback_address_correspondence_counterfactual_v1/preflight.json",
-        "docs/迭代/v0.863_post86d_SHARE_settlement_feedback_address_correspondence_source-first审查.md",
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md"
       ],
       "exploration_refs": [],
@@ -53309,18 +53309,82 @@
         "Actual donor competence, transfer, G and Selection remain downstream."
       ],
       "protocol": {
-        "v0864_preflight_canonical_sha256": "81cc8e83c8fa05c90b6405cc1fc4e6d975430f81c8ba3d61d5c46e05afcb9046",
-        "review_only": true,
+        "review_canonical_sha256": "cbe8759a2920eaacf318e0f155260a8297ff39a0d9b8d68591670114682aee1c",
+        "facts": "25/25",
+        "contracts": "18/18",
+        "fixed_children": 8192,
+        "fixed_port_mutations": 56,
+        "functional_children": [
+          1576,
+          1625
+        ],
+        "correspondence_children": [
+          3711
+        ],
+        "same_birth_joint": [],
         "simulation_runs": 0,
         "fresh_runs": 0,
         "shared_runtime_change": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-COUNTERFACTUAL"
+        "EVID-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-COUNTERFACTUAL",
+        "EVID-SUBJECT-KNOWLEDGE-GENERIC-FEEDBACK-ADDRESS-SEARCH-SUPPORT-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending generic feedback-address search/support source review.",
+      "result_summary": "Current generic feedback evolution already covers all ordinary Objective-Fact addresses without SHARE/task semantics. In the old fixed5050 8192-child envelope,56 port mutations occur; functional children1576/1625 and a naturally direct correspondence child3711 appear but are disjoint. Same-birth joint zero has negligible expected count at observed sparse rates. The next informative boundary is bidirectional sequential accumulation across births, not broader one-generation search.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_BIDIRECTIONAL_SEQUENTIAL_ACCUMULATION_FIXED_8192_PER_SOURCE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Test whether existing generic topology and feedback-address owners can sequentially accumulate partial capabilities in both orders: all two function-first parents1576/1625 and the sole old-envelope correspondence-first parent3711, with a fixed8192 descendants per parent.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.865_post86d_generic_feedback_address_search_support_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.865_post86d_generic_feedback_address_search_support_source-first审查.md",
+        "studies/knowledge_compositional_donor_generic_feedback_address_search_support_review_v1/review.json",
+        "docs/迭代/v0.864_post86d_SHARE_feedback_address_correspondence_counterfactual机械预检.md",
+        "docs/迭代/v0.862_post86d_full_SHARE_learning_substrate_colocation_envelope机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Use all known function-first parents1576 and1625 and all known direct correspondence-first parents from the frozen old5050 envelope; no winner selection.",
+        "Exactly8192 descendants per parent under one fixed new identity namespace; no extension/replacement.",
+        "Use current-full-support generic owners with NGLK and GenomeOrganization OFF.",
+        "Function-first primary requires retained functional full SHARE plus ordinary consequence-address correspondence and Learning substrate in the same descendant.",
+        "Correspondence-first primary requires retained ordinary consequence-address correspondence plus newly functional full SHARE; validate ordinary-context candidate argument before declaring correspondence joint.",
+        "Do not hardcode port17 or25 as semantic mapping; correspondence means an existing modulated feedback host listens to an ordinary nonzero consequence fact for that descendant’s actual candidate/settlement.",
+        "Zero in either/both directions is valid; no result-conditioned widening.",
+        "No Simulation/fresh/formal/transfer/G/Selection."
+      ],
+      "protocol": {
+        "v0865_review_canonical_sha256": "cbe8759a2920eaacf318e0f155260a8297ff39a0d9b8d68591670114682aee1c",
+        "function_first_parents": [
+          1576,
+          1625
+        ],
+        "correspondence_first_parents": [
+          3711
+        ],
+        "descendants_per_parent": 8192,
+        "total_descendants": 24576,
+        "new_identity_namespace_fixed_before_outcome": true,
+        "simulation_runs": 0,
+        "fresh_runs": 0,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-GENERIC-FEEDBACK-ADDRESS-SEARCH-SUPPORT-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned controlled local sequential-composability assay; no result yet.",
       "next_experiment_ids": []
     }
   ]

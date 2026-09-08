@@ -19,7 +19,7 @@
     "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
     "docs/PROJECT_STATUS.md",
     "docs/SCIENTIFIC_ISSUES.md",
-    "docs/迭代/v0.864_post86d_SHARE_feedback_address_correspondence_counterfactual机械预检.md"
+    "docs/迭代/v0.865_post86d_generic_feedback_address_search_support_source-first审查.md"
   ],
   "required_machine_state": [
     "state/capability_registry.json",
@@ -30,16 +30,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL",
-    "status": "COMPLETE_EXACT_TWO_CHILD_NATIVE_ZERO_REMAP_WRITE_POSITIVE_REVIEW_NEXT",
-    "purpose": "Matched component-level diagnostic localizes the exact source write failure to feedback-address correspondence: native port20 is unrouted, while a one-field port25 remap restores existing writer updates in both exact children under identical ordinary settlement. Review generic address search support next; do not promote the remap.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST",
+    "status": "COMPLETE_GENERIC_ADDRESS_EXPRESSIVITY_POSITIVE_SEQUENTIAL_ACCUMULATION_SELECTED",
+    "purpose": "Existing generic feedback-port evolution already supplies ordinary consequence addresses; the old fixed5050 envelope contains separate function-positive and correspondence-positive children but no same-birth joint, exactly as the sparse product scale predicts. Test bidirectional sequential accumulation next.",
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION"
   },
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION"
   ],
-  "active_iteration_source": "docs/迭代/v0.864_post86d_SHARE_feedback_address_correspondence_counterfactual机械预检.md",
+  "active_iteration_source": "docs/迭代/v0.865_post86d_generic_feedback_address_search_support_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -115,7 +115,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-COUNTERFACTUAL"
+    "DEC-SUBJECT-KNOWLEDGE-GENERIC-FEEDBACK-ADDRESS-SEARCH-SUPPORT-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -172,13 +172,14 @@
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEARNING_SUBSTRATE_COMPOSITION_RESULT_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE",
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE_RESULT_SOURCE_FIRST",
-      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL"
+      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL",
+      "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.864_post86d_SHARE_feedback_address_correspondence_counterfactual机械预检.md",
-      "studies/knowledge_compositional_donor_share_feedback_address_correspondence_counterfactual_v1/preflight.json",
+      "docs/迭代/v0.865_post86d_generic_feedback_address_search_support_source-first审查.md",
+      "studies/knowledge_compositional_donor_generic_feedback_address_search_support_review_v1/review.json",
       "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
-      "docs/迭代/v0.863_post86d_SHARE_settlement_feedback_address_correspondence_source-first审查.md"
+      "docs/迭代/v0.864_post86d_SHARE_feedback_address_correspondence_counterfactual机械预检.md"
     ],
     "paused_nodes": [
       {

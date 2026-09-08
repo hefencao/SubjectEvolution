@@ -30403,6 +30403,43 @@
         "EVID-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-REVIEW"
       ],
       "claim_boundary": "Controlled component-level source-conditioned localization only. The single address remap restores existing writer behavior but is not a production repair, natural prevalence estimate, unique semantic address, autonomous Learning competence or knowledge result."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-GENERIC-FEEDBACK-ADDRESS-SEARCH-SUPPORT-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "GENERIC_ADDRESS_EXPRESSIVITY_POSITIVE_PARTIAL_CAPABILITIES_DISJOINT_SEQUENTIAL_ACCUMULATION_NEXT",
+      "source_doc": "docs/迭代/v0.865_post86d_generic_feedback_address_search_support_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "cbe8759a2920eaacf318e0f155260a8297ff39a0d9b8d68591670114682aee1c",
+        "facts": "25/25",
+        "contracts": "18/18",
+        "feedback_width": 33,
+        "discrete_choices_including_disable": 34,
+        "fixed_5050_children": 8192,
+        "fixed_port_mutations": 56,
+        "functional_child_indices": [
+          1576,
+          1625
+        ],
+        "direct_correspondence_child_indices": [
+          3711
+        ],
+        "same_birth_joint_indices": [],
+        "independence_scale_expected_joint_count_in8192": 0.000244140625,
+        "selected_next": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.865_post86d_generic_feedback_address_search_support_source-first审查.md",
+        "studies/knowledge_compositional_donor_generic_feedback_address_search_support_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-COUNTERFACTUAL"
+      ],
+      "claim_boundary": "Source-first generic support plus fixed-old-identity supply classification. Shows address expressivity and separate partial-capability supply; sequential accumulation itself is not yet established."
     }
   ]
 }

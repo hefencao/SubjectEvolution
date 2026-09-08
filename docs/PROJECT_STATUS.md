@@ -8,9 +8,9 @@
 
 ## 1. 当前任务
 
-feedback correspondence已被paired diagnostic因果定位：两条exact functional SHARE child在native port20下均0 route/0 write，而只改同一fact-feedback host到ordinary consequence port25后均由existing writer产生node+edge learned delta；candidate、settlement与prior eligibility matched。当前最前边界是 **现有generic feedback-address evolution是否已有足够role-neutral search/support**，而不是新Learning机制。
+generic feedback-address expressivity已关闭：current mutation对普通fact地址role-neutral开放，旧5050固定8192 child中实际有56次port mutation，并自然出现一个direct correspondence child3711；与此同时functional child1576/1625也已存在但三者不重合。当前最前边界是 **partial capability能否跨birth顺序积累**，而不是同一birth一次命中全部条件。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL`；next=`REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST`。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION`。
 
 ## 2. 当前功能边界
 
@@ -23,21 +23,22 @@ active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS
 | parameterized operation / binding / world route | hard local reachability已关闭 | ENABLER；停止继续扩scale |
 | feedback ingress + eligibility | same-source functional actuator共位已机械资格化 | ENABLER；不再扩co-location scale |
 | settlement fact ↔ feedback address | paired native-zero/remap-write-positive已定位 | ENABLER/diagnostic；禁止硬编码remap |
-| generic feedback-address search/support | 尚未审查现有mutation支持与joint supply | **当前最前开放边界** |
-| ordinary settlement → learned write | matched correspondence下writer健康；native自然供给仍未识别 | address supply后再做autonomous Learning |
+| generic feedback-address search/support | role-neutral expressivity与old-envelope自然port变异已positive | ENABLER；不扩单birth search |
+| cross-birth partial-capability accumulation | function与correspondence各自positive但旧child disjoint | **当前最前开放边界** |
+| ordinary settlement → learned write | matched correspondence下writer健康；sequential joint尚未资格化 | accumulation后再做autonomous Learning |
 | donor reusable representation | 未资格化 | DOWNSTREAM，高价值 |
 | receiver reuse / joint composition | 未资格化 | DOWNSTREAM，高价值 |
 | ecology / Selection | Learning前置未关闭 | HOLD |
 
 ## 3. 下一动作
 
-v0.864已完成固定两child native vs 单字段20→25 diagnostic：native为0/2 routed、0/2 write；remap为2/2 routed、2/2 node+edge write。相同ordinary consequence还出现在port17，因此25不是唯一语义地址，remap不能进入production。
+v0.865确认generic address owner已覆盖ordinary fact space；旧5050 fixed8192 envelope中function positives=`1576/1625`，direct correspondence positive=`3711`，same-birth joint=`0`，而稀疏率乘积下期望joint仅约`0.000244`。继续扩大同一代搜索没有科学价值。
 
-下一步只读/机械审查既有generic feedback-ingress mutation：端口支持是否role-neutral覆盖普通fact space、单次/多代命中率如何、现有fixed histories是否已足以判断joint supply。若已有表达支持，则问题归类为search/supply而非mechanism gap；fresh prevalence、transfer、G、Selection继续HOLD。
+下一步固定三条全部已知partial-positive parent，每条8192 descendants，双向测试 `function→address` 与 `address→function` sequential accumulation。0结果合法、不扩budget；fresh prevalence、transfer、G、Selection继续HOLD。
 
 ## 4. 类型化任务进度树
 
-- `[MAIN-EXP]`：当前科学主线只推进 generic feedback-address search/support → autonomous actual Learning。
+- `[MAIN-EXP]`：当前科学主线只推进 cross-birth generic compositional accumulation → autonomous actual Learning。
 - `[BRANCH-EXP]`：无需要晋升的竞争科学支线。
 - `[PARAM-EXP]`：无结果救援参数分支。
 - `[EVOLVE-ENV]`：当前不改 world/resource/sensor。
