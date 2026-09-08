@@ -9192,6 +9192,18 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-CONTRACT-REVIEW"
       ],
       "next_p0": "EXECUTE_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-RAW-CLOSEOUT",
+      "experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW",
+      "status": "ACCEPT_IMMUTABLE_272_UNIT_RAW_ASSESS_SEVEN_WAY_NEXT",
+      "source_doc": "docs/迭代/v0.835_compositional_knowledge_multi_hit_U0_formal_D_raw执行收口.md",
+      "decision": "Accept v0.835 only as complete immutable raw authority: the frozen v0.834 formal D ran exactly once,272/272 task units finalized with E136/F136,0 partial/invalid and37,672/37,672 logical step calls. Fresh83411/83412 is permanently consumed. Do not inspect/modify/rerun raw or infer representation/operation outcomes here. Next run only the frozen independent assessor to obtain the preregistered full-denominator seven-way E/F histograms and descriptive decomposition.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-RAW-CLOSEOUT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-PREREGISTRATION"
+      ],
+      "next_p0": "ASSESS_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW"
     }
   ]
 }

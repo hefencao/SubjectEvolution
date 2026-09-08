@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "KNOWLEDGE_COMPOSITIONAL_MULTI_HIT_U0_FORMAL_D_RAW_EXECUTION_NEXT",
+      "status": "KNOWLEDGE_COMPOSITIONAL_MULTI_HIT_U0_FORMAL_D_ASSESSMENT_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "v0.834 has frozen, but not executed, the current donor source-health formal D. All136 prospectively defined multi-hit U0 sources are retained on both E and F with H=128 and full D0R denominators; fresh task namespaces, paired zero-step body baseline, exact readout schedule, runner/assessor/target identities and single-use raw contract are fixed. The next evidence question is representation formation / legal ordinary-operation manifestation inside the donor before any receiver transfer or G composition. No E/F D histogram, receiver-portable X/Y semantics or G result exists yet.",
+      "claim": "v0.835 has now executed the frozen donor source-health formal D exactly once and mechanically closed all272 E/F task units with the full136-source denominator per task and37,672/37,672 logical steps. The raw is immutable and fresh83411/83412 is permanently consumed, but no D0R/D0P/D0A/D0B/D0C/D1/D2 distribution has yet been aggregated. Representation formation versus legal ordinary-operation/heldout/carrier manifestation therefore remains the next evidence question; receiver transfer and G composition are still downstream.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1702,7 +1702,8 @@
         "docs/迭代/v0.831_compositional_knowledge_donor_source_timing_multi_hit_U0_source-first审查.md",
         "docs/迭代/v0.832_compositional_knowledge_multi_hit_U0_source_binding机械预检.md",
         "docs/迭代/v0.833_compositional_knowledge_multi_hit_U0_formal_D_contract_source-first审查.md",
-        "docs/迭代/v0.834_compositional_knowledge_multi_hit_U0_formal_D预注册.md"
+        "docs/迭代/v0.834_compositional_knowledge_multi_hit_U0_formal_D预注册.md",
+        "docs/迭代/v0.835_compositional_knowledge_multi_hit_U0_formal_D_raw执行收口.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1892,7 +1893,8 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-TIMING-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-MULTI-HIT-U0-SOURCE-BINDING-PREFLIGHT",
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-CONTRACT-REVIEW",
-        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-PREREGISTRATION"
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-PREREGISTRATION",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-RAW-CLOSEOUT"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
@@ -2053,7 +2055,8 @@
         "v0.816 uses synthetic impulse replay from fresh-zero dynamic state; it does not establish natural ordinary-context dosage compatibility or joint structure-context cohistory.",
         "v0.817 explicitly defers a new natural joint-drive panel until actual ordinary-context magnitude/sign/concurrency/time compatibility is tested on fixed nonfresh context sequences.",
         "v0.818 is detached endpoint×context composition on one fixed nonfresh world; 266/266 is not natural prevalence and does not resolve stable-ID/capacity opportunity or graph-internal cohistory.",
-        "v0.834 is preregistration only: no formal task outcome exists. The136×E/F denominator, H128, exact observation-surface D0R rule and37,672-step single-use target may not be changed after results; D2, if later observed, still does not establish receiver-portable semantics, transfer, G composition, fitness, Selection or V7."
+        "v0.834 is preregistration only: no formal task outcome exists. The136×E/F denominator, H128, exact observation-surface D0R rule and37,672-step single-use target may not be changed after results; D2, if later observed, still does not establish receiver-portable semantics, transfer, G composition, fitness, Selection or V7.",
+        "v0.835 is immutable raw authority only:272/272 complete,0 partial/invalid and fresh83411/83412 permanently consumed. It does not classify any D outcome or justify operation ABI/NGLK/GenomeOrganization/Goal/Knowledge rescue; only the frozen independent assessor may next aggregate the full136-source E/F seven-way histograms."
       ]
     },
     {

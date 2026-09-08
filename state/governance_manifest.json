@@ -28,14 +28,14 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW",
-    "status": "PENDING_SINGLE_USE_FORMAL_RAW_EXECUTION",
-    "purpose": "Execute exactly once the frozen v0.834 136×E/F H128 formal D raw target after clean canonical-main zero-step preexec; runner must not classify science.",
-    "next_p0": "NONE_UNTIL_RAW_EXECUTION_CLOSEOUT"
+    "id": "ASSESS_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW",
+    "status": "PENDING_IMMUTABLE_RAW_SEVEN_WAY_ASSESSMENT",
+    "purpose": "Read immutable v0.835 formal D raw with the frozen independent assessor and produce E/F full136 seven-way typed histograms plus descriptive decomposition; no Simulation or rerun.",
+    "next_p0": "NONE_UNTIL_FORMAL_ASSESSMENT"
   },
-  "active_experiment_id": "EXECUTE_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW",
+  "active_experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.834_compositional_knowledge_multi_hit_U0_formal_D预注册.md",
+  "active_iteration_source": "docs/迭代/v0.835_compositional_knowledge_multi_hit_U0_formal_D_raw执行收口.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -119,7 +119,8 @@
     "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-TIMING-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-MULTI-HIT-U0-SOURCE-BINDING-PREFLIGHT",
     "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-CONTRACT-REVIEW",
-    "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-PREREGISTRATION"
+    "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-PREREGISTRATION",
+    "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-RAW-CLOSEOUT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -192,7 +193,8 @@
     "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-TIMING-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-MULTI-HIT-U0-SOURCE-BINDING-PREFLIGHT",
     "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-CONTRACT-REVIEW",
-    "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-PREREGISTRATION"
+    "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-PREREGISTRATION",
+    "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-RAW-CLOSEOUT"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -683,16 +685,16 @@
       "PREFLIGHT_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_MULTI_HIT_U0_SOURCE_BINDING",
       "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_DONOR_MULTI_HIT_U0_SOURCE_BINDING_RESULT_SOURCE_FIRST",
       "PREREGISTER_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL",
-      "EXECUTE_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW"
+      "EXECUTE_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW",
+      "ASSESS_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW"
     ],
     "context_docs": [
-      "docs/迭代/v0.834_compositional_knowledge_multi_hit_U0_formal_D预注册.md",
+      "docs/迭代/v0.835_compositional_knowledge_multi_hit_U0_formal_D_raw执行收口.md",
+      "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/raw_closeout.json",
       "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/target.json",
-      "docs/迭代/v0.833_compositional_knowledge_multi_hit_U0_formal_D_contract_source-first审查.md",
-      "studies/knowledge_compositional_donor_formal_d_contract_review_v1/review.json",
-      "docs/迭代/v0.832_compositional_knowledge_multi_hit_U0_source_binding机械预检.md",
-      "docs/迭代/v0.828_compositional_knowledge_F_balanced_paired_swap_readout机械预检.md",
-      "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md"
+      "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/assessor.py",
+      "docs/迭代/v0.834_compositional_knowledge_multi_hit_U0_formal_D预注册.md",
+      "docs/迭代/v0.833_compositional_knowledge_multi_hit_U0_formal_D_contract_source-first审查.md"
     ],
     "paused_nodes": [
       {
@@ -733,6 +735,7 @@
     "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-SOURCE-TIMING-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-DONOR-MULTI-HIT-U0-SOURCE-BINDING-PREFLIGHT",
     "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-CONTRACT-REVIEW",
-    "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-PREREGISTRATION"
+    "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-PREREGISTRATION",
+    "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-RAW-CLOSEOUT"
   ]
 }
