@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOTSTRAP_FAMILY_ATTRIBUTION_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -54270,16 +54270,16 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PLANNED_FIXED16384_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE",
+      "status": "COMPLETE_ARGUMENT_FUNCTIONAL_COACTIVATION_CUTOFF_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Test equal fixed generic descendant envelopes from direct-target functional source2669 and direct-full structural source2072 under current-full-support topology/feedback/plasticity evolution, measuring direct full function and Learning-surface colocation without E/F semantics.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOTSTRAP_FAMILY_ATTRIBUTION_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.879_direct_target_sequential_composition_route_source-first审查.md",
+      "source_doc": "docs/迭代/v0.880_direct_target_sequential_composition_envelope机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.879_direct_target_sequential_composition_route_source-first审查.md",
-        "studies/knowledge_compositional_donor_direct_target_sequential_route_review_v1/review.json",
-        "docs/迭代/v0.866_post86d_bidirectional_function_address_sequential_accumulation机械预检.md"
+        "docs/迭代/v0.880_direct_target_sequential_composition_envelope机械预检.md",
+        "studies/knowledge_compositional_donor_direct_target_sequential_composition_envelope_v1/preflight.json",
+        "docs/迭代/v0.879_direct_target_sequential_composition_route_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -54290,21 +54290,64 @@
         "Zero direct-full or Learning-colocated result valid."
       ],
       "protocol": {
+        "preflight_canonical_sha256": "c176da00136ab675a67c1a22400d29b4b2103c611e211dc9de91944b76bbbe21",
         "sources": [
           2669,
           2072
         ],
-        "descendants_per_source": 8192,
-        "total_descendants": 16384,
-        "owner_profile": "current-full-support",
+        "births": 16384,
+        "topology_hits": 157,
+        "direct_full_structural": 8164,
+        "direct_full_structural_learning_joint": 1,
+        "direct_target_functional": 8150,
+        "direct_full_functional": 0,
+        "ordinary_direct_full": 0,
+        "fact_without_eligibility": 54,
+        "eligibility_without_fact": 132,
         "simulation_runs": 0
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-ROUTE-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-ROUTE-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-COMPOSITION-ENVELOPE"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned fixed mechanical envelope.",
+      "result_summary": "Fixed16,384 current-full-support births preserve abundant direct-target/full structure and produce one direct-full-structure+Learning-joint child, but zero direct-full functional operation. Rare children show target can be functional while argument remains structurally present yet functionally silent, localizing the earliest cutoff to target-argument/argument-role functional coactivation.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PLANNED_ARGUMENT_ROLE_DRIVE_COACTIVATION_ATTRIBUTION",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Attribute argument-role drive/coactivation in rare direct-target/full states from v0.880 using exact structure and zero-world trajectories before any further mutation scale or mechanism.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE",
+      "source_doc": "docs/迭代/v0.880_direct_target_sequential_composition_envelope机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.880_direct_target_sequential_composition_envelope机械预检.md",
+        "studies/knowledge_compositional_donor_direct_target_sequential_composition_envelope_v1/preflight.json",
+        "docs/迭代/v0.854_post86d_wide_same_depth_SHARE_cohistory_grid机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation/fresh world.",
+        "Inspect existing argument host input/edge/gate/temporal drive before new mutation scale.",
+        "Compare against existing functional SHARE+argument U0 supply.",
+        "No forced argument/target or ABI changes."
+      ],
+      "protocol": {
+        "v0880_canonical_sha256": "c176da00136ab675a67c1a22400d29b4b2103c611e211dc9de91944b76bbbe21",
+        "simulation_runs": 0
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-COMPOSITION-ENVELOPE"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned source-first argument drive/coactivation attribution.",
       "next_experiment_ids": []
     }
   ]

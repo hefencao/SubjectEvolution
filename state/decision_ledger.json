@@ -9750,6 +9750,18 @@
         "EVID-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-ROUTE-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-COMPOSITION-ENVELOPE",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE",
+      "status": "SELECT_ARGUMENT_ROLE_DRIVE_COACTIVATION_SOURCE_REVIEW",
+      "source_doc": "docs/迭代/v0.880_direct_target_sequential_composition_envelope机械预检.md",
+      "decision": "Do not expand E/F or target bootstrap work. Direct target function, argument structure, direct full structure and Learning joint all exist; the missing conjunction is same-tick argument functional drive. Attribute rare v0.880 states and compare existing functional SHARE+argument supply before any new mechanism/scale.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-ROUTE-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-COMPOSITION-ENVELOPE"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST"
     }
   ]
 }

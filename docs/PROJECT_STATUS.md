@@ -8,22 +8,22 @@
 
 ## 1. 当前任务
 
-v0.878 已用冻结U0历史关闭“general target bootstrap缺失”解释。v0.854的12条functional SHARE+target中，7条是direct entity-reference、5条是ObjectiveItem continuation；其中lineage2669在**0 ObjectiveItem**的ordinary observed-entity context中直接用port2绑定live entity2002。
+v0.880 已完成两条direct source各8192 descendants的current-full-support generic sequential envelope。16,384 births中direct-target functional=8150、direct-full structural=8164，且首次出现1个direct-full structural + fact-feedback+eligibility child；但strict direct-full functional仍为 **0**。
 
-但direct full functional SHARE仍未资格化：5条full structural witness中只有lineage2072属于direct entity family（ports `[1,12,16]`），它在v0.856固定8192-child envelope里80次owner hit、40次保留full triple，却0 functional；已有3个functional full-SHARE child全部属于item family。
+稀有child把cutoff定位到argument功能驱动：2669-ci5883新增arg23 structure且target仍functional，但argument从未同tick positive；2072-ci1462/2726保留 `[entity1,SHARE12,arg16]` 并让target变functional，argument仍silent。Learning substrate并非不兼容。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOTSTRAP_FAMILY_ATTRIBUTION`；next=`REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOTSTRAP_FAMILY_ATTRIBUTION_RESULT_SOURCE_FIRST`。
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE`；next=`REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST`。
 
 ## 2. 当前能力边界
 
 | 层 | 当前判断 | 处置 |
 |---|---|---|
-| ordinary direct entity target bootstrap | lineage2669 positive | **CLOSED hard-gap** |
-| ObjectiveItem continuation target | 已有full functional/write chain | ENABLER |
-| direct target + argument full structure | lineage2072 positive | REACHABLE |
-| direct full functional SHARE | current frozen supply 0 | **OPEN composition/maturation** |
-| E/F identifying task attempt | consumed exact8仍0/16 | 不重跑，等待更自主source资格 |
-| responsibility Learning / transfer/G/Selection | 未到层 | HOLD |
+| direct target bootstrap/function | abundant/positive | CLOSED |
+| direct target + argument full structure | abundant/positive | CLOSED structure |
+| direct full structure + Learning joint | 1 child positive | COMPATIBLE |
+| argument role same-tick function | rare full structures仍silent | **当前最早断点** |
+| strict direct full functional SHARE | 0/16384 | OPEN |
+| E/F Learning/transfer | 未到层 | HOLD |
 
 ## 3. frozen result identity
 
@@ -35,6 +35,6 @@ active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOT
 
 ## 4. 下一动作
 
-执行固定16,384-birth direct-target sequential composition envelope：2669/2072各8192 descendants，使用current-full-support generic owners。0结果合法；不扩预算、不回E/F、不准入新binder/target scaffold。
+只做argument-role drive/coactivation source-first归因，并与既有U0 functional SHARE+argument供给比较；不扩大birth envelope，不回E/F。
 
-next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE`。
+next=`REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST`。

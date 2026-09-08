@@ -31007,6 +31007,43 @@
         "EVID-SUBJECT-KNOWLEDGE-FULL-SHARE-TARGET-BOOTSTRAP-FAMILY-ATTRIBUTION"
       ],
       "claim_boundary": "Route selection only; no new descendant or E/F outcome."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-COMPOSITION-ENVELOPE",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "DIRECT_FULL_FUNCTION_ZERO_ARGUMENT_COACTIVATION_CUTOFF",
+      "source_doc": "docs/迭代/v0.880_direct_target_sequential_composition_envelope机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "c176da00136ab675a67c1a22400d29b4b2103c611e211dc9de91944b76bbbe21",
+        "facts": "13/13",
+        "contracts": "15/15",
+        "births": 16384,
+        "topology_hits": 157,
+        "direct_full_structural": 8164,
+        "direct_full_structural_learning_joint": 1,
+        "direct_target_functional": 8150,
+        "direct_full_functional": 0,
+        "ordinary_no_item_direct_full": 0,
+        "2669_argument_acquisition_child": 5883,
+        "2072_target_functional_full_structural_children": [
+          1462,
+          2726
+        ],
+        "2072_learning_joint_child": 1403,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.880_direct_target_sequential_composition_envelope机械预检.md",
+        "studies/knowledge_compositional_donor_direct_target_sequential_composition_envelope_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-ROUTE-REVIEW"
+      ],
+      "claim_boundary": "Fixed mechanical envelope only. It localizes the current supply cutoff to full target+argument functional coactivation; it does not establish Learning failure or natural prevalence."
     }
   ]
 }

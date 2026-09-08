@@ -1,0 +1,203 @@
+{
+  "schema": "se-knowledge-direct-target-sequential-composition-envelope-v1",
+  "status": "FIXED16384_CURRENT_FULL_SUPPORT_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_COMPLETE_RESULT_REVIEW_NEXT",
+  "source_facts": {
+    "v0879_exact": true,
+    "identity_base_preexecution_collision_zero": true,
+    "two_sources_equal_budget": true,
+    "total_births16384": true,
+    "all_source_nonlearning_exact": true,
+    "all_no_topology_nonlearning_exact": true,
+    "current_full_support_feedback_evolution": true,
+    "current_full_support_plasticity_evolution": true,
+    "NGLK_off": true,
+    "GenomeOrganization_off": true,
+    "zero_Simulation": true,
+    "zero_world": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 13,
+  "source_fact_total": 13,
+  "preflight_contracts": {
+    "both_sources_unconditional": true,
+    "fixed8192_each": true,
+    "no_extension_replacement": true,
+    "direct_entity_family_primary": true,
+    "functional_requires_exact_direct_target_and_argument": true,
+    "learning_joint_requires_fact_feedback_and_eligibility": true,
+    "ordinary_no_item_probe_only_after_direct_full_function": true,
+    "primary_requires_direct_full_function_learning_and_ordinary_binding": true,
+    "zero_primary_valid": true,
+    "no_forced_owner_hit": true,
+    "no_forced_candidate_settlement": true,
+    "no_EF_semantics": true,
+    "no_NGLK_GenomeOrganization": true,
+    "no_binder_ABI_change": true,
+    "result_review_next": true
+  },
+  "preflight_contract_passed": 15,
+  "preflight_contract_total": 15,
+  "identity_contract": {
+    "entity_base": 8870000000,
+    "subject_base": 18870000000,
+    "preexecution_exact_token_collision": 0
+  },
+  "source_records": [
+    {
+      "source_lineage": 2669,
+      "source_generation": 25,
+      "source_kind": "FUNCTION_FIRST_DIRECT_TARGET",
+      "source_nonlearning_exact_old_U0": true,
+      "source_learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "source_structural": {
+        "action": true,
+        "share": true,
+        "entity": true,
+        "item": false,
+        "target": true,
+        "argument": false,
+        "generic_triple": false,
+        "share_target": true,
+        "share_argument": false,
+        "share_triple": false,
+        "share_entity_triple": false,
+        "share_item_triple": false
+      },
+      "source_direct_function": {
+        "direct_target": true,
+        "direct_full": false,
+        "hits": [
+          {
+            "treatment": "all_active",
+            "tick": 0,
+            "target_ports": [
+              2
+            ],
+            "argument_ports": [],
+            "direct_target_pair": true,
+            "direct_full": false
+          }
+        ],
+        "active_input_count": 2
+      },
+      "candidate_children": 8192,
+      "topology_hit_indices_sha256": "99598e19e10174d4c57b6261482f59fab01455dcdca9b311827cc3d0ab3e73bd",
+      "topology_hits": 94,
+      "no_topology_hits": 8098,
+      "nonlearning_nohit_exact": 8098,
+      "direct_target_structural": 8148,
+      "direct_full_structural": 1,
+      "direct_full_structural_with_learning": 0,
+      "direct_target_functional": 8145,
+      "direct_target_functional_with_learning": 0,
+      "direct_full_functional": 0,
+      "direct_full_functional_with_learning": 0,
+      "ordinary_no_item_direct_full": 0,
+      "fact_feedback_without_eligibility": 25,
+      "eligibility_without_fact_feedback": 63,
+      "direct_full_functional_details": [],
+      "primary_details": [],
+      "learning_joint_details": []
+    },
+    {
+      "source_lineage": 2072,
+      "source_generation": 156,
+      "source_kind": "STRUCTURE_FIRST_DIRECT_FULL",
+      "source_nonlearning_exact_old_U0": true,
+      "source_learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "source_structural": {
+        "action": true,
+        "share": true,
+        "entity": true,
+        "item": false,
+        "target": true,
+        "argument": true,
+        "generic_triple": true,
+        "share_target": true,
+        "share_argument": true,
+        "share_triple": true,
+        "share_entity_triple": true,
+        "share_item_triple": false
+      },
+      "source_direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 2
+      },
+      "candidate_children": 8192,
+      "topology_hit_indices_sha256": "b4e18f2064dc40ad626245cc26b2f9bd573f5f44112c7c02be8f2f277a294cf7",
+      "topology_hits": 63,
+      "no_topology_hits": 8129,
+      "nonlearning_nohit_exact": 8129,
+      "direct_target_structural": 8171,
+      "direct_full_structural": 8163,
+      "direct_full_structural_with_learning": 1,
+      "direct_target_functional": 5,
+      "direct_target_functional_with_learning": 0,
+      "direct_full_functional": 0,
+      "direct_full_functional_with_learning": 0,
+      "ordinary_no_item_direct_full": 0,
+      "fact_feedback_without_eligibility": 29,
+      "eligibility_without_fact_feedback": 69,
+      "direct_full_functional_details": [],
+      "primary_details": [],
+      "learning_joint_details": [
+        {
+          "candidate_index": 1403,
+          "child_entity_id": 8870009595,
+          "child_subject_id": 18870009595,
+          "direct_target_structural": true,
+          "direct_full_structural": true,
+          "learning_surface": {
+            "any_feedback": true,
+            "fact_causal_feedback": true,
+            "node_eligibility": false,
+            "edge_eligibility": true,
+            "any_eligibility": true,
+            "any_feedback_and_eligibility": true,
+            "fact_feedback_and_eligibility": true
+          }
+        }
+      ]
+    }
+  ],
+  "aggregate": {
+    "topology_hits": 157,
+    "direct_target_structural": 16319,
+    "direct_full_structural": 8164,
+    "direct_full_structural_with_learning": 1,
+    "direct_target_functional": 8150,
+    "direct_target_functional_with_learning": 0,
+    "direct_full_functional": 0,
+    "direct_full_functional_with_learning": 0,
+    "ordinary_no_item_direct_full": 0,
+    "fact_feedback_without_eligibility": 54,
+    "eligibility_without_fact_feedback": 132
+  },
+  "primary_count": 0,
+  "primary_details": [],
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST",
+  "claim_boundary": "Fixed source-conditioned mechanical sequential-composition envelope. It tests whether existing generic current-full-support birth owners co-locate direct entity target, argument/full SHARE function and Learning substrate. It does not estimate natural prevalence or establish actual E/F Learning; zero is valid and triggers source-first attribution rather than mechanism rescue.",
+  "canonical_sha256": "c176da00136ab675a67c1a22400d29b4b2103c611e211dc9de91944b76bbbe21"
+}
