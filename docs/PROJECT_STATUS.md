@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.952已把v0.951的唯一自然static joint定位到单一node5：coord0 epistemic input、coord0 trace、fact-feedback port12和local eligibility全部同host；正确coord0还能选择性生成真实dynamic eligibility，wrong coord1 exact-zero。局部writer前提已闭合，下一步只做固定lineage287 g6 native-write机械资格，不再搜索source或改结构。
+v0.953已在固定自然lineage287 g6上形成真正source-conditioned native learned write：coord0 protocol input先生成node5 prior eligibility，随后fact feedback port12经production writer只写node5 learned bias `-0.00196613`；wrong-input、feedback-cut、writer-cut均0。下一步隔离该learned delta做strict-later protocol trace readback。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST`
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE`
 
-next：`PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE`
+next：`PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WR
 
 ## 4. 下一动作
 
-固定lineage287 generation6 source，fresh clone先用coord0 packet input形成node5 prior eligibility，再通过既有fact-feedback port12与production feedback-plasticity writer尝试learned bias write；wrong-input与feedback-cut作选择性control。只资格化source-conditioned native write，不扩大到packet/receiver/Selection。
+从v0.953的writer-cut/common post-experience dynamic state构造两条strict-later readback arm，只让LIVE arm额外带入node5 learned bias delta，所有non-learned state与其它learned entries exact相同；禁用新eligibility/write。比较未来node5 state与24D trace，尤其coord0；不进入packet、receiver或world。
 
 ## 5. 类型化任务进度树
 

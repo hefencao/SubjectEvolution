@@ -1,0 +1,206 @@
+{
+  "schema": "se-natural-protocol-carrier-native-learning-write-preflight-v1",
+  "status": "FIXED_LINEAGE287_G6_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE_POSITIVE_READBACK_NEXT",
+  "source_facts": {
+    "v0952_exact": true,
+    "fixed_source_g6_joint": true,
+    "feedback_port_is_fact_causal": true,
+    "live_prior_credit_nonzero": true,
+    "live_feedback_routed": true,
+    "live_modulation_nonzero": true,
+    "live_updates_only_node5": true,
+    "live_native_write_positive": true,
+    "wrong_prior_credit_zero": true,
+    "wrong_feedback_still_routed_modulated": true,
+    "wrong_input_write_zero": true,
+    "feedback_cut_preserves_prior_credit": true,
+    "feedback_cut_write_zero": true,
+    "writer_cut_write_zero": true,
+    "all_structural_arrays_exact": true
+  },
+  "source_fact_passed": 15,
+  "source_fact_total": 15,
+  "preflight_contracts": {
+    "zero_simulation": true,
+    "zero_world_steps": true,
+    "fixed_source_only": true,
+    "fresh_clone_per_arm": true,
+    "tick0_protocol_input_precedes_tick1_feedback": true,
+    "feedback_event_predates_tick1": true,
+    "neutral_fact_scalar_no_semantic_reward": true,
+    "production_execute_activation_writer_only": true,
+    "wrong_input_selective_control": true,
+    "feedback_content_cut_selective_control": true,
+    "writer_cut_selective_control": true,
+    "no_manual_learned_array_write": true,
+    "no_candidate_world_settlement_required_for_mechanical_claim": true,
+    "actual_native_write_claim_source_conditioned_only": true,
+    "future_trace_readback_not_claimed": true,
+    "natural_prevalence_not_claimed": true,
+    "no_nglk_genome_organization_schema_rate_targeting_change": true,
+    "production_default_unchanged": true
+  },
+  "preflight_contract_passed": 18,
+  "preflight_contract_total": 18,
+  "source": {
+    "run_seed": 946001,
+    "lineage": 287,
+    "generation": 6,
+    "entity_id": 946124863,
+    "subject_id": 946224863
+  },
+  "protocol_profile": {
+    "protocol_present": true,
+    "protocol_coordinates": [
+      0
+    ],
+    "same_node_protocol_present": true,
+    "fact_feedback": true,
+    "any_eligibility": true,
+    "fact_learning_ready": true,
+    "protocol_fact_learning_joint": true,
+    "protocol_local_eligibility": true
+  },
+  "stimulus": {
+    "tick0_packet_presence": 1.0,
+    "live_coordinate": 0,
+    "wrong_coordinate": 1,
+    "tick1_feedback_port": 12,
+    "tick1_feedback_value": 1.0,
+    "feedback_event_id": 101,
+    "feedback_event_tick": 0
+  },
+  "arms": {
+    "live": {
+      "coordinate": 0,
+      "feedback_value": 1.0,
+      "writer_enabled": true,
+      "tick0": {
+        "node5_state": null,
+        "node_marks": 1,
+        "prior_node5_eligibility": -0.15083704888820648,
+        "prior_edge11_eligibility": 0.0
+      },
+      "tick1": {
+        "node5_state": -0.14483118057250977,
+        "node5_eligibility_after": -0.0637190043926239,
+        "node_marks": 1,
+        "edge_marks": 1
+      },
+      "feedback_plasticity": {
+        "feedback_routed": true,
+        "modulation": 0.14483118057250977,
+        "updated_nodes": 1,
+        "updated_edges": 0,
+        "applied_l1_delta": 0.001966131618246436
+      },
+      "learned": {
+        "node5_bias_delta": -0.001966131618246436,
+        "edge11_gate_delta": 0.0,
+        "nonzero_nodes": [
+          5
+        ],
+        "nonzero_edges": [],
+        "total_l1": 0.001966131618246436
+      },
+      "structural_arrays_exact": true
+    },
+    "wrong_input": {
+      "coordinate": 1,
+      "feedback_value": 1.0,
+      "writer_enabled": true,
+      "tick0": {
+        "node5_state": null,
+        "node_marks": 0,
+        "prior_node5_eligibility": 0.0,
+        "prior_edge11_eligibility": 0.0
+      },
+      "tick1": {
+        "node5_state": -0.10073867440223694,
+        "node5_eligibility_after": 0.05010414868593216,
+        "node_marks": 1,
+        "edge_marks": 0
+      },
+      "feedback_plasticity": {
+        "feedback_routed": true,
+        "modulation": 0.10073867440223694,
+        "updated_nodes": 0,
+        "updated_edges": 0,
+        "applied_l1_delta": 0.0
+      },
+      "learned": {
+        "node5_bias_delta": 0.0,
+        "edge11_gate_delta": 0.0,
+        "nonzero_nodes": [],
+        "nonzero_edges": [],
+        "total_l1": 0.0
+      },
+      "structural_arrays_exact": true
+    },
+    "feedback_cut": {
+      "coordinate": 0,
+      "feedback_value": 0.0,
+      "writer_enabled": true,
+      "tick0": {
+        "node5_state": null,
+        "node_marks": 1,
+        "prior_node5_eligibility": -0.15083704888820648,
+        "prior_edge11_eligibility": 0.0
+      },
+      "tick1": {
+        "node5_state": -0.044102560728788376,
+        "node5_eligibility_after": -0.11381815373897552,
+        "node_marks": 1,
+        "edge_marks": 1
+      },
+      "feedback_plasticity": {
+        "feedback_routed": false,
+        "modulation": 0.0,
+        "updated_nodes": 0,
+        "updated_edges": 0,
+        "applied_l1_delta": 0.0
+      },
+      "learned": {
+        "node5_bias_delta": 0.0,
+        "edge11_gate_delta": 0.0,
+        "nonzero_nodes": [],
+        "nonzero_edges": [],
+        "total_l1": 0.0
+      },
+      "structural_arrays_exact": true
+    },
+    "writer_cut": {
+      "coordinate": 0,
+      "feedback_value": 1.0,
+      "writer_enabled": false,
+      "tick0": {
+        "node5_state": null,
+        "node_marks": 1,
+        "prior_node5_eligibility": -0.15083704888820648,
+        "prior_edge11_eligibility": 0.0
+      },
+      "tick1": {
+        "node5_state": -0.14483118057250977,
+        "node5_eligibility_after": -0.0637190043926239,
+        "node_marks": 1,
+        "edge_marks": 1
+      },
+      "feedback_plasticity": null,
+      "learned": {
+        "node5_bias_delta": 0.0,
+        "edge11_gate_delta": 0.0,
+        "nonzero_nodes": [],
+        "nonzero_edges": [],
+        "total_l1": 0.0
+      },
+      "structural_arrays_exact": true
+    }
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK",
+  "claim_boundary": "Fixed-source zero-world native writer qualification only. LIVE learned bias is produced by production execute_activation/feedback plasticity after protocol-derived prior eligibility and neutral fact feedback; selective cuts establish local necessity. No natural experience prevalence, learned trace manifestation, packet communication, Knowledge utility, fitness, Selection or default claim.",
+  "canonical_sha256": "b74a054ffe1e31f4baf32da092692f8c87f8192b87beb8a09c2c8bc0a9759a5d"
+}

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK"
   ],
   "experiments": [
     {
@@ -58901,17 +58901,16 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PLANNED_FIXED_LINEAGE287_G6_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE",
+      "status": "COMPLETE_FIXED_LINEAGE287_G6_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE_POSITIVE_READBACK_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "On the pre-fixed natural lineage287 generation6 protocol carrier, test whether coord0-generated prior local eligibility plus the existing fact-feedback host causes a production learned-bias write on node5, with wrong-input and feedback-cut controls.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.952_natural_protocol_carrier_learning_write_source-first审查.md",
+      "source_doc": "docs/迭代/v0.953_natural_protocol_carrier_native_learning_write机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.952_natural_protocol_carrier_learning_write_source-first审查.md",
-        "studies/cognition_natural_protocol_carrier_learning_write_source_first_review_v1/review.json",
-        "docs/迭代/v0.889_autonomous_direct_native_writer_coord4机械预检.md",
-        "docs/迭代/v0.890_autonomous_direct_learned_only_future_causal_readback机械预检.md"
+        "docs/迭代/v0.953_natural_protocol_carrier_native_learning_write机械预检.md",
+        "studies/cognition_natural_protocol_carrier_native_learning_write_preflight_v1/preflight.json",
+        "docs/迭代/v0.952_natural_protocol_carrier_learning_write_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -58935,10 +58934,55 @@
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-LEARNING-WRITE-REVIEW"
+        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-LEARNING-WRITE-REVIEW",
+        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-NATIVE-LEARNING-WRITE"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned fixed-source zero-world native learned-write mechanical preflight.",
+      "result_summary": "Fixed lineage287 g6 native write is positive: coord0-derived prior node5 eligibility plus fact feedback port12 causes production writer to update only node5 learned bias. Wrong-input, feedback-content-cut and writer-cut are exact-zero; structure stays exact.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_FIXED_LINEAGE287_LEARNED_ONLY_STRICT_LATER_PROTOCOL_TRACE_READBACK",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Isolate the native node5 learned bias from v0.953 on an otherwise common post-experience dynamic state and test strict-later future node/24D trace divergence without any new learning writes.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE",
+      "source_doc": "docs/迭代/v0.953_natural_protocol_carrier_native_learning_write机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.953_natural_protocol_carrier_native_learning_write机械预检.md",
+        "studies/cognition_natural_protocol_carrier_native_learning_write_preflight_v1/preflight.json",
+        "docs/迭代/v0.890_autonomous_direct_learned_only_future_causal_readback机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero world Simulation.",
+        "Fixed lineage287 g6 only.",
+        "Use the v0.953 native learned delta; do not manually invent magnitude/sign.",
+        "Both readback arms start from identical non-learned state and differ only at node5 learned bias.",
+        "No new eligibility or feedback-plasticity writes during readback.",
+        "Compare full24D trace and node state; coord0 is diagnostic, not a semantic label.",
+        "No packet/receiver/Knowledge success/fitness/Selection gate.",
+        "No mechanism/rate/schema/default change."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "simulation_step_calls_authorized": 0,
+        "source_lineage": 287,
+        "source_generation": 6,
+        "native_write_sha256": "b74a054ffe1e31f4baf32da092692f8c87f8192b87beb8a09c2c8bc0a9759a5d",
+        "readback_start_tick": 2,
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-NATIVE-LEARNING-WRITE"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned learned-only strict-later protocol trace causal readback.",
       "next_experiment_ids": []
     }
   ]

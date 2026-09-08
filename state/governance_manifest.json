@@ -37,16 +37,16 @@
   ],
   "active_research_line": "SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST",
-    "status": "COMPLETE_FIXED_LINEAGE287_G6_PROTOCOL_CARRIER_LOCAL_WRITER_PRECONDITIONS_POSITIVE_NATIVE_WRITE_PREFLIGHT_SELECTED",
-    "purpose": "Attribute the fixed natural static joint to a single local protocol/feedback/eligibility node and select minimal native-write qualification.",
-    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE"
+    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE",
+    "status": "COMPLETE_FIXED_LINEAGE287_G6_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE_POSITIVE_READBACK_NEXT",
+    "purpose": "Qualify actual native learned write on the fixed natural protocol carrier with selective controls.",
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK"
   ],
-  "active_iteration_source": "docs/迭代/v0.952_natural_protocol_carrier_learning_write_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.953_natural_protocol_carrier_native_learning_write机械预检.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -122,7 +122,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-LEARNING-WRITE-REVIEW"
+    "DEC-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-NATIVE-LEARNING-WRITE"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -371,6 +371,6 @@
     "DEC-SUBJECT-VM-NATURAL-PROTOCOL-FOUNDER-FUNCTIONAL-CAUSAL-TRANSFER",
     "DEC-SUBJECT-VM-NATURAL-PROTOCOL-LEARNING-CARRIER-COLOCATION-REVIEW"
   ],
-  "active_decision_id": "DEC-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-LEARNING-WRITE-REVIEW",
-  "active_experiment_source_doc": "docs/迭代/v0.952_natural_protocol_carrier_learning_write_source-first审查.md"
+  "active_decision_id": "DEC-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-NATIVE-LEARNING-WRITE",
+  "active_experiment_source_doc": "docs/迭代/v0.953_natural_protocol_carrier_native_learning_write机械预检.md"
 }

@@ -10601,6 +10601,18 @@
         "EVID-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-LEARNING-WRITE-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-NATIVE-LEARNING-WRITE",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE",
+      "status": "NATIVE_PROTOCOL_CARRIER_LEARNED_WRITE_POSITIVE_LEARNED_ONLY_TRACE_READBACK_NEXT",
+      "source_doc": "docs/迭代/v0.953_natural_protocol_carrier_native_learning_write机械预检.md",
+      "decision": "Accept the fixed natural protocol carrier native write as source-conditioned actual Learning mechanics. Because local credit, feedback and writer cuts are selective and structure is exact, do not add mechanisms; next isolate this learned bias in strict-later trace readback before any packet/receiver claim.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-LEARNING-WRITE-REVIEW",
+        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-NATIVE-LEARNING-WRITE"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK"
     }
   ]
 }

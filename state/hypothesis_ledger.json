@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FIXED_LINEAGE287_PROTOCOL_CARRIER_NATIVE_WRITE_PREFLIGHT_NEXT",
+      "status": "ACTIVE_NATURAL_PROTOCOL_CARRIER_NATIVE_WRITE_POSITIVE_READBACK_NEXT",
       "question": "How much generic epistemic address supply exists naturally, and how often do actual packet receivers have one?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE"
+        "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK"
       ],
-      "note": "v0.952 fixed lineage287 g6 is a single-node local protocol/feedback/eligibility joint. Coord0 creates dynamic node5 eligibility and wrong coord1 is exact-zero with learned writes disabled. Next native-write preflight only; no new mechanism/rate/schema/targeting."
+      "note": "v0.953 fixed lineage287 g6 native node5 learned write is positive with wrong-input, feedback-content and writer cuts all zero. Next isolate the learned bias in strict-later protocol trace readback; no packet/receiver or new mechanism yet."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6349,7 +6349,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK"
   ],
   "note": "v0.949 fixed4096 source-first: 7 functional protocol founders,751 fact-feedback+eligibility founders, joint0; under marginal planning reference joint0 remains plausible (P0≈0.277). No linkage or rate change admitted. Next fixed all4096 lineage depth2/4/8 accumulation under unchanged ecological owners."
 }
