@@ -10001,6 +10001,17 @@
         "EVID-SUBJECT-KNOWLEDGE-RECEIVER-EPISTEMIC-ADDRESS-COMPOSITION-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_EPISTEMIC_ADDRESS_MATURATION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-EPISTEMIC-ADDRESS-MATURATION",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_EPISTEMIC_ADDRESS_MATURATION",
+      "status": "STRUCTURAL_COLOCATION_POSITIVE_DEFER_PHYSICAL_TRANSFER_UNTIL_CONTENT_ADDRESS_OVERLAP",
+      "source_doc": "docs/迭代/v0.902_dual_wire_receiver_epistemic_address_maturation机械预检.md",
+      "decision": "Accept v0.902 primary: current full-operation structure and existing epistemic token address can naturally co-locate. Do not execute physical LIVE/CUT yet because both positive receivers read coordinates12/22 while donor learned-dependent wire differences are only2/23, making direct learned-content dose zero. Continue one fixed generic sequential address-maturation step with {2,23} used only as post-birth eligibility classification.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-EPISTEMIC-ADDRESS-MATURATION"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_LEARNED_CONTENT_ADDRESS_OVERLAP_MATURATION"
     }
   ]
 }

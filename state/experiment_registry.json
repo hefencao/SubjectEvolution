@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_EPISTEMIC_ADDRESS_MATURATION",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_EPISTEMIC_ADDRESS_MATURATION"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_LEARNED_CONTENT_ADDRESS_OVERLAP_MATURATION"
   ],
   "experiments": [
     {
@@ -55332,16 +55332,16 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_EPISTEMIC_ADDRESS_MATURATION",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PLANNED_FIXED16384_RECEIVER_ADDRESS_MATURATION",
+      "status": "COMPLETE_FULL_OPERATION_EPISTEMIC_ADDRESS_POSITIVE_WIRE_OVERLAP_ZERO_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Using the two fixed dual-wire structural sources, enable only the accepted111D epistemic suffix and execute8192 ordinary inherited descendants per source to measure co-location of the existing full operation with an active epistemic token address.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.901_receiver_epistemic_address_composition_source-first审查.md",
+      "source_doc": "docs/迭代/v0.902_dual_wire_receiver_epistemic_address_maturation机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.901_receiver_epistemic_address_composition_source-first审查.md",
-        "studies/knowledge_compositional_receiver_epistemic_address_composition_review_v1/review.json",
-        "docs/迭代/v0.900_repeated_experience_carrier_quantization_alignment机械预检.md"
+        "docs/迭代/v0.902_dual_wire_receiver_epistemic_address_maturation机械预检.md",
+        "studies/knowledge_compositional_dual_wire_receiver_epistemic_address_maturation_v1/preflight.json",
+        "docs/迭代/v0.901_receiver_epistemic_address_composition_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -55363,14 +55363,80 @@
         "total_births": 16384,
         "simulation_runs": 0,
         "epistemic_width": 25,
-        "input_width": 111
+        "input_width": 111,
+        "artifact_canonical_sha256": "1e82058731b1111bd9046a63ea5c35969daee30a9fc6c3b4d2078ca030848850",
+        "births": 16384,
+        "epistemic_token_children": 18,
+        "full_operation_plus_token_address": 2,
+        "full_operation_plus_wire_overlap": 0,
+        "positive_receivers": [
+          {
+            "source_ci": 1611,
+            "child_entity_id": 8902006783,
+            "coordinate": 12
+          },
+          {
+            "source_ci": 5148,
+            "child_entity_id": 8902012561,
+            "coordinate": 22
+          }
+        ]
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-RECEIVER-EPISTEMIC-ADDRESS-COMPOSITION-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-RECEIVER-EPISTEMIC-ADDRESS-COMPOSITION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-EPISTEMIC-ADDRESS-MATURATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned fixed generic receiver address-maturation assay; no result yet.",
+      "result_summary": "Fixed16384 receiver maturation produced18 epistemic-token-address children and2 fresh-zero full-operation+token-address receivers, one from each source. Neither full-operation receiver addresses donor learned-wire coordinates2/23; direct learned-content/address joint dose remains zero, so physical transfer is deferred until generic address-overlap maturation.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_LEARNED_CONTENT_ADDRESS_OVERLAP_MATURATION"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_LEARNED_CONTENT_ADDRESS_OVERLAP_MATURATION",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_FIXED16384_LEARNED_CONTENT_ADDRESS_OVERLAP_MATURATION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "From the two fixed full-operation+epistemic-address receiver structures, execute fixed ordinary inherited descendants and measure co-location of the preserved full operation with an epistemic input address that overlaps the donor learned-dependent wire mask {2,23}.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_EPISTEMIC_ADDRESS_MATURATION",
+      "source_doc": "docs/迭代/v0.902_dual_wire_receiver_epistemic_address_maturation机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.902_dual_wire_receiver_epistemic_address_maturation机械预检.md",
+        "studies/knowledge_compositional_dual_wire_receiver_epistemic_address_maturation_v1/preflight.json",
+        "docs/迭代/v0.900_repeated_experience_carrier_quantization_alignment机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Fixed receiver parents 8902006783 and 8902012561 only.",
+        "8192 descendants per parent, all execute; no extension/run-until-positive.",
+        "Existing topology/input mutation only; no coord-targeted mutation or preimplantation.",
+        "Learned-wire mask {2,23} is classification-only and cannot affect execution.",
+        "No donor learned-state copy.",
+        "Primary requires fresh-zero SHARE+2002+coord4 plus address overlap with {2,23}.",
+        "Zero valid.",
+        "No physical packet/E/F/G/Selection."
+      ],
+      "protocol": {
+        "parent_entities": [
+          8902006783,
+          8902012561
+        ],
+        "descendants_per_source": 8192,
+        "total_births": 16384,
+        "wire_difference_coordinates": [
+          2,
+          23
+        ],
+        "simulation_runs": 0
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-EPISTEMIC-ADDRESS-MATURATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned fixed generic receiver learned-content/address overlap maturation; no result yet.",
       "next_experiment_ids": []
     }
   ]

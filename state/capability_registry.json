@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "DUAL_WIRE_DONOR_POSITIVE_RECEIVER_ADDRESS_COMPOSITION_NEXT",
+      "status": "RECEIVER_FULL_OPERATION_EPISTEMIC_ADDRESS_POSITIVE_CONTENT_ADDRESS_OVERLAP_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "Two fixed dual-wire donor sources exist under bounded repeated Learning. The accepted111D epistemic suffix and existing topology input-address mutation are mechanically composable with their full-operation structure without a new decoder or learner; current next gap is actual joint receiver structural supply.",
+      "claim": "Existing generic mutation naturally supplied two fresh-zero current full-operation receiver structures with active epistemic token addresses under the accepted111D suffix. Their addresses (coords12/22) do not overlap the donor learned-dependent wire coordinates (2/23), so the next bounded gap is content/address joint dose rather than codec, transport or receiver graph existence.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1542,7 +1542,8 @@
         "docs/迭代/v0.898_autonomous_dual_parameter_learned_heldout_identity_readback机械预检.md",
         "docs/迭代/v0.899_donor_transfer_carrier_quantization_boundary_source-first审查.md",
         "docs/迭代/v0.900_repeated_experience_carrier_quantization_alignment机械预检.md",
-        "docs/迭代/v0.901_receiver_epistemic_address_composition_source-first审查.md"
+        "docs/迭代/v0.901_receiver_epistemic_address_composition_source-first审查.md",
+        "docs/迭代/v0.902_dual_wire_receiver_epistemic_address_maturation机械预检.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
@@ -1594,13 +1595,14 @@
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-LEARNED-HELDOUT-READBACK",
         "EVID-SUBJECT-KNOWLEDGE-DONOR-CARRIER-QUANTIZATION-BOUNDARY-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-REPEATED-EXPERIENCE-CARRIER-QUANTIZATION-ALIGNMENT",
-        "EVID-SUBJECT-KNOWLEDGE-RECEIVER-EPISTEMIC-ADDRESS-COMPOSITION-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-RECEIVER-EPISTEMIC-ADDRESS-COMPOSITION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-EPISTEMIC-ADDRESS-MATURATION"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
-        "Actual full-operation+epistemic-address receiver supply is not yet measured.",
-        "Receiver causal reuse of donor-origin dual content is untested.",
-        "Only2/6 fixed-budget donors are dual-wire by128.",
+        "Full-operation+epistemic-address supply is positive2/16384, but learned-content/address overlap is0.",
+        "Physical donor-origin content has not yet produced a receiver neural or candidate effect.",
+        "Only2/6 donor sources are dual-wire by128.",
         "G, fitness, Selection and V7 remain HOLD."
       ]
     },

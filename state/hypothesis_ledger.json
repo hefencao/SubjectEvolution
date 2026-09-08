@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_EPISTEMIC_ADDRESS_MATURATION"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_LEARNED_CONTENT_ADDRESS_OVERLAP_MATURATION"
   ],
-  "note": "v0.901 selects generic receiver-address maturation: current dual-wire structures are86D/epistemic-off, while the accepted suffix validates to111D and existing legacy-flat input mutation samples the full configured width. Direct old-receiver transfer, codec changes and donor-horizon extension are rejected as next."
+  "note": "v0.902 closes a hard structural incompatibility explanation: two fixed descendants naturally retain the full SHARE+target+argument operation while adding an epistemic token address. Those addresses are12/22, disjoint from donor learned-wire coordinates2/23; direct learned-content dose remains zero, so one fixed generic sequential address-overlap maturation step is next before physical transfer."
 }

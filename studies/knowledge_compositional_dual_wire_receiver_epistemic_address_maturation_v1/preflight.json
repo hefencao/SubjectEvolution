@@ -1,0 +1,549 @@
+{
+  "schema": "se-knowledge-dual-wire-receiver-epistemic-address-maturation-v1",
+  "status": "RECEIVER_FULL_OPERATION_EPISTEMIC_ADDRESS_SUPPLY_POSITIVE_PHYSICAL_TRANSFER_NEXT",
+  "source_facts": {
+    "v0901_exact": true,
+    "sources_exact": true,
+    "input_width111": true,
+    "parents_full_operation": true,
+    "fixed8192_each": true,
+    "identity_namespace_preexecution_collision_zero": true,
+    "learned_state_not_copied": true,
+    "zero_packet_execution": true,
+    "zero_Simulation": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 10,
+  "source_fact_total": 10,
+  "preflight_contracts": {
+    "all16384_births_unconditional": true,
+    "existing_topology_inheritance_only": true,
+    "epistemic_suffix_only_config_delta": true,
+    "primary_any_token_address_not_coord_targeted": true,
+    "coord2_23_overlap_diagnostic_only": true,
+    "functional_replay_fresh_zero": true,
+    "functional_primary_requires_share2002_coord4": true,
+    "zero_supply_valid": true,
+    "no_run_until_or_extension": true,
+    "no_codec_or_learning_change": true,
+    "no_receiver_packet_execution": true,
+    "no_EF_G_Selection": true
+  },
+  "preflight_contract_passed": 12,
+  "preflight_contract_total": 12,
+  "identity_contract": {
+    "entity_base": 8902000000,
+    "subject_base": 18902000000,
+    "tracked_collision": 0,
+    "history_collision": 0
+  },
+  "aggregate": {
+    "births": 16384,
+    "epistemic_presence_children": 2,
+    "epistemic_token_children": 18,
+    "coord2_children": 1,
+    "coord23_children": 1,
+    "both_coord2_23_children": 0,
+    "full_operation_plus_token_address": 2,
+    "full_operation_plus_wire_overlap": 0,
+    "full_operation_plus_coord2": 0,
+    "full_operation_plus_coord23": 0,
+    "full_operation_plus_both_coord2_23": 0
+  },
+  "records": [
+    {
+      "source_candidate_index": 1611,
+      "parent_entity_id": 8896001611,
+      "input_width": 111,
+      "parent_full_operation": true,
+      "births": 8192,
+      "epistemic_presence_children": 1,
+      "epistemic_token_children": 12,
+      "coord2_children": 0,
+      "coord23_children": 0,
+      "both_coord2_23_children": 0,
+      "full_operation_plus_token_address": 1,
+      "full_operation_plus_wire_overlap": 0,
+      "full_operation_plus_coord2": 0,
+      "full_operation_plus_coord23": 0,
+      "full_operation_plus_both_coord2_23": 0,
+      "address_details": [
+        {
+          "candidate_index": 958,
+          "child_entity_id": 8902000958,
+          "child_subject_id": 18902000958,
+          "token_coordinates": [
+            20
+          ],
+          "hosts": [
+            {
+              "node": 4,
+              "coordinate": 20,
+              "gate": -0.185434490442276
+            }
+          ],
+          "full_operation": false,
+          "candidate": {
+            "action": [
+              4
+            ],
+            "target": [
+              2002
+            ],
+            "coordinate": [
+              [
+                -1
+              ]
+            ],
+            "argument_value": 0.0
+          }
+        },
+        {
+          "candidate_index": 1727,
+          "child_entity_id": 8902001727,
+          "child_subject_id": 18902001727,
+          "token_coordinates": [
+            8
+          ],
+          "hosts": [
+            {
+              "node": 15,
+              "coordinate": 8,
+              "gate": 0.1577165126800537
+            }
+          ],
+          "full_operation": false,
+          "candidate": null
+        },
+        {
+          "candidate_index": 1978,
+          "child_entity_id": 8902001978,
+          "child_subject_id": 18902001978,
+          "token_coordinates": [
+            21
+          ],
+          "hosts": [
+            {
+              "node": 8,
+              "coordinate": 21,
+              "gate": -0.33132612705230713
+            }
+          ],
+          "full_operation": false,
+          "candidate": null
+        },
+        {
+          "candidate_index": 2855,
+          "child_entity_id": 8902002855,
+          "child_subject_id": 18902002855,
+          "token_coordinates": [
+            17
+          ],
+          "hosts": [
+            {
+              "node": 4,
+              "coordinate": 17,
+              "gate": -0.11830580234527588
+            }
+          ],
+          "full_operation": false,
+          "candidate": {
+            "action": [
+              4
+            ],
+            "target": [
+              2002
+            ],
+            "coordinate": [
+              [
+                -1
+              ]
+            ],
+            "argument_value": 0.0
+          }
+        },
+        {
+          "candidate_index": 3106,
+          "child_entity_id": 8902003106,
+          "child_subject_id": 18902003106,
+          "token_coordinates": [
+            13
+          ],
+          "hosts": [
+            {
+              "node": 3,
+              "coordinate": 13,
+              "gate": 0.0391949899494648
+            }
+          ],
+          "full_operation": false,
+          "candidate": {
+            "action": [
+              4
+            ],
+            "target": [
+              2002
+            ],
+            "coordinate": [
+              [
+                3
+              ]
+            ],
+            "argument_value": 6.292209582170472e-05
+          }
+        },
+        {
+          "candidate_index": 3506,
+          "child_entity_id": 8902003506,
+          "child_subject_id": 18902003506,
+          "token_coordinates": [
+            9
+          ],
+          "hosts": [
+            {
+              "node": 8,
+              "coordinate": 9,
+              "gate": -0.4995233416557312
+            }
+          ],
+          "full_operation": false,
+          "candidate": null
+        },
+        {
+          "candidate_index": 3954,
+          "child_entity_id": 8902003954,
+          "child_subject_id": 18902003954,
+          "token_coordinates": [
+            21
+          ],
+          "hosts": [
+            {
+              "node": 11,
+              "coordinate": 21,
+              "gate": -0.1539940983057022
+            }
+          ],
+          "full_operation": false,
+          "candidate": {
+            "action": [
+              4
+            ],
+            "target": [
+              0
+            ],
+            "coordinate": [
+              [
+                4
+              ]
+            ],
+            "argument_value": 0.0018888987833634019
+          }
+        },
+        {
+          "candidate_index": 4339,
+          "child_entity_id": 8902004339,
+          "child_subject_id": 18902004339,
+          "token_coordinates": [
+            12
+          ],
+          "hosts": [
+            {
+              "node": 4,
+              "coordinate": 12,
+              "gate": 0.2033095508813858
+            }
+          ],
+          "full_operation": false,
+          "candidate": {
+            "action": [
+              4
+            ],
+            "target": [
+              2002
+            ],
+            "coordinate": [
+              [
+                -1
+              ]
+            ],
+            "argument_value": 0.0
+          }
+        },
+        {
+          "candidate_index": 4538,
+          "child_entity_id": 8902004538,
+          "child_subject_id": 18902004538,
+          "token_coordinates": [
+            17
+          ],
+          "hosts": [
+            {
+              "node": 8,
+              "coordinate": 17,
+              "gate": -0.8923203945159912
+            }
+          ],
+          "full_operation": false,
+          "candidate": null
+        },
+        {
+          "candidate_index": 5241,
+          "child_entity_id": 8902005241,
+          "child_subject_id": 18902005241,
+          "token_coordinates": [
+            15
+          ],
+          "hosts": [
+            {
+              "node": 8,
+              "coordinate": 15,
+              "gate": -0.6508104801177979
+            }
+          ],
+          "full_operation": false,
+          "candidate": null
+        },
+        {
+          "candidate_index": 6783,
+          "child_entity_id": 8902006783,
+          "child_subject_id": 18902006783,
+          "token_coordinates": [
+            12
+          ],
+          "hosts": [
+            {
+              "node": 10,
+              "coordinate": 12,
+              "gate": -0.31536364555358887
+            }
+          ],
+          "full_operation": true,
+          "candidate": {
+            "action": [
+              4
+            ],
+            "target": [
+              2002
+            ],
+            "coordinate": [
+              [
+                4
+              ]
+            ],
+            "argument_value": 0.0018888987833634019
+          }
+        },
+        {
+          "candidate_index": 7243,
+          "child_entity_id": 8902007243,
+          "child_subject_id": 18902007243,
+          "token_coordinates": [
+            14
+          ],
+          "hosts": [
+            {
+              "node": 4,
+              "coordinate": 14,
+              "gate": 0.2159813493490219
+            }
+          ],
+          "full_operation": false,
+          "candidate": {
+            "action": [
+              4
+            ],
+            "target": [
+              0
+            ],
+            "coordinate": [
+              [
+                -1
+              ]
+            ],
+            "argument_value": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "source_candidate_index": 5148,
+      "parent_entity_id": 8896005148,
+      "input_width": 111,
+      "parent_full_operation": true,
+      "births": 8192,
+      "epistemic_presence_children": 1,
+      "epistemic_token_children": 6,
+      "coord2_children": 1,
+      "coord23_children": 1,
+      "both_coord2_23_children": 0,
+      "full_operation_plus_token_address": 1,
+      "full_operation_plus_wire_overlap": 0,
+      "full_operation_plus_coord2": 0,
+      "full_operation_plus_coord23": 0,
+      "full_operation_plus_both_coord2_23": 0,
+      "address_details": [
+        {
+          "candidate_index": 725,
+          "child_entity_id": 8902008917,
+          "child_subject_id": 18902008917,
+          "token_coordinates": [
+            3
+          ],
+          "hosts": [
+            {
+              "node": 8,
+              "coordinate": 3,
+              "gate": -0.3939390778541565
+            }
+          ],
+          "full_operation": false,
+          "candidate": null
+        },
+        {
+          "candidate_index": 4369,
+          "child_entity_id": 8902012561,
+          "child_subject_id": 18902012561,
+          "token_coordinates": [
+            22
+          ],
+          "hosts": [
+            {
+              "node": 1,
+              "coordinate": 22,
+              "gate": -0.17313256859779358
+            }
+          ],
+          "full_operation": true,
+          "candidate": {
+            "action": [
+              4
+            ],
+            "target": [
+              2002
+            ],
+            "coordinate": [
+              [
+                4
+              ]
+            ],
+            "argument_value": 0.0018888987833634019
+          }
+        },
+        {
+          "candidate_index": 6286,
+          "child_entity_id": 8902014478,
+          "child_subject_id": 18902014478,
+          "token_coordinates": [
+            10
+          ],
+          "hosts": [
+            {
+              "node": 11,
+              "coordinate": 10,
+              "gate": -0.9033985733985901
+            }
+          ],
+          "full_operation": false,
+          "candidate": {
+            "action": [
+              4
+            ],
+            "target": [
+              0
+            ],
+            "coordinate": [
+              [
+                4
+              ]
+            ],
+            "argument_value": 0.0018888987833634019
+          }
+        },
+        {
+          "candidate_index": 7081,
+          "child_entity_id": 8902015273,
+          "child_subject_id": 18902015273,
+          "token_coordinates": [
+            2
+          ],
+          "hosts": [
+            {
+              "node": 4,
+              "coordinate": 2,
+              "gate": -0.39927199482917786
+            }
+          ],
+          "full_operation": false,
+          "candidate": {
+            "action": [
+              4
+            ],
+            "target": [
+              2002
+            ],
+            "coordinate": [
+              [
+                -1
+              ]
+            ],
+            "argument_value": 0.0
+          }
+        },
+        {
+          "candidate_index": 7986,
+          "child_entity_id": 8902016178,
+          "child_subject_id": 18902016178,
+          "token_coordinates": [
+            10
+          ],
+          "hosts": [
+            {
+              "node": 11,
+              "coordinate": 10,
+              "gate": -0.20393702387809753
+            }
+          ],
+          "full_operation": false,
+          "candidate": {
+            "action": [
+              4
+            ],
+            "target": [
+              0
+            ],
+            "coordinate": [
+              [
+                -1
+              ]
+            ],
+            "argument_value": 0.0
+          }
+        },
+        {
+          "candidate_index": 8009,
+          "child_entity_id": 8902016201,
+          "child_subject_id": 18902016201,
+          "token_coordinates": [
+            23
+          ],
+          "hosts": [
+            {
+              "node": 8,
+              "coordinate": 23,
+              "gate": 0.1490650624036789
+            }
+          ],
+          "full_operation": false,
+          "candidate": null
+        }
+      ]
+    }
+  ],
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK",
+  "claim_boundary": "Fixed source-conditioned receiver structural maturation under the accepted111D epistemic suffix and existing generic topology mutation. Positive qualifies supply of a fresh-zero ordinary full-operation graph co-located with at least one epistemic token input address; it does not show donor packet content changes receiver behavior.",
+  "canonical_sha256": "1e82058731b1111bd9046a63ea5c35969daee30a9fc6c3b4d2078ca030848850"
+}

@@ -38,7 +38,9 @@ v0.900 fixed repeated-experience alignment：6条donor各执行128次ordinary ex
 
 v0.901 receiver route review：旧v0.632 receiver只负责received-content penetration，不能替代current full-operation reuse；当前两条dual-wire source均为86D/epistemic-off，但accepted epistemic suffix可无runtime改动扩到111D，existing legacy-flat input mutation按当前完整width采样。下一步固定两source×8192 descendants做full-operation+epistemic-address共位供给。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT_RESULT_SOURCE_FIRST`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_EPISTEMIC_ADDRESS_MATURATION`。
+v0.902 fixed16384 receiver maturation：18条child长出epistemic token address，**2条**仍保持fresh-zero ordinary `SHARE+2002+coord4`完整operation（ci1611后代coord12、ci5148后代coord22）。因此结构共位positive；但两条receiver均不读取donor learned-wire coords2/23，full-operation+wire-overlap仍0，physical transfer暂缓。
+
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_EPISTEMIC_ADDRESS_MATURATION`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_LEARNED_CONTENT_ADDRESS_OVERLAP_MATURATION`。
 
 ## 2. 当前能力边界
 
@@ -60,7 +62,8 @@ active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_REPEATED_EXPERIENCE_CARRI
 | dual learned heldout joint candidate | 6/19 learned-dependent full heldout candidate；19/19 dual role/candidate divergence | DONOR POSITIVE |
 | packet learned-content encoding | repeated Learning后8 experiences即wire6/6；codec不需修改 | CLOSED generic precision gap |
 | dual-role packet carrier | target wire6/6；argument wire2/6@128；dual-wire2/6 | SOURCE REVIEW |
-| receiver full-operation + epistemic address | accepted111D suffix + existing input mutation mechanically compatible；actual supply未测 | NEXT |
+| receiver full-operation + epistemic address | fixed16384中2条fresh-zero joint positive | CLOSED supply |
+| learned-content × receiver address overlap | donor wire mask {2,23}；两条joint receiver地址12/22 | CURRENT GAP |
 | donor→receiver horizontal transfer | 两条dual-wire donor已出现；receiver reuse尚未测试 | HOLD pending receiver supply |
 | E/F donor representation/transfer | 未到层 | HOLD |
 
@@ -80,4 +83,4 @@ v0.865已证明generic feedback-ingress mutation本身支持ordinary consequence
 
 ## 4. 下一动作
 
-v0.901已选择generic receiver-address maturation：从ci1611/ci5148结构出发，仅启用accepted111D epistemic suffix，existing topology/input mutation各跑固定8192 descendants，检查ordinary full candidate与epistemic token address共位；不复制learned state、不预植coord2/23。
+v0.902已得到2条full-operation+epistemic-address receiver，但地址12/22与donor learned-wire mask{2,23}不相交。下一步从这两条固定receiver结构各跑8192 generic descendants，只按结果分类是否出现full-operation + address-overlap；不定向mutation、不发packet。

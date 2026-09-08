@@ -31714,6 +31714,49 @@
         "studies/knowledge_compositional_receiver_epistemic_address_composition_review_v1/test_review.py"
       ],
       "claim_boundary": "Zero-simulation route selection. Existing generic topology/input-address owner can address the accepted111D epistemic suffix; actual joint receiver supply and donor-content reuse remain untested."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-EPISTEMIC-ADDRESS-MATURATION",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_EPISTEMIC_ADDRESS_MATURATION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "FULL_OPERATION_EPISTEMIC_ADDRESS_SUPPLY2_WIRE_OVERLAP0",
+      "source_doc": "docs/迭代/v0.902_dual_wire_receiver_epistemic_address_maturation机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "1e82058731b1111bd9046a63ea5c35969daee30a9fc6c3b4d2078ca030848850",
+        "births": 16384,
+        "epistemic_token_children": 18,
+        "coord2_children": 1,
+        "coord23_children": 1,
+        "full_operation_plus_token_address": 2,
+        "full_operation_plus_wire_overlap": 0,
+        "positive_receivers": [
+          {
+            "source_candidate_index": 1611,
+            "child_entity_id": 8902006783,
+            "token_coordinates": [
+              12
+            ]
+          },
+          {
+            "source_candidate_index": 5148,
+            "child_entity_id": 8902012561,
+            "token_coordinates": [
+              22
+            ]
+          }
+        ],
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_LEARNED_CONTENT_ADDRESS_OVERLAP_MATURATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.902_dual_wire_receiver_epistemic_address_maturation机械预检.md",
+        "studies/knowledge_compositional_dual_wire_receiver_epistemic_address_maturation_v1/preflight.json",
+        "studies/knowledge_compositional_dual_wire_receiver_epistemic_address_maturation_v1/preflight.py",
+        "studies/knowledge_compositional_dual_wire_receiver_epistemic_address_maturation_v1/test_preflight.py"
+      ],
+      "claim_boundary": "Existing generic mutation can co-locate current full-operation structure with an epistemic token address. The two supplied receivers do not address the donor learned-dependent wire coordinates, so receiver learned-content causal reuse remains untested."
     }
   ]
 }
