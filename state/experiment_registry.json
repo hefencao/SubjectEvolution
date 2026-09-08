@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION"
   ],
   "experiments": [
     {
@@ -57244,15 +57244,16 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PLANNED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_REVIEW_AFTER_MEDIATION_NULL",
+      "status": "COMPLETE_FIXED_CHANGED_DELIVERED_RECEIVER_ADDRESSABILITY_ATTRIBUTION_SELECTED",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Interpret the physical mediation null with a nonzero changed-delivered denominator and determine whether natural receivers lacked addresses on changed coordinates or had addresses without first-response sensitivity.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL",
-      "source_doc": "docs/迭代/v0.930_integrated_learned_packet_content_mediation_panel执行结果.md",
+      "source_doc": "docs/迭代/v0.931_natural_receiver_addressability_usage_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.930_integrated_learned_packet_content_mediation_panel执行结果.md",
-        "studies/knowledge_integrated_learned_packet_content_mediation_panel_v1/result.json"
+        "docs/迭代/v0.931_natural_receiver_addressability_usage_source-first审查.md",
+        "studies/knowledge_integrated_natural_receiver_addressability_usage_source_first_review_v1/review.json",
+        "docs/迭代/v0.930_integrated_learned_packet_content_mediation_panel执行结果.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -57268,8 +57269,26 @@
         "simulation_runs_authorized": 0,
         "source_first_only": true,
         "result_sha256": "dff5336a6f27bf400c321fbddf48c1b9c74744e2e4936f4d58b56b873d5fb16a",
-        "changed_packet_denominator": 12,
-        "changed_delivered_response_denominator": 6,
+        "fixed_action_events_by_seed": {
+          "916103": [
+            545460846605
+          ],
+          "916104": [
+            343597383724,
+            880468295706,
+            949187772460,
+            966367641619
+          ],
+          "916107": [
+            927712935997
+          ]
+        },
+        "address_contract": {
+          "base_width": 86,
+          "presence_flat_port": 86,
+          "token_flat_port_formula": "87 + token_coordinate",
+          "receiver_address_positive": "expressed node with node_input_port == changed token flat port and abs(node_input_gate)>1e-8 at first response"
+        },
         "default_change_authorized": false
       },
       "development_seeds": [
@@ -57283,10 +57302,68 @@
         916108
       ],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PANEL"
+        "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PANEL",
+        "EVID-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-USAGE-SOURCE-FIRST-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned zero-Simulation source-first receiver addressability/usage attribution.",
+      "result_summary": "v0.930 changed-delivered denominator is six fixed action events. Receiver identities/epistemic addresses were not persisted, so the immediate mediation null is not yet attributable to missing address vs address-present usage. Select a read-only structural address audit using flat port 87+changed-coordinate without semantic labels.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_FIXED_CHANGED_DELIVERED_RECEIVER_ADDRESSABILITY_ATTRIBUTION_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically qualify a read-only observer that joins the six fixed changed-delivered action events to actual receiver identity, changed payload coordinates and first-response SubjectVM epistemic input addresses.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.931_natural_receiver_addressability_usage_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.931_natural_receiver_addressability_usage_source-first审查.md",
+        "studies/knowledge_integrated_natural_receiver_addressability_usage_source_first_review_v1/review.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Fixed six action-event denominator from v0.930.",
+        "All originating seeds replayed; no receiver outcome selection.",
+        "Changed coordinates recomputed from live vs cut payload.",
+        "Receiver structure read only at first response.",
+        "Address positive requires expressed node, matching flat port 87+coord and nonzero input gate.",
+        "No coordinate semantic labels or receiver mutation.",
+        "No sender/codec/founder tuning/default change."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "preflight_only": true,
+        "review_sha256": "5379275b6928c9bf1015d6eda07296e5aa934c52f99a52afa973190eb0a6634f",
+        "fixed_action_events_by_seed": {
+          "916103": [
+            545460846605
+          ],
+          "916104": [
+            343597383724,
+            880468295706,
+            949187772460,
+            966367641619
+          ],
+          "916107": [
+            927712935997
+          ]
+        },
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [
+        916103,
+        916104,
+        916107
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-USAGE-SOURCE-FIRST-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned read-only addressability observer preflight only.",
       "next_experiment_ids": []
     }
   ]

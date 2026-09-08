@@ -8,13 +8,11 @@
 
 ## 1. 当前任务
 
-v0.930完成all8 physical learned-packet mediation。12个learned-causal packet payload被替换，其中6个真实到达并形成receiver首个Subject Graph response；但LIVE/SUBSTITUTE的103个matched首响应全部exact，6个changed-delivered denominator也0差异。
+v0.930证明6个learned-changed packet真实进入natural receiver但首响应0差异。v0.931冻结这6个action-event，下一步只审receiver在首响应时是否直接读取packet changed coordinate（flat port=87+coord）。
 
-因此当前开放问题已从sender/packet转为natural receiver addressability/usage。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST`
 
-active experiment：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL`
-
-next：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST`
+next：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION`
 
 ## 2. 当前网络结构
 
@@ -42,7 +40,7 @@ next：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CO
 
 ## 4. 下一动作
 
-零Simulation执行`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST`：区分6个changed-delivered receiver是根本没有读取changed coordinate，还是存在epistemic address但首响应不敏感；禁止继续修改sender/codec或按coord编号赋义。
+机械预检`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION`：read-only join固定6个action-event到实际receiver与首响应结构地址；不生成新receiver、不改sender/codec。
 
 ## 5. 类型化任务进度树
 

@@ -29,16 +29,16 @@
   ],
   "active_research_line": "SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY",
   "active_task": {
-    "id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL",
-    "status": "COMPLETE_ALL8_PACKET_CONTENT_MEDIATION_IMMEDIATE_RECEIVER_RESPONSE_NULL_ADDRESSABILITY_REVIEW_NEXT",
-    "purpose": "Freeze the physical learned-packet mediation null with a nonzero changed-delivered receiver denominator.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST",
+    "status": "COMPLETE_FIXED_CHANGED_DELIVERED_RECEIVER_ADDRESSABILITY_ATTRIBUTION_SELECTED",
+    "purpose": "Separate natural receiver addressability from address-present usage after the nontrivial physical mediation null.",
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION"
   },
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION"
   ],
-  "active_iteration_source": "docs/迭代/v0.930_integrated_learned_packet_content_mediation_panel执行结果.md",
+  "active_iteration_source": "docs/迭代/v0.931_natural_receiver_addressability_usage_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -114,7 +114,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PANEL"
+    "DEC-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-USAGE-SOURCE-FIRST-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -258,12 +258,13 @@
       "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL",
       "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL_RESULT_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL",
-      "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL"
+      "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL",
+      "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.930_integrated_learned_packet_content_mediation_panel执行结果.md",
-      "studies/knowledge_integrated_learned_packet_content_mediation_panel_v1/result.json",
-      "docs/迭代/v0.929_integrated_learned_packet_content_mediation_panel机械预检.md"
+      "docs/迭代/v0.931_natural_receiver_addressability_usage_source-first审查.md",
+      "studies/knowledge_integrated_natural_receiver_addressability_usage_source_first_review_v1/review.json",
+      "docs/迭代/v0.930_integrated_learned_packet_content_mediation_panel执行结果.md"
     ],
     "paused_nodes": [
       {

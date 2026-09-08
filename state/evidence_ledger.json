@@ -32828,6 +32828,45 @@
         "studies/knowledge_integrated_learned_packet_content_mediation_panel_v1/test_result.py"
       ],
       "claim_boundary": "Learned-causal sender packet bytes physically reach natural receivers, but replacing them has zero effect on the first receiver graph response in the six changed-delivered cases. This is an immediate natural receiver mediation null, not a transport failure or universal unusability claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-USAGE-SOURCE-FIRST-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "FIXED_CHANGED_DELIVERED_RECEIVER_ADDRESSABILITY_ATTRIBUTION_SELECTED",
+      "source_doc": "docs/迭代/v0.931_natural_receiver_addressability_usage_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "5379275b6928c9bf1015d6eda07296e5aa934c52f99a52afa973190eb0a6634f",
+        "facts": "10/10",
+        "contracts": "16/16",
+        "changed_delivered_events": 6,
+        "fixed_action_events_by_seed": {
+          "916103": [
+            545460846605
+          ],
+          "916104": [
+            343597383724,
+            880468295706,
+            949187772460,
+            966367641619
+          ],
+          "916107": [
+            927712935997
+          ]
+        },
+        "token_flat_port_formula": "87+coord",
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.931_natural_receiver_addressability_usage_source-first审查.md",
+        "studies/knowledge_integrated_natural_receiver_addressability_usage_source_first_review_v1/review.json",
+        "studies/knowledge_integrated_natural_receiver_addressability_usage_source_first_review_v1/review.py",
+        "studies/knowledge_integrated_natural_receiver_addressability_usage_source_first_review_v1/test_review.py"
+      ],
+      "claim_boundary": "Source-first structural attribution only; no receiver mutation, semantic coordinate interpretation or competence claim."
     }
   ]
 }

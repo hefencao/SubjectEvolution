@@ -10337,6 +10337,18 @@
         "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PANEL"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-USAGE-SOURCE-FIRST-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST",
+      "status": "FIXED_RECEIVER_ADDRESSABILITY_ATTRIBUTION_PREFLIGHT_SELECTED",
+      "source_doc": "docs/迭代/v0.931_natural_receiver_addressability_usage_source-first审查.md",
+      "decision": "Use the six fixed changed-delivered action events to audit actual natural receiver epistemic input overlap at first response. If no overlap, classify addressability; if overlap exists with null response, review usage/drive. No receiver mutation or coordinate semantics.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PANEL",
+        "EVID-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-USAGE-SOURCE-FIRST-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION"
     }
   ]
 }

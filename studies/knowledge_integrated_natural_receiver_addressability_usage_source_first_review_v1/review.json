@@ -1,0 +1,65 @@
+{
+  "schema": "se-integrated-natural-receiver-addressability-usage-source-first-review-v1",
+  "status": "FIXED_CHANGED_DELIVERED_RECEIVER_ADDRESSABILITY_ATTRIBUTION_SELECTED",
+  "source_facts": {
+    "result_exact": true,
+    "changed_packets12": true,
+    "changed_delivered_response6": true,
+    "receiver_first_response_null": true,
+    "fixed_action_denominator6": true,
+    "epistemic_suffix25": true,
+    "presence_flat86": true,
+    "token0_flat87": true,
+    "token23_flat110": true,
+    "address_is_structure_not_semantics": true
+  },
+  "source_fact_passed": 10,
+  "source_fact_total": 10,
+  "review_contracts": {
+    "zero_simulation_review": true,
+    "fixed_six_action_events_only": true,
+    "all_originating_seeds_retained": true,
+    "receiver_identity_recorded_from_actual_receipt": true,
+    "changed_coordinates_recomputed_from_live_vs_cut_payload": true,
+    "direct_address_overlap_flat87_plus_coord": true,
+    "require_expressed_node_and_nonzero_input_gate": true,
+    "no_coordinate_semantic_labels": true,
+    "no_receiver_outcome_selection": true,
+    "no_receiver_mutation_or_maturation": true,
+    "first_response_structure_only": true,
+    "address_zero_is_valid_result": true,
+    "address_present_response_null_routes_to_usage_review": true,
+    "no_sender_codec_founder_tuning": true,
+    "production_default_off": true,
+    "independent_preflight_required": true
+  },
+  "review_contract_passed": 16,
+  "review_contract_total": 16,
+  "fixed_action_events_by_seed": {
+    "916103": [
+      545460846605
+    ],
+    "916104": [
+      343597383724,
+      880468295706,
+      949187772460,
+      966367641619
+    ],
+    "916107": [
+      927712935997
+    ]
+  },
+  "address_contract": {
+    "base_width": 86,
+    "presence_flat_port": 86,
+    "token_flat_port_formula": "87 + token_coordinate",
+    "receiver_address_positive": "expressed node with node_input_port == changed token flat port and abs(node_input_gate)>1e-8 at first response"
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
+  "claim_boundary": "Source-first structural attribution only. The six changed-delivered packet events are frozen from v0.930; next observe whether their actual natural receivers structurally address the coordinates whose payload bytes changed. Coordinate numbers are not semantic labels. No receiver mutation, competence, prevalence, fitness or default claim.",
+  "canonical_sha256": "5379275b6928c9bf1015d6eda07296e5aa934c52f99a52afa973190eb0a6634f"
+}
