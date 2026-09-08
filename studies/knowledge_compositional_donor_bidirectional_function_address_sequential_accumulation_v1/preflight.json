@@ -1,0 +1,1588 @@
+{
+  "schema": "se-knowledge-compositional-donor-bidirectional-function-address-sequential-accumulation-v1",
+  "status": "BIDIRECTIONAL_SEQUENTIAL_FUNCTION_ADDRESS_ACCUMULATION_AND_NATIVE_WRITE_POSITIVE_REVIEW_NEXT",
+  "source_facts": {
+    "v0865_exact": true,
+    "fixed_three_parents": true,
+    "fixed8192_per_parent": true,
+    "total_descendants24576": true,
+    "preexecution_namespace_collision_zero": true,
+    "function_first_parents_functional": true,
+    "correspondence_first_parent_nonfunctional": true,
+    "correspondence_first_parent_has_direct_consequence_host": true,
+    "all_parent_learning_surface_positive": true,
+    "function_first_operational_joint_positive": true,
+    "function_first_native_write_positive": true,
+    "correspondence_first_operational_joint_positive": true,
+    "correspondence_first_native_write_positive": true,
+    "all_native_write_records_routed": true,
+    "all_native_write_records_nonzero_modulation": true,
+    "all_native_write_records_have_learned_delta": true,
+    "no_Simulation": true,
+    "no_fresh_science": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 19,
+  "source_fact_total": 19,
+  "preflight_contracts": {
+    "all_known_partial_positive_parents_used": true,
+    "no_parent_winner_selection": true,
+    "new_identity_namespace_fixed_before_outcome": true,
+    "exact8192_descendants_each_no_extension": true,
+    "current_full_support_generic_owners_only": true,
+    "NGLK_off": true,
+    "GenomeOrganization_off": true,
+    "function_nohit_inference_requires_exact_nonlearning_inheritance": true,
+    "topology_hit_function_replayed": true,
+    "correspondence_derived_from_actual_candidate_coordinate": true,
+    "no_hardcoded_unique_port17_or25_semantics": true,
+    "ordinary_context_required_for_operational_joint": true,
+    "prior_node_and_edge_eligibility_required_for_operational_joint": true,
+    "all_operational_joint_candidates_writer_probed": true,
+    "native_writer_has_no_feedback_remap": true,
+    "production_component_settlement_used": true,
+    "zero_in_either_direction_would_have_been_valid": true,
+    "no_result_conditioned_budget_widening": true,
+    "no_old_formal_D_reentry": true,
+    "no_transfer_G_Selection": true
+  },
+  "preflight_contract_passed": 20,
+  "preflight_contract_total": 20,
+  "identity_contract": {
+    "entity_base": 8660000000,
+    "subject_base": 18660000000,
+    "parents": [
+      1576,
+      1625,
+      3711
+    ],
+    "descendants_per_parent": 8192,
+    "preexecution_repo_history_base_token_collision": 0
+  },
+  "parent_records": [
+    {
+      "direction": "function-first",
+      "parent_candidate_index": 1576,
+      "parent_entity_id": 8560034344,
+      "parent_subject_id": 18560034344,
+      "parent_functional": true,
+      "parent_functional_all_active": true,
+      "parent_learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "parent_direct_consequence_hosts": [
+        {
+          "node": 5,
+          "port": 20,
+          "feedback_gate": 0.125,
+          "modulation_gate": -0.07820195704698563
+        }
+      ],
+      "descendants": 8192,
+      "topology_owner_hits": 85,
+      "functional_descendants": 8118,
+      "inferred_function_nohit": 8100,
+      "topology_hit_functional": 18,
+      "direct_correspondence_descendants": 8150,
+      "structural_joint_descendants": 8114,
+      "operational_joint_descendants": 2,
+      "native_write_descendants": 2,
+      "operational_joint_records": [
+        {
+          "descendant_index": 686,
+          "entity_id": 8660000686,
+          "subject_id": 18660000686,
+          "topology_owner_hit": false,
+          "functional_all_active": true,
+          "active_input_count": 2,
+          "static_hosts": [
+            {
+              "node": 3,
+              "port": 25,
+              "feedback_gate": -0.1260187327861786,
+              "modulation_gate": -0.19475647807121277
+            },
+            {
+              "node": 5,
+              "port": 20,
+              "feedback_gate": 0.125,
+              "modulation_gate": -0.07820195704698563
+            }
+          ],
+          "candidate_records": [
+            {
+              "tick": 2,
+              "coordinate": 2,
+              "argument_value": 8.454475027974695e-05,
+              "target_entity_id": 2003,
+              "consequence_ports": [
+                17,
+                25
+              ],
+              "matching_hosts": [
+                {
+                  "node": 3,
+                  "port": 25,
+                  "feedback_gate": -0.1260187327861786,
+                  "modulation_gate": -0.19475647807121277
+                }
+              ],
+              "prior_node_eligibility_nonzero": true,
+              "prior_edge_eligibility_nonzero": true,
+              "prior_node_eligibility": {
+                "5": 0.0007411700207740068
+              },
+              "prior_edge_eligibility": {
+                "2": -0.0037779943086206913
+              }
+            },
+            {
+              "tick": 5,
+              "coordinate": 2,
+              "argument_value": 1.8867025630697754e-07,
+              "target_entity_id": 2003,
+              "consequence_ports": [
+                17,
+                25
+              ],
+              "matching_hosts": [
+                {
+                  "node": 3,
+                  "port": 25,
+                  "feedback_gate": -0.1260187327861786,
+                  "modulation_gate": -0.19475647807121277
+                }
+              ],
+              "prior_node_eligibility_nonzero": true,
+              "prior_edge_eligibility_nonzero": true,
+              "prior_node_eligibility": {
+                "5": 0.00047570615424774587
+              },
+              "prior_edge_eligibility": {
+                "2": -0.002424835227429867
+              }
+            }
+          ]
+        },
+        {
+          "descendant_index": 3456,
+          "entity_id": 8660003456,
+          "subject_id": 18660003456,
+          "topology_owner_hit": false,
+          "functional_all_active": true,
+          "active_input_count": 2,
+          "static_hosts": [
+            {
+              "node": 5,
+              "port": 25,
+              "feedback_gate": -0.13409434258937836,
+              "modulation_gate": -0.07820195704698563
+            }
+          ],
+          "candidate_records": [
+            {
+              "tick": 2,
+              "coordinate": 2,
+              "argument_value": 8.454475027974695e-05,
+              "target_entity_id": 2003,
+              "consequence_ports": [
+                17,
+                25
+              ],
+              "matching_hosts": [
+                {
+                  "node": 5,
+                  "port": 25,
+                  "feedback_gate": -0.13409434258937836,
+                  "modulation_gate": -0.07820195704698563
+                }
+              ],
+              "prior_node_eligibility_nonzero": true,
+              "prior_edge_eligibility_nonzero": true,
+              "prior_node_eligibility": {
+                "5": 0.0007411700207740068
+              },
+              "prior_edge_eligibility": {
+                "2": -0.0037779943086206913
+              }
+            },
+            {
+              "tick": 5,
+              "coordinate": 2,
+              "argument_value": 1.8867025630697754e-07,
+              "target_entity_id": 2003,
+              "consequence_ports": [
+                17,
+                25
+              ],
+              "matching_hosts": [
+                {
+                  "node": 5,
+                  "port": 25,
+                  "feedback_gate": -0.13409434258937836,
+                  "modulation_gate": -0.07820195704698563
+                }
+              ],
+              "prior_node_eligibility_nonzero": true,
+              "prior_edge_eligibility_nonzero": true,
+              "prior_node_eligibility": {
+                "5": 0.00047570615424774587
+              },
+              "prior_edge_eligibility": {
+                "2": -0.002424835227429867
+              }
+            }
+          ]
+        }
+      ],
+      "native_write_records": [
+        {
+          "descendant_index": 686,
+          "candidate_tick": 2,
+          "coordinate": 2,
+          "consequence_ports": [
+            17,
+            25
+          ],
+          "matching_hosts": [
+            {
+              "node": 3,
+              "port": 25,
+              "feedback_gate": -0.1260187327861786,
+              "modulation_gate": -0.19475647807121277
+            }
+          ],
+          "writer": {
+            "settlement": {
+              "target_index_materialized": 1,
+              "argument_coordinate": 2,
+              "argument_value": 8.454475027974695e-05,
+              "success": true,
+              "failure_reason": 0,
+              "resource_delta": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "internal_resource_delta": [
+                0.0,
+                8.454475027974695e-05,
+                0.0,
+                0.0
+              ],
+              "objective_delta": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                8.454475027974695e-05,
+                0.0,
+                0.0
+              ],
+              "physical_source": 1,
+              "physical_receiver": 0,
+              "raw_transfer": [
+                0.0,
+                8.454475027974695e-05,
+                0.0,
+                0.0
+              ],
+              "energy_committed": 0.0,
+              "raw_committed": [
+                0.0,
+                8.454475027974695e-05,
+                0.0,
+                0.0
+              ]
+            },
+            "feedback_nonzero": {
+              "4": 1.0,
+              "17": 8.454475027974695e-05,
+              "25": 8.454475027974695e-05
+            },
+            "feedback_routed": true,
+            "modulation": -0.00021077992278151214,
+            "updated_nodes": 1,
+            "updated_edges": 1,
+            "applied_l1_delta": 6.818956421739131e-08,
+            "node_learned_delta": {
+              "5": -1.1183497683475707e-08
+            },
+            "edge_learned_delta": {
+              "2": 5.700606919845086e-08
+            }
+          }
+        },
+        {
+          "descendant_index": 686,
+          "candidate_tick": 5,
+          "coordinate": 2,
+          "consequence_ports": [
+            17,
+            25
+          ],
+          "matching_hosts": [
+            {
+              "node": 3,
+              "port": 25,
+              "feedback_gate": -0.1260187327861786,
+              "modulation_gate": -0.19475647807121277
+            }
+          ],
+          "writer": {
+            "settlement": {
+              "target_index_materialized": 1,
+              "argument_coordinate": 2,
+              "argument_value": 1.8867025630697754e-07,
+              "success": true,
+              "failure_reason": 0,
+              "resource_delta": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "internal_resource_delta": [
+                0.0,
+                1.8867025630697754e-07,
+                0.0,
+                0.0
+              ],
+              "objective_delta": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.8867025630697754e-07,
+                0.0,
+                0.0
+              ],
+              "physical_source": 1,
+              "physical_receiver": 0,
+              "raw_transfer": [
+                0.0,
+                1.8867025630697754e-07,
+                0.0,
+                0.0
+              ],
+              "energy_committed": 0.0,
+              "raw_committed": [
+                0.0,
+                1.8867025630697754e-07,
+                0.0,
+                0.0
+              ]
+            },
+            "feedback_nonzero": {
+              "4": 1.0,
+              "17": 1.8867025630697754e-07,
+              "25": 1.8867025630697754e-07
+            },
+            "feedback_routed": true,
+            "modulation": -4.2711624814728566e-07,
+            "updated_nodes": 1,
+            "updated_edges": 1,
+            "applied_l1_delta": 1.0032235459034311e-10,
+            "node_learned_delta": {
+              "5": -1.645346706102835e-11
+            },
+            "edge_learned_delta": {
+              "2": 8.386888405986781e-11
+            }
+          }
+        },
+        {
+          "descendant_index": 3456,
+          "candidate_tick": 2,
+          "coordinate": 2,
+          "consequence_ports": [
+            17,
+            25
+          ],
+          "matching_hosts": [
+            {
+              "node": 5,
+              "port": 25,
+              "feedback_gate": -0.13409434258937836,
+              "modulation_gate": -0.07820195704698563
+            }
+          ],
+          "writer": {
+            "settlement": {
+              "target_index_materialized": 1,
+              "argument_coordinate": 2,
+              "argument_value": 8.454475027974695e-05,
+              "success": true,
+              "failure_reason": 0,
+              "resource_delta": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "internal_resource_delta": [
+                0.0,
+                8.454475027974695e-05,
+                0.0,
+                0.0
+              ],
+              "objective_delta": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                8.454475027974695e-05,
+                0.0,
+                0.0
+              ],
+              "physical_source": 1,
+              "physical_receiver": 0,
+              "raw_transfer": [
+                0.0,
+                8.454475027974695e-05,
+                0.0,
+                0.0
+              ],
+              "energy_committed": 0.0,
+              "raw_committed": [
+                0.0,
+                8.454475027974695e-05,
+                0.0,
+                0.0
+              ]
+            },
+            "feedback_nonzero": {
+              "4": 1.0,
+              "17": 8.454475027974695e-05,
+              "25": 8.454475027974695e-05
+            },
+            "feedback_routed": true,
+            "modulation": 0.00010169322194997221,
+            "updated_nodes": 1,
+            "updated_edges": 1,
+            "applied_l1_delta": 3.2898846313855756e-08,
+            "node_learned_delta": {
+              "5": 5.395608404512586e-09
+            },
+            "edge_learned_delta": {
+              "2": -2.750323879752159e-08
+            }
+          }
+        },
+        {
+          "descendant_index": 3456,
+          "candidate_tick": 5,
+          "coordinate": 2,
+          "consequence_ports": [
+            17,
+            25
+          ],
+          "matching_hosts": [
+            {
+              "node": 5,
+              "port": 25,
+              "feedback_gate": -0.13409434258937836,
+              "modulation_gate": -0.07820195704698563
+            }
+          ],
+          "writer": {
+            "settlement": {
+              "target_index_materialized": 1,
+              "argument_coordinate": 2,
+              "argument_value": 1.8867025630697754e-07,
+              "success": true,
+              "failure_reason": 0,
+              "resource_delta": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "internal_resource_delta": [
+                0.0,
+                1.8867025630697754e-07,
+                0.0,
+                0.0
+              ],
+              "objective_delta": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.8867025630697754e-07,
+                0.0,
+                0.0
+              ],
+              "physical_source": 1,
+              "physical_receiver": 0,
+              "raw_transfer": [
+                0.0,
+                1.8867025630697754e-07,
+                0.0,
+                0.0
+              ],
+              "energy_committed": 0.0,
+              "raw_committed": [
+                0.0,
+                1.8867025630697754e-07,
+                0.0,
+                0.0
+              ]
+            },
+            "feedback_nonzero": {
+              "4": 1.0,
+              "17": 1.8867025630697754e-07,
+              "25": 1.8867025630697754e-07
+            },
+            "feedback_routed": true,
+            "modulation": 3.7945557096463745e-07,
+            "updated_nodes": 1,
+            "updated_edges": 1,
+            "applied_l1_delta": 8.912767746060979e-11,
+            "node_learned_delta": {
+              "5": 1.461747216324749e-11
+            },
+            "edge_learned_delta": {
+              "2": -7.451020356263882e-11
+            }
+          }
+        }
+      ]
+    },
+    {
+      "direction": "function-first",
+      "parent_candidate_index": 1625,
+      "parent_entity_id": 8560034393,
+      "parent_subject_id": 18560034393,
+      "parent_functional": true,
+      "parent_functional_all_active": true,
+      "parent_learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "parent_direct_consequence_hosts": [
+        {
+          "node": 5,
+          "port": 20,
+          "feedback_gate": 0.125,
+          "modulation_gate": -0.07820195704698563
+        }
+      ],
+      "descendants": 8192,
+      "topology_owner_hits": 85,
+      "functional_descendants": 8122,
+      "inferred_function_nohit": 8103,
+      "topology_hit_functional": 19,
+      "direct_correspondence_descendants": 8147,
+      "structural_joint_descendants": 8118,
+      "operational_joint_descendants": 4,
+      "native_write_descendants": 4,
+      "operational_joint_records": [
+        {
+          "descendant_index": 1824,
+          "entity_id": 8660010016,
+          "subject_id": 18660010016,
+          "topology_owner_hit": false,
+          "functional_all_active": true,
+          "active_input_count": 2,
+          "static_hosts": [
+            {
+              "node": 3,
+              "port": 25,
+              "feedback_gate": -0.2534308135509491,
+              "modulation_gate": -0.19475647807121277
+            },
+            {
+              "node": 5,
+              "port": 20,
+              "feedback_gate": 0.125,
+              "modulation_gate": -0.07820195704698563
+            }
+          ],
+          "candidate_records": [
+            {
+              "tick": 7,
+              "coordinate": 2,
+              "argument_value": 1.934380655654877e-08,
+              "target_entity_id": 2003,
+              "consequence_ports": [
+                17,
+                25
+              ],
+              "matching_hosts": [
+                {
+                  "node": 3,
+                  "port": 25,
+                  "feedback_gate": -0.2534308135509491,
+                  "modulation_gate": -0.19475647807121277
+                }
+              ],
+              "prior_node_eligibility_nonzero": true,
+              "prior_edge_eligibility_nonzero": true,
+              "prior_node_eligibility": {
+                "5": 0.0003829589986708015
+              },
+              "prior_edge_eligibility": {
+                "2": -0.0019520714413374662
+              }
+            }
+          ]
+        },
+        {
+          "descendant_index": 3263,
+          "entity_id": 8660011455,
+          "subject_id": 18660011455,
+          "topology_owner_hit": false,
+          "functional_all_active": true,
+          "active_input_count": 2,
+          "static_hosts": [
+            {
+              "node": 3,
+              "port": 17,
+              "feedback_gate": -0.14966170489788055,
+              "modulation_gate": -0.19475647807121277
+            },
+            {
+              "node": 5,
+              "port": 20,
+              "feedback_gate": 0.125,
+              "modulation_gate": -0.07820195704698563
+            }
+          ],
+          "candidate_records": [
+            {
+              "tick": 7,
+              "coordinate": 2,
+              "argument_value": 1.934380655654877e-08,
+              "target_entity_id": 2003,
+              "consequence_ports": [
+                17,
+                25
+              ],
+              "matching_hosts": [
+                {
+                  "node": 3,
+                  "port": 17,
+                  "feedback_gate": -0.14966170489788055,
+                  "modulation_gate": -0.19475647807121277
+                }
+              ],
+              "prior_node_eligibility_nonzero": true,
+              "prior_edge_eligibility_nonzero": true,
+              "prior_node_eligibility": {
+                "5": 0.0003829589986708015
+              },
+              "prior_edge_eligibility": {
+                "2": -0.0019520714413374662
+              }
+            }
+          ]
+        },
+        {
+          "descendant_index": 3812,
+          "entity_id": 8660012004,
+          "subject_id": 18660012004,
+          "topology_owner_hit": true,
+          "functional_all_active": true,
+          "active_input_count": 2,
+          "static_hosts": [
+            {
+              "node": 5,
+              "port": 20,
+              "feedback_gate": 0.125,
+              "modulation_gate": -0.07820195704698563
+            }
+          ],
+          "candidate_records": [
+            {
+              "tick": 5,
+              "coordinate": 0,
+              "argument_value": 8.73363660502946e-07,
+              "target_entity_id": 2003,
+              "consequence_ports": [
+                8,
+                20
+              ],
+              "matching_hosts": [
+                {
+                  "node": 5,
+                  "port": 20,
+                  "feedback_gate": 0.125,
+                  "modulation_gate": -0.07820195704698563
+                }
+              ],
+              "prior_node_eligibility_nonzero": true,
+              "prior_edge_eligibility_nonzero": true,
+              "prior_node_eligibility": {
+                "5": 0.0009386410820297897
+              },
+              "prior_edge_eligibility": {
+                "2": -0.0023927120491862297
+              }
+            }
+          ]
+        },
+        {
+          "descendant_index": 5555,
+          "entity_id": 8660013747,
+          "subject_id": 18660013747,
+          "topology_owner_hit": false,
+          "functional_all_active": true,
+          "active_input_count": 2,
+          "static_hosts": [
+            {
+              "node": 2,
+              "port": 17,
+              "feedback_gate": 0.125,
+              "modulation_gate": -0.3160746693611145
+            },
+            {
+              "node": 5,
+              "port": 20,
+              "feedback_gate": 0.125,
+              "modulation_gate": -0.07820195704698563
+            }
+          ],
+          "candidate_records": [
+            {
+              "tick": 7,
+              "coordinate": 2,
+              "argument_value": 1.934380655654877e-08,
+              "target_entity_id": 2003,
+              "consequence_ports": [
+                17,
+                25
+              ],
+              "matching_hosts": [
+                {
+                  "node": 2,
+                  "port": 17,
+                  "feedback_gate": 0.125,
+                  "modulation_gate": -0.3160746693611145
+                }
+              ],
+              "prior_node_eligibility_nonzero": true,
+              "prior_edge_eligibility_nonzero": true,
+              "prior_node_eligibility": {
+                "5": 0.0003829589986708015
+              },
+              "prior_edge_eligibility": {
+                "2": -0.0019520714413374662
+              }
+            }
+          ]
+        }
+      ],
+      "native_write_records": [
+        {
+          "descendant_index": 1824,
+          "candidate_tick": 7,
+          "coordinate": 2,
+          "consequence_ports": [
+            17,
+            25
+          ],
+          "matching_hosts": [
+            {
+              "node": 3,
+              "port": 25,
+              "feedback_gate": -0.2534308135509491,
+              "modulation_gate": -0.19475647807121277
+            }
+          ],
+          "writer": {
+            "settlement": {
+              "target_index_materialized": 1,
+              "argument_coordinate": 2,
+              "argument_value": 1.934380655654877e-08,
+              "success": true,
+              "failure_reason": 0,
+              "resource_delta": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "internal_resource_delta": [
+                0.0,
+                1.934380655654877e-08,
+                0.0,
+                0.0
+              ],
+              "objective_delta": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.934380655654877e-08,
+                0.0,
+                0.0
+              ],
+              "physical_source": 1,
+              "physical_receiver": 0,
+              "raw_transfer": [
+                0.0,
+                1.934380655654877e-08,
+                0.0,
+                0.0
+              ],
+              "energy_committed": 0.0,
+              "raw_committed": [
+                0.0,
+                1.934380655654877e-08,
+                0.0,
+                0.0
+              ]
+            },
+            "feedback_nonzero": {
+              "4": 1.0,
+              "17": 1.934380655654877e-08,
+              "25": 1.934380655654877e-08
+            },
+            "feedback_routed": true,
+            "modulation": 4.633008199306232e-09,
+            "updated_nodes": 1,
+            "updated_edges": 1,
+            "applied_l1_delta": 8.762811982108987e-13,
+            "node_learned_delta": {
+              "5": 1.4371439964726979e-13
+            },
+            "edge_learned_delta": {
+              "2": -7.325667850111017e-13
+            }
+          }
+        },
+        {
+          "descendant_index": 3263,
+          "candidate_tick": 7,
+          "coordinate": 2,
+          "consequence_ports": [
+            17,
+            25
+          ],
+          "matching_hosts": [
+            {
+              "node": 3,
+              "port": 17,
+              "feedback_gate": -0.14966170489788055,
+              "modulation_gate": -0.19475647807121277
+            }
+          ],
+          "writer": {
+            "settlement": {
+              "target_index_materialized": 1,
+              "argument_coordinate": 2,
+              "argument_value": 1.934380655654877e-08,
+              "success": true,
+              "failure_reason": 0,
+              "resource_delta": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "internal_resource_delta": [
+                0.0,
+                1.934380655654877e-08,
+                0.0,
+                0.0
+              ],
+              "objective_delta": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.934380655654877e-08,
+                0.0,
+                0.0
+              ],
+              "physical_source": 1,
+              "physical_receiver": 0,
+              "raw_transfer": [
+                0.0,
+                1.934380655654877e-08,
+                0.0,
+                0.0
+              ],
+              "energy_committed": 0.0,
+              "raw_committed": [
+                0.0,
+                1.934380655654877e-08,
+                0.0,
+                0.0
+              ]
+            },
+            "feedback_nonzero": {
+              "4": 1.0,
+              "17": 1.934380655654877e-08,
+              "25": 1.934380655654877e-08
+            },
+            "feedback_routed": true,
+            "modulation": 2.6257185314904063e-09,
+            "updated_nodes": 1,
+            "updated_edges": 1,
+            "applied_l1_delta": 4.966168535430748e-13,
+            "node_learned_delta": {
+              "5": 8.144893315570681e-14
+            },
+            "edge_learned_delta": {
+              "2": -4.151679000585773e-13
+            }
+          }
+        },
+        {
+          "descendant_index": 3812,
+          "candidate_tick": 5,
+          "coordinate": 0,
+          "consequence_ports": [
+            8,
+            20
+          ],
+          "matching_hosts": [
+            {
+              "node": 5,
+              "port": 20,
+              "feedback_gate": 0.125,
+              "modulation_gate": -0.07820195704698563
+            }
+          ],
+          "writer": {
+            "settlement": {
+              "target_index_materialized": 1,
+              "argument_coordinate": 0,
+              "argument_value": 8.73363660502946e-07,
+              "success": true,
+              "failure_reason": 0,
+              "resource_delta": [
+                8.73363660502946e-07,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "internal_resource_delta": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "objective_delta": [
+                8.344650268554688e-07,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "physical_source": 1,
+              "physical_receiver": 0,
+              "raw_transfer": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "energy_committed": 8.73363660502946e-07,
+              "raw_committed": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "feedback_nonzero": {
+              "4": 1.0,
+              "8": 8.344650268554688e-07,
+              "20": 8.73363660502946e-07
+            },
+            "feedback_routed": true,
+            "modulation": 1.759924401767421e-07,
+            "updated_nodes": 1,
+            "updated_edges": 1,
+            "applied_l1_delta": 4.7478111719900795e-11,
+            "node_learned_delta": {
+              "5": 1.3377417229509803e-11
+            },
+            "edge_learned_delta": {
+              "2": -3.410069449039099e-11
+            }
+          }
+        },
+        {
+          "descendant_index": 5555,
+          "candidate_tick": 7,
+          "coordinate": 2,
+          "consequence_ports": [
+            17,
+            25
+          ],
+          "matching_hosts": [
+            {
+              "node": 2,
+              "port": 17,
+              "feedback_gate": 0.125,
+              "modulation_gate": -0.3160746693611145
+            }
+          ],
+          "writer": {
+            "settlement": {
+              "target_index_materialized": 1,
+              "argument_coordinate": 2,
+              "argument_value": 1.934380655654877e-08,
+              "success": true,
+              "failure_reason": 0,
+              "resource_delta": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "internal_resource_delta": [
+                0.0,
+                1.934380655654877e-08,
+                0.0,
+                0.0
+              ],
+              "objective_delta": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.934380655654877e-08,
+                0.0,
+                0.0
+              ],
+              "physical_source": 1,
+              "physical_receiver": 0,
+              "raw_transfer": [
+                0.0,
+                1.934380655654877e-08,
+                0.0,
+                0.0
+              ],
+              "energy_committed": 0.0,
+              "raw_committed": [
+                0.0,
+                1.934380655654877e-08,
+                0.0,
+                0.0
+              ]
+            },
+            "feedback_nonzero": {
+              "4": 1.0,
+              "17": 1.934380655654877e-08,
+              "25": 1.934380655654877e-08
+            },
+            "feedback_routed": true,
+            "modulation": 1.8439211046938908e-08,
+            "updated_nodes": 1,
+            "updated_edges": 1,
+            "applied_l1_delta": 3.487548791425432e-12,
+            "node_learned_delta": {
+              "5": 5.71978337089718e-13
+            },
+            "edge_learned_delta": {
+              "2": -2.9155705627559314e-12
+            }
+          }
+        }
+      ]
+    },
+    {
+      "direction": "correspondence-first",
+      "parent_candidate_index": 3711,
+      "parent_entity_id": 8560036479,
+      "parent_subject_id": 18560036479,
+      "parent_functional": false,
+      "parent_functional_all_active": false,
+      "parent_learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "parent_direct_consequence_hosts": [
+        {
+          "node": 3,
+          "port": 17,
+          "feedback_gate": 0.125,
+          "modulation_gate": -0.19475647807121277
+        },
+        {
+          "node": 5,
+          "port": 20,
+          "feedback_gate": 0.125,
+          "modulation_gate": -0.07820195704698563
+        }
+      ],
+      "descendants": 8192,
+      "topology_owner_hits": 85,
+      "functional_descendants": 3,
+      "inferred_function_nohit": 0,
+      "topology_hit_functional": 3,
+      "direct_correspondence_descendants": 8149,
+      "structural_joint_descendants": 3,
+      "operational_joint_descendants": 2,
+      "native_write_descendants": 2,
+      "operational_joint_records": [
+        {
+          "descendant_index": 2614,
+          "entity_id": 8660018998,
+          "subject_id": 18660018998,
+          "topology_owner_hit": true,
+          "functional_all_active": true,
+          "active_input_count": 2,
+          "static_hosts": [
+            {
+              "node": 3,
+              "port": 17,
+              "feedback_gate": 0.125,
+              "modulation_gate": -0.19475647807121277
+            },
+            {
+              "node": 5,
+              "port": 20,
+              "feedback_gate": 0.125,
+              "modulation_gate": -0.07820195704698563
+            }
+          ],
+          "candidate_records": [
+            {
+              "tick": 2,
+              "coordinate": 2,
+              "argument_value": 0.0010272832587361336,
+              "target_entity_id": 2003,
+              "consequence_ports": [
+                17,
+                25
+              ],
+              "matching_hosts": [
+                {
+                  "node": 3,
+                  "port": 17,
+                  "feedback_gate": 0.125,
+                  "modulation_gate": -0.19475647807121277
+                }
+              ],
+              "prior_node_eligibility_nonzero": true,
+              "prior_edge_eligibility_nonzero": true,
+              "prior_node_eligibility": {
+                "5": 0.0007293648668564856
+              },
+              "prior_edge_eligibility": {
+                "2": -0.0037178194615989923
+              }
+            },
+            {
+              "tick": 5,
+              "coordinate": 2,
+              "argument_value": 2.2924875793250976e-06,
+              "target_entity_id": 2003,
+              "consequence_ports": [
+                17,
+                25
+              ],
+              "matching_hosts": [
+                {
+                  "node": 3,
+                  "port": 17,
+                  "feedback_gate": 0.125,
+                  "modulation_gate": -0.19475647807121277
+                }
+              ],
+              "prior_node_eligibility_nonzero": true,
+              "prior_edge_eligibility_nonzero": true,
+              "prior_node_eligibility": {
+                "5": 0.00046812923392280936
+              },
+              "prior_edge_eligibility": {
+                "2": -0.0023862130474299192
+              }
+            }
+          ]
+        },
+        {
+          "descendant_index": 5124,
+          "entity_id": 8660021508,
+          "subject_id": 18660021508,
+          "topology_owner_hit": true,
+          "functional_all_active": true,
+          "active_input_count": 2,
+          "static_hosts": [
+            {
+              "node": 3,
+              "port": 17,
+              "feedback_gate": 0.125,
+              "modulation_gate": -0.19475647807121277
+            },
+            {
+              "node": 5,
+              "port": 20,
+              "feedback_gate": 0.125,
+              "modulation_gate": -0.0707819014787674
+            }
+          ],
+          "candidate_records": [
+            {
+              "tick": 3,
+              "coordinate": 2,
+              "argument_value": 9.849557500274386e-06,
+              "target_entity_id": 2003,
+              "consequence_ports": [
+                17,
+                25
+              ],
+              "matching_hosts": [
+                {
+                  "node": 3,
+                  "port": 17,
+                  "feedback_gate": 0.125,
+                  "modulation_gate": -0.19475647807121277
+                }
+              ],
+              "prior_node_eligibility_nonzero": true,
+              "prior_edge_eligibility_nonzero": true,
+              "prior_node_eligibility": {
+                "5": 0.0004124074475839734
+              },
+              "prior_edge_eligibility": {
+                "2": -0.003919792361557484
+              }
+            }
+          ]
+        }
+      ],
+      "native_write_records": [
+        {
+          "descendant_index": 2614,
+          "candidate_tick": 2,
+          "coordinate": 2,
+          "consequence_ports": [
+            17,
+            25
+          ],
+          "matching_hosts": [
+            {
+              "node": 3,
+              "port": 17,
+              "feedback_gate": 0.125,
+              "modulation_gate": -0.19475647807121277
+            }
+          ],
+          "writer": {
+            "settlement": {
+              "target_index_materialized": 1,
+              "argument_coordinate": 2,
+              "argument_value": 0.0010272832587361336,
+              "success": true,
+              "failure_reason": 0,
+              "resource_delta": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "internal_resource_delta": [
+                0.0,
+                0.0010272832587361336,
+                0.0,
+                0.0
+              ],
+              "objective_delta": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0010272832587361336,
+                0.0,
+                0.0
+              ],
+              "physical_source": 1,
+              "physical_receiver": 0,
+              "raw_transfer": [
+                0.0,
+                0.0010272832587361336,
+                0.0,
+                0.0
+              ],
+              "energy_committed": 0.0,
+              "raw_committed": [
+                0.0,
+                0.0010272832587361336,
+                0.0,
+                0.0
+              ]
+            },
+            "feedback_nonzero": {
+              "4": 1.0,
+              "17": 0.0010272832587361336,
+              "25": 0.0010272832587361336
+            },
+            "feedback_routed": true,
+            "modulation": -0.0003463175962679088,
+            "updated_nodes": 1,
+            "updated_edges": 1,
+            "applied_l1_delta": 1.1025295520994405e-07,
+            "node_learned_delta": {
+              "5": -1.8082145558651064e-08
+            },
+            "edge_learned_delta": {
+              "2": 9.21708149803635e-08
+            }
+          }
+        },
+        {
+          "descendant_index": 2614,
+          "candidate_tick": 5,
+          "coordinate": 2,
+          "consequence_ports": [
+            17,
+            25
+          ],
+          "matching_hosts": [
+            {
+              "node": 3,
+              "port": 17,
+              "feedback_gate": 0.125,
+              "modulation_gate": -0.19475647807121277
+            }
+          ],
+          "writer": {
+            "settlement": {
+              "target_index_materialized": 1,
+              "argument_coordinate": 2,
+              "argument_value": 2.2924875793250976e-06,
+              "success": true,
+              "failure_reason": 0,
+              "resource_delta": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "internal_resource_delta": [
+                0.0,
+                2.2924875793250976e-06,
+                0.0,
+                0.0
+              ],
+              "objective_delta": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                2.2924875793250976e-06,
+                0.0,
+                0.0
+              ],
+              "physical_source": 1,
+              "physical_receiver": 0,
+              "raw_transfer": [
+                0.0,
+                2.2924875793250976e-06,
+                0.0,
+                0.0
+              ],
+              "energy_committed": 0.0,
+              "raw_committed": [
+                0.0,
+                2.2924875793250976e-06,
+                0.0,
+                0.0
+              ]
+            },
+            "feedback_nonzero": {
+              "4": 1.0,
+              "17": 2.2924875793250976e-06,
+              "25": 2.2924875793250976e-06
+            },
+            "feedback_routed": true,
+            "modulation": -7.302714948309585e-07,
+            "updated_nodes": 1,
+            "updated_edges": 1,
+            "applied_l1_delta": 1.6879631026256448e-10,
+            "node_learned_delta": {
+              "5": -2.768360887750454e-11
+            },
+            "edge_learned_delta": {
+              "2": 1.411127048545069e-10
+            }
+          }
+        },
+        {
+          "descendant_index": 5124,
+          "candidate_tick": 3,
+          "coordinate": 2,
+          "consequence_ports": [
+            17,
+            25
+          ],
+          "matching_hosts": [
+            {
+              "node": 3,
+              "port": 17,
+              "feedback_gate": 0.125,
+              "modulation_gate": -0.19475647807121277
+            }
+          ],
+          "writer": {
+            "settlement": {
+              "target_index_materialized": 1,
+              "argument_coordinate": 2,
+              "argument_value": 9.849557500274386e-06,
+              "success": true,
+              "failure_reason": 0,
+              "resource_delta": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "internal_resource_delta": [
+                0.0,
+                9.849557500274386e-06,
+                0.0,
+                0.0
+              ],
+              "objective_delta": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                9.849557500274386e-06,
+                0.0,
+                0.0
+              ],
+              "physical_source": 1,
+              "physical_receiver": 0,
+              "raw_transfer": [
+                0.0,
+                9.849557500274386e-06,
+                0.0,
+                0.0
+              ],
+              "energy_committed": 0.0,
+              "raw_committed": [
+                0.0,
+                9.849557500274386e-06,
+                0.0,
+                0.0
+              ]
+            },
+            "feedback_nonzero": {
+              "4": 1.0,
+              "17": 9.849557500274386e-06,
+              "25": 9.849557500274386e-06
+            },
+            "feedback_routed": true,
+            "modulation": -2.2174466721480712e-05,
+            "updated_nodes": 1,
+            "updated_edges": 1,
+            "applied_l1_delta": 7.74785391399746e-09,
+            "node_learned_delta": {
+              "5": -7.10412839666219e-10
+            },
+            "edge_learned_delta": {
+              "2": 7.037441296375846e-09
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "aggregate": {
+    "parents": 3,
+    "descendants": 24576,
+    "topology_owner_hits": 255,
+    "functional_descendants": 16243,
+    "direct_correspondence_descendants": 24446,
+    "structural_joint_descendants": 16235,
+    "operational_joint_descendants": 8,
+    "native_write_descendants": 8,
+    "function_first": {
+      "operational_joint_descendants": 6,
+      "native_write_descendants": 6
+    },
+    "correspondence_first": {
+      "operational_joint_descendants": 2,
+      "native_write_descendants": 2
+    }
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST",
+  "claim_boundary": "Controlled source-conditioned local sequential-composability assay. Positive in both directions shows that current generic birth owners can retain and combine operation function with ordinary consequence-address correspondence across births, and that naturally corresponding descendants can drive the existing native writer under the component settlement seam. It does not establish de-novo prevalence, autonomous policy competence, reusable donor knowledge, transfer, G, fitness or Selection.",
+  "canonical_sha256": "6884dd4b4c39f4af0839f99c34d97ca47967efb13269e319b0bcb423d52a510c"
+}

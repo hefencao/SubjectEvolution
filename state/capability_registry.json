@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "GENERIC_FEEDBACK_ADDRESS_EXPRESSIVITY_QUALIFIED_SEQUENTIAL_COMPOSITION_ACTIVE",
+      "status": "BIDIRECTIONAL_SEQUENTIAL_NATIVE_WRITE_QUALIFIED_FUTURE_CAUSAL_READBACK_ACTIVE",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "Existing current-full-support feedback-port evolution already role-neutrally covers ordinary consequence addresses. In the already-fixed source5050 local envelope, functional SHARE maturation and direct consequence-address correspondence each arise under existing generic owners but in disjoint children; the current boundary is whether those partial capabilities can be retained and combined across births in either order.",
+      "claim": "Existing generic topology, feedback-address and local-plasticity owners can sequentially accumulate operation function and ordinary consequence correspondence in either order. Across fixed24576 descendants,8 operational joints arise and all8 natively produce consequence-driven node+edge learned deltas without address remap. The active boundary is whether those learned deltas causally affect later ordinary graph/token/candidate behavior.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1506,7 +1506,8 @@
         "docs/迭代/v0.863_post86d_SHARE_settlement_feedback_address_correspondence_source-first审查.md",
         "docs/迭代/v0.862_post86d_full_SHARE_learning_substrate_colocation_envelope机械预检.md",
         "docs/迭代/v0.864_post86d_SHARE_feedback_address_correspondence_counterfactual机械预检.md",
-        "docs/迭代/v0.865_post86d_generic_feedback_address_search_support_source-first审查.md"
+        "docs/迭代/v0.865_post86d_generic_feedback_address_search_support_source-first审查.md",
+        "docs/迭代/v0.866_post86d_bidirectional_function_address_sequential_accumulation机械预检.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
@@ -1522,17 +1523,18 @@
         "EVID-SUBJECT-KNOWLEDGE-FULL-SHARE-LEARNING-SUBSTRATE-COLOCATION-ENVELOPE",
         "EVID-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-COUNTERFACTUAL",
-        "EVID-SUBJECT-KNOWLEDGE-GENERIC-FEEDBACK-ADDRESS-SEARCH-SUPPORT-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-GENERIC-FEEDBACK-ADDRESS-SEARCH-SUPPORT-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-FUNCTION-ADDRESS-SEQUENTIAL-ACCUMULATION"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
-        "Generic feedback-address expressivity is supported, but sequential accumulation of function plus correspondence is not yet qualified.",
-        "Source-conditioned local positives do not estimate de-novo natural prevalence or autonomous donor Learning.",
-        "Port17/25 are observed ordinary consequence coordinates, not engine-defined semantic answers; no hardcoded mapping is admitted.",
-        "Single-birth joint zero under the old8192 envelope is too sparse to motivate a mechanism or budget expansion.",
+        "v0.866 qualifies source-conditioned bidirectional sequential composability into native learned writes, but not future behavioral causality or reusable donor knowledge.",
+        "The eight native writes are conditional local capability evidence, not de-novo natural prevalence.",
+        "Observed consequence ports vary with ordinary operation/settlement (including raw and energy SHARE); no fixed semantic port mapping is admitted.",
+        "Further local reachability/address search is low value unless future causal readback exposes a new generic gap.",
         "Old formal D remains immutable and cannot be rerun.",
-        "Donor reusable representation, receiver reuse, X/Y->G composition, fitness, Selection and V7 remain unqualified.",
-        "NGLK and GenomeOrganization require independent generic need and remain OFF for the sequential assay.",
+        "Donor identifying/heldout representation, receiver reuse, X/Y->G composition, fitness, Selection and V7 remain unqualified.",
+        "NGLK and GenomeOrganization require independent generic need and remain OFF.",
         "Legacy Knowledge->Action residual remains a comparison/control, not a second production cognition authority."
       ]
     },

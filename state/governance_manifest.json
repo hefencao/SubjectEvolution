@@ -30,16 +30,14 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST",
-    "status": "COMPLETE_GENERIC_ADDRESS_EXPRESSIVITY_POSITIVE_SEQUENTIAL_ACCUMULATION_SELECTED",
-    "purpose": "Existing generic feedback-port evolution already supplies ordinary consequence addresses; the old fixed5050 envelope contains separate function-positive and correspondence-positive children but no same-birth joint, exactly as the sparse product scale predicts. Test bidirectional sequential accumulation next.",
-    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST",
+    "status": "PENDING_LEARNED_DELTA_FUTURE_CAUSAL_READBACK_REVIEW",
+    "purpose": "v0.866 closes source-conditioned sequential composability and native write reachability in both orders. Review the eight exact native-write descendants and select the minimum matched future causal readback before any donor representation claim.",
+    "next_p0": "NONE_UNTIL_REVIEW"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST",
-  "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION"
-  ],
-  "active_iteration_source": "docs/迭代/v0.865_post86d_generic_feedback_address_search_support_source-first审查.md",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST",
+  "next_experiment_ids": [],
+  "active_iteration_source": "docs/迭代/v0.866_post86d_bidirectional_function_address_sequential_accumulation机械预检.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -115,7 +113,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-GENERIC-FEEDBACK-ADDRESS-SEARCH-SUPPORT-REVIEW"
+    "DEC-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-SEQUENTIAL-RESULT-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -128,8 +126,6 @@
     "minimum_han_characters": 80
   },
   "recent_decision_ids": [
-    "DEC-SUBJECT-NN-POST86D-SHARE-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-ATTRIBUTION",
-    "DEC-SUBJECT-NN-POST86D-SHARE-MUTATION-EVENT-GEOMETRY-REVIEW",
     "DEC-SUBJECT-NN-POST86D-SHARE-FUNCTIONAL-COHISTORY-WIDE-GRID",
     "DEC-SUBJECT-NN-POST86D-FULL-SHARE-WIDE-ZERO-REVIEW",
     "DEC-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-ENVELOPE",
@@ -139,7 +135,9 @@
     "DEC-SUBJECT-KNOWLEDGE-CURRENT-FULL-SUPPORT-LEARNING-SUBSTRATE-COMPOSITION",
     "DEC-SUBJECT-KNOWLEDGE-CAPABILITY-VALUE-COLOCATION-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-OPERATION-LEARNING-COLOCATION-ROUTE-REVIEW",
-    "DEC-SUBJECT-KNOWLEDGE-FULL-SHARE-LEARNING-SUBSTRATE-COLOCATION-ENVELOPE"
+    "DEC-SUBJECT-KNOWLEDGE-FULL-SHARE-LEARNING-SUBSTRATE-COLOCATION-ENVELOPE",
+    "DEC-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-FUNCTION-ADDRESS-SEQUENTIAL-ACCUMULATION",
+    "DEC-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-SEQUENTIAL-RESULT-REVIEW"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -173,13 +171,15 @@
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE",
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE_RESULT_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL",
-      "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST"
+      "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST",
+      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION",
+      "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.865_post86d_generic_feedback_address_search_support_source-first审查.md",
-      "studies/knowledge_compositional_donor_generic_feedback_address_search_support_review_v1/review.json",
+      "docs/迭代/v0.866_post86d_bidirectional_function_address_sequential_accumulation机械预检.md",
+      "studies/knowledge_compositional_donor_bidirectional_function_address_sequential_accumulation_v1/preflight.json",
       "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
-      "docs/迭代/v0.864_post86d_SHARE_feedback_address_correspondence_counterfactual机械预检.md"
+      "docs/迭代/v0.865_post86d_generic_feedback_address_search_support_source-first审查.md"
     ],
     "paused_nodes": [
       {
@@ -245,6 +245,7 @@
     "DEC-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-ENVELOPE",
     "DEC-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-RESULT-REVIEW",
     "DEC-SUBJECT-NN-POST86D-FULL-SHARE-ORDINARY-CONTEXT-CANDIDATE-ROUTE",
-    "DEC-SUBJECT-KNOWLEDGE-LEARNING-SUBSTRATE-SOURCE-PROFILE-REVIEW"
+    "DEC-SUBJECT-KNOWLEDGE-LEARNING-SUBSTRATE-SOURCE-PROFILE-REVIEW",
+    "DEC-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-FUNCTION-ADDRESS-SEQUENTIAL-ACCUMULATION"
   ]
 }

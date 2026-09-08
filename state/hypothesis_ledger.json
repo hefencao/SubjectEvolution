@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION_NEXT",
-      "question": "Can current generic Subject Graph birth evolution preserve and sequentially combine independently supplied operation function and ordinary consequence-address correspondence in either order, rather than requiring all necessary properties to arise in the same rare birth?",
+      "status": "ACTIVE_LEARNED_DELTA_FUTURE_CAUSAL_READBACK_REVIEW",
+      "question": "Do native ordinary consequence-driven learned deltas in the now-qualified sequentially composed Subject Graph sources causally alter later ordinary graph activation/token/candidate behavior, rather than merely producing numerically nonzero parameter writes?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -2803,10 +2803,8 @@
           ]
         }
       ],
-      "next_experiment_ids": [
-        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION"
-      ],
-      "note": "v0.838 new U01024x128 grid produces1 generic Action+argument+target-reference triple at generation108, closing a hard mechanical coformation impossibility. The sole witness is non-SHARE and ObjectiveItem-reference-based; direct-entity and SHARE triples remain0. No extension or D re-entry; source-first functional/activation boundary review is next."
+      "next_experiment_ids": [],
+      "note": "v0.866 closes both-order local sequential function/address accumulation and native write reachability:8/8 operational joints write without remap. Future causal readback is now the first unclosed Learning boundary; donor representation/transfer remain downstream."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6321,8 +6319,6 @@
     ],
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
-  "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION"
-  ],
+  "next_experiment_ids": [],
   "note": "v0.838 mechanically shows generic parameterized-operation three-role coformation can emerge at production p=.01, but only one non-SHARE ObjectiveItem-continuation witness exists. Review actual token/reference functional readiness before any D return; no mechanism admission."
 }

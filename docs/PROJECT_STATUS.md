@@ -8,9 +8,9 @@
 
 ## 1. 当前任务
 
-generic feedback-address expressivity已关闭：current mutation对普通fact地址role-neutral开放，旧5050固定8192 child中实际有56次port mutation，并自然出现一个direct correspondence child3711；与此同时functional child1576/1625也已存在但三者不重合。当前最前边界是 **partial capability能否跨birth顺序积累**，而不是同一birth一次命中全部条件。
+v0.866 已机械关闭 cross-birth partial-capability accumulation 与 native write reachability：function-first 与 correspondence-first 两种顺序都产生 operational joint，合计8个，且8/8无需address remap即可经 ordinary settlement → feedback → prior-eligibility plasticity 写入node+edge learned delta。当前最前边界已经从“能否写”推进到 **learned delta 是否因果改变未来ordinary graph/token/candidate行为**。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION`。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST`。
 
 ## 2. 当前功能边界
 
@@ -20,25 +20,25 @@ active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CO
 | heredity / organization | 已有多种default-off/shared substrate | DOWNSTREAM；当前不作为cognition救援 |
 | Subject Graph compute / state / generic plasticity | stable core | FOUNDATION |
 | fact/address/recall | shared component链已足以支撑当前问题 | FOUNDATION/REFERENCE |
-| parameterized operation / binding / world route | hard local reachability已关闭 | ENABLER；停止继续扩scale |
-| feedback ingress + eligibility | same-source functional actuator共位已机械资格化 | ENABLER；不再扩co-location scale |
-| settlement fact ↔ feedback address | paired native-zero/remap-write-positive已定位 | ENABLER/diagnostic；禁止硬编码remap |
-| generic feedback-address search/support | role-neutral expressivity与old-envelope自然port变异已positive | ENABLER；不扩单birth search |
-| cross-birth partial-capability accumulation | function与correspondence各自positive但旧child disjoint | **当前最前开放边界** |
-| ordinary settlement → learned write | matched correspondence下writer健康；sequential joint尚未资格化 | accumulation后再做autonomous Learning |
-| donor reusable representation | 未资格化 | DOWNSTREAM，高价值 |
+| parameterized operation / binding / world route | hard local reachability已关闭 | ENABLER；停止扩scale |
+| feedback ingress + eligibility | same-source共位已资格化 | ENABLER |
+| generic consequence-address search | role-neutral表达与自然供给已positive | ENABLER；不再搜索port |
+| cross-birth function/address accumulation | 两种顺序均positive | ENABLER；已关闭 |
+| ordinary settlement → learned write | 8/8 operational joint native write positive | ENABLER/source-conditioned；不等于donor knowledge |
+| learned delta → future causal behavior | 尚未资格化 | **当前最前开放边界** |
+| donor reusable representation / heldout competence | 未资格化 | DOWNSTREAM，高价值 |
 | receiver reuse / joint composition | 未资格化 | DOWNSTREAM，高价值 |
-| ecology / Selection | Learning前置未关闭 | HOLD |
+| ecology / Selection | donor Learning前置未关闭 | HOLD |
 
 ## 3. 下一动作
 
-v0.865确认generic address owner已覆盖ordinary fact space；旧5050 fixed8192 envelope中function positives=`1576/1625`，direct correspondence positive=`3711`，same-birth joint=`0`，而稀疏率乘积下期望joint仅约`0.000244`。继续扩大同一代搜索没有科学价值。
+v0.866固定24576 descendants得到8个operational joint：function-first 6、correspondence-first 2；全部8个都通过production settlement/feedback/plasticity发生native learned write。结果还包含raw coordinate2→ports17/25与energy coordinate0→ports8/20，说明不是固定port模板。
 
-下一步固定三条全部已知partial-positive parent，每条8192 descendants，双向测试 `function→address` 与 `address→function` sequential accumulation。0结果合法、不扩budget；fresh prevalence、transfer、G、Selection继续HOLD。
+下一步不再扩local reachability或address supply，而先source-first设计 matched future causal readback：比较write发生前后（或write-suppressed matched control）在相同ordinary context下的未来graph state、ThoughtToken/operation与candidate。不得放大学习率、重复反馈或调阈值制造effect。只有future causal effect positive后才进入identifying/heldout donor representation；fresh prevalence、transfer、G、Selection继续HOLD。
 
 ## 4. 类型化任务进度树
 
-- `[MAIN-EXP]`：当前科学主线只推进 cross-birth generic compositional accumulation → autonomous actual Learning。
+- `[MAIN-EXP]`：当前科学主线只推进 learned delta future causal readback → donor reusable representation。
 - `[BRANCH-EXP]`：无需要晋升的竞争科学支线。
 - `[PARAM-EXP]`：无结果救援参数分支。
 - `[EVOLVE-ENV]`：当前不改 world/resource/sensor。

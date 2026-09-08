@@ -1,9 +1,7 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST",
-  "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION"
-  ],
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST",
+  "next_experiment_ids": [],
   "experiments": [
     {
       "id": "SG-55",
@@ -53340,17 +53338,17 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PLANNED_BIDIRECTIONAL_SEQUENTIAL_ACCUMULATION_FIXED_8192_PER_SOURCE",
+      "status": "COMPLETE_BIDIRECTIONAL_SEQUENTIAL_ACCUMULATION_NATIVE_WRITE_POSITIVE_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Test whether existing generic topology and feedback-address owners can sequentially accumulate partial capabilities in both orders: all two function-first parents1576/1625 and the sole old-envelope correspondence-first parent3711, with a fixed8192 descendants per parent.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.865_post86d_generic_feedback_address_search_support_source-first审查.md",
+      "source_doc": "docs/迭代/v0.866_post86d_bidirectional_function_address_sequential_accumulation机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.866_post86d_bidirectional_function_address_sequential_accumulation机械预检.md",
+        "studies/knowledge_compositional_donor_bidirectional_function_address_sequential_accumulation_v1/preflight.json",
         "docs/迭代/v0.865_post86d_generic_feedback_address_search_support_source-first审查.md",
-        "studies/knowledge_compositional_donor_generic_feedback_address_search_support_review_v1/review.json",
-        "docs/迭代/v0.864_post86d_SHARE_feedback_address_correspondence_counterfactual机械预检.md",
-        "docs/迭代/v0.862_post86d_full_SHARE_learning_substrate_colocation_envelope机械预检.md"
+        "docs/迭代/v0.864_post86d_SHARE_feedback_address_correspondence_counterfactual机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -53364,27 +53362,76 @@
         "No Simulation/fresh/formal/transfer/G/Selection."
       ],
       "protocol": {
-        "v0865_review_canonical_sha256": "cbe8759a2920eaacf318e0f155260a8297ff39a0d9b8d68591670114682aee1c",
-        "function_first_parents": [
-          1576,
-          1625
-        ],
-        "correspondence_first_parents": [
-          3711
-        ],
-        "descendants_per_parent": 8192,
-        "total_descendants": 24576,
-        "new_identity_namespace_fixed_before_outcome": true,
+        "preflight_canonical_sha256": "6884dd4b4c39f4af0839f99c34d97ca47967efb13269e319b0bcb423d52a510c",
+        "facts": "19/19",
+        "contracts": "20/20",
+        "parents": 3,
+        "descendants": 24576,
+        "topology_owner_hits": 255,
+        "functional_descendants": 16243,
+        "direct_correspondence_descendants": 24446,
+        "structural_joint_descendants": 16235,
+        "operational_joint_descendants": 8,
+        "native_write_descendants": 8,
+        "function_first_operational_joint": 6,
+        "function_first_native_write": 6,
+        "correspondence_first_operational_joint": 2,
+        "correspondence_first_native_write": 2,
         "simulation_runs": 0,
         "fresh_runs": 0,
         "shared_runtime_change": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-GENERIC-FEEDBACK-ADDRESS-SEARCH-SUPPORT-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-GENERIC-FEEDBACK-ADDRESS-SEARCH-SUPPORT-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-FUNCTION-ADDRESS-SEQUENTIAL-ACCUMULATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned controlled local sequential-composability assay; no result yet.",
+      "result_summary": "Across fixed24576 descendants from all two function-first and the sole correspondence-first parent, existing generic owners accumulate operation function and ordinary consequence-address correspondence in both orders. Eight descendants pass ordinary operational joint qualification and all8 write natively through production settlement->feedback->prior-eligibility plasticity without address remap. This closes source-conditioned sequential composability/write reachability, not reusable donor Learning or prevalence.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_LEARNED_DELTA_FUTURE_CAUSAL_READBACK_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review v0.866 native-write positives and choose the minimum matched diagnostic that tests whether ordinary consequence-driven learned deltas causally alter later graph activation/token/candidate behavior before any donor representation or transfer claim.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION",
+      "source_doc": "docs/迭代/v0.866_post86d_bidirectional_function_address_sequential_accumulation机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.866_post86d_bidirectional_function_address_sequential_accumulation机械预检.md",
+        "studies/knowledge_compositional_donor_bidirectional_function_address_sequential_accumulation_v1/preflight.json",
+        "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
+        "docs/迭代/v0.865_post86d_generic_feedback_address_search_support_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Treat v0.866 as source-conditioned native-write capability, not donor knowledge or natural prevalence.",
+        "Use all native-write descendants or a mechanically complete equivalence class; no winner selection.",
+        "Prefer matched pre-write/post-write or write-suppressed causal readback under ordinary context before held-out competence.",
+        "Do not amplify step size, repeat feedback, inject teacher labels, or tune thresholds to manufacture a behavioral effect.",
+        "No NGLK/GenomeOrganization/new Learning owner unless an independent generic gap is established.",
+        "Transfer/G/Selection remain downstream."
+      ],
+      "protocol": {
+        "v0866_preflight_canonical_sha256": "6884dd4b4c39f4af0839f99c34d97ca47967efb13269e319b0bcb423d52a510c",
+        "native_write_descendants": 8,
+        "function_first_native_write": 6,
+        "correspondence_first_native_write": 2,
+        "review_only": true,
+        "simulation_runs": 0,
+        "fresh_runs": 0,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-FUNCTION-ADDRESS-SEQUENTIAL-ACCUMULATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending source-first review of learned-delta future causal readback.",
       "next_experiment_ids": []
     }
   ]
