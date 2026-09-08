@@ -29223,6 +29223,78 @@
       "claim_boundary": "Immutable formal raw execution/closeout only. Confirms exact272-unit denominator, identities, budget and single-use consumption without aggregating or interpreting D0R/D0P/D0A/D0B/D0C/D1/D2. No representation, operation ABI, transfer, G, fitness, Selection or V7 conclusion.",
       "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_compositional_donor_multi_hit_u0_formal_v1",
       "report_sha256": "42e51bc1a94a1361e9cb0e80a80b00f153f56481e6d18692731f628183d76d2b"
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-ASSESSMENT",
+      "experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW",
+      "evidence_class": "FORMAL_ASSESSMENT",
+      "status": "FORMAL_D_ZERO_IDENTIFYING_ZERO_WRITE_ZERO_ATTEMPT_ATTRIBUTION_NEXT",
+      "source_doc": "docs/迭代/v0.836_compositional_knowledge_multi_hit_U0_formal_D正式评估.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": true,
+      "findings": {
+        "assessment_canonical_sha256": "929a7011e4f22b5dace88ea57073d38a0c247d13408a5b9e9d4b28569c670e78",
+        "assessment_file_sha256": "8f87a886bf65203d25b15a116e935cd64aa1643c88dc926517c6c8e677084c82",
+        "E_histogram": {
+          "D0R_HELDOUT_READOUT_NOT_EVALUABLE": 129,
+          "D0P_PREEXISTING_HELDOUT_COMPETENCE": 0,
+          "D0A_EXPERIENCE_NOT_IDENTIFYING": 7,
+          "D0B_IDENTIFYING_EXPERIENCE_NO_LEARNING_WRITE": 0,
+          "D0C_IDENTIFYING_WRITE_NO_CAUSAL_HELDOUT_COMPETENCE": 0,
+          "D1_COMPETENCE_WITHOUT_COMPETENCE_LINKED_CARRIER": 0,
+          "D2_COMPETENCE_LINKED_CARRIER_READY_FOR_T": 0
+        },
+        "F_histogram": {
+          "D0R_HELDOUT_READOUT_NOT_EVALUABLE": 132,
+          "D0P_PREEXISTING_HELDOUT_COMPETENCE": 0,
+          "D0A_EXPERIENCE_NOT_IDENTIFYING": 4,
+          "D0B_IDENTIFYING_EXPERIENCE_NO_LEARNING_WRITE": 0,
+          "D0C_IDENTIFYING_WRITE_NO_CAUSAL_HELDOUT_COMPETENCE": 0,
+          "D1_COMPETENCE_WITHOUT_COMPETENCE_LINKED_CARRIER": 0,
+          "D2_COMPETENCE_LINKED_CARRIER_READY_FOR_T": 0
+        },
+        "E_descriptive": {
+          "denominator": 136,
+          "non_D0R": 7,
+          "structural_nonempty": 119,
+          "candidate_positive": 6,
+          "identifying": 0,
+          "write_positive": 0,
+          "D2": 0,
+          "conditional_counts_are_descriptive_only": true
+        },
+        "F_descriptive": {
+          "denominator": 136,
+          "non_D0R": 4,
+          "structural_nonempty": 119,
+          "candidate_positive": 7,
+          "identifying": 0,
+          "write_positive": 0,
+          "D2": 0,
+          "conditional_counts_are_descriptive_only": true
+        },
+        "E_training_attempt_positive_sources": 0,
+        "F_training_attempt_positive_sources": 0,
+        "E_identifying_sources": 0,
+        "F_identifying_sources": 0,
+        "E_write_positive_sources": 0,
+        "F_write_positive_sources": 0,
+        "formal_runner_invocations": 0,
+        "fresh_reruns": 0,
+        "next_component": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_FORMAL_D_ZERO_TRAINING_ATTEMPT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.836_compositional_knowledge_multi_hit_U0_formal_D正式评估.md",
+        "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/assessment.json",
+        "/home/unkloser/projects/SubjectEvolution-results/knowledge_compositional_donor_multi_hit_u0_formal_v1/assessment.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-RAW-CLOSEOUT"
+      ],
+      "claim_boundary": "Formal donor-source-health assessment only. Full-denominator E/F histograms establish zero identifying experience/write and all-source zero task attempts, so representation formation and operation-ABI adequacy remain untested. No transfer/G/fitness/Selection/V7 claim.",
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_compositional_donor_multi_hit_u0_formal_v1",
+      "report_sha256": "8f87a886bf65203d25b15a116e935cd64aa1643c88dc926517c6c8e677084c82"
     }
   ]
 }

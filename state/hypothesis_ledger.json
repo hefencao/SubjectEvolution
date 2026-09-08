@@ -2286,7 +2286,7 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_FORMAL_D_ASSESSMENT_NEXT",
+      "status": "COMPOSITIONAL_KNOWLEDGE_FORMAL_D_ZERO_ATTEMPT_SOURCE_ATTRIBUTION_NEXT",
       "question": "Can the unified Subject Graph evolve open-ended cognition when genotype must preserve and redevelop high-order graph organization across two-parent heredity, while structured knowledge may accumulate horizontally without oracle targets, designer value or a second cognition network?",
       "competing_explanations": [
         {
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "ASSESS_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW"
+        "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_FORMAL_D_ZERO_TRAINING_ATTEMPT_SOURCE_FIRST"
       ],
-      "note": "v0.835 closes the single-use formal raw only:272/272 E/F task units,37,672/37,672 logical steps,0 partial/invalid,immutable raw identities exact. No D distribution has been aggregated, so representation formation vs legal-operation manifestation remains unresolved. Next only the frozen independent assessor; no rerun or mechanism rescue."
+      "note": "v0.836 formally finds E129 D0R+7 D0A and F132 D0R+4 D0A, with identifying=0 and write=0 for both. More importantly, all136 E and136 F units have training_attempt_count=0, so the experiment never reaches representation formation. Next only localizes candidate→intent→attempt; operation ABI and new mechanisms remain unadmitted."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "ASSESS_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW"
+    "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_FORMAL_D_ZERO_TRAINING_ATTEMPT_SOURCE_FIRST"
   ],
-  "note": "v0.835 permanently consumes fresh83411/83412 with complete immutable272-unit raw and no scientific aggregation. Next is independent seven-way formal D assessment; transfer/G and mechanism changes remain blocked."
+  "note": "v0.836 formal assessment localizes the current Knowledge donor-D route upstream of representation: all272 task units have zero task attempts, zero identifying experience and zero learned writes. Read-only source-first zero-attempt attribution is next; no fresh or mechanism rescue."
 }

@@ -9204,6 +9204,18 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-PREREGISTRATION"
       ],
       "next_p0": "ASSESS_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-ASSESSMENT",
+      "experiment_id": "ASSESS_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW",
+      "status": "LOCALIZE_ZERO_ATTEMPT_BEFORE_REPRESENTATION_OR_OPERATION_ABI",
+      "source_doc": "docs/迭代/v0.836_compositional_knowledge_multi_hit_U0_formal_D正式评估.md",
+      "decision": "Treat v0.836 as an upstream qualification failure, not a Learning/representation or24D operation-ABI negative. E has129 D0R+7 D0A; F132 D0R+4 D0A; all later types0. Across all136 sources per task, training attempts=0, identifying=0 and writes=0. Next only perform read-only candidate→intent→actual SHARE attempt attribution on immutable raw; do not rerun, force actions, extend H or add mechanisms.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-ASSESSMENT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-RAW-CLOSEOUT"
+      ],
+      "next_p0": "REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_FORMAL_D_ZERO_TRAINING_ATTEMPT_SOURCE_FIRST"
     }
   ]
 }

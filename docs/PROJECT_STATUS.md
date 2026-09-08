@@ -4,18 +4,18 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留会改变当前决策的紧凑摘要。稳定治理锚点：`SG-11G4 / 12b18282`。
 
 ## 1. 当前主任务
-v0.835 已完成 **multi-hit U0 formal D raw执行收口**：冻结的136-source × E/F formal只调用一次runner，272/272 raw final，E136/F136，0 partial、0 invalid，34,816 training +2,856 readout =37,672/37,672 logical task step calls。fresh `834110001..834110136` 与 `834120001..834120136` 已永久consumed，禁止rerun/resume/replacement/H扩展。
+v0.836 已完成 **multi-hit U0 formal D正式评估**。完整seven-way primary为：E=`129 D0R +7 D0A`，F=`132 D0R +4 D0A`，D0P/D0B/D0C/D1/D2全部0。descriptive structural-nonempty=119/136，candidate-positive仅E6/F7；identifying=0、write-positive=0。
 
-raw panel仍明确为 `FINAL_RAW_PANEL_COMPLETE_UNASSESSED`；raw closeout canonical=`f5cd24dc...0010`，272-unit manifest=`7f9125a5...88ee`。本节点没有聚合任何D0R/D0P/D0A/D0B/D0C/D1/D2 count，因此还不能判断representation formation或legal-operation manifestation。
+更早且对两个task共同的断点是：全部136 E与136 F的 `training_attempt_count=0`，所以所有unit的experience identifiability仍为4/4 hidden hypotheses consistent。formal尚未到达representation formation，更没有形成24D operation ABI negative。
 
 ## 2. 当前接受边界
-formal raw只资格化执行完整性，不资格化科学结果。post intact/cut required opportunity + ordinary observation surface exact-match的D0R规则、full136 denominator与seven-way precedence保持v0.834冻结不变。禁止从raw完整性直接推导operation ABI negative、receiver-portable X/Y semantics、transfer或G。
+D0R高说明heldout evaluability仍是独立缺口，但不能解释成Learning失败；即使non-D0R的E7/F4也全部是D0A。当前最早断点是candidate→routed intent→actual ordinary task attempt。禁止fresh rerun、candidate-positive source筛选、H扩展、强制Action、teacher X/Y、operation ABI/NGLK/GenomeOrganization/Goal/Knowledge专用rescue。
 
 ## 3. 下一动作
-唯一P0：`ASSESS_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_DONOR_SOURCE_HEALTH_FORMAL_RAW`。只读immutable raw并调用冻结assessor，首次生成E/F各136完整seven-way histogram与预声明descriptive decomposition；assessment中Simulation/formal runner invocation必须为0。
+唯一P0：`REVIEW_UNIFIED_SUBJECT_GRAPH_COMPOSITIONAL_KNOWLEDGE_MULTI_HIT_U0_FORMAL_D_ZERO_TRAINING_ATTEMPT_SOURCE_FIRST`。只读immutable raw/assessment，定位candidate-positive的E6/F7为什么没有形成实际E/F SHARE attempt，并区分Action/target/argument、policy routing、observation opportunity与resolver admission。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.835 formal D raw已单次完整收口；下一步独立seven-way assessment。
+- `[MAIN-EXP]`：v0.836 formal D已评估；断点在zero training attempt，下一步source-first归因。
 - `[ENGINEERING]`：无shared runtime修改；0.290.0。
 - `[EVOLVE-SUBJECT]`：不改graph/operation机制；formal继续分层诊断source→experience→write→operation。
 - `[EVOLVE-ENV]`：resource-v11受控fixture复用，donor genotype/sensor quality不做surgery。
