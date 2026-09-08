@@ -1,0 +1,111 @@
+{
+  "schema": "se-subjectvm-founder-activation-source-first-review-v1",
+  "status": "TASK_NEUTRAL_PAIRED_SMALL_WORLD_ACTIVATION_MEASUREMENT_ADMITTED_DEFAULT_STILL_OFF",
+  "source_facts": {
+    "engineering_full_accepted": true,
+    "full64_passed": true,
+    "full_zero_failure_timeout": true,
+    "founder_config_only_schema_enabled": true,
+    "founder_default_off": true,
+    "off_on_diff_only_founder_switch": true,
+    "ordinary_outer_rates_unchanged_001": true,
+    "knowledge_disabled": true,
+    "packet_disabled": true,
+    "input86_no_epistemic_suffix": true,
+    "trace24": true,
+    "NGLK_GenomeOrganization_readback_off": true,
+    "small_world_shell": true,
+    "param_no_rate_winner": true,
+    "param_supply_churn_tradeoff": true,
+    "single_pass_sparse_unsaturated": true,
+    "single_pass_generic_joint_supply": true,
+    "prior_cost_small_but_not_default_authority": true
+  },
+  "source_fact_passed": 18,
+  "source_fact_total": 18,
+  "review_contracts": {
+    "zero_simulation_review": true,
+    "default_remains_off": true,
+    "paired_off_on_same_seed_identity": true,
+    "fixed8_development_seeds": true,
+    "fixed256_no_extension": true,
+    "fixed24_to64_small_world": true,
+    "no_run_until_generation4_or8": true,
+    "actual_generation_depth_report_only": true,
+    "task_neutral_primary_metrics_only": true,
+    "knowledge_share_packet_receiver_metrics_forbidden": true,
+    "ordinary_mutation_rates_not_tuned": true,
+    "u0_true_empty_control_retained": true,
+    "demography_secondary_not_gate": true,
+    "no_NGLK_GenomeOrganization_two_parent_rescue": true,
+    "selection_hold": true,
+    "panel_execution_requires_independent_preflight": true
+  },
+  "review_contract_passed": 16,
+  "review_contract_total": 16,
+  "selected_panel": {
+    "seeds": [
+      916101,
+      916102,
+      916103,
+      916104,
+      916105,
+      916106,
+      916107,
+      916108
+    ],
+    "ticks": 256,
+    "initial_entities": 24,
+    "max_entities": 64,
+    "arms": [
+      "founder-off",
+      "founder-on"
+    ],
+    "logical_world_steps": 4096
+  },
+  "config_diff_paths": [
+    "subject_vm.founder_initialization.enabled",
+    "subject_vm.founder_initialization.schema"
+  ],
+  "estimands": {
+    "initial_generic_supply": [
+      "nonempty",
+      "generic_io",
+      "fact_feedback",
+      "eligibility",
+      "feedback_eligibility_joint"
+    ],
+    "lifetime_generic_learning": [
+      "active_joint_entity_count",
+      "first_joint_tick",
+      "active_learned_entity_count",
+      "first_learned_tick",
+      "learned_node_l1",
+      "learned_edge_l1"
+    ],
+    "ongoing_churn": [
+      "topology_mutated_birth_fraction",
+      "feedback_ingress_mutated_birth_fraction",
+      "feedback_plasticity_mutated_birth_fraction",
+      "inherited_structure_retention"
+    ],
+    "physical_cost": [
+      "topology_maintenance_energy",
+      "topology_maintenance_cost_units"
+    ],
+    "secondary_safety": [
+      "births",
+      "deaths",
+      "alive",
+      "living_max_generation"
+    ]
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "new_mechanism": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL",
+  "claim_boundary": "Source-first admission only. The FULL-accepted initializer is broad role-neutral founder provisioning rather than a Knowledge-specific rescue, but default-on remains unqualified. Next measure paired task-neutral small-world supply/churn/cost under fixed 256 ticks; do not force generation depth or use Knowledge outcomes.",
+  "canonical_sha256": "2bb77f580dead1c7b2a86f8bca7f83b4905459ab85de6bb08efd32664f0437f1"
+}

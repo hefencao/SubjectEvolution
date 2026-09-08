@@ -32226,6 +32226,49 @@
         "tests/test_subject_vm_founder_initialization_v0915.py"
       ],
       "claim_boundary": "Shared engineering mechanics are FULL-validated and accepted default-off only. No production/default activation, cognition, Knowledge, fitness or Selection effect is claimed; scientific activation requires an independent task-neutral source-first review."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-SOURCE-FIRST-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "TASK_NEUTRAL_PAIRED_SMALL_WORLD_ACTIVATION_MEASUREMENT_ADMITTED_DEFAULT_STILL_OFF",
+      "source_doc": "docs/迭代/v0.916_role_neutral_subjectvm_founder_activation_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "2bb77f580dead1c7b2a86f8bca7f83b4905459ab85de6bb08efd32664f0437f1",
+        "facts": "18/18",
+        "contracts": "16/16",
+        "fixed_seeds": [
+          916101,
+          916102,
+          916103,
+          916104,
+          916105,
+          916106,
+          916107,
+          916108
+        ],
+        "ticks": 256,
+        "initial_entities": 24,
+        "max_entities": 64,
+        "logical_world_steps": 4096,
+        "config_diff_paths": [
+          "subject_vm.founder_initialization.enabled",
+          "subject_vm.founder_initialization.schema"
+        ],
+        "default_on_authorized": false,
+        "task_specific_metrics_forbidden": true,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.916_role_neutral_subjectvm_founder_activation_source-first审查.md",
+        "studies/cognition_subjectvm_founder_activation_source_first_review_v1/review.json",
+        "studies/cognition_subjectvm_founder_activation_source_first_review_v1/review.py",
+        "studies/cognition_subjectvm_founder_activation_source_first_review_v1/test_review.py"
+      ],
+      "claim_boundary": "Source-first admission only. It authorizes a fixed task-neutral paired measurement; no default-on, Knowledge, fitness, Selection or general cognition claim."
     }
   ]
 }

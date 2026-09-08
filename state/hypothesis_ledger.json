@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FOUNDER_INITIALIZATION_TASK_NEUTRAL_SCIENTIFIC_ACTIVATION_REVIEW_NEXT",
-      "question": "Should the FULL-accepted default-off role-neutral SubjectVM founder initializer be scientifically activated, based on task-neutral natural-depth generic supply, structural churn/retention and physical cost while preserving U0 true-empty founders?",
+      "status": "ACTIVE_FOUNDER_INITIALIZATION_TASK_NEUTRAL_PAIRED_SMALL_WORLD_PREFLIGHT_NEXT",
+      "question": "Does the FULL-accepted default-off role-neutral founder initializer improve generic Subject Graph/Learning supply in the same shallow ordinary small-world budget without unacceptable ongoing churn/cost, under a fixed OFF/ON paired task-neutral design?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST"
+        "PREFLIGHT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL"
       ],
-      "note": "v0.915 engineering is FULL-validated and accepted default-off only. The next source-first unit may design a task-neutral OFF/ON activation estimand; Knowledge/SHARE/packet outcomes, default-on activation, Selection, NGLK, GenomeOrganization and two-parent rescue remain unauthorized."
+      "note": "v0.916 admits only a fixed 8-seed OFF/ON 256-tick 24→64 task-neutral small-world measurement. Default remains OFF; U0 remains true-empty; Knowledge/SHARE/packet/receiver/fitness metrics, rate tuning, forced generation depth, NGLK, GenomeOrganization and two-parent rescue remain unauthorized."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6323,17 +6323,18 @@
         "EVID-SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY-REVIEW"
       ],
       "existing_mechanisms_inadequate_reason": "Current production gives BODY/policy founders stable-ID-keyed heritable genotype variation but SubjectVM founders have no expressed morphology/plasticity. Current low mutation needs much deeper lineage maturation than natural small worlds provide; static high mutation can force supply but causes substantial ongoing structural churn. A1 bootstrap, recombination and GenomeOrganization do not own the missing t=0 provisioning role.",
-      "next_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST",
+      "next_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL",
       "evidence_ids": [
         "EVID-SUBJECT-VM-NATURAL-DEPTH-SUPPLY-CALIBRATION-PARAM-HOLD",
         "EVID-SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY-REVIEW",
         "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-STRUCTURAL-INITIALIZATION-DESIGN",
         "EVID-SUBJECT-VM-SINGLE-PASS-FOUNDER-STRUCTURAL-INITIALIZATION-PREFLIGHT",
         "EVID-SUBJECT-VM-FOUNDER-INITIALIZATION-IMPLEMENTATION-ADMISSION",
-        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-STRUCTURAL-INITIALIZATION-ENGINEERING"
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-STRUCTURAL-INITIALIZATION-ENGINEERING",
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-SOURCE-FIRST-REVIEW"
       ],
-      "priority": "P0_SOURCE_FIRST_SCIENTIFIC_ACTIVATION_REVIEW",
-      "note": "0.291.0 shared implementation passed fresh bounded FULL 64/64 over 298 core files / 5 shards with zero failure/timeout. Engineering mechanics are accepted default-off; U0 remains true-empty and production/default scientific activation is not authorized until the independent task-neutral review closes."
+      "priority": "P0_TASK_NEUTRAL_PAIRED_SMALL_WORLD_PREFLIGHT",
+      "note": "0.291.0 shared implementation is FULL-validated accepted default-off. v0.916 admits one task-neutral OFF/ON paired small-world measurement only; default-on remains unqualified and no Knowledge/task metric may select activation."
     }
   ],
   "mechanism_admission_rule": {
@@ -6345,7 +6346,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL"
   ],
   "note": "v0.914 admits default-off shared implementation of role-neutral founder initialization. Default-on production activation remains unqualified; implementation must separate genesis accounting from birth mutation and pass FULL."
 }

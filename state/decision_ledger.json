@@ -10157,6 +10157,18 @@
         "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-STRUCTURAL-INITIALIZATION-ENGINEERING"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-SOURCE-FIRST-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST",
+      "status": "TASK_NEUTRAL_PAIRED_SMALL_WORLD_ACTIVATION_PREFLIGHT_SELECTED_DEFAULT_OFF",
+      "source_doc": "docs/迭代/v0.916_role_neutral_subjectvm_founder_activation_source-first审查.md",
+      "decision": "Keep the FULL-accepted founder initializer default OFF. Admit only an 8-seed same-world OFF/ON paired 256-tick 24→64 small-world task-neutral measurement. Evaluate generic structure/Learning supply, ongoing mutation/churn and topology cost; do not force generation depth or use Knowledge/SHARE/packet/receiver/fitness outcomes to select activation.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-STRUCTURAL-INITIALIZATION-ENGINEERING",
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-SOURCE-FIRST-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL"
     }
   ]
 }

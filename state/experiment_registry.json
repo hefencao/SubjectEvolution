@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL"
   ],
   "experiments": [
     {
@@ -56099,16 +56099,17 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PLANNED_TASK_NEUTRAL_FOUNDER_ACTIVATION_ADMISSION_REVIEW",
+      "status": "COMPLETE_TASK_NEUTRAL_PAIRED_SMALL_WORLD_ACTIVATION_MEASUREMENT_ADMITTED_DEFAULT_STILL_OFF",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Review whether and how the FULL-accepted default-off founder initializer may be scientifically activated using task-neutral natural-depth supply, structural churn and physical-cost estimands before any production/default change.",
       "parent_experiment_id": "IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION",
-      "source_doc": "docs/迭代/v0.915_role_neutral_subjectvm_founder_structural_initialization工程实现.md",
+      "source_doc": "docs/迭代/v0.916_role_neutral_subjectvm_founder_activation_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.916_role_neutral_subjectvm_founder_activation_source-first审查.md",
+        "studies/cognition_subjectvm_founder_activation_source_first_review_v1/review.json",
         "docs/迭代/v0.915_role_neutral_subjectvm_founder_structural_initialization工程实现.md",
-        "studies/cognition_subjectvm_founder_initialization_shared_implementation_v1/preflight.json",
-        "docs/迭代/v0.914_single_pass_founder_initialization_implementation_admission_source-first审查.md",
+        "docs/迭代/v0.910_natural_depth_subject_graph_source_supply_mismatch_source-first审查.md",
         "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
         "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md"
       ],
@@ -56126,20 +56127,122 @@
         "simulation_runs_authorized": 0,
         "scientific_activation_authorized": false,
         "default_change_authorized": false,
-        "review_depths": [
-          2,
-          4,
-          8
+        "fixed_seeds": [
+          916101,
+          916102,
+          916103,
+          916104,
+          916105,
+          916106,
+          916107,
+          916108
+        ],
+        "ticks": 256,
+        "initial_entities": 24,
+        "max_entities": 64,
+        "paired_arms": [
+          "founder-off",
+          "founder-on"
+        ],
+        "logical_world_steps": 4096,
+        "off_on_config_diff_paths": [
+          "subject_vm.founder_initialization.enabled",
+          "subject_vm.founder_initialization.schema"
         ],
         "task_specific_metrics_forbidden": true,
-        "source_first_only": true
+        "run_until_generation_forbidden": true,
+        "window_extension_forbidden": true,
+        "source_first_only": true,
+        "review_artifact_sha256": "2bb77f580dead1c7b2a86f8bca7f83b4905459ab85de6bb08efd32664f0437f1"
       },
-      "development_seeds": [],
+      "development_seeds": [
+        916101,
+        916102,
+        916103,
+        916104,
+        916105,
+        916106,
+        916107,
+        916108
+      ],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-STRUCTURAL-INITIALIZATION-ENGINEERING"
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-STRUCTURAL-INITIALIZATION-ENGINEERING",
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-SOURCE-FIRST-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned source-first admission review only; no scientific activation or default change is authorized.",
+      "result_summary": "Source-first review admits one fixed task-neutral OFF/ON small-world measurement only: 8 paired seeds, 256 ticks, 24→64 entities, no forced generation depth and no Knowledge/SHARE/packet/receiver gate. Default remains OFF; U0 remains true-empty; ordinary mutation rates and inner founder proposals remain frozen.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_TASK_NEUTRAL_PAIRED_SMALL_WORLD_FOUNDER_ACTIVATION_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Build and validate the fixed 8-seed founder-OFF/ON 256-tick 24→64 task-neutral small-world paired panel before any scientific execution claim or default change.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.916_role_neutral_subjectvm_founder_activation_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.916_role_neutral_subjectvm_founder_activation_source-first审查.md",
+        "studies/cognition_subjectvm_founder_activation_source_first_review_v1/review.json",
+        "docs/迭代/v0.915_role_neutral_subjectvm_founder_structural_initialization工程实现.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Same fixed 8 seeds in OFF/ON arms.",
+        "Exactly 256 ticks; no extension or run-until-positive.",
+        "Initial/max entities fixed 24/64.",
+        "Only founder initializer schema/enabled may differ between arms.",
+        "Knowledge/packet/SHARE/receiver/E/F/fitness/Selection metrics forbidden as activation gates.",
+        "Ordinary mutation rates and founder inner proposals frozen.",
+        "U0 founder-OFF arm remains true-empty at t=0.",
+        "NGLK/GenomeOrganization/two-parent/readback remain OFF."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "preflight_only": true,
+        "fixed_seeds": [
+          916101,
+          916102,
+          916103,
+          916104,
+          916105,
+          916106,
+          916107,
+          916108
+        ],
+        "ticks": 256,
+        "initial_entities": 24,
+        "max_entities": 64,
+        "paired_arms": [
+          "founder-off",
+          "founder-on"
+        ],
+        "logical_world_steps": 4096,
+        "off_on_config_diff_paths": [
+          "subject_vm.founder_initialization.enabled",
+          "subject_vm.founder_initialization.schema"
+        ],
+        "task_neutral_metrics_only": true,
+        "default_change_authorized": false
+      },
+      "development_seeds": [
+        916101,
+        916102,
+        916103,
+        916104,
+        916105,
+        916106,
+        916107,
+        916108
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-SOURCE-FIRST-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned mechanical preflight only. No panel execution or production/default activation is authorized until the preflight freezes exact config/parity/metrics and passes governance.",
       "next_experiment_ids": []
     }
   ]

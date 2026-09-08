@@ -8,26 +8,15 @@
 
 ## 1. 当前任务
 
-v0.909/v0.910把Knowledge integrated zero上移为generic SubjectVM supply问题：ordinary small-world只有44 births、living max generation=2，而current low-rate feedback+eligibility joint在机械历史中最早generation28。独立PARAM探索随后证明existing Learning runtime在更强generic supply下能于generation2 world真实write，但uniform rate从16×到64×出现明显持续结构churn，因此**没有production mutation-rate winner**。
+v0.915已将role-neutral SubjectVM founder structural initializer作为**default-off shared engineering**完整交付：0.291.0、runtime checkpoint v31、fresh bounded FULL 64/64（298 core files / 5 shards，0 failure/timeout）。这只关闭工程substrate，不授权default-on。
 
-v0.911确认更基础的founder provisioning不对称：BODY/policy founder在t=0已有可遗传genotype variation；SubjectVM虽然已有41个stable-locus heritable structural fields，fresh founder却始终true-empty。v0.912/v0.913选择并机械资格化“一次role-neutral genesis pass复用现有owner inner proposal”，不新增第二套genome、不写acquired state、U0仍可强制empty。v0.914只准入**default-off shared implementation**，不准入default-on。
+v0.916 source-first审查进一步冻结科学activation边界：下一步不回Knowledge/SHARE链，而是在**同一普通小世界**比较founder OFF/ON。固定8个seed `916101..916108`、每arm 256 ticks、24→64 entities；不run-until-generation，不延窗、不替换seed。primary只看generic structure/Learning supply、ongoing structural mutation/churn和topology physical cost；Knowledge、packet、receiver、E/F、fitness、Selection不得作为activation gate。
 
-当前v0.915 shared implementation已code-complete并通过focused/production-path preflight：
+当前default仍OFF，U0仍true-empty。ordinary topology / feedback-ingress / feedback-plasticity outer mutation仍`.01/.01/.01`，inner founder proposal不根据结果调参。
 
-- 新增default-off `SubjectVMFounderInitializationConfig`，无额外概率参数；
-- founder seed = run seed + stable entity/subject identity +独立namespace，不消费Simulation RNG；
-- 只跳过topology / feedback-ingress / feedback-plasticity owner的outer birth-hit gate，inner proposal不变；
-- genesis使用独立accounting，不污染ordinary birth mutation accounting；
-- learned delta、node state、feedback history、runtime eligibility value等acquired state仍fresh；
-- founder OFF时U0仍true-empty，disabled config identity仍兼容；
-- SubjectVM runtime checkpoint从v30推进到**v31**；v30 payload缺新accounting时按0恢复且不重放genesis，v31缺字段fail-closed；
-- 相邻shared regressions **48/48 PASS**；implementation preflight **18/18 facts、10/10 contracts**，production Simulation与direct runtime同seed/stable-ID structural parity。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST`
 
-当前状态：**0.291.0 shared implementation 已经 fresh bounded FULL 验证并以 default-off engineering accepted；default-on / production scientific activation 仍未准入。**
-
-active experiment：`IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION`
-
-next：`REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST`；只做task-neutral source-first activation admission review，零Simulation且不改default。
+next：`PREFLIGHT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL`
 
 ## 2. 当前网络结构
 
@@ -55,9 +44,9 @@ next：`REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION
 
 ## 4. 下一动作
 
-进入独立source-first科学单元 `REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST`。先冻结task-neutral founder-initialization activation estimand，对比true-empty U0与role-neutral founder standing variation在自然generation 2/4/8上的generic graph/Learning supply、结构churn/retention与物理成本。
+只做v0.916已冻结的paired small-world **mechanical preflight**：验证8个固定seed的OFF/ON config仅差founder initializer开关、Knowledge/packet/readback等旁路保持OFF、task-neutral metrics与paired execution/parity可记录，并且不允许窗口扩展或run-until-positive。
 
-该review本身授权 **0次Simulation**，default仍OFF；不得使用Knowledge/SHARE/packet/receiver命中率选择founder prior，不得顺带启用NGLK、GenomeOrganization、two-parent或Selection。只有source-first review独立准入后，才设计activation experiment。
+preflight通过后才可执行同一固定panel；任何结果都先做source-first attribution。不得因为某个Knowledge/SHARE命中而默认开启founder initializer，也不得按结果调整founder inner proposal或ordinary mutation rate。
 
 ## 5. 类型化任务进度树
 
