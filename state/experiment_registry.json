@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_RECEIVER_FUTURE_CAUSAL_USE_EXECUTION_INFORMATION_VALUE_SOURCE_FIRST",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE"
+    "REVIEW_GENERIC_SUBJECT_VM_NATURAL_LEARNED_CONTENT_RECEIVER_CAUSAL_DOSE_SELECTION_PRESSURE_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -59420,7 +59420,7 @@
     {
       "id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE",
       "type": "DEVELOPMENT",
-      "status": "PLANNED_FIXED_V0930_RECEIVER_FUTURE_CONTENT_CAUSAL_USE_EXECUTION",
+      "status": "SUPERSEDED_PREEXECUTION_FIXED6_NO_CONTENT_TREATMENT_DOSE_ZERO_INFORMATION_NEVER_EXECUTE",
       "evidence_class": "DEVELOPMENT",
       "new_mechanism": false,
       "purpose": "Replay the fixed v0.930 all8 LIVE versus payload-substituted worlds with the qualified stable-receiver observer, preserving the frozen six learned-changed delivered packet denominator and distinguishing immediate internal node-state mediation from strict-later retained-state mediation.",
@@ -59458,9 +59458,10 @@
         ],
         "ticks": 256,
         "fixed_changed_delivered_denominator": 6,
-        "simulation_runs_authorized": 24,
-        "simulation_step_calls_authorized": 6144,
-        "production_default_change_authorized": false
+        "simulation_runs_authorized": 0,
+        "simulation_step_calls_authorized": 0,
+        "production_default_change_authorized": false,
+        "superseded_before_execution": true
       },
       "development_seeds": [
         916101,
@@ -59477,7 +59478,96 @@
         "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PANEL"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned exact fixed-v0.930 replay with added read-only receiver internal-state observer.",
+      "result_summary": "Superseded before execution by v0.961: the same six frozen receivers are 0/6 token-addressed in v0.933, the fixed profile has dedicated readback OFF and empty epistemic legacy observation, so the payload-only intervention has no current or later SubjectGraph content dose. No runs consumed.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_NATURAL_LEARNED_CONTENT_RECEIVER_CAUSAL_DOSE_SELECTION_PRESSURE_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_RECEIVER_FUTURE_CAUSAL_USE_EXECUTION_INFORMATION_VALUE_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "COMPLETE_FIXED6_RECEIVER_CONTENT_ROUTE_STRUCTURALLY_UNEXPOSED_FUTURE_REPLAY_ZERO_INFORMATION_SUPERSEDED_DOSE_SELECTION_REVIEW_NEXT",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Determine whether the v0.960-qualified strict-later receiver observer has scientific execution value on the frozen v0.930 six-event denominator before rerunning any world.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE",
+      "source_doc": "docs/迭代/v0.961_receiver_future_causal_use_information_value_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.961_receiver_future_causal_use_information_value_source-first审查.md",
+        "studies/knowledge_receiver_future_causal_use_information_value_review_v1/review.json",
+        "docs/迭代/v0.960_learned_packet_receiver_future_content_causal_use机械预检.md",
+        "docs/迭代/v0.933_natural_receiver_addressability_attribution执行结果.md",
+        "docs/迭代/v0.930_integrated_learned_packet_content_mediation_panel执行结果.md",
+        "docs/迭代/v0.940_scalar_input_address_protocol_alignment_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation existing-evidence/source review only.",
+        "Do not execute the planned 24 v0.930-equivalent runs if the frozen six have no content treatment path.",
+        "Preserve v0.960 observer qualification and v0.930/v0.933 results unchanged.",
+        "Do not replace fixed events or extend horizon.",
+        "Do not add coordinate matcher, decoder, readback rescue, NGLK, GenomeOrganization, two-parent, rate, founder, environment or default changes."
+      ],
+      "protocol": {
+        "source_first": true,
+        "v0961_sha256": "d095f1e653b34ff448149bd8829a3183e5b1429b76119960dfc7f91124d6ac88",
+        "v0960_sha256": "e39a335f92f390e433278cbdc7874137826f05bc7b171a34d543fca9104c49e9",
+        "v0933_sha256": "4616d4e64f658320434b1d9003cfa4225cb9b5e3251c619d02b109100a8945b4",
+        "v0930_sha256": "dff5336a6f27bf400c321fbddf48c1b9c74744e2e4936f4d58b56b873d5fb16a",
+        "simulation_runs_authorized": 0,
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-FUTURE-CONTENT-CAUSAL-USE-PREFLIGHT",
+        "EVID-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-ATTRIBUTION",
+        "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PANEL",
+        "EVID-SUBJECT-VM-RECEIVER-FUTURE-CAUSAL-USE-INFORMATION-VALUE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation review proves the frozen six-event payload-only intervention is structurally unexposed to SubjectGraph content: v0.933 has 0/6 receiver token addresses; dedicated readback and legacy epistemic policy paths are off. The planned 24-run replay is superseded without execution.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_NATURAL_LEARNED_CONTENT_RECEIVER_CAUSAL_DOSE_SELECTION_PRESSURE_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_LEARNED_CONTENT_RECEIVER_CAUSAL_DOSE_SELECTION_PRESSURE_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PLANNED_EXISTING_EVIDENCE_LEARNED_CONTENT_CAUSAL_DOSE_SELECTION_PRESSURE_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Use existing v0.936/v0.939/v0.940 dose-supply and C8e directional-selection evidence to decide whether learned-content receiver dose is merely sparse, lacks ordinary ecological selection pressure, or exposes a generic representation/search issue; then reconnect to the original E/F/G Knowledge objective without installing a hard coordinate matcher.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_RECEIVER_FUTURE_CAUSAL_USE_EXECUTION_INFORMATION_VALUE_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.961_receiver_future_causal_use_information_value_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.961_receiver_future_causal_use_information_value_source-first审查.md",
+        "docs/迭代/v0.936_natural_epistemic_address_supply_coverage执行结果.md",
+        "docs/迭代/v0.939_learned_packet_receiver_address_joint_supply_panel执行结果.md",
+        "docs/迭代/v0.940_scalar_input_address_protocol_alignment_source-first审查.md",
+        "docs/results/COMMUNICATION_C8E_DIRECTIONAL_SELECTION.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation existing evidence review first.",
+        "Do not expand fixed32 just to obtain a random coordinate hit.",
+        "Treat payload-difference×receiver-readable-input overlap as mechanical causal dose, not semantic coordinate identity.",
+        "Do not restore direct same-node protocol as mandatory gate.",
+        "Do not add/tune matcher, decoder, multi-input node, schema prior, NGLK, GenomeOrganization, two-parent, rate or environment before source attribution.",
+        "C8e clean directional negative must remain intact; do not reweight its score or thresholds."
+      ],
+      "protocol": {
+        "source_first": true,
+        "simulation_runs_authorized": 0,
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-RECEIVER-FUTURE-CAUSAL-USE-INFORMATION-VALUE-REVIEW",
+        "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PANEL"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned existing-evidence dose/selection-pressure route review only.",
       "next_experiment_ids": []
     }
   ]

@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.960 receiver future causal-use机械预检已完成：不再追direct coordinate protocol supply，而是复用v0.930已经冻结的6个真实delivered learned-causal packets，测量内容是否进入同一stable receiver的内部Subject Graph dynamics。observer按entity+subject稳定身份跨row reuse跟踪；first-response output null继续保留，新增层次先检查first-response完整`node_state`，再检查`tick > first_response.tick`的strict-later state。dead/remap/horizon均right-censored，不算negative。preflight 15/15 facts、24/24 contracts，Simulation=0。
+v0.961在执行前停止了原计划的strict-later receiver replay：v0.960 observer机械上有效，但其fixed6 primary denominator与v0.933 exact对齐后发现receiver token address为0/6；同一profile dedicated epistemic readback OFF、epistemic legacy observation为空，因此payload-only LIVE/CUT差异没有当前或后续SubjectGraph content dose。继续跑24个v0.930-equivalent worlds只会重测结构上已知的zero。该execution已SUPERSEDE且Simulation=0。当前断点上移为“learned-causal packet已形成并送达，但receiver-readable treatment dose尚未形成”，下一步审已有fixed32 dose geometry与C8e selection negative，判断是稀疏供给、缺少生态选择压力还是一般表示/搜索问题。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE`
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_RECEIVER_FUTURE_CAUSAL_USE_EXECUTION_INFORMATION_VALUE_SOURCE_FIRST`
 
-next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE`
+next：`REVIEW_GENERIC_SUBJECT_VM_NATURAL_LEARNED_CONTENT_RECEIVER_CAUSAL_DOSE_SELECTION_PRESSURE_SOURCE_FIRST`
 
 ## 2. 当前网络结构
 
@@ -30,18 +30,19 @@ next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUT
 | parameterized operation / local Learning mechanics | component-level positive | CLOSED mechanics |
 | natural Learning → packet numeric content | v0.927 causal positive，12 changed packets | POSITIVE |
 | learned-changed packet physical delivery | v0.930 中6个到达real receiver并形成first response | POSITIVE |
-| receiver first-response output mediation | v0.930 LIVE/CUT exact null | CLOSED immediate-output null |
-| receiver internal / strict-later content use | v0.960 observer已mechanically qualified，尚未执行 | **ACTIVE** |
-| direct same-coordinate input→trace protocol | functional/heritable diagnostic motif，但不是Knowledge mandatory gate | REFERENCE / PARK |
-| shallow generic Learning supply | founder-ON median g3已有92 ever-joint、33 ever-learned | NOT current root blocker |
+| fixed6 receiver content treatment dose | v0.933 token-address 0/6；payload-only差异未进入graph input | **UPSTREAM ZERO-EXPOSURE** |
+| fixed6 future receiver replay | v0.961证明readback/policy content path也关闭，执行无信息价值 | SUPERSEDED / NEVER EXECUTE |
+| broader natural receiver address supply | v0.936有15/103 actual receiver首响应具任意token address | SUPPLY EXISTS |
+| broader learned-changed delivered × any-address | v0.939有2/21，但changed-value readable overlap仍0 | DOSE UNRESOLVED |
+| direct same-coordinate transceiver protocol | functional/heritable diagnostic motif，不是Knowledge mandatory gate | REFERENCE / PARK |
+| ordinary communication directional Selection | C8e clean negative，4/8 positive vs 7/8 gate | NOT QUALIFIED |
 | U0 true-empty founder | scientific unassisted genesis baseline | MUST REMAIN |
-| role-neutral founder structural initialization | shared implementation accepted，research opt-in，default-off | ASSISTED SUBSTRATE |
 | NGLK / GenomeOrganization / two-parent | 当前Knowledge证据不授权激活或调参 | OFF / DEFER |
-| fitness / Selection | unqualified | HOLD |
+| fitness / Selection | Knowledge-specific selection unqualified | HOLD |
 
 ## 4. 下一动作
 
-执行固定v0.930 all8 / 256-tick LIVE vs learned-write-cut-payload-substituted replay，只增加v0.960 read-only observer。primary denominator固定6个delivered learned-changed events。先保留旧first-response output null并测first-response internal `node_state`；若仍exact，再看strict-later同一stable receiver `node_state`。不得扩seed/horizon，不得用coordinate overlap/protocol founder筛source，不得改网络、founder、rate、NGLK、GenomeOrganization、two-parent、环境或default。
+Zero-Simulation审查 natural learned-content receiver causal-dose selection pressure：复用v0.936/v0.939/v0.940与C8e，不扩旧panel。机械 causal dose 指“LIVE/CUT不同的payload value实际进入receiver某条input计算路径”，不是给coordinate赋予语义。重点判断 ordinary ecology 是否存在能富集sender/receiver兼容性的选择压力，以及是否应回到原E/F/G Knowledge环境提供客观内容效用，而不是继续在无效用world里等待随机碰撞。不得因此直接加matcher/decoder/multi-input node、启用NGLK/GO/two-parent或调rate。
 
 ## 5. 类型化任务进度树
 

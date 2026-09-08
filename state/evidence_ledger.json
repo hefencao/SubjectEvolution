@@ -33887,6 +33887,36 @@
         "studies/knowledge_learned_packet_receiver_future_content_causal_use_preflight_v1/test_preflight.py"
       ],
       "claim_boundary": "Mechanical observer qualification only. No Simulation, receiver-use result, semantic Knowledge claim, coordinate-alignment requirement, network mechanism change or default activation."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-RECEIVER-FUTURE-CAUSAL-USE-INFORMATION-VALUE-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_RECEIVER_FUTURE_CAUSAL_USE_EXECUTION_INFORMATION_VALUE_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "FIXED6_RECEIVER_CONTENT_ROUTE_STRUCTURALLY_UNEXPOSED_FUTURE_REPLAY_ZERO_INFORMATION_SUPERSEDED",
+      "source_doc": "docs/迭代/v0.961_receiver_future_causal_use_information_value_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "d095f1e653b34ff448149bd8829a3183e5b1429b76119960dfc7f91124d6ac88",
+        "source_facts": "19/19",
+        "review_contracts": "18/18",
+        "fixed_six_same_v0930_v0933": true,
+        "receiver_any_token_address": "0/6",
+        "changed_coordinate_overlap": "0/6",
+        "dedicated_epistemic_readback": false,
+        "legacy_epistemic_policy_content_path": false,
+        "planned_execution_disposition": "SUPERSEDE_WITHOUT_EXECUTION",
+        "planned_execution_runs_consumed": 0,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_LEARNED_CONTENT_RECEIVER_CAUSAL_DOSE_SELECTION_PRESSURE_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.961_receiver_future_causal_use_information_value_source-first审查.md",
+        "studies/knowledge_receiver_future_causal_use_information_value_review_v1/review.json",
+        "studies/knowledge_receiver_future_causal_use_information_value_review_v1/review.py",
+        "studies/knowledge_receiver_future_causal_use_information_value_review_v1/test_review.py"
+      ],
+      "claim_boundary": "Exact fixed-profile source-route review only. It establishes no general receiver incapacity, semantic coordinate requirement, Knowledge utility, fitness or Selection claim."
     }
   ]
 }

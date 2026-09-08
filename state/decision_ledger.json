@@ -10701,6 +10701,20 @@
         "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-FUTURE-CONTENT-CAUSAL-USE-PREFLIGHT"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-RECEIVER-FUTURE-CAUSAL-USE-INFORMATION-VALUE-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_RECEIVER_FUTURE_CAUSAL_USE_EXECUTION_INFORMATION_VALUE_SOURCE_FIRST",
+      "status": "SUPERSEDE_FIXED6_FUTURE_REPLAY_REVIEW_CAUSAL_DOSE_SELECTION_PRESSURE_NEXT",
+      "source_doc": "docs/迭代/v0.961_receiver_future_causal_use_information_value_source-first审查.md",
+      "decision": "Do not execute the v0.960-qualified 24-run strict-later replay. The fixed six payload-only treatment events have no receiver token address, and the exact profile has dedicated epistemic readback and legacy epistemic policy paths off; therefore there is no receiver SubjectGraph content dose for the observer to discriminate. Preserve the apparatus, move upstream to learned-content causal-dose formation and selection pressure, and keep literal protocol matching non-mandatory.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-FUTURE-CONTENT-CAUSAL-USE-PREFLIGHT",
+        "EVID-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-ATTRIBUTION",
+        "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PANEL",
+        "EVID-SUBJECT-VM-RECEIVER-FUTURE-CAUSAL-USE-INFORMATION-VALUE-REVIEW"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_LEARNED_CONTENT_RECEIVER_CAUSAL_DOSE_SELECTION_PRESSURE_SOURCE_FIRST"
     }
   ]
 }

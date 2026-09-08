@@ -1,0 +1,83 @@
+{
+  "schema": "se-knowledge-receiver-future-causal-use-information-value-review-v1",
+  "status": "FIXED6_RECEIVER_CONTENT_ROUTE_STRUCTURALLY_UNEXPOSED_FUTURE_REPLAY_ZERO_INFORMATION_SUPERSEDED_DOSE_SELECTION_REVIEW_NEXT",
+  "v0960_sha256": "e39a335f92f390e433278cbdc7874137826f05bc7b171a34d543fca9104c49e9",
+  "v0933_sha256": "4616d4e64f658320434b1d9003cfa4225cb9b5e3251c619d02b109100a8945b4",
+  "v0930_sha256": "dff5336a6f27bf400c321fbddf48c1b9c74744e2e4936f4d58b56b873d5fb16a",
+  "source_facts": {
+    "v0960_preflight_exact": true,
+    "v0933_result_exact": true,
+    "v0930_result_exact": true,
+    "fixed_six_events_same_v0930_v0933": true,
+    "all_six_no_token_address": true,
+    "all_six_changed_coordinate_overlap_zero": true,
+    "v0930_payload_only_substitution_changed12": true,
+    "v0930_first_response_output_null": true,
+    "fixed_profile_epistemic_ingress_on": true,
+    "fixed_profile_dedicated_readback_off": true,
+    "fixed_profile_legacy_knowledge_learning_off": true,
+    "fixed_profile_legacy_knowledge_policy_off": true,
+    "epistemic_policy_observation_empty": true,
+    "graph_consumes_input_only_via_node_input_port": true,
+    "no_address_means_no_payload_coordinate_read": true,
+    "payload_store_content_not_graph_visible_without_readback": true,
+    "packet_presence_is_preserved_by_v0930_cut": true,
+    "wire_storage_cost_is_payload_value_independent": true,
+    "future_execution_adds_no_failure_discrimination": true
+  },
+  "source_fact_passed": 19,
+  "source_fact_total": 19,
+  "review_contracts": {
+    "zero_simulation": true,
+    "zero_simulation_steps": true,
+    "do_not_execute_planned_24_runs": true,
+    "v0960_mechanical_qualification_retained": true,
+    "v0930_first_response_null_retained": true,
+    "v0933_addressability_attribution_retained": true,
+    "fixed6_not_replaced": true,
+    "no_horizon_extension": true,
+    "no_run_until_effect": true,
+    "no_coordinate_matcher_added": true,
+    "no_decoder_or_second_memory_added": true,
+    "no_readback_activation_as_rescue": true,
+    "no_founder_rate_nglk_genome_two_parent_environment_change": true,
+    "direct_protocol_stays_diagnostic_not_mandatory": true,
+    "separate_mechanical_dose_from_semantic_coordinate": true,
+    "next_review_uses_existing_dose_and_selection_evidence_first": true,
+    "shared_runtime_change_false": true,
+    "production_default_unchanged": true
+  },
+  "review_contract_passed": 18,
+  "review_contract_total": 18,
+  "fixed_six": {
+    "action_event_ids": [
+      343597383724,
+      545460846605,
+      880468295706,
+      927712935997,
+      949187772460,
+      966367641619
+    ],
+    "receiver_token_address": "0/6",
+    "changed_coordinate_overlap": "0/6",
+    "first_response_output_divergence": "0/103 all responses; 0/6 fixed learned-changed delivered subset"
+  },
+  "route_proof": {
+    "immediate": "CUT changes only payload_q. All six frozen receivers have no expressed/nonzero-gated token input port, while graph input values are consumed only through node_input_port. Packet presence is identical, so the learned-content difference has zero SubjectGraph input dose at the first response.",
+    "persistent": "The same profile has dedicated epistemic_readback disabled and epistemic Knowledge publishes an empty legacy KnowledgeObservationPlan. Stored payload bytes therefore have no later SubjectGraph/policy content path in this profile.",
+    "consequence": "R1/R2 receiver node_state divergence cannot discriminate a live content-use mechanism on this fixed denominator. Running the 24 v0.930-equivalent simulations would only re-measure a structurally absent treatment dose."
+  },
+  "decision": {
+    "planned_execution": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE",
+    "disposition": "SUPERSEDE_WITHOUT_EXECUTION",
+    "reason": "mechanically valid observer, scientifically zero-information fixed denominator",
+    "next": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_LEARNED_CONTENT_RECEIVER_CAUSAL_DOSE_SELECTION_PRESSURE_SOURCE_FIRST"
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_LEARNED_CONTENT_RECEIVER_CAUSAL_DOSE_SELECTION_PRESSURE_SOURCE_FIRST",
+  "claim_boundary": "Zero-Simulation information-value/source-route review. It proves only that the frozen v0.930 six-event content-only intervention has no SubjectGraph content dose or later readback path under that exact assisted profile. It does not prove general receiver incapacity, justify a coordinate matcher, or qualify Knowledge utility/fitness/Selection.",
+  "canonical_sha256": "d095f1e653b34ff448149bd8829a3183e5b1429b76119960dfc7f91124d6ac88"
+}

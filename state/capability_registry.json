@@ -1491,16 +1491,20 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "ACTIVE_LEARNED_CAUSAL_PACKET_DELIVERY_RECEIVER_INTERNAL_USE_UNRESOLVED",
+      "status": "ACTIVE_LEARNED_CAUSAL_PACKET_DELIVERY_RECEIVER_CONTENT_DOSE_UNRESOLVED",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED_PARTIAL_CHAIN",
-      "claim": "The unified Knowledge line now has natural ordinary-Learning-dependent packet value changes and physical delivery to real receivers. The rare direct same-coordinate input→trace protocol is diagnostic rather than a mandatory architecture gate. Immediate receiver output mediation is null on the frozen v0.930 denominator; first-response internal and strict-later same-receiver causal use are the active unresolved arrow.",
+      "claim": "Natural ordinary Learning can causally change packet numeric content and those packets can reach real receivers, but the frozen learned-changed receiver events do not yet provide a receiver-readable content treatment dose. v0.961 therefore supersedes the planned strict-later replay before execution; the active gap is formation/selection of content-dose compatibility, not a proven downstream receiver-compute failure.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
         "docs/迭代/v0.959_protocol_joint_route_reassessment_source-first审查.md",
         "docs/迭代/v0.960_learned_packet_receiver_future_content_causal_use机械预检.md",
         "docs/迭代/v0.927_integrated_sender_content_value_identity_causal_panel执行结果.md",
-        "docs/迭代/v0.930_integrated_learned_packet_content_mediation_panel执行结果.md"
+        "docs/迭代/v0.930_integrated_learned_packet_content_mediation_panel执行结果.md",
+        "docs/迭代/v0.961_receiver_future_causal_use_information_value_source-first审查.md",
+        "docs/迭代/v0.933_natural_receiver_addressability_attribution执行结果.md",
+        "docs/迭代/v0.939_learned_packet_receiver_address_joint_supply_panel执行结果.md",
+        "docs/results/COMMUNICATION_C8E_DIRECTIONAL_SELECTION.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
@@ -1513,16 +1517,17 @@
         "EVID-SUBJECT-VM-PROTOCOL-JOINT-ROUTE-REASSESSMENT",
         "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-VALUE-IDENTITY-CAUSAL-PANEL",
         "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PANEL",
-        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-FUTURE-CONTENT-CAUSAL-USE-PREFLIGHT"
+        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-FUTURE-CONTENT-CAUSAL-USE-PREFLIGHT",
+        "EVID-SUBJECT-VM-RECEIVER-FUTURE-CAUSAL-USE-INFORMATION-VALUE-REVIEW"
       ],
-      "emergence_role": "Active horizontal information-reuse chain: sender lifetime Learning can alter real transmitted bytes; the next unresolved capability is representation-neutral receiver internal use, not literal coordinate matching or generic founder provisioning.",
+      "emergence_role": "Active horizontal information-reuse chain: sender Learning and physical delivery are positive; the current missing arrow is natural causal content dose at a receiver, to be attributed against sparse geometry and ecological selection pressure before any representation mechanism change.",
       "limits": [
         "Founder-ON remains a research opt-in/assisted substrate and production/default remains OFF; it is not U0 authority.",
-        "v0.930 freezes six delivered learned-changed packet events but first receiver output response is exact null.",
-        "First-response internal node_state and strict-later same-receiver causal use are not yet executed/qualified.",
-        "Direct same-coordinate input→trace protocol is a diagnostic sufficient motif, not a mandatory Knowledge architecture gate.",
-        "No NGLK/GenomeOrganization/two-parent/rate/environment change is authorized by current Knowledge evidence.",
-        "No semantic correctness, reusable task competence, fitness or Selection qualification follows from packet-value causality alone."
+        "The fixed v0.930 six delivered learned-changed receivers are 0/6 token-addressed; payload-only first-response/future receiver state is therefore not an evaluable content-use test.",
+        "Dedicated epistemic readback is OFF in the fixed integrated profile; stored payloads do not supply a hidden future graph-content path.",
+        "Direct same-coordinate transceiver protocol remains a diagnostic sufficient motif, not a mandatory Knowledge architecture gate.",
+        "No matcher/decoder/multi-input node/NGLK/GenomeOrganization/two-parent/rate/environment change is authorized by current evidence.",
+        "No semantic correctness, reusable task competence, fitness or Selection qualification follows from packet-value causality or storage alone."
       ]
     },
     {
