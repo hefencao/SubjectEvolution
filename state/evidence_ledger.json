@@ -33356,6 +33356,34 @@
         "studies/cognition_hereditary_trace_input_protocol_formation_retention_v1/test_result.py"
       ],
       "claim_boundary": "Fixed4096 zero-world structural formation/retention result only; no world prevalence, communication benefit, adequacy threshold, mechanism/rate/schema/targeting/default, fitness or Selection claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-PROTOCOL-FORMATION-RETENTION-INFORMATION-VALUE-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "ALL7_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_REPLAY_SELECTED",
+      "source_doc": "docs/迭代/v0.947_protocol_formation_retention_information_value_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "b4d7918ea489e86c9b9ec35fa7386966b8cc937908f78abbdd576212f909d120",
+        "facts": "12/12",
+        "contracts": "15/15",
+        "v0946_protocol_founders": 7,
+        "v0583_basis_invariant_assay_qualified": true,
+        "v0590_world_derived_transfer_endpoints": "25/768",
+        "v0904_direct_learned_content_candidate_causal": "7/7",
+        "v0906_physical_receiver_content_causal": "7/7",
+        "next_component": "EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.947_protocol_formation_retention_information_value_source-first审查.md",
+        "studies/cognition_protocol_formation_retention_information_value_review_v1/review.json",
+        "studies/cognition_protocol_formation_retention_information_value_review_v1/review.py",
+        "studies/cognition_protocol_formation_retention_information_value_review_v1/test_review.py"
+      ],
+      "claim_boundary": "Source-first information-value review only; all7 replay is source-conditioned and cannot establish prevalence, semantic Knowledge, fitness/Selection, or justify mechanism/rate/schema/targeting/default changes."
     }
   ]
 }

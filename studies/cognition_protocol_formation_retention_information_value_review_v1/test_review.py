@@ -1,0 +1,2 @@
+from studies.cognition_protocol_formation_retention_information_value_review_v1.review import build_review,validate
+def test_review():validate(build_review())

@@ -10529,6 +10529,18 @@
         "EVID-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-PROTOCOL-FORMATION-RETENTION-INFORMATION-VALUE-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST",
+      "status": "ALL7_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_REPLAY_BEFORE_LONGER_FORMATION_SELECTION",
+      "source_doc": "docs/迭代/v0.947_protocol_formation_retention_information_value_source-first审查.md",
+      "decision": "Do not rerun physical transport or jump from sparse formation to Selection. Reconstruct all7 naturally formed protocol founders and ask the minimal source-conditioned functional question: does their protocol coordinate causally enter the full24D trace trajectory under the already-qualified basis-invariant assay?",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION",
+        "EVID-SUBJECT-VM-PROTOCOL-FORMATION-RETENTION-INFORMATION-VALUE-REVIEW"
+      ],
+      "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER"
     }
   ]
 }

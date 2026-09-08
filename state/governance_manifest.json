@@ -23,7 +23,8 @@
     "docs/迭代/v0.943_packet_sender_receiver_hereditary_protocol_alignment执行结果.md",
     "docs/迭代/v0.944_hereditary_communication_protocol_formation_source-first审查.md",
     "docs/迭代/v0.945_hereditary_trace_input_protocol_formation_retention机械预检.md",
-    "docs/迭代/v0.946_hereditary_trace_input_protocol_formation_retention执行结果.md"
+    "docs/迭代/v0.946_hereditary_trace_input_protocol_formation_retention执行结果.md",
+    "docs/迭代/v0.947_protocol_formation_retention_information_value_source-first审查.md"
   ],
   "required_machine_state": [
     "state/capability_registry.json",
@@ -34,16 +35,16 @@
   ],
   "active_research_line": "SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY",
   "active_task": {
-    "id": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION",
-    "status": "COMPLETE_FIXED4096_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_EXECUTED_RESULT_REVIEW_NEXT",
-    "purpose": "Record fixed4096 protocol formation and clonal retention: formation is sparse but nonzero, exact heredity retention is healthy.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST",
+    "status": "COMPLETE_ALL7_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_REPLAY_SELECTED",
+    "purpose": "Choose the minimal source-conditioned functional replay for all7 naturally formed protocol founders before longer formation/Selection.",
+    "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER"
   },
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST"
+    "EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER"
   ],
-  "active_iteration_source": "docs/迭代/v0.946_hereditary_trace_input_protocol_formation_retention执行结果.md",
+  "active_iteration_source": "docs/迭代/v0.947_protocol_formation_retention_information_value_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -119,7 +120,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION"
+    "DEC-SUBJECT-VM-PROTOCOL-FORMATION-RETENTION-INFORMATION-VALUE-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -132,7 +133,6 @@
     "minimum_han_characters": 80
   },
   "recent_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-LEARNED-ONLY-FUTURE-READBACK",
     "DEC-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-HELDOUT-IDENTITY-READBACK",
     "DEC-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-CREDIT-ACCUMULATION",
     "DEC-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-NATIVE-WRITER",
@@ -147,7 +147,8 @@
     "DEC-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-AUDIT",
     "DEC-SUBJECT-VM-HEREDITARY-COMMUNICATION-PROTOCOL-FORMATION-REVIEW",
     "DEC-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION-PREFLIGHT",
-    "DEC-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION"
+    "DEC-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION",
+    "DEC-SUBJECT-VM-PROTOCOL-FORMATION-RETENTION-INFORMATION-VALUE-REVIEW"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -263,12 +264,13 @@
       "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT",
       "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_RESULT_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION",
-      "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION"
+      "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION",
+      "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.946_hereditary_trace_input_protocol_formation_retention执行结果.md",
-      "studies/cognition_hereditary_trace_input_protocol_formation_retention_v1/result.json",
-      "docs/迭代/v0.945_hereditary_trace_input_protocol_formation_retention机械预检.md"
+      "docs/迭代/v0.947_protocol_formation_retention_information_value_source-first审查.md",
+      "studies/cognition_protocol_formation_retention_information_value_review_v1/review.json",
+      "docs/迭代/v0.946_hereditary_trace_input_protocol_formation_retention执行结果.md"
     ],
     "paused_nodes": [
       {
@@ -360,8 +362,9 @@
     "DEC-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-AUDIT",
     "DEC-SUBJECT-VM-HEREDITARY-COMMUNICATION-PROTOCOL-FORMATION-REVIEW",
     "DEC-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION-PREFLIGHT",
-    "DEC-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION"
+    "DEC-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION",
+    "DEC-SUBJECT-VM-PROTOCOL-FORMATION-RETENTION-INFORMATION-VALUE-REVIEW"
   ],
-  "active_decision_id": "DEC-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION",
-  "active_experiment_source_doc": "docs/迭代/v0.946_hereditary_trace_input_protocol_formation_retention执行结果.md"
+  "active_decision_id": "DEC-SUBJECT-VM-PROTOCOL-FORMATION-RETENTION-INFORMATION-VALUE-REVIEW",
+  "active_experiment_source_doc": "docs/迭代/v0.947_protocol_formation_retention_information_value_source-first审查.md"
 }

@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.946 fixed4096 zero-world执行完成：7/4096 founder自然形成trace↔input protocol；no-mutation heredity 7/7 exact retained；current one-step ecological births有35 topology-mutated、20 input、26 trace mutation，但0 protocol lost / 0 de-novo。形成稀疏但非零，遗传保留健康。
+v0.947确认physical receiver content reuse与generic basis-invariant input→trace transfer已有独立positive证据；当前只缺v0.946全部7个自然protocol founder是否functional。下一步用all7 source-conditioned fresh-zero full24D causal replay，不重复physical/world。
 
-active experiment：`EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION`
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST`
 
-next：`REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST`
+next：`EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETE
 
 ## 4. 下一动作
 
-零Simulation source-first比较下一信息价值：优先判断是否应对全部7个自然protocol founder做source-conditioned downstream physical packet/receiver closure；若既有conditional/physical证据已足够，则转更长时间的protocol formation/retention/Selection可识别性审查。禁止从单代0 de-novo调rate或加cross-field linkage。
+精确重建v0.946 fixed4096 genesis并使用全部7个protocol founder：每个protocol input coord做tick0 unit impulse vs zero，固定8 ticks观察full24D trace trajectory；wrong unbound token必须zero。不按coordinate/response筛选，不重跑physical/world，不改任何机制。
 
 ## 5. 类型化任务进度树
 

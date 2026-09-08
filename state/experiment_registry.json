@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST"
+    "EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER"
   ],
   "experiments": [
     {
@@ -58599,16 +58599,18 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PLANNED_PROTOCOL_FORMATION_RETENTION_RESULT_INFORMATION_VALUE_REVIEW",
+      "status": "COMPLETE_ALL7_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_REPLAY_SELECTED",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Interpret sparse-but-nonzero protocol formation with exact heredity retention and choose between all7 source-conditioned downstream closure versus longer-horizon organization/Selection review without tuning rates.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION",
-      "source_doc": "docs/迭代/v0.946_hereditary_trace_input_protocol_formation_retention执行结果.md",
+      "source_doc": "docs/迭代/v0.947_protocol_formation_retention_information_value_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.947_protocol_formation_retention_information_value_source-first审查.md",
+        "studies/cognition_protocol_formation_retention_information_value_review_v1/review.json",
         "docs/迭代/v0.946_hereditary_trace_input_protocol_formation_retention执行结果.md",
-        "studies/cognition_hereditary_trace_input_protocol_formation_retention_v1/result.json",
-        "docs/迭代/v0.944_hereditary_communication_protocol_formation_source-first审查.md"
+        "docs/迭代/v0.904_dual_wire_receiver_content_gated_operation_readback机械预检.md",
+        "docs/迭代/v0.906_dual_wire_physical_receiver_content_causal_readback机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -58623,14 +58625,63 @@
         "simulation_runs_authorized": 0,
         "source_first_only": true,
         "result_sha256": "372b07c54ec21931f387dfc192d60e675f181d2fa853c0b62b89027a1350319a",
+        "review_sha256": "b4d7918ea489e86c9b9ec35fa7386966b8cc937908f78abbdd576212f909d120",
+        "expected_protocol_founders": 7,
         "production_default_change_authorized": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION"
+        "EVID-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION",
+        "EVID-SUBJECT-VM-PROTOCOL-FORMATION-RETENTION-INFORMATION-VALUE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned information-value review after fixed4096 formation/retention result.",
+      "result_summary": "Existing evidence already qualifies generic basis-invariant input→trace transfer plus direct/physical content-causal receiver reuse. The only decision-relevant missing seam is whether all7 naturally formed v0.946 protocol founders themselves are functionally input→trace causal; select all7 zero-world replay without physical/world rerun.",
+      "next_experiment_ids": [
+        "EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER"
+      ]
+    },
+    {
+      "id": "EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER",
+      "type": "EXPERIMENT",
+      "status": "PLANNED_ALL7_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER",
+      "evidence_class": "DEVELOPMENT",
+      "new_mechanism": false,
+      "purpose": "Replay the fixed4096 founder genesis, select all7 and only the structurally protocol-present founders, and test each founder protocol coordinate for basis-invariant full24D causal input→trace transfer from fresh-zero state.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.947_protocol_formation_retention_information_value_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.947_protocol_formation_retention_information_value_source-first审查.md",
+        "studies/cognition_protocol_formation_retention_information_value_review_v1/review.json",
+        "studies/cognition_hereditary_trace_input_protocol_formation_retention_v1/result.json",
+        "studies/cognition_subject_vm_trace_basis_invariant_transfer_assay_preflight_v1/preflight.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Exact replay of v0.946 fixed4096 genesis.",
+        "Exactly7 protocol founders with exact coordinate distribution.",
+        "Use all7; no coordinate/response cherry-pick.",
+        "Fresh-zero dynamic state for every treatment/control.",
+        "Fixed8 ticks, full24D trace trajectory primary.",
+        "Wrong unbound epistemic input control exact-zero.",
+        "No literal same-coordinate output requirement.",
+        "No physical/world rerun, no Knowledge/fitness/Selection gate.",
+        "No NGLK/GenomeOrganization/schema/rate/targeting/default change."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "simulation_step_calls_authorized": 0,
+        "replay_founders": 4096,
+        "expected_protocol_founders": 7,
+        "horizon_ticks": 8,
+        "review_sha256": "b4d7918ea489e86c9b9ec35fa7386966b8cc937908f78abbdd576212f909d120",
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-PROTOCOL-FORMATION-RETENTION-INFORMATION-VALUE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned all7 source-conditioned zero-world functional causal replay.",
       "next_experiment_ids": []
     }
   ]
