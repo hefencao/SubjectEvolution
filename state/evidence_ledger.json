@@ -29840,6 +29840,56 @@
       ],
       "claim_boundary": "Zero-Simulation source-first review of three v0.848 result witnesses against the exact frozen v0.844 history. Establishes only that post-pair opportunity is mixed and insufficiently identified by the final three witnesses. It does not estimate population prevalence, qualify a longer horizon, establish a hard topology/organization gap, or support D/world/Learning/transfer/Selection.",
       "report_sha256": "26b403eaf49e546a6c3f379cff32d1116e4dd1804c89dbcfc3fcfcdbef874f3d"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-SHARE-ROLE-STRUCTURAL-COHISTORY-ATTRIBUTION",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "STRUCTURAL_SHARE_PAIR_TO_TRIPLE_COHISTORY_POSITIVE_FUNCTIONAL_BOUNDARY_OPEN",
+      "source_doc": "docs/迭代/v0.850_post86d_consumer_compatible_structural_cohistory_attribution机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "ad53c097dfaed931fdf4d887c1dd51892f83428d736e73276282bde08ea4663a",
+        "source_facts": "16/16",
+        "contracts": "21/21",
+        "lineages": 1024,
+        "generations": 256,
+        "share_target_ever": 6,
+        "share_target_standing_pair_hit_events": 5,
+        "share_target_post_hit_retained": 4,
+        "share_target_post_hit_lost": 1,
+        "share_target_post_hit_to_triple": 1,
+        "share_argument_ever": 7,
+        "share_argument_standing_pair_hit_events": 5,
+        "share_argument_post_hit_retained": 2,
+        "share_argument_post_hit_lost": 3,
+        "share_argument_post_hit_to_triple": 0,
+        "share_argument_simultaneous_triple": 1,
+        "share_triple_ever": 1,
+        "share_triple_first_generation": 232,
+        "share_triple_first_owner_hits": 4,
+        "share_triple_final": 1,
+        "lineage81_share_target_first_generation": 211,
+        "lineage81_share_target_first_owner_hits": 3,
+        "lineage81_share_triple_first_generation": 232,
+        "lineage81_share_triple_first_owner_hits": 4,
+        "lineage81_pair_to_triple_generation_lag": 21,
+        "lineage81_pair_to_triple_additional_owner_hits": 1,
+        "new_identity_births": 0,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.850_post86d_consumer_compatible_structural_cohistory_attribution机械预检.md",
+        "studies/cognition_subject_vm_post86d_share_role_structural_cohistory_attribution_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-CONSUMER-COMPATIBLE-COHISTORY-RESULT-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-OPERATION-CONSUMER-COMPATIBLE-FUNCTIONAL-REPLAY"
+      ],
+      "claim_boundary": "Zero-world deterministic replay of the already-frozen v0.844 U0 1024x256 identity/history. Qualifies structural SHARE pair formation, standing-pair owner-hit exposure and one genuine SHARE+target -> full SHARE+target+argument structural conversion. It does not qualify token positivity, candidate/world operation, Learning, D/transfer/G, fitness or Selection, and does not admit a topology/organization mechanism.",
+      "report_sha256": "ea20cc818e44f41faa098b680ac7c9c0fa7634b1aa6e083e272edef2db564256"
     }
   ]
 }

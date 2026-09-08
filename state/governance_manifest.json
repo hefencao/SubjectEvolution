@@ -28,14 +28,14 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION",
-    "status": "PENDING_FROZEN256_ALL1024_STRUCTURAL_SHARE_COHISTORY_ATTRIBUTION",
-    "purpose": "Replay exact frozen v0.844 all1024x256 structural history and measure SHARE-role pair formation, post-pair owner opportunity, retention/loss and pair-to-triple conversion before any new scale.",
-    "next_p0": "NONE_UNTIL_STRUCTURAL_COHISTORY_ATTRIBUTION"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST",
+    "status": "PENDING_STRUCTURAL_POSITIVE_FUNCTIONAL_ZERO_DRIVE_COHISTORY_REVIEW",
+    "purpose": "Review positive structural SHARE pair-to-triple maturation against functional full-triple zero and select the lowest-debt frozen-history structural-to-functional drive attribution.",
+    "next_p0": "NONE_UNTIL_SOURCE_FIRST_REVIEW"
   },
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.849_post86d_consumer_compatible_cohistory_result_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.850_post86d_consumer_compatible_structural_cohistory_attribution机械预检.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -134,7 +134,8 @@
     "DEC-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-WORKING-SET-BINDING",
     "DEC-SUBJECT-NN-POST86D-TARGET-PARAMETER-NECESSITY-REVIEW",
     "DEC-SUBJECT-NN-POST86D-OPERATION-CONSUMER-COMPATIBLE-FUNCTIONAL-REPLAY",
-    "DEC-SUBJECT-NN-POST86D-CONSUMER-COMPATIBLE-COHISTORY-RESULT-REVIEW"
+    "DEC-SUBJECT-NN-POST86D-CONSUMER-COMPATIBLE-COHISTORY-RESULT-REVIEW",
+    "DEC-SUBJECT-NN-POST86D-SHARE-ROLE-STRUCTURAL-COHISTORY-ATTRIBUTION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -222,7 +223,8 @@
     "DEC-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-WORKING-SET-BINDING",
     "DEC-SUBJECT-NN-POST86D-TARGET-PARAMETER-NECESSITY-REVIEW",
     "DEC-SUBJECT-NN-POST86D-OPERATION-CONSUMER-COMPATIBLE-FUNCTIONAL-REPLAY",
-    "DEC-SUBJECT-NN-POST86D-CONSUMER-COMPATIBLE-COHISTORY-RESULT-REVIEW"
+    "DEC-SUBJECT-NN-POST86D-CONSUMER-COMPATIBLE-COHISTORY-RESULT-REVIEW",
+    "DEC-SUBJECT-NN-POST86D-SHARE-ROLE-STRUCTURAL-COHISTORY-ATTRIBUTION"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -728,13 +730,14 @@
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_FUNCTIONAL_PARAMETERIZED_TOKEN_WORKING_SET_BINDING_RESULT_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_OPERATION_CONSUMER_COMPATIBLE_FUNCTIONAL_REPLAY",
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_OPERATION_CONSUMER_COMPATIBLE_FUNCTIONAL_REPLAY_RESULT_SOURCE_FIRST",
-      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION"
+      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION",
+      "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.849_post86d_consumer_compatible_cohistory_result_source-first审查.md",
-      "studies/cognition_subject_vm_post86d_consumer_compatible_cohistory_result_review_v1/review.json",
+      "docs/迭代/v0.850_post86d_consumer_compatible_structural_cohistory_attribution机械预检.md",
+      "studies/cognition_subject_vm_post86d_share_role_structural_cohistory_attribution_v1/preflight.json",
       "docs/迭代/v0.848_post86d_operation_consumer_compatible_functional_replay机械预检.md",
-      "docs/迭代/v0.844_post86d_parameterized_operation_post_triple_owner_opportunity_grid机械预检.md"
+      "docs/迭代/v0.847_post86d_target_parameter_necessity_source-first审查.md"
     ],
     "paused_nodes": [
       {
@@ -790,6 +793,7 @@
     "DEC-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-WORKING-SET-BINDING",
     "DEC-SUBJECT-NN-POST86D-TARGET-PARAMETER-NECESSITY-REVIEW",
     "DEC-SUBJECT-NN-POST86D-OPERATION-CONSUMER-COMPATIBLE-FUNCTIONAL-REPLAY",
-    "DEC-SUBJECT-NN-POST86D-CONSUMER-COMPATIBLE-COHISTORY-RESULT-REVIEW"
+    "DEC-SUBJECT-NN-POST86D-CONSUMER-COMPATIBLE-COHISTORY-RESULT-REVIEW",
+    "DEC-SUBJECT-NN-POST86D-SHARE-ROLE-STRUCTURAL-COHISTORY-ATTRIBUTION"
   ]
 }

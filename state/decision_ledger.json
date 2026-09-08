@@ -9373,6 +9373,19 @@
         "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OWNER-OPPORTUNITY-GRID"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-SHARE-ROLE-STRUCTURAL-COHISTORY-ATTRIBUTION",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION",
+      "status": "ACCEPT_STRUCTURAL_PAIR_TO_TRIPLE_POSITIVE_LOCALIZE_FUNCTIONAL_DRIVE_NEXT",
+      "source_doc": "docs/迭代/v0.850_post86d_consumer_compatible_structural_cohistory_attribution机械预检.md",
+      "decision": "Accept v0.850 as population-wide frozen evidence that consumer-compatible SHARE structural cohistory is not a hard gap: SHARE+target and SHARE+argument pairs both exist, one full SHARE triple exists, and lineage81 converts a standing SHARE+target pair into the full triple after one later generic owner hit. Do not buy a deeper structural grid as the next P0. Because the same lineage81 full structural triple is mechanically nonfunctional while functional SHARE single/pairs exist elsewhere, next review structural-to-functional drive/sign/temporal coactivation using frozen evidence before any new mechanism or D re-entry.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-SHARE-ROLE-STRUCTURAL-COHISTORY-ATTRIBUTION",
+        "EVID-SUBJECT-NN-POST86D-CONSUMER-COMPATIBLE-COHISTORY-RESULT-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-OPERATION-CONSUMER-COMPATIBLE-FUNCTIONAL-REPLAY"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST"
     }
   ]
 }
