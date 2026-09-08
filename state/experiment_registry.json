@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL"
+    "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -56484,15 +56484,16 @@
     {
       "id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL",
       "type": "EXPERIMENT",
-      "status": "PLANNED_FIXED_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_PAIRED_EXECUTION",
+      "status": "COMPLETE_FIXED_FOUNDER_PREQUALIFIED_INTEGRATED_SENDER_CONTENT_PANEL_EXECUTED_RESULT_REVIEW_NEXT",
       "evidence_class": "DEVELOPMENT",
       "new_mechanism": false,
       "purpose": "Execute the exact fixed 8-seed OFF/ON integrated natural sender-content panel and report Learning/carrier/SIGNAL/packet/physical-ingress funnel counts without using results to retune founder activation.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL",
-      "source_doc": "docs/迭代/v0.920_founder_activated_integrated_sender_content_paired_panel机械预检.md",
+      "source_doc": "docs/迭代/v0.921_founder_activated_integrated_sender_content_paired_panel执行结果.md",
       "context_docs": [
-        "docs/迭代/v0.920_founder_activated_integrated_sender_content_paired_panel机械预检.md",
-        "studies/knowledge_founder_activated_integrated_sender_content_paired_panel_preflight_v1/preflight.json"
+        "docs/迭代/v0.921_founder_activated_integrated_sender_content_paired_panel执行结果.md",
+        "studies/knowledge_founder_activated_integrated_sender_content_paired_panel_v1/result.json",
+        "docs/迭代/v0.920_founder_activated_integrated_sender_content_paired_panel机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -56526,7 +56527,13 @@
         ],
         "max_workers": 8,
         "preflight_sha256": "f5b4e4236d5be6fd2711010ffa695fc5040372198d83e03c19c58675c2e2ab5b",
-        "production_default_change_authorized": false
+        "production_default_change_authorized": false,
+        "execution_complete": true,
+        "execution_contracts": "12/12",
+        "result_sha256": "10555bba37758186a7c87d576431584cd30bdefff2fe245baad7c8be4c8ab953",
+        "panel_source_sha256": "f2df9ebee3d1377a77124b53a0a45a9a2c6f0685d84d84945545c759890951d8",
+        "runner_sha256": "7d7b7102f9482963779339ad30207676b69f00ac1711c4245e546a3a3f49f230",
+        "default_change": false
       },
       "development_seeds": [
         916101,
@@ -56539,10 +56546,59 @@
         916108
       ],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-FOUNDER-ACTIVATED-INTEGRATED-SENDER-CONTENT-PREFLIGHT"
+        "EVID-SUBJECT-VM-FOUNDER-ACTIVATED-INTEGRATED-SENDER-CONTENT-PREFLIGHT",
+        "EVID-SUBJECT-VM-FOUNDER-ACTIVATED-INTEGRATED-SENDER-CONTENT-PAIRED-EXECUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned fixed integrated development execution only; no result yet.",
+      "result_summary": "All16 fixed arms complete. Founder ON yields pending float-nonzero 16708 (8/8), SIGNAL+nonzero 1841 (8/8), quantized nonzero packet 70 (7/8), physical delivery/ingress 126/103; 19 quantized-nonzero freezes co-locate sender learned state in3/8. Nonlearning seeds also emit nonzero packets, so learned causality remains open. Default stays OFF.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PLANNED_INTEGRATED_SENDER_CONTENT_RESULT_SOURCE_FIRST_CAUSAL_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Separate generic nonlearned carrier formation from learned-causal sender content and design an all8-seed founder-ON learning-intact vs learned-write-cut attribution without source selection.",
+      "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL",
+      "source_doc": "docs/迭代/v0.921_founder_activated_integrated_sender_content_paired_panel执行结果.md",
+      "context_docs": [
+        "docs/迭代/v0.921_founder_activated_integrated_sender_content_paired_panel执行结果.md",
+        "studies/knowledge_founder_activated_integrated_sender_content_paired_panel_v1/result.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero new world execution during source-first review.",
+        "Do not select only the3 learned+packet co-location seeds.",
+        "Nonzero packet alone is not Knowledge or learned content.",
+        "Cut design must suppress learned writes only while preserving feedback/eligibility/cost/packet mechanisms.",
+        "No founder/rate/proposal retuning.",
+        "Production default remains OFF."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "source_first_only": true,
+        "result_sha256": "10555bba37758186a7c87d576431584cd30bdefff2fe245baad7c8be4c8ab953",
+        "all8_seed_causal_design_required": true,
+        "default_change_authorized": false
+      },
+      "development_seeds": [
+        916101,
+        916102,
+        916103,
+        916104,
+        916105,
+        916106,
+        916107,
+        916108
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-FOUNDER-ACTIVATED-INTEGRATED-SENDER-CONTENT-PAIRED-EXECUTION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned zero-Simulation source-first causal attribution review; no learned-causal sender claim yet.",
       "next_experiment_ids": []
     }
   ]

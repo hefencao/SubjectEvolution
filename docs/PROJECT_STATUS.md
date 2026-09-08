@@ -8,13 +8,13 @@
 
 ## 1. 当前任务
 
-v0.919已经独立准入founder ON为research opt-in substrate；production/default仍OFF。v0.920现已把该固定substrate与existing integrated sender-content machinery组合并资格化：8个预先固定seed、OFF/ON两臂、256 ticks、24→64 entities。
+v0.921已完整执行founder-prequalified integrated sender-content OFF/ON panel。founder ON在8/8 world形成float-nonzero pending ThoughtToken（累计16708），8/8出现final SIGNAL+nonzero pending（1841），7/8产生quantized nonzero packet（70），physical delivery/receiver ingress为126/103。
 
-preflight **15/15 facts、18/18 contracts**。两臂仅founder开关不同；packet/111D ingress均ON，Knowledge semantic policy、dedicated readback、NGLK、GenomeOrganization、two-parent均OFF。observer只记录Learning surface→pending token→SIGNAL→packet freeze→physical delivery/receiver ingress。
+但nonlearning worlds同样能产生nonzero packet，因此这些不能整体叫Knowledge。更窄的自然co-location为19次`quantized nonzero packet + sender learned state`，分布3/8 worlds，尚无learned-causal attribution。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL`
+active experiment：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL`
 
-next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL`
+next：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST`
 
 ## 2. 当前网络结构
 
@@ -42,9 +42,7 @@ next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_C
 
 ## 4. 下一动作
 
-执行`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL`的全部16固定arms。重点区分nonzero carrier、quantized packet、sender learned-state co-location和physical delivery/ingress；后者positive也不能直接叫learned-causal transfer，必须再做source-first review/cut。
-
-founder prior已冻结，Knowledge结果不得反向调它。
+零Simulation审查v0.921并设计**全部8个固定seed**的founder-ON learning-intact vs learned-write-cut归因。不得只挑916103/104/107。cut必须只阻止learned delta写入，保持feedback、eligibility、物理cost、SIGNAL、packet、delivery、ingress与world identity不变。
 
 ## 5. 类型化任务进度树
 

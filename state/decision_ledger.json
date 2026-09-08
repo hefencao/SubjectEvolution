@@ -10217,6 +10217,18 @@
         "EVID-SUBJECT-VM-FOUNDER-ACTIVATED-INTEGRATED-SENDER-CONTENT-PREFLIGHT"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-FOUNDER-ACTIVATED-INTEGRATED-SENDER-CONTENT-PAIRED-EXECUTION",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL",
+      "status": "INTEGRATED_NONZERO_SENDER_CONTENT_POSITIVE_LEARNED_CAUSALITY_OPEN_ALL8_CUT_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.921_founder_activated_integrated_sender_content_paired_panel执行结果.md",
+      "decision": "Freeze the natural integrated sender-content positive: founder ON produces nonzero pending/quantized packet content and physical ingress broadly, but this is not equivalent to learned content because nonlearning worlds also send nonzero packets. Review an all8-seed learning-intact vs learned-write-cut attribution; do not cherry-pick the3 learned+packet worlds.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-FOUNDER-ACTIVATED-INTEGRATED-SENDER-CONTENT-PREFLIGHT",
+        "EVID-SUBJECT-VM-FOUNDER-ACTIVATED-INTEGRATED-SENDER-CONTENT-PAIRED-EXECUTION"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST"
     }
   ]
 }

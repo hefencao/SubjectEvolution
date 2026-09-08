@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FOUNDER_PREQUALIFIED_INTEGRATED_SENDER_CONTENT_PAIRED_EXECUTION_NEXT",
-      "question": "Under the fixed founder-prequalified OFF/ON integrated panel, does the natural sender-content funnel progress from Learning substrate through nonzero pending/quantized packet content to physical delivery/ingress using existing owners only?",
+      "status": "ACTIVE_INTEGRATED_SENDER_CONTENT_LEARNED_CAUSALITY_SOURCE_FIRST_REVIEW_NEXT",
+      "question": "Do ordinary local learned writes causally contribute to the natural nonzero sender carrier/SIGNAL/packet funnel under the prequalified founder substrate, rather than merely co-locating with generic graph-generated content?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL"
+        "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST"
       ],
-      "note": "Founder ON was selected upstream from task-neutral evidence. Execute all16 arms fixed256; no founder retuning, source filtering, NGLK/GO/two-parent/decoder/readback. Learned-state co-location is not learned-causal attribution."
+      "note": "v0.921 closes natural nonzero carrier/packet/physical-ingress formation under founder ON. Nonlearning worlds also emit nonzero packets; 19 learned-state co-located nonzero packet freezes in3/8 are only a causal opportunity. Next review must design an all8-seed learned-write cut without source selection or founder retuning."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6349,7 +6349,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL"
+    "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST"
   ],
   "note": "v0.914 admits default-off shared implementation of role-neutral founder initialization. Default-on production activation remains unqualified; implementation must separate genesis accounting from birth mutation and pass FULL."
 }
