@@ -33432,6 +33432,43 @@
         "studies/cognition_natural_protocol_founder_functional_causal_transfer_v1/test_result.py"
       ],
       "claim_boundary": "All7 source-conditioned zero-world functional protocol evidence only; no natural communication prevalence, actual Learning content on these carriers, autonomous SIGNAL, semantic correctness, fitness/Selection or production-default claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-NATURAL-PROTOCOL-LEARNING-CARRIER-COLOCATION-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "FIXED4096_DEPTH2_4_8_PROTOCOL_LEARNING_JOINT_ACCUMULATION_PREFLIGHT_SELECTED",
+      "source_doc": "docs/迭代/v0.949_natural_protocol_learning_carrier_colocation_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "3213d3b016b2507ddae9c629cbbd446c4ad02f118b5bc58e0fc77b9e8eedc33a",
+        "facts": "13/13",
+        "contracts": "16/16",
+        "fixed4096_protocol": 7,
+        "any_feedback": 1705,
+        "fact_feedback": 1095,
+        "any_eligibility": 1771,
+        "any_feedback_and_eligibility": 1150,
+        "fact_feedback_and_eligibility": 751,
+        "protocol_any_feedback_and_eligibility": 1,
+        "protocol_fact_feedback_and_eligibility": 0,
+        "protocol_local_eligibility": 3,
+        "protocol_fact_feedback": 3,
+        "independence_reference_expected_joint": 1.283447265625,
+        "independence_reference_zero_probability": 0.277024761149011,
+        "single_source_maturation": "REJECT_AS_MAINLINE",
+        "new_cross_field_linkage": "NOT_ADMITTED",
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.949_natural_protocol_learning_carrier_colocation_source-first审查.md",
+        "studies/cognition_natural_protocol_learning_carrier_colocation_review_v1/review.json",
+        "studies/cognition_natural_protocol_learning_carrier_colocation_review_v1/review.py",
+        "studies/cognition_natural_protocol_learning_carrier_colocation_review_v1/test_review.py"
+      ],
+      "claim_boundary": "Zero-world source-first structural colocation review only. Joint0 is not incompatibility evidence and does not authorize linkage/NGLK/GenomeOrganization/schema/rate/targeting/default changes, Knowledge transfer, fitness or Selection claims."
     }
   ]
 }

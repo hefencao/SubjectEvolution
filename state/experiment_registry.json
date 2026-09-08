@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION"
   ],
   "experiments": [
     {
@@ -58697,17 +58697,18 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_RESULT_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PLANNED_PROTOCOL_LEARNING_CARRIER_COLOCATION_ATTRIBUTION",
+      "status": "COMPLETE_FIXED4096_DEPTH2_4_8_PROTOCOL_LEARNING_JOINT_ACCUMULATION_PREFLIGHT_SELECTED",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "After all7 structural protocols are proven functional, inspect whether those exact natural protocol sources already carry feedback/plasticity Learning support and determine the minimum next estimand for actual learned change on the protocol carrier coordinate plus ordinary SIGNAL colocation.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER",
-      "source_doc": "docs/迭代/v0.948_natural_protocol_founder_functional_causal_transfer执行结果.md",
+      "source_doc": "docs/迭代/v0.949_natural_protocol_learning_carrier_colocation_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.949_natural_protocol_learning_carrier_colocation_source-first审查.md",
+        "studies/cognition_natural_protocol_learning_carrier_colocation_review_v1/review.json",
         "docs/迭代/v0.948_natural_protocol_founder_functional_causal_transfer执行结果.md",
-        "studies/cognition_natural_protocol_founder_functional_causal_transfer_v1/result.json",
         "docs/迭代/v0.946_hereditary_trace_input_protocol_formation_retention执行结果.md",
-        "docs/迭代/v0.927_integrated_sender_content_value_identity_panel执行结果.md"
+        "docs/迭代/v0.910_natural_depth_subject_graph_source_supply_mismatch_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -58722,14 +58723,77 @@
         "simulation_runs_authorized": 0,
         "source_first_only": true,
         "result_sha256": "86feae0e6cb98647f2c75727ed55ee287eddaa7bb64fbbd45e13a9174687e5ce",
+        "review_sha256": "3213d3b016b2507ddae9c629cbbd446c4ad02f118b5bc58e0fc77b9e8eedc33a",
+        "fixed_founders": 4096,
+        "depth_checkpoints": [
+          0,
+          2,
+          4,
+          8
+        ],
         "production_default_change_authorized": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-FOUNDER-FUNCTIONAL-CAUSAL-TRANSFER"
+        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-FOUNDER-FUNCTIONAL-CAUSAL-TRANSFER",
+        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-LEARNING-CARRIER-COLOCATION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned source-first protocol×Learning×carrier colocation attribution.",
+      "result_summary": "All7 natural protocols are functional, while fixed4096 has751 fact-feedback+eligibility founders but0 protocol×fact-Learning-ready joint. Given the sparse protocol marginal, joint0 is not strong incompatibility evidence. Reject single-source maturation/linkage admission and select all4096 task-neutral depth2/4/8 accumulation under unchanged ecological owners.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_FIXED4096_DEPTH2_4_8_PROTOCOL_LEARNING_JOINT_ACCUMULATION_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Qualify deterministic all4096 single-parent lineage stepping and checkpoint measurement for protocol×fact-Learning-ready joint accumulation at depths0/2/4/8 under current ecological owners.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.949_natural_protocol_learning_carrier_colocation_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.949_natural_protocol_learning_carrier_colocation_source-first审查.md",
+        "studies/cognition_natural_protocol_learning_carrier_colocation_review_v1/review.json",
+        "docs/迭代/v0.945_hereditary_trace_input_protocol_formation_retention机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero world Simulation.",
+        "Same fixed4096 founder genesis/run seed946001.",
+        "Exactly4096 clonal replacements per generation through depth8.",
+        "Checkpoints exactly0/2/4/8.",
+        "Current ecological p=.01 owners and field rates only.",
+        "Deterministic same-lineage single-parent replacement; no Selection parent choice.",
+        "Protocol and fact-Learning-ready measured independently; joint has no positive floor.",
+        "No run-until-positive, identity replacement or depth extension.",
+        "No NGLK/GenomeOrganization/schema/rate/targeting/default change.",
+        "No Knowledge success/fitness/Selection gate."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "simulation_step_calls_authorized": 0,
+        "founder_run_seed": 946001,
+        "lineages": 4096,
+        "depth_checkpoints": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "births_per_generation": 4096,
+        "maximum_generations": 8,
+        "maximum_births": 32768,
+        "review_sha256": "3213d3b016b2507ddae9c629cbbd446c4ad02f118b5bc58e0fc77b9e8eedc33a",
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-LEARNING-CARRIER-COLOCATION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned fixed4096 zero-world depth accumulation mechanical preflight.",
       "next_experiment_ids": []
     }
   ]

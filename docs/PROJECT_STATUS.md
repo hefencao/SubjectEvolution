@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.948 exact重放v0.946的7个自然protocol founder，7/7均在fresh-zero状态表现full24D input→trace causal transfer，7/7 wrong-unbound token exact zero。形成仍稀疏，但“形成后只是死结构”已关闭。
+v0.949 fixed4096 source-first显示generic fact-feedback+eligibility Learning-ready为751/4096，而functional protocol只有7/4096，joint为0；按边际planning reference该0并不异常，因此不准入linkage/NGLK/GenomeOrganization或rate调整。下一步用全部4096 lineage固定depth2/4/8看现有heredity+ecological mutation能否自然积累joint。
 
-active experiment：`EXECUTE_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER`
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_RESULT_SOURCE_FIRST`
 
-next：`REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_RESULT_SOURCE_FIRST`
+next：`PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRA
 
 ## 4. 下一动作
 
-零Simulation审all7自然protocol founder是否已具备existing feedback/plasticity Learning surface，并结合既有natural learned-packet/SIGNAL证据冻结最小`protocol coordinate learned change × SIGNAL` estimand。不得新增receiver/input/Knowledge机制或按coordinate挑source。
+机械资格化fixed4096 lineage depth0/2/4/8 accumulation：每代每lineage一个single-parent replacement，current ecological p=.01 owner不变，zero world Simulation；独立记录protocol、fact-Learning-ready与joint及retention/loss/de-novo。禁止扩depth、run-until-positive、Selection parent choice或任何机制/rate/schema/targeting改动。
 
 ## 5. 类型化任务进度树
 

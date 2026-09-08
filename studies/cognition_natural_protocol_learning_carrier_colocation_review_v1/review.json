@@ -1,0 +1,98 @@
+{
+  "schema": "se-natural-protocol-learning-carrier-colocation-review-v1",
+  "status": "FIXED4096_DEPTH2_4_8_PROTOCOL_LEARNING_JOINT_ACCUMULATION_PREFLIGHT_SELECTED",
+  "source_facts": {
+    "v0948_exact": true,
+    "v0946_exact": true,
+    "all7_functional": true,
+    "fixed4096_protocol7": true,
+    "fact_learning_ready751": true,
+    "protocol_fact_learning_joint0": true,
+    "protocol_local_eligibility3": true,
+    "protocol_fact_feedback3": true,
+    "protocol_any_feedback_and_eligibility1": true,
+    "zero_joint_not_strong_incompatibility_reference": true,
+    "v0910_depth_2_4_8_authority": true,
+    "current_nglk_off": true,
+    "current_genome_organization_off": true
+  },
+  "source_fact_passed": 13,
+  "source_fact_total": 13,
+  "review_contracts": {
+    "zero_simulation": true,
+    "zero_world_steps": true,
+    "reuse_same_fixed4096_founder_panel": true,
+    "do_not_expand_founder_count_for_joint_positive": true,
+    "reject_single_source_feedback_maturation_as_mainline": true,
+    "next_all4096_lineages": true,
+    "fixed_depths_2_4_8": true,
+    "one_clonal_child_replaces_parent_per_generation": true,
+    "current_ecological_rates_only": true,
+    "no_selection_parent_choice": true,
+    "protocol_and_learning_ready_measured_independently": true,
+    "joint_reported_without_positive_floor": true,
+    "zero_joint_valid": true,
+    "no_nglk_genome_organization_schema_rate_targeting_change": true,
+    "no_knowledge_success_gate": true,
+    "no_fitness_selection_claim": true
+  },
+  "review_contract_passed": 16,
+  "review_contract_total": 16,
+  "fixed4096_counts": {
+    "protocol": 7,
+    "any_feedback": 1705,
+    "fact_feedback": 1095,
+    "eligibility": 1771,
+    "any_feedback_and_eligibility": 1150,
+    "fact_feedback_and_eligibility": 751,
+    "protocol_any_feedback_and_eligibility": 1,
+    "protocol_fact_feedback_and_eligibility": 0,
+    "protocol_local_eligibility": 3,
+    "protocol_fact_feedback": 3,
+    "protocol_any_feedback": 5
+  },
+  "independence_reference": {
+    "protocol_fraction": 0.001708984375,
+    "fact_learning_ready_fraction": 0.183349609375,
+    "expected_joint_count": 1.283447265625,
+    "zero_joint_probability": 0.277024761149011,
+    "interpretation": "planning/reference only, not a null model or pass threshold"
+  },
+  "decision": {
+    "source_conditioned_single_protocol_maturation": "REJECT_AS_MAINLINE_REDUNDANT_WITH_PRIOR_SEQUENTIAL_COMPATIBILITY_EVIDENCE",
+    "new_cross_field_linkage": "NOT_ADMITTED",
+    "depth_accumulation": "SELECT",
+    "reason": "formed protocols are already functional and exactly heritable; fixed4096 zero joint is not surprising under observed marginals, so the next discriminating question is whether existing heredity+ecological mutation accumulates the joint over task-neutral lineage depth rather than whether a hand-selected source can be matured"
+  },
+  "next_design": {
+    "founder_run_seed": 946001,
+    "lineages": 4096,
+    "depth_checkpoints": [
+      0,
+      2,
+      4,
+      8
+    ],
+    "births_per_generation": 4096,
+    "total_births": 32768,
+    "parent_choice": "deterministic same-lineage single-parent replacement",
+    "world_simulation": false,
+    "metrics": [
+      "protocol_present",
+      "fact_feedback_and_eligibility",
+      "protocol_fact_feedback_and_eligibility",
+      "protocol_local_eligibility",
+      "protocol_fact_feedback",
+      "protocol retention/loss/de-novo",
+      "topology/input/trace/feedback/plasticity accounting"
+    ],
+    "no_result_extension": true
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
+  "claim_boundary": "Zero-world source-first structural colocation review. The fixed4096 joint0 is explicitly not evidence of incompatibility. Depth accumulation is task-neutral and descriptive; neither positive nor zero can by itself establish Knowledge transfer, fitness/Selection, or authorize NGLK/GenomeOrganization/schema/rate/targeting/default changes.",
+  "canonical_sha256": "3213d3b016b2507ddae9c629cbbd446c4ad02f118b5bc58e0fc77b9e8eedc33a"
+}
