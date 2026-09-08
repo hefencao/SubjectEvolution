@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_SAME_EVENT_SENDER_CONTENT_IDENTITY_EXECUTION_NEXT",
-      "question": "Does persistent local learned state change exact same-event ThoughtToken or packet payload values under the fixed all8 founder-ON intact/cut panel?",
+      "status": "ACTIVE_LEARNED_NUMERIC_SENDER_CONTENT_CAUSAL_POSITIVE_REUSE_REVIEW_NEXT",
+      "question": "How much of the newly established learned-causal packet numeric content corresponds to reusable generic representation at receivers, without inferring semantics from token coordinates?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL"
+        "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL_RESULT_SOURCE_FIRST"
       ],
-      "note": "v0.926 exact-content instrument is qualified including float32 signed-zero bit identity. Execute all8 fixed pairs only; no seed/event selection, count-panel repetition, tuning or default change."
+      "note": "v0.927 shows exact learned-causal content value changes in3/8 worlds while sender/packet event sets stay identical. Source-first review must separate numeric content from semantic reuse; no seed selection, coordinate-semantic shortcut, tuning or default change."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6349,7 +6349,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL"
+    "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL_RESULT_SOURCE_FIRST"
   ],
   "note": "v0.914 admits default-off shared implementation of role-neutral founder initialization. Default-on production activation remains unqualified; implementation must separate genesis accounting from birth mutation and pass FULL."
 }

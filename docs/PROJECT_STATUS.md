@@ -8,11 +8,13 @@
 
 ## 1. 当前任务
 
-v0.926已机械资格化same-event content identity instrument：pending ThoughtToken按float32 bit pattern exact比较，packet按int16 exact比较，固定tick+sender matching，key-set divergence单独报告。
+v0.927完成all8 same-event content identity causal panel。v0.924的funnel-count causal null保持，但Learning对数值内容是positive：pending 2,476/31,316 common keys、packet 12/193 common keys逐值不同，key-set与packet action-event identity均不变。wire差异集中在coords2/4/8、3/8 worlds。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL`
+这证明natural sender的部分packet内容确由persistent learned state改变，但尚不能把coord编号直接解释成语义Knowledge或receiver competence。
 
-next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL`
+active experiment：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL`
+
+next：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL_RESULT_SOURCE_FIRST`
 
 ## 2. 当前网络结构
 
@@ -40,7 +42,7 @@ next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_V
 
 ## 4. 下一动作
 
-执行`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL`：全部8 seed、founder ON intact/cut、256 ticks，直接回答Learning是否改变same-event token/payload数值。
+零Simulation执行`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL_RESULT_SOURCE_FIRST`：审查learned-causal数值内容与既有receiver substrate的关系，禁止仅凭coord2/4/8编号赋予语义或只选3个divergent seed做prevalence claim。
 
 ## 5. 类型化任务进度树
 

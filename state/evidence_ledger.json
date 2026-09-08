@@ -32702,6 +32702,42 @@
         "studies/knowledge_integrated_sender_content_value_identity_causal_panel_preflight_v1/test_preflight.py"
       ],
       "claim_boundary": "Mechanical content recorder/matcher qualification only; no world result or learned-content claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-VALUE-IDENTITY-CAUSAL-PANEL",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL",
+      "evidence_class": "DEVELOPMENT",
+      "status": "SAME_EVENT_LEARNED_CONTENT_VALUE_CAUSAL_POSITIVE_COUNTS_NULL",
+      "source_doc": "docs/迭代/v0.927_integrated_sender_content_value_identity_causal_panel执行结果.md",
+      "simulation_runs": 16,
+      "simulation_step_calls": 4096,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "93e412949bf148f883aafcfc91fae35be9042dd18eca73182a3950a934001cea",
+        "execution_contracts": "15/15",
+        "pending_keys": 31316,
+        "pending_value_divergent": 2476,
+        "pending_value_divergent_worlds": 3,
+        "packet_keys": 193,
+        "packet_value_divergent": 12,
+        "packet_value_divergent_worlds": 3,
+        "packet_keyset_divergence": 0,
+        "packet_action_event_id_divergence": 0,
+        "wire_coordinate_counts": {
+          "2": 9,
+          "4": 1,
+          "8": 2
+        },
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.927_integrated_sender_content_value_identity_causal_panel执行结果.md",
+        "studies/knowledge_integrated_sender_content_value_identity_causal_panel_v1/result.json",
+        "studies/knowledge_integrated_sender_content_value_identity_causal_panel_v1/run.py",
+        "studies/knowledge_integrated_sender_content_value_identity_causal_panel_v1/panel.py",
+        "studies/knowledge_integrated_sender_content_value_identity_causal_panel_v1/test_result.py"
+      ],
+      "claim_boundary": "Persistent learned state causally changes some natural same-event token/packet numeric values despite zero effect on funnel counts. This is not semantic Knowledge, receiver competence, prevalence, fitness or Selection evidence."
     }
   ]
 }

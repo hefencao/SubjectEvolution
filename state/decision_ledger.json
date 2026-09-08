@@ -10289,6 +10289,18 @@
         "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-VALUE-IDENTITY-PREFLIGHT"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-VALUE-IDENTITY-CAUSAL-PANEL",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL",
+      "status": "LEARNED_NUMERIC_SENDER_CONTENT_CAUSAL_POSITIVE_SEMANTIC_REUSE_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.927_integrated_sender_content_value_identity_causal_panel执行结果.md",
+      "decision": "Accept learned causality at the numeric content layer only: exact sender/tick event sets are unchanged, while persistent learned state changes 2476 pending token values and 12 packet payloads in3/8 worlds. Review semantics/receiver reuse without inferring meaning from coordinate IDs or selecting divergent worlds as prevalence evidence.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-VALUE-IDENTITY-PREFLIGHT",
+        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-VALUE-IDENTITY-CAUSAL-PANEL"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL_RESULT_SOURCE_FIRST"
     }
   ]
 }
