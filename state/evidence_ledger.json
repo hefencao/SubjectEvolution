@@ -31951,6 +31951,47 @@
         "studies/knowledge_integrated_sender_content_current_full_support_config_composition_v1/test_preflight.py"
       ],
       "claim_boundary": "Zero-Simulation integrated config compatibility only. No natural sender-content co-occurrence, receiver prevalence, cross-basis portability or Selection claim."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-INTEGRATED-NATURAL-SENDER-CONTENT-DEVELOPMENT-OBSERVER",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "DEVELOPMENT_SENDER_SIGNAL_PENDING_COOCCURRENCE_POSITIVE_CONTENT_AND_LEARNING_SURFACE_ZERO",
+      "source_doc": "docs/迭代/v0.909_integrated_natural_sender_content_development_observer机械预检.md",
+      "simulation_runs": 2,
+      "simulation_step_calls": 512,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "4a27d9d43d1a15d18b2c80e592b5e3137ad0bf3348643f157afc2d85889dc2f8",
+        "checkpoint_exact_parity": true,
+        "total_births": 44,
+        "living_max_generation": 2,
+        "topology_mutated_births": 2,
+        "feedback_ingress_mutated_births": 0,
+        "feedback_plasticity_mutated_births": 0,
+        "active_fact_feedback": 0,
+        "active_eligibility": 0,
+        "active_joint_learning_surface": 0,
+        "active_learned_state": 0,
+        "pending_token_events": 150,
+        "pending_float_nonzero": 0,
+        "final_signal_events": 2063,
+        "final_signal_pending_events": 23,
+        "packet_freeze_events": 3,
+        "packet_freeze_float_nonzero": 0,
+        "packet_freeze_quantized_nonzero": 0,
+        "physical_delivery_events": 1,
+        "receiver_ingress_events": 1,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.909_integrated_natural_sender_content_development_observer机械预检.md",
+        "studies/knowledge_integrated_natural_sender_content_development_observer_v1/preflight.json",
+        "studies/knowledge_integrated_natural_sender_content_development_observer_v1/preflight.py",
+        "studies/knowledge_integrated_natural_sender_content_development_observer_v1/observer.py",
+        "studies/knowledge_integrated_natural_sender_content_development_observer_v1/test_preflight.py"
+      ],
+      "claim_boundary": "One nonfresh development identity only. Qualifies observer invisibility and localizes the zero before Learning/content supply; counts are not prevalence and do not authorize rate/environment/organization changes."
     }
   ]
 }
