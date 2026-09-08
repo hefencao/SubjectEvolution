@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "GENERIC_PARAMETERIZED_OPERATION_THREE_ROLE_COHISTORY_POSITIVE_RESULT_REVIEW_NEXT",
+      "status": "GENERIC_THREE_ROLE_STRUCTURE_POSITIVE_TOKEN_COACTIVATION_PREFLIGHT_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "v0.838 closes the strongest generic structural-supply concern: a prospectively fixed new-identity U01024x128 grid at production p=.01 forms one Action+argument+target-reference trace-role triple at generation108, while >=3-distinct-trace sources rise to8. The sole triple is non-SHARE Action port11 + argument18 + ObjectiveItem-reference19; direct-entity and SHARE triples remain zero. Therefore generic multi-role coformation is mechanically possible, but D-ready direct target/action supply and actual activation remain unqualified.",
+      "claim": "v0.839 refines the v0.838 generic structural positive: the sole [11,18,19] triple has mechanically driven Action/argument hosts but an ObjectiveItem-reference19 host with no active input, incoming edge or bias from fresh-zero state. Generic three-role structural coformation remains qualified, while same-activation parameterized ThoughtToken and binding remain unqualified; all1024 token coactivation replay is next.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1706,7 +1706,8 @@
         "docs/迭代/v0.835_compositional_knowledge_multi_hit_U0_formal_D_raw执行收口.md",
         "docs/迭代/v0.836_compositional_knowledge_multi_hit_U0_formal_D正式评估.md",
         "docs/迭代/v0.837_compositional_knowledge_formal_D_zero_attempt_parameterized_operation_coformation_source-first审查.md",
-        "docs/迭代/v0.838_post86d_parameterized_operation_role_cohistory_grid机械预检.md"
+        "docs/迭代/v0.838_post86d_parameterized_operation_role_cohistory_grid机械预检.md",
+        "docs/迭代/v0.839_post86d_parameterized_operation_cohistory_result_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1900,7 +1901,8 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-RAW-CLOSEOUT",
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-ASSESSMENT",
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-FORMAL-D-ZERO-ATTEMPT-SOURCE-ATTRIBUTION",
-        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-COHISTORY-GRID-PREFLIGHT"
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-COHISTORY-GRID-PREFLIGHT",
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-COHISTORY-RESULT-REVIEW"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
