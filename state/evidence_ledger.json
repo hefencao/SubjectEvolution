@@ -30768,6 +30768,44 @@
       "claim_boundary": "Single-use execution-invalid evidence only. The partial E raw has no valid D assessment, and the uniform F pre-readout key error is a runner contract bug rather than a network/capability outcome. v1 cannot be rerun or pooled with a future replacement.",
       "invocation_sha256": "c22a55de924a472905adb3482d87fe8b24fda6a6a22c38d5123ff33c6152f1ef",
       "execution_invalid_sha256": "d7e71f2b7907c6d2ea9c8eafe70368b8d98685dae0feca9e2b6600fe8bfd3733"
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-INVALID-SOURCE-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "V1_INVALID_ATTRIBUTED_FRESH_V2_ABI_REPAIR_SELECTED",
+      "source_doc": "docs/迭代/v0.874_conditional_EF_v1_execution_invalid_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "9b36f2745484f92e0c3030616e1ed0abe49462f08dc644b371dea52404ed0f42",
+        "facts": "17/17",
+        "contracts": "25/25",
+        "F_values": [
+          1,
+          2,
+          3,
+          0,
+          3,
+          0,
+          1,
+          2
+        ],
+        "fresh_seed_count": 16,
+        "fresh_audit_zero_hits": true,
+        "v2_root_absent": true,
+        "selected_next": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
+      },
+      "artifacts": [
+        "docs/迭代/v0.874_conditional_EF_v1_execution_invalid_source-first审查.md",
+        "studies/knowledge_compositional_donor_conditional_ef_v1_invalid_source_review_v1/review.json",
+        "studies/knowledge_compositional_donor_conditional_ef_v1_invalid_source_review_v1/fresh_identity_audit.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID"
+      ],
+      "claim_boundary": "Zero-simulation invalid-source review only. Selects fresh-v2 execution repair without assessing partial E or changing scientific E/F semantics; no donor representation result."
     }
   ]
 }

@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "CONDITIONAL_EF_V1_EXECUTION_INVALID_FRESH_V2_REVIEW_NEXT",
+      "status": "CONDITIONAL_EF_FRESH_V2_ABI_REPAIR_PREREG_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "The first exact-eight source-conditioned E/F execution did not reach a complete donor-representation assay: eight E units completed raw, while all F units stopped before F readout/training on a deterministic study-local key alias mismatch. No D assessment is valid; the donor structured-representation boundary remains open.",
+      "claim": "v1 execution-invalid is isolated to a study-local F assignment-key ABI. A fresh-v2 replacement with new identities/root and unchanged E/F scientific contract is selected; donor structured representation remains untested.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1514,7 +1514,8 @@
         "docs/迭代/v0.870_post86d_conditional_EF_donor_representation_apparatus机械预检.md",
         "docs/迭代/v0.871_post86d_conditional_EF_donor_panel_prereg_route_source-first审查.md",
         "docs/迭代/v0.872_post86d_conditional_EF_donor_representation_panel预注册.md",
-        "docs/迭代/v0.873_conditional_EF_donor_panel_execution_invalid收口.md"
+        "docs/迭代/v0.873_conditional_EF_donor_panel_execution_invalid收口.md",
+        "docs/迭代/v0.874_conditional_EF_v1_execution_invalid_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
@@ -1538,7 +1539,8 @@
         "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-APPARATUS",
         "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-PANEL-PREREG-ROUTE-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-PANEL-PREREGISTRATION",
-        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID"
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID",
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-INVALID-SOURCE-REVIEW"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [

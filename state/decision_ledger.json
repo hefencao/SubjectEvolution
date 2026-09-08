@@ -9678,6 +9678,18 @@
         "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-INVALID-SOURCE-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST",
+      "status": "SELECT_FRESH_V2_ABI_REPAIR_PREREG",
+      "source_doc": "docs/迭代/v0.874_conditional_EF_v1_execution_invalid_source-first审查.md",
+      "decision": "Reject patch/rerun v1, missing-F-only execution, partial-E assessment and scientific gate changes. Select a fresh-v2 study with new E/F seeds and result root, exact content reuse of pre-outcome source/body assets, canonical hidden key F_fixed_raw_coordinate with identical frozen values, and a zero-step helper-ABI preexec guard. Preserve E/F, H128, 2216-step budget and D0R→D2 contract unchanged.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID",
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-INVALID-SOURCE-REVIEW"
+      ],
+      "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
     }
   ]
 }

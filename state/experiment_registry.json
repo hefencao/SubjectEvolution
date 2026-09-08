@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST"
+    "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
   ],
   "experiments": [
     {
@@ -53868,16 +53868,17 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PLANNED_FRESH_V2_REPLACEMENT_REVIEW",
+      "status": "COMPLETE_FRESH_V2_ABI_REPAIR_PREREG_SELECTED",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Review the consumed v1 execution-invalid boundary and determine a fresh-v2 replacement that changes only the study-local hidden-assignment ABI/guard while preserving E/F science, exact8 source/body authority, H128 and D typing.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
-      "source_doc": "docs/迭代/v0.873_conditional_EF_donor_panel_execution_invalid收口.md",
+      "source_doc": "docs/迭代/v0.874_conditional_EF_v1_execution_invalid_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.873_conditional_EF_donor_panel_execution_invalid收口.md",
-        "studies/knowledge_compositional_donor_conditional_ef_execution_invalid_closeout_v1/closeout.json",
-        "docs/迭代/v0.872_post86d_conditional_EF_donor_representation_panel预注册.md"
+        "docs/迭代/v0.874_conditional_EF_v1_execution_invalid_source-first审查.md",
+        "studies/knowledge_compositional_donor_conditional_ef_v1_invalid_source_review_v1/review.json",
+        "studies/knowledge_compositional_donor_conditional_ef_v1_invalid_source_review_v1/fresh_identity_audit.json",
+        "docs/迭代/v0.873_conditional_EF_donor_panel_execution_invalid收口.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -53889,19 +53890,91 @@
         "Add a zero-step mechanical guard that checks the reused F helper assignment ABI before future fresh execution."
       ],
       "protocol": {
-        "v1_invalid_closeout_canonical_sha256": "35b30e7e5b67e14fa59472c74f92a049cf80870b676cc96aaa543fddcccd306e",
-        "v1_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_conditional_ef_donor_representation_v1",
-        "v1_consumed": true,
-        "replacement_not_yet_preregistered": true,
-        "simulation_runs": 0,
+        "review_canonical_sha256": "9b36f2745484f92e0c3030616e1ed0abe49462f08dc644b371dea52404ed0f42",
+        "facts": "17/17",
+        "contracts": "25/25",
+        "v2_E_seeds": [
+          874310001,
+          874310002,
+          874310003,
+          874310004,
+          874310005,
+          874310006,
+          874310007,
+          874310008
+        ],
+        "v2_F_seeds": [
+          874320001,
+          874320002,
+          874320003,
+          874320004,
+          874320005,
+          874320006,
+          874320007,
+          874320008
+        ],
+        "v2_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_conditional_ef_donor_representation_v2",
+        "v2_result_root_absent": true,
+        "source_asset_sha256": "acd9cdd5d62535d64aa6a5ca3d969da717cca147d9d3c6a2fc1db5c02a8dbd0a",
+        "body_asset_sha256": "e1a3e5e825461d1bdba7b87a5362ddf49517ae50ebcf14aaa6fb0989c17e3cc2",
+        "canonical_F_key": "F_fixed_raw_coordinate",
+        "F_values": [
+          1,
+          2,
+          3,
+          0,
+          3,
+          0,
+          1,
+          2
+        ],
         "simulation_step_calls": 0
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID"
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID",
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-INVALID-SOURCE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned zero-simulation source-first invalid review; no replacement seed/root selected yet.",
+      "result_summary": "v1 execution invalid is attributed solely to a study-local F hidden-assignment key ABI mismatch. A fresh-v2 replacement is selected with new seeds/root, unchanged exact8 source/body/E/F/H128/D science, canonical F_fixed_raw_coordinate key and mandatory zero-step helper-ABI guard.",
+      "next_experiment_ids": [
+        "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
+      ]
+    },
+    {
+      "id": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2",
+      "type": "PREREGISTRATION",
+      "status": "PLANNED_FRESH_V2_TARGET_FREEZE",
+      "evidence_class": "PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze fresh-v2 exact8 E/F panel with corrected F helper ABI, new audited task seeds/root and zero-step helper-ABI preexec guard while preserving v0.872 science.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.874_conditional_EF_v1_execution_invalid_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.874_conditional_EF_v1_execution_invalid_source-first审查.md",
+        "studies/knowledge_compositional_donor_conditional_ef_v1_invalid_source_review_v1/review.json",
+        "studies/knowledge_compositional_donor_conditional_ef_v1_invalid_source_review_v1/fresh_identity_audit.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No v2 task step before canonical prereg.",
+        "Never modify/reuse v1 root or seeds.",
+        "Canonical F assignment key must be F_fixed_raw_coordinate with frozen values.",
+        "Zero-step preexec must mechanically assert reused helper ABI.",
+        "E/F/H128/2216-step/D typing/exact8 denominator unchanged.",
+        "New v2 root creation consumes namespace; no rerun/resume/replacement."
+      ],
+      "protocol": {
+        "v0874_review_canonical_sha256": "9b36f2745484f92e0c3030616e1ed0abe49462f08dc644b371dea52404ed0f42",
+        "target_frozen": false,
+        "simulation_step_calls": 0
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-INVALID-SOURCE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Fresh-v2 prereg planned; no v2 target or task execution yet.",
       "next_experiment_ids": []
     }
   ]

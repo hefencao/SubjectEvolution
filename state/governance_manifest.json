@@ -30,16 +30,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
-    "status": "EXECUTION_INVALID_F_KEY_ALIAS_NO_RERUN_SOURCE_REVIEW_NEXT",
-    "purpose": "The unique v1 E/F execution is permanently invalid and consumed; preserve partial raw without assessment and review a fresh-v2 replacement that fixes only the study-local F assignment-key ABI.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST",
+    "status": "COMPLETE_FRESH_V2_ABI_REPAIR_PREREG_SELECTED",
+    "purpose": "v1 invalid is source-attributed to a study-local key ABI; fresh-v2 replacement is selected with unchanged science and a zero-step F-helper ABI guard.",
+    "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
   },
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST"
+    "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
   ],
-  "active_iteration_source": "docs/迭代/v0.873_conditional_EF_donor_panel_execution_invalid收口.md",
+  "active_iteration_source": "docs/迭代/v0.874_conditional_EF_v1_execution_invalid_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -115,7 +115,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID-CLOSEOUT"
+    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-INVALID-SOURCE-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -141,7 +141,8 @@
     "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-APPARATUS",
     "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-APPARATUS-RESULT-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-PANEL-PREREGISTRATION",
-    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID-CLOSEOUT"
+    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID-CLOSEOUT",
+    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-INVALID-SOURCE-REVIEW"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -183,12 +184,14 @@
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS",
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS_RESULT_SOURCE_FIRST",
       "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL",
-      "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW"
+      "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
+      "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.873_conditional_EF_donor_panel_execution_invalid收口.md",
-      "studies/knowledge_compositional_donor_conditional_ef_execution_invalid_closeout_v1/closeout.json",
-      "docs/迭代/v0.872_post86d_conditional_EF_donor_representation_panel预注册.md"
+      "docs/迭代/v0.874_conditional_EF_v1_execution_invalid_source-first审查.md",
+      "studies/knowledge_compositional_donor_conditional_ef_v1_invalid_source_review_v1/review.json",
+      "studies/knowledge_compositional_donor_conditional_ef_v1_invalid_source_review_v1/fresh_identity_audit.json",
+      "docs/迭代/v0.873_conditional_EF_donor_panel_execution_invalid收口.md"
     ],
     "paused_nodes": [
       {
@@ -257,6 +260,7 @@
     "DEC-SUBJECT-KNOWLEDGE-LEARNING-SUBSTRATE-SOURCE-PROFILE-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-FUNCTION-ADDRESS-SEQUENTIAL-ACCUMULATION",
     "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-PANEL-PREREGISTRATION",
-    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID-CLOSEOUT"
+    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID-CLOSEOUT",
+    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-INVALID-SOURCE-REVIEW"
   ]
 }
