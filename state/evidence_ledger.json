@@ -30298,6 +30298,41 @@
         "EVID-SUBJECT-KNOWLEDGE-CURRENT-FULL-SUPPORT-LEARNING-SUBSTRATE-COMPOSITION"
       ],
       "claim_boundary": "Route-selection only; no co-location or Learning result yet."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-FULL-SHARE-LEARNING-SUBSTRATE-COLOCATION-ENVELOPE",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "SAME_SOURCE_FUNCTIONAL_SHARE_LEARNING_SUBSTRATE_COLOCATION_POSITIVE",
+      "source_doc": "docs/迭代/v0.862_post86d_full_SHARE_learning_substrate_colocation_envelope机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "0ea894ff1ef6820d2950007e4615993b362090f84ef96c620ce8998229c699b0",
+        "facts": "14/14",
+        "contracts": "21/21",
+        "source_count": 5,
+        "ancestry_births": 915,
+        "candidate_births": 40960,
+        "topology_owner_hits": 427,
+        "functional_full_share_children": 3,
+        "parent_fact_learning_joint_lineages": [
+          5050
+        ],
+        "primary_functional_learning_colocation_children": 2,
+        "primary_source_lineages": [
+          5050
+        ]
+      },
+      "artifacts": [
+        "docs/迭代/v0.862_post86d_full_SHARE_learning_substrate_colocation_envelope机械预检.md",
+        "studies/knowledge_compositional_donor_full_share_learning_colocation_envelope_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-OPERATION-LEARNING-COLOCATION-ROUTE-REVIEW"
+      ],
+      "claim_boundary": "Source-conditioned zero-world mechanical compatibility only. No actual Learning write or prevalence claim."
     }
   ]
 }

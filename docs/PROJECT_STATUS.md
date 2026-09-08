@@ -8,9 +8,9 @@
 
 ## 1. 当前任务
 
-主线已经从 parameterized-operation 形成问题推进到 **同一generic source内 operation 与 Learning substrate 是否共位**。最近的机械组合结果说明现有 post-86D operation substrate 与既有 generic feedback/plasticity evolution owners 可以无扰动组合，但这还不是 actual Learning。
+same-source co-location已机械关闭：lineage5050的两条既有functional full-SHARE child同时携带fact-causal feedback与node/edge eligibility。当前最前边界已推进到 **ordinary settlement 是否真的经later feedback + prior eligibility产生learned-delta write**；这仍不是donor knowledge。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEARNING_SUBSTRATE_COMPOSITION_RESULT_SOURCE_FIRST`。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE_RESULT_SOURCE_FIRST`。
 
 ## 2. 当前功能边界
 
@@ -29,7 +29,7 @@ active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEAR
 
 ## 3. 下一动作
 
-source-first review已选择固定all-five co-location envelope：沿全部5条既有full-SHARE ancestry重放Learning owners，并对每条无条件执行原8192-child identity schedule。仍不启动fresh world、不重跑旧formal D。
+co-location envelope已得到2条same-child positive。下一步先审查这两条child的具体feedback port、eligibility carrier与普通settlement时序，再设计最小settlement→feedback→write diagnostic；仍不进入fresh prevalence、transfer或Selection。
 
 若同源 operation + fact-causal feedback + eligibility 为positive，再进入最小 ordinary `settlement → later feedback activation → learned delta write` diagnostic；之后才讨论identifying/heldout donor Learning。
 

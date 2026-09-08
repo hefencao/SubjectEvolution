@@ -9533,6 +9533,17 @@
         "EVID-SUBJECT-KNOWLEDGE-CURRENT-FULL-SUPPORT-LEARNING-SUBSTRATE-COMPOSITION"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-FULL-SHARE-LEARNING-SUBSTRATE-COLOCATION-ENVELOPE",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE",
+      "status": "ACCEPT_SAME_SOURCE_COLOCATION_REVIEW_SETTLEMENT_FEEDBACK_WRITE_NEXT",
+      "source_doc": "docs/迭代/v0.862_post86d_full_SHARE_learning_substrate_colocation_envelope机械预检.md",
+      "decision": "Accept v0.862 as closing the static same-source co-location boundary: unchanged generic topology produces the same three functional children, and both lineage5050 functional children also carry fact-causal feedback plus node/edge eligibility. Do not call this Learning. Review exact settlement feedback routing, prior eligibility and graph-owned modulation on both positives before any conditional world assay.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FULL-SHARE-LEARNING-SUBSTRATE-COLOCATION-ENVELOPE"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE_RESULT_SOURCE_FIRST"
     }
   ]
 }

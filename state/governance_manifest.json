@@ -29,14 +29,14 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE",
-    "status": "PENDING_ALL5_FIXED_OPERATION_LEARNING_COLOCATION_ENVELOPE",
-    "purpose": "Reconstruct generic Learning fields along all five frozen full-SHARE source lineages and run every existing fixed child schedule to test same-source functional actuator + Learning substrate co-location.",
-    "next_p0": "NONE_UNTIL_PREFLIGHT"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE_RESULT_SOURCE_FIRST",
+    "status": "PENDING_SETTLEMENT_FEEDBACK_WRITE_SEAM_REVIEW",
+    "purpose": "Review exact feedback routing and eligibility geometry of both co-located functional SHARE children, then select the minimum ordinary settlement→feedback→learned-write diagnostic.",
+    "next_p0": "NONE_UNTIL_REVIEW"
   },
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.861_post86d_operation_learning_colocation_information_value_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.862_post86d_full_SHARE_learning_substrate_colocation_envelope机械预检.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -112,7 +112,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-OPERATION-LEARNING-COLOCATION-ROUTE-REVIEW"
+    "DEC-SUBJECT-KNOWLEDGE-FULL-SHARE-LEARNING-SUBSTRATE-COLOCATION-ENVELOPE"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -125,7 +125,6 @@
     "minimum_han_characters": 80
   },
   "recent_decision_ids": [
-    "DEC-SUBJECT-NN-POST86D-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-REVIEW",
     "DEC-SUBJECT-NN-POST86D-SHARE-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-ATTRIBUTION",
     "DEC-SUBJECT-NN-POST86D-SHARE-MUTATION-EVENT-GEOMETRY-REVIEW",
     "DEC-SUBJECT-NN-POST86D-SHARE-FUNCTIONAL-COHISTORY-WIDE-GRID",
@@ -136,7 +135,8 @@
     "DEC-SUBJECT-KNOWLEDGE-LEARNING-SUBSTRATE-SOURCE-PROFILE-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-CURRENT-FULL-SUPPORT-LEARNING-SUBSTRATE-COMPOSITION",
     "DEC-SUBJECT-KNOWLEDGE-CAPABILITY-VALUE-COLOCATION-REVIEW",
-    "DEC-SUBJECT-KNOWLEDGE-OPERATION-LEARNING-COLOCATION-ROUTE-REVIEW"
+    "DEC-SUBJECT-KNOWLEDGE-OPERATION-LEARNING-COLOCATION-ROUTE-REVIEW",
+    "DEC-SUBJECT-KNOWLEDGE-FULL-SHARE-LEARNING-SUBSTRATE-COLOCATION-ENVELOPE"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -167,13 +167,14 @@
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE_RESULT_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEARNING_SUBSTRATE_COMPOSITION",
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEARNING_SUBSTRATE_COMPOSITION_RESULT_SOURCE_FIRST",
-      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE"
+      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE",
+      "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE_RESULT_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.861_post86d_operation_learning_colocation_information_value_source-first审查.md",
-      "studies/knowledge_compositional_donor_operation_learning_colocation_review_v1/review.json",
+      "docs/迭代/v0.862_post86d_full_SHARE_learning_substrate_colocation_envelope机械预检.md",
+      "studies/knowledge_compositional_donor_full_share_learning_colocation_envelope_v1/preflight.json",
       "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
-      "docs/迭代/v0.860_post86d_current_full_support_learning_substrate_composition机械预检.md"
+      "docs/迭代/v0.861_post86d_operation_learning_colocation_information_value_source-first审查.md"
     ],
     "paused_nodes": [
       {
