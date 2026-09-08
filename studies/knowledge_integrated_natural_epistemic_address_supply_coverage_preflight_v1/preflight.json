@@ -1,0 +1,78 @@
+{
+  "schema": "se-integrated-natural-epistemic-address-supply-coverage-preflight-v1",
+  "status": "ALL8_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_COVERAGE_INSTRUMENT_QUALIFIED_EXECUTION_NEXT",
+  "review_sha256": "06de15d6fde06fff54f67c180537c1508bfdb2875ee425a1139c3161e8ea84ad",
+  "source_facts": {
+    "review_exact": true,
+    "all8_fixed": true,
+    "founder_on": true,
+    "flat87_110_token_only": true,
+    "hooks_install": true,
+    "hooks_restore": true,
+    "read_only": true
+  },
+  "source_fact_passed": 7,
+  "source_fact_total": 7,
+  "preflight_contracts": {
+    "zero_simulation": true,
+    "fixed8_seed_panel": true,
+    "fixed256": true,
+    "founder_initial_supply_recorded": true,
+    "all_active_row_ticks_denominator": true,
+    "unique_ever_address_entities_recorded": true,
+    "coordinate_distribution_diagnostic_only": true,
+    "all_packet_receiver_first_responses_recorded": true,
+    "receiver_address_presence_no_content_gate": true,
+    "no_receiver_selection_or_mutation": true,
+    "no_semantic_coordinate_labels": true,
+    "no_rate_tuning_default_change": true,
+    "execution_separate": true
+  },
+  "preflight_contract_passed": 13,
+  "preflight_contract_total": 13,
+  "design": {
+    "seeds": [
+      916101,
+      916102,
+      916103,
+      916104,
+      916105,
+      916106,
+      916107,
+      916108
+    ],
+    "ticks": 256,
+    "initial_entities": 24,
+    "max_entities": 64,
+    "arms": [
+      "founder-on-integrated-live"
+    ],
+    "primary": [
+      "active_entity_ticks_with_any_epistemic_token_address",
+      "unique_entities_ever_with_epistemic_token_address",
+      "packet_receiver_first_responses",
+      "packet_receiver_first_responses_with_any_epistemic_token_address"
+    ],
+    "secondary": [
+      "epistemic_coordinate_address_counts",
+      "receiver_address_count_distribution",
+      "births",
+      "deaths",
+      "living_max_generation"
+    ],
+    "forbidden": [
+      "packet value divergence as gate",
+      "semantic coordinate labels",
+      "receiver-specific mutation",
+      "rate tuning",
+      "default change"
+    ]
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE",
+  "claim_boundary": "Mechanical read-only supply/coverage observer only. No natural frequency result, content success gate, semantic coordinate, receiver competence or default claim.",
+  "canonical_sha256": "8e683cc0c51a45ae1db89bbcbf71bde8d4fa25ff186aac3d8706dedf666f7671"
+}

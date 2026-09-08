@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_ALL8_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_COVERAGE_PREFLIGHT_NEXT",
-      "question": "At what natural frequency does existing generic 111D founder/input-address machinery supply epistemic token addresses, and how often do actual packet receivers have one at first response?",
+      "status": "ACTIVE_ALL8_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_COVERAGE_EXECUTION_NEXT",
+      "question": "How much generic epistemic address supply exists naturally, and how often do actual packet receivers have one?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE"
+        "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE"
       ],
-      "note": "No new address owner or receiver mutation. All8 founder-ON integrated worlds; address coordinates diagnostic-only, packet content/response not a success gate, production default OFF."
+      "note": "Fixed8 founder-ON integrated worlds; read-only supply/coverage only, no content/response success gate, receiver mutation, semantic coordinate or tuning."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6349,7 +6349,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE"
+    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE"
   ],
   "note": "v0.914 admits default-off shared implementation of role-neutral founder initialization. Default-on production activation remains unqualified; implementation must separate genesis accounting from birth mutation and pass FULL."
 }
