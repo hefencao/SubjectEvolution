@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_DEVELOPMENT_SUPPLY",
   "next_experiment_ids": [
-    "DESIGN_GENERIC_SUBJECT_VM_NATURAL_DEPTH_SOURCE_SUPPLY_CALIBRATION"
+    "DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION"
   ],
   "experiments": [
     {
@@ -55793,17 +55793,16 @@
     {
       "id": "DESIGN_GENERIC_SUBJECT_VM_NATURAL_DEPTH_SOURCE_SUPPLY_CALIBRATION",
       "type": "SOURCE_FIRST_DESIGN",
-      "status": "PLANNED_TASK_NEUTRAL_NATURAL_DEPTH_SUPPLY_CALIBRATION_DESIGN",
+      "status": "COMPLETE_PARAM_EXPLORATION_HOLD_IMPORTANT_EVIDENCE_NO_RATE_PROMOTION_FOUNDER_REVIEW_NEXT",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Freeze a task-neutral generation-depth2/4/8 SubjectVM source-supply calibration that tests whether generic mutation/search intensity can produce basic graph, trace/input/output and Learning substrate within small-world evolutionary depth before any architecture admission.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.910_natural_depth_subject_graph_source_supply_mismatch_source-first审查.md",
+      "source_doc": "docs/迭代/v0.911_role_neutral_subjectvm_founder_development_supply_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.911_role_neutral_subjectvm_founder_development_supply_source-first审查.md",
         "docs/迭代/v0.910_natural_depth_subject_graph_source_supply_mismatch_source-first审查.md",
-        "studies/subjectvm_natural_depth_supply_mismatch_review_v1/review.json",
-        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
-        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md"
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -55821,10 +55820,110 @@
           2,
           4,
           8
-        ]
+        ],
+        "exploration_branch": "param-exp/natural-depth-subjectvm-supply",
+        "exploration_commit": "df66061dd4890dfc265a119af7601c1c5d8e3fa4",
+        "assessment_canonical_sha256": "dc1358162c351b4faf53d3ebcbe445b9f7f56284c6b9f1cb5969570395986d74",
+        "assessment_file_sha256": "63aca9d11137bf9c7f659f3fbb08cb1d8dfd54d73909999bb6a1712f842deee6",
+        "integration_disposition": "HOLD",
+        "production_rate_selected": false
       },
       "development_seeds": [],
-      "evidence_ids": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-DEPTH-SUPPLY-CALIBRATION-PARAM-HOLD"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Task-neutral PARAM exploration shows existing Learning runtime can write in a generation2 world when generic structural supply is made very high, but static uniform rate has a strong supply/churn tradeoff and no production rate is selected. Branch remains HOLD; mainline advances to founder/development architecture review.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_DEVELOPMENT_SUPPLY"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_DEVELOPMENT_SUPPLY",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "COMPLETE_FOUNDER_PROVISIONING_ASYMMETRY_IDENTIFIED_ROLE_NEUTRAL_INITIALIZER_DESIGN_NEXT",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Separate empty-founder U0 external-validity baseline from production SubjectVM founder provisioning; compare current BODY/policy founder variation, SubjectVM heritable structural surface and held task-neutral rate exploration without promoting a rate or assisted scaffold.",
+      "parent_experiment_id": "DESIGN_GENERIC_SUBJECT_VM_NATURAL_DEPTH_SOURCE_SUPPLY_CALIBRATION",
+      "source_doc": "docs/迭代/v0.911_role_neutral_subjectvm_founder_development_supply_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.911_role_neutral_subjectvm_founder_development_supply_source-first审查.md",
+        "studies/cognition_subjectvm_founder_development_supply_review_v1/review.json",
+        "docs/迭代/v0.910_natural_depth_subject_graph_source_supply_mismatch_source-first审查.md",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation/world execution.",
+        "Do not promote any PARAM rate or merge the exploration branch.",
+        "Keep U0 true-empty founder as the unassisted science baseline.",
+        "Do not reuse A1 standing/fixed/random scaffold as a production mechanism.",
+        "Do not initialize learned/dynamic state.",
+        "No SHARE/E/F/packet/receiver/fitness semantics in founder mechanism admission.",
+        "No NGLK/GenomeOrganization/two-parent automatic activation."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "artifact_canonical_sha256": "bc901a3a3abd84e9ab6824f9924c202f8641e58b89765f535c7a4b8724eefc03",
+        "founder_probe_rows": 24,
+        "subjectvm_structural_array_count": 41,
+        "body_policy_founder_unique_genotypes": 24,
+        "subjectvm_founder_expressed_nodes": 0,
+        "subjectvm_founder_expressed_edges": 0,
+        "param_exploration_commit": "df66061dd4890dfc265a119af7601c1c5d8e3fa4",
+        "param_rate_promoted": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-DEPTH-SUPPLY-CALIBRATION-PARAM-HOLD",
+        "EVID-SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Current BODY/policy founders begin with stable-ID-keyed heritable genotype variation while SubjectVM founders have zero expressed morphology/plasticity despite an existing 41-field heritable structural allele surface. Empty founder remains U0 science baseline; a separate role-neutral founder structural initialization owner enters design only, with no rate or mechanism implementation admitted.",
+      "next_experiment_ids": [
+        "DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION"
+      ]
+    },
+    {
+      "id": "DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION",
+      "type": "SOURCE_FIRST_DESIGN",
+      "status": "PLANNED_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION_REPRESENTATION_DESIGN",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Compare the minimum generic representations for t=0 SubjectVM founder heritable structural variation: direct initialization of existing structural alleles versus a separate latent germline/development seed, while preserving U0 empty-founder non-regression and acquired-state reset.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_DEVELOPMENT_SUPPLY",
+      "source_doc": "docs/迭代/v0.911_role_neutral_subjectvm_founder_development_supply_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.911_role_neutral_subjectvm_founder_development_supply_source-first审查.md",
+        "studies/cognition_subjectvm_founder_development_supply_review_v1/review.json",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "docs/PARTITIONED_SUBJECT_GRAPH_VM.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero world/fitness/Selection.",
+        "U0 initializer OFF must preserve current empty-founder semantics.",
+        "No task-conditioned motifs/ports/Action conjunctions.",
+        "No learned/dynamic state initialization.",
+        "No hidden virtual generations or standing bootstrap.",
+        "No default-on mechanism before implementation FULL and independent scientific activation.",
+        "Compare direct existing-allele initialization before admitting a second genotype representation."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "candidate_representations": [
+          "DIRECT_EXISTING_STRUCTURAL_ALLELE_INITIALIZATION",
+          "SEPARATE_LATENT_GERMLINE_DEVELOPMENT_SEED"
+        ],
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY-REVIEW"
+      ],
       "formal_evidence": false,
       "result_summary": "Planned.",
       "next_experiment_ids": []

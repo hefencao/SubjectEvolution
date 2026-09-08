@@ -6311,6 +6311,25 @@
       ],
       "priority": "P0_POST_PACKET_86D_COMPOSITION_PREFLIGHT",
       "note": "The packet/epistemic transport-storage-immediate-ingress substrate remains FULL-accepted. v0.619 finds two downstream gaps rather than a packet-owner failure: factorized heredity cannot yet address epistemic ports and stored copies lack long-term readback. The next current-route unit is post-packet 86D composition preflight; concrete epistemic addressability design is intentionally deferred until after a fresh-from-main 86D migration."
+    },
+    {
+      "id": "MECH-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-STRUCTURAL-INITIALIZATION",
+      "status": "HYPOTHESIS_ONLY_DESIGN_REQUIRED",
+      "mechanism_kind": "hereditary-development",
+      "statement": "Candidate default-off t=0 SubjectVM founder owner that initializes only the existing stable-locus heritable structural allele surface from deterministic role-neutral founder identity, while U0 keeps it OFF and descendants continue existing structural inheritance plus ordinary mutation.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-DEPTH-SOURCE-SUPPLY-MISMATCH-REVIEW",
+        "EVID-SUBJECT-VM-NATURAL-DEPTH-SUPPLY-CALIBRATION-PARAM-HOLD",
+        "EVID-SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY-REVIEW"
+      ],
+      "existing_mechanisms_inadequate_reason": "Current production gives BODY/policy founders stable-ID-keyed heritable genotype variation but SubjectVM founders have no expressed morphology/plasticity. Current low mutation needs much deeper lineage maturation than natural small worlds provide; static high mutation can force supply but causes substantial ongoing structural churn. A1 bootstrap, recombination and GenomeOrganization do not own the missing t=0 provisioning role.",
+      "next_experiment_id": "DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-DEPTH-SUPPLY-CALIBRATION-PARAM-HOLD",
+        "EVID-SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY-REVIEW"
+      ],
+      "priority": "P0_ARCHITECTURE_DESIGN",
+      "note": "No implementation or default change is admitted. First compare direct initialization of existing structural alleles against a separate latent germline/development representation; U0 non-regression is mandatory."
     }
   ],
   "mechanism_admission_rule": {
@@ -6322,7 +6341,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "DESIGN_GENERIC_SUBJECT_VM_NATURAL_DEPTH_SOURCE_SUPPLY_CALIBRATION"
+    "DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION"
   ],
-  "note": "v0.904 directly closes the receiver content-use gap at candidate level: actual learned donor q23 content restores the fixed receiver full heldout operation on7/7 addressed-difference ticks, while learned-cut/no-packet do not. Next isolate whether existing physical packet transport/receipt preserves this effect."
+  "note": "v0.911 separates U0 true-empty SubjectVM founders from the unresolved production founder-provisioning role. Task-neutral PARAM evidence is HOLD and selects no rate. Next design a role-neutral founder structural initialization representation; Knowledge local maturation and Selection remain parked."
 }

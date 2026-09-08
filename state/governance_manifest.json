@@ -27,18 +27,18 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-VM-GENERIC-NATURAL-DEPTH-SOURCE-SUPPLY",
+  "active_research_line": "SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER_RESULT_SOURCE_FIRST",
-    "status": "COMPLETE_GENERIC_EVOLUTIONARY_DEPTH_MISMATCH_IDENTIFIED_TASK_NEUTRAL_CALIBRATION_NEXT",
-    "purpose": "Natural integrated world is too shallow for current independent generic birth-owner supply; design task-neutral generation2/4/8 calibration before any Knowledge or architecture repair.",
-    "next_p0": "DESIGN_GENERIC_SUBJECT_VM_NATURAL_DEPTH_SOURCE_SUPPLY_CALIBRATION"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_DEVELOPMENT_SUPPLY",
+    "status": "COMPLETE_FOUNDER_PROVISIONING_ASYMMETRY_IDENTIFIED_ROLE_NEUTRAL_INITIALIZER_DESIGN_NEXT",
+    "purpose": "Separate U0 empty-founder science baseline from practical production founder provisioning and select a task-neutral structural initialization representation design without promoting PARAM rates or assisted scaffolds.",
+    "next_p0": "DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_DEVELOPMENT_SUPPLY",
   "next_experiment_ids": [
-    "DESIGN_GENERIC_SUBJECT_VM_NATURAL_DEPTH_SOURCE_SUPPLY_CALIBRATION"
+    "DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION"
   ],
-  "active_iteration_source": "docs/迭代/v0.910_natural_depth_subject_graph_source_supply_mismatch_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.911_role_neutral_subjectvm_founder_development_supply_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -114,7 +114,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-VM-NATURAL-DEPTH-SOURCE-SUPPLY-MISMATCH"
+    "DEC-SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -237,12 +237,16 @@
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK_AND_SENDER_EMISSION_BOUNDARY",
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_CONFIG_COMPOSITION",
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER",
-      "REVIEW_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER_RESULT_SOURCE_FIRST"
+      "REVIEW_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER_RESULT_SOURCE_FIRST",
+      "DESIGN_GENERIC_SUBJECT_VM_NATURAL_DEPTH_SOURCE_SUPPLY_CALIBRATION",
+      "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_DEVELOPMENT_SUPPLY"
     ],
     "context_docs": [
+      "docs/迭代/v0.911_role_neutral_subjectvm_founder_development_supply_source-first审查.md",
+      "studies/cognition_subjectvm_founder_development_supply_review_v1/review.json",
       "docs/迭代/v0.910_natural_depth_subject_graph_source_supply_mismatch_source-first审查.md",
-      "studies/subjectvm_natural_depth_supply_mismatch_review_v1/review.json",
-      "docs/迭代/v0.909_integrated_natural_sender_content_development_observer机械预检.md"
+      "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
+      "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md"
     ],
     "paused_nodes": [
       {

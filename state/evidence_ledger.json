@@ -32029,6 +32029,67 @@
         "studies/subjectvm_natural_depth_supply_mismatch_review_v1/test_review.py"
       ],
       "claim_boundary": "Identifies a generic small-world evolutionary-depth/source-supply mismatch. Does not select a production rate, founder initializer, recombination mode, GenomeOrganization or environment change."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-NATURAL-DEPTH-SUPPLY-CALIBRATION-PARAM-HOLD",
+      "experiment_id": "DESIGN_GENERIC_SUBJECT_VM_NATURAL_DEPTH_SOURCE_SUPPLY_CALIBRATION",
+      "evidence_class": "PARAMETER_EXPLORATION",
+      "status": "HOLD_IMPORTANT_EVIDENCE_NO_RATE_PROMOTION",
+      "source_doc": "docs/迭代/v0.911_role_neutral_subjectvm_founder_development_supply_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "exploration_branch": "param-exp/natural-depth-subjectvm-supply",
+        "exploration_commit": "df66061dd4890dfc265a119af7601c1c5d8e3fa4",
+        "assessment_canonical_sha256": "dc1358162c351b4faf53d3ebcbe445b9f7f56284c6b9f1cb5969570395986d74",
+        "assessment_file_sha256": "63aca9d11137bf9c7f659f3fbb08cb1d8dfd54d73909999bb6a1712f842deee6",
+        "uniform16_g8_learning_ready": 256,
+        "uniform16_g8_integrated": 125,
+        "uniform16_integrated_retention": 0.9666666666666667,
+        "uniform16_structural_change_fraction": 0.16607666015625,
+        "uniform32_g8_integrated": 752,
+        "uniform32_structural_change_fraction": 0.3922119140625,
+        "uniform64_world_joint": 295,
+        "uniform64_world_active_learned_state": 140,
+        "uniform64_structural_change_fraction": 0.744476318359375,
+        "production_rate_selected": false,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_DEVELOPMENT_SUPPLY"
+      },
+      "artifacts": [
+        "docs/迭代/v0.911_role_neutral_subjectvm_founder_development_supply_source-first审查.md"
+      ],
+      "claim_boundary": "Branch-local task-neutral parameter evidence only. It refutes a hard Learning runtime gap and shows a supply/churn tradeoff, but promotes no rate, config or exploration code."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_DEVELOPMENT_SUPPLY",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "FOUNDER_PROVISIONING_ASYMMETRY_ROLE_NEUTRAL_INITIALIZER_DESIGN_SELECTED",
+      "source_doc": "docs/迭代/v0.911_role_neutral_subjectvm_founder_development_supply_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "bc901a3a3abd84e9ab6824f9924c202f8641e58b89765f535c7a4b8724eefc03",
+        "facts": "19/19",
+        "contracts": "14/14",
+        "body_policy_founder_nonzero_genotype_values": 3264,
+        "body_policy_founder_unique_rows": 24,
+        "subjectvm_founder_expressed_nodes": 0,
+        "subjectvm_founder_expressed_edges": 0,
+        "subjectvm_active_io_trace_feedback": 0,
+        "subjectvm_structural_array_count": 41,
+        "subjectvm_founder_initializer_config_fields": 0,
+        "next_component": "DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.911_role_neutral_subjectvm_founder_development_supply_source-first审查.md",
+        "studies/cognition_subjectvm_founder_development_supply_review_v1/review.json",
+        "studies/cognition_subjectvm_founder_development_supply_review_v1/review.py",
+        "studies/cognition_subjectvm_founder_development_supply_review_v1/test_review.py"
+      ],
+      "claim_boundary": "Identifies a production founder-provisioning architecture role and selects independent design only. U0 empty-founder remains the unassisted baseline; no initializer implementation, rate, GenomeOrganization, two-parent, fitness or Selection is admitted."
     }
   ]
 }

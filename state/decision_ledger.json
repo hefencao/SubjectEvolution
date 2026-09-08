@@ -10100,6 +10100,18 @@
         "EVID-SUBJECT-VM-NATURAL-DEPTH-SOURCE-SUPPLY-MISMATCH-REVIEW"
       ],
       "next_p0": "DESIGN_GENERIC_SUBJECT_VM_NATURAL_DEPTH_SOURCE_SUPPLY_CALIBRATION"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_DEVELOPMENT_SUPPLY",
+      "status": "ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION_DESIGN_SELECTED",
+      "source_doc": "docs/迭代/v0.911_role_neutral_subjectvm_founder_development_supply_source-first审查.md",
+      "decision": "Do not promote the natural-depth PARAM rates and do not replace U0 with a scaffold. Treat true-empty SubjectVM founders as an external-validity baseline, while recognizing that production currently lacks a founder provisioning owner despite an existing 41-field heritable structural surface. Design a default-off, task-neutral founder structural initialization representation next; compare direct existing-allele initialization before adding a second latent genotype.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-DEPTH-SUPPLY-CALIBRATION-PARAM-HOLD",
+        "EVID-SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY-REVIEW"
+      ],
+      "next_p0": "DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION"
     }
   ]
 }
