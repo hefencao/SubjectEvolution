@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.953已在固定自然lineage287 g6上形成真正source-conditioned native learned write：coord0 protocol input先生成node5 prior eligibility，随后fact feedback port12经production writer只写node5 learned bias `-0.00196613`；wrong-input、feedback-cut、writer-cut均0。下一步隔离该learned delta做strict-later protocol trace readback。
+v0.954已证明v0.953实际node5 learned bias在strict-later readback中因果改变future protocol trace coord0；LIVE/CUT readback前所有non-learned state exact。差异在coord0、wrong coord1、presence-only和all-zero上下文都存在，因此分类为persistent protocol-carrier node-memory manifestation，而不是coord0 cue-gated recall。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE`
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK`
 
-next：`PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK`
+next：`REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK_RESULT_SOURCE_FIRST`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE
 
 ## 4. 下一动作
 
-从v0.953的writer-cut/common post-experience dynamic state构造两条strict-later readback arm，只让LIVE arm额外带入node5 learned bias delta，所有non-learned state与其它learned entries exact相同；禁用新eligibility/write。比较未来node5 state与24D trace，尤其coord0；不进入packet、receiver或world。
+source-first对齐v0.927 natural learned-causal wire payload与历史role-free communication生态后果证据，判断是否还需要任何transport/quantization fixture。若wire与生态后果已被独立覆盖，则停止重复mechanics，转向rare natural protocol×Learning carrier在真实生态中的形成、传播与Selection尺度。
 
 ## 5. 类型化任务进度树
 

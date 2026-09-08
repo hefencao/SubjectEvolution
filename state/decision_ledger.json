@@ -10613,6 +10613,18 @@
         "EVID-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-NATIVE-LEARNING-WRITE"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-LEARNED-ONLY-TRACE-READBACK",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK",
+      "status": "LEARNED_PROTOCOL_TRACE_POSITIVE_PERSISTENT_NOT_CUE_GATED_EVIDENCE_INTEGRATION_NEXT",
+      "source_doc": "docs/迭代/v0.954_natural_protocol_carrier_learned_only_trace_readback机械预检.md",
+      "decision": "Accept future protocol-trace causality of the actual learned bias, but classify it as persistent node memory because divergence does not require coord0 cue. Before any packet/receiver rerun, integrate existing natural packet-payload and role-free ecological evidence and return to the earliest unresolved natural supply/Selection boundary.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-NATIVE-LEARNING-WRITE",
+        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-LEARNED-ONLY-TRACE-READBACK"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK_RESULT_SOURCE_FIRST"
     }
   ]
 }

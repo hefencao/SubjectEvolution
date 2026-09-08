@@ -1,0 +1,282 @@
+{
+  "schema": "se-natural-protocol-carrier-learned-only-trace-readback-v1",
+  "status": "FIXED_LINEAGE287_NATIVE_LEARNED_STATE_FUTURE_PROTOCOL_TRACE_CAUSAL_PERSISTENT_NOT_CONTEXT_GATED_REVIEW_NEXT",
+  "source_facts": {
+    "v0953_exact": true,
+    "all_contexts_start_nonlearned_exact": true,
+    "all_contexts_start_learned_diff_only_node5": true,
+    "native_learned_delta_exact": true,
+    "coord0_future_node_divergence": true,
+    "coord0_future_trace_divergence": true,
+    "coord0_trace_difference_only_coord0": true,
+    "wrong_context_also_diverges": true,
+    "presence_only_also_diverges": true,
+    "all_zero_also_diverges": true,
+    "learned_difference_persists_without_new_writes": true
+  },
+  "source_fact_passed": 11,
+  "source_fact_total": 11,
+  "preflight_contracts": {
+    "zero_simulation": true,
+    "zero_world_steps": true,
+    "fixed_source_only": true,
+    "native_write_not_reinvented": true,
+    "live_and_cut_experience_inputs_exact_same": true,
+    "nonlearned_state_exact_before_readback_required": true,
+    "only_actual_v0953_learned_delta_differs": true,
+    "strict_later_start_tick2": true,
+    "fixed8_readback_ticks": true,
+    "readback_new_learning_disabled": true,
+    "readback_new_eligibility_disabled": true,
+    "full24d_trace_primary": true,
+    "coord0_diagnostic_not_semantic_label": true,
+    "wrong_presence_zero_contexts_predeclared": true,
+    "context_gated_recall_not_claimed": true,
+    "packet_receiver_knowledge_not_claimed": true,
+    "no_mechanism_rate_schema_default_change": true
+  },
+  "preflight_contract_passed": 17,
+  "preflight_contract_total": 17,
+  "source": {
+    "run_seed": 946001,
+    "lineage": 287,
+    "generation": 6,
+    "entity_id": 946124863,
+    "subject_id": 946224863
+  },
+  "native_write_sha256": "b74a054ffe1e31f4baf32da092692f8c87f8192b87beb8a09c2c8bc0a9759a5d",
+  "readback": {
+    "start_tick": 2,
+    "ticks": 8,
+    "contexts": [
+      "coord0",
+      "wrong_coord1",
+      "presence_only",
+      "all_zero"
+    ],
+    "records": [
+      {
+        "context": "coord0",
+        "readback_ticks": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "nonlearned_start_diff_fields": [],
+        "learned_node_diff_indices": [
+          5
+        ],
+        "learned_edge_diff_indices": [],
+        "node5_learned_delta_at_start": -0.001966131618246436,
+        "future_node_state_divergence": true,
+        "future_node5_state_divergence": true,
+        "future_trace_divergence": true,
+        "future_trace_coord0_divergence": true,
+        "trace_difference_coordinates": [
+          0
+        ],
+        "trace_l1_difference": 0.001049759709175646,
+        "trace_max_abs_difference": 0.00014774315059185028,
+        "trace_coord0_differences": [
+          -0.00014774315059185028,
+          -0.00012649479322135448,
+          -0.0001295893162023276,
+          -0.00012913933460367844,
+          -0.0001292047772949445,
+          -0.00012919525761390105,
+          -0.000129196639335305,
+          -0.00012919644031228472
+        ],
+        "node5_state_differences": [
+          -0.0019629299640655518,
+          -0.001680612564086914,
+          -0.0017217285931110382,
+          -0.001715750084258616,
+          -0.0017166195320896804,
+          -0.0017164930250146426,
+          -0.0017165113965802448,
+          -0.0017165087936632517
+        ],
+        "post_readback_learned_node_diff_indices": [
+          5
+        ],
+        "post_readback_learned_edge_diff_indices": []
+      },
+      {
+        "context": "wrong_coord1",
+        "readback_ticks": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "nonlearned_start_diff_fields": [],
+        "learned_node_diff_indices": [
+          5
+        ],
+        "learned_edge_diff_indices": [],
+        "node5_learned_delta_at_start": -0.001966131618246436,
+        "future_node_state_divergence": true,
+        "future_node5_state_divergence": true,
+        "future_trace_divergence": true,
+        "future_trace_coord0_divergence": true,
+        "trace_difference_coordinates": [
+          0
+        ],
+        "trace_l1_difference": 0.001049973843114893,
+        "trace_max_abs_difference": 0.00014798389747738838,
+        "trace_coord0_differences": [
+          -0.00014798389747738838,
+          -0.0001264642778551206,
+          -0.00012959379091626033,
+          -0.0001291386811317352,
+          -0.0001292048683012581,
+          -0.00012919524291277185,
+          -0.00012919663869048748,
+          -0.0001291964458298711
+        ],
+        "node5_state_differences": [
+          -0.001966118812561035,
+          -0.0016802093014121056,
+          -0.0017217880231328309,
+          -0.0017157414404209703,
+          -0.0017166207371701603,
+          -0.0017164928962074555,
+          -0.001716511469922466,
+          -0.0017165087794257516
+        ],
+        "post_readback_learned_node_diff_indices": [
+          5
+        ],
+        "post_readback_learned_edge_diff_indices": []
+      },
+      {
+        "context": "presence_only",
+        "readback_ticks": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "nonlearned_start_diff_fields": [],
+        "learned_node_diff_indices": [
+          5
+        ],
+        "learned_edge_diff_indices": [],
+        "node5_learned_delta_at_start": -0.001966131618246436,
+        "future_node_state_divergence": true,
+        "future_node5_state_divergence": true,
+        "future_trace_divergence": true,
+        "future_trace_coord0_divergence": true,
+        "trace_difference_coordinates": [
+          0
+        ],
+        "trace_l1_difference": 0.001049973843114893,
+        "trace_max_abs_difference": 0.00014798389747738838,
+        "trace_coord0_differences": [
+          -0.00014798389747738838,
+          -0.0001264642778551206,
+          -0.00012959379091626033,
+          -0.0001291386811317352,
+          -0.0001292048683012581,
+          -0.00012919524291277185,
+          -0.00012919663869048748,
+          -0.0001291964458298711
+        ],
+        "node5_state_differences": [
+          -0.001966118812561035,
+          -0.0016802093014121056,
+          -0.0017217880231328309,
+          -0.0017157414404209703,
+          -0.0017166207371701603,
+          -0.0017164928962074555,
+          -0.001716511469922466,
+          -0.0017165087794257516
+        ],
+        "post_readback_learned_node_diff_indices": [
+          5
+        ],
+        "post_readback_learned_edge_diff_indices": []
+      },
+      {
+        "context": "all_zero",
+        "readback_ticks": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "nonlearned_start_diff_fields": [],
+        "learned_node_diff_indices": [
+          5
+        ],
+        "learned_edge_diff_indices": [],
+        "node5_learned_delta_at_start": -0.001966131618246436,
+        "future_node_state_divergence": true,
+        "future_node5_state_divergence": true,
+        "future_trace_divergence": true,
+        "future_trace_coord0_divergence": true,
+        "trace_difference_coordinates": [
+          0
+        ],
+        "trace_l1_difference": 0.001049973843114893,
+        "trace_max_abs_difference": 0.00014798389747738838,
+        "trace_coord0_differences": [
+          -0.00014798389747738838,
+          -0.0001264642778551206,
+          -0.00012959379091626033,
+          -0.0001291386811317352,
+          -0.0001292048683012581,
+          -0.00012919524291277185,
+          -0.00012919663869048748,
+          -0.0001291964458298711
+        ],
+        "node5_state_differences": [
+          -0.001966118812561035,
+          -0.0016802093014121056,
+          -0.0017217880231328309,
+          -0.0017157414404209703,
+          -0.0017166207371701603,
+          -0.0017164928962074555,
+          -0.001716511469922466,
+          -0.0017165087794257516
+        ],
+        "post_readback_learned_node_diff_indices": [
+          5
+        ],
+        "post_readback_learned_edge_diff_indices": []
+      }
+    ]
+  },
+  "classification": {
+    "learned_state_future_trace_causal": "POSITIVE",
+    "trace_coordinate": "coord0 only",
+    "context_gated_to_coord0": "NO",
+    "effect_type": "persistent protocol-carrier node-bias manifestation",
+    "interpretation": "The actual learned bias written by the protocol-conditioned experience is read by future graph execution and changes trace coord0. Because the divergence also appears under wrong/presence-only/zero readback, it is a persistent node-memory effect rather than a cue-gated coord0 recall claim."
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK_RESULT_SOURCE_FIRST",
+  "claim_boundary": "Fixed-source learned-only strict-later causal readback. Actual v0.953 learned bias changes future protocol trace coord0, but the effect is not gated by re-presenting coord0 and must be classified as persistent node-memory manifestation. No semantic recall, natural prevalence, packet/receiver reuse, Knowledge utility, fitness, Selection or default claim.",
+  "canonical_sha256": "f56a74bd107b3d824bc8f1d75dc6e4ea45a93973f25a9e57a83bde4089602b5a"
+}
