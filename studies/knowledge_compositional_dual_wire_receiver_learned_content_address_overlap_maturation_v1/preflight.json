@@ -1,0 +1,124 @@
+{
+  "schema": "se-knowledge-dual-wire-receiver-learned-content-address-overlap-maturation-v1",
+  "status": "RECEIVER_LEARNED_CONTENT_ADDRESS_OVERLAP_ZERO_SOURCE_REVIEW_NEXT",
+  "source_facts": {
+    "v0902_exact": true,
+    "exact_two_receiver_parents": true,
+    "parents_reconstruct_exact": true,
+    "fixed8192_each": true,
+    "identity_namespace_preexecution_collision_zero": true,
+    "wire_mask_exact": true,
+    "zero_packet_execution": true,
+    "zero_Simulation": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 9,
+  "source_fact_total": 9,
+  "preflight_contracts": {
+    "all16384_births_unconditional": true,
+    "existing_topology_inheritance_only": true,
+    "wire_mask_classification_only": true,
+    "no_coord_targeted_mutation": true,
+    "no_donor_learned_state_copy": true,
+    "functional_replay_only_after_structural_overlap": true,
+    "functional_primary_requires_share2002_coord4": true,
+    "zero_overlap_valid": true,
+    "no_run_until_or_extension": true,
+    "no_codec_learning_or_mutation_rate_change": true,
+    "no_physical_packet_execution": true,
+    "no_EF_G_Selection": true
+  },
+  "preflight_contract_passed": 12,
+  "preflight_contract_total": 12,
+  "identity_contract": {
+    "entity_base": 8903000000,
+    "subject_base": 18903000000,
+    "tracked_collision": 0,
+    "history_collision": 0
+  },
+  "wire_difference_coordinates": [
+    2,
+    23
+  ],
+  "aggregate": {
+    "births": 16384,
+    "raw_wire_overlap_children": 1,
+    "coord2_overlap_children": 0,
+    "coord23_overlap_children": 1,
+    "both_wire_coords_children": 0,
+    "full_operation_plus_wire_overlap": 0,
+    "full_operation_plus_coord2": 0,
+    "full_operation_plus_coord23": 0,
+    "full_operation_plus_both_wire_coords": 0
+  },
+  "records": [
+    {
+      "source_candidate_index": 1611,
+      "parent_entity_id": 8902006783,
+      "parent_token_coordinates": [
+        12
+      ],
+      "births": 8192,
+      "raw_wire_overlap_children": 0,
+      "coord2_overlap_children": 0,
+      "coord23_overlap_children": 0,
+      "both_wire_coords_children": 0,
+      "full_operation_plus_wire_overlap": 0,
+      "full_operation_plus_coord2": 0,
+      "full_operation_plus_coord23": 0,
+      "full_operation_plus_both_wire_coords": 0,
+      "overlap_details": []
+    },
+    {
+      "source_candidate_index": 5148,
+      "parent_entity_id": 8902012561,
+      "parent_token_coordinates": [
+        22
+      ],
+      "births": 8192,
+      "raw_wire_overlap_children": 1,
+      "coord2_overlap_children": 0,
+      "coord23_overlap_children": 1,
+      "both_wire_coords_children": 0,
+      "full_operation_plus_wire_overlap": 0,
+      "full_operation_plus_coord2": 0,
+      "full_operation_plus_coord23": 0,
+      "full_operation_plus_both_wire_coords": 0,
+      "overlap_details": [
+        {
+          "candidate_index": 4046,
+          "child_entity_id": 8903012238,
+          "child_subject_id": 18903012238,
+          "token_coordinates": [
+            22,
+            23
+          ],
+          "wire_overlap_coordinates": [
+            23
+          ],
+          "hosts": [
+            {
+              "node": 1,
+              "coordinate": 22,
+              "gate": -0.17313256859779358
+            },
+            {
+              "node": 8,
+              "coordinate": 23,
+              "gate": -0.1675778478384018
+            }
+          ],
+          "full_operation": false,
+          "candidate": null
+        }
+      ]
+    }
+  ],
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_LEARNED_CONTENT_ADDRESS_OVERLAP_RESULT_SOURCE_FIRST",
+  "claim_boundary": "Fixed second-generation generic receiver structural maturation. Positive means a fresh-zero full-operation receiver has an existing epistemic input address on at least one physically learned-dependent donor wire coordinate. It does not yet show physical packet delivery or receiver content-causal behavior.",
+  "canonical_sha256": "8cd77045552dfa67f7598f57efb61ceb8beab5dd829f8726d9711da721af721d"
+}

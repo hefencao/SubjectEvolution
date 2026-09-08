@@ -10012,6 +10012,17 @@
         "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-EPISTEMIC-ADDRESS-MATURATION"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_LEARNED_CONTENT_ADDRESS_OVERLAP_MATURATION"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-LEARNED-CONTENT-ADDRESS-OVERLAP-MATURATION",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_LEARNED_CONTENT_ADDRESS_OVERLAP_MATURATION",
+      "status": "STOP_BIRTH_EXPANSION_TEST_CONTENT_GATED_RECEIVER",
+      "source_doc": "docs/迭代/v0.903_dual_wire_receiver_learned_content_address_overlap_maturation机械预检.md",
+      "decision": "Do not extend the second-generation birth budget after zero no-packet full-operation+wire-overlap. The sole raw overlap child retains target and argument while epistemic coord23 now drives its SHARE trace host; directly test fixed donor LIVE/CUT content on this receiver before any further structural search.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-LEARNED-CONTENT-ADDRESS-OVERLAP-MATURATION"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_CONTENT_GATED_OPERATION_READBACK"
     }
   ]
 }

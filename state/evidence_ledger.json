@@ -31757,6 +31757,43 @@
         "studies/knowledge_compositional_dual_wire_receiver_epistemic_address_maturation_v1/test_preflight.py"
       ],
       "claim_boundary": "Existing generic mutation can co-locate current full-operation structure with an epistemic token address. The two supplied receivers do not address the donor learned-dependent wire coordinates, so receiver learned-content causal reuse remains untested."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-LEARNED-CONTENT-ADDRESS-OVERLAP-MATURATION",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_LEARNED_CONTENT_ADDRESS_OVERLAP_MATURATION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "RAW_WIRE_OVERLAP1_NO_PACKET_FULL0_CONTENT_GATED_CANDIDATE_IDENTIFIED",
+      "source_doc": "docs/迭代/v0.903_dual_wire_receiver_learned_content_address_overlap_maturation机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "8cd77045552dfa67f7598f57efb61ceb8beab5dd829f8726d9711da721af721d",
+        "births": 16384,
+        "raw_wire_overlap_children": 1,
+        "coord23_overlap_children": 1,
+        "full_operation_plus_wire_overlap": 0,
+        "unique_overlap_child": 8903012238,
+        "unique_overlap_coordinates": [
+          22,
+          23
+        ],
+        "zero_ingress_operation_ports": [
+          2,
+          23
+        ],
+        "missing_role_port": 12,
+        "epistemic_host_node": 8,
+        "epistemic_host_trace_port": 12,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_CONTENT_GATED_OPERATION_READBACK"
+      },
+      "artifacts": [
+        "docs/迭代/v0.903_dual_wire_receiver_learned_content_address_overlap_maturation机械预检.md",
+        "studies/knowledge_compositional_dual_wire_receiver_learned_content_address_overlap_maturation_v1/preflight.json",
+        "studies/knowledge_compositional_dual_wire_receiver_learned_content_address_overlap_maturation_v1/preflight.py",
+        "studies/knowledge_compositional_dual_wire_receiver_learned_content_address_overlap_maturation_v1/test_preflight.py"
+      ],
+      "claim_boundary": "The fixed second-generation no-packet full-operation+wire-overlap primary is zero. Source attribution identifies one receiver where epistemic coord23 replaces ordinary drive on the SHARE trace host; content-gated operation is a hypothesis for direct causal readback, not yet transfer evidence."
     }
   ]
 }

@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_LEARNED_CONTENT_ADDRESS_OVERLAP_MATURATION"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_CONTENT_GATED_OPERATION_READBACK"
   ],
-  "note": "v0.902 closes a hard structural incompatibility explanation: two fixed descendants naturally retain the full SHARE+target+argument operation while adding an epistemic token address. Those addresses are12/22, disjoint from donor learned-wire coordinates2/23; direct learned-content dose remains zero, so one fixed generic sequential address-overlap maturation step is next before physical transfer."
+  "note": "v0.903 fixed second-generation primary is zero, but the sole coord23-overlap child specifically routes epistemic coord23 into the existing SHARE trace host while retaining target+argument. Stop birth expansion and test whether actual learned-dependent donor content causally restores the full operation."
 }

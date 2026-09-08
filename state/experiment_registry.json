@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_EPISTEMIC_ADDRESS_MATURATION",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_LEARNED_CONTENT_ADDRESS_OVERLAP_MATURATION",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_LEARNED_CONTENT_ADDRESS_OVERLAP_MATURATION"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_CONTENT_GATED_OPERATION_READBACK"
   ],
   "experiments": [
     {
@@ -55396,16 +55396,16 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_LEARNED_CONTENT_ADDRESS_OVERLAP_MATURATION",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PLANNED_FIXED16384_LEARNED_CONTENT_ADDRESS_OVERLAP_MATURATION",
+      "status": "COMPLETE_RAW_OVERLAP1_NO_PACKET_FULL0_CONTENT_GATED_READBACK_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "From the two fixed full-operation+epistemic-address receiver structures, execute fixed ordinary inherited descendants and measure co-location of the preserved full operation with an epistemic input address that overlaps the donor learned-dependent wire mask {2,23}.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_EPISTEMIC_ADDRESS_MATURATION",
-      "source_doc": "docs/迭代/v0.902_dual_wire_receiver_epistemic_address_maturation机械预检.md",
+      "source_doc": "docs/迭代/v0.903_dual_wire_receiver_learned_content_address_overlap_maturation机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.902_dual_wire_receiver_epistemic_address_maturation机械预检.md",
-        "studies/knowledge_compositional_dual_wire_receiver_epistemic_address_maturation_v1/preflight.json",
-        "docs/迭代/v0.900_repeated_experience_carrier_quantization_alignment机械预检.md"
+        "docs/迭代/v0.903_dual_wire_receiver_learned_content_address_overlap_maturation机械预检.md",
+        "studies/knowledge_compositional_dual_wire_receiver_learned_content_address_overlap_maturation_v1/preflight.json",
+        "docs/迭代/v0.902_dual_wire_receiver_epistemic_address_maturation机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -55429,14 +55429,63 @@
           2,
           23
         ],
+        "simulation_runs": 0,
+        "artifact_canonical_sha256": "8cd77045552dfa67f7598f57efb61ceb8beab5dd829f8726d9711da721af721d",
+        "raw_wire_overlap_children": 1,
+        "full_operation_plus_wire_overlap": 0,
+        "unique_overlap_child": 8903012238,
+        "unique_overlap_coordinate": 23
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-EPISTEMIC-ADDRESS-MATURATION",
+        "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-LEARNED-CONTENT-ADDRESS-OVERLAP-MATURATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Fixed16384 second-generation maturation produced one raw donor-wire address overlap (coord23) but zero no-packet full-operation+overlap positives. Exact attribution shows the unique child 8903012238 retains target2+argument23 while its SHARE trace host node8 is newly driven by epistemic coord23, so the no-packet primary may exclude a content-gated receiver. Stop birth expansion and test LIVE/CUT content directly.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_CONTENT_GATED_OPERATION_READBACK"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_CONTENT_GATED_OPERATION_READBACK",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_FIXED_RECEIVER_CONTENT_GATED_READBACK",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Use the exact ci5148 checkpoint128 learned-dependent production-quantized ThoughtToken LIVE/CUT payloads as accepted epistemic suffix input to fixed receiver8903012238 and test whether content selectively restores the missing SHARE role and full heldout candidate.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_LEARNED_CONTENT_ADDRESS_OVERLAP_MATURATION",
+      "source_doc": "docs/迭代/v0.903_dual_wire_receiver_learned_content_address_overlap_maturation机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.903_dual_wire_receiver_learned_content_address_overlap_maturation机械预检.md",
+        "studies/knowledge_compositional_dual_wire_receiver_learned_content_address_overlap_maturation_v1/preflight.json",
+        "docs/迭代/v0.900_repeated_experience_carrier_quantization_alignment机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Fixed donor ci5148 and receiver8903012238 only.",
+        "No new births or source replacement.",
+        "Production quantized donor carrier only; no synthetic semantic values.",
+        "LIVE/CUT/no-content share exact receiver structure and heldout context.",
+        "All receiver writes disabled.",
+        "No physical packet yet; direct accepted suffix only.",
+        "Zero valid.",
+        "No E/F/G/Selection."
+      ],
+      "protocol": {
+        "donor_candidate_index": 5148,
+        "donor_experiences": 128,
+        "receiver_entity_id": 8903012238,
+        "heldout_entity_id": 92002,
+        "wire_coordinate": 23,
         "simulation_runs": 0
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-EPISTEMIC-ADDRESS-MATURATION"
+        "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-LEARNED-CONTENT-ADDRESS-OVERLAP-MATURATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned fixed generic receiver learned-content/address overlap maturation; no result yet.",
+      "result_summary": "Planned fixed content-gated receiver readback; no result yet.",
       "next_experiment_ids": []
     }
   ]

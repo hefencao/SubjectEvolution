@@ -40,7 +40,9 @@ v0.901 receiver route review：旧v0.632 receiver只负责received-content penet
 
 v0.902 fixed16384 receiver maturation：18条child长出epistemic token address，**2条**仍保持fresh-zero ordinary `SHARE+2002+coord4`完整operation（ci1611后代coord12、ci5148后代coord22）。因此结构共位positive；但两条receiver均不读取donor learned-wire coords2/23，full-operation+wire-overlap仍0，physical transfer暂缓。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_EPISTEMIC_ADDRESS_MATURATION`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_LEARNED_CONTENT_ADDRESS_OVERLAP_MATURATION`。
+v0.903第二代fixed16384只得到1条raw learned-wire overlap（coord23），no-packet full-operation+overlap仍0。source attribution却发现该child `8903012238`把coord23接到原SHARE trace port12 host，zero-content时operation只缺SHARE而target/argument保留，因此停止扩birth，改测actual LIVE/CUT content能否恢复完整operation。
+
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_LEARNED_CONTENT_ADDRESS_OVERLAP_MATURATION`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_CONTENT_GATED_OPERATION_READBACK`。
 
 ## 2. 当前能力边界
 
@@ -63,7 +65,7 @@ active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_EPI
 | packet learned-content encoding | repeated Learning后8 experiences即wire6/6；codec不需修改 | CLOSED generic precision gap |
 | dual-role packet carrier | target wire6/6；argument wire2/6@128；dual-wire2/6 | SOURCE REVIEW |
 | receiver full-operation + epistemic address | fixed16384中2条fresh-zero joint positive | CLOSED supply |
-| learned-content × receiver address overlap | donor wire mask {2,23}；两条joint receiver地址12/22 | CURRENT GAP |
+| learned-content × receiver address overlap | 第二代出现1条coord23 overlap；no-content full op=0，但coord23直接接管SHARE host | CONTENT-GATED READBACK NEXT |
 | donor→receiver horizontal transfer | 两条dual-wire donor已出现；receiver reuse尚未测试 | HOLD pending receiver supply |
 | E/F donor representation/transfer | 未到层 | HOLD |
 
@@ -83,4 +85,4 @@ v0.865已证明generic feedback-ingress mutation本身支持ordinary consequence
 
 ## 4. 下一动作
 
-v0.902已得到2条full-operation+epistemic-address receiver，但地址12/22与donor learned-wire mask{2,23}不相交。下一步从这两条固定receiver结构各跑8192 generic descendants，只按结果分类是否出现full-operation + address-overlap；不定向mutation、不发packet。
+v0.903不再扩结构搜索：唯一coord23-overlap child 8903012238在zero-content时只缺SHARE，且coord23正接入SHARE trace host。下一步固定ci5148 checkpoint128 LIVE/CUT production-quantized carrier做direct suffix causal readback。
