@@ -33154,6 +33154,33 @@
         "studies/cognition_scalar_input_address_protocol_alignment_source_first_review_v1/test_review.py"
       ],
       "claim_boundary": "Source-first protocol/architecture review only. Corrects active sampler interpretation and rejects brute-force direct-coordinate search; no new mechanism, schema activation, rate change, receiver competence, fitness, Selection or default claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_OBSERVER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "FIXED32_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_OBSERVER_QUALIFIED_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.941_packet_sender_receiver_hereditary_protocol_alignment机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "4ede8d9b4d652a3e3f093e95627f3148c69548ca0dcd725ce7d18c8070ea8c07",
+        "facts": "8/8",
+        "contracts": "15/15",
+        "frozen_learned_changed_action_ids": 40,
+        "planned_runs": 32,
+        "planned_steps": 8192,
+        "next_component": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT"
+      },
+      "artifacts": [
+        "docs/迭代/v0.941_packet_sender_receiver_hereditary_protocol_alignment机械预检.md",
+        "studies/cognition_packet_sender_receiver_hereditary_protocol_alignment_preflight_v1/preflight.json",
+        "studies/cognition_packet_sender_receiver_hereditary_protocol_alignment_preflight_v1/instrument.py",
+        "studies/cognition_packet_sender_receiver_hereditary_protocol_alignment_preflight_v1/preflight.py",
+        "studies/cognition_packet_sender_receiver_hereditary_protocol_alignment_preflight_v1/test_preflight.py"
+      ],
+      "claim_boundary": "Mechanical read-only ancestry/protocol observer qualification only; no natural alignment result, protocol benefit, schema/rate/targeting or default claim."
     }
   ]
 }

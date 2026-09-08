@@ -10457,6 +10457,18 @@
         "EVID-SUBJECT-VM-SCALAR-INPUT-ADDRESS-PROTOCOL-ALIGNMENT-SOURCE-FIRST-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_OBSERVER"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_OBSERVER",
+      "status": "FIXED32_HEREDITARY_PROTOCOL_ALIGNMENT_EXECUTION_SELECTED",
+      "source_doc": "docs/迭代/v0.941_packet_sender_receiver_hereditary_protocol_alignment机械预检.md",
+      "decision": "Replay exactly32 fixed founder-ON intact worlds. Measure same-lineage and immediate genetic relations for all accepted packet first responses, then report the frozen40 learned-changed action-ID subset separately; do not change schema, rates, receiver structure or targeting.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-SCALAR-INPUT-ADDRESS-PROTOCOL-ALIGNMENT-SOURCE-FIRST-REVIEW",
+        "EVID-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-PREFLIGHT"
+      ],
+      "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT"
     }
   ]
 }

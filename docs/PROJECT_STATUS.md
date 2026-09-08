@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.940已纠正integrated profile解释：当前Knowledge chain实际使用`legacy-flat-v1` input addressing；schema-factorized是已有default-off shared能力。v0.939 direct changed-coordinate overlap0/21在稀疏scalar tap下并不异常，且多node/edge组合能力仍在，hard representation-capacity gap未成立。
+v0.941已资格化fixed32 packet sender/receiver hereditary protocol observer。正式audit只重放32个intact worlds；全部accepted packet是primary分母，v0.939冻结的40个learned-changed action IDs只作独立subset。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL_RESULT_SOURCE_FIRST`
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_OBSERVER`
 
-next：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_OBSERVER`
+next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HE
 
 ## 4. 下一动作
 
-机械预检read-only sender/receiver hereditary protocol observer：复用fixed32 worlds，统计全部accepted packet与learned-changed subset的same-lineage、immediate parent/child、generation与结构coordinate convention。不得新增multi-input/decoder、切schema、调rate或扩seed。
+执行固定996101..996132的32个founder-ON intact worlds（8192 steps），统计all accepted packet的same-lineage/direct-parent/sibling比例及trace/input coordinate convention；冻结learned-changed subset单独报告，不改schema/rate/targeting。
 
 ## 5. 类型化任务进度树
 

@@ -1,0 +1,2 @@
+from studies.cognition_packet_sender_receiver_hereditary_protocol_alignment_preflight_v1.preflight import build_preflight,validate
+def test_preflight():v=build_preflight();validate(v)
