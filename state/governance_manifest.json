@@ -18,7 +18,8 @@
     "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
     "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
     "docs/PROJECT_STATUS.md",
-    "docs/SCIENTIFIC_ISSUES.md"
+    "docs/SCIENTIFIC_ISSUES.md",
+    "docs/迭代/v0.863_post86d_SHARE_settlement_feedback_address_correspondence_source-first审查.md"
   ],
   "required_machine_state": [
     "state/capability_registry.json",
@@ -30,13 +31,15 @@
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
     "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE_RESULT_SOURCE_FIRST",
-    "status": "PENDING_SETTLEMENT_FEEDBACK_WRITE_SEAM_REVIEW",
-    "purpose": "Review exact feedback routing and eligibility geometry of both co-located functional SHARE children, then select the minimum ordinary settlement→feedback→learned-write diagnostic.",
-    "next_p0": "NONE_UNTIL_REVIEW"
+    "status": "COMPLETE_SETTLEMENT_FEEDBACK_ADDRESS_MISMATCH_COUNTERFACTUAL_SELECTED",
+    "purpose": "The two exact functional SHARE+Learning-substrate positives naturally have prior eligibility, but their coordinate2 raw SHARE consequence lands at feedback port25 while the only fact-feedback host listens to structurally zero port20. Select an exact native-vs-port20->25 diagnostic before any world Learning claim.",
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL"
   },
   "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE_RESULT_SOURCE_FIRST",
-  "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.862_post86d_full_SHARE_learning_substrate_colocation_envelope机械预检.md",
+  "next_experiment_ids": [
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL"
+  ],
+  "active_iteration_source": "docs/迭代/v0.863_post86d_SHARE_settlement_feedback_address_correspondence_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -112,7 +115,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-FULL-SHARE-LEARNING-SUBSTRATE-COLOCATION-ENVELOPE"
+    "DEC-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -171,10 +174,10 @@
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE_RESULT_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.862_post86d_full_SHARE_learning_substrate_colocation_envelope机械预检.md",
-      "studies/knowledge_compositional_donor_full_share_learning_colocation_envelope_v1/preflight.json",
+      "docs/迭代/v0.863_post86d_SHARE_settlement_feedback_address_correspondence_source-first审查.md",
+      "studies/knowledge_compositional_donor_share_feedback_address_correspondence_review_v1/review.json",
       "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
-      "docs/迭代/v0.861_post86d_operation_learning_colocation_information_value_source-first审查.md"
+      "docs/迭代/v0.862_post86d_full_SHARE_learning_substrate_colocation_envelope机械预检.md"
     ],
     "paused_nodes": [
       {

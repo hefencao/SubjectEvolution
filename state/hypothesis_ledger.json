@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_SETTLEMENT_FEEDBACK_WRITE_SEAM_REVIEW",
-      "question": "Can the current unified Subject Graph co-locate a legal parameterized actuator with fact-causal feedback ingress and local eligibility in the same generic source, then form ordinary consequence-driven lifetime Learning before structured knowledge reuse, transfer and Selection are attempted?",
+      "status": "ACTIVE_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL_NEXT",
+      "question": "Can the current unified Subject Graph turn its already co-located legal parameterized SHARE actuator, ordinary consequence facts and local eligibility into lifetime Learning when the remaining identified seam is evolved settlement-fact to feedback-address correspondence rather than missing Learning machinery?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -2803,7 +2803,9 @@
           ]
         }
       ],
-      "next_experiment_ids": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL"
+      ],
       "note": "v0.838 new U01024x128 grid produces1 generic Action+argument+target-reference triple at generation108, closing a hard mechanical coformation impossibility. The sole witness is non-SHARE and ObjectiveItem-reference-based; direct-entity and SHARE triples remain0. No extension or D re-entry; source-first functional/activation boundary review is next."
     },
     {
@@ -6319,6 +6321,8 @@
     ],
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
-  "next_experiment_ids": [],
+  "next_experiment_ids": [
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL"
+  ],
   "note": "v0.838 mechanically shows generic parameterized-operation three-role coformation can emerge at production p=.01, but only one non-SHARE ObjectiveItem-continuation witness exists. Review actual token/reference functional readiness before any D return; no mechanism admission."
 }

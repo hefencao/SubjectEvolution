@@ -1,0 +1,169 @@
+{
+  "schema": "se-knowledge-compositional-donor-share-feedback-address-correspondence-review-v1",
+  "status": "SETTLEMENT_FEEDBACK_ADDRESS_MISMATCH_SELECT_SINGLE_COORDINATE_COUNTERFACTUAL",
+  "source_facts": {
+    "v0862_exact": true,
+    "v0858_exact": true,
+    "exact_two_primary_children": true,
+    "both_primary_children_retained": true,
+    "both_ordinary_argument_coordinate2": true,
+    "coordinate2_settles_internal_resource_delta1": true,
+    "coordinate2_required_feedback_port25": true,
+    "both_native_only_fact_port20": true,
+    "native_port20_is_resource_delta0": true,
+    "both_native_miss_required_port25": true,
+    "raw_coordinate2_native_resource_delta0_dose_zero_by_production_mapping": true,
+    "both_have_prior_node_eligibility_before_first_candidate": true,
+    "both_have_prior_edge_eligibility_before_first_candidate": true,
+    "strict_share_replay_matches_candidate_ticks": true,
+    "no_Simulation": true,
+    "no_Learning_feedback_activation": true,
+    "no_fresh_science": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 18,
+  "source_fact_total": 18,
+  "review_contracts": {
+    "review_exact_v0862_primary_set_only": true,
+    "ordinary_route_argument_from_frozen_v0858": true,
+    "settlement_mapping_uses_production_parameterized_SHARE_semantics": true,
+    "feedback_address_uses_existing_objective_fact_layout": true,
+    "prior_eligibility_replay_uses_production_execute_activation": true,
+    "no_feedback_value_injected_in_review": true,
+    "no_world_or_Simulation": true,
+    "no_learning_write_claim": true,
+    "no_natural_prevalence_claim": true,
+    "next_counterfactual_keeps_both_children": true,
+    "next_counterfactual_native_arm_exact": true,
+    "next_counterfactual_clone_changes_only_feedback_port20_to25": true,
+    "next_counterfactual_uses_same_coordinate2_settlement_both_arms": true,
+    "feedback_port_remap_is_diagnostic_not_production_repair": true,
+    "zero_write_in_both_arms_is_valid": true,
+    "no_new_identity_or_source_search": true,
+    "no_NGLK_or_GenomeOrganization": true,
+    "no_old_formal_D_reentry": true,
+    "transfer_G_Selection_remain_downstream": true
+  },
+  "review_contract_passed": 19,
+  "review_contract_total": 19,
+  "child_records": [
+    {
+      "candidate_index": 1576,
+      "child_entity_id": 8560034344,
+      "child_subject_id": 18560034344,
+      "ordinary_argument_coordinate": 2,
+      "ordinary_candidate_ticks": [
+        2,
+        5
+      ],
+      "strict_share_ticks_replayed": [
+        2,
+        5
+      ],
+      "fact_feedback_hosts": [
+        {
+          "node_index": 5,
+          "feedback_port": 20,
+          "feedback_fact": "resolution_resource_delta.0",
+          "feedback_gate": 0.125,
+          "modulation_gate": -0.07820195704698563,
+          "local_eligibility_flag": true,
+          "local_eligibility_gate": 0.04263529181480408
+        }
+      ],
+      "native_fact_ports": [
+        20
+      ],
+      "native_fact_names": [
+        "resolution_resource_delta.0"
+      ],
+      "required_settlement_fact": "resolution_internal_resource_delta.1",
+      "required_settlement_feedback_port": 25,
+      "native_listens_required_settlement_fact": false,
+      "first_candidate_tick": 2,
+      "prior_node_eligibility": {
+        "5": 0.0007411700207740068
+      },
+      "prior_edge_eligibility": {
+        "2": -0.0037779943086206913
+      },
+      "prior_node_eligibility_nonzero": true,
+      "prior_edge_eligibility_nonzero": true
+    },
+    {
+      "candidate_index": 1625,
+      "child_entity_id": 8560034393,
+      "child_subject_id": 18560034393,
+      "ordinary_argument_coordinate": 2,
+      "ordinary_candidate_ticks": [
+        7
+      ],
+      "strict_share_ticks_replayed": [
+        7
+      ],
+      "fact_feedback_hosts": [
+        {
+          "node_index": 5,
+          "feedback_port": 20,
+          "feedback_fact": "resolution_resource_delta.0",
+          "feedback_gate": 0.125,
+          "modulation_gate": -0.07820195704698563,
+          "local_eligibility_flag": true,
+          "local_eligibility_gate": 0.04263529181480408
+        }
+      ],
+      "native_fact_ports": [
+        20
+      ],
+      "native_fact_names": [
+        "resolution_resource_delta.0"
+      ],
+      "required_settlement_fact": "resolution_internal_resource_delta.1",
+      "required_settlement_feedback_port": 25,
+      "native_listens_required_settlement_fact": false,
+      "first_candidate_tick": 7,
+      "prior_node_eligibility": {
+        "5": 0.0003829589986708015
+      },
+      "prior_edge_eligibility": {
+        "2": -0.0019520714413374662
+      },
+      "prior_node_eligibility_nonzero": true,
+      "prior_edge_eligibility_nonzero": true
+    }
+  ],
+  "settlement_correspondence": {
+    "action": "SHARE",
+    "argument_coordinate": 2,
+    "physical_channel": "raw-resource-1",
+    "ordinary_settlement_fact": "resolution_internal_resource_delta.1",
+    "ordinary_settlement_feedback_port": 25,
+    "native_fact_feedback_port": 20,
+    "native_fact_feedback_name": "resolution_resource_delta.0",
+    "native_address_matches_settlement": false
+  },
+  "selected_counterfactual": {
+    "children": [
+      1576,
+      1625
+    ],
+    "arms": [
+      "native",
+      "feedback-address-remap"
+    ],
+    "native_feedback_port": 20,
+    "remap_feedback_port": 25,
+    "only_structural_difference": "node_feedback_port on the exact existing fact-feedback host",
+    "same_ordinary_parameterized_SHARE_coordinate": 2,
+    "primary": "learned-delta write appears only when the ordinary nonzero settlement fact is addressable, with prior eligibility and all other graph/world state matched",
+    "interpretation": "diagnostic localization of feedback-address correspondence; never a production fix or prevalence estimate"
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "learning_feedback_activations": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL",
+  "claim_boundary": "The exact source-conditioned functional SHARE+Learning children have natural prior eligibility, but their only fact-feedback host listens to a fact coordinate that their own ordinary raw SHARE cannot dose. This localizes the next mechanical seam to settlement/fact-address correspondence, not Learning-rule admission.",
+  "canonical_sha256": "61c9fa620db26ac0672969c4b2b59541ca6ca68bac67ac34f233bcf5ea8f4d34"
+}

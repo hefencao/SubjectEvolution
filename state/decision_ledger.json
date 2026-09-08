@@ -9544,6 +9544,18 @@
         "EVID-SUBJECT-KNOWLEDGE-FULL-SHARE-LEARNING-SUBSTRATE-COLOCATION-ENVELOPE"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE_RESULT_SOURCE_FIRST",
+      "status": "SELECT_EXACT_NATIVE_VS_PORT20_TO25_FEEDBACK_CORRESPONDENCE_COUNTERFACTUAL",
+      "source_doc": "docs/迭代/v0.863_post86d_SHARE_settlement_feedback_address_correspondence_source-first审查.md",
+      "decision": "Close static same-source co-location as the current blocker. Both exact functional SHARE+Learning children naturally carry prior eligibility, but ordinary coordinate2 raw-resource settlement doses resolution_internal_resource_delta.1 at feedback port25 while their only fact-feedback host listens to port20=resolution_resource_delta.0, which is structurally zero for that settlement. Next compare both exact children under native port20 versus a clone changing only that host to port25, with identical ordinary settlement and existing Learning machinery. Treat the remap only as a diagnostic localization, never as an admitted repair.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FULL-SHARE-LEARNING-SUBSTRATE-COLOCATION-ENVELOPE",
+        "EVID-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FEEDBACK_ADDRESS_CORRESPONDENCE_COUNTERFACTUAL"
     }
   ]
 }
