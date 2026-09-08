@@ -1,0 +1,144 @@
+{
+  "schema": "se-integrated-natural-protocol-learned-carrier-supply-source-first-review-v1",
+  "status": "FIXED32_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER_SELECTED_NO_TRANSPORT_RERUN",
+  "source_facts": {
+    "v0954_exact": true,
+    "v0927_exact": true,
+    "v0939_exact": true,
+    "v0918_exact": true,
+    "v0951_exact": true,
+    "natural_wire_payload_learning_causal_positive": true,
+    "c8d_transport_demographic_causal_positive": true,
+    "c8d_independent_replication_positive": true,
+    "c8e_directional_selection_clean_negative": true,
+    "integrated_small_world_depth_2_or3": true,
+    "zero_world_static_joint_first_g6": true,
+    "fixed32_seed_set_reused_without_selection": true
+  },
+  "source_fact_passed": 12,
+  "source_fact_total": 12,
+  "review_contracts": {
+    "zero_simulation": true,
+    "no_new_seed_search": true,
+    "reuse_all_fixed32_v0939_seeds": true,
+    "founder_on_intact_only": true,
+    "ticks_fixed256": true,
+    "transport_codec_mechanics_not_rerun": true,
+    "protocol_structure_primary_before_learned_colocation": true,
+    "actual_learned_state_measured_not_static_flags_only": true,
+    "protocol_trace_carrier_learned_bias_reported_separately": true,
+    "pending_and_packet_sender_join_secondary": true,
+    "generation_distribution_recorded": true,
+    "no_learned_causality_inferred_from_colocation": true,
+    "zero_supply_valid": true,
+    "no_horizon_extension": true,
+    "no_run_until_positive": true,
+    "no_selection_gate": true,
+    "no_rate_schema_targeting_mechanism_change": true,
+    "production_default_unchanged": true
+  },
+  "review_contract_passed": 18,
+  "review_contract_total": 18,
+  "evidence_integration": {
+    "v0954": {
+      "learned_state_future_trace_causal": "POSITIVE",
+      "trace_coordinate": "coord0 only",
+      "context_gated_to_coord0": "NO",
+      "effect_type": "persistent protocol-carrier node-bias manifestation",
+      "interpretation": "The actual learned bias written by the protocol-conditioned experience is read by future graph execution and changes trace coord0. Because the divergence also appears under wrong/presence-only/zero readback, it is a persistent node-memory effect rather than a cue-gated coord0 recall claim."
+    },
+    "v0927": {
+      "packet_keys": 193,
+      "packet_value_divergent": 12,
+      "packet_value_divergent_worlds": 3,
+      "packet_keyset_divergence": 0,
+      "packet_action_event_id_divergence": 0
+    },
+    "v0918_on_living_max_generations": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      3
+    ],
+    "v0951_joint_first_generation": 6,
+    "c8d_file_sha256": "390bf7cb113a2ac673d68bbcdf18afb83dbdfc8b4610e340880e5a8de5c26662",
+    "c8d_replication_file_sha256": "93b710811b070521ea4556367ff87d6c0e435f8af74dd051ffcc8dceccad4436",
+    "c8e_file_sha256": "5d1cda8c2d04a21c476749e25792bd4d0167dba81518f84e99110576d397680c"
+  },
+  "next_design": {
+    "seeds": [
+      996101,
+      996102,
+      996103,
+      996104,
+      996105,
+      996106,
+      996107,
+      996108,
+      996109,
+      996110,
+      996111,
+      996112,
+      996113,
+      996114,
+      996115,
+      996116,
+      996117,
+      996118,
+      996119,
+      996120,
+      996121,
+      996122,
+      996123,
+      996124,
+      996125,
+      996126,
+      996127,
+      996128,
+      996129,
+      996130,
+      996131,
+      996132
+    ],
+    "ticks": 256,
+    "arms": [
+      "founder-ON Learning-intact"
+    ],
+    "world_runs": 32,
+    "world_steps": 8192,
+    "primary_entity_tick_metrics": [
+      "structural_protocol",
+      "protocol+any_actual_learned_state",
+      "protocol+learned_bias_on_protocol_trace_carrier"
+    ],
+    "secondary_sender_metrics": [
+      "pending-token from protocol entity",
+      "pending-token from protocol+learned entity",
+      "packet from protocol entity",
+      "packet from protocol+learned entity"
+    ],
+    "generation_metrics": [
+      "ever protocol entities by generation",
+      "ever protocol+learned entities by generation"
+    ],
+    "replay_oracle": "v0.939 intact per-seed response/demography where available"
+  },
+  "decision": {
+    "transport_mechanics_status": "SUFFICIENT_EXISTING_EVIDENCE_NO_RERUN",
+    "selection_status": "DIRECTIONAL_COMMUNICATION_CAPACITY_NOT_QUALIFIED",
+    "earliest_open_boundary": "INTEGRATED_NATURAL_PROTOCOL_X_ACTUAL_LEARNED_CARRIER_SUPPLY",
+    "selected_panel": "all32 previously frozen v0.939 founder-ON Learning-intact worlds,256 ticks each",
+    "reason": "Natural Learning already changes real packet payload values and role-free physical transport has replicated demographic causality, while generic directional communication selection is negative. The unresolved integration question is whether functional protocol structure and actual learned state naturally co-locate on trace carriers in the same ecology; this must be measured directly before any environment/rate/architecture change."
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER",
+  "claim_boundary": "Evidence-integration/source-first design only. Existing wire and transport evidence are reused, not upgraded to general fitness or selection. The next panel measures natural protocol/actual-learned co-location and sender supply; it does not infer learned causality from co-location or authorize horizon/rate/schema/mechanism/default changes.",
+  "canonical_sha256": "2f54c8596418b5183cff5c5a78baddfc618b18bec46a6f7ce4b359a195e47537"
+}

@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.954已证明v0.953实际node5 learned bias在strict-later readback中因果改变future protocol trace coord0；LIVE/CUT readback前所有non-learned state exact。差异在coord0、wrong coord1、presence-only和all-zero上下文都存在，因此分类为persistent protocol-carrier node-memory manifestation，而不是coord0 cue-gated recall。
+v0.955证据整合确认：natural Learning→packet数值因果与role-free physical transport→demography均已有独立证据，不再重复transport；C8e方向性communication-capacity Selection仍未资格。当前最早开放层是integrated ecology内functional protocol×actual learned trace-carrier的自然joint supply。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK`
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK_RESULT_SOURCE_FIRST`
 
-next：`REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK_RESULT_SOURCE_FIRST`
+next：`PREFLIGHT_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_RE
 
 ## 4. 下一动作
 
-source-first对齐v0.927 natural learned-causal wire payload与历史role-free communication生态后果证据，判断是否还需要任何transport/quantization fixture。若wire与生态后果已被独立覆盖，则停止重复mechanics，转向rare natural protocol×Learning carrier在真实生态中的形成、传播与Selection尺度。
+资格化read-only integrated supply observer，然后重放v0.939已固定的全部32 founder-ON intact worlds×256 ticks。按结构protocol→protocol+actual learned state→learned bias位于protocol trace carrier→pending/packet sender逐层报告，并记录generation；不做cut因果、Selection或任何配置修改。
 
 ## 5. 类型化任务进度树
 

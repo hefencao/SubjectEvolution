@@ -37,16 +37,16 @@
   ],
   "active_research_line": "SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY",
   "active_task": {
-    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK",
-    "status": "COMPLETE_FIXED_LINEAGE287_NATIVE_LEARNED_STATE_FUTURE_PROTOCOL_TRACE_CAUSAL_PERSISTENT_NOT_CONTEXT_GATED_REVIEW_NEXT",
-    "purpose": "Classify the strict-later causal manifestation of actual learned state on the natural protocol trace without semantic overclaim.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK_RESULT_SOURCE_FIRST"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK_RESULT_SOURCE_FIRST",
+    "status": "COMPLETE_FIXED32_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER_SELECTED_NO_TRANSPORT_RERUN",
+    "purpose": "Integrate learned trace, natural wire and communication ecology evidence and select the earliest unresolved natural co-location measurement.",
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER"
   },
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER"
   ],
-  "active_iteration_source": "docs/迭代/v0.954_natural_protocol_carrier_learned_only_trace_readback机械预检.md",
+  "active_iteration_source": "docs/迭代/v0.955_integrated_natural_protocol_learned_carrier_supply_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -122,7 +122,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-LEARNED-ONLY-TRACE-READBACK"
+    "DEC-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -371,6 +371,6 @@
     "DEC-SUBJECT-VM-NATURAL-PROTOCOL-FOUNDER-FUNCTIONAL-CAUSAL-TRANSFER",
     "DEC-SUBJECT-VM-NATURAL-PROTOCOL-LEARNING-CARRIER-COLOCATION-REVIEW"
   ],
-  "active_decision_id": "DEC-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-LEARNED-ONLY-TRACE-READBACK",
-  "active_experiment_source_doc": "docs/迭代/v0.954_natural_protocol_carrier_learned_only_trace_readback机械预检.md"
+  "active_decision_id": "DEC-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-REVIEW",
+  "active_experiment_source_doc": "docs/迭代/v0.955_integrated_natural_protocol_learned_carrier_supply_source-first审查.md"
 }

@@ -33657,6 +33657,50 @@
         "studies/cognition_natural_protocol_carrier_learned_only_trace_readback_v1/test_preflight.py"
       ],
       "claim_boundary": "Fixed-source learned-only strict-later trace causality. Effect is persistent and not coord0-cue-gated; no semantic recall, natural prevalence, packet/receiver reuse, Knowledge utility, fitness, Selection or default claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "FIXED32_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER_SELECTED_NO_TRANSPORT_RERUN",
+      "source_doc": "docs/迭代/v0.955_integrated_natural_protocol_learned_carrier_supply_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "2f54c8596418b5183cff5c5a78baddfc618b18bec46a6f7ce4b359a195e47537",
+        "facts": "12/12",
+        "contracts": "18/18",
+        "v0927_packet_value_divergent": 12,
+        "v0927_divergent_worlds": 3,
+        "c8d_transport_demographic_response": "replicated 6/6 + 6/6 independent",
+        "c8e_directional_selection": "not qualified 4/8 vs7/8",
+        "v0918_living_max_generation": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          3
+        ],
+        "v0951_joint_first_generation": 6,
+        "formal_seeds": [
+          996101,
+          996132
+        ],
+        "formal_runs": 32,
+        "formal_steps": 8192,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.955_integrated_natural_protocol_learned_carrier_supply_source-first审查.md",
+        "studies/cognition_integrated_natural_protocol_learned_carrier_supply_source_first_review_v1/review.json",
+        "studies/cognition_integrated_natural_protocol_learned_carrier_supply_source_first_review_v1/review.py",
+        "studies/cognition_integrated_natural_protocol_learned_carrier_supply_source_first_review_v1/test_review.py"
+      ],
+      "claim_boundary": "Zero-simulation evidence integration and observer selection. Existing transport effects are not upgraded to general positive selection; next panel measures colocation, not learned causality or fitness."
     }
   ]
 }

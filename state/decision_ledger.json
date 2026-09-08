@@ -10625,6 +10625,19 @@
         "EVID-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-LEARNED-ONLY-TRACE-READBACK"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK_RESULT_SOURCE_FIRST",
+      "status": "MEASURE_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_BEFORE_MORE_MECHANICS_OR_SELECTION",
+      "source_doc": "docs/迭代/v0.955_integrated_natural_protocol_learned_carrier_supply_source-first审查.md",
+      "decision": "Do not rerun packet codec/physical transport: natural learned payload causality and replicated role-free transport demographic causality already exist, while directional communication-capacity selection is negative. Measure functional protocol×actual learned trace-carrier supply directly in all32 fixed integrated worlds before environment/selection or architecture changes.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-LEARNED-ONLY-TRACE-READBACK",
+        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-VALUE-IDENTITY-CAUSAL-PANEL",
+        "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER"
     }
   ]
 }

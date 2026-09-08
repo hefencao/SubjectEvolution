@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER"
   ],
   "experiments": [
     {
@@ -58991,15 +58991,16 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK_RESULT_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PLANNED_LEARNED_TRACE_WIRE_ECOLOGY_EVIDENCE_INTEGRATION_REVIEW",
+      "status": "COMPLETE_FIXED32_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER_SELECTED_NO_TRANSPORT_RERUN",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Integrate the fixed natural protocol learned-trace result with existing natural learned-causal packet payload and role-free communication ecological evidence before choosing whether any more transport mechanics are informative.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK",
-      "source_doc": "docs/迭代/v0.954_natural_protocol_carrier_learned_only_trace_readback机械预检.md",
+      "source_doc": "docs/迭代/v0.955_integrated_natural_protocol_learned_carrier_supply_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.955_integrated_natural_protocol_learned_carrier_supply_source-first审查.md",
+        "studies/cognition_integrated_natural_protocol_learned_carrier_supply_source_first_review_v1/review.json",
         "docs/迭代/v0.954_natural_protocol_carrier_learned_only_trace_readback机械预检.md",
-        "studies/cognition_natural_protocol_carrier_learned_only_trace_readback_v1/preflight.json",
         "docs/迭代/v0.927_integrated_sender_content_value_identity_causal_panel执行结果.md"
       ],
       "exploration_refs": [],
@@ -59019,10 +59020,122 @@
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-LEARNED-ONLY-TRACE-READBACK"
+        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-LEARNED-ONLY-TRACE-READBACK",
+        "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned evidence-integration review after learned protocol trace manifestation.",
+      "result_summary": "Existing natural learned-causal packet-value evidence and independently replicated role-free transport-mediated demographic response make another transport fixture low-value. Directional communication-capacity selection remains unqualified. Select all32 fixed integrated worlds to measure natural protocol×actual-learned carrier supply directly.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_FIXED32_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Qualify a read-only observer for structural protocol, actual learned state on protocol trace carriers, sender pending tokens/packets and generation in all32 previously fixed founder-ON integrated worlds.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.955_integrated_natural_protocol_learned_carrier_supply_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.955_integrated_natural_protocol_learned_carrier_supply_source-first审查.md",
+        "studies/cognition_integrated_natural_protocol_learned_carrier_supply_source_first_review_v1/review.json",
+        "studies/knowledge_integrated_learned_packet_receiver_address_joint_supply_panel_v1/result.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero world execution during preflight.",
+        "Formal execution reuses exactly996101..996132,256 ticks, founder ON, Learning intact.",
+        "Protocol measured structurally before any learned/sender join.",
+        "Actual learned arrays measured directly; static flags do not count.",
+        "Protocol+learned co-location is not learned causality.",
+        "No horizon/seed extension or run-until-positive.",
+        "No Selection/fitness gate.",
+        "No rate/schema/targeting/mechanism/default change."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "preflight_only": true,
+        "seeds": [
+          996101,
+          996102,
+          996103,
+          996104,
+          996105,
+          996106,
+          996107,
+          996108,
+          996109,
+          996110,
+          996111,
+          996112,
+          996113,
+          996114,
+          996115,
+          996116,
+          996117,
+          996118,
+          996119,
+          996120,
+          996121,
+          996122,
+          996123,
+          996124,
+          996125,
+          996126,
+          996127,
+          996128,
+          996129,
+          996130,
+          996131,
+          996132
+        ],
+        "ticks": 256,
+        "planned_execution_runs": 32,
+        "planned_execution_steps": 8192,
+        "review_sha256": "2f54c8596418b5183cff5c5a78baddfc618b18bec46a6f7ce4b359a195e47537",
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [
+        996101,
+        996102,
+        996103,
+        996104,
+        996105,
+        996106,
+        996107,
+        996108,
+        996109,
+        996110,
+        996111,
+        996112,
+        996113,
+        996114,
+        996115,
+        996116,
+        996117,
+        996118,
+        996119,
+        996120,
+        996121,
+        996122,
+        996123,
+        996124,
+        996125,
+        996126,
+        996127,
+        996128,
+        996129,
+        996130,
+        996131,
+        996132
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned read-only integrated supply observer preflight.",
       "next_experiment_ids": []
     }
   ]
