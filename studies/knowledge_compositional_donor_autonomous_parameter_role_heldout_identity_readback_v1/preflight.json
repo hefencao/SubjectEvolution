@@ -1,0 +1,5322 @@
+{
+  "schema": "se-knowledge-autonomous-parameter-role-heldout-identity-readback-v1",
+  "status": "HELDOUT_CONCRETE_IDENTITY_PARAMETER_ROLE_REUSE_POSITIVE_REVIEW_NEXT",
+  "source_facts": {
+    "v0894_exact": true,
+    "all20_sources": true,
+    "target11": true,
+    "argument9": true,
+    "heldout_identity_distinct": true,
+    "all_parameter_only_realign_exact": true,
+    "heldout_context_same_neural_facts": true,
+    "fixed8": true,
+    "zero_new_feedback": true,
+    "zero_new_learning": true,
+    "zero_Simulation": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 12,
+  "source_fact_total": 12,
+  "preflight_contracts": {
+    "all20_unconditional": true,
+    "concrete_identity_only_swap": true,
+    "same_logical_slot": true,
+    "same_presence_observation_energy": true,
+    "same_neural_input_pulse": true,
+    "parameter_only_learned_difference_preserved": true,
+    "no_action_learned_entry": true,
+    "no_new_feedback_or_writer": true,
+    "target_and_argument_reported_separately": true,
+    "identity_rebound_not_slot_permutation_claim": true,
+    "zero_valid": true,
+    "no_EF_rerun_transfer_G_Selection": true
+  },
+  "preflight_contract_passed": 12,
+  "preflight_contract_total": 12,
+  "heldout_context": {
+    "source_entity_id": 2002,
+    "source_subject_id": 6002,
+    "heldout_entity_id": 92002,
+    "heldout_subject_id": 96002,
+    "logical_slot": 2
+  },
+  "aggregate": {
+    "sources": 20,
+    "target_sources": 11,
+    "argument_sources": 9,
+    "heldout_role_token_divergence": 20,
+    "target_rebound_to_heldout_identity": 8,
+    "argument_modulation_on_heldout_target": 9,
+    "target_candidate_divergence": 8,
+    "argument_candidate_divergence": 9
+  },
+  "records": [
+    {
+      "candidate_index": 264,
+      "role": "argument",
+      "role_port": 23,
+      "parameter_nodes": [
+        4
+      ],
+      "parameter_native_deltas": [
+        {
+          "node": 4,
+          "delta": -2.389918165590643e-07
+        }
+      ],
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018889111233875155
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.239309987965953e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_role_operation_divergence": true,
+        "any_candidate_divergence": true
+      },
+      "target_rebound_to_heldout_identity": false,
+      "argument_modulation_on_heldout_target": true
+    },
+    {
+      "candidate_index": 712,
+      "role": "argument",
+      "role_port": 23,
+      "parameter_nodes": [
+        4
+      ],
+      "parameter_native_deltas": [
+        {
+          "node": 4,
+          "delta": 2.836898715941061e-07
+        }
+      ],
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888839986175299
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_role_operation_divergence": true,
+        "any_candidate_divergence": true
+      },
+      "target_rebound_to_heldout_identity": false,
+      "argument_modulation_on_heldout_target": true
+    },
+    {
+      "candidate_index": 810,
+      "role": "target",
+      "role_port": 2,
+      "parameter_nodes": [
+        11
+      ],
+      "parameter_native_deltas": [
+        {
+          "node": 11,
+          "delta": 4.2155960500167566e-07
+        }
+      ],
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_role_operation_divergence": true,
+        "any_candidate_divergence": false
+      },
+      "target_rebound_to_heldout_identity": false,
+      "argument_modulation_on_heldout_target": false
+    },
+    {
+      "candidate_index": 1060,
+      "role": "target",
+      "role_port": 2,
+      "parameter_nodes": [
+        11
+      ],
+      "parameter_native_deltas": [
+        {
+          "node": 11,
+          "delta": 8.777142284088768e-07
+        }
+      ],
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_role_operation_divergence": true,
+        "any_candidate_divergence": false
+      },
+      "target_rebound_to_heldout_identity": false,
+      "argument_modulation_on_heldout_target": false
+    },
+    {
+      "candidate_index": 1127,
+      "role": "argument",
+      "role_port": 23,
+      "parameter_nodes": [
+        4
+      ],
+      "parameter_native_deltas": [
+        {
+          "node": 4,
+          "delta": -1.3213553984314785e-07
+        }
+      ],
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018889056518673897
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  6.8519874218964105e-09
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  6.8519874218964105e-09
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  6.8519874218964105e-09
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_role_operation_divergence": true,
+        "any_candidate_divergence": true
+      },
+      "target_rebound_to_heldout_identity": false,
+      "argument_modulation_on_heldout_target": true
+    },
+    {
+      "candidate_index": 1596,
+      "role": "target",
+      "role_port": 2,
+      "parameter_nodes": [
+        11
+      ],
+      "parameter_native_deltas": [
+        {
+          "node": 11,
+          "delta": -3.3618005090829683e-07
+        }
+      ],
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_role_operation_divergence": true,
+        "any_candidate_divergence": true
+      },
+      "target_rebound_to_heldout_identity": true,
+      "argument_modulation_on_heldout_target": false
+    },
+    {
+      "candidate_index": 1833,
+      "role": "argument",
+      "role_port": 23,
+      "parameter_nodes": [
+        4
+      ],
+      "parameter_native_deltas": [
+        {
+          "node": 4,
+          "delta": 1.4846000340185128e-07
+        }
+      ],
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888910999521613
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_role_operation_divergence": true,
+        "any_candidate_divergence": true
+      },
+      "target_rebound_to_heldout_identity": false,
+      "argument_modulation_on_heldout_target": true
+    },
+    {
+      "candidate_index": 3084,
+      "role": "target",
+      "role_port": 2,
+      "parameter_nodes": [
+        11
+      ],
+      "parameter_native_deltas": [
+        {
+          "node": 11,
+          "delta": 1.3133285392541438e-06
+        }
+      ],
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_role_operation_divergence": true,
+        "any_candidate_divergence": false
+      },
+      "target_rebound_to_heldout_identity": false,
+      "argument_modulation_on_heldout_target": false
+    },
+    {
+      "candidate_index": 3142,
+      "role": "argument",
+      "role_port": 23,
+      "parameter_nodes": [
+        4
+      ],
+      "parameter_native_deltas": [
+        {
+          "node": 4,
+          "delta": -4.27590087781482e-08
+        }
+      ],
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018889009952545166
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  2.217300565376945e-09
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  2.217300565376945e-09
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  2.217300565376945e-09
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_role_operation_divergence": true,
+        "any_candidate_divergence": true
+      },
+      "target_rebound_to_heldout_identity": false,
+      "argument_modulation_on_heldout_target": true
+    },
+    {
+      "candidate_index": 3149,
+      "role": "target",
+      "role_port": 2,
+      "parameter_nodes": [
+        11
+      ],
+      "parameter_native_deltas": [
+        {
+          "node": 11,
+          "delta": -2.2741587599739432e-06
+        }
+      ],
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_role_operation_divergence": true,
+        "any_candidate_divergence": true
+      },
+      "target_rebound_to_heldout_identity": true,
+      "argument_modulation_on_heldout_target": false
+    },
+    {
+      "candidate_index": 4110,
+      "role": "target",
+      "role_port": 2,
+      "parameter_nodes": [
+        11
+      ],
+      "parameter_native_deltas": [
+        {
+          "node": 11,
+          "delta": -1.4808390460530063e-06
+        }
+      ],
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_role_operation_divergence": true,
+        "any_candidate_divergence": true
+      },
+      "target_rebound_to_heldout_identity": true,
+      "argument_modulation_on_heldout_target": false
+    },
+    {
+      "candidate_index": 4575,
+      "role": "argument",
+      "role_port": 23,
+      "parameter_nodes": [
+        4
+      ],
+      "parameter_native_deltas": [
+        {
+          "node": 4,
+          "delta": -1.6589402207500825e-07
+        }
+      ],
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.001888907398097217
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  8.602558665415927e-09
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  8.602558665415927e-09
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  8.602558665415927e-09
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_role_operation_divergence": true,
+        "any_candidate_divergence": true
+      },
+      "target_rebound_to_heldout_identity": false,
+      "argument_modulation_on_heldout_target": true
+    },
+    {
+      "candidate_index": 5396,
+      "role": "target",
+      "role_port": 2,
+      "parameter_nodes": [
+        11
+      ],
+      "parameter_native_deltas": [
+        {
+          "node": 11,
+          "delta": -1.942416702149785e-06
+        }
+      ],
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_role_operation_divergence": true,
+        "any_candidate_divergence": true
+      },
+      "target_rebound_to_heldout_identity": true,
+      "argument_modulation_on_heldout_target": false
+    },
+    {
+      "candidate_index": 5790,
+      "role": "target",
+      "role_port": 2,
+      "parameter_nodes": [
+        11
+      ],
+      "parameter_native_deltas": [
+        {
+          "node": 11,
+          "delta": -1.9134397462039487e-06
+        }
+      ],
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_role_operation_divergence": true,
+        "any_candidate_divergence": true
+      },
+      "target_rebound_to_heldout_identity": true,
+      "argument_modulation_on_heldout_target": false
+    },
+    {
+      "candidate_index": 6116,
+      "role": "target",
+      "role_port": 2,
+      "parameter_nodes": [
+        11
+      ],
+      "parameter_native_deltas": [
+        {
+          "node": 11,
+          "delta": -2.6038245337645094e-08
+        }
+      ],
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_role_operation_divergence": true,
+        "any_candidate_divergence": true
+      },
+      "target_rebound_to_heldout_identity": true,
+      "argument_modulation_on_heldout_target": false
+    },
+    {
+      "candidate_index": 6485,
+      "role": "argument",
+      "role_port": 23,
+      "parameter_nodes": [
+        4
+      ],
+      "parameter_native_deltas": [
+        {
+          "node": 4,
+          "delta": -1.0563163499455186e-07
+        }
+      ],
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018889042548835278
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  5.477607700754561e-09
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  5.477607700754561e-09
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  5.477607700754561e-09
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_role_operation_divergence": true,
+        "any_candidate_divergence": true
+      },
+      "target_rebound_to_heldout_identity": false,
+      "argument_modulation_on_heldout_target": true
+    },
+    {
+      "candidate_index": 6556,
+      "role": "target",
+      "role_port": 2,
+      "parameter_nodes": [
+        11
+      ],
+      "parameter_native_deltas": [
+        {
+          "node": 11,
+          "delta": -1.315247459388047e-06
+        }
+      ],
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_role_operation_divergence": true,
+        "any_candidate_divergence": true
+      },
+      "target_rebound_to_heldout_identity": true,
+      "argument_modulation_on_heldout_target": false
+    },
+    {
+      "candidate_index": 7172,
+      "role": "target",
+      "role_port": 2,
+      "parameter_nodes": [
+        11
+      ],
+      "parameter_native_deltas": [
+        {
+          "node": 11,
+          "delta": -6.212047196640924e-07
+        }
+      ],
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          11
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_role_operation_divergence": true,
+        "any_candidate_divergence": true
+      },
+      "target_rebound_to_heldout_identity": true,
+      "argument_modulation_on_heldout_target": false
+    },
+    {
+      "candidate_index": 7334,
+      "role": "argument",
+      "role_port": 23,
+      "parameter_nodes": [
+        4
+      ],
+      "parameter_native_deltas": [
+        {
+          "node": 4,
+          "delta": -2.7658160206556204e-07
+        }
+      ],
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018889131024479866
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.4342346865703348e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.4342346865703348e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.4342346865703348e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_role_operation_divergence": true,
+        "any_candidate_divergence": true
+      },
+      "target_rebound_to_heldout_identity": false,
+      "argument_modulation_on_heldout_target": true
+    },
+    {
+      "candidate_index": 7477,
+      "role": "argument",
+      "role_port": 23,
+      "parameter_nodes": [
+        4
+      ],
+      "parameter_native_deltas": [
+        {
+          "node": 4,
+          "delta": -1.9280936669474613e-07
+        }
+      ],
+      "realignment": {
+        "nonlearned_exact": true,
+        "nonlearned_differences": [],
+        "node_learned_diff_indices": [
+          4
+        ],
+        "edge_learned_diff_indices": [],
+        "only_requested_parameter_nodes": true
+      },
+      "heldout_readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 2,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.001888908795081079
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                92002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 3,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 4,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  9.998274208555813e-09
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 5,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 6,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  9.998274208555813e-09
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 7,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 8,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": true,
+            "parameter_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  9.998274208555813e-09
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 9,
+            "role_thought_different": true,
+            "role_operation_different": true,
+            "candidate_different": false,
+            "parameter_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_role_operation_divergence": true,
+        "any_candidate_divergence": true
+      },
+      "target_rebound_to_heldout_identity": false,
+      "argument_modulation_on_heldout_target": true
+    }
+  ],
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_HELDOUT_IDENTITY_READBACK_RESULT_SOURCE_FIRST",
+  "claim_boundary": "Concrete-identity heldout reuse only: the identity sidecar changes while logical slot and neural facts remain matched. Positive does not establish slot permutation, cue-defined target abstraction, full E/F donor representation, receiver transfer, G, fitness or Selection.",
+  "canonical_sha256": "8f53e7da1abbb6ef0533a3b96a2d01ce2505e9c9be629ddd7466320202672317"
+}

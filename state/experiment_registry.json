@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_LEARNED_ONLY_FUTURE_READBACK",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_HELDOUT_IDENTITY_READBACK",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_HELDOUT_IDENTITY_READBACK"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_CREDIT_SEQUENTIAL_ACCUMULATION"
   ],
   "experiments": [
     {
@@ -54972,15 +54972,16 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_HELDOUT_IDENTITY_READBACK",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PLANNED_HELDOUT_CONCRETE_IDENTITY_PARAMETER_ROLE_READBACK",
+      "status": "COMPLETE_HELDOUT_IDENTITY_TARGET8_ARGUMENT9_REUSE_DUAL_CREDIT_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Reuse v0.894 parameter-only learned states under an unseen concrete entity/subject identity occupying the same ordinary working-set role, with no new feedback or learning.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_LEARNED_ONLY_FUTURE_READBACK",
-      "source_doc": "docs/迭代/v0.894_autonomous_parameter_role_learned_only_future_readback机械预检.md",
+      "source_doc": "docs/迭代/v0.895_autonomous_parameter_role_heldout_identity_readback机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.894_autonomous_parameter_role_learned_only_future_readback机械预检.md",
-        "studies/knowledge_compositional_donor_autonomous_parameter_role_learned_only_future_readback_v1/preflight.json"
+        "docs/迭代/v0.895_autonomous_parameter_role_heldout_identity_readback机械预检.md",
+        "studies/knowledge_compositional_donor_autonomous_parameter_role_heldout_identity_readback_v1/preflight.json",
+        "docs/迭代/v0.894_autonomous_parameter_role_learned_only_future_readback机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -54991,18 +54992,65 @@
         "No slot-permutation claim; no E/F rerun/transfer/G/Selection."
       ],
       "protocol": {
+        "preflight_canonical_sha256": "8f53e7da1abbb6ef0533a3b96a2d01ce2505e9c9be629ddd7466320202672317",
         "sources": 20,
         "target_sources": 11,
         "argument_sources": 9,
-        "readback_horizon": 8,
+        "heldout_role_token_divergence": 20,
+        "target_rebound_to_heldout_identity": 8,
+        "argument_modulation_on_heldout_target": 9,
+        "heldout_entity_id": 92002,
+        "heldout_subject_id": 96002,
+        "logical_slot": 2,
         "simulation_runs": 0
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-LEARNED-ONLY-FUTURE-READBACK"
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-LEARNED-ONLY-FUTURE-READBACK",
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-HELDOUT-IDENTITY-READBACK"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned heldout concrete-identity readback; no result yet.",
+      "result_summary": "Parameter-only learned role effects survive concrete identity substitution with neural facts fixed: target8/11 rebind to entity92002 and argument9/9 modulate candidates whose target is entity92002. This closes same-slot identity reuse, not slot permutation. Compose target+argument credit next.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_CREDIT_SEQUENTIAL_ACCUMULATION"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_CREDIT_SEQUENTIAL_ACCUMULATION",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_BIDIRECTIONAL_DUAL_PARAMETER_CREDIT_ACCUMULATION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "From earliest argument-credit and target-credit aligned sources, test equal-budget generic descendants for acquisition of the missing parameter credit while preserving ordinary candidate and matching feedback address.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_HELDOUT_IDENTITY_READBACK",
+      "source_doc": "docs/迭代/v0.895_autonomous_parameter_role_heldout_identity_readback机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.895_autonomous_parameter_role_heldout_identity_readback机械预检.md",
+        "docs/迭代/v0.892_autonomous_parameter_role_credit_maturation机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Use earliest candidate index in each role, not strongest credit.",
+        "Exactly8192 descendants per direction; no extension/replacement.",
+        "Generic current-full-support owners only; no forced plasticity.",
+        "Primary requires target+argument post-candidate credit plus ordinary candidate and matching address.",
+        "No E/F/transfer/G/Selection."
+      ],
+      "protocol": {
+        "argument_first_candidate_index": 264,
+        "argument_first_entity_id": 8892000264,
+        "target_first_candidate_index": 810,
+        "target_first_entity_id": 8892000810,
+        "descendants_per_source": 8192,
+        "total_descendants": 16384,
+        "simulation_runs": 0
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-HELDOUT-IDENTITY-READBACK"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned dual parameter-credit sequential accumulation; no descendants yet.",
       "next_experiment_ids": []
     }
   ]

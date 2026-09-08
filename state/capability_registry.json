@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "AUTONOMOUS_PARAMETER_LEARNED_ROLE_CANDIDATE_MANIFESTATION_POSITIVE_HELDOUT_IDENTITY_NEXT",
+      "status": "AUTONOMOUS_PARAMETER_HELDOUT_IDENTITY_REUSE_POSITIVE_DUAL_CREDIT_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "Parameter-local ordinary learned writes now causally alter their own strict-later target/argument tokens in20/20 sources; target candidate presence changes in8/11 and argument-coordinate presence in7/9, independent of SHARE Action learned entries. Heldout concrete-identity reuse is the active boundary.",
+      "claim": "Parameter-only learned target/argument roles now reuse across an unseen concrete identity in the same logical slot (target rebound8/11; argument modulation9/9). The active boundary is composing target and argument credit into one autonomous source.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1535,7 +1535,8 @@
         "docs/迭代/v0.891_autonomous_parameter_credit_boundary_source-first审查.md",
         "docs/迭代/v0.892_autonomous_parameter_role_credit_maturation机械预检.md",
         "docs/迭代/v0.893_autonomous_parameter_role_native_writer机械预检.md",
-        "docs/迭代/v0.894_autonomous_parameter_role_learned_only_future_readback机械预检.md"
+        "docs/迭代/v0.894_autonomous_parameter_role_learned_only_future_readback机械预检.md",
+        "docs/迭代/v0.895_autonomous_parameter_role_heldout_identity_readback机械预检.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
@@ -1580,12 +1581,13 @@
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-CREDIT-BOUNDARY-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-CREDIT-MATURATION",
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-NATIVE-WRITER",
-        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-LEARNED-ONLY-FUTURE-READBACK"
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-LEARNED-ONLY-FUTURE-READBACK",
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-HELDOUT-IDENTITY-READBACK"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
-        "v0.894 remains source-conditioned and same-context; heldout concrete identity is not yet qualified.",
-        "No slot permutation or cue-defined target abstraction is claimed; old F remains HOLD.",
+        "Heldout reuse is same-slot concrete identity only; slot permutation and cue-defined target abstraction are not qualified.",
+        "Target and argument credits are still separated across current sources; dual-role learning remains open.",
         "Exact8 E/F sources remain consumed and cannot be repaired by retrospective source replacement.",
         "Transfer, G, fitness, Selection and V7 remain HOLD until donor representation is qualified."
       ]

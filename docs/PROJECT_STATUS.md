@@ -24,7 +24,9 @@ v0.893 all-20 ordinary writer：target learned delta 11/11、argument learned de
 
 v0.894 parameter-learned-only strict-later readback进一步证明：target port2与argument port23均20/20按各自role发生causal divergence；target candidate presence 8/11改变，argument candidate 9/9改变，其中7/9发生argument-coordinate presence改变。SHARE Action learned entry保持cut，因此parameter role本身已进入未来candidate。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_LEARNED_ONLY_FUTURE_READBACK`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_HELDOUT_IDENTITY_READBACK`。
+v0.895 heldout concrete-identity readback保持logical slot与全部neural facts不变，仅将2002/6002替换为92002/96002：target learned state 8/11重新绑定新identity，argument learned state 9/9在新target candidate上继续产生modulation。same-slot identity reuse因此positive。
+
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_HELDOUT_IDENTITY_READBACK`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_CREDIT_SEQUENTIAL_ACCUMULATION`。
 
 ## 2. 当前能力边界
 
@@ -40,7 +42,8 @@ active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_R
 | parameter-role credit × consequence address | aligned20 positive | CLOSED supply |
 | parameter-role learned write | target11/11 + argument9/9，local cut zero | CLOSED mechanics |
 | parameter-only future manifestation | role token 20/20；target candidate presence 8/11；argument-coordinate presence 7/9 | CLOSED same-context |
-| heldout concrete-identity parameter reuse | 未执行 | **当前最早断点** |
+| heldout concrete-identity parameter reuse | target8/11 rebound；argument9/9 modulation | CLOSED same-slot identity |
+| dual target+argument parameter credit | 当前分属不同source | **当前最早断点** |
 | E/F donor representation/transfer | 未到层 | HOLD |
 
 ## 3. 当前clean source
@@ -59,4 +62,4 @@ v0.865已证明generic feedback-ingress mutation本身支持ordinary consequence
 
 ## 4. 下一动作
 
-parameter-role learned-only readback已证明target/argument learned entries本身可进入未来role token/candidate。下一步不再反馈/训练，只把ordinary working-set中的concrete entity/subject identity替换为未见identity，在相同slot、energy cue与coord4责任下检查heldout identity reuse。
+heldout concrete-identity reuse已positive。下一步从最早argument-credit source8892000264与target-credit source8892000810双向各8192 descendants，测试missing parameter credit跨birth顺序积累；0 joint合法，不新增plasticity owner。

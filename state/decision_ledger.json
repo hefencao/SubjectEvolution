@@ -9924,6 +9924,17 @@
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-LEARNED-ONLY-FUTURE-READBACK"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_HELDOUT_IDENTITY_READBACK"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-HELDOUT-IDENTITY-READBACK",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_HELDOUT_IDENTITY_READBACK",
+      "status": "CLOSE_CONCRETE_IDENTITY_REUSE_COMPOSE_DUAL_PARAMETER_CREDIT_NEXT",
+      "source_doc": "docs/迭代/v0.895_autonomous_parameter_role_heldout_identity_readback机械预检.md",
+      "decision": "Parameter-only learned roles reuse across an unseen concrete identity in the same logical slot: target rebound8/11 and argument modulation9/9. Stop identity-readback mechanics and test whether target and argument credits can accumulate into one source by generic births in both orders.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-HELDOUT-IDENTITY-READBACK"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_CREDIT_SEQUENTIAL_ACCUMULATION"
     }
   ]
 }
