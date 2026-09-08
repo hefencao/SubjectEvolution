@@ -1,0 +1,1591 @@
+{
+  "schema": "se-knowledge-autonomous-parameter-role-credit-maturation-envelope-v1",
+  "status": "FIXED8192_PARAMETER_ROLE_CREDIT_MATURATION_COMPLETE_ALIGNED_NATIVE_WRITER_NEXT",
+  "source_facts": {
+    "v0891_exact": true,
+    "selected_source_exact": true,
+    "fixed8192": true,
+    "identity_base_preexecution_collision_zero": true,
+    "current_feedback_evolution": true,
+    "current_plasticity_evolution": true,
+    "NGLK_off": true,
+    "GenomeOrganization_off": true,
+    "zero_Simulation": true,
+    "zero_world": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 11,
+  "source_fact_total": 11,
+  "preflight_contracts": {
+    "single_preselected_source": true,
+    "fixed8192_no_extension": true,
+    "target_and_argument_tracked_symmetrically": true,
+    "parameter_credit_requires_candidate_time_nonzero_eligibility": true,
+    "matching_address_required_for_primary": true,
+    "ordinary_direct_candidate_required_for_primary": true,
+    "no_forced_plasticity_flag_gate": true,
+    "no_forced_feedback_port": true,
+    "no_new_learning_owner": true,
+    "zero_primary_valid": true,
+    "native_writer_only_after_parameter_credit_alignment": true,
+    "no_NGLK_GenomeOrganization": true,
+    "no_EF_transfer_G_Selection": true
+  },
+  "preflight_contract_passed": 13,
+  "preflight_contract_total": 13,
+  "source": {
+    "candidate_index": 1336,
+    "entity_id": 8888001336,
+    "subject_id": 18888001336
+  },
+  "identity_contract": {
+    "entity_base": 8892000000,
+    "subject_base": 18892000000,
+    "preexecution_exact_token_collision": 0
+  },
+  "aggregate": {
+    "topology_hits": 82,
+    "matching_address": 8164,
+    "target_credit_configured": 11,
+    "argument_credit_configured": 9,
+    "target_post_credit": 11,
+    "argument_post_credit": 9,
+    "both_post_credit": 0,
+    "aligned_parameter_credit": 20,
+    "aligned_target_credit": 11,
+    "aligned_argument_credit": 9,
+    "ordinary_candidate_fail_after_param_config": 0
+  },
+  "topology_hit_indices_sha256": "c371d15efef357e84d67bcfaa41ed7aa629f27b8adf5db0811e175f6489564f6",
+  "candidate_details": [
+    {
+      "candidate_index": 264,
+      "child_entity_id": 8892000264,
+      "child_subject_id": 18892000264,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [],
+      "argument_configured_nodes": [
+        4
+      ],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.03245973028242588,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [],
+        "argument_post_nodes": [
+          {
+            "node": 4,
+            "value": 0.009031463414430618
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 712,
+      "child_entity_id": 8892000712,
+      "child_subject_id": 18892000712,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [],
+      "argument_configured_nodes": [
+        4
+      ],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.03414886351674795,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [],
+        "argument_post_nodes": [
+          {
+            "node": 4,
+            "value": -0.01072059664875269
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 810,
+      "child_entity_id": 8892000810,
+      "child_subject_id": 18892000810,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [
+        11
+      ],
+      "argument_configured_nodes": [],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.03935893811285496,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [
+          {
+            "node": 11,
+            "value": -0.015930671244859695
+          }
+        ],
+        "argument_post_nodes": []
+      }
+    },
+    {
+      "candidate_index": 1060,
+      "child_entity_id": 8892001060,
+      "child_subject_id": 18892001060,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [
+        11
+      ],
+      "argument_configured_nodes": [],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.05659695155918598,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [
+          {
+            "node": 11,
+            "value": -0.03316868469119072
+          }
+        ],
+        "argument_post_nodes": []
+      }
+    },
+    {
+      "candidate_index": 1127,
+      "child_entity_id": 8892001127,
+      "child_subject_id": 18892001127,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [],
+      "argument_configured_nodes": [
+        4
+      ],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.02842164831236005,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [],
+        "argument_post_nodes": [
+          {
+            "node": 4,
+            "value": 0.004993381444364786
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 1596,
+      "child_entity_id": 8892001596,
+      "child_subject_id": 18892001596,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [
+        11
+      ],
+      "argument_configured_nodes": [],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.036132458597421646,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [
+          {
+            "node": 11,
+            "value": 0.012704191729426384
+          }
+        ],
+        "argument_post_nodes": []
+      }
+    },
+    {
+      "candidate_index": 1833,
+      "child_entity_id": 8892001833,
+      "child_subject_id": 18892001833,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [],
+      "argument_configured_nodes": [
+        4
+      ],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.029038547072559595,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [],
+        "argument_post_nodes": [
+          {
+            "node": 4,
+            "value": -0.005610280204564333
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 3084,
+      "child_entity_id": 8892003084,
+      "child_subject_id": 18892003084,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [
+        11
+      ],
+      "argument_configured_nodes": [],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.07305874489247799,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [
+          {
+            "node": 11,
+            "value": -0.04963047802448273
+          }
+        ],
+        "argument_post_nodes": []
+      }
+    },
+    {
+      "candidate_index": 3142,
+      "child_entity_id": 8892003142,
+      "child_subject_id": 18892003142,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [],
+      "argument_configured_nodes": [
+        4
+      ],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.025044123060069978,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [],
+        "argument_post_nodes": [
+          {
+            "node": 4,
+            "value": 0.001615856192074716
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 3149,
+      "child_entity_id": 8892003149,
+      "child_subject_id": 18892003149,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [
+        11
+      ],
+      "argument_configured_nodes": [],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.10936837457120419,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [
+          {
+            "node": 11,
+            "value": 0.08594010770320892
+          }
+        ],
+        "argument_post_nodes": []
+      }
+    },
+    {
+      "candidate_index": 4110,
+      "child_entity_id": 8892004110,
+      "child_subject_id": 18892004110,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [
+        11
+      ],
+      "argument_configured_nodes": [],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0793889407068491,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [
+          {
+            "node": 11,
+            "value": 0.055960673838853836
+          }
+        ],
+        "argument_post_nodes": []
+      }
+    },
+    {
+      "candidate_index": 4575,
+      "child_entity_id": 8892004575,
+      "child_subject_id": 18892004575,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [],
+      "argument_configured_nodes": [
+        4
+      ],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.02969737583771348,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [],
+        "argument_post_nodes": [
+          {
+            "node": 4,
+            "value": 0.006269108969718218
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 5396,
+      "child_entity_id": 8892005396,
+      "child_subject_id": 18892005396,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [
+        11
+      ],
+      "argument_configured_nodes": [],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.09683189354836941,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [
+          {
+            "node": 11,
+            "value": 0.07340362668037415
+          }
+        ],
+        "argument_post_nodes": []
+      }
+    },
+    {
+      "candidate_index": 5790,
+      "child_entity_id": 8892005790,
+      "child_subject_id": 18892005790,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [
+        11
+      ],
+      "argument_configured_nodes": [],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.09573685936629772,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [
+          {
+            "node": 11,
+            "value": 0.07230859249830246
+          }
+        ],
+        "argument_post_nodes": []
+      }
+    },
+    {
+      "candidate_index": 6116,
+      "child_entity_id": 8892006116,
+      "child_subject_id": 18892006116,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [
+        11
+      ],
+      "argument_configured_nodes": [],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.024412248050794005,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [
+          {
+            "node": 11,
+            "value": 0.0009839811827987432
+          }
+        ],
+        "argument_post_nodes": []
+      }
+    },
+    {
+      "candidate_index": 6485,
+      "child_entity_id": 8892006485,
+      "child_subject_id": 18892006485,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [],
+      "argument_configured_nodes": [
+        4
+      ],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.02742007002234459,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [],
+        "argument_post_nodes": [
+          {
+            "node": 4,
+            "value": 0.003991803154349327
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 6556,
+      "child_entity_id": 8892006556,
+      "child_subject_id": 18892006556,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [
+        11
+      ],
+      "argument_configured_nodes": [],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.07313126139342785,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [
+          {
+            "node": 11,
+            "value": 0.04970299452543259
+          }
+        ],
+        "argument_post_nodes": []
+      }
+    },
+    {
+      "candidate_index": 7172,
+      "child_entity_id": 8892007172,
+      "child_subject_id": 18892007172,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [
+        11
+      ],
+      "argument_configured_nodes": [],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.046903496608138084,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [
+          {
+            "node": 11,
+            "value": 0.023475229740142822
+          }
+        ],
+        "argument_post_nodes": []
+      }
+    },
+    {
+      "candidate_index": 7334,
+      "child_entity_id": 8892007334,
+      "child_subject_id": 18892007334,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [],
+      "argument_configured_nodes": [
+        4
+      ],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.033880243077874184,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [],
+        "argument_post_nodes": [
+          {
+            "node": 4,
+            "value": 0.010451976209878922
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 7477,
+      "child_entity_id": 8892007477,
+      "child_subject_id": 18892007477,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [],
+      "argument_configured_nodes": [
+        4
+      ],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.030714503023773432,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [],
+        "argument_post_nodes": [
+          {
+            "node": 4,
+            "value": 0.00728623615577817
+          }
+        ]
+      }
+    }
+  ],
+  "aligned_details": [
+    {
+      "candidate_index": 264,
+      "child_entity_id": 8892000264,
+      "child_subject_id": 18892000264,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [],
+      "argument_configured_nodes": [
+        4
+      ],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.03245973028242588,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [],
+        "argument_post_nodes": [
+          {
+            "node": 4,
+            "value": 0.009031463414430618
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 712,
+      "child_entity_id": 8892000712,
+      "child_subject_id": 18892000712,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [],
+      "argument_configured_nodes": [
+        4
+      ],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.03414886351674795,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [],
+        "argument_post_nodes": [
+          {
+            "node": 4,
+            "value": -0.01072059664875269
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 810,
+      "child_entity_id": 8892000810,
+      "child_subject_id": 18892000810,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [
+        11
+      ],
+      "argument_configured_nodes": [],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.03935893811285496,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [
+          {
+            "node": 11,
+            "value": -0.015930671244859695
+          }
+        ],
+        "argument_post_nodes": []
+      }
+    },
+    {
+      "candidate_index": 1060,
+      "child_entity_id": 8892001060,
+      "child_subject_id": 18892001060,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [
+        11
+      ],
+      "argument_configured_nodes": [],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.05659695155918598,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [
+          {
+            "node": 11,
+            "value": -0.03316868469119072
+          }
+        ],
+        "argument_post_nodes": []
+      }
+    },
+    {
+      "candidate_index": 1127,
+      "child_entity_id": 8892001127,
+      "child_subject_id": 18892001127,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [],
+      "argument_configured_nodes": [
+        4
+      ],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.02842164831236005,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [],
+        "argument_post_nodes": [
+          {
+            "node": 4,
+            "value": 0.004993381444364786
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 1596,
+      "child_entity_id": 8892001596,
+      "child_subject_id": 18892001596,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [
+        11
+      ],
+      "argument_configured_nodes": [],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.036132458597421646,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [
+          {
+            "node": 11,
+            "value": 0.012704191729426384
+          }
+        ],
+        "argument_post_nodes": []
+      }
+    },
+    {
+      "candidate_index": 1833,
+      "child_entity_id": 8892001833,
+      "child_subject_id": 18892001833,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [],
+      "argument_configured_nodes": [
+        4
+      ],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.029038547072559595,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [],
+        "argument_post_nodes": [
+          {
+            "node": 4,
+            "value": -0.005610280204564333
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 3084,
+      "child_entity_id": 8892003084,
+      "child_subject_id": 18892003084,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [
+        11
+      ],
+      "argument_configured_nodes": [],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.07305874489247799,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [
+          {
+            "node": 11,
+            "value": -0.04963047802448273
+          }
+        ],
+        "argument_post_nodes": []
+      }
+    },
+    {
+      "candidate_index": 3142,
+      "child_entity_id": 8892003142,
+      "child_subject_id": 18892003142,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [],
+      "argument_configured_nodes": [
+        4
+      ],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.025044123060069978,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [],
+        "argument_post_nodes": [
+          {
+            "node": 4,
+            "value": 0.001615856192074716
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 3149,
+      "child_entity_id": 8892003149,
+      "child_subject_id": 18892003149,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [
+        11
+      ],
+      "argument_configured_nodes": [],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.10936837457120419,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [
+          {
+            "node": 11,
+            "value": 0.08594010770320892
+          }
+        ],
+        "argument_post_nodes": []
+      }
+    },
+    {
+      "candidate_index": 4110,
+      "child_entity_id": 8892004110,
+      "child_subject_id": 18892004110,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [
+        11
+      ],
+      "argument_configured_nodes": [],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0793889407068491,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [
+          {
+            "node": 11,
+            "value": 0.055960673838853836
+          }
+        ],
+        "argument_post_nodes": []
+      }
+    },
+    {
+      "candidate_index": 4575,
+      "child_entity_id": 8892004575,
+      "child_subject_id": 18892004575,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [],
+      "argument_configured_nodes": [
+        4
+      ],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.02969737583771348,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [],
+        "argument_post_nodes": [
+          {
+            "node": 4,
+            "value": 0.006269108969718218
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 5396,
+      "child_entity_id": 8892005396,
+      "child_subject_id": 18892005396,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [
+        11
+      ],
+      "argument_configured_nodes": [],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.09683189354836941,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [
+          {
+            "node": 11,
+            "value": 0.07340362668037415
+          }
+        ],
+        "argument_post_nodes": []
+      }
+    },
+    {
+      "candidate_index": 5790,
+      "child_entity_id": 8892005790,
+      "child_subject_id": 18892005790,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [
+        11
+      ],
+      "argument_configured_nodes": [],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.09573685936629772,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [
+          {
+            "node": 11,
+            "value": 0.07230859249830246
+          }
+        ],
+        "argument_post_nodes": []
+      }
+    },
+    {
+      "candidate_index": 6116,
+      "child_entity_id": 8892006116,
+      "child_subject_id": 18892006116,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [
+        11
+      ],
+      "argument_configured_nodes": [],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.024412248050794005,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [
+          {
+            "node": 11,
+            "value": 0.0009839811827987432
+          }
+        ],
+        "argument_post_nodes": []
+      }
+    },
+    {
+      "candidate_index": 6485,
+      "child_entity_id": 8892006485,
+      "child_subject_id": 18892006485,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [],
+      "argument_configured_nodes": [
+        4
+      ],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.02742007002234459,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [],
+        "argument_post_nodes": [
+          {
+            "node": 4,
+            "value": 0.003991803154349327
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 6556,
+      "child_entity_id": 8892006556,
+      "child_subject_id": 18892006556,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [
+        11
+      ],
+      "argument_configured_nodes": [],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.07313126139342785,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [
+          {
+            "node": 11,
+            "value": 0.04970299452543259
+          }
+        ],
+        "argument_post_nodes": []
+      }
+    },
+    {
+      "candidate_index": 7172,
+      "child_entity_id": 8892007172,
+      "child_subject_id": 18892007172,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [
+        11
+      ],
+      "argument_configured_nodes": [],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.046903496608138084,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [
+          {
+            "node": 11,
+            "value": 0.023475229740142822
+          }
+        ],
+        "argument_post_nodes": []
+      }
+    },
+    {
+      "candidate_index": 7334,
+      "child_entity_id": 8892007334,
+      "child_subject_id": 18892007334,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [],
+      "argument_configured_nodes": [
+        4
+      ],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.033880243077874184,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [],
+        "argument_post_nodes": [
+          {
+            "node": 4,
+            "value": 0.010451976209878922
+          }
+        ]
+      }
+    },
+    {
+      "candidate_index": 7477,
+      "child_entity_id": 8892007477,
+      "child_subject_id": 18892007477,
+      "topology_hit": false,
+      "matching_hosts": [
+        {
+          "node": 11,
+          "port": 27,
+          "feedback_gate": -0.1556588113307953,
+          "modulation_gate": 0.5106117725372314
+        }
+      ],
+      "target_configured_nodes": [],
+      "argument_configured_nodes": [
+        4
+      ],
+      "probe": {
+        "ordinary_candidate_positive": true,
+        "reason": null,
+        "candidate": {
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.030714503023773432,
+          "post_edge_l1": 0.0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002
+        },
+        "target_post_nodes": [],
+        "argument_post_nodes": [
+          {
+            "node": 4,
+            "value": 0.00728623615577817
+          }
+        ]
+      }
+    }
+  ],
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_NATIVE_WRITER",
+  "claim_boundary": "Fixed source-conditioned generic parameter-role credit maturation. Positive means existing plasticity can co-locate candidate-time target/argument eligibility with autonomous operation and matching consequence address; it is not yet parameter-role learned write or heldout competence.",
+  "canonical_sha256": "47ceace00edb7bd8f3bba9331a51abb103eb80b7c4ac3b9de435436bbc40db1b"
+}

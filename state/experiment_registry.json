@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_CREDIT_MATURATION_ENVELOPE",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_CREDIT_MATURATION_ENVELOPE"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_NATIVE_WRITER"
   ],
   "experiments": [
     {
@@ -54833,16 +54833,17 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_CREDIT_MATURATION_ENVELOPE",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PLANNED_FIXED8192_PARAMETER_ROLE_CREDIT_MATURATION",
+      "status": "COMPLETE_ALIGNED_PARAMETER_CREDIT20_NATIVE_WRITER_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "From earliest v0.888 aligned source8888001336, test fixed generic descendants for target/argument role-local candidate-time eligibility while preserving ordinary direct-full operation and matching consequence address.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.891_autonomous_parameter_credit_boundary_source-first审查.md",
+      "source_doc": "docs/迭代/v0.892_autonomous_parameter_role_credit_maturation机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.892_autonomous_parameter_role_credit_maturation机械预检.md",
+        "studies/knowledge_compositional_donor_autonomous_parameter_role_credit_maturation_envelope_v1/preflight.json",
         "docs/迭代/v0.891_autonomous_parameter_credit_boundary_source-first审查.md",
-        "studies/knowledge_compositional_donor_autonomous_parameter_credit_boundary_review_v1/review.json",
-        "docs/迭代/v0.888_autonomous_feedback_address_maturation机械预检.md"
+        "docs/迭代/v0.889_autonomous_direct_native_writer_coord4机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -54853,19 +54854,62 @@
         "No world until aligned parameter-credit source exists."
       ],
       "protocol": {
-        "source_entity_id": 8888001336,
-        "source_subject_id": 18888001336,
+        "preflight_canonical_sha256": "47ceace00edb7bd8f3bba9331a51abb103eb80b7c4ac3b9de435436bbc40db1b",
         "descendants": 8192,
-        "target_trace_port": 2,
-        "argument_trace_port": 23,
+        "matching_address": 8164,
+        "target_post_credit": 11,
+        "argument_post_credit": 9,
+        "aligned_parameter_credit": 20,
+        "ordinary_candidate_fail_after_param_config": 0,
         "simulation_runs": 0
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-CREDIT-BOUNDARY-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-CREDIT-BOUNDARY-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-CREDIT-MATURATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned fixed generic parameter-role credit maturation; no descendant outcome yet.",
+      "result_summary": "Fixed8192 descendants from earliest address-aligned autonomous source yield 20 ordinary candidate + matching address + parameter-role post-credit sources: target11 and argument9, with zero candidate failures. Existing generic plasticity closes parameter-credit supply; run all20 through native writer.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_NATIVE_WRITER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_NATIVE_WRITER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_ALL20_PARAMETER_ROLE_NATIVE_WRITER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Run all20 parameter-credit aligned sources through correct coord4 ordinary settlement and verify learned deltas land on target/argument hosts, with local parameter-credit cuts.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_CREDIT_MATURATION_ENVELOPE",
+      "source_doc": "docs/迭代/v0.892_autonomous_parameter_role_credit_maturation机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.892_autonomous_parameter_role_credit_maturation机械预检.md",
+        "studies/knowledge_compositional_donor_autonomous_parameter_role_credit_maturation_envelope_v1/preflight.json",
+        "docs/迭代/v0.889_autonomous_direct_native_writer_coord4机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "All20 aligned sources; no winner selection.",
+        "Correct coord4/raw-channel3 production settlement only.",
+        "Parameter write must be attributed to target/argument learned host, not Action write.",
+        "Local parameter-credit cut must preserve candidate and ordinary settlement.",
+        "No E/F/transfer/G/Selection."
+      ],
+      "protocol": {
+        "sources": 20,
+        "target_sources": 11,
+        "argument_sources": 9,
+        "candidate_coordinate": 4,
+        "raw_resource_channel_index": 3,
+        "simulation_runs": 0
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-CREDIT-MATURATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned all20 parameter-role native writer probe; no write result yet.",
       "next_experiment_ids": []
     }
   ]

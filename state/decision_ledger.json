@@ -9891,6 +9891,17 @@
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-CREDIT-BOUNDARY-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_CREDIT_MATURATION_ENVELOPE"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-CREDIT-MATURATION",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_CREDIT_MATURATION_ENVELOPE",
+      "status": "STOP_CREDIT_SUPPLY_RUN_ALL20_PARAMETER_NATIVE_WRITER",
+      "source_doc": "docs/迭代/v0.892_autonomous_parameter_role_credit_maturation机械预检.md",
+      "decision": "Existing generic plasticity co-locates target/argument candidate-time credit with the already-qualified autonomous operation and consequence address in20 descendants. Stop credit supply work and run all20 through the existing writer; require actual target/argument learned deltas and local eligibility cuts.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-CREDIT-MATURATION"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_NATIVE_WRITER"
     }
   ]
 }

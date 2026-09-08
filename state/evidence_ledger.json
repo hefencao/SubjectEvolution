@@ -31387,6 +31387,33 @@
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-LEARNED-ONLY-FUTURE-READBACK"
       ],
       "claim_boundary": "Zero-birth source-first attribution; generic parameter-role credit reachability is positive but same-source address+parameter-credit and parameter learned write remain unqualified."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-CREDIT-MATURATION",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_CREDIT_MATURATION_ENVELOPE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "PARAMETER_ROLE_CREDIT_ALIGNED20_NATIVE_WRITER_NEXT",
+      "source_doc": "docs/迭代/v0.892_autonomous_parameter_role_credit_maturation机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "47ceace00edb7bd8f3bba9331a51abb103eb80b7c4ac3b9de435436bbc40db1b",
+        "descendants": 8192,
+        "matching_address": 8164,
+        "target_post_credit": 11,
+        "argument_post_credit": 9,
+        "aligned_parameter_credit": 20,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_NATIVE_WRITER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.892_autonomous_parameter_role_credit_maturation机械预检.md",
+        "studies/knowledge_compositional_donor_autonomous_parameter_role_credit_maturation_envelope_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-CREDIT-BOUNDARY-REVIEW"
+      ],
+      "claim_boundary": "Fixed generic parameter-credit co-location only; no parameter learned write or heldout competence yet."
     }
   ]
 }
