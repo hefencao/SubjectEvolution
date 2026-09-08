@@ -30092,6 +30092,43 @@
       ],
       "claim_boundary": "Read-only exact five-source review. Establishes sparse natural post-triple mutation opportunity with high observed destruction and no functional maturation, while quantifying that0/5 remains highly uncertain. Selects a source-conditioned generic mutation envelope; does not qualify linkage/organization or natural competence.",
       "report_sha256": "c9e66fd03eef9a0288242529909e607b842cbbe2b556381b759deaabe6c3de00"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-ENVELOPE",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_GENERIC_MUTATION_ENVELOPE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "GENERIC_LOCAL_FULL_SHARE_FUNCTIONAL_REACHABILITY_POSITIVE",
+      "source_doc": "docs/迭代/v0.856_post86d_full_SHARE_generic_mutation_envelope机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "a998988db8ee04d8a9029254a37033ebe8783aac28906da5983b202193753061",
+        "facts": "13/13",
+        "contracts": "19/19",
+        "candidate_births": 40960,
+        "owner_hits": 427,
+        "owner_hit_fraction": 0.0104248046875,
+        "hit_triple_retained": 239,
+        "hit_triple_lost": 188,
+        "hit_functional_any": 3,
+        "hit_functional_all_active": 3,
+        "functional_source_count": 2,
+        "functional_source_lineages": [
+          3426,
+          5050
+        ],
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_GENERIC_MUTATION_ENVELOPE_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.856_post86d_full_SHARE_generic_mutation_envelope机械预检.md",
+        "studies/cognition_subject_vm_post86d_full_share_generic_mutation_envelope_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-FULL-SHARE-WIDE-ZERO-REVIEW"
+      ],
+      "claim_boundary": "Source-conditioned one-birth local evolvability diagnostic over all five natural full structural sources. Establishes existence of unchanged-generic-mutation paths to functional full SHARE; does not estimate de-novo natural frequency, qualify Knowledge transfer, or authorize selecting these children into formal D.",
+      "report_sha256": "5b4609f5890dd8eb23d77104b843e21c5e9faca455e03ef9be246fd22b64bbcd"
     }
   ]
 }
