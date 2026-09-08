@@ -9968,6 +9968,17 @@
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-LEARNED-HELDOUT-READBACK"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_DONOR_TRANSFER_ROUTE_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-DONOR-CARRIER-QUANTIZATION-BOUNDARY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_DONOR_TRANSFER_ROUTE_SOURCE_FIRST",
+      "status": "DEFER_RECEIVER_TEST_REPEAT_ORDINARY_LEARNING_BEFORE_CODEC_CHANGE",
+      "source_doc": "docs/迭代/v0.899_donor_transfer_carrier_quantization_boundary_source-first审查.md",
+      "decision": "All six donor-positive float carriers are learned-dependent, but production clip8/int16 encoding makes LIVE and learned-cut payloads identical across the entire fixed8 window. Defer receiver testing and codec changes; first test fixed 1..128 repeated ordinary experiences for natural carrier amplification.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-DONOR-CARRIER-QUANTIZATION-BOUNDARY-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT"
     }
   ]
 }

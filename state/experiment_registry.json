@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_LEARNED_HELDOUT_IDENTITY_READBACK",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_DONOR_TRANSFER_ROUTE_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_DONOR_TRANSFER_ROUTE_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT"
   ],
   "experiments": [
     {
@@ -55150,18 +55150,18 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_DONOR_TRANSFER_ROUTE_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PLANNED_DONOR_TRANSFER_ROUTE_SOURCE_FIRST",
+      "status": "COMPLETE_FLOAT_CARRIER_POSITIVE_WIRE_ZERO_REPEATED_EXPERIENCE_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Freeze all six v0.898 donor-positive sources and determine whether existing horizontal Knowledge packet/receiver ingress can transfer their ordinary carrier without task-specific decoding.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_LEARNED_HELDOUT_IDENTITY_READBACK",
-      "source_doc": "docs/迭代/v0.898_autonomous_dual_parameter_learned_heldout_identity_readback机械预检.md",
+      "source_doc": "docs/迭代/v0.899_donor_transfer_carrier_quantization_boundary_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.899_donor_transfer_carrier_quantization_boundary_source-first审查.md",
+        "studies/knowledge_compositional_donor_transfer_carrier_quantization_boundary_review_v1/review.json",
         "docs/迭代/v0.898_autonomous_dual_parameter_learned_heldout_identity_readback机械预检.md",
-        "studies/knowledge_compositional_donor_autonomous_dual_parameter_learned_heldout_identity_readback_v1/preflight.json",
         "docs/KNOWLEDGE_ARCHITECTURE.md",
-        "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL.md",
-        "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL.md"
+        "docs/迭代/v0.632_post_86d_immediate_epistemic_packet_causal_panel正式评估.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -55172,15 +55172,70 @@
         "Receiver transfer must use matched carrier cut and heldout readback."
       ],
       "protocol": {
+        "review_canonical_sha256": "e4ce03af632f069514e88200742e377cbab972a53437ed21129c2e954ab0fb56",
         "donor_positive_sources": 6,
+        "parameter_wire_distinguishable": 0,
+        "full_wire_distinguishable": 0,
+        "max_parameter_float_linf": 9.063844004231214e-07,
+        "packet_quantization_step": 0.00024414807580797754,
         "simulation_runs": 0
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-LEARNED-HELDOUT-READBACK"
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-LEARNED-HELDOUT-READBACK",
+        "EVID-SUBJECT-KNOWLEDGE-DONOR-CARRIER-QUANTIZATION-BOUNDARY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned source-first transfer route review; no receiver experiment yet.",
+      "result_summary": "All six donor-positive float carriers retain learned-state-dependent content, but production clip8/int16 packet encoding erases every LIVE-vs-learned-cut difference across fixed8. Receiver transfer is therefore premature. Test bounded repeated ordinary experience before considering codec architecture.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_FIXED128_REPEATED_EXPERIENCE_CARRIER_ALIGNMENT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Run all six donor-positive sources through fixed repeated ordinary coord4 experiences and determine whether accumulated parameter Learning becomes distinguishable under the unchanged production packet codec.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_DONOR_TRANSFER_ROUTE_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.899_donor_transfer_carrier_quantization_boundary_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.899_donor_transfer_carrier_quantization_boundary_source-first审查.md",
+        "studies/knowledge_compositional_donor_transfer_carrier_quantization_boundary_review_v1/review.json",
+        "docs/迭代/v0.897_autonomous_dual_parameter_role_native_writer机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "All six donor-positive sources; no strongest-source selection.",
+        "Fixed checkpoints 1,2,4,8,16,32,64,128; no run-until-positive.",
+        "Existing ordinary candidate/settlement/feedback/plasticity only.",
+        "Packet codec clip/scale unchanged.",
+        "Checkpoint readback compares target+argument learned state against learned-cut under heldout identity92002.",
+        "Zero wire distinguishability at128 is valid.",
+        "No receiver transfer/E/F/G/Selection."
+      ],
+      "protocol": {
+        "sources": 6,
+        "checkpoints": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "max_experiences": 128,
+        "simulation_runs": 0
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-DONOR-CARRIER-QUANTIZATION-BOUNDARY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned repeated ordinary experience carrier/codec alignment assay; no result yet.",
       "next_experiment_ids": []
     }
   ]

@@ -31587,6 +31587,44 @@
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-NATIVE-WRITER"
       ],
       "claim_boundary": "Six source-conditioned donor positives show dual-parameter-learned necessity for a strict-later complete candidate at a new concrete identity. No receiver transfer, slot permutation, natural prevalence or Selection claim."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-DONOR-CARRIER-QUANTIZATION-BOUNDARY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_DONOR_TRANSFER_ROUTE_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FLOAT_DONOR6_WIRE_LEARNED_CONTENT_ZERO6",
+      "source_doc": "docs/迭代/v0.899_donor_transfer_carrier_quantization_boundary_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "e4ce03af632f069514e88200742e377cbab972a53437ed21129c2e954ab0fb56",
+        "donor_positive_sources": 6,
+        "parameter_wire_distinguishable": 0,
+        "full_wire_distinguishable": 0,
+        "max_parameter_float_linf": 9.063844004231214e-07,
+        "packet_quantization_step": 0.00024414807580797754,
+        "step_to_max_parameter_ratio": 269.36482544713203,
+        "repeated_experience_checkpoints": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT"
+      },
+      "artifacts": [
+        "docs/迭代/v0.899_donor_transfer_carrier_quantization_boundary_source-first审查.md",
+        "studies/knowledge_compositional_donor_transfer_carrier_quantization_boundary_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-LEARNED-HELDOUT-READBACK"
+      ],
+      "claim_boundary": "Localizes donor transfer readiness at production packet quantization before receiver ingress. It does not prove codec redesign is required because repeated ordinary Learning accumulation is untested."
     }
   ]
 }

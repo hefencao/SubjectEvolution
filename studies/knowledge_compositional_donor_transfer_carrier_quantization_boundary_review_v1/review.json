@@ -1,0 +1,600 @@
+{
+  "schema": "se-knowledge-donor-transfer-carrier-quantization-boundary-review-v1",
+  "status": "DONOR_FLOAT_CARRIER_POSITIVE_WIRE_LEARNED_CONTENT_ERASED_REPEATED_EXPERIENCE_ALIGNMENT_NEXT",
+  "source_facts": {
+    "v0898_exact": true,
+    "all_six_donor_positives": true,
+    "all_argument_first": true,
+    "all_fixed8_replayed": true,
+    "all_parameter_float_effect_positive": true,
+    "all_full_float_effect_positive": true,
+    "parameter_wire_difference_zero6": true,
+    "full_wire_difference_zero6": true,
+    "production_codec_clip8": true,
+    "zero_receiver_execution": true,
+    "zero_new_births": true,
+    "zero_Simulation": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 13,
+  "source_fact_total": 13,
+  "review_contracts": {
+    "all_six_unconditional": true,
+    "production_quantizer_exact": true,
+    "all_fixed8_ticks_checked_not_first_only": true,
+    "parameter_only_and_full_learned_carriers_both_checked": true,
+    "no_clip_scale_codec_change": true,
+    "no_horizon_extension": true,
+    "no_receiver_selected_on_outcome": true,
+    "receiver_transfer_deferred_until_wire_content_exists": true,
+    "next_uses_fixed_repeated_experience_checkpoints": true,
+    "no_run_until_quantized_positive": true,
+    "zero_quantized_difference_is_valid": true,
+    "no_new_packet_decoder": true,
+    "no_EF_G_Selection": true
+  },
+  "review_contract_passed": 13,
+  "review_contract_total": 13,
+  "aggregate": {
+    "donor_positive_sources": 6,
+    "parameter_wire_distinguishable": 0,
+    "full_wire_distinguishable": 0,
+    "max_parameter_float_linf": 9.063844004231214e-07,
+    "max_full_float_linf": 9.063844004231214e-07,
+    "packet_quantization_step": 0.00024414807580797754,
+    "step_to_max_parameter_ratio": 269.36482544713203
+  },
+  "records": [
+    {
+      "direction": "argument-first",
+      "candidate_index": 1611,
+      "entity_id": 8896001611,
+      "subject_id": 18896001611,
+      "unique_joint_ticks": [
+        2,
+        4,
+        6
+      ],
+      "ticks": [
+        {
+          "relative_tick": 0,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 9.015202522277832e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 9.015202522277832e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 1,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 9.063844004231214e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 9.063844004231214e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 2,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 9.063844004231214e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 9.063844004231214e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 3,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 9.063844004231214e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 9.063844004231214e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 4,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 9.063844004231214e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 9.063844004231214e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 5,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 9.063844004231214e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 9.063844004231214e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 6,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 9.063844004231214e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 9.063844004231214e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 7,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 9.063844004231214e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 9.063844004231214e-07,
+          "full_quantized_diff_ports": []
+        }
+      ],
+      "parameter_any_quantized_difference": false,
+      "full_any_quantized_difference": false,
+      "parameter_max_float_linf": 9.063844004231214e-07,
+      "full_max_float_linf": 9.063844004231214e-07
+    },
+    {
+      "direction": "argument-first",
+      "candidate_index": 3427,
+      "entity_id": 8896003427,
+      "subject_id": 18896003427,
+      "unique_joint_ticks": [
+        2,
+        4,
+        6
+      ],
+      "ticks": [
+        {
+          "relative_tick": 0,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 4.544854164123535e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 4.544854164123535e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 1,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 4.5773779788760294e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 4.5773779788760294e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 2,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 4.5773779788760294e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 4.5773779788760294e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 3,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 4.5773779788760294e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 4.5773779788760294e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 4,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 4.5773779788760294e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 4.5773779788760294e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 5,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 4.5773779788760294e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 4.5773779788760294e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 6,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 4.5773779788760294e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 4.5773779788760294e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 7,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 4.5773779788760294e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 4.5773779788760294e-07,
+          "full_quantized_diff_ports": []
+        }
+      ],
+      "parameter_any_quantized_difference": false,
+      "full_any_quantized_difference": false,
+      "parameter_max_float_linf": 4.5773779788760294e-07,
+      "full_max_float_linf": 4.5773779788760294e-07
+    },
+    {
+      "direction": "argument-first",
+      "candidate_index": 5148,
+      "entity_id": 8896005148,
+      "subject_id": 18896005148,
+      "unique_joint_ticks": [
+        2,
+        4,
+        6
+      ],
+      "ticks": [
+        {
+          "relative_tick": 0,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 6.854534149169922e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 6.854534149169922e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 1,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 6.881986678308749e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 6.881986678308749e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 2,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 6.881986678308749e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 6.881986678308749e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 3,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 6.881986678308749e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 6.881986678308749e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 4,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 6.881986678308749e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 6.881986678308749e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 5,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 6.881986678308749e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 6.881986678308749e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 6,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 6.881986678308749e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 6.881986678308749e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 7,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 6.881986678308749e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 6.881986678308749e-07,
+          "full_quantized_diff_ports": []
+        }
+      ],
+      "parameter_any_quantized_difference": false,
+      "full_any_quantized_difference": false,
+      "parameter_max_float_linf": 6.881986678308749e-07,
+      "full_max_float_linf": 6.881986678308749e-07
+    },
+    {
+      "direction": "argument-first",
+      "candidate_index": 7336,
+      "entity_id": 8896007336,
+      "subject_id": 18896007336,
+      "unique_joint_ticks": [
+        2,
+        4,
+        6
+      ],
+      "ticks": [
+        {
+          "relative_tick": 0,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 2.4586915969848633e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 2.4586915969848633e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 1,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 2.4683427568561456e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 2.4683427568561456e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 2,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 2.4683427568561456e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 2.4683427568561456e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 3,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 2.4683427568561456e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 2.4683427568561456e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 4,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 2.4683427568561456e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 2.4683427568561456e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 5,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 2.4683427568561456e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 2.4683427568561456e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 6,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 2.4683427568561456e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 2.4683427568561456e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 7,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 2.4683427568561456e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 2.4683427568561456e-07,
+          "full_quantized_diff_ports": []
+        }
+      ],
+      "parameter_any_quantized_difference": false,
+      "full_any_quantized_difference": false,
+      "parameter_max_float_linf": 2.4683427568561456e-07,
+      "full_max_float_linf": 2.4683427568561456e-07
+    },
+    {
+      "direction": "argument-first",
+      "candidate_index": 7686,
+      "entity_id": 8896007686,
+      "subject_id": 18896007686,
+      "unique_joint_ticks": [
+        2,
+        4,
+        6
+      ],
+      "ticks": [
+        {
+          "relative_tick": 0,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 3.501772880554199e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 3.501772880554199e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 1,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 3.5125373187838704e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 3.5125373187838704e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 2,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 3.5125373187838704e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 3.5125373187838704e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 3,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 3.5125373187838704e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 3.5125373187838704e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 4,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 3.5125373187838704e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 3.5125373187838704e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 5,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 3.5125373187838704e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 3.5125373187838704e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 6,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 3.5125373187838704e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 3.5125373187838704e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 7,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 3.5125373187838704e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 3.5125373187838704e-07,
+          "full_quantized_diff_ports": []
+        }
+      ],
+      "parameter_any_quantized_difference": false,
+      "full_any_quantized_difference": false,
+      "parameter_max_float_linf": 3.5125373187838704e-07,
+      "full_max_float_linf": 3.5125373187838704e-07
+    },
+    {
+      "direction": "argument-first",
+      "candidate_index": 7935,
+      "entity_id": 8896007935,
+      "subject_id": 18896007935,
+      "unique_joint_ticks": [
+        2,
+        4,
+        6
+      ],
+      "ticks": [
+        {
+          "relative_tick": 0,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 2.086162567138672e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 2.086162567138672e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 1,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 2.150588187532776e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 2.150588187532776e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 2,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 2.150588187532776e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 2.150588187532776e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 3,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 2.150588187532776e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 2.150588187532776e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 4,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 2.150588187532776e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 2.150588187532776e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 5,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 2.150588187532776e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 2.150588187532776e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 6,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 2.150588187532776e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 2.150588187532776e-07,
+          "full_quantized_diff_ports": []
+        },
+        {
+          "relative_tick": 7,
+          "parameter_float_diff_count": 2,
+          "parameter_float_linf": 2.150588187532776e-07,
+          "parameter_quantized_diff_ports": [],
+          "full_float_diff_count": 3,
+          "full_float_linf": 2.150588187532776e-07,
+          "full_quantized_diff_ports": []
+        }
+      ],
+      "parameter_any_quantized_difference": false,
+      "full_any_quantized_difference": false,
+      "parameter_max_float_linf": 2.150588187532776e-07,
+      "full_max_float_linf": 2.150588187532776e-07
+    }
+  ],
+  "repeated_experience_checkpoints": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_REPEATED_EXPERIENCE_CARRIER_QUANTIZATION_ALIGNMENT",
+  "claim_boundary": "All six donor-positive float carriers remain learned-state-dependent but production clip8/int16 packet encoding makes LIVE and learned-cut payloads identical over the entire fixed8 readback, for parameter-only and full learned state. This localizes transfer readiness before receiver ingress; it does not prove codec redesign is required because repeated ordinary learning accumulation has not yet been tested.",
+  "canonical_sha256": "e4ce03af632f069514e88200742e377cbab972a53437ed21129c2e954ab0fb56"
+}
