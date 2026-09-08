@@ -10409,6 +10409,18 @@
         "EVID-SUBJECT-VM-NATURAL-EPISTEMIC-ADDRESS-SUPPLY-COVERAGE"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-SOURCE-FIRST-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE_RESULT_SOURCE_FIRST",
+      "status": "FIXED32_NATURAL_JOINT_SUPPLY_PREFLIGHT_SELECTED_NO_TUNING",
+      "source_doc": "docs/迭代/v0.937_learned_packet_receiver_address_joint_supply_source-first审查.md",
+      "decision": "Do not repair receiver address supply from the fixed0/6 denominator. Predeclare32 new development worlds and measure the natural joint of learned-causal changed packet, physical receipt and any receiver token address. Accept zero without extension; no receiver/rate/coordinate tuning.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-EPISTEMIC-ADDRESS-SUPPLY-COVERAGE",
+        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-SOURCE-FIRST-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL"
     }
   ]
 }
