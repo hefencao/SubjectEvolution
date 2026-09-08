@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.951 fixed4096 depth0/2/4/8 zero-world执行已完成：protocol从7增至9，fact-Learning-ready从751增至791，首个joint在generation6自然形成并于g8保留（lineage287）。这证明现有whole-node heredity + p=.01 generic mutation可在8代内积累静态protocol×Learning-ready joint；尚未证明actual Learning write落在protocol carrier。
+v0.952已把v0.951的唯一自然static joint定位到单一node5：coord0 epistemic input、coord0 trace、fact-feedback port12和local eligibility全部同host；正确coord0还能选择性生成真实dynamic eligibility，wrong coord1 exact-zero。局部writer前提已闭合，下一步只做固定lineage287 g6 native-write机械资格，不再搜索source或改结构。
 
-active experiment：`EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION`
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST`
 
-next：`REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST`
+next：`PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUM
 
 ## 4. 下一动作
 
-零Simulation source-first复核lineage287在g6的protocol carrier host、fact-feedback host与local eligibility是否真正局部可写；同时检查已有native-writer/readback证据能否直接覆盖。如果static joint仍只是跨node共存，则先定位局部credit/address断点；若已局部闭合，再资格化最小ordinary Learning write→protocol trace causal assay。禁止新增linkage/decoder或按结果调rate。
+固定lineage287 generation6 source，fresh clone先用coord0 packet input形成node5 prior eligibility，再通过既有fact-feedback port12与production feedback-plasticity writer尝试learned bias write；wrong-input与feedback-cut作选择性control。只资格化source-conditioned native write，不扩大到packet/receiver/Selection。
 
 ## 5. 类型化任务进度树
 

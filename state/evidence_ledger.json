@@ -33555,6 +33555,39 @@
         "studies/cognition_hereditary_protocol_learning_joint_depth_accumulation_v1/test_result.py"
       ],
       "claim_boundary": "Fixed4096 zero-world structural depth-accumulation result only. The generation6 joint is static Learning-ready supply, not an actual learned write, learned packet, communication utility, fitness/Selection or mechanism/default admission."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-LEARNING-WRITE-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "FIXED_LINEAGE287_G6_PROTOCOL_CARRIER_LOCAL_WRITER_PRECONDITIONS_POSITIVE",
+      "source_doc": "docs/迭代/v0.952_natural_protocol_carrier_learning_write_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "c91f44dc84b1b471cd73a9f91d66d8d84de94a18f785fc5a973df7f61b94cc88",
+        "facts": "14/14",
+        "contracts": "15/15",
+        "source_lineage": 287,
+        "source_generation": 6,
+        "protocol_node": 5,
+        "protocol_coordinate": 0,
+        "feedback_port": 12,
+        "dynamic_live_eligibility": -0.15083704888820648,
+        "dynamic_wrong_eligibility": 0.0,
+        "live_trace_coord0": 0.02282627858221531,
+        "wrong_trace_l1": 0.0,
+        "learned_l1_both_arms": 0.0,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.952_natural_protocol_carrier_learning_write_source-first审查.md",
+        "studies/cognition_natural_protocol_carrier_learning_write_source_first_review_v1/review.json",
+        "studies/cognition_natural_protocol_carrier_learning_write_source_first_review_v1/review.py",
+        "studies/cognition_natural_protocol_carrier_learning_write_source_first_review_v1/test_review.py"
+      ],
+      "claim_boundary": "Zero-world source-first locality and dynamic-credit review only. Feedback-plasticity writes were disabled; no actual Learning, learned trace, packet, receiver reuse, prevalence, fitness, Selection or mechanism/default claim."
     }
   ]
 }

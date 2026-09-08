@@ -37,16 +37,16 @@
   ],
   "active_research_line": "SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY",
   "active_task": {
-    "id": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
-    "status": "COMPLETE_FIXED4096_DEPTH0_2_4_8_PROTOCOL_LEARNING_JOINT_ACCUMULATION_EXECUTED_RESULT_REVIEW_NEXT",
-    "purpose": "Record the fixed4096 zero-world depth accumulation result and separate static joint supply from actual Learning write.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST",
+    "status": "COMPLETE_FIXED_LINEAGE287_G6_PROTOCOL_CARRIER_LOCAL_WRITER_PRECONDITIONS_POSITIVE_NATIVE_WRITE_PREFLIGHT_SELECTED",
+    "purpose": "Attribute the fixed natural static joint to a single local protocol/feedback/eligibility node and select minimal native-write qualification.",
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE"
   },
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE"
   ],
-  "active_iteration_source": "docs/迭代/v0.951_hereditary_protocol_learning_joint_depth_accumulation执行结果.md",
+  "active_iteration_source": "docs/迭代/v0.952_natural_protocol_carrier_learning_write_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -122,7 +122,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION"
+    "DEC-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-LEARNING-WRITE-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -371,6 +371,6 @@
     "DEC-SUBJECT-VM-NATURAL-PROTOCOL-FOUNDER-FUNCTIONAL-CAUSAL-TRANSFER",
     "DEC-SUBJECT-VM-NATURAL-PROTOCOL-LEARNING-CARRIER-COLOCATION-REVIEW"
   ],
-  "active_decision_id": "DEC-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION",
-  "active_experiment_source_doc": "docs/迭代/v0.951_hereditary_protocol_learning_joint_depth_accumulation执行结果.md"
+  "active_decision_id": "DEC-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-LEARNING-WRITE-REVIEW",
+  "active_experiment_source_doc": "docs/迭代/v0.952_natural_protocol_carrier_learning_write_source-first审查.md"
 }

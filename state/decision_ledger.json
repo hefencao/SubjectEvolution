@@ -10589,6 +10589,18 @@
         "EVID-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-LEARNING-WRITE-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST",
+      "status": "FIXED_SOURCE_NATIVE_LEARNING_WRITE_PREFLIGHT_SELECTED_NO_NEW_MECHANISM",
+      "source_doc": "docs/迭代/v0.952_natural_protocol_carrier_learning_write_source-first审查.md",
+      "decision": "The only natural static joint is already local on node5, and coord0 selectively creates real prior eligibility. Reuse the existing production writer on this fixed source with wrong-input and feedback-cut controls; do not search sources, add linkage/decoder, or tune rates.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION",
+        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-LEARNING-WRITE-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE"
     }
   ]
 }

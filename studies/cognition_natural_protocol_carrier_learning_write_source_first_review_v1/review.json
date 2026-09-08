@@ -1,0 +1,132 @@
+{
+  "schema": "se-natural-protocol-carrier-learning-write-source-first-review-v1",
+  "status": "FIXED_LINEAGE287_G6_PROTOCOL_CARRIER_LOCAL_WRITER_PRECONDITIONS_POSITIVE_NATIVE_WRITE_PREFLIGHT_SELECTED",
+  "source_facts": {
+    "v0951_exact": true,
+    "v0948_exact": true,
+    "fixed_lineage287_joint_first_g6": true,
+    "g5_protocol_retained_local_eligibility": true,
+    "g6_protocol_retained_fact_ready": true,
+    "g5_to_g6_only_feedback_fields_change": true,
+    "single_expressed_protocol_node5": true,
+    "protocol_node5_is_fact_feedback_host": true,
+    "protocol_node5_is_local_eligibility_host": true,
+    "v0948_lineage287_full_trace_causal": true,
+    "coord0_creates_dynamic_node5_eligibility": true,
+    "wrong_coord1_dynamic_credit_exact_zero": true,
+    "eligibility_probe_has_zero_learned_write": true,
+    "production_writer_targets_prior_local_eligibility": true
+  },
+  "source_fact_passed": 14,
+  "source_fact_total": 14,
+  "review_contracts": {
+    "zero_simulation": true,
+    "zero_world_steps": true,
+    "source_fixed_before_review": true,
+    "no_source_search": true,
+    "replay_same_founder_and_birth_identities": true,
+    "eligibility_probe_only_no_learned_write": true,
+    "protocol_feedback_eligibility_locality_primary": true,
+    "prior_generic_native_writer_evidence_reused": true,
+    "actual_write_not_claimed": true,
+    "learned_trace_readback_not_claimed": true,
+    "natural_prevalence_not_claimed": true,
+    "no_nglk_genome_organization_linkage_decoder": true,
+    "no_schema_rate_targeting_change": true,
+    "production_default_unchanged": true,
+    "next_is_minimal_source_conditioned_native_write_preflight": true
+  },
+  "review_contract_passed": 15,
+  "review_contract_total": 15,
+  "source": {
+    "run_seed": 946001,
+    "lineage": 287,
+    "generation": 6,
+    "entity_id": 946124863,
+    "subject_id": 946224863
+  },
+  "generation5_profile": {
+    "protocol_present": true,
+    "protocol_coordinates": [
+      0
+    ],
+    "same_node_protocol_present": true,
+    "fact_feedback": false,
+    "any_eligibility": true,
+    "fact_learning_ready": false,
+    "protocol_fact_learning_joint": false,
+    "protocol_local_eligibility": true
+  },
+  "generation6_profile": {
+    "protocol_present": true,
+    "protocol_coordinates": [
+      0
+    ],
+    "same_node_protocol_present": true,
+    "fact_feedback": true,
+    "any_eligibility": true,
+    "fact_learning_ready": true,
+    "protocol_fact_learning_joint": true,
+    "protocol_local_eligibility": true
+  },
+  "generation5_to6_changed_structural_fields": [
+    "node_feedback_port",
+    "node_feedback_gate"
+  ],
+  "protocol_carrier_locality": {
+    "node": 5,
+    "input_port": 87,
+    "input_coordinate": 0,
+    "input_gate": 0.3034161925315857,
+    "trace_port": 0,
+    "trace_gate": 0.07526698708534241,
+    "feedback_port": 12,
+    "feedback_gate": -0.10074400156736374,
+    "feedback_is_fact_causal_port": true,
+    "plasticity_flags": 1,
+    "eligibility_gate": -0.4973675608634949,
+    "modulation_gate": -0.020456550642848015
+  },
+  "eligibility_probe": {
+    "live_coord0": {
+      "coordinate": 0,
+      "node5_state": 0.30327078700065613,
+      "node5_eligibility": -0.15083704888820648,
+      "node_marks": 1,
+      "edge_marks": 0,
+      "trace_coord0": 0.02282627858221531,
+      "trace_l1": 0.02282627858221531,
+      "learned_l1": 0.0
+    },
+    "wrong_coord1": {
+      "coordinate": 1,
+      "node5_state": 0.0,
+      "node5_eligibility": 0.0,
+      "node_marks": 0,
+      "edge_marks": 0,
+      "trace_coord0": 0.0,
+      "trace_l1": 0.0,
+      "learned_l1": 0.0
+    }
+  },
+  "prior_evidence": {
+    "v0948_natural_protocol_functional": "7/7 natural protocols full24D causal with wrong-input exact zero",
+    "v0889_native_writer": "4/4 source-conditioned ordinary native writes; eligibility/address cuts zero",
+    "v0890_learned_readback": "4/4 learned-only future graph/token divergence",
+    "v0893_parameter_native_writer": "20/20 local parameter-role writes; local cuts zero",
+    "v0894_parameter_readback": "20/20 role-token divergence with candidate effects in17/20"
+  },
+  "decision": {
+    "hard_locality_gap": "NOT_OBSERVED",
+    "new_linkage_or_decoder": "NOT_ADMITTED",
+    "native_write_preflight": "SELECT",
+    "reason": "The fixed natural joint is a single-node protocol: input coord0, trace coord0, fact feedback and local eligibility all reside on node5, and coord0 selectively creates real dynamic eligibility. Existing generic writer/readback mechanics are already qualified; only source-specific native write remains to be tested."
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE",
+  "claim_boundary": "Zero-world source-first locality/credit review only. Dynamic eligibility is real but feedback-plasticity learned writes were disabled. No actual Learning, learned trace, packet, receiver reuse, natural prevalence, fitness, Selection or mechanism/default claim is established.",
+  "canonical_sha256": "c91f44dc84b1b471cd73a9f91d66d8d84de94a18f785fc5a973df7f61b94cc88"
+}

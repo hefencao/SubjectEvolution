@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE"
   ],
   "experiments": [
     {
@@ -58858,16 +58858,17 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PLANNED_PROTOCOL_CARRIER_LOCAL_LEARNING_WRITE_ATTRIBUTION",
+      "status": "COMPLETE_FIXED_LINEAGE287_G6_PROTOCOL_CARRIER_LOCAL_WRITER_PRECONDITIONS_POSITIVE_NATIVE_WRITE_PREFLIGHT_SELECTED",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Determine whether the fixed lineage287 generation6 static protocol×Learning-ready joint is locally writable on the protocol carrier host and whether prior generic native-writer/readback evidence already covers the remaining mechanism before any new assay.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
-      "source_doc": "docs/迭代/v0.951_hereditary_protocol_learning_joint_depth_accumulation执行结果.md",
+      "source_doc": "docs/迭代/v0.952_natural_protocol_carrier_learning_write_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.952_natural_protocol_carrier_learning_write_source-first审查.md",
+        "studies/cognition_natural_protocol_carrier_learning_write_source_first_review_v1/review.json",
         "docs/迭代/v0.951_hereditary_protocol_learning_joint_depth_accumulation执行结果.md",
-        "studies/cognition_hereditary_protocol_learning_joint_depth_accumulation_v1/result.json",
-        "docs/迭代/v0.949_natural_protocol_learning_carrier_colocation_source-first审查.md"
+        "docs/迭代/v0.948_natural_protocol_founder_functional_causal_transfer执行结果.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -58888,10 +58889,56 @@
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION"
+        "EVID-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION",
+        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-LEARNING-WRITE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned source-first local-write attribution of the fixed lineage287 generation6 static joint.",
+      "result_summary": "Fixed lineage287 g6 is a single-node local writer-ready protocol: node5 owns coord0 input+trace, fact feedback and local eligibility. Coord0 selectively generates real node5 eligibility while wrong coord1 is exact-zero; learned writes remain disabled.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_FIXED_LINEAGE287_G6_PROTOCOL_CARRIER_NATIVE_LEARNING_WRITE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "On the pre-fixed natural lineage287 generation6 protocol carrier, test whether coord0-generated prior local eligibility plus the existing fact-feedback host causes a production learned-bias write on node5, with wrong-input and feedback-cut controls.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.952_natural_protocol_carrier_learning_write_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.952_natural_protocol_carrier_learning_write_source-first审查.md",
+        "studies/cognition_natural_protocol_carrier_learning_write_source_first_review_v1/review.json",
+        "docs/迭代/v0.889_autonomous_direct_native_writer_coord4机械预检.md",
+        "docs/迭代/v0.890_autonomous_direct_learned_only_future_causal_readback机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero world Simulation.",
+        "Use only fixed lineage287 generation6; no source search.",
+        "Fresh source clone per arm.",
+        "LIVE uses coord0 eligibility then ordinary neutral fact feedback through existing port12.",
+        "Wrong-input and feedback-cut must preserve source structure and isolate dynamic credit/feedback necessity.",
+        "Only production feedback-plasticity writer may alter learned arrays.",
+        "No packet receiver, heldout Knowledge, fitness or Selection gate.",
+        "No NGLK/GenomeOrganization/schema/rate/targeting/default change."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "simulation_step_calls_authorized": 0,
+        "source_run_seed": 946001,
+        "source_lineage": 287,
+        "source_generation": 6,
+        "review_sha256": "c91f44dc84b1b471cd73a9f91d66d8d84de94a18f785fc5a973df7f61b94cc88",
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-PROTOCOL-CARRIER-LEARNING-WRITE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned fixed-source zero-world native learned-write mechanical preflight.",
       "next_experiment_ids": []
     }
   ]
