@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL"
   ],
   "experiments": [
     {
@@ -56361,16 +56361,16 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PLANNED_TASK_NEUTRAL_FOUNDER_ACTIVATION_RESULT_SOURCE_FIRST_REVIEW",
+      "status": "COMPLETE_TASK_NEUTRAL_RESEARCH_OPT_IN_ACTIVATION_ADMITTED_PRODUCTION_DEFAULT_OFF",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Assess the fixed paired panel supply benefit, actual Learning support, inherited structural stability, physical cost and demography before any default-on decision.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL",
-      "source_doc": "docs/迭代/v0.918_role_neutral_subjectvm_founder_activation_paired_panel执行结果.md",
+      "source_doc": "docs/迭代/v0.919_role_neutral_subjectvm_founder_activation_result_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.918_role_neutral_subjectvm_founder_activation_paired_panel执行结果.md",
-        "studies/cognition_subjectvm_founder_activation_paired_development_panel_v1/result.json",
-        "docs/迭代/v0.916_role_neutral_subjectvm_founder_activation_source-first审查.md"
+        "docs/迭代/v0.919_role_neutral_subjectvm_founder_activation_result_source-first审查.md",
+        "studies/cognition_subjectvm_founder_activation_result_source_first_review_v1/review.json",
+        "docs/迭代/v0.918_role_neutral_subjectvm_founder_activation_paired_panel执行结果.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -56385,8 +56385,10 @@
         "simulation_runs_authorized": 0,
         "source_first_only": true,
         "result_sha256": "3b62b3a5725c7c1090df75c1430c25878bf16751e71021f3977d3091b2d1866d",
-        "default_change_authorized": false,
-        "task_specific_metrics_forbidden": true
+        "research_opt_in_activation_authorized": true,
+        "production_default_change_authorized": false,
+        "u0_true_empty_required": true,
+        "task_specific_metrics_forbidden_for_activation": true
       },
       "development_seeds": [
         916101,
@@ -56399,10 +56401,51 @@
         916108
       ],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-PAIRED-PANEL-EXECUTION"
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-PAIRED-PANEL-EXECUTION",
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-RESULT-SOURCE-FIRST-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned zero-Simulation source-first result review; no default-on decision yet.",
+      "result_summary": "Task-neutral source-first review admits founder ON as an opt-in research substrate: generic joint supply increased in8/8 pairs and actual learned state in4/8, while aggregate exact heredity remained ~97.2%, topology cost ~0.63% of initial founder energy per 256-tick world, and demography shifted only slightly. Production/default remains OFF and U0 remains true-empty.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_PAIRED_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Compose the independently qualified founder-ON research substrate with the existing integrated natural sender-content apparatus under a frozen paired design, without letting Knowledge outcomes select founder activation.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.919_role_neutral_subjectvm_founder_activation_result_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.919_role_neutral_subjectvm_founder_activation_result_source-first审查.md",
+        "docs/迭代/v0.918_role_neutral_subjectvm_founder_activation_paired_panel执行结果.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Founder ON is prequalified upstream and must not be selected from Knowledge outcomes.",
+        "Freeze sender-content seeds/horizon before execution.",
+        "Keep paired OFF/ON or equivalent fixed control; no source filtering.",
+        "No rate/proposal tuning, NGLK, GenomeOrganization or two-parent rescue.",
+        "Reuse existing packet/SignalEvent/receipt/ingress owners only.",
+        "No dedicated semantic sender/decoder/readback.",
+        "Default config remains OFF."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "preflight_only": true,
+        "research_founder_on_authorized": true,
+        "production_default_change_authorized": false,
+        "task_specific_result_not_activation_gate": true
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-RESULT-SOURCE-FIRST-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned downstream composition preflight only; no integrated sender-content result yet.",
       "next_experiment_ids": []
     }
   ]

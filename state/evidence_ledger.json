@@ -32382,6 +32382,40 @@
         "studies/cognition_subjectvm_founder_activation_paired_development_panel_preflight_v1/panel.py"
       ],
       "claim_boundary": "Fixed task-neutral development evidence only. It supports shallow-world generic supply and partial actual Learning under founder ON, but no default-on, Knowledge, fitness, Selection or general cognition claim before source-first review."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-RESULT-SOURCE-FIRST-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "TASK_NEUTRAL_RESEARCH_OPT_IN_ACTIVATION_ADMITTED_PRODUCTION_DEFAULT_OFF",
+      "source_doc": "docs/迭代/v0.919_role_neutral_subjectvm_founder_activation_result_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "4d34edf698cf6243abc3d98d03b6b9148d4d41ca03033ce9c9784de1773876c7",
+        "facts": "15/15",
+        "contracts": "12/12",
+        "off_aggregate_structural_retention": 0.9915254237288136,
+        "on_aggregate_structural_retention": 0.9719887955182073,
+        "on_topology_energy_per_world": 0.27242480468749997,
+        "on_topology_energy_fraction_initial_founder_energy": 0.006306129738136573,
+        "birth_delta": 3,
+        "death_delta": 3,
+        "learned_support_pairs": 4,
+        "joint_support_pairs": 8,
+        "research_opt_in_activation_authorized": true,
+        "production_default_on_authorized": false,
+        "u0_true_empty_required": true,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.919_role_neutral_subjectvm_founder_activation_result_source-first审查.md",
+        "studies/cognition_subjectvm_founder_activation_result_source_first_review_v1/review.json",
+        "studies/cognition_subjectvm_founder_activation_result_source_first_review_v1/review.py",
+        "studies/cognition_subjectvm_founder_activation_result_source_first_review_v1/test_review.py"
+      ],
+      "claim_boundary": "Admits founder ON only as a prequalified opt-in research substrate. Production/default remains OFF; no Knowledge, fitness, Selection or general cognition improvement is claimed."
     }
   ]
 }

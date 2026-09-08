@@ -10193,6 +10193,18 @@
         "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-PAIRED-PANEL-EXECUTION"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-RESULT-SOURCE-FIRST-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST",
+      "status": "TASK_NEUTRAL_RESEARCH_OPT_IN_FOUNDER_ACTIVATION_ADMITTED_PRODUCTION_DEFAULT_OFF",
+      "source_doc": "docs/迭代/v0.919_role_neutral_subjectvm_founder_activation_result_source-first审查.md",
+      "decision": "Admit founder initialization ON as a fixed opt-in substrate for downstream research experiments because task-neutral shallow-world supply/Learning improved with high heredity retention, small absolute topology cost and small demography shift. Keep canonical/default OFF and U0 true-empty; do not retune founder/mutation parameters or infer fitness/Selection.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-PAIRED-PANEL-EXECUTION",
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-RESULT-SOURCE-FIRST-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL"
     }
   ]
 }

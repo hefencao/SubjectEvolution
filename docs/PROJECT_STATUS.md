@@ -8,15 +8,15 @@
 
 ## 1. 当前任务
 
-v0.918已完整执行v0.917冻结的8-seed OFF/ON task-neutral small-world panel：16/16 arms、4096/4096 steps，无seed替换、无延窗。
+v0.919完成task-neutral founder activation source-first审查：founder ON现在**只作为研究实验opt-in substrate准入**，production/default config继续OFF，U0继续true-empty。
 
-结果：OFF 8个world均0 joint/0 learned；ON **8/8**有generic feedback+eligibility joint，累计92个ever-joint entities，**4/8**出现actual learned state、累计33个ever-learned entities。ON exact inherited structural retention中位数0.9778，8/8≥0.9；birth/death aggregate仅354/34→357/37，final alive两臂均512。ON topology maintenance平均约0.272 energy / 256-tick world。
+准入依据来自v0.918 generic panel而不是Knowledge结果：8/8 pair generic joint提升、4/8出现actual learned state；ON aggregate exact parent→child structural retention约97.2%，topology maintenance平均每256-tick world约0.272 energy（约24 founders初始总energy的0.63%），birth/death aggregate只各+3、final alive与generation median不变。
 
-这些只说明generic shallow-world supply已明显改变，不等于default-on资格。
+这足以恢复被generic founder supply阻塞的downstream研究，但不构成fitness/Selection或production default authority。
 
-active experiment：`EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL`
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST`
 
-next：`REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST`
+next：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL`
 
 ## 2. 当前网络结构
 
@@ -44,9 +44,9 @@ next：`REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOP
 
 ## 4. 下一动作
 
-零Simulation source-first审查v0.918结果：比较8/8 joint供给、4/8 actual Learning、约97.8% retention、topology成本和几乎不变的demography，决定是否只准入更广泛task-neutral activation验证、继续default OFF，还是证据已足以支持某种production profile change。
+做`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL`：把已经独立资格化的founder ON research substrate与现有integrated sender-content/packet/ingress machinery组合，先冻结pairing、seed、horizon与owner parity。
 
-审查期间不得新增world、不得看Knowledge/SHARE/packet结果、不得调founder inner proposal或ordinary mutation rate。
+founder activation已经由task-neutral证据选定，后续Knowledge结果不得反向调founder prior；production default继续OFF。
 
 ## 5. 类型化任务进度树
 

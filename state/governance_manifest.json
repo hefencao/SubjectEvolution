@@ -29,16 +29,16 @@
   ],
   "active_research_line": "SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY",
   "active_task": {
-    "id": "EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL",
-    "status": "COMPLETE_FIXED_TASK_NEUTRAL_PAIRED_SMALL_WORLD_PANEL_EXECUTED_RESULT_REVIEW_NEXT",
-    "purpose": "Freeze the complete fixed task-neutral OFF/ON development result without making a default-on decision.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST",
+    "status": "COMPLETE_TASK_NEUTRAL_RESEARCH_OPT_IN_ACTIVATION_ADMITTED_PRODUCTION_DEFAULT_OFF",
+    "purpose": "Record the task-neutral founder activation decision while keeping production default OFF and U0 true-empty.",
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL"
   },
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL"
   ],
-  "active_iteration_source": "docs/迭代/v0.918_role_neutral_subjectvm_founder_activation_paired_panel执行结果.md",
+  "active_iteration_source": "docs/迭代/v0.919_role_neutral_subjectvm_founder_activation_result_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -114,7 +114,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-PAIRED-PANEL-EXECUTION"
+    "DEC-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-RESULT-SOURCE-FIRST-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -246,12 +246,13 @@
       "IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION",
       "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL",
-      "EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL"
+      "EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL",
+      "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.918_role_neutral_subjectvm_founder_activation_paired_panel执行结果.md",
-      "studies/cognition_subjectvm_founder_activation_paired_development_panel_v1/result.json",
-      "docs/迭代/v0.917_role_neutral_subjectvm_founder_activation_paired_panel机械预检.md"
+      "docs/迭代/v0.919_role_neutral_subjectvm_founder_activation_result_source-first审查.md",
+      "studies/cognition_subjectvm_founder_activation_result_source_first_review_v1/review.json",
+      "docs/迭代/v0.918_role_neutral_subjectvm_founder_activation_paired_panel执行结果.md"
     ],
     "paused_nodes": [
       {
@@ -341,5 +342,5 @@
     "DEC-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-CONTENT-GATED-OPERATION-READBACK"
   ],
   "active_decision_id": "DEC-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-CONTENT-GATED-OPERATION-READBACK",
-  "active_experiment_source_doc": "docs/迭代/v0.918_role_neutral_subjectvm_founder_activation_paired_panel执行结果.md"
+  "active_experiment_source_doc": "docs/迭代/v0.919_role_neutral_subjectvm_founder_activation_result_source-first审查.md"
 }
