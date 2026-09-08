@@ -33701,6 +33701,35 @@
         "studies/cognition_integrated_natural_protocol_learned_carrier_supply_source_first_review_v1/test_review.py"
       ],
       "claim_boundary": "Zero-simulation evidence integration and observer selection. Existing transport effects are not upgraded to general positive selection; next panel measures colocation, not learned causality or fitness."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "FIXED32_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER_QUALIFIED_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.956_integrated_natural_protocol_learned_carrier_supply_observer机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "984fdd39e70764dd6bdc9cf1509dd2a7ebee5b72897e5943ab13bc6e2e682c9a",
+        "facts": "8/8",
+        "contracts": "20/20",
+        "unlearned_protocol_fixture": true,
+        "actual_learned_protocol_carrier_fixture": true,
+        "decoy_any_learned_not_carrier_separated": true,
+        "planned_runs": 32,
+        "planned_steps": 8192,
+        "next_component": "EXECUTE_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.956_integrated_natural_protocol_learned_carrier_supply_observer机械预检.md",
+        "studies/cognition_integrated_natural_protocol_learned_carrier_supply_observer_preflight_v1/preflight.json",
+        "studies/cognition_integrated_natural_protocol_learned_carrier_supply_observer_preflight_v1/instrument.py",
+        "studies/cognition_integrated_natural_protocol_learned_carrier_supply_observer_preflight_v1/preflight.py",
+        "studies/cognition_integrated_natural_protocol_learned_carrier_supply_observer_preflight_v1/test_preflight.py"
+      ],
+      "claim_boundary": "Mechanical read-only observer qualification only. Decoy fixture is not prevalence evidence; formal colocation/sender supply is not learned causality, fitness or Selection."
     }
   ]
 }

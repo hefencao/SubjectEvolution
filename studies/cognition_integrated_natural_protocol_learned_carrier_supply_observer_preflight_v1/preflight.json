@@ -1,0 +1,153 @@
+{
+  "schema": "se-integrated-natural-protocol-learned-carrier-supply-observer-preflight-v1",
+  "status": "FIXED32_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER_QUALIFIED_EXECUTION_NEXT",
+  "source_facts": {
+    "v0955_exact": true,
+    "fixed32_seeds_exact": true,
+    "ticks256": true,
+    "unlearned_protocol_detected": true,
+    "actual_learned_protocol_carrier_detected": true,
+    "decoy_learned_elsewhere_separated": true,
+    "hook_install": true,
+    "hook_restore": true
+  },
+  "source_fact_passed": 8,
+  "source_fact_total": 8,
+  "preflight_contracts": {
+    "zero_simulation": true,
+    "zero_world_steps": true,
+    "read_only_observer": true,
+    "classification_before_sender_join": true,
+    "structural_protocol_definition_role_neutral": true,
+    "actual_learned_arrays_direct": true,
+    "protocol_carrier_node_learned_separate_from_any_learned": true,
+    "generation_observation_read_only": true,
+    "pending_snapshot_read_only": true,
+    "packet_freeze_postproduction_read_only": true,
+    "packet_quantized_nonzero_secondary": true,
+    "no_receiver_or_response_gate": true,
+    "colocation_not_causality": true,
+    "formal_all32_fixed_seeds": true,
+    "formal_founder_on_intact_only": true,
+    "formal_256ticks": true,
+    "zero_supply_valid": true,
+    "no_horizon_seed_extension": true,
+    "no_selection": true,
+    "no_rate_schema_targeting_mechanism_default_change": true
+  },
+  "preflight_contract_passed": 20,
+  "preflight_contract_total": 20,
+  "fixtures": {
+    "unlearned_protocol": {
+      "protocol_present": true,
+      "input_coordinates": [
+        0
+      ],
+      "trace_coordinates": [
+        0
+      ],
+      "protocol_coordinates": [
+        0
+      ],
+      "protocol_trace_carrier_nodes": [
+        5
+      ],
+      "any_actual_learned_state": false,
+      "learned_protocol_trace_carrier": false,
+      "learned_protocol_trace_carrier_nodes": [],
+      "node_learned_l1": 0.0,
+      "edge_learned_l1": 0.0
+    },
+    "actual_learned_protocol_carrier": {
+      "protocol_present": true,
+      "input_coordinates": [
+        0
+      ],
+      "trace_coordinates": [
+        0
+      ],
+      "protocol_coordinates": [
+        0
+      ],
+      "protocol_trace_carrier_nodes": [
+        5
+      ],
+      "any_actual_learned_state": true,
+      "learned_protocol_trace_carrier": true,
+      "learned_protocol_trace_carrier_nodes": [
+        5
+      ],
+      "node_learned_l1": 0.001966131618246436,
+      "edge_learned_l1": 0.0
+    },
+    "decoy_learned_elsewhere": {
+      "protocol_present": true,
+      "input_coordinates": [
+        0
+      ],
+      "trace_coordinates": [
+        0
+      ],
+      "protocol_coordinates": [
+        0
+      ],
+      "protocol_trace_carrier_nodes": [
+        5
+      ],
+      "any_actual_learned_state": true,
+      "learned_protocol_trace_carrier": false,
+      "learned_protocol_trace_carrier_nodes": [],
+      "node_learned_l1": 0.009999999776482582,
+      "edge_learned_l1": 0.0
+    }
+  },
+  "formal": {
+    "seeds": [
+      996101,
+      996102,
+      996103,
+      996104,
+      996105,
+      996106,
+      996107,
+      996108,
+      996109,
+      996110,
+      996111,
+      996112,
+      996113,
+      996114,
+      996115,
+      996116,
+      996117,
+      996118,
+      996119,
+      996120,
+      996121,
+      996122,
+      996123,
+      996124,
+      996125,
+      996126,
+      996127,
+      996128,
+      996129,
+      996130,
+      996131,
+      996132
+    ],
+    "ticks": 256,
+    "runs": 32,
+    "steps": 8192,
+    "founder_on": true,
+    "learning_intact": true,
+    "replay_oracle": "v0.939 intact per-seed packet/birth/death/alive/learned-L1"
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "EXECUTE_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL",
+  "claim_boundary": "Mechanical read-only observer qualification. Synthetic decoy only distinguishes any learned state from learned state on a protocol trace carrier and is not prevalence evidence. Formal all32 execution measures co-location/sender supply only; no learned causality, receiver competence, fitness, Selection or config/default claim.",
+  "canonical_sha256": "984fdd39e70764dd6bdc9cf1509dd2a7ebee5b72897e5943ab13bc6e2e682c9a"
+}

@@ -10638,6 +10638,18 @@
         "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-OBSERVER-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER",
+      "status": "EXECUTE_FIXED32_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL",
+      "source_doc": "docs/迭代/v0.956_integrated_natural_protocol_learned_carrier_supply_observer机械预检.md",
+      "decision": "Execute the all32 fixed integrated worlds with the qualified read-only observer. Preserve structural protocol, any actual learned state, learned trace-carrier state and sender stages as separate denominators; require v0.939 intact replay parity and accept zero without tuning.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-REVIEW",
+        "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-OBSERVER-PREFLIGHT"
+      ],
+      "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL"
     }
   ]
 }

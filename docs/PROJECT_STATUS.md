@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.955证据整合确认：natural Learning→packet数值因果与role-free physical transport→demography均已有独立证据，不再重复transport；C8e方向性communication-capacity Selection仍未资格。当前最早开放层是integrated ecology内functional protocol×actual learned trace-carrier的自然joint supply。
+v0.956已资格化all32 integrated natural protocol×learned-carrier read-only observer。它严格区分structural protocol、protocol+任意actual learned state、learned bias位于protocol trace carrier node，并只读join pending token / packet sender。下一步固定重放996101..996132全部32 worlds×256 ticks。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_CARRIER_LEARNED_ONLY_TRACE_READBACK_RESULT_SOURCE_FIRST`
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER`
 
-next：`PREFLIGHT_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER`
+next：`EXECUTE_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`PREFLIGHT_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER
 
 ## 4. 下一动作
 
-资格化read-only integrated supply observer，然后重放v0.939已固定的全部32 founder-ON intact worlds×256 ticks。按结构protocol→protocol+actual learned state→learned bias位于protocol trace carrier→pending/packet sender逐层报告，并记录generation；不做cut因果、Selection或任何配置修改。
+执行固定32个founder-ON Learning-intact integrated worlds。primary依次报告active protocol、protocol+actual learned、protocol learned trace carrier；secondary报告这些实体是否形成pending/nonzero token和packet。逐seedexact重放v0.939 intact的packet/birth/death/alive/learned-L1作为observer无扰动门。
 
 ## 5. 类型化任务进度树
 
