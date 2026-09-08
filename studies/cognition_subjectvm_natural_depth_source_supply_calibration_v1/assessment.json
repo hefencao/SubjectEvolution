@@ -1,0 +1,256 @@
+{
+  "schema": "se-subjectvm-natural-depth-supply-calibration-assessment-v1",
+  "status": "PARAM_EXPLORATION_COMPLETE_NO_RATE_PROMOTION_FOUNDER_DEVELOPMENT_ARCHITECTURE_REVIEW_NEXT",
+  "source_artifacts": {
+    "calibration": "6fef224329b80336b5842757c50a679d8cbadfb7fd9d63972ec8e34234d66766",
+    "stability": "3b6accd919aac08a152dad7908a1c6d401778d70009be577f2387a049c4c2359",
+    "world_probe": "2cfbaa95f3860183f95ce10ae428be322ddaa11b142ebebcd9f6b7b97a8d8f03",
+    "world_upper": "a884995c2b314512cc9d201b38c38438b1195368e6294e7fdc6c194671facca6",
+    "interpolation32": "a043b32ddde4067225719c7b8c529edafe949c8a9260b34c4556c99b5c8e553c"
+  },
+  "source_facts": {
+    "current_g8_learning_ready_zero": true,
+    "uniform16_g2_learning_ready17": true,
+    "uniform16_g8_integrated125": true,
+    "uniform16_integrated_retention_above96pct": true,
+    "uniform16_structural_change_below17pct": true,
+    "factorized16_integrated_far_below_uniform": true,
+    "uniform32_g8_integrated752": true,
+    "uniform32_integrated_retention_above93pct": true,
+    "uniform32_structural_change_above39pct": true,
+    "uniform64_world_actual_learned_state_positive": true,
+    "uniform64_world_joint_positive": true,
+    "uniform64_structural_change_above74pct": true,
+    "uniform4_nonzero_packet_without_learning": true,
+    "uniform16_world_joint_zero": true,
+    "uniform32_world_joint_zero": true
+  },
+  "source_fact_passed": 15,
+  "source_fact_total": 15,
+  "key_comparison": {
+    "uniform16_g8": {
+      "lineages": 4096,
+      "with_node": 2329,
+      "with_edge": 1754,
+      "with_input": 1759,
+      "with_trace": 1728,
+      "with_output": 1634,
+      "with_any_feedback": 898,
+      "with_fact_feedback": 597,
+      "with_eligibility": 912,
+      "with_generic_io_carrier": 1005,
+      "with_learning_ready": 256,
+      "with_integrated_generic_carrier": 125,
+      "mean_expressed_nodes": 0.788818359375,
+      "mean_expressed_edges": 0.5732421875,
+      "node_capacity_saturated": 0,
+      "edge_capacity_saturated": 0
+    },
+    "uniform32_g8": {
+      "lineages": 4096,
+      "with_node": 3378,
+      "with_edge": 2845,
+      "with_input": 2862,
+      "with_trace": 2846,
+      "with_output": 2687,
+      "with_any_feedback": 2251,
+      "with_fact_feedback": 1534,
+      "with_eligibility": 2320,
+      "with_generic_io_carrier": 2057,
+      "with_learning_ready": 1119,
+      "with_integrated_generic_carrier": 752,
+      "mean_expressed_nodes": 1.527099609375,
+      "mean_expressed_edges": 1.18310546875,
+      "node_capacity_saturated": 0,
+      "edge_capacity_saturated": 0
+    },
+    "uniform64_g8": {
+      "lineages": 4096,
+      "with_node": 3981,
+      "with_edge": 3711,
+      "with_input": 3796,
+      "with_trace": 3742,
+      "with_output": 3581,
+      "with_any_feedback": 3627,
+      "with_fact_feedback": 2788,
+      "with_eligibility": 3727,
+      "with_generic_io_carrier": 3274,
+      "with_learning_ready": 2651,
+      "with_integrated_generic_carrier": 2272,
+      "mean_expressed_nodes": 2.755615234375,
+      "mean_expressed_edges": 2.218505859375,
+      "node_capacity_saturated": 0,
+      "edge_capacity_saturated": 1
+    },
+    "uniform16_stability": {
+      "generic_io": {
+        "parent_positive_opportunities": 3404,
+        "retained": 3365,
+        "lost": 39,
+        "gained": 1044,
+        "retention_fraction": 0.9885428907168038
+      },
+      "learning_ready": {
+        "parent_positive_opportunities": 581,
+        "retained": 561,
+        "lost": 20,
+        "gained": 276,
+        "retention_fraction": 0.9655765920826161
+      },
+      "integrated": {
+        "parent_positive_opportunities": 240,
+        "retained": 232,
+        "lost": 8,
+        "gained": 133,
+        "retention_fraction": 0.9666666666666667
+      }
+    },
+    "uniform32_stability": {
+      "generic_io": {
+        "parent_positive_opportunities": 7202,
+        "retained": 7036,
+        "lost": 166,
+        "gained": 2223,
+        "retention_fraction": 0.9769508469869481
+      },
+      "learning_ready": {
+        "parent_positive_opportunities": 2960,
+        "retained": 2766,
+        "lost": 194,
+        "gained": 1313,
+        "retention_fraction": 0.9344594594594594
+      },
+      "integrated": {
+        "parent_positive_opportunities": 1701,
+        "retained": 1582,
+        "lost": 119,
+        "gained": 871,
+        "retention_fraction": 0.9300411522633745
+      }
+    },
+    "uniform64_stability": {
+      "generic_io": {
+        "parent_positive_opportunities": 13538,
+        "retained": 13033,
+        "lost": 505,
+        "gained": 3779,
+        "retention_fraction": 0.9626975919633624
+      },
+      "learning_ready": {
+        "parent_positive_opportunities": 9804,
+        "retained": 8881,
+        "lost": 923,
+        "gained": 3574,
+        "retention_fraction": 0.9058547531619747
+      },
+      "integrated": {
+        "parent_positive_opportunities": 6960,
+        "retained": 6202,
+        "lost": 758,
+        "gained": 3030,
+        "retention_fraction": 0.8910919540229885
+      }
+    },
+    "world4_stages": {
+      "ACTIVE_FACT_FEEDBACK": 0,
+      "ACTIVE_ELIGIBILITY": 0,
+      "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 0,
+      "ACTIVE_LEARNED_STATE": 0,
+      "PENDING_TOKEN": 894,
+      "PENDING_FLOAT_NONZERO": 570,
+      "FINAL_SIGNAL": 2053,
+      "FINAL_SIGNAL_PENDING": 78,
+      "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 33,
+      "PACKET_FREEZE": 7,
+      "PACKET_FREEZE_FLOAT_NONZERO": 3,
+      "PACKET_FREEZE_QUANTIZED_NONZERO": 3,
+      "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+      "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+      "PHYSICAL_DELIVERY": 3,
+      "RECEIVER_INGRESS": 3
+    },
+    "world8_stages": {
+      "ACTIVE_FACT_FEEDBACK": 0,
+      "ACTIVE_ELIGIBILITY": 275,
+      "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 0,
+      "ACTIVE_LEARNED_STATE": 0,
+      "PENDING_TOKEN": 1081,
+      "PENDING_FLOAT_NONZERO": 949,
+      "FINAL_SIGNAL": 2084,
+      "FINAL_SIGNAL_PENDING": 100,
+      "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 85,
+      "PACKET_FREEZE": 8,
+      "PACKET_FREEZE_FLOAT_NONZERO": 6,
+      "PACKET_FREEZE_QUANTIZED_NONZERO": 6,
+      "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+      "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+      "PHYSICAL_DELIVERY": 5,
+      "RECEIVER_INGRESS": 5
+    },
+    "world16_stages": {
+      "ACTIVE_FACT_FEEDBACK": 182,
+      "ACTIVE_ELIGIBILITY": 275,
+      "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 0,
+      "ACTIVE_LEARNED_STATE": 0,
+      "PENDING_TOKEN": 1238,
+      "PENDING_FLOAT_NONZERO": 819,
+      "FINAL_SIGNAL": 2084,
+      "FINAL_SIGNAL_PENDING": 118,
+      "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 70,
+      "PACKET_FREEZE": 8,
+      "PACKET_FREEZE_FLOAT_NONZERO": 5,
+      "PACKET_FREEZE_QUANTIZED_NONZERO": 5,
+      "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+      "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+      "PHYSICAL_DELIVERY": 5,
+      "RECEIVER_INGRESS": 5
+    },
+    "world32_stages": {
+      "ACTIVE_FACT_FEEDBACK": 182,
+      "ACTIVE_ELIGIBILITY": 411,
+      "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 0,
+      "ACTIVE_LEARNED_STATE": 0,
+      "PENDING_TOKEN": 1801,
+      "PENDING_FLOAT_NONZERO": 966,
+      "FINAL_SIGNAL": 2064,
+      "FINAL_SIGNAL_PENDING": 216,
+      "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 94,
+      "PACKET_FREEZE": 13,
+      "PACKET_FREEZE_FLOAT_NONZERO": 5,
+      "PACKET_FREEZE_QUANTIZED_NONZERO": 5,
+      "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+      "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+      "PHYSICAL_DELIVERY": 6,
+      "RECEIVER_INGRESS": 5
+    },
+    "world64_stages": {
+      "ACTIVE_FACT_FEEDBACK": 957,
+      "ACTIVE_ELIGIBILITY": 1204,
+      "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 295,
+      "ACTIVE_LEARNED_STATE": 140,
+      "PENDING_TOKEN": 2384,
+      "PENDING_FLOAT_NONZERO": 966,
+      "FINAL_SIGNAL": 2066,
+      "FINAL_SIGNAL_PENDING": 316,
+      "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 94,
+      "PACKET_FREEZE": 15,
+      "PACKET_FREEZE_FLOAT_NONZERO": 5,
+      "PACKET_FREEZE_QUANTIZED_NONZERO": 5,
+      "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+      "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+      "PHYSICAL_DELIVERY": 8,
+      "RECEIVER_INGRESS": 7
+    }
+  },
+  "conclusions": {
+    "hard_learning_runtime_gap": "REFUTED_BY_UNIFORM64_WORLD_ACTUAL_WRITE",
+    "nonzero_carrier_requires_learning": "REFUTED_BY_UNIFORM4_NONLEARNED_PACKET_CONTENT",
+    "single_learning_owner_rate_is_primary_fix": "REFUTED_BY_FACTORIAL_16X_COMPARISON",
+    "static_uniform_rate_has_supply_churn_tradeoff": "SUPPORTED",
+    "production_rate_selected": "NO",
+    "further_rate_interpolation": "STOP_LOW_INFORMATION_VALUE",
+    "next_architecture_question": "SEPARATE_U0_EMPTY_FOUNDER_SCIENCE_BASELINE_FROM_PRACTICAL_ROLE_NEUTRAL_SUBJECTVM_FOUNDER_GENOTYPE_DEVELOPMENT_SUPPLY"
+  },
+  "claim_boundary": "Branch-local task-neutral parameter exploration. It shows that higher generic outer mutation intensity can close de-novo supply and actual Learning mechanically, but a static global rate strong enough to make a 44-birth generation2 world reliable creates substantial ongoing structural churn. No rate is promoted. The next mainline question is founder/development supply architecture while retaining empty-founder U0 as the unassisted science baseline.",
+  "canonical_sha256": "dc1358162c351b4faf53d3ebcbe445b9f7f56284c6b9f1cb5969570395986d74"
+}
