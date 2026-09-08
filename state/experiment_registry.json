@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_OBSERVER",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_RUN_IDENTITY_REPAIR_SOURCE_FIRST",
   "next_experiment_ids": [
     "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT"
   ],
@@ -58190,20 +58190,22 @@
       "status": "PLANNED_FIXED32_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT",
       "evidence_class": "DEVELOPMENT",
       "new_mechanism": false,
-      "purpose": "Replay32 fixed founder-ON intact worlds and measure all accepted packet sender/receiver hereditary alignment, with the v0.939 learned-changed action-ID subset reported separately.",
-      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_OBSERVER",
-      "source_doc": "docs/迭代/v0.941_packet_sender_receiver_hereditary_protocol_alignment机械预检.md",
+      "purpose": "Replay32 fixed founder-ON intact worlds and measure all accepted packet sender/receiver hereditary alignment; v0.939 learned-changed membership is keyed by exact (run seed, source action event ID) pairs.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_RUN_IDENTITY_REPAIR_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.942_packet_sender_receiver_run_identity_repair_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.942_packet_sender_receiver_run_identity_repair_source-first审查.md",
+        "studies/cognition_packet_sender_receiver_run_identity_repair_review_v1/review.json",
         "docs/迭代/v0.941_packet_sender_receiver_hereditary_protocol_alignment机械预检.md",
-        "studies/cognition_packet_sender_receiver_hereditary_protocol_alignment_preflight_v1/preflight.json",
-        "docs/迭代/v0.940_scalar_input_address_protocol_alignment_source-first审查.md"
+        "studies/cognition_packet_sender_receiver_hereditary_protocol_alignment_preflight_v1/preflight.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
         "Exactly32 fixed seeds and256 ticks each.",
-        "No cut arm; learned-changed subset is frozen from v0.939.",
+        "No cut arm; learned-changed subset is the frozen40 (seed, source-action-event-ID) pairs from v0.942.",
         "Report all accepted packet first responses before subset.",
         "Same-lineage, direct ancestry and sibling relations separately.",
+        "Per-seed first-response counts must replay v0.939 intact exactly.",
         "No schema/rate/founder/receiver/targeting change.",
         "No coordinate semantic interpretation.",
         "Production default remains OFF."
@@ -58249,6 +58251,117 @@
         "founder_on": true,
         "learning_intact": true,
         "preflight_sha256": "4ede8d9b4d652a3e3f093e95627f3148c69548ca0dcd725ce7d18c8070ea8c07",
+        "production_default_change_authorized": false,
+        "run_identity_repair_sha256": "82654d3f6771e7ff90c39e7ad3306bede141782798dba2afbf1ec39fcca106c2",
+        "frozen_learned_changed_seed_action_pairs": 40
+      },
+      "development_seeds": [
+        996101,
+        996102,
+        996103,
+        996104,
+        996105,
+        996106,
+        996107,
+        996108,
+        996109,
+        996110,
+        996111,
+        996112,
+        996113,
+        996114,
+        996115,
+        996116,
+        996117,
+        996118,
+        996119,
+        996120,
+        996121,
+        996122,
+        996123,
+        996124,
+        996125,
+        996126,
+        996127,
+        996128,
+        996129,
+        996130,
+        996131,
+        996132
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-PREFLIGHT",
+        "EVID-SUBJECT-VM-PACKET-SENDER-RECEIVER-RUN-IDENTITY-REPAIR"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Reauthorized fixed32 hereditary protocol-alignment audit after run-local action-ID repair; no scientific result yet.",
+      "next_experiment_ids": []
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_RUN_IDENTITY_REPAIR_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "COMPLETE_RUN_LOCAL_ACTION_IDENTITY_REPAIRED_FIXED32_HEREDITARY_AUDIT_REAUTHORIZED",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Repair cross-world learned-changed subset identity after the first hereditary audit fail-closed because ordinary action event IDs are only world-local.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_OBSERVER",
+      "source_doc": "docs/迭代/v0.942_packet_sender_receiver_run_identity_repair_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.942_packet_sender_receiver_run_identity_repair_source-first审查.md",
+        "studies/cognition_packet_sender_receiver_run_identity_repair_review_v1/review.json",
+        "docs/迭代/v0.941_packet_sender_receiver_hereditary_protocol_alignment机械预检.md",
+        "studies/knowledge_integrated_learned_packet_receiver_address_joint_supply_panel_v1/result.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation in repair review.",
+        "Preserve the failed audit as non-result; no result artifact exists.",
+        "Learned-changed subset key is exactly (run seed, source action event ID).",
+        "Exactly the same fixed32 seeds and 256-tick horizon are reauthorized.",
+        "Same read-only ancestry/protocol observer mechanics.",
+        "No schema/rate/founder/receiver/targeting/default change."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "simulation_step_calls_authorized": 0,
+        "repair_review_only": true,
+        "seeds": [
+          996101,
+          996102,
+          996103,
+          996104,
+          996105,
+          996106,
+          996107,
+          996108,
+          996109,
+          996110,
+          996111,
+          996112,
+          996113,
+          996114,
+          996115,
+          996116,
+          996117,
+          996118,
+          996119,
+          996120,
+          996121,
+          996122,
+          996123,
+          996124,
+          996125,
+          996126,
+          996127,
+          996128,
+          996129,
+          996130,
+          996131,
+          996132
+        ],
+        "ticks": 256,
+        "frozen_learned_changed_seed_action_pairs": 40,
+        "review_sha256": "82654d3f6771e7ff90c39e7ad3306bede141782798dba2afbf1ec39fcca106c2",
         "production_default_change_authorized": false
       },
       "development_seeds": [
@@ -58286,11 +58399,13 @@
         996132
       ],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-PREFLIGHT"
+        "EVID-SUBJECT-VM-PACKET-SENDER-RECEIVER-RUN-IDENTITY-REPAIR"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned fixed32 hereditary protocol-alignment audit.",
-      "next_experiment_ids": []
+      "result_summary": "Ordinary action IDs are run-local because intent_id=carrier_id XOR tick_bits. The v0.939 learned-changed subset is repaired to 40 exact (seed, action-event-ID) pairs; the failed first audit produced no result and the same fixed32 audit is reauthorized.",
+      "next_experiment_ids": [
+        "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT"
+      ]
     }
   ]
 }

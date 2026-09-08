@@ -10469,6 +10469,18 @@
         "EVID-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-PREFLIGHT"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-PACKET-SENDER-RECEIVER-RUN-IDENTITY-REPAIR",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_RUN_IDENTITY_REPAIR_SOURCE_FIRST",
+      "status": "FIXED32_HEREDITARY_AUDIT_REAUTHORIZED_WITH_RUN_LOCAL_SUBSET_IDENTITY",
+      "source_doc": "docs/迭代/v0.942_packet_sender_receiver_run_identity_repair_source-first审查.md",
+      "decision": "Do not treat source_action_event_id as global across development seeds. Bind the frozen learned-changed subset by exact (run seed, source action event ID), preserve the first failed audit as no-result, and rerun exactly the same32 intact worlds with unchanged observer and world contract.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-PREFLIGHT",
+        "EVID-SUBJECT-VM-PACKET-SENDER-RECEIVER-RUN-IDENTITY-REPAIR"
+      ],
+      "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT"
     }
   ]
 }

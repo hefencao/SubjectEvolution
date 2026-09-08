@@ -33181,6 +33181,33 @@
         "studies/cognition_packet_sender_receiver_hereditary_protocol_alignment_preflight_v1/test_preflight.py"
       ],
       "claim_boundary": "Mechanical read-only ancestry/protocol observer qualification only; no natural alignment result, protocol benefit, schema/rate/targeting or default claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-PACKET-SENDER-RECEIVER-RUN-IDENTITY-REPAIR",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_RUN_IDENTITY_REPAIR_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "RUN_LOCAL_ACTION_IDENTITY_REPAIRED_FIXED32_HEREDITARY_AUDIT_REAUTHORIZED",
+      "source_doc": "docs/迭代/v0.942_packet_sender_receiver_run_identity_repair_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "82654d3f6771e7ff90c39e7ad3306bede141782798dba2afbf1ec39fcca106c2",
+        "facts": "6/6",
+        "contracts": "10/10",
+        "ordinary_intent_id_formula": "carrier_id XOR tick_bits",
+        "run_seed_in_intent_id": false,
+        "frozen_learned_changed_seed_action_pairs": 40,
+        "failed_audit_result_absent": true,
+        "next_component": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT"
+      },
+      "artifacts": [
+        "docs/迭代/v0.942_packet_sender_receiver_run_identity_repair_source-first审查.md",
+        "studies/cognition_packet_sender_receiver_run_identity_repair_review_v1/review.json",
+        "studies/cognition_packet_sender_receiver_run_identity_repair_review_v1/review.py",
+        "studies/cognition_packet_sender_receiver_run_identity_repair_review_v1/test_review.py"
+      ],
+      "claim_boundary": "Run-identity repair only. No ancestry result, communication alignment result, schema/rate/targeting change, receiver competence, fitness, Selection or default claim."
     }
   ]
 }

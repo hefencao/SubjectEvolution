@@ -6351,5 +6351,5 @@
   "next_experiment_ids": [
     "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT"
   ],
-  "note": "v0.914 admits default-off shared implementation of role-neutral founder initialization. Default-on production activation remains unqualified; implementation must separate genesis accounting from birth mutation and pass FULL."
+  "note": "v0.942 repairs cross-world learned-changed membership to exact (seed, source_action_event_id) pairs; first hereditary audit fail-closed with no result. Same fixed32 intact ancestry/protocol audit is reauthorized without schema/rate/targeting change."
 }

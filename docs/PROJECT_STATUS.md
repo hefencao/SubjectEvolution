@@ -8,9 +8,9 @@
 
 ## 1. 当前任务
 
-v0.941已资格化fixed32 packet sender/receiver hereditary protocol observer。正式audit只重放32个intact worlds；全部accepted packet是primary分母，v0.939冻结的40个learned-changed action IDs只作独立subset。
+v0.942已修复v0.941跨world learned-changed subset identity：ordinary `intent_id=carrier_id ^ tick_bits`不含run seed，因此40个事件改为exact `(seed, source_action_event_id)` pair。第一次hereditary audit在final contract fail-close且未生成result，不属于科学negative。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_OBSERVER`
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_RUN_IDENTITY_REPAIR_SOURCE_FIRST`
 
 next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT`
 
@@ -40,7 +40,7 @@ next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HERE
 
 ## 4. 下一动作
 
-执行固定996101..996132的32个founder-ON intact worlds（8192 steps），统计all accepted packet的same-lineage/direct-parent/sibling比例及trace/input coordinate convention；冻结learned-changed subset单独报告，不改schema/rate/targeting。
+重新执行固定996101..996132的32个founder-ON intact worlds（8192 steps）。all accepted packet仍是primary；learned-changed subset按v0.942冻结的40个`(seed,event)` pair匹配。逐seedfirst-response必须重放v0.939 intact，禁止换seed、延窗、改schema/rate/targeting。
 
 ## 5. 类型化任务进度树
 

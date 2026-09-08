@@ -1,0 +1,205 @@
+{
+  "schema": "se-packet-sender-receiver-run-identity-repair-review-v1",
+  "status": "RUN_LOCAL_ACTION_IDENTITY_REPAIRED_FIXED32_HEREDITARY_AUDIT_REAUTHORIZED",
+  "source_facts": {
+    "v0939_exact": true,
+    "v0941_preflight_exact": true,
+    "changed_seed_action_pairs40": true,
+    "intent_id_formula_excludes_run_seed": true,
+    "intent_id_uniqueness_is_batch_local": true,
+    "failed_audit_result_absent": true
+  },
+  "source_fact_passed": 6,
+  "source_fact_total": 6,
+  "review_contracts": {
+    "zero_simulation_repair": true,
+    "no_failed_result_promoted": true,
+    "supersede_global_action_id_subset": true,
+    "subset_key_is_seed_plus_action_id": true,
+    "same_fixed32_seeds": true,
+    "same_observer_mechanics": true,
+    "execution_budget_unchanged32x256": true,
+    "no_seed_replacement": true,
+    "no_schema_rate_targeting_change": true,
+    "production_default_off": true
+  },
+  "review_contract_passed": 10,
+  "review_contract_total": 10,
+  "correction": {
+    "superseded_v0941_subset_key": "source_action_event_id alone",
+    "correct_subset_key": [
+      "run_seed",
+      "source_action_event_id"
+    ],
+    "reason": "ordinary intent_id is carrier_id XOR tick_bits and contains no run_seed; uniqueness is guaranteed only within one action batch/world"
+  },
+  "frozen_learned_changed_seed_action_pairs": [
+    [
+      996104,
+      493921239072
+    ],
+    [
+      996107,
+      408021893133
+    ],
+    [
+      996108,
+      485331304450
+    ],
+    [
+      996108,
+      1047972020274
+    ],
+    [
+      996109,
+      880468295743
+    ],
+    [
+      996111,
+      365072220193
+    ],
+    [
+      996111,
+      420906795041
+    ],
+    [
+      996111,
+      562640715803
+    ],
+    [
+      996111,
+      648540061729
+    ],
+    [
+      996111,
+      682899800111
+    ],
+    [
+      996111,
+      725849473065
+    ],
+    [
+      996111,
+      803158884379
+    ],
+    [
+      996111,
+      897648164911
+    ],
+    [
+      996111,
+      983547510793
+    ],
+    [
+      996111,
+      1056561954863
+    ],
+    [
+      996112,
+      858993459201
+    ],
+    [
+      996113,
+      210453397505
+    ],
+    [
+      996113,
+      261993005057
+    ],
+    [
+      996113,
+      326417514518
+    ],
+    [
+      996113,
+      523986010141
+    ],
+    [
+      996113,
+      549755813917
+    ],
+    [
+      996113,
+      627065225217
+    ],
+    [
+      996113,
+      670014898198
+    ],
+    [
+      996113,
+      734439407683
+    ],
+    [
+      996113,
+      798863917116
+    ],
+    [
+      996113,
+      803158884353
+    ],
+    [
+      996113,
+      833223655446
+    ],
+    [
+      996113,
+      833223655483
+    ],
+    [
+      996113,
+      863288426518
+    ],
+    [
+      996113,
+      1039382085633
+    ],
+    [
+      996114,
+      231928233997
+    ],
+    [
+      996116,
+      627065225230
+    ],
+    [
+      996116,
+      906238099515
+    ],
+    [
+      996116,
+      962072674318
+    ],
+    [
+      996122,
+      386547056648
+    ],
+    [
+      996122,
+      798863917108
+    ],
+    [
+      996122,
+      837518622728
+    ],
+    [
+      996122,
+      863288426504
+    ],
+    [
+      996129,
+      257698037785
+    ],
+    [
+      996129,
+      974957576209
+    ]
+  ],
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT",
+  "claim_boundary": "Run-identity repair only. No failed audit result is retained. The same fixed32 intact audit is reauthorized with learned-changed membership keyed by seed+action-event ID; observer mechanics, seeds, horizon, schema, rates and targeting remain unchanged.",
+  "canonical_sha256": "82654d3f6771e7ff90c39e7ad3306bede141782798dba2afbf1ec39fcca106c2"
+}
