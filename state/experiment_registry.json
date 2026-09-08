@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_FEEDBACK_ADDRESS_MATURATION_ENVELOPE"
   ],
   "experiments": [
     {
@@ -54592,35 +54592,93 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PLANNED_OPERATIONAL_ELIGIBILITY_CONSEQUENCE_ADDRESS_ALIGNMENT_REVIEW",
+      "status": "COMPLETE_POST_CANDIDATE_ELIGIBILITY_POSITIVE_CONSEQUENCE_ADDRESS_MISMATCH_GENERIC_MATURATION_NEXT",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Replay frozen96 ordinary operation+Learning joint sources to test pre-candidate nonzero eligibility and matching SHARE consequence feedback address/modulation before native settlement/write.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION",
-      "source_doc": "docs/迭代/v0.886_bidirectional_learning_surface_sequential_accumulation机械预检.md",
+      "source_doc": "docs/迭代/v0.887_autonomous_operation_credit_alignment_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.887_autonomous_operation_credit_alignment_source-first审查.md",
+        "studies/knowledge_compositional_donor_autonomous_operation_credit_alignment_review_v1/review.json",
         "docs/迭代/v0.886_bidirectional_learning_surface_sequential_accumulation机械预检.md",
-        "studies/knowledge_compositional_donor_bidirectional_learning_surface_sequential_accumulation_v1/preflight.json",
-        "docs/迭代/v0.866_post86d_bidirectional_function_address_sequential_accumulation机械预检.md"
+        "docs/迭代/v0.865_post86d_generic_feedback_address_search_support_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
-        "No new birth/world/Simulation.",
-        "Check actual candidate-time eligibility, consequence address and feedback host; structural joint alone is insufficient.",
-        "No feedback remap or task-specific address owner.",
-        "If aligned source exists, native writer seam next."
+        "Zero new birth/world/Simulation in review.",
+        "Use any node OR edge post-candidate eligibility as valid credit supply; do not require both.",
+        "Consequence address is derived from the actual candidate coordinate.",
+        "No feedback remap/forced port/new owner.",
+        "Use prior generic feedback-address support before considering any mechanism."
       ],
       "protocol": {
-        "v0886_canonical_sha256": "237c01674724f41b52b1d8fc97222e1b145c84af3cb1f4fec6484c72f136746c",
+        "review_canonical_sha256": "d1f65b9a655688a85b7ffb1a4078580e062bbbd2c3ee10f24bf6022a4f55ad24",
         "joint_ordinary_sources": 96,
+        "post_candidate_any_eligibility": 36,
+        "post_candidate_node_eligibility": 36,
+        "post_candidate_edge_eligibility": 0,
+        "matching_consequence_address": 0,
+        "candidate_coordinate": 4,
+        "consequence_ports": [
+          19,
+          27
+        ],
+        "selected_maturation_source_entity_id": 8886000093,
+        "selected_maturation_source_candidate_index": 93,
         "simulation_runs": 0
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-LEARNING-SURFACE-SEQUENTIAL-ACCUMULATION"
+        "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-LEARNING-SURFACE-SEQUENTIAL-ACCUMULATION",
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-OPERATION-CREDIT-ALIGNMENT-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned zero-birth operational alignment review.",
+      "result_summary": "Frozen96 replay shows 36 autonomous sources retain nonzero post-candidate node eligibility, but none has a modulated feedback host on the actual coord4 SHARE consequence ports19/27. Credit supply is therefore present; the earliest cutoff is generic consequence-address correspondence. Select earliest clean source8886000093 for fixed generic address maturation.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_FEEDBACK_ADDRESS_MATURATION_ENVELOPE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_FEEDBACK_ADDRESS_MATURATION_ENVELOPE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_FIXED8192_GENERIC_FEEDBACK_ADDRESS_MATURATION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "From clean autonomous operation+post-candidate-credit source8886000093, test fixed8192 generic descendants for ordinary consequence feedback-address maturation while preserving operation and credit.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.887_autonomous_operation_credit_alignment_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.887_autonomous_operation_credit_alignment_source-first审查.md",
+        "studies/knowledge_compositional_donor_autonomous_operation_credit_alignment_review_v1/review.json",
+        "docs/迭代/v0.865_post86d_generic_feedback_address_search_support_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Exactly8192 descendants; no extension/replacement.",
+        "Generic current-full-support birth owners only; NGLK/GenomeOrganization OFF.",
+        "No forced feedback port/remap or task-specific address mutation.",
+        "Primary requires ordinary direct-full candidate + post-candidate any eligibility + matching host on actual consequence ports.",
+        "No world/Simulation/E/F until a mechanically aligned source exists."
+      ],
+      "protocol": {
+        "source_entity_id": 8886000093,
+        "source_subject_id": 18886000093,
+        "descendants": 8192,
+        "candidate_coordinate": 4,
+        "consequence_ports": [
+          19,
+          27
+        ],
+        "simulation_runs": 0
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-OPERATION-CREDIT-ALIGNMENT-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-GENERIC-FEEDBACK-ADDRESS-SEARCH-SUPPORT-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned fixed generic address-maturation envelope; no descendant outcome yet.",
       "next_experiment_ids": []
     }
   ]

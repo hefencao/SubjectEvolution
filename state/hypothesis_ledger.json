@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_OPERATIONAL_ELIGIBILITY_CONSEQUENCE_ALIGNMENT_REVIEW_NEXT",
-      "question": "Among96 autonomous-operation + complete-Learning-surface joint sources, which have nonzero pre-candidate eligibility and feedback hosts aligned to the actual SHARE consequence address?",
+      "status": "ACTIVE_GENERIC_FEEDBACK_ADDRESS_MATURATION_NEXT",
+      "question": "Can existing role-neutral feedback-ingress mutation align a modulated host to the actual coord4 SHARE consequence address while preserving autonomous operation and post-candidate credit?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_FEEDBACK_ADDRESS_MATURATION_ENVELOPE"
   ],
   "note": "v0.838 mechanically shows generic parameterized-operation three-role coformation can emerge at production p=.01, but only one non-SHARE ObjectiveItem-continuation witness exists. Review actual token/reference functional readiness before any D return; no mechanism admission."
 }

@@ -31222,6 +31222,42 @@
         "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-LEARNING-PARTIAL-ACCUMULATION-REVIEW"
       ],
       "claim_boundary": "Mechanical source-conditioned cross-birth Learning-surface composition. Does not yet prove actual eligibility state, matching feedback consequence, learned write or natural prevalence."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-OPERATION-CREDIT-ALIGNMENT-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "POST_CANDIDATE_CREDIT_POSITIVE_CONSEQUENCE_ADDRESS_MISMATCH_GENERIC_MATURATION_SELECTED",
+      "source_doc": "docs/迭代/v0.887_autonomous_operation_credit_alignment_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "d1f65b9a655688a85b7ffb1a4078580e062bbbd2c3ee10f24bf6022a4f55ad24",
+        "sources": 96,
+        "post_candidate_any_eligibility": 36,
+        "post_candidate_node_eligibility": 36,
+        "post_candidate_edge_eligibility": 0,
+        "matching_consequence_address": 0,
+        "candidate_coordinate": 4,
+        "consequence_ports": [
+          19,
+          27
+        ],
+        "selected_source_entity_id": 8886000093,
+        "selected_source_candidate_index": 93,
+        "selected_source_post_node_eligibility_l1": 0.023428266867995262,
+        "selected_next": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_FEEDBACK_ADDRESS_MATURATION_ENVELOPE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.887_autonomous_operation_credit_alignment_source-first审查.md",
+        "studies/knowledge_compositional_donor_autonomous_operation_credit_alignment_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-LEARNING-SURFACE-SEQUENTIAL-ACCUMULATION",
+        "EVID-SUBJECT-KNOWLEDGE-GENERIC-FEEDBACK-ADDRESS-SEARCH-SUPPORT-REVIEW"
+      ],
+      "claim_boundary": "Zero-birth source-first runtime-credit attribution. It shows candidate-time node credit exists but feedback address is not aligned; it does not establish settlement/write, donor Learning, transfer or natural prevalence."
     }
   ]
 }

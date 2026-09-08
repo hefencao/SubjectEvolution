@@ -1,0 +1,5018 @@
+{
+  "schema": "se-knowledge-autonomous-operation-credit-alignment-review-v1",
+  "status": "FROZEN96_POST_CANDIDATE_ELIGIBILITY_POSITIVE_CONSEQUENCE_ADDRESS_MISMATCH_GENERIC_MATURATION_NEXT",
+  "source_facts": {
+    "v0886_exact": true,
+    "v0865_generic_feedback_address_support_exact": true,
+    "ordinary_joint_sources96": true,
+    "all_candidates_replayed": true,
+    "all_candidate_coordinate4": true,
+    "all_consequence_ports19_27": true,
+    "post_candidate_any_eligibility_reported": true,
+    "matching_feedback_address_reported": true,
+    "all_feedback_host_ports_reported": true,
+    "zero_new_births": true,
+    "zero_Simulation": true,
+    "zero_world_settlement": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 13,
+  "source_fact_total": 13,
+  "review_contracts": {
+    "all96_unconditional": true,
+    "zero_item_ordinary_context": true,
+    "production_binding_candidate_used": true,
+    "eligibility_writes_enabled_during_candidate_activation": true,
+    "feedback_plasticity_disabled_in_review": true,
+    "pre_and_post_candidate_eligibility_separate": true,
+    "any_node_or_edge_eligibility_is_valid_credit_supply": true,
+    "matching_host_requires_feedback_gate_and_modulation_gate": true,
+    "actual_coordinate_derived_not_hardcoded_for_selection": true,
+    "no_feedback_remap": true,
+    "no_new_owner": true,
+    "no_NGLK_GenomeOrganization": true,
+    "native_writer_only_after_alignment_review": true,
+    "zero_alignment_valid": true
+  },
+  "review_contract_passed": 14,
+  "review_contract_total": 14,
+  "aggregate": {
+    "sources": 96,
+    "matching_address_sources": 0,
+    "post_any_eligibility_sources": 36,
+    "post_node_eligibility_sources": 36,
+    "post_edge_eligibility_sources": 0,
+    "operational_alignment_post_sources": 0,
+    "operational_alignment_pre_sources": 0
+  },
+  "direction_summary": {
+    "feedback-first": {
+      "sources": 65,
+      "matching_address": 0,
+      "post_any_eligibility": 36,
+      "pre_any_eligibility": 0,
+      "operational_alignment_post": 0,
+      "operational_alignment_pre": 0
+    },
+    "eligibility-first": {
+      "sources": 31,
+      "matching_address": 0,
+      "post_any_eligibility": 0,
+      "pre_any_eligibility": 0,
+      "operational_alignment_post": 0,
+      "operational_alignment_pre": 0
+    }
+  },
+  "modulated_feedback_port_histogram": {
+    "8": 2,
+    "9": 1,
+    "10": 1,
+    "11": 1,
+    "13": 1,
+    "14": 2,
+    "16": 65,
+    "17": 4,
+    "20": 2,
+    "21": 1,
+    "22": 1,
+    "28": 1
+  },
+  "records": [
+    {
+      "direction": "feedback-first",
+      "candidate_index": 93,
+      "entity_id": 8886000093,
+      "subject_id": 18886000093,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.023428266867995262,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 146,
+      "entity_id": 8886000146,
+      "subject_id": 18886000146,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 183,
+      "entity_id": 8886000183,
+      "subject_id": 18886000183,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 442,
+      "entity_id": 8886000442,
+      "subject_id": 18886000442,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 687,
+      "entity_id": 8886000687,
+      "subject_id": 18886000687,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.053662948310375214,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 711,
+      "entity_id": 8886000711,
+      "subject_id": 18886000711,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 858,
+      "entity_id": 8886000858,
+      "subject_id": 18886000858,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.00045552829396910965,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 924,
+      "entity_id": 8886000924,
+      "subject_id": 18886000924,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 1070,
+      "entity_id": 8886001070,
+      "subject_id": 18886001070,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.10032109171152115,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 1160,
+      "entity_id": 8886001160,
+      "subject_id": 18886001160,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 1325,
+      "entity_id": 8886001325,
+      "subject_id": 18886001325,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 1332,
+      "entity_id": 8886001332,
+      "subject_id": 18886001332,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 1802,
+      "entity_id": 8886001802,
+      "subject_id": 18886001802,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.04497658088803291,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 1853,
+      "entity_id": 8886001853,
+      "subject_id": 18886001853,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.12479474395513535,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 1863,
+      "entity_id": 8886001863,
+      "subject_id": 18886001863,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.03495980054140091,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 1905,
+      "entity_id": 8886001905,
+      "subject_id": 18886001905,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 2080,
+      "entity_id": 8886002080,
+      "subject_id": 18886002080,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.013080854900181293,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 2274,
+      "entity_id": 8886002274,
+      "subject_id": 18886002274,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 2403,
+      "entity_id": 8886002403,
+      "subject_id": 18886002403,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 2471,
+      "entity_id": 8886002471,
+      "subject_id": 18886002471,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.06690825521945953,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 2515,
+      "entity_id": 8886002515,
+      "subject_id": 18886002515,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 2973,
+      "entity_id": 8886002973,
+      "subject_id": 18886002973,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.008819697424769402,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 3129,
+      "entity_id": 8886003129,
+      "subject_id": 18886003129,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.01075647585093975,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 3333,
+      "entity_id": 8886003333,
+      "subject_id": 18886003333,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.009764822199940681,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 3463,
+      "entity_id": 8886003463,
+      "subject_id": 18886003463,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 4025,
+      "entity_id": 8886004025,
+      "subject_id": 18886004025,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.1046350747346878,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 4063,
+      "entity_id": 8886004063,
+      "subject_id": 18886004063,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 4145,
+      "entity_id": 8886004145,
+      "subject_id": 18886004145,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.03222398832440376,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 4165,
+      "entity_id": 8886004165,
+      "subject_id": 18886004165,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.1097625195980072,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 4249,
+      "entity_id": 8886004249,
+      "subject_id": 18886004249,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.05984610691666603,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 4259,
+      "entity_id": 8886004259,
+      "subject_id": 18886004259,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.014125875197350979,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 4380,
+      "entity_id": 8886004380,
+      "subject_id": 18886004380,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 4438,
+      "entity_id": 8886004438,
+      "subject_id": 18886004438,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 4564,
+      "entity_id": 8886004564,
+      "subject_id": 18886004564,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 4640,
+      "entity_id": 8886004640,
+      "subject_id": 18886004640,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.22602646052837372,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 4761,
+      "entity_id": 8886004761,
+      "subject_id": 18886004761,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.033942416310310364,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 4799,
+      "entity_id": 8886004799,
+      "subject_id": 18886004799,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.09905007481575012,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 4811,
+      "entity_id": 8886004811,
+      "subject_id": 18886004811,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 4941,
+      "entity_id": 8886004941,
+      "subject_id": 18886004941,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 5130,
+      "entity_id": 8886005130,
+      "subject_id": 18886005130,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 5192,
+      "entity_id": 8886005192,
+      "subject_id": 18886005192,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.001009532017633319,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 5308,
+      "entity_id": 8886005308,
+      "subject_id": 18886005308,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.12723375856876373,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 5655,
+      "entity_id": 8886005655,
+      "subject_id": 18886005655,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 5960,
+      "entity_id": 8886005960,
+      "subject_id": 18886005960,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.014151165261864662,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 6253,
+      "entity_id": 8886006253,
+      "subject_id": 18886006253,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.013783146627247334,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 6396,
+      "entity_id": 8886006396,
+      "subject_id": 18886006396,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.14666509628295898,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 6459,
+      "entity_id": 8886006459,
+      "subject_id": 18886006459,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.14345161616802216,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 6464,
+      "entity_id": 8886006464,
+      "subject_id": 18886006464,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.003930630162358284,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 6468,
+      "entity_id": 8886006468,
+      "subject_id": 18886006468,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 6592,
+      "entity_id": 8886006592,
+      "subject_id": 18886006592,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.08587725460529327,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 6662,
+      "entity_id": 8886006662,
+      "subject_id": 18886006662,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 6902,
+      "entity_id": 8886006902,
+      "subject_id": 18886006902,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 6934,
+      "entity_id": 8886006934,
+      "subject_id": 18886006934,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 7030,
+      "entity_id": 8886007030,
+      "subject_id": 18886007030,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 7095,
+      "entity_id": 8886007095,
+      "subject_id": 18886007095,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 7098,
+      "entity_id": 8886007098,
+      "subject_id": 18886007098,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0035717112477868795,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 7161,
+      "entity_id": 8886007161,
+      "subject_id": 18886007161,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.17033277451992035,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 7207,
+      "entity_id": 8886007207,
+      "subject_id": 18886007207,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 7403,
+      "entity_id": 8886007403,
+      "subject_id": 18886007403,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.07930630445480347,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 7744,
+      "entity_id": 8886007744,
+      "subject_id": 18886007744,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.14009100198745728,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 7817,
+      "entity_id": 8886007817,
+      "subject_id": 18886007817,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.11556581407785416,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 7822,
+      "entity_id": 8886007822,
+      "subject_id": 18886007822,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.027632344514131546,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 7931,
+      "entity_id": 8886007931,
+      "subject_id": 18886007931,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.16993097960948944,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 7974,
+      "entity_id": 8886007974,
+      "subject_id": 18886007974,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": true,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.08853267878293991,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": true,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "feedback-first",
+      "candidate_index": 8125,
+      "entity_id": 8886008125,
+      "subject_id": 18886008125,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 16,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 47,
+      "entity_id": 8886008239,
+      "subject_id": 18886008239,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 20,
+              "feedback_gate": 0.016593720763921738,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 136,
+      "entity_id": 8886008328,
+      "subject_id": 18886008328,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 11,
+              "port": 17,
+              "feedback_gate": -0.017316289246082306,
+              "modulation_gate": 0.5106117725372314
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 144,
+      "entity_id": 8886008336,
+      "subject_id": 18886008336,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 502,
+      "entity_id": 8886008694,
+      "subject_id": 18886008694,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 534,
+      "entity_id": 8886008726,
+      "subject_id": 18886008726,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 8,
+              "feedback_gate": -0.17472690343856812,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 579,
+      "entity_id": 8886008771,
+      "subject_id": 18886008771,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 1019,
+      "entity_id": 8886009211,
+      "subject_id": 18886009211,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 1020,
+      "entity_id": 8886009212,
+      "subject_id": 18886009212,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 17,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 1194,
+      "entity_id": 8886009386,
+      "subject_id": 18886009386,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 11,
+              "port": 22,
+              "feedback_gate": -0.04612996429204941,
+              "modulation_gate": 0.5106117725372314
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 1565,
+      "entity_id": 8886009757,
+      "subject_id": 18886009757,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 14,
+              "feedback_gate": 0.1609397679567337,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 1914,
+      "entity_id": 8886010106,
+      "subject_id": 18886010106,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 17,
+              "feedback_gate": -0.009555251337587833,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 1965,
+      "entity_id": 8886010157,
+      "subject_id": 18886010157,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 10,
+              "feedback_gate": 0.17253071069717407,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 2243,
+      "entity_id": 8886010435,
+      "subject_id": 18886010435,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 11,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 2860,
+      "entity_id": 8886011052,
+      "subject_id": 18886011052,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.01540287770330906,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 11,
+              "port": 20,
+              "feedback_gate": 0.48270052671432495,
+              "modulation_gate": 0.553390622138977
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 3027,
+      "entity_id": 8886011219,
+      "subject_id": 18886011219,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 3398,
+      "entity_id": 8886011590,
+      "subject_id": 18886011590,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 3697,
+      "entity_id": 8886011889,
+      "subject_id": 18886011889,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 28,
+              "feedback_gate": 0.646837055683136,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 3963,
+      "entity_id": 8886012155,
+      "subject_id": 18886012155,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 11,
+              "port": 8,
+              "feedback_gate": 0.125,
+              "modulation_gate": 0.5106117725372314
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 4000,
+      "entity_id": 8886012192,
+      "subject_id": 18886012192,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 11,
+              "port": 17,
+              "feedback_gate": 0.5735576152801514,
+              "modulation_gate": 0.5106117725372314
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 4955,
+      "entity_id": 8886013147,
+      "subject_id": 18886013147,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 13,
+              "feedback_gate": 0.3854619562625885,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 5312,
+      "entity_id": 8886013504,
+      "subject_id": 18886013504,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 5486,
+      "entity_id": 8886013678,
+      "subject_id": 18886013678,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 6150,
+      "entity_id": 8886014342,
+      "subject_id": 18886014342,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 21,
+              "feedback_gate": 0.170841783285141,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 6405,
+      "entity_id": 8886014597,
+      "subject_id": 18886014597,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 6440,
+      "entity_id": 8886014632,
+      "subject_id": 18886014632,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 6929,
+      "entity_id": 8886015121,
+      "subject_id": 18886015121,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 7067,
+      "entity_id": 8886015259,
+      "subject_id": 18886015259,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 8,
+              "port": 9,
+              "feedback_gate": 0.34931010007858276,
+              "modulation_gate": 0.03815383091568947
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 7253,
+      "entity_id": 8886015445,
+      "subject_id": 18886015445,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 7372,
+      "entity_id": 8886015564,
+      "subject_id": 18886015564,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 7428,
+      "entity_id": 8886015620,
+      "subject_id": 18886015620,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 8016,
+      "entity_id": 8886016208,
+      "subject_id": 18886016208,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": true,
+        "fact_feedback_and_eligibility": true
+      },
+      "candidate_records": [
+        {
+          "tick": 0,
+          "coordinate": 4,
+          "argument_value": 0.0018888987833634019,
+          "target_entity_id": 2002,
+          "consequence_ports": [
+            19,
+            27
+          ],
+          "matching_hosts": [],
+          "all_modulated_hosts": [
+            {
+              "node": 11,
+              "port": 14,
+              "feedback_gate": 0.10340242087841034,
+              "modulation_gate": 0.5106117725372314
+            }
+          ],
+          "pre_node_eligibility_nonzero": false,
+          "pre_edge_eligibility_nonzero": false,
+          "post_node_eligibility_nonzero": false,
+          "post_edge_eligibility_nonzero": false,
+          "pre_node_l1": 0.0,
+          "pre_edge_l1": 0.0,
+          "post_node_l1": 0.0,
+          "post_edge_l1": 0.0
+        }
+      ],
+      "has_candidate": true,
+      "matching_address": false,
+      "pre_any_eligibility": false,
+      "post_any_eligibility": false,
+      "post_node_and_edge_eligibility": false,
+      "operational_alignment_post": false,
+      "operational_alignment_pre": false
+    }
+  ],
+  "selected_native_writer_sources": [],
+  "selected_address_maturation_source": {
+    "direction": "feedback-first",
+    "candidate_index": 93,
+    "entity_id": 8886000093,
+    "subject_id": 18886000093,
+    "topology_hit": false,
+    "post_any_eligibility": true,
+    "candidate_record": {
+      "tick": 0,
+      "coordinate": 4,
+      "argument_value": 0.0018888987833634019,
+      "target_entity_id": 2002,
+      "consequence_ports": [
+        19,
+        27
+      ],
+      "matching_hosts": [],
+      "all_modulated_hosts": [
+        {
+          "node": 8,
+          "port": 16,
+          "feedback_gate": 0.125,
+          "modulation_gate": 0.03815383091568947
+        }
+      ],
+      "pre_node_eligibility_nonzero": false,
+      "pre_edge_eligibility_nonzero": false,
+      "post_node_eligibility_nonzero": true,
+      "post_edge_eligibility_nonzero": false,
+      "pre_node_l1": 0.0,
+      "pre_edge_l1": 0.0,
+      "post_node_l1": 0.023428266867995262,
+      "post_edge_l1": 0.0
+    }
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_FEEDBACK_ADDRESS_MATURATION_ENVELOPE",
+  "canonical_sha256": "d1f65b9a655688a85b7ffb1a4078580e062bbbd2c3ee10f24bf6022a4f55ad24"
+}
