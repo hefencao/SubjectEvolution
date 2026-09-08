@@ -1,0 +1,450 @@
+{
+  "schema": "se-post86d-functional-parameterized-token-working-set-binding-v1",
+  "status": "EXACT_EVOLVED_TOKEN_ORDINARY_WORKING_SET_BINDING_AND_CANDIDATE_ROUTE_POSITIVE",
+  "source_facts": {
+    "v0845_exact": true,
+    "valid_repeat_exact": true,
+    "composer_generates_input17": true,
+    "composer_generates_positive_input37": true,
+    "composer_generates_input69_from_feedback": true,
+    "valid_strict_item_triple": true,
+    "valid_exact_ports": true,
+    "valid_item3_exact_bound": true,
+    "valid_item3_target_exact_live_bound": true,
+    "valid_candidate_emitted": true,
+    "valid_candidate_parent_item3": true,
+    "valid_route_zero_drop_ambiguity": true,
+    "missing_item3_token_still_forms": true,
+    "missing_item3_binding_invalid": true,
+    "unbound_target_item_exists": true,
+    "unbound_target_candidate_fails_closed": true,
+    "no_feedback_input69_zero": true,
+    "no_feedback_no_target_token": true,
+    "no_feedback_binder_does_not_create_item_reference": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 20,
+  "source_fact_total": 20,
+  "preflight_contracts": {
+    "exact_evolved_graph": true,
+    "ordinary_production_input_composer": true,
+    "no_direct_token_coordinate_injection": true,
+    "production_emitted_operation_used": true,
+    "production_binding_function_used": true,
+    "production_candidate_route_used": true,
+    "valid_live_target_control": true,
+    "missing_item_fail_closed_control": true,
+    "unbound_target_fail_closed_control": true,
+    "no_feedback_no_token_control": true,
+    "no_world_Simulation": true,
+    "no_Learning": true,
+    "no_new_mechanism": true,
+    "do_not_claim_SHARE_or_D": true,
+    "result_review_next": true
+  },
+  "preflight_contract_passed": 15,
+  "preflight_contract_total": 15,
+  "arms": {
+    "valid": {
+      "context": {
+        "item_ids": [
+          281474976710656,
+          281474976710657,
+          281474976710658,
+          281474976710659
+        ],
+        "entity_ids": [
+          1001,
+          2001,
+          2002,
+          2003,
+          2004
+        ],
+        "item_targets": [
+          2001,
+          2002,
+          2003,
+          2004
+        ],
+        "item_feedback_valid": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "input17": 1.0,
+        "input37": 0.699999988079071,
+        "input69": 1.0,
+        "input17_name": "entity-reference-0-observed-current",
+        "input37_name": "entity-reference-3-energy-ratio",
+        "input69_name": "objective-item-1-world-feedback-present"
+      },
+      "profile": {
+        "action": [
+          8
+        ],
+        "argument": [
+          18
+        ],
+        "entity": [],
+        "item": [
+          21
+        ],
+        "target": [
+          21
+        ],
+        "strict_triple": true,
+        "strict_item_triple": true,
+        "ambiguous_action": false,
+        "ambiguous_argument": false,
+        "ambiguous_target": false
+      },
+      "token_values": {
+        "8": 0.039461731910705566,
+        "18": 0.02865656092762947,
+        "21": 0.030542654916644096
+      },
+      "operation_emitted": true,
+      "bound": {
+        "item_slot": 3,
+        "item_id": 281474976710659,
+        "item_target_id": 2004,
+        "item_invalid": false,
+        "entity_slot": 4,
+        "entity_id": 2004,
+        "entity_invalid": false
+      },
+      "route_accounting": {
+        "rows_seen": 1,
+        "emitted_candidates": 1,
+        "silent_rows": 0,
+        "ambiguous_action_rows": 0,
+        "ambiguous_argument_rows": 0,
+        "objective_item_continuation_rows": 1,
+        "objective_item_continuation_drops": 0,
+        "objective_item_target_conflicts": 0
+      },
+      "candidate": {
+        "action_ids": [
+          0
+        ],
+        "argument_coordinates": [
+          [
+            2
+          ]
+        ],
+        "argument_values": [
+          [
+            0.02865656092762947
+          ]
+        ],
+        "entity_reference_slots": [
+          4
+        ],
+        "entity_reference_entity_ids": [
+          2004
+        ],
+        "objective_item_parent_ids": [
+          281474976710659
+        ]
+      },
+      "item_ids": [
+        281474976710656,
+        281474976710657,
+        281474976710658,
+        281474976710659
+      ]
+    },
+    "missing_item3": {
+      "context": {
+        "item_ids": [
+          281474976710656,
+          281474976710657,
+          281474976710658
+        ],
+        "entity_ids": [
+          1001,
+          2001,
+          2002,
+          2003,
+          2004
+        ],
+        "item_targets": [
+          2001,
+          2002,
+          2003,
+          0
+        ],
+        "item_feedback_valid": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "input17": 1.0,
+        "input37": 0.699999988079071,
+        "input69": 1.0,
+        "input17_name": "entity-reference-0-observed-current",
+        "input37_name": "entity-reference-3-energy-ratio",
+        "input69_name": "objective-item-1-world-feedback-present"
+      },
+      "profile": {
+        "action": [
+          8
+        ],
+        "argument": [
+          18
+        ],
+        "entity": [],
+        "item": [
+          21
+        ],
+        "target": [
+          21
+        ],
+        "strict_triple": true,
+        "strict_item_triple": true,
+        "ambiguous_action": false,
+        "ambiguous_argument": false,
+        "ambiguous_target": false
+      },
+      "token_values": {
+        "8": 0.039461731910705566,
+        "18": 0.02865656092762947,
+        "21": 0.030542654916644096
+      },
+      "operation_emitted": true,
+      "bound": {
+        "item_slot": -1,
+        "item_id": 0,
+        "item_target_id": 0,
+        "item_invalid": true,
+        "entity_slot": -1,
+        "entity_id": 0,
+        "entity_invalid": false
+      },
+      "route_accounting": {
+        "rows_seen": 1,
+        "emitted_candidates": 0,
+        "silent_rows": 0,
+        "ambiguous_action_rows": 0,
+        "ambiguous_argument_rows": 0,
+        "objective_item_continuation_rows": 0,
+        "objective_item_continuation_drops": 1,
+        "objective_item_target_conflicts": 0
+      },
+      "candidate": null,
+      "item_ids": [
+        281474976710656,
+        281474976710657,
+        281474976710658
+      ]
+    },
+    "unbound_item3_target": {
+      "context": {
+        "item_ids": [
+          281474976710656,
+          281474976710657,
+          281474976710658,
+          281474976710659
+        ],
+        "entity_ids": [
+          1001,
+          2001,
+          2002,
+          2003,
+          2004
+        ],
+        "item_targets": [
+          2001,
+          2002,
+          2003,
+          2005
+        ],
+        "item_feedback_valid": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "input17": 1.0,
+        "input37": 0.699999988079071,
+        "input69": 1.0,
+        "input17_name": "entity-reference-0-observed-current",
+        "input37_name": "entity-reference-3-energy-ratio",
+        "input69_name": "objective-item-1-world-feedback-present"
+      },
+      "profile": {
+        "action": [
+          8
+        ],
+        "argument": [
+          18
+        ],
+        "entity": [],
+        "item": [
+          21
+        ],
+        "target": [
+          21
+        ],
+        "strict_triple": true,
+        "strict_item_triple": true,
+        "ambiguous_action": false,
+        "ambiguous_argument": false,
+        "ambiguous_target": false
+      },
+      "token_values": {
+        "8": 0.039461731910705566,
+        "18": 0.02865656092762947,
+        "21": 0.030542654916644096
+      },
+      "operation_emitted": true,
+      "bound": {
+        "item_slot": 3,
+        "item_id": 281474976710659,
+        "item_target_id": 2005,
+        "item_invalid": false,
+        "entity_slot": -1,
+        "entity_id": 0,
+        "entity_invalid": false
+      },
+      "route_accounting": {
+        "rows_seen": 1,
+        "emitted_candidates": 0,
+        "silent_rows": 0,
+        "ambiguous_action_rows": 0,
+        "ambiguous_argument_rows": 0,
+        "objective_item_continuation_rows": 1,
+        "objective_item_continuation_drops": 1,
+        "objective_item_target_conflicts": 0
+      },
+      "candidate": null,
+      "item_ids": [
+        281474976710656,
+        281474976710657,
+        281474976710658,
+        281474976710659
+      ]
+    },
+    "no_item1_feedback": {
+      "context": {
+        "item_ids": [
+          281474976710656,
+          281474976710657,
+          281474976710658,
+          281474976710659
+        ],
+        "entity_ids": [
+          1001,
+          2001,
+          2002,
+          2003,
+          2004
+        ],
+        "item_targets": [
+          2001,
+          2002,
+          2003,
+          2004
+        ],
+        "item_feedback_valid": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "input17": 1.0,
+        "input37": 0.699999988079071,
+        "input69": 0.0,
+        "input17_name": "entity-reference-0-observed-current",
+        "input37_name": "entity-reference-3-energy-ratio",
+        "input69_name": "objective-item-1-world-feedback-present"
+      },
+      "profile": {
+        "action": [
+          8
+        ],
+        "argument": [
+          18
+        ],
+        "entity": [],
+        "item": [],
+        "target": [],
+        "strict_triple": false,
+        "strict_item_triple": false,
+        "ambiguous_action": false,
+        "ambiguous_argument": false,
+        "ambiguous_target": false
+      },
+      "token_values": {
+        "8": 0.039461731910705566,
+        "18": 0.02865656092762947,
+        "21": 0.0
+      },
+      "operation_emitted": true,
+      "bound": {
+        "item_slot": -1,
+        "item_id": 0,
+        "item_target_id": 0,
+        "item_invalid": false,
+        "entity_slot": -1,
+        "entity_id": 0,
+        "entity_invalid": false
+      },
+      "route_accounting": {
+        "rows_seen": 1,
+        "emitted_candidates": 1,
+        "silent_rows": 0,
+        "ambiguous_action_rows": 0,
+        "ambiguous_argument_rows": 0,
+        "objective_item_continuation_rows": 0,
+        "objective_item_continuation_drops": 0,
+        "objective_item_target_conflicts": 0
+      },
+      "candidate": {
+        "action_ids": [
+          0
+        ],
+        "argument_coordinates": [
+          [
+            2
+          ]
+        ],
+        "argument_values": [
+          [
+            0.02865656092762947
+          ]
+        ],
+        "entity_reference_slots": [
+          -1
+        ],
+        "entity_reference_entity_ids": [
+          0
+        ],
+        "objective_item_parent_ids": [
+          0
+        ]
+      },
+      "item_ids": [
+        281474976710656,
+        281474976710657,
+        281474976710658,
+        281474976710659
+      ]
+    }
+  },
+  "interpretation_contract": {
+    "valid_positive": "exact evolved graph composes with ordinary86D working-set inputs and existing logical-item/live-target binding to emit a production REST candidate with argument2",
+    "missing_item": "token syntax may form but unresolved logical continuation fails closed",
+    "unbound_target": "retained item sidecar may resolve while candidate target remains unbound and candidate drops",
+    "no_feedback": "binder cannot manufacture missing graph target token",
+    "not_D_ready": "REST witness does not establish SHARE/natural task attempt"
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FUNCTIONAL_PARAMETERIZED_TOKEN_WORKING_SET_BINDING_RESULT_SOURCE_FIRST",
+  "canonical_sha256": "ce69ca85d377a7bf5511409e86c90d0861760da5a36d0df87b10b3fdc82556b7"
+}

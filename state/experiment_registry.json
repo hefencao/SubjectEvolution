@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FUNCTIONAL_PARAMETERIZED_TOKEN_WORKING_SET_BINDING",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FUNCTIONAL_PARAMETERIZED_TOKEN_WORKING_SET_BINDING_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -52244,16 +52244,16 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FUNCTIONAL_PARAMETERIZED_TOKEN_WORKING_SET_BINDING",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_EXACT_GRAPH_ORDINARY_WORKING_SET_BINDING",
+      "status": "COMPLETE_ORDINARY_WORKING_SET_BINDING_POSITIVE_PARAMETER_NECESSITY_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Keep exact lineage705/g205 structure unchanged; build ordinary production working-set context that generates its input17/37/69 signals, run activation without token-coordinate injection, bind logical ObjectiveItem position3 through the existing exact stable-target route, and derive the production candidate.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_POST_TRIPLE_OWNER_OPPORTUNITY_GRID_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.845_post86d_functional_parameterized_token_reference_geometry_source-first审查.md",
+      "source_doc": "docs/迭代/v0.846_post86d_functional_parameterized_token_working_set_binding机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.846_post86d_functional_parameterized_token_working_set_binding机械预检.md",
+        "studies/cognition_subject_vm_post86d_functional_parameterized_token_working_set_binding_v1/preflight.json",
         "docs/迭代/v0.845_post86d_functional_parameterized_token_reference_geometry_source-first审查.md",
-        "studies/cognition_subject_vm_post86d_functional_parameterized_token_reference_geometry_review_v1/review.json",
-        "docs/迭代/v0.844_post86d_parameterized_operation_post_triple_owner_opportunity_grid机械预检.md",
         "src/se/subject_vm/entity_relation_working_set.py",
         "src/se/subject_vm/action_candidate.py"
       ],
@@ -52267,22 +52267,76 @@
         "No world Simulation, Learning, D, SHARE specialization, NGLK/GenomeOrganization or ABI changes."
       ],
       "protocol": {
-        "v0845_review_canonical_sha256": "58c7fb0a0b5ae93633323b0c44ebe417c29e56eb345e6c4a7c90dce69ceeb416",
-        "lineage": 705,
-        "generation": 205,
-        "expected_action": "REST",
-        "expected_item_logical_position": 3,
-        "expected_argument_coordinate": 2,
+        "preflight_canonical_sha256": "ce69ca85d377a7bf5511409e86c90d0861760da5a36d0df87b10b3fdc82556b7",
+        "source_facts": "20/20",
+        "contracts": "15/15",
+        "valid_strict_ports": [
+          8,
+          21,
+          18
+        ],
+        "valid_bound_item_slot": 3,
+        "valid_bound_target_entity_id": 2004,
+        "valid_candidate_action_id": 0,
+        "valid_candidate_argument_coordinate": 2,
+        "missing_item_candidate_dropped": true,
+        "unbound_target_candidate_dropped": true,
+        "no_feedback_target_token_absent": true,
+        "no_feedback_rest_argument_candidate_still_emitted": true,
+        "Simulation_runs": 0,
         "fresh_runs": 0,
         "shared_runtime_change": false
       },
       "development_seeds": [],
       "evidence_ids": [
         "EVID-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-REFERENCE-GEOMETRY-REVIEW",
-        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OWNER-OPPORTUNITY-GRID"
+        "EVID-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-WORKING-SET-BINDING"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending exact evolved graph + ordinary production working-set/binding composition; no new mechanism or task claim.",
+      "result_summary": "Exact evolved g205 graph composes with the production ordinary working-set input builder, cognition-operation emitter, logical ObjectiveItem/live-target binder and candidate route: valid context yields REST+item3+argument2 and exact target2004 candidate, while missing item3 and unbound target fail closed. Removing item1 feedback removes port21/reference but still emits an unparameterized REST+argument2 candidate, so binding compatibility is qualified while target-parameter causal necessity is not.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_POST86D_FUNCTIONAL_PARAMETERIZED_TOKEN_WORKING_SET_BINDING_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FUNCTIONAL_PARAMETERIZED_TOKEN_WORKING_SET_BINDING_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_TARGET_PARAMETER_NECESSITY_SOURCE_FIRST_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review v0.846 valid/missing/unbound/no-feedback arms and separate reference-sidecar compatibility from target-conditioned operation semantics. Select a generic counterfactual at the candidate→intent/world boundary that can test whether a bound target changes downstream semantics, without using SHARE success as the criterion.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FUNCTIONAL_PARAMETERIZED_TOKEN_WORKING_SET_BINDING",
+      "source_doc": "docs/迭代/v0.846_post86d_functional_parameterized_token_working_set_binding机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.846_post86d_functional_parameterized_token_working_set_binding机械预检.md",
+        "studies/cognition_subject_vm_post86d_functional_parameterized_token_working_set_binding_v1/preflight.json",
+        "docs/迭代/v0.845_post86d_functional_parameterized_token_reference_geometry_source-first审查.md",
+        "src/se/subject_vm/action_candidate.py",
+        "src/se/execution.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Read immutable v0.846 only during review; no additional graph/world execution until a counterfactual estimand is selected.",
+        "Preserve that full-token formation, binding and candidate transport are positive, but target necessity is not identified because no-feedback still emits REST+argument2.",
+        "Do not reinterpret a bindable ObjectiveItem sidecar as target-conditioned semantics without a downstream contrast.",
+        "Inspect existing generic candidate→intent/world consumers to locate the first place target identity can alter semantics.",
+        "Do not make SHARE or formal-D success the next gate; use a role-neutral parameter-necessity estimand.",
+        "No binder/NGLK/GenomeOrganization/ABI mechanism admission; D/transfer/G/Selection remain HOLD."
+      ],
+      "protocol": {
+        "v0846_canonical_sha256": "ce69ca85d377a7bf5511409e86c90d0861760da5a36d0df87b10b3fdc82556b7",
+        "valid_candidate_has_bound_target": true,
+        "no_feedback_candidate_exists_without_target": true,
+        "fresh_runs": 0,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-WORKING-SET-BINDING",
+        "EVID-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-REFERENCE-GEOMETRY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending source-first parameter-necessity review; no target-conditioned semantic claim exists yet.",
       "next_experiment_ids": []
     }
   ]

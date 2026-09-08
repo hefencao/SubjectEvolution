@@ -29674,6 +29674,46 @@
       ],
       "claim_boundary": "Zero-Simulation exact witness/source geometry review. Identifies the first functional triple as REST + logical retained ObjectiveItem position3 + argument coordinate2, with direct ordinary input drive and an already-existing fail-closed binding/candidate ABI. Does not establish ordinary-context token formation/binding, SHARE, task attempt, Learning, transfer, G, fitness or Selection.",
       "report_sha256": "042aef957bd0912ccc911fe4cd08fc2e530c5d768c310d24ce574083c16821a3"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-WORKING-SET-BINDING",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FUNCTIONAL_PARAMETERIZED_TOKEN_WORKING_SET_BINDING",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "ORDINARY_WORKING_SET_BINDING_POSITIVE_TARGET_PARAMETER_NECESSITY_UNQUALIFIED",
+      "source_doc": "docs/迭代/v0.846_post86d_functional_parameterized_token_working_set_binding机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "ce69ca85d377a7bf5511409e86c90d0861760da5a36d0df87b10b3fdc82556b7",
+        "source_facts": "20/20",
+        "contracts": "15/15",
+        "valid_strict_triple": true,
+        "valid_bound_item_logical_position": 3,
+        "valid_bound_target_entity_id": 2004,
+        "valid_candidate_action_id": 0,
+        "valid_candidate_argument_coordinate": 2,
+        "valid_route_drops": 0,
+        "missing_item_binding_invalid": true,
+        "missing_item_candidate_absent": true,
+        "unbound_target_candidate_absent": true,
+        "no_feedback_target_token_absent": true,
+        "no_feedback_candidate_action_id": 0,
+        "no_feedback_candidate_argument_coordinate": 2,
+        "no_feedback_candidate_has_target": false,
+        "parameter_necessity_qualified": false,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FUNCTIONAL_PARAMETERIZED_TOKEN_WORKING_SET_BINDING_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.846_post86d_functional_parameterized_token_working_set_binding机械预检.md",
+        "studies/cognition_subject_vm_post86d_functional_parameterized_token_working_set_binding_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-REFERENCE-GEOMETRY-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OWNER-OPPORTUNITY-GRID"
+      ],
+      "claim_boundary": "Zero-Simulation exact evolved-graph composition with production ordinary working-set inputs, emitted cognition operation, reference binder and candidate route. Qualifies binding/transport compatibility and fail-closed behavior. Does not establish that target identity is causally necessary for candidate, intent or world semantics, nor SHARE, task attempt, Learning, transfer, G, fitness or Selection.",
+      "report_sha256": "56063498d011f5750d47bff45af57678b4b7b477659530bb9dff68f894a4c874"
     }
   ]
 }

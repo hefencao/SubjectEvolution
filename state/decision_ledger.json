@@ -9324,6 +9324,18 @@
         "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OWNER-OPPORTUNITY-GRID"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FUNCTIONAL_PARAMETERIZED_TOKEN_WORKING_SET_BINDING"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-WORKING-SET-BINDING",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FUNCTIONAL_PARAMETERIZED_TOKEN_WORKING_SET_BINDING",
+      "status": "ACCEPT_BINDING_COMPATIBILITY_LOCALIZE_PARAMETER_NECESSITY_NEXT",
+      "source_doc": "docs/迭代/v0.846_post86d_functional_parameterized_token_working_set_binding机械预检.md",
+      "decision": "Accept v0.846 as qualifying exact evolved-token compatibility with ordinary production working-set inputs, logical ObjectiveItem/live-target binding and candidate transport. Missing item and unbound target fail closed. However removing the item1 feedback drive removes the target-reference token while REST+argument2 still emits as a candidate, so target-reference causal necessity for operation semantics remains untested. Next review the first generic downstream consumer where target can change candidate/intent/world semantics; do not enter SHARE/D or add mechanisms.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-WORKING-SET-BINDING",
+        "EVID-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-REFERENCE-GEOMETRY-REVIEW"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FUNCTIONAL_PARAMETERIZED_TOKEN_WORKING_SET_BINDING_RESULT_SOURCE_FIRST"
     }
   ]
 }
