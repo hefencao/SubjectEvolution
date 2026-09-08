@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION"
+    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION"
   ],
   "experiments": [
     {
@@ -57314,15 +57314,16 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PLANNED_FIXED_CHANGED_DELIVERED_RECEIVER_ADDRESSABILITY_ATTRIBUTION_PREFLIGHT",
+      "status": "COMPLETE_FIXED_CHANGED_DELIVERED_RECEIVER_ADDRESS_AUDIT_QUALIFIED_EXECUTION_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically qualify a read-only observer that joins the six fixed changed-delivered action events to actual receiver identity, changed payload coordinates and first-response SubjectVM epistemic input addresses.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.931_natural_receiver_addressability_usage_source-first审查.md",
+      "source_doc": "docs/迭代/v0.932_natural_receiver_addressability_attribution机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.931_natural_receiver_addressability_usage_source-first审查.md",
-        "studies/knowledge_integrated_natural_receiver_addressability_usage_source_first_review_v1/review.json"
+        "docs/迭代/v0.932_natural_receiver_addressability_attribution机械预检.md",
+        "studies/knowledge_integrated_natural_receiver_addressability_attribution_preflight_v1/preflight.json",
+        "docs/迭代/v0.931_natural_receiver_addressability_usage_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -57338,6 +57339,7 @@
         "simulation_runs_authorized": 0,
         "preflight_only": true,
         "review_sha256": "5379275b6928c9bf1015d6eda07296e5aa934c52f99a52afa973190eb0a6634f",
+        "preflight_sha256": "8f890dc93bb78cf1e2402402d297f2a9b3009686829a75baef8f5f9d723a85aa",
         "fixed_action_events_by_seed": {
           "916103": [
             545460846605
@@ -57360,10 +57362,73 @@
         916107
       ],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-USAGE-SOURCE-FIRST-REVIEW"
+        "EVID-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-USAGE-SOURCE-FIRST-REVIEW",
+        "EVID-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-ATTRIBUTION-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned read-only addressability observer preflight only.",
+      "result_summary": "Read-only natural receiver address audit qualified for the six fixed changed-delivered action events. It recomputes payload changed coordinates and records first-response expressed/nonzero-gated input addresses without receiver selection or mutation.",
+      "next_experiment_ids": [
+        "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION"
+      ]
+    },
+    {
+      "id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
+      "type": "EXPERIMENT",
+      "status": "PLANNED_FIXED_CHANGED_DELIVERED_RECEIVER_ADDRESSABILITY_ATTRIBUTION_EXECUTION",
+      "evidence_class": "DEVELOPMENT",
+      "new_mechanism": false,
+      "purpose": "Replay the three originating seeds, reconstruct cut payload lookup and audit the six fixed changed-delivered receivers for direct changed-coordinate epistemic address overlap at first response.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
+      "source_doc": "docs/迭代/v0.932_natural_receiver_addressability_attribution机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.932_natural_receiver_addressability_attribution机械预检.md",
+        "studies/knowledge_integrated_natural_receiver_addressability_attribution_preflight_v1/preflight.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Exactly the three originating seeds and six fixed action events.",
+        "One cut lookup plus one LIVE run per seed.",
+        "No receiver result selection or mutation.",
+        "Changed coords recomputed live-vs-cut.",
+        "Address overlap requires flat87+coord, expressed node, nonzero gate.",
+        "No coordinate semantics/tuning/default change."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 6,
+        "simulation_step_calls_authorized": 1536,
+        "seeds": [
+          916103,
+          916104,
+          916107
+        ],
+        "ticks": 256,
+        "fixed_action_events_by_seed": {
+          "916103": [
+            545460846605
+          ],
+          "916104": [
+            343597383724,
+            880468295706,
+            949187772460,
+            966367641619
+          ],
+          "916107": [
+            927712935997
+          ]
+        },
+        "preflight_sha256": "8f890dc93bb78cf1e2402402d297f2a9b3009686829a75baef8f5f9d723a85aa",
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [
+        916103,
+        916104,
+        916107
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-RECEIVER-ADDRESSABILITY-ATTRIBUTION-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned fixed structural attribution execution only.",
       "next_experiment_ids": []
     }
   ]

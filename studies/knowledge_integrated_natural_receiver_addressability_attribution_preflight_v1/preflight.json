@@ -1,0 +1,58 @@
+{
+  "schema": "se-integrated-natural-receiver-addressability-attribution-preflight-v1",
+  "status": "FIXED_CHANGED_DELIVERED_RECEIVER_ADDRESS_AUDIT_QUALIFIED_EXECUTION_NEXT",
+  "review_sha256": "5379275b6928c9bf1015d6eda07296e5aa934c52f99a52afa973190eb0a6634f",
+  "source_facts": {
+    "review_exact": true,
+    "fixed_actions6": true,
+    "originating_seeds3": true,
+    "flat_formula87_plus_coord": true,
+    "hooks_install": true,
+    "hooks_restore": true,
+    "read_only_structure_audit": true,
+    "expressed_gate_required": true
+  },
+  "source_fact_passed": 8,
+  "source_fact_total": 8,
+  "preflight_contracts": {
+    "zero_simulation": true,
+    "fixed_six_actions": true,
+    "only_three_originating_seeds_needed": true,
+    "cut_lookup_same_seed": true,
+    "changed_coords_live_vs_cut_recomputed": true,
+    "receiver_from_actual_ingress": true,
+    "first_graph_response_structure_snapshot": true,
+    "address_overlap_flat87_plus_coord": true,
+    "nonzero_input_gate_required": true,
+    "no_response_outcome_selection": true,
+    "no_coordinate_semantics": true,
+    "no_receiver_mutation": true,
+    "zero_overlap_valid": true,
+    "overlap_positive_routes_usage_review": true,
+    "no_tuning_default_change": true,
+    "execution_separate": true
+  },
+  "preflight_contract_passed": 16,
+  "preflight_contract_total": 16,
+  "fixed_action_events_by_seed": {
+    "916103": [
+      545460846605
+    ],
+    "916104": [
+      343597383724,
+      880468295706,
+      949187772460,
+      966367641619
+    ],
+    "916107": [
+      927712935997
+    ]
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_ATTRIBUTION",
+  "claim_boundary": "Mechanical read-only receiver address audit only. No world attribution result, receiver mutation, semantic coordinate, competence or default claim.",
+  "canonical_sha256": "8f890dc93bb78cf1e2402402d297f2a9b3009686829a75baef8f5f9d723a85aa"
+}
