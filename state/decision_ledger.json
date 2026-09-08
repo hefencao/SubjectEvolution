@@ -10265,6 +10265,18 @@
         "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-WRITE-CAUSAL-PANEL"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-VALUE-IDENTITY-SOURCE-FIRST-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL_RESULT_SOURCE_FIRST",
+      "status": "ALL8_SAME_EVENT_CONTENT_IDENTITY_CAUSAL_PREFLIGHT_SELECTED",
+      "source_doc": "docs/迭代/v0.925_integrated_sender_content_value_identity_source-first审查.md",
+      "decision": "After the all8 funnel-count causal null, do not repeat count funnels or select learned+packet worlds. Compare all8 intact/cut same-event 24D float ThoughtTokens and int16 packet payloads by fixed tick+sender keys; report key-set divergence separately.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-WRITE-CAUSAL-PANEL",
+        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-VALUE-IDENTITY-SOURCE-FIRST-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL"
     }
   ]
 }

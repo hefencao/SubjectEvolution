@@ -1,0 +1,83 @@
+{
+  "schema": "se-integrated-sender-content-value-identity-source-first-review-v1",
+  "status": "ALL8_SAME_EVENT_CONTENT_IDENTITY_CAUSAL_PANEL_SELECTED_AFTER_FUNNEL_COUNT_NULL",
+  "result_sha256": "230db536379032731e50affedd5f842ec5fdf52662faf8811a1a3bfce4cc2065",
+  "source_facts": {
+    "result_exact": true,
+    "strong_cut_writer_called": true,
+    "strong_cut_prospective_updates_nonzero": true,
+    "cut_learned_state_zero": true,
+    "intact_learned_state_nonzero": true,
+    "all_primary_funnel_counts_pair_exact": true,
+    "demography_exact": true,
+    "content_values_not_recorded": true,
+    "same_event_content_identity_has_information_value": true,
+    "all8_required": true
+  },
+  "source_fact_passed": 10,
+  "source_fact_total": 10,
+  "review_contracts": {
+    "zero_simulation_review": true,
+    "all8_intact_cut_required": true,
+    "founder_on_both": true,
+    "fixed256_24_to64": true,
+    "no_seed_selection": true,
+    "no_window_extension": true,
+    "pending_match_key_fixed_tick_entity": true,
+    "packet_match_key_fixed_tick_sender_entity": true,
+    "event_id_is_secondary_not_matching_selector": true,
+    "compare_float32_exact_bits": true,
+    "compare_quantized_int16_exact": true,
+    "report_key_set_divergence_separately": true,
+    "report_value_divergence_only_on_common_keys": true,
+    "no_receiver_competence_claim": true,
+    "no_founder_rate_codec_tuning": true,
+    "production_default_remains_off": true,
+    "independent_preflight_required": true
+  },
+  "review_contract_passed": 17,
+  "review_contract_total": 17,
+  "identity_contract": {
+    "seeds": [
+      916101,
+      916102,
+      916103,
+      916104,
+      916105,
+      916106,
+      916107,
+      916108
+    ],
+    "ticks": 256,
+    "initial_entities": 24,
+    "max_entities": 64,
+    "arms": [
+      "learning-intact",
+      "learned-write-cut"
+    ],
+    "founder_on_both": true,
+    "pending_match_key": [
+      "tick",
+      "sender_entity_id"
+    ],
+    "packet_match_key": [
+      "tick",
+      "sender_entity_id"
+    ],
+    "pending_value": "float32 ThoughtToken[24] exact bits",
+    "packet_value": "int16 payload_q[24] exact values",
+    "secondary_packet_metadata": [
+      "source_action_event_id"
+    ],
+    "key_set_divergence_reported": true,
+    "common_key_value_divergence_reported": true
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "new_mechanism": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL",
+  "claim_boundary": "Source-first content-identity design only. v0.924 establishes a strong causal null for sender funnel counts, not token/payload numeric identity. The next all8 same-event assay compares predeclared tick+sender keys and exact float32/int16 values without event-outcome selection. No receiver competence, fitness, Selection or production-default claim.",
+  "canonical_sha256": "672c0e85147ca533a7e79c0fe876dd36d22947bf426e611d03ff96bb24704ee9"
+}

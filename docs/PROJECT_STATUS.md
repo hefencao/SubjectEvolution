@@ -8,15 +8,13 @@
 
 ## 1. 当前任务
 
-v0.924完成全部8 founder-ON intact/cut causal panel。cut不是弱干预：原writer执行2048次、prospective updated targets 4999、prospective L1≈12.70，但persistent learned node/edge L1被压到0。
+v0.924完成全部8 founder-ON intact/cut panel：persistent learned writes被强切断后，sender漏斗计数逐pair完全一致；因此Learning不是当前窗口内“是否形成/发送nonzero carrier”的因果来源。
 
-结果却是sender漏斗**逐pair计数完全不变**：pending float-nonzero 16708/16708、SIGNAL+nonzero 1841/1841、quantized packet 70/70、delivery/ingress126/103均一致，demography也完全一致。因此v0.921的19个learned-state packet co-location不是funnel-level causal effect。
+v0.925进一步冻结更严格的same-event内容identity问题：全部8 seed，固定`(tick, sender_entity_id)`匹配，比较24D float32 ThoughtToken exact bits与24D int16 packet payload exact values；key-set divergence单独报告，不按event outcome或历史co-location筛选。
 
-尚未测量的是intact/cut同一token或packet的**内容值identity**。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL_RESULT_SOURCE_FIRST`
 
-active experiment：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL`
-
-next：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL_RESULT_SOURCE_FIRST`
+next：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL`
 
 ## 2. 当前网络结构
 
@@ -44,7 +42,7 @@ next：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LE
 
 ## 4. 下一动作
 
-零Simulation审查v0.924 count-null。若继续，下一测量必须是全部8 seed的same-event 24D ThoughtToken / int16 packet payload identity；不得重复漏斗计数或挑co-location seed。
+机械预检`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL`：只验证all8 same-event content recorder/matcher与exact-value比较合同，不运行world；通过后才执行固定intact/cut panel。
 
 ## 5. 类型化任务进度树
 

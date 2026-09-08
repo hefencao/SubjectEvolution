@@ -1,0 +1,2 @@
+from studies.knowledge_integrated_sender_content_value_identity_source_first_review_v1.review import build_review,validate_review
+def test_review_contract():v=build_review();validate_review(v)

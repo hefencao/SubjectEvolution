@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL"
   ],
   "experiments": [
     {
@@ -56790,15 +56790,16 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL_RESULT_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PLANNED_LEARNED_WRITE_CAUSAL_NULL_CONTENT_IDENTITY_REVIEW",
+      "status": "COMPLETE_ALL8_SAME_EVENT_CONTENT_IDENTITY_CAUSAL_PANEL_SELECTED_AFTER_FUNNEL_COUNT_NULL",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Interpret the all8 funnel-count causal null and decide whether a stricter same-event ThoughtToken/int16 payload identity assay has information value, without repeating count funnels or selecting positive seeds.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL",
-      "source_doc": "docs/迭代/v0.924_integrated_sender_content_learned_write_causal_panel执行结果.md",
+      "source_doc": "docs/迭代/v0.925_integrated_sender_content_value_identity_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.924_integrated_sender_content_learned_write_causal_panel执行结果.md",
-        "studies/knowledge_integrated_sender_content_learned_write_causal_panel_v1/result.json"
+        "docs/迭代/v0.925_integrated_sender_content_value_identity_source-first审查.md",
+        "studies/knowledge_integrated_sender_content_value_identity_source_first_review_v1/review.json",
+        "docs/迭代/v0.924_integrated_sender_content_learned_write_causal_panel执行结果.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -56813,6 +56814,41 @@
         "simulation_runs_authorized": 0,
         "source_first_only": true,
         "result_sha256": "230db536379032731e50affedd5f842ec5fdf52662faf8811a1a3bfce4cc2065",
+        "identity_contract": {
+          "seeds": [
+            916101,
+            916102,
+            916103,
+            916104,
+            916105,
+            916106,
+            916107,
+            916108
+          ],
+          "ticks": 256,
+          "initial_entities": 24,
+          "max_entities": 64,
+          "arms": [
+            "learning-intact",
+            "learned-write-cut"
+          ],
+          "founder_on_both": true,
+          "pending_match_key": [
+            "tick",
+            "sender_entity_id"
+          ],
+          "packet_match_key": [
+            "tick",
+            "sender_entity_id"
+          ],
+          "pending_value": "float32 ThoughtToken[24] exact bits",
+          "packet_value": "int16 payload_q[24] exact values",
+          "secondary_packet_metadata": [
+            "source_action_event_id"
+          ],
+          "key_set_divergence_reported": true,
+          "common_key_value_divergence_reported": true
+        },
         "default_change_authorized": false
       },
       "development_seeds": [
@@ -56826,10 +56862,95 @@
         916108
       ],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-WRITE-CAUSAL-PANEL"
+        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-WRITE-CAUSAL-PANEL",
+        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-VALUE-IDENTITY-SOURCE-FIRST-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned zero-Simulation content-identity source review.",
+      "result_summary": "v0.924 closes learned causality for sender funnel counts only. Same-event float32 ThoughtToken and int16 packet payload values remain unmeasured; all8 intact/cut exact-value identity assay is selected with fixed tick+sender matching and no seed selection.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_ALL8_SAME_EVENT_CONTENT_IDENTITY_CAUSAL_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically freeze and validate the all8 founder-ON intact/cut same-event ThoughtToken and quantized packet content-identity instrument before execution.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.925_integrated_sender_content_value_identity_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.925_integrated_sender_content_value_identity_source-first审查.md",
+        "studies/knowledge_integrated_sender_content_value_identity_source_first_review_v1/review.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "All8 fixed seeds required; no source selection.",
+        "Both arms founder ON and otherwise identical.",
+        "Exactly256 ticks; no extension or replacement.",
+        "Match pending and packet records only by fixed tick+sender identity.",
+        "Compare exact float32 bits and int16 payload values; report key-set divergence separately.",
+        "Do not use event outcome/action id as matching selector.",
+        "No founder/rate/codec tuning or NGLK/GO/two-parent/readback.",
+        "Production default remains OFF."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "preflight_only": true,
+        "identity_contract": {
+          "seeds": [
+            916101,
+            916102,
+            916103,
+            916104,
+            916105,
+            916106,
+            916107,
+            916108
+          ],
+          "ticks": 256,
+          "initial_entities": 24,
+          "max_entities": 64,
+          "arms": [
+            "learning-intact",
+            "learned-write-cut"
+          ],
+          "founder_on_both": true,
+          "pending_match_key": [
+            "tick",
+            "sender_entity_id"
+          ],
+          "packet_match_key": [
+            "tick",
+            "sender_entity_id"
+          ],
+          "pending_value": "float32 ThoughtToken[24] exact bits",
+          "packet_value": "int16 payload_q[24] exact values",
+          "secondary_packet_metadata": [
+            "source_action_event_id"
+          ],
+          "key_set_divergence_reported": true,
+          "common_key_value_divergence_reported": true
+        },
+        "review_sha256": "672c0e85147ca533a7e79c0fe876dd36d22947bf426e611d03ff96bb24704ee9",
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [
+        916101,
+        916102,
+        916103,
+        916104,
+        916105,
+        916106,
+        916107,
+        916108
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-VALUE-IDENTITY-SOURCE-FIRST-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned mechanical content-identity instrument preflight only; no world execution yet.",
       "next_experiment_ids": []
     }
   ]
