@@ -9621,13 +9621,14 @@
     {
       "id": "DEC-SUBJECT-KNOWLEDGE-NATIVE-WRITE-READBACK-RESULT-REVIEW",
       "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST",
-      "status": "REVIEW_DONOR_REPRESENTATION_EVIDENCE_BOUNDARY",
-      "source_doc": "docs/迭代/v0.868_post86d_native_write_learned_only_future_causal_readback机械预检.md",
-      "decision": "Treat v0.868 as future computation/readback evidence only. The active review must distinguish reusable donor representation from continuous perturbation and may not advance to transfer, G or Selection until a task-neutral identifying/heldout donor criterion is frozen.",
+      "status": "SELECT_EXACT8_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS",
+      "source_doc": "docs/迭代/v0.869_post86d_donor_representation_evidence_boundary_source-first审查.md",
+      "decision": "Do not interpret v0.868 continuous future payload perturbation as knowledge, rerun consumed formal D, optimize SHARE amplitude, or advance directly to transfer. Reuse the existing task-neutral orthogonal E/F responsibility definitions and D typing on all eight exact v0.868 sources: independent fresh-zero E/F clones, balanced hidden assignment, fixed H128 authority, read-only experience identifiability, learned-delta-causal heldout competence, and same-activation learned-state-dependent ordinary24D carrier. First mechanically qualify this apparatus; no training science yet.",
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-NATIVE-WRITE-LEARNED-ONLY-FUTURE-CAUSAL-READBACK"
+        "EVID-SUBJECT-KNOWLEDGE-NATIVE-WRITE-LEARNED-ONLY-FUTURE-CAUSAL-READBACK",
+        "EVID-SUBJECT-KNOWLEDGE-DONOR-REPRESENTATION-EVIDENCE-BOUNDARY-REVIEW"
       ],
-      "next_p0": "NONE_UNTIL_REVIEW"
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS"
     }
   ]
 }

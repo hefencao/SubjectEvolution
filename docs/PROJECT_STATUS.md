@@ -8,9 +8,9 @@
 
 ## 1. 当前任务
 
-v0.868 已关闭 exact-source future computational readback：全部8条native-write source在learned-only matched strict-later readback中都出现node-state、Action-potential、ThoughtToken与emitted-operation exact divergence；4/8进一步出现candidate payload差异。后者全部保持Action/target/argument-coordinate/ObjectiveItem identity不变，仅连续argument value微调。当前最前边界因此不再是writer/readback，而是 **如何区分可复用donor representation与已证明的连续计算扰动**。
+v0.869 已把“donor representation”从模糊的float/readback概念重新冻结为两个正交heldout responsibility：E跨新target identity学习raw-coordinate责任X，F跨新identity与slot permutation学习cue-defined target责任Y。两者都只从ordinary action→settlement consequence获得experience，hidden X/Y不进入neural input；最高D2还要求learned-delta-causal heldout competence与同activation learned-state-dependent ordinary24D carrier。旧formal D永久不重跑。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST`。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS`。
 
 ## 2. 当前功能边界
 
@@ -18,19 +18,19 @@ active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY
 |---|---|---|
 | world / lifecycle | 稳定物理底座 | FOUNDATION |
 | Subject Graph compute / generic plasticity | stable core | FOUNDATION |
-| parameterized operation / binding / world route | hard local reachability已关闭 | ENABLER |
-| consequence-address / eligibility / native write | 双向sequential accumulation与8/8 native write positive | ENABLER/source-conditioned |
-| learned delta → future computation | 8/8 graph/token/operation causal readback positive | **已关闭** |
-| future candidate manifestation | 4/8连续argument value改变；结构identity不变 | SUPPORTING，不等于knowledge |
-| donor reusable representation / heldout competence | 尚未定义并资格化 | **当前最前开放边界** |
-| receiver reuse / joint composition | 未资格化 | DOWNSTREAM，高价值 |
-| ecology / Selection | donor representation前置未关闭 | HOLD |
+| parameterized operation / binding / world route | source-conditioned hard local reachability已关闭 | ENABLER |
+| consequence-address / native write / future compute | 双向sequential + 8/8 write + 8/8 strict-later compute positive | ENABLER；不再扩scale |
+| continuous candidate manifestation | 4/8仅argument value微调 | SUPPORTING；不等于knowledge |
+| donor structured representation | E/F heldout criterion已冻结，尚未执行 | **当前最前开放边界** |
+| competence-linked ordinary24D carrier | D2判据已定义，尚未执行 | donor representation同层 |
+| receiver reuse / X/Y→G | donor未资格化 | DOWNSTREAM，高价值 |
+| ecology / Selection | donor未资格化 | HOLD |
 
 ## 3. 下一动作
 
-先source-first定义donor representation最低证据，禁止把任何float差异直接升级为Knowledge。候选必须同时满足：identifying experience可归因、严格later保持、在未重复同一feedback的heldout context中出现结构化relation/operation差异，并且不依赖correct-Action teacher、SHARE专用decoder或semantic reward。
+先机械资格化 exact8 conditional E/F apparatus，不直接跑H128 training：fresh-zero task entry、balanced hidden schedule、fixture nonleakage、observer-only identifiability、pre/post/cut clone、pre-settlement ThoughtToken capture与D0P/D0A/D0B/D0C/D1/D2 typing必须全部闭合。通过后才决定source-conditioned donor representation panel。
 
-transfer、X/Y→G、fitness、Selection继续HOLD；不再扩local operation/address/readback reachability。
+禁止重跑旧formal D、只优化SHARE幅度、提前transfer、加入teacher/decoder/NGLK/GenomeOrganization。transfer、G、Selection继续HOLD。
 
 ## 4. 类型化任务进度树
 

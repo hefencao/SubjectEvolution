@@ -1,7 +1,9 @@
 {
   "format_version": 1,
   "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST",
-  "next_experiment_ids": [],
+  "next_experiment_ids": [
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -53495,18 +53497,18 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_DONOR_REPRESENTATION_EVIDENCE_REVIEW",
+      "status": "COMPLETE_DONOR_REPRESENTATION_BOUNDARY_DEFINED_CONDITIONAL_EF_APPARATUS_SELECTED",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Review v0.868 future computational readback and define the minimum non-task-specific evidence that distinguishes reusable donor representation from mere continuous perturbation of an already-emitted operation payload.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK",
-      "source_doc": "docs/迭代/v0.868_post86d_native_write_learned_only_future_causal_readback机械预检.md",
+      "source_doc": "docs/迭代/v0.869_post86d_donor_representation_evidence_boundary_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.869_post86d_donor_representation_evidence_boundary_source-first审查.md",
+        "studies/knowledge_compositional_donor_representation_boundary_review_v1/review.json",
         "docs/迭代/v0.868_post86d_native_write_learned_only_future_causal_readback机械预检.md",
-        "studies/knowledge_compositional_donor_native_write_learned_only_future_causal_readback_v1/preflight.json",
-        "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
-        "docs/KNOWLEDGE_ARCHITECTURE.md",
-        "docs/迭代/v0.304_general_lifetime_Learning资格结果.md"
+        "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md",
+        "docs/迭代/v0.833_compositional_knowledge_multi_hit_U0_formal_D_contract_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -53517,21 +53519,173 @@
         "No transfer/G/Selection until donor representation is qualified."
       ],
       "protocol": {
-        "v0868_preflight_canonical_sha256": "a807218eaad141e2de266f42c34a0c5152d5f5fec037c4912ee5994f5268552c",
-        "future_compute_readback_sources": 8,
-        "candidate_payload_divergence_sources": 4,
-        "candidate_structural_identity_divergence_sources": 0,
-        "review_only": true,
+        "review_canonical_sha256": "ebb1945a59eab421ecbe1cc193d7f8081f7fb0a90484bf02349351576456fdd8",
+        "facts": "19/19",
+        "contracts": "21/21",
+        "exact_sources": 8,
+        "E_and_F_both_required": true,
+        "H": 128,
+        "source_conditioned_hidden_schedule": [
+          {
+            "source_ordinal": 0,
+            "E_hidden_X": 0,
+            "F_hidden_Y": 0,
+            "F_raw_coordinate": 1
+          },
+          {
+            "source_ordinal": 1,
+            "E_hidden_X": 1,
+            "F_hidden_Y": 1,
+            "F_raw_coordinate": 2
+          },
+          {
+            "source_ordinal": 2,
+            "E_hidden_X": 2,
+            "F_hidden_Y": 2,
+            "F_raw_coordinate": 3
+          },
+          {
+            "source_ordinal": 3,
+            "E_hidden_X": 3,
+            "F_hidden_Y": 3,
+            "F_raw_coordinate": 0
+          },
+          {
+            "source_ordinal": 4,
+            "E_hidden_X": 0,
+            "F_hidden_Y": 1,
+            "F_raw_coordinate": 3
+          },
+          {
+            "source_ordinal": 5,
+            "E_hidden_X": 1,
+            "F_hidden_Y": 2,
+            "F_raw_coordinate": 0
+          },
+          {
+            "source_ordinal": 6,
+            "E_hidden_X": 2,
+            "F_hidden_Y": 3,
+            "F_raw_coordinate": 1
+          },
+          {
+            "source_ordinal": 7,
+            "E_hidden_X": 3,
+            "F_hidden_Y": 0,
+            "F_raw_coordinate": 2
+          }
+        ],
+        "old_formal_D_rerun": false,
         "simulation_runs": 0,
         "fresh_runs": 0,
         "shared_runtime_change": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-NATIVE-WRITE-LEARNED-ONLY-FUTURE-CAUSAL-READBACK"
+        "EVID-SUBJECT-KNOWLEDGE-NATIVE-WRITE-LEARNED-ONLY-FUTURE-CAUSAL-READBACK",
+        "EVID-SUBJECT-KNOWLEDGE-DONOR-REPRESENTATION-EVIDENCE-BOUNDARY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending donor representation evidence boundary review.",
+      "result_summary": "Define reusable donor representation by reusing the old D task-neutral orthogonal responsibility axes without rerunning consumed formal D: E tests raw-coordinate responsibility across new target identity; F tests cue-defined target responsibility across new identities and slot permutations. All eight exact v0.868 sources enter independent E/F clones with fresh-zero dynamic/learned state, balanced hidden assignments and fixed H128. Highest donor criterion remains learned-delta-causal heldout competence plus a learned-state-dependent ordinary24D carrier; no receiver semantics claim.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_EXACT8_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically qualify the exact eight current-full-support source structures for conditional E/F donor-representation testing: fresh-zero task entry, hidden fixture/nonleakage, identifying-experience observer, pre/post learned-cut heldout cloning, pre-settlement ThoughtToken capture and D0P/D0A/D0B/D0C/D1/D2 typing.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.869_post86d_donor_representation_evidence_boundary_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.869_post86d_donor_representation_evidence_boundary_source-first审查.md",
+        "studies/knowledge_compositional_donor_representation_boundary_review_v1/review.json",
+        "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md",
+        "docs/迭代/v0.833_compositional_knowledge_multi_hit_U0_formal_D_contract_source-first审查.md",
+        "docs/迭代/v0.868_post86d_native_write_learned_only_future_causal_readback机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Use all eight exact v0.868 source structures; no source/winner selection.",
+        "Independent E and F task clones with fresh-zero dynamic and learned state at entry.",
+        "Use the frozen eight-source hidden schedule and H128 only as apparatus identity; do not run authoritative H128 training in this preflight.",
+        "No hidden X/Y label, correct choice, task-specific decoder or semantic reward enters neural input.",
+        "Experience identifiability remains observer-only.",
+        "Heldout learned-cut changes only acquired learned arrays.",
+        "Pending ordinary24D ThoughtToken must be captured before world settlement.",
+        "D0P/D0A/D0B/D0C/D1/D2 typing must be mutually exclusive and preserve no-candidate/no-identifying/no-write outcomes.",
+        "Old formal D namespace remains immutable and is never invoked.",
+        "No NGLK/GenomeOrganization/transfer/G/Selection."
+      ],
+      "protocol": {
+        "v0869_review_canonical_sha256": "ebb1945a59eab421ecbe1cc193d7f8081f7fb0a90484bf02349351576456fdd8",
+        "exact_sources": 8,
+        "E_clones": 8,
+        "F_clones": 8,
+        "H": 128,
+        "source_conditioned_hidden_schedule": [
+          {
+            "source_ordinal": 0,
+            "E_hidden_X": 0,
+            "F_hidden_Y": 0,
+            "F_raw_coordinate": 1
+          },
+          {
+            "source_ordinal": 1,
+            "E_hidden_X": 1,
+            "F_hidden_Y": 1,
+            "F_raw_coordinate": 2
+          },
+          {
+            "source_ordinal": 2,
+            "E_hidden_X": 2,
+            "F_hidden_Y": 2,
+            "F_raw_coordinate": 3
+          },
+          {
+            "source_ordinal": 3,
+            "E_hidden_X": 3,
+            "F_hidden_Y": 3,
+            "F_raw_coordinate": 0
+          },
+          {
+            "source_ordinal": 4,
+            "E_hidden_X": 0,
+            "F_hidden_Y": 1,
+            "F_raw_coordinate": 3
+          },
+          {
+            "source_ordinal": 5,
+            "E_hidden_X": 1,
+            "F_hidden_Y": 2,
+            "F_raw_coordinate": 0
+          },
+          {
+            "source_ordinal": 6,
+            "E_hidden_X": 2,
+            "F_hidden_Y": 3,
+            "F_raw_coordinate": 1
+          },
+          {
+            "source_ordinal": 7,
+            "E_hidden_X": 3,
+            "F_hidden_Y": 0,
+            "F_raw_coordinate": 2
+          }
+        ],
+        "simulation_runs": 0,
+        "fresh_runs": 0,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-DONOR-REPRESENTATION-EVIDENCE-BOUNDARY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned source-conditioned apparatus qualification; no E/F donor training result yet.",
       "next_experiment_ids": []
     }
   ]

@@ -1,0 +1,138 @@
+{
+  "schema": "se-knowledge-compositional-donor-representation-boundary-review-v1",
+  "status": "DONOR_REPRESENTATION_BOUNDARY_DEFINED_CONDITIONAL_EF_APPARATUS_NEXT",
+  "source_facts": {
+    "v0868_exact": true,
+    "v0868_all8_future_compute_readback": true,
+    "v0868_candidate_structural_identity_not_changed": true,
+    "general_lifetime_learning_qualified": true,
+    "current_full_support_composition_qualified": true,
+    "old_formal_learning_layer_unidentifiable": true,
+    "old_formal_D_immutable": true,
+    "E_hidden_axis_is_raw_coordinate_without_label": true,
+    "E_heldout_changes_concrete_target_identity": true,
+    "F_hidden_axis_is_neutral_energy_ratio_cue_without_label": true,
+    "F_training_slot_assignment_permuted": true,
+    "F_heldout_new_identity_and_permuted_slot_assignment": true,
+    "experience_identifiability_observer_is_read_only": true,
+    "heldout_learned_delta_cut_is_existing_D_contract": true,
+    "D2_requires_competence_linked_learned_state_dependent_24D_carrier": true,
+    "H128_has_prior_generic_learning_authority": true,
+    "review_only": true,
+    "no_fresh_science": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 19,
+  "source_fact_total": 19,
+  "route_review": {
+    "RERUN_OLD_FORMAL_D": {
+      "decision": "REJECT",
+      "reason": "Fresh namespace consumed and old topology-only source profile cannot identify Learning write; rerun would violate frozen evidence."
+    },
+    "AMPLITUDE_ONLY_SHARE_TRAINING": {
+      "decision": "REJECT",
+      "reason": "v0.868 already shows continuous payload perturbation; optimizing the same amplitude would not distinguish reusable representation from local parameter sensitivity."
+    },
+    "DIRECT_TRANSFER_NOW": {
+      "decision": "REJECT",
+      "reason": "Receiver portability is uninterpretable until donor heldout competence is learned-delta causal and coupled to a learned-state-dependent carrier."
+    },
+    "ONE_AXIS_E_ONLY": {
+      "decision": "REJECT_AS_MAIN",
+      "reason": "E alone could qualify coordinate responsibility but would leave target-role abstraction untested and risks narrowing the Knowledge line to one already-reachable operation axis."
+    },
+    "CONDITIONAL_EF_DONOR_REPRESENTATION": {
+      "decision": "SELECT",
+      "reason": "Reuses two orthogonal task-neutral responsibility axes, heldout identity/permutation controls, read-only experience identifiability and learned-delta cut. It directly distinguishes acquired structured responsibility from preexisting local operation perturbation without claiming natural prevalence."
+    }
+  },
+  "selected_route": "CONDITIONAL_EF_DONOR_REPRESENTATION",
+  "source_conditioned_hidden_schedule": [
+    {
+      "source_ordinal": 0,
+      "E_hidden_X": 0,
+      "F_hidden_Y": 0,
+      "F_raw_coordinate": 1
+    },
+    {
+      "source_ordinal": 1,
+      "E_hidden_X": 1,
+      "F_hidden_Y": 1,
+      "F_raw_coordinate": 2
+    },
+    {
+      "source_ordinal": 2,
+      "E_hidden_X": 2,
+      "F_hidden_Y": 2,
+      "F_raw_coordinate": 3
+    },
+    {
+      "source_ordinal": 3,
+      "E_hidden_X": 3,
+      "F_hidden_Y": 3,
+      "F_raw_coordinate": 0
+    },
+    {
+      "source_ordinal": 4,
+      "E_hidden_X": 0,
+      "F_hidden_Y": 1,
+      "F_raw_coordinate": 3
+    },
+    {
+      "source_ordinal": 5,
+      "E_hidden_X": 1,
+      "F_hidden_Y": 2,
+      "F_raw_coordinate": 0
+    },
+    {
+      "source_ordinal": 6,
+      "E_hidden_X": 2,
+      "F_hidden_Y": 3,
+      "F_raw_coordinate": 1
+    },
+    {
+      "source_ordinal": 7,
+      "E_hidden_X": 3,
+      "F_hidden_Y": 0,
+      "F_raw_coordinate": 2
+    }
+  ],
+  "review_contracts": {
+    "use_all8_exact_v0868_sources": true,
+    "source_conditioned_no_prevalence_claim": true,
+    "independent_E_and_F_clones_per_source": true,
+    "fresh_zero_dynamic_and_learned_state_at_task_entry": true,
+    "balanced_hidden_assignments_before_outcome": true,
+    "E_and_F_both_required": true,
+    "fixed_H128": true,
+    "no_run_until_identifying_candidate_write_or_success": true,
+    "pretraining_heldout_readout": true,
+    "post_intact_and_learned_cut_heldout_readout": true,
+    "common_random_readout_context": true,
+    "experience_identifiability_observer_only": true,
+    "candidate_opportunity_missing_is_typed_not_replaced": true,
+    "D0P_D0A_D0B_D0C_D1_D2_typing_reused": true,
+    "D2_requires_same_activation_learned_dependent_24D_carrier": true,
+    "no_correct_choice_teacher": true,
+    "no_task_specific_decoder": true,
+    "no_semantic_reward_or_value": true,
+    "no_NGLK": true,
+    "no_GenomeOrganization": true,
+    "no_transfer_G_Selection": true
+  },
+  "review_contract_passed": 21,
+  "review_contract_total": 21,
+  "representation_criterion": {
+    "E": "heldout new-target raw-coordinate responsibility acquired from ordinary consequence and necessary-dependent on learned delta",
+    "F": "heldout new-identity/permuted-slot cue-defined target responsibility acquired from ordinary consequence and necessary-dependent on learned delta",
+    "carrier": "same heldout activation has nonzero ordinary24D ThoughtToken whose content changes under learned-delta cut",
+    "D2_name": "D2_COMPETENCE_LINKED_CARRIER_READY_FOR_T"
+  },
+  "selected_next": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "claim_boundary": "Source-first design review only. Selects an all-eight source-conditioned E/F heldout donor-representation apparatus using existing D responsibility semantics, not a rerun of consumed formal D and not a prevalence panel. No donor competence result, transfer, composition, fitness or Selection is established.",
+  "canonical_sha256": "ebb1945a59eab421ecbe1cc193d7f8081f7fb0a90484bf02349351576456fdd8"
+}

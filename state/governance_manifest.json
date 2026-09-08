@@ -31,13 +31,15 @@
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
     "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST",
-    "status": "PENDING_DONOR_REPRESENTATION_EVIDENCE_REVIEW",
-    "purpose": "v0.868 closes exact-source learned-only future computation readback; now define the first task-neutral donor representation/heldout criterion rather than treating continuous float perturbation as knowledge.",
-    "next_p0": "NONE_UNTIL_REVIEW"
+    "status": "COMPLETE_DONOR_REPRESENTATION_BOUNDARY_DEFINED_CONDITIONAL_EF_APPARATUS_SELECTED",
+    "purpose": "Reusable donor representation is now defined by orthogonal E/F heldout responsibility with learned-delta causal competence and learned-state-dependent ordinary24D carrier. Qualify the exact-eight source-conditioned apparatus before any H128 donor training.",
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS"
   },
   "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST",
-  "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.868_post86d_native_write_learned_only_future_causal_readback机械预检.md",
+  "next_experiment_ids": [
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS"
+  ],
+  "active_iteration_source": "docs/迭代/v0.869_post86d_donor_representation_evidence_boundary_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -178,10 +180,10 @@
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.868_post86d_native_write_learned_only_future_causal_readback机械预检.md",
-      "studies/knowledge_compositional_donor_native_write_learned_only_future_causal_readback_v1/preflight.json",
-      "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
-      "docs/KNOWLEDGE_ARCHITECTURE.md"
+      "docs/迭代/v0.869_post86d_donor_representation_evidence_boundary_source-first审查.md",
+      "studies/knowledge_compositional_donor_representation_boundary_review_v1/review.json",
+      "docs/迭代/v0.823_compositional_knowledge_donor_source_health设计.md",
+      "docs/迭代/v0.833_compositional_knowledge_multi_hit_U0_formal_D_contract_source-first审查.md"
     ],
     "paused_nodes": [
       {

@@ -30536,6 +30536,86 @@
         "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-FUNCTION-ADDRESS-SEQUENTIAL-ACCUMULATION"
       ],
       "claim_boundary": "Exact source-conditioned learned-only future computational causality. Does not establish semantic/categorical decision change, identifying/heldout donor representation, natural prevalence, transfer, G, fitness or Selection."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-DONOR-REPRESENTATION-EVIDENCE-BOUNDARY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "DONOR_REPRESENTATION_BOUNDARY_DEFINED_CONDITIONAL_EF_APPARATUS_SELECTED",
+      "source_doc": "docs/迭代/v0.869_post86d_donor_representation_evidence_boundary_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "ebb1945a59eab421ecbe1cc193d7f8081f7fb0a90484bf02349351576456fdd8",
+        "facts": "19/19",
+        "contracts": "21/21",
+        "exact_sources": 8,
+        "selected_route": "CONDITIONAL_EF_DONOR_REPRESENTATION",
+        "H": 128,
+        "source_conditioned_hidden_schedule": [
+          {
+            "source_ordinal": 0,
+            "E_hidden_X": 0,
+            "F_hidden_Y": 0,
+            "F_raw_coordinate": 1
+          },
+          {
+            "source_ordinal": 1,
+            "E_hidden_X": 1,
+            "F_hidden_Y": 1,
+            "F_raw_coordinate": 2
+          },
+          {
+            "source_ordinal": 2,
+            "E_hidden_X": 2,
+            "F_hidden_Y": 2,
+            "F_raw_coordinate": 3
+          },
+          {
+            "source_ordinal": 3,
+            "E_hidden_X": 3,
+            "F_hidden_Y": 3,
+            "F_raw_coordinate": 0
+          },
+          {
+            "source_ordinal": 4,
+            "E_hidden_X": 0,
+            "F_hidden_Y": 1,
+            "F_raw_coordinate": 3
+          },
+          {
+            "source_ordinal": 5,
+            "E_hidden_X": 1,
+            "F_hidden_Y": 2,
+            "F_raw_coordinate": 0
+          },
+          {
+            "source_ordinal": 6,
+            "E_hidden_X": 2,
+            "F_hidden_Y": 3,
+            "F_raw_coordinate": 1
+          },
+          {
+            "source_ordinal": 7,
+            "E_hidden_X": 3,
+            "F_hidden_Y": 0,
+            "F_raw_coordinate": 2
+          }
+        ],
+        "old_formal_D_rerun": false,
+        "selected_next": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS"
+      },
+      "artifacts": [
+        "docs/迭代/v0.869_post86d_donor_representation_evidence_boundary_source-first审查.md",
+        "studies/knowledge_compositional_donor_representation_boundary_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATIVE-WRITE-LEARNED-ONLY-FUTURE-CAUSAL-READBACK",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-KNOWLEDGE-LEARNING-SUBSTRATE-SOURCE-PROFILE-REVIEW"
+      ],
+      "claim_boundary": "Source-first representation-boundary review only. Reuses task-neutral E/F responsibility definitions and D typing for an exact-eight source-conditioned apparatus; does not rerun old formal D, establish donor competence/prevalence, transfer, G, fitness or Selection."
     }
   ]
 }
