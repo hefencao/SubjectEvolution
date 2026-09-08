@@ -29951,6 +29951,44 @@
       ],
       "claim_boundary": "Read-only exact join of v0.850 structural and v0.848/v0.847 mechanical functional evidence. Establishes that structural role supply and local functional drive each exist but full consumer-compatible functional coactivation is not present at the final endpoint. It does not establish historical transient absence, world competence, Learning, D/transfer/G, fitness or Selection, and admits no sign/topology mechanism.",
       "report_sha256": "a615ae871be38ff337249d3e74533ab7a972d8475f77b9a00ed2504fa0c3d232"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-SHARE-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-ATTRIBUTION",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "PAIR_FUNCTIONALITY_FORMATION_COINCIDENT_POST_MUTATION_CAN_DECOUPLE_DRIVE_FULL_SHARE_TRIPLE_ZERO",
+      "source_doc": "docs/迭代/v0.852_post86d_structural_to_functional_cohistory_attribution机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "ff2f63ce2d8251ebec2a0a0ec2fa985edf5c2ab2a342e38cb2879c472173c877",
+        "source_facts": "13/13",
+        "contracts": "20/20",
+        "functional_replay_states": 560,
+        "single_input_treatments": 861,
+        "share_target_structural_ever": 6,
+        "share_target_functional_ever": 2,
+        "share_argument_structural_ever": 7,
+        "share_argument_functional_ever": 2,
+        "all_pair_first_functional_lag_zero": true,
+        "all_pair_first_functional_additional_owner_hits_zero": true,
+        "post_pair_first_functional_events": 0,
+        "share_argument_functional_lost_on_post_hit": 1,
+        "share_triple_structural_ever": 1,
+        "share_triple_functional_ever": 0,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.852_post86d_structural_to_functional_cohistory_attribution机械预检.md",
+        "studies/cognition_subject_vm_post86d_share_structural_to_functional_cohistory_attribution_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-SHARE-ROLE-STRUCTURAL-COHISTORY-ATTRIBUTION",
+        "EVID-SUBJECT-NN-POST86D-OPERATION-CONSUMER-COMPATIBLE-FUNCTIONAL-REPLAY"
+      ],
+      "claim_boundary": "Zero-Simulation exact frozen-history structural-to-functional attribution. Establishes that observed functional SHARE pairs first appear on the same mutation generation as structural pair formation, and later generic mutations can preserve or decouple drive from retained structure. Does not estimate a general maturation law, qualify a larger scale, establish a missing owner/linkage mechanism, or support D/world/Learning/transfer/Selection.",
+      "report_sha256": "27112960eced9bc71ab0f2608a3bedcfba0c3dbe68f0135d60f3723dc6859f16"
     }
   ]
 }

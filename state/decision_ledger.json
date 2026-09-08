@@ -9400,6 +9400,18 @@
         "EVID-SUBJECT-NN-POST86D-TARGET-PARAMETER-NECESSITY-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-SHARE-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-ATTRIBUTION",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION",
+      "status": "ACCEPT_FORMATION_COINCIDENT_FUNCTIONALITY_REVIEW_GENERIC_MUTATION_EVENT_GEOMETRY_NEXT",
+      "source_doc": "docs/迭代/v0.852_post86d_structural_to_functional_cohistory_attribution机械预检.md",
+      "decision": "Accept v0.852 as showing that all observed first functional SHARE pairs co-appear with their first structural pair, while later owner mutations can preserve functionality or destroy drive without immediately deleting structure; no post-pair mutation creates first functionality. The sole full structural SHARE triple remains nonfunctional and has no post-triple mutation opportunity. Do not buy a larger grid or admit SHARE-specific repair yet; first inspect the generic mutation-event field geometry and then assess scale information value.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-SHARE-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-ATTRIBUTION",
+        "EVID-SUBJECT-NN-POST86D-SHARE-ROLE-STRUCTURAL-COHISTORY-ATTRIBUTION"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST"
     }
   ]
 }
