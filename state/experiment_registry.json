@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION"
+    "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -58540,16 +58540,16 @@
     {
       "id": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION",
       "type": "EXPERIMENT",
-      "status": "PLANNED_FIXED4096_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_EXECUTION",
+      "status": "COMPLETE_FIXED4096_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_EXECUTED_RESULT_REVIEW_NEXT",
       "evidence_class": "DEVELOPMENT",
       "new_mechanism": false,
       "purpose": "Execute fixed4096 task-neutral founder parents and one clonal birth each to measure protocol formation supply plus exact no-mutation retention and current ecological mutation retained/lost/de-novo transitions.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION",
-      "source_doc": "docs/迭代/v0.945_hereditary_trace_input_protocol_formation_retention机械预检.md",
+      "source_doc": "docs/迭代/v0.946_hereditary_trace_input_protocol_formation_retention执行结果.md",
       "context_docs": [
-        "docs/迭代/v0.945_hereditary_trace_input_protocol_formation_retention机械预检.md",
-        "studies/cognition_hereditary_trace_input_protocol_formation_retention_preflight_v1/preflight.json",
-        "docs/迭代/v0.944_hereditary_communication_protocol_formation_source-first审查.md"
+        "docs/迭代/v0.946_hereditary_trace_input_protocol_formation_retention执行结果.md",
+        "studies/cognition_hereditary_trace_input_protocol_formation_retention_v1/result.json",
+        "docs/迭代/v0.945_hereditary_trace_input_protocol_formation_retention机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -58568,14 +58568,69 @@
         "clonal_births_no_mutation_control": 4096,
         "clonal_births_ecological": 4096,
         "preflight_sha256": "4f2a77ca64959bc1e37a2fb5bf30451fb7945afe51d08d6d2fc3b2672c768f68",
+        "production_default_change_authorized": false,
+        "execution_complete": true,
+        "execution_contracts": "20/20",
+        "result_sha256": "372b07c54ec21931f387dfc192d60e675f181d2fa853c0b62b89027a1350319a",
+        "founder_protocol": 7,
+        "founder_has_trace": 1675,
+        "founder_has_epistemic_input": 348,
+        "founder_has_both": 217,
+        "control_protocol_retained": 7,
+        "control_protocol_lost": 0,
+        "ecological_protocol_retained": 7,
+        "ecological_protocol_lost": 0,
+        "ecological_de_novo_protocol": 0,
+        "ecological_topology_mutated_births": 35,
+        "ecological_node_input_mutations": 20,
+        "ecological_node_trace_mutations": 26
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION-PREFLIGHT",
+        "EVID-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Fixed4096 zero-world result: protocol formation is nonzero but sparse (7/4096 founders); production no-mutation heredity retains all7 exactly; one current ecological birth per parent causes35 topology-mutated births/20 input/26 trace mutations but0 protocol loss and0 de-novo formation. Formation supply, not inheritance preservation, is the current structural bottleneck.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PLANNED_PROTOCOL_FORMATION_RETENTION_RESULT_INFORMATION_VALUE_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Interpret sparse-but-nonzero protocol formation with exact heredity retention and choose between all7 source-conditioned downstream closure versus longer-horizon organization/Selection review without tuning rates.",
+      "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION",
+      "source_doc": "docs/迭代/v0.946_hereditary_trace_input_protocol_formation_retention执行结果.md",
+      "context_docs": [
+        "docs/迭代/v0.946_hereditary_trace_input_protocol_formation_retention执行结果.md",
+        "studies/cognition_hereditary_trace_input_protocol_formation_retention_v1/result.json",
+        "docs/迭代/v0.944_hereditary_communication_protocol_formation_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation in source-first review.",
+        "Do not treat0 de-novo in one4096 birth panel as rate failure.",
+        "Use all7 protocol founders if selecting source-conditioned downstream assay; no coordinate cherry-pick.",
+        "Do not infer world prevalence from source-conditioned capability.",
+        "No NGLK/GenomeOrganization/schema/rate/targeting/default change.",
+        "Selection only if downstream capability and formation/retention denominator make it identifiable."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "source_first_only": true,
+        "result_sha256": "372b07c54ec21931f387dfc192d60e675f181d2fa853c0b62b89027a1350319a",
         "production_default_change_authorized": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION-PREFLIGHT"
+        "EVID-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned fixed4096 zero-world protocol formation/retention execution.",
+      "result_summary": "Planned information-value review after fixed4096 formation/retention result.",
       "next_experiment_ids": []
     }
   ]

@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.945已资格化role-neutral trace/input protocol assay：same-node、cross-node与mismatch fixtures可正确区分；production `inherit_births()` no-mutation control whole structure与protocol exact retained。4096-parent prevalence仍未执行。
+v0.946 fixed4096 zero-world执行完成：7/4096 founder自然形成trace↔input protocol；no-mutation heredity 7/7 exact retained；current one-step ecological births有35 topology-mutated、20 input、26 trace mutation，但0 protocol lost / 0 de-novo。形成稀疏但非零，遗传保留健康。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION`
+active experiment：`EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION`
 
-next：`EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION`
+next：`REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RET
 
 ## 4. 下一动作
 
-执行固定4096 task-neutral founder parents：先测founder protocol formation，再分别跑4096 no-mutation inheritance control与4096 current ecological clonal births，报告retained/lost/de-novo。零world Simulation；禁止扩budget、换identity、Knowledge/fitness gate或激活NGLK/GenomeOrganization/schema/rate/targeting。
+零Simulation source-first比较下一信息价值：优先判断是否应对全部7个自然protocol founder做source-conditioned downstream physical packet/receiver closure；若既有conditional/physical证据已足够，则转更长时间的protocol formation/retention/Selection可识别性审查。禁止从单代0 de-novo调rate或加cross-field linkage。
 
 ## 5. 类型化任务进度树
 

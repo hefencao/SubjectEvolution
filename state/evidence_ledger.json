@@ -33308,6 +33308,54 @@
         "studies/cognition_hereditary_trace_input_protocol_formation_retention_preflight_v1/test_preflight.py"
       ],
       "claim_boundary": "Mechanical assay qualification only; no fixed4096 prevalence result, mechanism activation, schema/rate/targeting/default, Knowledge, fitness or Selection claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION",
+      "evidence_class": "DEVELOPMENT",
+      "status": "FIXED4096_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_EXECUTED_RESULT_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.946_hereditary_trace_input_protocol_formation_retention执行结果.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "372b07c54ec21931f387dfc192d60e675f181d2fa853c0b62b89027a1350319a",
+        "execution_contracts": "20/20",
+        "run_seed": 946001,
+        "founders": 4096,
+        "founder_has_trace": 1675,
+        "founder_has_epistemic_input": 348,
+        "founder_has_both": 217,
+        "founder_protocol": 7,
+        "founder_same_node_protocol": 7,
+        "protocol_coordinates": {
+          "0": 2,
+          "1": 1,
+          "6": 1,
+          "14": 1,
+          "21": 1,
+          "23": 1
+        },
+        "control_whole_structure_exact": 4096,
+        "control_protocol_retained": 7,
+        "control_protocol_lost": 0,
+        "control_de_novo": 0,
+        "ecological_signature_exact": 4069,
+        "ecological_protocol_retained": 7,
+        "ecological_protocol_lost": 0,
+        "ecological_de_novo": 0,
+        "ecological_topology_mutated_births": 35,
+        "ecological_node_input_mutations": 20,
+        "ecological_node_trace_mutations": 26,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.946_hereditary_trace_input_protocol_formation_retention执行结果.md",
+        "studies/cognition_hereditary_trace_input_protocol_formation_retention_v1/result.json",
+        "studies/cognition_hereditary_trace_input_protocol_formation_retention_v1/run.py",
+        "studies/cognition_hereditary_trace_input_protocol_formation_retention_v1/test_result.py"
+      ],
+      "claim_boundary": "Fixed4096 zero-world structural formation/retention result only; no world prevalence, communication benefit, adequacy threshold, mechanism/rate/schema/targeting/default, fitness or Selection claim."
     }
   ]
 }

@@ -1,0 +1,937 @@
+{
+  "schema": "se-hereditary-trace-input-protocol-formation-retention-v1",
+  "status": "FIXED4096_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_EXECUTED_RESULT_REVIEW_NEXT",
+  "preflight_sha256": "4f2a77ca64959bc1e37a2fb5bf30451fb7945afe51d08d6d2fc3b2672c768f68",
+  "panel": {
+    "run_seed": 946001,
+    "parent_count": 4096,
+    "parent_entity_range": [
+      946100000,
+      946104095
+    ],
+    "child_entity_range": [
+      946300000,
+      946304095
+    ],
+    "world_simulation": false,
+    "world_steps": 0,
+    "founder_on_both": true,
+    "arms": [
+      "no-mutation-inheritance-control",
+      "current-ecological-birth-mutation"
+    ]
+  },
+  "founder_supply": {
+    "rows": 4096,
+    "has_trace": 1675,
+    "has_epistemic_input": 348,
+    "has_both_trace_and_input": 217,
+    "protocol_present": 7,
+    "same_node_protocol_present": 7,
+    "protocol_coordinate_counts": [
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "same_node_protocol_coordinate_counts": [
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "control_transition": {
+    "rows": 4096,
+    "parent_protocol_present": 7,
+    "child_protocol_present": 7,
+    "protocol_retained": 7,
+    "protocol_exact_retained": 7,
+    "protocol_lost": 0,
+    "de_novo_protocol_formed": 0,
+    "protocol_signature_exact": 4096,
+    "retained_coordinate_events": 7,
+    "lost_coordinate_events": 0,
+    "gained_coordinate_events": 0
+  },
+  "ecological_transition": {
+    "rows": 4096,
+    "parent_protocol_present": 7,
+    "child_protocol_present": 7,
+    "protocol_retained": 7,
+    "protocol_exact_retained": 7,
+    "protocol_lost": 0,
+    "de_novo_protocol_formed": 0,
+    "protocol_signature_exact": 4069,
+    "retained_coordinate_events": 7,
+    "lost_coordinate_events": 0,
+    "gained_coordinate_events": 0
+  },
+  "accounting": {
+    "founder_initialization_control": {
+      "initialized_rows": 4096,
+      "nonempty_rows": 2667,
+      "topology_changed_rows": 3585,
+      "feedback_ingress_changed_rows": 1743,
+      "feedback_plasticity_changed_rows": 1771,
+      "node_expression_initializations": 2667,
+      "edge_expression_initializations": 2666,
+      "feedback_path_initializations": 1743,
+      "node_eligibility_initializations": 1354,
+      "edge_eligibility_initializations": 860
+    },
+    "founder_initialization_ecological": {
+      "initialized_rows": 4096,
+      "nonempty_rows": 2667,
+      "topology_changed_rows": 3585,
+      "feedback_ingress_changed_rows": 1743,
+      "feedback_plasticity_changed_rows": 1771,
+      "node_expression_initializations": 2667,
+      "edge_expression_initializations": 2666,
+      "feedback_path_initializations": 1743,
+      "node_eligibility_initializations": 1354,
+      "edge_eligibility_initializations": 860
+    },
+    "control_topology": {
+      "inherited_births": 4096,
+      "mutated_births": 0,
+      "node_expression_mutations": 0,
+      "node_operator_mutations": 0,
+      "node_phase_mutations": 0,
+      "node_period_mutations": 0,
+      "node_bias_mutations": 0,
+      "node_input_mutations": 0,
+      "node_input_presence_mutations": 0,
+      "node_input_address_mutations": 0,
+      "node_input_address_suppressed_by_presence": 0,
+      "node_input_address_unbound_noops": 0,
+      "node_input_address_same_noops": 0,
+      "node_trace_mutations": 0,
+      "node_output_mutations": 0,
+      "node_modulation_mutations": 0,
+      "node_retention_mutations": 0,
+      "edge_expression_mutations": 0,
+      "edge_routing_mutations": 0,
+      "edge_parameter_mutations": 0,
+      "neutralized_nodes": 0,
+      "neutralized_edges": 0,
+      "neutralized_excess_nodes": 0,
+      "neutralized_excess_edges": 0,
+      "birth_mutation_cost_units": 0,
+      "maintenance_batches": 0,
+      "maintenance_rows": 0,
+      "expressed_node_ticks": 0,
+      "expressed_edge_ticks": 0,
+      "maintenance_cost_units": 0,
+      "physical_energy": 0.0
+    },
+    "control_feedback_ingress": {
+      "activation_batches": 0,
+      "activated_rows": 0,
+      "selected_feedback_rows": 0,
+      "selected_prediction_error_rows": 0,
+      "selected_recalled_prediction_error_rows": 0,
+      "active_path_units": 0,
+      "counted_cost_units": 0,
+      "physical_energy": 0.0,
+      "inherited_births": 4096,
+      "mutated_births": 0,
+      "port_mutations": 0,
+      "gate_mutations": 0,
+      "neutralized_excess_paths": 0
+    },
+    "control_feedback_plasticity": {
+      "inherited_births": 4096,
+      "mutated_births": 0,
+      "node_eligibility_mutations": 0,
+      "edge_eligibility_mutations": 0,
+      "node_temporal_mix_mutations": 0,
+      "edge_temporal_mix_mutations": 0,
+      "disabled_carriers": 0,
+      "activation_rows": 0,
+      "routed_feedback_rows": 0,
+      "modulated_rows": 0,
+      "updated_nodes": 0,
+      "updated_edges": 0,
+      "total_applied_l1_delta": 0.0,
+      "counted_cost_units": 0
+    },
+    "ecological_topology": {
+      "inherited_births": 4096,
+      "mutated_births": 35,
+      "node_expression_mutations": 26,
+      "node_operator_mutations": 21,
+      "node_phase_mutations": 20,
+      "node_period_mutations": 0,
+      "node_bias_mutations": 0,
+      "node_input_mutations": 20,
+      "node_input_presence_mutations": 0,
+      "node_input_address_mutations": 0,
+      "node_input_address_suppressed_by_presence": 0,
+      "node_input_address_unbound_noops": 0,
+      "node_input_address_same_noops": 0,
+      "node_trace_mutations": 26,
+      "node_output_mutations": 20,
+      "node_modulation_mutations": 19,
+      "node_retention_mutations": 0,
+      "edge_expression_mutations": 21,
+      "edge_routing_mutations": 19,
+      "edge_parameter_mutations": 12,
+      "neutralized_nodes": 1,
+      "neutralized_edges": 0,
+      "neutralized_excess_nodes": 0,
+      "neutralized_excess_edges": 0,
+      "birth_mutation_cost_units": 286,
+      "maintenance_batches": 0,
+      "maintenance_rows": 0,
+      "expressed_node_ticks": 0,
+      "expressed_edge_ticks": 0,
+      "maintenance_cost_units": 0,
+      "physical_energy": 0.0
+    },
+    "ecological_feedback_ingress": {
+      "activation_batches": 0,
+      "activated_rows": 0,
+      "selected_feedback_rows": 0,
+      "selected_prediction_error_rows": 0,
+      "selected_recalled_prediction_error_rows": 0,
+      "active_path_units": 0,
+      "counted_cost_units": 0,
+      "physical_energy": 0.0,
+      "inherited_births": 4096,
+      "mutated_births": 14,
+      "port_mutations": 12,
+      "gate_mutations": 10,
+      "neutralized_excess_paths": 0
+    },
+    "ecological_feedback_plasticity": {
+      "inherited_births": 4096,
+      "mutated_births": 15,
+      "node_eligibility_mutations": 12,
+      "edge_eligibility_mutations": 5,
+      "node_temporal_mix_mutations": 0,
+      "edge_temporal_mix_mutations": 0,
+      "disabled_carriers": 0,
+      "activation_rows": 0,
+      "routed_feedback_rows": 0,
+      "modulated_rows": 0,
+      "updated_nodes": 0,
+      "updated_edges": 0,
+      "total_applied_l1_delta": 0.0,
+      "counted_cost_units": 0
+    }
+  },
+  "ecological_transition_examples": [
+    {
+      "index": 445,
+      "parent_entity_id": 946100445,
+      "child_entity_id": 946300445,
+      "parent": {
+        "input_coordinates": [],
+        "trace_coordinates": [
+          21
+        ],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": true,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "child": {
+        "input_coordinates": [],
+        "trace_coordinates": [],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": false,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "transition": {
+        "parent_protocol_present": false,
+        "child_protocol_present": false,
+        "retained_coordinates": [],
+        "lost_coordinates": [],
+        "gained_coordinates": [],
+        "protocol_retained": false,
+        "protocol_exact_retained": false,
+        "protocol_lost": false,
+        "de_novo_protocol_formed": false,
+        "protocol_signature_exact": false
+      }
+    },
+    {
+      "index": 946,
+      "parent_entity_id": 946100946,
+      "child_entity_id": 946300946,
+      "parent": {
+        "input_coordinates": [],
+        "trace_coordinates": [],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": false,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "child": {
+        "input_coordinates": [],
+        "trace_coordinates": [
+          4
+        ],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": true,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "transition": {
+        "parent_protocol_present": false,
+        "child_protocol_present": false,
+        "retained_coordinates": [],
+        "lost_coordinates": [],
+        "gained_coordinates": [],
+        "protocol_retained": false,
+        "protocol_exact_retained": false,
+        "protocol_lost": false,
+        "de_novo_protocol_formed": false,
+        "protocol_signature_exact": false
+      }
+    },
+    {
+      "index": 1283,
+      "parent_entity_id": 946101283,
+      "child_entity_id": 946301283,
+      "parent": {
+        "input_coordinates": [],
+        "trace_coordinates": [
+          14
+        ],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": true,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "child": {
+        "input_coordinates": [],
+        "trace_coordinates": [
+          3
+        ],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": true,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "transition": {
+        "parent_protocol_present": false,
+        "child_protocol_present": false,
+        "retained_coordinates": [],
+        "lost_coordinates": [],
+        "gained_coordinates": [],
+        "protocol_retained": false,
+        "protocol_exact_retained": false,
+        "protocol_lost": false,
+        "de_novo_protocol_formed": false,
+        "protocol_signature_exact": false
+      }
+    },
+    {
+      "index": 1359,
+      "parent_entity_id": 946101359,
+      "child_entity_id": 946301359,
+      "parent": {
+        "input_coordinates": [],
+        "trace_coordinates": [
+          9
+        ],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": true,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "child": {
+        "input_coordinates": [],
+        "trace_coordinates": [
+          8
+        ],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": true,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "transition": {
+        "parent_protocol_present": false,
+        "child_protocol_present": false,
+        "retained_coordinates": [],
+        "lost_coordinates": [],
+        "gained_coordinates": [],
+        "protocol_retained": false,
+        "protocol_exact_retained": false,
+        "protocol_lost": false,
+        "de_novo_protocol_formed": false,
+        "protocol_signature_exact": false
+      }
+    },
+    {
+      "index": 1369,
+      "parent_entity_id": 946101369,
+      "child_entity_id": 946301369,
+      "parent": {
+        "input_coordinates": [],
+        "trace_coordinates": [],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": false,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "child": {
+        "input_coordinates": [],
+        "trace_coordinates": [
+          20
+        ],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": true,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "transition": {
+        "parent_protocol_present": false,
+        "child_protocol_present": false,
+        "retained_coordinates": [],
+        "lost_coordinates": [],
+        "gained_coordinates": [],
+        "protocol_retained": false,
+        "protocol_exact_retained": false,
+        "protocol_lost": false,
+        "de_novo_protocol_formed": false,
+        "protocol_signature_exact": false
+      }
+    },
+    {
+      "index": 1502,
+      "parent_entity_id": 946101502,
+      "child_entity_id": 946301502,
+      "parent": {
+        "input_coordinates": [],
+        "trace_coordinates": [],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": false,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "child": {
+        "input_coordinates": [],
+        "trace_coordinates": [
+          3
+        ],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": true,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "transition": {
+        "parent_protocol_present": false,
+        "child_protocol_present": false,
+        "retained_coordinates": [],
+        "lost_coordinates": [],
+        "gained_coordinates": [],
+        "protocol_retained": false,
+        "protocol_exact_retained": false,
+        "protocol_lost": false,
+        "de_novo_protocol_formed": false,
+        "protocol_signature_exact": false
+      }
+    },
+    {
+      "index": 1521,
+      "parent_entity_id": 946101521,
+      "child_entity_id": 946301521,
+      "parent": {
+        "input_coordinates": [],
+        "trace_coordinates": [],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": false,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "child": {
+        "input_coordinates": [],
+        "trace_coordinates": [
+          6
+        ],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": true,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "transition": {
+        "parent_protocol_present": false,
+        "child_protocol_present": false,
+        "retained_coordinates": [],
+        "lost_coordinates": [],
+        "gained_coordinates": [],
+        "protocol_retained": false,
+        "protocol_exact_retained": false,
+        "protocol_lost": false,
+        "de_novo_protocol_formed": false,
+        "protocol_signature_exact": false
+      }
+    },
+    {
+      "index": 1711,
+      "parent_entity_id": 946101711,
+      "child_entity_id": 946301711,
+      "parent": {
+        "input_coordinates": [],
+        "trace_coordinates": [
+          9
+        ],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": true,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "child": {
+        "input_coordinates": [],
+        "trace_coordinates": [
+          0
+        ],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": true,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "transition": {
+        "parent_protocol_present": false,
+        "child_protocol_present": false,
+        "retained_coordinates": [],
+        "lost_coordinates": [],
+        "gained_coordinates": [],
+        "protocol_retained": false,
+        "protocol_exact_retained": false,
+        "protocol_lost": false,
+        "de_novo_protocol_formed": false,
+        "protocol_signature_exact": false
+      }
+    },
+    {
+      "index": 2032,
+      "parent_entity_id": 946102032,
+      "child_entity_id": 946302032,
+      "parent": {
+        "input_coordinates": [],
+        "trace_coordinates": [],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": false,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "child": {
+        "input_coordinates": [
+          9
+        ],
+        "trace_coordinates": [
+          8
+        ],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": true,
+        "has_trace": true,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "transition": {
+        "parent_protocol_present": false,
+        "child_protocol_present": false,
+        "retained_coordinates": [],
+        "lost_coordinates": [],
+        "gained_coordinates": [],
+        "protocol_retained": false,
+        "protocol_exact_retained": false,
+        "protocol_lost": false,
+        "de_novo_protocol_formed": false,
+        "protocol_signature_exact": false
+      }
+    },
+    {
+      "index": 2199,
+      "parent_entity_id": 946102199,
+      "child_entity_id": 946302199,
+      "parent": {
+        "input_coordinates": [],
+        "trace_coordinates": [
+          13
+        ],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": true,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "child": {
+        "input_coordinates": [],
+        "trace_coordinates": [
+          1
+        ],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": true,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "transition": {
+        "parent_protocol_present": false,
+        "child_protocol_present": false,
+        "retained_coordinates": [],
+        "lost_coordinates": [],
+        "gained_coordinates": [],
+        "protocol_retained": false,
+        "protocol_exact_retained": false,
+        "protocol_lost": false,
+        "de_novo_protocol_formed": false,
+        "protocol_signature_exact": false
+      }
+    },
+    {
+      "index": 2238,
+      "parent_entity_id": 946102238,
+      "child_entity_id": 946302238,
+      "parent": {
+        "input_coordinates": [],
+        "trace_coordinates": [],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": false,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "child": {
+        "input_coordinates": [],
+        "trace_coordinates": [
+          21
+        ],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": true,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "transition": {
+        "parent_protocol_present": false,
+        "child_protocol_present": false,
+        "retained_coordinates": [],
+        "lost_coordinates": [],
+        "gained_coordinates": [],
+        "protocol_retained": false,
+        "protocol_exact_retained": false,
+        "protocol_lost": false,
+        "de_novo_protocol_formed": false,
+        "protocol_signature_exact": false
+      }
+    },
+    {
+      "index": 2295,
+      "parent_entity_id": 946102295,
+      "child_entity_id": 946302295,
+      "parent": {
+        "input_coordinates": [],
+        "trace_coordinates": [],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": false,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "child": {
+        "input_coordinates": [
+          23
+        ],
+        "trace_coordinates": [
+          10
+        ],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": true,
+        "has_trace": true,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "transition": {
+        "parent_protocol_present": false,
+        "child_protocol_present": false,
+        "retained_coordinates": [],
+        "lost_coordinates": [],
+        "gained_coordinates": [],
+        "protocol_retained": false,
+        "protocol_exact_retained": false,
+        "protocol_lost": false,
+        "de_novo_protocol_formed": false,
+        "protocol_signature_exact": false
+      }
+    },
+    {
+      "index": 2325,
+      "parent_entity_id": 946102325,
+      "child_entity_id": 946302325,
+      "parent": {
+        "input_coordinates": [],
+        "trace_coordinates": [],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": false,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "child": {
+        "input_coordinates": [],
+        "trace_coordinates": [
+          7
+        ],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": true,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "transition": {
+        "parent_protocol_present": false,
+        "child_protocol_present": false,
+        "retained_coordinates": [],
+        "lost_coordinates": [],
+        "gained_coordinates": [],
+        "protocol_retained": false,
+        "protocol_exact_retained": false,
+        "protocol_lost": false,
+        "de_novo_protocol_formed": false,
+        "protocol_signature_exact": false
+      }
+    },
+    {
+      "index": 2365,
+      "parent_entity_id": 946102365,
+      "child_entity_id": 946302365,
+      "parent": {
+        "input_coordinates": [
+          4
+        ],
+        "trace_coordinates": [],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": true,
+        "has_trace": false,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "child": {
+        "input_coordinates": [
+          4
+        ],
+        "trace_coordinates": [
+          18
+        ],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": true,
+        "has_trace": true,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "transition": {
+        "parent_protocol_present": false,
+        "child_protocol_present": false,
+        "retained_coordinates": [],
+        "lost_coordinates": [],
+        "gained_coordinates": [],
+        "protocol_retained": false,
+        "protocol_exact_retained": false,
+        "protocol_lost": false,
+        "de_novo_protocol_formed": false,
+        "protocol_signature_exact": false
+      }
+    },
+    {
+      "index": 2379,
+      "parent_entity_id": 946102379,
+      "child_entity_id": 946302379,
+      "parent": {
+        "input_coordinates": [],
+        "trace_coordinates": [],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": false,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "child": {
+        "input_coordinates": [],
+        "trace_coordinates": [
+          5
+        ],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": true,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "transition": {
+        "parent_protocol_present": false,
+        "child_protocol_present": false,
+        "retained_coordinates": [],
+        "lost_coordinates": [],
+        "gained_coordinates": [],
+        "protocol_retained": false,
+        "protocol_exact_retained": false,
+        "protocol_lost": false,
+        "de_novo_protocol_formed": false,
+        "protocol_signature_exact": false
+      }
+    },
+    {
+      "index": 2384,
+      "parent_entity_id": 946102384,
+      "child_entity_id": 946302384,
+      "parent": {
+        "input_coordinates": [],
+        "trace_coordinates": [],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": false,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "child": {
+        "input_coordinates": [],
+        "trace_coordinates": [
+          17
+        ],
+        "protocol_coordinates": [],
+        "same_node_protocol": [],
+        "has_input": false,
+        "has_trace": true,
+        "protocol_present": false,
+        "same_node_protocol_present": false
+      },
+      "transition": {
+        "parent_protocol_present": false,
+        "child_protocol_present": false,
+        "retained_coordinates": [],
+        "lost_coordinates": [],
+        "gained_coordinates": [],
+        "protocol_retained": false,
+        "protocol_exact_retained": false,
+        "protocol_lost": false,
+        "de_novo_protocol_formed": false,
+        "protocol_signature_exact": false
+      }
+    }
+  ],
+  "execution_contracts": {
+    "zero_simulation": true,
+    "zero_world_steps": true,
+    "fixed4096": true,
+    "fixed_identity_ranges": true,
+    "founder_structure_exact_between_arms": true,
+    "founder_initialization_accounting_exact": true,
+    "control4096_whole_structure_exact": true,
+    "control4096_protocol_signatures_exact": true,
+    "control_no_protocol_loss_or_de_novo": true,
+    "control_mutated_births_zero": true,
+    "ecological4096_inheritance_counted": true,
+    "zero_is_valid": true,
+    "no_identity_replacement": true,
+    "no_budget_extension": true,
+    "no_run_until_positive": true,
+    "no_knowledge_fitness_selection_gate": true,
+    "no_nglk_genome_organization_activation": true,
+    "no_schema_rate_targeting_change": true,
+    "production_default_unchanged": true,
+    "source_review_required": true
+  },
+  "execution_contract_passed": 20,
+  "execution_contract_total": 20,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_RESULT_SOURCE_FIRST",
+  "claim_boundary": "Fixed4096 zero-world structural formation/retention execution only. Founder protocol supply and one-step clonal retention/de-novo transitions are task-neutral structural facts. They do not establish natural world prevalence, communication benefit, receiver competence, fitness, Selection, a need for NGLK/GenomeOrganization/schema/targeting changes, or production-default admission.",
+  "canonical_sha256": "372b07c54ec21931f387dfc192d60e675f181d2fa853c0b62b89027a1350319a"
+}
