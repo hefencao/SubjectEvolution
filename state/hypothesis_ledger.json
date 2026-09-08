@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_PARAMETER_LEARNED_ONLY_FUTURE_READBACK_NEXT",
-      "question": "Do isolated target/argument learned entries causally alter strict-later parameter tokens or candidate payloads, independent of any simultaneous Action learned entry?",
+      "status": "ACTIVE_PARAMETER_ROLE_HELDOUT_IDENTITY_READBACK_NEXT",
+      "question": "Do target/argument parameter-only learned entries reuse their learned responsibility when the concrete entity/subject identity changes but the ordinary role, slot and physical coordinate responsibility are held fixed?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -2804,7 +2804,7 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST"
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_HELDOUT_IDENTITY_READBACK"
       ],
       "note": "v0.866 closes both-order local sequential function/address accumulation and native write reachability:8/8 operational joints write without remap. Future causal readback is now the first unclosed Learning boundary; donor representation/transfer remain downstream."
     },
@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_LEARNED_ONLY_FUTURE_READBACK"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_HELDOUT_IDENTITY_READBACK"
   ],
   "note": "v0.838 mechanically shows generic parameterized-operation three-role coformation can emerge at production p=.01, but only one non-SHARE ObjectiveItem-continuation witness exists. Review actual token/reference functional readiness before any D return; no mechanism admission."
 }

@@ -22,7 +22,9 @@ v0.892从最早address-aligned source固定8192 descendants得到20条parameter-
 
 v0.893 all-20 ordinary writer：target learned delta 11/11、argument learned delta 9/9；local parameter-credit cut分别11/11和9/9归零，candidate/settlement仍保持。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_NATIVE_WRITER`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_LEARNED_ONLY_FUTURE_READBACK`。
+v0.894 parameter-learned-only strict-later readback进一步证明：target port2与argument port23均20/20按各自role发生causal divergence；target candidate presence 8/11改变，argument candidate 9/9改变，其中7/9发生argument-coordinate presence改变。SHARE Action learned entry保持cut，因此parameter role本身已进入未来candidate。
+
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_LEARNED_ONLY_FUTURE_READBACK`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_HELDOUT_IDENTITY_READBACK`。
 
 ## 2. 当前能力边界
 
@@ -37,7 +39,8 @@ active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_R
 | Action-role learned readback | port12-only 4/4 | CLOSED attribution |
 | parameter-role credit × consequence address | aligned20 positive | CLOSED supply |
 | parameter-role learned write | target11/11 + argument9/9，local cut zero | CLOSED mechanics |
-| parameter-only future manifestation | 未执行 | **当前最早断点** |
+| parameter-only future manifestation | role token 20/20；target candidate presence 8/11；argument-coordinate presence 7/9 | CLOSED same-context |
+| heldout concrete-identity parameter reuse | 未执行 | **当前最早断点** |
 | E/F donor representation/transfer | 未到层 | HOLD |
 
 ## 3. 当前clean source
@@ -56,4 +59,4 @@ v0.865已证明generic feedback-ingress mutation本身支持ordinary consequence
 
 ## 4. 下一动作
 
-parameter-role native write已20/20按各自role positive且local cut归零。下一步从write-suppressed baseline只注入target/argument learned entries，排除Action learned entry，做strict-later fixed8 readback。
+parameter-role learned-only readback已证明target/argument learned entries本身可进入未来role token/candidate。下一步不再反馈/训练，只把ordinary working-set中的concrete entity/subject identity替换为未见identity，在相同slot、energy cue与coord4责任下检查heldout identity reuse。

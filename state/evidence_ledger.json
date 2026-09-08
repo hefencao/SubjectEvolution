@@ -31443,6 +31443,37 @@
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-CREDIT-MATURATION"
       ],
       "claim_boundary": "Source-conditioned parameter-role native learned-write mechanics with local eligibility cuts; no future manifestation or heldout competence yet."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-LEARNED-ONLY-FUTURE-READBACK",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_LEARNED_ONLY_FUTURE_READBACK",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "PARAMETER_ROLE_TOKEN20_TARGET_CANDIDATE8_ARGUMENT_CANDIDATE9",
+      "source_doc": "docs/迭代/v0.894_autonomous_parameter_role_learned_only_future_readback机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "84238bbb1c2420ff961e00a120ff6e2b825ba1962ba70cb234492e87abee8f6f",
+        "sources": 20,
+        "target_sources": 11,
+        "argument_sources": 9,
+        "target_future_role_token_divergence": 11,
+        "argument_future_role_token_divergence": 9,
+        "target_future_candidate_divergence": 8,
+        "argument_future_candidate_divergence": 9,
+        "target_candidate_presence_divergence": 8,
+        "argument_coordinate_presence_divergence": 7,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_PARAMETER_ROLE_HELDOUT_IDENTITY_READBACK"
+      },
+      "artifacts": [
+        "docs/迭代/v0.894_autonomous_parameter_role_learned_only_future_readback机械预检.md",
+        "studies/knowledge_compositional_donor_autonomous_parameter_role_learned_only_future_readback_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-NATIVE-WRITER"
+      ],
+      "claim_boundary": "Source-conditioned parameter-learned-only strict-later role/candidate manifestation in the training identity context. Heldout identity, slot permutation, donor transfer and Selection are not qualified."
     }
   ]
 }
