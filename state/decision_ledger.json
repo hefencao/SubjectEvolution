@@ -9484,6 +9484,18 @@
         "EVID-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-RESULT-REVIEW"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-LEARNING-SUBSTRATE-SOURCE-PROFILE-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE_RESULT_SOURCE_FIRST",
+      "status": "CLASSIFY_FORMAL_D_LEARNING_LAYER_UNIDENTIFIABLE_SELECT_CURRENT_FULL_SUPPORT_COMPOSITION_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.859_compositional_knowledge_learning_substrate_source_profile_source-first审查.md",
+      "decision": "Reclassify the old v0.836 panel only above its earliest attempt cutoff: its raw zero-attempt/D0R/D0A evidence remains accepted, but all136 sources lacked feedback ingress and local eligibility so the panel could not test Learning write even if identifying attempts had appeared. Do not rerun it. Mechanically qualify a current full-support profile by preserving current topology/trace exact and adding only already-qualified generic feedback-ingress/plasticity evolution owners at existing ecological anchors.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-LEARNING-SUBSTRATE-SOURCE-PROFILE-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-FULL-SHARE-ORDINARY-CONTEXT-CANDIDATE-ROUTE"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEARNING_SUBSTRATE_COMPOSITION"
     }
   ]
 }

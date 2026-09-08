@@ -30204,6 +30204,38 @@
       ],
       "claim_boundary": "Source-conditioned exact evolved children under one ordinary production context. Establishes existing composer/binding/candidate-route compatibility; does not estimate natural source frequency, identify E/F experience, test Learning, rerun D, transfer knowledge, solve G, or qualify Selection.",
       "report_sha256": "c8925a3f0b33d74f4f2b3ff17b241958c6d99abe05fb31f94f2afffc083f4d79"
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-LEARNING-SUBSTRATE-SOURCE-PROFILE-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "FORMAL_D_LEARNING_SUBSTRATE_SOURCE_PROFILE_DRIFT_CURRENT_FULL_SUPPORT_SELECTED",
+      "source_doc": "docs/迭代/v0.859_compositional_knowledge_learning_substrate_source_profile_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "7e5ad2d460acc78539869413cbc04acbe94cef286ae286f2a8b7d16a2a6cf93b",
+        "formal_source_count": 136,
+        "sources_with_feedback_path": 0,
+        "sources_with_any_local_eligibility": 0,
+        "sources_with_feedback_and_any_eligibility": 0,
+        "current_trace_mutation_probability": 0.65,
+        "legacy_full_trace_mutation_probability": 0.0,
+        "candidate_ingress_owner_probability": 0.01,
+        "candidate_plasticity_owner_probability": 0.01,
+        "current_topology_exact_candidate": true,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEARNING_SUBSTRATE_COMPOSITION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.859_compositional_knowledge_learning_substrate_source_profile_source-first审查.md",
+        "studies/knowledge_compositional_donor_learning_substrate_profile_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-FULL-SHARE-ORDINARY-CONTEXT-CANDIDATE-ROUTE"
+      ],
+      "claim_boundary": "Zero-Simulation source/config review. Reclassifies old formal D Learning-layer identifiability and selects a generic profile composition for mechanical qualification. Does not change old raw outcomes, run Learning, qualify new sources, transfer, G, fitness or Selection.",
+      "report_sha256": "7abf1e0d0e4de3271a456bc2a2b64f19a1e0b6c85e6300eab66317d147fc584c"
     }
   ]
 }
