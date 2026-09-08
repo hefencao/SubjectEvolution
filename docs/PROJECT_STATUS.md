@@ -8,21 +8,21 @@
 
 ## 1. 当前任务
 
-v0.883 已完成direct autonomous operation × Learning colocation source review。v0.882的10条direct-full functional child中，只有entity `8882001771`已在zero-ObjectiveItem ordinary context真实通过production binding/candidate；10/10 Learning surface仍为0。两条eligibility-only partial均缺更多上游operation能力，因此不替代该source。
+v0.884 fixed8192 Learning-surface envelope完成。source8882001771的ordinary direct-full operation在8126 children保留；generic evolution分别形成fact-feedback-only=23、eligibility-only=73，但same-birth joint=0。22条feedback partial与73条eligibility partial均为clean topology-no-hit operation-preserving source。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE_RESULT_SOURCE_FIRST`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE`。
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE`；next=`REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE_RESULT_SOURCE_FIRST`。
 
 ## 2. 当前能力边界
 
 | 层 | 当前判断 | 处置 |
 |---|---|---|
-| argument drive / direct-full function | local reachability positive | CLOSED |
-| ordinary no-item direct-full candidate | source8882001771 positive | SELECTED SOURCE |
-| selected source fact-feedback | 0 | OPEN |
-| selected source eligibility | 0 | OPEN |
-| operation + Learning-surface joint | 未资格化 | **当前最早断点** |
-| settlement→feedback→write | 未到层 | DOWNSTREAM |
-| E/F Learning/transfer/G/Selection | 未到层 | HOLD |
+| ordinary autonomous direct-full operation | broadly preserved | POSITIVE |
+| fact-feedback partial | 23 | POSITIVE |
+| eligibility partial | 73 | POSITIVE |
+| same-birth feedback+eligibility joint | 0 | OPEN sequentially |
+| operation + complete Learning surface | 未资格化 | **当前最早断点** |
+| settlement→feedback→write | DOWNSTREAM | HOLD until joint |
+| E/F transfer/G/Selection | HOLD | HOLD |
 
 ## 3. frozen result identity
 
@@ -34,6 +34,6 @@ active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATUR
 
 ## 4. 下一动作
 
-从exact source `8882001771`固定生成8192个current-full-support generic descendants，分开记录ordinary direct-full保留、fact-feedback、eligibility与same-child joint。0 joint合法；若只形成partial，保留partial进入generic sequential accumulation，不扩大同轮、不换source。
+只做v0.884 source-first review，冻结clean feedback-first与eligibility-first partial source，再以等预算测试generic bidirectional sequential accumulation。same-birth joint=0不触发新Learning owner，也不扩v0.884。
 
-next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE`。
+next=`REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE_RESULT_SOURCE_FIRST`。

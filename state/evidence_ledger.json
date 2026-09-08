@@ -31136,6 +31136,37 @@
         "EVID-SUBJECT-KNOWLEDGE-ARGUMENT-HOST-DRIVE-MATURATION-ENVELOPE"
       ],
       "claim_boundary": "Source-conditioned route selection only. It selects the most downstream-valid existing source; it is not a natural prevalence estimate or Learning result."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-DIRECT-AUTONOMOUS-OPERATION-LEARNING-SURFACE-ENVELOPE",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "AUTONOMOUS_OPERATION_FEEDBACK_AND_ELIGIBILITY_PARTIAL_SUPPLY_POSITIVE_JOINT_ZERO",
+      "source_doc": "docs/迭代/v0.884_direct_autonomous_full_operation_learning_surface机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "5db69c40e9230f4474aa5ef5b4fa8831223da419caa53b4e031d2aa6111055bd",
+        "facts": "14/14",
+        "contracts": "15/15",
+        "descendants": 8192,
+        "ordinary_no_item_direct_full": 8126,
+        "fact_feedback_only": 23,
+        "eligibility_only": 73,
+        "joint": 0,
+        "clean_feedback_only": 22,
+        "clean_eligibility_only": 73,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.884_direct_autonomous_full_operation_learning_surface机械预检.md",
+        "studies/knowledge_compositional_donor_direct_autonomous_full_operation_learning_surface_envelope_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-DIRECT-AUTONOMOUS-OPERATION-LEARNING-COLOCATION-REVIEW"
+      ],
+      "claim_boundary": "Source-conditioned mechanical partial-supply evidence. Joint zero does not establish incompatibility because both sides exist independently and preserve operation; no actual Learning or prevalence claim."
     }
   ]
 }

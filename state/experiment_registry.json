@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE_RESULT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -54457,16 +54457,17 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PLANNED_FIXED8192_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE",
+      "status": "COMPLETE_FEEDBACK_AND_ELIGIBILITY_PARTIAL_SUPPLY_BIDIRECTIONAL_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "From exact ordinary direct-full source8882001771, test fixed8192 current-full-support generic descendants for preservation of ordinary direct-full operation and acquisition of fact-feedback/eligibility Learning surface, retaining partial supply for sequential accumulation.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.883_direct_autonomous_operation_learning_colocation_source-first审查.md",
+      "source_doc": "docs/迭代/v0.884_direct_autonomous_full_operation_learning_surface机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.884_direct_autonomous_full_operation_learning_surface机械预检.md",
+        "studies/knowledge_compositional_donor_direct_autonomous_full_operation_learning_surface_envelope_v1/preflight.json",
         "docs/迭代/v0.883_direct_autonomous_operation_learning_colocation_source-first审查.md",
-        "studies/knowledge_compositional_donor_direct_autonomous_operation_learning_colocation_review_v1/review.json",
-        "docs/迭代/v0.882_generic_argument_host_drive_maturation机械预检.md"
+        "docs/迭代/v0.866_post86d_bidirectional_function_address_sequential_accumulation机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -54477,17 +54478,60 @@
         "Zero same-child joint is valid; preserve feedback-only/eligibility-only partials for source-first sequential review."
       ],
       "protocol": {
+        "preflight_canonical_sha256": "5db69c40e9230f4474aa5ef5b4fa8831223da419caa53b4e031d2aa6111055bd",
         "source_entity_id": 8882001771,
-        "source_subject_id": 18882001771,
         "descendants": 8192,
+        "topology_hits": 100,
+        "ordinary_no_item_direct_full": 8126,
+        "fact_feedback": 23,
+        "eligibility": 73,
+        "joint": 0,
+        "clean_feedback_only": 22,
+        "clean_eligibility_only": 73,
         "simulation_runs": 0
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-DIRECT-AUTONOMOUS-OPERATION-LEARNING-COLOCATION-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-DIRECT-AUTONOMOUS-OPERATION-LEARNING-COLOCATION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-DIRECT-AUTONOMOUS-OPERATION-LEARNING-SURFACE-ENVELOPE"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned fixed single-source generic Learning-surface envelope.",
+      "result_summary": "Fixed8192 descendants from autonomous source8882001771 preserve ordinary direct-full operation in 8126 children and independently produce 23 fact-feedback-only and 73 eligibility-only children, with same-birth joint=0. Twenty-two feedback partials and all73 eligibility partials are topology-no-hit and therefore exact operation-preserving sources. Review bidirectional sequential accumulation next.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PLANNED_BIDIRECTIONAL_LEARNING_PARTIAL_SEQUENTIAL_ACCUMULATION_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Select deterministic clean feedback-first and eligibility-first autonomous-operation partial sources from v0.884 and freeze equal-budget bidirectional generic sequential accumulation without demanding same-birth joint.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE",
+      "source_doc": "docs/迭代/v0.884_direct_autonomous_full_operation_learning_surface机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.884_direct_autonomous_full_operation_learning_surface机械预检.md",
+        "studies/knowledge_compositional_donor_direct_autonomous_full_operation_learning_surface_envelope_v1/preflight.json",
+        "docs/迭代/v0.866_post86d_bidirectional_function_address_sequential_accumulation机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Use clean operation-preserving partials only.",
+        "Select by fixed earliest candidate index within each partial class, not strongest outcome.",
+        "No new Learning owner or assistance.",
+        "No E/F/world/transfer/G/Selection."
+      ],
+      "protocol": {
+        "v0884_canonical_sha256": "5db69c40e9230f4474aa5ef5b4fa8831223da419caa53b4e031d2aa6111055bd",
+        "simulation_runs": 0
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-DIRECT-AUTONOMOUS-OPERATION-LEARNING-SURFACE-ENVELOPE"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned source-first bidirectional sequential Learning-partial review.",
       "next_experiment_ids": []
     }
   ]

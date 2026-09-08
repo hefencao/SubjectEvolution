@@ -1,0 +1,3506 @@
+{
+  "schema": "se-knowledge-direct-autonomous-full-operation-learning-surface-envelope-v1",
+  "status": "FIXED8192_DIRECT_AUTONOMOUS_OPERATION_LEARNING_SURFACE_ENVELOPE_COMPLETE_RESULT_REVIEW_NEXT",
+  "source_facts": {
+    "v0883_exact": true,
+    "source_identity_exact": true,
+    "source_direct_full_and_ordinary_positive": true,
+    "source_learning_surface_zero": true,
+    "fixed8192": true,
+    "identity_base_preexecution_collision_zero": true,
+    "all_no_topology_nonlearning_exact": true,
+    "current_full_support_feedback_evolution": true,
+    "current_full_support_plasticity_evolution": true,
+    "NGLK_off": true,
+    "GenomeOrganization_off": true,
+    "zero_Simulation": true,
+    "zero_world": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 14,
+  "source_fact_total": 14,
+  "preflight_contracts": {
+    "single_selected_source_only": true,
+    "fixed_budget_no_extension": true,
+    "no_source_replacement": true,
+    "generic_current_full_support_owners_only": true,
+    "no_forced_feedback_or_eligibility": true,
+    "no_forced_topology_or_function": true,
+    "separate_feedback_eligibility_joint_counts": true,
+    "partial_supply_retained_for_sequential_review": true,
+    "same_birth_joint_not_required_as_architecture_assumption": true,
+    "ordinary_route_required_for_primary_joint": true,
+    "topology_nohit_function_inferred_only_from_exact_nonlearning_structure": true,
+    "zero_joint_valid": true,
+    "no_NGLK_GenomeOrganization": true,
+    "no_EF_transfer_G_Selection": true,
+    "result_review_next": true
+  },
+  "preflight_contract_passed": 15,
+  "preflight_contract_total": 15,
+  "identity_contract": {
+    "entity_base": 8884000000,
+    "subject_base": 18884000000,
+    "preexecution_exact_token_collision": 0
+  },
+  "source": {
+    "entity_id": 8882001771,
+    "subject_id": 18882001771,
+    "direct_function": {
+      "direct_target": true,
+      "direct_full": true,
+      "hits": [
+        {
+          "treatment": "all_active",
+          "tick": 0,
+          "target_ports": [
+            2
+          ],
+          "argument_ports": [
+            23
+          ],
+          "direct_target_pair": true,
+          "direct_full": true
+        }
+      ],
+      "active_input_count": 3
+    },
+    "ordinary_no_item": {
+      "positive": true,
+      "hits": [
+        {
+          "tick": 0,
+          "target_ports": [
+            2
+          ],
+          "argument_ports": [
+            23
+          ],
+          "bound_entity_id": 2002,
+          "bound_item_id": 0,
+          "candidate": {
+            "action_ids": [
+              4
+            ],
+            "argument_coordinates": [
+              [
+                4
+              ]
+            ],
+            "argument_values": [
+              [
+                0.0018888987833634019
+              ]
+            ],
+            "entity_reference_entity_ids": [
+              2002
+            ],
+            "objective_item_parent_ids": [
+              0
+            ]
+          }
+        }
+      ]
+    },
+    "learning_surface": {
+      "any_feedback": false,
+      "fact_causal_feedback": false,
+      "node_eligibility": false,
+      "edge_eligibility": false,
+      "any_eligibility": false,
+      "any_feedback_and_eligibility": false,
+      "fact_feedback_and_eligibility": false
+    }
+  },
+  "aggregate": {
+    "topology_hits": 100,
+    "no_topology_hits": 8092,
+    "nonlearning_nohit_exact": 8092,
+    "fact_feedback": 23,
+    "eligibility": 73,
+    "fact_feedback_without_eligibility": 23,
+    "eligibility_without_fact_feedback": 73,
+    "fact_feedback_and_eligibility": 0,
+    "direct_full_structural": 8146,
+    "direct_full_functional": 8135,
+    "ordinary_no_item_direct_full": 8126,
+    "joint_direct_full_functional": 0,
+    "joint_ordinary_no_item_direct_full": 0
+  },
+  "topology_hit_indices_sha256": "fa4931eae278d64c75d64a7a267b03fe42bce689147971c68563c0aa93239352",
+  "feedback_details": [
+    {
+      "candidate_index": 27,
+      "child_entity_id": 8884000027,
+      "child_subject_id": 18884000027,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 844,
+      "child_entity_id": 8884000844,
+      "child_subject_id": 18884000844,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 1496,
+      "child_entity_id": 8884001496,
+      "child_subject_id": 18884001496,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 1532,
+      "child_entity_id": 8884001532,
+      "child_subject_id": 18884001532,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 2141,
+      "child_entity_id": 8884002141,
+      "child_subject_id": 18884002141,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 2698,
+      "child_entity_id": 8884002698,
+      "child_subject_id": 18884002698,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 2926,
+      "child_entity_id": 8884002926,
+      "child_subject_id": 18884002926,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 3070,
+      "child_entity_id": 8884003070,
+      "child_subject_id": 18884003070,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 4162,
+      "child_entity_id": 8884004162,
+      "child_subject_id": 18884004162,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 4642,
+      "child_entity_id": 8884004642,
+      "child_subject_id": 18884004642,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 4702,
+      "child_entity_id": 8884004702,
+      "child_subject_id": 18884004702,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 4889,
+      "child_entity_id": 8884004889,
+      "child_subject_id": 18884004889,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 5537,
+      "child_entity_id": 8884005537,
+      "child_subject_id": 18884005537,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 5596,
+      "child_entity_id": 8884005596,
+      "child_subject_id": 18884005596,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 5863,
+      "child_entity_id": 8884005863,
+      "child_subject_id": 18884005863,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 6411,
+      "child_entity_id": 8884006411,
+      "child_subject_id": 18884006411,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 6682,
+      "child_entity_id": 8884006682,
+      "child_subject_id": 18884006682,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 7073,
+      "child_entity_id": 8884007073,
+      "child_subject_id": 18884007073,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 7087,
+      "child_entity_id": 8884007087,
+      "child_subject_id": 18884007087,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 7310,
+      "child_entity_id": 8884007310,
+      "child_subject_id": 18884007310,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 7847,
+      "child_entity_id": 8884007847,
+      "child_subject_id": 18884007847,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 7950,
+      "child_entity_id": 8884007950,
+      "child_subject_id": 18884007950,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 8013,
+      "child_entity_id": 8884008013,
+      "child_subject_id": 18884008013,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    }
+  ],
+  "eligibility_details": [
+    {
+      "candidate_index": 58,
+      "child_entity_id": 8884000058,
+      "child_subject_id": 18884000058,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 156,
+      "child_entity_id": 8884000156,
+      "child_subject_id": 18884000156,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 200,
+      "child_entity_id": 8884000200,
+      "child_subject_id": 18884000200,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 260,
+      "child_entity_id": 8884000260,
+      "child_subject_id": 18884000260,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 291,
+      "child_entity_id": 8884000291,
+      "child_subject_id": 18884000291,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 320,
+      "child_entity_id": 8884000320,
+      "child_subject_id": 18884000320,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 351,
+      "child_entity_id": 8884000351,
+      "child_subject_id": 18884000351,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 359,
+      "child_entity_id": 8884000359,
+      "child_subject_id": 18884000359,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 443,
+      "child_entity_id": 8884000443,
+      "child_subject_id": 18884000443,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 685,
+      "child_entity_id": 8884000685,
+      "child_subject_id": 18884000685,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 1024,
+      "child_entity_id": 8884001024,
+      "child_subject_id": 18884001024,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 1118,
+      "child_entity_id": 8884001118,
+      "child_subject_id": 18884001118,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 1201,
+      "child_entity_id": 8884001201,
+      "child_subject_id": 18884001201,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 1264,
+      "child_entity_id": 8884001264,
+      "child_subject_id": 18884001264,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 1272,
+      "child_entity_id": 8884001272,
+      "child_subject_id": 18884001272,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 1512,
+      "child_entity_id": 8884001512,
+      "child_subject_id": 18884001512,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 1676,
+      "child_entity_id": 8884001676,
+      "child_subject_id": 18884001676,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 1885,
+      "child_entity_id": 8884001885,
+      "child_subject_id": 18884001885,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 1896,
+      "child_entity_id": 8884001896,
+      "child_subject_id": 18884001896,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 2042,
+      "child_entity_id": 8884002042,
+      "child_subject_id": 18884002042,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 2086,
+      "child_entity_id": 8884002086,
+      "child_subject_id": 18884002086,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 2414,
+      "child_entity_id": 8884002414,
+      "child_subject_id": 18884002414,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 3132,
+      "child_entity_id": 8884003132,
+      "child_subject_id": 18884003132,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 3254,
+      "child_entity_id": 8884003254,
+      "child_subject_id": 18884003254,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 3296,
+      "child_entity_id": 8884003296,
+      "child_subject_id": 18884003296,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 3463,
+      "child_entity_id": 8884003463,
+      "child_subject_id": 18884003463,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 3518,
+      "child_entity_id": 8884003518,
+      "child_subject_id": 18884003518,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 3678,
+      "child_entity_id": 8884003678,
+      "child_subject_id": 18884003678,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 3842,
+      "child_entity_id": 8884003842,
+      "child_subject_id": 18884003842,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 3861,
+      "child_entity_id": 8884003861,
+      "child_subject_id": 18884003861,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 3889,
+      "child_entity_id": 8884003889,
+      "child_subject_id": 18884003889,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 3954,
+      "child_entity_id": 8884003954,
+      "child_subject_id": 18884003954,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 4019,
+      "child_entity_id": 8884004019,
+      "child_subject_id": 18884004019,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 4046,
+      "child_entity_id": 8884004046,
+      "child_subject_id": 18884004046,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 4116,
+      "child_entity_id": 8884004116,
+      "child_subject_id": 18884004116,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 4448,
+      "child_entity_id": 8884004448,
+      "child_subject_id": 18884004448,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 4537,
+      "child_entity_id": 8884004537,
+      "child_subject_id": 18884004537,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 4747,
+      "child_entity_id": 8884004747,
+      "child_subject_id": 18884004747,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 4980,
+      "child_entity_id": 8884004980,
+      "child_subject_id": 18884004980,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 5024,
+      "child_entity_id": 8884005024,
+      "child_subject_id": 18884005024,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 5163,
+      "child_entity_id": 8884005163,
+      "child_subject_id": 18884005163,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 5215,
+      "child_entity_id": 8884005215,
+      "child_subject_id": 18884005215,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 5223,
+      "child_entity_id": 8884005223,
+      "child_subject_id": 18884005223,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 5227,
+      "child_entity_id": 8884005227,
+      "child_subject_id": 18884005227,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 5443,
+      "child_entity_id": 8884005443,
+      "child_subject_id": 18884005443,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 5496,
+      "child_entity_id": 8884005496,
+      "child_subject_id": 18884005496,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 5508,
+      "child_entity_id": 8884005508,
+      "child_subject_id": 18884005508,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 5588,
+      "child_entity_id": 8884005588,
+      "child_subject_id": 18884005588,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 5684,
+      "child_entity_id": 8884005684,
+      "child_subject_id": 18884005684,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 5844,
+      "child_entity_id": 8884005844,
+      "child_subject_id": 18884005844,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 5868,
+      "child_entity_id": 8884005868,
+      "child_subject_id": 18884005868,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 5875,
+      "child_entity_id": 8884005875,
+      "child_subject_id": 18884005875,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 6013,
+      "child_entity_id": 8884006013,
+      "child_subject_id": 18884006013,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 6162,
+      "child_entity_id": 8884006162,
+      "child_subject_id": 18884006162,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 6199,
+      "child_entity_id": 8884006199,
+      "child_subject_id": 18884006199,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 6284,
+      "child_entity_id": 8884006284,
+      "child_subject_id": 18884006284,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 6295,
+      "child_entity_id": 8884006295,
+      "child_subject_id": 18884006295,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 6368,
+      "child_entity_id": 8884006368,
+      "child_subject_id": 18884006368,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 6519,
+      "child_entity_id": 8884006519,
+      "child_subject_id": 18884006519,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 6527,
+      "child_entity_id": 8884006527,
+      "child_subject_id": 18884006527,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 6661,
+      "child_entity_id": 8884006661,
+      "child_subject_id": 18884006661,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 6683,
+      "child_entity_id": 8884006683,
+      "child_subject_id": 18884006683,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 6970,
+      "child_entity_id": 8884006970,
+      "child_subject_id": 18884006970,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 7011,
+      "child_entity_id": 8884007011,
+      "child_subject_id": 18884007011,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 7044,
+      "child_entity_id": 8884007044,
+      "child_subject_id": 18884007044,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 7133,
+      "child_entity_id": 8884007133,
+      "child_subject_id": 18884007133,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 7197,
+      "child_entity_id": 8884007197,
+      "child_subject_id": 18884007197,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 7216,
+      "child_entity_id": 8884007216,
+      "child_subject_id": 18884007216,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 7308,
+      "child_entity_id": 8884007308,
+      "child_subject_id": 18884007308,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 7404,
+      "child_entity_id": 8884007404,
+      "child_subject_id": 18884007404,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 7416,
+      "child_entity_id": 8884007416,
+      "child_subject_id": 18884007416,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 7612,
+      "child_entity_id": 8884007612,
+      "child_subject_id": 18884007612,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": true,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "candidate_index": 7857,
+      "child_entity_id": 8884007857,
+      "child_subject_id": 18884007857,
+      "topology_hit": false,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    }
+  ],
+  "joint_details": [],
+  "function_changed_details": [
+    {
+      "candidate_index": 27,
+      "child_entity_id": 8884000027,
+      "child_subject_id": 18884000027,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": true,
+      "direct_function": {
+        "direct_target": true,
+        "direct_full": true,
+        "hits": [
+          {
+            "treatment": "all_active",
+            "tick": 0,
+            "target_ports": [
+              2
+            ],
+            "argument_ports": [
+              23
+            ],
+            "direct_target_pair": true,
+            "direct_full": true
+          }
+        ],
+        "active_input_count": 3
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 170,
+      "child_entity_id": 8884000170,
+      "child_subject_id": 18884000170,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": true,
+      "direct_function": {
+        "direct_target": true,
+        "direct_full": false,
+        "hits": [
+          {
+            "treatment": "all_active",
+            "tick": 0,
+            "target_ports": [
+              2
+            ],
+            "argument_ports": [],
+            "direct_target_pair": true,
+            "direct_full": false
+          }
+        ],
+        "active_input_count": 4
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 223,
+      "child_entity_id": 8884000223,
+      "child_subject_id": 18884000223,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 403,
+      "child_entity_id": 8884000403,
+      "child_subject_id": 18884000403,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 464,
+      "child_entity_id": 8884000464,
+      "child_subject_id": 18884000464,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": true,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 2
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 693,
+      "child_entity_id": 8884000693,
+      "child_subject_id": 18884000693,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 837,
+      "child_entity_id": 8884000837,
+      "child_subject_id": 18884000837,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 918,
+      "child_entity_id": 8884000918,
+      "child_subject_id": 18884000918,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 938,
+      "child_entity_id": 8884000938,
+      "child_subject_id": 18884000938,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 1364,
+      "child_entity_id": 8884001364,
+      "child_subject_id": 18884001364,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 1408,
+      "child_entity_id": 8884001408,
+      "child_subject_id": 18884001408,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 1468,
+      "child_entity_id": 8884001468,
+      "child_subject_id": 18884001468,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 1549,
+      "child_entity_id": 8884001549,
+      "child_subject_id": 18884001549,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 1593,
+      "child_entity_id": 8884001593,
+      "child_subject_id": 18884001593,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 1633,
+      "child_entity_id": 8884001633,
+      "child_subject_id": 18884001633,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 1661,
+      "child_entity_id": 8884001661,
+      "child_subject_id": 18884001661,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": true,
+      "direct_function": {
+        "direct_target": true,
+        "direct_full": true,
+        "hits": [
+          {
+            "treatment": "all_active",
+            "tick": 0,
+            "target_ports": [
+              2
+            ],
+            "argument_ports": [
+              23
+            ],
+            "direct_target_pair": true,
+            "direct_full": true
+          }
+        ],
+        "active_input_count": 3
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 1750,
+      "child_entity_id": 8884001750,
+      "child_subject_id": 18884001750,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": true,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 3
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 1886,
+      "child_entity_id": 8884001886,
+      "child_subject_id": 18884001886,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 1906,
+      "child_entity_id": 8884001906,
+      "child_subject_id": 18884001906,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 1910,
+      "child_entity_id": 8884001910,
+      "child_subject_id": 18884001910,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 2103,
+      "child_entity_id": 8884002103,
+      "child_subject_id": 18884002103,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": true,
+      "direct_function": {
+        "direct_target": true,
+        "direct_full": false,
+        "hits": [
+          {
+            "treatment": "all_active",
+            "tick": 0,
+            "target_ports": [
+              2
+            ],
+            "argument_ports": [],
+            "direct_target_pair": true,
+            "direct_full": false
+          }
+        ],
+        "active_input_count": 4
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 2173,
+      "child_entity_id": 8884002173,
+      "child_subject_id": 18884002173,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 2225,
+      "child_entity_id": 8884002225,
+      "child_subject_id": 18884002225,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 2237,
+      "child_entity_id": 8884002237,
+      "child_subject_id": 18884002237,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 2439,
+      "child_entity_id": 8884002439,
+      "child_subject_id": 18884002439,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 2628,
+      "child_entity_id": 8884002628,
+      "child_subject_id": 18884002628,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": true,
+      "direct_function": {
+        "direct_target": true,
+        "direct_full": true,
+        "hits": [
+          {
+            "treatment": "all_active",
+            "tick": 0,
+            "target_ports": [
+              2
+            ],
+            "argument_ports": [
+              23
+            ],
+            "direct_target_pair": true,
+            "direct_full": true
+          }
+        ],
+        "active_input_count": 3
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 2654,
+      "child_entity_id": 8884002654,
+      "child_subject_id": 18884002654,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": true,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 3
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 2686,
+      "child_entity_id": 8884002686,
+      "child_subject_id": 18884002686,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": true,
+      "direct_function": {
+        "direct_target": true,
+        "direct_full": true,
+        "hits": [
+          {
+            "treatment": "all_active",
+            "tick": 0,
+            "target_ports": [
+              2
+            ],
+            "argument_ports": [
+              23
+            ],
+            "direct_target_pair": true,
+            "direct_full": true
+          }
+        ],
+        "active_input_count": 3
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 3019,
+      "child_entity_id": 8884003019,
+      "child_subject_id": 18884003019,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 3190,
+      "child_entity_id": 8884003190,
+      "child_subject_id": 18884003190,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 3330,
+      "child_entity_id": 8884003330,
+      "child_subject_id": 18884003330,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 3494,
+      "child_entity_id": 8884003494,
+      "child_subject_id": 18884003494,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 3542,
+      "child_entity_id": 8884003542,
+      "child_subject_id": 18884003542,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 3591,
+      "child_entity_id": 8884003591,
+      "child_subject_id": 18884003591,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 3703,
+      "child_entity_id": 8884003703,
+      "child_subject_id": 18884003703,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": true,
+      "direct_function": {
+        "direct_target": true,
+        "direct_full": false,
+        "hits": [
+          {
+            "treatment": "all_active",
+            "tick": 0,
+            "target_ports": [
+              2
+            ],
+            "argument_ports": [],
+            "direct_target_pair": true,
+            "direct_full": false
+          }
+        ],
+        "active_input_count": 3
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 3919,
+      "child_entity_id": 8884003919,
+      "child_subject_id": 18884003919,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 3981,
+      "child_entity_id": 8884003981,
+      "child_subject_id": 18884003981,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 4174,
+      "child_entity_id": 8884004174,
+      "child_subject_id": 18884004174,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 4190,
+      "child_entity_id": 8884004190,
+      "child_subject_id": 18884004190,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 4264,
+      "child_entity_id": 8884004264,
+      "child_subject_id": 18884004264,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": true,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 4
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 4593,
+      "child_entity_id": 8884004593,
+      "child_subject_id": 18884004593,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 4669,
+      "child_entity_id": 8884004669,
+      "child_subject_id": 18884004669,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 4979,
+      "child_entity_id": 8884004979,
+      "child_subject_id": 18884004979,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": true,
+      "direct_function": {
+        "direct_target": true,
+        "direct_full": false,
+        "hits": [
+          {
+            "treatment": "all_active",
+            "tick": 0,
+            "target_ports": [
+              2
+            ],
+            "argument_ports": [
+              16,
+              23
+            ],
+            "direct_target_pair": true,
+            "direct_full": false
+          }
+        ],
+        "active_input_count": 4
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 5094,
+      "child_entity_id": 8884005094,
+      "child_subject_id": 18884005094,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 5289,
+      "child_entity_id": 8884005289,
+      "child_subject_id": 18884005289,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": true,
+      "direct_function": {
+        "direct_target": true,
+        "direct_full": true,
+        "hits": [
+          {
+            "treatment": "all_active",
+            "tick": 0,
+            "target_ports": [
+              4
+            ],
+            "argument_ports": [
+              23
+            ],
+            "direct_target_pair": true,
+            "direct_full": true
+          }
+        ],
+        "active_input_count": 3
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 5438,
+      "child_entity_id": 8884005438,
+      "child_subject_id": 18884005438,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": true,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 2
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 5680,
+      "child_entity_id": 8884005680,
+      "child_subject_id": 18884005680,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 5736,
+      "child_entity_id": 8884005736,
+      "child_subject_id": 18884005736,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 5819,
+      "child_entity_id": 8884005819,
+      "child_subject_id": 18884005819,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 5879,
+      "child_entity_id": 8884005879,
+      "child_subject_id": 18884005879,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 6144,
+      "child_entity_id": 8884006144,
+      "child_subject_id": 18884006144,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 6278,
+      "child_entity_id": 8884006278,
+      "child_subject_id": 18884006278,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 6467,
+      "child_entity_id": 8884006467,
+      "child_subject_id": 18884006467,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 6544,
+      "child_entity_id": 8884006544,
+      "child_subject_id": 18884006544,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": true,
+      "direct_function": {
+        "direct_target": true,
+        "direct_full": false,
+        "hits": [
+          {
+            "treatment": "all_active",
+            "tick": 0,
+            "target_ports": [
+              2
+            ],
+            "argument_ports": [],
+            "direct_target_pair": true,
+            "direct_full": false
+          },
+          {
+            "treatment": "all_active",
+            "tick": 2,
+            "target_ports": [
+              2
+            ],
+            "argument_ports": [],
+            "direct_target_pair": true,
+            "direct_full": false
+          },
+          {
+            "treatment": "all_active",
+            "tick": 4,
+            "target_ports": [
+              2
+            ],
+            "argument_ports": [],
+            "direct_target_pair": true,
+            "direct_full": false
+          },
+          {
+            "treatment": "all_active",
+            "tick": 6,
+            "target_ports": [
+              2
+            ],
+            "argument_ports": [],
+            "direct_target_pair": true,
+            "direct_full": false
+          }
+        ],
+        "active_input_count": 3
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 6849,
+      "child_entity_id": 8884006849,
+      "child_subject_id": 18884006849,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": true,
+      "direct_function": {
+        "direct_target": true,
+        "direct_full": true,
+        "hits": [
+          {
+            "treatment": "all_active",
+            "tick": 0,
+            "target_ports": [
+              2
+            ],
+            "argument_ports": [
+              23
+            ],
+            "direct_target_pair": true,
+            "direct_full": true
+          }
+        ],
+        "active_input_count": 3
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 6898,
+      "child_entity_id": 8884006898,
+      "child_subject_id": 18884006898,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": true,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 4
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 6964,
+      "child_entity_id": 8884006964,
+      "child_subject_id": 18884006964,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 7118,
+      "child_entity_id": 8884007118,
+      "child_subject_id": 18884007118,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 7338,
+      "child_entity_id": 8884007338,
+      "child_subject_id": 18884007338,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 7376,
+      "child_entity_id": 8884007376,
+      "child_subject_id": 18884007376,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": true,
+      "direct_function": {
+        "direct_target": true,
+        "direct_full": true,
+        "hits": [
+          {
+            "treatment": "all_active",
+            "tick": 0,
+            "target_ports": [
+              3
+            ],
+            "argument_ports": [
+              23
+            ],
+            "direct_target_pair": true,
+            "direct_full": true
+          }
+        ],
+        "active_input_count": 3
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 7467,
+      "child_entity_id": 8884007467,
+      "child_subject_id": 18884007467,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 7842,
+      "child_entity_id": 8884007842,
+      "child_subject_id": 18884007842,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 7853,
+      "child_entity_id": 8884007853,
+      "child_subject_id": 18884007853,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": true,
+      "direct_function": {
+        "direct_target": true,
+        "direct_full": true,
+        "hits": [
+          {
+            "treatment": "all_active",
+            "tick": 0,
+            "target_ports": [
+              2
+            ],
+            "argument_ports": [
+              23
+            ],
+            "direct_target_pair": true,
+            "direct_full": true
+          }
+        ],
+        "active_input_count": 3
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 7944,
+      "child_entity_id": 8884007944,
+      "child_subject_id": 18884007944,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 8125,
+      "child_entity_id": 8884008125,
+      "child_subject_id": 18884008125,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": true,
+      "direct_function": {
+        "direct_target": true,
+        "direct_full": true,
+        "hits": [
+          {
+            "treatment": "all_active",
+            "tick": 0,
+            "target_ports": [
+              3
+            ],
+            "argument_ports": [
+              23
+            ],
+            "direct_target_pair": true,
+            "direct_full": true
+          }
+        ],
+        "active_input_count": 3
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    },
+    {
+      "candidate_index": 8187,
+      "child_entity_id": 8884008187,
+      "child_subject_id": 18884008187,
+      "topology_hit": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_full_structural": false,
+      "direct_function": {
+        "direct_target": false,
+        "direct_full": false,
+        "hits": [],
+        "active_input_count": 0
+      },
+      "ordinary_no_item": {
+        "positive": false,
+        "hits": []
+      }
+    }
+  ],
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE_RESULT_SOURCE_FIRST",
+  "claim_boundary": "Fixed source-conditioned mechanical Learning-surface envelope. Same-birth joint zero or positive is not a natural prevalence claim; feedback/eligibility partials are preserved for generic sequential accumulation.",
+  "canonical_sha256": "5db69c40e9230f4474aa5ef5b4fa8831223da419caa53b4e031d2aa6111055bd"
+}
