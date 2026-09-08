@@ -9605,6 +9605,29 @@
         "EVID-SUBJECT-KNOWLEDGE-NATIVE-WRITE-FUTURE-CAUSAL-READBACK-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATIVE-WRITE-LEARNED-ONLY-FUTURE-CAUSAL-READBACK",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK",
+      "status": "ACCEPT_FUTURE_COMPUTE_READBACK_REVIEW_DONOR_REPRESENTATION_BOUNDARY_NEXT",
+      "source_doc": "docs/迭代/v0.868_post86d_native_write_learned_only_future_causal_readback机械预检.md",
+      "decision": "Accept v0.868 as closing the exact-source future computational readback boundary:8/8 learned-only matched sources alter strict-later graph state, Action potentials, ThoughtTokens and emitted operation tokens. Candidate payload differs in4/8, but Action/target/argument-coordinate/ObjectiveItem identity is unchanged; only continuous argument value shifts. Do not call this donor knowledge. Next review the minimum identifying/heldout representation evidence without teacher labels, task-specific decoders or semantic reward.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATIVE-WRITE-FUTURE-CAUSAL-READBACK-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATIVE-WRITE-LEARNED-ONLY-FUTURE-CAUSAL-READBACK"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-NATIVE-WRITE-READBACK-RESULT-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST",
+      "status": "REVIEW_DONOR_REPRESENTATION_EVIDENCE_BOUNDARY",
+      "source_doc": "docs/迭代/v0.868_post86d_native_write_learned_only_future_causal_readback机械预检.md",
+      "decision": "Treat v0.868 as future computation/readback evidence only. The active review must distinguish reusable donor representation from continuous perturbation and may not advance to transfer, G or Selection until a task-neutral identifying/heldout donor criterion is frozen.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATIVE-WRITE-LEARNED-ONLY-FUTURE-CAUSAL-READBACK"
+      ],
+      "next_p0": "NONE_UNTIL_REVIEW"
     }
   ]
 }

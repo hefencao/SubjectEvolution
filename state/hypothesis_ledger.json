@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_EXACT8_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_NEXT",
-      "question": "Do the eight exact native consequence-driven learned writes qualified in v0.866 produce strict-later graph/token/candidate causal divergence when learned arrays are the only matched post-write arm difference?",
+      "status": "ACTIVE_DONOR_REPRESENTATION_EVIDENCE_REVIEW",
+      "question": "What task-neutral identifying and heldout evidence is sufficient to distinguish reusable donor representation from the continuous future operation-payload perturbations now proven after ordinary consequence-driven Learning?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -2803,9 +2803,7 @@
           ]
         }
       ],
-      "next_experiment_ids": [
-        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK"
-      ],
+      "next_experiment_ids": [],
       "note": "v0.866 closes both-order local sequential function/address accumulation and native write reachability:8/8 operational joints write without remap. Future causal readback is now the first unclosed Learning boundary; donor representation/transfer remain downstream."
     },
     {
@@ -6321,8 +6319,6 @@
     ],
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
-  "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK"
-  ],
+  "next_experiment_ids": [],
   "note": "v0.838 mechanically shows generic parameterized-operation three-role coformation can emerge at production p=.01, but only one non-SHARE ObjectiveItem-continuation witness exists. Review actual token/reference functional readiness before any D return; no mechanism admission."
 }

@@ -30503,6 +30503,39 @@
         "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
       ],
       "claim_boundary": "Route-selection/source review only. Does not add a readback mechanism or establish source-specific future causal effect, donor representation, heldout competence, prevalence, transfer, G, fitness or Selection."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATIVE-WRITE-LEARNED-ONLY-FUTURE-CAUSAL-READBACK",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "EXACT8_LEARNED_ONLY_FUTURE_COMPUTE_READBACK_POSITIVE",
+      "source_doc": "docs/迭代/v0.868_post86d_native_write_learned_only_future_causal_readback机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "a807218eaad141e2de266f42c34a0c5152d5f5fec037c4912ee5994f5268552c",
+        "facts": "11/11",
+        "contracts": "20/20",
+        "descendants": 8,
+        "future_node_state_divergence": 8,
+        "future_action_potential_divergence": 8,
+        "future_thought_token_divergence": 8,
+        "future_operation_divergence": 8,
+        "future_candidate_divergence": 4,
+        "candidate_divergent_ticks": 8,
+        "candidate_structural_identity_same_ticks": 8,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.868_post86d_native_write_learned_only_future_causal_readback机械预检.md",
+        "studies/knowledge_compositional_donor_native_write_learned_only_future_causal_readback_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATIVE-WRITE-FUTURE-CAUSAL-READBACK-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-FUNCTION-ADDRESS-SEQUENTIAL-ACCUMULATION"
+      ],
+      "claim_boundary": "Exact source-conditioned learned-only future computational causality. Does not establish semantic/categorical decision change, identifying/heldout donor representation, natural prevalence, transfer, G, fitness or Selection."
     }
   ]
 }

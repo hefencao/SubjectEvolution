@@ -1,0 +1,4220 @@
+{
+  "schema": "se-knowledge-native-write-learned-only-future-causal-readback-v1",
+  "status": "LEARNED_ONLY_FUTURE_CAUSAL_READBACK_POSITIVE_REVIEW_NEXT",
+  "source_facts": {
+    "v0866_exact": true,
+    "v0867_exact": true,
+    "exact_eight_descendants": true,
+    "all_intact_native_write": true,
+    "all_cut_zero_write": true,
+    "all_learned_only_realign_exact": true,
+    "fixed8_readback": true,
+    "no_fresh_feedback_writes_in_readback": true,
+    "no_simulation": true,
+    "no_fresh_science": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 11,
+  "source_fact_total": 11,
+  "preflight_contracts": {
+    "all_eight_sources": true,
+    "no_winner_selection": true,
+    "single_native_write": true,
+    "write_suppressed_matched_control": true,
+    "nonlearned_state_realigned": true,
+    "learned_arrays_only_arm_difference": true,
+    "strict_later_start_after_write_tick": true,
+    "same_ordinary_context": true,
+    "fixed8_horizon": true,
+    "all_readback_learning_writes_off": true,
+    "all_readback_eligibility_writes_off": true,
+    "all_readback_feedback_plasticity_writes_off": true,
+    "primary_exact_divergence_no_threshold": true,
+    "candidate_secondary": true,
+    "zero_valid": true,
+    "no_horizon_extension": true,
+    "no_learning_rate_change": true,
+    "no_NGLK": true,
+    "no_GenomeOrganization": true,
+    "no_transfer_G_Selection": true
+  },
+  "preflight_contract_passed": 20,
+  "preflight_contract_total": 20,
+  "records": [
+    {
+      "parent_index": 0,
+      "direction": "function-first",
+      "parent_candidate_index": 1576,
+      "descendant_index": 686,
+      "candidate_tick": 2,
+      "expected_write_l1": 6.818956421739131e-08,
+      "entity_id": 8660000686,
+      "subject_id": 18660000686,
+      "intact_write": {
+        "settlement": {
+          "target_index_materialized": 1,
+          "argument_coordinate": 2,
+          "argument_value": 8.454475027974695e-05,
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            8.454475027974695e-05,
+            0.0,
+            0.0
+          ],
+          "objective_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            8.454475027974695e-05,
+            0.0,
+            0.0
+          ],
+          "physical_source": 1,
+          "physical_receiver": 0,
+          "raw_transfer": [
+            0.0,
+            8.454475027974695e-05,
+            0.0,
+            0.0
+          ],
+          "energy_committed": 0.0,
+          "raw_committed": [
+            0.0,
+            8.454475027974695e-05,
+            0.0,
+            0.0
+          ]
+        },
+        "feedback_nonzero": {
+          "4": 1.0,
+          "17": 8.454475027974695e-05,
+          "25": 8.454475027974695e-05
+        },
+        "feedback_plasticity_present": true,
+        "feedback_routed": true,
+        "modulation": -0.00021077992278151214,
+        "updated_nodes": 1,
+        "updated_edges": 1,
+        "applied_l1_delta": 6.818956421739131e-08
+      },
+      "cut_write": {
+        "settlement": {
+          "target_index_materialized": 1,
+          "argument_coordinate": 2,
+          "argument_value": 8.454475027974695e-05,
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            8.454475027974695e-05,
+            0.0,
+            0.0
+          ],
+          "objective_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            8.454475027974695e-05,
+            0.0,
+            0.0
+          ],
+          "physical_source": 1,
+          "physical_receiver": 0,
+          "raw_transfer": [
+            0.0,
+            8.454475027974695e-05,
+            0.0,
+            0.0
+          ],
+          "energy_committed": 0.0,
+          "raw_committed": [
+            0.0,
+            8.454475027974695e-05,
+            0.0,
+            0.0
+          ]
+        },
+        "feedback_nonzero": {
+          "4": 1.0,
+          "17": 8.454475027974695e-05,
+          "25": 8.454475027974695e-05
+        },
+        "feedback_plasticity_present": false,
+        "feedback_routed": false,
+        "modulation": 0.0,
+        "updated_nodes": 0,
+        "updated_edges": 0,
+        "applied_l1_delta": 0.0
+      },
+      "learned_node_delta_nonzero": 1,
+      "learned_edge_delta_nonzero": 1,
+      "learned_l1": 6.818956688192657e-08,
+      "realignment": {
+        "nonlearned_differences_before_realign": [],
+        "learned_only_exact_after_realign": true,
+        "unexpected_post_realign_arrays": []
+      },
+      "readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 4,
+            "node_state": {
+              "different": true,
+              "l1": 1.1183146852999926e-08,
+              "linf": 1.1183146852999926e-08
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 5.198671715334058e-09,
+              "linf": 5.198671715334058e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 1.0056737664854154e-09,
+              "linf": 1.0056737664854154e-09
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 1.0056737664854154e-09,
+              "linf": 1.0056737664854154e-09
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 5,
+            "node_state": {
+              "different": true,
+              "l1": 1.7982358713197755e-08,
+              "linf": 1.1175870895385742e-08
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 8.381903171539307e-09,
+              "linf": 5.587935447692871e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 1.8006147683991003e-09,
+              "linf": 1.0477378964424133e-09
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 1.8006147683991003e-09,
+              "linf": 1.0477378964424133e-09
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 6,
+            "node_state": {
+              "different": true,
+              "l1": 1.0564690455794334e-08,
+              "linf": 1.0011717677116394e-08
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 4.7584762796759605e-09,
+              "linf": 4.6566128730773926e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 9.822542779147625e-10,
+              "linf": 9.022187441587448e-10
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 9.822542779147625e-10,
+              "linf": 9.022187441587448e-10
+            },
+            "candidate_different": true,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  8.453299960820004e-05
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  8.453305053990334e-05
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 7,
+            "node_state": {
+              "different": true,
+              "l1": 1.2405507732182741e-08,
+              "linf": 1.123407855629921e-08
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 5.573383532464504e-09,
+              "linf": 5.2241375669837e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 1.1514202924445271e-09,
+              "linf": 1.0104486136697233e-09
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 1.1514202924445271e-09,
+              "linf": 1.0104486136697233e-09
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 8,
+            "node_state": {
+              "different": true,
+              "l1": 1.2263853932381608e-08,
+              "linf": 1.102307578548789e-08
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 5.485617293743417e-09,
+              "linf": 5.1259121391922235e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 1.1414726941438857e-09,
+              "linf": 9.913492249324918e-10
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 1.1414726941438857e-09,
+              "linf": 9.913492249324918e-10
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 9,
+            "node_state": {
+              "different": true,
+              "l1": 1.2214854905323591e-08,
+              "linf": 1.101670932257548e-08
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 5.4673137128702365e-09,
+              "linf": 5.121933099871967e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 1.136214677899261e-09,
+              "linf": 9.907523690344533e-10
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 1.136214677899261e-09,
+              "linf": 9.907523690344533e-10
+            },
+            "candidate_different": true,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.886056253397328e-07
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.8865922868371854e-07
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            }
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 10,
+            "node_state": {
+              "different": true,
+              "l1": 1.2225115142427967e-08,
+              "linf": 1.1023189472325612e-08
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 5.471832764669671e-09,
+              "linf": 5.12494580107159e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 1.1371739105925371e-09,
+              "linf": 9.913314613640978e-10
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 1.1371739105925371e-09,
+              "linf": 9.913314613640978e-10
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 11,
+            "node_state": {
+              "different": true,
+              "l1": 1.222493040131667e-08,
+              "linf": 1.1022500245871925e-08
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 5.471645359023114e-09,
+              "linf": 5.124626056840498e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 1.137174576726352e-09,
+              "linf": 9.912701770531385e-10
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 1.137174576726352e-09,
+              "linf": 9.912701770531385e-10
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_node_state_divergence": true,
+        "any_action_potential_divergence": true,
+        "any_thought_token_divergence": true,
+        "any_operation_divergence": true,
+        "any_candidate_divergence": true
+      }
+    },
+    {
+      "parent_index": 0,
+      "direction": "function-first",
+      "parent_candidate_index": 1576,
+      "descendant_index": 3456,
+      "candidate_tick": 2,
+      "expected_write_l1": 3.2898846313855756e-08,
+      "entity_id": 8660003456,
+      "subject_id": 18660003456,
+      "intact_write": {
+        "settlement": {
+          "target_index_materialized": 1,
+          "argument_coordinate": 2,
+          "argument_value": 8.454475027974695e-05,
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            8.454475027974695e-05,
+            0.0,
+            0.0
+          ],
+          "objective_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            8.454475027974695e-05,
+            0.0,
+            0.0
+          ],
+          "physical_source": 1,
+          "physical_receiver": 0,
+          "raw_transfer": [
+            0.0,
+            8.454475027974695e-05,
+            0.0,
+            0.0
+          ],
+          "energy_committed": 0.0,
+          "raw_committed": [
+            0.0,
+            8.454475027974695e-05,
+            0.0,
+            0.0
+          ]
+        },
+        "feedback_nonzero": {
+          "4": 1.0,
+          "17": 8.454475027974695e-05,
+          "25": 8.454475027974695e-05
+        },
+        "feedback_plasticity_present": true,
+        "feedback_routed": true,
+        "modulation": 0.00010169322194997221,
+        "updated_nodes": 1,
+        "updated_edges": 1,
+        "applied_l1_delta": 3.2898846313855756e-08
+      },
+      "cut_write": {
+        "settlement": {
+          "target_index_materialized": 1,
+          "argument_coordinate": 2,
+          "argument_value": 8.454475027974695e-05,
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            8.454475027974695e-05,
+            0.0,
+            0.0
+          ],
+          "objective_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            8.454475027974695e-05,
+            0.0,
+            0.0
+          ],
+          "physical_source": 1,
+          "physical_receiver": 0,
+          "raw_transfer": [
+            0.0,
+            8.454475027974695e-05,
+            0.0,
+            0.0
+          ],
+          "energy_committed": 0.0,
+          "raw_committed": [
+            0.0,
+            8.454475027974695e-05,
+            0.0,
+            0.0
+          ]
+        },
+        "feedback_nonzero": {
+          "4": 1.0,
+          "17": 8.454475027974695e-05,
+          "25": 8.454475027974695e-05
+        },
+        "feedback_plasticity_present": false,
+        "feedback_routed": false,
+        "modulation": 0.0,
+        "updated_nodes": 0,
+        "updated_edges": 0,
+        "applied_l1_delta": 0.0
+      },
+      "learned_node_delta_nonzero": 1,
+      "learned_edge_delta_nonzero": 1,
+      "learned_l1": 3.2898847202034176e-08,
+      "realignment": {
+        "nonlearned_differences_before_realign": [],
+        "learned_only_exact_after_realign": true,
+        "unexpected_post_realign_arrays": []
+      },
+      "readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 4,
+            "node_state": {
+              "different": true,
+              "l1": 5.39512257091701e-09,
+              "linf": 5.39512257091701e-09
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 2.508386387489736e-09,
+              "linf": 2.508386387489736e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 4.852154233958572e-10,
+              "linf": 4.852154233958572e-10
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 4.852154233958572e-10,
+              "linf": 4.852154233958572e-10
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 5,
+            "node_state": {
+              "different": true,
+              "l1": 8.520487426721957e-09,
+              "linf": 5.587935447692871e-09
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 4.190951585769653e-09,
+              "linf": 2.7939677238464355e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 8.411404905928066e-10,
+              "linf": 4.656612873077393e-10
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 8.411404905928066e-10,
+              "linf": 4.656612873077393e-10
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 6,
+            "node_state": {
+              "different": true,
+              "l1": 5.0640664994716644e-09,
+              "linf": 4.889443516731262e-09
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 2.35741026699543e-09,
+              "linf": 2.3283064365386963e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 4.874891601502895e-10,
+              "linf": 4.511093720793724e-10
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 4.874891601502895e-10,
+              "linf": 4.511093720793724e-10
+            },
+            "candidate_different": true,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  8.45330287120305e-05
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  8.453299960820004e-05
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 7,
+            "node_state": {
+              "different": true,
+              "l1": 5.966285243630409e-09,
+              "linf": 5.4060365073382854e-09
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 2.673914423212409e-09,
+              "linf": 2.5138433557003736e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 5.538822733797133e-10,
+              "linf": 4.865796654485166e-10
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 5.538822733797133e-10,
+              "linf": 4.865796654485166e-10
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 8,
+            "node_state": {
+              "different": true,
+              "l1": 5.916035661357455e-09,
+              "linf": 5.318725015968084e-09
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 2.6470843295101076e-09,
+              "linf": 2.473825588822365e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 5.507274636329385e-10,
+              "linf": 4.783942131325603e-10
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 5.507274636329385e-10,
+              "linf": 4.783942131325603e-10
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 9,
+            "node_state": {
+              "different": true,
+              "l1": 5.893525667488575e-09,
+              "linf": 5.315314410836436e-09
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 2.6378756956546567e-09,
+              "linf": 2.4712107915547676e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 5.481979314936325e-10,
+              "linf": 4.780105200552498e-10
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 5.481979314936325e-10,
+              "linf": 4.780105200552498e-10
+            },
+            "candidate_different": true,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.8868571771690767e-07
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.88659853961326e-07
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            }
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 10,
+            "node_state": {
+              "different": true,
+              "l1": 5.898144195271016e-09,
+              "linf": 5.3182418469077675e-09
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 2.6399504804430762e-09,
+              "linf": 2.4725892444621422e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 5.486429088819023e-10,
+              "linf": 4.782805262948386e-10
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 5.486429088819023e-10,
+              "linf": 4.782805262948386e-10
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 11,
+            "node_state": {
+              "different": true,
+              "l1": 5.8980589301427244e-09,
+              "linf": 5.317936313531391e-09
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 2.6398585539766373e-09,
+              "linf": 2.472436477773954e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 5.486422427480875e-10,
+              "linf": 4.782494400501491e-10
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 5.486422427480875e-10,
+              "linf": 4.782494400501491e-10
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_node_state_divergence": true,
+        "any_action_potential_divergence": true,
+        "any_thought_token_divergence": true,
+        "any_operation_divergence": true,
+        "any_candidate_divergence": true
+      }
+    },
+    {
+      "parent_index": 1,
+      "direction": "function-first",
+      "parent_candidate_index": 1625,
+      "descendant_index": 1824,
+      "candidate_tick": 7,
+      "expected_write_l1": 8.762811982108987e-13,
+      "entity_id": 8660010016,
+      "subject_id": 18660010016,
+      "intact_write": {
+        "settlement": {
+          "target_index_materialized": 1,
+          "argument_coordinate": 2,
+          "argument_value": 1.934380655654877e-08,
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ],
+          "objective_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ],
+          "physical_source": 1,
+          "physical_receiver": 0,
+          "raw_transfer": [
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ],
+          "energy_committed": 0.0,
+          "raw_committed": [
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ]
+        },
+        "feedback_nonzero": {
+          "4": 1.0,
+          "17": 1.934380655654877e-08,
+          "25": 1.934380655654877e-08
+        },
+        "feedback_plasticity_present": true,
+        "feedback_routed": true,
+        "modulation": 4.633008199306232e-09,
+        "updated_nodes": 1,
+        "updated_edges": 1,
+        "applied_l1_delta": 8.762811982108987e-13
+      },
+      "cut_write": {
+        "settlement": {
+          "target_index_materialized": 1,
+          "argument_coordinate": 2,
+          "argument_value": 1.934380655654877e-08,
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ],
+          "objective_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ],
+          "physical_source": 1,
+          "physical_receiver": 0,
+          "raw_transfer": [
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ],
+          "energy_committed": 0.0,
+          "raw_committed": [
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ]
+        },
+        "feedback_nonzero": {
+          "4": 1.0,
+          "17": 1.934380655654877e-08,
+          "25": 1.934380655654877e-08
+        },
+        "feedback_plasticity_present": false,
+        "feedback_routed": false,
+        "modulation": 0.0,
+        "updated_nodes": 0,
+        "updated_edges": 0,
+        "applied_l1_delta": 0.0
+      },
+      "learned_node_delta_nonzero": 1,
+      "learned_edge_delta_nonzero": 1,
+      "learned_l1": 8.762811846583715e-13,
+      "realignment": {
+        "nonlearned_differences_before_realign": [],
+        "learned_only_exact_after_realign": true,
+        "unexpected_post_realign_arrays": []
+      },
+      "readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 9,
+            "node_state": {
+              "different": true,
+              "l1": 1.4371837053772651e-13,
+              "linf": 1.4371837053772651e-13
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 6.68076705068188e-14,
+              "linf": 6.68076705068188e-14
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 1.2927159342979166e-14,
+              "linf": 1.2927159342979166e-14
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 1.2927159342979166e-14,
+              "linf": 1.2927159342979166e-14
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 10,
+            "node_state": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "action_potentials": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "thought_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "operation_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 11,
+            "node_state": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "action_potentials": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "thought_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "operation_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 12,
+            "node_state": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "action_potentials": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "thought_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "operation_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 13,
+            "node_state": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "action_potentials": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "thought_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "operation_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 14,
+            "node_state": {
+              "different": true,
+              "l1": 1.1368683772161603e-13,
+              "linf": 1.1368683772161603e-13
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 8.526512829121202e-14,
+              "linf": 8.526512829121202e-14
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 1.4210854715202004e-14,
+              "linf": 1.4210854715202004e-14
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 1.4210854715202004e-14,
+              "linf": 1.4210854715202004e-14
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  4.640875772565778e-07
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  4.640875772565778e-07
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 15,
+            "node_state": {
+              "different": true,
+              "l1": 1.4654943925052066e-13,
+              "linf": 1.4210854715202004e-13
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 6.750155989720952e-14,
+              "linf": 6.750155989720952e-14
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 1.3322676295501878e-14,
+              "linf": 1.2878587085651816e-14
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 1.3322676295501878e-14,
+              "linf": 1.2878587085651816e-14
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 16,
+            "node_state": {
+              "different": true,
+              "l1": 1.4804824033376462e-13,
+              "linf": 1.429412144204889e-13
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 6.644684802381562e-14,
+              "linf": 6.644684802381562e-14
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 1.3378187446733136e-14,
+              "linf": 1.2850831510036187e-14
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 1.3378187446733136e-14,
+              "linf": 1.2850831510036187e-14
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.9343797674764573e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.9343797674764573e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            }
+          }
+        ],
+        "any_node_state_divergence": true,
+        "any_action_potential_divergence": true,
+        "any_thought_token_divergence": true,
+        "any_operation_divergence": true,
+        "any_candidate_divergence": false
+      }
+    },
+    {
+      "parent_index": 1,
+      "direction": "function-first",
+      "parent_candidate_index": 1625,
+      "descendant_index": 3263,
+      "candidate_tick": 7,
+      "expected_write_l1": 4.966168535430748e-13,
+      "entity_id": 8660011455,
+      "subject_id": 18660011455,
+      "intact_write": {
+        "settlement": {
+          "target_index_materialized": 1,
+          "argument_coordinate": 2,
+          "argument_value": 1.934380655654877e-08,
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ],
+          "objective_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ],
+          "physical_source": 1,
+          "physical_receiver": 0,
+          "raw_transfer": [
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ],
+          "energy_committed": 0.0,
+          "raw_committed": [
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ]
+        },
+        "feedback_nonzero": {
+          "4": 1.0,
+          "17": 1.934380655654877e-08,
+          "25": 1.934380655654877e-08
+        },
+        "feedback_plasticity_present": true,
+        "feedback_routed": true,
+        "modulation": 2.6257185314904063e-09,
+        "updated_nodes": 1,
+        "updated_edges": 1,
+        "applied_l1_delta": 4.966168535430748e-13
+      },
+      "cut_write": {
+        "settlement": {
+          "target_index_materialized": 1,
+          "argument_coordinate": 2,
+          "argument_value": 1.934380655654877e-08,
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ],
+          "objective_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ],
+          "physical_source": 1,
+          "physical_receiver": 0,
+          "raw_transfer": [
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ],
+          "energy_committed": 0.0,
+          "raw_committed": [
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ]
+        },
+        "feedback_nonzero": {
+          "4": 1.0,
+          "17": 1.934380655654877e-08,
+          "25": 1.934380655654877e-08
+        },
+        "feedback_plasticity_present": false,
+        "feedback_routed": false,
+        "modulation": 0.0,
+        "updated_nodes": 0,
+        "updated_edges": 0,
+        "applied_l1_delta": 0.0
+      },
+      "learned_node_delta_nonzero": 1,
+      "learned_edge_delta_nonzero": 1,
+      "learned_l1": 4.966168332142841e-13,
+      "realignment": {
+        "nonlearned_differences_before_realign": [],
+        "learned_only_exact_after_realign": true,
+        "unexpected_post_realign_arrays": []
+      },
+      "readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 9,
+            "node_state": {
+              "different": true,
+              "l1": 8.146261443187086e-14,
+              "linf": 8.146261443187086e-14
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 3.787248292752565e-14,
+              "linf": 3.787248292752565e-14
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 7.327471962526033e-15,
+              "linf": 7.327471962526033e-15
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 7.327471962526033e-15,
+              "linf": 7.327471962526033e-15
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 10,
+            "node_state": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "action_potentials": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "thought_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "operation_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 11,
+            "node_state": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "action_potentials": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "thought_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "operation_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 12,
+            "node_state": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "action_potentials": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "thought_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "operation_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 13,
+            "node_state": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "action_potentials": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "thought_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "operation_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 14,
+            "node_state": {
+              "different": true,
+              "l1": 1.1368683772161603e-13,
+              "linf": 1.1368683772161603e-13
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 5.684341886080802e-14,
+              "linf": 5.684341886080802e-14
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 7.105427357601002e-15,
+              "linf": 7.105427357601002e-15
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 7.105427357601002e-15,
+              "linf": 7.105427357601002e-15
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  4.640875772565778e-07
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  4.640875772565778e-07
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 15,
+            "node_state": {
+              "different": true,
+              "l1": 8.260059303211165e-14,
+              "linf": 7.815970093361102e-14
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 3.907985046680551e-14,
+              "linf": 3.907985046680551e-14
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 7.549516567451064e-15,
+              "linf": 7.105427357601002e-15
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 7.549516567451064e-15,
+              "linf": 7.105427357601002e-15
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 16,
+            "node_state": {
+              "different": true,
+              "l1": 8.310019339319297e-14,
+              "linf": 8.065770273901762e-14
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 3.749778265671466e-14,
+              "linf": 3.749778265671466e-14
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 7.528699885739343e-15,
+              "linf": 7.251144129583054e-15
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 7.528699885739343e-15,
+              "linf": 7.251144129583054e-15
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.9343797674764573e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.9343797674764573e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            }
+          }
+        ],
+        "any_node_state_divergence": true,
+        "any_action_potential_divergence": true,
+        "any_thought_token_divergence": true,
+        "any_operation_divergence": true,
+        "any_candidate_divergence": false
+      }
+    },
+    {
+      "parent_index": 1,
+      "direction": "function-first",
+      "parent_candidate_index": 1625,
+      "descendant_index": 3812,
+      "candidate_tick": 5,
+      "expected_write_l1": 4.7478111719900795e-11,
+      "entity_id": 8660012004,
+      "subject_id": 18660012004,
+      "intact_write": {
+        "settlement": {
+          "target_index_materialized": 1,
+          "argument_coordinate": 0,
+          "argument_value": 8.73363660502946e-07,
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            8.73363660502946e-07,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "objective_delta": [
+            8.344650268554688e-07,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "physical_source": 1,
+          "physical_receiver": 0,
+          "raw_transfer": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "energy_committed": 8.73363660502946e-07,
+          "raw_committed": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "feedback_nonzero": {
+          "4": 1.0,
+          "8": 8.344650268554688e-07,
+          "20": 8.73363660502946e-07
+        },
+        "feedback_plasticity_present": true,
+        "feedback_routed": true,
+        "modulation": 1.759924401767421e-07,
+        "updated_nodes": 1,
+        "updated_edges": 1,
+        "applied_l1_delta": 4.7478111719900795e-11
+      },
+      "cut_write": {
+        "settlement": {
+          "target_index_materialized": 1,
+          "argument_coordinate": 0,
+          "argument_value": 8.73363660502946e-07,
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            8.73363660502946e-07,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "objective_delta": [
+            8.344650268554688e-07,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "physical_source": 1,
+          "physical_receiver": 0,
+          "raw_transfer": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "energy_committed": 8.73363660502946e-07,
+          "raw_committed": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "feedback_nonzero": {
+          "4": 1.0,
+          "8": 8.344650268554688e-07,
+          "20": 8.73363660502946e-07
+        },
+        "feedback_plasticity_present": false,
+        "feedback_routed": false,
+        "modulation": 0.0,
+        "updated_nodes": 0,
+        "updated_edges": 0,
+        "applied_l1_delta": 0.0
+      },
+      "learned_node_delta_nonzero": 1,
+      "learned_edge_delta_nonzero": 1,
+      "learned_l1": 4.7478111719900795e-11,
+      "realignment": {
+        "nonlearned_differences_before_realign": [],
+        "learned_only_exact_after_realign": true,
+        "unexpected_post_realign_arrays": []
+      },
+      "readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 7,
+            "node_state": {
+              "different": true,
+              "l1": 1.3379519714362686e-11,
+              "linf": 1.3379519714362686e-11
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 6.220801651579677e-12,
+              "linf": 6.220801651579677e-12
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 1.2034817586936697e-12,
+              "linf": 1.2034817586936697e-12
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 1.2034817586936697e-12,
+              "linf": 1.2034817586936697e-12
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 8,
+            "node_state": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "action_potentials": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "thought_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "operation_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 9,
+            "node_state": {
+              "different": true,
+              "l1": 2.3283064365386963e-10,
+              "linf": 2.3283064365386963e-10
+            },
+            "action_potentials": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "thought_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "operation_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 10,
+            "node_state": {
+              "different": true,
+              "l1": 2.9103830456733704e-11,
+              "linf": 1.4551915228366852e-11
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 3.637978807091713e-12,
+              "linf": 3.637978807091713e-12
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 2.7284841053187847e-12,
+              "linf": 1.8189894035458565e-12
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 2.7284841053187847e-12,
+              "linf": 1.8189894035458565e-12
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  0
+                ]
+              ],
+              "argument_values": [
+                [
+                  2.095303534588311e-05
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  0
+                ]
+              ],
+              "argument_values": [
+                [
+                  2.095303534588311e-05
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 11,
+            "node_state": {
+              "different": true,
+              "l1": 1.1823431123048067e-11,
+              "linf": 1.0913936421275139e-11
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 3.637978807091713e-12,
+              "linf": 3.637978807091713e-12
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 1.0231815394945443e-12,
+              "linf": 9.094947017729282e-13
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 1.0231815394945443e-12,
+              "linf": 9.094947017729282e-13
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 12,
+            "node_state": {
+              "different": true,
+              "l1": 1.4154011296341196e-11,
+              "linf": 1.3642420526593924e-11
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 6.366462912410498e-12,
+              "linf": 6.366462912410498e-12
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 1.2718714970105793e-12,
+              "linf": 1.2221335055073723e-12
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 1.2718714970105793e-12,
+              "linf": 1.2221335055073723e-12
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  0
+                ]
+              ],
+              "argument_values": [
+                [
+                  8.733507570468646e-07
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  0
+                ]
+              ],
+              "argument_values": [
+                [
+                  8.733507570468646e-07
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            }
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 13,
+            "node_state": {
+              "different": true,
+              "l1": 1.3670842236024328e-11,
+              "linf": 1.318767317570746e-11
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 6.139089236967266e-12,
+              "linf": 6.139089236967266e-12
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 1.234568003383174e-12,
+              "linf": 1.1866063687193673e-12
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 1.234568003383174e-12,
+              "linf": 1.1866063687193673e-12
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 14,
+            "node_state": {
+              "different": true,
+              "l1": 1.3670842236024328e-11,
+              "linf": 1.3208989457780262e-11
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 6.142641950646066e-12,
+              "linf": 6.142641950646066e-12
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 1.2347900479880991e-12,
+              "linf": 1.1883827255587676e-12
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 1.2347900479880991e-12,
+              "linf": 1.1883827255587676e-12
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_node_state_divergence": true,
+        "any_action_potential_divergence": true,
+        "any_thought_token_divergence": true,
+        "any_operation_divergence": true,
+        "any_candidate_divergence": false
+      }
+    },
+    {
+      "parent_index": 1,
+      "direction": "function-first",
+      "parent_candidate_index": 1625,
+      "descendant_index": 5555,
+      "candidate_tick": 7,
+      "expected_write_l1": 3.487548791425432e-12,
+      "entity_id": 8660013747,
+      "subject_id": 18660013747,
+      "intact_write": {
+        "settlement": {
+          "target_index_materialized": 1,
+          "argument_coordinate": 2,
+          "argument_value": 1.934380655654877e-08,
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ],
+          "objective_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ],
+          "physical_source": 1,
+          "physical_receiver": 0,
+          "raw_transfer": [
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ],
+          "energy_committed": 0.0,
+          "raw_committed": [
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ]
+        },
+        "feedback_nonzero": {
+          "4": 1.0,
+          "17": 1.934380655654877e-08,
+          "25": 1.934380655654877e-08
+        },
+        "feedback_plasticity_present": true,
+        "feedback_routed": true,
+        "modulation": 1.8439211046938908e-08,
+        "updated_nodes": 1,
+        "updated_edges": 1,
+        "applied_l1_delta": 3.487548791425432e-12
+      },
+      "cut_write": {
+        "settlement": {
+          "target_index_materialized": 1,
+          "argument_coordinate": 2,
+          "argument_value": 1.934380655654877e-08,
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ],
+          "objective_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ],
+          "physical_source": 1,
+          "physical_receiver": 0,
+          "raw_transfer": [
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ],
+          "energy_committed": 0.0,
+          "raw_committed": [
+            0.0,
+            1.934380655654877e-08,
+            0.0,
+            0.0
+          ]
+        },
+        "feedback_nonzero": {
+          "4": 1.0,
+          "17": 1.934380655654877e-08,
+          "25": 1.934380655654877e-08
+        },
+        "feedback_plasticity_present": false,
+        "feedback_routed": false,
+        "modulation": 0.0,
+        "updated_nodes": 0,
+        "updated_edges": 0,
+        "applied_l1_delta": 0.0
+      },
+      "learned_node_delta_nonzero": 1,
+      "learned_edge_delta_nonzero": 1,
+      "learned_l1": 3.4875488998456494e-12,
+      "realignment": {
+        "nonlearned_differences_before_realign": [],
+        "learned_only_exact_after_realign": true,
+        "unexpected_post_realign_arrays": []
+      },
+      "readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 9,
+            "node_state": {
+              "different": true,
+              "l1": 5.719799633929767e-13,
+              "linf": 5.719799633929767e-13
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 2.659261699733406e-13,
+              "linf": 2.659261699733406e-13
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 5.143888787140227e-14,
+              "linf": 5.143888787140227e-14
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 5.143888787140227e-14,
+              "linf": 5.143888787140227e-14
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 10,
+            "node_state": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "action_potentials": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "thought_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "operation_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 11,
+            "node_state": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "action_potentials": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "thought_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "operation_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 12,
+            "node_state": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "action_potentials": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "thought_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "operation_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 13,
+            "node_state": {
+              "different": true,
+              "l1": 4.547473508864641e-13,
+              "linf": 4.547473508864641e-13
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 2.2737367544323206e-13,
+              "linf": 2.2737367544323206e-13
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 2.842170943040401e-14,
+              "linf": 2.842170943040401e-14
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 2.842170943040401e-14,
+              "linf": 2.842170943040401e-14
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 14,
+            "node_state": {
+              "different": true,
+              "l1": 5.684341886080801e-13,
+              "linf": 5.684341886080801e-13
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 2.8421709430404007e-13,
+              "linf": 2.8421709430404007e-13
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 5.3290705182007514e-14,
+              "linf": 4.973799150320701e-14
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 5.3290705182007514e-14,
+              "linf": 4.973799150320701e-14
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  4.640875772565778e-07
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  4.640875772565778e-07
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 15,
+            "node_state": {
+              "different": true,
+              "l1": 5.901945598907332e-13,
+              "linf": 5.684341886080801e-13
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 2.6645352591003757e-13,
+              "linf": 2.6645352591003757e-13
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 5.3734794391857577e-14,
+              "linf": 5.1514348342607263e-14
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 5.3734794391857577e-14,
+              "linf": 5.1514348342607263e-14
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 16,
+            "node_state": {
+              "different": true,
+              "l1": 5.879186026902516e-13,
+              "linf": 5.681566328519239e-13
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 2.6414981313394037e-13,
+              "linf": 2.6414981313394037e-13
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 5.3089477258794204e-14,
+              "linf": 5.109107581446892e-14
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 5.3089477258794204e-14,
+              "linf": 5.109107581446892e-14
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.9343797674764573e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  1.9343797674764573e-08
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            }
+          }
+        ],
+        "any_node_state_divergence": true,
+        "any_action_potential_divergence": true,
+        "any_thought_token_divergence": true,
+        "any_operation_divergence": true,
+        "any_candidate_divergence": false
+      }
+    },
+    {
+      "parent_index": 2,
+      "direction": "correspondence-first",
+      "parent_candidate_index": 3711,
+      "descendant_index": 2614,
+      "candidate_tick": 2,
+      "expected_write_l1": 1.1025295520994405e-07,
+      "entity_id": 8660018998,
+      "subject_id": 18660018998,
+      "intact_write": {
+        "settlement": {
+          "target_index_materialized": 1,
+          "argument_coordinate": 2,
+          "argument_value": 0.0010272832587361336,
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0010272832587361336,
+            0.0,
+            0.0
+          ],
+          "objective_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0010272832587361336,
+            0.0,
+            0.0
+          ],
+          "physical_source": 1,
+          "physical_receiver": 0,
+          "raw_transfer": [
+            0.0,
+            0.0010272832587361336,
+            0.0,
+            0.0
+          ],
+          "energy_committed": 0.0,
+          "raw_committed": [
+            0.0,
+            0.0010272832587361336,
+            0.0,
+            0.0
+          ]
+        },
+        "feedback_nonzero": {
+          "4": 1.0,
+          "17": 0.0010272832587361336,
+          "25": 0.0010272832587361336
+        },
+        "feedback_plasticity_present": true,
+        "feedback_routed": true,
+        "modulation": -0.0003463175962679088,
+        "updated_nodes": 1,
+        "updated_edges": 1,
+        "applied_l1_delta": 1.1025295520994405e-07
+      },
+      "cut_write": {
+        "settlement": {
+          "target_index_materialized": 1,
+          "argument_coordinate": 2,
+          "argument_value": 0.0010272832587361336,
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            0.0010272832587361336,
+            0.0,
+            0.0
+          ],
+          "objective_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0010272832587361336,
+            0.0,
+            0.0
+          ],
+          "physical_source": 1,
+          "physical_receiver": 0,
+          "raw_transfer": [
+            0.0,
+            0.0010272832587361336,
+            0.0,
+            0.0
+          ],
+          "energy_committed": 0.0,
+          "raw_committed": [
+            0.0,
+            0.0010272832587361336,
+            0.0,
+            0.0
+          ]
+        },
+        "feedback_nonzero": {
+          "4": 1.0,
+          "17": 0.0010272832587361336,
+          "25": 0.0010272832587361336
+        },
+        "feedback_plasticity_present": false,
+        "feedback_routed": false,
+        "modulation": 0.0,
+        "updated_nodes": 0,
+        "updated_edges": 0,
+        "applied_l1_delta": 0.0
+      },
+      "learned_node_delta_nonzero": 1,
+      "learned_edge_delta_nonzero": 1,
+      "learned_l1": 1.1025296053901457e-07,
+      "realignment": {
+        "nonlearned_differences_before_realign": [],
+        "learned_only_exact_after_realign": true,
+        "unexpected_post_realign_arrays": []
+      },
+      "readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 4,
+            "node_state": {
+              "different": true,
+              "l1": 1.8080754671245813e-08,
+              "linf": 1.8080754671245813e-08
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 8.407369023188949e-09,
+              "linf": 8.407369023188949e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 1.6261765267699957e-09,
+              "linf": 1.6261765267699957e-09
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 1.6261765267699957e-09,
+              "linf": 1.6261765267699957e-09
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 5,
+            "node_state": {
+              "different": true,
+              "l1": 3.460627340245992e-08,
+              "linf": 1.862645149230957e-08
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 1.0244548320770264e-08,
+              "linf": 8.381903171539307e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 3.763261702260934e-09,
+              "linf": 1.6298145055770874e-09
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 3.763261702260934e-09,
+              "linf": 1.6298145055770874e-09
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 6,
+            "node_state": {
+              "different": true,
+              "l1": 2.2584572434425354e-08,
+              "linf": 1.6298145055770874e-08
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 7.617927622050047e-09,
+              "linf": 7.566995918750763e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 2.648448571562767e-09,
+              "linf": 1.4551915228366852e-09
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 2.648448571562767e-09,
+              "linf": 1.4551915228366852e-09
+            },
+            "candidate_different": true,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0010269872145727277
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.001026988378725946
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            }
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 7,
+            "node_state": {
+              "different": true,
+              "l1": 2.4789187591522932e-08,
+              "linf": 1.8124410416930914e-08
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 8.712959242984653e-09,
+              "linf": 8.425558917224407e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 2.76122591458261e-09,
+              "linf": 1.6298145055770874e-09
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 2.76122591458261e-09,
+              "linf": 1.6298145055770874e-09
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 8,
+            "node_state": {
+              "different": true,
+              "l1": 2.5103872758336365e-08,
+              "linf": 1.7822458175942302e-08
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 8.587676347815432e-09,
+              "linf": 8.287315722554922e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 2.8454678613343276e-09,
+              "linf": 1.6027570381993428e-09
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 2.8454678613343276e-09,
+              "linf": 1.6027570381993428e-09
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 9,
+            "node_state": {
+              "different": true,
+              "l1": 2.494516593287699e-08,
+              "linf": 1.7813590602600016e-08
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 8.571817033953266e-09,
+              "linf": 8.281972441182006e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 2.8208262392581673e-09,
+              "linf": 1.6019896520447219e-09
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 2.8208262392581673e-09,
+              "linf": 1.6019896520447219e-09
+            },
+            "candidate_different": true,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  2.2910649022378493e-06
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  2.2921351501281606e-06
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            }
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 10,
+            "node_state": {
+              "different": true,
+              "l1": 2.4958296762633836e-08,
+              "linf": 1.7822884501583758e-08
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 8.577288213018619e-09,
+              "linf": 8.286278330160712e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 2.821739286673619e-09,
+              "linf": 1.6028387506139552e-09
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 2.821739286673619e-09,
+              "linf": 1.6028387506139552e-09
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 11,
+            "node_state": {
+              "different": true,
+              "l1": 2.496062201373661e-08,
+              "linf": 1.7821825792907475e-08
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 8.576897192469346e-09,
+              "linf": 8.285793384743556e-09
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 2.8222379988562807e-09,
+              "linf": 1.6027437155230473e-09
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 2.8222379988562807e-09,
+              "linf": 1.6027437155230473e-09
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          }
+        ],
+        "any_node_state_divergence": true,
+        "any_action_potential_divergence": true,
+        "any_thought_token_divergence": true,
+        "any_operation_divergence": true,
+        "any_candidate_divergence": true
+      }
+    },
+    {
+      "parent_index": 2,
+      "direction": "correspondence-first",
+      "parent_candidate_index": 3711,
+      "descendant_index": 5124,
+      "candidate_tick": 3,
+      "expected_write_l1": 7.74785391399746e-09,
+      "entity_id": 8660021508,
+      "subject_id": 18660021508,
+      "intact_write": {
+        "settlement": {
+          "target_index_materialized": 1,
+          "argument_coordinate": 2,
+          "argument_value": 9.849557500274386e-06,
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            9.849557500274386e-06,
+            0.0,
+            0.0
+          ],
+          "objective_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            9.849557500274386e-06,
+            0.0,
+            0.0
+          ],
+          "physical_source": 1,
+          "physical_receiver": 0,
+          "raw_transfer": [
+            0.0,
+            9.849557500274386e-06,
+            0.0,
+            0.0
+          ],
+          "energy_committed": 0.0,
+          "raw_committed": [
+            0.0,
+            9.849557500274386e-06,
+            0.0,
+            0.0
+          ]
+        },
+        "feedback_nonzero": {
+          "4": 1.0,
+          "17": 9.849557500274386e-06,
+          "25": 9.849557500274386e-06
+        },
+        "feedback_plasticity_present": true,
+        "feedback_routed": true,
+        "modulation": -2.2174466721480712e-05,
+        "updated_nodes": 1,
+        "updated_edges": 1,
+        "applied_l1_delta": 7.74785391399746e-09
+      },
+      "cut_write": {
+        "settlement": {
+          "target_index_materialized": 1,
+          "argument_coordinate": 2,
+          "argument_value": 9.849557500274386e-06,
+          "success": true,
+          "failure_reason": 0,
+          "resource_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "internal_resource_delta": [
+            0.0,
+            9.849557500274386e-06,
+            0.0,
+            0.0
+          ],
+          "objective_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            9.849557500274386e-06,
+            0.0,
+            0.0
+          ],
+          "physical_source": 1,
+          "physical_receiver": 0,
+          "raw_transfer": [
+            0.0,
+            9.849557500274386e-06,
+            0.0,
+            0.0
+          ],
+          "energy_committed": 0.0,
+          "raw_committed": [
+            0.0,
+            9.849557500274386e-06,
+            0.0,
+            0.0
+          ]
+        },
+        "feedback_nonzero": {
+          "4": 1.0,
+          "17": 9.849557500274386e-06,
+          "25": 9.849557500274386e-06
+        },
+        "feedback_plasticity_present": false,
+        "feedback_routed": false,
+        "modulation": 0.0,
+        "updated_nodes": 0,
+        "updated_edges": 0,
+        "applied_l1_delta": 0.0
+      },
+      "learned_node_delta_nonzero": 1,
+      "learned_edge_delta_nonzero": 1,
+      "learned_l1": 7.747854136042065e-09,
+      "realignment": {
+        "nonlearned_differences_before_realign": [],
+        "learned_only_exact_after_realign": true,
+        "unexpected_post_realign_arrays": []
+      },
+      "readback": {
+        "ticks": [
+          {
+            "relative_tick": 0,
+            "absolute_tick": 5,
+            "node_state": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "action_potentials": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 1.1641532182693481e-10,
+              "linf": 1.1641532182693481e-10
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 1.1641532182693481e-10,
+              "linf": 1.1641532182693481e-10
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 1,
+            "absolute_tick": 6,
+            "node_state": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "action_potentials": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "thought_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "operation_tokens": {
+              "different": false,
+              "l1": 0.0,
+              "linf": 0.0
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 2,
+            "absolute_tick": 7,
+            "node_state": {
+              "different": true,
+              "l1": 7.275957614183426e-10,
+              "linf": 7.275957614183426e-10
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 3.346940502524376e-10,
+              "linf": 3.346940502524376e-10
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 6.548361852765083e-11,
+              "linf": 6.548361852765083e-11
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 6.548361852765083e-11,
+              "linf": 6.548361852765083e-11
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 3,
+            "absolute_tick": 8,
+            "node_state": {
+              "different": true,
+              "l1": 8.549250196665525e-10,
+              "linf": 6.984919309616089e-10
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 3.4924596548080444e-10,
+              "linf": 3.346940502524376e-10
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 9.094947017729282e-11,
+              "linf": 6.548361852765083e-11
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 9.094947017729282e-11,
+              "linf": 6.548361852765083e-11
+            },
+            "candidate_different": true,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  9.847431101661641e-06
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  9.847447472566273e-06
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            }
+          },
+          {
+            "relative_tick": 4,
+            "absolute_tick": 9,
+            "node_state": {
+              "different": true,
+              "l1": 8.540155249647796e-10,
+              "linf": 7.048583938740194e-10
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 3.424247552175075e-10,
+              "linf": 3.2787283998914063e-10
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 8.839151632855646e-11,
+              "linf": 6.338041202980094e-11
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 8.839151632855646e-11,
+              "linf": 6.338041202980094e-11
+            },
+            "candidate_different": false,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "relative_tick": 5,
+            "absolute_tick": 10,
+            "node_state": {
+              "different": true,
+              "l1": 8.556071406928822e-10,
+              "linf": 7.057678885757923e-10
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 3.4289371342310915e-10,
+              "linf": 3.2810021366458386e-10
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 8.824940778140444e-11,
+              "linf": 6.343725544866174e-11
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 8.824940778140444e-11,
+              "linf": 6.343725544866174e-11
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 6,
+            "absolute_tick": 11,
+            "node_state": {
+              "different": true,
+              "l1": 8.559055686419015e-10,
+              "linf": 7.058389428493683e-10
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 3.4297187312404276e-10,
+              "linf": 3.2815705708344467e-10
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 8.831158027078345e-11,
+              "linf": 6.347811165596795e-11
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 8.831158027078345e-11,
+              "linf": 6.347811165596795e-11
+            },
+            "candidate_different": false,
+            "intact_candidate": null,
+            "cut_candidate": null
+          },
+          {
+            "relative_tick": 7,
+            "absolute_tick": 12,
+            "node_state": {
+              "different": true,
+              "l1": 8.558735942187923e-10,
+              "linf": 7.058176265672955e-10
+            },
+            "action_potentials": {
+              "different": true,
+              "l1": 3.4297276130246246e-10,
+              "linf": 3.2815350436976587e-10
+            },
+            "thought_tokens": {
+              "different": true,
+              "l1": 8.830913778012928e-11,
+              "linf": 6.347544712070885e-11
+            },
+            "operation_tokens": {
+              "different": true,
+              "l1": 8.830913778012928e-11,
+              "linf": 6.347544712070885e-11
+            },
+            "candidate_different": true,
+            "intact_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  5.054713980712222e-09
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            },
+            "cut_candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "argument_values": [
+                [
+                  5.070815767282966e-09
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            }
+          }
+        ],
+        "any_node_state_divergence": true,
+        "any_action_potential_divergence": true,
+        "any_thought_token_divergence": true,
+        "any_operation_divergence": true,
+        "any_candidate_divergence": true
+      }
+    }
+  ],
+  "aggregate": {
+    "descendants": 8,
+    "future_node_state_divergence": 8,
+    "future_action_potential_divergence": 8,
+    "future_thought_token_divergence": 8,
+    "future_operation_divergence": 8,
+    "future_candidate_divergence": 4
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST",
+  "claim_boundary": "Exact eight-source learned-only strict-later causal readback. Positive establishes source-specific future computational manifestation of the native learned deltas under matched ordinary context; candidate divergence is stronger secondary. It does not establish identifying/heldout donor representation, natural prevalence, transfer, G, fitness or Selection.",
+  "canonical_sha256": "a807218eaad141e2de266f42c34a0c5152d5f5fec037c4912ee5994f5268552c"
+}

@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "NATIVE_WRITE_QUALIFIED_EXACT_SOURCE_FUTURE_CAUSAL_READBACK_NEXT",
+      "status": "EXACT8_FUTURE_COMPUTE_READBACK_QUALIFIED_DONOR_REPRESENTATION_REVIEW_ACTIVE",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "v0.866 qualifies source-conditioned bidirectional sequential accumulation into native learned writes. Generic future-readback semantics are independently development-qualified; the active boundary is whether all eight exact native-write sources show strict-later learned-only graph/token causal divergence under matched ordinary context.",
+      "claim": "All eight exact v0.866 native writes causally alter strict-later graph state, Action potentials, ThoughtTokens and emitted operation tokens under learned-only matched readback. Four sources alter continuous candidate argument values, but no candidate Action/target/argument-coordinate identity changes. The active boundary is reusable donor representation, not writer/readback reachability.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1508,7 +1508,8 @@
         "docs/迭代/v0.864_post86d_SHARE_feedback_address_correspondence_counterfactual机械预检.md",
         "docs/迭代/v0.865_post86d_generic_feedback_address_search_support_source-first审查.md",
         "docs/迭代/v0.866_post86d_bidirectional_function_address_sequential_accumulation机械预检.md",
-        "docs/迭代/v0.867_post86d_native_write_future_causal_readback_source-first审查.md"
+        "docs/迭代/v0.867_post86d_native_write_future_causal_readback_source-first审查.md",
+        "docs/迭代/v0.868_post86d_native_write_learned_only_future_causal_readback机械预检.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
@@ -1526,11 +1527,12 @@
         "EVID-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-COUNTERFACTUAL",
         "EVID-SUBJECT-KNOWLEDGE-GENERIC-FEEDBACK-ADDRESS-SEARCH-SUPPORT-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-FUNCTION-ADDRESS-SEQUENTIAL-ACCUMULATION",
-        "EVID-SUBJECT-KNOWLEDGE-NATIVE-WRITE-FUTURE-CAUSAL-READBACK-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-NATIVE-WRITE-FUTURE-CAUSAL-READBACK-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-NATIVE-WRITE-LEARNED-ONLY-FUTURE-CAUSAL-READBACK"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
-        "v0.866 qualifies source-conditioned native writes; v0.867 selects exact-source learned-only future readback and does not yet establish that those writes alter later computation.",
+        "v0.868 qualifies strict-later computational readback in8/8 exact native-write sources; candidate structural identity remains unchanged, so reusable donor representation is still unqualified.",
         "The eight native writes are conditional local capability evidence, not de-novo natural prevalence.",
         "Observed consequence ports vary with ordinary operation/settlement (including raw and energy SHARE); no fixed semantic port mapping is admitted.",
         "Further local reachability/address search is low value unless future causal readback exposes a new generic gap.",

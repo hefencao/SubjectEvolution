@@ -8,37 +8,33 @@
 
 ## 1. 当前任务
 
-v0.866 已机械关闭 cross-birth partial-capability accumulation 与 native write reachability：function-first 与 correspondence-first 两种顺序都产生 operational joint，合计8个，且8/8无需address remap即可经 ordinary settlement → feedback → prior-eligibility plasticity 写入node+edge learned delta。v0.867确认generic future-readback机制已有独立qualification，当前最前边界具体化为 **v0.866八条exact native write是否在learned-only matched条件下因果改变未来ordinary graph/token/candidate行为**。
+v0.868 已关闭 exact-source future computational readback：全部8条native-write source在learned-only matched strict-later readback中都出现node-state、Action-potential、ThoughtToken与emitted-operation exact divergence；4/8进一步出现candidate payload差异。后者全部保持Action/target/argument-coordinate/ObjectiveItem identity不变，仅连续argument value微调。当前最前边界因此不再是writer/readback，而是 **如何区分可复用donor representation与已证明的连续计算扰动**。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK`。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST`。
 
 ## 2. 当前功能边界
 
 | 功能层 | 当前判断 | 处置 |
 |---|---|---|
-| world / lifecycle | 稳定物理底座 | FOUNDATION；不扩同类funnel |
-| heredity / organization | 已有多种default-off/shared substrate | DOWNSTREAM；当前不作为cognition救援 |
-| Subject Graph compute / state / generic plasticity | stable core | FOUNDATION |
-| fact/address/recall | shared component链已足以支撑当前问题 | FOUNDATION/REFERENCE |
-| parameterized operation / binding / world route | hard local reachability已关闭 | ENABLER；停止扩scale |
-| feedback ingress + eligibility | same-source共位已资格化 | ENABLER |
-| generic consequence-address search | role-neutral表达与自然供给已positive | ENABLER；不再搜索port |
-| cross-birth function/address accumulation | 两种顺序均positive | ENABLER；已关闭 |
-| ordinary settlement → learned write | 8/8 operational joint native write positive | ENABLER/source-conditioned；不等于donor knowledge |
-| learned delta → future causal behavior | 尚未资格化 | **当前最前开放边界** |
-| donor reusable representation / heldout competence | 未资格化 | DOWNSTREAM，高价值 |
+| world / lifecycle | 稳定物理底座 | FOUNDATION |
+| Subject Graph compute / generic plasticity | stable core | FOUNDATION |
+| parameterized operation / binding / world route | hard local reachability已关闭 | ENABLER |
+| consequence-address / eligibility / native write | 双向sequential accumulation与8/8 native write positive | ENABLER/source-conditioned |
+| learned delta → future computation | 8/8 graph/token/operation causal readback positive | **已关闭** |
+| future candidate manifestation | 4/8连续argument value改变；结构identity不变 | SUPPORTING，不等于knowledge |
+| donor reusable representation / heldout competence | 尚未定义并资格化 | **当前最前开放边界** |
 | receiver reuse / joint composition | 未资格化 | DOWNSTREAM，高价值 |
-| ecology / Selection | donor Learning前置未关闭 | HOLD |
+| ecology / Selection | donor representation前置未关闭 | HOLD |
 
 ## 3. 下一动作
 
-v0.866固定24576 descendants得到8个operational joint：function-first 6、correspondence-first 2；全部8个都通过production settlement/feedback/plasticity发生native learned write。结果还包含raw coordinate2→ports17/25与energy coordinate0→ports8/20，说明不是固定port模板。
+先source-first定义donor representation最低证据，禁止把任何float差异直接升级为Knowledge。候选必须同时满足：identifying experience可归因、严格later保持、在未重复同一feedback的heldout context中出现结构化relation/operation差异，并且不依赖correct-Action teacher、SHARE专用decoder或semantic reward。
 
-下一步固定全部8条native-write source做learned-only matched future causal readback：intact仅允许一次已有native write，control抑制该write；随后两臂所有非learned state重新对齐，只保留learned arrays差异，固定8 ticks ordinary context且禁止fresh write。primary只认exact graph/token causal divergence，candidate为secondary；不得放大学习率、重复反馈、延horizon或调阈值制造effect。只有future causal effect positive后才进入identifying/heldout donor representation；fresh prevalence、transfer、G、Selection继续HOLD。
+transfer、X/Y→G、fitness、Selection继续HOLD；不再扩local operation/address/readback reachability。
 
 ## 4. 类型化任务进度树
 
-- `[MAIN-EXP]`：当前科学主线只推进 learned delta future causal readback → donor reusable representation。
+- `[MAIN-EXP]`：当前科学主线只推进 donor reusable representation / heldout competence；operation/write/readback不再扩scale。
 - `[BRANCH-EXP]`：无需要晋升的竞争科学支线。
 - `[PARAM-EXP]`：无结果救援参数分支。
 - `[EVOLVE-ENV]`：当前不改 world/resource/sensor。
