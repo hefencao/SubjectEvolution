@@ -10241,6 +10241,18 @@
         "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-CAUSALITY-SOURCE-FIRST-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-WRITE-CUT-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL",
+      "status": "ALL8_FOUNDER_ON_LEARNED_WRITE_CAUSAL_EXECUTION_SELECTED",
+      "source_doc": "docs/迭代/v0.923_integrated_sender_content_learned_write_causal_panel机械预检.md",
+      "decision": "Execute all8 fixed founder-ON intact/cut pairs. Cut calls original feedback-plasticity writer, preserves returned batch/accounting/cost, and restores only persistent learned arrays.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-CAUSALITY-SOURCE-FIRST-REVIEW",
+        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-WRITE-CUT-PREFLIGHT"
+      ],
+      "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
     }
   ]
 }

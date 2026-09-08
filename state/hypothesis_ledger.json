@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_INTEGRATED_SENDER_CONTENT_ALL8_LEARNED_WRITE_CUT_PREFLIGHT_NEXT",
-      "question": "Do persistent local learned deltas causally change the natural sender carrier/SIGNAL/packet funnel under the prequalified founder substrate, when the original feedback-plasticity opportunity and cost computation are preserved?",
+      "status": "ACTIVE_INTEGRATED_SENDER_CONTENT_ALL8_LEARNED_WRITE_CAUSAL_EXECUTION_NEXT",
+      "question": "Does persistent local learned state causally alter the natural carrier/SIGNAL/packet/physical-ingress funnel when feedback-plasticity opportunity and cost remain active?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
+        "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
       ],
-      "note": "Nonlearning worlds also send nonzero packets; learned co-location is not causality. v0.922 selects all8 founder-ON intact vs learned-write-cut, with original writer called and only persistent learned arrays restored. No source selection or founder/rate retuning."
+      "note": "v0.923 qualifies the study cut. Execute all8 founder-ON intact/cut fixed256. The cut runs the original writer and restores only persistent learned arrays; no source selection, founder/rate tuning or default change."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6349,7 +6349,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
+    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
   ],
   "note": "v0.914 admits default-off shared implementation of role-neutral founder initialization. Default-on production activation remains unqualified; implementation must separate genesis accounting from birth mutation and pass FULL."
 }

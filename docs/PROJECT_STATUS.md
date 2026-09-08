@@ -8,13 +8,13 @@
 
 ## 1. 当前任务
 
-v0.922已完成v0.921 source-first归因：nonzero packet不能整体称Knowledge，因为916101/102/108没有learned state仍产生quantized packet；自然`quantized nonzero + sender learned state`只有19次、分布3/8 worlds，且916105有Learning却无该co-location。
+v0.923已资格化all8 learned-write causal cut：study cut调用原feedback-plasticity writer，保留routing/modulation/update opportunity/L1/cost batch，只恢复node/edge persistent learned arrays。fake-writer probe **11/11 facts、17/17 contracts**。
 
-下一因果panel不得挑3个winner，而是全部8 seed founder ON，比较`learning-intact`与`learned-write-cut`。cut调用原feedback-plasticity writer完整计算routing/modulation/update opportunity/cost，再只恢复node/edge learned delta arrays，因此只取消跨activation learned persistence。
+下一执行固定8 seed、两臂都founder ON，比较learning-intact vs learned-write-cut；不挑3个co-location winner。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST`
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL`
 
-next：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL`
+next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL`
 
 ## 2. 当前网络结构
 
@@ -42,7 +42,7 @@ next：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT
 
 ## 4. 下一动作
 
-做`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL` mechanical preflight：证明cut arm learned L1保持0，同时feedback/eligibility/writer accounting与physical cost仍经过原production writer；然后才能执行all8 intact/cut panel。
+执行`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL`全部16 arms /4096 steps。cut arm final learned node/edge L1必须为0，但prospective writer accounting/cost仍应存在；比较natural nonzero carrier、SIGNAL、quantized packet与physical ingress是否因persistent learned state改变。
 
 ## 5. 类型化任务进度树
 

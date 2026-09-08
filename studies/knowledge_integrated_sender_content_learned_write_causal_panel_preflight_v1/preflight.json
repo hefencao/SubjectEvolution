@@ -1,0 +1,87 @@
+{
+  "schema": "se-integrated-sender-content-learned-write-causal-panel-preflight-v1",
+  "status": "ALL8_FOUNDER_ON_LEARNED_WRITE_CUT_MECHANICS_QUALIFIED_EXECUTION_NEXT",
+  "review_sha256": "69b9e30ec24b5b9457db1e64a47ad6f17c00c318dcf9b878b103607ed7f00c75",
+  "panel": {
+    "seeds": [
+      916101,
+      916102,
+      916103,
+      916104,
+      916105,
+      916106,
+      916107,
+      916108
+    ],
+    "ticks": 256,
+    "initial_entities": 24,
+    "max_entities": 64,
+    "arms": [
+      "learning-intact",
+      "learned-write-cut"
+    ],
+    "founder_on_both": true,
+    "logical_world_steps": 4096
+  },
+  "cut_probe": {
+    "fake_writer_calls": 1,
+    "returned_same_batch_identity": true,
+    "learned_arrays_restored_inside_cut": true,
+    "context_restores_prior_callable": true,
+    "module_restored_to_production_after_probe": true,
+    "accounting": {
+      "calls": 1,
+      "routed_rows": 1,
+      "modulated_rows": 1,
+      "prospective_updated_nodes": 1,
+      "prospective_updated_edges": 1,
+      "prospective_l1_delta": 0.75,
+      "prospective_cost_units": 7,
+      "prospective_energy_cost": 0.125
+    }
+  },
+  "source_facts": {
+    "v0922_exact": true,
+    "fixed_all8_seeds": true,
+    "both_arms_founder_on": true,
+    "fake_original_called_once": true,
+    "batch_identity_preserved": true,
+    "only_persistent_arrays_restored": true,
+    "context_restores_previous_callable": true,
+    "module_restored_to_production": true,
+    "prospective_updates_preserved": true,
+    "prospective_cost_preserved": true,
+    "routing_modulation_preserved": true
+  },
+  "source_fact_passed": 11,
+  "source_fact_total": 11,
+  "preflight_contracts": {
+    "zero_simulation_preflight": true,
+    "zero_world_steps_preflight": true,
+    "all8_intact_cut_required": true,
+    "same_founder_on_world_horizon": true,
+    "cut_calls_original_writer": true,
+    "cut_does_not_disable_feedback": true,
+    "cut_does_not_disable_eligibility": true,
+    "cut_returns_original_batch": true,
+    "cut_preserves_writer_cost_accounting": true,
+    "cut_restores_only_node_edge_learned_arrays": true,
+    "expected_cut_final_learned_l1_zero": true,
+    "no_seed_selection": true,
+    "no_window_extension": true,
+    "no_rate_founder_codec_tuning": true,
+    "no_NGLK_GenomeOrganization_two_parent_readback": true,
+    "production_default_remains_off": true,
+    "panel_execution_separate_unit": true
+  },
+  "preflight_contract_passed": 17,
+  "preflight_contract_total": 17,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "new_mechanism": false,
+  "next_component": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL",
+  "claim_boundary": "Mechanical cut qualification only. The study cut calls the original feedback-plasticity writer, preserves its returned routing/modulation/update/cost batch, then restores only persistent node/edge learned arrays. No world result or learned-causal sender-content claim yet.",
+  "canonical_sha256": "c3999f0642b499dad98ac54a8e0d62a36270d706204edb3706f5985bc8a86587"
+}

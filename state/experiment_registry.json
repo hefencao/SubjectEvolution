@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
+    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
   ],
   "experiments": [
     {
@@ -56631,15 +56631,16 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PLANNED_ALL8_FOUNDER_ON_LEARNED_WRITE_CAUSAL_PANEL_PREFLIGHT",
+      "status": "COMPLETE_ALL8_FOUNDER_ON_LEARNED_WRITE_CUT_MECHANICS_QUALIFIED_EXECUTION_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Mechanically validate the all8 founder-ON intact vs learned-write-cut panel, including zero learned persistence in cut while original writer batch/accounting/cost remains observable.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.922_integrated_sender_content_learned_causality_source-first审查.md",
+      "source_doc": "docs/迭代/v0.923_integrated_sender_content_learned_write_causal_panel机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.922_integrated_sender_content_learned_causality_source-first审查.md",
-        "studies/knowledge_integrated_sender_content_learned_causality_source_first_review_v1/review.json"
+        "docs/迭代/v0.923_integrated_sender_content_learned_write_causal_panel机械预检.md",
+        "studies/knowledge_integrated_sender_content_learned_write_causal_panel_preflight_v1/preflight.json",
+        "docs/迭代/v0.922_integrated_sender_content_learned_causality_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -56672,29 +56673,93 @@
           "learned-write-cut"
         ],
         "founder_on_both": true,
-        "cut_contract": {
-          "arms": [
-            "learning-intact",
-            "learned-write-cut"
-          ],
-          "seeds": [
-            916101,
-            916102,
-            916103,
-            916104,
-            916105,
-            916106,
-            916107,
-            916108
-          ],
-          "ticks": 256,
-          "initial_entities": 24,
-          "max_entities": 64,
-          "founder_on_both": true,
-          "writer_wrapper": "call original apply_distributed_feedback_plasticity then restore only node_learned_bias_delta and edge_learned_forward_gate_delta for affected rows; return original batch unchanged",
-          "expected_cut_learned_l1": 0.0,
-          "feedback_eligibility_cost_preserved_by_construction": true
+        "logical_world_steps": 4096,
+        "cut_probe": {
+          "fake_writer_calls": 1,
+          "returned_same_batch_identity": true,
+          "learned_arrays_restored_inside_cut": true,
+          "context_restores_prior_callable": true,
+          "module_restored_to_production_after_probe": true,
+          "accounting": {
+            "calls": 1,
+            "routed_rows": 1,
+            "modulated_rows": 1,
+            "prospective_updated_nodes": 1,
+            "prospective_updated_edges": 1,
+            "prospective_l1_delta": 0.75,
+            "prospective_cost_units": 7,
+            "prospective_energy_cost": 0.125
+          }
         },
+        "production_default_change_authorized": false,
+        "preflight_sha256": "c3999f0642b499dad98ac54a8e0d62a36270d706204edb3706f5985bc8a86587"
+      },
+      "development_seeds": [
+        916101,
+        916102,
+        916103,
+        916104,
+        916105,
+        916106,
+        916107,
+        916108
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-CAUSALITY-SOURCE-FIRST-REVIEW",
+        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-WRITE-CUT-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Cut mechanics qualified: original production writer runs and returns the same routing/modulation/update/cost batch, while only persistent node/edge learned arrays are restored. All8 founder-ON intact/cut execution may proceed; no source selection or default change.",
+      "next_experiment_ids": [
+        "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
+      ]
+    },
+    {
+      "id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL",
+      "type": "EXPERIMENT",
+      "status": "PLANNED_ALL8_FOUNDER_ON_LEARNED_WRITE_CAUSAL_EXECUTION",
+      "evidence_class": "DEVELOPMENT",
+      "new_mechanism": false,
+      "purpose": "Execute all8 founder-ON intact vs learned-write-cut arms to test whether persistent local learned deltas causally alter natural carrier/SIGNAL/packet/physical-ingress counts.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL",
+      "source_doc": "docs/迭代/v0.923_integrated_sender_content_learned_write_causal_panel机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.923_integrated_sender_content_learned_write_causal_panel机械预检.md",
+        "studies/knowledge_integrated_sender_content_learned_write_causal_panel_preflight_v1/preflight.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "All8 fixed seeds required.",
+        "Both arms founder ON and otherwise identical.",
+        "Exactly256 ticks; no extension/replacement/run-until-positive.",
+        "Cut calls original writer and restores only persistent learned arrays.",
+        "Cut final learned node/edge L1 must be zero.",
+        "No founder/rate/codec tuning or NGLK/GO/two-parent/readback.",
+        "Production default remains OFF."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 16,
+        "simulation_step_calls_authorized": 4096,
+        "fixed_seeds": [
+          916101,
+          916102,
+          916103,
+          916104,
+          916105,
+          916106,
+          916107,
+          916108
+        ],
+        "ticks": 256,
+        "initial_entities": 24,
+        "max_entities": 64,
+        "paired_arms": [
+          "learning-intact",
+          "learned-write-cut"
+        ],
+        "founder_on_both": true,
+        "max_workers": 8,
+        "preflight_sha256": "c3999f0642b499dad98ac54a8e0d62a36270d706204edb3706f5985bc8a86587",
         "production_default_change_authorized": false
       },
       "development_seeds": [
@@ -56708,10 +56773,10 @@
         916108
       ],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-CAUSALITY-SOURCE-FIRST-REVIEW"
+        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-WRITE-CUT-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned cut-mechanics preflight only; no causal panel result yet.",
+      "result_summary": "Planned fixed causal execution only; no result yet.",
       "next_experiment_ids": []
     }
   ]

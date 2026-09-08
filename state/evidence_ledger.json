@@ -32553,6 +32553,57 @@
         "studies/knowledge_integrated_sender_content_learned_causality_source_first_review_v1/test_review.py"
       ],
       "claim_boundary": "Source-first causal design only. Natural packet content is positive but not equivalent to learned Knowledge; all8 learned-write cut is required before any learned-causal sender-content claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-WRITE-CUT-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "ALL8_FOUNDER_ON_LEARNED_WRITE_CUT_MECHANICS_QUALIFIED_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.923_integrated_sender_content_learned_write_causal_panel机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "c3999f0642b499dad98ac54a8e0d62a36270d706204edb3706f5985bc8a86587",
+        "facts": "11/11",
+        "contracts": "17/17",
+        "fixed_seeds": [
+          916101,
+          916102,
+          916103,
+          916104,
+          916105,
+          916106,
+          916107,
+          916108
+        ],
+        "cut_probe": {
+          "fake_writer_calls": 1,
+          "returned_same_batch_identity": true,
+          "learned_arrays_restored_inside_cut": true,
+          "context_restores_prior_callable": true,
+          "module_restored_to_production_after_probe": true,
+          "accounting": {
+            "calls": 1,
+            "routed_rows": 1,
+            "modulated_rows": 1,
+            "prospective_updated_nodes": 1,
+            "prospective_updated_edges": 1,
+            "prospective_l1_delta": 0.75,
+            "prospective_cost_units": 7,
+            "prospective_energy_cost": 0.125
+          }
+        },
+        "next_component": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.923_integrated_sender_content_learned_write_causal_panel机械预检.md",
+        "studies/knowledge_integrated_sender_content_learned_write_causal_panel_preflight_v1/preflight.json",
+        "studies/knowledge_integrated_sender_content_learned_write_causal_panel_preflight_v1/preflight.py",
+        "studies/knowledge_integrated_sender_content_learned_write_causal_panel_preflight_v1/cut.py",
+        "studies/knowledge_integrated_sender_content_learned_write_causal_panel_preflight_v1/test_preflight.py"
+      ],
+      "claim_boundary": "Mechanical cut qualification only; no world result or learned-causal sender-content claim."
     }
   ]
 }
