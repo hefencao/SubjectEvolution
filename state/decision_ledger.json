@@ -9288,6 +9288,18 @@
         "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-RESULT-REVIEW"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OPPORTUNITY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST",
+      "status": "SELECT_NEW_IDENTITY_1024X256_POST_TRIPLE_OWNER_OPPORTUNITY_GRID",
+      "source_doc": "docs/迭代/v0.843_post86d_parameterized_operation_post_triple_owner_opportunity_source-first审查.md",
+      "decision": "Reject continuation of the observed v0.838128-generation family and defer standing-triple mutation as a result-conditioned control. v0.842 shows pairwise post-owner maturation but zero post-triple owner exposure. Select a new identity1024x256 U0 grid at unchanged p=.01, fixed before outcome, with the primary funnel triple formation -> later owner hit -> retention/loss -> functional triple. Generation256 is a hard stop; zero is valid.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OPPORTUNITY-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-DRIVE-COHISTORY-ATTRIBUTION"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_POST_TRIPLE_OWNER_OPPORTUNITY_GRID"
     }
   ]
 }

@@ -29555,6 +29555,39 @@
       ],
       "claim_boundary": "Exact frozen128-generation zero-world cohistory attribution. Shows pairwise functional maturation can follow additional owner mutation and that the only structural triple had no post-formation owner-hit opportunity. Does not estimate deeper-grid prevalence, prove a next mutation would mature the triple, test binding/task/Learning/transfer/G/fitness/Selection, or admit a new mechanism.",
       "report_sha256": "40a9c90c99bd09730164b413c87f9d235d7b352dcd2d63cd034740fad2f59746"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OPPORTUNITY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "POST_TRIPLE_OPPORTUNITY_UNDEREXPOSED_NEW_IDENTITY_256_GRID_SELECTED",
+      "source_doc": "docs/迭代/v0.843_post86d_parameterized_operation_post_triple_owner_opportunity_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "058837f5acaa4e189d2835e59ad009f621d1468d03a8d362c626d6a609f8cf9c",
+        "source_facts": "13/13",
+        "contracts": "30/30",
+        "new_identity_entity_base": 8440000000,
+        "new_identity_subject_base": 18440000000,
+        "lineages": 1024,
+        "generations": 256,
+        "births": 262144,
+        "expected_ge6_owner_hit_lineages": 46.36913555812428,
+        "old_grid_extension_rejected": true,
+        "standing_triple_assay_primary": false,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_POST_TRIPLE_OWNER_OPPORTUNITY_GRID"
+      },
+      "artifacts": [
+        "docs/迭代/v0.843_post86d_parameterized_operation_post_triple_owner_opportunity_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_parameterized_operation_post_triple_opportunity_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-DRIVE-COHISTORY-ATTRIBUTION"
+      ],
+      "claim_boundary": "Zero-Simulation design review. Selects a new fixed identity/depth mechanical opportunity grid to expose post-triple mutation opportunity; does not itself provide new formation/functional outcomes, binding, task, Learning, transfer, G, fitness or Selection evidence.",
+      "report_sha256": "c42821975071a55f0888de503efc787a043013ad4dd66cff8d625735b2cfacc0"
     }
   ]
 }

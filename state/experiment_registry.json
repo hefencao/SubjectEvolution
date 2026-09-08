@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_POST_TRIPLE_OWNER_OPPORTUNITY_GRID",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -52074,16 +52074,16 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_POST_TRIPLE_OPPORTUNITY_IDENTIFIABILITY_REVIEW",
+      "status": "COMPLETE_NEW_IDENTITY_1024X256_POST_TRIPLE_OPPORTUNITY_GRID_SELECTED",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Review v0.842 pairwise immediate/post-hit maturation and zero post-triple owner exposure; select the lowest-debt next design that can distinguish insufficient generic post-formation opportunity from a hard parameterized-operation coadaptation gap without extending v0.838.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION",
-      "source_doc": "docs/迭代/v0.842_post86d_parameterized_operation_role_drive_cohistory_attribution机械预检.md",
+      "source_doc": "docs/迭代/v0.843_post86d_parameterized_operation_post_triple_owner_opportunity_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.843_post86d_parameterized_operation_post_triple_owner_opportunity_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_parameterized_operation_post_triple_opportunity_review_v1/review.json",
         "docs/迭代/v0.842_post86d_parameterized_operation_role_drive_cohistory_attribution机械预检.md",
-        "studies/cognition_subject_vm_post86d_parameterized_operation_role_drive_cohistory_attribution_v1/preflight.json",
-        "docs/迭代/v0.841_post86d_parameterized_operation_token_coactivation_result_source-first审查.md",
         "docs/迭代/v0.840_post86d_parameterized_operation_token_coactivation_replay机械预检.md"
       ],
       "exploration_refs": [],
@@ -52096,19 +52096,79 @@
         "No binder/NGLK/GenomeOrganization/ABI admission before an unexplained result requires it; D/binding/transfer/G/Selection remain HOLD."
       ],
       "protocol": {
-        "v0842_canonical_sha256": "9c9f2cd1c6191cbd27d9190f64c812ff2b6199072af9ebcaa93cf29c8e433e57",
-        "triple_post_structural_owner_hit_lineages": 0,
-        "pairwise_post_hit_maturation_witnesses": 2,
+        "review_canonical_sha256": "058837f5acaa4e189d2835e59ad009f621d1468d03a8d362c626d6a609f8cf9c",
+        "source_facts": "13/13",
+        "contracts": "30/30",
+        "new_lineages": 1024,
+        "new_generations": 256,
+        "new_births": 262144,
+        "owner_p": 0.01,
+        "entity_base": 8440000000,
+        "subject_base": 18440000000,
+        "expected_ge6_hits": 46.36913555812428,
+        "old_grid_extension": false,
+        "Simulation_runs": 0,
         "fresh_runs": 0,
         "shared_runtime_change": false
       },
       "development_seeds": [],
       "evidence_ids": [
         "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-DRIVE-COHISTORY-ATTRIBUTION",
-        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-RESULT-REVIEW"
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OPPORTUNITY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending post-triple opportunity identifiability review; no new grid or mechanism is yet authorized.",
+      "result_summary": "v0.843 rejects extending the observed v0.838 family and selects a new-identity fixed1024x256 de-novo U0 grid whose primary estimand is structural triple formation followed by later topology-owner opportunity and functional maturation. The window doubles depth and raises planned >=6-hit exposure from about1.97 to46.37 lineages without changing p=.01 or adding assistance.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_POST_TRIPLE_OWNER_OPPORTUNITY_GRID"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_POST_TRIPLE_OWNER_OPPORTUNITY_GRID",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_NEW_IDENTITY_1024X256_POST_TRIPLE_OPPORTUNITY_GRID",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Run a new-identity fixed1024x256 zero-world U0 grid at production p=.01 and measure the full de-novo structural-triple -> post-triple owner-hit -> retention/loss -> fresh-zero functional-triple funnel, without extending v0.838.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.843_post86d_parameterized_operation_post_triple_owner_opportunity_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.843_post86d_parameterized_operation_post_triple_owner_opportunity_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_parameterized_operation_post_triple_opportunity_review_v1/review.json",
+        "docs/迭代/v0.842_post86d_parameterized_operation_role_drive_cohistory_attribution机械预检.md",
+        "docs/迭代/v0.840_post86d_parameterized_operation_token_coactivation_replay机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Use new entity/subject bases8440000000/18440000000; never continue the v0.838 identity family.",
+        "Fix1024 lineages x256 generations =262144 births at production topology-owner p=.01; generation256 is a hard stop under every result.",
+        "Keep ordinary86D legacy-flat U0 with NGLK/GenomeOrganization OFF; include p=0 exact control and same-identity repeatability.",
+        "Primary funnel: first structural triple, owner-hit count at formation, any later owner hit, triple retained/lost/reformed after later hit, and fresh-zero strict functional triple before/after later hit.",
+        "Functional replay only contemporaneous structural triple states, with zero and all-active-input +1 fixed8-tick full24D; no reference/binding injection.",
+        "Record >=5/>=6/>=7 owner-hit supply and pairwise structural context without turning pairwise positives into task gates.",
+        "Zero triple/post-hit/functional are valid closeouts; no seed/rate/generation rescue or mechanism admission.",
+        "Simulation/fresh world=0; D/binding/transfer/G/Selection HOLD."
+      ],
+      "protocol": {
+        "v0843_review_canonical_sha256": "058837f5acaa4e189d2835e59ad009f621d1468d03a8d362c626d6a609f8cf9c",
+        "lineages": 1024,
+        "generations": 256,
+        "births": 262144,
+        "owner_p": 0.01,
+        "entity_base": 8440000000,
+        "subject_base": 18440000000,
+        "p0_control": true,
+        "same_identity_repeatability": true,
+        "functional_replay_ticks": 8,
+        "fresh_runs": 0,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OPPORTUNITY-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-DRIVE-COHISTORY-ATTRIBUTION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending fixed new-identity post-triple opportunity grid; no outcome or mechanism claim yet.",
       "next_experiment_ids": []
     }
   ]

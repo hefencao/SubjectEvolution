@@ -1,0 +1,112 @@
+{
+  "schema": "se-post86d-parameterized-operation-post-triple-opportunity-review-v1",
+  "status": "POST_TRIPLE_OWNER_OPPORTUNITY_UNDEREXPOSED_NEW_IDENTITY_1024X256_GRID_SELECTED",
+  "source_facts": {
+    "v0838_exact": true,
+    "v0842_exact": true,
+    "pairwise_post_hit_functional_maturation_observed": true,
+    "triple_ever_structural_one": true,
+    "triple_ever_functional_zero": true,
+    "triple_first_structural_hit5": true,
+    "triple_post_structural_owner_hit_zero": true,
+    "prior_exact128_actual_ge6_hits_zero": true,
+    "new256_expected_ge6_hits_materially_above_prior": true,
+    "new_identity_not_v0838_continuation": true,
+    "new_grid_births_fixed262144": true,
+    "production_owner_probability_unchanged": true,
+    "no_mechanism_admitted": true
+  },
+  "source_fact_passed": 13,
+  "source_fact_total": 13,
+  "planning": {
+    "prior_generations": 128,
+    "new_generations": 256,
+    "prior_births": 131072,
+    "new_births": 262144,
+    "expected_ge5_128": 9.836815688150047,
+    "expected_ge6_128": 1.9670177816148677,
+    "expected_ge5_192": 45.93308150444908,
+    "expected_ge6_192": 13.677271622437685,
+    "expected_ge5_256": 118.7606194408181,
+    "expected_ge6_256": 46.36913555812428,
+    "expected_ge7_256": 15.77946812621157,
+    "fixed_before_new_outcome": true,
+    "no_success_gate": true
+  },
+  "identity_contract": {
+    "entity_base": 8440000000,
+    "subject_base": 18440000000,
+    "pre_freeze_history_collision_audit": false
+  },
+  "options": {
+    "extend_v0838_generation129_to256": {
+      "decision": "REJECT_RESULT_RESCUE",
+      "reason": "The exact v0.838 family was prospectively fixed at128 and already consumed as its estimand. Continuing its known triple witness would condition future mutation opportunity on the observed result."
+    },
+    "standing_triple_local_mutation_assay": {
+      "decision": "DEFER_AS_CONTROL",
+      "reason": "Cloning lineage94's selected standing structure can answer local post-triple evolvability cheaply, but it changes the estimand from de-novo U0 cohistory to assisted standing variation. Pairwise post-hit maturation already proves generic later mutation can add drive, so this control is not the next primary."
+    },
+    "new_identity_1024x256_post_triple_opportunity_grid": {
+      "decision": "SELECT",
+      "reason": "A new identity family preserves de-novo U0 evolution while doubling the prospectively fixed depth. The specific missing exposure is >=6 owner hits: one structural triple appeared on hit5 and had no later hit; the new fixed window raises expected >=6-hit lineages from about1.97 to46.37 without changing p=.01 or adding assistance."
+    },
+    "binder_NGLK_GenomeOrganization_or_ABI_change": {
+      "decision": "REJECT_NOT_ADMITTED",
+      "reason": "All single roles and all pair families are already mechanically functional, and the only triple has not yet received any post-formation owner opportunity. No hard mechanism gap is identified."
+    },
+    "binding_or_formal_D_reentry": {
+      "decision": "DEFER",
+      "reason": "A full generic parameterized token remains upstream of reference binding and task experience. Re-entering D now would repeat the same zero-attempt ambiguity."
+    }
+  },
+  "review_contracts": {
+    "new_identity_namespace": true,
+    "entity_base_8440000000": true,
+    "subject_base_18440000000": true,
+    "lineages_1024": true,
+    "generations_256": true,
+    "births_262144": true,
+    "production_p001": true,
+    "ordinary86d_legacy_flat_U0": true,
+    "NGLK_off": true,
+    "GenomeOrganization_off": true,
+    "p0_exact_control": true,
+    "same_identity_repeatability": true,
+    "record_all_owner_hits_and_structural_role_history": true,
+    "primary_post_triple_funnel": true,
+    "record_first_structural_triple_generation_and_hits": true,
+    "record_post_triple_owner_hit_opportunity": true,
+    "record_triple_retention_loss_after_post_hit": true,
+    "fresh_zero_functional_replay_for_contemporaneous_triple_states": true,
+    "zero_plus_all_active_fixed8_full24d": true,
+    "record_functional_triple_before_and_after_post_hit": true,
+    "all_pairwise_static_counts_context_only": true,
+    "zero_triple_or_zero_post_hit_valid": true,
+    "no_result_based_extension": true,
+    "no_reference_binding": true,
+    "no_task_or_learning": true,
+    "no_new_mechanism": true,
+    "zero_Simulation": true,
+    "zero_fresh_world": true,
+    "no_shared_runtime_change": true,
+    "D_transfer_G_selection_hold": true
+  },
+  "review_contract_passed": 30,
+  "review_contract_total": 30,
+  "decision": {
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_POST_TRIPLE_OWNER_OPPORTUNITY_GRID",
+    "primary_estimand": "de-novo U0 structural triple -> subsequent topology-owner hit opportunity -> retained/lost triple -> fresh-zero same-tick functional triple",
+    "new_grid_authorized": true,
+    "old_grid_extension_authorized": false,
+    "standing_triple_assay_primary": false,
+    "new_mechanism_admitted": false,
+    "formal_D_reentry": false
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_POST_TRIPLE_OWNER_OPPORTUNITY_GRID",
+  "canonical_sha256": "058837f5acaa4e189d2835e59ad009f621d1468d03a8d362c626d6a609f8cf9c"
+}
