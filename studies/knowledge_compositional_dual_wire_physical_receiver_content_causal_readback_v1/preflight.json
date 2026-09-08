@@ -1,0 +1,720 @@
+{
+  "schema": "se-knowledge-dual-wire-physical-receiver-content-causal-readback-v1",
+  "status": "PHYSICAL_RECEIVER_CONTENT_CAUSAL_REUSE_POSITIVE_SENDER_EMISSION_REVIEW_NEXT",
+  "source_facts": {
+    "v0904_exact": true,
+    "fixed_donor_ci5148": true,
+    "fixed_receiver": true,
+    "receiver_coord23": true,
+    "all8_ticks": true,
+    "addressed_ticks7": true,
+    "physical_information_system_used": true,
+    "physical_knowledge_receive_store_used": true,
+    "production_quantizer_used": true,
+    "receiver_writes_disabled": true,
+    "sender_signal_action_packet_freeze_not_qualified": true,
+    "zero_Simulation": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 13,
+  "source_fact_total": 13,
+  "preflight_contracts": {
+    "actual_live_cut_payloads_only": true,
+    "same_packet_presence_live_cut": true,
+    "same_event_provenance_cost_live_cut": true,
+    "only_payload_bytes_differ_when_upstream_differs": true,
+    "stored_payload_matches_received_wire": true,
+    "immediate_ingress_matches_received_wire": true,
+    "primary_denominator_upstream_q23_only": true,
+    "no_receiver_result_tick_selection": true,
+    "no_sender_action_or_payload_semantic_invention": true,
+    "no_dedicated_readback": true,
+    "zero_primary_valid": true,
+    "no_EF_G_Selection": true
+  },
+  "preflight_contract_passed": 12,
+  "preflight_contract_total": 12,
+  "donor": {
+    "candidate_index": 5148,
+    "entity_id": 8896005148,
+    "subject_id": 18896005148,
+    "experiences": 128
+  },
+  "receiver": {
+    "entity_id": 8903012238,
+    "subject_id": 18903012238,
+    "epistemic_coordinates": [
+      22,
+      23
+    ]
+  },
+  "aggregate": {
+    "ticks": 8,
+    "addressed_content_diff_ticks": 7,
+    "physical_live_full_candidate": 7,
+    "physical_cut_candidate_zero": 7,
+    "receiver_receive_cost_per_packet": 0.64
+  },
+  "ticks": [
+    {
+      "relative_tick": 0,
+      "addressed_content_diff": false,
+      "q23": {
+        "live": 8,
+        "cut": 8
+      },
+      "physical_exact_except_payload": {
+        "event_id": true,
+        "source_id": true,
+        "receiver_id": true,
+        "carrier_values": true,
+        "reception_confidence": true,
+        "packet_present": true,
+        "packet_source_subject": true,
+        "packet_source_action": true,
+        "transfer_attempts": true,
+        "transfer_delivered": true,
+        "transfer_committed": true,
+        "transfer_committed_bytes": true,
+        "receiver_energy_charged": true,
+        "receiver_energy_after": true,
+        "physical_signal_event_id": true,
+        "provenance_source_subject": true,
+        "provenance_source_action": true
+      },
+      "payload_differs": true,
+      "stored_payload_matches_wire": true,
+      "ingress_matches_wire": true,
+      "live_receiver": {
+        "candidate": {
+          "action_ids": [
+            4
+          ],
+          "entity_reference_entity_ids": [
+            92002
+          ],
+          "argument_coordinates": [
+            [
+              4
+            ]
+          ],
+          "argument_values": [
+            [
+              0.0018888987833634019
+            ]
+          ]
+        },
+        "operation_nonzero": [
+          [
+            2,
+            0.07873287051916122
+          ],
+          [
+            12,
+            1.5959221855155192e-05
+          ],
+          [
+            23,
+            0.0018888987833634019
+          ]
+        ]
+      },
+      "cut_receiver": {
+        "candidate": {
+          "action_ids": [
+            4
+          ],
+          "entity_reference_entity_ids": [
+            92002
+          ],
+          "argument_coordinates": [
+            [
+              4
+            ]
+          ],
+          "argument_values": [
+            [
+              0.0018888987833634019
+            ]
+          ]
+        },
+        "operation_nonzero": [
+          [
+            2,
+            0.07873287051916122
+          ],
+          [
+            12,
+            1.5959221855155192e-05
+          ],
+          [
+            23,
+            0.0018888987833634019
+          ]
+        ]
+      },
+      "live_local_content_id": 1,
+      "cut_local_content_id": 1
+    },
+    {
+      "relative_tick": 1,
+      "addressed_content_diff": true,
+      "q23": {
+        "live": 1,
+        "cut": 0
+      },
+      "physical_exact_except_payload": {
+        "event_id": true,
+        "source_id": true,
+        "receiver_id": true,
+        "carrier_values": true,
+        "reception_confidence": true,
+        "packet_present": true,
+        "packet_source_subject": true,
+        "packet_source_action": true,
+        "transfer_attempts": true,
+        "transfer_delivered": true,
+        "transfer_committed": true,
+        "transfer_committed_bytes": true,
+        "receiver_energy_charged": true,
+        "receiver_energy_after": true,
+        "physical_signal_event_id": true,
+        "provenance_source_subject": true,
+        "provenance_source_action": true
+      },
+      "payload_differs": true,
+      "stored_payload_matches_wire": true,
+      "ingress_matches_wire": true,
+      "live_receiver": {
+        "candidate": {
+          "action_ids": [
+            4
+          ],
+          "entity_reference_entity_ids": [
+            92002
+          ],
+          "argument_coordinates": [
+            [
+              4
+            ]
+          ],
+          "argument_values": [
+            [
+              0.0018888987833634019
+            ]
+          ]
+        },
+        "operation_nonzero": [
+          [
+            2,
+            0.07873287051916122
+          ],
+          [
+            12,
+            1.994902731894399e-06
+          ],
+          [
+            23,
+            0.0018888987833634019
+          ]
+        ]
+      },
+      "cut_receiver": {
+        "candidate": null,
+        "operation_nonzero": [
+          [
+            2,
+            0.07873287051916122
+          ],
+          [
+            23,
+            0.0018888987833634019
+          ]
+        ]
+      },
+      "live_local_content_id": 1,
+      "cut_local_content_id": 1
+    },
+    {
+      "relative_tick": 2,
+      "addressed_content_diff": true,
+      "q23": {
+        "live": 1,
+        "cut": 0
+      },
+      "physical_exact_except_payload": {
+        "event_id": true,
+        "source_id": true,
+        "receiver_id": true,
+        "carrier_values": true,
+        "reception_confidence": true,
+        "packet_present": true,
+        "packet_source_subject": true,
+        "packet_source_action": true,
+        "transfer_attempts": true,
+        "transfer_delivered": true,
+        "transfer_committed": true,
+        "transfer_committed_bytes": true,
+        "receiver_energy_charged": true,
+        "receiver_energy_after": true,
+        "physical_signal_event_id": true,
+        "provenance_source_subject": true,
+        "provenance_source_action": true
+      },
+      "payload_differs": true,
+      "stored_payload_matches_wire": true,
+      "ingress_matches_wire": true,
+      "live_receiver": {
+        "candidate": {
+          "action_ids": [
+            4
+          ],
+          "entity_reference_entity_ids": [
+            92002
+          ],
+          "argument_coordinates": [
+            [
+              4
+            ]
+          ],
+          "argument_values": [
+            [
+              0.0018888987833634019
+            ]
+          ]
+        },
+        "operation_nonzero": [
+          [
+            2,
+            0.07873287051916122
+          ],
+          [
+            12,
+            1.994902731894399e-06
+          ],
+          [
+            23,
+            0.0018888987833634019
+          ]
+        ]
+      },
+      "cut_receiver": {
+        "candidate": null,
+        "operation_nonzero": [
+          [
+            2,
+            0.07873287051916122
+          ],
+          [
+            23,
+            0.0018888987833634019
+          ]
+        ]
+      },
+      "live_local_content_id": 1,
+      "cut_local_content_id": 1
+    },
+    {
+      "relative_tick": 3,
+      "addressed_content_diff": true,
+      "q23": {
+        "live": 1,
+        "cut": 0
+      },
+      "physical_exact_except_payload": {
+        "event_id": true,
+        "source_id": true,
+        "receiver_id": true,
+        "carrier_values": true,
+        "reception_confidence": true,
+        "packet_present": true,
+        "packet_source_subject": true,
+        "packet_source_action": true,
+        "transfer_attempts": true,
+        "transfer_delivered": true,
+        "transfer_committed": true,
+        "transfer_committed_bytes": true,
+        "receiver_energy_charged": true,
+        "receiver_energy_after": true,
+        "physical_signal_event_id": true,
+        "provenance_source_subject": true,
+        "provenance_source_action": true
+      },
+      "payload_differs": true,
+      "stored_payload_matches_wire": true,
+      "ingress_matches_wire": true,
+      "live_receiver": {
+        "candidate": {
+          "action_ids": [
+            4
+          ],
+          "entity_reference_entity_ids": [
+            92002
+          ],
+          "argument_coordinates": [
+            [
+              4
+            ]
+          ],
+          "argument_values": [
+            [
+              0.0018888987833634019
+            ]
+          ]
+        },
+        "operation_nonzero": [
+          [
+            2,
+            0.07873287051916122
+          ],
+          [
+            12,
+            1.994902731894399e-06
+          ],
+          [
+            23,
+            0.0018888987833634019
+          ]
+        ]
+      },
+      "cut_receiver": {
+        "candidate": null,
+        "operation_nonzero": [
+          [
+            2,
+            0.07873287051916122
+          ],
+          [
+            23,
+            0.0018888987833634019
+          ]
+        ]
+      },
+      "live_local_content_id": 1,
+      "cut_local_content_id": 1
+    },
+    {
+      "relative_tick": 4,
+      "addressed_content_diff": true,
+      "q23": {
+        "live": 1,
+        "cut": 0
+      },
+      "physical_exact_except_payload": {
+        "event_id": true,
+        "source_id": true,
+        "receiver_id": true,
+        "carrier_values": true,
+        "reception_confidence": true,
+        "packet_present": true,
+        "packet_source_subject": true,
+        "packet_source_action": true,
+        "transfer_attempts": true,
+        "transfer_delivered": true,
+        "transfer_committed": true,
+        "transfer_committed_bytes": true,
+        "receiver_energy_charged": true,
+        "receiver_energy_after": true,
+        "physical_signal_event_id": true,
+        "provenance_source_subject": true,
+        "provenance_source_action": true
+      },
+      "payload_differs": true,
+      "stored_payload_matches_wire": true,
+      "ingress_matches_wire": true,
+      "live_receiver": {
+        "candidate": {
+          "action_ids": [
+            4
+          ],
+          "entity_reference_entity_ids": [
+            92002
+          ],
+          "argument_coordinates": [
+            [
+              4
+            ]
+          ],
+          "argument_values": [
+            [
+              0.0018888987833634019
+            ]
+          ]
+        },
+        "operation_nonzero": [
+          [
+            2,
+            0.07873287051916122
+          ],
+          [
+            12,
+            1.994902731894399e-06
+          ],
+          [
+            23,
+            0.0018888987833634019
+          ]
+        ]
+      },
+      "cut_receiver": {
+        "candidate": null,
+        "operation_nonzero": [
+          [
+            2,
+            0.07873287051916122
+          ],
+          [
+            23,
+            0.0018888987833634019
+          ]
+        ]
+      },
+      "live_local_content_id": 1,
+      "cut_local_content_id": 1
+    },
+    {
+      "relative_tick": 5,
+      "addressed_content_diff": true,
+      "q23": {
+        "live": 1,
+        "cut": 0
+      },
+      "physical_exact_except_payload": {
+        "event_id": true,
+        "source_id": true,
+        "receiver_id": true,
+        "carrier_values": true,
+        "reception_confidence": true,
+        "packet_present": true,
+        "packet_source_subject": true,
+        "packet_source_action": true,
+        "transfer_attempts": true,
+        "transfer_delivered": true,
+        "transfer_committed": true,
+        "transfer_committed_bytes": true,
+        "receiver_energy_charged": true,
+        "receiver_energy_after": true,
+        "physical_signal_event_id": true,
+        "provenance_source_subject": true,
+        "provenance_source_action": true
+      },
+      "payload_differs": true,
+      "stored_payload_matches_wire": true,
+      "ingress_matches_wire": true,
+      "live_receiver": {
+        "candidate": {
+          "action_ids": [
+            4
+          ],
+          "entity_reference_entity_ids": [
+            92002
+          ],
+          "argument_coordinates": [
+            [
+              4
+            ]
+          ],
+          "argument_values": [
+            [
+              0.0018888987833634019
+            ]
+          ]
+        },
+        "operation_nonzero": [
+          [
+            2,
+            0.07873287051916122
+          ],
+          [
+            12,
+            1.994902731894399e-06
+          ],
+          [
+            23,
+            0.0018888987833634019
+          ]
+        ]
+      },
+      "cut_receiver": {
+        "candidate": null,
+        "operation_nonzero": [
+          [
+            2,
+            0.07873287051916122
+          ],
+          [
+            23,
+            0.0018888987833634019
+          ]
+        ]
+      },
+      "live_local_content_id": 1,
+      "cut_local_content_id": 1
+    },
+    {
+      "relative_tick": 6,
+      "addressed_content_diff": true,
+      "q23": {
+        "live": 1,
+        "cut": 0
+      },
+      "physical_exact_except_payload": {
+        "event_id": true,
+        "source_id": true,
+        "receiver_id": true,
+        "carrier_values": true,
+        "reception_confidence": true,
+        "packet_present": true,
+        "packet_source_subject": true,
+        "packet_source_action": true,
+        "transfer_attempts": true,
+        "transfer_delivered": true,
+        "transfer_committed": true,
+        "transfer_committed_bytes": true,
+        "receiver_energy_charged": true,
+        "receiver_energy_after": true,
+        "physical_signal_event_id": true,
+        "provenance_source_subject": true,
+        "provenance_source_action": true
+      },
+      "payload_differs": true,
+      "stored_payload_matches_wire": true,
+      "ingress_matches_wire": true,
+      "live_receiver": {
+        "candidate": {
+          "action_ids": [
+            4
+          ],
+          "entity_reference_entity_ids": [
+            92002
+          ],
+          "argument_coordinates": [
+            [
+              4
+            ]
+          ],
+          "argument_values": [
+            [
+              0.0018888987833634019
+            ]
+          ]
+        },
+        "operation_nonzero": [
+          [
+            2,
+            0.07873287051916122
+          ],
+          [
+            12,
+            1.994902731894399e-06
+          ],
+          [
+            23,
+            0.0018888987833634019
+          ]
+        ]
+      },
+      "cut_receiver": {
+        "candidate": null,
+        "operation_nonzero": [
+          [
+            2,
+            0.07873287051916122
+          ],
+          [
+            23,
+            0.0018888987833634019
+          ]
+        ]
+      },
+      "live_local_content_id": 1,
+      "cut_local_content_id": 1
+    },
+    {
+      "relative_tick": 7,
+      "addressed_content_diff": true,
+      "q23": {
+        "live": 1,
+        "cut": 0
+      },
+      "physical_exact_except_payload": {
+        "event_id": true,
+        "source_id": true,
+        "receiver_id": true,
+        "carrier_values": true,
+        "reception_confidence": true,
+        "packet_present": true,
+        "packet_source_subject": true,
+        "packet_source_action": true,
+        "transfer_attempts": true,
+        "transfer_delivered": true,
+        "transfer_committed": true,
+        "transfer_committed_bytes": true,
+        "receiver_energy_charged": true,
+        "receiver_energy_after": true,
+        "physical_signal_event_id": true,
+        "provenance_source_subject": true,
+        "provenance_source_action": true
+      },
+      "payload_differs": true,
+      "stored_payload_matches_wire": true,
+      "ingress_matches_wire": true,
+      "live_receiver": {
+        "candidate": {
+          "action_ids": [
+            4
+          ],
+          "entity_reference_entity_ids": [
+            92002
+          ],
+          "argument_coordinates": [
+            [
+              4
+            ]
+          ],
+          "argument_values": [
+            [
+              0.0018888987833634019
+            ]
+          ]
+        },
+        "operation_nonzero": [
+          [
+            2,
+            0.07873287051916122
+          ],
+          [
+            12,
+            1.994902731894399e-06
+          ],
+          [
+            23,
+            0.0018888987833634019
+          ]
+        ]
+      },
+      "cut_receiver": {
+        "candidate": null,
+        "operation_nonzero": [
+          [
+            2,
+            0.07873287051916122
+          ],
+          [
+            23,
+            0.0018888987833634019
+          ]
+        ]
+      },
+      "live_local_content_id": 1,
+      "cut_local_content_id": 1
+    }
+  ],
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK_AND_SENDER_EMISSION_BOUNDARY",
+  "claim_boundary": "Fixed component-level physical receiver delivery/receipt/storage/ingress causal readback using actual donor-derived production payloads. Positive qualifies physical receiver-side content reuse, not autonomous donor SIGNAL selection/freeze: current donor Learning episodes are component SHARE and sender packet emission remains an integrated policy/carrier co-occurrence boundary.",
+  "canonical_sha256": "9ce849074a12b21a0cd7304ce04dcaf56434c9ec0e12d3b0c6b4889da073cca1"
+}

@@ -1,0 +1,2 @@
+from studies.knowledge_compositional_dual_wire_physical_receiver_content_causal_readback_v1.preflight import build_preflight,validate_preflight
+def test_preflight(): validate_preflight(build_preflight())

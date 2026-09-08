@@ -20,9 +20,9 @@ v0.905随后完成线路与网络结构重审。核心结论：
 
 因此physical packet被保留为**最后一个局部mechanical seam**。一旦physical闭环完成，停止继续围绕当前`SHARE/coord23` source做局部descendant maturation；下一阶段必须回到更少筛选的integrated horizontal reuse，或独立审查shared-24D-basis portability。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_KNOWLEDGE_TRANSFER_ROUTE_GENERALITY`
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK`
 
-next：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK`
+next：`REVIEW_GENERIC_SUBJECT_VM_POST86D_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK_AND_SENDER_EMISSION_BOUNDARY`
 
 ## 2. 当前网络结构
 
@@ -44,17 +44,14 @@ next：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_PHYSICAL_RECEIVER_CONTENT
 | donor dual-parameter heldout carrier | fixed donor positive，重复ordinary Learning后可进入现有packet codec | DONOR POSITIVE |
 | receiver epistemic-address composition | existing topology mutation可形成full-operation+epistemic address | CLOSED reachability |
 | donor learned content→receiver candidate | direct accepted suffix LIVE7/7、cut/no-packet0/7 | CAUSAL POSITIVE |
-| physical SignalEvent→Knowledge receipt→receiver reuse | 尚未用同一LIVE/CUT payload跑完整物理链 | NEXT |
+| physical SignalEvent→Knowledge receipt→receiver reuse | actual LIVE7/7 full candidate；CUT0/7；receipt/storage/cost exact matched | CLOSED receiver-side |
+| autonomous donor SIGNAL→packet freeze | current donor Learning evidence来自component SHARE；same-activation final SIGNAL尚未资格 | NEXT source review |
 | natural prevalence / integrated horizontal reuse | 当前source conditioning过强，尚未资格 | OPEN after physical |
 | cross-basis representation portability | sender/receiver共享固定24D operation basis，尚未独立审查 | OPEN representation debt |
 | ecological Learning/communication cost→fitness/Selection | feedback/plasticity cost与自然供给未完成资格 | HOLD |
 
 ## 4. 下一动作
 
-只执行现有physical transport seam：固定donor、receiver与8个carrier ticks，把v0.904相同的actual LIVE/CUT production payload走
+v0.906已完成receiver-sidephysical transport/receipt/storage/cost闭环。下一步只审查autonomous sender seam：production packet要求final ordinary `Action.SIGNAL`与same-activation graph-owned pending ThoughtToken；不得把当前component-level SHARE carrier手工包装成“自主发送已完成”。
 
-`InformationSystem → physical SignalEvent → Knowledge receipt/storage/cost → immediate epistemic ingress → Subject Graph`
-
-primary denominator固定为上游q23 LIVE!=CUT的7 ticks。LIVE/CUT必须保持packet presence、event/provenance、receiver accounting/energy、receiver structure/context一致，只允许payload bytes不同；receiver所有write关闭。
-
-physical结果之后，不再继续当前source局部maturation；先重新审查integrated natural reuse与shared-basis robustness二者的信息价值。
+若sender seam已有自然共现路径，则进入更少筛选的integrated horizontal reuse；若缺失，先判断这是policy/carrier co-occurrence供给还是通用sender架构缺口。继续围绕receiver `SHARE/coord23`做局部maturation保持PARK。

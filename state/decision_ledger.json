@@ -10045,6 +10045,17 @@
         "EVID-SUBJECT-KNOWLEDGE-TRANSFER-ROUTE-GENERALITY-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-DUAL-WIRE-PHYSICAL-RECEIVER-CONTENT-CAUSAL-READBACK",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK",
+      "status": "PHYSICAL_RECEIVER_CONTENT_CAUSAL_REUSE_POSITIVE_SENDER_EMISSION_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.906_dual_wire_physical_receiver_content_causal_readback机械预检.md",
+      "decision": "Accept receiver-side physical packet/receipt/storage/ingress content causality: LIVE7/7 full heldout candidate, CUT0/7 with matched physical event/provenance/receiver cost. Do not call complete horizontal communication yet because current donor source has not been qualified for ordinary SIGNAL selection and same-activation packet freeze; review that sender seam next without adding a semantic sender.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-PHYSICAL-RECEIVER-CONTENT-CAUSAL-READBACK"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK_AND_SENDER_EMISSION_BOUNDARY"
     }
   ]
 }

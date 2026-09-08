@@ -31860,6 +31860,33 @@
         "studies/knowledge_transfer_route_generality_review_v1/test_review.py"
       ],
       "claim_boundary": "Architecture/route review only. Recent accepted results demonstrate source-conditioned mechanism reachability and causal reuse on a shared24D operation ABI, not natural prevalence or cross-basis semantic generality. Physical packet is the final admitted local seam."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-PHYSICAL-RECEIVER-CONTENT-CAUSAL-READBACK",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "PHYSICAL_RECEIVER_CONTENT_CAUSAL_REUSE_POSITIVE_7OF7_SENDER_EMISSION_OPEN",
+      "source_doc": "docs/迭代/v0.906_dual_wire_physical_receiver_content_causal_readback机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "9ce849074a12b21a0cd7304ce04dcaf56434c9ec0e12d3b0c6b4889da073cca1",
+        "fixed_ticks": 8,
+        "addressed_content_diff_ticks": 7,
+        "physical_live_full_candidate": 7,
+        "physical_cut_candidate_zero": 7,
+        "receiver_receive_cost_per_packet": 0.64,
+        "sender_signal_action_packet_freeze_qualified": false,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK_AND_SENDER_EMISSION_BOUNDARY"
+      },
+      "artifacts": [
+        "docs/迭代/v0.906_dual_wire_physical_receiver_content_causal_readback机械预检.md",
+        "studies/knowledge_compositional_dual_wire_physical_receiver_content_causal_readback_v1/preflight.json",
+        "studies/knowledge_compositional_dual_wire_physical_receiver_content_causal_readback_v1/preflight.py",
+        "studies/knowledge_compositional_dual_wire_physical_receiver_content_causal_readback_v1/test_preflight.py"
+      ],
+      "claim_boundary": "Qualifies actual donor-derived payload causal reuse through production physical receiver transport/receipt/storage/cost/immediate ingress. It does not qualify autonomous donor SIGNAL selection/packet freeze or natural prevalence."
     }
   ]
 }
