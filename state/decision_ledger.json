@@ -9252,6 +9252,18 @@
         "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-COHISTORY-GRID-PREFLIGHT"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_TOKEN_COACTIVATION_REPLAY"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_TOKEN_COACTIVATION_REPLAY",
+      "status": "ACCEPT_ALL_PAIRWISE_FUNCTIONAL_SUPPLY_REVIEW_TRIPLE_ZERO_NEXT",
+      "source_doc": "docs/迭代/v0.840_post86d_parameterized_operation_token_coactivation_replay机械预检.md",
+      "decision": "Accept v0.840 as generic functional evidence: Action, argument and target-reference each have broad positive supply, and all three pairwise same-tick combinations occur, but no endpoint forms a strict three-role token. Lineage94 confirms the prior target19 drive cutoff. Do not extend v0.838, prefilter pairwise endpoints, inject binding, rerun D or admit organization/ABI mechanisms. Source-first review of sparse three-way cohistory versus formation/drive coadaptation is next.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-PREFLIGHT",
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-COHISTORY-RESULT-REVIEW"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_TOKEN_COACTIVATION_RESULT_SOURCE_FIRST"
     }
   ]
 }
