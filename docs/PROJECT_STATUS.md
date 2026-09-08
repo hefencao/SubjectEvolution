@@ -8,15 +8,13 @@
 
 ## 1. 当前任务
 
-v0.919完成task-neutral founder activation source-first审查：founder ON现在**只作为研究实验opt-in substrate准入**，production/default config继续OFF，U0继续true-empty。
+v0.919已经独立准入founder ON为research opt-in substrate；production/default仍OFF。v0.920现已把该固定substrate与existing integrated sender-content machinery组合并资格化：8个预先固定seed、OFF/ON两臂、256 ticks、24→64 entities。
 
-准入依据来自v0.918 generic panel而不是Knowledge结果：8/8 pair generic joint提升、4/8出现actual learned state；ON aggregate exact parent→child structural retention约97.2%，topology maintenance平均每256-tick world约0.272 energy（约24 founders初始总energy的0.63%），birth/death aggregate只各+3、final alive与generation median不变。
+preflight **15/15 facts、18/18 contracts**。两臂仅founder开关不同；packet/111D ingress均ON，Knowledge semantic policy、dedicated readback、NGLK、GenomeOrganization、two-parent均OFF。observer只记录Learning surface→pending token→SIGNAL→packet freeze→physical delivery/receiver ingress。
 
-这足以恢复被generic founder supply阻塞的downstream研究，但不构成fitness/Selection或production default authority。
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL`
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL_RESULT_SOURCE_FIRST`
-
-next：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL`
+next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL`
 
 ## 2. 当前网络结构
 
@@ -44,9 +42,9 @@ next：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER
 
 ## 4. 下一动作
 
-做`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL`：把已经独立资格化的founder ON research substrate与现有integrated sender-content/packet/ingress machinery组合，先冻结pairing、seed、horizon与owner parity。
+执行`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL`的全部16固定arms。重点区分nonzero carrier、quantized packet、sender learned-state co-location和physical delivery/ingress；后者positive也不能直接叫learned-causal transfer，必须再做source-first review/cut。
 
-founder activation已经由task-neutral证据选定，后续Knowledge结果不得反向调founder prior；production default继续OFF。
+founder prior已冻结，Knowledge结果不得反向调它。
 
 ## 5. 类型化任务进度树
 

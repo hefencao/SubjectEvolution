@@ -32416,6 +32416,64 @@
         "studies/cognition_subjectvm_founder_activation_result_source_first_review_v1/test_review.py"
       ],
       "claim_boundary": "Admits founder ON only as a prequalified opt-in research substrate. Production/default remains OFF; no Knowledge, fitness, Selection or general cognition improvement is claimed."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-FOUNDER-ACTIVATED-INTEGRATED-SENDER-CONTENT-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "FOUNDER_PREQUALIFIED_INTEGRATED_SENDER_CONTENT_PAIRED_PREFLIGHT_QUALIFIED_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.920_founder_activated_integrated_sender_content_paired_panel机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "f5b4e4236d5be6fd2711010ffa695fc5040372198d83e03c19c58675c2e2ab5b",
+        "facts": "15/15",
+        "contracts": "18/18",
+        "fixed_seeds": [
+          916101,
+          916102,
+          916103,
+          916104,
+          916105,
+          916106,
+          916107,
+          916108
+        ],
+        "ticks": 256,
+        "initial_entities": 24,
+        "max_entities": 64,
+        "logical_world_steps": 4096,
+        "observer_stages": [
+          "ACTIVE_FACT_FEEDBACK",
+          "ACTIVE_ELIGIBILITY",
+          "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY",
+          "ACTIVE_LEARNED_STATE",
+          "PENDING_TOKEN",
+          "PENDING_FLOAT_NONZERO",
+          "FINAL_SIGNAL",
+          "FINAL_SIGNAL_PENDING",
+          "FINAL_SIGNAL_PENDING_FLOAT_NONZERO",
+          "PACKET_FREEZE",
+          "PACKET_FREEZE_FLOAT_NONZERO",
+          "PACKET_FREEZE_QUANTIZED_NONZERO",
+          "PACKET_FREEZE_SENDER_LEARNED_STATE",
+          "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE",
+          "PHYSICAL_DELIVERY",
+          "RECEIVER_INGRESS"
+        ],
+        "founder_prequalified_upstream": true,
+        "production_default_on": false,
+        "next_component": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.920_founder_activated_integrated_sender_content_paired_panel机械预检.md",
+        "studies/knowledge_founder_activated_integrated_sender_content_paired_panel_preflight_v1/preflight.json",
+        "studies/knowledge_founder_activated_integrated_sender_content_paired_panel_preflight_v1/preflight.py",
+        "studies/knowledge_founder_activated_integrated_sender_content_paired_panel_preflight_v1/panel.py",
+        "studies/knowledge_founder_activated_integrated_sender_content_paired_panel_preflight_v1/test_preflight.py"
+      ],
+      "claim_boundary": "Downstream mechanical composition only. Founder ON was independently qualified task-neutral; no sender-content result, learned-causal claim, default change, fitness or Selection claim."
     }
   ]
 }

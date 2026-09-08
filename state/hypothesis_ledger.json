@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_FOUNDER_QUALIFIED_INTEGRATED_SENDER_CONTENT_REVALIDATION_PREFLIGHT_NEXT",
-      "question": "With founder ON now independently qualified as a task-neutral opt-in research substrate, does the previously blocked integrated natural sender-content funnel form nonzero/learned carrier under the existing packet/SignalEvent/receipt/ingress machinery without any new Knowledge-specific mechanism?",
+      "status": "ACTIVE_FOUNDER_PREQUALIFIED_INTEGRATED_SENDER_CONTENT_PAIRED_EXECUTION_NEXT",
+      "question": "Under the fixed founder-prequalified OFF/ON integrated panel, does the natural sender-content funnel progress from Learning substrate through nonzero pending/quantized packet content to physical delivery/ingress using existing owners only?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL"
+        "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL"
       ],
-      "note": "Founder ON was selected from task-neutral supply/Learning/retention/cost evidence, not Knowledge outcomes. Production default remains OFF. Next may only compose this fixed research substrate with existing sender-content machinery; no source filtering, rate tuning, NGLK, GenomeOrganization, two-parent or semantic decoder."
+      "note": "Founder ON was selected upstream from task-neutral evidence. Execute all16 arms fixed256; no founder retuning, source filtering, NGLK/GO/two-parent/decoder/readback. Learned-state co-location is not learned-causal attribution."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6349,7 +6349,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL"
+    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL"
   ],
   "note": "v0.914 admits default-off shared implementation of role-neutral founder initialization. Default-on production activation remains unqualified; implementation must separate genesis accounting from birth mutation and pass FULL."
 }

@@ -10205,6 +10205,18 @@
         "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-RESULT-SOURCE-FIRST-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-FOUNDER-ACTIVATED-INTEGRATED-SENDER-CONTENT-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL",
+      "status": "FIXED_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_EXECUTION_SELECTED",
+      "source_doc": "docs/迭代/v0.920_founder_activated_integrated_sender_content_paired_panel机械预检.md",
+      "decision": "Execute the fixed8-seed OFF/ON integrated sender-content panel using only existing packet/SignalEvent/receipt/ingress owners. Founder ON is already task-neutral prequalified and cannot be reselected/tuned from Knowledge outcomes.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-RESULT-SOURCE-FIRST-REVIEW",
+        "EVID-SUBJECT-VM-FOUNDER-ACTIVATED-INTEGRATED-SENDER-CONTENT-PREFLIGHT"
+      ],
+      "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL"
     }
   ]
 }

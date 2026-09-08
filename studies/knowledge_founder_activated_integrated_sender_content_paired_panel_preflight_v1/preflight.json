@@ -1,0 +1,206 @@
+{
+  "schema": "se-founder-activated-integrated-sender-content-paired-panel-preflight-v1",
+  "status": "FOUNDER_PREQUALIFIED_INTEGRATED_SENDER_CONTENT_PAIRED_PANEL_PREFLIGHT_QUALIFIED_EXECUTION_NEXT",
+  "v0919_sha256": "4d34edf698cf6243abc3d98d03b6b9148d4d41ca03033ce9c9784de1773876c7",
+  "panel": {
+    "seeds": [
+      916101,
+      916102,
+      916103,
+      916104,
+      916105,
+      916106,
+      916107,
+      916108
+    ],
+    "ticks": 256,
+    "initial_entities": 24,
+    "max_entities": 64,
+    "arms": [
+      "founder-off",
+      "founder-on"
+    ],
+    "logical_world_steps": 4096
+  },
+  "arm_checks": [
+    {
+      "seed": 916101,
+      "diff_paths": [
+        "subject_vm.founder_initialization.enabled",
+        "subject_vm.founder_initialization.schema"
+      ],
+      "diff_exact": true,
+      "packet_both_on": true,
+      "knowledge_semantic_policy_both_off": true,
+      "epistemic111_both": true,
+      "dedicated_readback_both_off": true,
+      "NGLK_GO_both_off": true,
+      "run_exact": true
+    },
+    {
+      "seed": 916102,
+      "diff_paths": [
+        "subject_vm.founder_initialization.enabled",
+        "subject_vm.founder_initialization.schema"
+      ],
+      "diff_exact": true,
+      "packet_both_on": true,
+      "knowledge_semantic_policy_both_off": true,
+      "epistemic111_both": true,
+      "dedicated_readback_both_off": true,
+      "NGLK_GO_both_off": true,
+      "run_exact": true
+    },
+    {
+      "seed": 916103,
+      "diff_paths": [
+        "subject_vm.founder_initialization.enabled",
+        "subject_vm.founder_initialization.schema"
+      ],
+      "diff_exact": true,
+      "packet_both_on": true,
+      "knowledge_semantic_policy_both_off": true,
+      "epistemic111_both": true,
+      "dedicated_readback_both_off": true,
+      "NGLK_GO_both_off": true,
+      "run_exact": true
+    },
+    {
+      "seed": 916104,
+      "diff_paths": [
+        "subject_vm.founder_initialization.enabled",
+        "subject_vm.founder_initialization.schema"
+      ],
+      "diff_exact": true,
+      "packet_both_on": true,
+      "knowledge_semantic_policy_both_off": true,
+      "epistemic111_both": true,
+      "dedicated_readback_both_off": true,
+      "NGLK_GO_both_off": true,
+      "run_exact": true
+    },
+    {
+      "seed": 916105,
+      "diff_paths": [
+        "subject_vm.founder_initialization.enabled",
+        "subject_vm.founder_initialization.schema"
+      ],
+      "diff_exact": true,
+      "packet_both_on": true,
+      "knowledge_semantic_policy_both_off": true,
+      "epistemic111_both": true,
+      "dedicated_readback_both_off": true,
+      "NGLK_GO_both_off": true,
+      "run_exact": true
+    },
+    {
+      "seed": 916106,
+      "diff_paths": [
+        "subject_vm.founder_initialization.enabled",
+        "subject_vm.founder_initialization.schema"
+      ],
+      "diff_exact": true,
+      "packet_both_on": true,
+      "knowledge_semantic_policy_both_off": true,
+      "epistemic111_both": true,
+      "dedicated_readback_both_off": true,
+      "NGLK_GO_both_off": true,
+      "run_exact": true
+    },
+    {
+      "seed": 916107,
+      "diff_paths": [
+        "subject_vm.founder_initialization.enabled",
+        "subject_vm.founder_initialization.schema"
+      ],
+      "diff_exact": true,
+      "packet_both_on": true,
+      "knowledge_semantic_policy_both_off": true,
+      "epistemic111_both": true,
+      "dedicated_readback_both_off": true,
+      "NGLK_GO_both_off": true,
+      "run_exact": true
+    },
+    {
+      "seed": 916108,
+      "diff_paths": [
+        "subject_vm.founder_initialization.enabled",
+        "subject_vm.founder_initialization.schema"
+      ],
+      "diff_exact": true,
+      "packet_both_on": true,
+      "knowledge_semantic_policy_both_off": true,
+      "epistemic111_both": true,
+      "dedicated_readback_both_off": true,
+      "NGLK_GO_both_off": true,
+      "run_exact": true
+    }
+  ],
+  "observer_stages": [
+    "ACTIVE_FACT_FEEDBACK",
+    "ACTIVE_ELIGIBILITY",
+    "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY",
+    "ACTIVE_LEARNED_STATE",
+    "PENDING_TOKEN",
+    "PENDING_FLOAT_NONZERO",
+    "FINAL_SIGNAL",
+    "FINAL_SIGNAL_PENDING",
+    "FINAL_SIGNAL_PENDING_FLOAT_NONZERO",
+    "PACKET_FREEZE",
+    "PACKET_FREEZE_FLOAT_NONZERO",
+    "PACKET_FREEZE_QUANTIZED_NONZERO",
+    "PACKET_FREEZE_SENDER_LEARNED_STATE",
+    "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE",
+    "PHYSICAL_DELIVERY",
+    "RECEIVER_INGRESS"
+  ],
+  "source_facts": {
+    "v0919_exact": true,
+    "founder_research_activation_prequalified": true,
+    "production_default_still_off": true,
+    "fixed8_same_prequalified_seeds": true,
+    "fixed256_24_to64": true,
+    "all_pairs_diff_only_founder_switch": true,
+    "packet_and_111_ingress_same_both_arms": true,
+    "semantic_knowledge_policy_off": true,
+    "dedicated_readback_off": true,
+    "NGLK_GO_off": true,
+    "run_identity_exact": true,
+    "observer_has_learning_surface_stages": true,
+    "observer_has_sender_content_stages": true,
+    "observer_has_physical_delivery_ingress": true,
+    "learned_colocation_not_causal_contract": true
+  },
+  "source_fact_passed": 15,
+  "source_fact_total": 15,
+  "preflight_contracts": {
+    "zero_simulation_preflight": true,
+    "zero_world_steps_preflight": true,
+    "fixed16_arms": true,
+    "no_seed_replacement": true,
+    "no_window_extension": true,
+    "no_run_until_positive": true,
+    "founder_was_selected_upstream_task_neutral": true,
+    "knowledge_result_cannot_reselect_founder": true,
+    "no_source_filtering": true,
+    "no_rate_or_proposal_tuning": true,
+    "reuse_existing_packet_signal_receipt_ingress_only": true,
+    "no_sender_decoder_router": true,
+    "no_dedicated_readback": true,
+    "no_NGLK_GenomeOrganization_two_parent": true,
+    "learned_state_flag_is_colocation_only": true,
+    "learned_causal_attribution_requires_later_cut": true,
+    "production_default_remains_off": true,
+    "selection_hold": true
+  },
+  "preflight_contract_passed": 18,
+  "preflight_contract_total": 18,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "new_mechanism": false,
+  "next_component": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL",
+  "claim_boundary": "Mechanical downstream composition only. Founder ON was independently selected from task-neutral evidence; this preflight only freezes an integrated sender-content OFF/ON panel using existing packet/SignalEvent/receipt/ingress owners. Nonzero or learned-colocated packet content is not yet a learned-causal or general Knowledge claim.",
+  "canonical_sha256": "f5b4e4236d5be6fd2711010ffa695fc5040372198d83e03c19c58675c2e2ab5b"
+}
