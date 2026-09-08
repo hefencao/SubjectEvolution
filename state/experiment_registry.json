@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEARNING_SUBSTRATE_COMPOSITION_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -53094,18 +53094,17 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEARNING_SUBSTRATE_COMPOSITION_RESULT_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_FUNCTIONAL_BOUNDARY_AND_COLOCATION_REVIEW",
+      "status": "COMPLETE_FUNCTIONAL_VALUE_REVIEW_FIXED_ALL5_COLOCATION_ENVELOPE_SELECTED",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Review v0.860 in the context of the accumulated post-86D operation and Knowledge line, classify capability/value boundaries, and choose the lowest-debt test for same-source parameterized actuator + fact-causal feedback + eligibility co-location before any Learning world assay.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEARNING_SUBSTRATE_COMPOSITION",
-      "source_doc": "docs/迭代/v0.860_post86d_current_full_support_learning_substrate_composition机械预检.md",
+      "source_doc": "docs/迭代/v0.861_post86d_operation_learning_colocation_information_value_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.860_post86d_current_full_support_learning_substrate_composition机械预检.md",
-        "studies/knowledge_compositional_donor_current_full_support_learning_substrate_composition_v1/preflight.json",
-        "docs/迭代/v0.858_post86d_full_SHARE_ordinary_context_candidate_route机械预检.md",
-        "docs/迭代/v0.859_compositional_knowledge_learning_substrate_source_profile_source-first审查.md",
-        "docs/迭代/v0.836_compositional_knowledge_multi_hit_U0_formal_D正式评估.md"
+        "docs/迭代/v0.861_post86d_operation_learning_colocation_information_value_source-first审查.md",
+        "studies/knowledge_compositional_donor_operation_learning_colocation_review_v1/review.json",
+        "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
+        "docs/迭代/v0.860_post86d_current_full_support_learning_substrate_composition机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -53125,10 +53124,57 @@
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-CURRENT-FULL-SUPPORT-LEARNING-SUBSTRATE-COMPOSITION"
+        "EVID-SUBJECT-KNOWLEDGE-CURRENT-FULL-SUPPORT-LEARNING-SUBSTRATE-COMPOSITION",
+        "EVID-SUBJECT-KNOWLEDGE-OPERATION-LEARNING-COLOCATION-ROUTE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first functional-boundary/value and same-source co-location review.",
+      "result_summary": "Review separates conditional compatibility from unselected prevalence and selects an all-five fixed co-location envelope: replay Learning-owner histories only along the five pre-existing full-SHARE topology witnesses, then run every existing v0.856 child identity regardless of parent Learning status.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_ALL5_FIXED_OPERATION_LEARNING_COLOCATION_ENVELOPE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Reconstruct current-full-support Learning fields along all five fixed v0.854 first-full-triple lineages, then execute all five exact v0.856 8192-child schedules and classify same-child functional full SHARE + fact-causal feedback + local eligibility co-location.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEARNING_SUBSTRATE_COMPOSITION_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.861_post86d_operation_learning_colocation_information_value_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.861_post86d_operation_learning_colocation_information_value_source-first审查.md",
+        "studies/knowledge_compositional_donor_operation_learning_colocation_review_v1/review.json",
+        "docs/迭代/v0.856_post86d_full_SHARE_generic_mutation_envelope机械预检.md",
+        "docs/迭代/v0.860_post86d_current_full_support_learning_substrate_composition机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Retain all five topology-selected sources regardless of Learning-owner outcome.",
+        "Reuse exact v0.854 ancestry identities and v0.856 child identity schedule; no new identity search.",
+        "Require exact topology non-regression against frozen v0.854 source states and v0.856 child outcomes.",
+        "Primary positive requires same child functional full SHARE, fact-causal feedback ingress and effective local eligibility.",
+        "Zero is valid; no result-conditioned widening/retry.",
+        "Simulation/Learning/fresh science remain zero.",
+        "No NGLK, GenomeOrganization, old formal-D reentry or new mechanism."
+      ],
+      "protocol": {
+        "review_canonical_sha256": "70441657bf8b200f8cd8220fdae9b656cfcca2456d3bcabf33a0064c565324f3",
+        "source_count": 5,
+        "children_per_source": 8192,
+        "candidate_births": 40960,
+        "reuse_prior_identity_schedules": true,
+        "simulation_runs": 0,
+        "learning_runs": 0,
+        "fresh_runs": 0,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-OPERATION-LEARNING-COLOCATION-ROUTE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending fixed all-five operation × Learning-substrate co-location envelope.",
       "next_experiment_ids": []
     }
   ]

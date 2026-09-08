@@ -29,14 +29,14 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEARNING_SUBSTRATE_COMPOSITION_RESULT_SOURCE_FIRST",
-    "status": "PENDING_FUNCTIONAL_BOUNDARY_AND_COLOCATION_REVIEW",
-    "purpose": "Classify accumulated post-86D/Knowledge capabilities by functional boundary and value, then select the lowest-debt same-source actuator+Learning-substrate co-location diagnostic before any Learning world assay.",
-    "next_p0": "NONE_UNTIL_REVIEW"
+    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE",
+    "status": "PENDING_ALL5_FIXED_OPERATION_LEARNING_COLOCATION_ENVELOPE",
+    "purpose": "Reconstruct generic Learning fields along all five frozen full-SHARE source lineages and run every existing fixed child schedule to test same-source functional actuator + Learning substrate co-location.",
+    "next_p0": "NONE_UNTIL_PREFLIGHT"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEARNING_SUBSTRATE_COMPOSITION_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.860_post86d_current_full_support_learning_substrate_composition机械预检.md",
+  "active_iteration_source": "docs/迭代/v0.861_post86d_operation_learning_colocation_information_value_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -112,7 +112,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-CAPABILITY-VALUE-COLOCATION-REVIEW"
+    "DEC-SUBJECT-KNOWLEDGE-OPERATION-LEARNING-COLOCATION-ROUTE-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -125,7 +125,6 @@
     "minimum_han_characters": 80
   },
   "recent_decision_ids": [
-    "DEC-SUBJECT-NN-POST86D-SHARE-ROLE-STRUCTURAL-COHISTORY-ATTRIBUTION",
     "DEC-SUBJECT-NN-POST86D-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-REVIEW",
     "DEC-SUBJECT-NN-POST86D-SHARE-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-ATTRIBUTION",
     "DEC-SUBJECT-NN-POST86D-SHARE-MUTATION-EVENT-GEOMETRY-REVIEW",
@@ -136,7 +135,8 @@
     "DEC-SUBJECT-NN-POST86D-FULL-SHARE-ORDINARY-CONTEXT-CANDIDATE-ROUTE",
     "DEC-SUBJECT-KNOWLEDGE-LEARNING-SUBSTRATE-SOURCE-PROFILE-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-CURRENT-FULL-SUPPORT-LEARNING-SUBSTRATE-COMPOSITION",
-    "DEC-SUBJECT-KNOWLEDGE-CAPABILITY-VALUE-COLOCATION-REVIEW"
+    "DEC-SUBJECT-KNOWLEDGE-CAPABILITY-VALUE-COLOCATION-REVIEW",
+    "DEC-SUBJECT-KNOWLEDGE-OPERATION-LEARNING-COLOCATION-ROUTE-REVIEW"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -166,15 +166,14 @@
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE",
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE_RESULT_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEARNING_SUBSTRATE_COMPOSITION",
-      "REVIEW_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEARNING_SUBSTRATE_COMPOSITION_RESULT_SOURCE_FIRST"
+      "REVIEW_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEARNING_SUBSTRATE_COMPOSITION_RESULT_SOURCE_FIRST",
+      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_LEARNING_SUBSTRATE_COLOCATION_ENVELOPE"
     ],
     "context_docs": [
+      "docs/迭代/v0.861_post86d_operation_learning_colocation_information_value_source-first审查.md",
+      "studies/knowledge_compositional_donor_operation_learning_colocation_review_v1/review.json",
       "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
-      "docs/迭代/v0.860_post86d_current_full_support_learning_substrate_composition机械预检.md",
-      "studies/knowledge_compositional_donor_current_full_support_learning_substrate_composition_v1/preflight.json",
-      "docs/迭代/v0.858_post86d_full_SHARE_ordinary_context_candidate_route机械预检.md",
-      "docs/迭代/v0.859_compositional_knowledge_learning_substrate_source_profile_source-first审查.md",
-      "docs/迭代/v0.836_compositional_knowledge_multi_hit_U0_formal_D正式评估.md"
+      "docs/迭代/v0.860_post86d_current_full_support_learning_substrate_composition机械预检.md"
     ],
     "paused_nodes": [
       {

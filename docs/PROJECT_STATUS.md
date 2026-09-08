@@ -29,7 +29,7 @@ active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_CURRENT_FULL_SUPPORT_LEAR
 
 ## 3. 下一动作
 
-先做 source-first review，比较已有 frozen/nonfresh history 的同源co-location测量方案。优先复用既有identity history，不启动fresh world，不重跑旧formal D，不用source-conditioned positive替代自然source资格。
+source-first review已选择固定all-five co-location envelope：沿全部5条既有full-SHARE ancestry重放Learning owners，并对每条无条件执行原8192-child identity schedule。仍不启动fresh world、不重跑旧formal D。
 
 若同源 operation + fact-causal feedback + eligibility 为positive，再进入最小 ordinary `settlement → later feedback activation → learned delta write` diagnostic；之后才讨论identifying/heldout donor Learning。
 
