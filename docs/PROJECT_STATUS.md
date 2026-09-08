@@ -16,9 +16,11 @@ v0.911进一步确认founder provisioning不对称：同样24个founder，BODY/p
 
 因此当前active问题不再是“继续调mutation rate”，而是**区分U0 true-empty founder scientific baseline与production founder structural-genotype provisioning职责**。U0继续强制empty；任何production initializer都必须作为新的default-off role-neutral mechanism独立设计/准入，不能复用A1 standing/random scaffold，也不能初始化learned state。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_DEVELOPMENT_SUPPLY`
+v0.912已经完成representation设计：不新增41套随机founder先验，也暂不增加第二份latent germline；优先复用现有generic topology/feedback/plasticity owner的inner proposal规则，在t=0只执行一次genesis pass并跳过outer `.01` birth-hit gate。后代立即恢复原`.01` ordinary mutation。下一步只做4096-founder study-local mechanical preflight，检查validity/diversity/heredity/dynamic reset与U0 non-regression。
 
-next：`DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION`
+active experiment：`DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION`
+
+next：`PREFLIGHT_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION`
 
 ## 2. 当前网络结构
 

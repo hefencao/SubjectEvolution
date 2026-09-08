@@ -32090,6 +32090,34 @@
         "studies/cognition_subjectvm_founder_development_supply_review_v1/test_review.py"
       ],
       "claim_boundary": "Identifies a production founder-provisioning architecture role and selects independent design only. U0 empty-founder remains the unassisted baseline; no initializer implementation, rate, GenomeOrganization, two-parent, fitness or Selection is admitted."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-STRUCTURAL-INITIALIZATION-DESIGN",
+      "experiment_id": "DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION",
+      "evidence_class": "SOURCE_FIRST_DESIGN",
+      "status": "SINGLE_GENESIS_PASS_EXISTING_OWNER_PROPOSALS_SELECTED_FOR_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.912_role_neutral_subjectvm_founder_structural_initialization设计.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "688f1fe85aa986b284a03056ecf2ce0a77d8944b39c7bdf2de5661a876001cb9",
+        "facts": "15/15",
+        "contracts": "13/13",
+        "structural_array_count": 41,
+        "topology_outer_p": 0.01,
+        "feedback_outer_p": 0.01,
+        "plasticity_outer_p": 0.01,
+        "selected_route": "SINGLE_FOUNDER_GENESIS_PASS_REUSING_EXISTING_OWNER_PROPOSALS",
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.912_role_neutral_subjectvm_founder_structural_initialization设计.md",
+        "studies/cognition_subjectvm_founder_structure_initialization_design_v1/design.json",
+        "studies/cognition_subjectvm_founder_structure_initialization_design_v1/design.py",
+        "studies/cognition_subjectvm_founder_structure_initialization_design_v1/test_design.py"
+      ],
+      "claim_boundary": "Design selection only; no shared initializer, default change, rate promotion, competence or fitness claim."
     }
   ]
 }

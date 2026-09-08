@@ -29,16 +29,16 @@
   ],
   "active_research_line": "SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_DEVELOPMENT_SUPPLY",
-    "status": "COMPLETE_FOUNDER_PROVISIONING_ASYMMETRY_IDENTIFIED_ROLE_NEUTRAL_INITIALIZER_DESIGN_NEXT",
-    "purpose": "Separate U0 empty-founder science baseline from practical production founder provisioning and select a task-neutral structural initialization representation design without promoting PARAM rates or assisted scaffolds.",
-    "next_p0": "DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION"
+    "id": "DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION",
+    "status": "COMPLETE_SINGLE_GENESIS_PASS_REUSING_EXISTING_OWNER_PROPOSALS_SELECTED",
+    "purpose": "Select the minimum role-neutral SubjectVM founder initialization representation without duplicating genotype or promoting persistent mutation rates.",
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_DEVELOPMENT_SUPPLY",
+  "active_experiment_id": "DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION",
   "next_experiment_ids": [
-    "DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION"
   ],
-  "active_iteration_source": "docs/迭代/v0.911_role_neutral_subjectvm_founder_development_supply_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.912_role_neutral_subjectvm_founder_structural_initialization设计.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -114,7 +114,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY"
+    "DEC-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-STRUCTURAL-INITIALIZATION-DESIGN"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -239,14 +239,14 @@
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER",
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER_RESULT_SOURCE_FIRST",
       "DESIGN_GENERIC_SUBJECT_VM_NATURAL_DEPTH_SOURCE_SUPPLY_CALIBRATION",
-      "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_DEVELOPMENT_SUPPLY"
+      "REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_DEVELOPMENT_SUPPLY",
+      "DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION"
     ],
     "context_docs": [
+      "docs/迭代/v0.912_role_neutral_subjectvm_founder_structural_initialization设计.md",
+      "studies/cognition_subjectvm_founder_structure_initialization_design_v1/design.json",
       "docs/迭代/v0.911_role_neutral_subjectvm_founder_development_supply_source-first审查.md",
-      "studies/cognition_subjectvm_founder_development_supply_review_v1/review.json",
-      "docs/迭代/v0.910_natural_depth_subject_graph_source_supply_mismatch_source-first审查.md",
-      "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
-      "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md"
+      "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md"
     ],
     "paused_nodes": [
       {

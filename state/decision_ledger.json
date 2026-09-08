@@ -10112,6 +10112,17 @@
         "EVID-SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY-REVIEW"
       ],
       "next_p0": "DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-STRUCTURAL-INITIALIZATION-DESIGN",
+      "experiment_id": "DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION",
+      "status": "SINGLE_GENESIS_PASS_MECHANICAL_PREFLIGHT_SELECTED",
+      "source_doc": "docs/迭代/v0.912_role_neutral_subjectvm_founder_structural_initialization设计.md",
+      "decision": "Prefer one t=0 founder genesis pass that reuses existing generic structural owner inner proposal domains and skips only their outer birth-hit gate. Reject independent random fill and hidden standing generations; defer a second latent germline representation. Keep U0 true-empty and all descendant ordinary mutation rates exact.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-STRUCTURAL-INITIALIZATION-DESIGN"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION"
     }
   ]
 }

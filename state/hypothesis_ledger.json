@@ -6314,19 +6314,20 @@
     },
     {
       "id": "MECH-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-STRUCTURAL-INITIALIZATION",
-      "status": "HYPOTHESIS_ONLY_DESIGN_REQUIRED",
+      "status": "DESIGN_SELECTED_MECHANICAL_PREFLIGHT_REQUIRED",
       "mechanism_kind": "hereditary-development",
-      "statement": "Candidate default-off t=0 SubjectVM founder owner that initializes only the existing stable-locus heritable structural allele surface from deterministic role-neutral founder identity, while U0 keeps it OFF and descendants continue existing structural inheritance plus ordinary mutation.",
+      "statement": "Candidate default-off t=0 SubjectVM founder genesis owner: execute one initialization pass over existing generic structural owners, skipping only their outer birth-hit gate while reusing current inner role-neutral proposal domains/order/validation; U0 keeps it OFF and descendants retain ordinary low-rate mutation.",
       "unexplained_observation_evidence_ids": [
         "EVID-SUBJECT-VM-NATURAL-DEPTH-SOURCE-SUPPLY-MISMATCH-REVIEW",
         "EVID-SUBJECT-VM-NATURAL-DEPTH-SUPPLY-CALIBRATION-PARAM-HOLD",
         "EVID-SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY-REVIEW"
       ],
       "existing_mechanisms_inadequate_reason": "Current production gives BODY/policy founders stable-ID-keyed heritable genotype variation but SubjectVM founders have no expressed morphology/plasticity. Current low mutation needs much deeper lineage maturation than natural small worlds provide; static high mutation can force supply but causes substantial ongoing structural churn. A1 bootstrap, recombination and GenomeOrganization do not own the missing t=0 provisioning role.",
-      "next_experiment_id": "DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION",
+      "next_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION",
       "evidence_ids": [
         "EVID-SUBJECT-VM-NATURAL-DEPTH-SUPPLY-CALIBRATION-PARAM-HOLD",
-        "EVID-SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY-REVIEW"
+        "EVID-SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY-REVIEW",
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-STRUCTURAL-INITIALIZATION-DESIGN"
       ],
       "priority": "P0_ARCHITECTURE_DESIGN",
       "note": "No implementation or default change is admitted. First compare direct initialization of existing structural alleles against a separate latent germline/development representation; U0 non-regression is mandatory."
@@ -6341,7 +6342,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "DESIGN_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURE_INITIALIZATION"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION"
   ],
-  "note": "v0.911 separates U0 true-empty SubjectVM founders from the unresolved production founder-provisioning role. Task-neutral PARAM evidence is HOLD and selects no rate. Next design a role-neutral founder structural initialization representation; Knowledge local maturation and Selection remain parked."
+  "note": "v0.912 selects single-pass existing-owner founder genesis for mechanical preflight. No implementation/default/rate is admitted; U0 remains true empty."
 }
