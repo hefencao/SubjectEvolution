@@ -1,0 +1,2830 @@
+{
+  "schema": "se-integrated-natural-protocol-learned-carrier-supply-panel-v1",
+  "status": "FIXED32_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_EXECUTED_RESULT_REVIEW_NEXT",
+  "preflight_sha256": "984fdd39e70764dd6bdc9cf1509dd2a7ebee5b72897e5943ab13bc6e2e682c9a",
+  "oracle_sha256": "0fb0e81999267fb427279e85484d1f84747ffef41dd88c5d82af6894a9a20c03",
+  "panel": {
+    "seeds": [
+      996101,
+      996102,
+      996103,
+      996104,
+      996105,
+      996106,
+      996107,
+      996108,
+      996109,
+      996110,
+      996111,
+      996112,
+      996113,
+      996114,
+      996115,
+      996116,
+      996117,
+      996118,
+      996119,
+      996120,
+      996121,
+      996122,
+      996123,
+      996124,
+      996125,
+      996126,
+      996127,
+      996128,
+      996129,
+      996130,
+      996131,
+      996132
+    ],
+    "ticks": 256,
+    "founder_on": true,
+    "learning_intact": true,
+    "simulation_runs": 32,
+    "simulation_step_calls": 8192
+  },
+  "records": [
+    {
+      "seed": 996101,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 256
+        },
+        "packet_records": 27,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.006032681917026217,
+      "learned_edge_l1": 0.0,
+      "births": 54,
+      "deaths": 14,
+      "alive": 64,
+      "living_max_generation": 4
+    },
+    {
+      "seed": 996102,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 255
+        },
+        "packet_records": 32,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.00018819178512785584,
+      "learned_edge_l1": 0.03519132733345032,
+      "births": 45,
+      "deaths": 5,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 996103,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 256
+        },
+        "packet_records": 30,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.0007907360732133384,
+      "learned_edge_l1": 0.0012565332531266904,
+      "births": 42,
+      "deaths": 2,
+      "alive": 64,
+      "living_max_generation": 4
+    },
+    {
+      "seed": 996104,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 255
+        },
+        "packet_records": 55,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.004140626789194357,
+      "learned_edge_l1": 3.5923650720803835e-09,
+      "births": 53,
+      "deaths": 13,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 996105,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 254
+        },
+        "packet_records": 56,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.006461720829406659,
+      "learned_edge_l1": 0.0,
+      "births": 54,
+      "deaths": 14,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 996106,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 256
+        },
+        "packet_records": 52,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.19802041060211195,
+      "learned_edge_l1": 4.450066398931085e-06,
+      "births": 52,
+      "deaths": 12,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 996107,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 254
+        },
+        "packet_records": 26,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.05995761975646019,
+      "learned_edge_l1": 0.0,
+      "births": 50,
+      "deaths": 10,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 996108,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 256
+        },
+        "packet_records": 28,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.03150281740818173,
+      "learned_edge_l1": 0.006981659680604935,
+      "births": 51,
+      "deaths": 11,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 996109,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 256
+        },
+        "packet_records": 46,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.007468607767805224,
+      "learned_edge_l1": 2.603957000246737e-06,
+      "births": 48,
+      "deaths": 8,
+      "alive": 64,
+      "living_max_generation": 4
+    },
+    {
+      "seed": 996110,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 256
+        },
+        "packet_records": 9,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 6.933926426368998,
+      "learned_edge_l1": 0.10708788795545843,
+      "births": 48,
+      "deaths": 8,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 996111,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 256
+        },
+        "packet_records": 33,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.021138178650289774,
+      "learned_edge_l1": 0.02384077070564672,
+      "births": 51,
+      "deaths": 11,
+      "alive": 64,
+      "living_max_generation": 2
+    },
+    {
+      "seed": 996112,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 255
+        },
+        "packet_records": 59,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.0015264839785231743,
+      "learned_edge_l1": 0.00035852106384481885,
+      "births": 55,
+      "deaths": 15,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 996113,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 256
+        },
+        "packet_records": 39,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.03400962722676182,
+      "learned_edge_l1": 0.9414407548602206,
+      "births": 49,
+      "deaths": 9,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 996114,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 256
+        },
+        "packet_records": 14,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.004589130403473973,
+      "learned_edge_l1": 0.0,
+      "births": 54,
+      "deaths": 14,
+      "alive": 64,
+      "living_max_generation": 4
+    },
+    {
+      "seed": 996115,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 254
+        },
+        "packet_records": 31,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.0,
+      "learned_edge_l1": 0.001261696322330863,
+      "births": 45,
+      "deaths": 5,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 996116,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 255
+        },
+        "packet_records": 15,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 7.016376994550228,
+      "learned_edge_l1": 0.0,
+      "births": 45,
+      "deaths": 5,
+      "alive": 64,
+      "living_max_generation": 4
+    },
+    {
+      "seed": 996117,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 253
+        },
+        "packet_records": 50,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 4.156439899816178e-05,
+      "learned_edge_l1": 0.0,
+      "births": 48,
+      "deaths": 8,
+      "alive": 64,
+      "living_max_generation": 4
+    },
+    {
+      "seed": 996118,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 256
+        },
+        "packet_records": 13,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.010933011770248413,
+      "learned_edge_l1": 0.013360981829464436,
+      "births": 45,
+      "deaths": 5,
+      "alive": 64,
+      "living_max_generation": 4
+    },
+    {
+      "seed": 996119,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 254
+        },
+        "packet_records": 37,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.0008471723663008306,
+      "learned_edge_l1": 0.0042017736996058375,
+      "births": 47,
+      "deaths": 7,
+      "alive": 64,
+      "living_max_generation": 2
+    },
+    {
+      "seed": 996120,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 256
+        },
+        "packet_records": 9,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.0,
+      "learned_edge_l1": 0.0,
+      "births": 45,
+      "deaths": 5,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 996121,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 255
+        },
+        "packet_records": 21,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 2.7548737762117526e-06,
+      "learned_edge_l1": 0.0,
+      "births": 47,
+      "deaths": 7,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 996122,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 256
+        },
+        "packet_records": 26,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.021724455536514142,
+      "learned_edge_l1": 0.0,
+      "births": 51,
+      "deaths": 11,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 996123,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 256
+        },
+        "packet_records": 8,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 9.422074356280064e-06,
+      "learned_edge_l1": 0.0,
+      "births": 44,
+      "deaths": 4,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 996124,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 256
+        },
+        "packet_records": 40,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.0,
+      "learned_edge_l1": 0.0,
+      "births": 59,
+      "deaths": 19,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 996125,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 241,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 241,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 1,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 1,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": true,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": true,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {
+            "0": 1
+          },
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 255
+        },
+        "packet_records": 28,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [
+          {
+            "entity_id": 1,
+            "generation": 0
+          }
+        ],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.00043281058606225997,
+      "learned_edge_l1": 0.0,
+      "births": 55,
+      "deaths": 15,
+      "alive": 64,
+      "living_max_generation": 4
+    },
+    {
+      "seed": 996126,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 255
+        },
+        "packet_records": 38,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.0,
+      "learned_edge_l1": 1.9750775237525886e-08,
+      "births": 51,
+      "deaths": 11,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 996127,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 252
+        },
+        "packet_records": 31,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.0008673364209244028,
+      "learned_edge_l1": 0.0,
+      "births": 49,
+      "deaths": 9,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 996128,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 255
+        },
+        "packet_records": 11,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.005541820777580142,
+      "learned_edge_l1": 2.159065115847625e-05,
+      "births": 45,
+      "deaths": 5,
+      "alive": 64,
+      "living_max_generation": 4
+    },
+    {
+      "seed": 996129,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 256
+        },
+        "packet_records": 31,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.014063955701601571,
+      "learned_edge_l1": 1.177478793579212e-06,
+      "births": 47,
+      "deaths": 7,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 996130,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 256
+        },
+        "packet_records": 26,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.00010034015758719761,
+      "learned_edge_l1": 4.181993654128746e-05,
+      "births": 46,
+      "deaths": 6,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 996131,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 256
+        },
+        "packet_records": 62,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.0,
+      "learned_edge_l1": 0.0,
+      "births": 54,
+      "deaths": 14,
+      "alive": 64,
+      "living_max_generation": 3
+    },
+    {
+      "seed": 996132,
+      "ticks": 256,
+      "observer": {
+        "stage_counts": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_unique_entities": {
+          "ACTIVE_PROTOCOL": 0,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PENDING_FROM_PROTOCOL": 0,
+          "PENDING_NONZERO_FROM_PROTOCOL": 0,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+          "PACKET_FROM_PROTOCOL": 0,
+          "PACKET_NONZERO_FROM_PROTOCOL": 0,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+        },
+        "stage_support": {
+          "ACTIVE_PROTOCOL": false,
+          "ACTIVE_PROTOCOL_AND_ANY_LEARNED": false,
+          "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PENDING_FROM_PROTOCOL": false,
+          "PENDING_NONZERO_FROM_PROTOCOL": false,
+          "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false,
+          "PACKET_FROM_PROTOCOL": false,
+          "PACKET_NONZERO_FROM_PROTOCOL": false,
+          "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": false,
+          "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": false
+        },
+        "generation_unique_entities": {
+          "protocol": {},
+          "protocol_and_any_learned": {},
+          "protocol_learned_trace_carrier": {}
+        },
+        "call_counts": {
+          "graph": 256,
+          "freeze": 256
+        },
+        "packet_records": 27,
+        "duplicate_packet_keys": 0,
+        "colocation_is_not_learned_causality": true
+      },
+      "examples": {
+        "ACTIVE_PROTOCOL": [],
+        "ACTIVE_PROTOCOL_AND_ANY_LEARNED": [],
+        "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": [],
+        "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": []
+      },
+      "learned_node_l1": 0.01966954246745445,
+      "learned_edge_l1": 0.16180743720542523,
+      "births": 45,
+      "deaths": 5,
+      "alive": 64,
+      "living_max_generation": 3
+    }
+  ],
+  "replay": [
+    {
+      "seed": 996101,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 27
+    },
+    {
+      "seed": 996102,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 32
+    },
+    {
+      "seed": 996103,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 30
+    },
+    {
+      "seed": 996104,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 55
+    },
+    {
+      "seed": 996105,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 56
+    },
+    {
+      "seed": 996106,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 52
+    },
+    {
+      "seed": 996107,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 26
+    },
+    {
+      "seed": 996108,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 28
+    },
+    {
+      "seed": 996109,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 46
+    },
+    {
+      "seed": 996110,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 9
+    },
+    {
+      "seed": 996111,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 33
+    },
+    {
+      "seed": 996112,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 59
+    },
+    {
+      "seed": 996113,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 39
+    },
+    {
+      "seed": 996114,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 14
+    },
+    {
+      "seed": 996115,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 31
+    },
+    {
+      "seed": 996116,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 15
+    },
+    {
+      "seed": 996117,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 50
+    },
+    {
+      "seed": 996118,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 13
+    },
+    {
+      "seed": 996119,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 37
+    },
+    {
+      "seed": 996120,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 9
+    },
+    {
+      "seed": 996121,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 21
+    },
+    {
+      "seed": 996122,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 26
+    },
+    {
+      "seed": 996123,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 8
+    },
+    {
+      "seed": 996124,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 40
+    },
+    {
+      "seed": 996125,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 28
+    },
+    {
+      "seed": 996126,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 38
+    },
+    {
+      "seed": 996127,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 31
+    },
+    {
+      "seed": 996128,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 11
+    },
+    {
+      "seed": 996129,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 31
+    },
+    {
+      "seed": 996130,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 26
+    },
+    {
+      "seed": 996131,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 62
+    },
+    {
+      "seed": 996132,
+      "checks": {
+        "packet_count": true,
+        "births": true,
+        "deaths": true,
+        "alive": true,
+        "learned_node_l1": true,
+        "learned_edge_l1": true
+      },
+      "passed": true,
+      "expected_packet_count": 27
+    }
+  ],
+  "summary": {
+    "stage_counts": {
+      "ACTIVE_PROTOCOL": 241,
+      "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+      "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+      "PENDING_FROM_PROTOCOL": 241,
+      "PENDING_NONZERO_FROM_PROTOCOL": 0,
+      "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+      "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+      "PACKET_FROM_PROTOCOL": 0,
+      "PACKET_NONZERO_FROM_PROTOCOL": 0,
+      "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+      "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+    },
+    "stage_unique_entities_summed_across_worlds": {
+      "ACTIVE_PROTOCOL": 1,
+      "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+      "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+      "PENDING_FROM_PROTOCOL": 1,
+      "PENDING_NONZERO_FROM_PROTOCOL": 0,
+      "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+      "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+      "PACKET_FROM_PROTOCOL": 0,
+      "PACKET_NONZERO_FROM_PROTOCOL": 0,
+      "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+      "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+    },
+    "worlds_with_stage_support": {
+      "ACTIVE_PROTOCOL": 1,
+      "ACTIVE_PROTOCOL_AND_ANY_LEARNED": 0,
+      "ACTIVE_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+      "PENDING_FROM_PROTOCOL": 1,
+      "PENDING_NONZERO_FROM_PROTOCOL": 0,
+      "PENDING_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+      "PENDING_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0,
+      "PACKET_FROM_PROTOCOL": 0,
+      "PACKET_NONZERO_FROM_PROTOCOL": 0,
+      "PACKET_FROM_PROTOCOL_AND_ANY_LEARNED": 0,
+      "PACKET_FROM_PROTOCOL_LEARNED_TRACE_CARRIER": 0
+    },
+    "generation_unique_entities_summed_across_worlds": {
+      "protocol": {
+        "0": 1
+      },
+      "protocol_and_any_learned": {},
+      "protocol_learned_trace_carrier": {}
+    },
+    "learned_carrier_examples": [],
+    "learned_carrier_example_count": 0,
+    "packet_records_total": 1010,
+    "births_total": 1574,
+    "deaths_total": 294,
+    "living_max_generation_values": [
+      4,
+      3,
+      4,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      3,
+      2,
+      3,
+      3,
+      4,
+      3,
+      4,
+      4,
+      4,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      3,
+      3,
+      4,
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  "execution_contracts": {
+    "preflight_exact": true,
+    "oracle_exact": true,
+    "all32_complete": true,
+    "fixed_seed_set": true,
+    "all256ticks": true,
+    "all_replay_checks_pass": true,
+    "zero_duplicate_packet_keys": true,
+    "graph_hooks_called": true,
+    "freeze_hooks_called": true,
+    "zero_supply_valid": true,
+    "no_seed_replacement": true,
+    "no_horizon_extension": true,
+    "no_run_until_positive": true,
+    "founder_on_intact_only": true,
+    "colocation_not_causality": true,
+    "no_selection": true,
+    "no_config_default_change": true,
+    "source_review_required": true
+  },
+  "execution_contract_passed": 18,
+  "execution_contract_total": 18,
+  "simulation_runs": 32,
+  "simulation_step_calls": 8192,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL_RESULT_SOURCE_FIRST",
+  "claim_boundary": "Fixed32 integrated natural supply execution. Structural protocol, actual learned-state co-location, learned bias on protocol trace carriers and sender stages are reported separately. Co-location/sender presence is not learned causality, receiver reuse, Knowledge utility, fitness or Selection and does not authorize horizon/rate/schema/mechanism/default changes.",
+  "canonical_sha256": "ba824b798c1917443a6ad2fe0c0cac55006b56a18456f21b51803c6cfcef4ec8"
+}

@@ -33730,6 +33730,46 @@
         "studies/cognition_integrated_natural_protocol_learned_carrier_supply_observer_preflight_v1/test_preflight.py"
       ],
       "claim_boundary": "Mechanical read-only observer qualification only. Decoy fixture is not prevalence evidence; formal colocation/sender supply is not learned causality, fitness or Selection."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-PANEL",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL",
+      "evidence_class": "DEVELOPMENT",
+      "status": "FIXED32_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_EXECUTED_RESULT_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.957_integrated_natural_protocol_learned_carrier_supply执行结果.md",
+      "simulation_runs": 32,
+      "simulation_step_calls": 8192,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "ba824b798c1917443a6ad2fe0c0cac55006b56a18456f21b51803c6cfcef4ec8",
+        "execution_contracts": "18/18",
+        "protocol_entity_ticks": 241,
+        "protocol_unique_entities_summed": 1,
+        "protocol_worlds": 1,
+        "protocol_source_seed": 996125,
+        "protocol_source_entity_id": 1,
+        "protocol_source_generation": 0,
+        "protocol_pending_ticks": 241,
+        "protocol_pending_nonzero": 0,
+        "protocol_any_learned": 0,
+        "protocol_learned_trace_carrier": 0,
+        "protocol_packets": 0,
+        "all_packets": 1010,
+        "all_births": 1574,
+        "source_world_final_node_learned_l1": 0.00043281058606225997,
+        "living_max_generation_range": [
+          2,
+          4
+        ],
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.957_integrated_natural_protocol_learned_carrier_supply执行结果.md",
+        "studies/cognition_integrated_natural_protocol_learned_carrier_supply_panel_v1/result.json",
+        "studies/cognition_integrated_natural_protocol_learned_carrier_supply_panel_v1/run.py",
+        "studies/cognition_integrated_natural_protocol_learned_carrier_supply_panel_v1/test_result.py"
+      ],
+      "claim_boundary": "Fixed32 natural supply execution. The sole protocol source is zero-valued/unlearned; this is not proof of impossible Learning, packet transport failure, fitness or Selection, and authorizes no tuning/mechanism/default change."
     }
   ]
 }

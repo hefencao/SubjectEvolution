@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.956已资格化all32 integrated natural protocol×learned-carrier read-only observer。它严格区分structural protocol、protocol+任意actual learned state、learned bias位于protocol trace carrier node，并只读join pending token / packet sender。下一步固定重放996101..996132全部32 worlds×256 ticks。
+v0.957固定32-world integrated supply已完成：只有seed996125/entity1/generation0一条natural structural protocol，累计241个active/pending ticks但token全部zero；该entity无actual learned state、无learned trace carrier、无packet。整个panel其它实体仍有Learning与1010 packets，因此断点是protocol×Learning自然共置/drive，而非全局Learning或transport缺失。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER`
+active experiment：`EXECUTE_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL`
 
-next：`EXECUTE_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL`
+next：`REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL_RESULT_SOURCE_FIRST`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`EXECUTE_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_S
 
 ## 4. 下一动作
 
-执行固定32个founder-ON Learning-intact integrated worlds。primary依次报告active protocol、protocol+actual learned、protocol learned trace carrier；secondary报告这些实体是否形成pending/nonzero token和packet。逐seedexact重放v0.939 intact的packet/birth/death/alive/learned-L1作为observer无扰动门。
+固定seed996125/entity1/generation0做source-first归因：检查t0 protocol节点、ordinary/epistemic drive、feedback/eligibility和实际receiver exposure，区分“没有输入机会”“有输入但无drive”“有drive但无credit/feedback”。不扩seed/horizon、不手写bootstrap packet、不调rate。
 
 ## 5. 类型化任务进度树
 

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL"
+    "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL_RESULT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -59144,16 +59144,16 @@
     {
       "id": "EXECUTE_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL",
       "type": "EXPERIMENT",
-      "status": "PLANNED_FIXED32_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL",
+      "status": "COMPLETE_FIXED32_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_EXECUTED_RESULT_REVIEW_NEXT",
       "evidence_class": "DEVELOPMENT",
       "new_mechanism": false,
       "purpose": "Replay all32 fixed founder-ON Learning-intact integrated worlds and measure structural protocol, actual learned co-location on protocol trace carriers, and natural sender stages.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_OBSERVER",
-      "source_doc": "docs/迭代/v0.956_integrated_natural_protocol_learned_carrier_supply_observer机械预检.md",
+      "source_doc": "docs/迭代/v0.957_integrated_natural_protocol_learned_carrier_supply执行结果.md",
       "context_docs": [
-        "docs/迭代/v0.956_integrated_natural_protocol_learned_carrier_supply_observer机械预检.md",
-        "studies/cognition_integrated_natural_protocol_learned_carrier_supply_observer_preflight_v1/preflight.json",
-        "studies/knowledge_integrated_learned_packet_receiver_address_joint_supply_panel_v1/result.json"
+        "docs/迭代/v0.957_integrated_natural_protocol_learned_carrier_supply执行结果.md",
+        "studies/cognition_integrated_natural_protocol_learned_carrier_supply_panel_v1/result.json",
+        "docs/迭代/v0.956_integrated_natural_protocol_learned_carrier_supply_observer机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -59246,10 +59246,56 @@
         996132
       ],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-OBSERVER-PREFLIGHT"
+        "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-PANEL"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned fixed32 integrated natural protocol learned-carrier supply execution.",
+      "result_summary": "All32 fixed worlds replay exactly. Only seed996125/entity1/generation0 has a structural protocol:241 active/pending entity-ticks, all token values zero, no actual learned state, no learned protocol trace carrier and no packet. Global Learning and1010 packets remain present elsewhere.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PLANNED_FIXED_UNIQUE_PROTOCOL_SOURCE_INPUT_DRIVE_LEARNING_ATTRIBUTION",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Attribute why the sole natural integrated protocol source seed996125/entity1/generation0 remains zero-valued and unlearned by separating input opportunity, graph drive, dynamic credit and fact-feedback exposure.",
+      "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL",
+      "source_doc": "docs/迭代/v0.957_integrated_natural_protocol_learned_carrier_supply执行结果.md",
+      "context_docs": [
+        "docs/迭代/v0.957_integrated_natural_protocol_learned_carrier_supply执行结果.md",
+        "studies/cognition_integrated_natural_protocol_learned_carrier_supply_panel_v1/result.json",
+        "docs/迭代/v0.952_natural_protocol_carrier_learning_write_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Use only pre-fixed seed996125/entity1/generation0.",
+        "Do not search alternate protocol sources.",
+        "Source-first/static inspection before any diagnostic replay.",
+        "Any replay is read-only observer only and keeps same256-tick world.",
+        "No injected bootstrap packet/input/feedback.",
+        "No rate/schema/targeting/mechanism/default change.",
+        "No learned causality, Knowledge utility, fitness or Selection claim from attribution."
+      ],
+      "protocol": {
+        "source_first": true,
+        "source_seed": 996125,
+        "source_entity_id": 1,
+        "source_generation": 0,
+        "result_sha256": "ba824b798c1917443a6ad2fe0c0cac55006b56a18456f21b51803c6cfcef4ec8",
+        "simulation_runs_authorized": 0,
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [
+        996125
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-PANEL"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned fixed unique-source zero/drive/Learning attribution.",
       "next_experiment_ids": []
     }
   ]

@@ -10650,6 +10650,18 @@
         "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-OBSERVER-PREFLIGHT"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-PANEL",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL",
+      "status": "SOLE_NATURAL_PROTOCOL_SOURCE_ZERO_UNLEARNED_SOURCE_FIRST_ATTRIBUTION_NEXT",
+      "source_doc": "docs/迭代/v0.957_integrated_natural_protocol_learned_carrier_supply执行结果.md",
+      "decision": "Do not run a learned-content cut or expand the panel: the only structural protocol source is zero-valued and never learned. Fix seed996125/entity1 and attribute input exposure, graph drive, credit and feedback before considering any supply/environment change.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-OBSERVER-PREFLIGHT",
+        "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-PANEL"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL_RESULT_SOURCE_FIRST"
     }
   ]
 }
