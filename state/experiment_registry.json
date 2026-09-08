@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION"
+    "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -58804,16 +58804,16 @@
     {
       "id": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
       "type": "EXPERIMENT",
-      "status": "PLANNED_FIXED4096_DEPTH0_2_4_8_PROTOCOL_LEARNING_JOINT_ACCUMULATION_EXECUTION",
+      "status": "COMPLETE_FIXED4096_DEPTH0_2_4_8_PROTOCOL_LEARNING_JOINT_ACCUMULATION_EXECUTED_RESULT_REVIEW_NEXT",
       "evidence_class": "DEVELOPMENT",
       "new_mechanism": false,
       "purpose": "Execute unchanged ecological single-parent lineage accumulation on all4096 fixed founder lineages through generation8 and measure protocol, fact-Learning-ready and their joint at fixed depths0/2/4/8.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
-      "source_doc": "docs/迭代/v0.950_hereditary_protocol_learning_joint_depth_accumulation机械预检.md",
+      "source_doc": "docs/迭代/v0.951_hereditary_protocol_learning_joint_depth_accumulation执行结果.md",
       "context_docs": [
-        "docs/迭代/v0.950_hereditary_protocol_learning_joint_depth_accumulation机械预检.md",
-        "studies/cognition_hereditary_protocol_learning_joint_depth_accumulation_preflight_v1/preflight.json",
-        "docs/迭代/v0.949_natural_protocol_learning_carrier_colocation_source-first审查.md"
+        "docs/迭代/v0.951_hereditary_protocol_learning_joint_depth_accumulation执行结果.md",
+        "studies/cognition_hereditary_protocol_learning_joint_depth_accumulation_v1/result.json",
+        "docs/迭代/v0.950_hereditary_protocol_learning_joint_depth_accumulation机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -58846,10 +58846,52 @@
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION-PREFLIGHT"
+        "EVID-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION-PREFLIGHT",
+        "EVID-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned fixed4096 zero-world depth accumulation execution.",
+      "result_summary": "Fixed4096 zero-world lineages naturally accumulate the first protocol×fact-Learning-ready joint by generation6 on lineage287, retained through generation8. Two additional protocols form by generation3; no protocol is lost. Static joint only; actual Learning write/readback remains untested.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PLANNED_PROTOCOL_CARRIER_LOCAL_LEARNING_WRITE_ATTRIBUTION",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Determine whether the fixed lineage287 generation6 static protocol×Learning-ready joint is locally writable on the protocol carrier host and whether prior generic native-writer/readback evidence already covers the remaining mechanism before any new assay.",
+      "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
+      "source_doc": "docs/迭代/v0.951_hereditary_protocol_learning_joint_depth_accumulation执行结果.md",
+      "context_docs": [
+        "docs/迭代/v0.951_hereditary_protocol_learning_joint_depth_accumulation执行结果.md",
+        "studies/cognition_hereditary_protocol_learning_joint_depth_accumulation_v1/result.json",
+        "docs/迭代/v0.949_natural_protocol_learning_carrier_colocation_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation.",
+        "Use the fixed lineage287 generation6 joint; do not search alternative positive sources.",
+        "Inspect exact protocol host, feedback host, eligibility and existing writer/readback evidence.",
+        "Do not infer actual Learning from static flags.",
+        "No NGLK/GenomeOrganization/schema/rate/targeting/default change.",
+        "No Knowledge success, fitness or Selection claim."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "source_first_only": true,
+        "result_sha256": "a46b7460fea5c5ec9693d78dc160e8a15a3d95a7faee3f7ddac06cb1daf5e8c6",
+        "fixed_lineage": 287,
+        "joint_first_generation": 6,
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned source-first local-write attribution of the fixed lineage287 generation6 static joint.",
       "next_experiment_ids": []
     }
   ]

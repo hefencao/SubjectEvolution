@@ -10577,6 +10577,18 @@
         "EVID-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION-PREFLIGHT"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
+      "status": "STATIC_PROTOCOL_LEARNING_JOINT_POSITIVE_LOCAL_WRITE_ATTRIBUTION_NEXT",
+      "source_doc": "docs/迭代/v0.951_hereditary_protocol_learning_joint_depth_accumulation执行结果.md",
+      "decision": "Accept generation6 lineage287 as evidence that unchanged generic heredity+mutation can accumulate a static protocol×fact-Learning-ready joint within8 generations. Do not admit linkage/rate changes or call this Learning. Next inspect whether fact-feedback and eligibility are locally positioned to write the protocol carrier and reuse prior native-writer/readback evidence before any new execution.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION-PREFLIGHT",
+        "EVID-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST"
     }
   ]
 }

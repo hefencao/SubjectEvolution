@@ -37,16 +37,16 @@
   ],
   "active_research_line": "SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY",
   "active_task": {
-    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
-    "status": "COMPLETE_FIXED4096_DEPTH0_2_4_8_PROTOCOL_LEARNING_JOINT_ACCUMULATION_QUALIFIED_EXECUTION_NEXT",
-    "purpose": "Qualify deterministic fixed4096 lineage depth stepping and independent protocol/Learning-ready/joint measurement before zero-world execution.",
-    "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION"
+    "id": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
+    "status": "COMPLETE_FIXED4096_DEPTH0_2_4_8_PROTOCOL_LEARNING_JOINT_ACCUMULATION_EXECUTED_RESULT_REVIEW_NEXT",
+    "purpose": "Record the fixed4096 zero-world depth accumulation result and separate static joint supply from actual Learning write.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST"
   },
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION"
+    "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.950_hereditary_protocol_learning_joint_depth_accumulation机械预检.md",
+  "active_iteration_source": "docs/迭代/v0.951_hereditary_protocol_learning_joint_depth_accumulation执行结果.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -122,7 +122,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION-PREFLIGHT"
+    "DEC-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -371,6 +371,6 @@
     "DEC-SUBJECT-VM-NATURAL-PROTOCOL-FOUNDER-FUNCTIONAL-CAUSAL-TRANSFER",
     "DEC-SUBJECT-VM-NATURAL-PROTOCOL-LEARNING-CARRIER-COLOCATION-REVIEW"
   ],
-  "active_decision_id": "DEC-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION-PREFLIGHT",
-  "active_experiment_source_doc": "docs/迭代/v0.950_hereditary_protocol_learning_joint_depth_accumulation机械预检.md"
+  "active_decision_id": "DEC-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION",
+  "active_experiment_source_doc": "docs/迭代/v0.951_hereditary_protocol_learning_joint_depth_accumulation执行结果.md"
 }

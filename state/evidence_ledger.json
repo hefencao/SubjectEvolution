@@ -33503,6 +33503,58 @@
         "studies/cognition_hereditary_protocol_learning_joint_depth_accumulation_preflight_v1/test_preflight.py"
       ],
       "claim_boundary": "Mechanical lineage-depth execution qualification only;16-lineage probe is not prevalence evidence and authorizes no mechanism/rate/schema/targeting/default, Knowledge, fitness or Selection claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION",
+      "evidence_class": "DEVELOPMENT",
+      "status": "FIXED4096_DEPTH0_2_4_8_PROTOCOL_LEARNING_JOINT_ACCUMULATION_EXECUTED_RESULT_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.951_hereditary_protocol_learning_joint_depth_accumulation执行结果.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "a46b7460fea5c5ec9693d78dc160e8a15a3d95a7faee3f7ddac06cb1daf5e8c6",
+        "execution_contracts": "26/26",
+        "generation0": {
+          "protocol": 7,
+          "fact_learning_ready": 751,
+          "joint": 0
+        },
+        "generation2": {
+          "protocol": 7,
+          "fact_learning_ready": 758,
+          "joint": 0
+        },
+        "generation4": {
+          "protocol": 9,
+          "fact_learning_ready": 760,
+          "joint": 0
+        },
+        "generation8": {
+          "protocol": 9,
+          "fact_learning_ready": 791,
+          "joint": 1
+        },
+        "joint_first_generation": 6,
+        "joint_lineage": 287,
+        "generation3_de_novo_protocol_lineages": [
+          2091,
+          3932
+        ],
+        "protocol_losses": 0,
+        "topology_mutated_births": 320,
+        "feedback_ingress_mutated_births": 150,
+        "feedback_plasticity_mutated_births": 144,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.951_hereditary_protocol_learning_joint_depth_accumulation执行结果.md",
+        "studies/cognition_hereditary_protocol_learning_joint_depth_accumulation_v1/result.json",
+        "studies/cognition_hereditary_protocol_learning_joint_depth_accumulation_v1/run.py",
+        "studies/cognition_hereditary_protocol_learning_joint_depth_accumulation_v1/test_result.py"
+      ],
+      "claim_boundary": "Fixed4096 zero-world structural depth-accumulation result only. The generation6 joint is static Learning-ready supply, not an actual learned write, learned packet, communication utility, fitness/Selection or mechanism/default admission."
     }
   ]
 }

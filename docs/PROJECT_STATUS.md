@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.950已机械资格化fixed4096 lineage depth0/2/4/8 protocol×Learning joint accumulation。16-lineage双buffer probe验证production inherit/release、跨代stable identity、独立protocol/Learning/joint测量和per-generation accounting均无漂移；下一步直接执行32768个zero-world clonal births，不改rate/schema/targeting。
+v0.951 fixed4096 depth0/2/4/8 zero-world执行已完成：protocol从7增至9，fact-Learning-ready从751增至791，首个joint在generation6自然形成并于g8保留（lineage287）。这证明现有whole-node heredity + p=.01 generic mutation可在8代内积累静态protocol×Learning-ready joint；尚未证明actual Learning write落在protocol carrier。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION`
+active experiment：`EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION`
 
-next：`EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION`
+next：`REVIEW_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCUMULATION_RESULT_SOURCE_FIRST`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_PROTOCOL_LEARNING_JOINT_DEPTH_ACCU
 
 ## 4. 下一动作
 
-执行同一4096 founder genesis的deterministic single-parent lineage replacement至generation8；主checkpoint固定0/2/4/8，每代记录protocol、fact-Learning-ready、joint及retention/loss/de-novo和owner accounting。总预算32768 births，zero world Simulation；0 joint有效，禁止扩depth、run-until-positive、Selection parent choice或任何NGLK/GenomeOrganization/schema/rate/targeting/default改动。
+零Simulation source-first复核lineage287在g6的protocol carrier host、fact-feedback host与local eligibility是否真正局部可写；同时检查已有native-writer/readback证据能否直接覆盖。如果static joint仍只是跨node共存，则先定位局部credit/address断点；若已局部闭合，再资格化最小ordinary Learning write→protocol trace causal assay。禁止新增linkage/decoder或按结果调rate。
 
 ## 5. 类型化任务进度树
 
