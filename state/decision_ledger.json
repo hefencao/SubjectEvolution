@@ -10089,6 +10089,17 @@
         "EVID-SUBJECT-KNOWLEDGE-INTEGRATED-NATURAL-SENDER-CONTENT-DEVELOPMENT-OBSERVER"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-NATURAL-DEPTH-SOURCE-SUPPLY-MISMATCH",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER_RESULT_SOURCE_FIRST",
+      "status": "TASK_NEUTRAL_NATURAL_DEPTH_SUPPLY_CALIBRATION_SELECTED",
+      "source_doc": "docs/迭代/v0.910_natural_depth_subject_graph_source_supply_mismatch_source-first审查.md",
+      "decision": "Treat v0.909 as a generic evolutionary-depth/source-supply mismatch, not a Knowledge sender failure. Reject immediate tick extension, Knowledge-specific rate rescue and NGLK; defer two-parent and GenomeOrganization until de-novo supply is characterized. Design a task-neutral generation2/4/8 source-supply calibration next.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-DEPTH-SOURCE-SUPPLY-MISMATCH-REVIEW"
+      ],
+      "next_p0": "DESIGN_GENERIC_SUBJECT_VM_NATURAL_DEPTH_SOURCE_SUPPLY_CALIBRATION"
     }
   ]
 }

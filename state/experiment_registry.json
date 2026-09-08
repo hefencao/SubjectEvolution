@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER_RESULT_SOURCE_FIRST"
+    "DESIGN_GENERIC_SUBJECT_VM_NATURAL_DEPTH_SOURCE_SUPPLY_CALIBRATION"
   ],
   "experiments": [
     {
@@ -55748,15 +55748,16 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER_RESULT_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PLANNED_EVOLUTIONARY_DEPTH_AND_GENERIC_LEARNING_SUPPLY_REVIEW",
+      "status": "COMPLETE_GENERIC_EVOLUTIONARY_DEPTH_MISMATCH_IDENTIFIED_TASK_NEUTRAL_CALIBRATION_NEXT",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Compare the integrated development world birth/generation depth and actual owner mutation supply with existing generic current-full-support lineage evidence; decide whether the next bottleneck is owner rate, founder/development supply, heredity/organization or world evolutionary timescale without changing Knowledge semantics.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER",
-      "source_doc": "docs/迭代/v0.909_integrated_natural_sender_content_development_observer机械预检.md",
+      "source_doc": "docs/迭代/v0.910_natural_depth_subject_graph_source_supply_mismatch_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.910_natural_depth_subject_graph_source_supply_mismatch_source-first审查.md",
+        "studies/subjectvm_natural_depth_supply_mismatch_review_v1/review.json",
         "docs/迭代/v0.909_integrated_natural_sender_content_development_observer机械预检.md",
-        "studies/knowledge_integrated_natural_sender_content_development_observer_v1/preflight.json",
         "studies/knowledge_compositional_donor_current_full_support_learning_substrate_composition_v1/preflight.json",
         "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
         "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md"
@@ -55771,7 +55772,56 @@
         "No sender/router/decoder/NGLK/GenomeOrganization activation by default."
       ],
       "protocol": {
-        "simulation_runs": 0
+        "simulation_runs": 0,
+        "artifact_canonical_sha256": "49afc6e24c683efb627a4b5eee4389168a6e099355c0b431564a043f1fdeeb27",
+        "natural_births": 44,
+        "natural_living_max_generation": 2,
+        "earliest_generic_fact_joint_generation": 28,
+        "depth_ratio": 14.0,
+        "historical_1000tick_births_median": 50.0
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-NATURAL-DEPTH-SOURCE-SUPPLY-MISMATCH-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Natural integrated world reaches only living generation2 while generic current-full-support fact-feedback+eligibility supply first appears at generation28 in a 1024-lineage mechanical history. At 44 births, zero feedback-ingress/plasticity mutations are each ~85% likely under empirical effective mutation rates. Immediate tick extension and Knowledge-specific rate rescue are rejected; task-neutral generation2/4/8 supply calibration is next.",
+      "next_experiment_ids": [
+        "DESIGN_GENERIC_SUBJECT_VM_NATURAL_DEPTH_SOURCE_SUPPLY_CALIBRATION"
+      ]
+    },
+    {
+      "id": "DESIGN_GENERIC_SUBJECT_VM_NATURAL_DEPTH_SOURCE_SUPPLY_CALIBRATION",
+      "type": "SOURCE_FIRST_DESIGN",
+      "status": "PLANNED_TASK_NEUTRAL_NATURAL_DEPTH_SUPPLY_CALIBRATION_DESIGN",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Freeze a task-neutral generation-depth2/4/8 SubjectVM source-supply calibration that tests whether generic mutation/search intensity can produce basic graph, trace/input/output and Learning substrate within small-world evolutionary depth before any architecture admission.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.910_natural_depth_subject_graph_source_supply_mismatch_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.910_natural_depth_subject_graph_source_supply_mismatch_source-first审查.md",
+        "studies/subjectvm_natural_depth_supply_mismatch_review_v1/review.json",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero world/fitness/Selection.",
+        "No SHARE/packet/receiver/E/F semantics in calibration metrics.",
+        "Natural generation depth2/4/8 is the scale authority.",
+        "Current profile is included unchanged as baseline.",
+        "Alternative intensities must be generic across owner families or explicitly factorized as diagnostic arms; no result-driven winner loop.",
+        "A1 standing/bootstrap remains control only.",
+        "No automatic promotion of a rate or architecture from supply positivity."
+      ],
+      "protocol": {
+        "simulation_runs": 0,
+        "depths": [
+          2,
+          4,
+          8
+        ]
       },
       "development_seeds": [],
       "evidence_ids": [],

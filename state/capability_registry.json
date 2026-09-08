@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "INTEGRATED_SENDER_SIGNAL_PENDING_COOCCURRENCE_POSITIVE_LEARNING_CONTENT_SUPPLY_ZERO_REVIEW_NEXT",
+      "status": "KNOWLEDGE_TRANSFER_PATH_BLOCKED_UPSTREAM_BY_GENERIC_SUBJECTVM_NATURAL_DEPTH_SUPPLY_REVIEW",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "Integrated current-full-support world naturally reaches final SIGNAL + pending ThoughtToken co-occurrence and actual packet freeze, but the fixed development identity has max generation2, zero feedback-ingress/plasticity mutation, zero Learning surface/state and therefore zero nonzero carrier content. The next bottleneck is generic evolutionary/development supply, not sender transport.",
+      "claim": "Sender timing/physical transport and conditional learned-content receiver reuse are separately positive; integrated natural carrier content is currently blocked upstream because the ordinary world reaches generation2 while generic independent Learning-owner supply first appears mechanically around generation28. The immediate next work is generic SubjectVM natural-depth supply calibration, not Knowledge-specific repair.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1503,7 +1503,8 @@
         "docs/迭代/v0.906_dual_wire_physical_receiver_content_causal_readback机械预检.md",
         "docs/迭代/v0.907_physical_receiver_result_and_autonomous_sender_emission_boundary_source-first审查.md",
         "docs/迭代/v0.908_integrated_natural_sender_content_config_composition机械预检.md",
-        "docs/迭代/v0.909_integrated_natural_sender_content_development_observer机械预检.md"
+        "docs/迭代/v0.909_integrated_natural_sender_content_development_observer机械预检.md",
+        "docs/迭代/v0.910_natural_depth_subject_graph_source_supply_mismatch_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
@@ -1517,18 +1518,19 @@
         "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-PHYSICAL-RECEIVER-CONTENT-CAUSAL-READBACK",
         "EVID-SUBJECT-KNOWLEDGE-INTEGRATED-SENDER-EMISSION-BOUNDARY-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-INTEGRATED-SENDER-CONTENT-CONFIG-COMPOSITION",
-        "EVID-SUBJECT-KNOWLEDGE-INTEGRATED-NATURAL-SENDER-CONTENT-DEVELOPMENT-OBSERVER"
+        "EVID-SUBJECT-KNOWLEDGE-INTEGRATED-NATURAL-SENDER-CONTENT-DEVELOPMENT-OBSERVER",
+        "EVID-SUBJECT-VM-NATURAL-DEPTH-SOURCE-SUPPLY-MISMATCH-REVIEW"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
-        "v0.909 is one nonfresh development identity; counts are not natural prevalence.",
-        "Final SIGNAL + pending ThoughtToken co-occurrence and packet freeze occur, but all content remains zero because no Learning surface/state appears in this shallow world.",
-        "Current world reaches living max generation2 with only44 births; generic owner supply/development depth must be reviewed before fresh transfer science.",
+        "Knowledge horizontal reuse is no longer the immediate experiment target; generic SubjectVM de-novo source supply at natural generation depth is the upstream blocker.",
+        "v0.909 is one nonfresh development identity; counts are not prevalence.",
+        "Current U0 empty-founder authority remains valid as the unassisted baseline; standing/random founder bootstrap stays assisted control only.",
+        "Rate increase, NGLK, two-parent recombination and GenomeOrganization are not admitted by the current mismatch review.",
         "Receiver-side physical content causality remains positive conditional on a nonzero donor payload.",
         "Fixed descendant results qualify reachability/composability, not natural prevalence.",
         "Shared24D operation basis portability remains unqualified.",
-        "Dedicated epistemic readback remains parked.",
-        "No rate increase, environment extension, sender module, NGLK or GenomeOrganization activation is yet admitted."
+        "Fitness/Selection remain HOLD."
       ]
     },
     {

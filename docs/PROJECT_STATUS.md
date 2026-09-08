@@ -14,6 +14,8 @@ v0.908 已完成 integrated current-full-support + packet/ingress 零Simulation�
 
 v0.909 fixed nonfresh development observer随后显示：baseline/observed checkpoint exact；44 births、living max generation仅2，topology actual mutation 2次而feedback-ingress/plasticity均0。自然final SIGNAL 2063次，SIGNAL+pending ThoughtToken已23次，packet freeze3次，说明sender action/carrier timing并不缺；但150次pending token全部float=0，且active feedback/eligibility/learned state全0。下一步停止扩world窗口，先审generic evolutionary depth与Learning source supply。
 
+v0.910 source-first review把该zero提升为generic SubjectVM supply问题：v0.860 current-full-support mechanical history的fact-feedback+eligibility joint最早generation28，而v0.909 natural living max generation仅2，代际尺度差14×；按v0.860经验有效率，44 births中feedback-ingress/plasticity各自0 mutation的概率约85%/86%。历史1000-tick U0每world也仅46–62 births且sender content仍0，因此继续拉tick不是高信息价值路线。下一步转为task-neutral generation2/4/8基础substrate供给校准，不看SHARE/packet/E/F。
+
 v0.905随后完成线路与网络结构重审。核心结论：
 
 - 最近v0.8xx→v0.904整条accepted research line没有新增production `src/se`机制；从最后一次runtime修改之后253+个commit均为既有机制的study/docs/state组合与因果诊断。
@@ -24,9 +26,9 @@ v0.905随后完成线路与网络结构重审。核心结论：
 
 因此physical packet被保留为**最后一个局部mechanical seam**。一旦physical闭环完成，停止继续围绕当前`SHARE/coord23` source做局部descendant maturation；下一阶段必须回到更少筛选的integrated horizontal reuse，或独立审查shared-24D-basis portability。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER`
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER_RESULT_SOURCE_FIRST`
 
-next：`REVIEW_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER_RESULT_SOURCE_FIRST`
+next：`DESIGN_GENERIC_SUBJECT_VM_NATURAL_DEPTH_SOURCE_SUPPLY_CALIBRATION`
 
 ## 2. 当前网络结构
 
@@ -58,4 +60,4 @@ next：`REVIEW_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVE
 
 v0.907已确认sender mechanism本身并不缺：旧natural U0有9/32 worlds、38次ordinary SIGNAL packet freeze，但38/38 sender content为0；current donor反过来已有learned nonzero carrier与physical receiver reuse，却没有co-frozen policy/body。
 
-v0.909 development observer已把sender timing与content supply分开：SIGNAL+pending与packet freeze自然出现，但generation2 world没有feedback/eligibility/learned state，所有carrier仍为0。下一步先审generic evolutionary depth/source supply，不延长当前window，不新增Knowledge专用机制。receiver局部maturation继续PARK。
+v0.910已确认当前首要问题是generic SubjectVM supply与small-world generation depth错位。下一步只设计generation2/4/8 task-neutral基础substrate供给校准；不再推进packet/receiver局部实验，不按SHARE结果调rate。若generic校准仍需要极端搜索强度，再升级founder/development/organization架构。

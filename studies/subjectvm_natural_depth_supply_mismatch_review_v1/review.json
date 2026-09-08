@@ -1,0 +1,129 @@
+{
+  "schema": "se-subjectvm-natural-depth-source-supply-mismatch-review-v1",
+  "status": "GENERIC_EVOLUTIONARY_DEPTH_MISMATCH_IDENTIFIED_TASK_NEUTRAL_SUPPLY_CALIBRATION_NEXT",
+  "source_facts": {
+    "v0909_exact": true,
+    "v0860_exact": true,
+    "natural_development_births44": true,
+    "natural_development_max_generation2": true,
+    "natural_feedback_ingress_mutations_zero": true,
+    "natural_feedback_plasticity_mutations_zero": true,
+    "natural_signal_pending_cooccurrence_positive": true,
+    "natural_pending_content_zero": true,
+    "v0860_earliest_any_joint_generation28": true,
+    "v0860_earliest_fact_joint_generation28": true,
+    "v0860_fact_joint_zero_through_generation24": true,
+    "v0860_fact_joint_only3of1024_by_generation44": true,
+    "v0860_fact_joint241of1024_by_generation256": true,
+    "effective_ingress_mutation_rate_below_half_percent": true,
+    "effective_plasticity_mutation_rate_below_half_percent": true,
+    "zero_ingress_in44_births_is_high_probability": true,
+    "zero_plasticity_in44_births_is_high_probability": true,
+    "old_u0_1000tick_births_median50": true,
+    "old_u0_1000tick_births_range46_62": true,
+    "old_u0_1000tick_sender_content_zero": true
+  },
+  "source_fact_passed": 20,
+  "source_fact_total": 20,
+  "review_contracts": {
+    "zero_simulation": true,
+    "no_new_births": true,
+    "no_tick_extension": true,
+    "no_seed_replacement": true,
+    "do_not_promote_a1_bootstrap_to_u0": true,
+    "do_not_tune_rates_from_share_packet_receiver_outcomes": true,
+    "do_not_enable_nglk_as_shortcut": true,
+    "do_not_enable_genome_organization_as_shortcut": true,
+    "do_not_enable_two_parent_as_shortcut": true,
+    "separate_de_novo_supply_from_recombination_of_existing_variation": true,
+    "natural_generation_depth_is_primary_scale_for_next_calibration": true,
+    "next_calibration_is_task_neutral": true,
+    "next_calibration_no_world_fitness_selection": true,
+    "extreme_calibration_result_requires_architecture_review_not_auto_promotion": true
+  },
+  "review_contract_passed": 14,
+  "review_contract_total": 14,
+  "metrics": {
+    "v0909": {
+      "births": 44,
+      "living_max_generation": 2,
+      "topology_mutated_births": 2,
+      "feedback_ingress_mutated_births": 0,
+      "feedback_plasticity_mutated_births": 0,
+      "signal_pending_events": 23,
+      "pending_nonzero_events": 0
+    },
+    "v0860_generic_supply": {
+      "lineages": 1024,
+      "generations": 256,
+      "earliest_any_joint_generation": 28,
+      "earliest_fact_joint_generation": 28,
+      "fact_joint_by_generation": {
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0,
+        "24": 0,
+        "28": 1,
+        "32": 1,
+        "44": 3,
+        "64": 11,
+        "128": 53,
+        "256": 241
+      },
+      "effective_ingress_mutation_rate_per_birth": 0.00370025634765625,
+      "effective_plasticity_mutation_rate_per_birth": 0.00342559814453125,
+      "expected_ingress_mutations_in44_births": 0.162811279296875,
+      "expected_plasticity_mutations_in44_births": 0.150726318359375,
+      "probability_zero_ingress_in44_births": 0.8494949809182828,
+      "probability_zero_plasticity_in44_births": 0.859860533397455
+    },
+    "historical_1000tick_u0": {
+      "worlds": 32,
+      "ticks_per_world": 1000,
+      "births_min": 46,
+      "births_median": 50.0,
+      "births_max": 62,
+      "sender_float_nonzero_events": 0
+    },
+    "depth_ratio_earliest_fact_joint_to_natural_living_max": 14.0
+  },
+  "route_options": {
+    "EXTEND_CURRENT_WORLD_TICKS": {
+      "decision": "REJECT_AS_IMMEDIATE_NEXT",
+      "reason": "The bottleneck is birth/generation-mediated structural supply. Historical 1000-tick U0 worlds still produced only 46-62 births/world and zero sender content; current evidence does not show that tick extension yields the 28+ sequential generations where generic joint Learning supply first appeared mechanically."
+    },
+    "INCREASE_ONLY_KNOWLEDGE_LEARNING_OWNER_RATES": {
+      "decision": "REJECT_AS_DIRECT_REPAIR",
+      "reason": "The same sparse de-novo search geometry also governs generic graph morphology and operation/address structures. Choosing rates from SHARE/packet outcomes would be task-local tuning. Rates may only be explored in a task-neutral natural-depth supply calibration."
+    },
+    "ENABLE_NGLK": {
+      "decision": "REJECT",
+      "reason": "NGLK correlates node-local mutation hosts but does not establish a need to correlate independent outer owner hits; current U0 authority keeps it off and no hard generic need has been shown."
+    },
+    "ENABLE_TWO_PARENT_RECOMBINATION": {
+      "decision": "DEFER",
+      "reason": "Two-parent heredity can recombine existing heritable variation, but v0.909 has zero feedback/plasticity mutations to recombine and prior natural pairing work found useful heritable contrast sparse. It does not solve de-novo provisioning first."
+    },
+    "ENABLE_GENOME_ORGANIZATION": {
+      "decision": "DEFER",
+      "reason": "GenomeOrganization is a broad default-off organization substrate and may matter once co-adapted variation exists. The current earliest failure is de-novo owner supply at generation2, so turning it on now would conflate provisioning with organization."
+    },
+    "A1_STANDING_OR_RANDOM_FOUNDER_BOOTSTRAP": {
+      "decision": "CONTROL_ONLY",
+      "reason": "Useful for assisted reachability/source-health controls but explicitly forbidden from silently replacing the U0 empty-founder authority or becoming a production initializer claim."
+    },
+    "GENERIC_NATURAL_DEPTH_SOURCE_SUPPLY_CALIBRATION": {
+      "decision": "SELECT",
+      "reason": "Measure task-neutral graph/trace/input/output/feedback/eligibility supply at generation depths 2/4/8 across generic mutation/search profiles. This directly tests whether parameter scale can plausibly match the small-world evolutionary budget before admitting founder/development/organization changes."
+    }
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "new_mechanism": false,
+  "next_component": "DESIGN_GENERIC_SUBJECT_VM_NATURAL_DEPTH_SOURCE_SUPPLY_CALIBRATION",
+  "claim_boundary": "Source-first architecture/supply review only. Current evidence identifies a mismatch between U0 small-world generational depth and generic independent birth-mutation supply; it does not establish which parameter or architecture should change. The next step is task-neutral natural-depth supply calibration, not a Knowledge-specific repair.",
+  "canonical_sha256": "49afc6e24c683efb627a4b5eee4389168a6e099355c0b431564a043f1fdeeb27"
+}

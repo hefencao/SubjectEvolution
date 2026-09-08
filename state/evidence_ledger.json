@@ -31992,6 +31992,43 @@
         "studies/knowledge_integrated_natural_sender_content_development_observer_v1/test_preflight.py"
       ],
       "claim_boundary": "One nonfresh development identity only. Qualifies observer invisibility and localizes the zero before Learning/content supply; counts are not prevalence and do not authorize rate/environment/organization changes."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-NATURAL-DEPTH-SOURCE-SUPPLY-MISMATCH-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_DEVELOPMENT_OBSERVER_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "SMALL_WORLD_GENERATION_DEPTH_MISMATCH_WITH_GENERIC_INDEPENDENT_OWNER_SUPPLY",
+      "source_doc": "docs/迭代/v0.910_natural_depth_subject_graph_source_supply_mismatch_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "49afc6e24c683efb627a4b5eee4389168a6e099355c0b431564a043f1fdeeb27",
+        "natural_births": 44,
+        "natural_living_max_generation": 2,
+        "natural_topology_mutated_births": 2,
+        "natural_feedback_ingress_mutated_births": 0,
+        "natural_feedback_plasticity_mutated_births": 0,
+        "v0860_earliest_fact_joint_generation": 28,
+        "depth_ratio": 14.0,
+        "v0860_fact_joint_by_generation44": 3,
+        "v0860_fact_joint_by_generation256": 241,
+        "probability_zero_ingress_in44_births": 0.8494949809182828,
+        "probability_zero_plasticity_in44_births": 0.859860533397455,
+        "historical_1000tick_births_range": [
+          46,
+          62
+        ],
+        "historical_1000tick_births_median": 50.0,
+        "next_component": "DESIGN_GENERIC_SUBJECT_VM_NATURAL_DEPTH_SOURCE_SUPPLY_CALIBRATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.910_natural_depth_subject_graph_source_supply_mismatch_source-first审查.md",
+        "studies/subjectvm_natural_depth_supply_mismatch_review_v1/review.json",
+        "studies/subjectvm_natural_depth_supply_mismatch_review_v1/review.py",
+        "studies/subjectvm_natural_depth_supply_mismatch_review_v1/test_review.py"
+      ],
+      "claim_boundary": "Identifies a generic small-world evolutionary-depth/source-supply mismatch. Does not select a production rate, founder initializer, recombination mode, GenomeOrganization or environment change."
     }
   ]
 }
