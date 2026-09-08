@@ -8,13 +8,11 @@
 
 ## 1. 当前任务
 
-v0.927完成all8 same-event content identity causal panel。v0.924的funnel-count causal null保持，但Learning对数值内容是positive：pending 2,476/31,316 common keys、packet 12/193 common keys逐值不同，key-set与packet action-event identity均不变。wire差异集中在coords2/4/8、3/8 worlds。
+v0.927确认persistent Learning会改变自然packet的数值内容，但不改变packet事件集合。v0.928选择下一步为all8 physical packet-content mediation：两个正式arm都保留local Learning，只在production freeze后把payload_q替换为同seed learned-write-cut lookup，测试receiver是否实际使用这些learned-causal bytes。
 
-这证明natural sender的部分packet内容确由persistent learned state改变，但尚不能把coord编号直接解释成语义Knowledge或receiver competence。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL_RESULT_SOURCE_FIRST`
 
-active experiment：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL`
-
-next：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL_RESULT_SOURCE_FIRST`
+next：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL`
 
 ## 2. 当前网络结构
 
@@ -42,7 +40,7 @@ next：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VA
 
 ## 4. 下一动作
 
-零Simulation执行`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL_RESULT_SOURCE_FIRST`：审查learned-causal数值内容与既有receiver substrate的关系，禁止仅凭coord2/4/8编号赋予语义或只选3个divergent seed做prevalence claim。
+机械预检`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL`：验证all-key payload substitution只改变payload_q，sender action/cost/provenance与receiver receipt机制保持exact，并冻结read-only receiver-response observer。
 
 ## 5. 类型化任务进度树
 

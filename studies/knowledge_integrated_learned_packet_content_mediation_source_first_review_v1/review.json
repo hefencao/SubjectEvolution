@@ -1,0 +1,86 @@
+{
+  "schema": "se-integrated-learned-packet-content-mediation-source-first-review-v1",
+  "status": "ALL8_PHYSICAL_PACKET_CONTENT_MEDIATION_PANEL_SELECTED",
+  "source_facts": {
+    "result_exact": true,
+    "packet_keysets_exact": true,
+    "packet_value_divergence_positive": true,
+    "divergent_worlds3": true,
+    "packet_action_event_identity_exact": true,
+    "wire_coords_not_semantic_labels": true,
+    "freeze_precedes_emit_direct": true,
+    "frozen_sidecar_passed_to_emit_direct": true,
+    "sender_count_causal_null_retained": true,
+    "all8_required": true
+  },
+  "source_fact_passed": 10,
+  "source_fact_total": 10,
+  "review_contracts": {
+    "zero_simulation_review": true,
+    "all8_seed_mediation": true,
+    "no_divergent_seed_selection": true,
+    "build_cut_payload_lookup_for_all_packet_keys": true,
+    "both_formal_arms_learning_intact": true,
+    "founder_on_both": true,
+    "live_arm_uses_production_payload": true,
+    "substitute_arm_replaces_payload_q_only_after_freeze": true,
+    "packet_present_source_subject_action_event_preserved": true,
+    "sender_energy_debit_and_signal_decision_preserved": true,
+    "receiver_receipt_cost_and_ingress_owner_preserved": true,
+    "no_coordinate_semantic_gate": true,
+    "no_receiver_structure_selection_by_outcome": true,
+    "measure_receiver_downstream_response_not_just_ingress_bytes": true,
+    "no_founder_rate_codec_tuning": true,
+    "production_default_off": true,
+    "independent_preflight_required": true
+  },
+  "review_contract_passed": 17,
+  "review_contract_total": 17,
+  "design": {
+    "seeds": [
+      916101,
+      916102,
+      916103,
+      916104,
+      916105,
+      916106,
+      916107,
+      916108
+    ],
+    "ticks": 256,
+    "initial_entities": 24,
+    "max_entities": 64,
+    "stage0_cut_lookup": "run founder-ON learned-write-cut once per seed and freeze all packet payload_q by (tick,sender_entity_id); no event filtering",
+    "arms": [
+      "learning-intact-live-payload",
+      "learning-intact-cut-payload-substituted"
+    ],
+    "substitution_key": [
+      "tick",
+      "sender_entity_id"
+    ],
+    "substitution_scope": "all packet keys, including values identical to live",
+    "substitution_field": "EpistemicPacketSidecarBatch.payload_q only",
+    "primary": "receiver-side graph/policy response divergence attributable to physical packet content after matched receipt",
+    "secondary": [
+      "packet/delivery/ingress accounting exact",
+      "demography"
+    ],
+    "forbidden": [
+      "coordinate-semantic interpretation",
+      "positive-seed selection",
+      "founder/rate/codec retuning",
+      "dedicated readback",
+      "NGLK",
+      "GenomeOrganization",
+      "production default change"
+    ]
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL",
+  "claim_boundary": "Source-first mediation design only. v0.927 proves persistent Learning changes some natural packet numeric values. Next isolate whether those bytes mediate receiver behavior by substituting all matched cut payloads after production freeze while leaving both worlds local Learning intact. No coordinate semantics, receiver competence, prevalence, fitness, Selection or production-default claim yet.",
+  "canonical_sha256": "c1fd50c4d23a0600487ab510443e00ac473a9f71c309495d9e4da7bb77003c61"
+}

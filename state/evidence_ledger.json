@@ -32738,6 +32738,33 @@
         "studies/knowledge_integrated_sender_content_value_identity_causal_panel_v1/test_result.py"
       ],
       "claim_boundary": "Persistent learned state causally changes some natural same-event token/packet numeric values despite zero effect on funnel counts. This is not semantic Knowledge, receiver competence, prevalence, fitness or Selection evidence."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-SOURCE-FIRST-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "ALL8_PHYSICAL_PACKET_CONTENT_MEDIATION_PANEL_SELECTED",
+      "source_doc": "docs/迭代/v0.928_integrated_learned_packet_content_mediation_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "c1fd50c4d23a0600487ab510443e00ac473a9f71c309495d9e4da7bb77003c61",
+        "facts": "10/10",
+        "contracts": "17/17",
+        "packet_value_divergence": 12,
+        "divergent_worlds": 3,
+        "all8_mediation_required": true,
+        "substitution_scope": "all matched packet keys",
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.928_integrated_learned_packet_content_mediation_source-first审查.md",
+        "studies/knowledge_integrated_learned_packet_content_mediation_source_first_review_v1/review.json",
+        "studies/knowledge_integrated_learned_packet_content_mediation_source_first_review_v1/review.py",
+        "studies/knowledge_integrated_learned_packet_content_mediation_source_first_review_v1/test_review.py"
+      ],
+      "claim_boundary": "Source-first mediation design only. No receiver reuse result, semantic coordinate interpretation, prevalence, fitness or default claim."
     }
   ]
 }

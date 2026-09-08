@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL"
   ],
   "experiments": [
     {
@@ -57031,15 +57031,16 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL_RESULT_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PLANNED_SAME_EVENT_CONTENT_VALUE_CAUSAL_RESULT_REVIEW",
+      "status": "COMPLETE_ALL8_PHYSICAL_PACKET_CONTENT_MEDIATION_PANEL_SELECTED",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Interpret the all8 exact-content causal result, distinguish learned numeric content from semantic/receiver competence, and select the next high-value reuse test without coordinate-semantic overclaim.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL",
-      "source_doc": "docs/迭代/v0.927_integrated_sender_content_value_identity_causal_panel执行结果.md",
+      "source_doc": "docs/迭代/v0.928_integrated_learned_packet_content_mediation_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.927_integrated_sender_content_value_identity_causal_panel执行结果.md",
-        "studies/knowledge_integrated_sender_content_value_identity_causal_panel_v1/result.json"
+        "docs/迭代/v0.928_integrated_learned_packet_content_mediation_source-first审查.md",
+        "studies/knowledge_integrated_learned_packet_content_mediation_source_first_review_v1/review.json",
+        "docs/迭代/v0.927_integrated_sender_content_value_identity_causal_panel执行结果.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -57054,6 +57055,46 @@
         "simulation_runs_authorized": 0,
         "source_first_only": true,
         "result_sha256": "93e412949bf148f883aafcfc91fae35be9042dd18eca73182a3950a934001cea",
+        "mediation_design": {
+          "seeds": [
+            916101,
+            916102,
+            916103,
+            916104,
+            916105,
+            916106,
+            916107,
+            916108
+          ],
+          "ticks": 256,
+          "initial_entities": 24,
+          "max_entities": 64,
+          "stage0_cut_lookup": "run founder-ON learned-write-cut once per seed and freeze all packet payload_q by (tick,sender_entity_id); no event filtering",
+          "arms": [
+            "learning-intact-live-payload",
+            "learning-intact-cut-payload-substituted"
+          ],
+          "substitution_key": [
+            "tick",
+            "sender_entity_id"
+          ],
+          "substitution_scope": "all packet keys, including values identical to live",
+          "substitution_field": "EpistemicPacketSidecarBatch.payload_q only",
+          "primary": "receiver-side graph/policy response divergence attributable to physical packet content after matched receipt",
+          "secondary": [
+            "packet/delivery/ingress accounting exact",
+            "demography"
+          ],
+          "forbidden": [
+            "coordinate-semantic interpretation",
+            "positive-seed selection",
+            "founder/rate/codec retuning",
+            "dedicated readback",
+            "NGLK",
+            "GenomeOrganization",
+            "production default change"
+          ]
+        },
         "default_change_authorized": false
       },
       "development_seeds": [
@@ -57067,10 +57108,100 @@
         916108
       ],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-VALUE-IDENTITY-CAUSAL-PANEL"
+        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-VALUE-IDENTITY-CAUSAL-PANEL",
+        "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-SOURCE-FIRST-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned source-first review only.",
+      "result_summary": "Learned-causal wire bytes are established, but coordinate IDs are not semantic labels. Select all8 physical payload mediation: both formal arms keep local Learning intact and differ only by substituting every matched packet payload_q with the learned-write-cut lookup after production freeze.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_ALL8_PACKET_CONTENT_MEDIATION_MECHANICS_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically validate all8 cut-payload lookup/substitution and receiver-response instrumentation before any mediation world execution.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.928_integrated_learned_packet_content_mediation_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.928_integrated_learned_packet_content_mediation_source-first审查.md",
+        "studies/knowledge_integrated_learned_packet_content_mediation_source_first_review_v1/review.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "All8 seeds, no divergent-seed selection.",
+        "Cut lookup covers all natural packet keys.",
+        "Formal live/substitute arms both keep local Learning intact.",
+        "Substitution occurs only after production packet freeze and only changes payload_q.",
+        "Packet presence/provenance/sender debit/SIGNAL action remain exact.",
+        "Receiver response observer must be read-only and prospectively keyed.",
+        "No coordinate-semantic or receiver outcome selection.",
+        "No tuning/default change."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "preflight_only": true,
+        "review_sha256": "c1fd50c4d23a0600487ab510443e00ac473a9f71c309495d9e4da7bb77003c61",
+        "design": {
+          "seeds": [
+            916101,
+            916102,
+            916103,
+            916104,
+            916105,
+            916106,
+            916107,
+            916108
+          ],
+          "ticks": 256,
+          "initial_entities": 24,
+          "max_entities": 64,
+          "stage0_cut_lookup": "run founder-ON learned-write-cut once per seed and freeze all packet payload_q by (tick,sender_entity_id); no event filtering",
+          "arms": [
+            "learning-intact-live-payload",
+            "learning-intact-cut-payload-substituted"
+          ],
+          "substitution_key": [
+            "tick",
+            "sender_entity_id"
+          ],
+          "substitution_scope": "all packet keys, including values identical to live",
+          "substitution_field": "EpistemicPacketSidecarBatch.payload_q only",
+          "primary": "receiver-side graph/policy response divergence attributable to physical packet content after matched receipt",
+          "secondary": [
+            "packet/delivery/ingress accounting exact",
+            "demography"
+          ],
+          "forbidden": [
+            "coordinate-semantic interpretation",
+            "positive-seed selection",
+            "founder/rate/codec retuning",
+            "dedicated readback",
+            "NGLK",
+            "GenomeOrganization",
+            "production default change"
+          ]
+        },
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [
+        916101,
+        916102,
+        916103,
+        916104,
+        916105,
+        916106,
+        916107,
+        916108
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-SOURCE-FIRST-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned mediation mechanics preflight only.",
       "next_experiment_ids": []
     }
   ]

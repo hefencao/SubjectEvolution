@@ -10301,6 +10301,18 @@
         "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-VALUE-IDENTITY-CAUSAL-PANEL"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-SOURCE-FIRST-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_VALUE_IDENTITY_CAUSAL_PANEL_RESULT_SOURCE_FIRST",
+      "status": "ALL8_PACKET_CONTENT_MEDIATION_PREFLIGHT_SELECTED",
+      "source_doc": "docs/迭代/v0.928_integrated_learned_packet_content_mediation_source-first审查.md",
+      "decision": "Do not infer semantics from coords2/4/8. Use all8 seeds and substitute every matched cut payload after production freeze while keeping both formal arms local-Learning intact; measure receiver downstream response, not just ingress bytes.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-VALUE-IDENTITY-CAUSAL-PANEL",
+        "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-SOURCE-FIRST-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL"
     }
   ]
 }
