@@ -29755,6 +29755,45 @@
       ],
       "claim_boundary": "Source-first Action×parameter-consumer review plus exact standing SHARE witness attribution. Establishes that REST binding cannot prove target semantics and that SHARE is the current default full target+argument world consumer. Does not establish SHARE functional token formation, world effect, task attempt, Learning, transfer or Selection.",
       "report_sha256": "d6cc7b144a6a712a40dbdfeb53ca4801700802f78fed5a76a26f83fba79d7e8b"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-OPERATION-CONSUMER-COMPATIBLE-FUNCTIONAL-REPLAY",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_OPERATION_CONSUMER_COMPATIBLE_FUNCTIONAL_REPLAY",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "CONSUMER_COMPATIBLE_SINGLE_AND_PAIRWISE_FUNCTIONAL_POSITIVE_STRICT_TRIPLE_ZERO",
+      "source_doc": "docs/迭代/v0.848_post86d_operation_consumer_compatible_functional_replay机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "e4a3504e72c1d36d9a58728220cdfc46474bb6eb7137ad50faf41706f2b772b7",
+        "source_facts": "12/12",
+        "contracts": "16/16",
+        "endpoints": 1024,
+        "strict_SHARE_action": 20,
+        "SHARE_target_pair": 2,
+        "SHARE_argument_pair": 1,
+        "strict_SHARE_triple": 0,
+        "SHARE_target_pair_endpoints": [
+          841,
+          859
+        ],
+        "SHARE_argument_pair_endpoints": [
+          733
+        ],
+        "standing_SHARE_lineage81_functional": false,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_OPERATION_CONSUMER_COMPATIBLE_FUNCTIONAL_REPLAY_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.848_post86d_operation_consumer_compatible_functional_replay机械预检.md",
+        "studies/cognition_subject_vm_post86d_operation_consumer_compatible_functional_replay_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-TARGET-PARAMETER-NECESSITY-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OWNER-OPPORTUNITY-GRID"
+      ],
+      "claim_boundary": "Zero-world exact frozen final1024 functional replay under the ABI-derived SHARE consumer contract. Qualifies SHARE action and both pairwise functional supplies while strict full consumer-compatible triple remains zero. Does not test world settlement, natural task, Learning, transfer, fitness or Selection.",
+      "report_sha256": "973d9080663a52f7d33ceaff6d7a90292af869c8039cebfc5e0fe0ae696fddca"
     }
   ]
 }

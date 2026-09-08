@@ -9348,6 +9348,18 @@
         "EVID-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-WORKING-SET-BINDING"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_OPERATION_CONSUMER_COMPATIBLE_FUNCTIONAL_REPLAY"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-OPERATION-CONSUMER-COMPATIBLE-FUNCTIONAL-REPLAY",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_OPERATION_CONSUMER_COMPATIBLE_FUNCTIONAL_REPLAY",
+      "status": "ACCEPT_SHARE_SINGLE_PAIR_FUNCTIONAL_SUPPLY_LOCALIZE_THREE_WAY_COHISTORY",
+      "source_doc": "docs/迭代/v0.848_post86d_operation_consumer_compatible_functional_replay机械预检.md",
+      "decision": "Accept v0.848 as showing current default full-parameter consumer supply is not blocked at the SHARE Action leg or either pair: strict SHARE action=20, SHARE+target=2, SHARE+argument=1, but full triple=0 across the unconditional1024 denominator. The pair witnesses are disjoint. Do not infer a hard mechanism gap or task failure; next review their frozen256-generation formation/post-hit history before buying more scale.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-OPERATION-CONSUMER-COMPATIBLE-FUNCTIONAL-REPLAY",
+        "EVID-SUBJECT-NN-POST86D-TARGET-PARAMETER-NECESSITY-REVIEW"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_OPERATION_CONSUMER_COMPATIBLE_FUNCTIONAL_REPLAY_RESULT_SOURCE_FIRST"
     }
   ]
 }
