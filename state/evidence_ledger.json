@@ -31887,6 +31887,35 @@
         "studies/knowledge_compositional_dual_wire_physical_receiver_content_causal_readback_v1/test_preflight.py"
       ],
       "claim_boundary": "Qualifies actual donor-derived payload causal reuse through production physical receiver transport/receipt/storage/cost/immediate ingress. It does not qualify autonomous donor SIGNAL selection/packet freeze or natural prevalence."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-INTEGRATED-SENDER-EMISSION-BOUNDARY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK_AND_SENDER_EMISSION_BOUNDARY",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "SENDER_MECHANISM_AND_LEARNED_CONTENT_SEPARATELY_POSITIVE_INTEGRATED_COOCCURRENCE_OPEN",
+      "source_doc": "docs/迭代/v0.907_physical_receiver_result_and_autonomous_sender_emission_boundary_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "a30e18c948784877b094ceecd23fdd444dea22a66ee4337a6e832b845349202d",
+        "natural_packet_freeze_worlds": 9,
+        "natural_packet_freeze_events": 38,
+        "natural_delivery_worlds": 7,
+        "natural_ingress_worlds": 6,
+        "historical_sender_float_nonzero_events": 0,
+        "historical_sender_quantized_nonzero_events": 0,
+        "current_ci5148_learned_wire_positive": true,
+        "physical_receiver_reuse7of7": true,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_CONFIG_COMPOSITION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.907_physical_receiver_result_and_autonomous_sender_emission_boundary_source-first审查.md",
+        "studies/knowledge_integrated_sender_emission_boundary_review_v1/review.json",
+        "studies/knowledge_integrated_sender_emission_boundary_review_v1/review.py",
+        "studies/knowledge_integrated_sender_emission_boundary_review_v1/test_review.py"
+      ],
+      "claim_boundary": "Sender SIGNAL/packet mechanism exists naturally and learned nonzero carrier exists in component donors; autonomous learned sender co-occurrence remains unqualified. No new mechanism is admitted."
     }
   ]
 }

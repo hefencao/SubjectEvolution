@@ -10056,6 +10056,17 @@
         "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-PHYSICAL-RECEIVER-CONTENT-CAUSAL-READBACK"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK_AND_SENDER_EMISSION_BOUNDARY"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-INTEGRATED-SENDER-EMISSION-BOUNDARY",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK_AND_SENDER_EMISSION_BOUNDARY",
+      "status": "INTEGRATED_CURRENT_FULL_SUPPORT_NATURAL_SENDER_CONTENT_SELECTED",
+      "source_doc": "docs/迭代/v0.907_physical_receiver_result_and_autonomous_sender_emission_boundary_source-first审查.md",
+      "decision": "Do not add a sender mechanism or mutate ci5148 locally toward SIGNAL. Historical natural U0 already has ordinary SIGNAL packet freeze/delivery, while current component donors have learned nonzero content. Select integrated current-full-support + accepted packet/ingress composition, then a less-selected ordinary-world sender-content observer.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-INTEGRATED-SENDER-EMISSION-BOUNDARY-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_CONFIG_COMPOSITION"
     }
   ]
 }

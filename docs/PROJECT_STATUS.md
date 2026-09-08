@@ -20,9 +20,9 @@ v0.905随后完成线路与网络结构重审。核心结论：
 
 因此physical packet被保留为**最后一个局部mechanical seam**。一旦physical闭环完成，停止继续围绕当前`SHARE/coord23` source做局部descendant maturation；下一阶段必须回到更少筛选的integrated horizontal reuse，或独立审查shared-24D-basis portability。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK`
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK_AND_SENDER_EMISSION_BOUNDARY`
 
-next：`REVIEW_GENERIC_SUBJECT_VM_POST86D_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK_AND_SENDER_EMISSION_BOUNDARY`
+next：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_CONFIG_COMPOSITION`
 
 ## 2. 当前网络结构
 
@@ -52,6 +52,6 @@ next：`REVIEW_GENERIC_SUBJECT_VM_POST86D_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READB
 
 ## 4. 下一动作
 
-v0.906已完成receiver-sidephysical transport/receipt/storage/cost闭环。下一步只审查autonomous sender seam：production packet要求final ordinary `Action.SIGNAL`与same-activation graph-owned pending ThoughtToken；不得把当前component-level SHARE carrier手工包装成“自主发送已完成”。
+v0.907已确认sender mechanism本身并不缺：旧natural U0有9/32 worlds、38次ordinary SIGNAL packet freeze，但38/38 sender content为0；current donor反过来已有learned nonzero carrier与physical receiver reuse，却没有co-frozen policy/body。
 
-若sender seam已有自然共现路径，则进入更少筛选的integrated horizontal reuse；若缺失，先判断这是policy/carrier co-occurrence供给还是通用sender架构缺口。继续围绕receiver `SHARE/coord23`做局部maturation保持PARK。
+下一步不做ci5148局部SIGNAL mutation；先机械组合current-full-support Learning/topology与accepted packet/ingress，再进入少筛选integrated sender-content observer。receiver `SHARE/coord23`局部maturation继续PARK。

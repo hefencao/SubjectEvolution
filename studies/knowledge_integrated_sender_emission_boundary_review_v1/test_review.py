@@ -1,0 +1,2 @@
+from studies.knowledge_integrated_sender_emission_boundary_review_v1.review import build_review,validate_review
+def test_review():validate_review(build_review())

@@ -1,0 +1,59 @@
+{
+  "schema": "se-knowledge-integrated-sender-emission-boundary-review-v1",
+  "status": "SENDER_MECHANISM_EXISTS_LEARNED_CONTENT_EXISTS_INTEGRATED_COOCCURRENCE_OPEN",
+  "source_facts": {
+    "v0906_exact": true,
+    "physical_receiver_side_positive7of7": true,
+    "sender_freeze_requires_final_SIGNAL": true,
+    "sender_freeze_requires_pending_token": true,
+    "pending_token_same_activation_only": true,
+    "sender_packet_cost_owned": true,
+    "v0900_component_direct_candidate_settlement": true,
+    "v0900_no_policy_sampling": true,
+    "natural_W5_packet_freeze_9worlds38events": true,
+    "natural_W6_delivery_present": true,
+    "natural_W7_ingress_present": true,
+    "natural_sender_float_content_zero": true,
+    "natural_sender_quantized_content_zero": true,
+    "current_ci5148_wire_positive": true,
+    "current_ci5148_dual_wire": true
+  },
+  "source_fact_passed": 15,
+  "source_fact_total": 15,
+  "review_contracts": {
+    "zero_world_review": true,
+    "zero_birth_review": true,
+    "no_new_sender_mechanism": true,
+    "no_forced_SIGNAL": true,
+    "no_historical_token_substitution": true,
+    "no_manual_packet_as_sender_claim": true,
+    "natural_sender_mechanism_considered_existing": true,
+    "current_learned_content_considered_component_source": true,
+    "next_requires_integrated_policy_body_graph_source": true,
+    "next_less_selected_not_local_descendant": true,
+    "packet_ingress_dedicated_readback_remains_off": true,
+    "no_EF_G_Selection": true
+  },
+  "review_contract_passed": 12,
+  "review_contract_total": 12,
+  "decomposition": {
+    "natural_integrated_sender_packet_freeze": "POSITIVE_9OF32_WORLDS_38_EVENTS",
+    "natural_integrated_sender_content": "ZERO_38OF38",
+    "current_component_learned_content": "POSITIVE_CI5148",
+    "physical_receiver_reuse": "POSITIVE_7OF7",
+    "autonomous_learned_sender": "UNQUALIFIED_COOCCURRENCE"
+  },
+  "route_decision": {
+    "ADD_SENDER_MODULE": "REJECT",
+    "LOCAL_CI5148_SIGNAL_MUTATION": "REJECT",
+    "MANUAL_PACKET_AS_COMPLETE_TRANSFER": "REJECT",
+    "INTEGRATED_CURRENT_FULL_SUPPORT_NATURAL_SENDER_CONTENT": "SELECT"
+  },
+  "simulation_runs": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "new_mechanism": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_INTEGRATED_NATURAL_SENDER_CONTENT_CONFIG_COMPOSITION",
+  "claim_boundary": "Natural ordinary SIGNAL packet freeze/delivery already exists; current learned nonzero carrier exists in component sources. The remaining boundary is integrated co-occurrence in one ordinary policy/body/SubjectGraph source. This review does not establish prevalence or autonomous learned sending.",
+  "canonical_sha256": "a30e18c948784877b094ceecd23fdd444dea22a66ee4337a6e832b845349202d"
+}

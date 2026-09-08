@@ -1491,22 +1491,19 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "PHYSICAL_RECEIVER_CONTENT_CAUSAL_REUSE_POSITIVE_AUTONOMOUS_SENDER_EMISSION_OPEN",
+      "status": "PHYSICAL_RECEIVER_REUSE_POSITIVE_INTEGRATED_AUTONOMOUS_SENDER_CONTENT_COOCCURRENCE_OPEN",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "Actual donor-derived learned ThoughtToken payload survives production SignalEvent transport, Knowledge receipt/storage/cost and immediate ingress and causally gates a fixed receiver complete heldout parameterized candidate in7/7 addressed-content ticks. Autonomous donor ordinary SIGNAL selection and same-activation packet freeze remain open, so complete horizontal communication is not yet claimed.",
+      "claim": "Physical receiver-side learned-content reuse is positive. Natural ordinary SIGNAL packet freeze/delivery already exists, and current component donors carry learned nonzero content; their integrated co-occurrence in one ordinary policy/body/SubjectGraph source remains open.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/PARTITIONED_SUBJECT_GRAPH_VM.md",
         "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_CONTENT_EFFECT_PANEL.md",
-        "docs/results/KNOWLEDGE_NATURAL_HORIZONTAL_TOKEN_PAYLOAD_ADDRESS_OVERLAP_PANEL.md",
-        "docs/迭代/v0.904_dual_wire_receiver_content_gated_operation_readback机械预检.md",
-        "docs/迭代/v0.905_knowledge_transfer_route_generality_and_network_structure_source-first审查.md",
-        "docs/迭代/v0.906_dual_wire_physical_receiver_content_causal_readback机械预检.md"
+        "docs/迭代/v0.906_dual_wire_physical_receiver_content_causal_readback机械预检.md",
+        "docs/迭代/v0.907_physical_receiver_result_and_autonomous_sender_emission_boundary_source-first审查.md"
       ],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-THOUGHT-TOKEN-PACKET-EPISTEMIC-SUBSTRATE-ENGINEERING",
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-IMMEDIATE-PACKET-CAUSAL-PANEL-ASSESSMENT",
         "EVID-SUBJECT-KNOWLEDGE-NATURAL-HORIZONTAL-TOKEN-CONTENT-EFFECT-PANEL-ASSESSMENT",
@@ -1515,18 +1512,19 @@
         "EVID-SUBJECT-KNOWLEDGE-RECEIVER-EPISTEMIC-ADDRESS-COMPOSITION-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-CONTENT-GATED-OPERATION-READBACK",
         "EVID-SUBJECT-KNOWLEDGE-TRANSFER-ROUTE-GENERALITY-REVIEW",
-        "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-PHYSICAL-RECEIVER-CONTENT-CAUSAL-READBACK"
+        "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-PHYSICAL-RECEIVER-CONTENT-CAUSAL-READBACK",
+        "EVID-SUBJECT-KNOWLEDGE-INTEGRATED-SENDER-EMISSION-BOUNDARY-REVIEW"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
-        "Receiver-side physical packet/receipt/storage/ingress causal reuse is positive; autonomous donor SIGNAL selection/same-activation packet freeze remains unqualified.",
-        "Recent fixed-descendant studies remain source-conditioned reachability/composability evidence, not natural prevalence.",
-        "Sender and receiver share a fixed24D operation ABI; cross-basis portability remains unqualified.",
-        "Dedicated epistemic query/readback remains parked and is not used by current mainline.",
-        "Persistent multi-content reuse and higher composition remain unqualified.",
-        "Feedback/plasticity physical cost is disabled in the current profile; ecology/fitness/Selection remain HOLD.",
-        "NGLK/GenomeOrganization are not admitted as repairs.",
-        "Further SHARE/coord23 receiver maturation is parked after the physical receiver seam."
+        "Receiver-side physical content causality is positive; autonomous learned sender co-occurrence is unqualified.",
+        "Historical natural sender packet freeze exists but historical sender content was zero.",
+        "Current learned donors are component-level and do not freeze ordinary policy/body.",
+        "Fixed descendant results qualify reachability/composability, not natural prevalence.",
+        "Shared24D operation basis portability remains unqualified.",
+        "Dedicated epistemic readback remains parked.",
+        "Feedback/plasticity ecological cost and Selection remain HOLD.",
+        "No sender module/NGLK/GenomeOrganization repair is admitted."
       ]
     },
     {
