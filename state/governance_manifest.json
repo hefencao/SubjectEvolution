@@ -28,14 +28,14 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE",
-    "status": "PENDING_THREE_CHILD_ORDINARY_CONTEXT_CANDIDATE_ROUTE_BRIDGE",
-    "purpose": "Qualify all three exact v0.856 functional full SHARE children through production ordinary86D context, existing reference binding and candidate routing before any conditional Learning test.",
-    "next_p0": "NONE_UNTIL_CONTEXT_ROUTE_BRIDGE"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE_RESULT_SOURCE_FIRST",
+    "status": "PENDING_LEARNING_LAYER_REENTRY_DESIGN_REVIEW",
+    "purpose": "Reconnect v0.858 qualified operation/context route with v0.836 zero-attempt formal evidence and choose the lowest-debt experiment that first exposes identifying experience and Learning write without rerunning old D.",
+    "next_p0": "NONE_UNTIL_SOURCE_FIRST_REVIEW"
   },
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.857_post86d_full_SHARE_generic_mutation_result_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.858_post86d_full_SHARE_ordinary_context_candidate_route机械预检.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -142,7 +142,8 @@
     "DEC-SUBJECT-NN-POST86D-SHARE-FUNCTIONAL-COHISTORY-WIDE-GRID",
     "DEC-SUBJECT-NN-POST86D-FULL-SHARE-WIDE-ZERO-REVIEW",
     "DEC-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-ENVELOPE",
-    "DEC-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-RESULT-REVIEW"
+    "DEC-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-RESULT-REVIEW",
+    "DEC-SUBJECT-NN-POST86D-FULL-SHARE-ORDINARY-CONTEXT-CANDIDATE-ROUTE"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -238,7 +239,8 @@
     "DEC-SUBJECT-NN-POST86D-SHARE-FUNCTIONAL-COHISTORY-WIDE-GRID",
     "DEC-SUBJECT-NN-POST86D-FULL-SHARE-WIDE-ZERO-REVIEW",
     "DEC-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-ENVELOPE",
-    "DEC-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-RESULT-REVIEW"
+    "DEC-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-RESULT-REVIEW",
+    "DEC-SUBJECT-NN-POST86D-FULL-SHARE-ORDINARY-CONTEXT-CANDIDATE-ROUTE"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -752,13 +754,14 @@
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FUNCTIONAL_COHISTORY_WIDE_GRID_RESULT_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_GENERIC_MUTATION_ENVELOPE",
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_GENERIC_MUTATION_ENVELOPE_RESULT_SOURCE_FIRST",
-      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE"
+      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE",
+      "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE_RESULT_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.857_post86d_full_SHARE_generic_mutation_result_source-first审查.md",
-      "studies/cognition_subject_vm_post86d_full_share_generic_mutation_envelope_result_review_v1/review.json",
-      "docs/迭代/v0.846_post86d_functional_parameterized_token_working_set_binding机械预检.md",
-      "docs/迭代/v0.836_compositional_knowledge_multi_hit_U0_formal_D正式评估.md"
+      "docs/迭代/v0.858_post86d_full_SHARE_ordinary_context_candidate_route机械预检.md",
+      "studies/cognition_subject_vm_post86d_full_share_ordinary_context_candidate_route_v1/preflight.json",
+      "docs/迭代/v0.836_compositional_knowledge_multi_hit_U0_formal_D正式评估.md",
+      "docs/迭代/v0.837_compositional_knowledge_formal_D_zero_attempt_parameterized_operation_coformation_source-first审查.md"
     ],
     "paused_nodes": [
       {
@@ -822,6 +825,7 @@
     "DEC-SUBJECT-NN-POST86D-SHARE-FUNCTIONAL-COHISTORY-WIDE-GRID",
     "DEC-SUBJECT-NN-POST86D-FULL-SHARE-WIDE-ZERO-REVIEW",
     "DEC-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-ENVELOPE",
-    "DEC-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-RESULT-REVIEW"
+    "DEC-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-RESULT-REVIEW",
+    "DEC-SUBJECT-NN-POST86D-FULL-SHARE-ORDINARY-CONTEXT-CANDIDATE-ROUTE"
   ]
 }

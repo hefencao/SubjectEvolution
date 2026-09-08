@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "FULL_PARAMETERIZED_OPERATION_LOCAL_REACHABILITY_CLOSED_ORDINARY_CONTEXT_ROUTE_NEXT",
+      "status": "PARAMETERIZED_OPERATION_CONTEXT_ROUTE_CLOSED_LEARNING_LAYER_REENTRY_REVIEW_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "v0.857 exact anatomy shows all three v0.856 functional full SHARE children preserve the original core SHARE/target/argument role hosts and rely only on existing ordinary86D entity/relation/objective-item drive. Local parameterized-operation reachability is therefore closed; ordinary production context/binding/routing is the remaining bridge before a conditional Learning-layer test. Old formal D remains immutable zero-attempt.",
+      "claim": "v0.858 shows all three exact v0.856 full-SHARE children can be driven by one ordinary production86D context to emit strict SHARE+target+argument candidates through existing reference binding and candidate routing; missing/unbound references fail closed. The operation/context route is conditionally closed. The oldest unresolved donor-side boundary from v0.836 is now identifying experience and Learning write, not actuator reachability.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1725,7 +1725,8 @@
         "docs/迭代/v0.854_post86d_wide_same_depth_SHARE_cohistory_grid机械预检.md",
         "docs/迭代/v0.855_post86d_full_SHARE_wide_zero_source-first审查.md",
         "docs/迭代/v0.856_post86d_full_SHARE_generic_mutation_envelope机械预检.md",
-        "docs/迭代/v0.857_post86d_full_SHARE_generic_mutation_result_source-first审查.md"
+        "docs/迭代/v0.857_post86d_full_SHARE_generic_mutation_result_source-first审查.md",
+        "docs/迭代/v0.858_post86d_full_SHARE_ordinary_context_candidate_route机械预检.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1938,7 +1939,8 @@
         "EVID-SUBJECT-NN-POST86D-SHARE-FUNCTIONAL-COHISTORY-WIDE-GRID",
         "EVID-SUBJECT-NN-POST86D-FULL-SHARE-WIDE-ZERO-REVIEW",
         "EVID-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-ENVELOPE",
-        "EVID-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-RESULT-REVIEW"
+        "EVID-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-RESULT-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-FULL-SHARE-ORDINARY-CONTEXT-CANDIDATE-ROUTE"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [

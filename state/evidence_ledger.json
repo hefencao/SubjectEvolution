@@ -30164,6 +30164,46 @@
       ],
       "claim_boundary": "Result-conditioned anatomy of the three already-counted v0.856 positives plus source review. Closes local reachability hard-gap interpretation and selects ordinary-context ABI qualification; does not estimate natural frequency, Learning, D, transfer, G, fitness or Selection.",
       "report_sha256": "1cf9acd80a8252c46a645441e08d1e85ec440a594729e97e2d701d0074677de5"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-FULL-SHARE-ORDINARY-CONTEXT-CANDIDATE-ROUTE",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "ALL3_ORDINARY_CONTEXT_PARAMETERIZED_SHARE_CANDIDATE_ROUTE_POSITIVE",
+      "source_doc": "docs/迭代/v0.858_post86d_full_SHARE_ordinary_context_candidate_route机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "35461e2b6f9bc52f56b932466d376794626ecd8dc08bada37ad96649c73b57ea",
+        "children": 3,
+        "primary_positive_children": 3,
+        "strict_ticks": {
+          "3426/5356": [
+            1
+          ],
+          "5050/1576": [
+            2,
+            5
+          ],
+          "5050/1625": [
+            7
+          ]
+        },
+        "missing_item_fail_closed": 3,
+        "unbound_target_fail_closed": 3,
+        "old_formal_D_rerun_authorized": false,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.858_post86d_full_SHARE_ordinary_context_candidate_route机械预检.md",
+        "studies/cognition_subject_vm_post86d_full_share_ordinary_context_candidate_route_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-RESULT-REVIEW"
+      ],
+      "claim_boundary": "Source-conditioned exact evolved children under one ordinary production context. Establishes existing composer/binding/candidate-route compatibility; does not estimate natural source frequency, identify E/F experience, test Learning, rerun D, transfer knowledge, solve G, or qualify Selection.",
+      "report_sha256": "c8925a3f0b33d74f4f2b3ff17b241958c6d99abe05fb31f94f2afffc083f4d79"
     }
   ]
 }

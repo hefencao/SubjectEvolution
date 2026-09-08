@@ -9472,6 +9472,18 @@
         "EVID-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-ENVELOPE"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-FULL-SHARE-ORDINARY-CONTEXT-CANDIDATE-ROUTE",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE",
+      "status": "ACCEPT_ORDINARY_CONTEXT_PARAMETERIZED_SHARE_ROUTE_POSITIVE_REVIEW_LEARNING_LAYER_NEXT",
+      "source_doc": "docs/迭代/v0.858_post86d_full_SHARE_ordinary_context_candidate_route机械预检.md",
+      "decision": "Accept v0.858 as closing source-conditioned ordinary-context operation/binding/candidate-route reachability for all three exact evolved full-SHARE children. Do not rerun or rewrite v0.836 formal D. Re-enter source-first design at the Learning layer: choose a diagnostic that supplies genuine identifying experience through ordinary action/consequence while keeping source conditioning explicit and avoiding task-specific mechanisms.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-FULL-SHARE-ORDINARY-CONTEXT-CANDIDATE-ROUTE",
+        "EVID-SUBJECT-NN-POST86D-FULL-SHARE-GENERIC-MUTATION-RESULT-REVIEW"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE_RESULT_SOURCE_FIRST"
     }
   ]
 }

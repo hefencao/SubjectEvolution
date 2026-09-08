@@ -1,0 +1,1510 @@
+{
+  "schema": "se-post86d-full-share-ordinary-context-candidate-route-v1",
+  "status": "ALL3_EXACT_CHILDREN_ORDINARY_CONTEXT_PRODUCTION_SHARE_CANDIDATE_ROUTE_POSITIVE",
+  "source_facts": {
+    "v0857_exact": true,
+    "exact_three_children": true,
+    "single_shared_valid_context": true,
+    "composer_owner_staleness_not_forced": true,
+    "composer_item0_present_feasible": true,
+    "composer_retained_entity_and_relation_positive": true,
+    "all_three_valid_primary_positive": true,
+    "all_three_use_SHARE_action": true,
+    "all_missing_required_item_fail_closed": true,
+    "all_unbound_target_fail_closed": true,
+    "bare_candidates_not_counted_primary": true,
+    "zero_Simulation": true,
+    "zero_Learning": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 14,
+  "source_fact_total": 14,
+  "preflight_contracts": {
+    "exact_v0856_positive_children_only": true,
+    "production_working_set_owner": true,
+    "production_relation_reference_owner": true,
+    "production_objective_item_owner": true,
+    "production_build_objective_input_ports": true,
+    "no_direct_input_coordinate_assignment": true,
+    "ordinary_context_pulse_tick0_only": true,
+    "fixed8_temporal_activation": true,
+    "production_emitted_operation": true,
+    "production_reference_binding": true,
+    "production_candidate_route": true,
+    "primary_requires_strict_SHARE_target_argument_candidate": true,
+    "bare_SHARE_not_primary": true,
+    "missing_item_fail_closed_control": true,
+    "unbound_target_fail_closed_control": true,
+    "source_conditioned_context_ABI_claim_only": true,
+    "no_old_formal_D_rerun": true,
+    "no_NGLK_GenomeOrganization_ABI": true,
+    "no_world_Learning_transfer_G_Selection": true,
+    "result_review_next": true
+  },
+  "preflight_contract_passed": 20,
+  "preflight_contract_total": 20,
+  "child_records": [
+    {
+      "source_lineage": 3426,
+      "candidate_index": 5356,
+      "expected_item_slot": 3,
+      "expected_target_entity_id": 2004,
+      "expected_argument_coordinate": 0,
+      "valid": {
+        "context": {
+          "selected_input_values": {
+            "18": {
+              "name": "entity-reference-0-objective-fact-present",
+              "value": 1.0
+            },
+            "21": {
+              "name": "entity-reference-0-staleness-fraction",
+              "value": 0.0
+            },
+            "44": {
+              "name": "entity-reference-4-retained-reference",
+              "value": 1.0
+            },
+            "48": {
+              "name": "relation-reference-0-source-slot-0",
+              "value": 1.0
+            },
+            "58": {
+              "name": "objective-item-0-item-present",
+              "value": 1.0
+            },
+            "59": {
+              "name": "objective-item-0-item-feasible",
+              "value": 1.0
+            }
+          },
+          "entity_ids": [
+            1001,
+            2001,
+            2002,
+            2003,
+            2004
+          ],
+          "relation_source_slots": [
+            0
+          ],
+          "objective_item_targets": [
+            1001,
+            2002,
+            2003,
+            2004
+          ],
+          "item_ids": [
+            281474976710656,
+            281474976710657,
+            281474976710658,
+            281474976710659
+          ],
+          "required_slot": 3,
+          "required_target": 2004,
+          "unbound_control": false
+        },
+        "strict_share_ticks": [
+          {
+            "tick": 1,
+            "action_ports": [
+              12
+            ],
+            "item_ports": [
+              21
+            ],
+            "entity_ports": [],
+            "argument_ports": [
+              16
+            ],
+            "bound_item_slot": 3,
+            "bound_item_id": 281474976710659,
+            "bound_item_target": 2004,
+            "bound_entity_id": 2004,
+            "item_invalid": false,
+            "entity_invalid": false,
+            "expected_item_id": 281474976710659,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2004
+              ],
+              "objective_item_parent_ids": [
+                281474976710659
+              ]
+            },
+            "route_emitted_candidates": 1,
+            "route_continuation_drops": 0
+          }
+        ],
+        "valid_strict_candidate_ticks": [
+          {
+            "tick": 1,
+            "action_ports": [
+              12
+            ],
+            "item_ports": [
+              21
+            ],
+            "entity_ports": [],
+            "argument_ports": [
+              16
+            ],
+            "bound_item_slot": 3,
+            "bound_item_id": 281474976710659,
+            "bound_item_target": 2004,
+            "bound_entity_id": 2004,
+            "item_invalid": false,
+            "entity_invalid": false,
+            "expected_item_id": 281474976710659,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2004
+              ],
+              "objective_item_parent_ids": [
+                281474976710659
+              ]
+            },
+            "route_emitted_candidates": 1,
+            "route_continuation_drops": 0
+          }
+        ],
+        "bare_or_partial_candidate_ticks": [
+          2
+        ],
+        "all_candidate_ticks": [
+          {
+            "tick": 1,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  0
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2004
+              ],
+              "objective_item_parent_ids": [
+                281474976710659
+              ]
+            }
+          },
+          {
+            "tick": 2,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          }
+        ],
+        "primary_positive": true
+      },
+      "missing_required_item": {
+        "context": {
+          "selected_input_values": {
+            "18": {
+              "name": "entity-reference-0-objective-fact-present",
+              "value": 1.0
+            },
+            "21": {
+              "name": "entity-reference-0-staleness-fraction",
+              "value": 0.0
+            },
+            "44": {
+              "name": "entity-reference-4-retained-reference",
+              "value": 1.0
+            },
+            "48": {
+              "name": "relation-reference-0-source-slot-0",
+              "value": 1.0
+            },
+            "58": {
+              "name": "objective-item-0-item-present",
+              "value": 1.0
+            },
+            "59": {
+              "name": "objective-item-0-item-feasible",
+              "value": 1.0
+            }
+          },
+          "entity_ids": [
+            1001,
+            2001,
+            2002,
+            2003,
+            2004
+          ],
+          "relation_source_slots": [
+            0
+          ],
+          "objective_item_targets": [
+            1001,
+            2002,
+            2003,
+            0
+          ],
+          "item_ids": [
+            281474976710656,
+            281474976710657,
+            281474976710658
+          ],
+          "required_slot": 3,
+          "required_target": 2004,
+          "unbound_control": false
+        },
+        "strict_share_ticks": [
+          {
+            "tick": 1,
+            "action_ports": [
+              12
+            ],
+            "item_ports": [
+              21
+            ],
+            "entity_ports": [],
+            "argument_ports": [
+              16
+            ],
+            "bound_item_slot": -1,
+            "bound_item_id": 0,
+            "bound_item_target": 0,
+            "bound_entity_id": 0,
+            "item_invalid": true,
+            "entity_invalid": false,
+            "expected_item_id": 0,
+            "candidate": null,
+            "route_emitted_candidates": 0,
+            "route_continuation_drops": 1
+          }
+        ],
+        "valid_strict_candidate_ticks": [],
+        "bare_or_partial_candidate_ticks": [
+          2
+        ],
+        "all_candidate_ticks": [
+          {
+            "tick": 2,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          }
+        ],
+        "primary_positive": false
+      },
+      "unbound_required_target": {
+        "context": {
+          "selected_input_values": {
+            "18": {
+              "name": "entity-reference-0-objective-fact-present",
+              "value": 1.0
+            },
+            "21": {
+              "name": "entity-reference-0-staleness-fraction",
+              "value": 0.0
+            },
+            "44": {
+              "name": "entity-reference-4-retained-reference",
+              "value": 1.0
+            },
+            "48": {
+              "name": "relation-reference-0-source-slot-0",
+              "value": 1.0
+            },
+            "58": {
+              "name": "objective-item-0-item-present",
+              "value": 1.0
+            },
+            "59": {
+              "name": "objective-item-0-item-feasible",
+              "value": 1.0
+            }
+          },
+          "entity_ids": [
+            1001,
+            2001,
+            2002,
+            2003,
+            2004
+          ],
+          "relation_source_slots": [
+            0
+          ],
+          "objective_item_targets": [
+            1001,
+            2002,
+            2003,
+            2005
+          ],
+          "item_ids": [
+            281474976710656,
+            281474976710657,
+            281474976710658,
+            281474976710659
+          ],
+          "required_slot": 3,
+          "required_target": 2004,
+          "unbound_control": true
+        },
+        "strict_share_ticks": [
+          {
+            "tick": 1,
+            "action_ports": [
+              12
+            ],
+            "item_ports": [
+              21
+            ],
+            "entity_ports": [],
+            "argument_ports": [
+              16
+            ],
+            "bound_item_slot": 3,
+            "bound_item_id": 281474976710659,
+            "bound_item_target": 2005,
+            "bound_entity_id": 0,
+            "item_invalid": false,
+            "entity_invalid": false,
+            "expected_item_id": 281474976710659,
+            "candidate": null,
+            "route_emitted_candidates": 0,
+            "route_continuation_drops": 1
+          }
+        ],
+        "valid_strict_candidate_ticks": [],
+        "bare_or_partial_candidate_ticks": [
+          2
+        ],
+        "all_candidate_ticks": [
+          {
+            "tick": 2,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          }
+        ],
+        "primary_positive": false
+      }
+    },
+    {
+      "source_lineage": 5050,
+      "candidate_index": 1576,
+      "expected_item_slot": 2,
+      "expected_target_entity_id": 2003,
+      "expected_argument_coordinate": 2,
+      "valid": {
+        "context": {
+          "selected_input_values": {
+            "18": {
+              "name": "entity-reference-0-objective-fact-present",
+              "value": 1.0
+            },
+            "21": {
+              "name": "entity-reference-0-staleness-fraction",
+              "value": 0.0
+            },
+            "44": {
+              "name": "entity-reference-4-retained-reference",
+              "value": 1.0
+            },
+            "48": {
+              "name": "relation-reference-0-source-slot-0",
+              "value": 1.0
+            },
+            "58": {
+              "name": "objective-item-0-item-present",
+              "value": 1.0
+            },
+            "59": {
+              "name": "objective-item-0-item-feasible",
+              "value": 1.0
+            }
+          },
+          "entity_ids": [
+            1001,
+            2001,
+            2002,
+            2003,
+            2004
+          ],
+          "relation_source_slots": [
+            0
+          ],
+          "objective_item_targets": [
+            1001,
+            2002,
+            2003,
+            2004
+          ],
+          "item_ids": [
+            281474976710656,
+            281474976710657,
+            281474976710658,
+            281474976710659
+          ],
+          "required_slot": 2,
+          "required_target": 2003,
+          "unbound_control": false
+        },
+        "strict_share_ticks": [
+          {
+            "tick": 2,
+            "action_ports": [
+              12
+            ],
+            "item_ports": [
+              19
+            ],
+            "entity_ports": [],
+            "argument_ports": [
+              18
+            ],
+            "bound_item_slot": 2,
+            "bound_item_id": 281474976710658,
+            "bound_item_target": 2003,
+            "bound_entity_id": 2003,
+            "item_invalid": false,
+            "entity_invalid": false,
+            "expected_item_id": 281474976710658,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            },
+            "route_emitted_candidates": 1,
+            "route_continuation_drops": 0
+          },
+          {
+            "tick": 5,
+            "action_ports": [
+              12
+            ],
+            "item_ports": [
+              19
+            ],
+            "entity_ports": [],
+            "argument_ports": [
+              18
+            ],
+            "bound_item_slot": 2,
+            "bound_item_id": 281474976710658,
+            "bound_item_target": 2003,
+            "bound_entity_id": 2003,
+            "item_invalid": false,
+            "entity_invalid": false,
+            "expected_item_id": 281474976710658,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            },
+            "route_emitted_candidates": 1,
+            "route_continuation_drops": 0
+          }
+        ],
+        "valid_strict_candidate_ticks": [
+          {
+            "tick": 2,
+            "action_ports": [
+              12
+            ],
+            "item_ports": [
+              19
+            ],
+            "entity_ports": [],
+            "argument_ports": [
+              18
+            ],
+            "bound_item_slot": 2,
+            "bound_item_id": 281474976710658,
+            "bound_item_target": 2003,
+            "bound_entity_id": 2003,
+            "item_invalid": false,
+            "entity_invalid": false,
+            "expected_item_id": 281474976710658,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            },
+            "route_emitted_candidates": 1,
+            "route_continuation_drops": 0
+          },
+          {
+            "tick": 5,
+            "action_ports": [
+              12
+            ],
+            "item_ports": [
+              19
+            ],
+            "entity_ports": [],
+            "argument_ports": [
+              18
+            ],
+            "bound_item_slot": 2,
+            "bound_item_id": 281474976710658,
+            "bound_item_target": 2003,
+            "bound_entity_id": 2003,
+            "item_invalid": false,
+            "entity_invalid": false,
+            "expected_item_id": 281474976710658,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            },
+            "route_emitted_candidates": 1,
+            "route_continuation_drops": 0
+          }
+        ],
+        "bare_or_partial_candidate_ticks": [
+          3,
+          6
+        ],
+        "all_candidate_ticks": [
+          {
+            "tick": 2,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            }
+          },
+          {
+            "tick": 3,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "tick": 5,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            }
+          },
+          {
+            "tick": 6,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          }
+        ],
+        "primary_positive": true
+      },
+      "missing_required_item": {
+        "context": {
+          "selected_input_values": {
+            "18": {
+              "name": "entity-reference-0-objective-fact-present",
+              "value": 1.0
+            },
+            "21": {
+              "name": "entity-reference-0-staleness-fraction",
+              "value": 0.0
+            },
+            "44": {
+              "name": "entity-reference-4-retained-reference",
+              "value": 1.0
+            },
+            "48": {
+              "name": "relation-reference-0-source-slot-0",
+              "value": 1.0
+            },
+            "58": {
+              "name": "objective-item-0-item-present",
+              "value": 1.0
+            },
+            "59": {
+              "name": "objective-item-0-item-feasible",
+              "value": 1.0
+            }
+          },
+          "entity_ids": [
+            1001,
+            2001,
+            2002,
+            2003,
+            2004
+          ],
+          "relation_source_slots": [
+            0
+          ],
+          "objective_item_targets": [
+            1001,
+            2002,
+            0,
+            0
+          ],
+          "item_ids": [
+            281474976710656,
+            281474976710657
+          ],
+          "required_slot": 2,
+          "required_target": 2003,
+          "unbound_control": false
+        },
+        "strict_share_ticks": [
+          {
+            "tick": 2,
+            "action_ports": [
+              12
+            ],
+            "item_ports": [
+              19
+            ],
+            "entity_ports": [],
+            "argument_ports": [
+              18
+            ],
+            "bound_item_slot": -1,
+            "bound_item_id": 0,
+            "bound_item_target": 0,
+            "bound_entity_id": 0,
+            "item_invalid": true,
+            "entity_invalid": false,
+            "expected_item_id": 0,
+            "candidate": null,
+            "route_emitted_candidates": 0,
+            "route_continuation_drops": 1
+          },
+          {
+            "tick": 5,
+            "action_ports": [
+              12
+            ],
+            "item_ports": [
+              19
+            ],
+            "entity_ports": [],
+            "argument_ports": [
+              18
+            ],
+            "bound_item_slot": -1,
+            "bound_item_id": 0,
+            "bound_item_target": 0,
+            "bound_entity_id": 0,
+            "item_invalid": true,
+            "entity_invalid": false,
+            "expected_item_id": 0,
+            "candidate": null,
+            "route_emitted_candidates": 0,
+            "route_continuation_drops": 1
+          }
+        ],
+        "valid_strict_candidate_ticks": [],
+        "bare_or_partial_candidate_ticks": [
+          3,
+          6
+        ],
+        "all_candidate_ticks": [
+          {
+            "tick": 3,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "tick": 6,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          }
+        ],
+        "primary_positive": false
+      },
+      "unbound_required_target": {
+        "context": {
+          "selected_input_values": {
+            "18": {
+              "name": "entity-reference-0-objective-fact-present",
+              "value": 1.0
+            },
+            "21": {
+              "name": "entity-reference-0-staleness-fraction",
+              "value": 0.0
+            },
+            "44": {
+              "name": "entity-reference-4-retained-reference",
+              "value": 1.0
+            },
+            "48": {
+              "name": "relation-reference-0-source-slot-0",
+              "value": 1.0
+            },
+            "58": {
+              "name": "objective-item-0-item-present",
+              "value": 1.0
+            },
+            "59": {
+              "name": "objective-item-0-item-feasible",
+              "value": 1.0
+            }
+          },
+          "entity_ids": [
+            1001,
+            2001,
+            2002,
+            2003,
+            2004
+          ],
+          "relation_source_slots": [
+            0
+          ],
+          "objective_item_targets": [
+            1001,
+            2002,
+            2005,
+            2004
+          ],
+          "item_ids": [
+            281474976710656,
+            281474976710657,
+            281474976710658,
+            281474976710659
+          ],
+          "required_slot": 2,
+          "required_target": 2003,
+          "unbound_control": true
+        },
+        "strict_share_ticks": [
+          {
+            "tick": 2,
+            "action_ports": [
+              12
+            ],
+            "item_ports": [
+              19
+            ],
+            "entity_ports": [],
+            "argument_ports": [
+              18
+            ],
+            "bound_item_slot": 2,
+            "bound_item_id": 281474976710658,
+            "bound_item_target": 2005,
+            "bound_entity_id": 0,
+            "item_invalid": false,
+            "entity_invalid": false,
+            "expected_item_id": 281474976710658,
+            "candidate": null,
+            "route_emitted_candidates": 0,
+            "route_continuation_drops": 1
+          },
+          {
+            "tick": 5,
+            "action_ports": [
+              12
+            ],
+            "item_ports": [
+              19
+            ],
+            "entity_ports": [],
+            "argument_ports": [
+              18
+            ],
+            "bound_item_slot": 2,
+            "bound_item_id": 281474976710658,
+            "bound_item_target": 2005,
+            "bound_entity_id": 0,
+            "item_invalid": false,
+            "entity_invalid": false,
+            "expected_item_id": 281474976710658,
+            "candidate": null,
+            "route_emitted_candidates": 0,
+            "route_continuation_drops": 1
+          }
+        ],
+        "valid_strict_candidate_ticks": [],
+        "bare_or_partial_candidate_ticks": [
+          3,
+          6
+        ],
+        "all_candidate_ticks": [
+          {
+            "tick": 3,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "tick": 6,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          }
+        ],
+        "primary_positive": false
+      }
+    },
+    {
+      "source_lineage": 5050,
+      "candidate_index": 1625,
+      "expected_item_slot": 2,
+      "expected_target_entity_id": 2003,
+      "expected_argument_coordinate": 2,
+      "valid": {
+        "context": {
+          "selected_input_values": {
+            "18": {
+              "name": "entity-reference-0-objective-fact-present",
+              "value": 1.0
+            },
+            "21": {
+              "name": "entity-reference-0-staleness-fraction",
+              "value": 0.0
+            },
+            "44": {
+              "name": "entity-reference-4-retained-reference",
+              "value": 1.0
+            },
+            "48": {
+              "name": "relation-reference-0-source-slot-0",
+              "value": 1.0
+            },
+            "58": {
+              "name": "objective-item-0-item-present",
+              "value": 1.0
+            },
+            "59": {
+              "name": "objective-item-0-item-feasible",
+              "value": 1.0
+            }
+          },
+          "entity_ids": [
+            1001,
+            2001,
+            2002,
+            2003,
+            2004
+          ],
+          "relation_source_slots": [
+            0
+          ],
+          "objective_item_targets": [
+            1001,
+            2002,
+            2003,
+            2004
+          ],
+          "item_ids": [
+            281474976710656,
+            281474976710657,
+            281474976710658,
+            281474976710659
+          ],
+          "required_slot": 2,
+          "required_target": 2003,
+          "unbound_control": false
+        },
+        "strict_share_ticks": [
+          {
+            "tick": 7,
+            "action_ports": [
+              12
+            ],
+            "item_ports": [
+              19
+            ],
+            "entity_ports": [],
+            "argument_ports": [
+              18
+            ],
+            "bound_item_slot": 2,
+            "bound_item_id": 281474976710658,
+            "bound_item_target": 2003,
+            "bound_entity_id": 2003,
+            "item_invalid": false,
+            "entity_invalid": false,
+            "expected_item_id": 281474976710658,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            },
+            "route_emitted_candidates": 1,
+            "route_continuation_drops": 0
+          }
+        ],
+        "valid_strict_candidate_ticks": [
+          {
+            "tick": 7,
+            "action_ports": [
+              12
+            ],
+            "item_ports": [
+              19
+            ],
+            "entity_ports": [],
+            "argument_ports": [
+              18
+            ],
+            "bound_item_slot": 2,
+            "bound_item_id": 281474976710658,
+            "bound_item_target": 2003,
+            "bound_entity_id": 2003,
+            "item_invalid": false,
+            "entity_invalid": false,
+            "expected_item_id": 281474976710658,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            },
+            "route_emitted_candidates": 1,
+            "route_continuation_drops": 0
+          }
+        ],
+        "bare_or_partial_candidate_ticks": [
+          2,
+          5
+        ],
+        "all_candidate_ticks": [
+          {
+            "tick": 2,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "tick": 5,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "tick": 7,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2003
+              ],
+              "objective_item_parent_ids": [
+                281474976710658
+              ]
+            }
+          }
+        ],
+        "primary_positive": true
+      },
+      "missing_required_item": {
+        "context": {
+          "selected_input_values": {
+            "18": {
+              "name": "entity-reference-0-objective-fact-present",
+              "value": 1.0
+            },
+            "21": {
+              "name": "entity-reference-0-staleness-fraction",
+              "value": 0.0
+            },
+            "44": {
+              "name": "entity-reference-4-retained-reference",
+              "value": 1.0
+            },
+            "48": {
+              "name": "relation-reference-0-source-slot-0",
+              "value": 1.0
+            },
+            "58": {
+              "name": "objective-item-0-item-present",
+              "value": 1.0
+            },
+            "59": {
+              "name": "objective-item-0-item-feasible",
+              "value": 1.0
+            }
+          },
+          "entity_ids": [
+            1001,
+            2001,
+            2002,
+            2003,
+            2004
+          ],
+          "relation_source_slots": [
+            0
+          ],
+          "objective_item_targets": [
+            1001,
+            2002,
+            0,
+            0
+          ],
+          "item_ids": [
+            281474976710656,
+            281474976710657
+          ],
+          "required_slot": 2,
+          "required_target": 2003,
+          "unbound_control": false
+        },
+        "strict_share_ticks": [
+          {
+            "tick": 7,
+            "action_ports": [
+              12
+            ],
+            "item_ports": [
+              19
+            ],
+            "entity_ports": [],
+            "argument_ports": [
+              18
+            ],
+            "bound_item_slot": -1,
+            "bound_item_id": 0,
+            "bound_item_target": 0,
+            "bound_entity_id": 0,
+            "item_invalid": true,
+            "entity_invalid": false,
+            "expected_item_id": 0,
+            "candidate": null,
+            "route_emitted_candidates": 0,
+            "route_continuation_drops": 1
+          }
+        ],
+        "valid_strict_candidate_ticks": [],
+        "bare_or_partial_candidate_ticks": [
+          2,
+          5
+        ],
+        "all_candidate_ticks": [
+          {
+            "tick": 2,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "tick": 5,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          }
+        ],
+        "primary_positive": false
+      },
+      "unbound_required_target": {
+        "context": {
+          "selected_input_values": {
+            "18": {
+              "name": "entity-reference-0-objective-fact-present",
+              "value": 1.0
+            },
+            "21": {
+              "name": "entity-reference-0-staleness-fraction",
+              "value": 0.0
+            },
+            "44": {
+              "name": "entity-reference-4-retained-reference",
+              "value": 1.0
+            },
+            "48": {
+              "name": "relation-reference-0-source-slot-0",
+              "value": 1.0
+            },
+            "58": {
+              "name": "objective-item-0-item-present",
+              "value": 1.0
+            },
+            "59": {
+              "name": "objective-item-0-item-feasible",
+              "value": 1.0
+            }
+          },
+          "entity_ids": [
+            1001,
+            2001,
+            2002,
+            2003,
+            2004
+          ],
+          "relation_source_slots": [
+            0
+          ],
+          "objective_item_targets": [
+            1001,
+            2002,
+            2005,
+            2004
+          ],
+          "item_ids": [
+            281474976710656,
+            281474976710657,
+            281474976710658,
+            281474976710659
+          ],
+          "required_slot": 2,
+          "required_target": 2003,
+          "unbound_control": true
+        },
+        "strict_share_ticks": [
+          {
+            "tick": 7,
+            "action_ports": [
+              12
+            ],
+            "item_ports": [
+              19
+            ],
+            "entity_ports": [],
+            "argument_ports": [
+              18
+            ],
+            "bound_item_slot": 2,
+            "bound_item_id": 281474976710658,
+            "bound_item_target": 2005,
+            "bound_entity_id": 0,
+            "item_invalid": false,
+            "entity_invalid": false,
+            "expected_item_id": 281474976710658,
+            "candidate": null,
+            "route_emitted_candidates": 0,
+            "route_continuation_drops": 1
+          }
+        ],
+        "valid_strict_candidate_ticks": [],
+        "bare_or_partial_candidate_ticks": [
+          2,
+          5
+        ],
+        "all_candidate_ticks": [
+          {
+            "tick": 2,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  -1
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          },
+          {
+            "tick": 5,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  2
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                0
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          }
+        ],
+        "primary_positive": false
+      }
+    }
+  ],
+  "interpretation_contract": {
+    "positive": "source-conditioned exact evolved children compose with ordinary production86D context, existing reference binding and candidate routing to produce legal parameterized SHARE candidates",
+    "not_natural_supply": "does not estimate de-novo source frequency",
+    "not_learning": "does not establish identifying experience or Learning write",
+    "not_old_D_repair": "does not alter or rerun consumed v0.836 formal D"
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_ORDINARY_CONTEXT_CANDIDATE_ROUTE_RESULT_SOURCE_FIRST",
+  "canonical_sha256": "35461e2b6f9bc52f56b932466d376794626ecd8dc08bada37ad96649c73b57ea"
+}
