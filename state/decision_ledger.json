@@ -9424,6 +9424,18 @@
         "EVID-SUBJECT-NN-POST86D-SHARE-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-ATTRIBUTION"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FUNCTIONAL_COHISTORY_WIDE_GRID"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-SHARE-FUNCTIONAL-COHISTORY-WIDE-GRID",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FUNCTIONAL_COHISTORY_WIDE_GRID",
+      "status": "ACCEPT_WIDE_SUPPLY_REVIEW_FULL_SHARE_ZERO_BEFORE_MECHANISM",
+      "source_doc": "docs/迭代/v0.854_post86d_wide_same_depth_SHARE_cohistory_grid机械预检.md",
+      "decision": "Accept v0.854 as correcting the small-sample maturation story: later ordinary mutation can create SHARE+target functionality. At the same time, full SHARE structural supply widens to5 with0 functional and four standing post-triple hits without maturation. This strengthens but does not close a co-location/search-geometry gap. Next review all full witnesses and conditional uncertainty before selecting an independent replication or role-neutral organization/linkage mechanism-admission review.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-SHARE-FUNCTIONAL-COHISTORY-WIDE-GRID",
+        "EVID-SUBJECT-NN-POST86D-SHARE-MUTATION-EVENT-GEOMETRY-REVIEW"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_FUNCTIONAL_COHISTORY_WIDE_GRID_RESULT_SOURCE_FIRST"
     }
   ]
 }
