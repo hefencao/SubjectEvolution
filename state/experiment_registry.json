@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL"
+    "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL_RESULT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -57876,16 +57876,16 @@
     {
       "id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL",
       "type": "EXPERIMENT",
-      "status": "PLANNED_FIXED32_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_EXECUTION",
+      "status": "COMPLETE_FIXED32_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_EXECUTED_RESULT_REVIEW_NEXT",
       "evidence_class": "DEVELOPMENT",
       "new_mechanism": false,
       "purpose": "Execute the predeclared32 founder-ON intact/cut worlds and measure natural learned-changed packet × accepted receiver × any-token-address joint supply without semantic or outcome selection.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL",
-      "source_doc": "docs/迭代/v0.938_learned_packet_receiver_address_joint_supply_panel机械预检.md",
+      "source_doc": "docs/迭代/v0.939_learned_packet_receiver_address_joint_supply_panel执行结果.md",
       "context_docs": [
-        "docs/迭代/v0.938_learned_packet_receiver_address_joint_supply_panel机械预检.md",
-        "studies/knowledge_integrated_learned_packet_receiver_address_joint_supply_panel_preflight_v1/preflight.json",
-        "docs/迭代/v0.937_learned_packet_receiver_address_joint_supply_source-first审查.md"
+        "docs/迭代/v0.939_learned_packet_receiver_address_joint_supply_panel执行结果.md",
+        "studies/knowledge_integrated_learned_packet_receiver_address_joint_supply_panel_v1/result.json",
+        "docs/迭代/v0.938_learned_packet_receiver_address_joint_supply_panel机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -57941,7 +57941,14 @@
         ],
         "founder_on_both": true,
         "preflight_sha256": "51ab8208dfb842340dd269a4197d99d42849a39a312642d443b7da524d9f0272",
-        "production_default_change_authorized": false
+        "production_default_change_authorized": false,
+        "execution_complete": true,
+        "execution_contracts": "16/16",
+        "result_sha256": "0fb0e81999267fb427279e85484d1f84747ffef41dd88c5d82af6894a9a20c03",
+        "same_event_changed_packets": 40,
+        "changed_delivered_first_response": 21,
+        "changed_delivered_receiver_any_address": 2,
+        "worlds_joint": 1
       },
       "development_seeds": [
         996101,
@@ -57978,10 +57985,84 @@
         996132
       ],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-PREFLIGHT"
+        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-PREFLIGHT",
+        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-PANEL"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned fixed32 natural joint-supply execution.",
+      "result_summary": "Fixed32 execution complete:40 same-event learned-changed packets,21 accepted receiver first responses,2 receiver-any-token-address joint records in1/32 world. Both joint records change coord0 while receiver addresses coord1, so natural generic address co-location is positive but direct changed-value read remains unqualified.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PLANNED_FIXED32_NATURAL_JOINT_SUPPLY_RESULT_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Interpret the fixed32 positive any-address joint supply while separating direct changed-coordinate address overlap, event-set divergence and receiver competence.",
+      "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL",
+      "source_doc": "docs/迭代/v0.939_learned_packet_receiver_address_joint_supply_panel执行结果.md",
+      "context_docs": [
+        "docs/迭代/v0.939_learned_packet_receiver_address_joint_supply_panel执行结果.md",
+        "studies/knowledge_integrated_learned_packet_receiver_address_joint_supply_panel_v1/result.json",
+        "docs/迭代/v0.936_natural_epistemic_address_supply_coverage执行结果.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero new world execution during review.",
+        "Do not call any-address joint receiver reuse.",
+        "Changed-coordinate overlap must be assessed separately from any-address supply.",
+        "Do not add coordinate semantics or receiver-specific mutation.",
+        "Do not extend fixed32 panel or tune input-address/founder rates.",
+        "Production default remains OFF."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "source_first_only": true,
+        "result_sha256": "0fb0e81999267fb427279e85484d1f84747ffef41dd88c5d82af6894a9a20c03",
+        "fixed32_complete": true,
+        "default_change_authorized": false
+      },
+      "development_seeds": [
+        996101,
+        996102,
+        996103,
+        996104,
+        996105,
+        996106,
+        996107,
+        996108,
+        996109,
+        996110,
+        996111,
+        996112,
+        996113,
+        996114,
+        996115,
+        996116,
+        996117,
+        996118,
+        996119,
+        996120,
+        996121,
+        996122,
+        996123,
+        996124,
+        996125,
+        996126,
+        996127,
+        996128,
+        996129,
+        996130,
+        996131,
+        996132
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-PANEL"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned zero-Simulation result review.",
       "next_experiment_ids": []
     }
   ]

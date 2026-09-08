@@ -33078,6 +33078,51 @@
         "studies/knowledge_integrated_learned_packet_receiver_address_joint_supply_panel_preflight_v1/test_preflight.py"
       ],
       "claim_boundary": "Mechanical fixed32 join qualification only; no natural joint prevalence, receiver competence, semantic coordinate, rate tuning or production-default claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-PANEL",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL",
+      "evidence_class": "DEVELOPMENT",
+      "status": "FIXED32_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_EXECUTED_RESULT_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.939_learned_packet_receiver_address_joint_supply_panel执行结果.md",
+      "simulation_runs": 64,
+      "simulation_step_calls": 16384,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "0fb0e81999267fb427279e85484d1f84747ffef41dd88c5d82af6894a9a20c03",
+        "execution_contracts": "16/16",
+        "same_event_changed_packets": 40,
+        "changed_delivered_first_response": 21,
+        "changed_delivered_receiver_any_address": 2,
+        "worlds_changed_packet": 11,
+        "worlds_changed_delivered": 9,
+        "worlds_joint": 1,
+        "intact_packet_keys": 1010,
+        "cut_packet_keys": 1013,
+        "common_packet_keys": 970,
+        "intact_only_packet_keys": 40,
+        "cut_only_packet_keys": 43,
+        "common_action_event_id_mismatch": 0,
+        "cut_writer_calls": 8192,
+        "cut_prospective_l1": 4.665419625141772,
+        "cut_final_learned_l1": 0.0,
+        "joint_changed_coordinates": [
+          0,
+          0
+        ],
+        "joint_receiver_coordinates": [
+          1,
+          1
+        ],
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.939_learned_packet_receiver_address_joint_supply_panel执行结果.md",
+        "studies/knowledge_integrated_learned_packet_receiver_address_joint_supply_panel_v1/result.json",
+        "studies/knowledge_integrated_learned_packet_receiver_address_joint_supply_panel_v1/run.py",
+        "studies/knowledge_integrated_learned_packet_receiver_address_joint_supply_panel_v1/test_result.py"
+      ],
+      "claim_boundary": "Fixed32 natural any-token-address joint supply is positive, but both joint records are changed-coordinate/address-coordinate misaligned. No direct changed-value read, receiver competence, semantic coordinate, fitness, Selection or default claim."
     }
   ]
 }

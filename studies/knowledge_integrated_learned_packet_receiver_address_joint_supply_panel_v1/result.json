@@ -1,0 +1,3276 @@
+{
+  "schema": "se-integrated-learned-packet-receiver-address-joint-supply-panel-v1",
+  "status": "FIXED32_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_EXECUTED_RESULT_REVIEW_NEXT",
+  "preflight_sha256": "51ab8208dfb842340dd269a4197d99d42849a39a312642d443b7da524d9f0272",
+  "panel": {
+    "seeds": [
+      996101,
+      996102,
+      996103,
+      996104,
+      996105,
+      996106,
+      996107,
+      996108,
+      996109,
+      996110,
+      996111,
+      996112,
+      996113,
+      996114,
+      996115,
+      996116,
+      996117,
+      996118,
+      996119,
+      996120,
+      996121,
+      996122,
+      996123,
+      996124,
+      996125,
+      996126,
+      996127,
+      996128,
+      996129,
+      996130,
+      996131,
+      996132
+    ],
+    "ticks": 256,
+    "arms": [
+      "learning-intact",
+      "learned-write-cut"
+    ],
+    "founder_on_both": true,
+    "simulation_runs": 64,
+    "logical_world_steps": 16384
+  },
+  "records": [
+    {
+      "seed": 996101,
+      "compare": {
+        "intact_packet_keys": 27,
+        "cut_packet_keys": 27,
+        "common_packet_keys": 27,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 0,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.006032681917026217,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": null,
+        "births": 54,
+        "deaths": 14,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 1024,
+          "modulated_rows": 986,
+          "prospective_updated_nodes": 980,
+          "prospective_updated_edges": 0,
+          "prospective_l1_delta": 0.00666085540756586,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 54,
+        "deaths": 14,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 17,
+      "intact_response_address_count": 2
+    },
+    {
+      "seed": 996102,
+      "compare": {
+        "intact_packet_keys": 32,
+        "cut_packet_keys": 32,
+        "common_packet_keys": 32,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 0,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.00018819178512785584,
+        "learned_edge_l1": 0.03519132733345032,
+        "cut_accounting": null,
+        "births": 45,
+        "deaths": 5,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 1661,
+          "modulated_rows": 746,
+          "prospective_updated_nodes": 124,
+          "prospective_updated_edges": 616,
+          "prospective_l1_delta": 0.05981777061780136,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 45,
+        "deaths": 5,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 22,
+      "intact_response_address_count": 10
+    },
+    {
+      "seed": 996103,
+      "compare": {
+        "intact_packet_keys": 30,
+        "cut_packet_keys": 32,
+        "common_packet_keys": 26,
+        "intact_only_packet_keys": 4,
+        "cut_only_packet_keys": 6,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 0,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0007907360732133384,
+        "learned_edge_l1": 0.0012565332531266904,
+        "cut_accounting": null,
+        "births": 42,
+        "deaths": 2,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 1413,
+          "modulated_rows": 1158,
+          "prospective_updated_nodes": 1018,
+          "prospective_updated_edges": 375,
+          "prospective_l1_delta": 0.004693522781254227,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 42,
+        "deaths": 2,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 22,
+      "intact_response_address_count": 0
+    },
+    {
+      "seed": 996104,
+      "compare": {
+        "intact_packet_keys": 55,
+        "cut_packet_keys": 61,
+        "common_packet_keys": 34,
+        "intact_only_packet_keys": 21,
+        "cut_only_packet_keys": 27,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 1,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [
+          {
+            "key": [
+              115,
+              32
+            ],
+            "source_action_event_id": 493921239072,
+            "changed_coordinates": [
+              13
+            ],
+            "delivered_with_first_response": false,
+            "receiver_entity_id": null,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          }
+        ],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.004140626789194357,
+        "learned_edge_l1": 3.5923650720803835e-09,
+        "cut_accounting": null,
+        "births": 53,
+        "deaths": 13,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 988,
+          "modulated_rows": 988,
+          "prospective_updated_nodes": 861,
+          "prospective_updated_edges": 254,
+          "prospective_l1_delta": 0.01044195682080341,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 50,
+        "deaths": 10,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 33,
+      "intact_response_address_count": 0
+    },
+    {
+      "seed": 996105,
+      "compare": {
+        "intact_packet_keys": 56,
+        "cut_packet_keys": 56,
+        "common_packet_keys": 56,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 0,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.006461720829406659,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": null,
+        "births": 54,
+        "deaths": 14,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 980,
+          "modulated_rows": 785,
+          "prospective_updated_nodes": 565,
+          "prospective_updated_edges": 0,
+          "prospective_l1_delta": 0.008776685102718222,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 54,
+        "deaths": 14,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 27,
+      "intact_response_address_count": 0
+    },
+    {
+      "seed": 996106,
+      "compare": {
+        "intact_packet_keys": 52,
+        "cut_packet_keys": 52,
+        "common_packet_keys": 52,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 0,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.19802041060211195,
+        "learned_edge_l1": 4.450066398931085e-06,
+        "cut_accounting": null,
+        "births": 52,
+        "deaths": 12,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 874,
+          "modulated_rows": 830,
+          "prospective_updated_nodes": 826,
+          "prospective_updated_edges": 559,
+          "prospective_l1_delta": 0.47657109462374153,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 52,
+        "deaths": 12,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 24,
+      "intact_response_address_count": 4
+    },
+    {
+      "seed": 996107,
+      "compare": {
+        "intact_packet_keys": 26,
+        "cut_packet_keys": 26,
+        "common_packet_keys": 26,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 1,
+        "changed_delivered_first_response": 1,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [
+          {
+            "key": [
+              95,
+              13
+            ],
+            "source_action_event_id": 408021893133,
+            "changed_coordinates": [
+              20
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 34,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          }
+        ],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.05995761975646019,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": null,
+        "births": 50,
+        "deaths": 10,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 2115,
+          "modulated_rows": 1038,
+          "prospective_updated_nodes": 581,
+          "prospective_updated_edges": 0,
+          "prospective_l1_delta": 0.0926377664772299,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 50,
+        "deaths": 10,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 13,
+      "intact_response_address_count": 0
+    },
+    {
+      "seed": 996108,
+      "compare": {
+        "intact_packet_keys": 28,
+        "cut_packet_keys": 28,
+        "common_packet_keys": 28,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 2,
+        "changed_delivered_first_response": 1,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        "changed_records": [
+          {
+            "key": [
+              113,
+              2
+            ],
+            "source_action_event_id": 485331304450,
+            "changed_coordinates": [
+              22
+            ],
+            "delivered_with_first_response": false,
+            "receiver_entity_id": null,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              244,
+              50
+            ],
+            "source_action_event_id": 1047972020274,
+            "changed_coordinates": [
+              22
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 49,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          }
+        ],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.03150281740818173,
+        "learned_edge_l1": 0.006981659680604935,
+        "cut_accounting": null,
+        "births": 51,
+        "deaths": 11,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 902,
+          "modulated_rows": 509,
+          "prospective_updated_nodes": 342,
+          "prospective_updated_edges": 183,
+          "prospective_l1_delta": 0.03641126781290538,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 51,
+        "deaths": 11,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 14,
+      "intact_response_address_count": 2
+    },
+    {
+      "seed": 996109,
+      "compare": {
+        "intact_packet_keys": 46,
+        "cut_packet_keys": 46,
+        "common_packet_keys": 46,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 1,
+        "changed_delivered_first_response": 1,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [
+          {
+            "key": [
+              205,
+              63
+            ],
+            "source_action_event_id": 880468295743,
+            "changed_coordinates": [
+              20
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 43,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          }
+        ],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.007468607767805224,
+        "learned_edge_l1": 2.603957000246737e-06,
+        "cut_accounting": null,
+        "births": 48,
+        "deaths": 8,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 830,
+          "modulated_rows": 830,
+          "prospective_updated_nodes": 825,
+          "prospective_updated_edges": 254,
+          "prospective_l1_delta": 0.008633591723068698,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 48,
+        "deaths": 8,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 31,
+      "intact_response_address_count": 0
+    },
+    {
+      "seed": 996110,
+      "compare": {
+        "intact_packet_keys": 9,
+        "cut_packet_keys": 9,
+        "common_packet_keys": 9,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 0,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 6.933926426368998,
+        "learned_edge_l1": 0.10708788795545843,
+        "cut_accounting": null,
+        "births": 48,
+        "deaths": 8,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 2027,
+          "modulated_rows": 1067,
+          "prospective_updated_nodes": 840,
+          "prospective_updated_edges": 745,
+          "prospective_l1_delta": 1.7877790453779134,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 48,
+        "deaths": 8,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 5,
+      "intact_response_address_count": 0
+    },
+    {
+      "seed": 996111,
+      "compare": {
+        "intact_packet_keys": 33,
+        "cut_packet_keys": 33,
+        "common_packet_keys": 33,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 10,
+        "changed_delivered_first_response": 3,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          0
+        ],
+        "changed_records": [
+          {
+            "key": [
+              85,
+              33
+            ],
+            "source_action_event_id": 365072220193,
+            "changed_coordinates": [
+              22
+            ],
+            "delivered_with_first_response": false,
+            "receiver_entity_id": null,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              98,
+              33
+            ],
+            "source_action_event_id": 420906795041,
+            "changed_coordinates": [
+              22
+            ],
+            "delivered_with_first_response": false,
+            "receiver_entity_id": null,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              131,
+              27
+            ],
+            "source_action_event_id": 562640715803,
+            "changed_coordinates": [
+              22
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 47,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              151,
+              33
+            ],
+            "source_action_event_id": 648540061729,
+            "changed_coordinates": [
+              22
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 9,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              159,
+              47
+            ],
+            "source_action_event_id": 682899800111,
+            "changed_coordinates": [
+              22
+            ],
+            "delivered_with_first_response": false,
+            "receiver_entity_id": null,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              169,
+              41
+            ],
+            "source_action_event_id": 725849473065,
+            "changed_coordinates": [
+              22
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 64,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              187,
+              27
+            ],
+            "source_action_event_id": 803158884379,
+            "changed_coordinates": [
+              22
+            ],
+            "delivered_with_first_response": false,
+            "receiver_entity_id": null,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              209,
+              47
+            ],
+            "source_action_event_id": 897648164911,
+            "changed_coordinates": [
+              22
+            ],
+            "delivered_with_first_response": false,
+            "receiver_entity_id": null,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              229,
+              9
+            ],
+            "source_action_event_id": 983547510793,
+            "changed_coordinates": [
+              22
+            ],
+            "delivered_with_first_response": false,
+            "receiver_entity_id": null,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              246,
+              47
+            ],
+            "source_action_event_id": 1056561954863,
+            "changed_coordinates": [
+              22
+            ],
+            "delivered_with_first_response": false,
+            "receiver_entity_id": null,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          }
+        ],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.021138178650289774,
+        "learned_edge_l1": 0.02384077070564672,
+        "cut_accounting": null,
+        "births": 51,
+        "deaths": 11,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 2221,
+          "modulated_rows": 1617,
+          "prospective_updated_nodes": 900,
+          "prospective_updated_edges": 1108,
+          "prospective_l1_delta": 0.06185520629423895,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 51,
+        "deaths": 11,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 16,
+      "intact_response_address_count": 7
+    },
+    {
+      "seed": 996112,
+      "compare": {
+        "intact_packet_keys": 59,
+        "cut_packet_keys": 59,
+        "common_packet_keys": 59,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 1,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [
+          {
+            "key": [
+              200,
+              1
+            ],
+            "source_action_event_id": 858993459201,
+            "changed_coordinates": [
+              14
+            ],
+            "delivered_with_first_response": false,
+            "receiver_entity_id": null,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          }
+        ],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0015264839785231743,
+        "learned_edge_l1": 0.00035852106384481885,
+        "cut_accounting": null,
+        "births": 55,
+        "deaths": 15,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 1069,
+          "modulated_rows": 903,
+          "prospective_updated_nodes": 703,
+          "prospective_updated_edges": 703,
+          "prospective_l1_delta": 0.005382200194949199,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 55,
+        "deaths": 15,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 38,
+      "intact_response_address_count": 8
+    },
+    {
+      "seed": 996113,
+      "compare": {
+        "intact_packet_keys": 39,
+        "cut_packet_keys": 34,
+        "common_packet_keys": 28,
+        "intact_only_packet_keys": 11,
+        "cut_only_packet_keys": 6,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 14,
+        "changed_delivered_first_response": 8,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [
+          {
+            "key": [
+              49,
+              1
+            ],
+            "source_action_event_id": 210453397505,
+            "changed_coordinates": [
+              7
+            ],
+            "delivered_with_first_response": false,
+            "receiver_entity_id": null,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              61,
+              1
+            ],
+            "source_action_event_id": 261993005057,
+            "changed_coordinates": [
+              7
+            ],
+            "delivered_with_first_response": false,
+            "receiver_entity_id": null,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              76,
+              22
+            ],
+            "source_action_event_id": 326417514518,
+            "changed_coordinates": [
+              19
+            ],
+            "delivered_with_first_response": false,
+            "receiver_entity_id": null,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              122,
+              29
+            ],
+            "source_action_event_id": 523986010141,
+            "changed_coordinates": [
+              7
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 56,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              128,
+              29
+            ],
+            "source_action_event_id": 549755813917,
+            "changed_coordinates": [
+              7
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 1,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              146,
+              1
+            ],
+            "source_action_event_id": 627065225217,
+            "changed_coordinates": [
+              7
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 38,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              156,
+              22
+            ],
+            "source_action_event_id": 670014898198,
+            "changed_coordinates": [
+              19
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 60,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              171,
+              67
+            ],
+            "source_action_event_id": 734439407683,
+            "changed_coordinates": [
+              19
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 59,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              186,
+              60
+            ],
+            "source_action_event_id": 798863917116,
+            "changed_coordinates": [
+              19
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 59,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              187,
+              1
+            ],
+            "source_action_event_id": 803158884353,
+            "changed_coordinates": [
+              7
+            ],
+            "delivered_with_first_response": false,
+            "receiver_entity_id": null,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              194,
+              22
+            ],
+            "source_action_event_id": 833223655446,
+            "changed_coordinates": [
+              19
+            ],
+            "delivered_with_first_response": false,
+            "receiver_entity_id": null,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              194,
+              59
+            ],
+            "source_action_event_id": 833223655483,
+            "changed_coordinates": [
+              19
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 67,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              201,
+              22
+            ],
+            "source_action_event_id": 863288426518,
+            "changed_coordinates": [
+              19
+            ],
+            "delivered_with_first_response": false,
+            "receiver_entity_id": null,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              242,
+              1
+            ],
+            "source_action_event_id": 1039382085633,
+            "changed_coordinates": [
+              7
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 14,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          }
+        ],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.03400962722676182,
+        "learned_edge_l1": 0.9414407548602206,
+        "cut_accounting": null,
+        "births": 49,
+        "deaths": 9,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 1455,
+          "modulated_rows": 1455,
+          "prospective_updated_nodes": 625,
+          "prospective_updated_edges": 1077,
+          "prospective_l1_delta": 1.6116167871425062,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 49,
+        "deaths": 9,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 23,
+      "intact_response_address_count": 1
+    },
+    {
+      "seed": 996114,
+      "compare": {
+        "intact_packet_keys": 14,
+        "cut_packet_keys": 14,
+        "common_packet_keys": 14,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 1,
+        "changed_delivered_first_response": 1,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [
+          {
+            "key": [
+              54,
+              13
+            ],
+            "source_action_event_id": 231928233997,
+            "changed_coordinates": [
+              20
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 32,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          }
+        ],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.004589130403473973,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": null,
+        "births": 54,
+        "deaths": 14,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 970,
+          "modulated_rows": 507,
+          "prospective_updated_nodes": 413,
+          "prospective_updated_edges": 91,
+          "prospective_l1_delta": 0.005157206590436103,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 54,
+        "deaths": 14,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 9,
+      "intact_response_address_count": 0
+    },
+    {
+      "seed": 996115,
+      "compare": {
+        "intact_packet_keys": 31,
+        "cut_packet_keys": 31,
+        "common_packet_keys": 31,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 0,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.001261696322330863,
+        "cut_accounting": null,
+        "births": 45,
+        "deaths": 5,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 831,
+          "modulated_rows": 664,
+          "prospective_updated_nodes": 0,
+          "prospective_updated_edges": 661,
+          "prospective_l1_delta": 0.0014564979078911106,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 45,
+        "deaths": 5,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 19,
+      "intact_response_address_count": 4
+    },
+    {
+      "seed": 996116,
+      "compare": {
+        "intact_packet_keys": 15,
+        "cut_packet_keys": 15,
+        "common_packet_keys": 12,
+        "intact_only_packet_keys": 3,
+        "cut_only_packet_keys": 3,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 3,
+        "changed_delivered_first_response": 2,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [
+          {
+            "key": [
+              146,
+              14
+            ],
+            "source_action_event_id": 627065225230,
+            "changed_coordinates": [
+              19
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 59,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              211,
+              59
+            ],
+            "source_action_event_id": 906238099515,
+            "changed_coordinates": [
+              19
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 14,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              224,
+              14
+            ],
+            "source_action_event_id": 962072674318,
+            "changed_coordinates": [
+              19
+            ],
+            "delivered_with_first_response": false,
+            "receiver_entity_id": null,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          }
+        ],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 7.016376994550228,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": null,
+        "births": 45,
+        "deaths": 5,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 762,
+          "modulated_rows": 744,
+          "prospective_updated_nodes": 291,
+          "prospective_updated_edges": 0,
+          "prospective_l1_delta": 0.1434395577377927,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 45,
+        "deaths": 5,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 8,
+      "intact_response_address_count": 0
+    },
+    {
+      "seed": 996117,
+      "compare": {
+        "intact_packet_keys": 50,
+        "cut_packet_keys": 50,
+        "common_packet_keys": 50,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 0,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 4.156439899816178e-05,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": null,
+        "births": 48,
+        "deaths": 8,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 655,
+          "modulated_rows": 655,
+          "prospective_updated_nodes": 146,
+          "prospective_updated_edges": 0,
+          "prospective_l1_delta": 0.0005151048722886742,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 48,
+        "deaths": 8,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 31,
+      "intact_response_address_count": 4
+    },
+    {
+      "seed": 996118,
+      "compare": {
+        "intact_packet_keys": 13,
+        "cut_packet_keys": 13,
+        "common_packet_keys": 13,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 0,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.010933011770248413,
+        "learned_edge_l1": 0.013360981829464436,
+        "cut_accounting": null,
+        "births": 45,
+        "deaths": 5,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 348,
+          "modulated_rows": 348,
+          "prospective_updated_nodes": 203,
+          "prospective_updated_edges": 143,
+          "prospective_l1_delta": 0.07096310815596008,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 45,
+        "deaths": 5,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 7,
+      "intact_response_address_count": 3
+    },
+    {
+      "seed": 996119,
+      "compare": {
+        "intact_packet_keys": 37,
+        "cut_packet_keys": 37,
+        "common_packet_keys": 37,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 0,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0008471723663008306,
+        "learned_edge_l1": 0.0042017736996058375,
+        "cut_accounting": null,
+        "births": 47,
+        "deaths": 7,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 1688,
+          "modulated_rows": 1492,
+          "prospective_updated_nodes": 316,
+          "prospective_updated_edges": 328,
+          "prospective_l1_delta": 0.00528838707863895,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 47,
+        "deaths": 7,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 24,
+      "intact_response_address_count": 2
+    },
+    {
+      "seed": 996120,
+      "compare": {
+        "intact_packet_keys": 9,
+        "cut_packet_keys": 9,
+        "common_packet_keys": 9,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 0,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": null,
+        "births": 45,
+        "deaths": 5,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 589,
+          "modulated_rows": 0,
+          "prospective_updated_nodes": 0,
+          "prospective_updated_edges": 0,
+          "prospective_l1_delta": 0.0,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 45,
+        "deaths": 5,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 5,
+      "intact_response_address_count": 0
+    },
+    {
+      "seed": 996121,
+      "compare": {
+        "intact_packet_keys": 21,
+        "cut_packet_keys": 21,
+        "common_packet_keys": 21,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 0,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 2.7548737762117526e-06,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": null,
+        "births": 47,
+        "deaths": 7,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 674,
+          "modulated_rows": 674,
+          "prospective_updated_nodes": 417,
+          "prospective_updated_edges": 0,
+          "prospective_l1_delta": 8.787699612305706e-06,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 47,
+        "deaths": 7,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 13,
+      "intact_response_address_count": 0
+    },
+    {
+      "seed": 996122,
+      "compare": {
+        "intact_packet_keys": 26,
+        "cut_packet_keys": 26,
+        "common_packet_keys": 25,
+        "intact_only_packet_keys": 1,
+        "cut_only_packet_keys": 1,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 4,
+        "changed_delivered_first_response": 2,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        "changed_records": [
+          {
+            "key": [
+              90,
+              8
+            ],
+            "source_action_event_id": 386547056648,
+            "changed_coordinates": [
+              22
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 52,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              186,
+              52
+            ],
+            "source_action_event_id": 798863917108,
+            "changed_coordinates": [
+              22
+            ],
+            "delivered_with_first_response": false,
+            "receiver_entity_id": null,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              195,
+              8
+            ],
+            "source_action_event_id": 837518622728,
+            "changed_coordinates": [
+              22
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 32,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          },
+          {
+            "key": [
+              201,
+              8
+            ],
+            "source_action_event_id": 863288426504,
+            "changed_coordinates": [
+              22
+            ],
+            "delivered_with_first_response": false,
+            "receiver_entity_id": null,
+            "receiver_any_token_address": false,
+            "receiver_addresses": []
+          }
+        ],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.021724455536514142,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": null,
+        "births": 51,
+        "deaths": 11,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 303,
+          "modulated_rows": 303,
+          "prospective_updated_nodes": 297,
+          "prospective_updated_edges": 59,
+          "prospective_l1_delta": 0.08299526131643731,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 51,
+        "deaths": 11,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 14,
+      "intact_response_address_count": 0
+    },
+    {
+      "seed": 996123,
+      "compare": {
+        "intact_packet_keys": 8,
+        "cut_packet_keys": 8,
+        "common_packet_keys": 8,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 0,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 9.422074356280064e-06,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": null,
+        "births": 44,
+        "deaths": 4,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 508,
+          "modulated_rows": 78,
+          "prospective_updated_nodes": 68,
+          "prospective_updated_edges": 0,
+          "prospective_l1_delta": 8.421749403852985e-06,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 44,
+        "deaths": 4,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 6,
+      "intact_response_address_count": 0
+    },
+    {
+      "seed": 996124,
+      "compare": {
+        "intact_packet_keys": 40,
+        "cut_packet_keys": 40,
+        "common_packet_keys": 40,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 0,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": null,
+        "births": 59,
+        "deaths": 19,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 1243,
+          "modulated_rows": 924,
+          "prospective_updated_nodes": 0,
+          "prospective_updated_edges": 0,
+          "prospective_l1_delta": 0.0,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 59,
+        "deaths": 19,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 23,
+      "intact_response_address_count": 6
+    },
+    {
+      "seed": 996125,
+      "compare": {
+        "intact_packet_keys": 28,
+        "cut_packet_keys": 28,
+        "common_packet_keys": 28,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 0,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.00043281058606225997,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": null,
+        "births": 55,
+        "deaths": 15,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 631,
+          "modulated_rows": 631,
+          "prospective_updated_nodes": 434,
+          "prospective_updated_edges": 0,
+          "prospective_l1_delta": 0.0006638553553941773,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 55,
+        "deaths": 15,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 16,
+      "intact_response_address_count": 6
+    },
+    {
+      "seed": 996126,
+      "compare": {
+        "intact_packet_keys": 38,
+        "cut_packet_keys": 38,
+        "common_packet_keys": 38,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 0,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 1.9750775237525886e-08,
+        "cut_accounting": null,
+        "births": 51,
+        "deaths": 11,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 825,
+          "modulated_rows": 506,
+          "prospective_updated_nodes": 0,
+          "prospective_updated_edges": 404,
+          "prospective_l1_delta": 8.469547926881482e-08,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 51,
+        "deaths": 11,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 23,
+      "intact_response_address_count": 15
+    },
+    {
+      "seed": 996127,
+      "compare": {
+        "intact_packet_keys": 31,
+        "cut_packet_keys": 31,
+        "common_packet_keys": 31,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 0,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0008673364209244028,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": null,
+        "births": 49,
+        "deaths": 9,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 1166,
+          "modulated_rows": 580,
+          "prospective_updated_nodes": 448,
+          "prospective_updated_edges": 125,
+          "prospective_l1_delta": 0.005394193930346125,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 49,
+        "deaths": 9,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 15,
+      "intact_response_address_count": 1
+    },
+    {
+      "seed": 996128,
+      "compare": {
+        "intact_packet_keys": 11,
+        "cut_packet_keys": 11,
+        "common_packet_keys": 11,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 0,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.005541820777580142,
+        "learned_edge_l1": 2.159065115847625e-05,
+        "cut_accounting": null,
+        "births": 45,
+        "deaths": 5,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 2260,
+          "modulated_rows": 997,
+          "prospective_updated_nodes": 181,
+          "prospective_updated_edges": 31,
+          "prospective_l1_delta": 0.007473605585059376,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 45,
+        "deaths": 5,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 7,
+      "intact_response_address_count": 0
+    },
+    {
+      "seed": 996129,
+      "compare": {
+        "intact_packet_keys": 31,
+        "cut_packet_keys": 31,
+        "common_packet_keys": 31,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 2,
+        "changed_delivered_first_response": 2,
+        "changed_delivered_receiver_any_address": 2,
+        "changed_coordinate_counts": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [
+          {
+            "key": [
+              60,
+              25
+            ],
+            "source_action_event_id": 257698037785,
+            "changed_coordinates": [
+              0
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 17,
+            "receiver_any_token_address": true,
+            "receiver_addresses": [
+              {
+                "node": 4,
+                "coordinate": 1,
+                "flat_port": 88,
+                "gate": 0.10223565250635147
+              }
+            ]
+          },
+          {
+            "key": [
+              227,
+              17
+            ],
+            "source_action_event_id": 974957576209,
+            "changed_coordinates": [
+              0
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 64,
+            "receiver_any_token_address": true,
+            "receiver_addresses": [
+              {
+                "node": 4,
+                "coordinate": 1,
+                "flat_port": 88,
+                "gate": 0.10223565250635147
+              }
+            ]
+          }
+        ],
+        "joint_records": [
+          {
+            "key": [
+              60,
+              25
+            ],
+            "source_action_event_id": 257698037785,
+            "changed_coordinates": [
+              0
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 17,
+            "receiver_any_token_address": true,
+            "receiver_addresses": [
+              {
+                "node": 4,
+                "coordinate": 1,
+                "flat_port": 88,
+                "gate": 0.10223565250635147
+              }
+            ]
+          },
+          {
+            "key": [
+              227,
+              17
+            ],
+            "source_action_event_id": 974957576209,
+            "changed_coordinates": [
+              0
+            ],
+            "delivered_with_first_response": true,
+            "receiver_entity_id": 64,
+            "receiver_any_token_address": true,
+            "receiver_addresses": [
+              {
+                "node": 4,
+                "coordinate": 1,
+                "flat_port": 88,
+                "gate": 0.10223565250635147
+              }
+            ]
+          }
+        ]
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.014063955701601571,
+        "learned_edge_l1": 1.177478793579212e-06,
+        "cut_accounting": null,
+        "births": 47,
+        "deaths": 7,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 3641,
+          "modulated_rows": 920,
+          "prospective_updated_nodes": 855,
+          "prospective_updated_edges": 27,
+          "prospective_l1_delta": 0.01451461224723851,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 47,
+        "deaths": 7,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 21,
+      "intact_response_address_count": 5
+    },
+    {
+      "seed": 996130,
+      "compare": {
+        "intact_packet_keys": 26,
+        "cut_packet_keys": 26,
+        "common_packet_keys": 26,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 0,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.00010034015758719761,
+        "learned_edge_l1": 4.181993654128746e-05,
+        "cut_accounting": null,
+        "births": 46,
+        "deaths": 6,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 635,
+          "modulated_rows": 635,
+          "prospective_updated_nodes": 242,
+          "prospective_updated_edges": 242,
+          "prospective_l1_delta": 0.00014102244723090962,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 46,
+        "deaths": 6,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 22,
+      "intact_response_address_count": 4
+    },
+    {
+      "seed": 996131,
+      "compare": {
+        "intact_packet_keys": 62,
+        "cut_packet_keys": 62,
+        "common_packet_keys": 62,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 0,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": null,
+        "births": 54,
+        "deaths": 14,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 339,
+          "modulated_rows": 11,
+          "prospective_updated_nodes": 8,
+          "prospective_updated_edges": 0,
+          "prospective_l1_delta": 1.2435811691524634e-07,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 54,
+        "deaths": 14,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 33,
+      "intact_response_address_count": 6
+    },
+    {
+      "seed": 996132,
+      "compare": {
+        "intact_packet_keys": 27,
+        "cut_packet_keys": 27,
+        "common_packet_keys": 27,
+        "intact_only_packet_keys": 0,
+        "cut_only_packet_keys": 0,
+        "common_action_event_id_mismatch": 0,
+        "same_event_changed_packets": 0,
+        "changed_delivered_first_response": 0,
+        "changed_delivered_receiver_any_address": 0,
+        "changed_coordinate_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_records": [],
+        "joint_records": []
+      },
+      "intact": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.01966954246745445,
+        "learned_edge_l1": 0.16180743720542523,
+        "cut_accounting": null,
+        "births": 45,
+        "deaths": 5,
+        "alive": 64,
+        "ticks": 256
+      },
+      "cut": {
+        "pending": 0,
+        "duplicate_pending": 0,
+        "duplicate_packet_key": 0,
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "cut_accounting": {
+          "calls": 256,
+          "routed_rows": 1263,
+          "modulated_rows": 670,
+          "prospective_updated_nodes": 563,
+          "prospective_updated_edges": 645,
+          "prospective_l1_delta": 0.15612204303774938,
+          "prospective_cost_units": 0,
+          "prospective_energy_cost": 0.0
+        },
+        "births": 45,
+        "deaths": 5,
+        "alive": 64,
+        "ticks": 256
+      },
+      "intact_response_count": 17,
+      "intact_response_address_count": 2
+    }
+  ],
+  "summary": {
+    "intact_packet_keys": 1010,
+    "cut_packet_keys": 1013,
+    "common_packet_keys": 970,
+    "intact_only_packet_keys": 40,
+    "cut_only_packet_keys": 43,
+    "common_action_event_id_mismatch": 0,
+    "same_event_changed_packets": 40,
+    "changed_delivered_first_response": 21,
+    "changed_delivered_receiver_any_address": 2,
+    "worlds_changed_packet": 11,
+    "worlds_changed_delivered": 9,
+    "worlds_joint": 1,
+    "changed_coordinate_counts": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      7,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      10,
+      3,
+      0,
+      16,
+      0
+    ],
+    "joint_records": [
+      {
+        "seed": 996129,
+        "key": [
+          60,
+          25
+        ],
+        "source_action_event_id": 257698037785,
+        "changed_coordinates": [
+          0
+        ],
+        "delivered_with_first_response": true,
+        "receiver_entity_id": 17,
+        "receiver_any_token_address": true,
+        "receiver_addresses": [
+          {
+            "node": 4,
+            "coordinate": 1,
+            "flat_port": 88,
+            "gate": 0.10223565250635147
+          }
+        ]
+      },
+      {
+        "seed": 996129,
+        "key": [
+          227,
+          17
+        ],
+        "source_action_event_id": 974957576209,
+        "changed_coordinates": [
+          0
+        ],
+        "delivered_with_first_response": true,
+        "receiver_entity_id": 64,
+        "receiver_any_token_address": true,
+        "receiver_addresses": [
+          {
+            "node": 4,
+            "coordinate": 1,
+            "flat_port": 88,
+            "gate": 0.10223565250635147
+          }
+        ]
+      }
+    ],
+    "all_receiver_first_responses": 598,
+    "all_receiver_first_responses_with_address": 92,
+    "intact_node_l1_total": 14.400364441238207,
+    "intact_edge_l1_total": 1.2968610093422117,
+    "cut_node_l1_total": 0.0,
+    "cut_edge_l1_total": 0.0,
+    "cut_accounting_total": {
+      "calls": 8192.0,
+      "routed_rows": 36890.0,
+      "modulated_rows": 24251.0,
+      "prospective_updated_nodes": 14072.0,
+      "prospective_updated_edges": 8630.0,
+      "prospective_l1_delta": 4.665419625141772,
+      "prospective_cost_units": 0.0,
+      "prospective_energy_cost": 0.0
+    },
+    "intact_births_total": 1574,
+    "cut_births_total": 1571,
+    "intact_deaths_total": 294,
+    "cut_deaths_total": 291
+  },
+  "execution_contracts": {
+    "all32_pairs_complete": true,
+    "all64_fixed256": true,
+    "fixed_seed_set": true,
+    "cut_learned_node_l1_zero": true,
+    "cut_learned_edge_l1_zero": true,
+    "cut_writer_called": true,
+    "cut_prospective_updates_nonzero": true,
+    "no_pending_receivers": true,
+    "no_duplicate_pending": true,
+    "no_duplicate_packet_keys": true,
+    "zero_joint_valid": true,
+    "no_seed_replacement": true,
+    "no_window_extension": true,
+    "no_run_until_positive": true,
+    "production_default_unchanged": true,
+    "source_review_required": true
+  },
+  "execution_contract_passed": 16,
+  "execution_contract_total": 16,
+  "simulation_runs": 64,
+  "simulation_step_calls": 16384,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL_RESULT_SOURCE_FIRST",
+  "claim_boundary": "Fixed32 natural joint-supply execution only. Same-event learned payload changes are joined to actual accepted receiver first responses and any existing token address. Positive or zero joint supply does not establish receiver competence, semantic coordinate meaning, fitness, Selection or production-default admission.",
+  "canonical_sha256": "0fb0e81999267fb427279e85484d1f84747ffef41dd88c5d82af6894a9a20c03"
+}

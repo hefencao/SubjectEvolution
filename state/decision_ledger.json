@@ -10433,6 +10433,18 @@
         "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-PREFLIGHT"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-PANEL",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL",
+      "status": "NATURAL_ANY_ADDRESS_JOINT_POSITIVE_DIRECT_CHANGED_COORDINATE_READ_OPEN_SOURCE_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.939_learned_packet_receiver_address_joint_supply_panel执行结果.md",
+      "decision": "Freeze the predeclared any-token-address joint positive (2 records in seed996129) without promoting receiver reuse. Both payload changes are coord0 while receiver addresses are coord1; review direct address alignment and event-set divergence before any architecture change.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-PREFLIGHT",
+        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-PANEL"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL_RESULT_SOURCE_FIRST"
     }
   ]
 }

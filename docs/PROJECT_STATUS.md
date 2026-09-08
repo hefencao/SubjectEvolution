@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.938已资格化fixed32 natural learned-changed packet × accepted receiver × token-address joint-supply仪器。same-event payload变化、物理接收与receiver首响应地址通过production identity显式join；key-set/action-event分叉单独报告。
+v0.939 fixed32 panel已完成：40个same-event learned-changed packets，21个真实进入receiver首响应，2个receiver已有任意token address，natural any-address joint在1/32 world出现。两个joint均为payload coord0变化而receiver读取coord1，因此direct changed-value read仍未成立。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL`
+active experiment：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL`
 
-next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL`
+next：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL_RESULT_SOURCE_FIRST`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PAC
 
 ## 4. 下一动作
 
-执行固定`996101..996132`的32-world /64-arm panel（16384 steps）。zero joint同样接受；禁止换seed、延长窗口、run-until-positive、receiver定向mutation、地址rate调参或坐标语义化。
+零Simulation审查v0.939：区分any-token-address joint positive与direct changed-coordinate address overlap。不得把2个joint直接称为receiver knowledge reuse，也不得据此调坐标、receiver或input-address概率。
 
 ## 5. 类型化任务进度树
 
