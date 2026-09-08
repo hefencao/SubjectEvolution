@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_FEEDBACK_ADDRESS_MATURATION_ENVELOPE",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_NATIVE_WRITER_COORD4",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_NATIVE_WRITER_COORD4"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK"
   ],
   "experiments": [
     {
@@ -54697,16 +54697,16 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_NATIVE_WRITER_COORD4",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PLANNED_ALL4_COORD4_NATIVE_WRITER",
+      "status": "COMPLETE_ALL4_NATIVE_WRITE_POSITIVE_BOTH_CUTS_ZERO_FUTURE_READBACK_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Run all four v0.888 aligned autonomous sources through correct coord4/raw-channel3 ordinary SHARE settlement and existing feedback plasticity writer with eligibility/address cuts.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_FEEDBACK_ADDRESS_MATURATION_ENVELOPE",
-      "source_doc": "docs/迭代/v0.888_autonomous_feedback_address_maturation机械预检.md",
+      "source_doc": "docs/迭代/v0.889_autonomous_direct_native_writer_coord4机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.889_autonomous_direct_native_writer_coord4机械预检.md",
+        "studies/knowledge_compositional_donor_autonomous_direct_native_writer_coord4_v1/preflight.json",
         "docs/迭代/v0.888_autonomous_feedback_address_maturation机械预检.md",
-        "studies/knowledge_compositional_donor_autonomous_feedback_address_maturation_envelope_v1/preflight.json",
-        "docs/迭代/v0.864_post86d_SHARE_feedback_address_correspondence_counterfactual机械预检.md",
         "docs/迭代/v0.868_post86d_native_write_learned_only_future_causal_readback机械预检.md"
       ],
       "exploration_refs": [],
@@ -54718,22 +54718,61 @@
         "No E/F/transfer/G/Selection."
       ],
       "protocol": {
-        "source_entity_ids": [
-          8888001336,
-          8888003112,
-          8888004201,
-          8888004928
-        ],
+        "preflight_canonical_sha256": "1ee27ed796728d37fa7fa5bd8f5d4c09f054a86c6ced549c847f8e8d34adb79a",
+        "sources": 4,
+        "native_write_positive": 4,
+        "eligibility_cut_write_zero": 4,
+        "address_cut_write_zero": 4,
+        "native_routed": 4,
+        "native_total_l1": 0.000687305109238423,
         "candidate_coordinate": 4,
         "raw_resource_channel_index": 3,
         "simulation_runs": 0
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-FEEDBACK-ADDRESS-MATURATION"
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-FEEDBACK-ADDRESS-MATURATION",
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-NATIVE-WRITER-COORD4"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned all-four deterministic native writer probe; no settlement/write outcome yet.",
+      "result_summary": "All four autonomous operation+credit+address aligned sources settle the correct coord4 raw-resource transfer through production world owners, route feedback and write learned node deltas. Eligibility-cut and address-cut each remove writes in4/4 while candidate/settlement remain. Test learned-only strict-later causal readback next.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_ALL4_LEARNED_ONLY_STRICT_LATER_READBACK",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Test whether the four coord4 native learned deltas causally affect strict-later ordinary graph/token/candidate computation under learned-only matched state difference.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_NATIVE_WRITER_COORD4",
+      "source_doc": "docs/迭代/v0.889_autonomous_direct_native_writer_coord4机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.889_autonomous_direct_native_writer_coord4机械预检.md",
+        "studies/knowledge_compositional_donor_autonomous_direct_native_writer_coord4_v1/preflight.json",
+        "docs/迭代/v0.868_post86d_native_write_learned_only_future_causal_readback机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "All4 sources; no winner selection.",
+        "Single native write only; no learning-rate/horizon amplification.",
+        "Nonlearned state exactly realigned before readback.",
+        "Readback fixed8 strict-later ordinary context; all new writes off.",
+        "No E/F/transfer/G/Selection."
+      ],
+      "protocol": {
+        "sources": 4,
+        "readback_horizon": 8,
+        "simulation_runs": 0
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-NATIVE-WRITER-COORD4"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned all-four learned-only strict-later causal readback; no readback outcome yet.",
       "next_experiment_ids": []
     }
   ]

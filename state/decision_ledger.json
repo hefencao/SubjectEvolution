@@ -9858,6 +9858,17 @@
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-FEEDBACK-ADDRESS-MATURATION"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_NATIVE_WRITER_COORD4"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-NATIVE-WRITER-COORD4",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_NATIVE_WRITER_COORD4",
+      "status": "STOP_WRITER_MECHANICS_SELECT_LEARNED_ONLY_FUTURE_READBACK",
+      "source_doc": "docs/迭代/v0.889_autonomous_direct_native_writer_coord4机械预检.md",
+      "decision": "All4 aligned autonomous direct sources produce ordinary coord4 settlement, routed feedback and learned node writes; eligibility and address cuts remove the writes. Stop writer/supply work and test whether only the learned arrays causally change strict-later ordinary computation.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-NATIVE-WRITER-COORD4"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK"
     }
   ]
 }

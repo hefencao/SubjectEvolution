@@ -31296,6 +31296,39 @@
         "EVID-SUBJECT-KNOWLEDGE-GENERIC-FEEDBACK-ADDRESS-SEARCH-SUPPORT-REVIEW"
       ],
       "claim_boundary": "Fixed source-conditioned generic address maturation only; no world settlement/write or donor Learning claim."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-NATIVE-WRITER-COORD4",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_NATIVE_WRITER_COORD4",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "ALL4_COORD4_NATIVE_WRITE_POSITIVE_BOTH_CUTS_ZERO",
+      "source_doc": "docs/迭代/v0.889_autonomous_direct_native_writer_coord4机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "1ee27ed796728d37fa7fa5bd8f5d4c09f054a86c6ced549c847f8e8d34adb79a",
+        "sources": 4,
+        "native_write_positive": 4,
+        "eligibility_cut_write_zero": 4,
+        "address_cut_write_zero": 4,
+        "native_routed": 4,
+        "native_total_l1": 0.000687305109238423,
+        "feedback_ports": [
+          4,
+          19,
+          27
+        ],
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK"
+      },
+      "artifacts": [
+        "docs/迭代/v0.889_autonomous_direct_native_writer_coord4机械预检.md",
+        "studies/knowledge_compositional_donor_autonomous_direct_native_writer_coord4_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-FEEDBACK-ADDRESS-MATURATION"
+      ],
+      "claim_boundary": "Deterministic source-conditioned ordinary settlement→feedback→learned-write evidence with selective cuts; no future competence/donor representation claim."
     }
   ]
 }
