@@ -10445,6 +10445,18 @@
         "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-PANEL"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-SCALAR-INPUT-ADDRESS-PROTOCOL-ALIGNMENT-SOURCE-FIRST-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL_RESULT_SOURCE_FIRST",
+      "status": "HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_SELECTED_NO_INPUT_ARCHITECTURE_CHANGE",
+      "source_doc": "docs/迭代/v0.940_scalar_input_address_protocol_alignment_source-first审查.md",
+      "decision": "Do not expand direct-coordinate lottery or add a multi-input/epistemic decoder. Current integrated profile is legacy-flat; multi-node composition remains available and hard capacity failure is unproven. Audit whether ordinary packet sender/receiver pairs share lineage/immediate ancestry and inherited coordinate conventions before changing generic input or targeting architecture.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-PANEL",
+        "EVID-SUBJECT-VM-SCALAR-INPUT-ADDRESS-PROTOCOL-ALIGNMENT-SOURCE-FIRST-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_OBSERVER"
     }
   ]
 }

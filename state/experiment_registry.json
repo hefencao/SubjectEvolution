@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_OBSERVER"
   ],
   "experiments": [
     {
@@ -57997,16 +57997,17 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL_RESULT_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PLANNED_FIXED32_NATURAL_JOINT_SUPPLY_RESULT_REVIEW",
+      "status": "COMPLETE_HEREDITARY_ECOLOGICAL_PROTOCOL_ALIGNMENT_AUDIT_SELECTED_BEFORE_INPUT_ARCHITECTURE_CHANGE",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Interpret the fixed32 positive any-address joint supply while separating direct changed-coordinate address overlap, event-set divergence and receiver competence.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL",
-      "source_doc": "docs/迭代/v0.939_learned_packet_receiver_address_joint_supply_panel执行结果.md",
+      "source_doc": "docs/迭代/v0.940_scalar_input_address_protocol_alignment_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.940_scalar_input_address_protocol_alignment_source-first审查.md",
+        "studies/cognition_scalar_input_address_protocol_alignment_source_first_review_v1/review.json",
         "docs/迭代/v0.939_learned_packet_receiver_address_joint_supply_panel执行结果.md",
-        "studies/knowledge_integrated_learned_packet_receiver_address_joint_supply_panel_v1/result.json",
-        "docs/迭代/v0.936_natural_epistemic_address_supply_coverage执行结果.md"
+        "docs/迭代/v0.796_post86d_generic_subjectvm_compositional_drive_evolvability_boundary_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -58022,7 +58023,10 @@
         "source_first_only": true,
         "result_sha256": "0fb0e81999267fb427279e85484d1f84747ffef41dd88c5d82af6894a9a20c03",
         "fixed32_complete": true,
-        "default_change_authorized": false
+        "default_change_authorized": false,
+        "review_sha256": "05bd3921d597b0765d97530596372cde74a3e8ccbcb23574da5c7c0a57aa7730",
+        "legacy_flat_integrated_profile_confirmed": true,
+        "direct_overlap_zero21_reference_probability": 0.8736733654360592
       },
       "development_seeds": [
         996101,
@@ -58059,10 +58063,120 @@
         996132
       ],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-PANEL"
+        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-PANEL",
+        "EVID-SUBJECT-VM-SCALAR-INPUT-ADDRESS-PROTOCOL-ALIGNMENT-SOURCE-FIRST-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned zero-Simulation result review.",
+      "result_summary": "Corrected proposal interpretation: current integrated chain uses legacy-flat-v1, while schema-factorized input addressing is existing default-off shared capability. Direct changed-coordinate overlap0/21 is unsurprising under sparse scalar taps; hard representation-capacity failure is not established. Audit existing hereditary/ecological sender-receiver protocol alignment before architecture changes.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_OBSERVER"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_OBSERVER",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_OBSERVER_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Qualify a read-only observer for packet sender/receiver lineage, immediate genetic relation, generations and structural coordinate conventions under the fixed32 founder-ON integrated world, before any input-architecture or targeting change.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.940_scalar_input_address_protocol_alignment_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.940_scalar_input_address_protocol_alignment_source-first审查.md",
+        "studies/cognition_scalar_input_address_protocol_alignment_source_first_review_v1/review.json",
+        "docs/迭代/v0.939_learned_packet_receiver_address_joint_supply_panel执行结果.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero world execution during preflight.",
+        "Reuse fixed996101..996132 development seeds.",
+        "Do not select learned-positive packet outcomes for inclusion; report all accepted packets and learned-changed subset separately.",
+        "Lineage/genetic relation only from production EntityState identities.",
+        "No schema/rate/founder/receiver/targeting change.",
+        "No coordinate semantic labels.",
+        "Production default remains OFF."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "preflight_only": true,
+        "seeds": [
+          996101,
+          996102,
+          996103,
+          996104,
+          996105,
+          996106,
+          996107,
+          996108,
+          996109,
+          996110,
+          996111,
+          996112,
+          996113,
+          996114,
+          996115,
+          996116,
+          996117,
+          996118,
+          996119,
+          996120,
+          996121,
+          996122,
+          996123,
+          996124,
+          996125,
+          996126,
+          996127,
+          996128,
+          996129,
+          996130,
+          996131,
+          996132
+        ],
+        "ticks": 256,
+        "planned_execution_runs": 32,
+        "planned_execution_steps": 8192,
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [
+        996101,
+        996102,
+        996103,
+        996104,
+        996105,
+        996106,
+        996107,
+        996108,
+        996109,
+        996110,
+        996111,
+        996112,
+        996113,
+        996114,
+        996115,
+        996116,
+        996117,
+        996118,
+        996119,
+        996120,
+        996121,
+        996122,
+        996123,
+        996124,
+        996125,
+        996126,
+        996127,
+        996128,
+        996129,
+        996130,
+        996131,
+        996132
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-SCALAR-INPUT-ADDRESS-PROTOCOL-ALIGNMENT-SOURCE-FIRST-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned read-only hereditary/ecological protocol-alignment observer preflight.",
       "next_experiment_ids": []
     }
   ]

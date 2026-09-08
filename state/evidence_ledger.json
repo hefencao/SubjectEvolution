@@ -33123,6 +33123,37 @@
         "studies/knowledge_integrated_learned_packet_receiver_address_joint_supply_panel_v1/test_result.py"
       ],
       "claim_boundary": "Fixed32 natural any-token-address joint supply is positive, but both joint records are changed-coordinate/address-coordinate misaligned. No direct changed-value read, receiver competence, semantic coordinate, fitness, Selection or default claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-SCALAR-INPUT-ADDRESS-PROTOCOL-ALIGNMENT-SOURCE-FIRST-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "HEREDITARY_ECOLOGICAL_PROTOCOL_ALIGNMENT_AUDIT_SELECTED_BEFORE_INPUT_ARCHITECTURE_CHANGE",
+      "source_doc": "docs/迭代/v0.940_scalar_input_address_protocol_alignment_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "05bd3921d597b0765d97530596372cde74a3e8ccbcb23574da5c7c0a57aa7730",
+        "facts": "12/12",
+        "contracts": "15/15",
+        "integrated_input_address_schema": "legacy-flat-v1",
+        "schema_factorized_shared_exists_default_off": true,
+        "signal_target_projection_enabled": false,
+        "receiver_any_address_fraction": 0.15384615384615385,
+        "changed_delivered_events": 21,
+        "direct_changed_coordinate_overlap": 0,
+        "zero_direct_overlap_reference_probability": 0.8736733654360592,
+        "hard_representation_capacity_gap_established": false,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_OBSERVER"
+      },
+      "artifacts": [
+        "docs/迭代/v0.940_scalar_input_address_protocol_alignment_source-first审查.md",
+        "studies/cognition_scalar_input_address_protocol_alignment_source_first_review_v1/review.json",
+        "studies/cognition_scalar_input_address_protocol_alignment_source_first_review_v1/review.py",
+        "studies/cognition_scalar_input_address_protocol_alignment_source_first_review_v1/test_review.py"
+      ],
+      "claim_boundary": "Source-first protocol/architecture review only. Corrects active sampler interpretation and rejects brute-force direct-coordinate search; no new mechanism, schema activation, rate change, receiver competence, fitness, Selection or default claim."
     }
   ]
 }

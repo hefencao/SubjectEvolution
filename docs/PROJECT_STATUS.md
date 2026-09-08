@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.939 fixed32 panel已完成：40个same-event learned-changed packets，21个真实进入receiver首响应，2个receiver已有任意token address，natural any-address joint在1/32 world出现。两个joint均为payload coord0变化而receiver读取coord1，因此direct changed-value read仍未成立。
+v0.940已纠正integrated profile解释：当前Knowledge chain实际使用`legacy-flat-v1` input addressing；schema-factorized是已有default-off shared能力。v0.939 direct changed-coordinate overlap0/21在稀疏scalar tap下并不异常，且多node/edge组合能力仍在，hard representation-capacity gap未成立。
 
-active experiment：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL`
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL_RESULT_SOURCE_FIRST`
 
-next：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL_RESULT_SOURCE_FIRST`
+next：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_OBSERVER`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACK
 
 ## 4. 下一动作
 
-零Simulation审查v0.939：区分any-token-address joint positive与direct changed-coordinate address overlap。不得把2个joint直接称为receiver knowledge reuse，也不得据此调坐标、receiver或input-address概率。
+机械预检read-only sender/receiver hereditary protocol observer：复用fixed32 worlds，统计全部accepted packet与learned-changed subset的same-lineage、immediate parent/child、generation与结构coordinate convention。不得新增multi-input/decoder、切schema、调rate或扩seed。
 
 ## 5. 类型化任务进度树
 
