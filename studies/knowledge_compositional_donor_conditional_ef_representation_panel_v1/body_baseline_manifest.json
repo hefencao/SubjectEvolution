@@ -1,0 +1,90 @@
+{
+  "schema": "se-knowledge-conditional-ef-paired-body-baseline-v1",
+  "source_count": 8,
+  "mapping": "source ordinal o uses copied historical outcome-blind body baseline row o in both E and F",
+  "paired_fields": [
+    "x",
+    "y",
+    "vx",
+    "vy",
+    "energy",
+    "integrity",
+    "oxygenation",
+    "tissue_condition",
+    "structure_condition",
+    "metabolic_fatigue",
+    "mobilization_messenger",
+    "maintenance_messenger",
+    "messenger_precursor",
+    "physiology_sensor_multiplier",
+    "resource_store",
+    "material",
+    "information_store",
+    "fertility",
+    "age",
+    "generation",
+    "genotype",
+    "working_memory_capacity",
+    "knowledge_capacity_bytes",
+    "relation_capacity",
+    "knowledge_attention_capacity",
+    "memory",
+    "working_memory_q",
+    "working_memory_previous_observation_q",
+    "harvested_energy_total",
+    "shared_energy_received_total",
+    "recent_contest_pressure"
+  ],
+  "excluded_identity_fields": [
+    "entity_id",
+    "alive",
+    "lineage_id",
+    "primary_subject_id",
+    "lineage_subject_id",
+    "genetic_parent_count",
+    "genetic_parent_entity_ids",
+    "genetic_parent_subject_ids"
+  ],
+  "row_sha256": [
+    {
+      "source_ordinal": 0,
+      "body_sha256": "fec5bbef9a076df27f16585ff56a2d4cfda8994c2b72934a7543d698fd126be2"
+    },
+    {
+      "source_ordinal": 1,
+      "body_sha256": "d5def7fc71d99139ea07b91c8131da190bce4f530537e4af27501a91d5ab6aa0"
+    },
+    {
+      "source_ordinal": 2,
+      "body_sha256": "631f12082e12b9ce9389267e6557e96370bd2881d8beabe37b8663fbc8a96cc6"
+    },
+    {
+      "source_ordinal": 3,
+      "body_sha256": "51b53e4409d89b9968f97f3b8decb7c89c5c5ea0ec43886dbd674b9357b85eb9"
+    },
+    {
+      "source_ordinal": 4,
+      "body_sha256": "2dc28f484b10a1cf1a2b98236383b25d1d96ba9adecc643accc9991ab742ca62"
+    },
+    {
+      "source_ordinal": 5,
+      "body_sha256": "1d1a677bd4e9e5891d1efc26cf24fdf2dffd3de73da77efe1415bc61951e2f6c"
+    },
+    {
+      "source_ordinal": 6,
+      "body_sha256": "1c21a1faa2074527675809b93f1b14548bcabd30a3a15b975ede1c679b53cb1d"
+    },
+    {
+      "source_ordinal": 7,
+      "body_sha256": "fefbaf1d6bc286776012f980e6a2bf0e679a6b506eb078d8dac703bf57ce0741"
+    }
+  ],
+  "source_old_body_file_sha256": "4f56c74a48542756f5218d127fc696ba648a4f6d3a3b031d28e30d9b8bf7c744",
+  "source_old_body_manifest_sha256": "c44b4913c8bf83b54f155ca54dea23ee13084dcdb7e8198ce6d7019b5a5dc476",
+  "body_file_sha256": "e1a3e5e825461d1bdba7b87a5362ddf49517ae50ebcf14aaa6fb0989c17e3cc2",
+  "task_current_identity_not_copied": true,
+  "task_outcomes_read": false,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "canonical_sha256": "2653b484a5fd3d1a584d9ac33457164892142634b0605191ba27e65c53ed2013"
+}

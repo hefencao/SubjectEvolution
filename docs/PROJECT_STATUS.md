@@ -8,34 +8,30 @@
 
 ## 1. 当前任务
 
-v0.871 已冻结exact8 source-conditioned E/F donor panel的执行合同：每个source的E/F共享旧frozen body baseline同ordinal；16个task seeds在写入repo前完成HEAD/history/worktree/external-results全表面fresh audit；H128；2048 training +168 readout =2216 logical steps；max-workers16；D0R保留全8 denominator且无support floor；runner raw-only、独立assessor。尚未执行任何task step。
+v0.872 已冻结 exact8 source-conditioned E/F donor representation panel 的完整 executable prereg：study-local exact structural snapshot与paired body rows0..7、16个fresh-audited task seeds、H128、2048 training +168 readout =2216 logical steps、max-workers16、full8 denominator/D0R/no support floor，以及raw-only runner + independent assessor。preexec validate-only 证明0 Simulation construction / 0 task step且single-use result root仍不存在。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS_RESULT_SOURCE_FIRST`；next=`PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL`。
+active experiment：`PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL`；next=`EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW`。
 
 ## 2. 当前功能边界
 
 | 功能层 | 当前判断 | 处置 |
 |---|---|---|
-| operation / write / future compute | source-conditioned已关闭 | ENABLER |
-| exact8 E/F apparatus | 已关闭 | ENABLER |
-| paired-body / fresh identity / H128 budget | route-level已冻结 | ENABLER |
-| runner/target/assessor canonical freeze | 尚未完成 | **当前最前开放边界** |
-| donor E/F heldout representation | 尚未执行 | 下一科学结果 |
+| operation → settlement → native write → future compute | exact source-conditioned已关闭 | ENABLER |
+| exact8 E/F source/profile/apparatus | 已关闭 | ENABLER |
+| panel target/runner/assessor/single-use identity | 已冻结，preexec通过 | **EXECUTION READY** |
+| donor E/F heldout structured representation | 尚未执行 | **当前最前科学边界** |
 | D2 competence-linked carrier | 判据固定 | donor panel同层 |
-| transfer / G / Selection | donor未资格化 | HOLD |
+| receiver transfer / X/Y→G / fitness / Selection | donor未资格化 | HOLD |
 
-## 3. 下一动作
+## 3. frozen execution identity
 
-建立独立conditional-EF panel study，冻结exact8 source snapshot、body mapping、16 task seeds/readout keys、runner与assessor SHA、single-use result root以及preexec validate-only。canonical prereg之前绝不创建result root或执行task step。
+- target canonical：`56b862448ec54ee75f72d62d0c088cbb4ced6a97593d798e741050be74900d3a`
+- runner：`7806188c783112d10f47f8bd7d51d6454506fcbfd67c3f88af71ea959bfbdc39`
+- assessor：`a9610c129e4794cae3d6f82758a38dc5ec65663249feae6926b6e9895a283afb`
+- exact8 source asset：`acd9cdd5d62535d64aa6a5ca3d969da717cca147d9d3c6a2fc1db5c02a8dbd0a`
+- paired body asset：`e1a3e5e825461d1bdba7b87a5362ddf49517ae50ebcf14aaa6fb0989c17e3cc2`
+- result root：`/home/unkloser/projects/SubjectEvolution-results/knowledge_conditional_ef_donor_representation_v1`（prereg/preexec时不存在；创建即consume）
 
-预计正式执行约5–15秒量级（旧同构formal 37672 steps/272 units/16 workers约81秒；本panel仅16 units/2216 steps），但仍按single-use fresh science治理。
+## 4. 下一动作
 
-## 4. 类型化任务进度树
-
-- `[MAIN-EXP]`：当前科学主线只推进 donor reusable representation / heldout competence；operation/write/readback不再扩scale。
-- `[BRANCH-EXP]`：无需要晋升的竞争科学支线。
-- `[PARAM-EXP]`：无结果救援参数分支。
-- `[EVOLVE-ENV]`：当前不改 world/resource/sensor。
-- `[EVOLVE-SUBJECT]`：当前不新增 cognition / Learning mechanism。
-- `[ENGINEERING]`：本阶段无 shared-runtime 工程修改。
-- `[DOC-GOV]`：功能/价值地图已成为跨迭代导航；历史细节留在 ledgers/Git，不再进入 living first-read。
+只有v0.872 prereg成为canonical main后，执行唯一一次16-worker raw panel。预估约5–15秒量级，但按single-use fresh science治理；invalid也不得rerun。raw完整后由独立assessor生成E/F各自完整8-source D0R→D2 histogram，再做source-first结果审查。不得直接把D2外推为semantic transfer或natural prevalence。

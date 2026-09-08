@@ -1,0 +1,478 @@
+{
+  "schema": "se-knowledge-conditional-ef-donor-representation-target-v1",
+  "evidence_class": "SOURCE_CONDITIONED_PREREGISTRATION",
+  "question": "Given eight exact current-full-support sources, can ordinary E/F identifying experience create learned-delta-causal heldout responsibility and a competence-linked ordinary 24D carrier?",
+  "source": {
+    "count": 8,
+    "source_conditioned": true,
+    "natural_prevalence_claim": false,
+    "descriptors": [
+      {
+        "source_ordinal": 0,
+        "parent_index": 0,
+        "direction": "function-first",
+        "parent_candidate_index": 1576,
+        "descendant_index": 686,
+        "candidate_tick": 2,
+        "expected_write_l1": 6.818956421739131e-08,
+        "historical_entity_id": 8660000686,
+        "historical_subject_id": 18660000686,
+        "structural_sha256": "25aa235a931d5e496bbfcce1d1bf0dec1022aeebc5b6e0d2ee4eb4d38f3bb0af"
+      },
+      {
+        "source_ordinal": 1,
+        "parent_index": 0,
+        "direction": "function-first",
+        "parent_candidate_index": 1576,
+        "descendant_index": 3456,
+        "candidate_tick": 2,
+        "expected_write_l1": 3.2898846313855756e-08,
+        "historical_entity_id": 8660003456,
+        "historical_subject_id": 18660003456,
+        "structural_sha256": "dc563b1621709158173e5f481ee45421934df2cba07b9cb7f53e40714d2ae8c6"
+      },
+      {
+        "source_ordinal": 2,
+        "parent_index": 1,
+        "direction": "function-first",
+        "parent_candidate_index": 1625,
+        "descendant_index": 1824,
+        "candidate_tick": 7,
+        "expected_write_l1": 8.762811982108987e-13,
+        "historical_entity_id": 8660010016,
+        "historical_subject_id": 18660010016,
+        "structural_sha256": "4c1fe7cac921fa8bcbba3cb138d396f8d4e6aafe9cb6bdb9e2925754e871ed4b"
+      },
+      {
+        "source_ordinal": 3,
+        "parent_index": 1,
+        "direction": "function-first",
+        "parent_candidate_index": 1625,
+        "descendant_index": 3263,
+        "candidate_tick": 7,
+        "expected_write_l1": 4.966168535430748e-13,
+        "historical_entity_id": 8660011455,
+        "historical_subject_id": 18660011455,
+        "structural_sha256": "6eb654fb9f072a28163003eb0f0cb1e4d368810b2470bf2d2949d66c5196257c"
+      },
+      {
+        "source_ordinal": 4,
+        "parent_index": 1,
+        "direction": "function-first",
+        "parent_candidate_index": 1625,
+        "descendant_index": 3812,
+        "candidate_tick": 5,
+        "expected_write_l1": 4.7478111719900795e-11,
+        "historical_entity_id": 8660012004,
+        "historical_subject_id": 18660012004,
+        "structural_sha256": "47a45062af24bfe68962d78358475a9bb1330de15399649a2d273df18a86d63d"
+      },
+      {
+        "source_ordinal": 5,
+        "parent_index": 1,
+        "direction": "function-first",
+        "parent_candidate_index": 1625,
+        "descendant_index": 5555,
+        "candidate_tick": 7,
+        "expected_write_l1": 3.487548791425432e-12,
+        "historical_entity_id": 8660013747,
+        "historical_subject_id": 18660013747,
+        "structural_sha256": "8385de323fc75e24b979e9bb65bb584185aecae8e2b740e92119f94e0871590c"
+      },
+      {
+        "source_ordinal": 6,
+        "parent_index": 2,
+        "direction": "correspondence-first",
+        "parent_candidate_index": 3711,
+        "descendant_index": 2614,
+        "candidate_tick": 2,
+        "expected_write_l1": 1.1025295520994405e-07,
+        "historical_entity_id": 8660018998,
+        "historical_subject_id": 18660018998,
+        "structural_sha256": "7708ffabd00c9df53e11962c10a3f9f0f9609622cb5f25f33fc901afcdb10a8a"
+      },
+      {
+        "source_ordinal": 7,
+        "parent_index": 2,
+        "direction": "correspondence-first",
+        "parent_candidate_index": 3711,
+        "descendant_index": 5124,
+        "candidate_tick": 3,
+        "expected_write_l1": 7.74785391399746e-09,
+        "historical_entity_id": 8660021508,
+        "historical_subject_id": 18660021508,
+        "structural_sha256": "cd6d0984ee137c9d35a1cc91e3041cbc0457489feffa7f96138ded12ef3a5ad8"
+      }
+    ],
+    "snapshot_file_sha256": "acd9cdd5d62535d64aa6a5ca3d969da717cca147d9d3c6a2fc1db5c02a8dbd0a",
+    "snapshot_canonical_sha256": "5d5064781a1cf54c9cf8105ffd9ca381e48a87d714e73b69d9381145117f51ba",
+    "acquired_state_included": false
+  },
+  "fresh_identity_audit": {
+    "schema": "se-knowledge-conditional-ef-donor-panel-fresh-identity-audit-v1",
+    "audit_head": "125107b7e1b2d93fbae91e18a6c1899134851d31",
+    "token_rule": "independent decimal integer token; numeric substrings inside longer decimal tokens do not count",
+    "search_surfaces": [
+      "Git-tracked HEAD path/content",
+      "all Git history patch text reachable from refs",
+      "all current worktree text/path surfaces excluding binary/cache payloads",
+      "/home/unkloser/projects/SubjectEvolution-results text/path surfaces"
+    ],
+    "E_task_seeds": [
+      871310001,
+      871310002,
+      871310003,
+      871310004,
+      871310005,
+      871310006,
+      871310007,
+      871310008
+    ],
+    "F_task_seeds": [
+      871320001,
+      871320002,
+      871320003,
+      871320004,
+      871320005,
+      871320006,
+      871320007,
+      871320008
+    ],
+    "candidate_integer_count": 16,
+    "head_exact_token_hits": 0,
+    "all_history_exact_token_patch_hits": 0,
+    "worktree_exact_token_hits": 0,
+    "external_result_exact_token_content_hits": 0,
+    "external_result_exact_token_path_hits": 0,
+    "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_conditional_ef_donor_representation_v1",
+    "single_use_result_root_absent_at_audit": true,
+    "fresh_task_outcomes_read_during_audit": false,
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "fresh_scientific_runs": 0
+  },
+  "body_baseline": {
+    "file_sha256": "e1a3e5e825461d1bdba7b87a5362ddf49517ae50ebcf14aaa6fb0989c17e3cc2",
+    "canonical_sha256": "2653b484a5fd3d1a584d9ac33457164892142634b0605191ba27e65c53ed2013",
+    "paired_rows": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "E_F_same_body_per_source": true,
+    "identity_fields_excluded": [
+      "entity_id",
+      "alive",
+      "lineage_id",
+      "primary_subject_id",
+      "lineage_subject_id",
+      "genetic_parent_count",
+      "genetic_parent_entity_ids",
+      "genetic_parent_subject_ids"
+    ]
+  },
+  "task_contract": {
+    "units": 16,
+    "E_task_seeds": [
+      871310001,
+      871310002,
+      871310003,
+      871310004,
+      871310005,
+      871310006,
+      871310007,
+      871310008
+    ],
+    "F_task_seeds": [
+      871320001,
+      871320002,
+      871320003,
+      871320004,
+      871320005,
+      871320006,
+      871320007,
+      871320008
+    ],
+    "E_layout": {
+      "donor_row": 0,
+      "training_rows": [
+        2
+      ],
+      "heldout_rows": [
+        3
+      ],
+      "donor_entity_id": 1,
+      "donor_subject_id": 1000000000,
+      "training_entity_ids": [
+        3
+      ],
+      "training_subject_ids": [
+        1000000004
+      ],
+      "heldout_entity_ids": [
+        4
+      ],
+      "heldout_subject_ids": [
+        1000000006
+      ]
+    },
+    "F_layout": {
+      "donor_row": 1,
+      "training_rows": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "heldout_rows": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "donor_entity_id": 2,
+      "donor_subject_id": 1000000002,
+      "training_entity_ids": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "training_subject_ids": [
+        1000000008,
+        1000000010,
+        1000000012,
+        1000000014
+      ],
+      "heldout_entity_ids": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "heldout_subject_ids": [
+        1000000016,
+        1000000018,
+        1000000020,
+        1000000022
+      ]
+    },
+    "task_units_sha256": "9ef3baf4736035c098107a244151246b5f81daa0c35b0fe0e851d63b6c2ca413",
+    "hidden_schedule": [
+      {
+        "source_ordinal": 0,
+        "E_hidden_X": 0,
+        "F_hidden_Y": 0,
+        "F_raw_coordinate": 1
+      },
+      {
+        "source_ordinal": 1,
+        "E_hidden_X": 1,
+        "F_hidden_Y": 1,
+        "F_raw_coordinate": 2
+      },
+      {
+        "source_ordinal": 2,
+        "E_hidden_X": 2,
+        "F_hidden_Y": 2,
+        "F_raw_coordinate": 3
+      },
+      {
+        "source_ordinal": 3,
+        "E_hidden_X": 3,
+        "F_hidden_Y": 3,
+        "F_raw_coordinate": 0
+      },
+      {
+        "source_ordinal": 4,
+        "E_hidden_X": 0,
+        "F_hidden_Y": 1,
+        "F_raw_coordinate": 3
+      },
+      {
+        "source_ordinal": 5,
+        "E_hidden_X": 1,
+        "F_hidden_Y": 2,
+        "F_raw_coordinate": 0
+      },
+      {
+        "source_ordinal": 6,
+        "E_hidden_X": 2,
+        "F_hidden_Y": 3,
+        "F_raw_coordinate": 1
+      },
+      {
+        "source_ordinal": 7,
+        "E_hidden_X": 3,
+        "F_hidden_Y": 0,
+        "F_raw_coordinate": 2
+      }
+    ],
+    "H": 128,
+    "ordinary_parameterized_SHARE_only": true,
+    "ordinary_feedback_plasticity_only": true,
+    "no_forced_action_candidate_or_working_set": true,
+    "no_correct_choice_teacher": true
+  },
+  "readout": {
+    "E_steps_per_source": 3,
+    "F_steps_per_source": 18,
+    "readout_keys_sha256": "e5f919acc4b60faf706be7de0774944a678be9b49184787933c34967e916c1cc",
+    "post_intact_cut_common_random_context": true,
+    "paired_observation_surface_exact_required": true,
+    "max_world_actions_per_clone": 1,
+    "readout_feedback_writes": false
+  },
+  "typed_outcomes_in_precedence_order": [
+    "D0R_HELDOUT_READOUT_NOT_EVALUABLE",
+    "D0P_PREEXISTING_HELDOUT_COMPETENCE",
+    "D0A_EXPERIENCE_NOT_IDENTIFYING",
+    "D0B_IDENTIFYING_EXPERIENCE_NO_LEARNING_WRITE",
+    "D0C_IDENTIFYING_WRITE_NO_CAUSAL_HELDOUT_COMPETENCE",
+    "D1_COMPETENCE_WITHOUT_COMPETENCE_LINKED_CARRIER",
+    "D2_COMPETENCE_LINKED_CARRIER_READY_FOR_T"
+  ],
+  "primary_estimand": {
+    "E": "full 8-source seven-way typed histogram",
+    "F": "full 8-source seven-way typed histogram",
+    "D0R_retained": true,
+    "numeric_support_floor": null,
+    "conditional_counts_descriptive_only": true
+  },
+  "budget": {
+    "training_step_calls": 2048,
+    "readout_step_calls": 168,
+    "total_logical_task_step_calls": 2216,
+    "max_workers": 16
+  },
+  "execution_contract": {
+    "single_use_external_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_conditional_ef_donor_representation_v1",
+    "result_root_absent_at_freeze": true,
+    "root_creation_consumes_namespace": true,
+    "resume_forbidden": true,
+    "retry_forbidden": true,
+    "seed_replacement_forbidden": true,
+    "source_replacement_forbidden": true,
+    "horizon_extension_forbidden": true,
+    "raw_runner_no_D_classification": true,
+    "independent_assessor_required": true,
+    "run_only_after_clean_prereg_commit": true
+  },
+  "mechanism_boundary": {
+    "resource_v11": true,
+    "ordinary86D": true,
+    "current_full_support": true,
+    "NGLK": false,
+    "GenomeOrganization": false,
+    "legacy_Knowledge_assistance": false,
+    "operation_ABI_change": false,
+    "transfer_G_fitness_Selection": false
+  },
+  "source_identity": [
+    {
+      "path": "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v1/contract.py",
+      "sha256": "9ae6da76a226e953ffd1a866bff42ab14aa0d243145287dc61c22e73023a8fe4"
+    },
+    {
+      "path": "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v1/run_panel.py",
+      "sha256": "7806188c783112d10f47f8bd7d51d6454506fcbfd67c3f88af71ea959bfbdc39"
+    },
+    {
+      "path": "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v1/assessor.py",
+      "sha256": "a9610c129e4794cae3d6f82758a38dc5ec65663249feae6926b6e9895a283afb"
+    },
+    {
+      "path": "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v1/preexec.py",
+      "sha256": "c4c0f9f472bccc490b7e6c2cfac43d131ea5c9eeb0e600a1c83bb2ce09284402"
+    },
+    {
+      "path": "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v1/freeze_assets.py",
+      "sha256": "88bc260b5d7e0d58dff5e75c757c659c950cd7493c6803dc2d8f5d6ed0aa08b9"
+    },
+    {
+      "path": "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v1/source_snapshot.npz",
+      "sha256": "acd9cdd5d62535d64aa6a5ca3d969da717cca147d9d3c6a2fc1db5c02a8dbd0a"
+    },
+    {
+      "path": "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v1/source_snapshot_manifest.json",
+      "sha256": "b9a7beadc7bcbe00b733d5b8318fc73783db4e43e5649af2eff5be4ebd227401"
+    },
+    {
+      "path": "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v1/body_baseline.npz",
+      "sha256": "e1a3e5e825461d1bdba7b87a5362ddf49517ae50ebcf14aaa6fb0989c17e3cc2"
+    },
+    {
+      "path": "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v1/body_baseline_manifest.json",
+      "sha256": "fc85fb59e64b3817130a4c0b1339404f32c210fc93b0ef885ea6a52ce3cb0726"
+    },
+    {
+      "path": "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v1/fresh_identity_audit.json",
+      "sha256": "80140794db0ad0d9fda3680f300081fbeacb67c2d458a21b385d5e6857250621"
+    },
+    {
+      "path": "studies/knowledge_compositional_donor_conditional_ef_panel_prereg_review_v1/review.json",
+      "sha256": "ad2e70bcdb974186bf3b8189eb6bef4267d043dc735dba0fd6df7948bdae4cfe"
+    },
+    {
+      "path": "studies/knowledge_compositional_donor_conditional_ef_panel_prereg_review_v1/fresh_identity_audit.json",
+      "sha256": "dbbe6e5d7ecd97d6ac1841b8fae4c1cd206a14574594253d9957d9dff28122e2"
+    },
+    {
+      "path": "studies/knowledge_compositional_donor_conditional_ef_representation_apparatus_v1/preflight.json",
+      "sha256": "edc1faa903ccc65d6cc1d66783ce1926631f800913051aaa39ee8da1c44700b7"
+    },
+    {
+      "path": "studies/knowledge_compositional_donor_multi_hit_u0_formal_v1/run_panel.py",
+      "sha256": "ac0cea84cdf614ed55cef67a41a831453c250cc91fa640a7830903e180e38262"
+    },
+    {
+      "path": "studies/knowledge_compositional_donor_source_health_apparatus_preflight_v1/preflight.py",
+      "sha256": "a3014763d42db566d6ffce2a9ef0b2769cec11275faf6dfcfd00cbb4e9b928d8"
+    },
+    {
+      "path": "studies/knowledge_compositional_donor_source_health_end_to_end_training_smoke_v1/smoke.py",
+      "sha256": "7944ebec54be18f2914bc72e5e8b036fbc4538004d3fd0301cd6852b8040838c"
+    },
+    {
+      "path": "studies/knowledge_compositional_donor_full_share_learning_colocation_envelope_v1/preflight.py",
+      "sha256": "dee7acc6113274b3328edfa643d480e65b1dbfd5f9796f72066bf8c33eb685d2"
+    },
+    {
+      "path": "studies/knowledge_compositional_donor_source_health_world_training_runner_preflight_v1/preflight.py",
+      "sha256": "05a4007c516ca72583a0c6221a83788a86a5c1e26c4c55e037bbff218a766ebb"
+    },
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "11bd9aee39f0e9b917654684007eedda7f986d65682d7193dd42ea9a3a4c88bd"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "fbe03f1b290619e44fcd113317ce242975826a25eca72a873f44ccac486e74ce"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "0ab35fd523f201bccd8946066612d2b417bb8f655a1140108d56b9c8c8450183"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "4e76d10701e6ede437bd5ca1ff524133b6c47617cdd759cc68e37614876e5efe"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_plasticity.py",
+      "sha256": "b440d8318c357135c8d7567417435fca85ddd0a1d51f50d96a2a02c2556ccada"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "18044dd34f8433a16474557578929eaf17e8865f867d6e2b5c07d36f77e71b8c"
+    }
+  ],
+  "claim_boundary": "Source-conditioned donor representation panel only. Positive D2 would establish learned-delta-causal heldout responsibility plus a learned-dependent ordinary carrier in these exact eight sources; it would not establish natural prevalence, receiver-portable semantics, transfer, G, fitness, Selection or V7.",
+  "runner_sha256": "7806188c783112d10f47f8bd7d51d6454506fcbfd67c3f88af71ea959bfbdc39",
+  "assessor_sha256": "a9610c129e4794cae3d6f82758a38dc5ec65663249feae6926b6e9895a283afb",
+  "canonical_sha256": "56b862448ec54ee75f72d62d0c088cbb4ced6a97593d798e741050be74900d3a"
+}
