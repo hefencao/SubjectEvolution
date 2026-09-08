@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "PAIRWISE_FUNCTIONAL_POSITIVE_EXACT_ROLE_DRIVE_COHISTORY_ATTRIBUTION_NEXT",
+      "status": "PAIRWISE_POST_FORMATION_MATURATION_POSITIVE_TRIPLE_POST_OWNER_OPPORTUNITY_UNIDENTIFIED_REVIEW_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "v0.841 keeps v0.840 single-role/all-pair functional positives but rejects immediate longer-grid rescue. Structural A+target/A+arg/target+arg appear at g17/g34/g55, triple atg108, and A+target population count drops twice after later mutation. Final functional pair witnesses span2-5 owner hits, so exact128 formation/retention/loss→functional maturation attribution is required before choosing more scale or any mechanism.",
+      "claim": "v0.842 exact128 cohistory attribution shows pairwise role structures can become functional either immediately or after one additional topology-owner mutation. The sole structural triple forms atg108 on owner-hit5 and receives no later owner hit throughg128, so full token zero does not identify post-triple coadaptation. A new-opportunity design review is required before more scale or any mechanism.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1709,7 +1709,8 @@
         "docs/迭代/v0.838_post86d_parameterized_operation_role_cohistory_grid机械预检.md",
         "docs/迭代/v0.839_post86d_parameterized_operation_cohistory_result_source-first审查.md",
         "docs/迭代/v0.840_post86d_parameterized_operation_token_coactivation_replay机械预检.md",
-        "docs/迭代/v0.841_post86d_parameterized_operation_token_coactivation_result_source-first审查.md"
+        "docs/迭代/v0.841_post86d_parameterized_operation_token_coactivation_result_source-first审查.md",
+        "docs/迭代/v0.842_post86d_parameterized_operation_role_drive_cohistory_attribution机械预检.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1906,7 +1907,8 @@
         "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-COHISTORY-GRID-PREFLIGHT",
         "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-COHISTORY-RESULT-REVIEW",
         "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-PREFLIGHT",
-        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-RESULT-REVIEW"
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-RESULT-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-DRIVE-COHISTORY-ATTRIBUTION"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [

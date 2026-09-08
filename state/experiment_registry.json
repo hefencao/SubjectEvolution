@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -52009,17 +52009,17 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PENDING_EXACT128_ROLE_DRIVE_COHISTORY_ATTRIBUTION",
+      "status": "COMPLETE_PAIRWISE_POST_FORMATION_MATURATION_POSITIVE_TRIPLE_POST_OWNER_EXPOSURE_ZERO_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Replay the exact frozen v0.8381024x128 U0 history and measure, for each role pair/triple, structural formation/retention/loss/reformation and fresh-zero functional maturation as a function of generation and owner-hit count, without extending the grid.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_TOKEN_COACTIVATION_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.841_post86d_parameterized_operation_token_coactivation_result_source-first审查.md",
+      "source_doc": "docs/迭代/v0.842_post86d_parameterized_operation_role_drive_cohistory_attribution机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.842_post86d_parameterized_operation_role_drive_cohistory_attribution机械预检.md",
+        "studies/cognition_subject_vm_post86d_parameterized_operation_role_drive_cohistory_attribution_v1/preflight.json",
         "docs/迭代/v0.841_post86d_parameterized_operation_token_coactivation_result_source-first审查.md",
-        "studies/cognition_subject_vm_post86d_parameterized_operation_token_coactivation_result_review_v1/review.json",
-        "docs/迭代/v0.840_post86d_parameterized_operation_token_coactivation_replay机械预检.md",
-        "docs/迭代/v0.838_post86d_parameterized_operation_role_cohistory_grid机械预检.md"
+        "docs/迭代/v0.840_post86d_parameterized_operation_token_coactivation_replay机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -52032,15 +52032,30 @@
         "No Simulation/fresh; D/transfer/G/Selection remain HOLD."
       ],
       "protocol": {
-        "v0841_review_canonical_sha256": "c96d88de3c262dce11c897b17271550a1d0bdd96105bd1b8105edd29ff956e81",
-        "v0838_generations": 128,
-        "lineages": 1024,
-        "functional_condition": "contemporaneous structural pair or triple eligibility",
-        "functional_treatments": [
-          "zero",
-          "all-active-inputs-positive-unit-impulse"
-        ],
-        "replay_ticks": 8,
+        "preflight_canonical_sha256": "9c9f2cd1c6191cbd27d9190f64c812ff2b6199072af9ebcaa93cf29c8e433e57",
+        "source_facts": "17/17",
+        "contracts": "21/21",
+        "functional_replay_states": 1467,
+        "action_target": {
+          "ever_structural": 21,
+          "ever_functional": 2,
+          "post_hit_maturation": 1
+        },
+        "action_argument": {
+          "ever_structural": 9,
+          "ever_functional": 2,
+          "immediate_maturation": 2
+        },
+        "target_argument": {
+          "ever_structural": 9,
+          "ever_functional": 1,
+          "post_hit_maturation": 1
+        },
+        "triple": {
+          "ever_structural": 1,
+          "ever_functional": 0,
+          "post_structural_owner_hit_lineages": 0
+        },
         "Simulation_runs": 0,
         "fresh_runs": 0,
         "shared_runtime_change": false
@@ -52048,10 +52063,52 @@
       "development_seeds": [],
       "evidence_ids": [
         "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-RESULT-REVIEW",
-        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-PREFLIGHT"
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-DRIVE-COHISTORY-ATTRIBUTION"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending exact128 zero-world role-drive cohistory attribution; no longer-grid or mechanism admission is authorized.",
+      "result_summary": "Exact frozen128-generation attribution shows pairwise functional maturation can be immediate or can occur after one additional topology-owner mutation. The sole structural triple forms at generation108 on its fifth and final owner hit and receives zero post-formation owner-hit opportunities through generation128, so full-token zero does not test post-triple coadaptation. Source-first design review is required before any new independent window or mechanism.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PENDING_POST_TRIPLE_OPPORTUNITY_IDENTIFIABILITY_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review v0.842 pairwise immediate/post-hit maturation and zero post-triple owner exposure; select the lowest-debt next design that can distinguish insufficient generic post-formation opportunity from a hard parameterized-operation coadaptation gap without extending v0.838.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION",
+      "source_doc": "docs/迭代/v0.842_post86d_parameterized_operation_role_drive_cohistory_attribution机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.842_post86d_parameterized_operation_role_drive_cohistory_attribution机械预检.md",
+        "studies/cognition_subject_vm_post86d_parameterized_operation_role_drive_cohistory_attribution_v1/preflight.json",
+        "docs/迭代/v0.841_post86d_parameterized_operation_token_coactivation_result_source-first审查.md",
+        "docs/迭代/v0.840_post86d_parameterized_operation_token_coactivation_replay机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Read immutable v0.842 only; no generation extension or new mutations during review.",
+        "Preserve that pairwise functional maturation can be immediate or post-owner-hit; post-hit is not a universal requirement.",
+        "Preserve that the sole triple had zero post-formation owner-hit exposure, so hard-gap inference is not identified.",
+        "Compare a new prospectively frozen identity/depth grid with a result-conditioned standing-triple local mutation assay and mechanism changes; do not conflate their estimands.",
+        "Do not resume/extend v0.838 identity family.",
+        "No binder/NGLK/GenomeOrganization/ABI admission before an unexplained result requires it; D/binding/transfer/G/Selection remain HOLD."
+      ],
+      "protocol": {
+        "v0842_canonical_sha256": "9c9f2cd1c6191cbd27d9190f64c812ff2b6199072af9ebcaa93cf29c8e433e57",
+        "triple_post_structural_owner_hit_lineages": 0,
+        "pairwise_post_hit_maturation_witnesses": 2,
+        "fresh_runs": 0,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-DRIVE-COHISTORY-ATTRIBUTION",
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-RESULT-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending post-triple opportunity identifiability review; no new grid or mechanism is yet authorized.",
       "next_experiment_ids": []
     }
   ]

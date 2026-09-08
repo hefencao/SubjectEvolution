@@ -29516,6 +29516,45 @@
       ],
       "claim_boundary": "Zero-Simulation source review of frozen structural/functional history. Establishes staggered pair formation, observed population-level structural loss and insufficient final owner-hit counts to calibrate a longer grid. Selects exact128 cohistory attribution; does not test new scaling, binding, task, Learning, transfer, G, fitness, Selection or V7.",
       "report_sha256": "1defc91f242442f01b777af6bd97f2609912c7d3abf7cb35a63c10df053365db"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-DRIVE-COHISTORY-ATTRIBUTION",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "PAIRWISE_POST_FORMATION_FUNCTIONAL_MATURATION_POSITIVE_TRIPLE_POST_OWNER_EXPOSURE_ZERO",
+      "source_doc": "docs/迭代/v0.842_post86d_parameterized_operation_role_drive_cohistory_attribution机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "9c9f2cd1c6191cbd27d9190f64c812ff2b6199072af9ebcaa93cf29c8e433e57",
+        "source_facts": "17/17",
+        "contracts": "21/21",
+        "functional_replay_states": 1467,
+        "action_target_ever_structural": 21,
+        "action_target_ever_functional": 2,
+        "action_argument_ever_structural": 9,
+        "action_argument_ever_functional": 2,
+        "target_argument_ever_structural": 9,
+        "target_argument_ever_functional": 1,
+        "pairwise_post_structural_owner_hit_maturation_witnesses": 2,
+        "triple_ever_structural": 1,
+        "triple_ever_functional": 0,
+        "triple_first_generation": 108,
+        "triple_first_owner_hits": 5,
+        "triple_post_structural_owner_hit_lineages": 0,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.842_post86d_parameterized_operation_role_drive_cohistory_attribution机械预检.md",
+        "studies/cognition_subject_vm_post86d_parameterized_operation_role_drive_cohistory_attribution_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-RESULT-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-PREFLIGHT"
+      ],
+      "claim_boundary": "Exact frozen128-generation zero-world cohistory attribution. Shows pairwise functional maturation can follow additional owner mutation and that the only structural triple had no post-formation owner-hit opportunity. Does not estimate deeper-grid prevalence, prove a next mutation would mature the triple, test binding/task/Learning/transfer/G/fitness/Selection, or admit a new mechanism.",
+      "report_sha256": "40a9c90c99bd09730164b413c87f9d235d7b352dcd2d63cd034740fad2f59746"
     }
   ]
 }
