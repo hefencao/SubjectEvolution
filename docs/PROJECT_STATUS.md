@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.937已完成source-first审查：v0.936的generic地址供给与packet-receiver覆盖均非零，因此v0.933固定0/6不足以授权结构调参。下一步冻结32个新development worlds，只测learned-changed packet × physical receipt × receiver任意token-address的自然joint supply。
+v0.938已资格化fixed32 natural learned-changed packet × accepted receiver × token-address joint-supply仪器。same-event payload变化、物理接收与receiver首响应地址通过production identity显式join；key-set/action-event分叉单独报告。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE_RESULT_SOURCE_FIRST`
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL`
 
-next：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL`
+next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_P
 
 ## 4. 下一动作
 
-机械预检fixed32 joint-supply panel：`996101..996132`，founder-ON intact/cut，256 ticks。只资格化same-event payload变化、物理送达和receiver首响应任意token-address的join；不得run-until-positive、换seed、调rate或赋坐标语义。
+执行固定`996101..996132`的32-world /64-arm panel（16384 steps）。zero joint同样接受；禁止换seed、延长窗口、run-until-positive、receiver定向mutation、地址rate调参或坐标语义化。
 
 ## 5. 类型化任务进度树
 

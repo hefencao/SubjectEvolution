@@ -1,0 +1,2 @@
+from studies.knowledge_integrated_learned_packet_receiver_address_joint_supply_panel_preflight_v1.preflight import build_preflight,validate
+def test_preflight():v=build_preflight();validate(v)

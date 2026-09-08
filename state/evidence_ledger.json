@@ -33046,6 +33046,38 @@
         "studies/knowledge_integrated_learned_packet_receiver_address_joint_supply_source_first_review_v1/test_review.py"
       ],
       "claim_boundary": "Source-first fixed-size natural joint-supply design only; no new world result, receiver competence, semantic coordinate, rate tuning or production-default claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "FIXED32_NATURAL_JOINT_SUPPLY_INSTRUMENT_QUALIFIED_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.938_learned_packet_receiver_address_joint_supply_panel机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "51ab8208dfb842340dd269a4197d99d42849a39a312642d443b7da524d9f0272",
+        "facts": "8/8",
+        "contracts": "17/17",
+        "planned_seeds": [
+          996101,
+          996132
+        ],
+        "planned_runs": 64,
+        "planned_steps": 16384,
+        "same_event_action_identity_required": true,
+        "keyset_divergence_separate": true,
+        "next_component": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.938_learned_packet_receiver_address_joint_supply_panel机械预检.md",
+        "studies/knowledge_integrated_learned_packet_receiver_address_joint_supply_panel_preflight_v1/preflight.json",
+        "studies/knowledge_integrated_learned_packet_receiver_address_joint_supply_panel_preflight_v1/instrument.py",
+        "studies/knowledge_integrated_learned_packet_receiver_address_joint_supply_panel_preflight_v1/preflight.py",
+        "studies/knowledge_integrated_learned_packet_receiver_address_joint_supply_panel_preflight_v1/test_preflight.py"
+      ],
+      "claim_boundary": "Mechanical fixed32 join qualification only; no natural joint prevalence, receiver competence, semantic coordinate, rate tuning or production-default claim."
     }
   ]
 }

@@ -1,0 +1,191 @@
+{
+  "schema": "se-integrated-learned-packet-receiver-address-joint-supply-panel-preflight-v1",
+  "status": "FIXED32_NATURAL_JOINT_SUPPLY_INSTRUMENT_QUALIFIED_EXECUTION_NEXT",
+  "review_sha256": "b96f04be9d707654641eb24003b1080cae3bb2128366d7f4e1f01e2b549c98b0",
+  "source_facts": {
+    "review_exact": true,
+    "hooks_install": true,
+    "hooks_restore": true,
+    "same_event_changed_detected": true,
+    "delivered_changed_detected": true,
+    "addressed_joint_detected": true,
+    "keyset_divergence_separate": true,
+    "coordinate_not_required_to_overlap": true
+  },
+  "source_fact_passed": 8,
+  "source_fact_total": 8,
+  "preflight_contracts": {
+    "zero_simulation": true,
+    "fixed32_review_bound": true,
+    "all64_future_arms": true,
+    "founder_on_both": true,
+    "same_event_key_tick_sender": true,
+    "action_event_id_must_match": true,
+    "payload_int16_exact": true,
+    "physical_acceptance_from_ingress": true,
+    "receiver_first_response_only": true,
+    "any_token_address_not_changed_coordinate_overlap": true,
+    "no_coordinate_semantics": true,
+    "no_receiver_selection_mutation": true,
+    "no_rate_tuning": true,
+    "zero_joint_valid": true,
+    "no_run_until_positive": true,
+    "production_default_off": true,
+    "execution_separate": true
+  },
+  "preflight_contract_passed": 17,
+  "preflight_contract_total": 17,
+  "design": {
+    "seeds": [
+      996101,
+      996102,
+      996103,
+      996104,
+      996105,
+      996106,
+      996107,
+      996108,
+      996109,
+      996110,
+      996111,
+      996112,
+      996113,
+      996114,
+      996115,
+      996116,
+      996117,
+      996118,
+      996119,
+      996120,
+      996121,
+      996122,
+      996123,
+      996124,
+      996125,
+      996126,
+      996127,
+      996128,
+      996129,
+      996130,
+      996131,
+      996132
+    ],
+    "ticks": 256,
+    "initial_entities": 24,
+    "max_entities": 64,
+    "arms": [
+      "learning-intact",
+      "learned-write-cut"
+    ],
+    "founder_on_both": true,
+    "simulation_runs": 64,
+    "logical_world_steps": 16384,
+    "joint_definition": "same (tick,sender) payload_q differs intact vs learned-write-cut AND intact packet is physically received AND that receiver first SubjectGraph response has >=1 active nonzero-gated epistemic token input address",
+    "address_definition": "any flat input port87..110 on expressed node with abs(gate)>1e-8",
+    "coordinate_semantics": false
+  },
+  "synthetic_join": {
+    "intact_packet_keys": 3,
+    "cut_packet_keys": 3,
+    "common_packet_keys": 2,
+    "intact_only_packet_keys": 1,
+    "cut_only_packet_keys": 1,
+    "common_action_event_id_mismatch": 0,
+    "same_event_changed_packets": 2,
+    "changed_delivered_first_response": 2,
+    "changed_delivered_receiver_any_address": 1,
+    "changed_coordinate_counts": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "changed_records": [
+      {
+        "key": [
+          7,
+          101
+        ],
+        "source_action_event_id": 9001,
+        "changed_coordinates": [
+          1
+        ],
+        "delivered_with_first_response": true,
+        "receiver_entity_id": 201,
+        "receiver_any_token_address": true,
+        "receiver_addresses": [
+          {
+            "node": 1,
+            "coordinate": 17,
+            "flat_port": 104,
+            "gate": 0.5
+          }
+        ]
+      },
+      {
+        "key": [
+          8,
+          102
+        ],
+        "source_action_event_id": 9002,
+        "changed_coordinates": [
+          2
+        ],
+        "delivered_with_first_response": true,
+        "receiver_entity_id": 202,
+        "receiver_any_token_address": false,
+        "receiver_addresses": []
+      }
+    ],
+    "joint_records": [
+      {
+        "key": [
+          7,
+          101
+        ],
+        "source_action_event_id": 9001,
+        "changed_coordinates": [
+          1
+        ],
+        "delivered_with_first_response": true,
+        "receiver_entity_id": 201,
+        "receiver_any_token_address": true,
+        "receiver_addresses": [
+          {
+            "node": 1,
+            "coordinate": 17,
+            "flat_port": 104,
+            "gate": 0.5
+          }
+        ]
+      }
+    ]
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL",
+  "claim_boundary": "Mechanical join qualification only. Same-event learned packet value change, accepted receiver ingress and first-response any-token-address state are joined without semantic coordinate or outcome selection. No natural joint prevalence or receiver competence claim.",
+  "canonical_sha256": "51ab8208dfb842340dd269a4197d99d42849a39a312642d443b7da524d9f0272"
+}

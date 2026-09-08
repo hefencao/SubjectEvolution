@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL"
+    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL"
   ],
   "experiments": [
     {
@@ -57765,16 +57765,16 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PLANNED_FIXED32_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PREFLIGHT",
+      "status": "COMPLETE_FIXED32_NATURAL_JOINT_SUPPLY_INSTRUMENT_QUALIFIED_EXECUTION_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Qualify a fixed32-world all64-arm observer joining same-event learned-causal packet value changes, physical delivery and actual receiver token-address state without semantic or outcome selection.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_EPISTEMIC_ADDRESS_SUPPLY_AND_PACKET_RECEIVER_COVERAGE_RESULT_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.937_learned_packet_receiver_address_joint_supply_source-first审查.md",
+      "source_doc": "docs/迭代/v0.938_learned_packet_receiver_address_joint_supply_panel机械预检.md",
       "context_docs": [
-        "docs/迭代/v0.937_learned_packet_receiver_address_joint_supply_source-first审查.md",
-        "studies/knowledge_integrated_learned_packet_receiver_address_joint_supply_source_first_review_v1/review.json",
-        "docs/迭代/v0.932_natural_receiver_addressability_attribution机械预检.md"
+        "docs/迭代/v0.938_learned_packet_receiver_address_joint_supply_panel机械预检.md",
+        "studies/knowledge_integrated_learned_packet_receiver_address_joint_supply_panel_preflight_v1/preflight.json",
+        "docs/迭代/v0.937_learned_packet_receiver_address_joint_supply_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -57826,6 +57826,121 @@
         "ticks": 256,
         "planned_execution_runs": 64,
         "planned_execution_steps": 16384,
+        "production_default_change_authorized": false,
+        "preflight_sha256": "51ab8208dfb842340dd269a4197d99d42849a39a312642d443b7da524d9f0272"
+      },
+      "development_seeds": [
+        996101,
+        996102,
+        996103,
+        996104,
+        996105,
+        996106,
+        996107,
+        996108,
+        996109,
+        996110,
+        996111,
+        996112,
+        996113,
+        996114,
+        996115,
+        996116,
+        996117,
+        996118,
+        996119,
+        996120,
+        996121,
+        996122,
+        996123,
+        996124,
+        996125,
+        996126,
+        996127,
+        996128,
+        996129,
+        996130,
+        996131,
+        996132
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-SOURCE-FIRST-REVIEW",
+        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Fixed32 all64-arm joint-supply observer mechanically qualified. Same-event payload change, accepted ingress and first-response any-token-address join are explicit; key-set/action-event divergence remains separate.",
+      "next_experiment_ids": [
+        "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL"
+      ]
+    },
+    {
+      "id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL",
+      "type": "EXPERIMENT",
+      "status": "PLANNED_FIXED32_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_EXECUTION",
+      "evidence_class": "DEVELOPMENT",
+      "new_mechanism": false,
+      "purpose": "Execute the predeclared32 founder-ON intact/cut worlds and measure natural learned-changed packet × accepted receiver × any-token-address joint supply without semantic or outcome selection.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL",
+      "source_doc": "docs/迭代/v0.938_learned_packet_receiver_address_joint_supply_panel机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.938_learned_packet_receiver_address_joint_supply_panel机械预检.md",
+        "studies/knowledge_integrated_learned_packet_receiver_address_joint_supply_panel_preflight_v1/preflight.json",
+        "docs/迭代/v0.937_learned_packet_receiver_address_joint_supply_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Exactly32 fixed seeds and64 arms.",
+        "Exactly256 ticks per arm.",
+        "Both arms founder ON; only learned persistence differs.",
+        "Primary learned change only on common tick+sender key with same action-event ID.",
+        "Joint uses intact accepted ingress and receiver first-response any token address.",
+        "Zero joint is valid; no extension, replacement or run-until-positive.",
+        "No coordinate semantics, receiver mutation, rate tuning or default change."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 64,
+        "simulation_step_calls_authorized": 16384,
+        "seeds": [
+          996101,
+          996102,
+          996103,
+          996104,
+          996105,
+          996106,
+          996107,
+          996108,
+          996109,
+          996110,
+          996111,
+          996112,
+          996113,
+          996114,
+          996115,
+          996116,
+          996117,
+          996118,
+          996119,
+          996120,
+          996121,
+          996122,
+          996123,
+          996124,
+          996125,
+          996126,
+          996127,
+          996128,
+          996129,
+          996130,
+          996131,
+          996132
+        ],
+        "ticks": 256,
+        "arms": [
+          "learning-intact",
+          "learned-write-cut"
+        ],
+        "founder_on_both": true,
+        "preflight_sha256": "51ab8208dfb842340dd269a4197d99d42849a39a312642d443b7da524d9f0272",
         "production_default_change_authorized": false
       },
       "development_seeds": [
@@ -57863,10 +57978,10 @@
         996132
       ],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-SOURCE-FIRST-REVIEW"
+        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned mechanical joint-supply preflight.",
+      "result_summary": "Planned fixed32 natural joint-supply execution.",
       "next_experiment_ids": []
     }
   ]

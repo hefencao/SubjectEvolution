@@ -10421,6 +10421,18 @@
         "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-SOURCE-FIRST-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL",
+      "status": "FIXED32_NATURAL_JOINT_SUPPLY_EXECUTION_SELECTED",
+      "source_doc": "docs/迭代/v0.938_learned_packet_receiver_address_joint_supply_panel机械预检.md",
+      "decision": "Execute exactly32 fixed founder-ON intact/cut worlds. Measure same-event learned packet value change, accepted receiver ingress and first-response any-token-address joint supply; keep key-set/action-event divergence separate and accept zero without tuning.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-SOURCE-FIRST-REVIEW",
+        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-PREFLIGHT"
+      ],
+      "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL"
     }
   ]
 }
