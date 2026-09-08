@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL_RESULT_SOURCE_FIRST"
+    "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_PROTOCOL_LEARNING_JOINT_SUPPLY_SCALE_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -59258,16 +59258,18 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL_RESULT_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PLANNED_FIXED_UNIQUE_PROTOCOL_SOURCE_INPUT_DRIVE_LEARNING_ATTRIBUTION",
+      "status": "COMPLETE_SOLE_NATURAL_PROTOCOL_SOURCE_LOCAL_ELIGIBILITY_PRESENT_FACT_FEEDBACK_ABSENT_JOINT_SUPPLY_SCALE_REVIEW_NEXT",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Attribute why the sole natural integrated protocol source seed996125/entity1/generation0 remains zero-valued and unlearned by separating input opportunity, graph drive, dynamic credit and fact-feedback exposure.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL",
-      "source_doc": "docs/迭代/v0.957_integrated_natural_protocol_learned_carrier_supply执行结果.md",
+      "source_doc": "docs/迭代/v0.958_integrated_natural_protocol_founder_learning_attribution_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.958_integrated_natural_protocol_founder_learning_attribution_source-first审查.md",
+        "studies/cognition_integrated_natural_protocol_founder_learning_attribution_source_first_review_v1/review.json",
         "docs/迭代/v0.957_integrated_natural_protocol_learned_carrier_supply执行结果.md",
-        "studies/cognition_integrated_natural_protocol_learned_carrier_supply_panel_v1/result.json",
-        "docs/迭代/v0.952_natural_protocol_carrier_learning_write_source-first审查.md"
+        "docs/迭代/v0.951_hereditary_protocol_learning_joint_depth_accumulation执行结果.md",
+        "docs/迭代/v0.954_natural_protocol_carrier_learned_only_trace_readback机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -59286,16 +59288,62 @@
         "source_generation": 0,
         "result_sha256": "ba824b798c1917443a6ad2fe0c0cac55006b56a18456f21b51803c6cfcef4ec8",
         "simulation_runs_authorized": 0,
-        "production_default_change_authorized": false
+        "production_default_change_authorized": false,
+        "review_sha256": "7747c3ddf0244d31e2bced4652fdeb1a62319384ffa333fa86947070b973e50b"
       },
       "development_seeds": [
         996125
       ],
       "evidence_ids": [
+        "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-PANEL",
+        "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-FOUNDER-LEARNING-ATTRIBUTION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Zero-Simulation exact fixed-source reconstruction finds the sole v0.957 protocol founder is a real same-node coord10 input/trace protocol with local eligibility, but fact_feedback=false and therefore not fact-Learning-ready. Existing v0.951 g6 joint plus v0.953/v0.954 native write/readback positives reject a hard writer/readback gap. Review generic joint-supply versus ordinary ecological lineage depth next; source-specific exposure remains formally unresolved.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_PROTOCOL_LEARNING_JOINT_SUPPLY_SCALE_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_PROTOCOL_LEARNING_JOINT_SUPPLY_SCALE_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PLANNED_EXISTING_EVIDENCE_GENERIC_JOINT_SUPPLY_ECOLOGICAL_DEPTH_SCALE_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Use existing frozen generic hereditary-depth and ordinary integrated-world evidence to determine whether protocol × fact-feedback × eligibility supply is primarily a lineage-depth/co-location scale mismatch, and whether any fresh task-neutral maturation observer is justified without turning the Knowledge result into a horizon or mechanism selector.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.958_integrated_natural_protocol_founder_learning_attribution_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.958_integrated_natural_protocol_founder_learning_attribution_source-first审查.md",
+        "docs/迭代/v0.951_hereditary_protocol_learning_joint_depth_accumulation执行结果.md",
+        "docs/迭代/v0.957_integrated_natural_protocol_learned_carrier_supply执行结果.md",
+        "docs/迭代/v0.910_natural_depth_subject_graph_source_supply_mismatch_source-first审查.md",
+        "docs/迭代/v0.919_role_neutral_subjectvm_founder_activation_result_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation existing-evidence review first.",
+        "Do not extend the fixed996101..996132 worlds or choose a horizon because v0.951 first joint appears at generation6.",
+        "Keep zero-world deterministic lineage depth distinct from ordinary ecological living generation depth.",
+        "Do not enable/tune NGLK, GenomeOrganization, two-parent, founder proposals, ordinary mutation rate, environment or Selection as a rescue.",
+        "If existing evidence is insufficient, any next experiment must be generic/task-neutral and prospectively justified before execution.",
+        "Do not rerun packet codec, transport, native writer or learned readback mechanics already closed by positive evidence."
+      ],
+      "protocol": {
+        "source_first": true,
+        "simulation_runs_authorized": 0,
+        "v0951_sha256": "a46b7460fea5c5ec9693d78dc160e8a15a3d95a7faee3f7ddac06cb1daf5e8c6",
+        "v0957_sha256": "ba824b798c1917443a6ad2fe0c0cac55006b56a18456f21b51803c6cfcef4ec8",
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-FOUNDER-LEARNING-ATTRIBUTION-REVIEW",
+        "EVID-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION",
         "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-PANEL"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned fixed unique-source zero/drive/Learning attribution.",
+      "result_summary": "Planned zero-Simulation scale/route review only.",
       "next_experiment_ids": []
     }
   ]

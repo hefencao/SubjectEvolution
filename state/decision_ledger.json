@@ -10662,6 +10662,19 @@
         "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-PANEL"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-FOUNDER-LEARNING-ATTRIBUTION-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL_RESULT_SOURCE_FIRST",
+      "status": "REVIEW_GENERIC_JOINT_SUPPLY_ECOLOGICAL_DEPTH_SCALE_NEXT",
+      "source_doc": "docs/迭代/v0.958_integrated_natural_protocol_founder_learning_attribution_source-first审查.md",
+      "decision": "Do not chase a source-specific ingress/drive/writer assay or expand the fixed32 panel. The sole natural protocol founder already has same-node coord10 input/trace and local eligibility but lacks fact-feedback, so it is not statically Learning-ready. Reuse the existing generation6 joint plus native-write/future-readback positives and review generic joint-supply versus ordinary ecological lineage depth before any fresh experiment or mechanism.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-PANEL",
+        "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-FOUNDER-LEARNING-ATTRIBUTION-REVIEW",
+        "EVID-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_PROTOCOL_LEARNING_JOINT_SUPPLY_SCALE_SOURCE_FIRST"
     }
   ]
 }

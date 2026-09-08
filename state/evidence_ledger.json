@@ -33770,6 +33770,47 @@
         "studies/cognition_integrated_natural_protocol_learned_carrier_supply_panel_v1/test_result.py"
       ],
       "claim_boundary": "Fixed32 natural supply execution. The sole protocol source is zero-valued/unlearned; this is not proof of impossible Learning, packet transport failure, fitness or Selection, and authorizes no tuning/mechanism/default change."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-FOUNDER-LEARNING-ATTRIBUTION-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "SOLE_NATURAL_PROTOCOL_SOURCE_LOCAL_ELIGIBILITY_PRESENT_FACT_FEEDBACK_ABSENT_JOINT_SUPPLY_SCALE_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.958_integrated_natural_protocol_founder_learning_attribution_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "7747c3ddf0244d31e2bced4652fdeb1a62319384ffa333fa86947070b973e50b",
+        "source_facts": "20/20",
+        "review_contracts": "17/17",
+        "source_seed": 996125,
+        "source_entity_id": 1,
+        "source_generation": 0,
+        "source_subject_id": 1000000000,
+        "protocol_node": 6,
+        "protocol_coordinate": 10,
+        "protocol_local_eligibility": true,
+        "fact_feedback": false,
+        "fact_learning_ready": false,
+        "v0957_protocol_active_ticks": 241,
+        "v0957_pending_nonzero_ticks": 0,
+        "v0957_actual_learned_ticks": 0,
+        "v0951_first_joint_generation": 6,
+        "v0951_joint_retained_to_generation8": true,
+        "hard_learning_writer_gap_supported": false,
+        "hard_protocol_readback_gap_supported": false,
+        "global_packet_transport_gap_supported": false,
+        "source_specific_epistemic_exposure_formally_resolved": false,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_PROTOCOL_LEARNING_JOINT_SUPPLY_SCALE_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.958_integrated_natural_protocol_founder_learning_attribution_source-first审查.md",
+        "studies/cognition_integrated_natural_protocol_founder_learning_attribution_source_first_review_v1/review.json",
+        "studies/cognition_integrated_natural_protocol_founder_learning_attribution_source_first_review_v1/review.py",
+        "studies/cognition_integrated_natural_protocol_founder_learning_attribution_source_first_review_v1/test_review.py"
+      ],
+      "claim_boundary": "Zero-Simulation fixed-source structural attribution. It does not establish source-specific epistemic ingress, rerun the world, or authorize horizon/source/rate/schema/targeting/NGLK/GenomeOrganization/two-parent/environment/default/Selection changes."
     }
   ]
 }

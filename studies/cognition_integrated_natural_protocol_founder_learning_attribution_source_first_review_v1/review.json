@@ -1,0 +1,111 @@
+{
+  "schema": "se-integrated-natural-protocol-founder-learning-attribution-source-first-review-v1",
+  "status": "SOLE_NATURAL_PROTOCOL_SOURCE_LOCAL_ELIGIBILITY_PRESENT_FACT_FEEDBACK_ABSENT_JOINT_SUPPLY_SCALE_REVIEW_NEXT",
+  "source_facts": {
+    "v0951_exact": true,
+    "v0953_exact": true,
+    "v0954_exact": true,
+    "v0957_exact": true,
+    "v0943_exact": true,
+    "v0957_unique_source_fixed": true,
+    "source_identity_exact": true,
+    "source_protocol_coord10_same_node": true,
+    "source_protocol_has_local_eligibility": true,
+    "source_fact_feedback_absent": true,
+    "source_fact_learning_ready_absent": true,
+    "source_protocol_learning_joint_absent": true,
+    "v0957_source_pending_all_zero": true,
+    "v0957_source_actual_learning_absent": true,
+    "v0957_world_learning_present_elsewhere": true,
+    "v0943_source_world_packet_ecology_present": true,
+    "v0951_joint_first_forms_g6": true,
+    "v0951_joint_retained_to_g8": true,
+    "v0953_native_writer_positive_on_joint_source": true,
+    "v0954_future_trace_readback_positive": true
+  },
+  "source_fact_passed": 20,
+  "source_fact_total": 20,
+  "review_contracts": {
+    "zero_simulation": true,
+    "zero_world_steps": true,
+    "fixed_v0957_source_only": true,
+    "no_source_search": true,
+    "source_reconstructed_from_production_founder_owner": true,
+    "no_injected_epistemic_input": true,
+    "no_injected_feedback": true,
+    "no_learning_write_probe": true,
+    "actual_exposure_not_claimed_from_static_review": true,
+    "fact_feedback_absence_precedes_writer_attribution": true,
+    "existing_native_writer_readback_evidence_reused": true,
+    "packet_ecology_not_rerun": true,
+    "generation6_joint_used_as_scale_context_not_horizon_rescue": true,
+    "no_seed_horizon_rate_schema_targeting_change": true,
+    "no_nglk_genome_organization_two_parent_rescue": true,
+    "no_new_mechanism": true,
+    "production_default_unchanged": true
+  },
+  "review_contract_passed": 17,
+  "review_contract_total": 17,
+  "source": {
+    "seed": 996125,
+    "entity_id": 1,
+    "subject_id": 1000000000,
+    "generation": 0,
+    "v0957_active_protocol_ticks": 241,
+    "v0957_pending_protocol_ticks": 241,
+    "v0957_pending_nonzero_ticks": 0,
+    "v0957_actual_learned_ticks": 0
+  },
+  "source_profile": {
+    "protocol_present": true,
+    "protocol_coordinates": [
+      10
+    ],
+    "same_node_protocol_present": true,
+    "fact_feedback": false,
+    "any_eligibility": true,
+    "fact_learning_ready": false,
+    "protocol_fact_learning_joint": false,
+    "protocol_local_eligibility": true
+  },
+  "protocol_locality": {
+    "node": 6,
+    "coordinate": 10,
+    "input_port": 97,
+    "input_gate": 0.35505053400993347,
+    "trace_port": 10,
+    "trace_gate": -0.43703094124794006,
+    "feedback_port": 6,
+    "feedback_gate": 0.125,
+    "plasticity_flags": 1,
+    "eligibility_gate": 0.10295998305082321,
+    "modulation_gate": 0.0
+  },
+  "scale_context": {
+    "v0957_living_max_generation_range": [
+      2,
+      4
+    ],
+    "v0951_first_joint_generation": 6,
+    "v0951_generation8_joint": 1,
+    "v0943_seed996125_packet_senders": 28,
+    "v0943_seed996125_first_responses": 16
+  },
+  "decision": {
+    "classification": "SOLE_NATURAL_PROTOCOL_SOURCE_LOCAL_ELIGIBILITY_PRESENT_FACT_FEEDBACK_ABSENT_JOINT_SUPPLY_SCALE_REVIEW_NEXT",
+    "hard_learning_writer_gap": "NOT_SUPPORTED",
+    "hard_protocol_readback_gap": "NOT_SUPPORTED",
+    "global_packet_transport_gap": "NOT_SUPPORTED",
+    "natural_epistemic_exposure_for_source": "UNRESOLVED_BY_ZERO_SIMULATION_REVIEW",
+    "source_static_learning_readiness": "NEGATIVE_FACT_FEEDBACK_ABSENT",
+    "next": "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_PROTOCOL_LEARNING_JOINT_SUPPLY_SCALE_SOURCE_FIRST",
+    "reason": "The sole integrated protocol source is already a real same-node coord10 input/trace protocol with local eligibility, but it lacks any fact-feedback path and therefore is not a fact-Learning-ready joint. Existing fixed lineage evidence shows that the unchanged generic heredity can form and retain such a joint by generation6, and v0.953/v0.954 already show actual native write plus future trace readback once that joint exists. The next useful question is therefore generic joint-supply/ecological depth and co-location scale, not a source-specific writer, packet, decoder, or tuning repair."
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_PROTOCOL_LEARNING_JOINT_SUPPLY_SCALE_SOURCE_FIRST",
+  "claim_boundary": "Zero-Simulation fixed-source structural attribution only. It establishes that the sole v0.957 natural protocol founder is not fact-Learning-ready despite local eligibility, and reuses existing generic joint/write/readback and packet-ecology evidence. It does not establish whether entity1 received epistemic ingress, does not rerun or expand the world, and does not qualify a rate/schema/targeting/NGLK/GenomeOrganization/two-parent/environment/default change, Knowledge utility, fitness or Selection.",
+  "canonical_sha256": "7747c3ddf0244d31e2bced4652fdeb1a62319384ffa333fa86947070b973e50b"
+}

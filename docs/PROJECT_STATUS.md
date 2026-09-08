@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.957固定32-world integrated supply已完成：只有seed996125/entity1/generation0一条natural structural protocol，累计241个active/pending ticks但token全部zero；该entity无actual learned state、无learned trace carrier、无packet。整个panel其它实体仍有Learning与1010 packets，因此断点是protocol×Learning自然共置/drive，而非全局Learning或transport缺失。
+v0.958 fixed-source零Simulation归因已完成：v0.957唯一natural protocol founder（seed996125/entity1/g0）并不是“有完整Learning结构却写不进去”。它已经有same-node coord10 epistemic input/trace和local eligibility，但`fact_feedback=false`，因此`fact_learning_ready=false`。v0.951已证明相同generic heredity能在generation6形成并保留protocol × fact-feedback × eligibility joint，v0.953/v0.954又证明joint存在后existing native writer与future trace readback可工作。当前最早formal断点因此转为**generic joint自然供给/共置尺度与ordinary ecological谱系深度的错位**，而不是writer/readback/transport缺口。
 
-active experiment：`EXECUTE_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL`
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL_RESULT_SOURCE_FIRST`
 
-next：`REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL_RESULT_SOURCE_FIRST`
+next：`REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_PROTOCOL_LEARNING_JOINT_SUPPLY_SCALE_SOURCE_FIRST`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SU
 
 ## 4. 下一动作
 
-固定seed996125/entity1/generation0做source-first归因：检查t0 protocol节点、ordinary/epistemic drive、feedback/eligibility和实际receiver exposure，区分“没有输入机会”“有输入但无drive”“有drive但无credit/feedback”。不扩seed/horizon、不手写bootstrap packet、不调rate。
+先做零Simulation joint-supply scale review：严格区分v0.951的deterministic single-parent zero-world generation6 witness与v0.957 ordinary worlds的living max generation2..4，判断是否已有独立task-neutral理由准入generic maturation/development observer。不得因为g6 positive就扩当前996xxx horizon，也不追唯一source的packet、注入bootstrap、调mutation/founder rate或自动开启NGLK/GenomeOrganization/two-parent。若existing evidence不足，就明确停在scale uncertainty。
 
 ## 5. 类型化任务进度树
 
