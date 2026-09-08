@@ -29334,6 +29334,66 @@
         "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-GRID-PREFLIGHT"
       ],
       "claim_boundary": "Read-only formal/source-structure attribution. Establishes zero parameterized-operation role coformation in formal136 and frozen v0.814 all1024 while pairwise roles are nonzero. Does not test a larger generic formation scale, Learning after informative experience, operation ABI adequacy after complete role supply, transfer, G, fitness, Selection or V7."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-COHISTORY-GRID-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "GENERIC_PARAMETERIZED_OPERATION_THREE_ROLE_COHISTORY_POSITIVE_NONSHARE_ITEM_CONTINUATION_ONLY",
+      "source_doc": "docs/迭代/v0.838_post86d_parameterized_operation_role_cohistory_grid机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "4453184394bcb6e197c43e3ac6ac4195f24e46a0c5c4d133abe1130f28b7db7d",
+        "source_facts": "16/16",
+        "births": 131072,
+        "owner_gate_hits": 1340,
+        "ge3_owner_hit_lineages": 147,
+        "ge3_node_sources": 43,
+        "ge3_distinct_trace_port_sources": 8,
+        "action_role_sources": 153,
+        "target_reference_role_sources": 169,
+        "argument_role_sources": 102,
+        "generic_triple_sources": 1,
+        "direct_entity_triple_sources": 0,
+        "item_continuation_triple_sources": 1,
+        "SHARE_triple_sources": 0,
+        "triple_witness": {
+          "lineage_index": 94,
+          "owner_hits": 5,
+          "first_triple_generation": 108,
+          "expressed_nodes": 4,
+          "expressed_edges": 2,
+          "active_trace_ports": [
+            11,
+            18,
+            19
+          ],
+          "action_ports": [
+            11
+          ],
+          "target_reference_ports": [
+            19
+          ],
+          "argument_ports": [
+            18
+          ],
+          "contains_SHARE_port12": false,
+          "is_share_triple": false
+        },
+        "same_identity_repeatability_exact": true,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.838_post86d_parameterized_operation_role_cohistory_grid机械预检.md",
+        "studies/cognition_subject_vm_post86d_parameterized_operation_role_cohistory_grid_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-FORMAL-D-ZERO-ATTEMPT-SOURCE-ATTRIBUTION",
+        "EVID-SUBJECT-NN-POST86D-LOW-RATE-MULTI-OWNER-ACCUMULATION-GRID-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-world generic structural cohistory evidence. Proves one Action+argument+target-reference trace-role triple can form at production p=.01 in a new fixed1024x128 identity grid. The witness is non-SHARE and ObjectiveItem-reference-based; direct entity and SHARE triples remain zero. No world activation, binding, task attempt, Learning, transfer, G, fitness, Selection or V7 claim."
     }
   ]
 }

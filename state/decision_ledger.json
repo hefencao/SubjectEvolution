@@ -9228,6 +9228,18 @@
         "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-MULTI-HIT-U0-FORMAL-D-ASSESSMENT"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-COHISTORY-GRID-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID",
+      "status": "ACCEPT_GENERIC_THREE_ROLE_MECHANICAL_COHISTORY_REVIEW_ACTIVATION_BOUNDARY_NEXT",
+      "source_doc": "docs/迭代/v0.838_post86d_parameterized_operation_role_cohistory_grid机械预检.md",
+      "decision": "Accept v0.838 as closing the strong claim that U0 production-rate birth mutation cannot ever coform Action+argument+target-reference trace roles: a new fixed1024x128 grid yields one retained triple at generation108. Do not treat it as D-ready: the witness is Action port11, argument18, ObjectiveItem-reference19, with direct-entity and SHARE triples both0. Do not extend the grid or add mechanisms. Next source-review whether a frozen-witness functional/token/reference replay is the lowest-debt next step.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-COHISTORY-GRID-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-FORMAL-D-ZERO-ATTEMPT-SOURCE-ATTRIBUTION"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID_RESULT_SOURCE_FIRST"
     }
   ]
 }

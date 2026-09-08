@@ -4,18 +4,18 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留会改变当前决策的紧凑摘要。稳定治理锚点：`SG-11G4 / 12b18282`。
 
 ## 1. 当前主任务
-v0.837 已完成 formal D **zero-attempt source-first归因**。E6/F7个candidate-positive source确实能发Action（包括各254个SHARE candidate ticks），但所有formal candidate的target均为0、argument均disabled；candidate-positive source又确实有普通training-target可见窗口，因此断点不在sensor/resolver，而在parameterized operation多角色共同形成。
+v0.838 已完成新的 generic U0 **parameterized-operation role cohistory grid**：独立identity、1024×128、131,072 births、production p=.01、zero Simulation/fresh。final达到43个>=3-node、8个>=3 distinct active trace-port source，并首次形成 **1/1024 Action+argument+target-reference triple**，generation108出现并保留到128。
 
-结构上，formal136分别有Action29、entity-reference25、argument22，但Action+argument+target-reference triple=0；回放完整v0.814 1024 endpoints仍是0/1024，且>=3 distinct trace ports=0/1024。与此同时三种pairwise role组合均非零、U0已能积累多node/cross-node结构，所以当前首先视为稀疏cohistory/宽度underexposure，不形成binder或24D ABI negative。
+唯一witness为ports `[11,18,19]`：非SHARE Action + legal argument + ObjectiveItem-reference continuation；direct entity triple=0、SHARE triple=0。因此generic三角色coformation的hard impossibility已关闭，但D-ready direct target/action supply与actual activation仍未资格化。
 
 ## 2. 当前接受边界
-v0.823只证明人工合法24D token可达parameterized SHARE，原本就不证明U0 donor supply；v0.837填补的正是这项缺口。禁止fresh D rerun、筛candidate-positive source、事后延长v0.814、run-until-triple、强制Action/target/argument、teacher X/Y或启用NGLK/GenomeOrganization/factorized prior。
+固定128窗口禁止结果后扩到192/256；triple positive也不能筛为D donor。当前不支持增加binder/NGLK/GenomeOrganization或改24D ABI，因为generic multi-role coformation已机械positive；但ObjectiveItem target需要retained item/live target，结构presence不等于实际binding。
 
 ## 3. 下一动作
-唯一P0：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID`。建立新的deterministic identity namespace，事前冻结zero-world U0 `1024×128` generic accumulation grid与role taxonomy；保持production p=.01、ordinary86D legacy-flat和全部assistance OFF。它测structural supply scaling，不是D retry。
+唯一P0：`REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_COHISTORY_GRID_RESULT_SOURCE_FIRST`。只读v0.838，判断是否先对唯一witness做zero-Simulation token/reference functional replay，区分结构presence与实际operation token/binding，再决定generic cognition下一层；D/transfer/G继续HOLD。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.837已把zero-attempt定位到parameterized-operation role cohistory supply；下一步generic zero-world grid preflight。
+- `[MAIN-EXP]`：v0.838 generic三角色cohistory首次positive；下一步source-first审查实际token/reference功能边界。
 - `[ENGINEERING]`：无shared runtime修改；0.290.0。
 - `[EVOLVE-SUBJECT]`：不改graph/operation机制；formal继续分层诊断source→experience→write→operation。
 - `[EVOLVE-ENV]`：resource-v11受控fixture复用，donor genotype/sensor quality不做surgery。
