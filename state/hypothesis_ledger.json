@@ -2804,7 +2804,7 @@
         }
       ],
       "next_experiment_ids": [
-        "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION"
+        "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION"
       ],
       "note": "Fixed8 founder-ON integrated worlds; read-only supply/coverage only, no content/response success gate, receiver mutation, semantic coordinate or tuning."
     },
@@ -6349,7 +6349,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION"
+    "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION"
   ],
-  "note": "v0.944: whole-node heredity can preserve existing input/trace bundles, but founder/ecological proposals form input and trace independently; NGLK is host-only and GenomeOrganization is gene-relation-only. Next is zero-world fixed4096 protocol formation/retention mechanical preflight."
+  "note": "v0.945 mechanically qualifies cross-node-aware trace/input protocol assay and exact production inheritance control. Next is fixed4096 zero-world founder formation + no-mutation/ecological clonal retention execution; no task gate or mechanism activation."
 }

@@ -10505,6 +10505,18 @@
         "EVID-SUBJECT-VM-HEREDITARY-COMMUNICATION-PROTOCOL-FORMATION-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION",
+      "status": "FIXED4096_PROTOCOL_FORMATION_RETENTION_EXECUTION_SELECTED",
+      "source_doc": "docs/迭代/v0.945_hereditary_trace_input_protocol_formation_retention机械预检.md",
+      "decision": "Use the qualified role-neutral protocol assay on exactly4096 task-neutral founder parents. Measure founder formation first, then compare production no-mutation inheritance and current ecological birth mutation transitions without any task outcome or mechanism activation.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-HEREDITARY-COMMUNICATION-PROTOCOL-FORMATION-REVIEW",
+        "EVID-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION-PREFLIGHT"
+      ],
+      "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION"
     }
   ]
 }

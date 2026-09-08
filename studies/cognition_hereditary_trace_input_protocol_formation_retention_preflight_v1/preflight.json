@@ -1,0 +1,378 @@
+{
+  "schema": "se-hereditary-trace-input-protocol-formation-retention-preflight-v1",
+  "status": "HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_ASSAY_QUALIFIED_FIXED4096_EXECUTION_NEXT",
+  "review_sha256": "899188deaf546d6b5b7ae401decac990eab72051f97a8659de7512d32b2a28a0",
+  "source_facts": {
+    "v0944_exact": true,
+    "fixture_classification_exact": true,
+    "no_mutation_structural_inheritance_exact": true,
+    "no_mutation_protocol_signature_exact": true,
+    "no_mutation_owner_inheritance_counted": true,
+    "no_mutation_owner_changes_zero": true,
+    "ecological_birth_api_executed": true,
+    "current_ecological_topology_p001": true,
+    "current_nglk_off": true,
+    "current_genome_organization_off": true,
+    "current_input_schema_legacy_flat": true
+  },
+  "source_fact_passed": 11,
+  "source_fact_total": 11,
+  "preflight_contracts": {
+    "zero_simulation": true,
+    "zero_world_steps": true,
+    "preflight_not_4096_prevalence_execution": true,
+    "same_protocol_definition_for_founder_and_child": true,
+    "cross_node_protocol_allowed": true,
+    "same_node_reported_separately": true,
+    "no_mutation_control_uses_production_inherit_births": true,
+    "ecological_arm_uses_production_inherit_births": true,
+    "ecological_single_fixture_outcome_non_gating": true,
+    "next_fixed4096_no_run_until_positive": true,
+    "no_knowledge_success_gate": true,
+    "no_coordinate_semantics": true,
+    "no_fitness_selection": true,
+    "no_nglk_genome_organization_activation": true,
+    "no_schema_rate_targeting_change": true,
+    "production_default_unchanged": true
+  },
+  "preflight_contract_passed": 16,
+  "preflight_contract_total": 16,
+  "fixture_profiles": {
+    "same-node-aligned": {
+      "input_coordinates": [
+        3
+      ],
+      "trace_coordinates": [
+        3
+      ],
+      "protocol_coordinates": [
+        3
+      ],
+      "same_node_protocol": [
+        {
+          "node": 0,
+          "coordinate": 3
+        }
+      ],
+      "has_input": true,
+      "has_trace": true,
+      "protocol_present": true,
+      "same_node_protocol_present": true
+    },
+    "cross-node-aligned": {
+      "input_coordinates": [
+        2
+      ],
+      "trace_coordinates": [
+        2
+      ],
+      "protocol_coordinates": [
+        2
+      ],
+      "same_node_protocol": [],
+      "has_input": true,
+      "has_trace": true,
+      "protocol_present": true,
+      "same_node_protocol_present": false
+    },
+    "mismatch": {
+      "input_coordinates": [
+        1
+      ],
+      "trace_coordinates": [
+        2
+      ],
+      "protocol_coordinates": [],
+      "same_node_protocol": [],
+      "has_input": true,
+      "has_trace": true,
+      "protocol_present": false,
+      "same_node_protocol_present": false
+    }
+  },
+  "no_mutation_control": {
+    "parent": {
+      "input_coordinates": [
+        3
+      ],
+      "trace_coordinates": [
+        3
+      ],
+      "protocol_coordinates": [
+        3
+      ],
+      "same_node_protocol": [
+        {
+          "node": 0,
+          "coordinate": 3
+        }
+      ],
+      "has_input": true,
+      "has_trace": true,
+      "protocol_present": true,
+      "same_node_protocol_present": true
+    },
+    "child": {
+      "input_coordinates": [
+        3
+      ],
+      "trace_coordinates": [
+        3
+      ],
+      "protocol_coordinates": [
+        3
+      ],
+      "same_node_protocol": [
+        {
+          "node": 0,
+          "coordinate": 3
+        }
+      ],
+      "has_input": true,
+      "has_trace": true,
+      "protocol_present": true,
+      "same_node_protocol_present": true
+    },
+    "transition": {
+      "parent_protocol_present": true,
+      "child_protocol_present": true,
+      "retained_coordinates": [
+        3
+      ],
+      "lost_coordinates": [],
+      "gained_coordinates": [],
+      "protocol_retained": true,
+      "protocol_exact_retained": true,
+      "protocol_lost": false,
+      "de_novo_protocol_formed": false,
+      "protocol_signature_exact": true
+    },
+    "accounting": {
+      "topology": {
+        "inherited_births": 1,
+        "mutated_births": 0,
+        "node_expression_mutations": 0,
+        "node_operator_mutations": 0,
+        "node_phase_mutations": 0,
+        "node_period_mutations": 0,
+        "node_bias_mutations": 0,
+        "node_input_mutations": 0,
+        "node_input_presence_mutations": 0,
+        "node_input_address_mutations": 0,
+        "node_input_address_suppressed_by_presence": 0,
+        "node_input_address_unbound_noops": 0,
+        "node_input_address_same_noops": 0,
+        "node_trace_mutations": 0,
+        "node_output_mutations": 0,
+        "node_modulation_mutations": 0,
+        "node_retention_mutations": 0,
+        "edge_expression_mutations": 0,
+        "edge_routing_mutations": 0,
+        "edge_parameter_mutations": 0,
+        "neutralized_nodes": 0,
+        "neutralized_edges": 0,
+        "neutralized_excess_nodes": 0,
+        "neutralized_excess_edges": 0,
+        "birth_mutation_cost_units": 0,
+        "maintenance_batches": 0,
+        "maintenance_rows": 0,
+        "expressed_node_ticks": 0,
+        "expressed_edge_ticks": 0,
+        "maintenance_cost_units": 0,
+        "physical_energy": 0.0
+      },
+      "feedback_ingress": {
+        "activation_batches": 0,
+        "activated_rows": 0,
+        "selected_feedback_rows": 0,
+        "selected_prediction_error_rows": 0,
+        "selected_recalled_prediction_error_rows": 0,
+        "active_path_units": 0,
+        "counted_cost_units": 0,
+        "physical_energy": 0.0,
+        "inherited_births": 1,
+        "mutated_births": 0,
+        "port_mutations": 0,
+        "gate_mutations": 0,
+        "neutralized_excess_paths": 0
+      },
+      "feedback_plasticity": {
+        "inherited_births": 1,
+        "mutated_births": 0,
+        "node_eligibility_mutations": 0,
+        "edge_eligibility_mutations": 0,
+        "node_temporal_mix_mutations": 0,
+        "edge_temporal_mix_mutations": 0,
+        "disabled_carriers": 0,
+        "activation_rows": 0,
+        "routed_feedback_rows": 0,
+        "modulated_rows": 0,
+        "updated_nodes": 0,
+        "updated_edges": 0,
+        "total_applied_l1_delta": 0.0,
+        "counted_cost_units": 0
+      }
+    }
+  },
+  "ecological_mechanical_fixture": {
+    "parent": {
+      "input_coordinates": [
+        3
+      ],
+      "trace_coordinates": [
+        3
+      ],
+      "protocol_coordinates": [
+        3
+      ],
+      "same_node_protocol": [
+        {
+          "node": 0,
+          "coordinate": 3
+        }
+      ],
+      "has_input": true,
+      "has_trace": true,
+      "protocol_present": true,
+      "same_node_protocol_present": true
+    },
+    "child": {
+      "input_coordinates": [
+        3
+      ],
+      "trace_coordinates": [
+        3
+      ],
+      "protocol_coordinates": [
+        3
+      ],
+      "same_node_protocol": [
+        {
+          "node": 0,
+          "coordinate": 3
+        }
+      ],
+      "has_input": true,
+      "has_trace": true,
+      "protocol_present": true,
+      "same_node_protocol_present": true
+    },
+    "transition": {
+      "parent_protocol_present": true,
+      "child_protocol_present": true,
+      "retained_coordinates": [
+        3
+      ],
+      "lost_coordinates": [],
+      "gained_coordinates": [],
+      "protocol_retained": true,
+      "protocol_exact_retained": true,
+      "protocol_lost": false,
+      "de_novo_protocol_formed": false,
+      "protocol_signature_exact": true
+    },
+    "accounting": {
+      "topology": {
+        "inherited_births": 1,
+        "mutated_births": 0,
+        "node_expression_mutations": 0,
+        "node_operator_mutations": 0,
+        "node_phase_mutations": 0,
+        "node_period_mutations": 0,
+        "node_bias_mutations": 0,
+        "node_input_mutations": 0,
+        "node_input_presence_mutations": 0,
+        "node_input_address_mutations": 0,
+        "node_input_address_suppressed_by_presence": 0,
+        "node_input_address_unbound_noops": 0,
+        "node_input_address_same_noops": 0,
+        "node_trace_mutations": 0,
+        "node_output_mutations": 0,
+        "node_modulation_mutations": 0,
+        "node_retention_mutations": 0,
+        "edge_expression_mutations": 0,
+        "edge_routing_mutations": 0,
+        "edge_parameter_mutations": 0,
+        "neutralized_nodes": 0,
+        "neutralized_edges": 0,
+        "neutralized_excess_nodes": 0,
+        "neutralized_excess_edges": 0,
+        "birth_mutation_cost_units": 0,
+        "maintenance_batches": 0,
+        "maintenance_rows": 0,
+        "expressed_node_ticks": 0,
+        "expressed_edge_ticks": 0,
+        "maintenance_cost_units": 0,
+        "physical_energy": 0.0
+      },
+      "feedback_ingress": {
+        "activation_batches": 0,
+        "activated_rows": 0,
+        "selected_feedback_rows": 0,
+        "selected_prediction_error_rows": 0,
+        "selected_recalled_prediction_error_rows": 0,
+        "active_path_units": 0,
+        "counted_cost_units": 0,
+        "physical_energy": 0.0,
+        "inherited_births": 1,
+        "mutated_births": 0,
+        "port_mutations": 0,
+        "gate_mutations": 0,
+        "neutralized_excess_paths": 0
+      },
+      "feedback_plasticity": {
+        "inherited_births": 1,
+        "mutated_births": 0,
+        "node_eligibility_mutations": 0,
+        "edge_eligibility_mutations": 0,
+        "node_temporal_mix_mutations": 0,
+        "edge_temporal_mix_mutations": 0,
+        "disabled_carriers": 0,
+        "activation_rows": 0,
+        "routed_feedback_rows": 0,
+        "modulated_rows": 0,
+        "updated_nodes": 0,
+        "updated_edges": 0,
+        "total_applied_l1_delta": 0.0,
+        "counted_cost_units": 0
+      }
+    },
+    "scientific_direction_gating": false
+  },
+  "execution_design": {
+    "mechanical_parent_count": 4096,
+    "world_simulation": false,
+    "founder_measurements": [
+      "any_trace_coordinate",
+      "any_epistemic_input_coordinate",
+      "cross_field_coordinate_overlap_any_node",
+      "same_node_coordinate_overlap"
+    ],
+    "clonal_birth_measurements": [
+      "parent_protocol_present",
+      "child_protocol_present",
+      "protocol_exact_retained",
+      "protocol_lost",
+      "de_novo_protocol_formed"
+    ],
+    "controls": [
+      "inheritance_without_birth_mutation_exact_retention",
+      "current ecological birth mutation",
+      "same fixed identities"
+    ],
+    "forbidden": [
+      "fitness/Selection outcome",
+      "Knowledge success label",
+      "semantic coordinate label",
+      "NGLK or GenomeOrganization activation",
+      "schema/rate/targeting change"
+    ]
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION",
+  "claim_boundary": "Mechanical assay qualification only. Synthetic protocol fixtures plus production inherit_births controls establish measurement and inheritance semantics. The single ecological fixture is non-gating and does not estimate prevalence. Fixed4096 formation/retention execution is separate; no NGLK/GenomeOrganization/schema/rate/targeting/default, Knowledge, fitness or Selection claim.",
+  "canonical_sha256": "4f2a77ca64959bc1e37a2fb5bf30451fb7945afe51d08d6d2fc3b2672c768f68"
+}

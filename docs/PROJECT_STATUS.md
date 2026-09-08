@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.944 source-first确认：whole-node heredity能保留已形成的input/trace协议，但founder与ordinary birth仍独立生成两侧host/coordinate；NGLK只共host，GenomeOrganization只组织gene relation。当前缺口优先定位到protocol formation supply，而不是近亲targeting或heredity复制失败。
+v0.945已资格化role-neutral trace/input protocol assay：same-node、cross-node与mismatch fixtures可正确区分；production `inherit_births()` no-mutation control whole structure与protocol exact retained。4096-parent prevalence仍未执行。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_RESULT_SOURCE_FIRST`
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION`
 
-next：`PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION`
+next：`EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_R
 
 ## 4. 下一动作
 
-资格化固定4096 task-neutral parent的zero-world trace/input protocol formation-retention assay：founder供给、same-node/cross-node overlap、无mutation inheritance exact retention与current ecological birth de-novo/loss。不得使用fitness/Selection、Knowledge成功、semantic coordinate或激活NGLK/GenomeOrganization/schema/rate/targeting。
+执行固定4096 task-neutral founder parents：先测founder protocol formation，再分别跑4096 no-mutation inheritance control与4096 current ecological clonal births，报告retained/lost/de-novo。零world Simulation；禁止扩budget、换identity、Knowledge/fitness gate或激活NGLK/GenomeOrganization/schema/rate/targeting。
 
 ## 5. 类型化任务进度树
 

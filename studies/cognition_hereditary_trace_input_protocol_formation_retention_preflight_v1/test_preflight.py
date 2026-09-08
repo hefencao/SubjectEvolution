@@ -1,0 +1,2 @@
+from studies.cognition_hereditary_trace_input_protocol_formation_retention_preflight_v1.preflight import build_preflight,validate
+def test_preflight():validate(build_preflight())

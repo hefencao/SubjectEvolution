@@ -33274,6 +33274,40 @@
         "studies/cognition_hereditary_communication_protocol_formation_source_first_review_v1/test_review.py"
       ],
       "claim_boundary": "Source-first formation/retention attribution only; no mechanism activation, schema/rate/targeting/default change, hard-capacity, fitness or Selection claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-HEREDITARY-TRACE-INPUT-PROTOCOL-FORMATION-RETENTION-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_ASSAY_QUALIFIED_FIXED4096_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.945_hereditary_trace_input_protocol_formation_retention机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "4f2a77ca64959bc1e37a2fb5bf30451fb7945afe51d08d6d2fc3b2672c768f68",
+        "facts": "11/11",
+        "contracts": "16/16",
+        "same_node_fixture_protocol": [
+          3
+        ],
+        "cross_node_fixture_protocol": [
+          2
+        ],
+        "mismatch_fixture_protocol": [],
+        "no_mutation_structural_inheritance_exact": true,
+        "no_mutation_protocol_signature_exact": true,
+        "current_ecological_fixture_scientific_direction_gating": false,
+        "next_component": "EXECUTE_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.945_hereditary_trace_input_protocol_formation_retention机械预检.md",
+        "studies/cognition_hereditary_trace_input_protocol_formation_retention_preflight_v1/preflight.json",
+        "studies/cognition_hereditary_trace_input_protocol_formation_retention_preflight_v1/preflight.py",
+        "studies/cognition_hereditary_trace_input_protocol_formation_retention_preflight_v1/instrument.py",
+        "studies/cognition_hereditary_trace_input_protocol_formation_retention_preflight_v1/test_preflight.py"
+      ],
+      "claim_boundary": "Mechanical assay qualification only; no fixed4096 prevalence result, mechanism activation, schema/rate/targeting/default, Knowledge, fitness or Selection claim."
     }
   ]
 }
