@@ -6322,7 +6322,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_CONTENT_GATED_OPERATION_READBACK"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK"
   ],
-  "note": "v0.903 fixed second-generation primary is zero, but the sole coord23-overlap child specifically routes epistemic coord23 into the existing SHARE trace host while retaining target+argument. Stop birth expansion and test whether actual learned-dependent donor content causally restores the full operation."
+  "note": "v0.904 directly closes the receiver content-use gap at candidate level: actual learned donor q23 content restores the fixed receiver full heldout operation on7/7 addressed-difference ticks, while learned-cut/no-packet do not. Next isolate whether existing physical packet transport/receipt preserves this effect."
 }

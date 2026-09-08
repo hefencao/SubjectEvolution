@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "RECEIVER_WIRE_ADDRESS_OVERLAP_PRESENT_CONTENT_GATED_OPERATION_READBACK_NEXT",
+      "status": "ACTUAL_DONOR_LEARNED_CONTENT_CAUSALLY_REUSED_BY_RECEIVER_PHYSICAL_PACKET_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "Generic receiver evolution produced a donor-wire coordinate23 address on the same node that owns SHARE trace port12. Under zero epistemic content the receiver retains target+argument but lacks SHARE, motivating a fixed content-gated causal readback rather than more structural search.",
+      "claim": "Actual ordinary donor Learning produces production-quantized content that, through an existing receiver epistemic address, causally gates a complete SHARE+heldout-target+argument candidate in7/7 addressed-content-difference ticks. Learned-cut/no-packet controls are0/7; physical packet delivery/receipt is the remaining immediate-transfer boundary.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1544,7 +1544,8 @@
         "docs/迭代/v0.900_repeated_experience_carrier_quantization_alignment机械预检.md",
         "docs/迭代/v0.901_receiver_epistemic_address_composition_source-first审查.md",
         "docs/迭代/v0.902_dual_wire_receiver_epistemic_address_maturation机械预检.md",
-        "docs/迭代/v0.903_dual_wire_receiver_learned_content_address_overlap_maturation机械预检.md"
+        "docs/迭代/v0.903_dual_wire_receiver_learned_content_address_overlap_maturation机械预检.md",
+        "docs/迭代/v0.904_dual_wire_receiver_content_gated_operation_readback机械预检.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
@@ -1598,14 +1599,15 @@
         "EVID-SUBJECT-KNOWLEDGE-REPEATED-EXPERIENCE-CARRIER-QUANTIZATION-ALIGNMENT",
         "EVID-SUBJECT-KNOWLEDGE-RECEIVER-EPISTEMIC-ADDRESS-COMPOSITION-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-EPISTEMIC-ADDRESS-MATURATION",
-        "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-LEARNED-CONTENT-ADDRESS-OVERLAP-MATURATION"
+        "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-LEARNED-CONTENT-ADDRESS-OVERLAP-MATURATION",
+        "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-CONTENT-GATED-OPERATION-READBACK"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
-        "v0.903 no-packet full-operation+wire-overlap primary is0/16384.",
-        "Content-gated SHARE restoration is only source-attribution hypothesis until controlled LIVE/CUT readback.",
-        "Physical packet delivery/use remains untested for this receiver.",
-        "G, fitness, Selection and V7 remain HOLD."
+        "Current positive bypasses physical SignalEvent/Knowledge receipt and injects through the accepted epistemic suffix.",
+        "Only one fixed receiver structure is content-gated positive so far; this is capability evidence, not population prevalence.",
+        "Persistent dual-content recall and G composition remain untested.",
+        "Fitness, Selection and V7 remain HOLD."
       ]
     },
     {

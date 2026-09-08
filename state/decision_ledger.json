@@ -10023,6 +10023,17 @@
         "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-LEARNED-CONTENT-ADDRESS-OVERLAP-MATURATION"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_CONTENT_GATED_OPERATION_READBACK"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-CONTENT-GATED-OPERATION-READBACK",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_CONTENT_GATED_OPERATION_READBACK",
+      "status": "DIRECT_CONTENT_CAUSAL_REUSE_POSITIVE_PHYSICAL_PACKET_NEXT",
+      "source_doc": "docs/迭代/v0.904_dual_wire_receiver_content_gated_operation_readback机械预检.md",
+      "decision": "Accept actual learned-content causal reuse at the receiver operation level: all7 upstream q23-difference ticks produce a full heldout candidate only under actual learned LIVE content. Do not resume receiver birth search; move the same fixed counterfactual through existing physical packet receipt/storage/ingress.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-CONTENT-GATED-OPERATION-READBACK"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK"
     }
   ]
 }

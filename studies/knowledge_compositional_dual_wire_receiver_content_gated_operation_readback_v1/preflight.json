@@ -1,0 +1,1183 @@
+{
+  "schema": "se-knowledge-dual-wire-receiver-content-gated-operation-readback-v1",
+  "status": "ACTUAL_LEARNED_CONTENT_GATES_FULL_HELDOUT_RECEIVER_OPERATION_PHYSICAL_PACKET_NEXT",
+  "source_facts": {
+    "v0903_exact": true,
+    "donor_ci5148": true,
+    "fixed128_donor_replay": true,
+    "receiver_exact": true,
+    "receiver_coord23": true,
+    "heldout_identity92002": true,
+    "production_quantizer_used": true,
+    "zero_receiver_writes": true,
+    "zero_new_births": true,
+    "zero_physical_packet": true,
+    "zero_Simulation": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 12,
+  "source_fact_total": 12,
+  "preflight_contracts": {
+    "all8_donor_ticks_reported": true,
+    "addressed_diff_ticks_selected_only_from_upstream_q23": true,
+    "actual_full_learned_primary": true,
+    "all_learned_cut_control": true,
+    "parameter_only_secondary_attribution": true,
+    "no_packet_control": true,
+    "same_receiver_structure_all_arms": true,
+    "same_heldout_context_all_arms": true,
+    "packet_presence_same_live_cut": true,
+    "no_synthetic_semantic_payload": true,
+    "zero_result_valid": true,
+    "no_EF_G_Selection": true
+  },
+  "preflight_contract_passed": 12,
+  "preflight_contract_total": 12,
+  "donor": {
+    "candidate_index": 5148,
+    "entity_id": 8896005148,
+    "subject_id": 18896005148,
+    "experiences": 128
+  },
+  "receiver": {
+    "entity_id": 8903012238,
+    "subject_id": 18903012238,
+    "epistemic_coordinates": [
+      22,
+      23
+    ]
+  },
+  "aggregate": {
+    "ticks": 8,
+    "addressed_content_diff_ticks": 7,
+    "actual_live_full_candidate": 7,
+    "learned_cut_candidate_zero": 7,
+    "no_packet_candidate_zero": 7,
+    "parameter_only_full_candidate": 7
+  },
+  "ticks": [
+    {
+      "relative_tick": 0,
+      "actual_wire_diff_ports": [
+        2,
+        12
+      ],
+      "parameter_wire_diff_ports": [
+        2
+      ],
+      "q23": {
+        "actual_live": 8,
+        "learned_cut": 8,
+        "parameter_only": 8
+      },
+      "addressed_content_diff": false,
+      "donor_actual_candidate": {
+        "action_ids": [
+          4
+        ],
+        "entity_reference_entity_ids": [
+          92002
+        ],
+        "argument_coordinates": [
+          [
+            4
+          ]
+        ],
+        "argument_values": [
+          [
+            0.002027226146310568
+          ]
+        ]
+      },
+      "donor_cut_candidate": {
+        "action_ids": [
+          4
+        ],
+        "entity_reference_entity_ids": [
+          92002
+        ],
+        "argument_coordinates": [
+          [
+            4
+          ]
+        ],
+        "argument_values": [
+          [
+            0.0018888987833634019
+          ]
+        ]
+      },
+      "receiver_arms": {
+        "actual_live": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              12,
+              1.5959221855155192e-05
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": {
+            "action_ids": [
+              4
+            ],
+            "entity_reference_entity_ids": [
+              92002
+            ],
+            "argument_coordinates": [
+              [
+                4
+              ]
+            ],
+            "argument_values": [
+              [
+                0.0018888987833634019
+              ]
+            ]
+          }
+        },
+        "learned_cut": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              12,
+              1.5959221855155192e-05
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": {
+            "action_ids": [
+              4
+            ],
+            "entity_reference_entity_ids": [
+              92002
+            ],
+            "argument_coordinates": [
+              [
+                4
+              ]
+            ],
+            "argument_values": [
+              [
+                0.0018888987833634019
+              ]
+            ]
+          }
+        },
+        "parameter_only": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              12,
+              1.5959221855155192e-05
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": {
+            "action_ids": [
+              4
+            ],
+            "entity_reference_entity_ids": [
+              92002
+            ],
+            "argument_coordinates": [
+              [
+                4
+              ]
+            ],
+            "argument_values": [
+              [
+                0.0018888987833634019
+              ]
+            ]
+          }
+        },
+        "no_packet": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": null
+        }
+      }
+    },
+    {
+      "relative_tick": 1,
+      "actual_wire_diff_ports": [
+        2,
+        23
+      ],
+      "parameter_wire_diff_ports": [
+        2,
+        23
+      ],
+      "q23": {
+        "actual_live": 1,
+        "learned_cut": 0,
+        "parameter_only": 1
+      },
+      "addressed_content_diff": true,
+      "donor_actual_candidate": null,
+      "donor_cut_candidate": null,
+      "receiver_arms": {
+        "actual_live": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              12,
+              1.994902731894399e-06
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": {
+            "action_ids": [
+              4
+            ],
+            "entity_reference_entity_ids": [
+              92002
+            ],
+            "argument_coordinates": [
+              [
+                4
+              ]
+            ],
+            "argument_values": [
+              [
+                0.0018888987833634019
+              ]
+            ]
+          }
+        },
+        "learned_cut": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": null
+        },
+        "parameter_only": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              12,
+              1.994902731894399e-06
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": {
+            "action_ids": [
+              4
+            ],
+            "entity_reference_entity_ids": [
+              92002
+            ],
+            "argument_coordinates": [
+              [
+                4
+              ]
+            ],
+            "argument_values": [
+              [
+                0.0018888987833634019
+              ]
+            ]
+          }
+        },
+        "no_packet": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": null
+        }
+      }
+    },
+    {
+      "relative_tick": 2,
+      "actual_wire_diff_ports": [
+        2,
+        12,
+        23
+      ],
+      "parameter_wire_diff_ports": [
+        2,
+        23
+      ],
+      "q23": {
+        "actual_live": 1,
+        "learned_cut": 0,
+        "parameter_only": 1
+      },
+      "addressed_content_diff": true,
+      "donor_actual_candidate": {
+        "action_ids": [
+          4
+        ],
+        "entity_reference_entity_ids": [
+          92002
+        ],
+        "argument_coordinates": [
+          [
+            4
+          ]
+        ],
+        "argument_values": [
+          [
+            0.0001383274357067421
+          ]
+        ]
+      },
+      "donor_cut_candidate": {
+        "action_ids": [
+          4
+        ],
+        "entity_reference_entity_ids": [
+          0
+        ],
+        "argument_coordinates": [
+          [
+            -1
+          ]
+        ],
+        "argument_values": [
+          [
+            0.0
+          ]
+        ]
+      },
+      "receiver_arms": {
+        "actual_live": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              12,
+              1.994902731894399e-06
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": {
+            "action_ids": [
+              4
+            ],
+            "entity_reference_entity_ids": [
+              92002
+            ],
+            "argument_coordinates": [
+              [
+                4
+              ]
+            ],
+            "argument_values": [
+              [
+                0.0018888987833634019
+              ]
+            ]
+          }
+        },
+        "learned_cut": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": null
+        },
+        "parameter_only": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              12,
+              1.994902731894399e-06
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": {
+            "action_ids": [
+              4
+            ],
+            "entity_reference_entity_ids": [
+              92002
+            ],
+            "argument_coordinates": [
+              [
+                4
+              ]
+            ],
+            "argument_values": [
+              [
+                0.0018888987833634019
+              ]
+            ]
+          }
+        },
+        "no_packet": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": null
+        }
+      }
+    },
+    {
+      "relative_tick": 3,
+      "actual_wire_diff_ports": [
+        2,
+        12,
+        23
+      ],
+      "parameter_wire_diff_ports": [
+        2,
+        23
+      ],
+      "q23": {
+        "actual_live": 1,
+        "learned_cut": 0,
+        "parameter_only": 1
+      },
+      "addressed_content_diff": true,
+      "donor_actual_candidate": null,
+      "donor_cut_candidate": null,
+      "receiver_arms": {
+        "actual_live": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              12,
+              1.994902731894399e-06
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": {
+            "action_ids": [
+              4
+            ],
+            "entity_reference_entity_ids": [
+              92002
+            ],
+            "argument_coordinates": [
+              [
+                4
+              ]
+            ],
+            "argument_values": [
+              [
+                0.0018888987833634019
+              ]
+            ]
+          }
+        },
+        "learned_cut": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": null
+        },
+        "parameter_only": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              12,
+              1.994902731894399e-06
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": {
+            "action_ids": [
+              4
+            ],
+            "entity_reference_entity_ids": [
+              92002
+            ],
+            "argument_coordinates": [
+              [
+                4
+              ]
+            ],
+            "argument_values": [
+              [
+                0.0018888987833634019
+              ]
+            ]
+          }
+        },
+        "no_packet": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": null
+        }
+      }
+    },
+    {
+      "relative_tick": 4,
+      "actual_wire_diff_ports": [
+        2,
+        12,
+        23
+      ],
+      "parameter_wire_diff_ports": [
+        2,
+        23
+      ],
+      "q23": {
+        "actual_live": 1,
+        "learned_cut": 0,
+        "parameter_only": 1
+      },
+      "addressed_content_diff": true,
+      "donor_actual_candidate": {
+        "action_ids": [
+          4
+        ],
+        "entity_reference_entity_ids": [
+          92002
+        ],
+        "argument_coordinates": [
+          [
+            4
+          ]
+        ],
+        "argument_values": [
+          [
+            0.0001383274357067421
+          ]
+        ]
+      },
+      "donor_cut_candidate": {
+        "action_ids": [
+          4
+        ],
+        "entity_reference_entity_ids": [
+          0
+        ],
+        "argument_coordinates": [
+          [
+            -1
+          ]
+        ],
+        "argument_values": [
+          [
+            0.0
+          ]
+        ]
+      },
+      "receiver_arms": {
+        "actual_live": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              12,
+              1.994902731894399e-06
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": {
+            "action_ids": [
+              4
+            ],
+            "entity_reference_entity_ids": [
+              92002
+            ],
+            "argument_coordinates": [
+              [
+                4
+              ]
+            ],
+            "argument_values": [
+              [
+                0.0018888987833634019
+              ]
+            ]
+          }
+        },
+        "learned_cut": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": null
+        },
+        "parameter_only": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              12,
+              1.994902731894399e-06
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": {
+            "action_ids": [
+              4
+            ],
+            "entity_reference_entity_ids": [
+              92002
+            ],
+            "argument_coordinates": [
+              [
+                4
+              ]
+            ],
+            "argument_values": [
+              [
+                0.0018888987833634019
+              ]
+            ]
+          }
+        },
+        "no_packet": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": null
+        }
+      }
+    },
+    {
+      "relative_tick": 5,
+      "actual_wire_diff_ports": [
+        2,
+        12,
+        23
+      ],
+      "parameter_wire_diff_ports": [
+        2,
+        23
+      ],
+      "q23": {
+        "actual_live": 1,
+        "learned_cut": 0,
+        "parameter_only": 1
+      },
+      "addressed_content_diff": true,
+      "donor_actual_candidate": {
+        "action_ids": [
+          4
+        ],
+        "entity_reference_entity_ids": [
+          92002
+        ],
+        "argument_coordinates": [
+          [
+            4
+          ]
+        ],
+        "argument_values": [
+          [
+            0.0001383274357067421
+          ]
+        ]
+      },
+      "donor_cut_candidate": null,
+      "receiver_arms": {
+        "actual_live": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              12,
+              1.994902731894399e-06
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": {
+            "action_ids": [
+              4
+            ],
+            "entity_reference_entity_ids": [
+              92002
+            ],
+            "argument_coordinates": [
+              [
+                4
+              ]
+            ],
+            "argument_values": [
+              [
+                0.0018888987833634019
+              ]
+            ]
+          }
+        },
+        "learned_cut": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": null
+        },
+        "parameter_only": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              12,
+              1.994902731894399e-06
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": {
+            "action_ids": [
+              4
+            ],
+            "entity_reference_entity_ids": [
+              92002
+            ],
+            "argument_coordinates": [
+              [
+                4
+              ]
+            ],
+            "argument_values": [
+              [
+                0.0018888987833634019
+              ]
+            ]
+          }
+        },
+        "no_packet": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": null
+        }
+      }
+    },
+    {
+      "relative_tick": 6,
+      "actual_wire_diff_ports": [
+        2,
+        12,
+        23
+      ],
+      "parameter_wire_diff_ports": [
+        2,
+        23
+      ],
+      "q23": {
+        "actual_live": 1,
+        "learned_cut": 0,
+        "parameter_only": 1
+      },
+      "addressed_content_diff": true,
+      "donor_actual_candidate": {
+        "action_ids": [
+          4
+        ],
+        "entity_reference_entity_ids": [
+          92002
+        ],
+        "argument_coordinates": [
+          [
+            4
+          ]
+        ],
+        "argument_values": [
+          [
+            0.0001383274357067421
+          ]
+        ]
+      },
+      "donor_cut_candidate": {
+        "action_ids": [
+          4
+        ],
+        "entity_reference_entity_ids": [
+          0
+        ],
+        "argument_coordinates": [
+          [
+            -1
+          ]
+        ],
+        "argument_values": [
+          [
+            0.0
+          ]
+        ]
+      },
+      "receiver_arms": {
+        "actual_live": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              12,
+              1.994902731894399e-06
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": {
+            "action_ids": [
+              4
+            ],
+            "entity_reference_entity_ids": [
+              92002
+            ],
+            "argument_coordinates": [
+              [
+                4
+              ]
+            ],
+            "argument_values": [
+              [
+                0.0018888987833634019
+              ]
+            ]
+          }
+        },
+        "learned_cut": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": null
+        },
+        "parameter_only": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              12,
+              1.994902731894399e-06
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": {
+            "action_ids": [
+              4
+            ],
+            "entity_reference_entity_ids": [
+              92002
+            ],
+            "argument_coordinates": [
+              [
+                4
+              ]
+            ],
+            "argument_values": [
+              [
+                0.0018888987833634019
+              ]
+            ]
+          }
+        },
+        "no_packet": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": null
+        }
+      }
+    },
+    {
+      "relative_tick": 7,
+      "actual_wire_diff_ports": [
+        2,
+        12,
+        23
+      ],
+      "parameter_wire_diff_ports": [
+        2,
+        23
+      ],
+      "q23": {
+        "actual_live": 1,
+        "learned_cut": 0,
+        "parameter_only": 1
+      },
+      "addressed_content_diff": true,
+      "donor_actual_candidate": {
+        "action_ids": [
+          4
+        ],
+        "entity_reference_entity_ids": [
+          92002
+        ],
+        "argument_coordinates": [
+          [
+            4
+          ]
+        ],
+        "argument_values": [
+          [
+            0.0001383274357067421
+          ]
+        ]
+      },
+      "donor_cut_candidate": null,
+      "receiver_arms": {
+        "actual_live": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              12,
+              1.994902731894399e-06
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": {
+            "action_ids": [
+              4
+            ],
+            "entity_reference_entity_ids": [
+              92002
+            ],
+            "argument_coordinates": [
+              [
+                4
+              ]
+            ],
+            "argument_values": [
+              [
+                0.0018888987833634019
+              ]
+            ]
+          }
+        },
+        "learned_cut": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": null
+        },
+        "parameter_only": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              12,
+              1.994902731894399e-06
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": {
+            "action_ids": [
+              4
+            ],
+            "entity_reference_entity_ids": [
+              92002
+            ],
+            "argument_coordinates": [
+              [
+                4
+              ]
+            ],
+            "argument_values": [
+              [
+                0.0018888987833634019
+              ]
+            ]
+          }
+        },
+        "no_packet": {
+          "operation_nonzero": [
+            [
+              2,
+              0.07873287051916122
+            ],
+            [
+              23,
+              0.0018888987833634019
+            ]
+          ],
+          "candidate": null
+        }
+      }
+    }
+  ],
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK",
+  "claim_boundary": "Fixed direct accepted-epistemic-suffix causal readback using actual production-quantized donor learned content. Positive shows donor learned payload content can gate a receiver full heldout parameterized operation under identical receiver/context with writes disabled. It does not yet include physical SignalEvent delivery, Knowledge receipt cost/storage, or ecological use.",
+  "canonical_sha256": "95ca68f54cf8380dd0368895ce321ccb3abf8e9e47bdf88d8dfe17bde34d8f72"
+}

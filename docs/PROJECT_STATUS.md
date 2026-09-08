@@ -42,7 +42,9 @@ v0.902 fixed16384 receiver maturation：18条child长出epistemic token address�
 
 v0.903第二代fixed16384只得到1条raw learned-wire overlap（coord23），no-packet full-operation+overlap仍0。source attribution却发现该child `8903012238`把coord23接到原SHARE trace port12 host，zero-content时operation只缺SHARE而target/argument保留，因此停止扩birth，改测actual LIVE/CUT content能否恢复完整operation。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_LEARNED_CONTENT_ADDRESS_OVERLAP_MATURATION`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_CONTENT_GATED_OPERATION_READBACK`。
+v0.904 fixed direct-content readback：ci5148 actual 128-experience learned carrier在q23 LIVE≠CUT的7个ticks上，receiver `8903012238` **7/7恢复完整 SHARE+heldout92002+coord4**；learned-cut与no-packet均7/7无candidate，parameter-only也7/7恢复。receiver content reuse已到candidate层，下一步只验证physical packet链。
+
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_CONTENT_GATED_OPERATION_READBACK`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK`。
 
 ## 2. 当前能力边界
 
@@ -65,7 +67,8 @@ active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_LEA
 | packet learned-content encoding | repeated Learning后8 experiences即wire6/6；codec不需修改 | CLOSED generic precision gap |
 | dual-role packet carrier | target wire6/6；argument wire2/6@128；dual-wire2/6 | SOURCE REVIEW |
 | receiver full-operation + epistemic address | fixed16384中2条fresh-zero joint positive | CLOSED supply |
-| learned-content × receiver address overlap | 第二代出现1条coord23 overlap；no-content full op=0，但coord23直接接管SHARE host | CONTENT-GATED READBACK NEXT |
+| learned-content → receiver full operation | actual LIVE7/7 full candidate；cut/no-packet0/7 | DIRECT CAUSAL POSITIVE |
+| physical packet → receiver reuse | same fixed content/receiver尚未走SignalEvent+Knowledge receipt | NEXT |
 | donor→receiver horizontal transfer | 两条dual-wire donor已出现；receiver reuse尚未测试 | HOLD pending receiver supply |
 | E/F donor representation/transfer | 未到层 | HOLD |
 
@@ -85,4 +88,4 @@ v0.865已证明generic feedback-ingress mutation本身支持ordinary consequence
 
 ## 4. 下一动作
 
-v0.903不再扩结构搜索：唯一coord23-overlap child 8903012238在zero-content时只缺SHARE，且coord23正接入SHARE trace host。下一步固定ci5148 checkpoint128 LIVE/CUT production-quantized carrier做direct suffix causal readback。
+v0.904已证明actual learned donor content在direct accepted suffix上7/7因果恢复receiver完整heldout candidate。下一步不再做结构搜索，直接用同一LIVE/CUT payload走existing physical SignalEvent→Knowledge receipt/storage→immediate ingress。

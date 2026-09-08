@@ -31794,6 +31794,37 @@
         "studies/knowledge_compositional_dual_wire_receiver_learned_content_address_overlap_maturation_v1/test_preflight.py"
       ],
       "claim_boundary": "The fixed second-generation no-packet full-operation+wire-overlap primary is zero. Source attribution identifies one receiver where epistemic coord23 replaces ordinary drive on the SHARE trace host; content-gated operation is a hypothesis for direct causal readback, not yet transfer evidence."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-CONTENT-GATED-OPERATION-READBACK",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_RECEIVER_CONTENT_GATED_OPERATION_READBACK",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "ACTUAL_LEARNED_CONTENT_GATES_FULL_HELDOUT_RECEIVER_OPERATION_7OF7",
+      "source_doc": "docs/迭代/v0.904_dual_wire_receiver_content_gated_operation_readback机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "95ca68f54cf8380dd0368895ce321ccb3abf8e9e47bdf88d8dfe17bde34d8f72",
+        "donor_candidate_index": 5148,
+        "donor_experiences": 128,
+        "receiver_entity_id": 8903012238,
+        "receiver_coordinate": 23,
+        "addressed_content_diff_ticks": 7,
+        "actual_live_full_candidate": 7,
+        "learned_cut_candidate_zero": 7,
+        "no_packet_candidate_zero": 7,
+        "parameter_only_full_candidate": 7,
+        "heldout_entity_id": 92002,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DUAL_WIRE_PHYSICAL_RECEIVER_CONTENT_CAUSAL_READBACK"
+      },
+      "artifacts": [
+        "docs/迭代/v0.904_dual_wire_receiver_content_gated_operation_readback机械预检.md",
+        "studies/knowledge_compositional_dual_wire_receiver_content_gated_operation_readback_v1/preflight.json",
+        "studies/knowledge_compositional_dual_wire_receiver_content_gated_operation_readback_v1/preflight.py",
+        "studies/knowledge_compositional_dual_wire_receiver_content_gated_operation_readback_v1/test_preflight.py"
+      ],
+      "claim_boundary": "Actual ordinary donor learned ThoughtToken content, after production quantization, causally gates a fixed receiver full heldout parameterized candidate through accepted direct epistemic ingress. Physical SignalEvent/Knowledge receipt is the remaining immediate-transfer boundary."
     }
   ]
 }
