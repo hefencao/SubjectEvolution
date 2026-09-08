@@ -33208,6 +33208,42 @@
         "studies/cognition_packet_sender_receiver_run_identity_repair_review_v1/test_review.py"
       ],
       "claim_boundary": "Run-identity repair only. No ancestry result, communication alignment result, schema/rate/targeting change, receiver competence, fitness, Selection or default claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-ALIGNMENT-AUDIT",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT",
+      "evidence_class": "DEVELOPMENT",
+      "status": "FIXED32_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDITED_RESULT_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.943_packet_sender_receiver_hereditary_protocol_alignment执行结果.md",
+      "simulation_runs": 32,
+      "simulation_step_calls": 8192,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "f0b2c41a572aa8bbe59ce92b7dfbec8fb171a037a9b58af34538d07e49c401e5",
+        "execution_contracts": "16/16",
+        "all_packet_senders": 1010,
+        "all_first_responses": 598,
+        "same_lineage_first_responses": 560,
+        "sender_parent_of_receiver": 200,
+        "receiver_parent_of_sender": 190,
+        "share_immediate_parent": 89,
+        "receiver_with_token_input": 92,
+        "trace_input_coordinate_overlap_all": 1,
+        "same_lineage_trace_input_coordinate_overlap": 0,
+        "learned_changed_packets_frozen": 40,
+        "learned_changed_delivered": 21,
+        "learned_changed_same_lineage": 17,
+        "learned_changed_receiver_with_token_input": 2,
+        "learned_changed_trace_input_overlap": 0,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.943_packet_sender_receiver_hereditary_protocol_alignment执行结果.md",
+        "studies/cognition_packet_sender_receiver_hereditary_protocol_alignment_audit_v1/result.json",
+        "studies/cognition_packet_sender_receiver_hereditary_protocol_alignment_audit_v1/run.py",
+        "studies/cognition_packet_sender_receiver_hereditary_protocol_alignment_audit_v1/test_result.py"
+      ],
+      "claim_boundary": "Observational hereditary/ecological protocol alignment audit only. High kin pairing with sparse cross-field coordinate overlap does not establish receiver competence, hard capacity failure, linkage/decoder/targeting necessity, fitness, Selection or production-default admission."
     }
   ]
 }

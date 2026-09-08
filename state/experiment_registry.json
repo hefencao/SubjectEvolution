@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_RUN_IDENTITY_REPAIR_SOURCE_FIRST",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT"
+    "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_RESULT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -58187,17 +58187,17 @@
     {
       "id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT",
       "type": "EXPERIMENT",
-      "status": "PLANNED_FIXED32_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT",
+      "status": "COMPLETE_FIXED32_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDITED_RESULT_REVIEW_NEXT",
       "evidence_class": "DEVELOPMENT",
       "new_mechanism": false,
       "purpose": "Replay32 fixed founder-ON intact worlds and measure all accepted packet sender/receiver hereditary alignment; v0.939 learned-changed membership is keyed by exact (run seed, source action event ID) pairs.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_RUN_IDENTITY_REPAIR_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.942_packet_sender_receiver_run_identity_repair_source-first审查.md",
+      "source_doc": "docs/迭代/v0.943_packet_sender_receiver_hereditary_protocol_alignment执行结果.md",
       "context_docs": [
+        "docs/迭代/v0.943_packet_sender_receiver_hereditary_protocol_alignment执行结果.md",
+        "studies/cognition_packet_sender_receiver_hereditary_protocol_alignment_audit_v1/result.json",
         "docs/迭代/v0.942_packet_sender_receiver_run_identity_repair_source-first审查.md",
-        "studies/cognition_packet_sender_receiver_run_identity_repair_review_v1/review.json",
-        "docs/迭代/v0.941_packet_sender_receiver_hereditary_protocol_alignment机械预检.md",
-        "studies/cognition_packet_sender_receiver_hereditary_protocol_alignment_preflight_v1/preflight.json"
+        "docs/迭代/v0.940_scalar_input_address_protocol_alignment_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -58253,7 +58253,17 @@
         "preflight_sha256": "4ede8d9b4d652a3e3f093e95627f3148c69548ca0dcd725ce7d18c8070ea8c07",
         "production_default_change_authorized": false,
         "run_identity_repair_sha256": "82654d3f6771e7ff90c39e7ad3306bede141782798dba2afbf1ec39fcca106c2",
-        "frozen_learned_changed_seed_action_pairs": 40
+        "frozen_learned_changed_seed_action_pairs": 40,
+        "execution_complete": true,
+        "execution_contracts": "16/16",
+        "result_sha256": "f0b2c41a572aa8bbe59ce92b7dfbec8fb171a037a9b58af34538d07e49c401e5",
+        "all_first_responses": 598,
+        "same_lineage_first_responses": 560,
+        "learned_changed_delivered_first_responses": 21,
+        "learned_changed_same_lineage_first_responses": 17,
+        "trace_input_coordinate_overlap_all": 1,
+        "trace_input_coordinate_overlap_same_lineage": 0,
+        "trace_input_coordinate_overlap_learned_changed": 0
       },
       "development_seeds": [
         996101,
@@ -58291,11 +58301,14 @@
       ],
       "evidence_ids": [
         "EVID-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-PREFLIGHT",
-        "EVID-SUBJECT-VM-PACKET-SENDER-RECEIVER-RUN-IDENTITY-REPAIR"
+        "EVID-SUBJECT-VM-PACKET-SENDER-RECEIVER-RUN-IDENTITY-REPAIR",
+        "EVID-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-ALIGNMENT-AUDIT"
       ],
       "formal_evidence": false,
-      "result_summary": "Reauthorized fixed32 hereditary protocol-alignment audit after run-local action-ID repair; no scientific result yet.",
-      "next_experiment_ids": []
+      "result_summary": "Fixed32 replay exact. 560/598 packet receiver first responses are same-lineage and immediate parent/sibling relations are common, yet sender-trace→receiver-token-input coordinate overlap is only1/598 and0 among same-lineage or learned-changed subsets. Ecological kin pairing is abundant; inherited cross-field protocol alignment is not.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_RESULT_SOURCE_FIRST"
+      ]
     },
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_RUN_IDENTITY_REPAIR_SOURCE_FIRST",
@@ -58406,6 +58419,75 @@
       "next_experiment_ids": [
         "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT"
       ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PLANNED_HEREDITARY_CROSS_FIELD_PROTOCOL_ALIGNMENT_ATTRIBUTION",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Attribute why highly kin-biased packet communication still lacks sender-trace/receiver-input coordinate convention, before admitting any linkage, decoder, targeting or input architecture change.",
+      "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT",
+      "source_doc": "docs/迭代/v0.943_packet_sender_receiver_hereditary_protocol_alignment执行结果.md",
+      "context_docs": [
+        "docs/迭代/v0.943_packet_sender_receiver_hereditary_protocol_alignment执行结果.md",
+        "studies/cognition_packet_sender_receiver_hereditary_protocol_alignment_audit_v1/result.json",
+        "docs/迭代/v0.940_scalar_input_address_protocol_alignment_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation in source-first review.",
+        "Do not infer hard graph capacity failure from coordinate mismatch.",
+        "Audit existing whole-node heredity, founder genesis and independent input/trace mutation ownership first.",
+        "No Knowledge-specific decoder or coordinate semantic label.",
+        "No rate/schema/targeting/default change."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "source_first_only": true,
+        "result_sha256": "f0b2c41a572aa8bbe59ce92b7dfbec8fb171a037a9b58af34538d07e49c401e5",
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [
+        996101,
+        996102,
+        996103,
+        996104,
+        996105,
+        996106,
+        996107,
+        996108,
+        996109,
+        996110,
+        996111,
+        996112,
+        996113,
+        996114,
+        996115,
+        996116,
+        996117,
+        996118,
+        996119,
+        996120,
+        996121,
+        996122,
+        996123,
+        996124,
+        996125,
+        996126,
+        996127,
+        996128,
+        996129,
+        996130,
+        996131,
+        996132
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-ALIGNMENT-AUDIT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned source-first attribution of cross-field protocol alignment boundary.",
+      "next_experiment_ids": []
     }
   ]
 }

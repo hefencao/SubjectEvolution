@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.942已修复v0.941跨world learned-changed subset identity：ordinary `intent_id=carrier_id ^ tick_bits`不含run seed，因此40个事件改为exact `(seed, source_action_event_id)` pair。第一次hereditary audit在final contract fail-close且未生成result，不属于科学negative。
+v0.943固定32-world hereditary protocol audit已完成：598个actual receiver首响应中560个同lineage，但sender trace→receiver epistemic input coordinate overlap只有1/598，且same-lineage与learned-changed subset均为0。生态近亲配对充足，cross-field通信协议对齐仍稀疏。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_RUN_IDENTITY_REPAIR_SOURCE_FIRST`
+active experiment：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT`
 
-next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT`
+next：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_RESULT_SOURCE_FIRST`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HERE
 
 ## 4. 下一动作
 
-重新执行固定996101..996132的32个founder-ON intact worlds（8192 steps）。all accepted packet仍是primary；learned-changed subset按v0.942冻结的40个`(seed,event)` pair匹配。逐seedfirst-response必须重放v0.939 intact，禁止换seed、延窗、改schema/rate/targeting。
+零Simulation source-first审查existing whole-node heredity、founder genesis、input/trace独立mutation与NGLK/GenomeOrganization边界，解释为何高度近亲packet pairing仍未形成trace↔input互补协议。禁止直接新增Knowledge decoder、multi-input node、coordinate语义、rate/schema/targeting调整。
 
 ## 5. 类型化任务进度树
 

@@ -2804,7 +2804,7 @@
         }
       ],
       "next_experiment_ids": [
-        "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT"
+        "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_RESULT_SOURCE_FIRST"
       ],
       "note": "Fixed8 founder-ON integrated worlds; read-only supply/coverage only, no content/response success gate, receiver mutation, semantic coordinate or tuning."
     },
@@ -6349,7 +6349,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT"
+    "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_RESULT_SOURCE_FIRST"
   ],
-  "note": "v0.942 repairs cross-world learned-changed membership to exact (seed, source_action_event_id) pairs; first hereditary audit fail-closed with no result. Same fixed32 intact ancestry/protocol audit is reauthorized without schema/rate/targeting change."
+  "note": "v0.943 fixed32 intact replay: 560/598 accepted packet first responses same-lineage, but sender trace→receiver token-input coordinate overlap only1/598 and0 for same-lineage/learned-changed subsets. Next is zero-Simulation cross-field protocol organization attribution; no decoder/schema/rate/targeting change."
 }

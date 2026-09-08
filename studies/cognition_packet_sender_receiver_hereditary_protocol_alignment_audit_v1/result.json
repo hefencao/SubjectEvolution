@@ -1,0 +1,1300 @@
+{
+  "schema": "se-packet-sender-receiver-hereditary-protocol-alignment-audit-v1",
+  "status": "FIXED32_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDITED_RESULT_REVIEW_NEXT",
+  "preflight_sha256": "4ede8d9b4d652a3e3f093e95627f3148c69548ca0dcd725ce7d18c8070ea8c07",
+  "run_identity_repair_sha256": "82654d3f6771e7ff90c39e7ad3306bede141782798dba2afbf1ec39fcca106c2",
+  "base_v0939_sha256": "0fb0e81999267fb427279e85484d1f84747ffef41dd88c5d82af6894a9a20c03",
+  "panel": {
+    "seeds": [
+      996101,
+      996102,
+      996103,
+      996104,
+      996105,
+      996106,
+      996107,
+      996108,
+      996109,
+      996110,
+      996111,
+      996112,
+      996113,
+      996114,
+      996115,
+      996116,
+      996117,
+      996118,
+      996119,
+      996120,
+      996121,
+      996122,
+      996123,
+      996124,
+      996125,
+      996126,
+      996127,
+      996128,
+      996129,
+      996130,
+      996131,
+      996132
+    ],
+    "ticks": 256,
+    "founder_on": true,
+    "learning_intact": true,
+    "simulation_runs": 32,
+    "logical_world_steps": 8192
+  },
+  "summary": {
+    "all_packet_senders": 1010,
+    "all_first_responses": 598,
+    "all_relation": {
+      "same_lineage": 560,
+      "sender_parent_of_receiver": 200,
+      "receiver_parent_of_sender": 190,
+      "share_immediate_parent": 89,
+      "same_entity": 0,
+      "trace_input_coordinate_overlap": 1,
+      "sender_has_trace": 598,
+      "receiver_has_token_input": 92
+    },
+    "learned_changed_packets_frozen": 40,
+    "learned_changed_delivered_first_responses": 21,
+    "learned_changed_relation": {
+      "same_lineage": 17,
+      "sender_parent_of_receiver": 8,
+      "receiver_parent_of_sender": 3,
+      "share_immediate_parent": 3,
+      "same_entity": 0,
+      "trace_input_coordinate_overlap": 0,
+      "sender_has_trace": 21,
+      "receiver_has_token_input": 2
+    },
+    "learned_changed_direct_coordinate_overlap": 0,
+    "same_lineage_and_trace_input_overlap_all": 0,
+    "same_lineage_and_trace_input_overlap_changed": 0,
+    "births": 1574,
+    "deaths": 294,
+    "alive": 2048
+  },
+  "per_seed_replay": [
+    {
+      "seed": 996101,
+      "packet_senders": 27,
+      "first_responses": 17,
+      "births": 54,
+      "deaths": 14,
+      "alive": 64,
+      "expected_packet_senders": 27,
+      "expected_first_responses": 17,
+      "replay_exact": true
+    },
+    {
+      "seed": 996102,
+      "packet_senders": 32,
+      "first_responses": 22,
+      "births": 45,
+      "deaths": 5,
+      "alive": 64,
+      "expected_packet_senders": 32,
+      "expected_first_responses": 22,
+      "replay_exact": true
+    },
+    {
+      "seed": 996103,
+      "packet_senders": 30,
+      "first_responses": 22,
+      "births": 42,
+      "deaths": 2,
+      "alive": 64,
+      "expected_packet_senders": 30,
+      "expected_first_responses": 22,
+      "replay_exact": true
+    },
+    {
+      "seed": 996104,
+      "packet_senders": 55,
+      "first_responses": 33,
+      "births": 53,
+      "deaths": 13,
+      "alive": 64,
+      "expected_packet_senders": 55,
+      "expected_first_responses": 33,
+      "replay_exact": true
+    },
+    {
+      "seed": 996105,
+      "packet_senders": 56,
+      "first_responses": 27,
+      "births": 54,
+      "deaths": 14,
+      "alive": 64,
+      "expected_packet_senders": 56,
+      "expected_first_responses": 27,
+      "replay_exact": true
+    },
+    {
+      "seed": 996106,
+      "packet_senders": 52,
+      "first_responses": 24,
+      "births": 52,
+      "deaths": 12,
+      "alive": 64,
+      "expected_packet_senders": 52,
+      "expected_first_responses": 24,
+      "replay_exact": true
+    },
+    {
+      "seed": 996107,
+      "packet_senders": 26,
+      "first_responses": 13,
+      "births": 50,
+      "deaths": 10,
+      "alive": 64,
+      "expected_packet_senders": 26,
+      "expected_first_responses": 13,
+      "replay_exact": true
+    },
+    {
+      "seed": 996108,
+      "packet_senders": 28,
+      "first_responses": 14,
+      "births": 51,
+      "deaths": 11,
+      "alive": 64,
+      "expected_packet_senders": 28,
+      "expected_first_responses": 14,
+      "replay_exact": true
+    },
+    {
+      "seed": 996109,
+      "packet_senders": 46,
+      "first_responses": 31,
+      "births": 48,
+      "deaths": 8,
+      "alive": 64,
+      "expected_packet_senders": 46,
+      "expected_first_responses": 31,
+      "replay_exact": true
+    },
+    {
+      "seed": 996110,
+      "packet_senders": 9,
+      "first_responses": 5,
+      "births": 48,
+      "deaths": 8,
+      "alive": 64,
+      "expected_packet_senders": 9,
+      "expected_first_responses": 5,
+      "replay_exact": true
+    },
+    {
+      "seed": 996111,
+      "packet_senders": 33,
+      "first_responses": 16,
+      "births": 51,
+      "deaths": 11,
+      "alive": 64,
+      "expected_packet_senders": 33,
+      "expected_first_responses": 16,
+      "replay_exact": true
+    },
+    {
+      "seed": 996112,
+      "packet_senders": 59,
+      "first_responses": 38,
+      "births": 55,
+      "deaths": 15,
+      "alive": 64,
+      "expected_packet_senders": 59,
+      "expected_first_responses": 38,
+      "replay_exact": true
+    },
+    {
+      "seed": 996113,
+      "packet_senders": 39,
+      "first_responses": 23,
+      "births": 49,
+      "deaths": 9,
+      "alive": 64,
+      "expected_packet_senders": 39,
+      "expected_first_responses": 23,
+      "replay_exact": true
+    },
+    {
+      "seed": 996114,
+      "packet_senders": 14,
+      "first_responses": 9,
+      "births": 54,
+      "deaths": 14,
+      "alive": 64,
+      "expected_packet_senders": 14,
+      "expected_first_responses": 9,
+      "replay_exact": true
+    },
+    {
+      "seed": 996115,
+      "packet_senders": 31,
+      "first_responses": 19,
+      "births": 45,
+      "deaths": 5,
+      "alive": 64,
+      "expected_packet_senders": 31,
+      "expected_first_responses": 19,
+      "replay_exact": true
+    },
+    {
+      "seed": 996116,
+      "packet_senders": 15,
+      "first_responses": 8,
+      "births": 45,
+      "deaths": 5,
+      "alive": 64,
+      "expected_packet_senders": 15,
+      "expected_first_responses": 8,
+      "replay_exact": true
+    },
+    {
+      "seed": 996117,
+      "packet_senders": 50,
+      "first_responses": 31,
+      "births": 48,
+      "deaths": 8,
+      "alive": 64,
+      "expected_packet_senders": 50,
+      "expected_first_responses": 31,
+      "replay_exact": true
+    },
+    {
+      "seed": 996118,
+      "packet_senders": 13,
+      "first_responses": 7,
+      "births": 45,
+      "deaths": 5,
+      "alive": 64,
+      "expected_packet_senders": 13,
+      "expected_first_responses": 7,
+      "replay_exact": true
+    },
+    {
+      "seed": 996119,
+      "packet_senders": 37,
+      "first_responses": 24,
+      "births": 47,
+      "deaths": 7,
+      "alive": 64,
+      "expected_packet_senders": 37,
+      "expected_first_responses": 24,
+      "replay_exact": true
+    },
+    {
+      "seed": 996120,
+      "packet_senders": 9,
+      "first_responses": 5,
+      "births": 45,
+      "deaths": 5,
+      "alive": 64,
+      "expected_packet_senders": 9,
+      "expected_first_responses": 5,
+      "replay_exact": true
+    },
+    {
+      "seed": 996121,
+      "packet_senders": 21,
+      "first_responses": 13,
+      "births": 47,
+      "deaths": 7,
+      "alive": 64,
+      "expected_packet_senders": 21,
+      "expected_first_responses": 13,
+      "replay_exact": true
+    },
+    {
+      "seed": 996122,
+      "packet_senders": 26,
+      "first_responses": 14,
+      "births": 51,
+      "deaths": 11,
+      "alive": 64,
+      "expected_packet_senders": 26,
+      "expected_first_responses": 14,
+      "replay_exact": true
+    },
+    {
+      "seed": 996123,
+      "packet_senders": 8,
+      "first_responses": 6,
+      "births": 44,
+      "deaths": 4,
+      "alive": 64,
+      "expected_packet_senders": 8,
+      "expected_first_responses": 6,
+      "replay_exact": true
+    },
+    {
+      "seed": 996124,
+      "packet_senders": 40,
+      "first_responses": 23,
+      "births": 59,
+      "deaths": 19,
+      "alive": 64,
+      "expected_packet_senders": 40,
+      "expected_first_responses": 23,
+      "replay_exact": true
+    },
+    {
+      "seed": 996125,
+      "packet_senders": 28,
+      "first_responses": 16,
+      "births": 55,
+      "deaths": 15,
+      "alive": 64,
+      "expected_packet_senders": 28,
+      "expected_first_responses": 16,
+      "replay_exact": true
+    },
+    {
+      "seed": 996126,
+      "packet_senders": 38,
+      "first_responses": 23,
+      "births": 51,
+      "deaths": 11,
+      "alive": 64,
+      "expected_packet_senders": 38,
+      "expected_first_responses": 23,
+      "replay_exact": true
+    },
+    {
+      "seed": 996127,
+      "packet_senders": 31,
+      "first_responses": 15,
+      "births": 49,
+      "deaths": 9,
+      "alive": 64,
+      "expected_packet_senders": 31,
+      "expected_first_responses": 15,
+      "replay_exact": true
+    },
+    {
+      "seed": 996128,
+      "packet_senders": 11,
+      "first_responses": 7,
+      "births": 45,
+      "deaths": 5,
+      "alive": 64,
+      "expected_packet_senders": 11,
+      "expected_first_responses": 7,
+      "replay_exact": true
+    },
+    {
+      "seed": 996129,
+      "packet_senders": 31,
+      "first_responses": 21,
+      "births": 47,
+      "deaths": 7,
+      "alive": 64,
+      "expected_packet_senders": 31,
+      "expected_first_responses": 21,
+      "replay_exact": true
+    },
+    {
+      "seed": 996130,
+      "packet_senders": 26,
+      "first_responses": 22,
+      "births": 46,
+      "deaths": 6,
+      "alive": 64,
+      "expected_packet_senders": 26,
+      "expected_first_responses": 22,
+      "replay_exact": true
+    },
+    {
+      "seed": 996131,
+      "packet_senders": 62,
+      "first_responses": 33,
+      "births": 54,
+      "deaths": 14,
+      "alive": 64,
+      "expected_packet_senders": 62,
+      "expected_first_responses": 33,
+      "replay_exact": true
+    },
+    {
+      "seed": 996132,
+      "packet_senders": 27,
+      "first_responses": 17,
+      "births": 45,
+      "deaths": 5,
+      "alive": 64,
+      "expected_packet_senders": 27,
+      "expected_first_responses": 17,
+      "replay_exact": true
+    }
+  ],
+  "learned_changed_delivered_records": [
+    {
+      "seed": 996107,
+      "source_action_event_id": 408021893133,
+      "sender": {
+        "entity_id": 13,
+        "subject_id": 1000000024,
+        "lineage_id": 13,
+        "generation": 0,
+        "parent_entity_ids": [],
+        "emit_tick": 95,
+        "trace_coordinates": [
+          20
+        ]
+      },
+      "receiver": {
+        "entity_id": 34,
+        "subject_id": 1000000057,
+        "lineage_id": 13,
+        "generation": 1,
+        "parent_entity_ids": [
+          13
+        ],
+        "input_coordinates": []
+      },
+      "relation": {
+        "same_lineage": true,
+        "sender_parent_of_receiver": true,
+        "receiver_parent_of_sender": false,
+        "share_immediate_parent": false,
+        "same_entity": false
+      },
+      "trace_input_coordinate_overlap": [],
+      "receipt_tick": 98,
+      "response_tick": 98,
+      "learned_changed_coordinates": [
+        20
+      ],
+      "learned_changed_coordinate_receiver_input_overlap": []
+    },
+    {
+      "seed": 996108,
+      "source_action_event_id": 1047972020274,
+      "sender": {
+        "entity_id": 50,
+        "subject_id": 1000000073,
+        "lineage_id": 2,
+        "generation": 2,
+        "parent_entity_ids": [
+          30
+        ],
+        "emit_tick": 244,
+        "trace_coordinates": [
+          22
+        ]
+      },
+      "receiver": {
+        "entity_id": 49,
+        "subject_id": 1000000072,
+        "lineage_id": 24,
+        "generation": 1,
+        "parent_entity_ids": [
+          24
+        ],
+        "input_coordinates": []
+      },
+      "relation": {
+        "same_lineage": false,
+        "sender_parent_of_receiver": false,
+        "receiver_parent_of_sender": false,
+        "share_immediate_parent": false,
+        "same_entity": false
+      },
+      "trace_input_coordinate_overlap": [],
+      "receipt_tick": 245,
+      "response_tick": 245,
+      "learned_changed_coordinates": [
+        22
+      ],
+      "learned_changed_coordinate_receiver_input_overlap": []
+    },
+    {
+      "seed": 996109,
+      "source_action_event_id": 880468295743,
+      "sender": {
+        "entity_id": 63,
+        "subject_id": 1000000086,
+        "lineage_id": 21,
+        "generation": 1,
+        "parent_entity_ids": [
+          21
+        ],
+        "emit_tick": 205,
+        "trace_coordinates": [
+          20
+        ]
+      },
+      "receiver": {
+        "entity_id": 43,
+        "subject_id": 1000000066,
+        "lineage_id": 21,
+        "generation": 1,
+        "parent_entity_ids": [
+          21
+        ],
+        "input_coordinates": []
+      },
+      "relation": {
+        "same_lineage": true,
+        "sender_parent_of_receiver": false,
+        "receiver_parent_of_sender": false,
+        "share_immediate_parent": true,
+        "same_entity": false
+      },
+      "trace_input_coordinate_overlap": [],
+      "receipt_tick": 206,
+      "response_tick": 206,
+      "learned_changed_coordinates": [
+        20
+      ],
+      "learned_changed_coordinate_receiver_input_overlap": []
+    },
+    {
+      "seed": 996111,
+      "source_action_event_id": 562640715803,
+      "sender": {
+        "entity_id": 27,
+        "subject_id": 1000000050,
+        "lineage_id": 9,
+        "generation": 1,
+        "parent_entity_ids": [
+          9
+        ],
+        "emit_tick": 131,
+        "trace_coordinates": [
+          22
+        ]
+      },
+      "receiver": {
+        "entity_id": 47,
+        "subject_id": 1000000070,
+        "lineage_id": 9,
+        "generation": 2,
+        "parent_entity_ids": [
+          27
+        ],
+        "input_coordinates": []
+      },
+      "relation": {
+        "same_lineage": true,
+        "sender_parent_of_receiver": true,
+        "receiver_parent_of_sender": false,
+        "share_immediate_parent": false,
+        "same_entity": false
+      },
+      "trace_input_coordinate_overlap": [],
+      "receipt_tick": 133,
+      "response_tick": 133,
+      "learned_changed_coordinates": [
+        22
+      ],
+      "learned_changed_coordinate_receiver_input_overlap": []
+    },
+    {
+      "seed": 996111,
+      "source_action_event_id": 648540061729,
+      "sender": {
+        "entity_id": 33,
+        "subject_id": 1000000056,
+        "lineage_id": 9,
+        "generation": 2,
+        "parent_entity_ids": [
+          27
+        ],
+        "emit_tick": 151,
+        "trace_coordinates": [
+          22
+        ]
+      },
+      "receiver": {
+        "entity_id": 9,
+        "subject_id": 1000000016,
+        "lineage_id": 9,
+        "generation": 0,
+        "parent_entity_ids": [],
+        "input_coordinates": []
+      },
+      "relation": {
+        "same_lineage": true,
+        "sender_parent_of_receiver": false,
+        "receiver_parent_of_sender": false,
+        "share_immediate_parent": false,
+        "same_entity": false
+      },
+      "trace_input_coordinate_overlap": [],
+      "receipt_tick": 153,
+      "response_tick": 153,
+      "learned_changed_coordinates": [
+        22
+      ],
+      "learned_changed_coordinate_receiver_input_overlap": []
+    },
+    {
+      "seed": 996111,
+      "source_action_event_id": 725849473065,
+      "sender": {
+        "entity_id": 41,
+        "subject_id": 1000000064,
+        "lineage_id": 9,
+        "generation": 1,
+        "parent_entity_ids": [
+          9
+        ],
+        "emit_tick": 169,
+        "trace_coordinates": [
+          22
+        ]
+      },
+      "receiver": {
+        "entity_id": 64,
+        "subject_id": 1000000087,
+        "lineage_id": 9,
+        "generation": 1,
+        "parent_entity_ids": [
+          9
+        ],
+        "input_coordinates": []
+      },
+      "relation": {
+        "same_lineage": true,
+        "sender_parent_of_receiver": false,
+        "receiver_parent_of_sender": false,
+        "share_immediate_parent": true,
+        "same_entity": false
+      },
+      "trace_input_coordinate_overlap": [],
+      "receipt_tick": 170,
+      "response_tick": 170,
+      "learned_changed_coordinates": [
+        22
+      ],
+      "learned_changed_coordinate_receiver_input_overlap": []
+    },
+    {
+      "seed": 996113,
+      "source_action_event_id": 523986010141,
+      "sender": {
+        "entity_id": 29,
+        "subject_id": 1000000052,
+        "lineage_id": 1,
+        "generation": 1,
+        "parent_entity_ids": [
+          1
+        ],
+        "emit_tick": 122,
+        "trace_coordinates": [
+          7
+        ]
+      },
+      "receiver": {
+        "entity_id": 56,
+        "subject_id": 1000000079,
+        "lineage_id": 12,
+        "generation": 1,
+        "parent_entity_ids": [
+          12
+        ],
+        "input_coordinates": []
+      },
+      "relation": {
+        "same_lineage": false,
+        "sender_parent_of_receiver": false,
+        "receiver_parent_of_sender": false,
+        "share_immediate_parent": false,
+        "same_entity": false
+      },
+      "trace_input_coordinate_overlap": [],
+      "receipt_tick": 123,
+      "response_tick": 123,
+      "learned_changed_coordinates": [
+        7
+      ],
+      "learned_changed_coordinate_receiver_input_overlap": []
+    },
+    {
+      "seed": 996113,
+      "source_action_event_id": 549755813917,
+      "sender": {
+        "entity_id": 29,
+        "subject_id": 1000000052,
+        "lineage_id": 1,
+        "generation": 1,
+        "parent_entity_ids": [
+          1
+        ],
+        "emit_tick": 128,
+        "trace_coordinates": [
+          7
+        ]
+      },
+      "receiver": {
+        "entity_id": 1,
+        "subject_id": 1000000000,
+        "lineage_id": 1,
+        "generation": 0,
+        "parent_entity_ids": [],
+        "input_coordinates": []
+      },
+      "relation": {
+        "same_lineage": true,
+        "sender_parent_of_receiver": false,
+        "receiver_parent_of_sender": true,
+        "share_immediate_parent": false,
+        "same_entity": false
+      },
+      "trace_input_coordinate_overlap": [],
+      "receipt_tick": 129,
+      "response_tick": 129,
+      "learned_changed_coordinates": [
+        7
+      ],
+      "learned_changed_coordinate_receiver_input_overlap": []
+    },
+    {
+      "seed": 996113,
+      "source_action_event_id": 627065225217,
+      "sender": {
+        "entity_id": 1,
+        "subject_id": 1000000000,
+        "lineage_id": 1,
+        "generation": 0,
+        "parent_entity_ids": [],
+        "emit_tick": 146,
+        "trace_coordinates": [
+          7
+        ]
+      },
+      "receiver": {
+        "entity_id": 38,
+        "subject_id": 1000000061,
+        "lineage_id": 12,
+        "generation": 1,
+        "parent_entity_ids": [
+          12
+        ],
+        "input_coordinates": []
+      },
+      "relation": {
+        "same_lineage": false,
+        "sender_parent_of_receiver": false,
+        "receiver_parent_of_sender": false,
+        "share_immediate_parent": false,
+        "same_entity": false
+      },
+      "trace_input_coordinate_overlap": [],
+      "receipt_tick": 149,
+      "response_tick": 149,
+      "learned_changed_coordinates": [
+        7
+      ],
+      "learned_changed_coordinate_receiver_input_overlap": []
+    },
+    {
+      "seed": 996113,
+      "source_action_event_id": 670014898198,
+      "sender": {
+        "entity_id": 22,
+        "subject_id": 1000000042,
+        "lineage_id": 22,
+        "generation": 0,
+        "parent_entity_ids": [],
+        "emit_tick": 156,
+        "trace_coordinates": [
+          19
+        ]
+      },
+      "receiver": {
+        "entity_id": 60,
+        "subject_id": 1000000083,
+        "lineage_id": 22,
+        "generation": 1,
+        "parent_entity_ids": [
+          22
+        ],
+        "input_coordinates": []
+      },
+      "relation": {
+        "same_lineage": true,
+        "sender_parent_of_receiver": true,
+        "receiver_parent_of_sender": false,
+        "share_immediate_parent": false,
+        "same_entity": false
+      },
+      "trace_input_coordinate_overlap": [],
+      "receipt_tick": 159,
+      "response_tick": 159,
+      "learned_changed_coordinates": [
+        19
+      ],
+      "learned_changed_coordinate_receiver_input_overlap": []
+    },
+    {
+      "seed": 996113,
+      "source_action_event_id": 734439407683,
+      "sender": {
+        "entity_id": 67,
+        "subject_id": 1000000090,
+        "lineage_id": 22,
+        "generation": 2,
+        "parent_entity_ids": [
+          30
+        ],
+        "emit_tick": 171,
+        "trace_coordinates": [
+          19
+        ]
+      },
+      "receiver": {
+        "entity_id": 59,
+        "subject_id": 1000000082,
+        "lineage_id": 22,
+        "generation": 1,
+        "parent_entity_ids": [
+          22
+        ],
+        "input_coordinates": []
+      },
+      "relation": {
+        "same_lineage": true,
+        "sender_parent_of_receiver": false,
+        "receiver_parent_of_sender": false,
+        "share_immediate_parent": false,
+        "same_entity": false
+      },
+      "trace_input_coordinate_overlap": [],
+      "receipt_tick": 172,
+      "response_tick": 172,
+      "learned_changed_coordinates": [
+        19
+      ],
+      "learned_changed_coordinate_receiver_input_overlap": []
+    },
+    {
+      "seed": 996113,
+      "source_action_event_id": 798863917116,
+      "sender": {
+        "entity_id": 60,
+        "subject_id": 1000000083,
+        "lineage_id": 22,
+        "generation": 1,
+        "parent_entity_ids": [
+          22
+        ],
+        "emit_tick": 186,
+        "trace_coordinates": [
+          19
+        ]
+      },
+      "receiver": {
+        "entity_id": 59,
+        "subject_id": 1000000082,
+        "lineage_id": 22,
+        "generation": 1,
+        "parent_entity_ids": [
+          22
+        ],
+        "input_coordinates": []
+      },
+      "relation": {
+        "same_lineage": true,
+        "sender_parent_of_receiver": false,
+        "receiver_parent_of_sender": false,
+        "share_immediate_parent": true,
+        "same_entity": false
+      },
+      "trace_input_coordinate_overlap": [],
+      "receipt_tick": 187,
+      "response_tick": 187,
+      "learned_changed_coordinates": [
+        19
+      ],
+      "learned_changed_coordinate_receiver_input_overlap": []
+    },
+    {
+      "seed": 996113,
+      "source_action_event_id": 833223655483,
+      "sender": {
+        "entity_id": 59,
+        "subject_id": 1000000082,
+        "lineage_id": 22,
+        "generation": 1,
+        "parent_entity_ids": [
+          22
+        ],
+        "emit_tick": 194,
+        "trace_coordinates": [
+          19
+        ]
+      },
+      "receiver": {
+        "entity_id": 67,
+        "subject_id": 1000000090,
+        "lineage_id": 22,
+        "generation": 2,
+        "parent_entity_ids": [
+          30
+        ],
+        "input_coordinates": []
+      },
+      "relation": {
+        "same_lineage": true,
+        "sender_parent_of_receiver": false,
+        "receiver_parent_of_sender": false,
+        "share_immediate_parent": false,
+        "same_entity": false
+      },
+      "trace_input_coordinate_overlap": [],
+      "receipt_tick": 195,
+      "response_tick": 195,
+      "learned_changed_coordinates": [
+        19
+      ],
+      "learned_changed_coordinate_receiver_input_overlap": []
+    },
+    {
+      "seed": 996113,
+      "source_action_event_id": 1039382085633,
+      "sender": {
+        "entity_id": 1,
+        "subject_id": 1000000000,
+        "lineage_id": 1,
+        "generation": 0,
+        "parent_entity_ids": [],
+        "emit_tick": 242,
+        "trace_coordinates": [
+          7
+        ]
+      },
+      "receiver": {
+        "entity_id": 14,
+        "subject_id": 1000000026,
+        "lineage_id": 14,
+        "generation": 0,
+        "parent_entity_ids": [],
+        "input_coordinates": []
+      },
+      "relation": {
+        "same_lineage": false,
+        "sender_parent_of_receiver": false,
+        "receiver_parent_of_sender": false,
+        "share_immediate_parent": false,
+        "same_entity": false
+      },
+      "trace_input_coordinate_overlap": [],
+      "receipt_tick": 244,
+      "response_tick": 244,
+      "learned_changed_coordinates": [
+        7
+      ],
+      "learned_changed_coordinate_receiver_input_overlap": []
+    },
+    {
+      "seed": 996114,
+      "source_action_event_id": 231928233997,
+      "sender": {
+        "entity_id": 13,
+        "subject_id": 1000000024,
+        "lineage_id": 13,
+        "generation": 0,
+        "parent_entity_ids": [],
+        "emit_tick": 54,
+        "trace_coordinates": [
+          20
+        ]
+      },
+      "receiver": {
+        "entity_id": 32,
+        "subject_id": 1000000055,
+        "lineage_id": 13,
+        "generation": 1,
+        "parent_entity_ids": [
+          13
+        ],
+        "input_coordinates": []
+      },
+      "relation": {
+        "same_lineage": true,
+        "sender_parent_of_receiver": true,
+        "receiver_parent_of_sender": false,
+        "share_immediate_parent": false,
+        "same_entity": false
+      },
+      "trace_input_coordinate_overlap": [],
+      "receipt_tick": 57,
+      "response_tick": 57,
+      "learned_changed_coordinates": [
+        20
+      ],
+      "learned_changed_coordinate_receiver_input_overlap": []
+    },
+    {
+      "seed": 996116,
+      "source_action_event_id": 627065225230,
+      "sender": {
+        "entity_id": 14,
+        "subject_id": 1000000026,
+        "lineage_id": 14,
+        "generation": 0,
+        "parent_entity_ids": [],
+        "emit_tick": 146,
+        "trace_coordinates": [
+          19
+        ]
+      },
+      "receiver": {
+        "entity_id": 59,
+        "subject_id": 1000000082,
+        "lineage_id": 14,
+        "generation": 1,
+        "parent_entity_ids": [
+          14
+        ],
+        "input_coordinates": []
+      },
+      "relation": {
+        "same_lineage": true,
+        "sender_parent_of_receiver": true,
+        "receiver_parent_of_sender": false,
+        "share_immediate_parent": false,
+        "same_entity": false
+      },
+      "trace_input_coordinate_overlap": [],
+      "receipt_tick": 147,
+      "response_tick": 147,
+      "learned_changed_coordinates": [
+        19
+      ],
+      "learned_changed_coordinate_receiver_input_overlap": []
+    },
+    {
+      "seed": 996116,
+      "source_action_event_id": 906238099515,
+      "sender": {
+        "entity_id": 59,
+        "subject_id": 1000000082,
+        "lineage_id": 14,
+        "generation": 1,
+        "parent_entity_ids": [
+          14
+        ],
+        "emit_tick": 211,
+        "trace_coordinates": [
+          19
+        ]
+      },
+      "receiver": {
+        "entity_id": 14,
+        "subject_id": 1000000026,
+        "lineage_id": 14,
+        "generation": 0,
+        "parent_entity_ids": [],
+        "input_coordinates": []
+      },
+      "relation": {
+        "same_lineage": true,
+        "sender_parent_of_receiver": false,
+        "receiver_parent_of_sender": true,
+        "share_immediate_parent": false,
+        "same_entity": false
+      },
+      "trace_input_coordinate_overlap": [],
+      "receipt_tick": 214,
+      "response_tick": 214,
+      "learned_changed_coordinates": [
+        19
+      ],
+      "learned_changed_coordinate_receiver_input_overlap": []
+    },
+    {
+      "seed": 996122,
+      "source_action_event_id": 386547056648,
+      "sender": {
+        "entity_id": 8,
+        "subject_id": 1000000014,
+        "lineage_id": 8,
+        "generation": 0,
+        "parent_entity_ids": [],
+        "emit_tick": 90,
+        "trace_coordinates": [
+          22
+        ]
+      },
+      "receiver": {
+        "entity_id": 52,
+        "subject_id": 1000000075,
+        "lineage_id": 8,
+        "generation": 1,
+        "parent_entity_ids": [
+          8
+        ],
+        "input_coordinates": []
+      },
+      "relation": {
+        "same_lineage": true,
+        "sender_parent_of_receiver": true,
+        "receiver_parent_of_sender": false,
+        "share_immediate_parent": false,
+        "same_entity": false
+      },
+      "trace_input_coordinate_overlap": [],
+      "receipt_tick": 93,
+      "response_tick": 93,
+      "learned_changed_coordinates": [
+        22
+      ],
+      "learned_changed_coordinate_receiver_input_overlap": []
+    },
+    {
+      "seed": 996122,
+      "source_action_event_id": 837518622728,
+      "sender": {
+        "entity_id": 8,
+        "subject_id": 1000000014,
+        "lineage_id": 8,
+        "generation": 0,
+        "parent_entity_ids": [],
+        "emit_tick": 195,
+        "trace_coordinates": [
+          22
+        ]
+      },
+      "receiver": {
+        "entity_id": 32,
+        "subject_id": 1000000055,
+        "lineage_id": 8,
+        "generation": 1,
+        "parent_entity_ids": [
+          8
+        ],
+        "input_coordinates": []
+      },
+      "relation": {
+        "same_lineage": true,
+        "sender_parent_of_receiver": true,
+        "receiver_parent_of_sender": false,
+        "share_immediate_parent": false,
+        "same_entity": false
+      },
+      "trace_input_coordinate_overlap": [],
+      "receipt_tick": 197,
+      "response_tick": 197,
+      "learned_changed_coordinates": [
+        22
+      ],
+      "learned_changed_coordinate_receiver_input_overlap": []
+    },
+    {
+      "seed": 996129,
+      "source_action_event_id": 257698037785,
+      "sender": {
+        "entity_id": 25,
+        "subject_id": 1000000048,
+        "lineage_id": 17,
+        "generation": 1,
+        "parent_entity_ids": [
+          17
+        ],
+        "emit_tick": 60,
+        "trace_coordinates": [
+          0
+        ]
+      },
+      "receiver": {
+        "entity_id": 17,
+        "subject_id": 1000000032,
+        "lineage_id": 17,
+        "generation": 0,
+        "parent_entity_ids": [],
+        "input_coordinates": [
+          1
+        ]
+      },
+      "relation": {
+        "same_lineage": true,
+        "sender_parent_of_receiver": false,
+        "receiver_parent_of_sender": true,
+        "share_immediate_parent": false,
+        "same_entity": false
+      },
+      "trace_input_coordinate_overlap": [],
+      "receipt_tick": 61,
+      "response_tick": 61,
+      "learned_changed_coordinates": [
+        0
+      ],
+      "learned_changed_coordinate_receiver_input_overlap": []
+    },
+    {
+      "seed": 996129,
+      "source_action_event_id": 974957576209,
+      "sender": {
+        "entity_id": 17,
+        "subject_id": 1000000032,
+        "lineage_id": 17,
+        "generation": 0,
+        "parent_entity_ids": [],
+        "emit_tick": 227,
+        "trace_coordinates": [
+          0
+        ]
+      },
+      "receiver": {
+        "entity_id": 64,
+        "subject_id": 1000000087,
+        "lineage_id": 17,
+        "generation": 1,
+        "parent_entity_ids": [
+          17
+        ],
+        "input_coordinates": [
+          1
+        ]
+      },
+      "relation": {
+        "same_lineage": true,
+        "sender_parent_of_receiver": true,
+        "receiver_parent_of_sender": false,
+        "share_immediate_parent": false,
+        "same_entity": false
+      },
+      "trace_input_coordinate_overlap": [],
+      "receipt_tick": 229,
+      "response_tick": 229,
+      "learned_changed_coordinates": [
+        0
+      ],
+      "learned_changed_coordinate_receiver_input_overlap": []
+    }
+  ],
+  "execution_contracts": {
+    "fixed32_complete": true,
+    "all_fixed256": true,
+    "no_observer_pending_or_duplicates": true,
+    "per_seed_v0939_intact_replay_exact": true,
+    "all_packet_sender_count1010_replayed": true,
+    "all_first_response_count598_replayed": true,
+    "frozen_changed_pairs40_exact": true,
+    "changed_delivered_pairs21_exact": true,
+    "no_cut_arm": true,
+    "all_packet_primary_before_changed_subset": true,
+    "no_seed_replacement": true,
+    "no_window_extension": true,
+    "no_schema_rate_founder_receiver_targeting_change": true,
+    "no_coordinate_semantics": true,
+    "production_default_unchanged": true,
+    "source_review_required": true
+  },
+  "execution_contract_passed": 16,
+  "execution_contract_total": 16,
+  "simulation_runs": 32,
+  "simulation_step_calls": 8192,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_RESULT_SOURCE_FIRST",
+  "claim_boundary": "Fixed32 intact-world hereditary/ecological protocol alignment audit only. Same-lineage/immediate ancestry and structural coordinate overlap are observational. They do not establish communication benefit, semantic coordinate meaning, receiver competence, fitness, Selection, targeting mechanism need, input-capacity failure or production-default admission.",
+  "canonical_sha256": "f0b2c41a572aa8bbe59ce92b7dfbec8fb171a037a9b58af34538d07e49c401e5"
+}

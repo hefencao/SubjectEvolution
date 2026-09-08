@@ -19,7 +19,8 @@
     "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
     "docs/PROJECT_STATUS.md",
     "docs/SCIENTIFIC_ISSUES.md",
-    "docs/迭代/v0.942_packet_sender_receiver_run_identity_repair_source-first审查.md"
+    "docs/迭代/v0.942_packet_sender_receiver_run_identity_repair_source-first审查.md",
+    "docs/迭代/v0.943_packet_sender_receiver_hereditary_protocol_alignment执行结果.md"
   ],
   "required_machine_state": [
     "state/capability_registry.json",
@@ -30,16 +31,16 @@
   ],
   "active_research_line": "SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_RUN_IDENTITY_REPAIR_SOURCE_FIRST",
-    "status": "COMPLETE_RUN_LOCAL_ACTION_IDENTITY_REPAIRED_FIXED32_HEREDITARY_AUDIT_REAUTHORIZED",
-    "purpose": "Repair run-local action identity for the frozen learned-changed subset before the fixed32 hereditary protocol audit.",
-    "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT"
+    "id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT",
+    "status": "COMPLETE_FIXED32_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDITED_RESULT_REVIEW_NEXT",
+    "purpose": "Record fixed32 packet sender/receiver hereditary alignment: kin pairing is abundant while cross-field trace/input protocol alignment is sparse.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_RESULT_SOURCE_FIRST"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_RUN_IDENTITY_REPAIR_SOURCE_FIRST",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT"
+    "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_RESULT_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.942_packet_sender_receiver_run_identity_repair_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.943_packet_sender_receiver_hereditary_protocol_alignment执行结果.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -115,7 +116,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-VM-PACKET-SENDER-RECEIVER-RUN-IDENTITY-REPAIR"
+    "DEC-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-AUDIT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -128,7 +129,6 @@
     "minimum_han_characters": 80
   },
   "recent_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-DONOR-TARGET-BOOTSTRAP-AUTONOMY-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-FULL-SHARE-TARGET-BOOTSTRAP-FAMILY-ATTRIBUTION",
     "DEC-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-ROUTE-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-COMPOSITION-ENVELOPE",
@@ -143,7 +143,8 @@
     "DEC-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-EPISTEMIC-ADDRESS-MATURATION",
     "DEC-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-LEARNED-CONTENT-ADDRESS-OVERLAP-MATURATION",
     "DEC-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-CONTENT-GATED-OPERATION-READBACK",
-    "DEC-SUBJECT-VM-PACKET-SENDER-RECEIVER-RUN-IDENTITY-REPAIR"
+    "DEC-SUBJECT-VM-PACKET-SENDER-RECEIVER-RUN-IDENTITY-REPAIR",
+    "DEC-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-AUDIT"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -255,12 +256,13 @@
       "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL",
       "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_NATURAL_LEARNED_CHANGED_PACKET_RECEIVER_ADDRESS_JOINT_SUPPLY_PANEL_RESULT_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_OBSERVER",
-      "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_RUN_IDENTITY_REPAIR_SOURCE_FIRST"
+      "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_RUN_IDENTITY_REPAIR_SOURCE_FIRST",
+      "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT"
     ],
     "context_docs": [
-      "docs/迭代/v0.942_packet_sender_receiver_run_identity_repair_source-first审查.md",
-      "studies/cognition_packet_sender_receiver_run_identity_repair_review_v1/review.json",
-      "docs/迭代/v0.941_packet_sender_receiver_hereditary_protocol_alignment机械预检.md"
+      "docs/迭代/v0.943_packet_sender_receiver_hereditary_protocol_alignment执行结果.md",
+      "studies/cognition_packet_sender_receiver_hereditary_protocol_alignment_audit_v1/result.json",
+      "docs/迭代/v0.942_packet_sender_receiver_run_identity_repair_source-first审查.md"
     ],
     "paused_nodes": [
       {
@@ -348,8 +350,9 @@
     "DEC-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-EPISTEMIC-ADDRESS-MATURATION",
     "DEC-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-LEARNED-CONTENT-ADDRESS-OVERLAP-MATURATION",
     "DEC-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-CONTENT-GATED-OPERATION-READBACK",
-    "DEC-SUBJECT-VM-PACKET-SENDER-RECEIVER-RUN-IDENTITY-REPAIR"
+    "DEC-SUBJECT-VM-PACKET-SENDER-RECEIVER-RUN-IDENTITY-REPAIR",
+    "DEC-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-AUDIT"
   ],
-  "active_decision_id": "DEC-SUBJECT-VM-PACKET-SENDER-RECEIVER-RUN-IDENTITY-REPAIR",
-  "active_experiment_source_doc": "docs/迭代/v0.942_packet_sender_receiver_run_identity_repair_source-first审查.md"
+  "active_decision_id": "DEC-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-AUDIT",
+  "active_experiment_source_doc": "docs/迭代/v0.943_packet_sender_receiver_hereditary_protocol_alignment执行结果.md"
 }
