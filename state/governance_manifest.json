@@ -30,16 +30,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2",
-    "status": "PREREGISTERED_FRESH_V2_EXECUTION_NEXT",
-    "purpose": "Fresh-v2 exact8 E/F target and ABI guard are frozen; execute the new single-use raw panel exactly once after canonical commit.",
-    "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW"
+    "id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW",
+    "status": "COMPLETE_V2_ALL_D0R_ZERO_ATTEMPT_SOURCE_REVIEW_NEXT",
+    "purpose": "Freeze the complete v2 D0R/zero-attempt result without overinterpreting downstream Learning/representation; attribute the earliest training/reference and heldout-readout cutoffs next.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RESULT_SOURCE_FIRST"
   },
-  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RESULT_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.875_conditional_EF_donor_representation_panel_v2预注册.md",
+  "active_iteration_source": "docs/迭代/v0.876_conditional_EF_donor_representation_v2结果收口.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -115,7 +115,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-PREREGISTRATION"
+    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-ASSESSMENT-CLOSEOUT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -143,7 +143,8 @@
     "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-PANEL-PREREGISTRATION",
     "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID-CLOSEOUT",
     "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-INVALID-SOURCE-REVIEW",
-    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-PREREGISTRATION"
+    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-PREREGISTRATION",
+    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-ASSESSMENT-CLOSEOUT"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -187,13 +188,13 @@
       "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL",
       "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST",
-      "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
+      "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2",
+      "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW"
     ],
     "context_docs": [
-      "docs/迭代/v0.875_conditional_EF_donor_representation_panel_v2预注册.md",
-      "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v2/target.json",
-      "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v2/fresh_identity_audit.json",
-      "docs/迭代/v0.874_conditional_EF_v1_execution_invalid_source-first审查.md"
+      "docs/迭代/v0.876_conditional_EF_donor_representation_v2结果收口.md",
+      "studies/knowledge_compositional_donor_conditional_ef_v2_assessment_closeout_v1/closeout.json",
+      "docs/迭代/v0.875_conditional_EF_donor_representation_panel_v2预注册.md"
     ],
     "paused_nodes": [
       {
@@ -264,6 +265,7 @@
     "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-PANEL-PREREGISTRATION",
     "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID-CLOSEOUT",
     "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-INVALID-SOURCE-REVIEW",
-    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-PREREGISTRATION"
+    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-PREREGISTRATION",
+    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-ASSESSMENT-CLOSEOUT"
   ]
 }

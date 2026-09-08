@@ -8,19 +8,29 @@
 
 ## 1. 当前任务
 
-v0.875 fresh-v2 E/F donor representation panel prereg已冻结。科学合同与v1完全不变，只修study-local F assignment key为旧helper原生`F_fixed_raw_coordinate`，并新增zero-step helper-ABI guard。fresh E/F 16 seeds与new result root均已事前audit。
+v0.876 已完成fresh-v2 exact8 E/F donor representation panel的raw+独立assessment收口。16/16 raw、2216/2216 logical steps完整；E与F各自完整8-source primary histogram均为 **8/8 D0R**。同时16/16 training unit的task attempt都是0、identifying=0；E/F各7/8出现ordinary learned-state write，但这些write没有task-identifying经验。
 
-active experiment：`PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2`；next=`EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW`。
+active experiment：`EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW`；next=`REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RESULT_SOURCE_FIRST`。
 
-## 2. v2 identity
+## 2. 当前能力边界
 
+| 层 | 当前判断 | 处置 |
+|---|---|---|
+| exact8 operation→settlement→write→future compute | 已资格化 | ENABLER |
+| v2 execution integrity | 16/16完整，ABI repair有效 | CLOSED |
+| E/F heldout readout | 8/8 D0R both | OPEN attribution |
+| E/F identifying task attempt | 0/16 | **当前最早科学断点** |
+| responsibility Learning / heldout competence / carrier | 未进入判定层 | UNTESTED |
+| transfer/G/fitness/Selection | donor未资格化 | HOLD |
+
+## 3. frozen result identity
+
+- v2 prereg commit：`1acd836acd61172a202e39c21e318153f09fbd07`
 - target canonical：`81cd928845abc6537f449b9134a44017195fb9c69976de8b3c4bd9f365a5e393`
-- runner：`8667d7f7741a4a0c4b495fd1d019afece7f01d0b234c5a86a08fdea49930c9ff`
-- assessor：`e594b33ef8fe0173dd3106e36976212a4887ff4caf8b1b69deaa7e6d1780e99f`
-- E seeds：874310001..874310008；F seeds：874320001..874320008
-- root：`/home/unkloser/projects/SubjectEvolution-results/knowledge_conditional_ef_donor_representation_v2`（preexec absent）
-- H128；total2216 steps；16 workers。
+- assessment canonical：`3d0ac97be513a38b9e3757b4216c1c00aef82d136e1bbb6960fc68758ab4cfce`
+- closeout canonical：`6b27a23bea5db4d693c9d168bd422044f0a4e8a0041017403c9e1033251a7d51`
+- result root：`/home/unkloser/projects/SubjectEvolution-results/knowledge_conditional_ef_donor_representation_v2`，已consume/no-rerun。
 
-## 3. 当前科学边界
+## 4. 下一动作
 
-v1仍永久invalid/no-rerun。v2尚未执行，因此donor E/F structured heldout representation仍是最前边界；transfer/G/fitness/Selection继续HOLD。
+只做zero-Simulation/source-first结果归因。优先解释training attempt为何在target observation存在时仍为0，并把它与heldout D0R分开；在最早断点明确前不再购买fresh E/F panel，也不准入新decoder/binder/NGLK/GenomeOrganization。

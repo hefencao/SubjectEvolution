@@ -30843,6 +30843,48 @@
         "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-INVALID-SOURCE-REVIEW"
       ],
       "claim_boundary": "Fresh-v2 executable preregistration only; no v2 E/F task outcome, donor representation, natural prevalence, transfer, G, fitness or Selection result."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-ASSESSMENT",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW",
+      "evidence_class": "SOURCE_CONDITIONED_ASSESSMENT",
+      "status": "V2_COMPLETE_ALL_D0R_ZERO_ATTEMPT_SOURCE_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.876_conditional_EF_donor_representation_v2结果收口.md",
+      "simulation_runs": 16,
+      "simulation_step_calls": 2216,
+      "formal": false,
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_conditional_ef_donor_representation_v2",
+      "invocation_sha256": "b57d8a4ed7006a971bdf452897d5538237142e20a248ea44d0fb63c5be54c476",
+      "raw_panel_sha256": "6c50a619b85c16b2064eca63aa1bcf8a279b3f86dbca42549d58a5605eb43799",
+      "assessment_sha256": "0cca07d73ccf52166f72a8c89d29b1c2a9e6aa1860bfebb28bf136db9381e62a",
+      "findings": {
+        "closeout_canonical_sha256": "6b27a23bea5db4d693c9d168bd422044f0a4e8a0041017403c9e1033251a7d51",
+        "assessment_canonical_sha256": "3d0ac97be513a38b9e3757b4216c1c00aef82d136e1bbb6960fc68758ab4cfce",
+        "unit_count": 16,
+        "logical_steps": 2216,
+        "E_D0R": 8,
+        "F_D0R": 8,
+        "training_attempt_total": 0,
+        "E_candidate_positive": 5,
+        "F_candidate_positive": 5,
+        "E_write_positive": 7,
+        "F_write_positive": 7,
+        "E_identifying": 0,
+        "F_identifying": 0,
+        "D2_total": 0,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.876_conditional_EF_donor_representation_v2结果收口.md",
+        "studies/knowledge_compositional_donor_conditional_ef_v2_assessment_closeout_v1/closeout.json",
+        "/home/unkloser/projects/SubjectEvolution-results/knowledge_conditional_ef_donor_representation_v2/INVOCATION.json",
+        "/home/unkloser/projects/SubjectEvolution-results/knowledge_conditional_ef_donor_representation_v2/raw_panel.json",
+        "/home/unkloser/projects/SubjectEvolution-results/knowledge_conditional_ef_donor_representation_v2/assessment.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-PREREGISTRATION"
+      ],
+      "claim_boundary": "Complete source-conditioned v2 panel assessment. Both tasks are entirely D0R and no qualifying training attempt occurred, so responsibility representation/Learning/carrier layers are not identified. No natural prevalence, transfer, G, fitness, Selection or mechanism-admission claim."
     }
   ]
 }

@@ -1,0 +1,79 @@
+{
+  "schema": "se-knowledge-conditional-ef-v2-assessment-closeout-v1",
+  "status": "V2_COMPLETE_ALL_D0R_ZERO_ATTEMPT_SOURCE_REVIEW_NEXT",
+  "facts": {
+    "head_exact": true,
+    "target_exact": true,
+    "raw_panel_complete": true,
+    "unit16": true,
+    "E8_F8": true,
+    "steps2216": true,
+    "no_execution_invalid": true,
+    "assessment_complete": true,
+    "assessment_canonical_exact": true,
+    "E_all_D0R": true,
+    "F_all_D0R": true,
+    "E_identifying0": true,
+    "F_identifying0": true,
+    "E_write7": true,
+    "F_write7": true,
+    "candidate5_both": true,
+    "training_attempt0_all": true,
+    "D2_zero": true
+  },
+  "fact_passed": 18,
+  "fact_total": 18,
+  "invocation_sha256": "b57d8a4ed7006a971bdf452897d5538237142e20a248ea44d0fb63c5be54c476",
+  "raw_panel_sha256": "6c50a619b85c16b2064eca63aa1bcf8a279b3f86dbca42549d58a5605eb43799",
+  "assessment_sha256": "0cca07d73ccf52166f72a8c89d29b1c2a9e6aa1860bfebb28bf136db9381e62a",
+  "assessment_canonical_sha256": "3d0ac97be513a38b9e3757b4216c1c00aef82d136e1bbb6960fc68758ab4cfce",
+  "primary_histograms": {
+    "E": {
+      "D0R_HELDOUT_READOUT_NOT_EVALUABLE": 8,
+      "D0P_PREEXISTING_HELDOUT_COMPETENCE": 0,
+      "D0A_EXPERIENCE_NOT_IDENTIFYING": 0,
+      "D0B_IDENTIFYING_EXPERIENCE_NO_LEARNING_WRITE": 0,
+      "D0C_IDENTIFYING_WRITE_NO_CAUSAL_HELDOUT_COMPETENCE": 0,
+      "D1_COMPETENCE_WITHOUT_COMPETENCE_LINKED_CARRIER": 0,
+      "D2_COMPETENCE_LINKED_CARRIER_READY_FOR_T": 0
+    },
+    "F": {
+      "D0R_HELDOUT_READOUT_NOT_EVALUABLE": 8,
+      "D0P_PREEXISTING_HELDOUT_COMPETENCE": 0,
+      "D0A_EXPERIENCE_NOT_IDENTIFYING": 0,
+      "D0B_IDENTIFYING_EXPERIENCE_NO_LEARNING_WRITE": 0,
+      "D0C_IDENTIFYING_WRITE_NO_CAUSAL_HELDOUT_COMPETENCE": 0,
+      "D1_COMPETENCE_WITHOUT_COMPETENCE_LINKED_CARRIER": 0,
+      "D2_COMPETENCE_LINKED_CARRIER_READY_FOR_T": 0
+    }
+  },
+  "descriptive_decomposition": {
+    "E": {
+      "denominator": 8,
+      "non_D0R": 0,
+      "structural_nonempty": 8,
+      "candidate_positive": 5,
+      "identifying": 0,
+      "write_positive": 7,
+      "D2": 0,
+      "conditional_counts_are_descriptive_only": true
+    },
+    "F": {
+      "denominator": 8,
+      "non_D0R": 0,
+      "structural_nonempty": 8,
+      "candidate_positive": 5,
+      "identifying": 0,
+      "write_positive": 7,
+      "D2": 0,
+      "conditional_counts_are_descriptive_only": true
+    }
+  },
+  "training_attempt_total": 0,
+  "result_root_consumed": true,
+  "rerun_forbidden": true,
+  "scientific_assessment_performed": true,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RESULT_SOURCE_FIRST",
+  "claim_boundary": "Complete fresh-v2 source-conditioned panel and frozen independent assessment. Both E/F full8 denominators are D0R and no training attempt is identifying. This does not establish donor representation failure, Learning failure, natural prevalence, transfer or G; source-first attribution is required before any next panel.",
+  "canonical_sha256": "6b27a23bea5db4d693c9d168bd422044f0a4e8a0041017403c9e1033251a7d51"
+}

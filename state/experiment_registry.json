@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RESULT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -54026,17 +54026,16 @@
     {
       "id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW",
       "type": "RAW_EXECUTION",
-      "status": "PLANNED_SINGLE_USE_AFTER_CANONICAL_V2_PREREG",
+      "status": "COMPLETE_V2_ALL_D0R_ZERO_ATTEMPT_SOURCE_REVIEW_NEXT",
       "evidence_class": "SOURCE_CONDITIONED_RAW",
       "new_mechanism": false,
       "purpose": "Execute exactly once the frozen fresh-v2 16-unit E/F panel and materialize raw only.",
       "parent_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2",
-      "source_doc": "docs/迭代/v0.875_conditional_EF_donor_representation_panel_v2预注册.md",
+      "source_doc": "docs/迭代/v0.876_conditional_EF_donor_representation_v2结果收口.md",
       "context_docs": [
-        "docs/迭代/v0.875_conditional_EF_donor_representation_panel_v2预注册.md",
-        "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v2/target.json",
-        "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v2/run_panel.py",
-        "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v2/assessor.py"
+        "docs/迭代/v0.876_conditional_EF_donor_representation_v2结果收口.md",
+        "studies/knowledge_compositional_donor_conditional_ef_v2_assessment_closeout_v1/closeout.json",
+        "docs/迭代/v0.875_conditional_EF_donor_representation_panel_v2预注册.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -54049,22 +54048,86 @@
       ],
       "protocol": {
         "target_canonical_sha256": "81cd928845abc6537f449b9134a44017195fb9c69976de8b3c4bd9f365a5e393",
-        "runner_sha256": "8667d7f7741a4a0c4b495fd1d019afece7f01d0b234c5a86a08fdea49930c9ff",
-        "assessor_sha256": "e594b33ef8fe0173dd3106e36976212a4887ff4caf8b1b69deaa7e6d1780e99f",
-        "source_count": 8,
-        "task_units": 16,
-        "H": 128,
-        "total_logical_steps": 2216,
-        "max_workers": 16,
         "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_conditional_ef_donor_representation_v2",
-        "execution_count": 0
+        "execution_count": 1,
+        "result_root_consumed": true,
+        "unit_count": 16,
+        "E_units": 8,
+        "F_units": 8,
+        "logical_steps": 2216,
+        "assessment_canonical_sha256": "3d0ac97be513a38b9e3757b4216c1c00aef82d136e1bbb6960fc68758ab4cfce",
+        "E_histogram": {
+          "D0R": 8,
+          "D0P": 0,
+          "D0A": 0,
+          "D0B": 0,
+          "D0C": 0,
+          "D1": 0,
+          "D2": 0
+        },
+        "F_histogram": {
+          "D0R": 8,
+          "D0P": 0,
+          "D0A": 0,
+          "D0B": 0,
+          "D0C": 0,
+          "D1": 0,
+          "D2": 0
+        },
+        "training_attempt_total": 0,
+        "E_candidate_positive": 5,
+        "F_candidate_positive": 5,
+        "E_write_positive": 7,
+        "F_write_positive": 7,
+        "scientific_assessment_performed": true,
+        "rerun_forbidden": true
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-PREREGISTRATION"
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-PREREGISTRATION",
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-ASSESSMENT"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned single-use fresh-v2 raw execution; root absent and no v2 outcome exists.",
+      "result_summary": "Fresh-v2 raw is complete and independently assessed. E=8/8 D0R and F=8/8 D0R; all 16 task units have zero qualifying training attempts and identifying experience remains absent. Candidate supply is 5/8 and ordinary learned-state writes 7/8 in each task, so D2=0 cannot be interpreted as representation or Learning failure. Source-first zero-attempt/D0R attribution is next.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PLANNED_ZERO_ATTEMPT_D0R_ATTRIBUTION",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Attribute the complete v2 E/F all-D0R, zero-task-attempt result before any new fresh panel or mechanism admission. Separate heldout readout opportunity from training target/reference formation and Learning layers.",
+      "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW",
+      "source_doc": "docs/迭代/v0.876_conditional_EF_donor_representation_v2结果收口.md",
+      "context_docs": [
+        "docs/迭代/v0.876_conditional_EF_donor_representation_v2结果收口.md",
+        "studies/knowledge_compositional_donor_conditional_ef_v2_assessment_closeout_v1/closeout.json",
+        "docs/迭代/v0.875_conditional_EF_donor_representation_panel_v2预注册.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Do not rerun or extend consumed v2.",
+        "Do not infer representation/Learning failure from D2=0 because D0R precedence and zero attempts block those layers.",
+        "Use immutable v2 raw/source/runtime only; no new Simulation in the result review.",
+        "Separate heldout D0R from the earlier training-attempt cutoff.",
+        "No forced target/reference, teacher, decoder, NGLK or GenomeOrganization rescue.",
+        "No transfer/G/Selection until donor representation is actually qualified."
+      ],
+      "protocol": {
+        "v2_closeout_canonical_sha256": "6b27a23bea5db4d693c9d168bd422044f0a4e8a0041017403c9e1033251a7d51",
+        "assessment_canonical_sha256": "3d0ac97be513a38b9e3757b4216c1c00aef82d136e1bbb6960fc68758ab4cfce",
+        "simulation_runs": 0,
+        "simulation_step_calls": 0
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-ASSESSMENT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned zero-Simulation source-first attribution of v2 D0R/zero-attempt result.",
       "next_experiment_ids": []
     }
   ]

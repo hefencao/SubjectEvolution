@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "CONDITIONAL_EF_FRESH_V2_PREREGISTERED_EXECUTION_NEXT",
+      "status": "CONDITIONAL_EF_V2_ALL_D0R_ZERO_ATTEMPT_SOURCE_REVIEW_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "A fresh-v2 exact8 E/F donor representation panel is execution-ready with the v1 ABI failure mechanically guarded at zero-step preexec; no v2 outcome exists yet.",
+      "claim": "Fresh-v2 execution is complete, but both E/F full8 panels are entirely D0R and all 16 training units have zero qualifying task attempts. Ordinary write machinery remains active in 7/8 per task; donor responsibility representation remains untested rather than failed.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1516,7 +1516,8 @@
         "docs/迭代/v0.872_post86d_conditional_EF_donor_representation_panel预注册.md",
         "docs/迭代/v0.873_conditional_EF_donor_panel_execution_invalid收口.md",
         "docs/迭代/v0.874_conditional_EF_v1_execution_invalid_source-first审查.md",
-        "docs/迭代/v0.875_conditional_EF_donor_representation_panel_v2预注册.md"
+        "docs/迭代/v0.875_conditional_EF_donor_representation_panel_v2预注册.md",
+        "docs/迭代/v0.876_conditional_EF_donor_representation_v2结果收口.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
@@ -1542,16 +1543,17 @@
         "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-PANEL-PREREGISTRATION",
         "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID",
         "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-INVALID-SOURCE-REVIEW",
-        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-PREREGISTRATION"
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-PREREGISTRATION",
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V2-ASSESSMENT"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
-        "v1 single-use execution is permanently consumed and execution-invalid; no rerun/resume/patch-in-place or E/F pooling is permitted.",
-        "Eight E raw units are partial invalid-panel material and must not be scientifically assessed or used to tune a replacement.",
-        "The F failure occurred at a study-local assignment-key ABI before F readout/training and is not evidence against F/network capability.",
-        "Donor E/F heldout representation and D2 remain unqualified.",
-        "Any replacement requires a fresh study identity, fresh E/F task seeds, a new result root and a canonical prereg with a zero-step F-helper ABI guard.",
-        "Transfer, X/Y->G, fitness, Selection and V7 remain HOLD; NGLK/GenomeOrganization remain OFF."
+        "v2 single-use result root/seeds are consumed and cannot be rerun, extended or pooled.",
+        "E/F D2=0 is censored by D0R and zero identifying attempts; it is not evidence of representation, Learning or carrier failure.",
+        "Ordinary learned-state writes in 7/8 do not count as X/Y Learning without identifying task experience.",
+        "Heldout readout opportunity and training task-attempt/reference formation must be attributed separately.",
+        "No new target/reference scaffold, teacher, decoder, NGLK or GenomeOrganization is admitted.",
+        "Transfer, X/Y->G, fitness, Selection and V7 remain HOLD."
       ]
     },
     {
