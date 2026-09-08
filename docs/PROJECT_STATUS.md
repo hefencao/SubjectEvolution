@@ -35,4 +35,6 @@ active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOT
 
 ## 4. 下一动作
 
-只比较现有direct source2669与2072的argument/function/Learning substrate与mutation机会，选择最低债的generic sequential accumulation。不得购买第三个fresh E/F panel；direct bootstrap已存在，不准入新binder/target scaffold。
+执行固定16,384-birth direct-target sequential composition envelope：2669/2072各8192 descendants，使用current-full-support generic owners。0结果合法；不扩预算、不回E/F、不准入新binder/target scaffold。
+
+next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE`。

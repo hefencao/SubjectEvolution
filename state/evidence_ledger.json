@@ -30975,6 +30975,38 @@
         "EVID-SUBJECT-KNOWLEDGE-DONOR-TARGET-BOOTSTRAP-AUTONOMY-REVIEW"
       ],
       "claim_boundary": "Frozen U0 mechanical attribution only. Lineage2669 falsifies a general target-bootstrap hard gap but is not a full donor or prevalence estimate; direct full functional SHARE remains unqualified."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-ROUTE-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOTSTRAP_FAMILY_ATTRIBUTION_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "TWO_COMPLEMENTARY_DIRECT_SOURCES_EQUAL_GENERIC_ENVELOPE_SELECTED",
+      "source_doc": "docs/迭代/v0.879_direct_target_sequential_composition_route_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "3c8f93a333166cacf72f11ccdaf1e6463c76b270d5b02b7fa30f608456a31e8a",
+        "sources": [
+          2669,
+          2072
+        ],
+        "2669": "direct-target functional / no argument / no Learning surface",
+        "2072": "direct-full structural / no pair/full function / no Learning surface",
+        "original_post_source_hits": {
+          "2669": 1,
+          "2072": 1
+        },
+        "selected_next": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE"
+      },
+      "artifacts": [
+        "docs/迭代/v0.879_direct_target_sequential_composition_route_source-first审查.md",
+        "studies/knowledge_compositional_donor_direct_target_sequential_route_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FULL-SHARE-TARGET-BOOTSTRAP-FAMILY-ATTRIBUTION"
+      ],
+      "claim_boundary": "Route selection only; no new descendant or E/F outcome."
     }
   ]
 }

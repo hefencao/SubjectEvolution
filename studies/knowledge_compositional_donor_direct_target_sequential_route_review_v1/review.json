@@ -1,0 +1,229 @@
+{
+  "schema": "se-knowledge-direct-target-sequential-route-review-v1",
+  "status": "DIRECT_TARGET_FUNCTION_FIRST_AND_DIRECT_FULL_STRUCTURE_FIRST_SOURCES_FROZEN_EQUAL_GENERIC_ENVELOPE_NEXT",
+  "source_facts": {
+    "v0878_exact": true,
+    "two_frozen_sources": true,
+    "2669_direct_target_functional": true,
+    "2669_no_argument": true,
+    "2669_learning_surface_zero": true,
+    "2072_direct_full_structural": true,
+    "2072_full_functional_zero": true,
+    "2072_target_pair_functional_zero": true,
+    "2072_learning_surface_zero": true,
+    "2669_original_post_hits_one": true,
+    "2072_original_post_hits_one": true,
+    "2669_original_history_never_adds_argument": true,
+    "2072_original_post_hit_loses_target": true,
+    "current_full_support_cfg_available": true,
+    "zero_Simulation": true,
+    "zero_fresh_science": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 17,
+  "source_fact_total": 17,
+  "review_contracts": {
+    "use_both_sources_no_winner_prefilter": true,
+    "fixed_equal_descendant_budget_next": true,
+    "current_full_support_generic_owners_next": true,
+    "direct_target_family_not_EF_semantics": true,
+    "preserve_source_identity_roles_not_force_mutation": true,
+    "zero_result_valid": true,
+    "no_run_until_positive": true,
+    "no_NGLK": true,
+    "no_GenomeOrganization": true,
+    "no_binder_ABI_change": true,
+    "no_EF_world": true,
+    "no_transfer_G_Selection": true
+  },
+  "review_contract_passed": 12,
+  "review_contract_total": 12,
+  "source_records": [
+    {
+      "lineage": 2669,
+      "generation": 25,
+      "source_kind": "FUNCTION_FIRST_DIRECT_TARGET",
+      "owner_hits": 2,
+      "active_trace_ports": [
+        2,
+        12
+      ],
+      "structural": {
+        "action": true,
+        "share": true,
+        "entity": true,
+        "item": false,
+        "target": true,
+        "argument": false,
+        "generic_triple": false,
+        "share_target": true,
+        "share_argument": false,
+        "share_triple": false,
+        "share_entity_triple": false,
+        "share_item_triple": false
+      },
+      "functional_any": {
+        "share_action": true,
+        "share_target": true,
+        "share_argument": false,
+        "share_triple": false
+      },
+      "functional_all_active": {
+        "share_action": true,
+        "share_target": true,
+        "share_argument": false,
+        "share_triple": false
+      },
+      "active_input_count": 2,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    },
+    {
+      "lineage": 2072,
+      "generation": 156,
+      "source_kind": "STRUCTURE_FIRST_DIRECT_FULL",
+      "owner_hits": 4,
+      "active_trace_ports": [
+        1,
+        12,
+        16
+      ],
+      "structural": {
+        "action": true,
+        "share": true,
+        "entity": true,
+        "item": false,
+        "target": true,
+        "argument": true,
+        "generic_triple": true,
+        "share_target": true,
+        "share_argument": true,
+        "share_triple": true,
+        "share_entity_triple": true,
+        "share_item_triple": false
+      },
+      "functional_any": {
+        "share_action": true,
+        "share_target": false,
+        "share_argument": false,
+        "share_triple": false
+      },
+      "functional_all_active": {
+        "share_action": true,
+        "share_target": false,
+        "share_argument": false,
+        "share_triple": false
+      },
+      "active_input_count": 2,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      }
+    }
+  ],
+  "frozen_history_after_source": {
+    "2669": {
+      "post_source_owner_hits": 1,
+      "events": [
+        {
+          "generation": 164,
+          "owner_hits": 3,
+          "trace_ports": [
+            2,
+            12,
+            21
+          ],
+          "structural": {
+            "action": true,
+            "share": true,
+            "entity": true,
+            "item": true,
+            "target": true,
+            "argument": false,
+            "generic_triple": false,
+            "share_target": true,
+            "share_argument": false,
+            "share_triple": false,
+            "share_entity_triple": false,
+            "share_item_triple": false
+          },
+          "functional_any": {
+            "share_action": true,
+            "share_target": true,
+            "share_argument": false,
+            "share_triple": false
+          }
+        }
+      ]
+    },
+    "2072": {
+      "post_source_owner_hits": 1,
+      "events": [
+        {
+          "generation": 171,
+          "owner_hits": 5,
+          "trace_ports": [
+            12,
+            16
+          ],
+          "structural": {
+            "action": true,
+            "share": true,
+            "entity": false,
+            "item": false,
+            "target": false,
+            "argument": true,
+            "generic_triple": false,
+            "share_target": false,
+            "share_argument": true,
+            "share_triple": false,
+            "share_entity_triple": false,
+            "share_item_triple": false
+          },
+          "functional_any": {
+            "share_action": true,
+            "share_target": false,
+            "share_argument": false,
+            "share_triple": false
+          }
+        }
+      ]
+    }
+  },
+  "selected_design": {
+    "sources": [
+      2669,
+      2072
+    ],
+    "descendants_per_source": 8192,
+    "total_descendants": 16384,
+    "config": "current-full-support generic topology + feedback-ingress + feedback-plasticity evolution",
+    "primary": [
+      "preserve/acquire direct entity SHARE+target",
+      "acquire/preserve argument",
+      "strict direct full SHARE functional",
+      "fact-feedback+eligibility colocation"
+    ],
+    "secondary": "native write only if an ordinary no-ObjectiveItem direct-target+argument candidate and matching consequence/eligibility are already present; no forced settlement route",
+    "zero_valid": true
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE",
+  "claim_boundary": "Route selection only. Both frozen direct-target sources lack current Learning surface and had only one post-source owner mutation in their original lineage history. This justifies an equal fixed generic descendant envelope to test sequential composability, not a new mechanism or E/F rerun.",
+  "canonical_sha256": "3c8f93a333166cacf72f11ccdaf1e6463c76b270d5b02b7fa30f608456a31e8a"
+}

@@ -9738,6 +9738,18 @@
         "EVID-SUBJECT-KNOWLEDGE-FULL-SHARE-TARGET-BOOTSTRAP-FAMILY-ATTRIBUTION"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOTSTRAP_FAMILY_ATTRIBUTION_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-ROUTE-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FULL_SHARE_TARGET_BOOTSTRAP_FAMILY_ATTRIBUTION_RESULT_SOURCE_FIRST",
+      "status": "SELECT_EQUAL_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE",
+      "source_doc": "docs/迭代/v0.879_direct_target_sequential_composition_route_source-first审查.md",
+      "decision": "Use both complementary frozen direct sources, equal8192 descendants each, under current-full-support generic owners. This tests sequential role/Learning-surface composability without choosing a source winner or adding target-specific mechanisms.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-FULL-SHARE-TARGET-BOOTSTRAP-FAMILY-ATTRIBUTION",
+        "EVID-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-ROUTE-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE"
     }
   ]
 }
