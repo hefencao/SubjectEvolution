@@ -31529,6 +31529,34 @@
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-HELDOUT-IDENTITY-READBACK"
       ],
       "claim_boundary": "Source-conditioned generic dual parameter-credit co-location; no dual learned write or heldout joint competence yet."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-NATIVE-WRITER",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_ROLE_NATIVE_WRITER",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "DUAL_PARAMETER_NATIVE_WRITE19_INDEPENDENT_CUTS",
+      "source_doc": "docs/迭代/v0.897_autonomous_dual_parameter_role_native_writer机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "0f34ebdcb4bc5fd5038122b5d631bfcc44e7292dd6a88002e7f39670054c72c5",
+        "sources": 19,
+        "native_dual_write_positive": 19,
+        "target_cut_target_zero": 19,
+        "target_cut_argument_retained": 19,
+        "argument_cut_argument_zero": 19,
+        "argument_cut_target_retained": 19,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_LEARNED_HELDOUT_IDENTITY_READBACK"
+      },
+      "artifacts": [
+        "docs/迭代/v0.897_autonomous_dual_parameter_role_native_writer机械预检.md",
+        "studies/knowledge_compositional_donor_autonomous_dual_parameter_role_native_writer_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-CREDIT-ACCUMULATION"
+      ],
+      "claim_boundary": "Source-conditioned simultaneous target+argument native learned writes under one ordinary consequence; joint future/heldout manifestation not yet qualified."
     }
   ]
 }

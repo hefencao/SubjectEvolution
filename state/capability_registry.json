@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "AUTONOMOUS_DUAL_PARAMETER_CREDIT_POSITIVE_NATIVE_WRITER_NEXT",
+      "status": "AUTONOMOUS_DUAL_PARAMETER_NATIVE_WRITE_POSITIVE_HELDOUT_JOINT_READBACK_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "Generic births now compose target and argument candidate-time credit into the same autonomous operation source in both orders:19 aligned sources, all topology-no-hit. The active boundary is simultaneous dual parameter learned write from one ordinary consequence.",
+      "claim": "One ordinary autonomous consequence now writes learned deltas simultaneously to both target and argument role hosts in19/19 dual-credit sources, with independent local cuts proving separable causality. The active boundary is joint future candidate manifestation under heldout identity.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1537,7 +1537,8 @@
         "docs/迭代/v0.893_autonomous_parameter_role_native_writer机械预检.md",
         "docs/迭代/v0.894_autonomous_parameter_role_learned_only_future_readback机械预检.md",
         "docs/迭代/v0.895_autonomous_parameter_role_heldout_identity_readback机械预检.md",
-        "docs/迭代/v0.896_autonomous_dual_parameter_credit_sequential_accumulation机械预检.md"
+        "docs/迭代/v0.896_autonomous_dual_parameter_credit_sequential_accumulation机械预检.md",
+        "docs/迭代/v0.897_autonomous_dual_parameter_role_native_writer机械预检.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
@@ -1584,12 +1585,13 @@
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-NATIVE-WRITER",
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-LEARNED-ONLY-FUTURE-READBACK",
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-PARAMETER-ROLE-HELDOUT-IDENTITY-READBACK",
-        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-CREDIT-ACCUMULATION"
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-CREDIT-ACCUMULATION",
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-NATIVE-WRITER"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
-        "Dual parameter credit is qualified structurally/runtime at candidate time, but simultaneous dual learned write is not yet qualified.",
-        "Heldout reuse is same-slot concrete identity only; slot permutation and cue-defined target abstraction remain open.",
+        "Dual learned write is positive, but joint future/heldout candidate manifestation is not yet qualified.",
+        "Heldout identity remains same-slot; slot permutation and cue-defined target abstraction remain open.",
         "Exact8 E/F sources remain consumed; no retrospective replacement.",
         "Transfer, G, fitness, Selection and V7 remain HOLD."
       ]

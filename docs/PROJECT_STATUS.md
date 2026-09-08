@@ -28,7 +28,9 @@ v0.895 heldout concrete-identity readback保持logical slot与全部neural facts
 
 v0.896双向各8192 generic descendants进一步把target/argument credit组合进同一source：argument-first 11条、target-first 8条，共19条dual-credit；19/19 ordinary candidate + matching address + target/argument post-credit，且19/19 topology-no-hit。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_CREDIT_SEQUENTIAL_ACCUMULATION`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_ROLE_NATIVE_WRITER`。
+v0.897 all-19 ordinary writer：同一次coord4 consequence在19/19 source同时产生target+argument learned delta；target-cut只消掉target write且argument 19/19保留，argument-cut反之。dual writer mechanics因此关闭。
+
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_ROLE_NATIVE_WRITER`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_LEARNED_HELDOUT_IDENTITY_READBACK`。
 
 ## 2. 当前能力边界
 
@@ -46,7 +48,8 @@ active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAME
 | parameter-only future manifestation | role token 20/20；target candidate presence 8/11；argument-coordinate presence 7/9 | CLOSED same-context |
 | heldout concrete-identity parameter reuse | target8/11 rebound；argument9/9 modulation | CLOSED same-slot identity |
 | dual target+argument parameter credit | 19 aligned，双向positive，19/19 topology-no-hit | CLOSED supply |
-| dual target+argument learned write | 未执行 | **当前最早断点** |
+| dual target+argument learned write | 19/19 simultaneous，独立local cuts选择性归零 | CLOSED mechanics |
+| dual learned heldout joint candidate | 未执行 | **当前最早断点** |
 | E/F donor representation/transfer | 未到层 | HOLD |
 
 ## 3. 当前clean source
@@ -65,4 +68,4 @@ v0.865已证明generic feedback-ingress mutation本身支持ordinary consequence
 
 ## 4. 下一动作
 
-dual parameter credit已双向组合成19条source。下一步全部19条执行一次ordinary coord4 consequence，分别用target-cut与argument-cut验证同一feedback能否同时写两种parameter learned entry。
+dual parameter learned write已19/19同时positive。下一步从cut state只注入target+argument learned entries，并在heldout identity92002下fixed8 readback，检查完整SHARE+target+coord4 joint candidate。

@@ -9946,6 +9946,17 @@
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-CREDIT-ACCUMULATION"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_ROLE_NATIVE_WRITER"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-NATIVE-WRITER",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_ROLE_NATIVE_WRITER",
+      "status": "CLOSE_DUAL_WRITER_RUN_DUAL_LEARNED_HELDOUT_READBACK",
+      "source_doc": "docs/迭代/v0.897_autonomous_dual_parameter_role_native_writer机械预检.md",
+      "decision": "All19 dual-credit sources use one ordinary consequence to write both target and argument learned entries; independent role cuts eliminate only their own write while retaining the other role. Stop writer mechanics and test dual-parameter-only future joint candidate under heldout identity.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-NATIVE-WRITER"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DUAL_PARAMETER_LEARNED_HELDOUT_IDENTITY_READBACK"
     }
   ]
 }
