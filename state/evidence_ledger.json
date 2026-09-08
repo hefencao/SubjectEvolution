@@ -31167,6 +31167,34 @@
         "EVID-SUBJECT-KNOWLEDGE-DIRECT-AUTONOMOUS-OPERATION-LEARNING-COLOCATION-REVIEW"
       ],
       "claim_boundary": "Source-conditioned mechanical partial-supply evidence. Joint zero does not establish incompatibility because both sides exist independently and preserve operation; no actual Learning or prevalence claim."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-LEARNING-PARTIAL-ACCUMULATION-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "CLEAN_BIDIRECTIONAL_LEARNING_PARTIAL_SOURCES_FROZEN",
+      "source_doc": "docs/迭代/v0.885_bidirectional_learning_partial_accumulation_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "aab85d7c75d55094d99aabddad1e1727004484a745c0a148743b48ce65756523",
+        "facts": "15/15",
+        "contracts": "14/14",
+        "feedback_first_entity_id": 8884000844,
+        "eligibility_first_entity_id": 8884000058,
+        "both_nonlearning_exact": true,
+        "both_ordinary_no_item_positive": true,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.885_bidirectional_learning_partial_accumulation_source-first审查.md",
+        "studies/knowledge_compositional_donor_bidirectional_learning_partial_accumulation_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-DIRECT-AUTONOMOUS-OPERATION-LEARNING-SURFACE-ENVELOPE"
+      ],
+      "claim_boundary": "Source qualification/route selection only; no new descendants or Learning result."
     }
   ]
 }

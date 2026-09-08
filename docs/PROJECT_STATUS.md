@@ -8,21 +8,20 @@
 
 ## 1. 当前任务
 
-v0.884 fixed8192 Learning-surface envelope完成。source8882001771的ordinary direct-full operation在8126 children保留；generic evolution分别形成fact-feedback-only=23、eligibility-only=73，但same-birth joint=0。22条feedback partial与73条eligibility partial均为clean topology-no-hit operation-preserving source。
+v0.885 已冻结clean bidirectional Learning partial sources：feedback-first entity8884000844、eligibility-first entity8884000058。两者都是topology-no-hit、non-Learning structure exact，并保留同一个production ordinary zero-ObjectiveItem direct-full candidate。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE`；next=`REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE_RESULT_SOURCE_FIRST`。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE_RESULT_SOURCE_FIRST`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION`。
 
 ## 2. 当前能力边界
 
 | 层 | 当前判断 | 处置 |
 |---|---|---|
-| ordinary autonomous direct-full operation | broadly preserved | POSITIVE |
-| fact-feedback partial | 23 | POSITIVE |
-| eligibility partial | 73 | POSITIVE |
-| same-birth feedback+eligibility joint | 0 | OPEN sequentially |
-| operation + complete Learning surface | 未资格化 | **当前最早断点** |
-| settlement→feedback→write | DOWNSTREAM | HOLD until joint |
-| E/F transfer/G/Selection | HOLD | HOLD |
+| autonomous operation | both partial sources exact | POSITIVE |
+| feedback-first partial | clean | READY |
+| eligibility-first partial | clean | READY |
+| cross-birth missing-side acquisition | 未测试 | **当前最早断点** |
+| complete Learning surface + ordinary operation | 未资格化 | OPEN |
+| settlement→write / E/F / transfer | DOWNSTREAM | HOLD |
 
 ## 3. frozen result identity
 
@@ -34,6 +33,6 @@ active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL
 
 ## 4. 下一动作
 
-只做v0.884 source-first review，冻结clean feedback-first与eligibility-first partial source，再以等预算测试generic bidirectional sequential accumulation。same-birth joint=0不触发新Learning owner，也不扩v0.884。
+两条clean partial source各固定8192 descendants，测试feedback→eligibility与eligibility→feedback的generic顺序累积，同时要求ordinary direct-full operation保留。0任一方向合法，不扩budget、不换source。
 
-next=`REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE_RESULT_SOURCE_FIRST`。
+next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION`。

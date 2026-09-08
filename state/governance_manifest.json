@@ -30,14 +30,14 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE",
-    "status": "COMPLETE_FEEDBACK_AND_ELIGIBILITY_PARTIAL_SUPPLY_BIDIRECTIONAL_REVIEW_NEXT",
-    "purpose": "Both generic Learning sides exist independently with autonomous operation; preserve partials and review bidirectional sequential accumulation.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE_RESULT_SOURCE_FIRST"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE_RESULT_SOURCE_FIRST",
+    "status": "COMPLETE_CLEAN_BIDIRECTIONAL_PARTIAL_SOURCES_EQUAL8192_ACCUMULATION_NEXT",
+    "purpose": "Clean feedback-first and eligibility-first autonomous-operation partials frozen; test equal-budget missing-side acquisition next.",
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION"
   },
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION"
   ],
   "active_iteration_source": "docs/迭代/v0.880_direct_target_sequential_composition_envelope机械预检.md",
   "hard_blocks": [
@@ -201,12 +201,13 @@
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_TARGET_SEQUENTIAL_COMPOSITION_ENVELOPE_RESULT_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE",
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_ARGUMENT_HOST_DRIVE_MATURATION_ENVELOPE_RESULT_SOURCE_FIRST",
-      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE"
+      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE",
+      "REVIEW_GENERIC_SUBJECT_VM_POST86D_DIRECT_AUTONOMOUS_FULL_OPERATION_LEARNING_SURFACE_ENVELOPE_RESULT_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.884_direct_autonomous_full_operation_learning_surface机械预检.md",
-      "studies/knowledge_compositional_donor_direct_autonomous_full_operation_learning_surface_envelope_v1/preflight.json",
-      "docs/迭代/v0.883_direct_autonomous_operation_learning_colocation_source-first审查.md"
+      "docs/迭代/v0.885_bidirectional_learning_partial_accumulation_source-first审查.md",
+      "studies/knowledge_compositional_donor_bidirectional_learning_partial_accumulation_review_v1/review.json",
+      "docs/迭代/v0.884_direct_autonomous_full_operation_learning_surface机械预检.md"
     ],
     "paused_nodes": [
       {
@@ -284,5 +285,5 @@
     "DEC-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-ROUTE-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-COMPOSITION-ENVELOPE"
   ],
-  "active_decision_id": "DEC-SUBJECT-KNOWLEDGE-DIRECT-AUTONOMOUS-OPERATION-LEARNING-SURFACE-ENVELOPE"
+  "active_decision_id": "DEC-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-LEARNING-PARTIAL-ACCUMULATION-REVIEW"
 }

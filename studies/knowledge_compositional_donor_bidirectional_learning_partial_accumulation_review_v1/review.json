@@ -1,0 +1,207 @@
+{
+  "schema": "se-knowledge-bidirectional-learning-partial-accumulation-review-v1",
+  "status": "CLEAN_FEEDBACK_FIRST_AND_ELIGIBILITY_FIRST_AUTONOMOUS_SOURCES_FROZEN_EQUAL8192_ACCUMULATION_NEXT",
+  "source_facts": {
+    "v0884_exact": true,
+    "clean_feedback_supply22": true,
+    "clean_eligibility_supply73": true,
+    "earliest_clean_feedback844": true,
+    "earliest_clean_eligibility58": true,
+    "both_topology_nohit": true,
+    "both_nonlearning_exact_parent": true,
+    "both_direct_full_functional": true,
+    "both_ordinary_no_item_positive": true,
+    "feedback_first_exact_partial": true,
+    "eligibility_first_exact_partial": true,
+    "both_joint_false": true,
+    "zero_Simulation": true,
+    "zero_fresh_science": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 15,
+  "source_fact_total": 15,
+  "review_contracts": {
+    "partial_class_then_earliest_candidate_selection": true,
+    "no_strength_ranking": true,
+    "both_directions_equal_budget_next": true,
+    "fixed8192_each_next": true,
+    "same_birth_joint_not_required": true,
+    "retain_existing_partial_across_birth": true,
+    "primary_requires_ordinary_direct_full_and_learning_joint": true,
+    "zero_either_direction_valid": true,
+    "no_source_replacement_extension": true,
+    "generic_current_full_support_only": true,
+    "no_new_learning_owner": true,
+    "no_NGLK_GenomeOrganization": true,
+    "no_EF_world_transfer_G_Selection": true,
+    "result_review_next": true
+  },
+  "review_contract_passed": 14,
+  "review_contract_total": 14,
+  "sources": [
+    {
+      "direction": "feedback-first",
+      "candidate_index": 844,
+      "entity_id": 8884000844,
+      "subject_id": 18884000844,
+      "topology_hit": false,
+      "nonlearning_exact_parent": true,
+      "direct_full_functional": true,
+      "ordinary_no_item_positive": true,
+      "learning_surface": {
+        "any_feedback": true,
+        "fact_causal_feedback": true,
+        "node_eligibility": false,
+        "edge_eligibility": false,
+        "any_eligibility": false,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_function": {
+        "direct_target": true,
+        "direct_full": true,
+        "hits": [
+          {
+            "treatment": "all_active",
+            "tick": 0,
+            "target_ports": [
+              2
+            ],
+            "argument_ports": [
+              23
+            ],
+            "direct_target_pair": true,
+            "direct_full": true
+          }
+        ],
+        "active_input_count": 3
+      },
+      "ordinary_no_item": {
+        "positive": true,
+        "hits": [
+          {
+            "tick": 0,
+            "target_ports": [
+              2
+            ],
+            "argument_ports": [
+              23
+            ],
+            "bound_entity_id": 2002,
+            "bound_item_id": 0,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "direction": "eligibility-first",
+      "candidate_index": 58,
+      "entity_id": 8884000058,
+      "subject_id": 18884000058,
+      "topology_hit": false,
+      "nonlearning_exact_parent": true,
+      "direct_full_functional": true,
+      "ordinary_no_item_positive": true,
+      "learning_surface": {
+        "any_feedback": false,
+        "fact_causal_feedback": false,
+        "node_eligibility": true,
+        "edge_eligibility": false,
+        "any_eligibility": true,
+        "any_feedback_and_eligibility": false,
+        "fact_feedback_and_eligibility": false
+      },
+      "direct_function": {
+        "direct_target": true,
+        "direct_full": true,
+        "hits": [
+          {
+            "treatment": "all_active",
+            "tick": 0,
+            "target_ports": [
+              2
+            ],
+            "argument_ports": [
+              23
+            ],
+            "direct_target_pair": true,
+            "direct_full": true
+          }
+        ],
+        "active_input_count": 3
+      },
+      "ordinary_no_item": {
+        "positive": true,
+        "hits": [
+          {
+            "tick": 0,
+            "target_ports": [
+              2
+            ],
+            "argument_ports": [
+              23
+            ],
+            "bound_entity_id": 2002,
+            "bound_item_id": 0,
+            "candidate": {
+              "action_ids": [
+                4
+              ],
+              "argument_coordinates": [
+                [
+                  4
+                ]
+              ],
+              "argument_values": [
+                [
+                  0.0018888987833634019
+                ]
+              ],
+              "entity_reference_entity_ids": [
+                2002
+              ],
+              "objective_item_parent_ids": [
+                0
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "next_protocol": {
+    "descendants_per_source": 8192,
+    "total_descendants": 16384,
+    "directions": [
+      "feedback-first",
+      "eligibility-first"
+    ]
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION",
+  "canonical_sha256": "aab85d7c75d55094d99aabddad1e1727004484a745c0a148743b48ce65756523"
+}
