@@ -10134,6 +10134,17 @@
         "EVID-SUBJECT-VM-SINGLE-PASS-FOUNDER-STRUCTURAL-INITIALIZATION-PREFLIGHT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_INITIALIZATION_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-FOUNDER-INITIALIZATION-IMPLEMENTATION-ADMISSION",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_INITIALIZATION_RESULT_SOURCE_FIRST",
+      "status": "DEFAULT_OFF_SHARED_IMPLEMENTATION_ADMITTED_IMPLEMENTATION_NEXT",
+      "source_doc": "docs/迭代/v0.914_single_pass_founder_initialization_implementation_admission_source-first审查.md",
+      "decision": "Implement a default-off founder initialization owner using run-seed+stable identity and existing generic inner structural proposals, with separate founder accounting and no ordinary birth mutation contamination. Keep U0/disabled exact; do not enable production or tune founder density from supply outcomes.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-FOUNDER-INITIALIZATION-IMPLEMENTATION-ADMISSION"
+      ],
+      "next_p0": "IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION"
     }
   ]
 }

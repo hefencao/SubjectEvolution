@@ -32157,6 +32157,36 @@
         "studies/cognition_subjectvm_single_pass_founder_initialization_preflight_v1/test_preflight.py"
       ],
       "claim_boundary": "Study-local mechanical qualification only; no implementation/default/competence/fitness claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-FOUNDER-INITIALIZATION-IMPLEMENTATION-ADMISSION",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_INITIALIZATION_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "DEFAULT_OFF_SHARED_IMPLEMENTATION_ADMITTED",
+      "source_doc": "docs/迭代/v0.914_single_pass_founder_initialization_implementation_admission_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "fb222304f2d329a6e9c57021213f484d7909fd6dcac55380e85f6e3a6e4a2018",
+        "facts": "16/16",
+        "contracts": "15/15",
+        "nonempty_fraction": 0.645263671875,
+        "unique_structural_hashes": 2644,
+        "mean_nodes": 0.645263671875,
+        "mean_edges": 0.423095703125,
+        "average_topology_energy_per_activation": 1.999855041503906e-05,
+        "average_fraction_initial_energy": 1.1110305786132811e-05,
+        "default_on_authorized": false,
+        "next_component": "IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.914_single_pass_founder_initialization_implementation_admission_source-first审查.md",
+        "studies/cognition_subjectvm_founder_initialization_admission_review_v1/review.json",
+        "studies/cognition_subjectvm_founder_initialization_admission_review_v1/review.py",
+        "studies/cognition_subjectvm_founder_initialization_admission_review_v1/test_review.py"
+      ],
+      "claim_boundary": "Admits default-off shared implementation only; no production activation, competence or fitness claim."
     }
   ]
 }

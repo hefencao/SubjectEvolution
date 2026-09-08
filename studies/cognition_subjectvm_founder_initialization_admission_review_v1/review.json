@@ -1,0 +1,96 @@
+{
+  "schema": "se-subjectvm-founder-initialization-admission-review-v1",
+  "status": "DEFAULT_OFF_SHARED_FOUNDER_INITIALIZATION_IMPLEMENTATION_ADMITTED",
+  "source_facts": {
+    "v0913_exact": true,
+    "founders4096": true,
+    "nonempty_fraction_between_half_and_three_quarters": true,
+    "empty_founders_remain": true,
+    "largest_identical_group_is_empty_group": true,
+    "structural_diversity_over_half": true,
+    "mean_nodes_below1": true,
+    "mean_edges_below1": true,
+    "zero_capacity_saturation": true,
+    "average_topology_energy_below_1e4_initial": true,
+    "capacity_bound_topology_energy_below_1e3_initial": true,
+    "feedback_physical_cost_currently_off": true,
+    "plasticity_physical_cost_currently_off": true,
+    "acquired_state_nonregression": true,
+    "U0_nonregression": true,
+    "ordinary_rates_nonregression": true
+  },
+  "source_fact_passed": 16,
+  "source_fact_total": 16,
+  "review_contracts": {
+    "zero_Simulation": true,
+    "zero_world_steps": true,
+    "zero_new_birth_panel": true,
+    "no_inner_probability_tuning": true,
+    "no_default_enable": true,
+    "no_task_semantics": true,
+    "U0_remains_empty": true,
+    "founder_genesis_not_birth_mutation_accounting": true,
+    "separate_founder_accounting_required": true,
+    "run_seed_plus_stable_identity_required": true,
+    "checkpoint_restore_must_not_rerun_genesis": true,
+    "birth_inheritance_semantics_exact_when_disabled": true,
+    "new_config_default_off": true,
+    "shared_implementation_requires_FULL": true,
+    "fitness_selection_hold": true
+  },
+  "review_contract_passed": 15,
+  "review_contract_total": 15,
+  "prior_strength": {
+    "nonempty": 2643,
+    "empty": 1453,
+    "nonempty_fraction": 0.645263671875,
+    "unique_structural_hashes": 2644,
+    "mean_nodes": 0.645263671875,
+    "mean_edges": 0.423095703125
+  },
+  "physical_cost": {
+    "average_topology_cost_units_per_activation": 2.559814453125,
+    "average_topology_energy_per_activation": 1.999855041503906e-05,
+    "average_fraction_initial_energy": 1.1110305786132811e-05,
+    "capacity_bound_energy_per_activation": 0.0003125,
+    "capacity_bound_fraction_initial_energy": 0.00017361111111111112,
+    "feedback_cost_enabled": false,
+    "plasticity_cost_enabled": false
+  },
+  "routes": {
+    "MORE_PARAMETER_TUNING": {
+      "decision": "REJECT",
+      "reason": "Prior strength is already sparse, diverse and unsaturated; tuning from generic-joint counts would reintroduce result-conditioned parameter search."
+    },
+    "SEPARATE_FOUNDER_DENSITY_OWNER_BEFORE_IMPLEMENTATION": {
+      "decision": "DEFER",
+      "reason": "Current single pass leaves35% founders empty, mean graph size below1/1 and no saturation. There is no mechanical evidence that another density hyperparameter is needed before testing the minimal mechanism."
+    },
+    "DEFAULT_ON_SHARED_IMPLEMENTATION": {
+      "decision": "REJECT",
+      "reason": "Mechanical validity and low cost do not establish ecological value or natural prevalence. Any shared mechanism must ship default-off and U0 must force it off."
+    },
+    "DEFAULT_OFF_SHARED_IMPLEMENTATION": {
+      "decision": "ADMIT",
+      "reason": "The gap is architecture-general, the proposal reuses existing stable-locus structural genotype/proposal domains, U0 and acquired-state non-regression are mechanically closed, prior is sparse/diverse rather than a fixed motif, and current physical maintenance scale is small. Implement the lifecycle seam separately from ordinary birth mutation accounting, then FULL-validate before scientific activation."
+    }
+  },
+  "implementation_contract": {
+    "config": "add explicit default-off SubjectVM founder-initialization config/schema; no task-specific fields and no independent inner proposal probabilities in v1",
+    "runtime": "Simulation founder initialization only; checkpoint/clone/restore never rerun genesis; births never invoke founder owner",
+    "seed": "run seed + stable entity/subject identity in isolated genesis namespace",
+    "proposal_reuse": "refactor/reuse generic owner inner proposal bodies so genesis skips outer hit without pretending to be a birth mutation",
+    "accounting": "new founder-initialization accounting; do not increment topology/feedback/plasticity inherited_births/mutated_births or birth mutation cost units for genesis",
+    "state": "initialize only heritable structural arrays; all acquired/dynamic arrays remain fresh",
+    "disabled": "byte/RNG/checkpoint behavior exact to current runtime",
+    "validation": "focused genesis/U0/heredity/checkpoint tests plus bounded FULL because config/runtime/checkpoint semantics change",
+    "activation": "scientific default-on/production profile requires a later independent preregistered activation; implementation alone does not change canonical default"
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "new_mechanism_admitted": true,
+  "next_component": "IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION",
+  "claim_boundary": "Admits only a default-off shared implementation of the generic founder lifecycle seam. It does not enable it in production/U0, promote mutation rates, qualify competence/fitness, or admit task-specific founder structure.",
+  "canonical_sha256": "fb222304f2d329a6e9c57021213f484d7909fd6dcac55380e85f6e3a6e4a2018"
+}

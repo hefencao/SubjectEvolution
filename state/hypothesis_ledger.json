@@ -6314,7 +6314,7 @@
     },
     {
       "id": "MECH-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-STRUCTURAL-INITIALIZATION",
-      "status": "MECHANICAL_PREFLIGHT_POSITIVE_ADMISSION_REVIEW_REQUIRED",
+      "status": "MECHANISM_ADMITTED_DEFAULT_OFF_IMPLEMENTATION_NEXT",
       "mechanism_kind": "hereditary-development",
       "statement": "Candidate default-off t=0 SubjectVM founder genesis owner: execute one initialization pass over existing generic structural owners, skipping only their outer birth-hit gate while reusing current inner role-neutral proposal domains/order/validation; U0 keeps it OFF and descendants retain ordinary low-rate mutation.",
       "unexplained_observation_evidence_ids": [
@@ -6323,15 +6323,16 @@
         "EVID-SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY-REVIEW"
       ],
       "existing_mechanisms_inadequate_reason": "Current production gives BODY/policy founders stable-ID-keyed heritable genotype variation but SubjectVM founders have no expressed morphology/plasticity. Current low mutation needs much deeper lineage maturation than natural small worlds provide; static high mutation can force supply but causes substantial ongoing structural churn. A1 bootstrap, recombination and GenomeOrganization do not own the missing t=0 provisioning role.",
-      "next_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_INITIALIZATION_RESULT_SOURCE_FIRST",
+      "next_experiment_id": "IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION",
       "evidence_ids": [
         "EVID-SUBJECT-VM-NATURAL-DEPTH-SUPPLY-CALIBRATION-PARAM-HOLD",
         "EVID-SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY-REVIEW",
         "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-STRUCTURAL-INITIALIZATION-DESIGN",
-        "EVID-SUBJECT-VM-SINGLE-PASS-FOUNDER-STRUCTURAL-INITIALIZATION-PREFLIGHT"
+        "EVID-SUBJECT-VM-SINGLE-PASS-FOUNDER-STRUCTURAL-INITIALIZATION-PREFLIGHT",
+        "EVID-SUBJECT-VM-FOUNDER-INITIALIZATION-IMPLEMENTATION-ADMISSION"
       ],
-      "priority": "P0_ARCHITECTURE_DESIGN",
-      "note": "No implementation or default change is admitted. First compare direct initialization of existing structural alleles against a separate latent germline/development representation; U0 non-regression is mandatory."
+      "priority": "P0_SHARED_IMPLEMENTATION",
+      "note": "v0.914 admits a default-off shared implementation only. U0 remains true-empty; production/default activation is not admitted. Implementation must use separate founder-initialization lifecycle/accounting, reuse existing role-neutral inner proposal domains, leave acquired state fresh and preserve ordinary descendant mutation/accounting exact when disabled."
     }
   ],
   "mechanism_admission_rule": {
@@ -6343,7 +6344,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_INITIALIZATION_RESULT_SOURCE_FIRST"
+    "IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION"
   ],
-  "note": "v0.913 mechanically qualifies single-pass founder genesis without acquired-state injection or U0 regression. Review generic prior strength/cost before any shared implementation."
+  "note": "v0.914 admits default-off shared implementation of role-neutral founder initialization. Default-on production activation remains unqualified; implementation must separate genesis accounting from birth mutation and pass FULL."
 }

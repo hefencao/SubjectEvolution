@@ -20,9 +20,11 @@ v0.912已经完成representation设计：不新增41套随机founder先验，也
 
 v0.913 mechanical preflight已positive：4096 founders中2643有node、1733有edge、624具generic I/O、735 learning-ready、175 integrated；2644个structural hashes，平均0.65 node/0.42 edge，容量饱和均0。genesis不改任何non-structural/dynamic state，41-field heredity exact，同identity U0仍empty，post-genesis ordinary rates仍`.01/.01/.01`。下一步先审founder prior强度与physical cost，不立即实现。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION`
+v0.914 source-first admission确认该prior仍稀疏/多样，current topology maintenance平均约`2.0e-5 energy/activation`；准入**default-off shared implementation**，但明确拒绝default-on。实现必须新增独立founder initialization accounting，不能把genesis计为ordinary birth mutation；disabled/U0/restore/birth语义必须exact，shared变更需版本推进与bounded FULL。
 
-next：`REVIEW_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_INITIALIZATION_RESULT_SOURCE_FIRST`
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_SINGLE_PASS_ROLE_NEUTRAL_FOUNDER_INITIALIZATION_RESULT_SOURCE_FIRST`
+
+next：`IMPLEMENT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION`
 
 ## 2. 当前网络结构
 
