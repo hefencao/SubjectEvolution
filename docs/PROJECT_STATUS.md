@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.958 fixed-source零Simulation归因已完成：v0.957唯一natural protocol founder（seed996125/entity1/g0）并不是“有完整Learning结构却写不进去”。它已经有same-node coord10 epistemic input/trace和local eligibility，但`fact_feedback=false`，因此`fact_learning_ready=false`。v0.951已证明相同generic heredity能在generation6形成并保留protocol × fact-feedback × eligibility joint，v0.953/v0.954又证明joint存在后existing native writer与future trace readback可工作。当前最早formal断点因此转为**generic joint自然供给/共置尺度与ordinary ecological谱系深度的错位**，而不是writer/readback/transport缺口。
+v0.959实验线路重审已完成：v0.957的direct epistemic-input→same-coordinate trace protocol × Learning-ready joint不能继续作为Knowledge mandatory gate。它是一个已证明functional的诊断用充分motif，但供给极稀；768 founders按既有planning reference观测zero并不异常。task-neutral founder-ON shallow worlds在median generation3已经形成92个ever generic joint和33个ever learned entities，因此“ordinary ecology太浅导致一般Learning不能形成”也未被支持。当前主线返回v0.927/v0.930已有的learned-causal packet bytes：固定6个真实delivered changed packets，补测第一次response之后同一receiver的representation-neutral future SubjectVM因果分叉。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL_RESULT_SOURCE_FIRST`
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_PROTOCOL_LEARNING_JOINT_SUPPLY_SCALE_SOURCE_FIRST`
 
-next：`REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_PROTOCOL_LEARNING_JOINT_SUPPLY_SCALE_SOURCE_FIRST`
+next：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_PROTOCOL_LEARNING_JOINT_SUPPLY_SCAL
 
 ## 4. 下一动作
 
-先做零Simulation joint-supply scale review：严格区分v0.951的deterministic single-parent zero-world generation6 witness与v0.957 ordinary worlds的living max generation2..4，判断是否已有独立task-neutral理由准入generic maturation/development observer。不得因为g6 positive就扩当前996xxx horizon，也不追唯一source的packet、注入bootstrap、调mutation/founder rate或自动开启NGLK/GenomeOrganization/two-parent。若existing evidence不足，就明确停在scale uncertainty。
+机械预检 `PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE`：复用v0.930固定8 seeds、同256 ticks和既有payload_q substitution，只增加strict-later stable receiver state observer。不得要求literal coordinate overlap，不得扩horizon/seed，不得把direct protocol motif写回mandatory gate；right-censored source不算negative。
 
 ## 5. 类型化任务进度树
 

@@ -1,0 +1,124 @@
+{
+  "schema": "se-protocol-joint-route-reassessment-v1",
+  "status": "DIRECT_PROTOCOL_JOINT_DIAGNOSTIC_SUFFICIENT_NOT_KNOWLEDGE_NECESSARY_RECEIVER_FUTURE_CONTENT_CAUSAL_USE_PREFLIGHT_NEXT",
+  "source_facts": {
+    "generic_founder_on_initial_joint_nonzero": true,
+    "generic_founder_on_ever_joint_nonzero": true,
+    "generic_founder_on_ever_learned_nonzero": true,
+    "generic_founder_on_shallow_generation_median3": true,
+    "v0951_joint_zero_g1_to_g5": true,
+    "v0951_joint_first_positive_g6": true,
+    "v0951_joint_retained_g7_g8": true,
+    "v0957_real_world_depth_only2_to4": true,
+    "v0957_founder_population768": true,
+    "v0957_births1574": true,
+    "v0957_protocol_supply_one": true,
+    "founder_zero_joint_planning_reference_not_surprising": true,
+    "v0930_learned_changed_packets12": true,
+    "v0930_changed_delivered6": true,
+    "v0930_first_response_divergence_zero": true,
+    "v0930_final_learned_l1_exact": true,
+    "v0930_demography_exact": true,
+    "historical_representation_neutral_content_estimand_exists": true,
+    "historical_a1_result_not_general_u0_authority": true
+  },
+  "source_fact_passed": 19,
+  "source_fact_total": 19,
+  "review_contracts": {
+    "zero_simulation": true,
+    "existing_frozen_evidence_only": true,
+    "no_v0957_horizon_extension": true,
+    "no_more_births_for_protocol_positive": true,
+    "protocol_motif_not_promoted_to_semantic_authority": true,
+    "protocol_motif_retained_as_diagnostic_control": true,
+    "no_coordinate_equality_requirement_for_next_primary": true,
+    "no_nglk_genome_two_parent_rescue": true,
+    "no_rate_or_founder_tuning": true,
+    "no_new_cognition_owner": true,
+    "v0930_fixed8_only_next": true,
+    "v0930_same256_horizon_only_next": true,
+    "v0930_payload_substitution_reused_not_redesigned": true,
+    "strict_later_receiver_state_is_missing_endpoint": true,
+    "first_response_null_preserved": true,
+    "right_censor_not_negative": true,
+    "conditional_founder_on_scope_only": true,
+    "production_default_unchanged": true
+  },
+  "review_contract_passed": 18,
+  "review_contract_total": 18,
+  "scale_context": {
+    "v0951_g1_to_g5_joint_counts": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "v0951_g6_to_g8_joint_counts": [
+      1,
+      1,
+      1
+    ],
+    "v0957_living_max_generation_histogram": {
+      "2": 2,
+      "3": 21,
+      "4": 9
+    },
+    "v0957_founders": 768,
+    "v0957_births": 1574,
+    "planning_only_g0_protocol_rate": 0.001708984375,
+    "planning_only_g0_fact_ready_rate": 0.183349609375,
+    "planning_only_independence_joint_rate": 0.0003133416175842285,
+    "planning_only_zero_joint_probability_768_founders": 0.7860899346355602
+  },
+  "route_reassessment": {
+    "protocol_joint_role": "DIAGNOSTIC_SUFFICIENT_MOTIF_NOT_NECESSARY_KNOWLEDGE_ARCHITECTURE_GATE",
+    "ecological_depth_hard_bottleneck": "NOT_ESTABLISHED",
+    "reason": [
+      "Generic founder-ON development already forms broad task-neutral Learning-ready joints and actual Learning at shallow median generation3.",
+      "The exact direct input/trace protocol is itself a sparse diagnostic motif; its missing Learning-ready overlap in 768 founders is unsurprising under the pre-existing planning reference.",
+      "v0.927/v0.930 already provide natural learned-causal packet bytes and six physically delivered changed packets without requiring that direct protocol motif.",
+      "The remaining high-value question is whether those learned-causal bytes alter the same receiver at any strict-later SubjectGraph/Learning state, not whether a literal coordinate-equality protocol appears."
+    ]
+  },
+  "next_design": {
+    "component": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE",
+    "seeds": [
+      916101,
+      916102,
+      916103,
+      916104,
+      916105,
+      916106,
+      916107,
+      916108
+    ],
+    "ticks": 256,
+    "source_denominator": "the frozen six v0.930 learned-changed packets with receiver first response",
+    "arms": [
+      "learning-intact-live",
+      "learning-intact-cut-payload-substituted"
+    ],
+    "intervention": "reuse v0.930 exact learned-write-cut payload_q lookup substitution; preserve packet presence, delivery, provenance, local Learning, world and RNG contracts",
+    "primary": "for each fixed changed-delivered packet, earliest exact nonzero strict-later divergence in the same stable receiver SubjectVM internal state across LIVE vs substituted payload arms",
+    "strict_later": "activation after the already-compared first receiver graph response; first-response zero remains frozen support, not reclassified",
+    "secondary": [
+      "receiver learned parameter divergence",
+      "pending ThoughtToken divergence",
+      "action-potential divergence",
+      "later packet/action/world divergence after first internal effect"
+    ],
+    "censoring": "receiver death/remap/no later activation before tick256 is right-censored, never effect-negative and never horizon-extension authority",
+    "coordinate_semantics": false,
+    "direct_input_trace_protocol_required": false,
+    "simulation_runs_authorized_in_this_review": 0
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "new_mechanism": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE",
+  "claim_boundary": "Route reassessment only. It demotes the rare literal direct protocol joint from mandatory Knowledge gate to a diagnostic sufficient motif. It does not prove receiver future use, utility, fitness, Selection, U0 production authority or ecological-depth causality. The selected next measurement remains conditional on the already-qualified founder-ON research substrate and fixed v0.930 worlds.",
+  "canonical_sha256": "9e4864fd4dc354397e5128c12f4edda2fae317fa8100bdc38709a27dbb15ffd8"
+}

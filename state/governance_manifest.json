@@ -37,14 +37,14 @@
   ],
   "active_research_line": "SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL_RESULT_SOURCE_FIRST",
-    "status": "COMPLETE_SOLE_NATURAL_PROTOCOL_SOURCE_LOCAL_ELIGIBILITY_PRESENT_FACT_FEEDBACK_ABSENT_JOINT_SUPPLY_SCALE_REVIEW_NEXT",
-    "purpose": "Close the fixed sole-protocol-source structural attribution without replay and route only to generic joint-supply versus ecological-depth scale review.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_PROTOCOL_LEARNING_JOINT_SUPPLY_SCALE_SOURCE_FIRST"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_PROTOCOL_LEARNING_JOINT_SUPPLY_SCALE_SOURCE_FIRST",
+    "status": "COMPLETE_DIRECT_PROTOCOL_JOINT_DIAGNOSTIC_SUFFICIENT_NOT_KNOWLEDGE_NECESSARY_RECEIVER_FUTURE_CONTENT_CAUSAL_USE_PREFLIGHT_NEXT",
+    "purpose": "Correct route drift by keeping direct protocol as a diagnostic motif and returning the Knowledge line to representation-neutral receiver content causality.",
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_NATURAL_PROTOCOL_LEARNED_CARRIER_SUPPLY_PANEL_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_PROTOCOL_LEARNING_JOINT_SUPPLY_SCALE_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_INTEGRATED_PROTOCOL_LEARNING_JOINT_SUPPLY_SCALE_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE"
   ],
   "active_iteration_source": "docs/迭代/v0.957_integrated_natural_protocol_learned_carrier_supply执行结果.md",
   "hard_blocks": [
@@ -122,7 +122,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-FOUNDER-LEARNING-ATTRIBUTION-REVIEW"
+    "DEC-SUBJECT-VM-PROTOCOL-JOINT-ROUTE-REASSESSMENT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -135,7 +135,6 @@
     "minimum_han_characters": 80
   },
   "recent_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-LEARNED-HELDOUT-READBACK",
     "DEC-SUBJECT-KNOWLEDGE-DONOR-CARRIER-QUANTIZATION-BOUNDARY-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-REPEATED-EXPERIENCE-CARRIER-QUANTIZATION-ALIGNMENT",
     "DEC-SUBJECT-KNOWLEDGE-RECEIVER-EPISTEMIC-ADDRESS-COMPOSITION-REVIEW",
@@ -150,7 +149,8 @@
     "DEC-SUBJECT-VM-PROTOCOL-FORMATION-RETENTION-INFORMATION-VALUE-REVIEW",
     "DEC-SUBJECT-VM-NATURAL-PROTOCOL-FOUNDER-FUNCTIONAL-CAUSAL-TRANSFER",
     "DEC-SUBJECT-VM-NATURAL-PROTOCOL-LEARNING-CARRIER-COLOCATION-REVIEW",
-    "DEC-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-FOUNDER-LEARNING-ATTRIBUTION-REVIEW"
+    "DEC-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-FOUNDER-LEARNING-ATTRIBUTION-REVIEW",
+    "DEC-SUBJECT-VM-PROTOCOL-JOINT-ROUTE-REASSESSMENT"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -272,10 +272,11 @@
       "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_RESULT_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.958_integrated_natural_protocol_founder_learning_attribution_source-first审查.md",
-      "studies/cognition_integrated_natural_protocol_founder_learning_attribution_source_first_review_v1/review.json",
-      "docs/迭代/v0.957_integrated_natural_protocol_learned_carrier_supply执行结果.md",
-      "docs/迭代/v0.951_hereditary_protocol_learning_joint_depth_accumulation执行结果.md"
+      "docs/迭代/v0.959_protocol_joint_route_reassessment_source-first审查.md",
+      "studies/cognition_protocol_joint_route_reassessment_v1/review.json",
+      "docs/迭代/v0.930_integrated_learned_packet_content_mediation_panel执行结果.md",
+      "docs/迭代/v0.765_natural_horizontal_token_content_effect_estimand线路重审.md",
+      "docs/迭代/v0.782_natural_horizontal_knowledge_unassisted_baseline_authority_recovery_source-first审查.md"
     ],
     "paused_nodes": [
       {
@@ -371,7 +372,8 @@
     "DEC-SUBJECT-VM-PROTOCOL-FORMATION-RETENTION-INFORMATION-VALUE-REVIEW",
     "DEC-SUBJECT-VM-NATURAL-PROTOCOL-FOUNDER-FUNCTIONAL-CAUSAL-TRANSFER",
     "DEC-SUBJECT-VM-NATURAL-PROTOCOL-LEARNING-CARRIER-COLOCATION-REVIEW",
-    "DEC-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-FOUNDER-LEARNING-ATTRIBUTION-REVIEW"
+    "DEC-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-FOUNDER-LEARNING-ATTRIBUTION-REVIEW",
+    "DEC-SUBJECT-VM-PROTOCOL-JOINT-ROUTE-REASSESSMENT"
   ],
   "active_decision_id": "DEC-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-PANEL",
   "active_experiment_source_doc": "docs/迭代/v0.957_integrated_natural_protocol_learned_carrier_supply执行结果.md"
