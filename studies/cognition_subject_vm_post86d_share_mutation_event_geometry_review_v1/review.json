@@ -1,0 +1,73 @@
+{
+  "schema": "se-post86d-share-mutation-event-geometry-review-v1",
+  "status": "GENERIC_INDEPENDENT_FIELD_MUTATION_EXPLAINS_STRUCTURE_DRIVE_DECOUPLING_WIDE_SCALE_NEXT",
+  "source_facts": {
+    "v0852_exact": true,
+    "owner_probability_p001": true,
+    "generic_field_probability_p065": true,
+    "NGLK_off": true,
+    "GenomeOrganization_off": true,
+    "node_expression_input_trace_independent_families": true,
+    "edge_expression_routing_parameter_independent_families": true,
+    "pair_first_functional_lag_zero": true,
+    "post_pair_first_functional_zero": true,
+    "drive_can_be_lost_without_immediate_structural_loss": true,
+    "full_share_triple_supply_one": true,
+    "full_share_functional_zero": true,
+    "full_share_post_hit_zero": true,
+    "no_new_mechanism_admitted": true
+  },
+  "source_fact_passed": 14,
+  "source_fact_total": 14,
+  "representative_transition_interpretation": {
+    "lineage859_g211": "new node receives input+target trace in same owner event; structural SHARE+target and functional pair co-appear",
+    "lineage81_g211": "new node receives SHARE trace without input; SHARE structural role appears on an undriven host",
+    "lineage121_g170": "edge expression/routing/parameter fields change while SHARE+argument structure remains; functional pair is lost",
+    "lineage81_g232": "new argument-trace node plus edges completes structural full SHARE triple but does not repair SHARE/target drive",
+    "lineage733_g232": "existing structure plus trace/input/edge parameter changes co-produce functional SHARE+argument",
+    "lineage841_g242": "target trace and surrounding graph changes co-produce functional SHARE+target"
+  },
+  "options": {
+    "admit_NGLK_or_GenomeOrganization_now": {
+      "decision": "REJECT",
+      "reason": "U0 already has natural functional pair and generic full-functional-token positives; independent host sampling is a search geometry, not yet a proven impossible capability boundary."
+    },
+    "extend_same_1024_lineages_deeper": {
+      "decision": "DEFER",
+      "reason": "Pair functionality appears at structure formation rather than by later maturation, so more depth is not the cleanest next source of independent co-genesis evidence."
+    },
+    "wider_independent_lineages_same_256_depth": {
+      "decision": "SELECT",
+      "reason": "Preserve the exact U0 mutation geometry and 256-generation accumulation regime while increasing independent de-novo structure+drive co-genesis opportunities. The observed full SHARE structural rate is only 1/1024 lineages, so current full-triple functional zero is supply-limited."
+    }
+  },
+  "review_contracts": {
+    "same_U0_owner_geometry": true,
+    "same_generation_depth_256": true,
+    "increase_lineages_not_depth": true,
+    "prospective_fixed_scale_before_execution": true,
+    "all_lineages_unconditional_denominator": true,
+    "full_share_functional_zero_valid": true,
+    "no_result_conditioned_extension": true,
+    "no_SHARE_specialized_mutation": true,
+    "no_NGLK_GenomeOrganization": true,
+    "no_ABI_change": true,
+    "no_D_world_Learning_transfer_G_Selection": true
+  },
+  "review_contract_passed": 11,
+  "review_contract_total": 11,
+  "scale_planning": {
+    "observed_lineages": 1024,
+    "observed_full_SHARE_structural_lineages": 1,
+    "planned_lineages": 8192,
+    "planned_generations": 256,
+    "planned_births": 2097152,
+    "planning_expected_full_SHARE_structural_count_at_observed_rate": 8.0,
+    "expected_count_is_not_a_success_gate": true
+  },
+  "simulation_runs": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FUNCTIONAL_COHISTORY_WIDE_GRID",
+  "canonical_sha256": "f84603940f43ced54459fcb95802bb33b055b238f722d3c869157a18ea905974"
+}

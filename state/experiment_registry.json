@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FUNCTIONAL_COHISTORY_WIDE_GRID",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -52690,17 +52690,16 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_MUTATION_EVENT_ANATOMY_AND_SCALE_INFORMATION_VALUE_REVIEW",
+      "status": "COMPLETE_GENERIC_INDEPENDENT_FIELD_GEOMETRY_WIDE_SAME_DEPTH_GRID_SELECTED",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Review v0.852 structural/function transition events against the generic topology-owner mutation implementation to determine whether co-location is explained by independent generic field sampling and whether a larger prospectively frozen U0 scale is now informative before any mechanism change.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION",
-      "source_doc": "docs/迭代/v0.852_post86d_structural_to_functional_cohistory_attribution机械预检.md",
+      "source_doc": "docs/迭代/v0.853_post86d_structural_drive_mutation_geometry_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.852_post86d_structural_to_functional_cohistory_attribution机械预检.md",
-        "studies/cognition_subject_vm_post86d_share_structural_to_functional_cohistory_attribution_v1/preflight.json",
-        "docs/迭代/v0.851_post86d_consumer_compatible_structural_to_functional_source-first审查.md",
-        "docs/迭代/v0.850_post86d_consumer_compatible_structural_cohistory_attribution机械预检.md"
+        "docs/迭代/v0.853_post86d_structural_drive_mutation_geometry_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_share_mutation_event_geometry_review_v1/review.json",
+        "docs/迭代/v0.852_post86d_structural_to_functional_cohistory_attribution机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -52711,16 +52710,67 @@
         "No SHARE-specific sign/gate forcing, binder, NGLK, GenomeOrganization or ABI change; D/world/transfer/G/Selection remain HOLD."
       ],
       "protocol": {
-        "v0852_canonical_sha256": "ff2f63ce2d8251ebec2a0a0ec2fa985edf5c2ab2a342e38cb2879c472173c877",
+        "review_canonical_sha256": "f84603940f43ced54459fcb95802bb33b055b238f722d3c869157a18ea905974",
+        "facts": "14/14",
+        "contracts": "11/11",
+        "planned_lineages": 8192,
+        "planned_generations": 256,
+        "planned_births": 2097152,
+        "expected_full_share_structural_at_observed_rate": 8.0,
+        "expectation_not_gate": true,
         "fresh_runs": 0,
         "shared_runtime_change": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-POST86D-SHARE-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-ATTRIBUTION"
+        "EVID-SUBJECT-NN-POST86D-SHARE-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-ATTRIBUTION",
+        "EVID-SUBJECT-NN-POST86D-SHARE-MUTATION-EVENT-GEOMETRY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first mutation-event anatomy and scale information-value review.",
+      "result_summary": "Generic topology owner independently samples role and drive-relevant field families; representative frozen transitions explain structure/drive co-genesis and decoupling without a SHARE-specific mechanism. Because U0 already has natural functional pair/general full-token positives and only one structural full SHARE triple in1024 lineages, linkage remains unqualified and a wider same-depth independent-lineage assay is selected.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FUNCTIONAL_COHISTORY_WIDE_GRID"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FUNCTIONAL_COHISTORY_WIDE_GRID",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PENDING_FIXED8192X256_WIDE_SAME_DEPTH_GRID",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Run a prospectively fixed8192-lineage x256-generation U0 grid with unchanged mutation geometry, measuring consumer-compatible structural and functional co-genesis without deeper history.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.853_post86d_structural_drive_mutation_geometry_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.853_post86d_structural_drive_mutation_geometry_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_share_mutation_event_geometry_review_v1/review.json",
+        "docs/迭代/v0.852_post86d_structural_to_functional_cohistory_attribution机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "8192 lineages and256 generations are fixed before execution; stop exactly at2,097,152 births.",
+        "Keep topology owner p=.01, generic field p=.65, ordinary86D legacy-flat, NGLK OFF, GenomeOrganization OFF.",
+        "All8192 lineages remain unconditional denominator; no result-conditioned source selection.",
+        "Functional replay only on contemporaneous structural SHARE pair/triple states using existing zero/each/all-active fixed8 full24D contract.",
+        "Zero full functional SHARE triple is valid; no rerun, lineages/depth extension or rate change after outcome.",
+        "No Simulation/world/Learning/D/transfer/G/Selection and no new mechanism."
+      ],
+      "protocol": {
+        "lineages": 8192,
+        "generations": 256,
+        "births": 2097152,
+        "topology_owner_probability": 0.01,
+        "generic_field_probability": 0.65,
+        "depth_extension": false,
+        "planned_expected_structural_share_triples": 8.0,
+        "expected_count_is_not_gate": true
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-SHARE-MUTATION-EVENT-GEOMETRY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Pending fixed wide same-depth U0 grid.",
       "next_experiment_ids": []
     }
   ]

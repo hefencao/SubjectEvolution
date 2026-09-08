@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "CONSUMER_COMPATIBLE_STRUCTURE_DRIVE_COGENESIS_MUTATION_GEOMETRY_REVIEW_NEXT",
+      "status": "CONSUMER_COMPATIBLE_MUTATION_GEOMETRY_WIDE_SCALE_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "v0.852 exact frozen256 structural-to-functional attribution finds functional SHARE+target (2/6) and SHARE+argument (2/7) pairs always first appear on the same generation as their structural pair; later ordinary topology-owner mutations can preserve functionality or destroy drive while retaining structure, but did not create first functionality. The sole full structural SHARE triple remains nonfunctional with no post-triple mutation opportunity. Generic mutation-event geometry and scale information value are the next boundary; no SHARE-specific mechanism is admitted.",
+      "claim": "v0.853 shows generic U0 topology mutation independently samples structural-role and drive-relevant field families/hosts, explaining observed co-genesis and decoupling without a SHARE-specific owner. Because natural functional pair/general full-token positives already exist and full SHARE structural supply is only1/1024, linkage remains unqualified; a fixed8192x256 same-depth wider-lineage assay is next.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1720,7 +1720,8 @@
         "docs/迭代/v0.849_post86d_consumer_compatible_cohistory_result_source-first审查.md",
         "docs/迭代/v0.850_post86d_consumer_compatible_structural_cohistory_attribution机械预检.md",
         "docs/迭代/v0.851_post86d_consumer_compatible_structural_to_functional_source-first审查.md",
-        "docs/迭代/v0.852_post86d_structural_to_functional_cohistory_attribution机械预检.md"
+        "docs/迭代/v0.852_post86d_structural_to_functional_cohistory_attribution机械预检.md",
+        "docs/迭代/v0.853_post86d_structural_drive_mutation_geometry_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1928,7 +1929,8 @@
         "EVID-SUBJECT-NN-POST86D-CONSUMER-COMPATIBLE-COHISTORY-RESULT-REVIEW",
         "EVID-SUBJECT-NN-POST86D-SHARE-ROLE-STRUCTURAL-COHISTORY-ATTRIBUTION",
         "EVID-SUBJECT-NN-POST86D-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-REVIEW",
-        "EVID-SUBJECT-NN-POST86D-SHARE-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-ATTRIBUTION"
+        "EVID-SUBJECT-NN-POST86D-SHARE-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-ATTRIBUTION",
+        "EVID-SUBJECT-NN-POST86D-SHARE-MUTATION-EVENT-GEOMETRY-REVIEW"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [

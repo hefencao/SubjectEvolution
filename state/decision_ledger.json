@@ -9412,6 +9412,18 @@
         "EVID-SUBJECT-NN-POST86D-SHARE-ROLE-STRUCTURAL-COHISTORY-ATTRIBUTION"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-SHARE-MUTATION-EVENT-GEOMETRY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST",
+      "status": "SELECT_FIXED8192X256_WIDE_SAME_DEPTH_U0_GRID",
+      "source_doc": "docs/迭代/v0.853_post86d_structural_drive_mutation_geometry_source-first审查.md",
+      "decision": "Do not admit NGLK/GenomeOrganization or deepen the same1024 lineages. Preserve exact U0 mutation geometry and256-generation depth, widen to8192 independent lineages to increase de-novo structure+drive co-genesis supply; zero full functional SHARE remains valid and no result-conditioned extension is allowed.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-SHARE-MUTATION-EVENT-GEOMETRY-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-SHARE-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-ATTRIBUTION"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FUNCTIONAL_COHISTORY_WIDE_GRID"
     }
   ]
 }

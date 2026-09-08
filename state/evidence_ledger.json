@@ -29989,6 +29989,37 @@
       ],
       "claim_boundary": "Zero-Simulation exact frozen-history structural-to-functional attribution. Establishes that observed functional SHARE pairs first appear on the same mutation generation as structural pair formation, and later generic mutations can preserve or decouple drive from retained structure. Does not estimate a general maturation law, qualify a larger scale, establish a missing owner/linkage mechanism, or support D/world/Learning/transfer/Selection.",
       "report_sha256": "27112960eced9bc71ab0f2608a3bedcfba0c3dbe68f0135d60f3723dc6859f16"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-SHARE-MUTATION-EVENT-GEOMETRY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_SHARE_STRUCTURAL_TO_FUNCTIONAL_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "GENERIC_INDEPENDENT_FIELD_MUTATION_EXPLAINS_STRUCTURE_DRIVE_DECOUPLING_WIDE_SCALE_NEXT",
+      "source_doc": "docs/迭代/v0.853_post86d_structural_drive_mutation_geometry_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "f84603940f43ced54459fcb95802bb33b055b238f722d3c869157a18ea905974",
+        "facts": "14/14",
+        "contracts": "11/11",
+        "field_probability": 0.65,
+        "NGLK_off": true,
+        "GenomeOrganization_off": true,
+        "planned_lineages": 8192,
+        "planned_generations": 256,
+        "planned_births": 2097152,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_FUNCTIONAL_COHISTORY_WIDE_GRID"
+      },
+      "artifacts": [
+        "docs/迭代/v0.853_post86d_structural_drive_mutation_geometry_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_share_mutation_event_geometry_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-SHARE-STRUCTURAL-TO-FUNCTIONAL-COHISTORY-ATTRIBUTION"
+      ],
+      "claim_boundary": "Read-only source/frozen-history review. Shows current role/drive field families and hosts are independently sampled and that this geometry explains observed co-genesis/decoupling. Does not prove linkage is needed or qualify any mechanism; selects only a wider same-depth U0 supply assay.",
+      "report_sha256": "621f1d204a1d0c1c82c161d78bac3195ef28d7613a4acb7c137eb4c85addf1bc"
     }
   ]
 }
