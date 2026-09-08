@@ -1,0 +1,166 @@
+{
+  "schema": "se-knowledge-conditional-ef-execution-invalid-closeout-v1",
+  "status": "EXECUTION_INVALID_F_KEY_ALIAS_NO_RERUN",
+  "facts": {
+    "root_consumed": true,
+    "invocation_head_exact": true,
+    "target_exact": true,
+    "max_workers16": true,
+    "invalid_status_exact": true,
+    "final_raw_count8": true,
+    "all_raw_are_E": true,
+    "raw_ordinals0to7": true,
+    "raw_steps_1048": true,
+    "invalid_F_count8": true,
+    "invalid_F_ordinals0to7": true,
+    "uniform_keyerror": true,
+    "raw_panel_absent": true,
+    "assessment_absent": true,
+    "rerun_forbidden": true
+  },
+  "fact_passed": 15,
+  "fact_total": 15,
+  "invocation_sha256": "c22a55de924a472905adb3482d87fe8b24fda6a6a22c38d5123ff33c6152f1ef",
+  "execution_invalid_sha256": "d7e71f2b7907c6d2ea9c8eafe70368b8d98685dae0feca9e2b6600fe8bfd3733",
+  "raw_files": [
+    {
+      "name": "E_000_871310001.json",
+      "task": "E",
+      "source_ordinal": 0,
+      "task_seed": 871310001,
+      "logical_task_step_calls": 131,
+      "sha256": "9d035e4972521e5abb7183a7ffee3a48c191da03a4d7bf6c9fa8cf23daec9c6b"
+    },
+    {
+      "name": "E_001_871310002.json",
+      "task": "E",
+      "source_ordinal": 1,
+      "task_seed": 871310002,
+      "logical_task_step_calls": 131,
+      "sha256": "f8202742a6036620896712a3dd957e8b69713c8718b15c0fbe16e9ac3bffcea1"
+    },
+    {
+      "name": "E_002_871310003.json",
+      "task": "E",
+      "source_ordinal": 2,
+      "task_seed": 871310003,
+      "logical_task_step_calls": 131,
+      "sha256": "8aa19d16253fa6222b09e791c4713aa49e05dbcc5869775424bb764a721872fa"
+    },
+    {
+      "name": "E_003_871310004.json",
+      "task": "E",
+      "source_ordinal": 3,
+      "task_seed": 871310004,
+      "logical_task_step_calls": 131,
+      "sha256": "0e2abebd5227c13effe3825466e78fb3f66da275550b2ef9f82ad7e30ddd594c"
+    },
+    {
+      "name": "E_004_871310005.json",
+      "task": "E",
+      "source_ordinal": 4,
+      "task_seed": 871310005,
+      "logical_task_step_calls": 131,
+      "sha256": "33532f973db7d8e4e76636fff2f84c4d19bbe5748f4df46aa184e2396f207e8e"
+    },
+    {
+      "name": "E_005_871310006.json",
+      "task": "E",
+      "source_ordinal": 5,
+      "task_seed": 871310006,
+      "logical_task_step_calls": 131,
+      "sha256": "8df846f275b4129dadb9fbdbc8ed9e1539e89ce33a690ada33c7bad3952c54fd"
+    },
+    {
+      "name": "E_006_871310007.json",
+      "task": "E",
+      "source_ordinal": 6,
+      "task_seed": 871310007,
+      "logical_task_step_calls": 131,
+      "sha256": "1d58c7d279369999910a3b5c4b64a230c62e1afbd7414f5fc5fd94a9335c5a25"
+    },
+    {
+      "name": "E_007_871310008.json",
+      "task": "E",
+      "source_ordinal": 7,
+      "task_seed": 871310008,
+      "logical_task_step_calls": 131,
+      "sha256": "d09162e6cd030b3141933c004a061e4e372ad23eb4e271ba12001237eeb133a1"
+    }
+  ],
+  "invalid_units": [
+    {
+      "source_ordinal": 0,
+      "task": "F",
+      "task_seed": 871320001,
+      "error_type": "KeyError",
+      "error": "'F_fixed_raw_coordinate'"
+    },
+    {
+      "source_ordinal": 6,
+      "task": "F",
+      "task_seed": 871320007,
+      "error_type": "KeyError",
+      "error": "'F_fixed_raw_coordinate'"
+    },
+    {
+      "source_ordinal": 2,
+      "task": "F",
+      "task_seed": 871320003,
+      "error_type": "KeyError",
+      "error": "'F_fixed_raw_coordinate'"
+    },
+    {
+      "source_ordinal": 1,
+      "task": "F",
+      "task_seed": 871320002,
+      "error_type": "KeyError",
+      "error": "'F_fixed_raw_coordinate'"
+    },
+    {
+      "source_ordinal": 5,
+      "task": "F",
+      "task_seed": 871320006,
+      "error_type": "KeyError",
+      "error": "'F_fixed_raw_coordinate'"
+    },
+    {
+      "source_ordinal": 3,
+      "task": "F",
+      "task_seed": 871320004,
+      "error_type": "KeyError",
+      "error": "'F_fixed_raw_coordinate'"
+    },
+    {
+      "source_ordinal": 7,
+      "task": "F",
+      "task_seed": 871320008,
+      "error_type": "KeyError",
+      "error": "'F_fixed_raw_coordinate'"
+    },
+    {
+      "source_ordinal": 4,
+      "task": "F",
+      "task_seed": 871320005,
+      "error_type": "KeyError",
+      "error": "'F_fixed_raw_coordinate'"
+    }
+  ],
+  "observed_completed_logical_steps": 1048,
+  "scientific_assessment_performed": false,
+  "result_root_consumed": true,
+  "rerun_resume_replacement_forbidden": true,
+  "root_cause": {
+    "class": "RUNNER_CONTRACT_KEY_ALIAS_MISMATCH",
+    "new_contract_key": "F_raw_coordinate",
+    "reused_old_helper_required_key": "F_fixed_raw_coordinate",
+    "failure_boundary": "F pre-readout before any F authoritative training step",
+    "scientific_interpretation": "execution invalid; no F capability or donor-representation verdict"
+  },
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "claim_boundary": "Execution bookkeeping closeout only. The single-use v1 namespace is consumed and cannot be rerun. Eight E raw units exist but no complete raw panel/assessment; partial E raw is not classified. All F units failed at a deterministic runner-key alias before F readout/training, so this is not an F capability negative.",
+  "canonical_sha256": "35b30e7e5b67e14fa59472c74f92a049cf80870b676cc96aaa543fddcccd306e"
+}

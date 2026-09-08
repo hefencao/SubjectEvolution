@@ -9666,6 +9666,18 @@
         "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-PANEL-PREREGISTRATION"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID-CLOSEOUT",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
+      "status": "FREEZE_V1_EXECUTION_INVALID_NO_RERUN_REVIEW_FRESH_V2_ONLY",
+      "source_doc": "docs/迭代/v0.873_conditional_EF_donor_panel_execution_invalid收口.md",
+      "decision": "Freeze the unique v1 execution as EXECUTION_INVALID_NO_RERUN: 8/8 E raw completed and 8/8 F units failed before F readout/training because the new unit key F_raw_coordinate did not satisfy the reused helper ABI F_fixed_raw_coordinate. Do not assess partial E, rerun F, modify v1 or reuse its seeds/root. Next perform a zero-simulation source-first review; any replacement must use a new study identity, fresh E/F seeds and a new single-use root while preserving the scientific E/F/H128/D contract.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-PANEL-PREREGISTRATION",
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST"
     }
   ]
 }

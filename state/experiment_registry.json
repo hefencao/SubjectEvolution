@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -53817,17 +53817,17 @@
     {
       "id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
       "type": "RAW_EXECUTION",
-      "status": "PLANNED_SINGLE_USE_AFTER_CANONICAL_PREREG",
+      "status": "EXECUTION_INVALID_F_KEY_ALIAS_NO_RERUN_SOURCE_REVIEW_NEXT",
       "evidence_class": "SOURCE_CONDITIONED_RAW",
       "new_mechanism": false,
       "purpose": "Execute exactly once the frozen 16-unit/2216-step source-conditioned E/F donor representation panel and materialize raw only; no D classification in the runner.",
       "parent_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL",
-      "source_doc": "docs/迭代/v0.872_post86d_conditional_EF_donor_representation_panel预注册.md",
+      "source_doc": "docs/迭代/v0.873_conditional_EF_donor_panel_execution_invalid收口.md",
       "context_docs": [
+        "docs/迭代/v0.873_conditional_EF_donor_panel_execution_invalid收口.md",
+        "studies/knowledge_compositional_donor_conditional_ef_execution_invalid_closeout_v1/closeout.json",
         "docs/迭代/v0.872_post86d_conditional_EF_donor_representation_panel预注册.md",
-        "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v1/target.json",
-        "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v1/run_panel.py",
-        "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v1/assessor.py"
+        "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v1/target.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -53841,22 +53841,67 @@
       ],
       "protocol": {
         "target_canonical_sha256": "56b862448ec54ee75f72d62d0c088cbb4ced6a97593d798e741050be74900d3a",
-        "runner_sha256": "7806188c783112d10f47f8bd7d51d6454506fcbfd67c3f88af71ea959bfbdc39",
-        "assessor_sha256": "a9610c129e4794cae3d6f82758a38dc5ec65663249feae6926b6e9895a283afb",
-        "source_count": 8,
-        "task_units": 16,
-        "H": 128,
-        "total_logical_step_calls": 2216,
-        "max_workers": 16,
         "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_conditional_ef_donor_representation_v1",
-        "execution_count": 0
+        "execution_count": 1,
+        "result_root_consumed": true,
+        "final_raw_count": 8,
+        "E_final_raw_count": 8,
+        "F_final_raw_count": 0,
+        "F_invalid_count": 8,
+        "completed_logical_step_calls": 1048,
+        "raw_panel_complete": false,
+        "scientific_assessment_performed": false,
+        "rerun_resume_replacement_forbidden": true,
+        "failure_class": "RUNNER_CONTRACT_KEY_ALIAS_MISMATCH"
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-PANEL-PREREGISTRATION"
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-PANEL-PREREGISTRATION",
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned single-use raw execution; no result root or task outcome exists at prereg freeze.",
+      "result_summary": "The single-use v1 execution root is consumed. Eight E units completed raw (1048 logical steps total); all eight F units failed before F readout/training with the same KeyError for F_fixed_raw_coordinate because the new unit contract exposed F_raw_coordinate while the reused frozen helper required the old key. No raw panel or assessment exists. This is execution-invalid, not an F capability negative, and v1 may never be rerun/resumed/patched in place.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PLANNED_FRESH_V2_REPLACEMENT_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Review the consumed v1 execution-invalid boundary and determine a fresh-v2 replacement that changes only the study-local hidden-assignment ABI/guard while preserving E/F science, exact8 source/body authority, H128 and D typing.",
+      "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
+      "source_doc": "docs/迭代/v0.873_conditional_EF_donor_panel_execution_invalid收口.md",
+      "context_docs": [
+        "docs/迭代/v0.873_conditional_EF_donor_panel_execution_invalid收口.md",
+        "studies/knowledge_compositional_donor_conditional_ef_execution_invalid_closeout_v1/closeout.json",
+        "docs/迭代/v0.872_post86d_conditional_EF_donor_representation_panel预注册.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Do not rerun, resume, patch or append to the consumed v1 result root.",
+        "Do not assess the partial eight E raw units.",
+        "Treat all v1 E/F task seeds as consumed.",
+        "Do not change E/F responsibility semantics, H128, D taxonomy, exact8 denominator or network mechanism to rescue execution.",
+        "If replacement is selected, use a new study identity, fresh E/F seeds, new result root and canonical prereg.",
+        "Add a zero-step mechanical guard that checks the reused F helper assignment ABI before future fresh execution."
+      ],
+      "protocol": {
+        "v1_invalid_closeout_canonical_sha256": "35b30e7e5b67e14fa59472c74f92a049cf80870b676cc96aaa543fddcccd306e",
+        "v1_result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_conditional_ef_donor_representation_v1",
+        "v1_consumed": true,
+        "replacement_not_yet_preregistered": true,
+        "simulation_runs": 0,
+        "simulation_step_calls": 0
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned zero-simulation source-first invalid review; no replacement seed/root selected yet.",
       "next_experiment_ids": []
     }
   ]

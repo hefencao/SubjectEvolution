@@ -30730,6 +30730,44 @@
         "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-APPARATUS"
       ],
       "claim_boundary": "Executable source-conditioned preregistration only. No E/F authoritative training outcome exists yet; no natural prevalence, donor D2, receiver transfer, G, fitness, Selection or V7 claim."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
+      "evidence_class": "EXECUTION_INVALID",
+      "status": "SINGLE_USE_V1_EXECUTION_INVALID_F_KEY_ALIAS_NO_RERUN",
+      "source_doc": "docs/迭代/v0.873_conditional_EF_donor_panel_execution_invalid收口.md",
+      "simulation_runs": 8,
+      "simulation_step_calls": 1048,
+      "formal": false,
+      "result_root": "/home/unkloser/projects/SubjectEvolution-results/knowledge_conditional_ef_donor_representation_v1",
+      "findings": {
+        "closeout_canonical_sha256": "35b30e7e5b67e14fa59472c74f92a049cf80870b676cc96aaa543fddcccd306e",
+        "invocation_sha256": "c22a55de924a472905adb3482d87fe8b24fda6a6a22c38d5123ff33c6152f1ef",
+        "execution_invalid_sha256": "d7e71f2b7907c6d2ea9c8eafe70368b8d98685dae0feca9e2b6600fe8bfd3733",
+        "canonical_prereg_head": "e8a1a4c3b1676855a569f374dc78e32af1d9d0a1",
+        "target_canonical_sha256": "56b862448ec54ee75f72d62d0c088cbb4ced6a97593d798e741050be74900d3a",
+        "E_final_raw": 8,
+        "F_invalid": 8,
+        "completed_logical_steps": 1048,
+        "uniform_error": "KeyError: 'F_fixed_raw_coordinate'",
+        "raw_panel_absent": true,
+        "assessment_absent": true,
+        "scientific_assessment_performed": false,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.873_conditional_EF_donor_panel_execution_invalid收口.md",
+        "studies/knowledge_compositional_donor_conditional_ef_execution_invalid_closeout_v1/closeout.json",
+        "/home/unkloser/projects/SubjectEvolution-results/knowledge_conditional_ef_donor_representation_v1/INVOCATION.json",
+        "/home/unkloser/projects/SubjectEvolution-results/knowledge_conditional_ef_donor_representation_v1/EXECUTION_INVALID.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-PANEL-PREREGISTRATION"
+      ],
+      "claim_boundary": "Single-use execution-invalid evidence only. The partial E raw has no valid D assessment, and the uniform F pre-readout key error is a runner contract bug rather than a network/capability outcome. v1 cannot be rerun or pooled with a future replacement.",
+      "invocation_sha256": "c22a55de924a472905adb3482d87fe8b24fda6a6a22c38d5123ff33c6152f1ef",
+      "execution_invalid_sha256": "d7e71f2b7907c6d2ea9c8eafe70368b8d98685dae0feca9e2b6600fe8bfd3733"
     }
   ]
 }

@@ -30,16 +30,16 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL",
-    "status": "PREREGISTERED_SOURCE_CONDITIONED_EF_PANEL_EXECUTION_NEXT",
-    "purpose": "Exact8 source-conditioned E/F panel target, assets, runner/assessor and single-use execution contract are checksum-frozen; zero-step preexec passed. Execute the frozen raw panel exactly once after canonical commit.",
-    "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW"
+    "id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
+    "status": "EXECUTION_INVALID_F_KEY_ALIAS_NO_RERUN_SOURCE_REVIEW_NEXT",
+    "purpose": "The unique v1 E/F execution is permanently invalid and consumed; preserve partial raw without assessment and review a fresh-v2 replacement that fixes only the study-local F assignment-key ABI.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST"
   },
-  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_EXECUTION_INVALID_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.872_post86d_conditional_EF_donor_representation_panel预注册.md",
+  "active_iteration_source": "docs/迭代/v0.873_conditional_EF_donor_panel_execution_invalid收口.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -115,7 +115,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-PANEL-PREREGISTRATION"
+    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID-CLOSEOUT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -140,7 +140,8 @@
     "DEC-SUBJECT-KNOWLEDGE-NATIVE-WRITE-READBACK-RESULT-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-APPARATUS",
     "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-APPARATUS-RESULT-REVIEW",
-    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-PANEL-PREREGISTRATION"
+    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-PANEL-PREREGISTRATION",
+    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID-CLOSEOUT"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -181,13 +182,13 @@
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS",
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_APPARATUS_RESULT_SOURCE_FIRST",
-      "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL"
+      "PREREGISTER_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL",
+      "EXECUTE_GENERIC_SUBJECT_VM_POST86D_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW"
     ],
     "context_docs": [
-      "docs/迭代/v0.872_post86d_conditional_EF_donor_representation_panel预注册.md",
-      "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v1/target.json",
-      "studies/knowledge_compositional_donor_conditional_ef_representation_panel_v1/fresh_identity_audit.json",
-      "docs/迭代/v0.871_post86d_conditional_EF_donor_panel_prereg_route_source-first审查.md"
+      "docs/迭代/v0.873_conditional_EF_donor_panel_execution_invalid收口.md",
+      "studies/knowledge_compositional_donor_conditional_ef_execution_invalid_closeout_v1/closeout.json",
+      "docs/迭代/v0.872_post86d_conditional_EF_donor_representation_panel预注册.md"
     ],
     "paused_nodes": [
       {
@@ -255,6 +256,7 @@
     "DEC-SUBJECT-NN-POST86D-FULL-SHARE-ORDINARY-CONTEXT-CANDIDATE-ROUTE",
     "DEC-SUBJECT-KNOWLEDGE-LEARNING-SUBSTRATE-SOURCE-PROFILE-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-FUNCTION-ADDRESS-SEQUENTIAL-ACCUMULATION",
-    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-PANEL-PREREGISTRATION"
+    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-DONOR-REPRESENTATION-PANEL-PREREGISTRATION",
+    "DEC-SUBJECT-KNOWLEDGE-CONDITIONAL-EF-V1-EXECUTION-INVALID-CLOSEOUT"
   ]
 }
