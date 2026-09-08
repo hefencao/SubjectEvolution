@@ -8,15 +8,15 @@
 
 ## 1. 当前任务
 
-v0.915已将role-neutral SubjectVM founder structural initializer作为**default-off shared engineering**完整交付：0.291.0、runtime checkpoint v31、fresh bounded FULL 64/64（298 core files / 5 shards，0 failure/timeout）。这只关闭工程substrate，不授权default-on。
+v0.915 shared founder initializer已FULL-validated default-off accepted；v0.916只准入task-neutral activation measurement。v0.917现已把实际paired apparatus冻结并资格化：8个固定seed `916101..916108`，founder OFF/ON两臂，256 ticks，24→64 entities，共4096 logical world steps。
 
-v0.916 source-first审查进一步冻结科学activation边界：下一步不回Knowledge/SHARE链，而是在**同一普通小世界**比较founder OFF/ON。固定8个seed `916101..916108`、每arm 256 ticks、24→64 entities；不run-until-generation，不延窗、不替换seed。primary只看generic structure/Learning supply、ongoing structural mutation/churn和topology physical cost；Knowledge、packet、receiver、E/F、fitness、Selection不得作为activation gate。
+preflight **13/13 facts、16/16 contracts**。OFF/ON只允许founder initializer `schema/enabled`两处差异；Knowledge/packet/SHARE/receiver/E/F/fitness/Selection均不属于panel gate。ongoing stability直接在birth边界比较parent/child 41-field structural arrays，避免用mutation计数近似retention。
 
-当前default仍OFF，U0仍true-empty。ordinary topology / feedback-ingress / feedback-plasticity outer mutation仍`.01/.01/.01`，inner founder proposal不根据结果调参。
+当前default仍OFF。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_STRUCTURAL_INITIALIZATION_SCIENTIFIC_ACTIVATION_SOURCE_FIRST`
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL`
 
-next：`PREFLIGHT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL`
+next：`EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL`
 
 ## 2. 当前网络结构
 
@@ -44,9 +44,9 @@ next：`PREFLIGHT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVE
 
 ## 4. 下一动作
 
-只做v0.916已冻结的paired small-world **mechanical preflight**：验证8个固定seed的OFF/ON config仅差founder initializer开关、Knowledge/packet/readback等旁路保持OFF、task-neutral metrics与paired execution/parity可记录，并且不允许窗口扩展或run-until-positive。
+执行v0.917冻结的全部16 arms：8个固定seed × founder OFF/ON，每arm严格256 ticks。不得替换seed、延长窗口、run-until-positive或强迫generation。
 
-preflight通过后才可执行同一固定panel；任何结果都先做source-first attribution。不得因为某个Knowledge/SHARE命中而默认开启founder initializer，也不得按结果调整founder inner proposal或ordinary mutation rate。
+panel只报告generic initial supply、lifetime joint/Learning、ordinary mutation fractions、exact inherited structural retention、topology maintenance cost与secondary demography。执行结束后先做source-first result review；default在review前继续OFF。
 
 ## 5. 类型化任务进度树
 

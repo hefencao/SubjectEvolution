@@ -1,0 +1,218 @@
+{
+  "schema": "se-subjectvm-founder-activation-paired-development-panel-preflight-v1",
+  "status": "TASK_NEUTRAL_PAIRED_SMALL_WORLD_PANEL_PREFLIGHT_QUALIFIED_EXECUTION_NEXT",
+  "review_sha256": "2bb77f580dead1c7b2a86f8bca7f83b4905459ab85de6bb08efd32664f0437f1",
+  "panel": {
+    "seeds": [
+      916101,
+      916102,
+      916103,
+      916104,
+      916105,
+      916106,
+      916107,
+      916108
+    ],
+    "ticks": 256,
+    "initial_entities": 24,
+    "max_entities": 64,
+    "arms": [
+      "founder-off",
+      "founder-on"
+    ],
+    "logical_world_steps": 4096
+  },
+  "arm_checks": [
+    {
+      "seed": 916101,
+      "diff_paths": [
+        "subject_vm.founder_initialization.enabled",
+        "subject_vm.founder_initialization.schema"
+      ],
+      "same_world": true,
+      "same_policy": true,
+      "same_environment": true,
+      "same_subject_vm_except_founder": true,
+      "knowledge_off": true,
+      "packet_off": true,
+      "run_exact": true
+    },
+    {
+      "seed": 916102,
+      "diff_paths": [
+        "subject_vm.founder_initialization.enabled",
+        "subject_vm.founder_initialization.schema"
+      ],
+      "same_world": true,
+      "same_policy": true,
+      "same_environment": true,
+      "same_subject_vm_except_founder": true,
+      "knowledge_off": true,
+      "packet_off": true,
+      "run_exact": true
+    },
+    {
+      "seed": 916103,
+      "diff_paths": [
+        "subject_vm.founder_initialization.enabled",
+        "subject_vm.founder_initialization.schema"
+      ],
+      "same_world": true,
+      "same_policy": true,
+      "same_environment": true,
+      "same_subject_vm_except_founder": true,
+      "knowledge_off": true,
+      "packet_off": true,
+      "run_exact": true
+    },
+    {
+      "seed": 916104,
+      "diff_paths": [
+        "subject_vm.founder_initialization.enabled",
+        "subject_vm.founder_initialization.schema"
+      ],
+      "same_world": true,
+      "same_policy": true,
+      "same_environment": true,
+      "same_subject_vm_except_founder": true,
+      "knowledge_off": true,
+      "packet_off": true,
+      "run_exact": true
+    },
+    {
+      "seed": 916105,
+      "diff_paths": [
+        "subject_vm.founder_initialization.enabled",
+        "subject_vm.founder_initialization.schema"
+      ],
+      "same_world": true,
+      "same_policy": true,
+      "same_environment": true,
+      "same_subject_vm_except_founder": true,
+      "knowledge_off": true,
+      "packet_off": true,
+      "run_exact": true
+    },
+    {
+      "seed": 916106,
+      "diff_paths": [
+        "subject_vm.founder_initialization.enabled",
+        "subject_vm.founder_initialization.schema"
+      ],
+      "same_world": true,
+      "same_policy": true,
+      "same_environment": true,
+      "same_subject_vm_except_founder": true,
+      "knowledge_off": true,
+      "packet_off": true,
+      "run_exact": true
+    },
+    {
+      "seed": 916107,
+      "diff_paths": [
+        "subject_vm.founder_initialization.enabled",
+        "subject_vm.founder_initialization.schema"
+      ],
+      "same_world": true,
+      "same_policy": true,
+      "same_environment": true,
+      "same_subject_vm_except_founder": true,
+      "knowledge_off": true,
+      "packet_off": true,
+      "run_exact": true
+    },
+    {
+      "seed": 916108,
+      "diff_paths": [
+        "subject_vm.founder_initialization.enabled",
+        "subject_vm.founder_initialization.schema"
+      ],
+      "same_world": true,
+      "same_policy": true,
+      "same_environment": true,
+      "same_subject_vm_except_founder": true,
+      "knowledge_off": true,
+      "packet_off": true,
+      "run_exact": true
+    }
+  ],
+  "metric_groups": {
+    "initial_generic_supply": [
+      "nonempty",
+      "generic_io",
+      "fact_feedback",
+      "eligibility",
+      "feedback_eligibility_joint"
+    ],
+    "lifetime_generic_learning": [
+      "active_joint_entity_count",
+      "first_joint_tick",
+      "active_learned_entity_count",
+      "first_learned_tick",
+      "learned_node_l1",
+      "learned_edge_l1"
+    ],
+    "ongoing_churn": [
+      "topology_mutated_birth_fraction",
+      "feedback_ingress_mutated_birth_fraction",
+      "feedback_plasticity_mutated_birth_fraction",
+      "inherited_structure_retention"
+    ],
+    "physical_cost": [
+      "topology_maintenance_energy",
+      "topology_maintenance_cost_units"
+    ],
+    "secondary_safety": [
+      "births",
+      "deaths",
+      "alive",
+      "living_max_generation"
+    ]
+  },
+  "forbidden_metric_hits": [],
+  "source_facts": {
+    "v0916_exact": true,
+    "fixed8_seeds": true,
+    "fixed256": true,
+    "fixed24_to64": true,
+    "all16_configs_valid": true,
+    "all_pairs_diff_only_founder_switch": true,
+    "all_pairs_same_world_policy_environment": true,
+    "all_pairs_knowledge_packet_off": true,
+    "all_pairs_run_identity_exact": true,
+    "task_neutral_metric_names": true,
+    "birth_retention_exact_observer_declared": true,
+    "physical_cost_declared": true,
+    "generation_is_secondary_only": true
+  },
+  "source_fact_passed": 13,
+  "source_fact_total": 13,
+  "preflight_contracts": {
+    "zero_Simulation_preflight": true,
+    "zero_world_steps_preflight": true,
+    "execution_fixed16_arms": true,
+    "no_seed_replacement": true,
+    "no_window_extension": true,
+    "no_run_until_positive": true,
+    "no_run_until_generation": true,
+    "default_remains_off": true,
+    "u0_off_control_retained": true,
+    "ordinary_mutation_rates_frozen": true,
+    "founder_inner_proposals_frozen": true,
+    "knowledge_share_packet_receiver_forbidden": true,
+    "fitness_selection_forbidden": true,
+    "no_NGLK_GenomeOrganization_two_parent_rescue": true,
+    "paired_results_require_all8_pairs": true,
+    "panel_execution_separate_unit": true
+  },
+  "preflight_contract_passed": 16,
+  "preflight_contract_total": 16,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "new_mechanism": false,
+  "next_component": "EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL",
+  "claim_boundary": "Mechanical preflight only. It freezes an 8-seed OFF/ON 256-tick 24→64 task-neutral panel and exact generic supply/Learning/churn/cost metrics. No panel outcome, default-on, Knowledge, fitness or Selection claim exists yet.",
+  "canonical_sha256": "ce5effd48d009f585a53c05975f4cdbbc6426828370465c4f9311d608d5622ec"
+}

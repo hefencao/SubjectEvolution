@@ -32269,6 +32269,78 @@
         "studies/cognition_subjectvm_founder_activation_source_first_review_v1/test_review.py"
       ],
       "claim_boundary": "Source-first admission only. It authorizes a fixed task-neutral paired measurement; no default-on, Knowledge, fitness, Selection or general cognition claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-PAIRED-PANEL-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "TASK_NEUTRAL_PAIRED_SMALL_WORLD_PANEL_PREFLIGHT_QUALIFIED_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.917_role_neutral_subjectvm_founder_activation_paired_panel机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "ce5effd48d009f585a53c05975f4cdbbc6426828370465c4f9311d608d5622ec",
+        "facts": "13/13",
+        "contracts": "16/16",
+        "fixed_seeds": [
+          916101,
+          916102,
+          916103,
+          916104,
+          916105,
+          916106,
+          916107,
+          916108
+        ],
+        "ticks": 256,
+        "initial_entities": 24,
+        "max_entities": 64,
+        "logical_world_steps": 4096,
+        "task_neutral_metric_groups": {
+          "initial_generic_supply": [
+            "nonempty",
+            "generic_io",
+            "fact_feedback",
+            "eligibility",
+            "feedback_eligibility_joint"
+          ],
+          "lifetime_generic_learning": [
+            "active_joint_entity_count",
+            "first_joint_tick",
+            "active_learned_entity_count",
+            "first_learned_tick",
+            "learned_node_l1",
+            "learned_edge_l1"
+          ],
+          "ongoing_churn": [
+            "topology_mutated_birth_fraction",
+            "feedback_ingress_mutated_birth_fraction",
+            "feedback_plasticity_mutated_birth_fraction",
+            "inherited_structure_retention"
+          ],
+          "physical_cost": [
+            "topology_maintenance_energy",
+            "topology_maintenance_cost_units"
+          ],
+          "secondary_safety": [
+            "births",
+            "deaths",
+            "alive",
+            "living_max_generation"
+          ]
+        },
+        "forbidden_metric_hits": [],
+        "next_component": "EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.917_role_neutral_subjectvm_founder_activation_paired_panel机械预检.md",
+        "studies/cognition_subjectvm_founder_activation_paired_development_panel_preflight_v1/preflight.json",
+        "studies/cognition_subjectvm_founder_activation_paired_development_panel_preflight_v1/preflight.py",
+        "studies/cognition_subjectvm_founder_activation_paired_development_panel_preflight_v1/panel.py",
+        "studies/cognition_subjectvm_founder_activation_paired_development_panel_preflight_v1/test_preflight.py"
+      ],
+      "claim_boundary": "Mechanical preflight only; freezes task-neutral paired execution and metrics. No panel outcome, default-on, cognition, Knowledge, fitness or Selection claim."
     }
   ]
 }

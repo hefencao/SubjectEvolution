@@ -10169,6 +10169,18 @@
         "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-SOURCE-FIRST-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-PAIRED-PANEL-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL",
+      "status": "FIXED_TASK_NEUTRAL_PAIRED_SMALL_WORLD_EXECUTION_SELECTED_DEFAULT_OFF",
+      "source_doc": "docs/迭代/v0.917_role_neutral_subjectvm_founder_activation_paired_panel机械预检.md",
+      "decision": "Execute the exact 8-seed OFF/ON 256-tick 24→64 panel with task-neutral generic supply/Learning/churn/topology-cost metrics and exact parent→child structural retention. Do not extend, replace seeds, force generation depth or use Knowledge/task outcomes. Keep default OFF pending result review.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-SOURCE-FIRST-REVIEW",
+        "EVID-SUBJECT-VM-ROLE-NEUTRAL-FOUNDER-ACTIVATION-PAIRED-PANEL-PREFLIGHT"
+      ],
+      "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_ROLE_NEUTRAL_FOUNDER_ACTIVATION_PAIRED_DEVELOPMENT_PANEL"
     }
   ]
 }
