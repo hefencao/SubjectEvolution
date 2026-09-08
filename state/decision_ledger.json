@@ -9360,6 +9360,19 @@
         "EVID-SUBJECT-NN-POST86D-TARGET-PARAMETER-NECESSITY-REVIEW"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_OPERATION_CONSUMER_COMPATIBLE_FUNCTIONAL_REPLAY_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-CONSUMER-COMPATIBLE-COHISTORY-RESULT-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_OPERATION_CONSUMER_COMPATIBLE_FUNCTIONAL_REPLAY_RESULT_SOURCE_FIRST",
+      "status": "SELECT_FROZEN_ALL1024_STRUCTURAL_SHARE_COHISTORY_ATTRIBUTION",
+      "source_doc": "docs/迭代/v0.849_post86d_consumer_compatible_cohistory_result_source-first审查.md",
+      "decision": "Accept v0.849 as showing that final consumer-compatible pair witnesses mix tail-limited opportunity (733/841 receive zero owner hits after pair formation) with repeated post-pair mutation without completion (859 receives two hits while retaining SHARE+target and never acquiring argument). Do not buy a deeper grid or infer a hard coadaptation mechanism gap from three result-conditioned witnesses. Next replay the already-frozen v0.844 all1024x256 structural history to measure population-wide pair formation, post-pair exposure, retention/loss and pair-to-triple conversion.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-CONSUMER-COMPATIBLE-COHISTORY-RESULT-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-OPERATION-CONSUMER-COMPATIBLE-FUNCTIONAL-REPLAY",
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OWNER-OPPORTUNITY-GRID"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION"
     }
   ]
 }

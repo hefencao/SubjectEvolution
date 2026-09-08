@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "CONSUMER_COMPATIBLE_SINGLE_PAIR_FUNCTIONAL_POSITIVE_TRIPLE_ZERO_REVIEW_NEXT",
+      "status": "CONSUMER_COMPATIBLE_PAIR_HISTORY_MIXED_STRUCTURAL_COHISTORY_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "v0.848 frozen final1024 replay finds20 strict SHARE-action endpoints,2 SHARE+target pairs and1 SHARE+argument pair, while full SHARE+target+argument remains0. Thus current default full-parameter consumer has single and both pairwise functional supply; the remaining cutoff is three-way consumer-compatible cohistory, not a global Action/target/argument failure.",
+      "claim": "v0.849 traces the three v0.848 consumer-compatible functional pair witnesses through the frozen256 history: two pairs form at the tail with no later owner hit, while one SHARE+target pair survives two later owner hits without acquiring argument. Final-witness evidence therefore does not identify either simple insufficient depth or a hard coadaptation gap; population-wide frozen structural cohistory is next before new scale or mechanism.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1716,7 +1716,8 @@
         "docs/迭代/v0.845_post86d_functional_parameterized_token_reference_geometry_source-first审查.md",
         "docs/迭代/v0.846_post86d_functional_parameterized_token_working_set_binding机械预检.md",
         "docs/迭代/v0.847_post86d_target_parameter_necessity_source-first审查.md",
-        "docs/迭代/v0.848_post86d_operation_consumer_compatible_functional_replay机械预检.md"
+        "docs/迭代/v0.848_post86d_operation_consumer_compatible_functional_replay机械预检.md",
+        "docs/迭代/v0.849_post86d_consumer_compatible_cohistory_result_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1920,7 +1921,8 @@
         "EVID-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-REFERENCE-GEOMETRY-REVIEW",
         "EVID-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-WORKING-SET-BINDING",
         "EVID-SUBJECT-NN-POST86D-TARGET-PARAMETER-NECESSITY-REVIEW",
-        "EVID-SUBJECT-NN-POST86D-OPERATION-CONSUMER-COMPATIBLE-FUNCTIONAL-REPLAY"
+        "EVID-SUBJECT-NN-POST86D-OPERATION-CONSUMER-COMPATIBLE-FUNCTIONAL-REPLAY",
+        "EVID-SUBJECT-NN-POST86D-CONSUMER-COMPATIBLE-COHISTORY-RESULT-REVIEW"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [

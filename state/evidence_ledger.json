@@ -29794,6 +29794,52 @@
       ],
       "claim_boundary": "Zero-world exact frozen final1024 functional replay under the ABI-derived SHARE consumer contract. Qualifies SHARE action and both pairwise functional supplies while strict full consumer-compatible triple remains zero. Does not test world settlement, natural task, Learning, transfer, fitness or Selection.",
       "report_sha256": "973d9080663a52f7d33ceaff6d7a90292af869c8039cebfc5e0fe0ae696fddca"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-CONSUMER-COMPATIBLE-COHISTORY-RESULT-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_OPERATION_CONSUMER_COMPATIBLE_FUNCTIONAL_REPLAY_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "MIXED_POST_PAIR_OPPORTUNITY_POPULATION_ATTRIBUTION_REQUIRED",
+      "source_doc": "docs/迭代/v0.849_post86d_consumer_compatible_cohistory_result_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "1a2842f9be73eef093c04efcb55ebbf9375aadbe966b17c9ce59d1ac47f6f74d",
+        "source_facts": "16/16",
+        "contracts": "14/14",
+        "share_target_pair_endpoints": [
+          841,
+          859
+        ],
+        "share_argument_pair_endpoints": [
+          733
+        ],
+        "endpoint733_pair_generation": 232,
+        "endpoint733_pair_owner_hits": 4,
+        "endpoint733_post_pair_owner_hits": 0,
+        "endpoint841_pair_generation": 242,
+        "endpoint841_pair_owner_hits": 7,
+        "endpoint841_post_pair_owner_hits": 0,
+        "endpoint859_pair_generation": 211,
+        "endpoint859_pair_owner_hits": 4,
+        "endpoint859_post_pair_owner_hits": 2,
+        "endpoint859_pair_retained_through_post_hits": true,
+        "endpoint859_argument_ever": false,
+        "new_grid_authorized": false,
+        "new_mechanism_admitted": false,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.849_post86d_consumer_compatible_cohistory_result_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_consumer_compatible_cohistory_result_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-OPERATION-CONSUMER-COMPATIBLE-FUNCTIONAL-REPLAY",
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OWNER-OPPORTUNITY-GRID"
+      ],
+      "claim_boundary": "Zero-Simulation source-first review of three v0.848 result witnesses against the exact frozen v0.844 history. Establishes only that post-pair opportunity is mixed and insufficiently identified by the final three witnesses. It does not estimate population prevalence, qualify a longer horizon, establish a hard topology/organization gap, or support D/world/Learning/transfer/Selection.",
+      "report_sha256": "26b403eaf49e546a6c3f379cff32d1116e4dd1804c89dbcfc3fcfcdbef874f3d"
     }
   ]
 }

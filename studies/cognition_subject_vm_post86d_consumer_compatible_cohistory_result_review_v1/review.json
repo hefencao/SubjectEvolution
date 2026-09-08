@@ -1,0 +1,270 @@
+{
+  "schema": "se-post86d-consumer-compatible-cohistory-result-review-v1",
+  "status": "DISJOINT_CONSUMER_COMPATIBLE_PAIRS_HISTORY_MIXED_POST_OPPORTUNITY_STRUCTURAL_COHISTORY_ATTRIBUTION_NEXT",
+  "source_facts": {
+    "v0844_exact": true,
+    "v0848_exact": true,
+    "functional_SHARE20": true,
+    "functional_SHARE_target2": true,
+    "functional_SHARE_argument1": true,
+    "functional_SHARE_triple0": true,
+    "endpoint733_pair_forms_g232_hit4": true,
+    "endpoint733_no_post_pair_hit": true,
+    "endpoint841_SHARE_first_g47_hit3": true,
+    "endpoint841_target_pair_g242_hit7": true,
+    "endpoint841_no_post_pair_hit": true,
+    "endpoint859_target_pair_g211_hit4": true,
+    "endpoint859_two_post_pair_hits": true,
+    "endpoint859_pair_survives_post_hits_without_argument": true,
+    "no_witness_full_triple": true,
+    "no_new_mechanism_admitted": true
+  },
+  "source_fact_passed": 16,
+  "source_fact_total": 16,
+  "pair_witness_histories": {
+    "733": {
+      "owner_hit_generations": [
+        25,
+        156,
+        208,
+        232
+      ],
+      "first_SHARE": {
+        "generation": 232,
+        "hit_now": true,
+        "owner_hits": 4,
+        "active_trace_ports": [
+          12,
+          15,
+          18
+        ],
+        "strict_SHARE_action": true,
+        "SHARE_target_pair": false,
+        "SHARE_argument_pair": true,
+        "strict_SHARE_triple": false
+      },
+      "first_SHARE_target": null,
+      "first_SHARE_argument": {
+        "generation": 232,
+        "hit_now": true,
+        "owner_hits": 4,
+        "active_trace_ports": [
+          12,
+          15,
+          18
+        ],
+        "strict_SHARE_action": true,
+        "SHARE_target_pair": false,
+        "SHARE_argument_pair": true,
+        "strict_SHARE_triple": false
+      },
+      "first_triple": null,
+      "last_SHARE_target": null,
+      "last_SHARE_argument": {
+        "generation": 256,
+        "hit_now": false,
+        "owner_hits": 4,
+        "active_trace_ports": [
+          12,
+          15,
+          18
+        ],
+        "strict_SHARE_action": true,
+        "SHARE_target_pair": false,
+        "SHARE_argument_pair": true,
+        "strict_SHARE_triple": false
+      },
+      "final": {
+        "generation": 256,
+        "hit_now": false,
+        "owner_hits": 4,
+        "active_trace_ports": [
+          12,
+          15,
+          18
+        ],
+        "strict_SHARE_action": true,
+        "SHARE_target_pair": false,
+        "SHARE_argument_pair": true,
+        "strict_SHARE_triple": false
+      }
+    },
+    "841": {
+      "owner_hit_generations": [
+        1,
+        20,
+        47,
+        129,
+        187,
+        191,
+        242
+      ],
+      "first_SHARE": {
+        "generation": 47,
+        "hit_now": true,
+        "owner_hits": 3,
+        "active_trace_ports": [
+          12,
+          20
+        ],
+        "strict_SHARE_action": true,
+        "SHARE_target_pair": false,
+        "SHARE_argument_pair": false,
+        "strict_SHARE_triple": false
+      },
+      "first_SHARE_target": {
+        "generation": 242,
+        "hit_now": true,
+        "owner_hits": 7,
+        "active_trace_ports": [
+          6,
+          12,
+          20
+        ],
+        "strict_SHARE_action": true,
+        "SHARE_target_pair": true,
+        "SHARE_argument_pair": false,
+        "strict_SHARE_triple": false
+      },
+      "first_SHARE_argument": null,
+      "first_triple": null,
+      "last_SHARE_target": {
+        "generation": 256,
+        "hit_now": false,
+        "owner_hits": 7,
+        "active_trace_ports": [
+          6,
+          12,
+          20
+        ],
+        "strict_SHARE_action": true,
+        "SHARE_target_pair": true,
+        "SHARE_argument_pair": false,
+        "strict_SHARE_triple": false
+      },
+      "last_SHARE_argument": null,
+      "final": {
+        "generation": 256,
+        "hit_now": false,
+        "owner_hits": 7,
+        "active_trace_ports": [
+          6,
+          12,
+          20
+        ],
+        "strict_SHARE_action": true,
+        "SHARE_target_pair": true,
+        "SHARE_argument_pair": false,
+        "strict_SHARE_triple": false
+      }
+    },
+    "859": {
+      "owner_hit_generations": [
+        3,
+        107,
+        183,
+        211,
+        216,
+        252
+      ],
+      "first_SHARE": {
+        "generation": 183,
+        "hit_now": true,
+        "owner_hits": 3,
+        "active_trace_ports": [
+          12
+        ],
+        "strict_SHARE_action": true,
+        "SHARE_target_pair": false,
+        "SHARE_argument_pair": false,
+        "strict_SHARE_triple": false
+      },
+      "first_SHARE_target": {
+        "generation": 211,
+        "hit_now": true,
+        "owner_hits": 4,
+        "active_trace_ports": [
+          6,
+          12
+        ],
+        "strict_SHARE_action": true,
+        "SHARE_target_pair": true,
+        "SHARE_argument_pair": false,
+        "strict_SHARE_triple": false
+      },
+      "first_SHARE_argument": null,
+      "first_triple": null,
+      "last_SHARE_target": {
+        "generation": 256,
+        "hit_now": false,
+        "owner_hits": 6,
+        "active_trace_ports": [
+          6,
+          12
+        ],
+        "strict_SHARE_action": true,
+        "SHARE_target_pair": true,
+        "SHARE_argument_pair": false,
+        "strict_SHARE_triple": false
+      },
+      "last_SHARE_argument": null,
+      "final": {
+        "generation": 256,
+        "hit_now": false,
+        "owner_hits": 6,
+        "active_trace_ports": [
+          6,
+          12
+        ],
+        "strict_SHARE_action": true,
+        "SHARE_target_pair": true,
+        "SHARE_argument_pair": false,
+        "strict_SHARE_triple": false
+      }
+    }
+  },
+  "options": {
+    "new_deeper_grid_now": {
+      "decision": "DEFER",
+      "reason": "One target-pair witness already receives two post-pair mutations without completing; final pair witnesses alone do not calibrate a useful extra-depth threshold."
+    },
+    "result_conditioned_pair_mutation_scan": {
+      "decision": "DEFER_CONTROL",
+      "reason": "Would measure local evolvability around selected successes, not de-novo population cohistory."
+    },
+    "frozen256_all1024_structural_SHARE_cohistory": {
+      "decision": "SELECT",
+      "reason": "Replay the existing v0.844 history structurally for all1024 lineages, measuring SHARE+target and SHARE+argument formation, retention/loss, post-pair owner hits, and conversion into SHARE+target+argument structure. This preserves the unconditional population denominator without more births."
+    }
+  },
+  "review_contracts": {
+    "exact_v0844_256_history_only_next": true,
+    "all1024_structural_denominator_each_generation": true,
+    "no_functional_witness_prefilter": true,
+    "track_SHARE_action_target_argument_masks": true,
+    "track_first_pair_and_triple_generation_hits": true,
+    "track_post_pair_owner_hit_exposure": true,
+    "track_pair_retention_loss_reformation": true,
+    "track_pair_to_structural_triple_conversion": true,
+    "no_new_births": true,
+    "no_world_Simulation": true,
+    "no_Learning": true,
+    "zero_conversion_valid": true,
+    "no_SHARE_specialized_mechanism": true,
+    "D_hold": true
+  },
+  "review_contract_passed": 14,
+  "review_contract_total": 14,
+  "decision": {
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION",
+    "reason": "The frozen pair witnesses show both tail-limited opportunity (733/841) and repeated post-pair mutation without completion (859); population-wide structural cohistory is required before selecting more scale.",
+    "new_grid_authorized": false,
+    "new_mechanism_admitted": false
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_SHARE_ROLE_STRUCTURAL_COHISTORY_ATTRIBUTION",
+  "canonical_sha256": "1a2842f9be73eef093c04efcb55ebbf9375aadbe966b17c9ce59d1ac47f6f74d"
+}
