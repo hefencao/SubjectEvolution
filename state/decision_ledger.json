@@ -10325,6 +10325,18 @@
         "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PREFLIGHT"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PANEL",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL",
+      "status": "IMMEDIATE_NATURAL_RECEIVER_MEDIATION_NULL_ADDRESSABILITY_USAGE_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.930_integrated_learned_packet_content_mediation_panel执行结果.md",
+      "decision": "Freeze the nontrivial mediation null: six learned-changed packets physically reach receivers and receive first graph responses, yet LIVE vs cut-payload substitution yields zero first-response divergence. Do not change sender/codec or assign coordinate semantics; review generic natural receiver addressability/usage.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PREFLIGHT",
+        "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PANEL"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST"
     }
   ]
 }

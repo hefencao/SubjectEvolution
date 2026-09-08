@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL"
+    "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -57172,15 +57172,16 @@
     {
       "id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL",
       "type": "EXPERIMENT",
-      "status": "PLANNED_ALL8_PACKET_CONTENT_MEDIATION_EXECUTION",
+      "status": "COMPLETE_ALL8_PACKET_CONTENT_MEDIATION_IMMEDIATE_RECEIVER_RESPONSE_NULL_ADDRESSABILITY_REVIEW_NEXT",
       "evidence_class": "DEVELOPMENT",
       "new_mechanism": false,
       "purpose": "Execute all8 cut-lookup plus Learning-intact LIVE vs CUT-PAYLOAD-SUBSTITUTED arms and test whether learned-causal packet bytes mediate receiver first graph response.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL",
-      "source_doc": "docs/迭代/v0.929_integrated_learned_packet_content_mediation_panel机械预检.md",
+      "source_doc": "docs/迭代/v0.930_integrated_learned_packet_content_mediation_panel执行结果.md",
       "context_docs": [
-        "docs/迭代/v0.929_integrated_learned_packet_content_mediation_panel机械预检.md",
-        "studies/knowledge_integrated_learned_packet_content_mediation_panel_preflight_v1/preflight.json"
+        "docs/迭代/v0.930_integrated_learned_packet_content_mediation_panel执行结果.md",
+        "studies/knowledge_integrated_learned_packet_content_mediation_panel_v1/result.json",
+        "docs/迭代/v0.929_integrated_learned_packet_content_mediation_panel机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -57213,7 +57214,12 @@
         ],
         "founder_on_all": true,
         "preflight_sha256": "fe9c1fd9a5b4ed8a4997b999543b3d34d9462d1e660c174b6405f54a9338ed92",
-        "production_default_change_authorized": false
+        "production_default_change_authorized": false,
+        "execution_complete": true,
+        "execution_contracts": "15/15",
+        "result_sha256": "dff5336a6f27bf400c321fbddf48c1b9c74744e2e4936f4d58b56b873d5fb16a",
+        "changed_packets": 12,
+        "changed_packets_with_receiver_first_response": 6
       },
       "development_seeds": [
         916101,
@@ -57226,10 +57232,61 @@
         916108
       ],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PREFLIGHT"
+        "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PREFLIGHT",
+        "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PANEL"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned fixed all8 mediation execution only.",
+      "result_summary": "All8 mediation complete. All193 packet keys are covered; 12 payloads differ and6 of those produce accepted receiver first-response records. Substituting learned-write-cut bytes causes zero divergence across all103 receiver first responses (action potentials, pending token, emission), with exact demography. Immediate natural receiver mediation is null; addressability/usage is next.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PLANNED_NATURAL_RECEIVER_ADDRESSABILITY_USAGE_REVIEW_AFTER_MEDIATION_NULL",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Interpret the physical mediation null with a nonzero changed-delivered denominator and determine whether natural receivers lacked addresses on changed coordinates or had addresses without first-response sensitivity.",
+      "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL",
+      "source_doc": "docs/迭代/v0.930_integrated_learned_packet_content_mediation_panel执行结果.md",
+      "context_docs": [
+        "docs/迭代/v0.930_integrated_learned_packet_content_mediation_panel执行结果.md",
+        "studies/knowledge_integrated_learned_packet_content_mediation_panel_v1/result.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero new world execution during source-first review.",
+        "Do not modify sender, packet codec or founder configuration.",
+        "Do not infer semantic role from coordinate number.",
+        "Do not select receiver structures by downstream outcome.",
+        "Use changed-delivered packets as a fixed attribution denominator, not a new success gate.",
+        "Any next receiver assay must use generic existing addressability/usage mechanisms.",
+        "Production default remains OFF."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "source_first_only": true,
+        "result_sha256": "dff5336a6f27bf400c321fbddf48c1b9c74744e2e4936f4d58b56b873d5fb16a",
+        "changed_packet_denominator": 12,
+        "changed_delivered_response_denominator": 6,
+        "default_change_authorized": false
+      },
+      "development_seeds": [
+        916101,
+        916102,
+        916103,
+        916104,
+        916105,
+        916106,
+        916107,
+        916108
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-INTEGRATED-LEARNED-PACKET-CONTENT-MEDIATION-PANEL"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned zero-Simulation source-first receiver addressability/usage attribution.",
       "next_experiment_ids": []
     }
   ]

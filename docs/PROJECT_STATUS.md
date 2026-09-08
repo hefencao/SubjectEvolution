@@ -8,11 +8,13 @@
 
 ## 1. 当前任务
 
-v0.929已资格化all8 physical packet-content mediation：两个正式arm均保留local Learning，仅在freeze后替换payload_q；receiver first-response以action-event+receiver identity匹配。
+v0.930完成all8 physical learned-packet mediation。12个learned-causal packet payload被替换，其中6个真实到达并形成receiver首个Subject Graph response；但LIVE/SUBSTITUTE的103个matched首响应全部exact，6个changed-delivered denominator也0差异。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL`
+因此当前开放问题已从sender/packet转为natural receiver addressability/usage。
 
-next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL`
+active experiment：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL`
+
+next：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST`
 
 ## 2. 当前网络结构
 
@@ -40,7 +42,7 @@ next：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_C
 
 ## 4. 下一动作
 
-执行`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL`：8 seed × cut lookup/LIVE/substitute，固定256 ticks；primary看matched receipt后的首个receiver graph response。
+零Simulation执行`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST`：区分6个changed-delivered receiver是根本没有读取changed coordinate，还是存在epistemic address但首响应不敏感；禁止继续修改sender/codec或按coord编号赋义。
 
 ## 5. 类型化任务进度树
 

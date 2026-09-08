@@ -1,0 +1,1725 @@
+{
+  "schema": "se-integrated-learned-packet-content-mediation-panel-v1",
+  "status": "ALL8_PACKET_CONTENT_MEDIATION_PANEL_EXECUTED_RESULT_REVIEW_NEXT",
+  "preflight_sha256": "fe9c1fd9a5b4ed8a4997b999543b3d34d9462d1e660c174b6405f54a9338ed92",
+  "panel_source_sha256": "c31ad39975049b04308e7007ebeba4235c2b7ca450c08caa217e281979062f83",
+  "runner_sha256": "a97e9043701868135015ebaded3646803c6fb68cc34e56a926495de9fdfa9a4c",
+  "panel": {
+    "seeds": [
+      916101,
+      916102,
+      916103,
+      916104,
+      916105,
+      916106,
+      916107,
+      916108
+    ],
+    "ticks": 256,
+    "stages": [
+      "cut-lookup",
+      "learning-intact-live",
+      "learning-intact-cut-payload-substituted"
+    ],
+    "simulation_runs": 24,
+    "logical_world_steps": 6144
+  },
+  "pairs": [
+    {
+      "seed": 916101,
+      "lookup_packet_keys": 40,
+      "live": {
+        "seed": 916101,
+        "ticks": 256,
+        "observer": {
+          "stage_counts": {
+            "ACTIVE_FACT_FEEDBACK": 3681,
+            "ACTIVE_ELIGIBILITY": 5032,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 1405,
+            "ACTIVE_LEARNED_STATE": 0,
+            "PENDING_TOKEN": 5460,
+            "PENDING_FLOAT_NONZERO": 3170,
+            "FINAL_SIGNAL": 1835,
+            "FINAL_SIGNAL_PENDING": 740,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 365,
+            "PACKET_FREEZE": 40,
+            "PACKET_FREEZE_FLOAT_NONZERO": 19,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 8,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+            "PHYSICAL_DELIVERY": 28,
+            "RECEIVER_INGRESS": 23
+          },
+          "stage_unique_sender_entities": {
+            "ACTIVE_FACT_FEEDBACK": 19,
+            "ACTIVE_ELIGIBILITY": 25,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 7,
+            "ACTIVE_LEARNED_STATE": 0,
+            "PENDING_TOKEN": 29,
+            "PENDING_FLOAT_NONZERO": 17,
+            "FINAL_SIGNAL": 67,
+            "FINAL_SIGNAL_PENDING": 29,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 17,
+            "PACKET_FREEZE": 21,
+            "PACKET_FREEZE_FLOAT_NONZERO": 10,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 4,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+            "PHYSICAL_DELIVERY": 18,
+            "RECEIVER_INGRESS": 16
+          },
+          "stage_support": {
+            "ACTIVE_FACT_FEEDBACK": true,
+            "ACTIVE_ELIGIBILITY": true,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": true,
+            "ACTIVE_LEARNED_STATE": false,
+            "PENDING_TOKEN": true,
+            "PENDING_FLOAT_NONZERO": true,
+            "FINAL_SIGNAL": true,
+            "FINAL_SIGNAL_PENDING": true,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": true,
+            "PACKET_FREEZE": true,
+            "PACKET_FREEZE_FLOAT_NONZERO": true,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": true,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": false,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": false,
+            "PHYSICAL_DELIVERY": true,
+            "RECEIVER_INGRESS": true
+          },
+          "call_counts": {
+            "graph": 256,
+            "freeze": 256,
+            "delivery": 256,
+            "receive": 256
+          },
+          "packet_action_records": 40,
+          "physical_event_records": 28,
+          "join_misses": {
+            "delivery_without_freeze": 0,
+            "ingress_without_delivery": 0
+          },
+          "learned_state_is_colocation_not_causal_attribution": true
+        },
+        "receiver_unresolved": 0,
+        "receiver_duplicate_pending": 0,
+        "substitution_accounting": null,
+        "payload_audit": {
+          "present": 40,
+          "lookup_hits": 40,
+          "changed_keys": [],
+          "changed_action_event_ids": []
+        },
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "births": 43,
+        "deaths": 3,
+        "alive": 64
+      },
+      "substitute": {
+        "seed": 916101,
+        "ticks": 256,
+        "observer": {
+          "stage_counts": {
+            "ACTIVE_FACT_FEEDBACK": 3681,
+            "ACTIVE_ELIGIBILITY": 5032,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 1405,
+            "ACTIVE_LEARNED_STATE": 0,
+            "PENDING_TOKEN": 5460,
+            "PENDING_FLOAT_NONZERO": 3170,
+            "FINAL_SIGNAL": 1835,
+            "FINAL_SIGNAL_PENDING": 740,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 365,
+            "PACKET_FREEZE": 40,
+            "PACKET_FREEZE_FLOAT_NONZERO": 19,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 8,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+            "PHYSICAL_DELIVERY": 28,
+            "RECEIVER_INGRESS": 23
+          },
+          "stage_unique_sender_entities": {
+            "ACTIVE_FACT_FEEDBACK": 19,
+            "ACTIVE_ELIGIBILITY": 25,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 7,
+            "ACTIVE_LEARNED_STATE": 0,
+            "PENDING_TOKEN": 29,
+            "PENDING_FLOAT_NONZERO": 17,
+            "FINAL_SIGNAL": 67,
+            "FINAL_SIGNAL_PENDING": 29,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 17,
+            "PACKET_FREEZE": 21,
+            "PACKET_FREEZE_FLOAT_NONZERO": 10,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 4,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+            "PHYSICAL_DELIVERY": 18,
+            "RECEIVER_INGRESS": 16
+          },
+          "stage_support": {
+            "ACTIVE_FACT_FEEDBACK": true,
+            "ACTIVE_ELIGIBILITY": true,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": true,
+            "ACTIVE_LEARNED_STATE": false,
+            "PENDING_TOKEN": true,
+            "PENDING_FLOAT_NONZERO": true,
+            "FINAL_SIGNAL": true,
+            "FINAL_SIGNAL_PENDING": true,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": true,
+            "PACKET_FREEZE": true,
+            "PACKET_FREEZE_FLOAT_NONZERO": true,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": true,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": false,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": false,
+            "PHYSICAL_DELIVERY": true,
+            "RECEIVER_INGRESS": true
+          },
+          "call_counts": {
+            "graph": 256,
+            "freeze": 256,
+            "delivery": 256,
+            "receive": 256
+          },
+          "packet_action_records": 40,
+          "physical_event_records": 28,
+          "join_misses": {
+            "delivery_without_freeze": 0,
+            "ingress_without_delivery": 0
+          },
+          "learned_state_is_colocation_not_causal_attribution": true
+        },
+        "receiver_unresolved": 0,
+        "receiver_duplicate_pending": 0,
+        "substitution_accounting": {
+          "present_packets": 40,
+          "lookup_hits": 40,
+          "payload_changed": 0,
+          "missing_keys": 0
+        },
+        "payload_audit": {
+          "present": 40,
+          "lookup_hits": 40,
+          "changed_keys": [],
+          "changed_action_event_ids": []
+        },
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "births": 43,
+        "deaths": 3,
+        "alive": 64
+      },
+      "receiver_response": {
+        "live_keys": 23,
+        "substitute_keys": 23,
+        "common_keys": 23,
+        "live_only_keys": 0,
+        "substitute_only_keys": 0,
+        "common_response_divergent": 0,
+        "action_potential_divergent": 0,
+        "pending_token_divergent": 0,
+        "pending_emitted_divergent": 0,
+        "examples": []
+      },
+      "changed_packet_actions_with_receiver_response": []
+    },
+    {
+      "seed": 916102,
+      "lookup_packet_keys": 32,
+      "live": {
+        "seed": 916102,
+        "ticks": 256,
+        "observer": {
+          "stage_counts": {
+            "ACTIVE_FACT_FEEDBACK": 2649,
+            "ACTIVE_ELIGIBILITY": 6326,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 2649,
+            "ACTIVE_LEARNED_STATE": 0,
+            "PENDING_TOKEN": 5440,
+            "PENDING_FLOAT_NONZERO": 1973,
+            "FINAL_SIGNAL": 1603,
+            "FINAL_SIGNAL_PENDING": 761,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 326,
+            "PACKET_FREEZE": 32,
+            "PACKET_FREEZE_FLOAT_NONZERO": 12,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 8,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+            "PHYSICAL_DELIVERY": 22,
+            "RECEIVER_INGRESS": 20
+          },
+          "stage_unique_sender_entities": {
+            "ACTIVE_FACT_FEEDBACK": 15,
+            "ACTIVE_ELIGIBILITY": 37,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 15,
+            "ACTIVE_LEARNED_STATE": 0,
+            "PENDING_TOKEN": 32,
+            "PENDING_FLOAT_NONZERO": 14,
+            "FINAL_SIGNAL": 74,
+            "FINAL_SIGNAL_PENDING": 32,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 14,
+            "PACKET_FREEZE": 19,
+            "PACKET_FREEZE_FLOAT_NONZERO": 6,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 4,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+            "PHYSICAL_DELIVERY": 15,
+            "RECEIVER_INGRESS": 13
+          },
+          "stage_support": {
+            "ACTIVE_FACT_FEEDBACK": true,
+            "ACTIVE_ELIGIBILITY": true,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": true,
+            "ACTIVE_LEARNED_STATE": false,
+            "PENDING_TOKEN": true,
+            "PENDING_FLOAT_NONZERO": true,
+            "FINAL_SIGNAL": true,
+            "FINAL_SIGNAL_PENDING": true,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": true,
+            "PACKET_FREEZE": true,
+            "PACKET_FREEZE_FLOAT_NONZERO": true,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": true,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": false,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": false,
+            "PHYSICAL_DELIVERY": true,
+            "RECEIVER_INGRESS": true
+          },
+          "call_counts": {
+            "graph": 256,
+            "freeze": 256,
+            "delivery": 256,
+            "receive": 256
+          },
+          "packet_action_records": 32,
+          "physical_event_records": 22,
+          "join_misses": {
+            "delivery_without_freeze": 0,
+            "ingress_without_delivery": 0
+          },
+          "learned_state_is_colocation_not_causal_attribution": true
+        },
+        "receiver_unresolved": 0,
+        "receiver_duplicate_pending": 0,
+        "substitution_accounting": null,
+        "payload_audit": {
+          "present": 32,
+          "lookup_hits": 32,
+          "changed_keys": [],
+          "changed_action_event_ids": []
+        },
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "births": 50,
+        "deaths": 10,
+        "alive": 64
+      },
+      "substitute": {
+        "seed": 916102,
+        "ticks": 256,
+        "observer": {
+          "stage_counts": {
+            "ACTIVE_FACT_FEEDBACK": 2649,
+            "ACTIVE_ELIGIBILITY": 6326,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 2649,
+            "ACTIVE_LEARNED_STATE": 0,
+            "PENDING_TOKEN": 5440,
+            "PENDING_FLOAT_NONZERO": 1973,
+            "FINAL_SIGNAL": 1603,
+            "FINAL_SIGNAL_PENDING": 761,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 326,
+            "PACKET_FREEZE": 32,
+            "PACKET_FREEZE_FLOAT_NONZERO": 12,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 8,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+            "PHYSICAL_DELIVERY": 22,
+            "RECEIVER_INGRESS": 20
+          },
+          "stage_unique_sender_entities": {
+            "ACTIVE_FACT_FEEDBACK": 15,
+            "ACTIVE_ELIGIBILITY": 37,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 15,
+            "ACTIVE_LEARNED_STATE": 0,
+            "PENDING_TOKEN": 32,
+            "PENDING_FLOAT_NONZERO": 14,
+            "FINAL_SIGNAL": 74,
+            "FINAL_SIGNAL_PENDING": 32,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 14,
+            "PACKET_FREEZE": 19,
+            "PACKET_FREEZE_FLOAT_NONZERO": 6,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 4,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+            "PHYSICAL_DELIVERY": 15,
+            "RECEIVER_INGRESS": 13
+          },
+          "stage_support": {
+            "ACTIVE_FACT_FEEDBACK": true,
+            "ACTIVE_ELIGIBILITY": true,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": true,
+            "ACTIVE_LEARNED_STATE": false,
+            "PENDING_TOKEN": true,
+            "PENDING_FLOAT_NONZERO": true,
+            "FINAL_SIGNAL": true,
+            "FINAL_SIGNAL_PENDING": true,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": true,
+            "PACKET_FREEZE": true,
+            "PACKET_FREEZE_FLOAT_NONZERO": true,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": true,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": false,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": false,
+            "PHYSICAL_DELIVERY": true,
+            "RECEIVER_INGRESS": true
+          },
+          "call_counts": {
+            "graph": 256,
+            "freeze": 256,
+            "delivery": 256,
+            "receive": 256
+          },
+          "packet_action_records": 32,
+          "physical_event_records": 22,
+          "join_misses": {
+            "delivery_without_freeze": 0,
+            "ingress_without_delivery": 0
+          },
+          "learned_state_is_colocation_not_causal_attribution": true
+        },
+        "receiver_unresolved": 0,
+        "receiver_duplicate_pending": 0,
+        "substitution_accounting": {
+          "present_packets": 32,
+          "lookup_hits": 32,
+          "payload_changed": 0,
+          "missing_keys": 0
+        },
+        "payload_audit": {
+          "present": 32,
+          "lookup_hits": 32,
+          "changed_keys": [],
+          "changed_action_event_ids": []
+        },
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "births": 50,
+        "deaths": 10,
+        "alive": 64
+      },
+      "receiver_response": {
+        "live_keys": 20,
+        "substitute_keys": 20,
+        "common_keys": 20,
+        "live_only_keys": 0,
+        "substitute_only_keys": 0,
+        "common_response_divergent": 0,
+        "action_potential_divergent": 0,
+        "pending_token_divergent": 0,
+        "pending_emitted_divergent": 0,
+        "examples": []
+      },
+      "changed_packet_actions_with_receiver_response": []
+    },
+    {
+      "seed": 916103,
+      "lookup_packet_keys": 13,
+      "live": {
+        "seed": 916103,
+        "ticks": 256,
+        "observer": {
+          "stage_counts": {
+            "ACTIVE_FACT_FEEDBACK": 2915,
+            "ACTIVE_ELIGIBILITY": 3680,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 1383,
+            "ACTIVE_LEARNED_STATE": 1234,
+            "PENDING_TOKEN": 2579,
+            "PENDING_FLOAT_NONZERO": 1707,
+            "FINAL_SIGNAL": 2128,
+            "FINAL_SIGNAL_PENDING": 506,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 358,
+            "PACKET_FREEZE": 13,
+            "PACKET_FREEZE_FLOAT_NONZERO": 11,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 11,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 3,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 3,
+            "PHYSICAL_DELIVERY": 12,
+            "RECEIVER_INGRESS": 9
+          },
+          "stage_unique_sender_entities": {
+            "ACTIVE_FACT_FEEDBACK": 16,
+            "ACTIVE_ELIGIBILITY": 20,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 7,
+            "ACTIVE_LEARNED_STATE": 6,
+            "PENDING_TOKEN": 14,
+            "PENDING_FLOAT_NONZERO": 11,
+            "FINAL_SIGNAL": 73,
+            "FINAL_SIGNAL_PENDING": 14,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 9,
+            "PACKET_FREEZE": 8,
+            "PACKET_FREEZE_FLOAT_NONZERO": 6,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 6,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 3,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 3,
+            "PHYSICAL_DELIVERY": 7,
+            "RECEIVER_INGRESS": 6
+          },
+          "stage_support": {
+            "ACTIVE_FACT_FEEDBACK": true,
+            "ACTIVE_ELIGIBILITY": true,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": true,
+            "ACTIVE_LEARNED_STATE": true,
+            "PENDING_TOKEN": true,
+            "PENDING_FLOAT_NONZERO": true,
+            "FINAL_SIGNAL": true,
+            "FINAL_SIGNAL_PENDING": true,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": true,
+            "PACKET_FREEZE": true,
+            "PACKET_FREEZE_FLOAT_NONZERO": true,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": true,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": true,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": true,
+            "PHYSICAL_DELIVERY": true,
+            "RECEIVER_INGRESS": true
+          },
+          "call_counts": {
+            "graph": 256,
+            "freeze": 256,
+            "delivery": 256,
+            "receive": 256
+          },
+          "packet_action_records": 13,
+          "physical_event_records": 12,
+          "join_misses": {
+            "delivery_without_freeze": 0,
+            "ingress_without_delivery": 0
+          },
+          "learned_state_is_colocation_not_causal_attribution": true
+        },
+        "receiver_unresolved": 0,
+        "receiver_duplicate_pending": 0,
+        "substitution_accounting": null,
+        "payload_audit": {
+          "present": 13,
+          "lookup_hits": 13,
+          "changed_keys": [
+            [
+              127,
+              13
+            ],
+            [
+              154,
+              52
+            ]
+          ],
+          "changed_action_event_ids": [
+            545460846605,
+            661424963636
+          ]
+        },
+        "learned_node_l1": 5.3826668709516525,
+        "learned_edge_l1": 11.7160007157363,
+        "births": 49,
+        "deaths": 9,
+        "alive": 64
+      },
+      "substitute": {
+        "seed": 916103,
+        "ticks": 256,
+        "observer": {
+          "stage_counts": {
+            "ACTIVE_FACT_FEEDBACK": 2915,
+            "ACTIVE_ELIGIBILITY": 3680,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 1383,
+            "ACTIVE_LEARNED_STATE": 1234,
+            "PENDING_TOKEN": 2579,
+            "PENDING_FLOAT_NONZERO": 1707,
+            "FINAL_SIGNAL": 2128,
+            "FINAL_SIGNAL_PENDING": 506,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 358,
+            "PACKET_FREEZE": 13,
+            "PACKET_FREEZE_FLOAT_NONZERO": 11,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 11,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 3,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 3,
+            "PHYSICAL_DELIVERY": 12,
+            "RECEIVER_INGRESS": 9
+          },
+          "stage_unique_sender_entities": {
+            "ACTIVE_FACT_FEEDBACK": 16,
+            "ACTIVE_ELIGIBILITY": 20,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 7,
+            "ACTIVE_LEARNED_STATE": 6,
+            "PENDING_TOKEN": 14,
+            "PENDING_FLOAT_NONZERO": 11,
+            "FINAL_SIGNAL": 73,
+            "FINAL_SIGNAL_PENDING": 14,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 9,
+            "PACKET_FREEZE": 8,
+            "PACKET_FREEZE_FLOAT_NONZERO": 6,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 6,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 3,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 3,
+            "PHYSICAL_DELIVERY": 7,
+            "RECEIVER_INGRESS": 6
+          },
+          "stage_support": {
+            "ACTIVE_FACT_FEEDBACK": true,
+            "ACTIVE_ELIGIBILITY": true,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": true,
+            "ACTIVE_LEARNED_STATE": true,
+            "PENDING_TOKEN": true,
+            "PENDING_FLOAT_NONZERO": true,
+            "FINAL_SIGNAL": true,
+            "FINAL_SIGNAL_PENDING": true,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": true,
+            "PACKET_FREEZE": true,
+            "PACKET_FREEZE_FLOAT_NONZERO": true,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": true,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": true,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": true,
+            "PHYSICAL_DELIVERY": true,
+            "RECEIVER_INGRESS": true
+          },
+          "call_counts": {
+            "graph": 256,
+            "freeze": 256,
+            "delivery": 256,
+            "receive": 256
+          },
+          "packet_action_records": 13,
+          "physical_event_records": 12,
+          "join_misses": {
+            "delivery_without_freeze": 0,
+            "ingress_without_delivery": 0
+          },
+          "learned_state_is_colocation_not_causal_attribution": true
+        },
+        "receiver_unresolved": 0,
+        "receiver_duplicate_pending": 0,
+        "substitution_accounting": {
+          "present_packets": 13,
+          "lookup_hits": 13,
+          "payload_changed": 2,
+          "missing_keys": 0
+        },
+        "payload_audit": {
+          "present": 13,
+          "lookup_hits": 13,
+          "changed_keys": [],
+          "changed_action_event_ids": []
+        },
+        "learned_node_l1": 5.3826668709516525,
+        "learned_edge_l1": 11.7160007157363,
+        "births": 49,
+        "deaths": 9,
+        "alive": 64
+      },
+      "receiver_response": {
+        "live_keys": 9,
+        "substitute_keys": 9,
+        "common_keys": 9,
+        "live_only_keys": 0,
+        "substitute_only_keys": 0,
+        "common_response_divergent": 0,
+        "action_potential_divergent": 0,
+        "pending_token_divergent": 0,
+        "pending_emitted_divergent": 0,
+        "examples": []
+      },
+      "changed_packet_actions_with_receiver_response": [
+        545460846605
+      ]
+    },
+    {
+      "seed": 916104,
+      "lookup_packet_keys": 20,
+      "live": {
+        "seed": 916104,
+        "ticks": 256,
+        "observer": {
+          "stage_counts": {
+            "ACTIVE_FACT_FEEDBACK": 3667,
+            "ACTIVE_ELIGIBILITY": 7132,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 3667,
+            "ACTIVE_LEARNED_STATE": 2728,
+            "PENDING_TOKEN": 2428,
+            "PENDING_FLOAT_NONZERO": 1775,
+            "FINAL_SIGNAL": 1797,
+            "FINAL_SIGNAL_PENDING": 299,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 245,
+            "PACKET_FREEZE": 20,
+            "PACKET_FREEZE_FLOAT_NONZERO": 18,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 14,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 9,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 9,
+            "PHYSICAL_DELIVERY": 13,
+            "RECEIVER_INGRESS": 10
+          },
+          "stage_unique_sender_entities": {
+            "ACTIVE_FACT_FEEDBACK": 19,
+            "ACTIVE_ELIGIBILITY": 36,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 19,
+            "ACTIVE_LEARNED_STATE": 15,
+            "PENDING_TOKEN": 11,
+            "PENDING_FLOAT_NONZERO": 8,
+            "FINAL_SIGNAL": 68,
+            "FINAL_SIGNAL_PENDING": 11,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 8,
+            "PACKET_FREEZE": 8,
+            "PACKET_FREEZE_FLOAT_NONZERO": 6,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 6,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 3,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 3,
+            "PHYSICAL_DELIVERY": 7,
+            "RECEIVER_INGRESS": 7
+          },
+          "stage_support": {
+            "ACTIVE_FACT_FEEDBACK": true,
+            "ACTIVE_ELIGIBILITY": true,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": true,
+            "ACTIVE_LEARNED_STATE": true,
+            "PENDING_TOKEN": true,
+            "PENDING_FLOAT_NONZERO": true,
+            "FINAL_SIGNAL": true,
+            "FINAL_SIGNAL_PENDING": true,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": true,
+            "PACKET_FREEZE": true,
+            "PACKET_FREEZE_FLOAT_NONZERO": true,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": true,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": true,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": true,
+            "PHYSICAL_DELIVERY": true,
+            "RECEIVER_INGRESS": true
+          },
+          "call_counts": {
+            "graph": 256,
+            "freeze": 256,
+            "delivery": 256,
+            "receive": 256
+          },
+          "packet_action_records": 20,
+          "physical_event_records": 13,
+          "join_misses": {
+            "delivery_without_freeze": 0,
+            "ingress_without_delivery": 0
+          },
+          "learned_state_is_colocation_not_causal_attribution": true
+        },
+        "receiver_unresolved": 0,
+        "receiver_duplicate_pending": 0,
+        "substitution_accounting": null,
+        "payload_audit": {
+          "present": 20,
+          "lookup_hits": 20,
+          "changed_keys": [
+            [
+              54,
+              19
+            ],
+            [
+              80,
+              44
+            ],
+            [
+              102,
+              19
+            ],
+            [
+              115,
+              44
+            ],
+            [
+              131,
+              44
+            ],
+            [
+              157,
+              44
+            ],
+            [
+              205,
+              26
+            ],
+            [
+              221,
+              44
+            ],
+            [
+              225,
+              19
+            ]
+          ],
+          "changed_action_event_ids": [
+            231928234003,
+            343597383724,
+            438086664211,
+            493921239084,
+            562640715820,
+            674309865516,
+            880468295706,
+            949187772460,
+            966367641619
+          ]
+        },
+        "learned_node_l1": 2.7224421649879673,
+        "learned_edge_l1": 1.0820876923389733e-06,
+        "births": 45,
+        "deaths": 5,
+        "alive": 64
+      },
+      "substitute": {
+        "seed": 916104,
+        "ticks": 256,
+        "observer": {
+          "stage_counts": {
+            "ACTIVE_FACT_FEEDBACK": 3667,
+            "ACTIVE_ELIGIBILITY": 7132,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 3667,
+            "ACTIVE_LEARNED_STATE": 2728,
+            "PENDING_TOKEN": 2428,
+            "PENDING_FLOAT_NONZERO": 1775,
+            "FINAL_SIGNAL": 1797,
+            "FINAL_SIGNAL_PENDING": 299,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 245,
+            "PACKET_FREEZE": 20,
+            "PACKET_FREEZE_FLOAT_NONZERO": 18,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 14,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 9,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 9,
+            "PHYSICAL_DELIVERY": 13,
+            "RECEIVER_INGRESS": 10
+          },
+          "stage_unique_sender_entities": {
+            "ACTIVE_FACT_FEEDBACK": 19,
+            "ACTIVE_ELIGIBILITY": 36,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 19,
+            "ACTIVE_LEARNED_STATE": 15,
+            "PENDING_TOKEN": 11,
+            "PENDING_FLOAT_NONZERO": 8,
+            "FINAL_SIGNAL": 68,
+            "FINAL_SIGNAL_PENDING": 11,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 8,
+            "PACKET_FREEZE": 8,
+            "PACKET_FREEZE_FLOAT_NONZERO": 6,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 6,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 3,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 3,
+            "PHYSICAL_DELIVERY": 7,
+            "RECEIVER_INGRESS": 7
+          },
+          "stage_support": {
+            "ACTIVE_FACT_FEEDBACK": true,
+            "ACTIVE_ELIGIBILITY": true,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": true,
+            "ACTIVE_LEARNED_STATE": true,
+            "PENDING_TOKEN": true,
+            "PENDING_FLOAT_NONZERO": true,
+            "FINAL_SIGNAL": true,
+            "FINAL_SIGNAL_PENDING": true,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": true,
+            "PACKET_FREEZE": true,
+            "PACKET_FREEZE_FLOAT_NONZERO": true,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": true,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": true,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": true,
+            "PHYSICAL_DELIVERY": true,
+            "RECEIVER_INGRESS": true
+          },
+          "call_counts": {
+            "graph": 256,
+            "freeze": 256,
+            "delivery": 256,
+            "receive": 256
+          },
+          "packet_action_records": 20,
+          "physical_event_records": 13,
+          "join_misses": {
+            "delivery_without_freeze": 0,
+            "ingress_without_delivery": 0
+          },
+          "learned_state_is_colocation_not_causal_attribution": true
+        },
+        "receiver_unresolved": 0,
+        "receiver_duplicate_pending": 0,
+        "substitution_accounting": {
+          "present_packets": 20,
+          "lookup_hits": 20,
+          "payload_changed": 9,
+          "missing_keys": 0
+        },
+        "payload_audit": {
+          "present": 20,
+          "lookup_hits": 20,
+          "changed_keys": [],
+          "changed_action_event_ids": []
+        },
+        "learned_node_l1": 2.7224421649879673,
+        "learned_edge_l1": 1.0820876923389733e-06,
+        "births": 45,
+        "deaths": 5,
+        "alive": 64
+      },
+      "receiver_response": {
+        "live_keys": 10,
+        "substitute_keys": 10,
+        "common_keys": 10,
+        "live_only_keys": 0,
+        "substitute_only_keys": 0,
+        "common_response_divergent": 0,
+        "action_potential_divergent": 0,
+        "pending_token_divergent": 0,
+        "pending_emitted_divergent": 0,
+        "examples": []
+      },
+      "changed_packet_actions_with_receiver_response": [
+        343597383724,
+        880468295706,
+        949187772460,
+        966367641619
+      ]
+    },
+    {
+      "seed": 916105,
+      "lookup_packet_keys": 16,
+      "live": {
+        "seed": 916105,
+        "ticks": 256,
+        "observer": {
+          "stage_counts": {
+            "ACTIVE_FACT_FEEDBACK": 1097,
+            "ACTIVE_ELIGIBILITY": 7194,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 874,
+            "ACTIVE_LEARNED_STATE": 612,
+            "PENDING_TOKEN": 3333,
+            "PENDING_FLOAT_NONZERO": 1755,
+            "FINAL_SIGNAL": 1761,
+            "FINAL_SIGNAL_PENDING": 221,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 66,
+            "PACKET_FREEZE": 16,
+            "PACKET_FREEZE_FLOAT_NONZERO": 10,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 4,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+            "PHYSICAL_DELIVERY": 9,
+            "RECEIVER_INGRESS": 9
+          },
+          "stage_unique_sender_entities": {
+            "ACTIVE_FACT_FEEDBACK": 5,
+            "ACTIVE_ELIGIBILITY": 38,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 4,
+            "ACTIVE_LEARNED_STATE": 3,
+            "PENDING_TOKEN": 18,
+            "PENDING_FLOAT_NONZERO": 14,
+            "FINAL_SIGNAL": 71,
+            "FINAL_SIGNAL_PENDING": 18,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 13,
+            "PACKET_FREEZE": 9,
+            "PACKET_FREEZE_FLOAT_NONZERO": 5,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 4,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+            "PHYSICAL_DELIVERY": 7,
+            "RECEIVER_INGRESS": 7
+          },
+          "stage_support": {
+            "ACTIVE_FACT_FEEDBACK": true,
+            "ACTIVE_ELIGIBILITY": true,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": true,
+            "ACTIVE_LEARNED_STATE": true,
+            "PENDING_TOKEN": true,
+            "PENDING_FLOAT_NONZERO": true,
+            "FINAL_SIGNAL": true,
+            "FINAL_SIGNAL_PENDING": true,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": true,
+            "PACKET_FREEZE": true,
+            "PACKET_FREEZE_FLOAT_NONZERO": true,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": true,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": false,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": false,
+            "PHYSICAL_DELIVERY": true,
+            "RECEIVER_INGRESS": true
+          },
+          "call_counts": {
+            "graph": 256,
+            "freeze": 256,
+            "delivery": 256,
+            "receive": 256
+          },
+          "packet_action_records": 16,
+          "physical_event_records": 9,
+          "join_misses": {
+            "delivery_without_freeze": 0,
+            "ingress_without_delivery": 0
+          },
+          "learned_state_is_colocation_not_causal_attribution": true
+        },
+        "receiver_unresolved": 0,
+        "receiver_duplicate_pending": 0,
+        "substitution_accounting": null,
+        "payload_audit": {
+          "present": 16,
+          "lookup_hits": 16,
+          "changed_keys": [],
+          "changed_action_event_ids": []
+        },
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 1.679942420196312e-05,
+        "births": 47,
+        "deaths": 7,
+        "alive": 64
+      },
+      "substitute": {
+        "seed": 916105,
+        "ticks": 256,
+        "observer": {
+          "stage_counts": {
+            "ACTIVE_FACT_FEEDBACK": 1097,
+            "ACTIVE_ELIGIBILITY": 7194,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 874,
+            "ACTIVE_LEARNED_STATE": 612,
+            "PENDING_TOKEN": 3333,
+            "PENDING_FLOAT_NONZERO": 1755,
+            "FINAL_SIGNAL": 1761,
+            "FINAL_SIGNAL_PENDING": 221,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 66,
+            "PACKET_FREEZE": 16,
+            "PACKET_FREEZE_FLOAT_NONZERO": 10,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 4,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+            "PHYSICAL_DELIVERY": 9,
+            "RECEIVER_INGRESS": 9
+          },
+          "stage_unique_sender_entities": {
+            "ACTIVE_FACT_FEEDBACK": 5,
+            "ACTIVE_ELIGIBILITY": 38,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 4,
+            "ACTIVE_LEARNED_STATE": 3,
+            "PENDING_TOKEN": 18,
+            "PENDING_FLOAT_NONZERO": 14,
+            "FINAL_SIGNAL": 71,
+            "FINAL_SIGNAL_PENDING": 18,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 13,
+            "PACKET_FREEZE": 9,
+            "PACKET_FREEZE_FLOAT_NONZERO": 5,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 4,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+            "PHYSICAL_DELIVERY": 7,
+            "RECEIVER_INGRESS": 7
+          },
+          "stage_support": {
+            "ACTIVE_FACT_FEEDBACK": true,
+            "ACTIVE_ELIGIBILITY": true,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": true,
+            "ACTIVE_LEARNED_STATE": true,
+            "PENDING_TOKEN": true,
+            "PENDING_FLOAT_NONZERO": true,
+            "FINAL_SIGNAL": true,
+            "FINAL_SIGNAL_PENDING": true,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": true,
+            "PACKET_FREEZE": true,
+            "PACKET_FREEZE_FLOAT_NONZERO": true,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": true,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": false,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": false,
+            "PHYSICAL_DELIVERY": true,
+            "RECEIVER_INGRESS": true
+          },
+          "call_counts": {
+            "graph": 256,
+            "freeze": 256,
+            "delivery": 256,
+            "receive": 256
+          },
+          "packet_action_records": 16,
+          "physical_event_records": 9,
+          "join_misses": {
+            "delivery_without_freeze": 0,
+            "ingress_without_delivery": 0
+          },
+          "learned_state_is_colocation_not_causal_attribution": true
+        },
+        "receiver_unresolved": 0,
+        "receiver_duplicate_pending": 0,
+        "substitution_accounting": {
+          "present_packets": 16,
+          "lookup_hits": 16,
+          "payload_changed": 0,
+          "missing_keys": 0
+        },
+        "payload_audit": {
+          "present": 16,
+          "lookup_hits": 16,
+          "changed_keys": [],
+          "changed_action_event_ids": []
+        },
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 1.679942420196312e-05,
+        "births": 47,
+        "deaths": 7,
+        "alive": 64
+      },
+      "receiver_response": {
+        "live_keys": 9,
+        "substitute_keys": 9,
+        "common_keys": 9,
+        "live_only_keys": 0,
+        "substitute_only_keys": 0,
+        "common_response_divergent": 0,
+        "action_potential_divergent": 0,
+        "pending_token_divergent": 0,
+        "pending_emitted_divergent": 0,
+        "examples": []
+      },
+      "changed_packet_actions_with_receiver_response": []
+    },
+    {
+      "seed": 916106,
+      "lookup_packet_keys": 15,
+      "live": {
+        "seed": 916106,
+        "ticks": 256,
+        "observer": {
+          "stage_counts": {
+            "ACTIVE_FACT_FEEDBACK": 2482,
+            "ACTIVE_ELIGIBILITY": 3642,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 1176,
+            "ACTIVE_LEARNED_STATE": 0,
+            "PENDING_TOKEN": 2613,
+            "PENDING_FLOAT_NONZERO": 1419,
+            "FINAL_SIGNAL": 1519,
+            "FINAL_SIGNAL_PENDING": 302,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 99,
+            "PACKET_FREEZE": 15,
+            "PACKET_FREEZE_FLOAT_NONZERO": 5,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 0,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+            "PHYSICAL_DELIVERY": 5,
+            "RECEIVER_INGRESS": 5
+          },
+          "stage_unique_sender_entities": {
+            "ACTIVE_FACT_FEEDBACK": 12,
+            "ACTIVE_ELIGIBILITY": 18,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 6,
+            "ACTIVE_LEARNED_STATE": 0,
+            "PENDING_TOKEN": 15,
+            "PENDING_FLOAT_NONZERO": 9,
+            "FINAL_SIGNAL": 69,
+            "FINAL_SIGNAL_PENDING": 15,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 9,
+            "PACKET_FREEZE": 9,
+            "PACKET_FREEZE_FLOAT_NONZERO": 5,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 0,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+            "PHYSICAL_DELIVERY": 4,
+            "RECEIVER_INGRESS": 4
+          },
+          "stage_support": {
+            "ACTIVE_FACT_FEEDBACK": true,
+            "ACTIVE_ELIGIBILITY": true,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": true,
+            "ACTIVE_LEARNED_STATE": false,
+            "PENDING_TOKEN": true,
+            "PENDING_FLOAT_NONZERO": true,
+            "FINAL_SIGNAL": true,
+            "FINAL_SIGNAL_PENDING": true,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": true,
+            "PACKET_FREEZE": true,
+            "PACKET_FREEZE_FLOAT_NONZERO": true,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": false,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": false,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": false,
+            "PHYSICAL_DELIVERY": true,
+            "RECEIVER_INGRESS": true
+          },
+          "call_counts": {
+            "graph": 256,
+            "freeze": 255,
+            "delivery": 256,
+            "receive": 256
+          },
+          "packet_action_records": 15,
+          "physical_event_records": 5,
+          "join_misses": {
+            "delivery_without_freeze": 0,
+            "ingress_without_delivery": 0
+          },
+          "learned_state_is_colocation_not_causal_attribution": true
+        },
+        "receiver_unresolved": 0,
+        "receiver_duplicate_pending": 0,
+        "substitution_accounting": null,
+        "payload_audit": {
+          "present": 15,
+          "lookup_hits": 15,
+          "changed_keys": [],
+          "changed_action_event_ids": []
+        },
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "births": 45,
+        "deaths": 5,
+        "alive": 64
+      },
+      "substitute": {
+        "seed": 916106,
+        "ticks": 256,
+        "observer": {
+          "stage_counts": {
+            "ACTIVE_FACT_FEEDBACK": 2482,
+            "ACTIVE_ELIGIBILITY": 3642,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 1176,
+            "ACTIVE_LEARNED_STATE": 0,
+            "PENDING_TOKEN": 2613,
+            "PENDING_FLOAT_NONZERO": 1419,
+            "FINAL_SIGNAL": 1519,
+            "FINAL_SIGNAL_PENDING": 302,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 99,
+            "PACKET_FREEZE": 15,
+            "PACKET_FREEZE_FLOAT_NONZERO": 5,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 0,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+            "PHYSICAL_DELIVERY": 5,
+            "RECEIVER_INGRESS": 5
+          },
+          "stage_unique_sender_entities": {
+            "ACTIVE_FACT_FEEDBACK": 12,
+            "ACTIVE_ELIGIBILITY": 18,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 6,
+            "ACTIVE_LEARNED_STATE": 0,
+            "PENDING_TOKEN": 15,
+            "PENDING_FLOAT_NONZERO": 9,
+            "FINAL_SIGNAL": 69,
+            "FINAL_SIGNAL_PENDING": 15,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 9,
+            "PACKET_FREEZE": 9,
+            "PACKET_FREEZE_FLOAT_NONZERO": 5,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 0,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+            "PHYSICAL_DELIVERY": 4,
+            "RECEIVER_INGRESS": 4
+          },
+          "stage_support": {
+            "ACTIVE_FACT_FEEDBACK": true,
+            "ACTIVE_ELIGIBILITY": true,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": true,
+            "ACTIVE_LEARNED_STATE": false,
+            "PENDING_TOKEN": true,
+            "PENDING_FLOAT_NONZERO": true,
+            "FINAL_SIGNAL": true,
+            "FINAL_SIGNAL_PENDING": true,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": true,
+            "PACKET_FREEZE": true,
+            "PACKET_FREEZE_FLOAT_NONZERO": true,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": false,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": false,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": false,
+            "PHYSICAL_DELIVERY": true,
+            "RECEIVER_INGRESS": true
+          },
+          "call_counts": {
+            "graph": 256,
+            "freeze": 255,
+            "delivery": 256,
+            "receive": 256
+          },
+          "packet_action_records": 15,
+          "physical_event_records": 5,
+          "join_misses": {
+            "delivery_without_freeze": 0,
+            "ingress_without_delivery": 0
+          },
+          "learned_state_is_colocation_not_causal_attribution": true
+        },
+        "receiver_unresolved": 0,
+        "receiver_duplicate_pending": 0,
+        "substitution_accounting": {
+          "present_packets": 15,
+          "lookup_hits": 15,
+          "payload_changed": 0,
+          "missing_keys": 0
+        },
+        "payload_audit": {
+          "present": 15,
+          "lookup_hits": 15,
+          "changed_keys": [],
+          "changed_action_event_ids": []
+        },
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "births": 45,
+        "deaths": 5,
+        "alive": 64
+      },
+      "receiver_response": {
+        "live_keys": 5,
+        "substitute_keys": 5,
+        "common_keys": 5,
+        "live_only_keys": 0,
+        "substitute_only_keys": 0,
+        "common_response_divergent": 0,
+        "action_potential_divergent": 0,
+        "pending_token_divergent": 0,
+        "pending_emitted_divergent": 0,
+        "examples": []
+      },
+      "changed_packet_actions_with_receiver_response": []
+    },
+    {
+      "seed": 916107,
+      "lookup_packet_keys": 20,
+      "live": {
+        "seed": 916107,
+        "ticks": 256,
+        "observer": {
+          "stage_counts": {
+            "ACTIVE_FACT_FEEDBACK": 5196,
+            "ACTIVE_ELIGIBILITY": 7528,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 4940,
+            "ACTIVE_LEARNED_STATE": 1972,
+            "PENDING_TOKEN": 3461,
+            "PENDING_FLOAT_NONZERO": 1212,
+            "FINAL_SIGNAL": 1888,
+            "FINAL_SIGNAL_PENDING": 529,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 205,
+            "PACKET_FREEZE": 20,
+            "PACKET_FREEZE_FLOAT_NONZERO": 10,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 10,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 7,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 7,
+            "PHYSICAL_DELIVERY": 11,
+            "RECEIVER_INGRESS": 8
+          },
+          "stage_unique_sender_entities": {
+            "ACTIVE_FACT_FEEDBACK": 30,
+            "ACTIVE_ELIGIBILITY": 44,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 29,
+            "ACTIVE_LEARNED_STATE": 12,
+            "PENDING_TOKEN": 20,
+            "PENDING_FLOAT_NONZERO": 7,
+            "FINAL_SIGNAL": 75,
+            "FINAL_SIGNAL_PENDING": 20,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 7,
+            "PACKET_FREEZE": 12,
+            "PACKET_FREEZE_FLOAT_NONZERO": 6,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 6,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 4,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 4,
+            "PHYSICAL_DELIVERY": 9,
+            "RECEIVER_INGRESS": 8
+          },
+          "stage_support": {
+            "ACTIVE_FACT_FEEDBACK": true,
+            "ACTIVE_ELIGIBILITY": true,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": true,
+            "ACTIVE_LEARNED_STATE": true,
+            "PENDING_TOKEN": true,
+            "PENDING_FLOAT_NONZERO": true,
+            "FINAL_SIGNAL": true,
+            "FINAL_SIGNAL_PENDING": true,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": true,
+            "PACKET_FREEZE": true,
+            "PACKET_FREEZE_FLOAT_NONZERO": true,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": true,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": true,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": true,
+            "PHYSICAL_DELIVERY": true,
+            "RECEIVER_INGRESS": true
+          },
+          "call_counts": {
+            "graph": 256,
+            "freeze": 256,
+            "delivery": 256,
+            "receive": 256
+          },
+          "packet_action_records": 20,
+          "physical_event_records": 11,
+          "join_misses": {
+            "delivery_without_freeze": 0,
+            "ingress_without_delivery": 0
+          },
+          "learned_state_is_colocation_not_causal_attribution": true
+        },
+        "receiver_unresolved": 0,
+        "receiver_duplicate_pending": 0,
+        "substitution_accounting": null,
+        "payload_audit": {
+          "present": 20,
+          "lookup_hits": 20,
+          "changed_keys": [
+            [
+              216,
+              61
+            ]
+          ],
+          "changed_action_event_ids": [
+            927712935997
+          ]
+        },
+        "learned_node_l1": 4.055719882249832,
+        "learned_edge_l1": 0.04416656879129732,
+        "births": 51,
+        "deaths": 11,
+        "alive": 64
+      },
+      "substitute": {
+        "seed": 916107,
+        "ticks": 256,
+        "observer": {
+          "stage_counts": {
+            "ACTIVE_FACT_FEEDBACK": 5196,
+            "ACTIVE_ELIGIBILITY": 7528,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 4940,
+            "ACTIVE_LEARNED_STATE": 1972,
+            "PENDING_TOKEN": 3461,
+            "PENDING_FLOAT_NONZERO": 1212,
+            "FINAL_SIGNAL": 1888,
+            "FINAL_SIGNAL_PENDING": 529,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 205,
+            "PACKET_FREEZE": 20,
+            "PACKET_FREEZE_FLOAT_NONZERO": 10,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 10,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 7,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 7,
+            "PHYSICAL_DELIVERY": 11,
+            "RECEIVER_INGRESS": 8
+          },
+          "stage_unique_sender_entities": {
+            "ACTIVE_FACT_FEEDBACK": 30,
+            "ACTIVE_ELIGIBILITY": 44,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 29,
+            "ACTIVE_LEARNED_STATE": 12,
+            "PENDING_TOKEN": 20,
+            "PENDING_FLOAT_NONZERO": 7,
+            "FINAL_SIGNAL": 75,
+            "FINAL_SIGNAL_PENDING": 20,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 7,
+            "PACKET_FREEZE": 12,
+            "PACKET_FREEZE_FLOAT_NONZERO": 6,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 6,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 4,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 4,
+            "PHYSICAL_DELIVERY": 9,
+            "RECEIVER_INGRESS": 8
+          },
+          "stage_support": {
+            "ACTIVE_FACT_FEEDBACK": true,
+            "ACTIVE_ELIGIBILITY": true,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": true,
+            "ACTIVE_LEARNED_STATE": true,
+            "PENDING_TOKEN": true,
+            "PENDING_FLOAT_NONZERO": true,
+            "FINAL_SIGNAL": true,
+            "FINAL_SIGNAL_PENDING": true,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": true,
+            "PACKET_FREEZE": true,
+            "PACKET_FREEZE_FLOAT_NONZERO": true,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": true,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": true,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": true,
+            "PHYSICAL_DELIVERY": true,
+            "RECEIVER_INGRESS": true
+          },
+          "call_counts": {
+            "graph": 256,
+            "freeze": 256,
+            "delivery": 256,
+            "receive": 256
+          },
+          "packet_action_records": 20,
+          "physical_event_records": 11,
+          "join_misses": {
+            "delivery_without_freeze": 0,
+            "ingress_without_delivery": 0
+          },
+          "learned_state_is_colocation_not_causal_attribution": true
+        },
+        "receiver_unresolved": 0,
+        "receiver_duplicate_pending": 0,
+        "substitution_accounting": {
+          "present_packets": 20,
+          "lookup_hits": 20,
+          "payload_changed": 1,
+          "missing_keys": 0
+        },
+        "payload_audit": {
+          "present": 20,
+          "lookup_hits": 20,
+          "changed_keys": [],
+          "changed_action_event_ids": []
+        },
+        "learned_node_l1": 4.055719882249832,
+        "learned_edge_l1": 0.04416656879129732,
+        "births": 51,
+        "deaths": 11,
+        "alive": 64
+      },
+      "receiver_response": {
+        "live_keys": 8,
+        "substitute_keys": 8,
+        "common_keys": 8,
+        "live_only_keys": 0,
+        "substitute_only_keys": 0,
+        "common_response_divergent": 0,
+        "action_potential_divergent": 0,
+        "pending_token_divergent": 0,
+        "pending_emitted_divergent": 0,
+        "examples": []
+      },
+      "changed_packet_actions_with_receiver_response": [
+        927712935997
+      ]
+    },
+    {
+      "seed": 916108,
+      "lookup_packet_keys": 37,
+      "live": {
+        "seed": 916108,
+        "ticks": 256,
+        "observer": {
+          "stage_counts": {
+            "ACTIVE_FACT_FEEDBACK": 1316,
+            "ACTIVE_ELIGIBILITY": 5960,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 759,
+            "ACTIVE_LEARNED_STATE": 0,
+            "PENDING_TOKEN": 6002,
+            "PENDING_FLOAT_NONZERO": 3697,
+            "FINAL_SIGNAL": 1702,
+            "FINAL_SIGNAL_PENDING": 666,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 177,
+            "PACKET_FREEZE": 37,
+            "PACKET_FREEZE_FLOAT_NONZERO": 18,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 15,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+            "PHYSICAL_DELIVERY": 26,
+            "RECEIVER_INGRESS": 19
+          },
+          "stage_unique_sender_entities": {
+            "ACTIVE_FACT_FEEDBACK": 7,
+            "ACTIVE_ELIGIBILITY": 35,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 4,
+            "ACTIVE_LEARNED_STATE": 0,
+            "PENDING_TOKEN": 36,
+            "PENDING_FLOAT_NONZERO": 22,
+            "FINAL_SIGNAL": 75,
+            "FINAL_SIGNAL_PENDING": 36,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 22,
+            "PACKET_FREEZE": 22,
+            "PACKET_FREEZE_FLOAT_NONZERO": 13,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 10,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+            "PHYSICAL_DELIVERY": 16,
+            "RECEIVER_INGRESS": 14
+          },
+          "stage_support": {
+            "ACTIVE_FACT_FEEDBACK": true,
+            "ACTIVE_ELIGIBILITY": true,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": true,
+            "ACTIVE_LEARNED_STATE": false,
+            "PENDING_TOKEN": true,
+            "PENDING_FLOAT_NONZERO": true,
+            "FINAL_SIGNAL": true,
+            "FINAL_SIGNAL_PENDING": true,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": true,
+            "PACKET_FREEZE": true,
+            "PACKET_FREEZE_FLOAT_NONZERO": true,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": true,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": false,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": false,
+            "PHYSICAL_DELIVERY": true,
+            "RECEIVER_INGRESS": true
+          },
+          "call_counts": {
+            "graph": 256,
+            "freeze": 255,
+            "delivery": 256,
+            "receive": 256
+          },
+          "packet_action_records": 37,
+          "physical_event_records": 26,
+          "join_misses": {
+            "delivery_without_freeze": 0,
+            "ingress_without_delivery": 0
+          },
+          "learned_state_is_colocation_not_causal_attribution": true
+        },
+        "receiver_unresolved": 0,
+        "receiver_duplicate_pending": 0,
+        "substitution_accounting": null,
+        "payload_audit": {
+          "present": 37,
+          "lookup_hits": 37,
+          "changed_keys": [],
+          "changed_action_event_ids": []
+        },
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "births": 51,
+        "deaths": 11,
+        "alive": 64
+      },
+      "substitute": {
+        "seed": 916108,
+        "ticks": 256,
+        "observer": {
+          "stage_counts": {
+            "ACTIVE_FACT_FEEDBACK": 1316,
+            "ACTIVE_ELIGIBILITY": 5960,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 759,
+            "ACTIVE_LEARNED_STATE": 0,
+            "PENDING_TOKEN": 6002,
+            "PENDING_FLOAT_NONZERO": 3697,
+            "FINAL_SIGNAL": 1702,
+            "FINAL_SIGNAL_PENDING": 666,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 177,
+            "PACKET_FREEZE": 37,
+            "PACKET_FREEZE_FLOAT_NONZERO": 18,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 15,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+            "PHYSICAL_DELIVERY": 26,
+            "RECEIVER_INGRESS": 19
+          },
+          "stage_unique_sender_entities": {
+            "ACTIVE_FACT_FEEDBACK": 7,
+            "ACTIVE_ELIGIBILITY": 35,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": 4,
+            "ACTIVE_LEARNED_STATE": 0,
+            "PENDING_TOKEN": 36,
+            "PENDING_FLOAT_NONZERO": 22,
+            "FINAL_SIGNAL": 75,
+            "FINAL_SIGNAL_PENDING": 36,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": 22,
+            "PACKET_FREEZE": 22,
+            "PACKET_FREEZE_FLOAT_NONZERO": 13,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": 10,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": 0,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": 0,
+            "PHYSICAL_DELIVERY": 16,
+            "RECEIVER_INGRESS": 14
+          },
+          "stage_support": {
+            "ACTIVE_FACT_FEEDBACK": true,
+            "ACTIVE_ELIGIBILITY": true,
+            "ACTIVE_FACT_FEEDBACK_AND_ELIGIBILITY": true,
+            "ACTIVE_LEARNED_STATE": false,
+            "PENDING_TOKEN": true,
+            "PENDING_FLOAT_NONZERO": true,
+            "FINAL_SIGNAL": true,
+            "FINAL_SIGNAL_PENDING": true,
+            "FINAL_SIGNAL_PENDING_FLOAT_NONZERO": true,
+            "PACKET_FREEZE": true,
+            "PACKET_FREEZE_FLOAT_NONZERO": true,
+            "PACKET_FREEZE_QUANTIZED_NONZERO": true,
+            "PACKET_FREEZE_SENDER_LEARNED_STATE": false,
+            "PACKET_FREEZE_QUANTIZED_NONZERO_AND_SENDER_LEARNED_STATE": false,
+            "PHYSICAL_DELIVERY": true,
+            "RECEIVER_INGRESS": true
+          },
+          "call_counts": {
+            "graph": 256,
+            "freeze": 255,
+            "delivery": 256,
+            "receive": 256
+          },
+          "packet_action_records": 37,
+          "physical_event_records": 26,
+          "join_misses": {
+            "delivery_without_freeze": 0,
+            "ingress_without_delivery": 0
+          },
+          "learned_state_is_colocation_not_causal_attribution": true
+        },
+        "receiver_unresolved": 0,
+        "receiver_duplicate_pending": 0,
+        "substitution_accounting": {
+          "present_packets": 37,
+          "lookup_hits": 37,
+          "payload_changed": 0,
+          "missing_keys": 0
+        },
+        "payload_audit": {
+          "present": 37,
+          "lookup_hits": 37,
+          "changed_keys": [],
+          "changed_action_event_ids": []
+        },
+        "learned_node_l1": 0.0,
+        "learned_edge_l1": 0.0,
+        "births": 51,
+        "deaths": 11,
+        "alive": 64
+      },
+      "receiver_response": {
+        "live_keys": 19,
+        "substitute_keys": 19,
+        "common_keys": 19,
+        "live_only_keys": 0,
+        "substitute_only_keys": 0,
+        "common_response_divergent": 0,
+        "action_potential_divergent": 0,
+        "pending_token_divergent": 0,
+        "pending_emitted_divergent": 0,
+        "examples": []
+      },
+      "changed_packet_actions_with_receiver_response": []
+    }
+  ],
+  "summary": {
+    "substitution_accounting": {
+      "present_packets": 193,
+      "lookup_hits": 193,
+      "payload_changed": 12,
+      "missing_keys": 0
+    },
+    "learned_changed_packets_live": 12,
+    "learned_changed_packets_with_receiver_first_response": 6,
+    "receiver_first_response": {
+      "live_keys": 103,
+      "substitute_keys": 103,
+      "common_keys": 103,
+      "live_only_keys": 0,
+      "substitute_only_keys": 0,
+      "common_response_divergent": 0,
+      "action_potential_divergent": 0,
+      "pending_token_divergent": 0,
+      "pending_emitted_divergent": 0,
+      "pairs_response_divergent": 0,
+      "pairs_keyset_divergent": 0
+    },
+    "live_births_total": 381,
+    "substitute_births_total": 381,
+    "live_deaths_total": 61,
+    "substitute_deaths_total": 61
+  },
+  "execution_contracts": {
+    "all8_complete": true,
+    "all24_fixed256": true,
+    "fixed_seed_set": true,
+    "lookup_nonempty_all": true,
+    "strict_lookup_no_missing": true,
+    "all_substitute_packets_hit_lookup": true,
+    "both_formal_arms_learning_intact": true,
+    "receiver_no_duplicate_pending": true,
+    "receiver_no_unresolved_ingress": true,
+    "changed_packet_delivery_response_denominator_nonzero": true,
+    "no_seed_selection": true,
+    "no_window_extension": true,
+    "payload_q_only_substitution": true,
+    "production_default_unchanged": true,
+    "source_review_required": true
+  },
+  "execution_contract_passed": 15,
+  "execution_contract_total": 15,
+  "simulation_runs": 24,
+  "simulation_step_calls": 6144,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_LEARNED_PACKET_CONTENT_MEDIATION_PANEL_RESULT_SOURCE_FIRST",
+  "claim_boundary": "All8 physical packet-content mediation execution. Both formal arms keep local Learning intact; substitute arm changes only payload_q after production freeze using all-key learned-write-cut lookup. Receiver first graph response is primary; later world divergence is secondary. No semantic coordinate, competence, fitness, Selection or production-default claim before source-first review.",
+  "canonical_sha256": "dff5336a6f27bf400c321fbddf48c1b9c74744e2e4936f4d58b56b873d5fb16a"
+}
