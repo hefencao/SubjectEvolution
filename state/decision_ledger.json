@@ -10493,6 +10493,18 @@
         "EVID-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-ALIGNMENT-AUDIT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-HEREDITARY-COMMUNICATION-PROTOCOL-FORMATION-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_RESULT_SOURCE_FIRST",
+      "status": "MEASURE_PROTOCOL_FORMATION_AND_RETENTION_BEFORE_MECHANISM_ADMISSION",
+      "source_doc": "docs/迭代/v0.944_hereditary_communication_protocol_formation_source-first审查.md",
+      "decision": "Treat heredity as a preservation owner, not a protocol-formation owner. Before admitting NGLK, GenomeOrganization, schema changes or a new cross-field relation mechanism, mechanically measure task-neutral trace/input protocol formation and parent-child retention under current founder and ecological birth proposals.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-ALIGNMENT-AUDIT",
+        "EVID-SUBJECT-VM-HEREDITARY-COMMUNICATION-PROTOCOL-FORMATION-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION"
     }
   ]
 }

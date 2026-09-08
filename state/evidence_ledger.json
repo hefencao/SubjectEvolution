@@ -33244,6 +33244,36 @@
         "studies/cognition_packet_sender_receiver_hereditary_protocol_alignment_audit_v1/test_result.py"
       ],
       "claim_boundary": "Observational hereditary/ecological protocol alignment audit only. High kin pairing with sparse cross-field coordinate overlap does not establish receiver competence, hard capacity failure, linkage/decoder/targeting necessity, fitness, Selection or production-default admission."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-HEREDITARY-COMMUNICATION-PROTOCOL-FORMATION-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "GENERIC_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_PREFLIGHT_SELECTED",
+      "source_doc": "docs/迭代/v0.944_hereditary_communication_protocol_formation_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "899188deaf546d6b5b7ae401decac990eab72051f97a8659de7512d32b2a28a0",
+        "facts": "13/13",
+        "contracts": "12/12",
+        "same_lineage_packet_fraction": 0.9364548494983278,
+        "same_lineage_trace_input_overlap": 0,
+        "whole_node_contains_input_and_trace_fields": true,
+        "founder_reuses_independent_generic_topology_proposals": true,
+        "nglk_host_only": true,
+        "genome_organization_field_value_coupling": false,
+        "same_host_joint_proposal_match_reference": 0.008571428571428572,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.944_hereditary_communication_protocol_formation_source-first审查.md",
+        "studies/cognition_hereditary_communication_protocol_formation_source_first_review_v1/review.json",
+        "studies/cognition_hereditary_communication_protocol_formation_source_first_review_v1/review.py",
+        "studies/cognition_hereditary_communication_protocol_formation_source_first_review_v1/test_review.py"
+      ],
+      "claim_boundary": "Source-first formation/retention attribution only; no mechanism activation, schema/rate/targeting/default change, hard-capacity, fitness or Selection claim."
     }
   ]
 }

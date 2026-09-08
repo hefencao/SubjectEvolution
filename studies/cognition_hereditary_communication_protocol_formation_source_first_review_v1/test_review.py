@@ -1,0 +1,2 @@
+from studies.cognition_hereditary_communication_protocol_formation_source_first_review_v1.review import build_review,validate
+def test_review():validate(build_review())

@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.943固定32-world hereditary protocol audit已完成：598个actual receiver首响应中560个同lineage，但sender trace→receiver epistemic input coordinate overlap只有1/598，且same-lineage与learned-changed subset均为0。生态近亲配对充足，cross-field通信协议对齐仍稀疏。
+v0.944 source-first确认：whole-node heredity能保留已形成的input/trace协议，但founder与ordinary birth仍独立生成两侧host/coordinate；NGLK只共host，GenomeOrganization只组织gene relation。当前缺口优先定位到protocol formation supply，而不是近亲targeting或heredity复制失败。
 
-active experiment：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT`
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_RESULT_SOURCE_FIRST`
 
-next：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_RESULT_SOURCE_FIRST`
+next：`PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION`
 
 ## 2. 当前网络结构
 
@@ -40,7 +40,7 @@ next：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HERED
 
 ## 4. 下一动作
 
-零Simulation source-first审查existing whole-node heredity、founder genesis、input/trace独立mutation与NGLK/GenomeOrganization边界，解释为何高度近亲packet pairing仍未形成trace↔input互补协议。禁止直接新增Knowledge decoder、multi-input node、coordinate语义、rate/schema/targeting调整。
+资格化固定4096 task-neutral parent的zero-world trace/input protocol formation-retention assay：founder供给、same-node/cross-node overlap、无mutation inheritance exact retention与current ecological birth de-novo/loss。不得使用fitness/Selection、Knowledge成功、semantic coordinate或激活NGLK/GenomeOrganization/schema/rate/targeting。
 
 ## 5. 类型化任务进度树
 

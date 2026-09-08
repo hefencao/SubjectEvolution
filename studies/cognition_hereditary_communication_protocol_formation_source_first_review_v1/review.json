@@ -1,0 +1,93 @@
+{
+  "schema": "se-hereditary-communication-protocol-formation-source-first-review-v1",
+  "status": "GENERIC_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_PREFLIGHT_SELECTED",
+  "source_facts": {
+    "v0943_exact": true,
+    "input_and_trace_are_whole_node_structural_fields": true,
+    "founder_reuses_generic_topology_mutator": true,
+    "input_trace_use_distinct_host_and_coordinate_streams": true,
+    "nglk_selects_host_only": true,
+    "nglk_contract_does_not_change_port_value": true,
+    "genome_organization_is_gene_relation_sidecar": true,
+    "integrated_nglk_off": true,
+    "integrated_genome_organization_off": true,
+    "integrated_founder_initialization_on": true,
+    "integrated_input_schema_legacy_flat": true,
+    "kin_pairing_observed": true,
+    "cross_field_overlap_sparse": true
+  },
+  "source_fact_passed": 13,
+  "source_fact_total": 13,
+  "review_contracts": {
+    "zero_simulation": true,
+    "zero_world_steps": true,
+    "no_new_mechanism": true,
+    "separate_protocol_formation_from_retention": true,
+    "do_not_promote_nglk": true,
+    "do_not_promote_genome_organization": true,
+    "do_not_activate_schema_factorized_input_for_knowledge": true,
+    "do_not_change_signal_targeting": true,
+    "do_not_claim_hard_graph_capacity_gap": true,
+    "selection_remains_unqualified": true,
+    "next_is_task_neutral_structural_protocol_supply_preflight": true,
+    "fixed4096_mechanical_scale_only": true
+  },
+  "review_contract_passed": 12,
+  "review_contract_total": 12,
+  "observed": {
+    "all_first_responses": 598,
+    "same_lineage": 560,
+    "same_lineage_fraction": 0.9364548494983278,
+    "trace_input_overlap": 1,
+    "same_lineage_trace_input_overlap": 0
+  },
+  "geometry_reference": {
+    "legacy_input_states_including_disabled": 112,
+    "trace_states_including_disabled": 25,
+    "matching_active_coordinate_pairs": 24,
+    "same_host_joint_proposal_match_reference": 0.008571428571428572
+  },
+  "mechanism_attribution": {
+    "whole_node_heredity": "can preserve an already formed input/trace field bundle but does not create coordinate equality",
+    "founder_genesis": "reuses independent generic topology proposals",
+    "nglk": "host covariance only; cannot couple coordinate values",
+    "genome_organization": "gene linkage/ownership relation only; cannot couple input/trace field values",
+    "targeting": "not primary current explanation because observed packet pairs are already strongly same-lineage"
+  },
+  "next_design": {
+    "mechanical_parent_count": 4096,
+    "world_simulation": false,
+    "founder_measurements": [
+      "any_trace_coordinate",
+      "any_epistemic_input_coordinate",
+      "cross_field_coordinate_overlap_any_node",
+      "same_node_coordinate_overlap"
+    ],
+    "clonal_birth_measurements": [
+      "parent_protocol_present",
+      "child_protocol_present",
+      "protocol_exact_retained",
+      "protocol_lost",
+      "de_novo_protocol_formed"
+    ],
+    "controls": [
+      "inheritance_without_birth_mutation_exact_retention",
+      "current ecological birth mutation",
+      "same fixed identities"
+    ],
+    "forbidden": [
+      "fitness/Selection outcome",
+      "Knowledge success label",
+      "semantic coordinate label",
+      "NGLK or GenomeOrganization activation",
+      "schema/rate/targeting change"
+    ]
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION",
+  "claim_boundary": "Source-first attribution only. Existing heredity can preserve an already formed protocol, but current founder/birth proposals do not encode cross-field coordinate equality. This does not admit a new protocol gene, NGLK/GenomeOrganization activation, schema/rate/targeting change, hard-capacity claim, fitness or Selection claim.",
+  "canonical_sha256": "899188deaf546d6b5b7ae401decac990eab72051f97a8659de7512d32b2a28a0"
+}

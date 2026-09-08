@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION"
   ],
   "experiments": [
     {
@@ -58423,16 +58423,17 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_RESULT_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PLANNED_HEREDITARY_CROSS_FIELD_PROTOCOL_ALIGNMENT_ATTRIBUTION",
+      "status": "COMPLETE_GENERIC_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_PREFLIGHT_SELECTED",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Attribute why highly kin-biased packet communication still lacks sender-trace/receiver-input coordinate convention, before admitting any linkage, decoder, targeting or input architecture change.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT",
-      "source_doc": "docs/迭代/v0.943_packet_sender_receiver_hereditary_protocol_alignment执行结果.md",
+      "source_doc": "docs/迭代/v0.944_hereditary_communication_protocol_formation_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.944_hereditary_communication_protocol_formation_source-first审查.md",
+        "studies/cognition_hereditary_communication_protocol_formation_source_first_review_v1/review.json",
         "docs/迭代/v0.943_packet_sender_receiver_hereditary_protocol_alignment执行结果.md",
-        "studies/cognition_packet_sender_receiver_hereditary_protocol_alignment_audit_v1/result.json",
-        "docs/迭代/v0.940_scalar_input_address_protocol_alignment_source-first审查.md"
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -58445,7 +58446,8 @@
       "protocol": {
         "simulation_runs_authorized": 0,
         "source_first_only": true,
-        "result_sha256": "f0b2c41a572aa8bbe59ce92b7dfbec8fb171a037a9b58af34538d07e49c401e5",
+        "review_sha256": "899188deaf546d6b5b7ae401decac990eab72051f97a8659de7512d32b2a28a0",
+        "mechanical_parent_count_next": 4096,
         "production_default_change_authorized": false
       },
       "development_seeds": [
@@ -58483,10 +58485,50 @@
         996132
       ],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-ALIGNMENT-AUDIT"
+        "EVID-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-ALIGNMENT-AUDIT",
+        "EVID-SUBJECT-VM-HEREDITARY-COMMUNICATION-PROTOCOL-FORMATION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned source-first attribution of cross-field protocol alignment boundary.",
+      "result_summary": "Whole-node heredity can preserve an already formed input/trace protocol, but current founder/birth proposals independently choose input/trace hosts and coordinates. NGLK only coordinates host identity; existing GenomeOrganization only organizes gene linkage/ownership. Select task-neutral protocol formation/retention mechanical preflight.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_HEREDITARY_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_GENERIC_TRACE_INPUT_PROTOCOL_FORMATION_RETENTION_MECHANICAL_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Qualify a task-neutral mechanical assay that separates trace/input protocol formation from inheritance retention under current founder and ecological birth owners.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_PACKET_SENDER_RECEIVER_HEREDITARY_PROTOCOL_ALIGNMENT_AUDIT_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.944_hereditary_communication_protocol_formation_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.944_hereditary_communication_protocol_formation_source-first审查.md",
+        "studies/cognition_hereditary_communication_protocol_formation_source_first_review_v1/review.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero world Simulation.",
+        "Fixed4096 task-neutral parent identities.",
+        "Measure any trace, epistemic input, cross-field overlap and same-node overlap.",
+        "Include exact no-mutation inheritance control and current ecological birth mutation arm.",
+        "No fitness/Selection/Knowledge success gate.",
+        "No NGLK/GenomeOrganization/schema/rate/targeting/default change."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "simulation_step_calls_authorized": 0,
+        "mechanical_parent_count": 4096,
+        "review_sha256": "899188deaf546d6b5b7ae401decac990eab72051f97a8659de7512d32b2a28a0",
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-HEREDITARY-COMMUNICATION-PROTOCOL-FORMATION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned zero-world mechanical formation/retention preflight.",
       "next_experiment_ids": []
     }
   ]
