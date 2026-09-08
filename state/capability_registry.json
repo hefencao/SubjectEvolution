@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "POST_TRIPLE_OPPORTUNITY_UNDEREXPOSED_NEW_IDENTITY_256_GRID_NEXT",
+      "status": "GENERIC_STRICT_FUNCTIONAL_PARAMETERIZED_TOKEN_POSITIVE_EXACT_REFERENCE_REVIEW_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "v0.843 converts the sole-triple zero into a concrete post-formation opportunity test. Pairwise structures can mature after later owner mutation, but the only triple had no later owner hit. A new identity1024x256 p=.01 grid is fixed to expose de-novo triple->post-hit->functional maturation without extending v0.838 or adding assistance.",
+      "claim": "v0.844 new-identity1024x256 production-U0 grid yields7 structural parameterized-operation triples and one strict same-tick functional Action+target-reference+argument token (lineage705,g205,hit6) without NGLK/GenomeOrganization/binder/ABI assistance. Post-triple owner mutation can retain or destroy existing triples but is not required for the observed functional witness. Exact token/reference/drive review is next; binding/task/Learning remain unqualified.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1711,7 +1711,8 @@
         "docs/迭代/v0.840_post86d_parameterized_operation_token_coactivation_replay机械预检.md",
         "docs/迭代/v0.841_post86d_parameterized_operation_token_coactivation_result_source-first审查.md",
         "docs/迭代/v0.842_post86d_parameterized_operation_role_drive_cohistory_attribution机械预检.md",
-        "docs/迭代/v0.843_post86d_parameterized_operation_post_triple_owner_opportunity_source-first审查.md"
+        "docs/迭代/v0.843_post86d_parameterized_operation_post_triple_owner_opportunity_source-first审查.md",
+        "docs/迭代/v0.844_post86d_parameterized_operation_post_triple_owner_opportunity_grid机械预检.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1910,7 +1911,8 @@
         "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-PREFLIGHT",
         "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-RESULT-REVIEW",
         "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-DRIVE-COHISTORY-ATTRIBUTION",
-        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OPPORTUNITY-REVIEW"
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OPPORTUNITY-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OWNER-OPPORTUNITY-GRID"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [

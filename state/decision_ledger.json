@@ -9300,6 +9300,18 @@
         "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-DRIVE-COHISTORY-ATTRIBUTION"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_POST_TRIPLE_OWNER_OPPORTUNITY_GRID"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OWNER-OPPORTUNITY-GRID",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_POST_TRIPLE_OWNER_OPPORTUNITY_GRID",
+      "status": "ACCEPT_GENERIC_STRICT_FUNCTIONAL_PARAMETERIZED_TOKEN_POSITIVE_SOURCE_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.844_post86d_parameterized_operation_post_triple_owner_opportunity_grid机械预检.md",
+      "decision": "Accept v0.844 as mechanically closing the hard claim that production U0 cannot form a complete functional parameterized-operation token. The fixed new identity1024x256 grid yields7 structural triples and one strict functional triple, lineage705 atg205/hit6, functional in the same generation as structural formation. Later owner hits can retain or destroy triples but did not create functional maturation here. Do not add binder/NGLK/GenomeOrganization/ABI or select705 into D; next exact-review token/reference/drive geometry.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OWNER-OPPORTUNITY-GRID",
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OPPORTUNITY-REVIEW"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_POST_TRIPLE_OWNER_OPPORTUNITY_GRID_RESULT_SOURCE_FIRST"
     }
   ]
 }

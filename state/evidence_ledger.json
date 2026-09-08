@@ -29588,6 +29588,49 @@
       ],
       "claim_boundary": "Zero-Simulation design review. Selects a new fixed identity/depth mechanical opportunity grid to expose post-triple mutation opportunity; does not itself provide new formation/functional outcomes, binding, task, Learning, transfer, G, fitness or Selection evidence.",
       "report_sha256": "c42821975071a55f0888de503efc787a043013ad4dd66cff8d625735b2cfacc0"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OWNER-OPPORTUNITY-GRID",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_POST_TRIPLE_OWNER_OPPORTUNITY_GRID",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "GENERIC_STRICT_FUNCTIONAL_PARAMETERIZED_TOKEN_POSITIVE",
+      "source_doc": "docs/迭代/v0.844_post86d_parameterized_operation_post_triple_owner_opportunity_grid机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "preflight_canonical_sha256": "526dfa0a04069c4555c0a065e1ec2085a6cc01f67beb51bacdaff3915ee5cd34",
+        "source_facts": "17/17",
+        "contracts": "22/22",
+        "owner_hits_ge5": 108,
+        "owner_hits_ge6": 48,
+        "owner_hits_ge7": 19,
+        "ever_structural_triple": 7,
+        "post_triple_owner_hit_lineages": 3,
+        "post_triple_owner_hit_events": 6,
+        "post_hit_retained_events": 4,
+        "post_hit_lost_events": 2,
+        "ever_functional_triple": 1,
+        "functional_lineage": 705,
+        "functional_generation": 205,
+        "functional_owner_hits": 6,
+        "functional_first_same_generation_as_structural": true,
+        "functional_after_post_hit_events": 0,
+        "first_functional_on_post_hit": 0,
+        "final_structural_triple": 5,
+        "final_share_structural_triple": 1,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_POST_TRIPLE_OWNER_OPPORTUNITY_GRID_RESULT_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.844_post86d_parameterized_operation_post_triple_owner_opportunity_grid机械预检.md",
+        "studies/cognition_subject_vm_post86d_parameterized_operation_post_triple_owner_opportunity_grid_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OPPORTUNITY-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-DRIVE-COHISTORY-ATTRIBUTION"
+      ],
+      "claim_boundary": "Zero-world new-identity mechanical opportunity grid. Establishes de-novo strict same-tick Action+target-reference+argument functional token formation in current production U0 and records post-triple mutation retention/loss. Does not establish exact reference binding, natural-context prevalence, task intent, identifying experience, Learning, transfer, G, utility, fitness, Selection or V7.",
+      "report_sha256": "8cd55f5b4a25bff0c04c9e348d125d1e32ecd68113d5506231d3fd97f42e5395"
     }
   ]
 }
