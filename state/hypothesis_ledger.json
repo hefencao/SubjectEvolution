@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_LEARNED_DELTA_FUTURE_CAUSAL_READBACK_REVIEW",
-      "question": "Do native ordinary consequence-driven learned deltas in the now-qualified sequentially composed Subject Graph sources causally alter later ordinary graph activation/token/candidate behavior, rather than merely producing numerically nonzero parameter writes?",
+      "status": "ACTIVE_EXACT8_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_NEXT",
+      "question": "Do the eight exact native consequence-driven learned writes qualified in v0.866 produce strict-later graph/token/candidate causal divergence when learned arrays are the only matched post-write arm difference?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -2803,7 +2803,9 @@
           ]
         }
       ],
-      "next_experiment_ids": [],
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK"
+      ],
       "note": "v0.866 closes both-order local sequential function/address accumulation and native write reachability:8/8 operational joints write without remap. Future causal readback is now the first unclosed Learning boundary; donor representation/transfer remain downstream."
     },
     {
@@ -6319,6 +6321,8 @@
     ],
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
-  "next_experiment_ids": [],
+  "next_experiment_ids": [
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK"
+  ],
   "note": "v0.838 mechanically shows generic parameterized-operation three-role coformation can emerge at production p=.01, but only one non-SHARE ObjectiveItem-continuation witness exists. Review actual token/reference functional readiness before any D return; no mechanism admission."
 }

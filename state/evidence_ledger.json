@@ -30474,6 +30474,35 @@
         "EVID-SUBJECT-KNOWLEDGE-GENERIC-FEEDBACK-ADDRESS-SEARCH-SUPPORT-REVIEW"
       ],
       "claim_boundary": "Fixed source-conditioned zero-Simulation mechanical sequential-composability evidence. Establishes both-order accumulation into native consequence-driven learned writes; does not establish future behavioral causality, reusable donor representation, natural prevalence, transfer, G, fitness or Selection."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-NATIVE-WRITE-FUTURE-CAUSAL-READBACK-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "GENERAL_FUTURE_READBACK_ALREADY_QUALIFIED_EXACT8_LEARNED_ONLY_READBACK_SELECTED",
+      "source_doc": "docs/迭代/v0.867_post86d_native_write_future_causal_readback_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "12a0e1d19ad7c17f233dacbab8fc3c18283b38ea36ff5c74be211bb729770612",
+        "facts": "16/16",
+        "contracts": "18/18",
+        "native_write_descendants": 8,
+        "write_l1_min": 4.966168535430748e-13,
+        "write_l1_max": 1.1025295520994405e-07,
+        "general_learning_evidence": "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+        "selected_next": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK"
+      },
+      "artifacts": [
+        "docs/迭代/v0.867_post86d_native_write_future_causal_readback_source-first审查.md",
+        "studies/knowledge_compositional_donor_native_write_future_causal_readback_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-FUNCTION-ADDRESS-SEQUENTIAL-ACCUMULATION",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL"
+      ],
+      "claim_boundary": "Route-selection/source review only. Does not add a readback mechanism or establish source-specific future causal effect, donor representation, heldout competence, prevalence, transfer, G, fitness or Selection."
     }
   ]
 }

@@ -1,0 +1,108 @@
+{
+  "schema": "se-knowledge-native-write-future-causal-readback-review-v1",
+  "status": "GENERAL_FUTURE_READBACK_ALREADY_QUALIFIED_SELECT_EXACT8_LEARNED_ONLY_SOURCE_READBACK",
+  "source_facts": {
+    "v0866_exact": true,
+    "v0866_facts_complete": true,
+    "v0866_contracts_complete": true,
+    "v0866_operational_joint_8": true,
+    "v0866_native_write_8": true,
+    "function_first_write_positive": true,
+    "correspondence_first_write_positive": true,
+    "exact_eight_descendants": true,
+    "all_write_records_positive": true,
+    "write_magnitude_spans_orders": true,
+    "general_learning_evidence_present": true,
+    "general_learning_strict_later_read_present": true,
+    "general_learning_action_manifestation_not_universal": true,
+    "no_new_runtime_needed_for_read_semantics": true,
+    "review_only": true,
+    "no_fresh_science": true
+  },
+  "source_fact_passed": 16,
+  "source_fact_total": 16,
+  "review_contracts": {
+    "all_eight_native_write_descendants_in_scope": true,
+    "no_winner_selection": true,
+    "single_native_write_only": true,
+    "no_learning_rate_amplification": true,
+    "no_feedback_repetition_to_rescue_effect": true,
+    "no_threshold_tuning": true,
+    "matched_nonlearned_state_realign_before_readback": true,
+    "intact_vs_write_suppressed_learned_arrays_only_difference_at_readback_start": true,
+    "same_ordinary_context_future_activation": true,
+    "fixed8_readback_horizon": true,
+    "fresh_feedback_writes_disabled_during_readback": true,
+    "primary_exact_graph_or_token_divergence": true,
+    "candidate_divergence_secondary": true,
+    "zero_future_divergence_valid": true,
+    "no_source_replacement": true,
+    "no_NGLK": true,
+    "no_GenomeOrganization": true,
+    "no_transfer_G_Selection": true
+  },
+  "review_contract_passed": 18,
+  "review_contract_total": 18,
+  "native_write_descendants": [
+    {
+      "direction": "function-first",
+      "parent_candidate_index": 1576,
+      "descendant_index": 686,
+      "first_observed_write_l1": 6.818956421739131e-08
+    },
+    {
+      "direction": "function-first",
+      "parent_candidate_index": 1576,
+      "descendant_index": 3456,
+      "first_observed_write_l1": 3.2898846313855756e-08
+    },
+    {
+      "direction": "function-first",
+      "parent_candidate_index": 1625,
+      "descendant_index": 1824,
+      "first_observed_write_l1": 8.762811982108987e-13
+    },
+    {
+      "direction": "function-first",
+      "parent_candidate_index": 1625,
+      "descendant_index": 3263,
+      "first_observed_write_l1": 4.966168535430748e-13
+    },
+    {
+      "direction": "function-first",
+      "parent_candidate_index": 1625,
+      "descendant_index": 3812,
+      "first_observed_write_l1": 4.7478111719900795e-11
+    },
+    {
+      "direction": "function-first",
+      "parent_candidate_index": 1625,
+      "descendant_index": 5555,
+      "first_observed_write_l1": 3.487548791425432e-12
+    },
+    {
+      "direction": "correspondence-first",
+      "parent_candidate_index": 3711,
+      "descendant_index": 2614,
+      "first_observed_write_l1": 1.1025295520994405e-07
+    },
+    {
+      "direction": "correspondence-first",
+      "parent_candidate_index": 3711,
+      "descendant_index": 5124,
+      "first_observed_write_l1": 7.74785391399746e-09
+    }
+  ],
+  "write_record_count": 11,
+  "write_l1_min": 4.966168535430748e-13,
+  "write_l1_max": 1.1025295520994405e-07,
+  "write_l1_sum": 2.1949980455606517e-07,
+  "historical_general_learning_evidence_id": "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+  "selected_next": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "claim_boundary": "Source-first route selection only. Existing generic future-readback semantics are already development-qualified; the selected next assay asks only whether the exact eight v0.866 native writes produce source-specific strict-later graph/token causal divergence under matched learned-only readback. No donor representation, heldout competence or prevalence claim.",
+  "canonical_sha256": "12a0e1d19ad7c17f233dacbab8fc3c18283b38ea36ff5c74be211bb729770612"
+}

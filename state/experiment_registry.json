@@ -1,7 +1,9 @@
 {
   "format_version": 1,
   "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST",
-  "next_experiment_ids": [],
+  "next_experiment_ids": [
+    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -53395,17 +53397,17 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST",
       "type": "SOURCE_REVIEW",
-      "status": "PENDING_LEARNED_DELTA_FUTURE_CAUSAL_READBACK_REVIEW",
+      "status": "COMPLETE_GENERAL_FUTURE_READBACK_ALREADY_QUALIFIED_EXACT8_LEARNED_ONLY_READBACK_SELECTED",
       "evidence_class": "SOURCE_REVIEW",
       "new_mechanism": false,
       "purpose": "Review v0.866 native-write positives and choose the minimum matched diagnostic that tests whether ordinary consequence-driven learned deltas causally alter later graph activation/token/candidate behavior before any donor representation or transfer claim.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION",
-      "source_doc": "docs/迭代/v0.866_post86d_bidirectional_function_address_sequential_accumulation机械预检.md",
+      "source_doc": "docs/迭代/v0.867_post86d_native_write_future_causal_readback_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.867_post86d_native_write_future_causal_readback_source-first审查.md",
+        "studies/knowledge_compositional_donor_native_write_future_causal_readback_review_v1/review.json",
         "docs/迭代/v0.866_post86d_bidirectional_function_address_sequential_accumulation机械预检.md",
-        "studies/knowledge_compositional_donor_bidirectional_function_address_sequential_accumulation_v1/preflight.json",
-        "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
-        "docs/迭代/v0.865_post86d_generic_feedback_address_search_support_source-first审查.md"
+        "docs/迭代/v0.304_general_lifetime_Learning资格结果.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -53417,21 +53419,72 @@
         "Transfer/G/Selection remain downstream."
       ],
       "protocol": {
-        "v0866_preflight_canonical_sha256": "6884dd4b4c39f4af0839f99c34d97ca47967efb13269e319b0bcb423d52a510c",
+        "review_canonical_sha256": "12a0e1d19ad7c17f233dacbab8fc3c18283b38ea36ff5c74be211bb729770612",
+        "facts": "16/16",
+        "contracts": "18/18",
         "native_write_descendants": 8,
-        "function_first_native_write": 6,
-        "correspondence_first_native_write": 2,
-        "review_only": true,
+        "write_l1_min": 4.966168535430748e-13,
+        "write_l1_max": 1.1025295520994405e-07,
+        "historical_general_learning_evidence_id": "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
         "simulation_runs": 0,
         "fresh_runs": 0,
         "shared_runtime_change": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-FUNCTION-ADDRESS-SEQUENTIAL-ACCUMULATION"
+        "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-FUNCTION-ADDRESS-SEQUENTIAL-ACCUMULATION",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-KNOWLEDGE-NATIVE-WRITE-FUTURE-CAUSAL-READBACK-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Pending source-first review of learned-delta future causal readback.",
+      "result_summary": "Existing generic future-readback semantics are already development-qualified. For the eight exact v0.866 native-write descendants, select an all-source learned-only matched strict-later readback: one native write, then realign all nonlearned dynamic state and compare fixed8 ordinary future activations with fresh writes disabled. Exact graph/token divergence is primary; candidate divergence is secondary; zero is valid.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_EXACT8_LEARNED_ONLY_FUTURE_CAUSAL_READBACK",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "For all eight exact v0.866 native-write descendants, isolate the acquired learned arrays as the only post-write arm difference and test strict-later ordinary graph/token/candidate causal readback over a fixed8-tick horizon.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.867_post86d_native_write_future_causal_readback_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.867_post86d_native_write_future_causal_readback_source-first审查.md",
+        "studies/knowledge_compositional_donor_native_write_future_causal_readback_review_v1/review.json",
+        "docs/迭代/v0.866_post86d_bidirectional_function_address_sequential_accumulation机械预检.md",
+        "docs/迭代/v0.304_general_lifetime_Learning资格结果.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Use all eight native-write descendants; no winner/magnitude selection.",
+        "Exactly one existing native feedback-plasticity write per intact arm; write-suppressed control otherwise matched.",
+        "Realign every nonlearned dynamic array before readback; learned arrays are the only arm difference at readback start.",
+        "Fixed8 strict-later ordinary-context activations; no horizon extension.",
+        "Disable fresh feedback-plasticity writes during readback; no repeated feedback rescue.",
+        "Primary uses exact nonzero graph/action-potential/token/operation divergence; no magnitude threshold.",
+        "Candidate divergence is secondary, not required.",
+        "No NGLK/GenomeOrganization/new learner/transfer/G/Selection."
+      ],
+      "protocol": {
+        "v0867_review_canonical_sha256": "12a0e1d19ad7c17f233dacbab8fc3c18283b38ea36ff5c74be211bb729770612",
+        "exact_descendants": 8,
+        "single_write_per_intact": true,
+        "nonlearned_state_realign": true,
+        "readback_horizon": 8,
+        "fresh_feedback_writes_during_readback": false,
+        "simulation_runs": 0,
+        "fresh_runs": 0,
+        "shared_runtime_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-NATIVE-WRITE-FUTURE-CAUSAL-READBACK-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned exact-source learned-only future causal readback; no result yet.",
       "next_experiment_ids": []
     }
   ]

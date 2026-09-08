@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "BIDIRECTIONAL_SEQUENTIAL_NATIVE_WRITE_QUALIFIED_FUTURE_CAUSAL_READBACK_ACTIVE",
+      "status": "NATIVE_WRITE_QUALIFIED_EXACT_SOURCE_FUTURE_CAUSAL_READBACK_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "Existing generic topology, feedback-address and local-plasticity owners can sequentially accumulate operation function and ordinary consequence correspondence in either order. Across fixed24576 descendants,8 operational joints arise and all8 natively produce consequence-driven node+edge learned deltas without address remap. The active boundary is whether those learned deltas causally affect later ordinary graph/token/candidate behavior.",
+      "claim": "v0.866 qualifies source-conditioned bidirectional sequential accumulation into native learned writes. Generic future-readback semantics are independently development-qualified; the active boundary is whether all eight exact native-write sources show strict-later learned-only graph/token causal divergence under matched ordinary context.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1507,7 +1507,8 @@
         "docs/迭代/v0.862_post86d_full_SHARE_learning_substrate_colocation_envelope机械预检.md",
         "docs/迭代/v0.864_post86d_SHARE_feedback_address_correspondence_counterfactual机械预检.md",
         "docs/迭代/v0.865_post86d_generic_feedback_address_search_support_source-first审查.md",
-        "docs/迭代/v0.866_post86d_bidirectional_function_address_sequential_accumulation机械预检.md"
+        "docs/迭代/v0.866_post86d_bidirectional_function_address_sequential_accumulation机械预检.md",
+        "docs/迭代/v0.867_post86d_native_write_future_causal_readback_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
@@ -1524,11 +1525,12 @@
         "EVID-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-SHARE-FEEDBACK-ADDRESS-CORRESPONDENCE-COUNTERFACTUAL",
         "EVID-SUBJECT-KNOWLEDGE-GENERIC-FEEDBACK-ADDRESS-SEARCH-SUPPORT-REVIEW",
-        "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-FUNCTION-ADDRESS-SEQUENTIAL-ACCUMULATION"
+        "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-FUNCTION-ADDRESS-SEQUENTIAL-ACCUMULATION",
+        "EVID-SUBJECT-KNOWLEDGE-NATIVE-WRITE-FUTURE-CAUSAL-READBACK-REVIEW"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
-        "v0.866 qualifies source-conditioned bidirectional sequential composability into native learned writes, but not future behavioral causality or reusable donor knowledge.",
+        "v0.866 qualifies source-conditioned native writes; v0.867 selects exact-source learned-only future readback and does not yet establish that those writes alter later computation.",
         "The eight native writes are conditional local capability evidence, not de-novo natural prevalence.",
         "Observed consequence ports vary with ordinary operation/settlement (including raw and energy SHARE); no fixed semantic port mapping is admitted.",
         "Further local reachability/address search is low value unless future causal readback exposes a new generic gap.",

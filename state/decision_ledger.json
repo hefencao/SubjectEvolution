@@ -9596,13 +9596,15 @@
     {
       "id": "DEC-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-SEQUENTIAL-RESULT-REVIEW",
       "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST",
-      "status": "REVIEW_NATIVE_WRITE_RESULT_SELECT_FUTURE_CAUSAL_READBACK_ONLY",
-      "source_doc": "docs/迭代/v0.866_post86d_bidirectional_function_address_sequential_accumulation机械预检.md",
-      "decision": "Treat v0.866 as closing only source-conditioned sequential composition and native-write reachability. The active result review must determine a matched learned-delta future causal readback before any donor representation, heldout competence, transfer, G or Selection claim; no learning-rate amplification, repeated feedback, threshold tuning or new mechanism is admitted by the write result alone.",
+      "status": "SELECT_EXACT8_LEARNED_ONLY_FUTURE_CAUSAL_READBACK",
+      "source_doc": "docs/迭代/v0.867_post86d_native_write_future_causal_readback_source-first审查.md",
+      "decision": "Generic future learned-state readback is already development-qualified, so do not add or re-audit a readback owner. For all eight exact v0.866 native-write descendants, perform one matched native write versus write-suppressed control, then realign all nonlearned state and run a fixed8-tick ordinary-context readback with fresh writes disabled. Exact graph/token divergence is primary and candidate divergence secondary; zero is valid and no magnitude/horizon rescue is allowed.",
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-FUNCTION-ADDRESS-SEQUENTIAL-ACCUMULATION"
+        "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-FUNCTION-ADDRESS-SEQUENTIAL-ACCUMULATION",
+        "EVID-SUBJECT-NN-GENERAL-LIFETIME-LEARNING-QUALIFICATION-PANEL",
+        "EVID-SUBJECT-KNOWLEDGE-NATIVE-WRITE-FUTURE-CAUSAL-READBACK-REVIEW"
       ],
-      "next_p0": "NONE_UNTIL_REVIEW"
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK"
     }
   ]
 }

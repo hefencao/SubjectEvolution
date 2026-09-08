@@ -8,9 +8,9 @@
 
 ## 1. 当前任务
 
-v0.866 已机械关闭 cross-birth partial-capability accumulation 与 native write reachability：function-first 与 correspondence-first 两种顺序都产生 operational joint，合计8个，且8/8无需address remap即可经 ordinary settlement → feedback → prior-eligibility plasticity 写入node+edge learned delta。当前最前边界已经从“能否写”推进到 **learned delta 是否因果改变未来ordinary graph/token/candidate行为**。
+v0.866 已机械关闭 cross-birth partial-capability accumulation 与 native write reachability：function-first 与 correspondence-first 两种顺序都产生 operational joint，合计8个，且8/8无需address remap即可经 ordinary settlement → feedback → prior-eligibility plasticity 写入node+edge learned delta。v0.867确认generic future-readback机制已有独立qualification，当前最前边界具体化为 **v0.866八条exact native write是否在learned-only matched条件下因果改变未来ordinary graph/token/candidate行为**。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST`。
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_ADDRESS_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_NATIVE_WRITE_LEARNED_ONLY_FUTURE_CAUSAL_READBACK`。
 
 ## 2. 当前功能边界
 
@@ -34,7 +34,7 @@ active experiment：`REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_FUNCTION_AD
 
 v0.866固定24576 descendants得到8个operational joint：function-first 6、correspondence-first 2；全部8个都通过production settlement/feedback/plasticity发生native learned write。结果还包含raw coordinate2→ports17/25与energy coordinate0→ports8/20，说明不是固定port模板。
 
-下一步不再扩local reachability或address supply，而先source-first设计 matched future causal readback：比较write发生前后（或write-suppressed matched control）在相同ordinary context下的未来graph state、ThoughtToken/operation与candidate。不得放大学习率、重复反馈或调阈值制造effect。只有future causal effect positive后才进入identifying/heldout donor representation；fresh prevalence、transfer、G、Selection继续HOLD。
+下一步固定全部8条native-write source做learned-only matched future causal readback：intact仅允许一次已有native write，control抑制该write；随后两臂所有非learned state重新对齐，只保留learned arrays差异，固定8 ticks ordinary context且禁止fresh write。primary只认exact graph/token causal divergence，candidate为secondary；不得放大学习率、重复反馈、延horizon或调阈值制造effect。只有future causal effect positive后才进入identifying/heldout donor representation；fresh prevalence、transfer、G、Selection继续HOLD。
 
 ## 4. 类型化任务进度树
 
