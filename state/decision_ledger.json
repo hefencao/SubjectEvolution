@@ -9336,6 +9336,18 @@
         "EVID-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-REFERENCE-GEOMETRY-REVIEW"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FUNCTIONAL_PARAMETERIZED_TOKEN_WORKING_SET_BINDING_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-TARGET-PARAMETER-NECESSITY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FUNCTIONAL_PARAMETERIZED_TOKEN_WORKING_SET_BINDING_RESULT_SOURCE_FIRST",
+      "status": "SELECT_FROZEN_ALL1024_OPERATION_CONSUMER_COMPATIBLE_FUNCTIONAL_REPLAY",
+      "source_doc": "docs/迭代/v0.847_post86d_target_parameter_necessity_source-first审查.md",
+      "decision": "Reframe target parameter necessity as Action×world-consumer compatibility. REST cannot identify target semantics because its base world owner does not consume target. Current default production SHARE consumes both target and argument; MOVE_SOCIAL consumes target only and is default-off. Reuse exact v0.844 final1024 endpoints to measure SHARE functional single/pair/triple supply before any world counterfactual, new grid, mechanism or D re-entry.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-TARGET-PARAMETER-NECESSITY-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-WORKING-SET-BINDING"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_OPERATION_CONSUMER_COMPATIBLE_FUNCTIONAL_REPLAY"
     }
   ]
 }

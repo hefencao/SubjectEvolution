@@ -29714,6 +29714,47 @@
       ],
       "claim_boundary": "Zero-Simulation exact evolved-graph composition with production ordinary working-set inputs, emitted cognition operation, reference binder and candidate route. Qualifies binding/transport compatibility and fail-closed behavior. Does not establish that target identity is causally necessary for candidate, intent or world semantics, nor SHARE, task attempt, Learning, transfer, G, fitness or Selection.",
       "report_sha256": "56063498d011f5750d47bff45af57678b4b7b477659530bb9dff68f894a4c874"
+    },
+    {
+      "id": "EVID-SUBJECT-NN-POST86D-TARGET-PARAMETER-NECESSITY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_FUNCTIONAL_PARAMETERIZED_TOKEN_WORKING_SET_BINDING_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_REVIEW",
+      "status": "PARAMETER_NECESSITY_REFRAMED_OPERATION_CONSUMER_COMPATIBILITY",
+      "source_doc": "docs/迭代/v0.847_post86d_target_parameter_necessity_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "review_canonical_sha256": "29349530c75143bbf7d6d782de427418d11d44ee0a6d724f2babccd6d72177c2",
+        "source_facts": "13/13",
+        "contracts": "16/16",
+        "REST_target_world_consumed": false,
+        "SHARE_target_world_consumed": true,
+        "SHARE_argument_world_consumed": true,
+        "MOVE_SOCIAL_target_world_consumed": true,
+        "MOVE_SOCIAL_default_enabled": false,
+        "standing_SHARE_lineage": 81,
+        "standing_SHARE_ports": [
+          7,
+          12,
+          22
+        ],
+        "standing_SHARE_generation_start": 232,
+        "standing_SHARE_generation_end": 256,
+        "standing_SHARE_functional": false,
+        "SHARE_host_fresh_zero_undriven": true,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_OPERATION_CONSUMER_COMPATIBLE_FUNCTIONAL_REPLAY"
+      },
+      "artifacts": [
+        "docs/迭代/v0.847_post86d_target_parameter_necessity_source-first审查.md",
+        "studies/cognition_subject_vm_post86d_target_parameter_necessity_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-WORKING-SET-BINDING",
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OWNER-OPPORTUNITY-GRID"
+      ],
+      "claim_boundary": "Source-first Action×parameter-consumer review plus exact standing SHARE witness attribution. Establishes that REST binding cannot prove target semantics and that SHARE is the current default full target+argument world consumer. Does not establish SHARE functional token formation, world effect, task attempt, Learning, transfer or Selection.",
+      "report_sha256": "d6cc7b144a6a712a40dbdfeb53ca4801700802f78fed5a76a26f83fba79d7e8b"
     }
   ]
 }

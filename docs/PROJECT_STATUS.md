@@ -4,20 +4,20 @@
 当前机器状态唯一入口是 `state/governance_manifest.json` 与 canonical registries；本文件只保留会改变当前决策的紧凑摘要。稳定治理锚点：`SG-11G4 / 12b18282`。
 
 ## 1. 当前主任务
-v0.846已把exact evolved lineage705/g205 graph接入production ordinary working-set全链：composer自然生成input17=1、37=0.7、69=1；graph仍形成exact `[REST port8, item3 port21, arg2 port18]`；existing binder exact解析logical item3→physical slot3→live target2004/entity slot4；candidate route输出REST/action0 + argument2 + item3 parent + target2004，0 drop/0 ambiguity。
+v0.847修正了“target parameter necessity”的定义：parameter语义必须按Action实际world consumer判断，不能要求REST使用它本来不消费的target。当前默认production中，SHARE是唯一同时消费target+argument的canonical Action；MOVE_SOCIAL只消费target且default-off。
 
-missing item3与unbound target均fail closed；no item1 feedback时target token消失且binder不制造reference。
+v0.844已有lineage81从g232–256连续25代保持 `[SHARE12, ObjectiveItem-ref7, argument22]` structural triple，但fresh-zero all-active下三role均不positive：SHARE host完全undriven，target/argument当前drive/sign也不形成positive token。
 
 ## 2. 当前接受边界
-完整三role token不仅可机械形成，也可在production ordinary context下被existing binding/candidate ABI消费，因此binder/NGLK/GenomeOrganization/ABI修改更无依据。但no-feedback arm仍可emit无target的REST+arg2 candidate，所以**target reference的因果必要性尚未证明**；不能把当前结果提升成target-conditioned operation semantics或D-ready。
+REST functional/binding positive证明通用语法与transport；尚未证明world-consumer-compatible full parameterized operation。下一步不新开grid、不回D，只复用v0.844 final1024结构测SHARE single/pair/triple functional supply。
 
 ## 3. 下一动作
-唯一P0：`REVIEW_GENERIC_SUBJECT_VM_POST86D_FUNCTIONAL_PARAMETERIZED_TOKEN_WORKING_SET_BINDING_RESULT_SOURCE_FIRST`。source-first选择generic parameter-necessity counterfactual：区分target只是co-emitted sidecar还是实际改变candidate/intent/world semantics；不以SHARE通过为目标。
+唯一P0：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_OPERATION_CONSUMER_COMPATIBLE_FUNCTIONAL_REPLAY`。exact v0.844 final1024，fresh-zero zero/each/all-active fixed8-tick full24D；报告SHARE、SHARE+target、SHARE+argument和strict SHARE+target+argument。SHARE由production ABI选择，不作为task成功标签。
 
 ## 4. 类型化任务进度树
-- `[MAIN-EXP]`：v0.846 ordinary working-set binding/candidate全链positive；下一步parameter necessity review。
+- `[MAIN-EXP]`：v0.847 Action×parameter consumer contract已冻结；下一步consumer-compatible functional replay。
 - `[ENGINEERING]`：无shared runtime修改；0.290.0。
-- `[EVOLVE-SUBJECT]`：现有binder/ABI充分；不加新机制。
-- `[EVOLVE-ENV]`：不改world physics。
+- `[EVOLVE-SUBJECT]`：不加新机制，先测现有U0与world consumer契合。
+- `[EVOLVE-ENV]`：不改world physics/operator。
 - `[BRANCH-EXP]` / `[PARAM-EXP]`：无新竞争探索。
 - `[DOC-GOV]`：无治理变更。

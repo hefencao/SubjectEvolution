@@ -1,0 +1,178 @@
+{
+  "schema": "se-post86d-target-parameter-necessity-review-v1",
+  "status": "PARAMETER_NECESSITY_REFRAMED_AS_ACTION_CONSUMER_COMPATIBILITY_SHARE_FUNCTIONAL_REPLAY_NEXT",
+  "source_facts": {
+    "v0844_exact": true,
+    "v0846_exact": true,
+    "binding_transport_positive": true,
+    "REST_candidate_survives_target_absence": true,
+    "default_targeted_move_social_disabled": true,
+    "SHARE_is_canonical_action": true,
+    "share_structural_lineage81_g232": true,
+    "share_structural_persists25_generations": true,
+    "share_standing_witness_not_functional": true,
+    "share_action_host_undriven": true,
+    "share_target_host_has_ordinary_item_present_input": true,
+    "share_argument_host_delay_driven_only": true,
+    "no_new_mechanism_needed_for_world_parameter_consumption": true
+  },
+  "source_fact_passed": 13,
+  "source_fact_total": 13,
+  "action_parameter_authority_matrix": {
+    "REST": {
+      "target_transport": true,
+      "target_world_consumed": false,
+      "argument_world_consumed": false,
+      "default_enabled": true
+    },
+    "SHARE": {
+      "target_transport": true,
+      "target_world_consumed": true,
+      "argument_world_consumed": true,
+      "default_enabled": true,
+      "authority": "DeterministicActionConflictResolver parameterized SHARE"
+    },
+    "MOVE_SOCIAL": {
+      "target_transport": true,
+      "target_world_consumed": true,
+      "argument_world_consumed": false,
+      "default_enabled": false,
+      "authority": "current-observed entity-targeted movement mediation"
+    },
+    "HARVEST_SIGNAL_REPRODUCE_other": {
+      "target_transport": true,
+      "target_world_consumed_by_base_resolver": false,
+      "argument_world_consumed": false,
+      "default_enabled": true
+    }
+  },
+  "standing_SHARE_witness": {
+    "owner_hits": 4,
+    "active_trace_ports": [
+      7,
+      12,
+      22
+    ],
+    "active_input_ports": [
+      {
+        "port": 58,
+        "name": "objective-item-0-item-present"
+      }
+    ],
+    "summary": {
+      "action_positive": false,
+      "argument_positive": false,
+      "target_positive": false,
+      "strict_triple": false,
+      "strict_SHARE_triple": false,
+      "max_abs_token": 0.041081417351961136
+    },
+    "hosts": [
+      {
+        "node": 11,
+        "trace_port": 12,
+        "trace_gate": 0.19129863381385803,
+        "input_port": -1,
+        "input_name": null,
+        "input_gate": 0.0,
+        "bias": 0.0,
+        "retention": 0.0,
+        "incoming": []
+      },
+      {
+        "node": 12,
+        "trace_port": 22,
+        "trace_gate": -0.13445672392845154,
+        "input_port": -1,
+        "input_name": null,
+        "input_gate": 0.0,
+        "bias": 0.0,
+        "retention": 0.0,
+        "incoming": [
+          {
+            "edge": 5,
+            "source": 12,
+            "forward_gate": 0.5111204385757446,
+            "delay": 1
+          },
+          {
+            "edge": 13,
+            "source": 15,
+            "forward_gate": 0.138766348361969,
+            "delay": 1
+          }
+        ]
+      },
+      {
+        "node": 15,
+        "trace_port": 7,
+        "trace_gate": -0.6523757576942444,
+        "input_port": 58,
+        "input_name": "objective-item-0-item-present",
+        "input_gate": 0.06297201663255692,
+        "bias": 0.0,
+        "retention": 0.0,
+        "incoming": [
+          {
+            "edge": 12,
+            "source": 15,
+            "forward_gate": 0.021290745586156845,
+            "delay": 1
+          }
+        ]
+      }
+    ]
+  },
+  "options": {
+    "REST_target_counterfactual": {
+      "decision": "REJECT_WRONG_CONSUMER",
+      "reason": "REST transports target provenance but its base world resolver does not consume target identity; absence of a target effect would be tautological, not a neural parameterization result."
+    },
+    "direct_SHARE_D_reentry": {
+      "decision": "REJECT_TASK_CONDITIONING",
+      "reason": "SHARE is the only default full target+argument consumer, but formal D would confound consumer-compatible token formation with natural task opportunity/Learning again."
+    },
+    "new_longer_grid": {
+      "decision": "DEFER",
+      "reason": "v0.844 already contains a25-generation standing SHARE+target+argument structural witness; first measure all1024 consumer-compatible functional supply before buying more mutation opportunity."
+    },
+    "all1024_SHARE_specific_functional_replay": {
+      "decision": "SELECT",
+      "reason": "Replay the exact frozen v0.844 final1024 endpoints under the already-qualified fresh-zero zero/each/all-active mechanical treatments and report SHARE action, SHARE+target, SHARE+argument, and strict SHARE+target+argument supply. This tests operation-consumer compatibility without world/task success."
+    }
+  },
+  "review_contracts": {
+    "exact_v0844_final1024_only_next": true,
+    "no_new_births_or_grid_extension": true,
+    "fresh_zero_replay": true,
+    "zero_each_all_active_treatments": true,
+    "fixed8_ticks_full24d": true,
+    "primary_action_port12_SHARE": true,
+    "target_entity_and_item_union_reported": true,
+    "argument_ports_production_exact": true,
+    "same_tick_exact_one_typing": true,
+    "report_SHARE_action_single_and_pairs_before_triple": true,
+    "zero_SHARE_triple_valid": true,
+    "do_not_call_SHARE_task_success": true,
+    "no_world_Simulation": true,
+    "no_Learning": true,
+    "no_D": true,
+    "no_new_mechanism": true
+  },
+  "review_contract_passed": 16,
+  "review_contract_total": 16,
+  "decision": {
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_OPERATION_CONSUMER_COMPATIBLE_FUNCTIONAL_REPLAY",
+    "primary_question": "Does the frozen evolved U0 population contain functional token geometry whose Action belongs to the existing default world operator that consumes both target and argument?",
+    "current_full_parameter_consumer": "SHARE",
+    "SHARE_is_selected_by_ABI_not_task_label": true,
+    "new_mechanism_admitted": false,
+    "formal_D_reentry": false
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_OPERATION_CONSUMER_COMPATIBLE_FUNCTIONAL_REPLAY",
+  "canonical_sha256": "29349530c75143bbf7d6d782de427418d11d44ee0a6d724f2babccd6d72177c2"
+}
