@@ -30,14 +30,14 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_NATIVE_WRITER_COORD4",
-    "status": "COMPLETE_ALL4_NATIVE_WRITE_POSITIVE_BOTH_CUTS_ZERO_FUTURE_READBACK_NEXT",
-    "purpose": "Ordinary autonomous settlement→feedback→write is closed mechanically; test learned-only future computational effect.",
-    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK"
+    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK",
+    "status": "COMPLETE_ALL4_FUTURE_GRAPH_TOKEN_OPERATION_DIVERGENCE_CANDIDATE_ZERO_SOURCE_REVIEW_NEXT",
+    "purpose": "Future compute reads acquired learned state; identify a heldout structured-responsibility assay before any new training panel.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST"
   },
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_NATIVE_WRITER_COORD4",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST"
   ],
   "active_iteration_source": "docs/迭代/v0.880_direct_target_sequential_composition_envelope机械预检.md",
   "hard_blocks": [
@@ -206,12 +206,13 @@
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION",
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_BIDIRECTIONAL_LEARNING_SURFACE_SEQUENTIAL_ACCUMULATION_RESULT_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_FEEDBACK_ADDRESS_MATURATION_ENVELOPE",
-      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_NATIVE_WRITER_COORD4"
+      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_NATIVE_WRITER_COORD4",
+      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK"
     ],
     "context_docs": [
-      "docs/迭代/v0.889_autonomous_direct_native_writer_coord4机械预检.md",
-      "studies/knowledge_compositional_donor_autonomous_direct_native_writer_coord4_v1/preflight.json",
-      "docs/迭代/v0.868_post86d_native_write_learned_only_future_causal_readback机械预检.md"
+      "docs/迭代/v0.890_autonomous_direct_learned_only_future_causal_readback机械预检.md",
+      "studies/knowledge_compositional_donor_autonomous_direct_learned_only_future_readback_v1/preflight.json",
+      "docs/迭代/v0.869_post86d_donor_representation_evidence_boundary_source-first审查.md"
     ],
     "paused_nodes": [
       {
@@ -289,5 +290,5 @@
     "DEC-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-ROUTE-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-DIRECT-TARGET-SEQUENTIAL-COMPOSITION-ENVELOPE"
   ],
-  "active_decision_id": "DEC-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-NATIVE-WRITER-COORD4"
+  "active_decision_id": "DEC-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-LEARNED-ONLY-FUTURE-READBACK"
 }

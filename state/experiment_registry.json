@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_NATIVE_WRITER_COORD4",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK"
+    "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -54743,16 +54743,17 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PLANNED_ALL4_LEARNED_ONLY_STRICT_LATER_READBACK",
+      "status": "COMPLETE_ALL4_FUTURE_GRAPH_TOKEN_OPERATION_DIVERGENCE_CANDIDATE_ZERO_SOURCE_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Test whether the four coord4 native learned deltas causally affect strict-later ordinary graph/token/candidate computation under learned-only matched state difference.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_NATIVE_WRITER_COORD4",
-      "source_doc": "docs/迭代/v0.889_autonomous_direct_native_writer_coord4机械预检.md",
+      "source_doc": "docs/迭代/v0.890_autonomous_direct_learned_only_future_causal_readback机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.890_autonomous_direct_learned_only_future_causal_readback机械预检.md",
+        "studies/knowledge_compositional_donor_autonomous_direct_learned_only_future_readback_v1/preflight.json",
         "docs/迭代/v0.889_autonomous_direct_native_writer_coord4机械预检.md",
-        "studies/knowledge_compositional_donor_autonomous_direct_native_writer_coord4_v1/preflight.json",
-        "docs/迭代/v0.868_post86d_native_write_learned_only_future_causal_readback机械预检.md"
+        "docs/迭代/v0.869_post86d_donor_representation_evidence_boundary_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -54763,16 +54764,61 @@
         "No E/F/transfer/G/Selection."
       ],
       "protocol": {
+        "preflight_canonical_sha256": "05ca43e9d9a15721241c9ba68abe4dbd7609e540772c0632ce41c507ace6d14a",
         "sources": 4,
+        "future_node_state_divergence": 4,
+        "future_action_potential_divergence": 4,
+        "future_thought_token_divergence": 4,
+        "future_operation_divergence": 4,
+        "future_candidate_divergence": 0,
         "readback_horizon": 8,
         "simulation_runs": 0
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-NATIVE-WRITER-COORD4"
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-NATIVE-WRITER-COORD4",
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-LEARNED-ONLY-FUTURE-READBACK"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned all-four learned-only strict-later causal readback; no readback outcome yet.",
+      "result_summary": "All4 autonomous coord4 learned deltas causally alter strict-later node state, Action potential, ThoughtToken and emitted operation under learned-only matched state difference, but candidate payload remains exact in4/4. Future compute readback is positive; heldout structured responsibility remains open.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST",
+      "type": "SOURCE_REVIEW",
+      "status": "PLANNED_OPERATION_DIVERGENCE_TO_HELDOUT_RESPONSIBILITY_BOUNDARY_REVIEW",
+      "evidence_class": "SOURCE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Interpret the all4 future operation-token divergence with zero candidate divergence, locate the affected role/readout boundary and select the lowest-debt ordinary heldout-context assay before any new training panel.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK",
+      "source_doc": "docs/迭代/v0.890_autonomous_direct_learned_only_future_causal_readback机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.890_autonomous_direct_learned_only_future_causal_readback机械预检.md",
+        "studies/knowledge_compositional_donor_autonomous_direct_learned_only_future_readback_v1/preflight.json",
+        "docs/迭代/v0.869_post86d_donor_representation_evidence_boundary_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero new birth/world/fresh task in review.",
+        "Do not call float divergence structured knowledge.",
+        "Do not repeat feedback or amplify learning/horizon.",
+        "Heldout contexts must come from ordinary declared schema and contain no hidden answer.",
+        "No E/F rerun/transfer/G/Selection."
+      ],
+      "protocol": {
+        "v0890_canonical_sha256": "05ca43e9d9a15721241c9ba68abe4dbd7609e540772c0632ce41c507ace6d14a",
+        "sources": 4,
+        "candidate_divergence": 0,
+        "simulation_runs": 0
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-LEARNED-ONLY-FUTURE-READBACK"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned source-first heldout responsibility boundary review.",
       "next_experiment_ids": []
     }
   ]

@@ -9869,6 +9869,17 @@
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-NATIVE-WRITER-COORD4"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-LEARNED-ONLY-FUTURE-READBACK",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK",
+      "status": "STOP_READBACK_MECHANICS_REVIEW_HELDOUT_RESPONSIBILITY_BOUNDARY",
+      "source_doc": "docs/迭代/v0.890_autonomous_direct_learned_only_future_causal_readback机械预检.md",
+      "decision": "All4 learned deltas are causally read in future graph/token/operation computation, so stop writer/readback mechanics. Because candidate payload is unchanged in4/4, do not call this donor knowledge and do not amplify training. Review which ordinary heldout contexts can distinguish local float perturbation from reusable structured responsibility.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-LEARNED-ONLY-FUTURE-READBACK"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST"
     }
   ]
 }

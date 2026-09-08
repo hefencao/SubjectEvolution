@@ -14,7 +14,9 @@ v0.887 对96条joint确认36/96已有candidate后node credit、但0/96命中coor
 
 v0.889进一步对四条aligned source全部执行正确coord4/raw-channel3 ordinary settlement：4/4 settlement成功、4/4 feedback routed、4/4 learned node write positive；eligibility-cut与address-cut均4/4 write=0。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_NATIVE_WRITER_COORD4`；next=`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK`。
+v0.890 learned-only strict-later readback：4/4 node state、Action potential、ThoughtToken、operation token出现exact causal divergence，但candidate payload仍0/4 divergence。因此learned state已被未来graph读取，heldout responsibility仍未资格化。
+
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK`；next=`REVIEW_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_LEARNED_ONLY_FUTURE_CAUSAL_READBACK_RESULT_SOURCE_FIRST`。
 
 ## 2. 当前能力边界
 
@@ -25,7 +27,8 @@ active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_AUTONOMOUS_DIRECT_NATI
 | candidate-time eligibility | post-candidate node credit 36/96 | POSITIVE |
 | matching consequence feedback address | 4 aligned descendants positive | CLOSED supply |
 | native feedback-plasticity write | 4/4 positive，双cut 4/4 zero | CLOSED mechanics |
-| learned-state future causal readback | 未执行 | **当前最早断点** |
+| learned-state future causal readback | graph/token/operation 4/4 positive | CLOSED mechanics |
+| heldout structured responsibility / candidate manifestation | matched candidate 0/4 divergence | **当前最早断点** |
 | E/F donor representation/transfer | 未到层 | HOLD |
 
 ## 3. 当前clean source
@@ -44,4 +47,4 @@ v0.865已证明generic feedback-ingress mutation本身支持ordinary consequence
 
 ## 4. 下一动作
 
-native writer链已经4-source positive且双cut选择性归零。下一步四条source全部做learned-only strict-later fixed8 readback：所有nonlearned state对齐，只保留intact learned arrays差异；不放大学习率、不重复feedback。
+future compute readback已4-source positive，但matched-context candidate仍不变。下一步只做source-first heldout责任边界审查：定位operation差异与candidate门，选择不含hidden answer的ordinary heldout context；不重复feedback、不放大学习率、不机械回E/F。

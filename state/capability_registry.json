@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "AUTONOMOUS_DIRECT_NATIVE_WRITE_POSITIVE_FUTURE_CAUSAL_READBACK_NEXT",
+      "status": "AUTONOMOUS_DIRECT_FUTURE_COMPUTE_READBACK_POSITIVE_HELDOUT_RESPONSIBILITY_REVIEW_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "The autonomous direct route now closes ordinary candidate→coord4 production settlement→feedback→eligibility-dependent learned write in4/4 aligned sources, with eligibility/address cuts both zero. The active boundary is whether those learned deltas causally alter strict-later graph computation.",
+      "claim": "Autonomous direct ordinary-consequence Learning now closes candidate→settlement→feedback→learned write and learned-only strict-later graph/token/operation readback in4/4 sources. Candidate payload remains unchanged in matched context, so reusable heldout responsibility—not Learning mechanics—is the active boundary.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1530,7 +1530,8 @@
         "docs/迭代/v0.886_bidirectional_learning_surface_sequential_accumulation机械预检.md",
         "docs/迭代/v0.887_autonomous_operation_credit_alignment_source-first审查.md",
         "docs/迭代/v0.888_autonomous_feedback_address_maturation机械预检.md",
-        "docs/迭代/v0.889_autonomous_direct_native_writer_coord4机械预检.md"
+        "docs/迭代/v0.889_autonomous_direct_native_writer_coord4机械预检.md",
+        "docs/迭代/v0.890_autonomous_direct_learned_only_future_causal_readback机械预检.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-PROPAGATION-ADMISSION-REVIEW",
@@ -1570,7 +1571,8 @@
         "EVID-SUBJECT-KNOWLEDGE-BIDIRECTIONAL-LEARNING-SURFACE-SEQUENTIAL-ACCUMULATION",
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-OPERATION-CREDIT-ALIGNMENT-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-FEEDBACK-ADDRESS-MATURATION",
-        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-NATIVE-WRITER-COORD4"
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-NATIVE-WRITER-COORD4",
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DIRECT-LEARNED-ONLY-FUTURE-READBACK"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [
