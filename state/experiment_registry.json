@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
   ],
   "experiments": [
     {
@@ -56558,15 +56558,16 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PLANNED_INTEGRATED_SENDER_CONTENT_RESULT_SOURCE_FIRST_CAUSAL_REVIEW",
+      "status": "COMPLETE_ALL8_FOUNDER_ON_LEARNED_WRITE_CAUSAL_PANEL_SELECTED_NONZERO_PACKET_NOT_KNOWLEDGE",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Separate generic nonlearned carrier formation from learned-causal sender content and design an all8-seed founder-ON learning-intact vs learned-write-cut attribution without source selection.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL",
-      "source_doc": "docs/迭代/v0.921_founder_activated_integrated_sender_content_paired_panel执行结果.md",
+      "source_doc": "docs/迭代/v0.922_integrated_sender_content_learned_causality_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.921_founder_activated_integrated_sender_content_paired_panel执行结果.md",
-        "studies/knowledge_founder_activated_integrated_sender_content_paired_panel_v1/result.json"
+        "docs/迭代/v0.922_integrated_sender_content_learned_causality_source-first审查.md",
+        "studies/knowledge_integrated_sender_content_learned_causality_source_first_review_v1/review.json",
+        "docs/迭代/v0.921_founder_activated_integrated_sender_content_paired_panel执行结果.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -56581,8 +56582,31 @@
         "simulation_runs_authorized": 0,
         "source_first_only": true,
         "result_sha256": "10555bba37758186a7c87d576431584cd30bdefff2fe245baad7c8be4c8ab953",
-        "all8_seed_causal_design_required": true,
-        "default_change_authorized": false
+        "all8_seed_design_required": true,
+        "cut_contract": {
+          "arms": [
+            "learning-intact",
+            "learned-write-cut"
+          ],
+          "seeds": [
+            916101,
+            916102,
+            916103,
+            916104,
+            916105,
+            916106,
+            916107,
+            916108
+          ],
+          "ticks": 256,
+          "initial_entities": 24,
+          "max_entities": 64,
+          "founder_on_both": true,
+          "writer_wrapper": "call original apply_distributed_feedback_plasticity then restore only node_learned_bias_delta and edge_learned_forward_gate_delta for affected rows; return original batch unchanged",
+          "expected_cut_learned_l1": 0.0,
+          "feedback_eligibility_cost_preserved_by_construction": true
+        },
+        "production_default_change_authorized": false
       },
       "development_seeds": [
         916101,
@@ -56595,10 +56619,99 @@
         916108
       ],
       "evidence_ids": [
-        "EVID-SUBJECT-VM-FOUNDER-ACTIVATED-INTEGRATED-SENDER-CONTENT-PAIRED-EXECUTION"
+        "EVID-SUBJECT-VM-FOUNDER-ACTIVATED-INTEGRATED-SENDER-CONTENT-PAIRED-EXECUTION",
+        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-CAUSALITY-SOURCE-FIRST-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned zero-Simulation source-first causal attribution review; no learned-causal sender claim yet.",
+      "result_summary": "Natural nonzero packet content is not equivalent to learned content: nonlearning worlds also send nonzero packets. Select all8 founder-ON intact vs learned-write-cut attribution; cut calls the original writer and restores only node/edge learned delta arrays, preserving routing/modulation/opportunity/cost batch.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_ALL8_FOUNDER_ON_LEARNED_WRITE_CAUSAL_PANEL_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically validate the all8 founder-ON intact vs learned-write-cut panel, including zero learned persistence in cut while original writer batch/accounting/cost remains observable.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.922_integrated_sender_content_learned_causality_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.922_integrated_sender_content_learned_causality_source-first审查.md",
+        "studies/knowledge_integrated_sender_content_learned_causality_source_first_review_v1/review.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "All8 seeds required; no positive-source selection.",
+        "Both arms founder ON, same world/horizon.",
+        "Cut restores only node/edge learned delta arrays after original writer.",
+        "Feedback/eligibility/writer batch/accounting/cost remain enabled.",
+        "Cut learned L1 must remain zero.",
+        "No founder/rate/codec retuning or NGLK/GO/two-parent/readback.",
+        "Production default remains OFF."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "preflight_only": true,
+        "fixed_seeds": [
+          916101,
+          916102,
+          916103,
+          916104,
+          916105,
+          916106,
+          916107,
+          916108
+        ],
+        "ticks": 256,
+        "initial_entities": 24,
+        "max_entities": 64,
+        "paired_arms": [
+          "learning-intact",
+          "learned-write-cut"
+        ],
+        "founder_on_both": true,
+        "cut_contract": {
+          "arms": [
+            "learning-intact",
+            "learned-write-cut"
+          ],
+          "seeds": [
+            916101,
+            916102,
+            916103,
+            916104,
+            916105,
+            916106,
+            916107,
+            916108
+          ],
+          "ticks": 256,
+          "initial_entities": 24,
+          "max_entities": 64,
+          "founder_on_both": true,
+          "writer_wrapper": "call original apply_distributed_feedback_plasticity then restore only node_learned_bias_delta and edge_learned_forward_gate_delta for affected rows; return original batch unchanged",
+          "expected_cut_learned_l1": 0.0,
+          "feedback_eligibility_cost_preserved_by_construction": true
+        },
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [
+        916101,
+        916102,
+        916103,
+        916104,
+        916105,
+        916106,
+        916107,
+        916108
+      ],
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-CAUSALITY-SOURCE-FIRST-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned cut-mechanics preflight only; no causal panel result yet.",
       "next_experiment_ids": []
     }
   ]

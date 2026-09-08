@@ -1,0 +1,95 @@
+{
+  "schema": "se-integrated-sender-content-learned-causality-source-first-review-v1",
+  "status": "ALL8_FOUNDER_ON_LEARNED_WRITE_CAUSAL_PANEL_SELECTED_NONZERO_PACKET_NOT_KNOWLEDGE",
+  "result_sha256": "10555bba37758186a7c87d576431584cd30bdefff2fe245baad7c8be4c8ab953",
+  "source_facts": {
+    "result_exact": true,
+    "pending_nonzero_on_8of8": true,
+    "quantized_nonzero_on_7of8": true,
+    "learned_state_on_4of8": true,
+    "learned_packet_colocation_19_events_3worlds": true,
+    "nonlearning_quantized_packet_counterexample_exists": true,
+    "learned_without_packet_colocation_counterexample_exists": true,
+    "all8_seed_design_required": true,
+    "writer_mutates_only_two_learned_array_families": true,
+    "writer_returns_routing_modulation_update_cost_batch": true,
+    "activation_calls_writer_when_enabled": true,
+    "activation_has_separate_eligibility_write_control": true,
+    "activation_has_separate_feedback_plasticity_write_control": true
+  },
+  "source_fact_passed": 13,
+  "source_fact_total": 13,
+  "review_contracts": {
+    "zero_simulation_review": true,
+    "no_three_seed_winner_selection": true,
+    "all8_founder_on_intact_vs_cut": true,
+    "same_seed_world_horizon": true,
+    "cut_restores_only_learned_arrays_after_original_writer": true,
+    "feedback_and_eligibility_not_disabled": true,
+    "writer_batch_returned_unchanged": true,
+    "physical_cost_accounting_preserved": true,
+    "packet_signal_delivery_ingress_unchanged": true,
+    "no_rate_or_founder_retuning": true,
+    "no_NGLK_GenomeOrganization_two_parent": true,
+    "no_semantic_decoder_readback": true,
+    "nonzero_packet_not_called_knowledge": true,
+    "learned_colocation_not_causal_until_cut": true,
+    "production_default_remains_off": true,
+    "panel_execution_requires_independent_preflight": true
+  },
+  "review_contract_passed": 16,
+  "review_contract_total": 16,
+  "observed": {
+    "learned_worlds": [
+      916103,
+      916104,
+      916105,
+      916107
+    ],
+    "packet_learned_colocation_worlds": [
+      916103,
+      916104,
+      916107
+    ],
+    "nonlearning_quantized_packet_worlds": [
+      916101,
+      916102,
+      916108
+    ],
+    "learned_without_packet_colocation_worlds": [
+      916105
+    ],
+    "colocation_events": 19
+  },
+  "cut_contract": {
+    "arms": [
+      "learning-intact",
+      "learned-write-cut"
+    ],
+    "seeds": [
+      916101,
+      916102,
+      916103,
+      916104,
+      916105,
+      916106,
+      916107,
+      916108
+    ],
+    "ticks": 256,
+    "initial_entities": 24,
+    "max_entities": 64,
+    "founder_on_both": true,
+    "writer_wrapper": "call original apply_distributed_feedback_plasticity then restore only node_learned_bias_delta and edge_learned_forward_gate_delta for affected rows; return original batch unchanged",
+    "expected_cut_learned_l1": 0.0,
+    "feedback_eligibility_cost_preserved_by_construction": true
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "new_mechanism": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL",
+  "claim_boundary": "Source-first causal design only. Natural nonzero sender content is established, but nonlearning worlds prove it is not equivalent to learned knowledge. The next all8 founder-ON intact/cut panel tests whether persistent local learned deltas causally change carrier/SIGNAL/packet/physical-ingress counts while preserving the original writer opportunity and cost batch. No default-on, receiver competence, fitness or Selection claim.",
+  "canonical_sha256": "69b9e30ec24b5b9457db1e64a47ad6f17c00c318dcf9b878b103607ed7f00c75"
+}

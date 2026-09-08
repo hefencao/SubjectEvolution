@@ -32509,6 +32509,50 @@
         "studies/knowledge_founder_activated_integrated_sender_content_paired_panel_v1/test_result.py"
       ],
       "claim_boundary": "Natural integrated nonzero carrier/packet/physical-ingress formation is positive under prequalified founder ON, but nonlearning senders also produce nonzero packets. The19 learned-state co-located nonzero freezes are not learned-causal until an all8-seed learning-write cut is performed."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-CAUSALITY-SOURCE-FIRST-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "ALL8_FOUNDER_ON_LEARNED_WRITE_CAUSAL_PANEL_SELECTED_NONZERO_PACKET_NOT_KNOWLEDGE",
+      "source_doc": "docs/迭代/v0.922_integrated_sender_content_learned_causality_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "69b9e30ec24b5b9457db1e64a47ad6f17c00c318dcf9b878b103607ed7f00c75",
+        "facts": "13/13",
+        "contracts": "16/16",
+        "learned_worlds": [
+          916103,
+          916104,
+          916105,
+          916107
+        ],
+        "packet_learned_colocation_worlds": [
+          916103,
+          916104,
+          916107
+        ],
+        "nonlearning_quantized_packet_worlds": [
+          916101,
+          916102,
+          916108
+        ],
+        "learned_without_packet_colocation_worlds": [
+          916105
+        ],
+        "colocation_events": 19,
+        "all8_cut_required": true,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
+      },
+      "artifacts": [
+        "docs/迭代/v0.922_integrated_sender_content_learned_causality_source-first审查.md",
+        "studies/knowledge_integrated_sender_content_learned_causality_source_first_review_v1/review.json",
+        "studies/knowledge_integrated_sender_content_learned_causality_source_first_review_v1/review.py",
+        "studies/knowledge_integrated_sender_content_learned_causality_source_first_review_v1/test_review.py"
+      ],
+      "claim_boundary": "Source-first causal design only. Natural packet content is positive but not equivalent to learned Knowledge; all8 learned-write cut is required before any learned-causal sender-content claim."
     }
   ]
 }

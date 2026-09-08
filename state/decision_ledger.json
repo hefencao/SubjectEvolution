@@ -10229,6 +10229,18 @@
         "EVID-SUBJECT-VM-FOUNDER-ACTIVATED-INTEGRATED-SENDER-CONTENT-PAIRED-EXECUTION"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-CAUSALITY-SOURCE-FIRST-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST",
+      "status": "ALL8_FOUNDER_ON_LEARNED_WRITE_CAUSAL_PREFLIGHT_SELECTED",
+      "source_doc": "docs/迭代/v0.922_integrated_sender_content_learned_causality_source-first审查.md",
+      "decision": "Do not cherry-pick the3 learned+packet worlds. Use all8 fixed founder-ON seeds in intact vs learned-write-cut arms. The cut must call the original feedback-plasticity writer then restore only persistent learned arrays so routing/modulation/opportunity/cost remain production-equivalent.",
+      "evidence_ids": [
+        "EVID-SUBJECT-VM-FOUNDER-ACTIVATED-INTEGRATED-SENDER-CONTENT-PAIRED-EXECUTION",
+        "EVID-SUBJECT-VM-INTEGRATED-SENDER-CONTENT-LEARNED-CAUSALITY-SOURCE-FIRST-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
     }
   ]
 }

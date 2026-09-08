@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_INTEGRATED_SENDER_CONTENT_LEARNED_CAUSALITY_SOURCE_FIRST_REVIEW_NEXT",
-      "question": "Do ordinary local learned writes causally contribute to the natural nonzero sender carrier/SIGNAL/packet funnel under the prequalified founder substrate, rather than merely co-locating with generic graph-generated content?",
+      "status": "ACTIVE_INTEGRATED_SENDER_CONTENT_ALL8_LEARNED_WRITE_CUT_PREFLIGHT_NEXT",
+      "question": "Do persistent local learned deltas causally change the natural sender carrier/SIGNAL/packet funnel under the prequalified founder substrate, when the original feedback-plasticity opportunity and cost computation are preserved?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -2804,9 +2804,9 @@
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST"
+        "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
       ],
-      "note": "v0.921 closes natural nonzero carrier/packet/physical-ingress formation under founder ON. Nonlearning worlds also emit nonzero packets; 19 learned-state co-located nonzero packet freezes in3/8 are only a causal opportunity. Next review must design an all8-seed learned-write cut without source selection or founder retuning."
+      "note": "Nonlearning worlds also send nonzero packets; learned co-location is not causality. v0.922 selects all8 founder-ON intact vs learned-write-cut, with original writer called and only persistent learned arrays restored. No source selection or founder/rate retuning."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6349,7 +6349,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL"
   ],
   "note": "v0.914 admits default-off shared implementation of role-neutral founder initialization. Default-on production activation remains unqualified; implementation must separate genesis accounting from birth mutation and pass FULL."
 }

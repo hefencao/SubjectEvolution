@@ -8,13 +8,13 @@
 
 ## 1. 当前任务
 
-v0.921已完整执行founder-prequalified integrated sender-content OFF/ON panel。founder ON在8/8 world形成float-nonzero pending ThoughtToken（累计16708），8/8出现final SIGNAL+nonzero pending（1841），7/8产生quantized nonzero packet（70），physical delivery/receiver ingress为126/103。
+v0.922已完成v0.921 source-first归因：nonzero packet不能整体称Knowledge，因为916101/102/108没有learned state仍产生quantized packet；自然`quantized nonzero + sender learned state`只有19次、分布3/8 worlds，且916105有Learning却无该co-location。
 
-但nonlearning worlds同样能产生nonzero packet，因此这些不能整体叫Knowledge。更窄的自然co-location为19次`quantized nonzero packet + sender learned state`，分布3/8 worlds，尚无learned-causal attribution。
+下一因果panel不得挑3个winner，而是全部8 seed founder ON，比较`learning-intact`与`learned-write-cut`。cut调用原feedback-plasticity writer完整计算routing/modulation/update opportunity/cost，再只恢复node/edge learned delta arrays，因此只取消跨activation learned persistence。
 
-active experiment：`EXECUTE_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL`
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST`
 
-next：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CONTENT_PAIRED_PANEL_RESULT_SOURCE_FIRST`
+next：`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL`
 
 ## 2. 当前网络结构
 
@@ -42,7 +42,7 @@ next：`REVIEW_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_NATURAL_SENDER_CO
 
 ## 4. 下一动作
 
-零Simulation审查v0.921并设计**全部8个固定seed**的founder-ON learning-intact vs learned-write-cut归因。不得只挑916103/104/107。cut必须只阻止learned delta写入，保持feedback、eligibility、物理cost、SIGNAL、packet、delivery、ingress与world identity不变。
+做`PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_INTEGRATED_SENDER_CONTENT_LEARNED_WRITE_CAUSAL_PANEL` mechanical preflight：证明cut arm learned L1保持0，同时feedback/eligibility/writer accounting与physical cost仍经过原production writer；然后才能执行all8 intact/cut panel。
 
 ## 5. 类型化任务进度树
 
