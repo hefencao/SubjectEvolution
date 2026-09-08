@@ -9312,6 +9312,18 @@
         "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OPPORTUNITY-REVIEW"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_POST_TRIPLE_OWNER_OPPORTUNITY_GRID_RESULT_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-REFERENCE-GEOMETRY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_POST_TRIPLE_OWNER_OPPORTUNITY_GRID_RESULT_SOURCE_FIRST",
+      "status": "SELECT_ORDINARY_WORKING_SET_BINDING_COMPOSITION",
+      "source_doc": "docs/迭代/v0.845_post86d_functional_parameterized_token_reference_geometry_source-first审查.md",
+      "decision": "Exact v0.844 witness705 is REST port8 + ObjectiveItem-reference port21 (logical retained-item emission position3) + argument port18 (coordinate2), directly driven by ordinary inputs17/37/69. Production already owns logical-item-to-physical-slot mapping, exact stable live-target binding and fail-closed candidate continuation, so no binder/ABI mechanism is admitted. Next keep the evolved graph fixed and compose it with ordinary working-set inputs plus existing binding/candidate route; do not treat this REST witness as D-ready.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-REFERENCE-GEOMETRY-REVIEW",
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OWNER-OPPORTUNITY-GRID"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FUNCTIONAL_PARAMETERIZED_TOKEN_WORKING_SET_BINDING"
     }
   ]
 }

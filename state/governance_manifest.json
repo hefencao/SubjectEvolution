@@ -28,14 +28,14 @@
   ],
   "active_research_line": "SUBJECT-KNOWLEDGE-SAME-GENERATION-HORIZONTAL-FLOW",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_POST_TRIPLE_OWNER_OPPORTUNITY_GRID_RESULT_SOURCE_FIRST",
-    "status": "PENDING_FUNCTIONAL_TRIPLE_EXACT_TOKEN_REFERENCE_REVIEW",
-    "purpose": "Exact-review immutable v0.844 witness705 to identify Action/target/argument ports, reference family and host/input/edge drive, then choose lowest-debt existing binding/context qualification without D re-entry.",
-    "next_p0": "NONE_UNTIL_SOURCE_FIRST_REVIEW"
+    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FUNCTIONAL_PARAMETERIZED_TOKEN_WORKING_SET_BINDING",
+    "status": "PENDING_EXACT_GRAPH_ORDINARY_WORKING_SET_BINDING",
+    "purpose": "Keep exact lineage705/g205 graph fixed; generate its ordinary input17/37/69 through production working-set composition and qualify existing logical-item3/live-target binding plus REST/argument2 candidate decode without token injection.",
+    "next_p0": "NONE_UNTIL_BINDING_PREFLIGHT"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_POST_TRIPLE_OWNER_OPPORTUNITY_GRID_RESULT_SOURCE_FIRST",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FUNCTIONAL_PARAMETERIZED_TOKEN_WORKING_SET_BINDING",
   "next_experiment_ids": [],
-  "active_iteration_source": "docs/迭代/v0.844_post86d_parameterized_operation_post_triple_owner_opportunity_grid机械预检.md",
+  "active_iteration_source": "docs/迭代/v0.845_post86d_functional_parameterized_token_reference_geometry_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION"
@@ -129,7 +129,8 @@
     "DEC-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-RESULT-REVIEW",
     "DEC-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-DRIVE-COHISTORY-ATTRIBUTION",
     "DEC-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OPPORTUNITY-REVIEW",
-    "DEC-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OWNER-OPPORTUNITY-GRID"
+    "DEC-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OWNER-OPPORTUNITY-GRID",
+    "DEC-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-REFERENCE-GEOMETRY-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -212,7 +213,8 @@
     "DEC-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-RESULT-REVIEW",
     "DEC-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-DRIVE-COHISTORY-ATTRIBUTION",
     "DEC-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OPPORTUNITY-REVIEW",
-    "DEC-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OWNER-OPPORTUNITY-GRID"
+    "DEC-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OWNER-OPPORTUNITY-GRID",
+    "DEC-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-REFERENCE-GEOMETRY-REVIEW"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -713,13 +715,15 @@
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION",
       "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_ROLE_DRIVE_COHISTORY_ATTRIBUTION_RESULT_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_POST_TRIPLE_OWNER_OPPORTUNITY_GRID",
-      "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_POST_TRIPLE_OWNER_OPPORTUNITY_GRID_RESULT_SOURCE_FIRST"
+      "REVIEW_GENERIC_SUBJECT_VM_POST86D_PARAMETERIZED_OPERATION_POST_TRIPLE_OWNER_OPPORTUNITY_GRID_RESULT_SOURCE_FIRST",
+      "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FUNCTIONAL_PARAMETERIZED_TOKEN_WORKING_SET_BINDING"
     ],
     "context_docs": [
+      "docs/迭代/v0.845_post86d_functional_parameterized_token_reference_geometry_source-first审查.md",
+      "studies/cognition_subject_vm_post86d_functional_parameterized_token_reference_geometry_review_v1/review.json",
       "docs/迭代/v0.844_post86d_parameterized_operation_post_triple_owner_opportunity_grid机械预检.md",
-      "studies/cognition_subject_vm_post86d_parameterized_operation_post_triple_owner_opportunity_grid_v1/preflight.json",
-      "docs/迭代/v0.843_post86d_parameterized_operation_post_triple_owner_opportunity_source-first审查.md",
-      "docs/迭代/v0.840_post86d_parameterized_operation_token_coactivation_replay机械预检.md"
+      "src/se/subject_vm/entity_relation_working_set.py",
+      "src/se/subject_vm/action_candidate.py"
     ],
     "paused_nodes": [
       {
@@ -770,6 +774,7 @@
     "DEC-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-RESULT-REVIEW",
     "DEC-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-DRIVE-COHISTORY-ATTRIBUTION",
     "DEC-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OPPORTUNITY-REVIEW",
-    "DEC-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OWNER-OPPORTUNITY-GRID"
+    "DEC-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OWNER-OPPORTUNITY-GRID",
+    "DEC-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-REFERENCE-GEOMETRY-REVIEW"
   ]
 }

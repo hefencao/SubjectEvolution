@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "GENERIC_STRICT_FUNCTIONAL_PARAMETERIZED_TOKEN_POSITIVE_EXACT_REFERENCE_REVIEW_NEXT",
+      "status": "FUNCTIONAL_PARAMETERIZED_TOKEN_EXISTING_BINDING_SEAM_ORDINARY_CONTEXT_NEXT",
       "maturity_level": "L1_SHARED_SUBSTRATE_ACCEPTED_DEFAULT_OFF",
-      "claim": "v0.844 new-identity1024x256 production-U0 grid yields7 structural parameterized-operation triples and one strict same-tick functional Action+target-reference+argument token (lineage705,g205,hit6) without NGLK/GenomeOrganization/binder/ABI assistance. Post-triple owner mutation can retain or destroy existing triples but is not required for the observed functional witness. Exact token/reference/drive review is next; binding/task/Learning remain unqualified.",
+      "claim": "v0.845 exact-replays the first evolved functional triple and identifies REST(port8)+ObjectiveItem logical emission position3(port21)+argument coordinate2(port18), all directly driven by ordinary working-set input ports17/37/69. Production already has exact logical-item/live-target binding and candidate decoding, so no binder/NGLK/GenomeOrganization/ABI change is admitted. Ordinary working-set composition is the next boundary.",
       "source_docs": [
         "docs/KNOWLEDGE_ARCHITECTURE.md",
         "docs/ARCHITECTURE.md",
@@ -1712,7 +1712,8 @@
         "docs/迭代/v0.841_post86d_parameterized_operation_token_coactivation_result_source-first审查.md",
         "docs/迭代/v0.842_post86d_parameterized_operation_role_drive_cohistory_attribution机械预检.md",
         "docs/迭代/v0.843_post86d_parameterized_operation_post_triple_owner_opportunity_source-first审查.md",
-        "docs/迭代/v0.844_post86d_parameterized_operation_post_triple_owner_opportunity_grid机械预检.md"
+        "docs/迭代/v0.844_post86d_parameterized_operation_post_triple_owner_opportunity_grid机械预检.md",
+        "docs/迭代/v0.845_post86d_functional_parameterized_token_reference_geometry_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
@@ -1912,7 +1913,8 @@
         "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-TOKEN-COACTIVATION-RESULT-REVIEW",
         "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-ROLE-DRIVE-COHISTORY-ATTRIBUTION",
         "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OPPORTUNITY-REVIEW",
-        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OWNER-OPPORTUNITY-GRID"
+        "EVID-SUBJECT-NN-POST86D-PARAMETERIZED-OPERATION-POST-TRIPLE-OWNER-OPPORTUNITY-GRID",
+        "EVID-SUBJECT-NN-POST86D-FUNCTIONAL-PARAMETERIZED-TOKEN-REFERENCE-GEOMETRY-REVIEW"
       ],
       "emergence_role": "Important horizontal discovery-reuse and information-reservoir path that may co-evolve from early integrated evolution. Knowledge-OFF is a later ablation/control for repeated-discovery cost and marginal contribution, not a prerequisite gate for knowledge-ON integrated evolution.",
       "limits": [

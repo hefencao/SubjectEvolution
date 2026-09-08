@@ -1,0 +1,147 @@
+{
+  "schema": "se-post86d-functional-parameterized-token-reference-geometry-review-v1",
+  "status": "FUNCTIONAL_WITNESS_IS_REST_ITEM3_ARGUMENT2_EXISTING_BINDING_SEAM_ORDINARY_CONTEXT_PREFLIGHT_NEXT",
+  "source_facts": {
+    "v0844_exact": true,
+    "witness_identity_exact": true,
+    "g205_owner_hits6": true,
+    "zero_control_no_triple": true,
+    "one_strict_hit_tick0": true,
+    "action_port8_REST": true,
+    "target_port21_objective_item": true,
+    "target_logical_item_position3": true,
+    "argument_port18_coordinate2": true,
+    "not_SHARE": true,
+    "not_direct_entity_target": true,
+    "all_three_selected_hosts_direct_input_driven": true,
+    "all_three_selected_hosts_no_incoming_edges": true,
+    "all_three_selected_hosts_zero_bias_retention": true,
+    "production_item_capacity4": true,
+    "production_item_ports_exact": true,
+    "candidate_route_enabled": true,
+    "existing_binding_seam_no_new_binder_needed": true
+  },
+  "source_fact_passed": 18,
+  "source_fact_total": 18,
+  "witness": {
+    "lineage": 705,
+    "generation": 205,
+    "owner_hits": 6,
+    "active_input_ports": [
+      {
+        "port": 17,
+        "name": "entity-reference-0-observed-current"
+      },
+      {
+        "port": 37,
+        "name": "entity-reference-3-energy-ratio"
+      },
+      {
+        "port": 69,
+        "name": "objective-item-1-world-feedback-present"
+      }
+    ],
+    "strict_tick": 0,
+    "action_port": 8,
+    "action_id": 0,
+    "action_name": "REST",
+    "target_port": 21,
+    "target_family": "objective-item-reference",
+    "target_logical_emission_position": 3,
+    "argument_port": 18,
+    "argument_coordinate": 2,
+    "action_value": 0.056373901665210724,
+    "target_value": 0.030542654916644096,
+    "argument_value": 0.02865656092762947,
+    "hosts": [
+      {
+        "node": 10,
+        "trace_port": 18,
+        "trace_gate": -0.4190216362476349,
+        "input_port": 17,
+        "input_name": "entity-reference-0-observed-current",
+        "input_gate": -0.06839088350534439,
+        "bias": 0.0,
+        "retention": 0.0,
+        "incoming": []
+      },
+      {
+        "node": 12,
+        "trace_port": 8,
+        "trace_gate": -0.1533750742673874,
+        "input_port": 37,
+        "input_name": "entity-reference-3-energy-ratio",
+        "input_gate": -0.3675558269023895,
+        "bias": 0.0,
+        "retention": 0.0,
+        "incoming": []
+      },
+      {
+        "node": 15,
+        "trace_port": 21,
+        "trace_gate": -0.09970010071992874,
+        "input_port": 69,
+        "input_name": "objective-item-1-world-feedback-present",
+        "input_gate": -0.30634528398513794,
+        "bias": 0.0,
+        "retention": 0.0,
+        "incoming": []
+      }
+    ]
+  },
+  "production_binding_authority": {
+    "objective_item_capacity": 4,
+    "objective_item_reference_token_ports": [
+      6,
+      7,
+      19,
+      21
+    ],
+    "port21_denotes_logical_emission_position": 3,
+    "binding_rule": "logical item emission position -> retained physical slot; retained item target -> exact stable live entity slot; missing/ambiguous target fails closed",
+    "candidate_action_decode": "port index in candidate_action_token_ports; port8 -> Action.REST",
+    "candidate_argument_decode": "index in candidate_argument_token_ports; port18 -> coordinate2"
+  },
+  "options": {
+    "direct_D_reentry": {
+      "decision": "REJECT",
+      "reason": "The only functional witness is REST, not SHARE, and zero-world replay carries no retained-item/live-target sidecar."
+    },
+    "new_binder_or_ABI": {
+      "decision": "REJECT",
+      "reason": "Production already has logical ObjectiveItem binding, exact live-target resolution and fail-closed candidate continuation."
+    },
+    "ordinary_working_set_binding_preflight": {
+      "decision": "SELECT",
+      "reason": "Use the exact evolved g205 structure unchanged, supply ordinary working-set context through existing input composition, and test whether the same REST+logical-item3+argument2 token both forms and resolves through the production binding/candidate route without directly injecting token coordinates."
+    },
+    "new_prevalence_grid": {
+      "decision": "DEFER",
+      "reason": "Generic functional formation is already established; first qualify whether the evolved token is interpretable by the existing ordinary context/binding route."
+    }
+  },
+  "review_contracts": {
+    "exact_g205_only": true,
+    "no_new_mutation": true,
+    "no_world_simulation": true,
+    "no_learning": true,
+    "no_direct_token_injection_next_primary": true,
+    "existing_working_set_inputs_only_next": true,
+    "existing_binding_route_only_next": true,
+    "include_missing_item_fail_closed_control": true,
+    "include_dead_or_unbound_target_fail_closed_control": true,
+    "do_not_require_SHARE": true,
+    "do_not_claim_D_ready": true,
+    "no_new_mechanism": true,
+    "zero_binding_valid": true,
+    "shared_runtime_change_false": true
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_POST86D_FUNCTIONAL_PARAMETERIZED_TOKEN_WORKING_SET_BINDING",
+  "review_contract_passed": 14,
+  "review_contract_total": 14,
+  "canonical_sha256": "58c7fb0a0b5ae93633323b0c44ebe417c29e56eb345e6c4a7c90dce69ceeb416"
+}
