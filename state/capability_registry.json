@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "V2_H128_REACHED_HELDOUT_IDENTITY_LIFECYCLE_INVALID_REVIEW_NEXT",
+      "status": "HELDOUT_IDENTITY_LIFECYCLE_QUALIFIED_FRESH_V3_PREREG_NEXT",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED_PARTIAL_CHAIN",
-      "claim": "Fresh v2 successfully reached and completed H128 across all16 units, confirming the repaired first-policy/same-tick apparatus. The panel remains scientifically invalid because seven post-training heldout stable identities died/remapped before full-denominator readout; donor Learning cannot yet be classified.",
+      "claim": "v0.978 closes the v2 post-H128 assay-lifecycle gap mechanically: all16 development units survive full128 with 10240 exact heldout identity checks and zero training leakage using only existing study fixture seams. Fresh-v3 donor Learning remains unexecuted/unclassified.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1525,7 +1525,8 @@
         "docs/迭代/v0.974_structured_field_conditional_EF_raw_execution_invalid收口.md",
         "docs/迭代/v0.975_structured_field_lifecycle_initialization_source-first审查.md",
         "docs/迭代/v0.976_structured_field_conditional_EF_donor_representation_panel_v2预注册.md",
-        "docs/迭代/v0.977_structured_field_conditional_EF_v2_raw_execution_invalid收口.md"
+        "docs/迭代/v0.977_structured_field_conditional_EF_v2_raw_execution_invalid收口.md",
+        "docs/迭代/v0.978_structured_field_EF_heldout_identity_lifecycle_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
@@ -1568,9 +1569,10 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID",
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW",
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V2",
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V2-RAW-EXECUTION-INVALID"
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V2-RAW-EXECUTION-INVALID",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW"
       ],
-      "emergence_role": "H128 execution is no longer mechanically blocked at entry. The immediate debt is study-level heldout identity lifecycle preservation while keeping heldouts unexposed; only after that can donor representation be classified.",
+      "emergence_role": "Donor H128 apparatus is now mechanically qualified both at first-policy entry and across heldout identity lifetime. Next is a fresh v3 prereg, not another shared mechanism change.",
       "limits": [
         "0.292.0 / storage v16 / runtime v32 default-off shared implementation passed fresh bounded FULL 63/63 over 299 core files / 5 shards with zero failure/timeout.",
         "Disabled coefficient storage is zero-width/zero-payload; enabled full semantic width costs 768 bytes/entity (~96 MiB at 131072 entities) until a later parity-proven optimization exists.",
@@ -1590,7 +1592,8 @@
         "v0.974 single-use family is permanently consumed and scientifically invalid: 16/16 first source-free warmup steps failed for missing activation causal trace; 0 source install/H128/readout/raw. Tick0 common four-role geometry for the frozen first8 F sources was not found.",
         "v0.976 target 310b9af94a147844a2f8abfe0ba82e69f4eb5db50e7ff2adea617bb7a6a36035 freezes warmup0 + 2048 H128 +120 readout =2168 logical steps; prereg used 56 development Simulation instances/40 first-policy steps only and executed zero fresh H128.",
         "v0.976 observation reliability cut is study-local and instance-local; it only makes already task-blind selected partner observations reliable and does not alter identity, role, Action, field score, feedback, shared runtime or production defaults.",
-        "v0.977 consumed v2: all16 H128 loops completed, but only9 final raw (E7/F2); seven post-heldout reads failed on dead/remapped/stale fixed identities. No raw panel/assessment; partial D classification forbidden."
+        "v0.977 consumed v2: all16 H128 loops completed, but only9 final raw (E7/F2); seven post-heldout reads failed on dead/remapped/stale fixed identities. No raw panel/assessment; partial D classification forbidden.",
+        "v0.978 full128 development guard:16 units/2048 steps/10240 heldout identity checks, zero partner/working-set/field leakage; this is fixture qualification, not donor competence evidence."
       ]
     },
     {

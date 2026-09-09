@@ -34729,6 +34729,37 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V2"
       ],
       "claim_boundary": "Execution-invalid forensic evidence only. It establishes that H128 completed but full-denominator post-heldout readout failed because heldout stable identities were not lifecycle-preserved. Partial raw cannot be D-classified or pooled."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_HELDOUT_IDENTITY_LIFECYCLE_AFTER_V2_INVALID_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_MECHANICAL_REVIEW",
+      "status": "REMOTE_TASK_BLIND_HELDOUT_LIFECYCLE_QUALIFIED_FRESH_V3_PREREG_NEXT",
+      "source_doc": "docs/迭代/v0.978_structured_field_EF_heldout_identity_lifecycle_source-first审查.md",
+      "simulation_runs": 16,
+      "simulation_step_calls": 2048,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "2b94237ca589eb803f0e7ebcca85c1a36c2d3e287c4169aab657d6b724010781",
+        "development_units": 16,
+        "development_steps": 2048,
+        "heldout_identity_checks": 10240,
+        "heldout_partner_leaks": 0,
+        "heldout_working_set_leaks": 0,
+        "heldout_field_leaks": 0,
+        "training_surface_failures": 0,
+        "formal_H128_replacement_steps": 0,
+        "selected_repair": "REMOTE_HELDOUT_PER_EPISODE_TASK_BLIND_LIFECYCLE_PRESERVATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.978_structured_field_EF_heldout_identity_lifecycle_source-first审查.md",
+        "studies/cognition_structured_field_ef_heldout_identity_lifecycle_review_v1/review.json",
+        "studies/cognition_structured_field_ef_heldout_identity_lifecycle_review_v1/review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V2-RAW-EXECUTION-INVALID"
+      ],
+      "claim_boundary": "Development/mechanical fixture qualification only. It establishes heldout stable-identity preservation without donor training leakage; it does not classify E/F Learning or authorize pooling v2 partial raw."
     }
   ]
 }

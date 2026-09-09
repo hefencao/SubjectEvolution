@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_HELDOUT_IDENTITY_LIFECYCLE_AFTER_V2_INVALID_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_HELDOUT_IDENTITY_LIFECYCLE_AFTER_V2_INVALID_SOURCE_FIRST"
+    "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3"
   ],
   "experiments": [
     {
@@ -60618,15 +60618,16 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_HELDOUT_IDENTITY_LIFECYCLE_AFTER_V2_INVALID_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PLANNED_POST_H128_HELDOUT_IDENTITY_LIFECYCLE_REVIEW",
+      "status": "COMPLETE_REMOTE_TASK_BLIND_HELDOUT_LIFECYCLE_QUALIFIED_FRESH_V3_PREREG_NEXT",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Qualify a task-blind heldout identity lifecycle fixture that preserves remote heldout stable identities across H128 without exposing them to donor training or changing shared runtime/ecology defaults.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW",
-      "source_doc": "docs/迭代/v0.977_structured_field_conditional_EF_v2_raw_execution_invalid收口.md",
+      "source_doc": "docs/迭代/v0.978_structured_field_EF_heldout_identity_lifecycle_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.978_structured_field_EF_heldout_identity_lifecycle_source-first审查.md",
+        "studies/cognition_structured_field_ef_heldout_identity_lifecycle_review_v1/review.json",
         "docs/迭代/v0.977_structured_field_conditional_EF_v2_raw_execution_invalid收口.md",
-        "studies/cognition_structured_field_conditional_ef_v2_execution_invalid_closeout_v1/closeout.json",
         "studies/knowledge_compositional_donor_source_health_end_to_end_training_smoke_v1/smoke.py"
       ],
       "exploration_refs": [],
@@ -60638,18 +60639,66 @@
         "No shared runtime/scorer/Learning change and no transfer/G/fitness/Selection."
       ],
       "protocol": {
-        "simulation_runs_authorized": "development-only mechanical review",
-        "formal_H128_replacement_authorized": false,
-        "v2_result_root_reusable": false,
-        "preferred_candidate": "remote heldout + per-episode task-blind _protect + neutral store",
+        "development_units": 16,
+        "development_steps": 2048,
+        "heldout_identity_checks": 10240,
+        "heldout_partner_leaks": 0,
+        "heldout_working_set_leaks": 0,
+        "heldout_field_leaks": 0,
+        "training_surface_failures": 0,
+        "formal_H128_replacement_steps": 0,
+        "artifact_canonical_sha256": "2b94237ca589eb803f0e7ebcca85c1a36c2d3e287c4169aab657d6b724010781",
+        "selected_repair": "REMOTE_HELDOUT_PER_EPISODE_TASK_BLIND_LIFECYCLE_PRESERVATION",
+        "shared_runtime_change": false,
+        "global_mortality_reproduction_change": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V2-RAW-EXECUTION-INVALID",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Full-128 development guard passed on all16 E/F source units. Remote heldout identities were task-blind preserved through existing smoke._protect + neutral storage/store: 2048 steps, 10240 exact stable identity checks, zero partner/working-set/field leakage and zero training-surface failures. No shared runtime/global ecology change or formal replacement H128. Fresh v3 prereg is next.",
+      "next_experiment_ids": [
+        "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3"
+      ]
+    },
+    {
+      "id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3",
+      "type": "PREREGISTRATION",
+      "status": "PLANNED_FRESH_V3_FULL128_LIFECYCLE_GUARD_PREREGISTRATION",
+      "evidence_class": "SOURCE_CONDITIONED_PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a fresh v3 E/F donor representation panel that retains v0.976 scientific contracts and adds task-blind remote heldout lifecycle preservation plus a full-128 preexec lifecycle guard.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_HELDOUT_IDENTITY_LIFECYCLE_AFTER_V2_INVALID_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.978_structured_field_EF_heldout_identity_lifecycle_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.978_structured_field_EF_heldout_identity_lifecycle_source-first审查.md",
+        "studies/cognition_structured_field_ef_heldout_identity_lifecycle_review_v1/review.json",
+        "docs/迭代/v0.976_structured_field_conditional_EF_donor_representation_panel_v2预注册.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Use fresh E/F formal seeds and a new single-use result root; never reuse v2 consumed family.",
+        "Reuse exact v0.975 combined source and existing Learning/scorer/runtime semantics.",
+        "Warmup remains0; same-tick F lifecycle and instance-local observation reliability retained.",
+        "Training fixture preserves remote heldout identities task-blind each episode while keeping them absent from donor observation/working-set/field.",
+        "Preexec must execute a full128 development lifecycle guard across all16 source units before target freeze.",
+        "No transfer/G/fitness/Selection."
+      ],
+      "protocol": {
+        "formal_H128_authorized_after_clean_prereg_only": true,
+        "v2_partial_raw_pooling": false,
+        "full128_lifecycle_preexec_required": true,
+        "fresh_seed_and_root_required": true,
         "shared_runtime_change_authorized": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V2-RAW-EXECUTION-INVALID"
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned source-first/mechanical lifecycle review only; no replacement family is authorized yet.",
+      "result_summary": "Planned fresh-v3 preregistration only. No v3 formal H128 exists yet.",
       "next_experiment_ids": []
     }
   ]

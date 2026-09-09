@@ -10920,6 +10920,17 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V2-RAW-EXECUTION-INVALID"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_HELDOUT_IDENTITY_LIFECYCLE_AFTER_V2_INVALID_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_HELDOUT_IDENTITY_LIFECYCLE_AFTER_V2_INVALID_SOURCE_FIRST",
+      "status": "SELECT_REMOTE_TASK_BLIND_HELDOUT_PRESERVATION_FRESH_V3_PREREG_NEXT",
+      "source_doc": "docs/迭代/v0.978_structured_field_EF_heldout_identity_lifecycle_source-first审查.md",
+      "decision": "Use existing study-local remote heldout lifecycle preservation (_protect energy/integrity/fertility plus neutral storage/store) in any fresh v3 replacement. Full128 development testing shows exact heldout survival with zero donor observation/working-set/field leakage. Reject global mortality/reproduction disable, post identity recreation and new shared runtime owner.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW"
+      ],
+      "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3"
     }
   ]
 }
