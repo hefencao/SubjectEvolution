@@ -10965,6 +10965,17 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-POST-H128-REFERENCE-CAPACITY-CONTENTION-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_FRESH_TRANSIENT_LEARNED_DELTA_READOUT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STRUCTURED-FIELD-EF-FRESH-TRANSIENT-LEARNED-DELTA-READOUT-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_FRESH_TRANSIENT_LEARNED_DELTA_READOUT",
+      "status": "SELECT_FRESH_TRANSIENT_LIFETIME_LEARNED_DELTA_READOUT_V4_PREREG_NEXT",
+      "source_doc": "docs/迭代/v0.982_structured_field_EF_fresh_transient_learned_delta_readout机械预检.md",
+      "decision": "For the current learned-parameter D assay, start heldout readout as a fresh donor cognition episode: reinitialize donor transient storage/trace/ThoughtEvent/working-set owners through existing lifecycle APIs, reinstall the exact frozen hereditary source, restore only lifetime node/edge feedback-plasticity deltas, and neutralize only the donor row of any row-aligned candidate residual batch while preserving foreign rows. Reject shared-capacity expansion or provenance suppression.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-FRESH-TRANSIENT-LEARNED-DELTA-READOUT-PREFLIGHT"
+      ],
+      "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4"
     }
   ]
 }

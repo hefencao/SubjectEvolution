@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "POST_H128_REFERENCE_CAPACITY_CONTENTION_ATTRIBUTED_FRESH_TRANSIENT_PREFLIGHT_NEXT",
+      "status": "FRESH_TRANSIENT_LEARNED_DELTA_READOUT_QUALIFIED_FRESH_V4_PREREG_NEXT",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED_PARTIAL_CHAIN",
-      "claim": "v0.981 attributes the remaining v3 F4 invalid to transient production provenance contending with a fully occupied four-external-slot F heldout working set. The drift reproduces across all8 development post arms with learned-delta L1=0, so it is not a donor-Learning negative.",
+      "claim": "v0.982 mechanically qualifies a fresh cognition-episode heldout readout for the current learned-parameter D assay: all16 development units complete H128+readout while exact hereditary structure/world state and lifetime learned deltas are preserved; transient donor state is reinitialized through existing owner APIs. Learned-delta supply is nonzero on both axes (E5/F4).",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1529,7 +1529,8 @@
         "docs/迭代/v0.978_structured_field_EF_heldout_identity_lifecycle_source-first审查.md",
         "docs/迭代/v0.979_structured_field_conditional_EF_donor_representation_panel_v3预注册.md",
         "docs/迭代/v0.980_structured_field_conditional_EF_v3_raw_execution_invalid收口.md",
-        "docs/迭代/v0.981_structured_field_EF_post_H128_reference_capacity_contention_source-first审查.md"
+        "docs/迭代/v0.981_structured_field_EF_post_H128_reference_capacity_contention_source-first审查.md",
+        "docs/迭代/v0.982_structured_field_EF_fresh_transient_learned_delta_readout机械预检.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
@@ -1576,9 +1577,10 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW",
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V3",
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V3-RAW-EXECUTION-INVALID",
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-POST-H128-REFERENCE-CAPACITY-CONTENTION-REVIEW"
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-POST-H128-REFERENCE-CAPACITY-CONTENTION-REVIEW",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-FRESH-TRANSIENT-LEARNED-DELTA-READOUT-PREFLIGHT"
       ],
-      "emergence_role": "The remaining blocker is now assay episode-boundary ownership: lifetime learned parameters must be separated from training-episodic provenance before heldout D readout. No shared network expansion is justified.",
+      "emergence_role": "The post-H128 assay-boundary debt is mechanically closed without expanding reference capacity or suppressing ordinary provenance. Next is a fresh-v4 preregistration; donor competence remains unclassified.",
       "limits": [
         "0.292.0 / storage v16 / runtime v32 default-off shared implementation passed fresh bounded FULL 63/63 over 299 core files / 5 shards with zero failure/timeout.",
         "Disabled coefficient storage is zero-width/zero-payload; enabled full semantic width costs 768 bytes/entity (~96 MiB at 131072 entities) until a later parity-proven optimization exists.",
@@ -1603,7 +1605,8 @@
         "v0.979 target 44cbb782047db62a133847fe026bda25e0974ef23e2bbdccb3a2a891e0f6e32e freezes fresh 979-series E/F identities, warmup0 +2048 H128 +120 readout =2168 logical steps; prereg full128 preexec used development identities only and formal H128=0.",
         "v3 formal runner fails closed if remote heldout stable identities drift or leak into donor partner observation/working-set/structured-field training surface; v2 partial raw remains permanently unpooled.",
         "v0.980 consumed v3:15 final raw (E8/F7), one F4 post-H128 p0 reference-surface invalid, no raw panel/assessment; partial D classification forbidden.",
-        "v0.981 development source4: external reference capacity4 equals F heldout count4; ordinary tick128 provenance writes training entity6 and evicts a heldout in 8/8 post arms despite learned-delta L1=0. This is source-first attribution, not formal donor evidence."
+        "v0.981 development source4: external reference capacity4 equals F heldout count4; ordinary tick128 provenance writes training entity6 and evicts a heldout in 8/8 post arms despite learned-delta L1=0. This is source-first attribution, not formal donor evidence.",
+        "v0.982 fresh-transient readout is an assay-specific learned-parameter boundary, not authority to discard ThoughtEvent/trace/working-set memory globally; 16 development units/2168 steps passed with E5/F4 nonzero lifetime learned deltas and one real nonempty candidate-residual neutralization path."
       ]
     },
     {

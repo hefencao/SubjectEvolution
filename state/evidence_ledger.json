@@ -34899,6 +34899,39 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V3-RAW-EXECUTION-INVALID"
       ],
       "claim_boundary": "Development/source-first attribution only. It identifies a transient-provenance/reference-capacity assay conflict and does not classify v3 partial raw or claim transient cognition is globally unnecessary."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-FRESH-TRANSIENT-LEARNED-DELTA-READOUT-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_FRESH_TRANSIENT_LEARNED_DELTA_READOUT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "FRESH_TRANSIENT_LIFETIME_LEARNED_DELTA_READOUT_QUALIFIED_V4_PREREG_NEXT",
+      "source_doc": "docs/迭代/v0.982_structured_field_EF_fresh_transient_learned_delta_readout机械预检.md",
+      "simulation_runs": 16,
+      "simulation_step_calls": 2168,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "1b46e178832c00ef31fda37d91f40c6ba169ccef8ad268425f9d2180e50edf78",
+        "facts": "21/21",
+        "development_units": 16,
+        "logical_steps": 2168,
+        "learned_positive_units": 9,
+        "learned_positive_E_units": 5,
+        "learned_positive_F_units": 4,
+        "candidate_residual_nonempty_exercised_units": 1,
+        "world_body_unchanged": true,
+        "transient_owner_reset_complete": true,
+        "lifetime_learned_delta_exact_retained": true,
+        "formal_H128_steps": 0
+      },
+      "artifacts": [
+        "docs/迭代/v0.982_structured_field_EF_fresh_transient_learned_delta_readout机械预检.md",
+        "studies/cognition_structured_field_ef_fresh_transient_learned_delta_readout_preflight_v1/preflight.json",
+        "studies/cognition_structured_field_ef_fresh_transient_learned_delta_readout_preflight_v1/preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-POST-H128-REFERENCE-CAPACITY-CONTENTION-REVIEW"
+      ],
+      "claim_boundary": "Development/mechanical episode-boundary qualification only. It does not classify donor competence, pool v3 partial raw, or imply that transient cognition/memory is globally unnecessary."
     }
   ]
 }

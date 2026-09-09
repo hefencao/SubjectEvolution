@@ -4,16 +4,18 @@
 
 当前 machine state 唯一入口是 `state/governance_manifest.json` 与 canonical registries。跨迭代功能/价值导航见 `docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md`。
 
-v0.981 已完成v3唯一F4 post-H128 invalid的source-first归因。没有复用979 formal root/seeds，没有pool/assess 15个v3 raw，没有shared runtime修改。
+v0.982 已完成 structured-field E/F fresh-transient learned-delta readout 机械预检；没有复用任何 consumed formal family，没有D分类，也没有shared runtime修改。
 
-机械结果：working-set `entity_reference_capacity=5`，slot0为owner，因此只有4个external slots；F heldout恰需4个identity `[9,10,11,12]`。普通selected ThoughtEvent provenance仍会通过production `record_entity_references()`写入同一owner，满容量时按oldest external slot eviction。
+v0.981 已证明v3 F4 invalid来自训练期 ThoughtEvent provenance 与4个heldout references争用仅4个external working-set slots。v0.982因此没有扩capacity或屏蔽provenance，而是把heldout readout定义成新的donor cognition episode：world/body不动，storage row经existing lifecycle API fresh-init后byte-exact重装同一hereditary source，只恢复 `node_learned_bias_delta` 与 `edge_learned_forward_gate_delta`；trace/ThoughtEvent/working-set按owner API重置。若candidate-residual batch存在，只把donor row改成existing neutral absent编码，foreign rows保持byte-exact。
 
-非formal development seed `981420005`复现F ordinal4：128 H128 +8 post readout全部完成；8/8 post arms surface drift，额外reference稳定是training entity6，被挤掉的heldout覆盖9/10/11/12；learned-delta L1=0.0。artifact facts 18/18，canonical `5739256b4b9adf9a6deb96113587b5e29bc7748b718b6078a1bb8ed6f8b31a1b`。
+结果：16/16 development units完成完整H128+readout，共2168 logical steps；facts **21/21**。reset前16/16确有transient state，reset后donor dynamic/eligibility/trace/ThoughtEvent为fresh-zero、working-set owner-only，world/body exact unchanged。nonzero lifetime learned deltas **9/16**，E **5/8**、F **4/8**；真实nonempty candidate-residual路径覆盖1 unit并通过donor-neutral/foreign-preserve检查。
 
-因此拒绝为实验扩shared reference capacity、屏蔽production provenance或放松exact-four assert；pairwise F redesign暂缓。下一步只做机械preflight：fresh transient readout episode保留exact hereditary graph与已有lifetime `node_learned_bias_delta`/`edge_learned_forward_gate_delta`，不携带训练期ThoughtEvent/working-set provenance，并保持ordinary provenance在新episode正常启用。
+artifact：`studies/cognition_structured_field_ef_fresh_transient_learned_delta_readout_preflight_v1/preflight.json`，canonical `1b46e178832c00ef31fda37d91f40c6ba169ccef8ad268425f9d2180e50edf78`。
 
-active：`REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_POST_H128_REFERENCE_CAPACITY_CONTENTION_SOURCE_FIRST`
+这只关闭当前learned-parameter D assay的episode-boundary债，不表示ThoughtEvent/trace/working-set等memory在一般能力中不重要。
 
-next：`PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_FRESH_TRANSIENT_LEARNED_DELTA_READOUT`
+active：`PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_FRESH_TRANSIENT_LEARNED_DELTA_READOUT`
 
-不得启动fresh formal replacement；先审计existing owner/reset/clone API并验证paired intact/cut机械合同。transfer/G/fitness/Selection继续HOLD。
+next：`PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4`
+
+fresh v4 freeze前必须由v4自身runner再次跑满16×H128 development preexec，并实际覆盖nonempty candidate-residual donor-neutralization。v1/v2/v3 consumed roots/seeds和partial raw永久禁止复用；transfer/G/fitness/Selection继续HOLD。
