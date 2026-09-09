@@ -34970,6 +34970,71 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-FRESH-TRANSIENT-LEARNED-DELTA-READOUT-PREFLIGHT"
       ],
       "claim_boundary": "Fresh-v4 preregistration/mechanical evidence only. It authorizes one frozen raw execution but does not classify donor competence, reuse consumed partial raw, or establish transfer/G/fitness/Selection."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V4-FORMAL-RESULT",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4_RAW",
+      "evidence_class": "FORMAL_D_RESULT",
+      "status": "FORMAL_COMPLETE_D0A_DOMINANT_SOURCE_FIRST_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.984_structured_field_conditional_EF_v4_formal_result.md",
+      "simulation_runs": 16,
+      "simulation_step_calls": 2168,
+      "formal": true,
+      "findings": {
+        "artifact_canonical_sha256": "44f91c488b184a9009c62ff6c329ad6c4468c74600b23ec773a6fcb97e5aaf12",
+        "raw_panel_canonical_sha256": "ea69235c84ffdadc974aa6bb2c7bc6780ae708f4e9725a1b073effe86a686f44",
+        "assessment_canonical_sha256": "7747018756ae9375b26fcab4e2650c76c66d0ce3150dff4c07af2892dce8ce91",
+        "E_histogram": {
+          "D0R": 0,
+          "D0P": 0,
+          "D0A": 6,
+          "D0B": 1,
+          "D0C": 1,
+          "D1": 0,
+          "D2": 0
+        },
+        "F_histogram": {
+          "D0R": 0,
+          "D0P": 0,
+          "D0A": 7,
+          "D0B": 0,
+          "D0C": 1,
+          "D1": 0,
+          "D2": 0
+        },
+        "E_attempts": [
+          0,
+          0,
+          4,
+          0,
+          6,
+          3,
+          0,
+          1
+        ],
+        "F_attempts": [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "E_identifying": 2,
+        "F_identifying": 1,
+        "E_write": 5,
+        "F_write": 4
+      },
+      "artifacts": [
+        "docs/迭代/v0.984_structured_field_conditional_EF_v4_formal_result.md",
+        "studies/cognition_structured_field_conditional_ef_v4_formal_result_v1/result.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V4"
+      ],
+      "claim_boundary": "Formal source-conditioned D result only; no natural prevalence/transfer/G/fitness/Selection claim."
     }
   ]
 }

@@ -10988,6 +10988,17 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V4"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4_RAW"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V4-FORMAL-RESULT",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4_RAW",
+      "status": "ACCEPT_FORMAL_D0A_DOMINANT_RESULT_SOURCE_FIRST_ATTRIBUTION_NEXT",
+      "source_doc": "docs/迭代/v0.984_structured_field_conditional_EF_v4_formal_result.md",
+      "decision": "Accept v4 as the first complete/evaluable formal E/F donor panel. D2=0 is retained. Because D0A dominates and parameterized attempt supply is sparse despite field/SHARE activity, perform source-first target/ENUM/scalar/experience attribution before considering Learning changes, new sources or a new formal panel.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V4-FORMAL-RESULT"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_TASK_IDENTIFYING_EXPERIENCE_SUPPLY_AFTER_V4_FORMAL_SOURCE_FIRST"
     }
   ]
 }

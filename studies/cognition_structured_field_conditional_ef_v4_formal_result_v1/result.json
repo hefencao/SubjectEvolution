@@ -1,0 +1,112 @@
+{
+  "schema": "se-cognition-structured-field-conditional-ef-v4-formal-result-v1",
+  "status": "FORMAL_V4_COMPLETE_D0A_DOMINANT_SOURCE_FIRST_IDENTIFYING_EXPERIENCE_REVIEW_NEXT",
+  "formal": true,
+  "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_structured_field_conditional_ef_donor_representation_v4",
+  "target_canonical_sha256": "cebb6942f80af48a269b3df2fe1716a5784505eae5c72ca0c463a39cf87818ac",
+  "raw_panel_canonical_sha256": "ea69235c84ffdadc974aa6bb2c7bc6780ae708f4e9725a1b073effe86a686f44",
+  "assessment_canonical_sha256": "7747018756ae9375b26fcab4e2650c76c66d0ce3150dff4c07af2892dce8ce91",
+  "primary_full_denominator_histograms": {
+    "E": {
+      "D0R_HELDOUT_READOUT_NOT_EVALUABLE": 0,
+      "D0P_PREEXISTING_HELDOUT_COMPETENCE": 0,
+      "D0A_EXPERIENCE_NOT_IDENTIFYING": 6,
+      "D0B_IDENTIFYING_EXPERIENCE_NO_LEARNING_WRITE": 1,
+      "D0C_IDENTIFYING_WRITE_NO_CAUSAL_HELDOUT_COMPETENCE": 1,
+      "D1_COMPETENCE_WITHOUT_COMPETENCE_LINKED_CARRIER": 0,
+      "D2_COMPETENCE_LINKED_CARRIER_READY_FOR_T": 0
+    },
+    "F": {
+      "D0R_HELDOUT_READOUT_NOT_EVALUABLE": 0,
+      "D0P_PREEXISTING_HELDOUT_COMPETENCE": 0,
+      "D0A_EXPERIENCE_NOT_IDENTIFYING": 7,
+      "D0B_IDENTIFYING_EXPERIENCE_NO_LEARNING_WRITE": 0,
+      "D0C_IDENTIFYING_WRITE_NO_CAUSAL_HELDOUT_COMPETENCE": 1,
+      "D1_COMPETENCE_WITHOUT_COMPETENCE_LINKED_CARRIER": 0,
+      "D2_COMPETENCE_LINKED_CARRIER_READY_FOR_T": 0
+    }
+  },
+  "descriptive_decomposition": {
+    "E": {
+      "denominator": 8,
+      "non_D0R": 8,
+      "structural_nonempty": 8,
+      "field_applied_positive": 8,
+      "identifying": 2,
+      "write_positive": 5,
+      "D2": 0,
+      "conditional_counts_are_descriptive_only": true
+    },
+    "F": {
+      "denominator": 8,
+      "non_D0R": 8,
+      "structural_nonempty": 8,
+      "field_applied_positive": 8,
+      "identifying": 1,
+      "write_positive": 4,
+      "D2": 0,
+      "conditional_counts_are_descriptive_only": true
+    }
+  },
+  "attempt_count_by_task_source_ordinal": {
+    "E": [
+      0,
+      0,
+      4,
+      0,
+      6,
+      3,
+      0,
+      1
+    ],
+    "F": [
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "identifying_count": {
+    "E": 2,
+    "F": 1
+  },
+  "learning_write_count": {
+    "E": 5,
+    "F": 4
+  },
+  "facts": {
+    "single_use_root_consumed": true,
+    "no_execution_invalid_marker": true,
+    "raw_panel_complete16": true,
+    "raw_panel_E8_F8": true,
+    "logical_steps2168": true,
+    "runner_performed_no_assessment": true,
+    "assessment_complete16": true,
+    "all_D0R_zero": true,
+    "all_D0P_zero": true,
+    "all_D2_zero": true,
+    "E_identifying2": true,
+    "F_identifying1": true,
+    "E_write5": true,
+    "F_write4": true,
+    "E_attempt_vector_exact": true,
+    "F_attempt_vector_exact": true,
+    "source_replacement_false": true,
+    "numeric_support_floor_none": true
+  },
+  "fact_passed": 18,
+  "fact_total": 18,
+  "formal_family_consumed": true,
+  "rerun_resume_seed_source_horizon_change_forbidden": true,
+  "D2": {
+    "E": 0,
+    "F": 0
+  },
+  "claim_boundary": "Formal source-conditioned D result only. v4 establishes a complete/evaluable E/F panel and the frozen D histogram. It does not establish natural source prevalence, transfer, G, fitness or Selection. Post-hoc source/representation attribution is separate.",
+  "next": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_TASK_IDENTIFYING_EXPERIENCE_SUPPLY_AFTER_V4_FORMAL_SOURCE_FIRST",
+  "canonical_sha256": "44f91c488b184a9009c62ff6c329ad6c4468c74600b23ec773a6fcb97e5aaf12"
+}

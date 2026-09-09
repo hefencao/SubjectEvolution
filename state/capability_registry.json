@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "FRESH_V4_DONOR_PANEL_FROZEN_SINGLE_USE_RAW_NEXT",
+      "status": "FORMAL_V4_COMPLETE_D0A_DOMINANT_IDENTIFYING_EXPERIENCE_REVIEW_NEXT",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED_PARTIAL_CHAIN",
-      "claim": "v0.983 freezes a fresh-v4 source-conditioned E/F donor panel whose own full-H128 development preexec passes the fresh cognition-episode learned-delta readout boundary without shared capacity/provenance/runtime changes. Formal v4 donor Learning remains unexecuted/unclassified.",
+      "claim": "v0.984 records the first complete/evaluable formal structured-field E/F donor panel: D0R=0 on both axes, but D2=0; D0A dominates because task-identifying parameterized attempt histories are sparse (E2/8, F1/8 identifying).",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1531,7 +1531,8 @@
         "docs/迭代/v0.980_structured_field_conditional_EF_v3_raw_execution_invalid收口.md",
         "docs/迭代/v0.981_structured_field_EF_post_H128_reference_capacity_contention_source-first审查.md",
         "docs/迭代/v0.982_structured_field_EF_fresh_transient_learned_delta_readout机械预检.md",
-        "docs/迭代/v0.983_structured_field_conditional_EF_donor_representation_panel_v4预注册.md"
+        "docs/迭代/v0.983_structured_field_conditional_EF_donor_representation_panel_v4预注册.md",
+        "docs/迭代/v0.984_structured_field_conditional_EF_v4_formal_result.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
@@ -1580,9 +1581,10 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V3-RAW-EXECUTION-INVALID",
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-POST-H128-REFERENCE-CAPACITY-CONTENTION-REVIEW",
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-FRESH-TRANSIENT-LEARNED-DELTA-READOUT-PREFLIGHT",
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V4"
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V4",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V4-FORMAL-RESULT"
       ],
-      "emergence_role": "All currently known E/F assay apparatus debts are mechanically covered by the frozen v4 runner. The next informative step is one single-use raw execution, not another mechanism change.",
+      "emergence_role": "Apparatus survival is no longer the main blocker. Next is source-first attribution of parameterized argument/identifying-experience supply before any Learning or network change.",
       "limits": [
         "0.292.0 / storage v16 / runtime v32 default-off shared implementation passed fresh bounded FULL 63/63 over 299 core files / 5 shards with zero failure/timeout.",
         "Disabled coefficient storage is zero-width/zero-payload; enabled full semantic width costs 768 bytes/entity (~96 MiB at 131072 entities) until a later parity-proven optimization exists.",

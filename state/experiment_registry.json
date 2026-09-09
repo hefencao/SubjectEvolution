@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4_RAW",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4_RAW"
+    "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_TASK_IDENTIFYING_EXPERIENCE_SUPPLY_AFTER_V4_FORMAL_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -61054,15 +61054,15 @@
     {
       "id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4_RAW",
       "type": "RAW_EXECUTION",
-      "status": "PLANNED_FRESH_V4_SINGLE_USE_RAW_EXECUTION",
+      "status": "FORMAL_COMPLETE_D0A_DOMINANT_SOURCE_FIRST_REVIEW_NEXT",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Execute the exact v0.983 frozen 16-unit fresh-v4 structured-field E/F H128 panel once, writing raw outcomes only and performing no D classification.",
       "parent_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4",
-      "source_doc": "docs/迭代/v0.983_structured_field_conditional_EF_donor_representation_panel_v4预注册.md",
+      "source_doc": "docs/迭代/v0.984_structured_field_conditional_EF_v4_formal_result.md",
       "context_docs": [
-        "docs/迭代/v0.983_structured_field_conditional_EF_donor_representation_panel_v4预注册.md",
-        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/target.json"
+        "docs/迭代/v0.984_structured_field_conditional_EF_v4_formal_result.md",
+        "studies/cognition_structured_field_conditional_ef_v4_formal_result_v1/result.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -61082,15 +61082,64 @@
         "single_use": true,
         "assessment_in_runner": false,
         "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_structured_field_conditional_ef_donor_representation_v4",
-        "result_root_consumed": false,
-        "resume_retry_replacement_forbidden": true
+        "result_root_consumed": true,
+        "resume_retry_replacement_forbidden": true,
+        "invocation_return_code": 0,
+        "final_raw_count": 16,
+        "final_E_count": 8,
+        "final_F_count": 8,
+        "logical_task_step_calls": 2168,
+        "raw_panel_canonical_sha256": "ea69235c84ffdadc974aa6bb2c7bc6780ae708f4e9725a1b073effe86a686f44",
+        "assessment_canonical_sha256": "7747018756ae9375b26fcab4e2650c76c66d0ce3150dff4c07af2892dce8ce91",
+        "scientific_assessment_performed": true,
+        "D2_E": 0,
+        "D2_F": 0,
+        "rerun_resume_replacement_forbidden": true
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V4"
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V4",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V4-FORMAL-RESULT"
+      ],
+      "formal_evidence": true,
+      "result_summary": "Fresh-v4 formal execution completed 16/16 raw and independent assessment. E histogram D0A6/D0B1/D0C1, F D0A7/D0C1; D0R=0 on both axes and D2=0. Attempt supply is sparse (E [0,0,4,0,6,3,0,1], F [0,0,4,0,0,0,0,0]). Next is source-first identifying-experience/argument-field attribution, not rerun or mechanism tuning.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_TASK_IDENTIFYING_EXPERIENCE_SUPPLY_AFTER_V4_FORMAL_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_TASK_IDENTIFYING_EXPERIENCE_SUPPLY_AFTER_V4_FORMAL_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PLANNED_TASK_IDENTIFYING_EXPERIENCE_SUPPLY_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Attribute v4 D0A dominance by separating SHARE action, target selection, ENUM coordinate, scalar magnitude, task-identifying attempt history and Learning write supply before any new formal panel or mechanism change.",
+      "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4_RAW",
+      "source_doc": "docs/迭代/v0.984_structured_field_conditional_EF_v4_formal_result.md",
+      "context_docs": [
+        "docs/迭代/v0.984_structured_field_conditional_EF_v4_formal_result.md",
+        "studies/cognition_structured_field_conditional_ef_v4_formal_result_v1/result.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Never rerun/resume/reuse v4 formal family.",
+        "Do not select only identifying/winning sources or extend H128.",
+        "Separate source qualification debt from Learning mechanism debt.",
+        "Do not change shared capacity/scorer/Learning before source-first attribution.",
+        "No transfer/G/fitness/Selection."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "formal_H128_authorized": false,
+        "v4_raw_read_only_attribution": true,
+        "shared_runtime_change_authorized": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V4-FORMAL-RESULT"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned single-use fresh-v4 raw execution only.",
+      "result_summary": "Planned source-first attribution only.",
       "next_experiment_ids": []
     }
   ]
