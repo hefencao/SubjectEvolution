@@ -1,0 +1,262 @@
+{
+  "schema": "se-cognition-structured-field-complete-operation-source-supply-preflight-v1",
+  "status": "COMPLETE_OPERATION_SOURCE_SUPPLY_QUALIFIED_DEVELOPMENT_H128_PREFLIGHT_NEXT",
+  "facts": {
+    "parent_v0985_exact": true,
+    "fixed972001_lineages256": true,
+    "parallel_shards16": true,
+    "small_shard_parity_42_arrays": true,
+    "full_depth_old_snapshot_byte_exact": true,
+    "old_gate_exact_1024_2048_4096": true,
+    "E_2048_supply_below8": true,
+    "E_4096_supply14": true,
+    "F_1024_supply6": true,
+    "F_2048_supply17": true,
+    "E_selection_exact": true,
+    "F_selection_exact": true,
+    "source_manifest_semantic_fields_exact": true,
+    "source_manifest_canonical_exact": true,
+    "source_file_sha_exact": true,
+    "source_semantic_exact": true,
+    "all16_selected_scalar_coupled": true,
+    "scalar_local_not_hard_gate": true,
+    "selected_scalar_local_diagnostic_recorded": true,
+    "zero_world_simulation": true,
+    "hidden_outcome_v4_attempt_blind": true,
+    "no_scalar_delayed_credit": true,
+    "no_shared_runtime_change": true,
+    "no_formal_H128": true
+  },
+  "source_manifest": {
+    "schema": "se-cognition-structured-field-complete-operation-source-v1",
+    "source_conditioned": true,
+    "natural_prevalence_claim": false,
+    "acquired_state_included": false,
+    "run_seed": 972001,
+    "lineages": 256,
+    "gate": "v0.972 axis qualification AND expressed nonzero SCALAR structural coupling",
+    "scalar_local_eligibility_is_diagnostic_not_gate": true,
+    "E": {
+      "generation": 4096,
+      "qualified_pool": 14,
+      "selected_lineage_ordinals": [
+        8,
+        52,
+        69,
+        80,
+        89,
+        93,
+        118,
+        136
+      ]
+    },
+    "F": {
+      "generation": 2048,
+      "qualified_pool": 17,
+      "selected_lineage_ordinals": [
+        1,
+        4,
+        21,
+        47,
+        67,
+        68,
+        74,
+        79
+      ]
+    },
+    "selection_rule": "earliest frozen v0.972 checkpoint with >=8 complete-operation sources; first8 by fixed global lineage ordinal",
+    "hidden_assignment_read_during_selection": false,
+    "task_outcome_read_during_selection": false,
+    "v4_attempt_read_during_selection": false,
+    "semantic_sha256": "5c311c1ea1f35447a451fa616268b6a0264512f317324400c15cbb726f07fe5a",
+    "structural_fields_per_axis": 42,
+    "canonical_sha256": "a6274616cda9a235ca6e6e96f2a2bfc1965c853e874ba89adfc522ca5cd034ab",
+    "file_sha256": "b2d7e803a97dbac7fe9ff7383b2b2403e71c3a9505258cd22095025e78d05682"
+  },
+  "population_summary": {
+    "schema": "se-cognition-structured-field-complete-operation-parallel-rebuild-summary-v1",
+    "run_seed": 972001,
+    "lineages": 256,
+    "workers": 16,
+    "shards": 16,
+    "checkpoints": {
+      "1024": {
+        "old_E": 2,
+        "old_F": 16,
+        "scalar_E": 0,
+        "scalar_F": 6,
+        "scalar_local_E": 0,
+        "scalar_local_F": 4,
+        "complete_E_ordinals": [],
+        "complete_F_ordinals": [
+          20,
+          67,
+          106,
+          139,
+          217,
+          219
+        ],
+        "old_qualification_exact_to_v0972": true
+      },
+      "2048": {
+        "old_E": 4,
+        "old_F": 40,
+        "scalar_E": 2,
+        "scalar_F": 17,
+        "scalar_local_E": 2,
+        "scalar_local_F": 11,
+        "complete_E_ordinals": [
+          79,
+          206
+        ],
+        "complete_F_ordinals": [
+          1,
+          4,
+          21,
+          47,
+          67,
+          68,
+          74,
+          79,
+          90,
+          93,
+          98,
+          128,
+          162,
+          197,
+          199,
+          215,
+          229
+        ],
+        "old_qualification_exact_to_v0972": true
+      },
+      "4096": {
+        "old_E": 21,
+        "old_F": 59,
+        "scalar_E": 14,
+        "scalar_F": 33,
+        "scalar_local_E": 12,
+        "scalar_local_F": 29,
+        "complete_E_ordinals": [
+          8,
+          52,
+          69,
+          80,
+          89,
+          93,
+          118,
+          136,
+          146,
+          180,
+          195,
+          208,
+          234,
+          243
+        ],
+        "complete_F_ordinals": [
+          5,
+          8,
+          11,
+          14,
+          18,
+          23,
+          30,
+          41,
+          52,
+          59,
+          65,
+          69,
+          72,
+          75,
+          81,
+          87,
+          93,
+          102,
+          108,
+          118,
+          128,
+          136,
+          146,
+          166,
+          172,
+          188,
+          195,
+          203,
+          212,
+          217,
+          223,
+          240,
+          243
+        ],
+        "old_qualification_exact_to_v0972": true
+      }
+    },
+    "selection": {
+      "E_generation": 4096,
+      "F_generation": 2048,
+      "E_first8": [
+        8,
+        52,
+        69,
+        80,
+        89,
+        93,
+        118,
+        136
+      ],
+      "F_first8": [
+        1,
+        4,
+        21,
+        47,
+        67,
+        68,
+        74,
+        79
+      ],
+      "rule": "first checkpoint with >=8 complete-operation qualified; first8 by fixed global lineage ordinal"
+    },
+    "small_shard_parity": {
+      "byte_exact": true,
+      "lineages": 16,
+      "generations": 64,
+      "shards": 4,
+      "structural_arrays": 42
+    },
+    "full_depth_old_snapshot_parity": "validated-by-preflight",
+    "world_simulation_runs": 0,
+    "world_step_calls": 0,
+    "hidden_assignment_read": false,
+    "task_outcome_read": false,
+    "v4_attempt_read": false,
+    "scalar_delayed_credit_enabled": false,
+    "parallel_observed_s": 6.478072915997473,
+    "previous_serial_observed_s": 755.076,
+    "speedup_observed": 116.55873741948085,
+    "selected": {
+      "E_scalar_local": 6,
+      "F_scalar_local": 4
+    }
+  },
+  "selected_diagnostics": {
+    "E_scalar_local": 6,
+    "F_scalar_local": 4
+  },
+  "parallel_rebuild_performance": {
+    "previous_serial_observed_s": 755.076,
+    "parallel_observed_s": 6.478072915997473,
+    "speedup_observed": 116.55873741948085,
+    "worker_count_scientific_identity": false
+  },
+  "next": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_DEVELOPMENT_H128",
+  "claim_boundary": "Zero-world task-blind complete-operation source supply only. Nonzero SCALAR coupling is a structural prerequisite, not positive-scalar behavior or scalar delayed Learning. E/F H128 competence, transfer, G, fitness and Selection remain untested.",
+  "source_sha256": {
+    "studies/cognition_structured_field_complete_operation_source_supply_preflight_v1/population_checkpoints.npz": "1b35d55732f3bf96a171328b7050ed5e67f38dca9db9d63d5d86b6f3a89f1560",
+    "studies/cognition_structured_field_complete_operation_source_supply_preflight_v1/source_snapshot.npz": "b2d7e803a97dbac7fe9ff7383b2b2403e71c3a9505258cd22095025e78d05682",
+    "studies/cognition_structured_field_complete_operation_source_supply_preflight_v1/source_manifest.json": "3c3e2e1a65d03696d66e08290e0499ba2c7a1aa7c790a554e132189193335956",
+    "studies/cognition_structured_field_ef_identifying_supply_review_v1/review.json": "fc881b5f6045a39d92ab13bed9b6fccc960b94ac1065cefc7491c4ba5b30c5ef",
+    "studies/cognition_structured_field_donor_source_cue_geometry_preflight_v1/source_snapshot.npz": "8098fbfa6d4ed9ffce1bb498ab91bec62aa8a1bd7525c53ecb4ff1cce3ef856d",
+    "studies/cognition_structured_field_donor_source_cue_geometry_preflight_v1/preflight.json": "3f921539b381230d02934b478e9ecfba5dd8190f4dcd92fdf1eae28d6ba240c7"
+  },
+  "canonical_sha256": "5bd949774b1662df8bca33a3e3e468ec9b2ff473270292cdc836bec0bd143742"
+}

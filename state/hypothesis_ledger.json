@@ -6449,7 +6449,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_SUPPLY_AFTER_V4"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_DEVELOPMENT_H128"
   ],
   "note": "v0.969 admits the default-off full-width graph-owned structured operation-field readout. Next is implementation with v16/v32/0.292 and bounded FULL; H128/transfer/G/Selection and scalar-specific Learning remain HOLD."
 }

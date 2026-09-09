@@ -11010,6 +11010,17 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-TASK-IDENTIFYING-EXPERIENCE-SUPPLY-REVIEW"
       ],
       "next_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_SUPPLY_AFTER_V4"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-SOURCE-SUPPLY",
+      "status": "ACTIVE",
+      "decision": "USE_FIXED_COMPLETE_OPERATION_SOURCE_SNAPSHOT_FOR_DEVELOPMENT_H128_BEFORE_SCALAR_LEARNING_OR_FRESH_FORMAL",
+      "rationale": "The v0.972 source gate omitted SCALAR structural coupling. Correcting the source prerequisite yields sufficient task-blind supply without changing runtime or Learning; next measure whether positive probe exposure actually improves.",
+      "source_doc": "docs/迭代/v0.986_structured_field_complete_operation_source_supply机械预检.md",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-SOURCE-SUPPLY-PREFLIGHT"
+      ],
+      "next_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_DEVELOPMENT_H128"
     }
   ]
 }

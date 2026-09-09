@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "V4_D0A_ATTRIBUTED_COMPLETE_OPERATION_SOURCE_REQUALIFICATION_NEXT",
+      "status": "COMPLETE_OPERATION_SOURCE_SUPPLY_QUALIFIED_DEVELOPMENT_H128_NEXT",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED_PARTIAL_CHAIN",
-      "claim": "v0.985 attributes the dominant v4 D0A to incomplete operation-source qualification: the frozen first8 source gates covered SHARE/REFERENCE/ENUM geometry but omitted SCALAR coupling; all eight structurally scalar-zero selected sources had zero formal attempts. Fixed972001 g4096 supply already contains E14/F33 old-qualified+scalar-coupled structures.",
+      "claim": "v0.986 corrects the source prerequisite without changing the network: fixed972001 complete REFERENCE/ENUM/SCALAR+SHARE supply is E14 at g4096 and F17 at g2048; task-blind first8 snapshots are frozen. Full-depth parallel reconstruction is byte-exact to v0.972 serial source structures.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1533,7 +1533,8 @@
         "docs/迭代/v0.982_structured_field_EF_fresh_transient_learned_delta_readout机械预检.md",
         "docs/迭代/v0.983_structured_field_conditional_EF_donor_representation_panel_v4预注册.md",
         "docs/迭代/v0.984_structured_field_conditional_EF_v4_formal_result.md",
-        "docs/迭代/v0.985_structured_field_EF_task_identifying_experience_supply_source-first审查.md"
+        "docs/迭代/v0.985_structured_field_EF_task_identifying_experience_supply_source-first审查.md",
+        "docs/迭代/v0.986_structured_field_complete_operation_source_supply机械预检.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
@@ -1584,9 +1585,10 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-FRESH-TRANSIENT-LEARNED-DELTA-READOUT-PREFLIGHT",
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V4",
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V4-FORMAL-RESULT",
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-TASK-IDENTIFYING-EXPERIENCE-SUPPLY-REVIEW"
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-TASK-IDENTIFYING-EXPERIENCE-SUPPLY-REVIEW",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-SOURCE-SUPPLY-PREFLIGHT"
       ],
-      "emergence_role": "Requalify complete three-field operation source supply before changing Learning. Direct scalar delayed credit remains HOLD because continuous-control credit semantics are not yet qualified.",
+      "emergence_role": "Test the new complete-operation source family in nonfresh H128 before considering scalar continuous-credit or another formal panel.",
       "limits": [
         "0.292.0 / storage v16 / runtime v32 default-off shared implementation passed fresh bounded FULL 63/63 over 299 core files / 5 shards with zero failure/timeout.",
         "Disabled coefficient storage is zero-width/zero-payload; enabled full semantic width costs 768 bytes/entity (~96 MiB at 131072 entities) until a later parity-proven optimization exists.",
@@ -1614,7 +1616,8 @@
         "v0.981 development source4: external reference capacity4 equals F heldout count4; ordinary tick128 provenance writes training entity6 and evicts a heldout in 8/8 post arms despite learned-delta L1=0. This is source-first attribution, not formal donor evidence.",
         "v0.982 fresh-transient readout is an assay-specific learned-parameter boundary, not authority to discard ThoughtEvent/trace/working-set memory globally; 16 development units/2168 steps passed with E5/F4 nonzero lifetime learned deltas and one real nonempty candidate-residual neutralization path.",
         "v0.983 fresh-v4 target cebb6942f80af48a269b3df2fe1716a5784505eae5c72ca0c463a39cf87818ac freezes 16 units/2168 logical steps; prereg ran 16 development units only, read zero scientific outcomes and executed zero formal H128.",
-        "v0.985 fixed972001 pool reconstruction is zero-world/task-outcome-blind structural supply only: g4096 old-qualified+scalar-coupled E14/F33 (scalar-local E12/F29). It does not prove positive scalar behavior or scalar Learning."
+        "v0.985 fixed972001 pool reconstruction is zero-world/task-outcome-blind structural supply only: g4096 old-qualified+scalar-coupled E14/F33 (scalar-local E12/F29). It does not prove positive scalar behavior or scalar Learning.",
+        "v0.986 SCALAR coupling is structural only. Selected source scalar-local diagnostics are E6/8 and F4/8, but scalar local eligibility is not a gate and direct scalar delayed-credit remains HOLD."
       ]
     },
     {

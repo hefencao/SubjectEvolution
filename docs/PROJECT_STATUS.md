@@ -4,16 +4,16 @@
 
 当前 machine state 唯一入口是 `state/governance_manifest.json` 与 canonical registries。跨迭代功能/价值导航见 `docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md`。
 
-v0.985 已完成v4 D0A source-first归因。v4 formal仍保持原结论：16/16可评估、E/F D0R=0、D2=0；identifying仅E2/8、F1/8，未重跑983 family。
+v0.986 已完成 structured-field完整operation source supply纠偏，未修改shared runtime/Learning，也未执行fresh/formal H128。
 
-新定位：production structured SHARE需要 REFERENCE + ENUM + SCALAR 三字段。v0.972 source gate只覆盖前两类field geometry、generic Learning surface与SHARE output，漏掉SCALAR。冻结first8里E有3/8、F有5/8 scalar coupling结构性为0，这8个v4 formal attempt全部为0。
+固定v0.972 identity保持：256 lineages、run seed972001、ordinary birth mutation、hidden/outcome blind。新gate仅补上production SHARE第三字段：`old E/F qualification + expressed nonzero SCALAR coupling`。
 
-fixed972001、256-lineage、zero-world、hidden/outcome-blind pool重建显示：g4096旧qualified中，SCALAR structurally nonzero供给E14/F33，落在local-eligible node上的供给E12/F29。因此不是结构硬供给不足。
+供给：E g2048仅2，g4096=14，因此E first8固定为g4096 `[8,52,69,80,89,93,118,136]`；F g1024=6、g2048=17，因此F first8固定为g2048 `[1,4,21,47,67,68,74,79]`。16/16 selected source有SCALAR coupling。
 
-不直接接scalar delayed-credit：v0.969/v0.970明确只准入categorical Action/REFERENCE/ENUM decision eligibility；SCALAR只有deterministic derivative，没有已资格化的连续action credit语义。
+并行maturation已验证scientific identity不变：16×64小样本42个structural arrays byte-exact；完整重建的旧E@g4096/F@g1024 first8也与v0.972 serial snapshot 42 arrays逐byte exact。256×4096耗时从约755s降到6.48s（约116.6×）。
 
-active：`REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_TASK_IDENTIFYING_EXPERIENCE_SUPPLY_AFTER_V4_FORMAL_SOURCE_FIRST`
+active：`PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_SUPPLY_AFTER_V4`
 
-next：`PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_SUPPLY_AFTER_V4`
+next：`PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_DEVELOPMENT_H128`
 
-下一步只重做完整三字段source qualification；禁止v4 outcome筛source、formal rerun、H128 extension、scalar runtime强制正值、未资格化scalar learner。transfer/G/fitness/Selection继续HOLD。
+下一步只做development H128，验证positive SHARE attempt/identifying供给。direct scalar delayed-credit、fresh v5、transfer/G/fitness/Selection继续HOLD。

@@ -35044,6 +35044,15 @@
       "artifact_path": "studies/cognition_structured_field_ef_identifying_supply_review_v1/review.json",
       "artifact_canonical_sha256": "eb47708d16df4d5717d763fca0030aeca3718de0a565877db213369e6e76139f",
       "summary": "v4 D0A source-first attribution: incomplete three-field source qualification, not apparatus invalid. Fixed972001 pool has sufficient scalar-coupled old-qualified structural supply at g4096; scalar delayed credit remains HOLD."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-SOURCE-SUPPLY-PREFLIGHT",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "SUPPORTED",
+      "source": "docs/迭代/v0.986_structured_field_complete_operation_source_supply机械预检.md",
+      "artifact_path": "studies/cognition_structured_field_complete_operation_source_supply_preflight_v1/preflight.json",
+      "artifact_canonical_sha256": "5bd949774b1662df8bca33a3e3e468ec9b2ff473270292cdc836bec0bd143742",
+      "summary": "Fixed972001 complete three-field source supply qualified: E14@g4096 and F17@g2048, first8 frozen task-blind; 16-worker reconstruction validated byte-exact to canonical v0.972 serial source structures."
     }
   ]
 }

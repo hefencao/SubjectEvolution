@@ -1,0 +1,46 @@
+{
+  "schema": "se-cognition-structured-field-complete-operation-source-v1",
+  "source_conditioned": true,
+  "natural_prevalence_claim": false,
+  "acquired_state_included": false,
+  "run_seed": 972001,
+  "lineages": 256,
+  "gate": "v0.972 axis qualification AND expressed nonzero SCALAR structural coupling",
+  "scalar_local_eligibility_is_diagnostic_not_gate": true,
+  "E": {
+    "generation": 4096,
+    "qualified_pool": 14,
+    "selected_lineage_ordinals": [
+      8,
+      52,
+      69,
+      80,
+      89,
+      93,
+      118,
+      136
+    ]
+  },
+  "F": {
+    "generation": 2048,
+    "qualified_pool": 17,
+    "selected_lineage_ordinals": [
+      1,
+      4,
+      21,
+      47,
+      67,
+      68,
+      74,
+      79
+    ]
+  },
+  "selection_rule": "earliest frozen v0.972 checkpoint with >=8 complete-operation sources; first8 by fixed global lineage ordinal",
+  "hidden_assignment_read_during_selection": false,
+  "task_outcome_read_during_selection": false,
+  "v4_attempt_read_during_selection": false,
+  "semantic_sha256": "5c311c1ea1f35447a451fa616268b6a0264512f317324400c15cbb726f07fe5a",
+  "structural_fields_per_axis": 42,
+  "canonical_sha256": "a6274616cda9a235ca6e6e96f2a2bfc1965c853e874ba89adfc522ca5cd034ab",
+  "file_sha256": "b2d7e803a97dbac7fe9ff7383b2b2403e71c3a9505258cd22095025e78d05682"
+}
