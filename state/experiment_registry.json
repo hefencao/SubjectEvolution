@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW"
+    "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -60346,17 +60346,17 @@
     {
       "id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
       "type": "RAW_EXECUTION",
-      "status": "PLANNED_SINGLE_USE_FROZEN_PREREG_RAW_EXECUTION",
+      "status": "EXECUTION_INVALID_PRE_SOURCE_WARMUP_CAUSAL_TRACE_NO_RERUN",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Execute the exact v0.973 frozen 16-unit source-conditioned structured-field E/F H128 panel once, writing raw outcomes only and performing no D classification.",
       "parent_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL",
-      "source_doc": "docs/迭代/v0.973_structured_field_conditional_EF_donor_representation_panel预注册.md",
+      "source_doc": "docs/迭代/v0.974_structured_field_conditional_EF_raw_execution_invalid收口.md",
       "context_docs": [
+        "studies/cognition_structured_field_conditional_ef_execution_invalid_closeout_v1/closeout.json",
+        "docs/迭代/v0.974_structured_field_conditional_EF_raw_execution_invalid收口.md",
         "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v1/target.json",
-        "docs/迭代/v0.973_structured_field_conditional_EF_donor_representation_panel预注册.md",
-        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v1/preexec.py",
-        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v1/source_manifest.json"
+        "docs/迭代/v0.973_structured_field_conditional_EF_donor_representation_panel预注册.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -60374,14 +60374,71 @@
         "total_logical_task_step_calls": 2216,
         "max_workers": 16,
         "single_use": true,
-        "assessment_in_runner": false
+        "assessment_in_runner": false,
+        "invocation_return_code": 2,
+        "result_root_consumed": true,
+        "resume_retry_replacement_forbidden": true,
+        "invalid_unit_count": 16,
+        "final_raw_count": 0,
+        "simulation_instances_constructed": 16,
+        "first_step_calls_entered": 16,
+        "completed_logical_task_steps": 0,
+        "source_installs_completed": 0,
+        "H128_training_steps_completed": 0,
+        "readout_steps_completed": 0,
+        "scientific_assessment_performed": false,
+        "root_cause_class": "PRE_SOURCE_EMPTY_GRAPH_WARMUP_REQUIRES_POLICY_CAUSAL_TRACE",
+        "tick0_common_four_role_geometry_found_for_frozen_first8_F": 0,
+        "closeout_artifact_canonical_sha256": "68b56c22fcd86f8f782ce2f40defd59f1612025d1fec64de3c0e57ee254fb95e"
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION"
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned single-use execution only; no raw outcome exists at preregistration freeze.",
+      "result_summary": "Frozen single-use v0.973 runner was invoked exactly once and the namespace is consumed. All 16 units failed inside the first source-free warmup Simulation.step because empty-graph activation produced no causal trace while sampled-policy causal eligibility correctly required one. No source was installed, no logical warmup/H128/readout step completed, final_raw_count=0 and assessor was not run. This is an apparatus-invalid result, not an E/F Learning negative.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PLANNED_INVALID_EXECUTION_LIFECYCLE_INITIALIZATION_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Determine whether the existing entity/relation working-set initialization/snapshot/restore seams can construct the required neutral four-way lifecycle reference history before the first eligible policy step, without weakening sampled-policy causal-trace contracts or changing shared runtime/scorer.",
+      "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
+      "source_doc": "docs/迭代/v0.974_structured_field_conditional_EF_raw_execution_invalid收口.md",
+      "context_docs": [
+        "docs/迭代/v0.974_structured_field_conditional_EF_raw_execution_invalid收口.md",
+        "studies/cognition_structured_field_conditional_ef_execution_invalid_closeout_v1/closeout.json",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v1/target.json",
+        "docs/迭代/v0.972_structured_field_donor_source_and_reference_cue_geometry机械预检.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero scientific Simulation/H128 in the source-first review.",
+        "Do not rerun or resume the consumed v1 family.",
+        "Do not weaken sampled-policy causal-trace fail-closed behavior or fabricate empty-graph causal traces.",
+        "Audit existing working-set initialize/snapshot/from_snapshot seams before proposing any runtime change.",
+        "Do not change scorer, source coefficients, founder/mutation priors, transfer, G, fitness or Selection."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "H128_execution_authorized": false,
+        "shared_runtime_change_authorized": false,
+        "consumed_v1_result_root_reusable": false,
+        "tick0_common_four_role_geometry_found_for_frozen_first8_F": 0,
+        "next_p0": "MECHANICALLY_QUALIFY_LIFECYCLE_INITIALIZATION_OR_STOP"
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned source-first apparatus review only. No replacement family is authorized yet.",
       "next_experiment_ids": []
     }
   ]

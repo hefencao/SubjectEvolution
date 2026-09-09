@@ -10875,6 +10875,17 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
+      "status": "FREEZE_EXECUTION_INVALID_NO_RERUN_LIFECYCLE_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.974_structured_field_conditional_EF_raw_execution_invalid收口.md",
+      "decision": "Freeze v0.974 as EXECUTION_INVALID_NO_RERUN. Do not assess it as an E/F negative and do not rerun/resume/reuse its root or seeds. The uniform first-step failure is a study-apparatus conflict between source-free empty-graph warmup and the accepted sampled-policy causal-trace requirement. Because tick0/staleness0 supplies no common four-role geometry for the frozen first8 F sources, next review only existing working-set lifecycle initialization/restore seams; do not weaken runtime causal credit or expand the scorer.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST"
     }
   ]
 }

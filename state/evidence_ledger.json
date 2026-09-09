@@ -34553,6 +34553,40 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-SOURCE-CUE-GEOMETRY-PREFLIGHT"
       ],
       "claim_boundary": "Zero-H128 preregistration evidence only. It freezes source-conditioned donor structures, task identities, neutral E/F fixtures, accepted Learning credit composition, H128/readout budget and independent D assessment. It does not provide donor-learning outcomes, natural source prevalence, transfer, G, fitness or Selection evidence."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
+      "evidence_class": "EXECUTION_INVALID_CLOSEOUT",
+      "status": "PRE_SOURCE_WARMUP_CAUSAL_TRACE_INVALID_NO_RERUN",
+      "source_doc": "docs/迭代/v0.974_structured_field_conditional_EF_raw_execution_invalid收口.md",
+      "simulation_runs": 16,
+      "simulation_step_calls": 16,
+      "formal": false,
+      "findings": {
+        "closeout_canonical_sha256": "68b56c22fcd86f8f782ce2f40defd59f1612025d1fec64de3c0e57ee254fb95e",
+        "single_use_root_consumed": true,
+        "runner_return_code": 2,
+        "invalid_units": 16,
+        "uniform_error": "sampled-policy causal ancestry eligibility requires activation causal trace",
+        "final_raw_count": 0,
+        "completed_logical_task_steps": 0,
+        "source_installs_completed": 0,
+        "H128_training_steps_completed": 0,
+        "readout_steps_completed": 0,
+        "scientific_assessment_performed": false,
+        "tick0_common_four_role_geometry_found_for_frozen_first8_F": 0,
+        "rerun_forbidden": true,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.974_structured_field_conditional_EF_raw_execution_invalid收口.md",
+        "studies/cognition_structured_field_conditional_ef_execution_invalid_closeout_v1/closeout.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION"
+      ],
+      "claim_boundary": "Execution-invalid forensic evidence only. It proves the consumed v1 family failed before source install/H128 because the source-free warmup lacked an activation causal trace. It gives no E/F donor Learning, competence, carrier, transfer, G, fitness or Selection result."
     }
   ]
 }

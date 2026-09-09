@@ -1,0 +1,164 @@
+{
+  "schema": "se-cognition-structured-field-conditional-ef-execution-invalid-closeout-v1",
+  "status": "EXECUTION_INVALID_PRE_SOURCE_WARMUP_CAUSAL_TRACE_NO_RERUN",
+  "facts": {
+    "result_root_consumed": true,
+    "invocation_head_exact": true,
+    "target_exact": true,
+    "max_workers16": true,
+    "invalid_status_exact": true,
+    "final_raw_count_zero": true,
+    "invalid_unit_count16": true,
+    "all_EF_ordinals_present": true,
+    "uniform_missing_causal_trace_error": true,
+    "work_unit_count16": true,
+    "all_metrics_empty": true,
+    "all_summary_empty_object": true,
+    "raw_panel_absent": true,
+    "assessment_absent": true,
+    "rerun_forbidden": true
+  },
+  "fact_passed": 15,
+  "fact_total": 15,
+  "invocation_sha256": "d5319b920e07f534552a8c46f19ec71f0f069b6c9a9bfc176e63372254832fd4",
+  "execution_invalid_sha256": "da67372ec1c03e33e0a81a294db023b49dfffbd42cabb60f4071dd1058526461",
+  "invalid_units": [
+    {
+      "source_ordinal": 0,
+      "task": "E",
+      "task_seed": 973310001,
+      "error_type": "ValueError",
+      "error": "sampled-policy causal ancestry eligibility requires activation causal trace"
+    },
+    {
+      "source_ordinal": 0,
+      "task": "F",
+      "task_seed": 973320001,
+      "error_type": "ValueError",
+      "error": "sampled-policy causal ancestry eligibility requires activation causal trace"
+    },
+    {
+      "source_ordinal": 1,
+      "task": "E",
+      "task_seed": 973310002,
+      "error_type": "ValueError",
+      "error": "sampled-policy causal ancestry eligibility requires activation causal trace"
+    },
+    {
+      "source_ordinal": 1,
+      "task": "F",
+      "task_seed": 973320002,
+      "error_type": "ValueError",
+      "error": "sampled-policy causal ancestry eligibility requires activation causal trace"
+    },
+    {
+      "source_ordinal": 2,
+      "task": "E",
+      "task_seed": 973310003,
+      "error_type": "ValueError",
+      "error": "sampled-policy causal ancestry eligibility requires activation causal trace"
+    },
+    {
+      "source_ordinal": 2,
+      "task": "F",
+      "task_seed": 973320003,
+      "error_type": "ValueError",
+      "error": "sampled-policy causal ancestry eligibility requires activation causal trace"
+    },
+    {
+      "source_ordinal": 3,
+      "task": "E",
+      "task_seed": 973310004,
+      "error_type": "ValueError",
+      "error": "sampled-policy causal ancestry eligibility requires activation causal trace"
+    },
+    {
+      "source_ordinal": 3,
+      "task": "F",
+      "task_seed": 973320004,
+      "error_type": "ValueError",
+      "error": "sampled-policy causal ancestry eligibility requires activation causal trace"
+    },
+    {
+      "source_ordinal": 4,
+      "task": "E",
+      "task_seed": 973310005,
+      "error_type": "ValueError",
+      "error": "sampled-policy causal ancestry eligibility requires activation causal trace"
+    },
+    {
+      "source_ordinal": 4,
+      "task": "F",
+      "task_seed": 973320005,
+      "error_type": "ValueError",
+      "error": "sampled-policy causal ancestry eligibility requires activation causal trace"
+    },
+    {
+      "source_ordinal": 5,
+      "task": "E",
+      "task_seed": 973310006,
+      "error_type": "ValueError",
+      "error": "sampled-policy causal ancestry eligibility requires activation causal trace"
+    },
+    {
+      "source_ordinal": 5,
+      "task": "F",
+      "task_seed": 973320006,
+      "error_type": "ValueError",
+      "error": "sampled-policy causal ancestry eligibility requires activation causal trace"
+    },
+    {
+      "source_ordinal": 6,
+      "task": "E",
+      "task_seed": 973310007,
+      "error_type": "ValueError",
+      "error": "sampled-policy causal ancestry eligibility requires activation causal trace"
+    },
+    {
+      "source_ordinal": 6,
+      "task": "F",
+      "task_seed": 973320007,
+      "error_type": "ValueError",
+      "error": "sampled-policy causal ancestry eligibility requires activation causal trace"
+    },
+    {
+      "source_ordinal": 7,
+      "task": "E",
+      "task_seed": 973310008,
+      "error_type": "ValueError",
+      "error": "sampled-policy causal ancestry eligibility requires activation causal trace"
+    },
+    {
+      "source_ordinal": 7,
+      "task": "F",
+      "task_seed": 973320008,
+      "error_type": "ValueError",
+      "error": "sampled-policy causal ancestry eligibility requires activation causal trace"
+    }
+  ],
+  "simulation_instances_constructed": 16,
+  "first_step_calls_entered": 16,
+  "completed_logical_task_steps": 0,
+  "source_installs_completed": 0,
+  "H128_training_steps_completed": 0,
+  "readout_steps_completed": 0,
+  "scientific_assessment_performed": false,
+  "result_root_consumed": true,
+  "rerun_resume_replacement_forbidden": true,
+  "root_cause": {
+    "class": "PRE_SOURCE_EMPTY_GRAPH_WARMUP_REQUIRES_POLICY_CAUSAL_TRACE",
+    "warmup_order": "Simulation constructed -> task identities -> source-free sim.step -> source install",
+    "activation_behavior": "empty SubjectGraph returns before activation causal trace is created",
+    "eligibility_behavior": "sampled-policy causal ancestry eligibility is enabled by task config and requires same-tick activation causal trace",
+    "failure_boundary": "first source-free warmup sim.step before source install, pre-readout and pre-H128",
+    "scientific_interpretation": "apparatus invalid; no E/F donor Learning or representation verdict"
+  },
+  "tick0_repair_search": {
+    "frozen_first8_F_sources_checked": 8,
+    "existing_neutral6d_tick0_common_four_role_geometry_found": 0,
+    "interpretation": "removing warmup without replacing lifecycle initialization is not a valid repair"
+  },
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST",
+  "claim_boundary": "Execution bookkeeping/forensic closeout only. The single-use v1 namespace is consumed and cannot be retried or resumed. All 16 units failed inside the first source-free warmup step before source installation, pre-readout, H128 or any scientific raw. No D classification is legal. The failure identifies a study-apparatus lifecycle-clock/causal-trace incompatibility, not a SubjectVM capability negative.",
+  "canonical_sha256": "68b56c22fcd86f8f782ce2f40defd59f1612025d1fec64de3c0e57ee254fb95e"
+}
