@@ -37,16 +37,16 @@
   ],
   "active_research_line": "SUBJECT-VM-GRAPH-OWNED-STRUCTURED-OPERATION-FIELD-READOUT",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST",
-    "status": "COMPLETE_GENERAL_FIXED_OPERATION_CODEBOOK_GAP_SUPPORTED_EXISTING_OWNERS_PARTIAL_STRUCTURED_OPERATION_FIELD_READOUT_DESIGN_ADMITTED",
-    "purpose": "Separate final physical actuator discreteness from internal fixed codebook semantics and audit existing owners; admit only a general graph-owned structured operation-field readout design.",
-    "next_p0": "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
+    "id": "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+    "status": "COMPLETE_TYPED_DESCRIPTOR_STRUCTURED_FIELD_READOUT_SELECTED_EXISTING_CAUSAL_LEARNING_CREDIT_REUSED_MECHANICAL_PREFLIGHT_NEXT",
+    "purpose": "Compare dense, low-rank and option-conditioned field readouts and freeze the symmetry/ownership/credit design for a general SubjectGraph final-actuator field boundary.",
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST",
+  "active_experiment_id": "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
   "next_experiment_ids": [
-    "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
   ],
-  "active_iteration_source": "docs/迭代/v0.966_operation_codebook_dynamic_parameter_choice_representation_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.967_graph_owned_structured_operation_field_readout设计.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -122,7 +122,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW"
+    "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -151,7 +151,8 @@
     "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-DONOR-VOCABULARY-REENTRY-DESIGN",
     "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN",
-    "DEC-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW"
+    "DEC-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW",
+    "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -287,15 +288,16 @@
       "DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY",
       "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST",
       "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION",
-      "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST"
+      "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST",
+      "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
     ],
     "context_docs": [
+      "docs/迭代/v0.967_graph_owned_structured_operation_field_readout设计.md",
+      "studies/cognition_structured_operation_field_readout_design_v1/design.json",
       "docs/迭代/v0.966_operation_codebook_dynamic_parameter_choice_representation_source-first审查.md",
-      "studies/cognition_operation_codebook_dynamic_parameter_choice_review_v1/review.json",
-      "docs/迭代/v0.965_split_axis_donor_vocabulary_supply设计.md",
-      "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
-      "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md",
-      "docs/迭代/v0.522_role-neutral_current-observed_entity_targeted_move_social_owner_admission_source-first审查.md",
+      "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md",
+      "docs/迭代/v0.897_autonomous_dual_parameter_role_native_writer机械预检.md",
+      "docs/迭代/v0.898_autonomous_dual_parameter_learned_heldout_identity_readback机械预检.md",
       "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
       "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md"
     ],
@@ -399,6 +401,6 @@
     "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN"
   ],
-  "active_decision_id": "DEC-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW",
-  "active_experiment_source_doc": "docs/迭代/v0.966_operation_codebook_dynamic_parameter_choice_representation_source-first审查.md"
+  "active_decision_id": "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN",
+  "active_experiment_source_doc": "docs/迭代/v0.967_graph_owned_structured_operation_field_readout设计.md"
 }

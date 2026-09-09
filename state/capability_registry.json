@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "ACTIVE_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT_DESIGN",
+      "status": "ACTIVE_STRUCTURED_OPERATION_FIELD_READOUT_MECHANICAL_PREFLIGHT",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED_PARTIAL_CHAIN",
-      "claim": "Donor Learning/write and bounded same-slot reuse remain component-positive, but reusable split-axis donor source supply is blocked upstream by the current literal parameter codebook. v0.966 confirms this is a general output-representation issue: ordinary Action already accepts continuous SubjectGraph evidence before categorical physical choice, whereas target/argument candidates still require exact-positive preformed codewords. Existing owners are partial only, so the active D boundary is a design comparison for a unified graph-owned structured operation-field readout.",
+      "claim": "The active representation route now has a selected general design rather than an E/F-specific decoder: fixed physical enum fields may have complete output vocabularies, dynamic references use one descriptor-conditioned slot-permutation-equivariant scorer, and continuous values are separate. The readout remains SubjectGraph-owned and preserves ordinary Action authority. Existing sampled-policy score-function eligibility and activation causal trace provide the intended Learning-credit path into existing node/edge learned state. This design is not yet a shared mechanism; zero-world mechanical qualification is next.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1514,7 +1514,8 @@
         "docs/迭代/v0.965_split_axis_donor_vocabulary_supply设计.md",
         "docs/迭代/v0.604_generic_subject_vm_semantic_ingress_capacity_and_horizontal_knowledge_realign_source-first审查.md",
         "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
-        "docs/迭代/v0.966_operation_codebook_dynamic_parameter_choice_representation_source-first审查.md"
+        "docs/迭代/v0.966_operation_codebook_dynamic_parameter_choice_representation_source-first审查.md",
+        "docs/迭代/v0.967_graph_owned_structured_operation_field_readout设计.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
@@ -1545,16 +1546,18 @@
         "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
         "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
         "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT",
-        "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW"
+        "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW",
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN"
       ],
-      "emergence_role": "D remains upstream. The active question is how SubjectGraph-owned internal state can score bounded physical operation fields without one literal trace port per alternative, while ordinary Action authority, physical masks, exploration, causal Learning credit and Knowledge/ThoughtToken separation remain explicit. T/P/R/C/Selection stay downstream.",
+      "emergence_role": "D remains upstream. The next unit tests whether the selected typed structured-field readout is mechanically coherent without shared implementation: all fixed enum options reachable without per-option node hosts, dynamic targets permutation-equivariant, field exploration/credit counter-based and causal, Action unchanged, and ThoughtToken/packet/legacy pre-mask controls exact. T/P/R/C/Selection remain downstream.",
       "limits": [
-        "v0.966 is zero-Simulation architecture evidence; it does not qualify E/F Learning or select a decoder implementation.",
-        "Ordinary sampled Action remains the existing policy authority; a structured field readout may parameterize a compatible Action but cannot resample or override it.",
-        "ObjectiveItem stores parameter/outcome provenance but current 86D input intentionally keeps candidate action/argument echo off; reopening derived echo is not an allowed representation repair.",
-        "Signal target projection and subject-object slot/channel scorers are mechanical precedents only and cannot be promoted directly into the unified cognition owner.",
-        "Physical masks and field identities may be runtime-owned; semantic scores must be SubjectGraph-owned, target selection permutation-equivariant, and hidden X/Y/history/outcome cannot rank options.",
-        "No shared implementation, node/trace expansion, GenomeOrganization rescue, H128, transfer, G or Selection is authorized until the design and later mechanism admission close."
+        "v0.967 is design-only and zero-Simulation; no shared runtime mechanism or E/F competence is claimed.",
+        "Fixed enum identity is allowed only because it is physical actuator ABI; no hidden X/Y, receiver-room, outcome/history or designer utility enters scores.",
+        "Dynamic reference scorer excludes slot index and numeric stable-ID embeddings; exact target identity remains a sampled structural sidecar.",
+        "The selected first semantic reference is full descriptor-conditioned form; low-rank is deferred to a separately validated optimization so rank cannot become a new logic-width bottleneck.",
+        "Field decision credit is designed to reuse existing policy eligibility/causal trace; no new persistent field-specific learner tensor is admitted.",
+        "Legacy candidate/pre-mask hypothetical evaluation and 24D ThoughtToken/packet remain controls; their retirement or migration requires later independent authority.",
+        "H128, transfer, G and Selection remain HOLD."
       ]
     },
     {

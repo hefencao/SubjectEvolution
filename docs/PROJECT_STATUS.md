@@ -8,41 +8,43 @@
 
 ## 1. 当前任务
 
-v0.966 已完成 operation-codebook / dynamic parameter-choice source-first 审查。关键结论不是“E/F 需要一个新 decoder”，而是确认了一个更一般的 output-representation gap：ordinary Action 本来就是 `SubjectGraph continuous potentials → policy logits → physical mask → categorical Action`，并不要求 internal exact-one codeword；但 parameterized target/argument 仍要求 fixed exact-positive candidate ports。
+v0.967 已完成 graph-owned structured operation-field readout 设计。三类候选都做了source-level比较：dense per-field heads 对 fixed physical enum 合法但不能直接用于dynamic target；low-rank可省storage/compute但rank与option embedding会引入新的几何先验，因此只保留为后续parity-proven优化；一般owner选择 **typed descriptor-conditioned shared scorer**。
 
-现有 owner 均只覆盖部分职责：ObjectiveItem 保存 action/target/argument/outcome provenance，却在 current86D profile 中故意不把 candidate-context echo 回 graph；signal target projection 是 disabled、SIGNAL-specific 且仍为 one-port-per-slot 稀疏几何；subject-object slot/channel scorer 属于独立 inherited policy owner；fixed-first partner 不是 evolvable cognition。没有一个现有 owner完成统一的 `graph state → bounded physical field scores → mask/sample → target/argument/value → settlement → exact causal credit`。
+核心不是“给E/F一个四分类头”，而是冻结不同physical field应有的不同symmetry：fixed raw/energy coordinate是稳定actuator ABI，可完整暴露所有categorical choices；entity target是动态reference set，必须使用同一shared scorer，slot index与numeric stable ID不得进入semantic score；continuous amount独立于categorical coordinate。统一数学形式为 `q_f = graph_state × graph-owned readout coefficients`、`score_i = neutral descriptor_i · q_f`。
 
-因此本轮只准入下一**设计单元**，不准入 shared mechanism。必须比较 dense per-field heads、low-rank latent→field readout、option-conditioned shared scorer，并同时设计 exploration、continuous value、causal eligibility/Learning credit、pre-mask hypothetical evaluation 与 ThoughtToken/Knowledge 分离。
+Learning不新增第二persistent learner：field categorical draw复用ordinary Action已有的score-function eligibility数学，再通过current-tick activation causal trace把target/argument component分别映回现有node/edge policy eligibility，之后仍由graph-owned feedback modulation更新existing learned bias/edge gates。pre-mask hypothetical candidate route与final actuation显式拆开，legacy codebook继续作为control。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST`
+active experiment：`DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT`
 
-next：`DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT`
+next：`PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT`
 
 ## 2. 当前网络结构
 
-- unified Subject Graph production cognition input仍是既有86D fact-only schema；ObjectiveItem world feedback可见，但candidate Action/argument、target/parent/relation derived echo在current profile中关闭。
-- ordinary Action output由多个graph node连续累加到8维potentials，再进入existing policy logits与counter-based categorical sampling；physical mask由runtime拥有。
-- ThoughtEvent/trace token宽24；legacy parameterized candidate仍把24D surface作为fixed operation codebook的一部分：8 Action ports、5 argument ports，并要求exact-one/at-most-one positive。
-- final intent merge不让candidate重选Action：只有candidate Action与ordinary sampled Action一致时，target/argument才附着。
-- ObjectiveItem已持久保存parameter/outcome provenance；working-set stable identity与world actuator parameter resolver继续有效。
+- unified SubjectGraph input仍为86D fact-only；ObjectiveItem candidate-context derived echo保持OFF。
+- ordinary Action仍由graph continuous potentials叠加到policy logits，再由existing physical mask + counter-based categorical sampler选择；新field readout不能改变Action。
+- selected readout设计直接从current graph node state形成field query，不使用24D operation-token coordinate作为parameter code。
+- fixed ENUM field完整暴露physical coordinate identity但不带task answer；dynamic REFERENCE field对option rows共享同一scorer，stable ID只在sample后作为sidecar；SCALAR value独立projection。
+- existing policy-decision eligibility / causal activation trace / feedback plasticity继续是lifetime Learning owner；首版不新增target/argument learned tensor。
+- legacy candidate/pre-mask exact codebook、24D ThoughtToken/epistemic packet、86D input均保持compatibility control。
 
 ## 3. 当前能力边界
 
 | 层 | 当前判断 | 处置 |
 |---|---|---|
-| ordinary Action continuous evidence → discrete choice | existing production route | FOUNDATION / reuse pattern |
-| autonomous full operation + dual parameter local Learning | v0.897 dual write19/19 | POSITIVE component |
-| same-slot learned heldout reuse | v0.898 full candidate6/19 | POSITIVE bounded |
-| axis-complete literal donor vocabulary | deep U0 262,144 births：E/F complete均0，max alternatives=2 | UNQUALIFIED / stop same-geometry search |
-| existing dynamic target/argument owner | ObjectiveItem / target projection / object scorer各只覆盖部分 | **GAP SUPPORTED** |
-| structured operation-field readout architecture | v0.966准入设计比较，尚未选实现 | **ACTIVE DESIGN** |
-| controlled receiver learned-content use | v0.904/v0.906 7/7 | POSITIVE component |
-| directional communication Selection | C8e 4/8 vs gate7/8 | CLEAN NEGATIVE / HOLD |
-| E/F H128, T/P/R/C/G | field readout/representation未关闭 | HOLD |
+| ordinary Action continuous evidence → discrete choice | production existing | FOUNDATION |
+| literal axis-complete donor vocabulary | deep U0 262,144 births E/F=0 | STOP same-geometry search |
+| dense per-field output | fixed enum合理，dynamic reference slot-specific | ENUM special case only |
+| low-rank latent field readout | 可压缩，但rank/embedding可能成为新先验 | DEFER optimization |
+| option-conditioned shared reference scorer | symmetry/owner/credit合同已冻结 | **SELECTED DESIGN** |
+| continuous value | 与categorical coordinate分离 | SELECTED DESIGN |
+| field causal Learning | 复用score-function + causal trace + existing plasticity | DESIGN-SUPPORTED / mechanics pending |
+| receiver learned-content use | v0.904/v0.906 component positive | POSITIVE bounded |
+| directional communication Selection | C8e clean negative | HOLD |
+| E/F H128, transfer, G | field mechanism尚未mechanically qualified | HOLD |
 
 ## 4. 下一动作
 
-设计 general graph-owned structured operation-field readout。至少比较 dense per-field heads、low-rank latent→field readout、option-conditioned shared scorer，不能先挑一个看起来最容易过E/F的方案。设计必须保持 ordinary sampled Action authority；runtime只允许提供physical option descriptors/masks与counter-based sampling，不得用residual、hidden X/Y、historical success或observer outcome排序semantic utility。target slot必须 permutation-equivariant，raw channel只代表physical ABI；continuous value与categorical coordinate分离。还必须把exploration、sampled-choice causal eligibility、Learning/credit、pre-mask hypothetical evaluation以及24D ThoughtToken/Knowledge packet解耦一起冻结，再决定是否需要shared implementation。
+做 zero-world / study-local structured-field readout mechanical preflight，不改shared runtime：验证5-way ENUM不需per-option node host即可全部可达且zero-score为task-blind uniform exploration；REFERENCE row/sidecar permutation exact equivariant且hidden G receiver-room不泄漏；Action output/RNG exact unchanged；target/argument field draws使用独立counter identity；continuous value与coordinate分离；field score-function eligibility可exact重构并分别cut target/argument，且可沿existing causal trace落回node/edge learned target；86D、24D packet、legacy pre-mask route保持exact；最后量化vectorized memory/compute。若这些mechanics任一不成立，不进入shared implementation。
 
 ## 5. 类型化任务进度树
 

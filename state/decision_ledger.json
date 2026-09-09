@@ -10791,6 +10791,18 @@
         "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW"
       ],
       "next_p0": "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN",
+      "experiment_id": "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+      "status": "STRUCTURED_OPERATION_FIELD_READOUT_MECHANICAL_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.967_graph_owned_structured_operation_field_readout设计.md",
+      "decision": "Select a typed descriptor-conditioned SubjectGraph final-actuator readout. Fixed physical enums may expose complete categorical output surfaces because their identities are actuator ABI; dynamic references must use one shared option-conditioned scorer over already-authorized neutral descriptors with no slot-index or numeric stable-ID semantics; continuous payload is a separate bounded projection. Preserve ordinary sampled Action authority, split final field actuation from the legacy pre-mask hypothetical candidate route, reuse existing categorical score-function/current-tick causal-trace Learning credit, and keep 86D/24D/packet compatibility. Low-rank remains a later parity-proven performance optimization, not the first semantic authority.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW",
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST",
+  "active_experiment_id": "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
   "next_experiment_ids": [
-    "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
   ],
   "experiments": [
     {
@@ -59841,15 +59841,18 @@
     {
       "id": "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
       "type": "DESIGN",
-      "status": "PLANNED_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT_DESIGN",
-      "evidence_class": "DESIGN",
+      "status": "COMPLETE_TYPED_DESCRIPTOR_STRUCTURED_FIELD_READOUT_SELECTED_EXISTING_CAUSAL_LEARNING_CREDIT_REUSED_MECHANICAL_PREFLIGHT_NEXT",
+      "evidence_class": "SOURCE_FIRST_DESIGN",
       "new_mechanism": false,
       "purpose": "Compare general SubjectGraph-owned structured operation-field readout architectures that separate internal representation from final physical target/argument discreteness while preserving existing Action authority, exploration, causal Learning credit, permutation equivariance and bounded execution cost.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.966_operation_codebook_dynamic_parameter_choice_representation_source-first审查.md",
+      "source_doc": "docs/迭代/v0.967_graph_owned_structured_operation_field_readout设计.md",
       "context_docs": [
+        "docs/迭代/v0.967_graph_owned_structured_operation_field_readout设计.md",
         "docs/迭代/v0.966_operation_codebook_dynamic_parameter_choice_representation_source-first审查.md",
-        "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
+        "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md",
+        "docs/迭代/v0.897_autonomous_dual_parameter_role_native_writer机械预检.md",
+        "docs/迭代/v0.898_autonomous_dual_parameter_learned_heldout_identity_readback机械预检.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md"
       ],
@@ -59865,17 +59868,76 @@
       ],
       "protocol": {
         "simulation_runs_authorized": 0,
+        "simulation_step_calls": 0,
+        "fresh_identity_runs": 0,
+        "shared_runtime_change": false,
+        "artifact_canonical_sha256": "736abc39522efb15d13d9a0bebde883f5e1dff504d92a8778eb1254f99cc7ccb",
+        "selected_design": "GRAPH_OWNED_TYPED_DESCRIPTOR_FIELD_READOUT_V1",
+        "fixed_enum_complete_physical_output_surface_allowed": true,
+        "dynamic_reference_requires_shared_option_scorer": true,
+        "dynamic_reference_slot_index_feature_allowed": false,
+        "continuous_value_separate_from_categorical_coordinate": true,
+        "ordinary_action_authority_preserved": true,
+        "existing_policy_score_function_and_causal_trace_reused": true,
+        "new_persistent_field_learning_tensor_required": false,
+        "pre_mask_hypothetical_route": "LEGACY_CONTROL_SPLIT_FROM_FINAL_ACTUATION",
+        "thought_token_packet_change_authorized": false,
+        "shared_runtime_change_authorized": false,
+        "H128_authorized": false,
+        "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW",
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Three architectures were compared. Dense per-option heads are retained only as the legitimate fixed-ENUM special case; low-rank latent readout is deferred to a parity-proven optimization because rank/embedding geometry can become a new semantic prior; a typed descriptor-conditioned shared scorer is selected for the general owner, with dynamic references scored by one slot-permutation-equivariant shared function, fixed physical enums exposed completely at the actuator boundary, and continuous values projected separately. Existing sampled-policy score-function eligibility and current-tick causal trace can carry field Learning credit into existing node/edge learned state, so no second persistent learner is designed.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT_MECHANICAL_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Study-local zero-world mechanical preflight for the selected typed descriptor field readout: prove fixed-enum reachability without per-option node hosts, dynamic-reference permutation equivariance, task-blind counter-based exploration, Action authority preservation, separate continuous value, exact field score-function eligibility/causal-trace credit, legacy codebook/ThoughtToken compatibility, and vectorized bounded cost before any shared mechanism admission.",
+      "parent_experiment_id": "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+      "source_doc": "docs/迭代/v0.967_graph_owned_structured_operation_field_readout设计.md",
+      "context_docs": [
+        "docs/迭代/v0.967_graph_owned_structured_operation_field_readout设计.md",
+        "docs/迭代/v0.966_operation_codebook_dynamic_parameter_choice_representation_source-first审查.md",
+        "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
+        "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-world/study-local only; shared runtime/config remains unchanged.",
+        "Prototype must use current graph state and already-authorized pre-action descriptors only; no hidden X/Y, receiver-room matrix, outcome/history or numeric stable-ID embedding.",
+        "Ordinary sampled Action and its RNG identity must be byte-equivalent; field draws use independent counter identity.",
+        "REFERENCE scorer must be exactly equivariant to option-row/sidecar permutation and cannot use slot-index weights.",
+        "ENUM zero-score must expose all physically valid coordinates with neutral categorical exploration, not a task-biased default.",
+        "Target and argument eligibility components must reconstruct separately before optional accumulation into existing policy eligibility; no new persistent learner tensor.",
+        "86D input, 24D ThoughtToken/packet bytes and legacy exact candidate/pre-mask route remain exact controls.",
+        "Do not proceed to shared implementation if vectorized memory/compute or causal-credit ownership is not bounded/clear."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
         "source_first_only": true,
-        "parent_artifact_sha256": "704aabe30f215a054fc264199e9bebeea67e5ff0ec3939a7683253cb51ca0791",
+        "parent_artifact_sha256": "736abc39522efb15d13d9a0bebde883f5e1dff504d92a8778eb1254f99cc7ccb",
+        "study_local_prototype_only": true,
         "new_mechanism_admitted": false,
         "production_default_change_authorized": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW"
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned architecture design comparison only; no implementation or E/F execution is authorized.",
+      "result_summary": "Planned study-local mechanical preflight only; no shared implementation or E/F execution is authorized.",
       "next_experiment_ids": []
     }
   ]

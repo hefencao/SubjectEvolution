@@ -34120,6 +34120,42 @@
         "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation source/architecture review. It supports a general output-representation gap and admits only a design comparison for a SubjectGraph-owned structured operation-field readout. It does not select an architecture, modify runtime, qualify E/F Learning, or authorize transfer/G/Selection."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN",
+      "experiment_id": "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+      "evidence_class": "SOURCE_FIRST_DESIGN",
+      "status": "TYPED_DESCRIPTOR_FIELD_READOUT_SELECTED_MECHANICAL_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.967_graph_owned_structured_operation_field_readout设计.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "736abc39522efb15d13d9a0bebde883f5e1dff504d92a8778eb1254f99cc7ccb",
+        "source_facts": "24/24",
+        "design_contracts": "28/28",
+        "selected_design": "GRAPH_OWNED_TYPED_DESCRIPTOR_FIELD_READOUT_V1",
+        "dense_heads_disposition": "FIXED_ENUM_SPECIAL_CASE_ONLY",
+        "low_rank_disposition": "DEFER_PARITY_PROVEN_OPTIMIZATION",
+        "dynamic_reference_disposition": "OPTION_CONDITIONED_SHARED_SCORER",
+        "ordinary_action_authority_preserved": true,
+        "existing_causal_learning_credit_reused": true,
+        "pre_mask_route_split_as_legacy_control": true,
+        "thought_token_packet_change": false,
+        "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
+      },
+      "artifacts": [
+        "docs/迭代/v0.967_graph_owned_structured_operation_field_readout设计.md",
+        "studies/cognition_structured_operation_field_readout_design_v1/design.json",
+        "studies/cognition_structured_operation_field_readout_design_v1/design.py",
+        "studies/cognition_structured_operation_field_readout_design_v1/test_design.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-QUALIFICATION-DESIGN",
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-LEARNED-HELDOUT-READBACK"
+      ],
+      "claim_boundary": "Zero-Simulation design evidence. It selects symmetry/ownership/credit contracts for a general final-actuator structured field readout, but does not implement the mechanism, add observation facts, qualify E/F Learning, alter ThoughtToken/packet semantics, or authorize transfer/G/Selection."
     }
   ]
 }
