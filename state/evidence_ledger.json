@@ -34859,6 +34859,46 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V3"
       ],
       "claim_boundary": "Execution-invalid forensic evidence only. It establishes a single post-H128 F4 reference-surface apparatus failure after 15 complete raw units; it does not establish E/F donor competence or negative Learning evidence."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-POST-H128-REFERENCE-CAPACITY-CONTENTION-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_POST_H128_REFERENCE_CAPACITY_CONTENTION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_MECHANICAL_REVIEW",
+      "status": "POST_H128_TRANSIENT_PROVENANCE_CAPACITY_CONTENTION_CONFIRMED",
+      "source_doc": "docs/迭代/v0.981_structured_field_EF_post_H128_reference_capacity_contention_source-first审查.md",
+      "simulation_runs": 1,
+      "simulation_step_calls": 140,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "5739256b4b9adf9a6deb96113587b5e29bc7748b718b6078a1bb8ed6f8b31a1b",
+        "development_seed": 981420005,
+        "authoritative_H128_steps": 128,
+        "post_readout_arms": 8,
+        "surface_drift_arms": 8,
+        "learned_delta_l1": 0.0,
+        "entity_reference_capacity_total": 5,
+        "external_reference_slots": 4,
+        "F_heldout_reference_count": 4,
+        "extra_reference_entity_id": 6,
+        "extra_reference_is_training_entity": true,
+        "missing_heldout_union": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "formal_partial_raw_assessed": false,
+        "selected_next": "FRESH_TRANSIENT_EPISODE_LIFETIME_LEARNED_DELTA_READOUT_PREFLIGHT"
+      },
+      "artifacts": [
+        "docs/迭代/v0.981_structured_field_EF_post_H128_reference_capacity_contention_source-first审查.md",
+        "studies/cognition_structured_field_ef_post_h128_reference_capacity_contention_review_v1/review.json",
+        "studies/cognition_structured_field_ef_post_h128_reference_capacity_contention_review_v1/review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V3-RAW-EXECUTION-INVALID"
+      ],
+      "claim_boundary": "Development/source-first attribution only. It identifies a transient-provenance/reference-capacity assay conflict and does not classify v3 partial raw or claim transient cognition is globally unnecessary."
     }
   ]
 }

@@ -10954,6 +10954,17 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V3-RAW-EXECUTION-INVALID"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_POST_H128_REFERENCE_CAPACITY_CONTENTION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STRUCTURED-FIELD-EF-POST-H128-REFERENCE-CAPACITY-CONTENTION-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_POST_H128_REFERENCE_CAPACITY_CONTENTION_SOURCE_FIRST",
+      "status": "SELECT_FRESH_TRANSIENT_LIFETIME_LEARNED_DELTA_READOUT_PREFLIGHT",
+      "source_doc": "docs/迭代/v0.981_structured_field_EF_post_H128_reference_capacity_contention_source-first审查.md",
+      "decision": "Treat the v3 F4 failure as an assay episode-boundary conflict: four heldout references exactly fill the four external slots and ordinary production ThoughtEvent provenance legitimately evicts one. Reject capacity expansion, provenance suppression and assert relaxation; hold pairwise redesign. Next mechanically preflight a fresh transient readout episode that preserves the hereditary graph and only the existing lifetime node/edge learned deltas, with ordinary provenance still active.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-POST-H128-REFERENCE-CAPACITY-CONTENTION-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_FRESH_TRANSIENT_LEARNED_DELTA_READOUT"
     }
   ]
 }

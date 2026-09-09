@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3_RAW",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_POST_H128_REFERENCE_CAPACITY_CONTENTION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_POST_H128_REFERENCE_CAPACITY_CONTENTION_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_FRESH_TRANSIENT_LEARNED_DELTA_READOUT"
   ],
   "experiments": [
     {
@@ -60816,15 +60816,16 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_POST_H128_REFERENCE_CAPACITY_CONTENTION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PLANNED_POST_H128_REFERENCE_CAPACITY_CONTENTION_REVIEW",
+      "status": "COMPLETE_POST_H128_TRANSIENT_PROVENANCE_CAPACITY_CONTENTION_CONFIRMED_FRESH_TRANSIENT_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Determine whether the v3 F4 post-H128 surface drift is caused by ordinary transient ThoughtEvent provenance competing with the four heldout references in the existing four-external-slot working set, and choose a task-general readout episode boundary without widening the network or suppressing ordinary provenance.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3_RAW",
-      "source_doc": "docs/迭代/v0.980_structured_field_conditional_EF_v3_raw_execution_invalid收口.md",
+      "source_doc": "docs/迭代/v0.981_structured_field_EF_post_H128_reference_capacity_contention_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.980_structured_field_conditional_EF_v3_raw_execution_invalid收口.md",
-        "studies/cognition_structured_field_conditional_ef_v3_execution_invalid_closeout_v1/closeout.json"
+        "docs/迭代/v0.981_structured_field_EF_post_H128_reference_capacity_contention_source-first审查.md",
+        "studies/cognition_structured_field_ef_post_h128_reference_capacity_contention_review_v1/review.json",
+        "docs/迭代/v0.980_structured_field_conditional_EF_v3_raw_execution_invalid收口.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -60838,14 +60839,65 @@
         "simulation_runs_authorized": 0,
         "formal_H128_authorized": false,
         "shared_runtime_change_authorized": false,
+        "v3_partial_raw_pooling": false,
+        "development_seed": 981420005,
+        "development_H128_steps": 128,
+        "post_readout_arms": 8,
+        "surface_drift_arms": 8,
+        "learned_delta_l1": 0.0,
+        "entity_reference_capacity_total": 5,
+        "external_reference_slots": 4,
+        "F_simultaneous_heldout_refs": 4,
+        "extra_reference_entity_id": 6,
+        "artifact_canonical_sha256": "5739256b4b9adf9a6deb96113587b5e29bc7748b718b6078a1bb8ed6f8b31a1b",
+        "selected_next": "FRESH_TRANSIENT_EPISODE_LIFETIME_LEARNED_DELTA_READOUT_PREFLIGHT"
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V3-RAW-EXECUTION-INVALID",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-POST-H128-REFERENCE-CAPACITY-CONTENTION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Development attribution confirms the v3 F4 post-H128 drift is working-set capacity contention, not learned-delta error: four external slots are exactly filled by four heldouts, while ordinary selected-event provenance writes training entity6 and evicts a heldout; all8 post arms drift even with learned-delta L1=0. Next is a mechanical fresh-transient/lifetime-learned-delta readout preflight, not a formal replacement.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_FRESH_TRANSIENT_LEARNED_DELTA_READOUT"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_FRESH_TRANSIENT_LEARNED_DELTA_READOUT",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_FRESH_TRANSIENT_LEARNED_DELTA_READOUT_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Qualify a readout episode boundary that preserves the hereditary graph and existing lifetime feedback-plasticity deltas while reinitializing only task-episodic/transient SubjectVM owners before heldout readout, without increasing reference capacity or suppressing ordinary provenance.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_POST_H128_REFERENCE_CAPACITY_CONTENTION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.981_structured_field_EF_post_H128_reference_capacity_contention_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.981_structured_field_EF_post_H128_reference_capacity_contention_source-first审查.md",
+        "studies/cognition_structured_field_ef_post_h128_reference_capacity_contention_review_v1/review.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "No fresh formal H128 or consumed-family reuse.",
+        "Map transient-owner/reset APIs before implementation; do not hand-clear broad SubjectVM state.",
+        "Preserve exact hereditary source and lifetime node/edge learned deltas; intact/cut may differ only in those learned deltas.",
+        "Do not increase shared entity-reference capacity or disable ordinary ThoughtEvent provenance.",
+        "Keep world/body context paired across readout arms.",
+        "No transfer/G/fitness/Selection."
+      ],
+      "protocol": {
+        "formal_H128_authorized": false,
+        "shared_runtime_change_authorized": false,
+        "capacity_change_authorized": false,
+        "provenance_suppression_authorized": false,
         "v3_partial_raw_pooling": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V3-RAW-EXECUTION-INVALID"
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-POST-H128-REFERENCE-CAPACITY-CONTENTION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned source-first attribution/review only.",
+      "result_summary": "Planned mechanical preflight only.",
       "next_experiment_ids": []
     }
   ]

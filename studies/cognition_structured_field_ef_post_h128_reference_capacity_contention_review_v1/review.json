@@ -1,0 +1,150 @@
+{
+  "schema": "se-cognition-structured-field-ef-post-h128-reference-capacity-contention-review-v1",
+  "status": "POST_H128_TRANSIENT_PROVENANCE_CAPACITY_CONTENTION_CONFIRMED_FRESH_TRANSIENT_LEARNED_DELTA_READOUT_PREFLIGHT_NEXT",
+  "facts": {
+    "formal_v3_invalid_is_same_F4_surface_class": true,
+    "development_seed_not_formal": true,
+    "development_full_H128": true,
+    "development_full_readout_completed_when_assert_observer_only": true,
+    "development_learned_delta_zero": true,
+    "entity_reference_capacity5": true,
+    "external_reference_capacity4": true,
+    "F_fixture_requires4_heldout_refs": true,
+    "all8_post_arms_surface_drift": true,
+    "all_drift_surfaces_remain_four_options": true,
+    "extra_reference_is_training_entity6": true,
+    "missing_heldout_rotates_across_all4": true,
+    "tick128_provenance_rewrites_training6": true,
+    "owner_reference_write_is_production_path": true,
+    "owner_full_capacity_eviction_is_oldest_slot": true,
+    "lifetime_learning_writes_node_delta": true,
+    "lifetime_learning_writes_edge_delta": true,
+    "formal_partial_raw_not_assessed": true
+  },
+  "development": {
+    "seed": 981420005,
+    "formal_seeds_used": false,
+    "source_ordinal": 4,
+    "authoritative_steps": 128,
+    "learned_delta_l1": 0.0,
+    "post_readout_arms": 8,
+    "surface_drift_arms": 8,
+    "heldout_ids": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "training_ids": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "extra_external_ids": [
+      6
+    ],
+    "missing_heldout_union": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "tick128_written_entity_ids": [
+      2,
+      6,
+      9,
+      10,
+      11,
+      12
+    ],
+    "surface_examples": [
+      {
+        "tick": 128,
+        "ids": [
+          6,
+          12,
+          9,
+          10
+        ],
+        "expected": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "reference_option_count": 4
+      },
+      {
+        "tick": 128,
+        "ids": [
+          6,
+          12,
+          9,
+          10
+        ],
+        "expected": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "reference_option_count": 4
+      },
+      {
+        "tick": 128,
+        "ids": [
+          6,
+          11,
+          12,
+          9
+        ],
+        "expected": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "reference_option_count": 4
+      },
+      {
+        "tick": 128,
+        "ids": [
+          6,
+          11,
+          12,
+          9
+        ],
+        "expected": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "reference_option_count": 4
+      }
+    ]
+  },
+  "architecture": {
+    "entity_reference_capacity_total": 5,
+    "owner_slots": 1,
+    "external_reference_slots": 4,
+    "F_simultaneous_heldout_references": 4,
+    "selected_event_provenance_can_write_entity_references": true,
+    "full_capacity_policy": "evict-oldest-external-reference",
+    "feedback_plasticity_lifetime_parameter_destinations": [
+      "node_learned_bias_delta",
+      "edge_learned_forward_gate_delta"
+    ]
+  },
+  "option_review": {
+    "increase_shared_reference_capacity": "REJECT_changes_network/input ABI and source responsibility to fit assay",
+    "suppress_selected_event_provenance": "REJECT_disables ordinary cognition owner to fit assay",
+    "relax_exact_four_reference_assert": "REJECT_missing heldout option makes F estimand unidentified",
+    "reduce_F_to_pairwise_roles": "HOLD_changes four-way estimand and should be fallback only",
+    "fresh_transient_learned_delta_readout": "SELECT_MECHANICAL_PREFLIGHT separates task-episodic provenance from the already-explicit lifetime-parameter D claim while preserving ordinary provenance in the new readout episode"
+  },
+  "claim_boundary": "Development/source-first attribution only. It does not classify v3 partial raw or claim that transient memory is globally unnecessary. The selected next step applies only to the existing learned-delta-causal donor-representation assay.",
+  "next": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_FRESH_TRANSIENT_LEARNED_DELTA_READOUT",
+  "canonical_sha256": "5739256b4b9adf9a6deb96113587b5e29bc7748b718b6078a1bb8ed6f8b31a1b"
+}
