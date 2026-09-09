@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_STRUCTURED_OPERATION_FIELD_READOUT_FULL_ACCEPTED_DONOR_REACQUISITION_REVIEW_NEXT",
-      "question": "With the typed structured final-field owner now FULL-accepted, which pre-readout exact8 E/F donor-science contracts remain representation-independent, and which literal-codebook apparatus must be rebuilt before any new H128 donor acquisition?",
+      "status": "ACTIVE_V16_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY_PREFLIGHT_NEXT",
+      "question": "Can a hidden-blind v16 source profile supply causal structured-field learning surfaces, and can the existing six neutral reference facts support a four-way identity/slot-permutation target-role cue geometry without adding a new scorer?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -2385,7 +2385,7 @@
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST"
+            "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY"
           ]
         },
         {
@@ -2555,7 +2555,7 @@
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST"
+            "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY"
           ]
         },
         {
@@ -2609,7 +2609,7 @@
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST"
+            "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY"
           ]
         },
         {
@@ -2752,7 +2752,7 @@
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST"
+            "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY"
           ]
         },
         {
@@ -2849,12 +2849,12 @@
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST"
+            "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY"
           ]
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST"
+        "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY"
       ],
       "note": "v0.969 admits the generic default-off full-width final-field owner. Next is shared implementation/FULL, not another review and not E/F execution. Scalar direct delayed-credit remains explicitly outside the admitted Learning claim."
     },
@@ -6400,16 +6400,17 @@
         "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT"
       ],
       "existing_mechanisms_inadequate_reason": "Legacy operation-token routing makes discrete final parameters depend on a preformed literal per-option vocabulary, while existing target/argument owners cover only partial fields. Repeated representation/search analysis shows the first unresolved gap is a general final-actuator field owner; more task-specific operation hosts, NGLK, or a second policy network would encode the benchmark rather than repair the common boundary.",
-      "next_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST",
+      "next_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY",
       "evidence_ids": [
         "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW",
         "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN",
         "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT",
         "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION",
-        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ENGINEERING"
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ENGINEERING",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-REACQUISITION-BOUNDARY-REVIEW"
       ],
-      "priority": "P0_DONOR_REACQUISITION_BOUNDARY_REVIEW",
-      "note": "0.292.0 default-off full-width typed final-field owner is shared-engineering accepted after fresh bounded FULL 63/63, 299 core files / 5 shards, zero failure/timeout. Direct scalar-specific delayed Learning remains HOLD. Next review old exact8 E/F/H128 science against the new owner before any donor execution; transfer/G/Selection remain downstream."
+      "priority": "P0_DONOR_SOURCE_CUE_GEOMETRY_PREFLIGHT",
+      "note": "Shared final-field engineering remains accepted unchanged. v0.971 shows positive task-blind v16 source coupling but rejects the old F one-dimensional four-level energy cue as a pure role-learning apparatus under the linear reference scorer. Next test hidden-blind source qualification and four-way reachability using existing neutral descriptors before considering any scorer extension or H128."
     }
   ],
   "mechanism_admission_rule": {
@@ -6421,7 +6422,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY"
   ],
   "note": "v0.969 admits the default-off full-width graph-owned structured operation-field readout. Next is implementation with v16/v32/0.292 and bounded FULL; H128/transfer/G/Selection and scalar-specific Learning remain HOLD."
 }

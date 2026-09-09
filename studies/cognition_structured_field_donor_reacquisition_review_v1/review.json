@@ -1,0 +1,145 @@
+{
+  "schema": "se-structured-field-donor-reacquisition-boundary-review-v1",
+  "status": "OLD_EF_SCIENCE_RETAINED_LITERAL_APPARATUS_REJECTED_REFERENCE_CUE_GEOMETRY_AND_SOURCE_PREFLIGHT_NEXT",
+  "source_facts": {
+    "v0970_engineering_full_accepted": true,
+    "v0970_full_63_of_63": true,
+    "old_exact8_has_41_current_fields_except_readout": true,
+    "old_exact8_enabled_restore_not_authoritative": true,
+    "current_full_support_field_readout_disabled": true,
+    "current_full_support_field_mutation_probability_zero": true,
+    "generic_peer_node_local_inner_proposals_are_065": true,
+    "task_blind_founder_field_supply_positive": true,
+    "task_blind_E_direct_credit_surface_positive": true,
+    "task_blind_F_energy_direct_credit_surface_positive": true,
+    "single_founder_pass_initializes_at_most_one_field_coordinate": true,
+    "old_F_descriptor_geometry_rank_one": true,
+    "old_F_middle_cues_unreachable_as_unique_argmax": true,
+    "no_simulation_or_world_execution": true
+  },
+  "source_fact_passed": 14,
+  "source_fact_total": 14,
+  "review_contracts": {
+    "retain_E_raw_coordinate_responsibility_science": true,
+    "retain_F_identity_and_slot_permutation_role_science": true,
+    "retain_hidden_assignment_outcome_blindness": true,
+    "retain_full_denominator_no_support_floor": true,
+    "retain_D0R_through_D2_precedence": true,
+    "retain_learned_delta_causal_cut": true,
+    "retain_ordinary24D_carrier_requirement_for_D2": true,
+    "reject_old_exact8_snapshot_as_field_enabled_source": true,
+    "reject_old_literal_port_vocabulary_as_source_gate": true,
+    "do_not_select_sources_by_hidden_X_or_Y": true,
+    "founder_ON_remains_research_opt_in_only": true,
+    "use_065_only_as_existing_generic_inner_proposal_anchor_not_outcome_tuning": true,
+    "do_not_require_same_genotype_to_supply_E_and_F": true,
+    "do_not_treat_single_coordinate_founder_sparsity_as_learning_negative": true,
+    "reject_direct_H128_reuse_before_current_source_and_cue_preflight": true,
+    "do_not_weaken_F_to_two_extreme_roles": true,
+    "preserve_four_way_F_role_test_in_next_cue_geometry_preflight": true,
+    "prefer_existing_neutral_descriptor_geometry_before_new_scorer_mechanism": true,
+    "if_existing_6D_cannot_supply_four_reachable_neutral_roles_escalate_to_general_scorer_design": true,
+    "no_transfer_G_fitness_Selection": true
+  },
+  "review_contract_passed": 20,
+  "review_contract_total": 20,
+  "old_source_abi": {
+    "old_structural_field_count": 41,
+    "current_structural_field_count": 42,
+    "missing_from_old": [
+      "node_structured_operation_field_readout_coeff"
+    ],
+    "extra_in_old": [],
+    "only_missing_field_is_readout_slab": true
+  },
+  "task_blind_founder_source_supply": {
+    "founders": 4096,
+    "run_seed": 970001,
+    "entity_base": 970100001,
+    "subject_base": 970200001,
+    "field_enabled_only_in_research_profile": true,
+    "production_default_unchanged": true,
+    "founder_research_activation_prequalified": true,
+    "generic_inner_proposal_anchor": 0.65,
+    "base_field_probability": 0.0,
+    "candidate_field_probability": 0.65,
+    "field_initializations": 1753,
+    "founders_with_any_field_coefficient": 1753,
+    "max_nonzero_field_coefficients_per_founder": 1,
+    "mean_nonzero_field_coefficients_per_founder": 0.427978515625,
+    "E_enum0_3_coupled": 570,
+    "E_enum0_3_host_local_eligibility": 267,
+    "E_enum0_3_host_local_eligibility_and_feedback": 179,
+    "F_any_reference_coupled": 906,
+    "F_any_reference_host_local_eligibility": 443,
+    "F_any_reference_host_local_eligibility_and_feedback": 285,
+    "F_energy_ratio_reference_coupled": 150,
+    "F_energy_ratio_reference_host_local_eligibility": 69,
+    "F_energy_ratio_reference_host_local_eligibility_and_feedback": 47
+  },
+  "old_F_reference_geometry": {
+    "descriptor_names": [
+      "present",
+      "observed-current",
+      "objective-fact-present",
+      "energy-ratio",
+      "retained-reference",
+      "staleness-fraction"
+    ],
+    "old_F_energy_cues": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "old_F_only_varying_descriptor": "energy-ratio",
+    "centered_option_descriptor_rank": 1,
+    "strict_winners_for_complete_one_dimensional_query_signs": {
+      "negative_energy_query": 0,
+      "zero_query": null,
+      "positive_energy_query": 3
+    },
+    "strict_unique_winner_ordinals": [
+      0,
+      3
+    ],
+    "strict_unique_winner_count": 2,
+    "middle_cues_unique_argmax_impossible": true,
+    "interpretation": "The old four-level scalar F cue is not a pure target-role test under the accepted linear shared scorer: for any graph query the score ordering is monotone in energy, so 0.4/0.6 cannot be unique maxima."
+  },
+  "options": {
+    "rerun_old_exact8_H128": {
+      "decision": "REJECT",
+      "reason": "The old structural snapshot lacks the v16 hereditary field slab and the old literal parameter vocabulary is no longer the final-field authority."
+    },
+    "treat_uniform_field_sampling_as_learnable": {
+      "decision": "REJECT",
+      "reason": "Zero coefficients can still sample physical options, but field score adjoints into graph state are zero; exploration alone is not a donor-learning surface."
+    },
+    "reuse_old_F_four_scalar_energy_levels_unchanged": {
+      "decision": "REJECT_AS_CONFOUNDED_APPARATUS",
+      "reason": "Under a linear shared descriptor scorer, four options differing only in one scalar have only endpoint strict maxima. The fixture would conflate target-role learning with an unadmitted nonlinear option-scoring requirement."
+    },
+    "task_blind_current_v16_source_plus_four_way_reachable_neutral_F_geometry_preflight": {
+      "decision": "SELECT",
+      "reason": "First qualify source coupling and a four-way cue geometry on existing neutral descriptor facts without hidden answers or world outcomes. Only if the existing descriptor surface cannot provide four reachable roles should a generic scorer expansion be designed."
+    }
+  },
+  "decision": {
+    "classification": "DONOR_SCIENCE_REUSABLE_APPARATUS_REQUIRES_V16_SOURCE_AND_F_CUE_GEOMETRY_REPAIR",
+    "old_exact8_source_asset_reusable": false,
+    "E_scientific_axis_reusable": true,
+    "F_scientific_intent_reusable": true,
+    "F_old_energy_only_geometry_reusable": false,
+    "H128_authorized": false,
+    "new_runtime_mechanism_authorized": false,
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY"
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY",
+  "claim_boundary": "Zero-world source/representation review. It preserves the E/F donor science but shows that the old exact8 asset lacks the new hereditary field owner and that the old F one-dimensional four-level cue is not fully reachable under the accepted linear reference scorer. The fixed 4096-founder audit demonstrates positive task-blind v16 field/credit supply only; it is not prevalence, H128 competence, transfer, fitness or Selection evidence.",
+  "canonical_sha256": "ef32ce36b29a91e8157a2f54fed8be23a186b5d0affb0500022e47a65f55ba90"
+}

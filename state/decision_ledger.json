@@ -10839,6 +10839,18 @@
         "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ENGINEERING"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STRUCTURED-FIELD-DONOR-REACQUISITION-BOUNDARY",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST",
+      "status": "DONOR_SCIENCE_RETAINED_V16_SOURCE_AND_FOUR_WAY_CUE_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.971_structured_field_donor_reacquisition_boundary_source-first审查.md",
+      "decision": "Retain the representation-independent E/F donor science, hidden-assignment/full-denominator/D-typing contracts and learned-delta/24D-carrier cuts, but reject direct reuse of old exact8 source snapshots and literal-codebook apparatus. The current v16 field owner has positive task-blind source supply under the existing generic 0.65 peer node-local inner-proposal anchor, so no E/F-specific source mechanism is admitted. Separately, reject the old F four-level scalar-energy geometry as a direct current-scorer test because the accepted linear reference scorer can uniquely rank only the two endpoints. Next perform one zero-world preflight that freezes hidden-blind v16 source qualification and searches the existing neutral descriptor surface for a four-way reachable F cue geometry. If none exists, escalate to a general scorer design rather than weakening F or adding a task decoder. H128 remains HOLD.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ENGINEERING",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-REACQUISITION-BOUNDARY-REVIEW"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY"
     }
   ]
 }

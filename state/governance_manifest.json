@@ -37,16 +37,16 @@
   ],
   "active_research_line": "SUBJECT-VM-GRAPH-OWNED-STRUCTURED-OPERATION-FIELD-READOUT",
   "active_task": {
-    "id": "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
-    "status": "COMPLETE_SHARED_IMPLEMENTATION_FULL_VALIDATED_DEFAULT_OFF_ACCEPTED",
-    "purpose": "Record 0.292.0/storage-v16/runtime-v32 structured final-field shared engineering acceptance while keeping donor reacquisition and downstream transfer/Selection separate.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST",
+    "status": "COMPLETE_OLD_EF_SCIENCE_RETAINED_LITERAL_APPARATUS_REJECTED_SOURCE_CUE_PREFLIGHT_NEXT",
+    "purpose": "Close the post-v0.970 donor bridge by separating reusable E/F science from obsolete exact8/literal apparatus and an old-F reference-cue reachability confound.",
+    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY"
   },
-  "active_experiment_id": "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY"
   ],
-  "active_iteration_source": "docs/迭代/v0.970_structured_operation_field_readout工程实现.md",
+  "active_iteration_source": "docs/迭代/v0.971_structured_field_donor_reacquisition_boundary_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -122,8 +122,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION",
-    "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-IMPLEMENTATION"
+    "DEC-SUBJECT-NN-STRUCTURED-FIELD-DONOR-REACQUISITION-BOUNDARY"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -295,9 +294,12 @@
       "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
       "PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
       "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST",
-      "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
+      "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+      "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST"
     ],
     "context_docs": [
+      "studies/cognition_structured_field_donor_reacquisition_review_v1/review.json",
+      "docs/迭代/v0.971_structured_field_donor_reacquisition_boundary_source-first审查.md",
       "studies/cognition_structured_operation_field_readout_shared_implementation_v1/full_validation.json",
       "docs/迭代/v0.970_structured_operation_field_readout工程实现.md",
       "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md",

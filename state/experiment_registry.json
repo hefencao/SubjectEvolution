@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY"
   ],
   "experiments": [
     {
@@ -60109,13 +60109,15 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PLANNED_POST_IMPLEMENTATION_DONOR_REACQUISITION_BOUNDARY_REVIEW",
+      "status": "COMPLETE_OLD_EF_SCIENCE_RETAINED_LITERAL_APPARATUS_REJECTED_SOURCE_CUE_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Reconcile the pre-readout exact8 E/F donor/H128 science with the now FULL-accepted typed final-field owner, separating reusable scientific contracts from literal-codebook apparatus that must be rebuilt before any new donor training.",
       "parent_experiment_id": "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
-      "source_doc": "docs/迭代/v0.970_structured_operation_field_readout工程实现.md",
+      "source_doc": "docs/迭代/v0.971_structured_field_donor_reacquisition_boundary_source-first审查.md",
       "context_docs": [
+        "studies/cognition_structured_field_donor_reacquisition_review_v1/review.json",
+        "docs/迭代/v0.971_structured_field_donor_reacquisition_boundary_source-first审查.md",
         "docs/迭代/v0.970_structured_operation_field_readout工程实现.md",
         "studies/cognition_structured_operation_field_readout_shared_implementation_v1/full_validation.json",
         "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md",
@@ -60142,14 +60144,78 @@
         "fresh_seed_selection_authorized": false,
         "shared_runtime_change_authorized": false,
         "review_old_exact8_science_contract": true,
-        "review_old_literal_codebook_apparatus": true
+        "review_old_literal_codebook_apparatus": true,
+        "artifact_canonical_sha256": "ef32ce36b29a91e8157a2f54fed8be23a186b5d0affb0500022e47a65f55ba90",
+        "source_facts": "14/14",
+        "review_contracts": "20/20",
+        "mechanical_founder_initializations": 4096,
+        "old_exact8_source_structural_fields": 41,
+        "current_structural_fields": 42,
+        "only_missing_old_field": "node_structured_operation_field_readout_coeff",
+        "task_blind_founders_with_any_field_coefficient": 1753,
+        "task_blind_E_host_eligibility_feedback": 179,
+        "task_blind_F_energy_host_eligibility_feedback": 47,
+        "old_F_strict_unique_winner_count": 2,
+        "old_F_required_role_count": 4
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ENGINEERING"
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ENGINEERING",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-REACQUISITION-BOUNDARY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned source-first bridge review only. It will decide what remains reusable from the old exact8 E/F/H128 donor science under the new final-field owner; no H128 or fresh scientific execution is authorized.",
+      "result_summary": "Zero-world bridge review retains the E raw-coordinate responsibility science, F cross-identity/slot-permutation role science, hidden-assignment balance, full denominator and D0R→D2 typing, but rejects direct reuse of the old exact8 asset/apparatus. The v2 exact8 snapshot has 41 structural fields and is missing exactly the new v16 hereditary readout slab. A fixed task-blind 4096-founder audit using the existing generic 0.65 node-local inner-proposal anchor yields 1753 field-coupled founders, including 179 E-enum field-host+eligibility+feedback rows and 47 energy-reference counterparts. However old F options differ only by scalar energy 0.2/0.4/0.6/0.8; under the accepted linear q·descriptor scorer only the two endpoints can be strict maxima, so unchanged F would confound target-role learning with an unadmitted nonlinear scorer. H128 remains unauthorized; next mechanically qualify current v16 source supply and a four-way reachable neutral reference-cue geometry before any donor training.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_ZERO_WORLD_V16_DONOR_SOURCE_AND_FOUR_WAY_REFERENCE_CUE_GEOMETRY_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Mechanically qualify a task-blind current-v16 donor source profile and determine whether four identity-independent target roles can be made linearly reachable using only the accepted six neutral current reference descriptors, before any H128 E/F training or runtime scorer expansion.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.971_structured_field_donor_reacquisition_boundary_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.971_structured_field_donor_reacquisition_boundary_source-first审查.md",
+        "studies/cognition_structured_field_donor_reacquisition_review_v1/review.json",
+        "docs/迭代/v0.970_structured_operation_field_readout工程实现.md",
+        "docs/迭代/v0.919_role_neutral_subjectvm_founder_activation_result_source-first审查.md",
+        "docs/迭代/v0.869_post86d_donor_representation_evidence_boundary_source-first审查.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation/world-step and no H128 training in the preflight.",
+        "Use founder ON only as the already-qualified research opt-in substrate; production/default remains OFF.",
+        "The field coefficient mutation probability may use 0.65 only as the existing peer node-local inner-proposal anchor; do not tune it from E/F or source-yield outcomes.",
+        "Do not select or reject source identities using hidden X, hidden Y, training success, candidate manifestation or learned-write magnitude.",
+        "E source diagnostics must measure hidden-independent four-raw-coordinate final-field reachability/causal-credit surface rather than literal trace-port vocabulary.",
+        "F must retain four roles, new identities and slot permutation; do not reduce it to a two-extreme scalar task merely to fit the linear scorer.",
+        "Test candidate F cue geometries only from already-accepted neutral reference facts and require four strict reachable roles under current actionable-target semantics.",
+        "If no acceptable existing-6D four-way geometry exists, stop and escalate to a general reference-scorer representation design; do not add a benchmark-specific decoder.",
+        "Do not enable NGLK, GenomeOrganization, transfer, G, fitness or Selection as rescue."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "simulation_step_calls_authorized": 0,
+        "h128_execution_authorized": false,
+        "field_readout_research_enabled": true,
+        "founder_research_activation_enabled": true,
+        "field_inner_proposal_anchor": 0.65,
+        "field_inner_proposal_anchor_source": "existing generic node-local topology proposal parity",
+        "source_selection_hidden_assignment_blind": true,
+        "F_role_count": 4,
+        "existing_reference_descriptor_width": 6,
+        "runtime_change_authorized": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-REACQUISITION-BOUNDARY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned zero-world mechanical preflight only; no H128, fresh scientific task result or shared runtime change is authorized.",
       "next_experiment_ids": []
     }
   ]

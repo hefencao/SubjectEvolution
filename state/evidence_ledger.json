@@ -34351,6 +34351,54 @@
         "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT"
       ],
       "claim_boundary": "Engineering acceptance only. It validates the default-off shared typed final-field owner and compatibility surface; it does not qualify direct scalar-specific delayed Learning, prove E/F donor competence, retire the legacy control codebook, authorize H128 reuse, or support transfer/G/fitness/Selection claims."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-REACQUISITION-BOUNDARY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "OLD_EF_SCIENCE_RETAINED_LITERAL_APPARATUS_REJECTED_SOURCE_CUE_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.971_structured_field_donor_reacquisition_boundary_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "ef32ce36b29a91e8157a2f54fed8be23a186b5d0affb0500022e47a65f55ba90",
+        "source_facts": "14/14",
+        "review_contracts": "20/20",
+        "old_exact8_structural_fields": 41,
+        "current_structural_fields": 42,
+        "old_exact8_only_missing_field": "node_structured_operation_field_readout_coeff",
+        "task_blind_founder_count": 4096,
+        "field_inner_proposal_anchor": 0.65,
+        "founders_with_any_field_coefficient": 1753,
+        "E_enum0_3_coupled": 570,
+        "E_enum0_3_host_local_eligibility_and_feedback": 179,
+        "F_any_reference_coupled": 906,
+        "F_energy_ratio_reference_coupled": 150,
+        "F_energy_ratio_reference_host_local_eligibility_and_feedback": 47,
+        "max_nonzero_field_coefficients_per_founder": 1,
+        "old_F_descriptor_centered_rank": 1,
+        "old_F_strict_unique_winner_ordinals": [
+          0,
+          3
+        ],
+        "old_F_middle_cues_unique_argmax_impossible": true,
+        "E_scientific_axis_reusable": true,
+        "F_scientific_intent_reusable": true,
+        "F_old_energy_only_geometry_reusable": false,
+        "H128_authorized": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.971_structured_field_donor_reacquisition_boundary_source-first审查.md",
+        "studies/cognition_structured_field_donor_reacquisition_review_v1/review.json",
+        "studies/cognition_structured_field_donor_reacquisition_review_v1/review.py",
+        "studies/cognition_structured_field_donor_reacquisition_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ENGINEERING",
+        "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW"
+      ],
+      "claim_boundary": "Zero-world source/representation evidence only. It retains the donor science and identifies obsolete source/apparatus plus an exact old-F linear reachability confound; it does not qualify H128 competence, choose hidden responsibilities, change shared runtime, authorize transfer/G/fitness/Selection, or establish natural source prevalence."
     }
   ]
 }

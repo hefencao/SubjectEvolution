@@ -8,46 +8,49 @@
 
 ## 1. 当前任务
 
-v0.970 已正式关闭 typed structured operation-field readout 的 shared engineering implementation：**0.292.0 / storage v16 / runtime v32** 在最终 fresh bounded FULL 中 **63/63 batches、299 core files、5 shards、0 failure、0 timeout，complete=true / passed=true**，source fingerprint `ee7715068e8e93f55f16a13c4da46d2ff351c944155d5f31c29eeab86d36a959`。
+v0.971 已完成 post-v0.970 donor reacquisition source-first bridge review。旧 exact8 E/F 的**科学意图仍保留**，但source/apparatus不能直接复用：旧v2 source snapshot只有41个current structural fields，当前v16为42个，唯一缺失正是 `node_structured_operation_field_readout_coeff`；field-enabled restore不得用零系数伪造该遗传面。
 
-实现保持 v0.969 的一般性边界：default-off conditional `[entity,node,0/12]` whole-node slab；REFERENCE复用同一6D中性facts且stable ID只做structural canonical sampling；ENUM只在physical-valid coordinates中探索；SCALAR独立bounded输出；ordinary Action与world settlement仍是既有authority；Action→REFERENCE→ENUM categorical marks additive进入同一 causal eligibility；usage/option-count仅observer。**direct scalar-specific delayed Learning仍未资格化。**
+零Simulation固定4096-founder audit显示新owner已有task-blind正供给：1753个founder得到nonzero field coeff；E raw coord0..3 coupling 570，其中field host自身local eligibility且有feedback route为**179**；REFERENCE coupling 906；旧F唯一变化维energy-ratio coupling 150，其中直接host eligibility+feedback为**47**。因此source稀缺已从literal vocabulary天文级搜索降成可机械资格化的v16 provisioning问题，不需要E/F专用source机制。
 
-FULL第一次partial在batch33只暴露 current machine-state crosslink 未同步到implementation；修复issue next/path/decision后废弃partial report并从0 fresh重跑，最终63/63全绿。没有用旧partial拼接acceptance，也没有在FULL期间执行H128或任何scientific Simulation。
+同时发现old F的更基础apparatus confound：四个current target除`energy-ratio=0.2/0.4/0.6/0.8`外6D descriptor相同，而current REFERENCE score为`q·descriptor`。centered option rank=1，严格最大只能是0.2或0.8；0.4/0.6无论graph query如何都不能成为unique argmax。直接H128会把target-role Learning混入未准入的nonlinear scalar scorer要求，因此继续HOLD。
 
-active experiment：`IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT`
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST`
 
-next：`REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST`
+next：`PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY`
 
 ## 2. 当前网络结构
 
 - production ordinary input仍86D、ThoughtToken仍24D、Knowledge packet bytes不变；ordinary Action仍由existing categorical policy owner决定。
-- typed final-field owner是一个whole-node 12D structural slab：ENUM5 + REFERENCE6 + SCALAR1；disabled storage零宽/0 B，enabled 768 B/entity。
-- REFERENCE与graph input共享`entity_reference_neural_values()`六维fact authority；stable ID只做external option canonical order与selected sidecar。
-- generic topology mutation/founder/single-parent/fixed-locus two-parent均按existing node-locus处理整块readout allele；acquired state不遗传。
-- final actuator当前完整consumer是parameterized SHARE；legacy candidate仍保留为hypothetical/control，structured SHARE row清除旧candidate provenance以避免错误归因。
-- categorical field credit复用existing causal tape/eligibility；没有第二learner或第二reward owner。
-- runtime v32持久化hereditary coefficient与observer usage accounting；per-decision field batch/causal tape仍ephemeral。
+- typed final-field owner仍是whole-node 12D slab：ENUM5 + REFERENCE6 + SCALAR1；v0.971没有修改shared runtime。
+- ENUM fixed physical basis理论上完整；source-specific实际可达性由该source的graph-state→field coefficient子空间决定，不能再用literal trace-port词表代替测量。
+- REFERENCE scorer当前是shared linear `q·6D neutral descriptor`；stable ID只做canonical sampling/materialized identity，不增加非线性option feature。
+- founder ON仍只作为已资格化research opt-in substrate；production/default继续OFF。
+- generic peer node-local proposal的existing inner anchor为0.65；v0.971只用它做task-blind mechanical audit，不从E/F outcome调参。
 
 ## 3. 当前能力边界
 
 | 层 | 当前判断 | 处置 |
 |---|---|---|
-| typed final-field shared owner | fresh FULL 63/63，299 core files / 5 shards | **ENGINEERING ACCEPTED** |
-| disabled memory | 0-width / 0 B per entity | PRESERVED |
-| enabled semantic memory | 768 B/entity | EXPLICIT COST |
-| storage/runtime | v16 / v32，disabled old restore compatible，enabled old restore fail-closed | ACCEPTED |
-| REFERENCE sampling | 6D neutral score + stable-ID structural canonical order | ACCEPTED |
-| ENUM physical validity | energy-only=coord0，raw schema=0..4 | ACCEPTED |
-| target/argument categorical credit | additive existing policy eligibility/causal ancestry | ACCEPTED |
-| SCALAR direct delayed credit | 未资格化 | HOLD |
-| readout compute cost | usage/option-count可观察，尚未独立定价 | FUTURE COST REVIEW |
-| E/F donor competence under new owner | 尚未重新获取 | **NEXT REVIEW** |
-| H128 / transfer / G / Selection | engineering acceptance不自动授权 | HOLD |
+| typed final-field shared owner | v0.970 fresh FULL accepted | CLOSED engineering |
+| old exact8 source snapshot | 缺唯一新v16 hereditary readout slab | **NOT REUSABLE field-enabled** |
+| E scientific axis | raw-coordinate responsibility本身仍有效 | RETAIN |
+| E current source supply | task-blind direct field/eligibility/feedback positive，完整4-way source reachability待量化 | PREFLIGHT NEXT |
+| F scientific intent | identity + slot permutation target-role responsibility仍有效 | RETAIN |
+| old F scalar cue geometry | linear scorer只支持2/4 strict maxima | **REJECT APPARATUS** |
+| F replacement cue | 必须仍保留4 roles；优先现有6D neutral facts | PREFLIGHT NEXT |
+| scalar-specific delayed Learning | 未资格化 | HOLD |
+| H128 / transfer / G / Selection | source/cue geometry尚未资格化 | HOLD |
 
 ## 4. 下一动作
 
-进入零Simulation的source-first bridge review：`REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST`。重新对齐旧exact8 E/F/H128 science与新final-field owner：保留representation-independent的body nuisance、E/F责任定义、hidden balance、完整source denominator与D typing；审查并淘汰依赖旧literal target/argument codebook的apparatus。只有该review确认新的训练/读出合同后才决定是否重建H128 prereg；不得直接恢复旧runner，也不得跳到transfer/G/Selection。
+执行零Simulation `PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY`：
+
+1. 冻结hidden-blind current-v16 research source profile，field/founder只在research arm打开；0.65仅作为existing peer node-local inner-proposal anchor，不按yield或E/F结果调参。
+2. 对E直接量化四个raw coordinate的source-level query/reachability/causal-credit surface，而不是literal vocabulary。
+3. F继续要求四路role、新identity与slot permutation；先在accepted 6D neutral reference facts中检查是否存在四路strict-reachable且current-target可执行的cue geometry。
+4. 若现有6D做不到，停止并进入**general reference-scorer representation design**；不得把F降成两个极端cue，也不得加benchmark-specific decoder。
+5. H128、transfer/G/Selection继续不执行。
 
 ## 5. 类型化任务进度树
 
-当前任务类型只表达work unit的主要效果，不承载历史结果：`[MAIN-EXP]`主线科学审查/实验；`[BRANCH-EXP]`竞争探索；`[PARAM-EXP]`参数探索；`[EVOLVE-ENV]`环境语义实现；`[EVOLVE-SUBJECT]`Subject/遗传/SubjectVM语义实现；`[ENGINEERING]`不改变科学模型语义的工程修复；`[DOC-GOV]`文档与治理。v0.970属于`[EVOLVE-SUBJECT]` shared implementation；当前仍在同一unit的bounded FULL acceptance门内。
+当前任务类型只表达work unit的主要效果，不承载历史结果：`[MAIN-EXP]`主线科学审查/实验；`[BRANCH-EXP]`竞争探索；`[PARAM-EXP]`参数探索；`[EVOLVE-ENV]`环境语义实现；`[EVOLVE-SUBJECT]`Subject/遗传/SubjectVM语义实现；`[ENGINEERING]`不改变科学模型语义的工程修复；`[DOC-GOV]`文档与治理。v0.971属于`[MAIN-EXP]` source-first donor bridge review；下一unit仍是`[MAIN-EXP]`零world mechanical preflight。
