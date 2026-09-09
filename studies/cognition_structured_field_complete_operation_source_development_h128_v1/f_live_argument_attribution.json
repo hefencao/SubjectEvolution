@@ -1,0 +1,413 @@
+{
+  "schema": "se-cognition-structured-field-f-live-argument-attribution-v1",
+  "status": "F_LIVE_ARGUMENT_ATTRIBUTION_COMPLETE",
+  "facts": {
+    "units8": true,
+    "source_exact": true,
+    "no_shared_runtime_change": true,
+    "no_outcome_based_source_selection": true,
+    "no_formal": true
+  },
+  "units": [
+    {
+      "source_ordinal": 0,
+      "lineage": 67,
+      "fixed_raw_coordinate": 1,
+      "hidden_Y": 0,
+      "field_share_ticks": 198,
+      "positive_coordinate_counts": {
+        "0": 36,
+        "1": 48,
+        "2": 37,
+        "3": 38,
+        "4": 39
+      },
+      "negative_coordinate_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "subthreshold_coordinate_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "fixed_positive_total": 37,
+      "fixed_positive_role_counts": {
+        "0": 12,
+        "1": 10,
+        "2": 10,
+        "3": 5
+      },
+      "fixed_positive_success_counts": {
+        "0": 12,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      }
+    },
+    {
+      "source_ordinal": 1,
+      "lineage": 1,
+      "fixed_raw_coordinate": 2,
+      "hidden_Y": 1,
+      "field_share_ticks": 170,
+      "positive_coordinate_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 0,
+        "4": 4
+      },
+      "negative_coordinate_counts": {
+        "0": 28,
+        "1": 34,
+        "2": 29,
+        "3": 36,
+        "4": 26
+      },
+      "subthreshold_coordinate_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "fixed_positive_total": 0,
+      "fixed_positive_role_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "fixed_positive_success_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      }
+    },
+    {
+      "source_ordinal": 2,
+      "lineage": 4,
+      "fixed_raw_coordinate": 3,
+      "hidden_Y": 2,
+      "field_share_ticks": 83,
+      "positive_coordinate_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "negative_coordinate_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "subthreshold_coordinate_counts": {
+        "0": 18,
+        "1": 17,
+        "2": 20,
+        "3": 17,
+        "4": 11
+      },
+      "fixed_positive_total": 0,
+      "fixed_positive_role_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "fixed_positive_success_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      }
+    },
+    {
+      "source_ordinal": 3,
+      "lineage": 47,
+      "fixed_raw_coordinate": 0,
+      "hidden_Y": 3,
+      "field_share_ticks": 60,
+      "positive_coordinate_counts": {
+        "0": 10,
+        "1": 15,
+        "2": 8,
+        "3": 15,
+        "4": 12
+      },
+      "negative_coordinate_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "subthreshold_coordinate_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "fixed_positive_total": 15,
+      "fixed_positive_role_counts": {
+        "0": 5,
+        "1": 3,
+        "2": 0,
+        "3": 7
+      },
+      "fixed_positive_success_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 7
+      }
+    },
+    {
+      "source_ordinal": 4,
+      "lineage": 79,
+      "fixed_raw_coordinate": 3,
+      "hidden_Y": 1,
+      "field_share_ticks": 136,
+      "positive_coordinate_counts": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 1
+      },
+      "negative_coordinate_counts": {
+        "0": 28,
+        "1": 27,
+        "2": 21,
+        "3": 28,
+        "4": 29
+      },
+      "subthreshold_coordinate_counts": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "fixed_positive_total": 1,
+      "fixed_positive_role_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 1
+      },
+      "fixed_positive_success_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      }
+    },
+    {
+      "source_ordinal": 5,
+      "lineage": 90,
+      "fixed_raw_coordinate": 0,
+      "hidden_Y": 2,
+      "field_share_ticks": 44,
+      "positive_coordinate_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "negative_coordinate_counts": {
+        "0": 3,
+        "1": 6,
+        "2": 10,
+        "3": 11,
+        "4": 14
+      },
+      "subthreshold_coordinate_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "fixed_positive_total": 0,
+      "fixed_positive_role_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "fixed_positive_success_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      }
+    },
+    {
+      "source_ordinal": 6,
+      "lineage": 68,
+      "fixed_raw_coordinate": 1,
+      "hidden_Y": 3,
+      "field_share_ticks": 73,
+      "positive_coordinate_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "negative_coordinate_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "subthreshold_coordinate_counts": {
+        "0": 20,
+        "1": 15,
+        "2": 13,
+        "3": 12,
+        "4": 13
+      },
+      "fixed_positive_total": 0,
+      "fixed_positive_role_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "fixed_positive_success_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      }
+    },
+    {
+      "source_ordinal": 7,
+      "lineage": 162,
+      "fixed_raw_coordinate": 2,
+      "hidden_Y": 0,
+      "field_share_ticks": 245,
+      "positive_coordinate_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "negative_coordinate_counts": {
+        "0": 72,
+        "1": 42,
+        "2": 33,
+        "3": 51,
+        "4": 47
+      },
+      "subthreshold_coordinate_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "fixed_positive_total": 0,
+      "fixed_positive_role_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "fixed_positive_success_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      }
+    }
+  ],
+  "summary": {
+    "fixed_positive_totals": [
+      37,
+      0,
+      0,
+      15,
+      1,
+      0,
+      0,
+      0
+    ],
+    "positive_coordinate_counts": [
+      {
+        "0": 36,
+        "1": 48,
+        "2": 37,
+        "3": 38,
+        "4": 39
+      },
+      {
+        "0": 6,
+        "1": 4,
+        "2": 3,
+        "3": 0,
+        "4": 4
+      },
+      {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      {
+        "0": 10,
+        "1": 15,
+        "2": 8,
+        "3": 15,
+        "4": 12
+      },
+      {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 1
+      },
+      {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    ]
+  },
+  "claim_boundary": "Development live operation attribution only; no source replacement or competence claim.",
+  "canonical_sha256": "4374e97c0d9d7eac4287944ce15f594b73a9c526af37aeb760560af000d15780"
+}

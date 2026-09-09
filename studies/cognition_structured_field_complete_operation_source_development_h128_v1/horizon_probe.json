@@ -1,0 +1,831 @@
+{
+  "schema": "se-cognition-structured-field-complete-operation-f-horizon-probe-v1",
+  "status": "F_HORIZON_EXPOSURE_DIAGNOSTIC_COMPLETE",
+  "facts": {
+    "F_units8": true,
+    "H1024_complete": true,
+    "H128_prefix_attempts_exact": true,
+    "scientific_outcomes_unread": true,
+    "no_formal": true,
+    "no_shared_runtime_change": true,
+    "same_source_and_seed_prefix": true
+  },
+  "checkpoints": [
+    128,
+    256,
+    512,
+    1024
+  ],
+  "summary": {
+    "128": {
+      "attempt_counts": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "attempt_positive_sources": 2,
+      "identifying_count": 0,
+      "total_attempts": 3,
+      "positive_scalar_ticks": 26,
+      "field_share_ticks": 95
+    },
+    "256": {
+      "attempt_counts": [
+        1,
+        0,
+        3,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "attempt_positive_sources": 3,
+      "identifying_count": 1,
+      "total_attempts": 5,
+      "positive_scalar_ticks": 47,
+      "field_share_ticks": 213
+    },
+    "512": {
+      "attempt_counts": [
+        2,
+        0,
+        3,
+        5,
+        0,
+        0,
+        1,
+        0
+      ],
+      "attempt_positive_sources": 4,
+      "identifying_count": 2,
+      "total_attempts": 11,
+      "positive_scalar_ticks": 79,
+      "field_share_ticks": 456
+    },
+    "1024": {
+      "attempt_counts": [
+        7,
+        0,
+        6,
+        18,
+        0,
+        0,
+        1,
+        0
+      ],
+      "attempt_positive_sources": 4,
+      "identifying_count": 1,
+      "total_attempts": 32,
+      "positive_scalar_ticks": 165,
+      "field_share_ticks": 937
+    }
+  },
+  "units": [
+    {
+      "source_ordinal": 0,
+      "lineage": 1,
+      "development_seed": 987420001,
+      "checkpoints": [
+        {
+          "H": 128,
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 20,
+          "positive_scalar_ticks": 6,
+          "negative_scalar_ticks": 14
+        },
+        {
+          "H": 256,
+          "attempt_count": 1,
+          "attempt_history": [
+            [
+              1,
+              false
+            ]
+          ],
+          "hypotheses": [
+            0,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 48,
+          "positive_scalar_ticks": 8,
+          "negative_scalar_ticks": 40
+        },
+        {
+          "H": 512,
+          "attempt_count": 2,
+          "attempt_history": [
+            [
+              1,
+              false
+            ],
+            [
+              3,
+              false
+            ]
+          ],
+          "hypotheses": [
+            0,
+            2
+          ],
+          "identifying": false,
+          "field_share_ticks": 105,
+          "positive_scalar_ticks": 15,
+          "negative_scalar_ticks": 90
+        },
+        {
+          "H": 1024,
+          "attempt_count": 7,
+          "attempt_history": [
+            [
+              1,
+              false
+            ],
+            [
+              3,
+              false
+            ],
+            [
+              1,
+              true
+            ],
+            [
+              0,
+              true
+            ],
+            [
+              0,
+              true
+            ],
+            [
+              1,
+              false
+            ],
+            [
+              2,
+              false
+            ]
+          ],
+          "hypotheses": [],
+          "identifying": false,
+          "field_share_ticks": 212,
+          "positive_scalar_ticks": 32,
+          "negative_scalar_ticks": 180
+        }
+      ],
+      "learning_write": true,
+      "scientific_outcomes_unread": true
+    },
+    {
+      "source_ordinal": 1,
+      "lineage": 4,
+      "development_seed": 987420002,
+      "checkpoints": [
+        {
+          "H": 128,
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 8,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0
+        },
+        {
+          "H": 256,
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 25,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0
+        },
+        {
+          "H": 512,
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 76,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0
+        },
+        {
+          "H": 1024,
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 167,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0
+        }
+      ],
+      "learning_write": true,
+      "scientific_outcomes_unread": true
+    },
+    {
+      "source_ordinal": 2,
+      "lineage": 47,
+      "development_seed": 987420003,
+      "checkpoints": [
+        {
+          "H": 128,
+          "attempt_count": 2,
+          "attempt_history": [
+            [
+              3,
+              false
+            ],
+            [
+              1,
+              false
+            ]
+          ],
+          "hypotheses": [
+            0,
+            2
+          ],
+          "identifying": false,
+          "field_share_ticks": 10,
+          "positive_scalar_ticks": 10,
+          "negative_scalar_ticks": 0
+        },
+        {
+          "H": 256,
+          "attempt_count": 3,
+          "attempt_history": [
+            [
+              3,
+              false
+            ],
+            [
+              1,
+              false
+            ],
+            [
+              2,
+              true
+            ]
+          ],
+          "hypotheses": [
+            2
+          ],
+          "identifying": true,
+          "field_share_ticks": 19,
+          "positive_scalar_ticks": 19,
+          "negative_scalar_ticks": 0
+        },
+        {
+          "H": 512,
+          "attempt_count": 3,
+          "attempt_history": [
+            [
+              3,
+              false
+            ],
+            [
+              1,
+              false
+            ],
+            [
+              2,
+              true
+            ]
+          ],
+          "hypotheses": [
+            2
+          ],
+          "identifying": true,
+          "field_share_ticks": 28,
+          "positive_scalar_ticks": 28,
+          "negative_scalar_ticks": 0
+        },
+        {
+          "H": 1024,
+          "attempt_count": 6,
+          "attempt_history": [
+            [
+              3,
+              false
+            ],
+            [
+              1,
+              false
+            ],
+            [
+              2,
+              true
+            ],
+            [
+              3,
+              false
+            ],
+            [
+              3,
+              false
+            ],
+            [
+              1,
+              false
+            ]
+          ],
+          "hypotheses": [
+            2
+          ],
+          "identifying": true,
+          "field_share_ticks": 58,
+          "positive_scalar_ticks": 58,
+          "negative_scalar_ticks": 0
+        }
+      ],
+      "learning_write": true,
+      "scientific_outcomes_unread": true
+    },
+    {
+      "source_ordinal": 3,
+      "lineage": 67,
+      "development_seed": 987420004,
+      "checkpoints": [
+        {
+          "H": 128,
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 6,
+          "positive_scalar_ticks": 6,
+          "negative_scalar_ticks": 0
+        },
+        {
+          "H": 256,
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 16,
+          "positive_scalar_ticks": 16,
+          "negative_scalar_ticks": 0
+        },
+        {
+          "H": 512,
+          "attempt_count": 5,
+          "attempt_history": [
+            [
+              0,
+              false
+            ],
+            [
+              0,
+              false
+            ],
+            [
+              3,
+              true
+            ],
+            [
+              0,
+              false
+            ],
+            [
+              3,
+              true
+            ]
+          ],
+          "hypotheses": [
+            3
+          ],
+          "identifying": true,
+          "field_share_ticks": 32,
+          "positive_scalar_ticks": 32,
+          "negative_scalar_ticks": 0
+        },
+        {
+          "H": 1024,
+          "attempt_count": 18,
+          "attempt_history": [
+            [
+              0,
+              false
+            ],
+            [
+              0,
+              false
+            ],
+            [
+              3,
+              true
+            ],
+            [
+              0,
+              false
+            ],
+            [
+              3,
+              true
+            ],
+            [
+              3,
+              true
+            ],
+            [
+              3,
+              true
+            ],
+            [
+              3,
+              true
+            ],
+            [
+              3,
+              true
+            ],
+            [
+              1,
+              false
+            ],
+            [
+              0,
+              false
+            ],
+            [
+              2,
+              true
+            ],
+            [
+              3,
+              true
+            ],
+            [
+              3,
+              true
+            ],
+            [
+              1,
+              false
+            ],
+            [
+              0,
+              false
+            ],
+            [
+              2,
+              false
+            ],
+            [
+              3,
+              true
+            ]
+          ],
+          "hypotheses": [],
+          "identifying": false,
+          "field_share_ticks": 71,
+          "positive_scalar_ticks": 71,
+          "negative_scalar_ticks": 0
+        }
+      ],
+      "learning_write": false,
+      "scientific_outcomes_unread": true
+    },
+    {
+      "source_ordinal": 4,
+      "lineage": 68,
+      "development_seed": 987420005,
+      "checkpoints": [
+        {
+          "H": 128,
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 16,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0
+        },
+        {
+          "H": 256,
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 33,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0
+        },
+        {
+          "H": 512,
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 65,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0
+        },
+        {
+          "H": 1024,
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 142,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0
+        }
+      ],
+      "learning_write": true,
+      "scientific_outcomes_unread": true
+    },
+    {
+      "source_ordinal": 5,
+      "lineage": 74,
+      "development_seed": 987420006,
+      "checkpoints": [
+        {
+          "H": 128,
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 7,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0
+        },
+        {
+          "H": 256,
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 10,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0
+        },
+        {
+          "H": 512,
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 25,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0
+        },
+        {
+          "H": 1024,
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 48,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0
+        }
+      ],
+      "learning_write": false,
+      "scientific_outcomes_unread": true
+    },
+    {
+      "source_ordinal": 6,
+      "lineage": 79,
+      "development_seed": 987420007,
+      "checkpoints": [
+        {
+          "H": 128,
+          "attempt_count": 1,
+          "attempt_history": [
+            [
+              1,
+              false
+            ]
+          ],
+          "hypotheses": [
+            0,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 10,
+          "positive_scalar_ticks": 4,
+          "negative_scalar_ticks": 6
+        },
+        {
+          "H": 256,
+          "attempt_count": 1,
+          "attempt_history": [
+            [
+              1,
+              false
+            ]
+          ],
+          "hypotheses": [
+            0,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 21,
+          "positive_scalar_ticks": 4,
+          "negative_scalar_ticks": 17
+        },
+        {
+          "H": 512,
+          "attempt_count": 1,
+          "attempt_history": [
+            [
+              1,
+              false
+            ]
+          ],
+          "hypotheses": [
+            0,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 32,
+          "positive_scalar_ticks": 4,
+          "negative_scalar_ticks": 28
+        },
+        {
+          "H": 1024,
+          "attempt_count": 1,
+          "attempt_history": [
+            [
+              1,
+              false
+            ]
+          ],
+          "hypotheses": [
+            0,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 61,
+          "positive_scalar_ticks": 4,
+          "negative_scalar_ticks": 57
+        }
+      ],
+      "learning_write": true,
+      "scientific_outcomes_unread": true
+    },
+    {
+      "source_ordinal": 7,
+      "lineage": 90,
+      "development_seed": 987420008,
+      "checkpoints": [
+        {
+          "H": 128,
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 18,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 18
+        },
+        {
+          "H": 256,
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 41,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 41
+        },
+        {
+          "H": 512,
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 93,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 93
+        },
+        {
+          "H": 1024,
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "field_share_ticks": 178,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 178
+        }
+      ],
+      "learning_write": true,
+      "scientific_outcomes_unread": true
+    }
+  ],
+  "claim_boundary": "Development horizon diagnostic only. Same source/seed prefixes distinguish H128 opportunity scarcity from persistent identifiability failure; no formal or horizon-rescue claim.",
+  "canonical_sha256": "66fb72d14f6eea6fc6b3d8f15a3065bb908a1cbf8b5fcf792e0e17ccf1290a7e"
+}

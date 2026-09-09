@@ -1,0 +1,1412 @@
+{
+  "schema": "se-cognition-structured-field-passive-complete-source-development-v1",
+  "status": "PASSIVE_COMPLETE_SOURCE_H1024_DEVELOPMENT_COMPLETE",
+  "facts": {
+    "source_v2_exact": true,
+    "units16": true,
+    "same_development_seeds": true,
+    "E_source_unchanged": true,
+    "F_source_exact": true,
+    "all_query_target_REST_allowed": true,
+    "forced_target_actions_exact": true,
+    "all_probe_consequences_exact": true,
+    "all_checkpoint_contradictions_zero": true,
+    "scientific_outcomes_unread": true,
+    "no_formal": true,
+    "no_shared_runtime_change": true
+  },
+  "intervention": {
+    "query_targets": "E one training target; F four training targets",
+    "timing": "ordinary policy sampled first, then all query-target actions uniformly forced to REST",
+    "hidden_answer_read": false,
+    "donor_action_or_field_modified": false,
+    "random_draw_modified": false
+  },
+  "source_manifest_canonical_sha256": "e22f34b81b52f489d0ebd63cb74e231faa634eaa1a4769fb2d46ac2b723905a8",
+  "summary": {
+    "E": {
+      "128": {
+        "attempt_counts": [
+          0,
+          6,
+          10,
+          0,
+          2,
+          0,
+          0,
+          31
+        ],
+        "attempt_positive_sources": 4,
+        "identifying_count": 3,
+        "total_attempts": 49,
+        "contradictions": 0,
+        "positive_scalar_ticks": 59,
+        "field_share_ticks": 147
+      },
+      "256": {
+        "attempt_counts": [
+          0,
+          11,
+          10,
+          0,
+          2,
+          0,
+          0,
+          31
+        ],
+        "attempt_positive_sources": 4,
+        "identifying_count": 3,
+        "total_attempts": 54,
+        "contradictions": 0,
+        "positive_scalar_ticks": 66,
+        "field_share_ticks": 254
+      },
+      "512": {
+        "attempt_counts": [
+          0,
+          29,
+          10,
+          0,
+          4,
+          0,
+          1,
+          31
+        ],
+        "attempt_positive_sources": 5,
+        "identifying_count": 3,
+        "total_attempts": 75,
+        "contradictions": 0,
+        "positive_scalar_ticks": 93,
+        "field_share_ticks": 531
+      },
+      "1024": {
+        "attempt_counts": [
+          0,
+          60,
+          10,
+          0,
+          6,
+          0,
+          2,
+          33
+        ],
+        "attempt_positive_sources": 5,
+        "identifying_count": 5,
+        "total_attempts": 111,
+        "contradictions": 0,
+        "positive_scalar_ticks": 141,
+        "field_share_ticks": 1040
+      },
+      "learning_write_count": 6
+    },
+    "F": {
+      "128": {
+        "attempt_counts": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "attempt_positive_sources": 1,
+        "identifying_count": 0,
+        "total_attempts": 1,
+        "contradictions": 0,
+        "positive_scalar_ticks": 25,
+        "field_share_ticks": 115
+      },
+      "256": {
+        "attempt_counts": [
+          7,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "attempt_positive_sources": 2,
+        "identifying_count": 1,
+        "total_attempts": 8,
+        "contradictions": 0,
+        "positive_scalar_ticks": 62,
+        "field_share_ticks": 235
+      },
+      "512": {
+        "attempt_counts": [
+          17,
+          0,
+          0,
+          4,
+          1,
+          0,
+          0,
+          0
+        ],
+        "attempt_positive_sources": 3,
+        "identifying_count": 2,
+        "total_attempts": 22,
+        "contradictions": 0,
+        "positive_scalar_ticks": 138,
+        "field_share_ticks": 489
+      },
+      "1024": {
+        "attempt_counts": [
+          37,
+          0,
+          0,
+          15,
+          1,
+          0,
+          0,
+          0
+        ],
+        "attempt_positive_sources": 3,
+        "identifying_count": 2,
+        "total_attempts": 53,
+        "contradictions": 0,
+        "positive_scalar_ticks": 277,
+        "field_share_ticks": 1009
+      },
+      "learning_write_count": 7
+    }
+  },
+  "units": [
+    {
+      "task": "E",
+      "source_ordinal": 0,
+      "lineage": 8,
+      "generation": 4096,
+      "development_seed": 987410001,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 31,
+          "field_share_ticks": 31
+        },
+        "256": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 46,
+          "field_share_ticks": 46
+        },
+        "512": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 98,
+          "field_share_ticks": 98
+        },
+        "1024": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 191,
+          "field_share_ticks": 191
+        }
+      },
+      "learning_write": true,
+      "learned_post_l1": 0.062381340940191876,
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 1024,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 373,
+        "MOVE_RESOURCE": 50,
+        "MOVE_SOCIAL": 218,
+        "HARVEST": 85,
+        "SHARE": 16,
+        "SIGNAL": 79,
+        "REPRODUCE": 0,
+        "FLEE": 203
+      },
+      "scientific_outcomes_read": false
+    },
+    {
+      "task": "E",
+      "source_ordinal": 1,
+      "lineage": 52,
+      "generation": 4096,
+      "development_seed": 987410002,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 6,
+          "hypotheses": [
+            1
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 9,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 20
+        },
+        "256": {
+          "attempt_count": 11,
+          "hypotheses": [
+            1
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 16,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 38
+        },
+        "512": {
+          "attempt_count": 29,
+          "hypotheses": [
+            1
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 37,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 87
+        },
+        "1024": {
+          "attempt_count": 60,
+          "hypotheses": [
+            1
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 80,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 177
+        }
+      },
+      "learning_write": false,
+      "learned_post_l1": 0.0,
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 1024,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 83,
+        "MOVE_RESOURCE": 333,
+        "MOVE_SOCIAL": 232,
+        "HARVEST": 207,
+        "SHARE": 8,
+        "SIGNAL": 65,
+        "REPRODUCE": 0,
+        "FLEE": 96
+      },
+      "scientific_outcomes_read": false
+    },
+    {
+      "task": "E",
+      "source_ordinal": 2,
+      "lineage": 69,
+      "generation": 4096,
+      "development_seed": 987410003,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 10,
+          "hypotheses": [
+            2
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 11,
+          "negative_scalar_ticks": 3,
+          "field_share_ticks": 14
+        },
+        "256": {
+          "attempt_count": 10,
+          "hypotheses": [
+            2
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 11,
+          "negative_scalar_ticks": 15,
+          "field_share_ticks": 26
+        },
+        "512": {
+          "attempt_count": 10,
+          "hypotheses": [
+            2
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 11,
+          "negative_scalar_ticks": 36,
+          "field_share_ticks": 47
+        },
+        "1024": {
+          "attempt_count": 10,
+          "hypotheses": [
+            2
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 11,
+          "negative_scalar_ticks": 87,
+          "field_share_ticks": 98
+        }
+      },
+      "learning_write": true,
+      "learned_post_l1": 0.03928804985480383,
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 1024,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 123,
+        "MOVE_RESOURCE": 111,
+        "MOVE_SOCIAL": 256,
+        "HARVEST": 130,
+        "SHARE": 4,
+        "SIGNAL": 68,
+        "REPRODUCE": 0,
+        "FLEE": 332
+      },
+      "scientific_outcomes_read": false
+    },
+    {
+      "task": "E",
+      "source_ordinal": 3,
+      "lineage": 80,
+      "generation": 4096,
+      "development_seed": 987410004,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 9
+        },
+        "256": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 16
+        },
+        "512": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 41
+        },
+        "1024": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 72
+        }
+      },
+      "learning_write": true,
+      "learned_post_l1": 2.5968813547105896e-05,
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 1024,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 48,
+        "MOVE_RESOURCE": 95,
+        "MOVE_SOCIAL": 150,
+        "HARVEST": 299,
+        "SHARE": 25,
+        "SIGNAL": 180,
+        "REPRODUCE": 0,
+        "FLEE": 227
+      },
+      "scientific_outcomes_read": false
+    },
+    {
+      "task": "E",
+      "source_ordinal": 4,
+      "lineage": 89,
+      "generation": 4096,
+      "development_seed": 987410005,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 2,
+          "hypotheses": [
+            0,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 2,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 17
+        },
+        "256": {
+          "attempt_count": 2,
+          "hypotheses": [
+            0,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 2,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 39
+        },
+        "512": {
+          "attempt_count": 4,
+          "hypotheses": [
+            0,
+            2
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 6,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 69
+        },
+        "1024": {
+          "attempt_count": 6,
+          "hypotheses": [
+            0
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 8,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 140
+        }
+      },
+      "learning_write": true,
+      "learned_post_l1": 0.03963874140754342,
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 1024,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 99,
+        "MOVE_RESOURCE": 133,
+        "MOVE_SOCIAL": 129,
+        "HARVEST": 443,
+        "SHARE": 9,
+        "SIGNAL": 100,
+        "REPRODUCE": 0,
+        "FLEE": 111
+      },
+      "scientific_outcomes_read": false
+    },
+    {
+      "task": "E",
+      "source_ordinal": 5,
+      "lineage": 93,
+      "generation": 4096,
+      "development_seed": 987410006,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 9
+        },
+        "256": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 14
+        },
+        "512": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 24
+        },
+        "1024": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 44
+        }
+      },
+      "learning_write": false,
+      "learned_post_l1": 0.0,
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 1024,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 325,
+        "MOVE_RESOURCE": 71,
+        "MOVE_SOCIAL": 285,
+        "HARVEST": 86,
+        "SHARE": 5,
+        "SIGNAL": 179,
+        "REPRODUCE": 0,
+        "FLEE": 73
+      },
+      "scientific_outcomes_read": false
+    },
+    {
+      "task": "E",
+      "source_ordinal": 6,
+      "lineage": 118,
+      "generation": 4096,
+      "development_seed": 987410007,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 7
+        },
+        "256": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 11
+        },
+        "512": {
+          "attempt_count": 1,
+          "hypotheses": [
+            0,
+            1,
+            2
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 1,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 40
+        },
+        "1024": {
+          "attempt_count": 2,
+          "hypotheses": [
+            2
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 2,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 68
+        }
+      },
+      "learning_write": true,
+      "learned_post_l1": 0.012386667564420417,
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 1024,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 132,
+        "MOVE_RESOURCE": 121,
+        "MOVE_SOCIAL": 178,
+        "HARVEST": 101,
+        "SHARE": 7,
+        "SIGNAL": 378,
+        "REPRODUCE": 0,
+        "FLEE": 107
+      },
+      "scientific_outcomes_read": false
+    },
+    {
+      "task": "E",
+      "source_ordinal": 7,
+      "lineage": 136,
+      "generation": 4096,
+      "development_seed": 987410008,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 31,
+          "hypotheses": [
+            3
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 37,
+          "negative_scalar_ticks": 3,
+          "field_share_ticks": 40
+        },
+        "256": {
+          "attempt_count": 31,
+          "hypotheses": [
+            3
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 37,
+          "negative_scalar_ticks": 27,
+          "field_share_ticks": 64
+        },
+        "512": {
+          "attempt_count": 31,
+          "hypotheses": [
+            3
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 38,
+          "negative_scalar_ticks": 87,
+          "field_share_ticks": 125
+        },
+        "1024": {
+          "attempt_count": 33,
+          "hypotheses": [
+            3
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 40,
+          "negative_scalar_ticks": 210,
+          "field_share_ticks": 250
+        }
+      },
+      "learning_write": true,
+      "learned_post_l1": 0.06025404140018509,
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 1024,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 174,
+        "MOVE_RESOURCE": 382,
+        "MOVE_SOCIAL": 139,
+        "HARVEST": 95,
+        "SHARE": 10,
+        "SIGNAL": 101,
+        "REPRODUCE": 0,
+        "FLEE": 123
+      },
+      "scientific_outcomes_read": false
+    },
+    {
+      "task": "F",
+      "source_ordinal": 0,
+      "lineage": 67,
+      "generation": 2048,
+      "development_seed": 987420001,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 1,
+          "hypotheses": [
+            0,
+            1,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 18,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 18
+        },
+        "256": {
+          "attempt_count": 7,
+          "hypotheses": [
+            0
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 44,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 44
+        },
+        "512": {
+          "attempt_count": 17,
+          "hypotheses": [
+            0
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 96,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 96
+        },
+        "1024": {
+          "attempt_count": 37,
+          "hypotheses": [
+            0
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 198,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 198
+        }
+      },
+      "learning_write": false,
+      "learned_post_l1": 0.0,
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 4096,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 395,
+        "MOVE_RESOURCE": 906,
+        "MOVE_SOCIAL": 697,
+        "HARVEST": 812,
+        "SHARE": 243,
+        "SIGNAL": 373,
+        "REPRODUCE": 0,
+        "FLEE": 670
+      },
+      "scientific_outcomes_read": false
+    },
+    {
+      "task": "F",
+      "source_ordinal": 1,
+      "lineage": 1,
+      "generation": 2048,
+      "development_seed": 987420002,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 1,
+          "negative_scalar_ticks": 9,
+          "field_share_ticks": 10
+        },
+        "256": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 2,
+          "negative_scalar_ticks": 26,
+          "field_share_ticks": 28
+        },
+        "512": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 11,
+          "negative_scalar_ticks": 67,
+          "field_share_ticks": 78
+        },
+        "1024": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 17,
+          "negative_scalar_ticks": 153,
+          "field_share_ticks": 170
+        }
+      },
+      "learning_write": true,
+      "learned_post_l1": 7.422208909702022e-06,
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 4096,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 608,
+        "MOVE_RESOURCE": 439,
+        "MOVE_SOCIAL": 527,
+        "HARVEST": 885,
+        "SHARE": 227,
+        "SIGNAL": 637,
+        "REPRODUCE": 0,
+        "FLEE": 773
+      },
+      "scientific_outcomes_read": false
+    },
+    {
+      "task": "F",
+      "source_ordinal": 2,
+      "lineage": 4,
+      "generation": 2048,
+      "development_seed": 987420003,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 14
+        },
+        "256": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 24
+        },
+        "512": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 38
+        },
+        "1024": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 83
+        }
+      },
+      "learning_write": true,
+      "learned_post_l1": 0.0007361694643179817,
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 4096,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 469,
+        "MOVE_RESOURCE": 743,
+        "MOVE_SOCIAL": 615,
+        "HARVEST": 777,
+        "SHARE": 189,
+        "SIGNAL": 564,
+        "REPRODUCE": 0,
+        "FLEE": 739
+      },
+      "scientific_outcomes_read": false
+    },
+    {
+      "task": "F",
+      "source_ordinal": 3,
+      "lineage": 47,
+      "generation": 2048,
+      "development_seed": 987420004,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 6,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 6
+        },
+        "256": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 15,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 15
+        },
+        "512": {
+          "attempt_count": 4,
+          "hypotheses": [
+            3
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 30,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 30
+        },
+        "1024": {
+          "attempt_count": 15,
+          "hypotheses": [
+            3
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 60,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 60
+        }
+      },
+      "learning_write": true,
+      "learned_post_l1": 0.014617920387536287,
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 4096,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 500,
+        "MOVE_RESOURCE": 492,
+        "MOVE_SOCIAL": 658,
+        "HARVEST": 644,
+        "SHARE": 429,
+        "SIGNAL": 489,
+        "REPRODUCE": 0,
+        "FLEE": 884
+      },
+      "scientific_outcomes_read": false
+    },
+    {
+      "task": "F",
+      "source_ordinal": 4,
+      "lineage": 79,
+      "generation": 2048,
+      "development_seed": 987420005,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 16,
+          "field_share_ticks": 17
+        },
+        "256": {
+          "attempt_count": 1,
+          "hypotheses": [
+            0,
+            1,
+            2
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 1,
+          "negative_scalar_ticks": 28,
+          "field_share_ticks": 30
+        },
+        "512": {
+          "attempt_count": 1,
+          "hypotheses": [
+            0,
+            1,
+            2
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 1,
+          "negative_scalar_ticks": 59,
+          "field_share_ticks": 61
+        },
+        "1024": {
+          "attempt_count": 1,
+          "hypotheses": [
+            0,
+            1,
+            2
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 2,
+          "negative_scalar_ticks": 133,
+          "field_share_ticks": 136
+        }
+      },
+      "learning_write": true,
+      "learned_post_l1": 0.041761471511563286,
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 4096,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 677,
+        "MOVE_RESOURCE": 753,
+        "MOVE_SOCIAL": 644,
+        "HARVEST": 514,
+        "SHARE": 275,
+        "SIGNAL": 938,
+        "REPRODUCE": 0,
+        "FLEE": 295
+      },
+      "scientific_outcomes_read": false
+    },
+    {
+      "task": "F",
+      "source_ordinal": 5,
+      "lineage": 90,
+      "generation": 2048,
+      "development_seed": 987420006,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 6,
+          "field_share_ticks": 6
+        },
+        "256": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 9,
+          "field_share_ticks": 9
+        },
+        "512": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 24,
+          "field_share_ticks": 24
+        },
+        "1024": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 44,
+          "field_share_ticks": 44
+        }
+      },
+      "learning_write": true,
+      "learned_post_l1": 0.7696577385067941,
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 4096,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 994,
+        "MOVE_RESOURCE": 645,
+        "MOVE_SOCIAL": 652,
+        "HARVEST": 629,
+        "SHARE": 283,
+        "SIGNAL": 491,
+        "REPRODUCE": 0,
+        "FLEE": 402
+      },
+      "scientific_outcomes_read": false
+    },
+    {
+      "task": "F",
+      "source_ordinal": 6,
+      "lineage": 68,
+      "generation": 2048,
+      "development_seed": 987420007,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 9
+        },
+        "256": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 24
+        },
+        "512": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 37
+        },
+        "1024": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 73
+        }
+      },
+      "learning_write": true,
+      "learned_post_l1": 0.03567366722563747,
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 4096,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 706,
+        "MOVE_RESOURCE": 500,
+        "MOVE_SOCIAL": 647,
+        "HARVEST": 1136,
+        "SHARE": 374,
+        "SIGNAL": 436,
+        "REPRODUCE": 0,
+        "FLEE": 297
+      },
+      "scientific_outcomes_read": false
+    },
+    {
+      "task": "F",
+      "source_ordinal": 7,
+      "lineage": 162,
+      "generation": 2048,
+      "development_seed": 987420008,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 35,
+          "field_share_ticks": 35
+        },
+        "256": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 61,
+          "field_share_ticks": 61
+        },
+        "512": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 125,
+          "field_share_ticks": 125
+        },
+        "1024": {
+          "attempt_count": 0,
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 245,
+          "field_share_ticks": 245
+        }
+      },
+      "learning_write": true,
+      "learned_post_l1": 0.07001146487891674,
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 4096,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 637,
+        "MOVE_RESOURCE": 467,
+        "MOVE_SOCIAL": 375,
+        "HARVEST": 551,
+        "SHARE": 351,
+        "SIGNAL": 1025,
+        "REPRODUCE": 0,
+        "FLEE": 690
+      },
+      "scientific_outcomes_read": false
+    }
+  ],
+  "claim_boundary": "Development-only apparatus/source qualification. No heldout scientific outcome or D classification; no horizon or formal authorization.",
+  "canonical_sha256": "0c9bb135bb8d45b347b04fa996d71adb9221d4749a1078d4e657cdec98bf3c26"
+}

@@ -1,0 +1,263 @@
+{
+  "schema": "se-cognition-structured-field-complete-operation-source-tick0-repair-v1",
+  "status": "TICK0_COMPLETE_OPERATION_SOURCE_REPAIRED_H128_DEVELOPMENT_READY",
+  "facts": {
+    "F_tick0_complete_supply1024_4": true,
+    "F_tick0_complete_supply2048_15": true,
+    "F_first8_exact": true,
+    "E_first8_unchanged": true,
+    "E_pre8of8": true,
+    "F_pre32of32": true,
+    "scientific_outcomes_unread": true,
+    "H128_steps_zero": true,
+    "no_shared_runtime_change": true,
+    "no_scalar_learning": true,
+    "no_formal": true
+  },
+  "qualified_sets": {
+    "1024": {
+      "E": [],
+      "F": [
+        67,
+        139,
+        217,
+        219
+      ]
+    },
+    "2048": {
+      "E": [
+        79,
+        206
+      ],
+      "F": [
+        1,
+        4,
+        47,
+        67,
+        68,
+        74,
+        79,
+        90,
+        93,
+        98,
+        162,
+        197,
+        199,
+        215,
+        229
+      ]
+    },
+    "4096": {
+      "E": [
+        8,
+        52,
+        69,
+        80,
+        89,
+        93,
+        118,
+        136,
+        146,
+        180,
+        195,
+        208,
+        234,
+        243
+      ],
+      "F": [
+        5,
+        8,
+        11,
+        14,
+        18,
+        23,
+        30,
+        41,
+        52,
+        59,
+        65,
+        69,
+        72,
+        75,
+        81,
+        87,
+        108,
+        118,
+        128,
+        136,
+        146,
+        166,
+        172,
+        188,
+        203,
+        212,
+        217,
+        223,
+        243
+      ]
+    }
+  },
+  "manifest": {
+    "schema": "se-cognition-structured-field-complete-operation-tick0-source-v1",
+    "run_seed": 972001,
+    "source_conditioned": true,
+    "acquired_state_included": false,
+    "E": {
+      "generation": 4096,
+      "qualified_pool": 14,
+      "selected_lineage_ordinals": [
+        8,
+        52,
+        69,
+        80,
+        89,
+        93,
+        118,
+        136
+      ],
+      "gate": "v0.972 E geometry + learning surface + SHARE + SCALAR coupling"
+    },
+    "F": {
+      "generation": 2048,
+      "qualified_pool": 15,
+      "selected_lineage_ordinals": [
+        1,
+        4,
+        47,
+        67,
+        68,
+        74,
+        79,
+        90
+      ],
+      "gate": "v0.975 tick0 F geometry + learning surface + SHARE + SCALAR coupling"
+    },
+    "selection_rule": "earliest frozen checkpoint with >=8 axis-complete sources; first8 global lineage ordinal",
+    "hidden_assignment_read": false,
+    "task_outcome_read": false,
+    "v4_attempt_read": false,
+    "semantic_sha256": "3a673cfb3900b3b763447604621e2a9c5774913dd5206a0d3fdfffada5939031",
+    "canonical_sha256": "9471d773cfa0de4242aa9712d111e3c1e3c50e45f84702c1369645dfea0cf368"
+  },
+  "smoke": [
+    {
+      "task": "E",
+      "ordinal": 0,
+      "lineage": 8,
+      "arms": 1,
+      "scientific_outcomes_unread": true
+    },
+    {
+      "task": "E",
+      "ordinal": 1,
+      "lineage": 52,
+      "arms": 1,
+      "scientific_outcomes_unread": true
+    },
+    {
+      "task": "E",
+      "ordinal": 2,
+      "lineage": 69,
+      "arms": 1,
+      "scientific_outcomes_unread": true
+    },
+    {
+      "task": "E",
+      "ordinal": 3,
+      "lineage": 80,
+      "arms": 1,
+      "scientific_outcomes_unread": true
+    },
+    {
+      "task": "E",
+      "ordinal": 4,
+      "lineage": 89,
+      "arms": 1,
+      "scientific_outcomes_unread": true
+    },
+    {
+      "task": "E",
+      "ordinal": 5,
+      "lineage": 93,
+      "arms": 1,
+      "scientific_outcomes_unread": true
+    },
+    {
+      "task": "E",
+      "ordinal": 6,
+      "lineage": 118,
+      "arms": 1,
+      "scientific_outcomes_unread": true
+    },
+    {
+      "task": "E",
+      "ordinal": 7,
+      "lineage": 136,
+      "arms": 1,
+      "scientific_outcomes_unread": true
+    },
+    {
+      "task": "F",
+      "ordinal": 0,
+      "lineage": 1,
+      "arms": 4,
+      "scientific_outcomes_unread": true
+    },
+    {
+      "task": "F",
+      "ordinal": 1,
+      "lineage": 4,
+      "arms": 4,
+      "scientific_outcomes_unread": true
+    },
+    {
+      "task": "F",
+      "ordinal": 2,
+      "lineage": 47,
+      "arms": 4,
+      "scientific_outcomes_unread": true
+    },
+    {
+      "task": "F",
+      "ordinal": 3,
+      "lineage": 67,
+      "arms": 4,
+      "scientific_outcomes_unread": true
+    },
+    {
+      "task": "F",
+      "ordinal": 4,
+      "lineage": 68,
+      "arms": 4,
+      "scientific_outcomes_unread": true
+    },
+    {
+      "task": "F",
+      "ordinal": 5,
+      "lineage": 74,
+      "arms": 4,
+      "scientific_outcomes_unread": true
+    },
+    {
+      "task": "F",
+      "ordinal": 6,
+      "lineage": 79,
+      "arms": 4,
+      "scientific_outcomes_unread": true
+    },
+    {
+      "task": "F",
+      "ordinal": 7,
+      "lineage": 90,
+      "arms": 4,
+      "scientific_outcomes_unread": true
+    }
+  ],
+  "failed_prior_candidate": {
+    "F_lineage": 21,
+    "failure_before_training": "F actual production surface lost four-way reachability [True,False,True,False]",
+    "used_for_source_gate_repair_only": true
+  },
+  "claim_boundary": "Pre-training source repair only; no H128 outcome/attempt used for replacement.",
+  "canonical_sha256": "1845058229f0871403a25c818f5d0ad8b9dc5f34961954756464432c6bab441a"
+}

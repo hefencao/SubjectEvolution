@@ -11021,6 +11021,17 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-SOURCE-SUPPLY-PREFLIGHT"
       ],
       "next_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_DEVELOPMENT_H128"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-DEVELOPMENT-H128-CLOSEOUT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_DEVELOPMENT_H128",
+      "status": "HOLD_FRESH_REVIEW_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_NEXT",
+      "source_doc": "docs/迭代/v0.987_structured_field_complete_operation_source_development_H128_source-first收口.md",
+      "decision": "Accept v0.987 development as closing the dominant source/apparatus false negatives, but do not start fresh v5. Functional source qualification and passive query targets restore coherent H128 experience; persistent no-write remains after identifying experience and is attributed mainly to missing relevant fact routing/modulation. Review whether existing ObjectiveEvent argument identity and consequence carriers can factor selected-argument delayed feedback before any new mechanism or scalar learner.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-DEVELOPMENT-H128-CLOSEOUT"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_SOURCE_FIRST"
     }
   ]
 }

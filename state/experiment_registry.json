@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_SUPPLY_AFTER_V4",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_DEVELOPMENT_H128",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_DEVELOPMENT_H128"
+    "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -61182,34 +61182,75 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_DEVELOPMENT_H128",
       "type": "DEVELOPMENT_PREFLIGHT",
-      "status": "PLANNED_COMPLETE_OPERATION_SOURCE_DEVELOPMENT_H128",
+      "status": "DEVELOPMENT_COMPLETE_SOURCE_APPARATUS_DEBT_CLOSED_FEEDBACK_FACTORING_REVIEW_NEXT",
       "evidence_class": "DEVELOPMENT",
       "new_mechanism": false,
       "purpose": "Run nonfresh development H128 on the fixed complete-operation source snapshot to measure positive parameterized SHARE attempt and identifying-experience supply before any fresh formal panel or scalar learner.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_SUPPLY_AFTER_V4",
-      "source_doc": "docs/迭代/v0.986_structured_field_complete_operation_source_supply机械预检.md",
+      "source_doc": "docs/迭代/v0.987_structured_field_complete_operation_source_development_H128_source-first收口.md",
       "context_docs": [
         "docs/迭代/v0.986_structured_field_complete_operation_source_supply机械预检.md",
-        "studies/cognition_structured_field_complete_operation_source_supply_preflight_v1/preflight.json"
+        "studies/cognition_structured_field_complete_operation_source_development_h128_v1/closeout.json",
+        "studies/cognition_structured_field_complete_operation_source_development_h128_v1/passive_unified_functional_source_probe.json",
+        "studies/cognition_structured_field_complete_operation_source_development_h128_v1/learning_write_attribution.json"
       ],
       "stop_conditions": [
-        "Use only the frozen v0.986 source snapshot; no v4 outcome-conditioned source changes.",
-        "Development identities only; no fresh formal namespace.",
-        "Keep v4 task/fixture/Learning/runtime semantics unchanged except source snapshot binding.",
-        "Do not add scalar delayed credit or force scalar sign.",
+        "Never use v4 outcomes/hidden X/Y to choose sources.",
+        "Passive query-target cut is study-local nuisance control only, not a production default.",
+        "H128 remains the scientific horizon; 256/512/1024 are nested development diagnostics only.",
+        "Do not extend horizon, deepen maturation until success, add scalar learner, or start fresh v5 before feedback ABI review.",
         "No transfer/G/fitness/Selection."
       ],
       "protocol": {
         "formal_H128_authorized": false,
         "shared_runtime_change_authorized": false,
         "scalar_delayed_credit_authorized": false,
-        "fresh_scientific_runs_authorized": 0
+        "fresh_scientific_runs_authorized": 0,
+        "final_development_units": 16,
+        "nested_diagnostic_max_H": 1024,
+        "scientific_outcomes_read": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-SOURCE-SUPPLY-PREFLIGHT"
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-DEVELOPMENT-H128-CLOSEOUT"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned development H128 only.",
+      "result_summary": "Unified functional-source/passive-target development closes the main source/apparatus false negatives. H128 E has 8/8 probe sources, 6/8 identifying and 6/8 prefix writes; F has 6/8 probe sources, 4/8 identifying and 4/8 writes; all histories have zero contradictions. By H256 E is 8/8 identifying but still 6/8 write, and by H512 F is 8/8 identifying but still 4/8 write. H128 attribution places persistent no-write primarily at missing relevant feedback routing/modulation, not eligibility or parameter bounds.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PLANNED_ZERO_SIMULATION_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_REVIEW",
+      "evidence_class": "ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Determine whether existing ObjectiveEvent argument identity, internal-resource consequence, candidate residual, objective-item feedback, prediction or other owned carriers already provide a generic selected-argument consequence projection for delayed credit before admitting any new mechanism.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_DEVELOPMENT_H128",
+      "source_doc": "docs/迭代/v0.987_structured_field_complete_operation_source_development_H128_source-first收口.md",
+      "context_docs": [
+        "docs/迭代/v0.987_structured_field_complete_operation_source_development_H128_source-first收口.md",
+        "studies/cognition_structured_field_complete_operation_source_development_h128_v1/closeout.json",
+        "docs/迭代/v0.967_graph_owned_structured_operation_field_readout设计.md",
+        "docs/迭代/v0.968_graph_owned_structured_operation_field_readout机械预检.md"
+      ],
+      "stop_conditions": [
+        "Zero Simulation/world steps.",
+        "Do not design around E/F hidden assignments or literal raw-coordinate answer selection.",
+        "Prefer reuse of existing owner/carrier over a new feedback channel.",
+        "Do not add scalar learner, fresh v5, transfer/G/fitness/Selection in this review."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "simulation_step_calls_authorized": 0,
+        "shared_runtime_change_authorized": false,
+        "new_mechanism_implementation_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-DEVELOPMENT-H128-CLOSEOUT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned zero-Simulation ABI/source-first review.",
       "next_experiment_ids": []
     }
   ]

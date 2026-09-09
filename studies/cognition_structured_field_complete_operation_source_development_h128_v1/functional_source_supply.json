@@ -1,0 +1,398 @@
+{
+  "schema": "se-cognition-structured-field-functional-source-supply-v1",
+  "status": "MIXED_FIXED_CHECKPOINT_FUNCTIONAL_F_SOURCE_SUPPLY_QUALIFIED",
+  "facts": {
+    "fixed_checkpoints_exact": true,
+    "g2048_alone_no_matching": true,
+    "mixed_matching_exists": true,
+    "matching_exact": true,
+    "lineage_ancestry_unique": true,
+    "hidden_Y_unread": true,
+    "world_success_unread": true,
+    "training_outcome_unread": true,
+    "no_shared_runtime_change": true,
+    "no_formal": true
+  },
+  "checkpoint_records": [
+    {
+      "generation": 2048,
+      "static_coordinate_compatible_counts": {
+        "0": 6,
+        "1": 10,
+        "2": 6,
+        "3": 7
+      },
+      "functional_positive_counts": {
+        "0": 2,
+        "1": 0,
+        "2": 2,
+        "3": 3,
+        "4": 2,
+        "5": 3,
+        "6": 2,
+        "7": 0
+      }
+    },
+    {
+      "generation": 4096,
+      "static_coordinate_compatible_counts": {
+        "0": 17,
+        "1": 16,
+        "2": 18,
+        "3": 18
+      },
+      "functional_positive_counts": {
+        "0": 3,
+        "1": 4,
+        "2": 5,
+        "3": 5,
+        "4": 5,
+        "5": 5,
+        "6": 3,
+        "7": 4
+      }
+    }
+  ],
+  "functional_options": {
+    "0": [
+      [
+        2048,
+        67
+      ],
+      [
+        2048,
+        98
+      ],
+      [
+        4096,
+        146
+      ],
+      [
+        4096,
+        223
+      ],
+      [
+        4096,
+        243
+      ]
+    ],
+    "1": [
+      [
+        4096,
+        146
+      ],
+      [
+        4096,
+        188
+      ],
+      [
+        4096,
+        212
+      ],
+      [
+        4096,
+        243
+      ]
+    ],
+    "2": [
+      [
+        2048,
+        47
+      ],
+      [
+        2048,
+        67
+      ],
+      [
+        4096,
+        146
+      ],
+      [
+        4096,
+        188
+      ],
+      [
+        4096,
+        212
+      ],
+      [
+        4096,
+        223
+      ],
+      [
+        4096,
+        243
+      ]
+    ],
+    "3": [
+      [
+        2048,
+        47
+      ],
+      [
+        2048,
+        98
+      ],
+      [
+        2048,
+        215
+      ],
+      [
+        4096,
+        23
+      ],
+      [
+        4096,
+        30
+      ],
+      [
+        4096,
+        146
+      ],
+      [
+        4096,
+        212
+      ],
+      [
+        4096,
+        243
+      ]
+    ],
+    "4": [
+      [
+        2048,
+        47
+      ],
+      [
+        2048,
+        67
+      ],
+      [
+        4096,
+        146
+      ],
+      [
+        4096,
+        188
+      ],
+      [
+        4096,
+        212
+      ],
+      [
+        4096,
+        223
+      ],
+      [
+        4096,
+        243
+      ]
+    ],
+    "5": [
+      [
+        2048,
+        47
+      ],
+      [
+        2048,
+        98
+      ],
+      [
+        2048,
+        215
+      ],
+      [
+        4096,
+        23
+      ],
+      [
+        4096,
+        30
+      ],
+      [
+        4096,
+        146
+      ],
+      [
+        4096,
+        212
+      ],
+      [
+        4096,
+        243
+      ]
+    ],
+    "6": [
+      [
+        2048,
+        67
+      ],
+      [
+        2048,
+        98
+      ],
+      [
+        4096,
+        146
+      ],
+      [
+        4096,
+        223
+      ],
+      [
+        4096,
+        243
+      ]
+    ],
+    "7": [
+      [
+        4096,
+        146
+      ],
+      [
+        4096,
+        188
+      ],
+      [
+        4096,
+        212
+      ],
+      [
+        4096,
+        243
+      ]
+    ]
+  },
+  "matching_pairs": [
+    [
+      2048,
+      67
+    ],
+    [
+      4096,
+      146
+    ],
+    [
+      2048,
+      47
+    ],
+    [
+      2048,
+      98
+    ],
+    [
+      4096,
+      188
+    ],
+    [
+      2048,
+      215
+    ],
+    [
+      4096,
+      223
+    ],
+    [
+      4096,
+      212
+    ]
+  ],
+  "manifest": {
+    "schema": "se-cognition-structured-field-functional-complete-source-v3",
+    "E": {
+      "generation": 4096,
+      "qualified_pool": 14,
+      "selected_lineage_ordinals": [
+        8,
+        52,
+        69,
+        80,
+        89,
+        93,
+        118,
+        136
+      ],
+      "gate": "v0.972 E geometry + learning surface + SHARE + SCALAR coupling"
+    },
+    "F": {
+      "generation_by_source_ordinal": [
+        2048,
+        4096,
+        2048,
+        2048,
+        4096,
+        2048,
+        4096,
+        4096
+      ],
+      "selected_lineage_ordinals": [
+        67,
+        146,
+        47,
+        98,
+        188,
+        215,
+        223,
+        212
+      ],
+      "matching_pairs": [
+        [
+          2048,
+          67
+        ],
+        [
+          4096,
+          146
+        ],
+        [
+          2048,
+          47
+        ],
+        [
+          2048,
+          98
+        ],
+        [
+          4096,
+          188
+        ],
+        [
+          2048,
+          215
+        ],
+        [
+          4096,
+          223
+        ],
+        [
+          4096,
+          212
+        ]
+      ],
+      "selection_rule": "lexicographically earliest source-ordinal/generation/lineage matching across fixed g2048/g4096 functional-positive task-entry qualification with lineage ancestry unique"
+    },
+    "fixed_raw_coordinate_schedule": [
+      1,
+      2,
+      3,
+      0,
+      3,
+      0,
+      1,
+      2
+    ],
+    "qualification": {
+      "hidden_Y_read": false,
+      "world_success_read": false,
+      "training_outcome_read": false,
+      "donor_SHARE_forced_only_to_materialize_fields": true,
+      "query_targets_uniform_REST": true,
+      "all_four_neutral_role_permutations_scalar_gt_1e-8": true
+    },
+    "semantic_sha256": "93c2ae88bce53d62a771d53134ca25e4fc4e98bb552cf8a19f131aa3ec1a70d1",
+    "canonical_sha256": "1f3a8befbfb842a8dc000445f807f588ad1db2201ce26c96711dea8c26431bd0"
+  },
+  "elapsed_s": 5.733486348995939,
+  "claim_boundary": "Development source functional qualification only. It reads task-entry field values under neutral role surfaces and the predeclared fixed raw coordinate, but no hidden Y, world success, H128 outcome, or D result.",
+  "canonical_sha256": "94ce3bd2cc9478fdec4b6168d374f6d34f5aec3add967b55be4f6d8c90903dec"
+}

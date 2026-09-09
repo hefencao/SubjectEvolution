@@ -1,0 +1,148 @@
+{
+  "schema": "se-cognition-structured-field-unified-functional-source-freeze-v1",
+  "status": "UNIFIED_EF_FUNCTIONAL_SOURCE_V4_FROZEN",
+  "facts": {
+    "E_matching_exact": true,
+    "F_matching_exact": true,
+    "E_unique_lineages": true,
+    "F_unique_lineages": true,
+    "hidden_answers_unread": true,
+    "world_success_unread": true,
+    "training_outcome_unread": true,
+    "no_shared_runtime_change": true,
+    "no_formal": true
+  },
+  "manifest": {
+    "schema": "se-cognition-structured-field-unified-functional-source-v4",
+    "E": {
+      "generation_by_source_ordinal": [
+        4096,
+        4096,
+        4096,
+        4096,
+        8192,
+        8192,
+        8192,
+        8192
+      ],
+      "selected_lineage_ordinals": [
+        146,
+        195,
+        234,
+        243,
+        38,
+        96,
+        111,
+        211
+      ],
+      "matching_pairs": [
+        [
+          4096,
+          146
+        ],
+        [
+          4096,
+          195
+        ],
+        [
+          4096,
+          234
+        ],
+        [
+          4096,
+          243
+        ],
+        [
+          8192,
+          38
+        ],
+        [
+          8192,
+          96
+        ],
+        [
+          8192,
+          111
+        ],
+        [
+          8192,
+          211
+        ]
+      ],
+      "qualification": "all4 ENUM structural + generic learning/SHARE + task-entry neutral E surface SCALAR >1e-8; hidden X/outcome unread"
+    },
+    "F": {
+      "generation_by_source_ordinal": [
+        2048,
+        4096,
+        2048,
+        2048,
+        4096,
+        2048,
+        4096,
+        4096
+      ],
+      "selected_lineage_ordinals": [
+        67,
+        146,
+        47,
+        98,
+        188,
+        215,
+        223,
+        212
+      ],
+      "matching_pairs": [
+        [
+          2048,
+          67
+        ],
+        [
+          4096,
+          146
+        ],
+        [
+          2048,
+          47
+        ],
+        [
+          2048,
+          98
+        ],
+        [
+          4096,
+          188
+        ],
+        [
+          2048,
+          215
+        ],
+        [
+          4096,
+          223
+        ],
+        [
+          4096,
+          212
+        ]
+      ],
+      "selection_rule": "lexicographically earliest source-ordinal/generation/lineage matching across fixed g2048/g4096 functional-positive task-entry qualification with lineage ancestry unique"
+    },
+    "qualification": {
+      "E_hidden_X_read": false,
+      "F_hidden_Y_read": false,
+      "world_success_read": false,
+      "training_outcome_read": false,
+      "source_lineage_ancestry_unique_per_axis": true,
+      "mixed_fixed_checkpoints_only": [
+        2048,
+        4096,
+        8192
+      ]
+    },
+    "semantic_sha256": "fac0da5ce175ff2d3c005d5d5834e3cddea3a1b200a1bc9a8ad03d9927933cbe",
+    "canonical_sha256": "83163238f02029cb3b808ec740aeab863af52ffc5dd68d136175212600b3f28c"
+  },
+  "claim_boundary": "Development source qualification only; no donor competence or natural prevalence claim.",
+  "canonical_sha256": "48f5c44a8ec4152ea36d8263cd962926d031e9299ac404068f1e57ccf097ff09"
+}

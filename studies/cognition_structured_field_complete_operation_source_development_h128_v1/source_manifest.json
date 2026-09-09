@@ -1,0 +1,42 @@
+{
+  "schema": "se-cognition-structured-field-complete-operation-tick0-source-v1",
+  "run_seed": 972001,
+  "source_conditioned": true,
+  "acquired_state_included": false,
+  "E": {
+    "generation": 4096,
+    "qualified_pool": 14,
+    "selected_lineage_ordinals": [
+      8,
+      52,
+      69,
+      80,
+      89,
+      93,
+      118,
+      136
+    ],
+    "gate": "v0.972 E geometry + learning surface + SHARE + SCALAR coupling"
+  },
+  "F": {
+    "generation": 2048,
+    "qualified_pool": 15,
+    "selected_lineage_ordinals": [
+      1,
+      4,
+      47,
+      67,
+      68,
+      74,
+      79,
+      90
+    ],
+    "gate": "v0.975 tick0 F geometry + learning surface + SHARE + SCALAR coupling"
+  },
+  "selection_rule": "earliest frozen checkpoint with >=8 axis-complete sources; first8 global lineage ordinal",
+  "hidden_assignment_read": false,
+  "task_outcome_read": false,
+  "v4_attempt_read": false,
+  "semantic_sha256": "3a673cfb3900b3b763447604621e2a9c5774913dd5206a0d3fdfffada5939031",
+  "canonical_sha256": "9471d773cfa0de4242aa9712d111e3c1e3c50e45f84702c1369645dfea0cf368"
+}

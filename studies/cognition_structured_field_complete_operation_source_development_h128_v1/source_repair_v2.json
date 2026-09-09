@@ -1,0 +1,118 @@
+{
+  "schema": "se-cognition-structured-field-complete-operation-source-repair-v2",
+  "status": "FIXED_COORDINATE_COMPATIBLE_F_SOURCE_SUPPLY_QUALIFIED",
+  "facts": {
+    "fixed_schedule_balanced": true,
+    "g1024_no_eight_match": true,
+    "g2048_first_eight_match": true,
+    "selection_exact": true,
+    "hidden_Y_unread": true,
+    "outcome_unread": true,
+    "E_source_unchanged": true,
+    "no_world": true,
+    "no_shared_runtime_change": true
+  },
+  "records": [
+    {
+      "generation": 1024,
+      "F_tick0_base": 12,
+      "coordinate_compatible_counts": {
+        "0": 0,
+        "1": 3,
+        "2": 2,
+        "3": 3
+      },
+      "eight_way_match": null
+    },
+    {
+      "generation": 2048,
+      "F_tick0_base": 33,
+      "coordinate_compatible_counts": {
+        "0": 6,
+        "1": 10,
+        "2": 6,
+        "3": 7
+      },
+      "eight_way_match": [
+        67,
+        1,
+        4,
+        47,
+        79,
+        90,
+        68,
+        162
+      ]
+    },
+    {
+      "generation": 4096,
+      "F_tick0_base": 53,
+      "coordinate_compatible_counts": {
+        "0": 17,
+        "1": 16,
+        "2": 18,
+        "3": 18
+      },
+      "eight_way_match": [
+        8,
+        14,
+        5,
+        23,
+        41,
+        30,
+        11,
+        52
+      ]
+    }
+  ],
+  "manifest": {
+    "schema": "se-cognition-structured-field-complete-operation-source-v2",
+    "selection_boundary": "F hidden responsibility Y is never read; predeclared fixed raw coordinate is an apparatus/actuator compatibility parameter",
+    "F_fixed_raw_coordinate_schedule": [
+      1,
+      2,
+      3,
+      0,
+      3,
+      0,
+      1,
+      2
+    ],
+    "F": {
+      "generation": 2048,
+      "selected_lineage_ordinals": [
+        67,
+        1,
+        4,
+        47,
+        79,
+        90,
+        68,
+        162
+      ],
+      "selection_rule": "earliest fixed checkpoint with lexicographic unique source-ordinal matching on tick0 target geometry + generic learning/SHARE + SCALAR + that predeclared fixed raw coordinate reachability"
+    },
+    "E": {
+      "generation": 4096,
+      "qualified_pool": 14,
+      "selected_lineage_ordinals": [
+        8,
+        52,
+        69,
+        80,
+        89,
+        93,
+        118,
+        136
+      ],
+      "gate": "v0.972 E geometry + learning surface + SHARE + SCALAR coupling"
+    },
+    "hidden_Y_read_during_selection": false,
+    "task_outcome_read_during_selection": false,
+    "H128_read_during_selection": false,
+    "semantic_sha256": "92d30b824560f841b673b3e461bf542d4bafce7e0f0ce131d62e5e1efb4e4dd3",
+    "canonical_sha256": "e22f34b81b52f489d0ebd63cb74e231faa634eaa1a4769fb2d46ac2b723905a8"
+  },
+  "claim_boundary": "Task-blind source compatibility only. F fixed raw coordinate is predeclared and balanced; hidden Y and all learning/world outcomes remain unread. This does not establish competence.",
+  "canonical_sha256": "282df171365002a04c1e7fd9640f4e98eb5f0a2bff1151bda9150e6f144fe440"
+}

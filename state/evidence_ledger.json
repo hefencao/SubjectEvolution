@@ -35053,6 +35053,47 @@
       "artifact_path": "studies/cognition_structured_field_complete_operation_source_supply_preflight_v1/preflight.json",
       "artifact_canonical_sha256": "5bd949774b1662df8bca33a3e3e468ec9b2ff473270292cdc836bec0bd143742",
       "summary": "Fixed972001 complete three-field source supply qualified: E14@g4096 and F17@g2048, first8 frozen task-blind; 16-worker reconstruction validated byte-exact to canonical v0.972 serial source structures."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-DEVELOPMENT-H128-CLOSEOUT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_DEVELOPMENT_H128",
+      "evidence_class": "DEVELOPMENT_SOURCE_FIRST_CLOSEOUT",
+      "status": "SUPPORTED_FEEDBACK_FACTORING_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.987_structured_field_complete_operation_source_development_H128_source-first收口.md",
+      "simulation_runs": 16,
+      "simulation_step_calls": 16384,
+      "formal": false,
+      "findings": {
+        "closeout_canonical_sha256": "ae42f76326a303f2da34dd8d2826ee687b43c1a0af9148013db9d2acb282f057",
+        "unified_functional_source_manifest_sha256": "83163238f02029cb3b808ec740aeab863af52ffc5dd68d136175212600b3f28c",
+        "final_probe_canonical_sha256": "1d40e560b88a0bdb79643d0f049b1db24356b13a5dc1e7ae53b1bd7fc7b9e921",
+        "learning_attribution_canonical_sha256": "1d6bbbb78059877fde7dfbd507fe63694c11e04be751fbcfd2b9a0516a520acf",
+        "H128_E_attempt_sources": 8,
+        "H128_E_identifying": 6,
+        "H128_E_write": 6,
+        "H128_F_attempt_sources": 6,
+        "H128_F_identifying": 4,
+        "H128_F_write": 4,
+        "H256_E_identifying": 8,
+        "H256_E_write": 6,
+        "H512_F_identifying": 8,
+        "H512_F_write": 4,
+        "all_nested_prefix_contradictions": 0,
+        "fresh_formal_runs": 0,
+        "shared_runtime_change": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.987_structured_field_complete_operation_source_development_H128_source-first收口.md",
+        "studies/cognition_structured_field_complete_operation_source_development_h128_v1/closeout.json",
+        "studies/cognition_structured_field_complete_operation_source_development_h128_v1/source_snapshot_v4.npz",
+        "studies/cognition_structured_field_complete_operation_source_development_h128_v1/source_manifest_v4.json",
+        "studies/cognition_structured_field_complete_operation_source_development_h128_v1/passive_unified_functional_source_probe.json",
+        "studies/cognition_structured_field_complete_operation_source_development_h128_v1/learning_write_attribution.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-SOURCE-SUPPLY-PREFLIGHT"
+      ],
+      "claim_boundary": "Development/source-first evidence only. Nested >H128 prefixes are diagnostic, passive targets are assay controls, and no heldout D/fresh/transfer/G/fitness/Selection claim is authorized."
     }
   ]
 }

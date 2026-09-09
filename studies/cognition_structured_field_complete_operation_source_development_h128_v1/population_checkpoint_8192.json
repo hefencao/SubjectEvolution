@@ -1,0 +1,18 @@
+{
+  "generation": 8192,
+  "E": 30,
+  "F_tick0": 40,
+  "scalar": 157,
+  "joint": 7,
+  "joint_ordinals": [
+    40,
+    61,
+    82,
+    89,
+    211,
+    232,
+    251
+  ],
+  "joint_local": 6,
+  "elapsed_s": 12.022232704999624
+}

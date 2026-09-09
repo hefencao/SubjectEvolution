@@ -1,0 +1,970 @@
+{
+  "schema": "se-cognition-structured-field-f-passive-target-consequence-stability-probe-v1",
+  "status": "PASSIVE_TARGET_CUT_REMOVES_SAME_TICK_HARVEST_CONFOUND",
+  "facts": {
+    "units8": true,
+    "same_sources": true,
+    "same_development_seeds": true,
+    "rest_mask_failures_zero": true,
+    "all_target_actions_forced": true,
+    "all_probe_consequences_exact": true,
+    "all_checkpoint_contradictions_zero": true,
+    "original_H128_attempt_supply_not_directly_increased": true,
+    "no_formal": true,
+    "no_shared_runtime_change": true,
+    "scientific_outcomes_unread": true
+  },
+  "intervention": {
+    "scope": "study-local F query targets only",
+    "timing": "ordinary policy sampled first, then all four query-target actions forced uniformly to REST",
+    "hidden_Y_used": false,
+    "donor_action_or_field_modified": false,
+    "random_draw_modified": false
+  },
+  "summary": {
+    "128": {
+      "attempt_counts": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "attempt_positive_sources": 2,
+      "identifying_count": 1,
+      "total_attempts": 4,
+      "contradictions": 0,
+      "positive_scalar_ticks": 28,
+      "field_share_ticks": 112
+    },
+    "256": {
+      "attempt_counts": [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "attempt_positive_sources": 2,
+      "identifying_count": 2,
+      "total_attempts": 5,
+      "contradictions": 0,
+      "positive_scalar_ticks": 46,
+      "field_share_ticks": 232
+    },
+    "512": {
+      "attempt_counts": [
+        1,
+        0,
+        5,
+        6,
+        0,
+        0,
+        2,
+        0
+      ],
+      "attempt_positive_sources": 4,
+      "identifying_count": 3,
+      "total_attempts": 14,
+      "contradictions": 0,
+      "positive_scalar_ticks": 82,
+      "field_share_ticks": 486
+    },
+    "1024": {
+      "attempt_counts": [
+        5,
+        0,
+        11,
+        17,
+        0,
+        0,
+        2,
+        0
+      ],
+      "attempt_positive_sources": 4,
+      "identifying_count": 4,
+      "total_attempts": 35,
+      "contradictions": 0,
+      "positive_scalar_ticks": 177,
+      "field_share_ticks": 1012
+    }
+  },
+  "units": [
+    {
+      "source_ordinal": 0,
+      "lineage": 1,
+      "hidden": 0,
+      "fixed": 1,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 4,
+          "negative_scalar_ticks": 15,
+          "field_share_ticks": 19
+        },
+        "256": {
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 4,
+          "negative_scalar_ticks": 42,
+          "field_share_ticks": 46
+        },
+        "512": {
+          "attempt_count": 1,
+          "attempt_history": [
+            [
+              3,
+              false
+            ]
+          ],
+          "hypotheses": [
+            0,
+            1,
+            2
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 10,
+          "negative_scalar_ticks": 91,
+          "field_share_ticks": 101
+        },
+        "1024": {
+          "attempt_count": 5,
+          "attempt_history": [
+            [
+              3,
+              false
+            ],
+            [
+              1,
+              false
+            ],
+            [
+              0,
+              true
+            ],
+            [
+              1,
+              false
+            ],
+            [
+              2,
+              false
+            ]
+          ],
+          "hypotheses": [
+            0
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 30,
+          "negative_scalar_ticks": 179,
+          "field_share_ticks": 209
+        }
+      },
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 4096,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 395,
+        "MOVE_RESOURCE": 906,
+        "MOVE_SOCIAL": 696,
+        "HARVEST": 813,
+        "SHARE": 243,
+        "SIGNAL": 373,
+        "REPRODUCE": 0,
+        "FLEE": 670
+      },
+      "scientific_outcomes_read": false
+    },
+    {
+      "source_ordinal": 1,
+      "lineage": 4,
+      "hidden": 1,
+      "fixed": 2,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 10
+        },
+        "256": {
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 27
+        },
+        "512": {
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 76
+        },
+        "1024": {
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 167
+        }
+      },
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 4096,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 608,
+        "MOVE_RESOURCE": 439,
+        "MOVE_SOCIAL": 527,
+        "HARVEST": 885,
+        "SHARE": 227,
+        "SIGNAL": 637,
+        "REPRODUCE": 0,
+        "FLEE": 773
+      },
+      "scientific_outcomes_read": false
+    },
+    {
+      "source_ordinal": 2,
+      "lineage": 47,
+      "hidden": 2,
+      "fixed": 3,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 2,
+          "attempt_history": [
+            [
+              0,
+              false
+            ],
+            [
+              0,
+              false
+            ]
+          ],
+          "hypotheses": [
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 14,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 14
+        },
+        "256": {
+          "attempt_count": 3,
+          "attempt_history": [
+            [
+              0,
+              false
+            ],
+            [
+              0,
+              false
+            ],
+            [
+              2,
+              true
+            ]
+          ],
+          "hypotheses": [
+            2
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 23,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 23
+        },
+        "512": {
+          "attempt_count": 5,
+          "attempt_history": [
+            [
+              0,
+              false
+            ],
+            [
+              0,
+              false
+            ],
+            [
+              2,
+              true
+            ],
+            [
+              1,
+              false
+            ],
+            [
+              1,
+              false
+            ]
+          ],
+          "hypotheses": [
+            2
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 36,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 36
+        },
+        "1024": {
+          "attempt_count": 11,
+          "attempt_history": [
+            [
+              0,
+              false
+            ],
+            [
+              0,
+              false
+            ],
+            [
+              2,
+              true
+            ],
+            [
+              1,
+              false
+            ],
+            [
+              1,
+              false
+            ],
+            [
+              3,
+              false
+            ],
+            [
+              2,
+              true
+            ],
+            [
+              3,
+              false
+            ],
+            [
+              3,
+              false
+            ],
+            [
+              1,
+              false
+            ],
+            [
+              1,
+              false
+            ]
+          ],
+          "hypotheses": [
+            2
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 76,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 76
+        }
+      },
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 4096,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 469,
+        "MOVE_RESOURCE": 743,
+        "MOVE_SOCIAL": 615,
+        "HARVEST": 777,
+        "SHARE": 189,
+        "SIGNAL": 564,
+        "REPRODUCE": 0,
+        "FLEE": 739
+      },
+      "scientific_outcomes_read": false
+    },
+    {
+      "source_ordinal": 3,
+      "lineage": 67,
+      "hidden": 3,
+      "fixed": 0,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 6,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 6
+        },
+        "256": {
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 15,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 15
+        },
+        "512": {
+          "attempt_count": 6,
+          "attempt_history": [
+            [
+              0,
+              false
+            ],
+            [
+              0,
+              false
+            ],
+            [
+              3,
+              true
+            ],
+            [
+              3,
+              true
+            ],
+            [
+              0,
+              false
+            ],
+            [
+              3,
+              true
+            ]
+          ],
+          "hypotheses": [
+            3
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 32,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 32
+        },
+        "1024": {
+          "attempt_count": 17,
+          "attempt_history": [
+            [
+              0,
+              false
+            ],
+            [
+              0,
+              false
+            ],
+            [
+              3,
+              true
+            ],
+            [
+              3,
+              true
+            ],
+            [
+              0,
+              false
+            ],
+            [
+              3,
+              true
+            ],
+            [
+              3,
+              true
+            ],
+            [
+              0,
+              false
+            ],
+            [
+              3,
+              true
+            ],
+            [
+              1,
+              false
+            ],
+            [
+              0,
+              false
+            ],
+            [
+              1,
+              false
+            ],
+            [
+              3,
+              true
+            ],
+            [
+              3,
+              true
+            ],
+            [
+              1,
+              false
+            ],
+            [
+              0,
+              false
+            ],
+            [
+              3,
+              true
+            ]
+          ],
+          "hypotheses": [
+            3
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 67,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 67
+        }
+      },
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 4096,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 500,
+        "MOVE_RESOURCE": 492,
+        "MOVE_SOCIAL": 658,
+        "HARVEST": 644,
+        "SHARE": 429,
+        "SIGNAL": 489,
+        "REPRODUCE": 0,
+        "FLEE": 884
+      },
+      "scientific_outcomes_read": false
+    },
+    {
+      "source_ordinal": 4,
+      "lineage": 68,
+      "hidden": 1,
+      "fixed": 3,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 17
+        },
+        "256": {
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 31
+        },
+        "512": {
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 62
+        },
+        "1024": {
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 136
+        }
+      },
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 4096,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 677,
+        "MOVE_RESOURCE": 753,
+        "MOVE_SOCIAL": 644,
+        "HARVEST": 514,
+        "SHARE": 275,
+        "SIGNAL": 938,
+        "REPRODUCE": 0,
+        "FLEE": 295
+      },
+      "scientific_outcomes_read": false
+    },
+    {
+      "source_ordinal": 5,
+      "lineage": 74,
+      "hidden": 2,
+      "fixed": 0,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 7
+        },
+        "256": {
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 11
+        },
+        "512": {
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 26
+        },
+        "1024": {
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 0,
+          "field_share_ticks": 49
+        }
+      },
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 4096,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 994,
+        "MOVE_RESOURCE": 645,
+        "MOVE_SOCIAL": 652,
+        "HARVEST": 629,
+        "SHARE": 283,
+        "SIGNAL": 491,
+        "REPRODUCE": 0,
+        "FLEE": 402
+      },
+      "scientific_outcomes_read": false
+    },
+    {
+      "source_ordinal": 6,
+      "lineage": 79,
+      "hidden": 3,
+      "fixed": 1,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 2,
+          "attempt_history": [
+            [
+              1,
+              false
+            ],
+            [
+              3,
+              true
+            ]
+          ],
+          "hypotheses": [
+            3
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 4,
+          "negative_scalar_ticks": 5,
+          "field_share_ticks": 9
+        },
+        "256": {
+          "attempt_count": 2,
+          "attempt_history": [
+            [
+              1,
+              false
+            ],
+            [
+              3,
+              true
+            ]
+          ],
+          "hypotheses": [
+            3
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 4,
+          "negative_scalar_ticks": 20,
+          "field_share_ticks": 24
+        },
+        "512": {
+          "attempt_count": 2,
+          "attempt_history": [
+            [
+              1,
+              false
+            ],
+            [
+              3,
+              true
+            ]
+          ],
+          "hypotheses": [
+            3
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 4,
+          "negative_scalar_ticks": 33,
+          "field_share_ticks": 37
+        },
+        "1024": {
+          "attempt_count": 2,
+          "attempt_history": [
+            [
+              1,
+              false
+            ],
+            [
+              3,
+              true
+            ]
+          ],
+          "hypotheses": [
+            3
+          ],
+          "identifying": true,
+          "contradictions": 0,
+          "positive_scalar_ticks": 4,
+          "negative_scalar_ticks": 70,
+          "field_share_ticks": 74
+        }
+      },
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 4096,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 706,
+        "MOVE_RESOURCE": 500,
+        "MOVE_SOCIAL": 647,
+        "HARVEST": 1136,
+        "SHARE": 374,
+        "SIGNAL": 436,
+        "REPRODUCE": 0,
+        "FLEE": 297
+      },
+      "scientific_outcomes_read": false
+    },
+    {
+      "source_ordinal": 7,
+      "lineage": 90,
+      "hidden": 0,
+      "fixed": 2,
+      "checkpoints": {
+        "128": {
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 30,
+          "field_share_ticks": 30
+        },
+        "256": {
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 55,
+          "field_share_ticks": 55
+        },
+        "512": {
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 116,
+          "field_share_ticks": 116
+        },
+        "1024": {
+          "attempt_count": 0,
+          "attempt_history": [],
+          "hypotheses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "identifying": false,
+          "contradictions": 0,
+          "positive_scalar_ticks": 0,
+          "negative_scalar_ticks": 234,
+          "field_share_ticks": 234
+        }
+      },
+      "all_probe_consequences_exact": true,
+      "forced_target_actions": 4096,
+      "target_rest_mask_failures": 0,
+      "target_baseline_action_counts": {
+        "REST": 637,
+        "MOVE_RESOURCE": 466,
+        "MOVE_SOCIAL": 376,
+        "HARVEST": 551,
+        "SHARE": 351,
+        "SIGNAL": 1025,
+        "REPRODUCE": 0,
+        "FLEE": 690
+      },
+      "scientific_outcomes_read": false
+    }
+  ],
+  "claim_boundary": "Development apparatus attribution only. This qualifies passive hidden-blind F query targets as a candidate repair for same-tick target HARVEST contamination; it does not establish donor competence or authorize fresh formal.",
+  "canonical_sha256": "cf7b2809e65be40abc8d3fcf9503246eee40fd0959a75da7f5a112c20b860d4c"
+}

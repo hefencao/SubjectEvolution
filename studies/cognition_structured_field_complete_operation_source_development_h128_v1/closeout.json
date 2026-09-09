@@ -1,0 +1,333 @@
+{
+  "schema": "se-cognition-structured-field-complete-operation-development-closeout-v1",
+  "status": "DEVELOPMENT_SOURCE_AND_APPARATUS_DEBT_CLOSED_FEEDBACK_FACTORING_REVIEW_NEXT",
+  "facts": {
+    "frozen_final_probe_exact": true,
+    "frozen_learning_attribution_exact": true,
+    "frozen_unified_source_review_exact": true,
+    "frozen_source_manifest_exact": true,
+    "probe_facts_12_12": true,
+    "source_facts_9_9": true,
+    "H128_E_attempt_all8": true,
+    "H128_E_identifying6": true,
+    "H128_E_write6": true,
+    "H128_F_attempt6": true,
+    "H128_F_identifying4": true,
+    "H128_F_write4": true,
+    "H256_E_identifying8_write6": true,
+    "H512_F_identifying8_write4": true,
+    "all_prefix_contradictions_zero": true,
+    "E_no_write_exact_ord1_2": true,
+    "F_no_write_exact_ord0_3_6_7": true,
+    "feedback_action_width8": true,
+    "feedback_event_width29": true,
+    "modulation_fact_width21": true,
+    "internal_resource_delta_feedback_ports24_27": true,
+    "fact_causal_modulation": true,
+    "sampled_policy_decision_eligibility": true,
+    "no_fresh_or_formal": true,
+    "no_shared_runtime_change": true
+  },
+  "source_v4": {
+    "E_generation_by_ordinal": [
+      4096,
+      4096,
+      4096,
+      4096,
+      8192,
+      8192,
+      8192,
+      8192
+    ],
+    "E_lineages": [
+      146,
+      195,
+      234,
+      243,
+      38,
+      96,
+      111,
+      211
+    ],
+    "F_generation_by_ordinal": [
+      2048,
+      4096,
+      2048,
+      2048,
+      4096,
+      2048,
+      4096,
+      4096
+    ],
+    "F_lineages": [
+      67,
+      146,
+      47,
+      98,
+      188,
+      215,
+      223,
+      212
+    ]
+  },
+  "H128": {
+    "E": {
+      "attempt_counts": [
+        28,
+        16,
+        11,
+        3,
+        8,
+        8,
+        4,
+        35
+      ],
+      "attempt_positive_sources": 8,
+      "identifying_count": 6,
+      "total_attempts": 113,
+      "contradictions": 0,
+      "positive_scalar_ticks": 139,
+      "field_share_ticks": 144,
+      "learning_write_count": 6,
+      "identifying_and_write_count": 4,
+      "identifying_no_write_count": 2,
+      "nonidentifying_write_count": 2,
+      "nonidentifying_no_write_count": 0
+    },
+    "F": {
+      "attempt_counts": [
+        1,
+        3,
+        2,
+        0,
+        5,
+        0,
+        2,
+        6
+      ],
+      "attempt_positive_sources": 6,
+      "identifying_count": 4,
+      "total_attempts": 19,
+      "contradictions": 0,
+      "positive_scalar_ticks": 107,
+      "field_share_ticks": 110,
+      "learning_write_count": 4,
+      "identifying_and_write_count": 2,
+      "identifying_no_write_count": 2,
+      "nonidentifying_write_count": 2,
+      "nonidentifying_no_write_count": 2
+    }
+  },
+  "longer_prefix_diagnostic": {
+    "E256": {
+      "attempt_counts": [
+        40,
+        30,
+        22,
+        8,
+        21,
+        12,
+        5,
+        59
+      ],
+      "attempt_positive_sources": 8,
+      "identifying_count": 8,
+      "total_attempts": 197,
+      "contradictions": 0,
+      "positive_scalar_ticks": 239,
+      "field_share_ticks": 249,
+      "learning_write_count": 6,
+      "identifying_and_write_count": 6,
+      "identifying_no_write_count": 2,
+      "nonidentifying_write_count": 0,
+      "nonidentifying_no_write_count": 0
+    },
+    "F256": {
+      "attempt_counts": [
+        7,
+        7,
+        3,
+        0,
+        8,
+        0,
+        4,
+        9
+      ],
+      "attempt_positive_sources": 6,
+      "identifying_count": 6,
+      "total_attempts": 38,
+      "contradictions": 0,
+      "positive_scalar_ticks": 228,
+      "field_share_ticks": 231,
+      "learning_write_count": 4,
+      "identifying_and_write_count": 3,
+      "identifying_no_write_count": 3,
+      "nonidentifying_write_count": 1,
+      "nonidentifying_no_write_count": 1
+    },
+    "F512": {
+      "attempt_counts": [
+        17,
+        19,
+        5,
+        7,
+        14,
+        4,
+        4,
+        25
+      ],
+      "attempt_positive_sources": 8,
+      "identifying_count": 8,
+      "total_attempts": 95,
+      "contradictions": 0,
+      "positive_scalar_ticks": 487,
+      "field_share_ticks": 491,
+      "learning_write_count": 4,
+      "identifying_and_write_count": 4,
+      "identifying_no_write_count": 4,
+      "nonidentifying_write_count": 0,
+      "nonidentifying_no_write_count": 0
+    }
+  },
+  "learning_write_attribution": {
+    "E": {
+      "no_write_ordinals": [
+        1,
+        2
+      ],
+      "no_write_feedback_routed_ticks": [
+        0,
+        0
+      ],
+      "no_write_feedback_nodes": {
+        "1": [
+          {
+            "node": 0,
+            "port": 2,
+            "gate": -0.08073350042104721
+          },
+          {
+            "node": 8,
+            "port": 24,
+            "gate": 0.8554165959358215
+          }
+        ],
+        "2": [
+          {
+            "node": 7,
+            "port": 10,
+            "gate": -0.02205011248588562
+          },
+          {
+            "node": 9,
+            "port": 4,
+            "gate": 0.06161228567361832
+          }
+        ]
+      }
+    },
+    "F": {
+      "no_write_ordinals": [
+        0,
+        3,
+        6,
+        7
+      ],
+      "no_write_feedback_routed_ticks": [
+        4,
+        0,
+        0,
+        0
+      ],
+      "no_write_modulated_ticks": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "no_write_feedback_nodes": {
+        "0": [
+          {
+            "node": 13,
+            "port": 22,
+            "gate": 0.125
+          },
+          {
+            "node": 14,
+            "port": 32,
+            "gate": 0.125
+          }
+        ],
+        "3": [
+          {
+            "node": 6,
+            "port": 5,
+            "gate": 0.23338493704795837
+          }
+        ],
+        "6": [
+          {
+            "node": 7,
+            "port": 1,
+            "gate": 0.22914919257164001
+          }
+        ],
+        "7": [
+          {
+            "node": 6,
+            "port": 32,
+            "gate": 0.125
+          },
+          {
+            "node": 13,
+            "port": 3,
+            "gate": 0.125
+          }
+        ]
+      }
+    },
+    "interpretation": "Once modulation is nonzero, updates usually apply; persistent no-write is dominated by absent relevant fact routing, with F0 additionally routing four ticks but producing zero modulation. Output REFERENCE/ENUM/SCALAR factorization therefore does not by itself close the delayed-consequence representation boundary."
+  },
+  "feedback_ABI": {
+    "action_ports": [
+      0,
+      7
+    ],
+    "ordinary_fact_ports": [
+      8,
+      28
+    ],
+    "internal_resource_delta_ports": [
+      24,
+      25,
+      26,
+      27
+    ],
+    "objective_delta_names": [
+      "energy",
+      "integrity",
+      "fertility",
+      "position_x",
+      "position_y",
+      "velocity_x",
+      "velocity_y",
+      "information_store",
+      "resource_store_0",
+      "resource_store_1",
+      "resource_store_2",
+      "resource_store_3"
+    ],
+    "modulation_schema": "fact-causal-node-gated-readout-v1",
+    "eligibility_source_schema": "sampled-policy-decision-v1"
+  },
+  "route_decision": {
+    "fresh_v5": "HOLD",
+    "scalar_delayed_credit": "HOLD",
+    "extend_H128": "REJECT",
+    "deeper_maturation_until8": "REJECT",
+    "next": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_SOURCE_FIRST",
+    "question": "Can the existing ObjectiveEvent argument coordinates / internal resource deltas, candidate residuals, or other already-owned carriers provide a generic selected-argument consequence projection for delayed credit before any new mechanism is added?"
+  },
+  "claim_boundary": "Development/source-first closeout only. Passive query-target and source functional qualification are assay controls, not production defaults; no heldout D outcome, fresh formal, transfer, G, fitness or Selection claim.",
+  "canonical_sha256": "ae42f76326a303f2da34dd8d2826ee687b43c1a0af9148013db9d2acb282f057"
+}
