@@ -34386,7 +34386,15 @@
         "E_scientific_axis_reusable": true,
         "F_scientific_intent_reusable": true,
         "F_old_energy_only_geometry_reusable": false,
-        "H128_authorized": false
+        "H128_authorized": false,
+        "E_enum0_3_counts_superseded": true,
+        "E_counts_superseded_by": "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-SOURCE-CUE-GEOMETRY-PREFLIGHT",
+        "correct_E_physical_raw_coordinates": [
+          1,
+          2,
+          3,
+          4
+        ]
       },
       "artifacts": [
         "docs/迭代/v0.971_structured_field_donor_reacquisition_boundary_source-first审查.md",
@@ -34399,6 +34407,77 @@
         "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW"
       ],
       "claim_boundary": "Zero-world source/representation evidence only. It retains the donor science and identifies obsolete source/apparatus plus an exact old-F linear reachability confound; it does not qualify H128 competence, choose hidden responsibilities, change shared runtime, authorize transfer/G/fitness/Selection, or establish natural source prevalence."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-SOURCE-CUE-GEOMETRY-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "V16_EF_SOURCE_AND_FOUR_WAY_REFERENCE_GEOMETRY_QUALIFIED_DONOR_PREREG_NEXT",
+      "source_doc": "docs/迭代/v0.972_structured_field_donor_source_and_reference_cue_geometry机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "c2f1d72086a3cfba6c3a8a4366ae8e9062482f6c7e1705dd408940c54d0ef6a4",
+        "source_facts": "19/19",
+        "preflight_contracts": "24/24",
+        "v0971_E_indexing_error_corrected": true,
+        "E_physical_raw_coordinates": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "F_lifecycle_descriptor_centered_rank": 3,
+        "F_four_roles_strict_reachable": true,
+        "lineages": 256,
+        "E_first8_generation": 4096,
+        "E_qualified_pool": 21,
+        "E_selected_ordinals": [
+          4,
+          8,
+          52,
+          55,
+          69,
+          80,
+          82,
+          89
+        ],
+        "F_first8_generation": 1024,
+        "F_qualified_pool": 16,
+        "F_selected_ordinals": [
+          11,
+          20,
+          47,
+          67,
+          106,
+          108,
+          129,
+          139
+        ],
+        "source_snapshot_semantic_sha256": "e2cf28f29fa9720036d367a5845383ed7a74bb6fac833fa11702e2706a83a6d1",
+        "source_snapshot_file_sha256": "8098fbfa6d4ed9ffce1bb498ab91bec62aa8a1bd7525c53ecb4ff1cce3ef856d",
+        "source_selection_hidden_blind": true,
+        "source_selection_outcome_blind": true,
+        "shared_runtime_change": false,
+        "founder_prior_retuned": false,
+        "field_mutation_rate_retuned": false,
+        "H128_executed": false,
+        "natural_source_prevalence_claim": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.972_structured_field_donor_source_and_reference_cue_geometry机械预检.md",
+        "studies/cognition_structured_field_donor_source_cue_geometry_preflight_v1/preflight.json",
+        "studies/cognition_structured_field_donor_source_cue_geometry_preflight_v1/source_manifest.json",
+        "studies/cognition_structured_field_donor_source_cue_geometry_preflight_v1/source_snapshot.npz",
+        "studies/cognition_structured_field_donor_source_cue_geometry_preflight_v1/preflight.py",
+        "studies/cognition_structured_field_donor_source_cue_geometry_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-REACQUISITION-BOUNDARY-REVIEW",
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ENGINEERING"
+      ],
+      "claim_boundary": "Zero-world source-conditioned mechanical qualification only. It establishes frozen v16 E/F source supply and four-way neutral F cue reachability, while correcting the old E observer slice. It does not establish H128 Learning, natural source prevalence, learned-delta causal competence, transfer, G, fitness or Selection."
     }
   ]
 }

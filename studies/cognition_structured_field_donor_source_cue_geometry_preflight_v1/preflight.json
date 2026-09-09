@@ -1,0 +1,564 @@
+{
+  "schema": "se-cognition-structured-field-donor-source-cue-geometry-preflight-v1",
+  "status": "STRUCTURED_FIELD_EF_SOURCE_AND_FOUR_WAY_REFERENCE_GEOMETRY_QUALIFIED_SOURCE_CONDITIONED_DONOR_PREREG_NEXT",
+  "parent_canonical_sha256": "ef32ce36b29a91e8157a2f54fed8be23a186b5d0affb0500022e47a65f55ba90",
+  "E_observer_correction": {
+    "old_v0971_reported_slice": "enum slab 0:4",
+    "correct_physical_raw_slice": "enum slab 1:5",
+    "reason": "old E choice=coord-1 and correct world coord=1+hidden_x",
+    "scope": "supersedes v0.971 E-specific source-supply counts only; parent apparatus/F conclusions retained"
+  },
+  "F_lifecycle_cue_geometry": {
+    "descriptor_names": [
+      "present",
+      "observed-current",
+      "objective-fact-present",
+      "energy-ratio",
+      "retained-reference",
+      "staleness-fraction"
+    ],
+    "role_names": [
+      "current-low-energy",
+      "current-high-energy",
+      "previously-observed-retained",
+      "provenance-only-retained"
+    ],
+    "descriptors": [
+      [
+        1.0,
+        1.0,
+        1.0,
+        0.20000000298023224,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        0.800000011920929,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        1.0,
+        0.5,
+        1.0,
+        0.125
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.125
+      ]
+    ],
+    "centered_rank": 3,
+    "all_four_strict_reachable_in_full_6d": true,
+    "strict_reachable_roles": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "all_targets_alive": true,
+    "stable_identity_only_sidecar": true,
+    "constructed_through_production_working_set_owner": true,
+    "world_simulation_used": false
+  },
+  "maturation": {
+    "lineages": 256,
+    "run_seed": 972001,
+    "checkpoints": [
+      0,
+      128,
+      256,
+      512,
+      1024,
+      2048,
+      4096
+    ],
+    "records": [
+      {
+        "generation": 0,
+        "E_strict_raw_winner_histogram": {
+          "0": 225,
+          "1": 31
+        },
+        "F_strict_lifecycle_role_histogram": {
+          "0": 239,
+          "1": 9,
+          "2": 8
+        },
+        "E_all4_geometry": 0,
+        "F_all4_geometry": 0,
+        "generic_feedback_sources": 105,
+        "generic_any_local_eligibility_sources": 98,
+        "ordinary_SHARE_output_sources": 15,
+        "E_qualified": 0,
+        "F_qualified": 0,
+        "E_qualified_ordinals": [],
+        "F_qualified_ordinals": [],
+        "mean_nonzero_field_coefficients": 0.41015625
+      },
+      {
+        "generation": 128,
+        "E_strict_raw_winner_histogram": {
+          "0": 168,
+          "1": 80,
+          "2": 7,
+          "3": 1
+        },
+        "F_strict_lifecycle_role_histogram": {
+          "0": 215,
+          "1": 16,
+          "2": 22,
+          "4": 3
+        },
+        "E_all4_geometry": 0,
+        "F_all4_geometry": 3,
+        "generic_feedback_sources": 160,
+        "generic_any_local_eligibility_sources": 151,
+        "ordinary_SHARE_output_sources": 29,
+        "E_qualified": 0,
+        "F_qualified": 1,
+        "E_qualified_ordinals": [],
+        "F_qualified_ordinals": [
+          49
+        ],
+        "mean_nonzero_field_coefficients": 1.0859375
+      },
+      {
+        "generation": 256,
+        "E_strict_raw_winner_histogram": {
+          "0": 134,
+          "1": 94,
+          "2": 25,
+          "3": 3
+        },
+        "F_strict_lifecycle_role_histogram": {
+          "0": 192,
+          "1": 19,
+          "2": 39,
+          "4": 6
+        },
+        "E_all4_geometry": 0,
+        "F_all4_geometry": 6,
+        "generic_feedback_sources": 192,
+        "generic_any_local_eligibility_sources": 190,
+        "ordinary_SHARE_output_sources": 29,
+        "E_qualified": 0,
+        "F_qualified": 1,
+        "E_qualified_ordinals": [],
+        "F_qualified_ordinals": [
+          49
+        ],
+        "mean_nonzero_field_coefficients": 1.83203125
+      },
+      {
+        "generation": 512,
+        "E_strict_raw_winner_histogram": {
+          "0": 106,
+          "1": 106,
+          "2": 30,
+          "3": 12,
+          "4": 2
+        },
+        "F_strict_lifecycle_role_histogram": {
+          "0": 139,
+          "1": 33,
+          "2": 59,
+          "3": 4,
+          "4": 21
+        },
+        "E_all4_geometry": 2,
+        "F_all4_geometry": 21,
+        "generic_feedback_sources": 236,
+        "generic_any_local_eligibility_sources": 228,
+        "ordinary_SHARE_output_sources": 54,
+        "E_qualified": 1,
+        "F_qualified": 7,
+        "E_qualified_ordinals": [
+          6
+        ],
+        "F_qualified_ordinals": [
+          59,
+          67,
+          123,
+          139,
+          217,
+          239,
+          254
+        ],
+        "mean_nonzero_field_coefficients": 2.9921875
+      },
+      {
+        "generation": 1024,
+        "E_strict_raw_winner_histogram": {
+          "0": 41,
+          "1": 104,
+          "2": 78,
+          "3": 25,
+          "4": 8
+        },
+        "F_strict_lifecycle_role_histogram": {
+          "0": 91,
+          "1": 20,
+          "2": 73,
+          "3": 9,
+          "4": 63
+        },
+        "E_all4_geometry": 8,
+        "F_all4_geometry": 63,
+        "generic_feedback_sources": 250,
+        "generic_any_local_eligibility_sources": 251,
+        "ordinary_SHARE_output_sources": 57,
+        "E_qualified": 2,
+        "F_qualified": 16,
+        "E_qualified_ordinals": [
+          11,
+          245
+        ],
+        "F_qualified_ordinals": [
+          11,
+          20,
+          47,
+          67,
+          106,
+          108,
+          129,
+          139,
+          150,
+          216,
+          217,
+          219,
+          223,
+          232,
+          239,
+          254
+        ],
+        "mean_nonzero_field_coefficients": 5.390625
+      },
+      {
+        "generation": 2048,
+        "E_strict_raw_winner_histogram": {
+          "0": 18,
+          "1": 75,
+          "2": 95,
+          "3": 44,
+          "4": 24
+        },
+        "F_strict_lifecycle_role_histogram": {
+          "0": 70,
+          "1": 10,
+          "2": 61,
+          "3": 13,
+          "4": 102
+        },
+        "E_all4_geometry": 24,
+        "F_all4_geometry": 102,
+        "generic_feedback_sources": 252,
+        "generic_any_local_eligibility_sources": 255,
+        "ordinary_SHARE_output_sources": 98,
+        "E_qualified": 4,
+        "F_qualified": 40,
+        "E_qualified_ordinals": [
+          79,
+          126,
+          206,
+          219
+        ],
+        "F_qualified_ordinals": [
+          1,
+          4,
+          10,
+          11,
+          17,
+          19,
+          21,
+          33,
+          38,
+          42,
+          47,
+          62,
+          65,
+          67,
+          68,
+          74,
+          79,
+          90,
+          93,
+          98,
+          113,
+          114,
+          123,
+          128,
+          130,
+          133,
+          145,
+          148,
+          162,
+          183,
+          194,
+          197,
+          199,
+          212,
+          215,
+          219,
+          220,
+          229,
+          233,
+          244
+        ],
+        "mean_nonzero_field_coefficients": 7.88671875
+      },
+      {
+        "generation": 4096,
+        "E_strict_raw_winner_histogram": {
+          "0": 10,
+          "1": 47,
+          "2": 97,
+          "3": 58,
+          "4": 44
+        },
+        "F_strict_lifecycle_role_histogram": {
+          "0": 40,
+          "1": 5,
+          "2": 72,
+          "3": 3,
+          "4": 136
+        },
+        "E_all4_geometry": 44,
+        "F_all4_geometry": 136,
+        "generic_feedback_sources": 255,
+        "generic_any_local_eligibility_sources": 256,
+        "ordinary_SHARE_output_sources": 107,
+        "E_qualified": 21,
+        "F_qualified": 59,
+        "E_qualified_ordinals": [
+          4,
+          8,
+          52,
+          55,
+          69,
+          80,
+          82,
+          89,
+          93,
+          100,
+          117,
+          118,
+          136,
+          146,
+          155,
+          180,
+          195,
+          208,
+          234,
+          243,
+          247
+        ],
+        "F_qualified_ordinals": [
+          4,
+          5,
+          8,
+          9,
+          11,
+          14,
+          16,
+          18,
+          19,
+          21,
+          23,
+          25,
+          30,
+          34,
+          41,
+          52,
+          55,
+          57,
+          59,
+          65,
+          69,
+          72,
+          75,
+          81,
+          82,
+          87,
+          93,
+          101,
+          102,
+          108,
+          118,
+          121,
+          128,
+          133,
+          136,
+          139,
+          141,
+          146,
+          166,
+          172,
+          175,
+          178,
+          185,
+          188,
+          195,
+          202,
+          203,
+          207,
+          209,
+          212,
+          217,
+          223,
+          233,
+          239,
+          240,
+          243,
+          246,
+          247,
+          252
+        ],
+        "mean_nonzero_field_coefficients": 9.93359375
+      }
+    ],
+    "field_mutations_total": 6910,
+    "E_selection": {
+      "generation": 4096,
+      "qualified_pool": 21,
+      "selected_lineage_ordinals": [
+        4,
+        8,
+        52,
+        55,
+        69,
+        80,
+        82,
+        89
+      ],
+      "selection_rule": "first8-by-fixed-lineage-ordinal-after-hidden-blind-mechanical-qualification"
+    },
+    "F_selection": {
+      "generation": 1024,
+      "qualified_pool": 16,
+      "selected_lineage_ordinals": [
+        11,
+        20,
+        47,
+        67,
+        106,
+        108,
+        129,
+        139
+      ],
+      "selection_rule": "first8-by-fixed-lineage-ordinal-after-hidden-blind-mechanical-qualification"
+    },
+    "source_snapshot_semantic_sha256": "e2cf28f29fa9720036d367a5845383ed7a74bb6fac833fa11702e2706a83a6d1",
+    "source_snapshot_file_sha256": "8098fbfa6d4ed9ffce1bb498ab91bec62aa8a1bd7525c53ecb4ff1cce3ef856d"
+  },
+  "source_manifest": {
+    "schema": "se-cognition-structured-field-donor-source-v16-snapshot-v1",
+    "source_conditioned": true,
+    "natural_prevalence_claim": false,
+    "acquired_state_included": false,
+    "E": {
+      "generation": 4096,
+      "qualified_pool": 21,
+      "selected_lineage_ordinals": [
+        4,
+        8,
+        52,
+        55,
+        69,
+        80,
+        82,
+        89
+      ],
+      "selection_rule": "first8-by-fixed-lineage-ordinal-after-hidden-blind-mechanical-qualification"
+    },
+    "F": {
+      "generation": 1024,
+      "qualified_pool": 16,
+      "selected_lineage_ordinals": [
+        11,
+        20,
+        47,
+        67,
+        106,
+        108,
+        129,
+        139
+      ],
+      "selection_rule": "first8-by-fixed-lineage-ordinal-after-hidden-blind-mechanical-qualification"
+    },
+    "semantic_sha256": "e2cf28f29fa9720036d367a5845383ed7a74bb6fac833fa11702e2706a83a6d1",
+    "file_sha256": "8098fbfa6d4ed9ffce1bb498ab91bec62aa8a1bd7525c53ecb4ff1cce3ef856d",
+    "structural_fields_per_axis": 42,
+    "E_F_different_donors_allowed": true,
+    "hidden_assignment_read_during_selection": false,
+    "task_outcome_read_during_selection": false,
+    "canonical_sha256": "8af167584992b7e7a4d524e9f3b70e2ccef30edbc8b1ac522b042f2fd9b8c2ea"
+  },
+  "source_facts": {
+    "parent_v0971_exact": true,
+    "zero_Simulation_and_world_steps": true,
+    "production_default_unchanged": true,
+    "ordinary_birth_mutator_only_after_founder_genesis": true,
+    "no_NGLK_or_GenomeOrganization": true,
+    "old_E_maps_hidden0_3_to_physical_coords1_4": true,
+    "v0971_E_slice0_4_is_observer_indexing_error": true,
+    "F_descriptor_owner_is_existing_production_working_set": true,
+    "F_four_lifecycle_roles_full6d_strict_reachable": true,
+    "F_centered_rank_three": true,
+    "F_source_supply_reaches8": true,
+    "E_source_supply_reaches8": true,
+    "F_first8_at_generation1024": true,
+    "E_first8_at_generation4096": true,
+    "source_selection_hidden_blind": true,
+    "source_selection_outcome_blind": true,
+    "selected_source_acquired_state_fresh_zero": true,
+    "source_snapshot_semantic_sha_present": true,
+    "source_snapshot_file_sha_present": true
+  },
+  "source_fact_passed": 19,
+  "source_fact_total": 19,
+  "preflight_contracts": {
+    "retain_E_four_raw_resource_roles": true,
+    "retain_F_four_target_roles": true,
+    "retain_concrete_identity_holdout": true,
+    "retain_slot_permutation": true,
+    "F_cues_use_only_existing_neutral6d_facts": true,
+    "F_no_stable_identity_in_semantic_score": true,
+    "F_targets_remain_alive_and_stable_addressable": true,
+    "E_gate_requires_all4_raw_strict_winner_geometry": true,
+    "F_gate_requires_all4_lifecycle_role_strict_winner_geometry": true,
+    "both_axis_gates_require_generic_feedback_and_local_eligibility": true,
+    "both_axis_gates_require_ordinary_SHARE_structural_output": true,
+    "E_F_donors_may_differ": true,
+    "no_hidden_assignment_source_screen": true,
+    "no_candidate_positive_source_screen": true,
+    "no_learning_strength_source_screen": true,
+    "no_task_outcome_source_screen": true,
+    "no_founder_prior_retuning": true,
+    "no_field_mutation_rate_retuning": true,
+    "no_new_runtime_or_decoder": true,
+    "no_H128_execution": true,
+    "no_transfer_G_fitness_Selection": true,
+    "natural_small_world_source_prevalence_not_claimed": true,
+    "deep_E_maturation_recorded_as_development_debt": true,
+    "next_prereg_must_use_frozen_sources_and_new_F_lifecycle_cues": true
+  },
+  "preflight_contract_passed": 24,
+  "preflight_contract_total": 24,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL",
+  "claim_boundary": "Zero-world task-blind source/cue preflight. It qualifies fixed source-conditioned v16 E/F donor structures and a four-way F lifecycle cue geometry using existing neutral 6D facts. It does not establish H128 Learning, natural source prevalence, transfer, G, fitness or Selection. E's generation-4096 SHARE-capable source depth remains an explicit development/supply debt rather than justification to retune founder or mutation priors.",
+  "canonical_sha256": "c2f1d72086a3cfba6c3a8a4366ae8e9062482f6c7e1705dd408940c54d0ef6a4"
+}

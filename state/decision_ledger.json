@@ -10851,6 +10851,18 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-REACQUISITION-BOUNDARY-REVIEW"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STRUCTURED-FIELD-DONOR-SOURCE-CUE-GEOMETRY-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY",
+      "status": "SOURCE_AND_FOUR_WAY_CUE_QUALIFIED_NO_RUNTIME_RETUNE_DONOR_PREREG_NEXT",
+      "source_doc": "docs/迭代/v0.972_structured_field_donor_source_and_reference_cue_geometry机械预检.md",
+      "decision": "Accept the v0.972 zero-world source/cue preflight. Correct E to physical raw coordinates1..4 and supersede only the v0.971 E-specific source-count observer fields. Keep the existing final-field scorer and founder/mutation semantics unchanged: four neutral lifecycle reference roles are already 4/4 strict-reachable in the production 6D scorer, while fixed task-blind development supplies full E sources only at deep generation4096 and F at1024 when generic Learning surface and ordinary SHARE output are also required. Treat E depth as development/prevalence debt, not a reason to retune the founder prior. Freeze first8 hidden-blind sources per axis and proceed to a fresh E/F donor-panel preregistration; do not execute H128 or start transfer/G/Selection yet.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-REACQUISITION-BOUNDARY-REVIEW",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-SOURCE-CUE-GEOMETRY-PREFLIGHT"
+      ],
+      "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL"
     }
   ]
 }

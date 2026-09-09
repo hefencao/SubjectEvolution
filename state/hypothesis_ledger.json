@@ -2286,14 +2286,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_V16_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY_PREFLIGHT_NEXT",
-      "question": "Can a hidden-blind v16 source profile supply causal structured-field learning surfaces, and can the existing six neutral reference facts support a four-way identity/slot-permutation target-role cue geometry without adding a new scorer?",
+      "status": "ACTIVE_FROZEN_V16_EF_DONOR_PANEL_PREREGISTRATION_NEXT",
+      "question": "Can the frozen hidden-blind v16 E/F sources acquire heldout structured responsibility through ordinary H128 feedback/Learning and leave learned-delta-causal ordinary24D carrier content under corrected E coordinates and four-way neutral lifecycle F cues?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "OPTION_REACHABILITY_SHARED_OWNER_FULL_ACCEPTED_ROLE_CUE_REVIEW_NEXT",
-          "statement": "All fixed enum options and dynamic references now have a FULL-accepted shared final-field owner. E/F role-cue sufficiency remains scientifically open and must be reassessed under the new owner before donor training.",
+          "status": "SOURCE_AND_FOUR_WAY_CUE_MECHANICALLY_QUALIFIED_DONOR_LEARNING_NEXT",
+          "statement": "Mechanical source/cue exposure is now sufficient for a source-conditioned donor test: frozen v16 pools supply 8 E sources at generation4096 and 8 F sources at1024, and existing 6D lifecycle cues give four strict target roles. The remaining question is actual Learning, not option/scorer reachability.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2382,17 +2382,18 @@
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN",
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT",
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION-REVIEW",
-            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION"
+            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION",
+            "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-SOURCE-CUE-GEOMETRY-PREFLIGHT"
           ],
           "next_experiment_ids": [
-            "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY"
+            "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "SHARED_FINAL_FIELD_OWNER_FULL_ACCEPTED",
-          "statement": "The generic final-field owner gap is closed in shared engineering: storage/heredity/RNG/intent/credit/checkpoint semantics are FULL-validated. Remaining donor work is scientific reacquisition, not another final-field owner repair.",
+          "status": "SHARED_FINAL_FIELD_OWNER_FULL_ACCEPTED_NO_NEW_OWNER_NEEDED_FOR_PREREG",
+          "statement": "The generic final-field owner remains sufficient for the next donor test; v0.972 found no need for a new scorer, decoder, founder owner or mutation owner. Deep E source formation remains a development/prevalence debt rather than an owner absence.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2552,7 +2553,8 @@
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN",
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT",
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION-REVIEW",
-            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION"
+            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION",
+            "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-SOURCE-CUE-GEOMETRY-PREFLIGHT"
           ],
           "next_experiment_ids": [
             "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY"
@@ -2561,7 +2563,7 @@
         {
           "id": "HYP-SUBNNR0-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "NOT_APPLICABLE_TO_ENGINEERING_ACCEPTANCE_DONOR_REVIEW_NEXT",
+          "status": "NOT_APPLICABLE_TO_SOURCE_CUE_PREFLIGHT_DONOR_LEARNING_NEXT",
           "statement": "Shared admission adds no reward/value owner. Categorical score-function eligibility remains a decision/causal quantity and update direction remains existing graph-owned feedback modulation.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2615,8 +2617,8 @@
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "NOT_APPLICABLE_UNTIL_DONOR_REACQUISITION_AND_LEARNING_QUALIFY",
-          "statement": "Selection remains downstream. The next unit is default-off shared engineering; no Selection evidence is created by mechanism admission.",
+          "status": "NOT_APPLICABLE_UNTIL_DONOR_LEARNING_QUALIFIES",
+          "statement": "Selection remains downstream. v0.972 creates no fitness or Selection evidence; first establish donor H128 learned structured responsibility and reusable carrier content.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2758,8 +2760,8 @@
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "REFERENCE_PERMUTATION_BOUNDARY_FULL_ACCEPTED_DONOR_APPARATUS_REVIEW_NEXT",
-          "statement": "Stable-ID-blind shared scoring plus structural canonical sampling is the admitted solution for pathwise reference permutation coupling; production implementation must preserve that exact boundary.",
+          "status": "OLD_E_INDEX_AND_F_SCALAR_CUE_CONFOUNDS_REPAIRED_PREREG_NEXT",
+          "statement": "Two apparatus confounds are now mechanically repaired before training: E uses the correct physical raw coordinates1..4, and F replaces the unreachable scalar-energy-only four-level cue with four production-working-set lifecycle roles that remain strict-reachable under the same stable-ID-blind 6D scorer.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2846,10 +2848,11 @@
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN",
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT",
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION-REVIEW",
-            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION"
+            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION",
+            "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-SOURCE-CUE-GEOMETRY-PREFLIGHT"
           ],
           "next_experiment_ids": [
-            "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY"
+            "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL"
           ]
         }
       ],
