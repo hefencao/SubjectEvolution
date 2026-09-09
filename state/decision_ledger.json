@@ -10909,6 +10909,17 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V2"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V2-RAW-EXECUTION-INVALID",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW",
+      "status": "FREEZE_V2_INVALID_NO_RERUN_HELDOUT_LIFECYCLE_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.977_structured_field_conditional_EF_v2_raw_execution_invalid收口.md",
+      "decision": "Freeze v2 as EXECUTION_INVALID_NO_RERUN. All 16 H128 loops completed, but seven units failed in post-heldout readout because frozen heldout stable identities were not preserved across training ticks. Do not assess/pool partial raw or rerun v2. Next qualify a task-blind remote-heldout lifecycle preservation fixture using existing study seams; do not change shared runtime or globally disable ecology.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V2-RAW-EXECUTION-INVALID"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_HELDOUT_IDENTITY_LIFECYCLE_AFTER_V2_INVALID_SOURCE_FIRST"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW"
+    "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_HELDOUT_IDENTITY_LIFECYCLE_AFTER_V2_INVALID_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -60561,17 +60561,16 @@
     {
       "id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW",
       "type": "RAW_EXECUTION",
-      "status": "PLANNED_SINGLE_USE_FRESH_V2_FROZEN_RAW_EXECUTION",
+      "status": "EXECUTION_INVALID_POST_H128_HELDOUT_IDENTITY_LIFECYCLE_NO_RERUN",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Execute the exact v0.976 frozen 16-unit fresh-v2 structured-field E/F H128 panel once, writing raw outcomes only and performing no D classification.",
       "parent_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2",
-      "source_doc": "docs/迭代/v0.976_structured_field_conditional_EF_donor_representation_panel_v2预注册.md",
+      "source_doc": "docs/迭代/v0.977_structured_field_conditional_EF_v2_raw_execution_invalid收口.md",
       "context_docs": [
-        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v2/target.json",
-        "docs/迭代/v0.976_structured_field_conditional_EF_donor_representation_panel_v2预注册.md",
-        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v2/preexec.py",
-        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v2/fresh_identity_audit.json"
+        "docs/迭代/v0.977_structured_field_conditional_EF_v2_raw_execution_invalid收口.md",
+        "studies/cognition_structured_field_conditional_ef_v2_execution_invalid_closeout_v1/closeout.json",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v2/target.json"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -60590,14 +60589,67 @@
         "max_workers": 16,
         "single_use": true,
         "assessment_in_runner": false,
-        "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_structured_field_conditional_ef_donor_representation_v2"
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_structured_field_conditional_ef_donor_representation_v2",
+        "invocation_return_code": 2,
+        "result_root_consumed": true,
+        "resume_retry_replacement_forbidden": true,
+        "final_raw_count": 9,
+        "final_E_count": 7,
+        "final_F_count": 2,
+        "invalid_unit_count": 7,
+        "all16_authoritative_H128_completed": true,
+        "finalized_raw_logical_steps": 1197,
+        "raw_panel_complete": false,
+        "scientific_assessment_performed": false,
+        "root_cause_class": "POST_H128_HELDOUT_FIXED_IDENTITY_LIFECYCLE_NOT_PRESERVED",
+        "closeout_artifact_canonical_sha256": "93ffa59b8caeaad38ffc6e703beca349c657d4e4ade3590b10eb1d580d2ae19c"
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V2"
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V2",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V2-RAW-EXECUTION-INVALID"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned single-use fresh-v2 raw execution only; no formal H128 raw outcome exists at preregistration freeze.",
+      "result_summary": "Frozen fresh-v2 runner was invoked exactly once. All 16 units completed authoritative H128; 9 produced complete raw (E7/F2), while 7 failed only when post-training heldout readout found frozen heldout identities dead/remapped/stale. No raw_panel or assessment exists. This is a heldout fixture lifecycle invalid, not an E/F Learning negative. The v2 root/seeds are permanently consumed.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_HELDOUT_IDENTITY_LIFECYCLE_AFTER_V2_INVALID_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_HELDOUT_IDENTITY_LIFECYCLE_AFTER_V2_INVALID_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PLANNED_POST_H128_HELDOUT_IDENTITY_LIFECYCLE_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Qualify a task-blind heldout identity lifecycle fixture that preserves remote heldout stable identities across H128 without exposing them to donor training or changing shared runtime/ecology defaults.",
+      "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW",
+      "source_doc": "docs/迭代/v0.977_structured_field_conditional_EF_v2_raw_execution_invalid收口.md",
+      "context_docs": [
+        "docs/迭代/v0.977_structured_field_conditional_EF_v2_raw_execution_invalid收口.md",
+        "studies/cognition_structured_field_conditional_ef_v2_execution_invalid_closeout_v1/closeout.json",
+        "studies/knowledge_compositional_donor_source_health_end_to_end_training_smoke_v1/smoke.py"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Do not rerun/resume/reuse v2 root or seeds.",
+        "Do not assess or pool the nine partial v2 raw units.",
+        "Prefer study-local remote heldout lifecycle preservation through existing fixture helpers; do not globally disable mortality/reproduction unless independently required.",
+        "Heldout identities must remain absent from donor observation/working-set/training exposure.",
+        "No shared runtime/scorer/Learning change and no transfer/G/fitness/Selection."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": "development-only mechanical review",
+        "formal_H128_replacement_authorized": false,
+        "v2_result_root_reusable": false,
+        "preferred_candidate": "remote heldout + per-episode task-blind _protect + neutral store",
+        "shared_runtime_change_authorized": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V2-RAW-EXECUTION-INVALID"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned source-first/mechanical lifecycle review only; no replacement family is authorized yet.",
       "next_experiment_ids": []
     }
   ]

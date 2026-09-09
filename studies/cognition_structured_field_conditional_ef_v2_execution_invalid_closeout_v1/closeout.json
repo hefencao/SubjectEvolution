@@ -1,0 +1,226 @@
+{
+  "schema": "se-cognition-structured-field-conditional-ef-v2-execution-invalid-closeout-v1",
+  "status": "EXECUTION_INVALID_POST_H128_HELDOUT_IDENTITY_LIFECYCLE_NO_RERUN",
+  "facts": {
+    "root_consumed": true,
+    "invocation_head_exact": true,
+    "target_exact": true,
+    "max_workers16": true,
+    "runner_identity_exact": true,
+    "assessor_identity_exact": true,
+    "invalid_status_exact": true,
+    "rerun_forbidden": true,
+    "final_raw_count9": true,
+    "final_E7_F2": true,
+    "invalid_count7_E1_F6": true,
+    "all_final_raw_H128_complete": true,
+    "all_invalid_pre_readout_complete": true,
+    "all_invalid_entered_post_readout": true,
+    "runner_post_readout_strictly_after_H128": true,
+    "all16_authoritative_H128_completed": true,
+    "raw_panel_absent": true,
+    "assessment_absent": true,
+    "finalized_raw_steps1197": true,
+    "failure_family_is_heldout_identity_lifecycle": true
+  },
+  "fact_passed": 20,
+  "fact_total": 20,
+  "invocation_sha256": "9094f02ec2e9c92917c7fe0536ffa59fb62c3618c27ccf016b1cf4b92cb7d3ef",
+  "execution_invalid_sha256": "759bc904e911062a8d3fd27df23ee2239f07ce67e8cba4c64752579301758ff3",
+  "raw_files": [
+    {
+      "name": "E_000_976310001.json",
+      "task": "E",
+      "source_ordinal": 0,
+      "task_seed": 976310001,
+      "training_records": 128,
+      "pretraining_readout": 1,
+      "posttraining_readout": 2,
+      "logical_task_step_calls": 131,
+      "sha256": "307be151f787f2491d40f53218a3a0075818c9988f61273d674ede001997d814"
+    },
+    {
+      "name": "E_001_976310002.json",
+      "task": "E",
+      "source_ordinal": 1,
+      "task_seed": 976310002,
+      "training_records": 128,
+      "pretraining_readout": 1,
+      "posttraining_readout": 2,
+      "logical_task_step_calls": 131,
+      "sha256": "448e0b4ece437e0f8949d1d19603fc720dc37feecb84e6cd1da3e4f18d5e1871"
+    },
+    {
+      "name": "E_002_976310003.json",
+      "task": "E",
+      "source_ordinal": 2,
+      "task_seed": 976310003,
+      "training_records": 128,
+      "pretraining_readout": 1,
+      "posttraining_readout": 2,
+      "logical_task_step_calls": 131,
+      "sha256": "d64e3f5c1a52b5bc980bb9e4fcd57b3316e3a9998e63af0e2ca573247191db6e"
+    },
+    {
+      "name": "E_003_976310004.json",
+      "task": "E",
+      "source_ordinal": 3,
+      "task_seed": 976310004,
+      "training_records": 128,
+      "pretraining_readout": 1,
+      "posttraining_readout": 2,
+      "logical_task_step_calls": 131,
+      "sha256": "7d52e6c6a9ff71e799fd0f2221a26f3035a183d78c60725b242d19d2b819718c"
+    },
+    {
+      "name": "E_004_976310005.json",
+      "task": "E",
+      "source_ordinal": 4,
+      "task_seed": 976310005,
+      "training_records": 128,
+      "pretraining_readout": 1,
+      "posttraining_readout": 2,
+      "logical_task_step_calls": 131,
+      "sha256": "8132bd803a68648aa747756f11d3e9163b791eb91e9b13744dc7e2b20b48a116"
+    },
+    {
+      "name": "E_006_976310007.json",
+      "task": "E",
+      "source_ordinal": 6,
+      "task_seed": 976310007,
+      "training_records": 128,
+      "pretraining_readout": 1,
+      "posttraining_readout": 2,
+      "logical_task_step_calls": 131,
+      "sha256": "51cbaef21471673403875c45ed0036019c5c5c7943cfd8852cc7808d85559441"
+    },
+    {
+      "name": "E_007_976310008.json",
+      "task": "E",
+      "source_ordinal": 7,
+      "task_seed": 976310008,
+      "training_records": 128,
+      "pretraining_readout": 1,
+      "posttraining_readout": 2,
+      "logical_task_step_calls": 131,
+      "sha256": "34dd1f3b5d3388dc6416c07747d1472bc4f7bafc03d2c986648e7cf645797de6"
+    },
+    {
+      "name": "F_000_976320001.json",
+      "task": "F",
+      "source_ordinal": 0,
+      "task_seed": 976320001,
+      "training_records": 128,
+      "pretraining_readout": 4,
+      "posttraining_readout": 8,
+      "logical_task_step_calls": 140,
+      "sha256": "23ca5752d27445aaba290af2cf8e2b9f695bf1f5ef784e84cbacf5adaf37bfb4"
+    },
+    {
+      "name": "F_007_976320008.json",
+      "task": "F",
+      "source_ordinal": 7,
+      "task_seed": 976320008,
+      "training_records": 128,
+      "pretraining_readout": 4,
+      "posttraining_readout": 8,
+      "logical_task_step_calls": 140,
+      "sha256": "54133b91d65fd3d25043914720cbc89f97cf7ed9944f7dabae7d4e6ad24dc7d3"
+    }
+  ],
+  "invalid_units": [
+    {
+      "task": "F",
+      "source_ordinal": 1,
+      "task_seed": 976320002,
+      "error_type": "ValueError",
+      "error": "working-set retained entity identity is stale or remapped",
+      "pre_branch_count": 4,
+      "post_branch_count": 1
+    },
+    {
+      "task": "F",
+      "source_ordinal": 2,
+      "task_seed": 976320003,
+      "error_type": "ValueError",
+      "error": "working-set retained entity identity is stale or remapped",
+      "pre_branch_count": 4,
+      "post_branch_count": 1
+    },
+    {
+      "task": "F",
+      "source_ordinal": 3,
+      "task_seed": 976320004,
+      "error_type": "ValueError",
+      "error": "working-set observation refers to a stale entity identity",
+      "pre_branch_count": 4,
+      "post_branch_count": 1
+    },
+    {
+      "task": "F",
+      "source_ordinal": 4,
+      "task_seed": 976320005,
+      "error_type": "RuntimeError",
+      "error": "F controlled reference identity surface drifted",
+      "pre_branch_count": 4,
+      "post_branch_count": 1
+    },
+    {
+      "task": "E",
+      "source_ordinal": 5,
+      "task_seed": 976310006,
+      "error_type": "RuntimeError",
+      "error": "entity 4 is not uniquely live",
+      "pre_branch_count": 1,
+      "post_branch_count": 1
+    },
+    {
+      "task": "F",
+      "source_ordinal": 5,
+      "task_seed": 976320006,
+      "error_type": "RuntimeError",
+      "error": "entity 9 is not uniquely live",
+      "pre_branch_count": 4,
+      "post_branch_count": 1
+    },
+    {
+      "task": "F",
+      "source_ordinal": 6,
+      "task_seed": 976320007,
+      "error_type": "ValueError",
+      "error": "working-set observation refers to a stale entity identity",
+      "pre_branch_count": 4,
+      "post_branch_count": 1
+    }
+  ],
+  "error_classes": {
+    "retained_identity_stale_or_remapped": 2,
+    "observation_stale_identity": 2,
+    "reference_identity_surface_drift": 1,
+    "fixed_entity_not_uniquely_live": 2
+  },
+  "final_raw_count": 9,
+  "final_E_count": 7,
+  "final_F_count": 2,
+  "invalid_unit_count": 7,
+  "all16_authoritative_H128_completed": true,
+  "finalized_raw_logical_steps": 1197,
+  "planned_panel_logical_steps": 2168,
+  "raw_panel_complete": false,
+  "scientific_assessment_performed": false,
+  "partial_raw_D_classification_forbidden": true,
+  "result_root_consumed": true,
+  "rerun_resume_replacement_forbidden": true,
+  "root_cause": {
+    "class": "POST_H128_HELDOUT_FIXED_IDENTITY_LIFECYCLE_NOT_PRESERVED",
+    "failure_boundary": "post-training heldout readout after all authoritative H128 loops completed",
+    "mechanical_explanation": "The split E/F training fixture protects donor and currently active training targets, but does not keep remote heldout stable identities alive across 128 authoritative ticks. Ordinary death/row reuse can therefore make the frozen heldout entity IDs stale, remapped or absent when post-training readout begins.",
+    "scientific_interpretation": "Execution invalid. This is not an E/F Learning negative and not a recurrence of the first-policy-step/same-tick lifecycle defect fixed in v0.975/v0.976."
+  },
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_HELDOUT_IDENTITY_LIFECYCLE_AFTER_V2_INVALID_SOURCE_FIRST",
+  "closeout_simulation_runs": 0,
+  "closeout_simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "claim_boundary": "Execution bookkeeping/forensic closeout only. Nine complete raw units and seven post-H128 failures are retained but the full panel is invalid, so no D classification or donor competence claim is permitted. The v2 root/seeds are permanently consumed.",
+  "canonical_sha256": "93ffa59b8caeaad38ffc6e703beca349c657d4e4ade3590b10eb1d580d2ae19c"
+}

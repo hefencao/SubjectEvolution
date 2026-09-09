@@ -34695,6 +34695,40 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW"
       ],
       "claim_boundary": "Fresh-v2 preregistration/mechanical evidence only. Development first-policy-step smoke validates apparatus but does not execute formal H128 or establish donor competence, natural prevalence, transfer, G, fitness or Selection."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V2-RAW-EXECUTION-INVALID",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW",
+      "evidence_class": "EXECUTION_INVALID_CLOSEOUT",
+      "status": "POST_H128_HELDOUT_IDENTITY_LIFECYCLE_INVALID_NO_RERUN",
+      "source_doc": "docs/迭代/v0.977_structured_field_conditional_EF_v2_raw_execution_invalid收口.md",
+      "simulation_runs": 16,
+      "simulation_step_calls": 2048,
+      "formal": false,
+      "findings": {
+        "closeout_canonical_sha256": "93ffa59b8caeaad38ffc6e703beca349c657d4e4ade3590b10eb1d580d2ae19c",
+        "single_use_root_consumed": true,
+        "runner_return_code": 2,
+        "final_raw_count": 9,
+        "final_E_count": 7,
+        "final_F_count": 2,
+        "invalid_units": 7,
+        "all16_authoritative_H128_completed": true,
+        "finalized_raw_logical_steps": 1197,
+        "raw_panel_complete": false,
+        "assessment_absent": true,
+        "root_cause_class": "POST_H128_HELDOUT_FIXED_IDENTITY_LIFECYCLE_NOT_PRESERVED",
+        "rerun_forbidden": true,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_HELDOUT_IDENTITY_LIFECYCLE_AFTER_V2_INVALID_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.977_structured_field_conditional_EF_v2_raw_execution_invalid收口.md",
+        "studies/cognition_structured_field_conditional_ef_v2_execution_invalid_closeout_v1/closeout.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V2"
+      ],
+      "claim_boundary": "Execution-invalid forensic evidence only. It establishes that H128 completed but full-denominator post-heldout readout failed because heldout stable identities were not lifecycle-preserved. Partial raw cannot be D-classified or pooled."
     }
   ]
 }
