@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST"
+    "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
   ],
   "experiments": [
     {
@@ -59966,17 +59966,18 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_ARCHITECTURE_REVIEW",
-      "status": "PLANNED_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_REVIEW",
+      "status": "COMPLETE_DEFAULT_OFF_FULL_WIDTH_SHARED_IMPLEMENTATION_ADMITTED_CATEGORICAL_CREDIT_ONLY",
       "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Decide whether and exactly how to admit the mechanically-qualified typed structured operation-field readout as a shared SubjectVM mechanism, including whole-node structural ownership, mutation/recombination/checkpoint semantics, reference sampling counter/canonicalization, eligibility accumulation, scalar provenance, legacy-codebook coexistence and CPU/GPU vectorized layout.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
-      "source_doc": "docs/迭代/v0.968_graph_owned_structured_operation_field_readout机械预检.md",
+      "source_doc": "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md",
+        "studies/cognition_structured_operation_field_readout_admission_review_v1/review.json",
         "docs/迭代/v0.968_graph_owned_structured_operation_field_readout机械预检.md",
         "docs/迭代/v0.967_graph_owned_structured_operation_field_readout设计.md",
-        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
-        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md"
       ],
       "exploration_refs": [],
@@ -59990,19 +59991,97 @@
         "No H128/transfer/G/Selection until shared mechanism implementation and its own validation are complete."
       ],
       "protocol": {
-        "simulation_runs_authorized": 0,
-        "source_first_only": true,
-        "parent_artifact_sha256": "3cc7cc4736cbe482b3fac38fa8aab2c039c332ba4c85c03e62152d268493a34e",
-        "new_mechanism_admitted": false,
-        "shared_runtime_change_authorized": false
+        "simulation_runs": 0,
+        "simulation_step_calls": 0,
+        "fresh_scientific_runs": 0,
+        "artifact_canonical_sha256": "5582eb46f40ff30a5c546703e9426d4cb04b53b3a33319167474f4622034a443",
+        "source_facts": "30/30",
+        "admission_contracts": "25/25",
+        "shared_implementation_admitted": true,
+        "default_on_authorized": false,
+        "full_semantic_width": 12,
+        "disabled_payload_bytes_per_entity": 0,
+        "enabled_payload_bytes_per_entity": 768,
+        "enabled_131072_entity_extra_bytes": 100663296,
+        "whole_node_structural_owner": true,
+        "second_policy_genome": false,
+        "stable_id_in_semantic_score": false,
+        "reference_structural_canonical_sampling": true,
+        "field_rng_stream_id": 97,
+        "ordinary_action_rng_unchanged": true,
+        "categorical_target_argument_credit_admitted": true,
+        "direct_scalar_specific_credit_admitted": false,
+        "project_version_next": "0.292.0",
+        "storage_schema_next": "se-subject-vm-storage-v16",
+        "runtime_schema_next": "se-subject-vm-runtime-v32",
+        "bounded_full_required": true
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT"
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT",
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned shared-mechanism admission review only; implementation remains unauthorized.",
-      "next_experiment_ids": []
+      "result_summary": "Source-first review admits a default-off full-semantic-width typed final-actuator field readout as a shared SubjectVM mechanism. Coefficients remain one whole-node structural slab with zero-width disabled storage; REFERENCE reuses the existing neutral 6D entity working-set facts and stable IDs only canonicalize sampling order; existing intent/world transport and additive categorical causal credit are reused. Direct scalar-specific delayed credit, default-on activation and E/F/transfer/G/Selection remain unqualified.",
+      "next_experiment_ids": [
+        "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
+      ]
+    },
+    {
+      "id": "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+      "type": "IMPLEMENTATION",
+      "status": "PLANNED_DEFAULT_OFF_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_IMPLEMENTATION",
+      "evidence_class": "ENGINEERING",
+      "new_mechanism": true,
+      "purpose": "Implement the admitted default-off whole-node typed final-actuator structured operation-field readout with conditional full-width storage, structural reference sampling and additive categorical causal credit while preserving Action authority, legacy hypothetical candidate semantics and 86D/24D/Knowledge compatibility.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md",
+        "studies/cognition_structured_operation_field_readout_admission_review_v1/review.json",
+        "docs/迭代/v0.968_graph_owned_structured_operation_field_readout机械预检.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Default disabled; disabled behavior, ordinary Action RNG and world cost must remain exact.",
+        "Use one whole-node structural coefficient slab with configured width0 or width12; no second policy genome, low-rank semantic substitution or task-specific field owner.",
+        "Old checkpoints may compatibility-fill only disabled zero-width state; enabled restore without hereditary coefficients must fail closed.",
+        "Stable entity ID may canonicalize reference sampling and materialize selected identity only; it must never enter semantic descriptors/scores.",
+        "Ordinary Action remains the existing policy authority; final target/argument/value must use existing ActionIntentBatch and ordinary settlement/provenance.",
+        "Categorical target/argument marks add to existing policy eligibility in fixed order; direct scalar-specific decision credit remains disabled/unclaimed.",
+        "86D input, 24D ThoughtToken, Knowledge packet bytes and legacy pre-mask hypothetical route remain semantically unchanged.",
+        "Advance project/storage/runtime to 0.292.0/v16/v32 and complete impact-required bounded FULL before acceptance.",
+        "Do not execute H128, transfer, G or Selection in this implementation unit."
+      ],
+      "protocol": {
+        "parent_artifact_sha256": "5582eb46f40ff30a5c546703e9426d4cb04b53b3a33319167474f4622034a443",
+        "shared_runtime_change": true,
+        "default_enabled": false,
+        "validation_profile": "FULL",
+        "engineering_version": "0.292.0",
+        "storage_schema_before": "se-subject-vm-storage-v15",
+        "storage_schema_after": "se-subject-vm-storage-v16",
+        "runtime_schema_before": "se-subject-vm-runtime-v31",
+        "runtime_schema_after": "se-subject-vm-runtime-v32",
+        "default_on_authorized": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned shared implementation under the v0.969 frozen admission contract; no shared runtime changes have occurred yet.",
+      "next_experiment_ids": [],
+      "mechanism_admission": {
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW",
+          "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT"
+        ],
+        "existing_mechanisms_inadequate_reason": "Existing target/argument final parameter owners still require literal per-option operation-token/slot paths to exist before Learning can choose among alternatives. Ordinary Action already demonstrates that graph evidence can stay continuous until a final categorical physical boundary, and v0.968 mechanically qualifies a general typed field replacement without per-option graph execution or task labels. The missing shared final-field owner therefore cannot be supplied by the current literal target/argument codebook without retaining the identified representation/search-geometry debt."
+      }
     }
   ]
 }

@@ -8,44 +8,45 @@
 
 ## 1. 当前任务
 
-v0.968 已完成 typed structured operation-field readout 的 study-local机械预检。30/30 source facts、20/20 contracts通过，0 Simulation / 0 world step / 0 shared runtime change。固定ENUM可由一个graph contributor同时产生5个不同logit；zero-score是exact `[0.2]*5`，4096 deterministic draws覆盖5/5 physical options，因此“备选项是否存在”不再依赖per-option node host。
+v0.969 已完成 typed structured operation-field readout 的 shared-mechanism admission source review。30/30 source facts、25/25 admission contracts通过，0 Simulation / 0 world step / 0 shared runtime change。结论从“mechanics可行”推进为**default-off shared implementation 正式准入**，下一步直接进入 `[EVOLVE-SUBJECT]`，不再追加同类preflight。
 
-动态REFERENCE的shared scorer也通过score/probability slot-permutation exact equivariance，但发现一个必须在shared implementation前修正的随机边界：existing ordered inverse-CDF categorical sampler对slot permutation并非pathwise stable-target invariant。固定counterexample subject2在两种slot order分别选中9001/9004。study-local只在sampling boundary按stable structural ID canonicalize valid options，score保持ID-blind；修复后同counter两种slot order均选中stable target9003且random key exact一致。
+准入实现采用一个whole-node structural coefficient slab：disabled `[entity,node,0]`、enabled `[entity,node,12] float32`。关闭时payload `0 B/entity`；开启时完整语义代价仍是 `768 B/entity`，约为当前3216 B/entity SubjectVM arrays的23.88%，131072 entities时约96 MiB。第一版明确不使用low-rank/quantization偷偷把性能优化变成能力先验。
 
-field Learning也已接上现有owner：target/argument score-function component可分别重构并精确相加；arbitrary field node-state adjoint经existing activation causal trace对node bias与edge forward-gate的analytic gradient分别 `0.0187327 / 0.1049032`，finite difference `0.0187302 / 0.1049040`；existing feedback plasticity随后实际更新3个现有learned targets。无需第二persistent field learner。
+REFERENCE直接复用当前 EntityRelationWorkingSet 已有6个中性facts；stable ID只做sampling canonical order和selected sidecar materialization，不进入score。categorical target/argument marks按 Action→target→argument 固定顺序additive进入existing policy eligibility/causal trace/feedback plasticity，不增加第二learner。SCALAR可输出但direct scalar-specific delayed-credit尚未资格化，第一版不得外推为scalar Learning。
 
-active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT`
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST`
 
-next：`REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST`
+next：`IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT`
 
 ## 2. 当前网络结构
 
-- current production仍是86D fact-only input、24D ThoughtToken、legacy Action ports8..15、argument ports16/17/18/22/23；本轮没有修改这些shared bytes。
-- proposed typed readout机械reference：ENUM physical identity basis、REFERENCE shared neutral descriptor scorer、SCALAR separate projection。
-- dynamic reference score不读取stable ID/slot；stable ID只在sampling boundary用于structural canonical order和sampled sidecar materialization。
-- field categorical sample使用stateless counter identity，不改变ordinary Action draw/key。
-- field score component可投影到existing policy eligibility carrier，并继续由current graph-owned feedback plasticity更新node learned bias/edge learned gate。
-- legacy pre-mask candidate codebook继续是compatibility/control owner。
+- production仍是86D fact-only input、24D ThoughtToken、existing ordinary categorical Action authority与现有 ActionIntent/world settlement；v0.969没有修改shared bytes。
+- admitted typed final-field owner：ENUM fixed physical basis + REFERENCE shared 6D neutral descriptor scorer + separate SCALAR projection。
+- hereditary coefficients归whole-node structural allele，不增加第二policy genome；single-parent、two-parent fixed-locus和GenomeOrganization继续以node locus为组织单位。
+- implementation storage将采用单一conditional slab；v15→v16只允许disabled old checkpoint零宽兼容，enabled缺失hereditary coefficients必须fail-closed。
+- field RNG使用独立stateless stream，ordinary Action stream/key保持exact；REFERENCE按stable sidecar canonical order做pathwise permutation-safe sampling。
+- legacy pre-mask candidate route继续保留为hypothetical/control，但启用新schema时不能与新readout竞争final parameter authority。
 
 ## 3. 当前能力边界
 
 | 层 | 当前判断 | 处置 |
 |---|---|---|
-| fixed ENUM all-option reachability | one contributor→5 logits；zero-score5/5探索 | MECHANICALLY QUALIFIED |
-| dynamic reference score permutation | exact | MECHANICALLY QUALIFIED |
-| raw ordered categorical pathwise permutation | counterexample exists | GAP LOCATED |
-| stable-sidecar canonical reference sampling | same stable target under slot permutation | MECHANICALLY QUALIFIED refinement |
-| field target/argument credit decomposition | exact component sum/cuts | MECHANICALLY QUALIFIED |
-| field adjoint→existing causal trace | node/edge finite-difference pass | MECHANICALLY QUALIFIED |
-| existing feedback plasticity reuse | 3 learned targets updated | MECHANICALLY QUALIFIED |
-| full descriptor current-scale cost | 768 B/entity, ~222 illustrative multiplies, 0 graph reruns/option | BOUNDED reference |
-| shared structural owner | storage/mutation/checkpoint/RNG/GPU未准入 | **ACTIVE REVIEW NEXT** |
-| E/F H128 / transfer / G / Selection | shared mechanism未落地 | HOLD |
+| typed field mechanics | v0.968 30/30 + 20/20 | QUALIFIED |
+| shared owner / heredity | whole-node structural slab可直接复用现有locus owner | **IMPLEMENTATION ADMITTED** |
+| disabled memory | zero-width slab, 0 payload B/entity | ADMITTED CONTRACT |
+| enabled full semantic memory | 768 B/entity；131072约96 MiB | EXPLICIT COST / future optimization |
+| REFERENCE descriptor | existing neutral6D working-set facts | ADMITTED |
+| stable-ID sampling | structural canonical order only，score blind | ADMITTED |
+| target/argument categorical credit | existing additive policy eligibility + causal trace | ADMITTED |
+| SCALAR direct delayed credit | 未机械资格化 | HOLD / no claim |
+| storage/runtime schemas | v16 / v32 required in implementation | NEXT |
+| project version | 0.292.0 required in implementation | NEXT |
+| E/F H128 / transfer / G / Selection | implementation尚未完成 | HOLD |
 
 ## 4. 下一动作
 
-做shared mechanism admission source review，不运行Simulation。需要冻结：readout coefficients怎样成为whole-node structural allele而不是第二policy genome；mutation/recombination/checkpoint/clone语义；reference production究竟用bounded vectorized stable-sort还是option-keyed counter；field eligibility如何与ordinary Action eligibility additive coexist而不overwrite；scalar derivative/provenance最小ABI；legacy pre-mask route mutual-exclusion/compatibility；CPU/GPU SoA布局与实际成本。只有一般价值、owner边界和实现成本都成立，才准入shared implementation。
+直接实现 `IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT`：新增default-off shared config和pure readout module；single 0/12-width whole-node slab；generic topology coefficient mutation；v16 storage/v32 runtime checkpoint；isolated stream97；post-Action final field materialization；categorical field additive causal credit；focused compatibility/permutation/heredity tests。shared SubjectVM semantics改变，因此实现完成后必须跑 impact-required bounded FULL并升版本到0.292.0。不得在同一单元顺手启动H128/transfer/G/Selection，也不得宣称scalar-specific Learning。
 
 ## 5. 类型化任务进度树
 
-当前任务类型只表达work unit的主要效果，不承载历史结果：`[MAIN-EXP]`主线科学审查/实验；`[BRANCH-EXP]`竞争探索；`[PARAM-EXP]`参数探索；`[EVOLVE-ENV]`环境语义实现；`[EVOLVE-SUBJECT]`Subject/遗传/SubjectVM语义实现；`[ENGINEERING]`不改变科学模型语义的工程修复；`[DOC-GOV]`文档与治理。当前v0.915属于`[EVOLVE-SUBJECT]`，shared engineering已FULL accepted；下一单元回到`[MAIN-EXP]` source-first scientific activation review。
+当前任务类型只表达work unit的主要效果，不承载历史结果：`[MAIN-EXP]`主线科学审查/实验；`[BRANCH-EXP]`竞争探索；`[PARAM-EXP]`参数探索；`[EVOLVE-ENV]`环境语义实现；`[EVOLVE-SUBJECT]`Subject/遗传/SubjectVM语义实现；`[ENGINEERING]`不改变科学模型语义的工程修复；`[DOC-GOV]`文档与治理。v0.969属于`[MAIN-EXP]` shared-mechanism admission；下一单元是`[EVOLVE-SUBJECT]` shared implementation。

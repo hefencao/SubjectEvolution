@@ -10815,6 +10815,18 @@
         "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST",
+      "status": "SHARED_IMPLEMENTATION_ADMITTED_IMPLEMENTATION_NEXT",
+      "source_doc": "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md",
+      "decision": "Admit a default-off shared structured operation-field readout implementation. Store one full-semantic-width float32 coefficient slab as part of each existing whole-node structural allele: configured width0 when disabled and width12 when enabled (ENUM5 + REFERENCE6 + SCALAR1). Reuse current single/two-parent node-locus heredity, generic topology mutation/founder paths, existing six neutral entity-reference facts, stateless reference sampling with stable-ID structural canonical order, existing ActionIntent/world settlement, and additive categorical policy eligibility/causal trace/feedback plasticity. Do not use low-rank/quantization in the first semantic authority, do not put stable ID in semantic scores, and do not admit direct scalar-specific delayed-credit Learning. Implementation must advance 0.291.0→0.292.0, storage v15→v16, runtime v31→v32, preserve disabled exactness, and pass bounded FULL.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT",
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION-REVIEW"
+      ],
+      "next_p0": "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
     }
   ]
 }

@@ -1,0 +1,239 @@
+{
+  "schema": "se-cognition-structured-operation-field-readout-admission-review-v1",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "new_mechanism": false,
+  "source_facts": {
+    "parent_preflight_exact": true,
+    "parent_preflight_facts_30_of_30": true,
+    "parent_preflight_contracts_20_of_20": true,
+    "current_storage_schema_v15": true,
+    "current_runtime_schema_v31": true,
+    "current_project_version_0_291": true,
+    "single_parent_structural_inheritance_is_generic": true,
+    "two_parent_node_locus_copies_all_node_structural_fields": true,
+    "two_parent_copy_boolean_indexes_whole_node_locus": true,
+    "node_disable_has_explicit_structural_neutralization_seam": true,
+    "topology_mutation_already_owns_generic_node_readout_fields": true,
+    "founder_initialization_reuses_topology_mutator": true,
+    "policy_eligibility_mark_accumulation_is_additive": true,
+    "policy_eligibility_fast_mark_accumulation_is_additive": true,
+    "activation_causal_trace_is_runtime_pending_owner": true,
+    "working_set_entity_descriptor_width_is_six": true,
+    "working_set_descriptor_names_match_neutral_reference_contract": true,
+    "stable_entity_identity_is_structural_sidecar": true,
+    "intent_batch_already_has_target_and_argument_fields": true,
+    "policy_target_materialization_already_uses_stable_entity_sidecar": true,
+    "stateless_random_stream_has_free_post96_namespace": true,
+    "current_snapshot_bytes_per_entity_measured": true,
+    "current_all_array_bytes_per_entity_measured": true,
+    "full_semantic_reference_is_192_float32_per_entity": true,
+    "full_semantic_reference_is_about24pct_current_array_storage": true,
+    "high_scale_enabled_extra_is_96_mib": true,
+    "zero_width_float32_slab_has_zero_payload_bytes": true,
+    "three_dimensional_node_slab_is_boolean_locus_copy_compatible": true,
+    "full_width_direct_linear_map_has_192_independent_coefficients": true,
+    "no_world_or_simulation_execution": true
+  },
+  "source_fact_passed": 30,
+  "source_fact_total": 30,
+  "ownership_contract": {
+    "semantic_owner": "SubjectGraph whole-node structural phenotype",
+    "storage_field": "node_structured_operation_field_readout_coeff",
+    "storage_shape_disabled": "[entity,node,0] float32",
+    "storage_shape_enabled": "[entity,node,12] float32",
+    "layout": {
+      "enum_slice": [
+        0,
+        5
+      ],
+      "reference_slice": [
+        5,
+        11
+      ],
+      "scalar_index": 11
+    },
+    "enum_descriptor_owner": "fixed physical actuator coordinate identity basis",
+    "reference_descriptor_owner": "existing six-value neutral entity working-set view",
+    "reference_identity_owner": "stable entity ID structural sidecar only",
+    "scalar_owner": "separate bounded final-actuation projection",
+    "action_owner": "existing ordinary policy categorical Action sample",
+    "intent_and_world_owner": "existing ActionIntentBatch and ordinary settlement",
+    "learning_owner": "existing node/edge learned deltas through existing decision causal eligibility + graph-owned feedback plasticity",
+    "second_policy_genome": false,
+    "second_persistent_learner": false,
+    "stable_id_in_semantic_score": false
+  },
+  "storage_contract": {
+    "classification": "CONDITIONAL_FULL_WIDTH_SLAB",
+    "disabled_payload_bytes_per_entity": 0,
+    "enabled_payload_bytes_per_entity": 768,
+    "enabled_extra_fraction_of_current_all_arrays": 0.23880597014925373,
+    "enabled_131072_entity_extra_bytes": 100663296,
+    "full_float32_expressivity_preserved": true,
+    "low_rank_in_first_shared_implementation": false,
+    "quantization_in_first_shared_implementation": false,
+    "sparse_variable_length_node_storage": false,
+    "one_structural_slab_not_three_parallel_gene_blocks": true,
+    "old_v15_restore_when_feature_disabled": "zero-width compatibility fill",
+    "old_v15_restore_when_feature_enabled": "fail closed; do not synthesize missing heritable coefficients",
+    "new_v16_snapshot": "requires slab shape exactly matching configured 0-or-12 width"
+  },
+  "mutation_contract": {
+    "owner": "existing generic topology evolution",
+    "new_probability": "node_structured_operation_field_readout_probability",
+    "new_mutation_scale": false,
+    "reuse_gate_mutation_std_and_bounds": true,
+    "proposal": "uniformly select one expressed node and one configured coefficient coordinate, then bounded additive mutation",
+    "task_or_outcome_conditioning": false,
+    "nglk_required": false,
+    "founder_initialization": "reuse existing forced generic topology mutation pass",
+    "whole_node_recombination": true,
+    "lifetime_learned_coefficients": false
+  },
+  "rng_contract": {
+    "new_stream": "SUBJECT_OPERATION_FIELD",
+    "proposed_stream_id": 97,
+    "ordinary_action_stream_unchanged": true,
+    "field_identity": "field ordinal encoded by draw_index/counter identity",
+    "reference_sampling": "stable-ID canonical valid-option order then existing categorical kernel",
+    "stable_id_in_score": false,
+    "outcome_conditioned_resample": false,
+    "mutable_rng_state": false
+  },
+  "credit_contract": {
+    "ordinary_action_commit_order": 0,
+    "target_field_commit_order": 1,
+    "argument_field_commit_order": 2,
+    "same_existing_node_edge_policy_eligibility_arrays": true,
+    "additive_not_overwrite": true,
+    "same_tick_activation_causal_trace_reused": true,
+    "target_argument_component_observer_before_accumulation": true,
+    "new_persistent_field_eligibility_tensor": false,
+    "categorical_score_function_credit_admitted": true,
+    "direct_scalar_specific_decision_credit_admitted": false,
+    "scalar_first_implementation_boundary": "emit bounded scalar + clip/causal provenance only; do not claim scalar Learning until its delayed-credit scale semantics receive a dedicated mechanical qualification"
+  },
+  "compatibility_contract": {
+    "legacy_premask_candidate_route_retained": true,
+    "legacy_route_may_supply_hypothetical_evaluation": true,
+    "legacy_route_may_not_override_new_final_fields": true,
+    "final_field_owner_when_new_schema_enabled": "typed structured operation-field readout after ordinary Action sample",
+    "legacy_and_new_final_parameter_owners_compete": false,
+    "input_width_86_unchanged": true,
+    "thought_token_width_24_unchanged": true,
+    "knowledge_packet_bytes_unchanged": true,
+    "candidate_context_376d_echo_not_restored": true
+  },
+  "performance_contract": {
+    "full_graph_reruns_per_option": 0,
+    "reference_capacity_bound": 5,
+    "enum_capacity_bound": 5,
+    "host_authoritative_subject_vm_preserved": true,
+    "gpu_policy_action_sample_preserved": true,
+    "post_action_field_materialization_at_existing_host_intent_boundary": true,
+    "per_option_python_graph_execution_forbidden": true,
+    "low_rank_only_future_parity_or_declared_approximation_optimization": true,
+    "enabled_high_scale_memory_requires_future_optimization_before_large_scale_activation_if_material": true
+  },
+  "implementation_contract": {
+    "classification": "ADMIT_DEFAULT_OFF_SHARED_IMPLEMENTATION",
+    "commit_type": "EVOLVE-SUBJECT",
+    "version_from": "0.291.0",
+    "version_to": "0.292.0",
+    "storage_schema_from": "se-subject-vm-storage-v15",
+    "storage_schema_to": "se-subject-vm-storage-v16",
+    "runtime_schema_from": "se-subject-vm-runtime-v31",
+    "runtime_schema_to": "se-subject-vm-runtime-v32",
+    "shared_config_default": "disabled",
+    "bounded_full_required": true,
+    "default_off_behavior_rng_world_cost_exact": true,
+    "fresh_science_required_before_implementation": false,
+    "fresh_science_authorized_in_this_review": false
+  },
+  "patch_plan": {
+    "new_module": [
+      "src/se/subject_vm/structured_operation_field_readout.py owns pure typed query/score/canonical-reference-sample/result batches"
+    ],
+    "config": [
+      "default-off approved typed-field schema; physical widths come from existing fixed ABI, not task config",
+      "generic topology evolution gains one role-neutral coefficient-mutation probability and reuses existing gate mutation scale/bounds"
+    ],
+    "storage": [
+      "single float32 node_structured_operation_field_readout_coeff slab with configured width 0 or 12",
+      "include slab in whole-node structural and snapshot surfaces; clear/disable/move/clone support",
+      "v15->v16 compatibility only zero-fills when typed field is disabled; enabled restore without coefficients fails closed"
+    ],
+    "heredity": [
+      "reuse existing single-parent structural copy and two-parent whole-node origin mask",
+      "no second genome and no GenomeOrganization semantic role"
+    ],
+    "activation_and_credit": [
+      "reuse current node state and existing causal tape; no graph rerun per option",
+      "generic arbitrary terminal node-state adjoint helper accumulates categorical target/argument marks into existing policy eligibility arrays",
+      "Action mark commits first; field components add in fixed ordinal order and retain observer component accounting"
+    ],
+    "final_actuation": [
+      "after canonical Action sample, derive required field schema from physical Action ABI",
+      "REFERENCE descriptors are exactly existing six neutral entity working-set values; stable IDs only canonicalize sample order/materialize target sidecar",
+      "write selected target/argument/value into existing ActionIntentBatch fields and use existing settlement/provenance"
+    ],
+    "rng": [
+      "add isolated stateless SUBJECT_OPERATION_FIELD stream id 97; Action stream/key unchanged"
+    ],
+    "compatibility": [
+      "86D input, 24D ThoughtToken, Knowledge packet and legacy hypothetical pre-mask route unchanged",
+      "new final field owner never competes with legacy final parameter materialization"
+    ],
+    "validation": [
+      "focused config/storage/inheritance/recombination/checkpoint/RNG/permutation/credit/CPU-GPU-boundary tests",
+      "impact-required bounded FULL because shared SubjectVM semantics and storage schema change"
+    ]
+  },
+  "contracts": {
+    "mechanical_preflight_is_sufficient_for_shared_engineering_admission": true,
+    "owner_is_whole_node_structural_not_second_policy_genome": true,
+    "dynamic_reference_reuses_existing_neutral_six_feature_surface": true,
+    "stable_id_remains_score_blind": true,
+    "final_world_transport_reuses_existing_intent_fields": true,
+    "disabled_dense_payload_is_zero_bytes": true,
+    "enabled_reference_cost_is_explicit_not_hidden": true,
+    "no_low_rank_or_quantization_semantic_substitution": true,
+    "old_enabled_checkpoint_cannot_synthesize_new_heritable_readout": true,
+    "existing_whole_node_heredity_is_reused": true,
+    "generic_topology_mutation_owns_structural_coefficient_variation": true,
+    "nglk_is_not_required": true,
+    "ordinary_action_rng_authority_is_unchanged": true,
+    "reference_sampling_is_pathwise_slot_permutation_safe_by_structural_order": true,
+    "field_credit_adds_to_existing_decision_carrier": true,
+    "target_argument_categorical_credit_is_admitted_without_second_learner": true,
+    "scalar_direct_credit_is_not_overclaimed": true,
+    "legacy_premask_is_control_not_competing_final_owner": true,
+    "86d_24d_packet_semantics_stay_unchanged": true,
+    "no_per_option_graph_rerun": true,
+    "host_gpu_boundary_is_reused_not_rearchitected": true,
+    "shared_semantics_require_version_storage_runtime_advance_and_full": true,
+    "default_off_exact_behavior_rng_world_cost_is_hard_gate": true,
+    "fresh_science_not_required_before_default_off_engineering": true,
+    "h128_transfer_g_selection_remain_blocked": true
+  },
+  "contract_passed": 25,
+  "contract_total": 25,
+  "classification": "STRUCTURED_OPERATION_FIELD_READOUT_SHARED_IMPLEMENTATION_ADMITTED_DEFAULT_OFF_CONDITIONAL_FULL_WIDTH_WHOLE_NODE_SLAB_STORAGE_V16_RUNTIME_V32_VERSION_0_292_CATEGORICAL_CREDIT_ONLY_BOUNDED_FULL_REQUIRED",
+  "next_p0": "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+  "claim_boundary": "Zero-Simulation source-first shared implementation admission. It authorizes a default-off full-semantic-width typed final-actuator field readout owned by whole-node SubjectGraph structure, with stable-ID-blind reference scoring, structural canonical sampling, existing intent/world transport and additive categorical decision credit. It does not qualify direct scalar-specific delayed Learning, E/F cue sufficiency or competence, retire the legacy pre-mask codebook, change 86D/24D/Knowledge packet semantics, or authorize H128/transfer/G/Selection.",
+  "source_sha256": {
+    "studies/cognition_structured_operation_field_readout_preflight_v1/preflight.json": "5ba7a0b95342bdc187d06a52d4211f768ce729c61b25947e5d7a270db0404aad",
+    "src/se/subject_vm/storage.py": "4e76d10701e6ede437bd5ca1ff524133b6c47617cdd759cc68e37614876e5efe",
+    "src/se/subject_vm/recombination.py": "8e259cf127143fb98b537d8e821ac5a45b5d662a5310dd07d7e2699161907827",
+    "src/se/subject_vm/lifecycle.py": "4c4c0f3b0ec90eea56b3871e6755b6e3a2461fc23c282b4fff49be7bff55350e",
+    "src/se/subject_vm/runtime.py": "184cd2e8c8169e060ab77b82f1d6ef48d0277702e6479e5f7a7420bbf6cbb225",
+    "src/se/subject_vm/policy_decision_eligibility.py": "8e957c6133c19ef44fef7a3cb05cc8118526797281a35326f03d4aacdf791dcb",
+    "src/se/subject_vm/entity_relation_working_set.py": "35f1d099bdf531c7160a51d031b2af45e52367a57bbcab7787bb9f7743fb5283",
+    "src/se/intents.py": "8db61890cac3f04c37b835cb79569d7a3480a54c416aca398461929121dbfdfc",
+    "src/se/random_api.py": "e62525a7a2201707bd30a6edc6e8aa7c0a37aba269c8520e81a32521eef391ba"
+  },
+  "canonical_sha256": "5582eb46f40ff30a5c546703e9426d4cb04b53b3a33319167474f4622034a443"
+}

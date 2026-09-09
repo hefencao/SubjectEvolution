@@ -2286,14 +2286,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_ADMISSION_REVIEW_NEXT",
-      "question": "Do the mechanically-qualified typed field readout semantics justify a shared SubjectVM mechanism, and what exact whole-locus storage/mutation/checkpoint/RNG/eligibility/GPU ownership is needed without introducing a second policy network or changing legacy cognition/Knowledge semantics?",
+      "status": "ACTIVE_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_IMPLEMENTATION_NEXT",
+      "question": "Can the admitted typed structured final-field owner be implemented as default-off shared SubjectVM semantics while preserving whole-node heredity, checkpoint/RNG/world compatibility and additive categorical causal credit; after that, does E/F role-cue exposure remain the first donor-learning boundary?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "MECHANICALLY_RESOLVED_OPTION_REACHABILITY_ROLE_CUE_EXPOSURE_STILL_OPEN",
-          "statement": "All fixed enum options are mechanically reachable with neutral exploration without per-option node hosts. This resolves representation reachability, not whether later E/F observations expose sufficient role cues.",
+          "status": "OPTION_REACHABILITY_RESOLVED_SHARED_IMPLEMENTATION_REQUIRED_BEFORE_ROLE_CUE_TEST",
+          "statement": "All fixed enum options are mechanically reachable and the shared owner is admitted. Role-cue sufficiency remains scientifically open, but cannot be tested cleanly until the admitted final-field implementation exists.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2380,17 +2380,19 @@
             "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT",
             "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW",
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN",
-            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT"
+            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT",
+            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION-REVIEW",
+            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST"
+            "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "MECHANICS_QUALIFIED_SHARED_OWNER_ADMISSION_PENDING",
-          "statement": "Typed readout, structural reference sampling and existing causal credit mechanics pass study-locally. Shared storage/mutation/checkpoint/GPU ownership still requires explicit admission.",
+          "status": "SHARED_OWNER_ADMITTED_IMPLEMENTATION_PENDING",
+          "statement": "The whole-node storage/mutation/checkpoint/RNG/intent/credit ownership contract is admitted; the remaining owner work is engineering implementation and FULL validation, not another architecture review.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2548,17 +2550,19 @@
             "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT",
             "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW",
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN",
-            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT"
+            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT",
+            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION-REVIEW",
+            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST"
+            "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
           ]
         },
         {
           "id": "HYP-SUBNNR0-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "NOT_APPLICABLE_VALUE_FREE_MECHANICS_CONFIRMED",
-          "statement": "Neutral categorical exploration and score-function eligibility operate without reward/value; update direction remains existing graph-owned feedback modulation.",
+          "status": "NOT_APPLICABLE_VALUE_FREE_SHARED_IMPLEMENTATION_ADMITTED",
+          "statement": "Shared admission adds no reward/value owner. Categorical score-function eligibility remains a decision/causal quantity and update direction remains existing graph-owned feedback modulation.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-GOAL-PC1-DEVELOPMENT",
@@ -2600,17 +2604,19 @@
             "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT",
             "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW",
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN",
-            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT"
+            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT",
+            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION-REVIEW",
+            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST"
+            "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
           ]
         },
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "NOT_APPLICABLE_UNTIL_SHARED_FIELD_MECHANISM_AND_DONOR_LEARNING_QUALIFY",
-          "statement": "Selection remains downstream and did not participate in mechanical field qualification.",
+          "status": "NOT_APPLICABLE_UNTIL_SHARED_FIELD_IMPLEMENTATION_AND_DONOR_LEARNING_QUALIFY",
+          "statement": "Selection remains downstream. The next unit is default-off shared engineering; no Selection evidence is created by mechanism admission.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2741,17 +2747,19 @@
             "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT",
             "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW",
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN",
-            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT"
+            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT",
+            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION-REVIEW",
+            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST"
+            "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
           ]
         },
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "MECHANICAL_PERMUTATION_GAP_IDENTIFIED_AND_STRUCTURALLY_REPAIRED_SHARED_ADMISSION_NEXT",
-          "statement": "Shared scores are permutation-equivariant, but ordered inverse-CDF is not pathwise coupled under slot permutation. Stable-ID structural canonical sampling repairs paired identity without putting ID into semantic score.",
+          "status": "PERMUTATION_REPAIR_ADMITTED_IMPLEMENTATION_PENDING",
+          "statement": "Stable-ID-blind shared scoring plus structural canonical sampling is the admitted solution for pathwise reference permutation coupling; production implementation must preserve that exact boundary.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2836,17 +2844,19 @@
             "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT",
             "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW",
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN",
-            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT"
+            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT",
+            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION-REVIEW",
+            "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST"
+            "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
           ]
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST"
+        "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
       ],
-      "note": "v0.968 qualifies typed-field mechanics and causal credit, while refining dynamic reference sampling with structural stable-ID canonical order for pathwise permutation coupling. Next is shared-mechanism admission review, not E/F execution."
+      "note": "v0.969 admits the generic default-off full-width final-field owner. Next is shared implementation/FULL, not another review and not E/F execution. Scalar direct delayed-credit remains explicitly outside the admitted Learning claim."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
@@ -6378,6 +6388,27 @@
       ],
       "priority": "P0_INTEGRATED_DOWNSTREAM_REVALIDATION_PREFLIGHT",
       "note": "Task-neutral paired evidence admits founder ON only as an opt-in research substrate. Production/default remains OFF and U0 true-empty. Downstream Knowledge revalidation may use this fixed prequalified substrate but cannot feed back into founder selection/tuning."
+    },
+    {
+      "id": "MECH-SUBJECT-VM-GRAPH-OWNED-STRUCTURED-OPERATION-FIELD-READOUT",
+      "status": "MECHANISM_ADMITTED_DEFAULT_OFF_IMPLEMENTATION_NEXT",
+      "mechanism_kind": "owner",
+      "statement": "Default-off SubjectGraph-owned structured final-actuator field readout: one full-width whole-node structural coefficient slab drives fixed ENUM, dynamic REFERENCE and separate SCALAR outputs after ordinary Action selection, reusing existing intent/world and categorical causal-learning carriers.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW",
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN",
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT"
+      ],
+      "existing_mechanisms_inadequate_reason": "Legacy operation-token routing makes discrete final parameters depend on a preformed literal per-option vocabulary, while existing target/argument owners cover only partial fields. Repeated representation/search analysis shows the first unresolved gap is a general final-actuator field owner; more task-specific operation hosts, NGLK, or a second policy network would encode the benchmark rather than repair the common boundary.",
+      "next_experiment_id": "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW",
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN",
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT",
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION"
+      ],
+      "priority": "P0_SHARED_IMPLEMENTATION",
+      "note": "v0.969 admits only the default-off full semantic baseline. Low-rank/quantization require later parity or explicit approximation; direct scalar-specific delayed-credit Learning is not admitted."
     }
   ],
   "mechanism_admission_rule": {
@@ -6389,7 +6420,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST"
+    "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
   ],
-  "note": "v0.959 corrects route drift: direct protocol remains a useful functional diagnostic motif but is not Knowledge semantic authority or mandatory architecture gate. P0 returns to representation-neutral strict-later receiver content causality on fixed v0.930 worlds."
+  "note": "v0.969 admits the default-off full-width graph-owned structured operation-field readout. Next is implementation with v16/v32/0.292 and bounded FULL; H128/transfer/G/Selection and scalar-specific Learning remain HOLD."
 }

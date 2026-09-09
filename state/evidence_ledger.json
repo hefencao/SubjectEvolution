@@ -34210,6 +34210,99 @@
         "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN"
       ],
       "claim_boundary": "Zero-world study-local mechanics only. It qualifies readout/sampling/credit/cost mechanics and identifies the reference sampling canonicalization requirement. It does not alter shared runtime, prove E/F cue sufficiency or learning, retire the legacy codebook, or authorize transfer/G/Selection."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "status": "SHARED_IMPLEMENTATION_ADMITTED_DEFAULT_OFF_IMPLEMENTATION_NEXT",
+      "source_doc": "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "5582eb46f40ff30a5c546703e9426d4cb04b53b3a33319167474f4622034a443",
+        "source_facts": "30/30",
+        "admission_contracts": "25/25",
+        "default_off_shared_implementation_admitted": true,
+        "storage_field": "node_structured_operation_field_readout_coeff",
+        "disabled_payload_bytes_per_entity": 0,
+        "enabled_payload_bytes_per_entity": 768,
+        "enabled_131072_entity_extra_bytes": 100663296,
+        "whole_node_structural_owner": true,
+        "second_policy_genome": false,
+        "reference_descriptor_names": [
+          "present",
+          "observed-current",
+          "objective-fact-present",
+          "energy-ratio",
+          "retained-reference",
+          "staleness-fraction"
+        ],
+        "stable_id_in_semantic_score": false,
+        "categorical_credit_reuses_existing_owner": true,
+        "direct_scalar_specific_credit_admitted": false,
+        "version_next": "0.292.0",
+        "storage_schema_next": "se-subject-vm-storage-v16",
+        "runtime_schema_next": "se-subject-vm-runtime-v32",
+        "bounded_full_required": true,
+        "next_component": "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
+      },
+      "artifacts": [
+        "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md",
+        "studies/cognition_structured_operation_field_readout_admission_review_v1/review.json",
+        "studies/cognition_structured_operation_field_readout_admission_review_v1/review.py",
+        "studies/cognition_structured_operation_field_readout_admission_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation source-first shared implementation admission only. It authorizes a default-off full-semantic-width whole-node typed final-field readout implementation with structural reference sampling and existing categorical causal credit. It does not implement shared runtime, qualify direct scalar-specific delayed Learning, prove E/F role-cue sufficiency or donor competence, retire the legacy pre-mask codebook, change 86D/24D/Knowledge packet semantics, or authorize H128/transfer/G/Selection."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "DEFAULT_OFF_FULL_WIDTH_SHARED_IMPLEMENTATION_ADMITTED_CATEGORICAL_CREDIT_ONLY",
+      "source_doc": "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "5582eb46f40ff30a5c546703e9426d4cb04b53b3a33319167474f4622034a443",
+        "source_facts": "30/30",
+        "admission_contracts": "25/25",
+        "disabled_payload_bytes_per_entity": 0,
+        "enabled_payload_bytes_per_entity": 768,
+        "enabled_extra_fraction_of_current_all_arrays": 0.23880597014925373,
+        "enabled_131072_entity_extra_bytes": 100663296,
+        "full_width_direct_coefficients": 192,
+        "whole_node_structural_owner": true,
+        "second_policy_genome": false,
+        "reference_descriptor_width": 6,
+        "stable_id_in_semantic_score": false,
+        "field_rng_stream_id": 97,
+        "ordinary_action_rng_unchanged": true,
+        "categorical_target_argument_credit_admitted": true,
+        "direct_scalar_specific_credit_admitted": false,
+        "storage_schema_next": "se-subject-vm-storage-v16",
+        "runtime_schema_next": "se-subject-vm-runtime-v32",
+        "project_version_next": "0.292.0",
+        "bounded_full_required": true,
+        "next_component": "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
+      },
+      "artifacts": [
+        "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md",
+        "studies/cognition_structured_operation_field_readout_admission_review_v1/review.json",
+        "studies/cognition_structured_operation_field_readout_admission_review_v1/review.py",
+        "studies/cognition_structured_operation_field_readout_admission_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT",
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN",
+        "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW"
+      ],
+      "claim_boundary": "Zero-Simulation source-first mechanism admission only. It authorizes default-off shared implementation of the full-width typed final-field owner; it does not implement or validate shared runtime, qualify direct scalar-specific delayed Learning, prove E/F role-cue sufficiency/competence, retire legacy pre-mask routing, change 86D/24D/Knowledge packet semantics, or authorize H128/transfer/G/Selection."
     }
   ]
 }

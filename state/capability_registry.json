@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "ACTIVE_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_ADMISSION_REVIEW",
+      "status": "ACTIVE_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_IMPLEMENTATION_NEXT",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED_PARTIAL_CHAIN",
-      "claim": "The selected typed structured field readout is mechanically qualified study-locally: fixed enum choices are all reachable from a compact graph readout with neutral exploration; dynamic reference scores are permutation-equivariant; stable sidecar canonical sampling is required to make the existing inverse-CDF draw pathwise permutation-safe; target/argument field gradients reuse current activation causal trace and existing feedback plasticity; 86D/24D/packet/legacy controls remain unchanged. Shared runtime admission is not yet granted.",
+      "claim": "Typed structured final-field mechanics are qualified and the shared owner is now admitted for default-off implementation: one full-width whole-node structural slab, existing neutral 6D reference descriptors, stable-ID-blind canonical sampling, existing intent/world transport, isolated field RNG, and additive categorical causal credit. Shared runtime is not yet implemented; direct scalar-specific delayed credit remains unqualified.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1516,7 +1516,8 @@
         "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
         "docs/迭代/v0.966_operation_codebook_dynamic_parameter_choice_representation_source-first审查.md",
         "docs/迭代/v0.967_graph_owned_structured_operation_field_readout设计.md",
-        "docs/迭代/v0.968_graph_owned_structured_operation_field_readout机械预检.md"
+        "docs/迭代/v0.968_graph_owned_structured_operation_field_readout机械预检.md",
+        "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
@@ -1549,17 +1550,18 @@
         "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT",
         "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW",
         "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN",
-        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT"
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT",
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION-REVIEW",
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION"
       ],
-      "emergence_role": "D remains upstream. Mechanics now support a general field readout without per-option topology hosts, but the shared structural/mutation/checkpoint/GPU owner must be admitted explicitly before donor acquisition is retried. T/P/R/C/Selection remain downstream.",
+      "emergence_role": "D remains upstream. The representation owner gap has moved from design/admission to accepted shared implementation. Complete the default-off v16/v32/0.292 implementation and FULL before returning to donor E/F acquisition; T/P/R/C/Selection remain downstream.",
       "limits": [
-        "v0.968 is study-local zero-world mechanics; shared runtime/config is unchanged and mechanism admission is still pending.",
+        "v0.969 is zero-Simulation source-first admission; the shared implementation is authorized but not yet present or validated.",
+        "Disabled coefficient storage must be zero-width/zero-payload; enabled full semantic width costs 768 bytes/entity (~96 MiB at 131072 entities) until a later parity-proven optimization exists.",
         "Stable IDs may only canonicalize dynamic-reference sampling order/identity; they remain forbidden from semantic descriptors/scores.",
-        "Reference score permutation and pathwise sampling permutation are distinct: the latter requires structural canonical ordering or equivalent option-keyed counters.",
-        "Existing policy eligibility and feedback plasticity can consume field marks, but shared implementation must define additive coexistence with ordinary Action marks and avoid overwrite/hidden priority.",
-        "Current full descriptor reference costs 768 bytes/entity and ~222 illustrative multiplies/entity before softmax at width<=5, with zero per-option graph reruns; this is bounded but not yet a CPU/GPU implementation benchmark.",
-        "86D input, 24D ThoughtToken/packet and legacy candidate/pre-mask route remain controls; no retirement is authorized.",
-        "E/F H128, transfer, G and Selection remain HOLD."
+        "Categorical target/argument marks may reuse existing additive causal eligibility; direct scalar-specific delayed-credit Learning remains HOLD.",
+        "86D input, 24D ThoughtToken/packet and legacy pre-mask route remain controls; no retirement is authorized.",
+        "E/F H128, transfer, G and Selection remain HOLD until the admitted shared implementation is FULL accepted."
       ]
     },
     {

@@ -37,16 +37,16 @@
   ],
   "active_research_line": "SUBJECT-VM-GRAPH-OWNED-STRUCTURED-OPERATION-FIELD-READOUT",
   "active_task": {
-    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
-    "status": "COMPLETE_TYPED_FIELD_MECHANICS_QUALIFIED_REFERENCE_CANONICAL_SAMPLING_REQUIRED_EXISTING_CAUSAL_CREDIT_REUSED_SHARED_ADMISSION_REVIEW_NEXT",
-    "purpose": "Mechanically qualify typed field readout, reference permutation/sampling, field causal credit, compatibility and bounded cost without shared changes.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST",
+    "status": "COMPLETE_DEFAULT_OFF_FULL_WIDTH_SHARED_IMPLEMENTATION_ADMITTED_CATEGORICAL_CREDIT_ONLY",
+    "purpose": "Freeze shared storage/heredity/RNG/credit/compatibility ownership and admit only the generic default-off full-width final-field implementation.",
+    "next_p0": "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
   },
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST"
+    "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
   ],
-  "active_iteration_source": "docs/迭代/v0.968_graph_owned_structured_operation_field_readout机械预检.md",
+  "active_iteration_source": "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -122,7 +122,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT"
+    "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -153,7 +153,8 @@
     "DEC-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN",
     "DEC-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW",
     "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN",
-    "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT"
+    "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT",
+    "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -291,15 +292,15 @@
       "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION",
       "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST",
       "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
-      "PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
+      "PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+      "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST"
     ],
     "context_docs": [
+      "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md",
+      "studies/cognition_structured_operation_field_readout_admission_review_v1/review.json",
       "docs/迭代/v0.968_graph_owned_structured_operation_field_readout机械预检.md",
-      "studies/cognition_structured_operation_field_readout_preflight_v1/preflight.json",
-      "docs/迭代/v0.967_graph_owned_structured_operation_field_readout设计.md",
-      "docs/迭代/v0.966_operation_codebook_dynamic_parameter_choice_representation_source-first审查.md",
+      "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
       "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
-      "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
       "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md"
     ],
     "paused_nodes": [
@@ -400,8 +401,9 @@
     "DEC-SUBJECT-VM-PROTOCOL-JOINT-ROUTE-REASSESSMENT",
     "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-DONOR-VOCABULARY-REENTRY-DESIGN",
     "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW",
-    "DEC-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN"
+    "DEC-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN",
+    "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION"
   ],
-  "active_decision_id": "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT",
-  "active_experiment_source_doc": "docs/迭代/v0.968_graph_owned_structured_operation_field_readout机械预检.md"
+  "active_decision_id": "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION",
+  "active_experiment_source_doc": "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md"
 }
