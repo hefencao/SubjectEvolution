@@ -10999,6 +10999,17 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V4-FORMAL-RESULT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_TASK_IDENTIFYING_EXPERIENCE_SUPPLY_AFTER_V4_FORMAL_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STRUCTURED-FIELD-EF-TASK-IDENTIFYING-EXPERIENCE-SUPPLY-REVIEW",
+      "status": "ACTIVE",
+      "decision": "REQUALIFY_COMPLETE_OPERATION_SOURCE_BEFORE_ANY_SCALAR_LEARNER",
+      "rationale": "SCALAR was omitted from v0.972 source qualification, while direct scalar delayed-credit lacks qualified continuous-control semantics. The unchanged task-blind maturation envelope already provides enough structural supply.",
+      "source_doc": "docs/迭代/v0.985_structured_field_EF_task_identifying_experience_supply_source-first审查.md",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-TASK-IDENTIFYING-EXPERIENCE-SUPPLY-REVIEW"
+      ],
+      "next_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_SUPPLY_AFTER_V4"
     }
   ]
 }

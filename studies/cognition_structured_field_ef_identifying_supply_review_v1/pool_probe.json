@@ -1,0 +1,23 @@
+{
+  "schema": "se-cognition-structured-field-ef-v0985-scalar-pool-probe-v1",
+  "source": {
+    "parent_study": "studies/cognition_structured_field_donor_source_cue_geometry_preflight_v1",
+    "run_seed": 972001,
+    "lineages": 256,
+    "world_simulation_used": false,
+    "task_outcome_used": false,
+    "hidden_assignment_used": false,
+    "rebuild_script": "pool_probe.py",
+    "observed_elapsed_ms": 755076
+  },
+  "checkpoints": {
+    "1024": {
+      "E": {"old_qualified": 2, "old_ordinals": [11,245], "scalar_any": 0, "scalar_any_ordinals": [], "scalar_local": 0, "scalar_local_ordinals": []},
+      "F": {"old_qualified": 16, "old_ordinals": [11,20,47,67,106,108,129,139,150,216,217,219,223,232,239,254], "scalar_any": 6, "scalar_any_ordinals": [20,67,106,139,217,219], "scalar_local": 4, "scalar_local_ordinals": [67,106,139,217]}
+    },
+    "4096": {
+      "E": {"old_qualified": 21, "old_ordinals": [4,8,52,55,69,80,82,89,93,100,117,118,136,146,155,180,195,208,234,243,247], "scalar_any": 14, "scalar_any_ordinals": [8,52,69,80,89,93,118,136,146,180,195,208,234,243], "scalar_local": 12, "scalar_local_ordinals": [8,52,69,80,93,136,146,180,195,208,234,243]},
+      "F": {"old_qualified": 59, "old_ordinals": [4,5,8,9,11,14,16,18,19,21,23,25,30,34,41,52,55,57,59,65,69,72,75,81,82,87,93,101,102,108,118,121,128,133,136,139,141,146,166,172,175,178,185,188,195,202,203,207,209,212,217,223,233,239,240,243,246,247,252], "scalar_any": 33, "scalar_any_ordinals": [5,8,11,14,18,23,30,41,52,59,65,69,72,75,81,87,93,102,108,118,128,136,146,166,172,188,195,203,212,217,223,240,243], "scalar_local": 29, "scalar_local_ordinals": [5,8,11,14,18,23,30,41,52,59,69,72,75,81,93,102,108,128,136,146,166,188,195,203,212,217,223,240,243]}
+    }
+  }
+}

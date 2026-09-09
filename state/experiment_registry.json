@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4_RAW",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_TASK_IDENTIFYING_EXPERIENCE_SUPPLY_AFTER_V4_FORMAL_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_TASK_IDENTIFYING_EXPERIENCE_SUPPLY_AFTER_V4_FORMAL_SOURCE_FIRST"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_SUPPLY_AFTER_V4"
   ],
   "experiments": [
     {
@@ -61110,12 +61110,12 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_TASK_IDENTIFYING_EXPERIENCE_SUPPLY_AFTER_V4_FORMAL_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PLANNED_TASK_IDENTIFYING_EXPERIENCE_SUPPLY_REVIEW",
+      "status": "COMPLETE_INCOMPLETE_OPERATION_SOURCE_QUALIFICATION_CONFIRMED_COMPLETE_SOURCE_PREFLIGHT_NEXT",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Attribute v4 D0A dominance by separating SHARE action, target selection, ENUM coordinate, scalar magnitude, task-identifying attempt history and Learning write supply before any new formal panel or mechanism change.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4_RAW",
-      "source_doc": "docs/迭代/v0.984_structured_field_conditional_EF_v4_formal_result.md",
+      "source_doc": "docs/迭代/v0.985_structured_field_EF_task_identifying_experience_supply_source-first审查.md",
       "context_docs": [
         "docs/迭代/v0.984_structured_field_conditional_EF_v4_formal_result.md",
         "studies/cognition_structured_field_conditional_ef_v4_formal_result_v1/result.json"
@@ -61136,10 +61136,45 @@
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V4-FORMAL-RESULT"
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-TASK-IDENTIFYING-EXPERIENCE-SUPPLY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned source-first attribution only.",
+      "result_summary": "v4 D0A is dominated by missing positive parameterized SHARE opportunities. v0.972 source qualification omitted the SCALAR field: selected E/F sources contain 3/5 structurally scalar-zero donors and all eight had zero formal attempts. Fixed972001 zero-world reconstruction shows g4096 old-qualified+scalar-coupled supply E14/F33 (local E12/F29), enough for source-first requalification. Direct scalar delayed credit remains unqualified.",
+      "next_experiment_ids": [
+        "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_SUPPLY_AFTER_V4"
+      ]
+    },
+    {
+      "id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_SUPPLY_AFTER_V4",
+      "type": "MECHANICAL_PREFLIGHT",
+      "status": "PLANNED_COMPLETE_OPERATION_SOURCE_SUPPLY_PREFLIGHT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "new_mechanism": false,
+      "purpose": "Requalify the fixed972001 source-conditioned structured-field donor supply with all three production field responsibilities present structurally, without using v4 outcomes or changing Learning/runtime.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_TASK_IDENTIFYING_EXPERIENCE_SUPPLY_AFTER_V4_FORMAL_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.985_structured_field_EF_task_identifying_experience_supply_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.985_structured_field_EF_task_identifying_experience_supply_source-first审查.md",
+        "studies/cognition_structured_field_ef_identifying_supply_review_v1/review.json"
+      ],
+      "stop_conditions": [
+        "No v4 outcome/attempt-conditioned source selection.",
+        "Keep run_seed972001, ordinary birth mutator, NGLK OFF, GenomeOrganization OFF.",
+        "Require old axis geometry/generic Learning surface/SHARE plus nonzero SCALAR structural coupling.",
+        "Do not claim scalar delayed Learning or positive scalar behavior from structural coupling.",
+        "No fresh formal H128, transfer, G, fitness or Selection."
+      ],
+      "protocol": {
+        "formal_H128_authorized": false,
+        "shared_runtime_change_authorized": false,
+        "scalar_delayed_credit_authorized": false,
+        "v4_outcome_source_screen": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-TASK-IDENTIFYING-EXPERIENCE-SUPPLY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned zero-world source preflight.",
       "next_experiment_ids": []
     }
   ]

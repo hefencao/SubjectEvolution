@@ -35035,6 +35035,15 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V4"
       ],
       "claim_boundary": "Formal source-conditioned D result only; no natural prevalence/transfer/G/fitness/Selection claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-TASK-IDENTIFYING-EXPERIENCE-SUPPLY-REVIEW",
+      "type": "DEVELOPMENT_REVIEW",
+      "status": "SUPPORTED",
+      "source": "docs/迭代/v0.985_structured_field_EF_task_identifying_experience_supply_source-first审查.md",
+      "artifact_path": "studies/cognition_structured_field_ef_identifying_supply_review_v1/review.json",
+      "artifact_canonical_sha256": "eb47708d16df4d5717d763fca0030aeca3718de0a565877db213369e6e76139f",
+      "summary": "v4 D0A source-first attribution: incomplete three-field source qualification, not apparatus invalid. Fixed972001 pool has sufficient scalar-coupled old-qualified structural supply at g4096; scalar delayed credit remains HOLD."
     }
   ]
 }

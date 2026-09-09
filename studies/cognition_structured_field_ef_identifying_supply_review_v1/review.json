@@ -1,0 +1,413 @@
+{
+  "schema": "se-cognition-structured-field-ef-identifying-supply-review-v1",
+  "status": "V4_D0A_ATTRIBUTED_TO_INCOMPLETE_OPERATION_SOURCE_QUALIFICATION_SCALAR_LEARNING_REMAINS_HOLD_COMPLETE_SOURCE_PREFLIGHT_NEXT",
+  "facts": {
+    "formal_v4_complete_evaluable": true,
+    "formal_D0A_dominant": true,
+    "formal_identifying_sparse": true,
+    "formal_attempt_vectors_exact": true,
+    "selected_E_scalar_zero3": true,
+    "selected_F_scalar_zero5": true,
+    "all_selected_scalar_zero_have_zero_attempts": true,
+    "v0972_gate_omits_scalar": true,
+    "v4_attempt_requires_positive_value": true,
+    "share_signed_direction_is_production_semantics": true,
+    "negative_share_not_identifying_under_positive_probe_fixture": true,
+    "scalar_delayed_credit_not_admitted": true,
+    "runtime_commits_target_and_argument_only": true,
+    "g4096_E_scalar_structural_supply_ge8": true,
+    "g4096_F_scalar_structural_supply_ge8": true,
+    "g4096_E_scalar_local_supply_ge8": true,
+    "g4096_F_scalar_local_supply_ge8": true,
+    "pool_probe_zero_world_outcome_blind": true,
+    "no_formal_rerun": true,
+    "no_shared_runtime_change": true
+  },
+  "formal_v4": {
+    "artifact_canonical_sha256": "44f91c488b184a9009c62ff6c329ad6c4468c74600b23ec773a6fcb97e5aaf12",
+    "histograms": {
+      "E": {
+        "D0R_HELDOUT_READOUT_NOT_EVALUABLE": 0,
+        "D0P_PREEXISTING_HELDOUT_COMPETENCE": 0,
+        "D0A_EXPERIENCE_NOT_IDENTIFYING": 6,
+        "D0B_IDENTIFYING_EXPERIENCE_NO_LEARNING_WRITE": 1,
+        "D0C_IDENTIFYING_WRITE_NO_CAUSAL_HELDOUT_COMPETENCE": 1,
+        "D1_COMPETENCE_WITHOUT_COMPETENCE_LINKED_CARRIER": 0,
+        "D2_COMPETENCE_LINKED_CARRIER_READY_FOR_T": 0
+      },
+      "F": {
+        "D0R_HELDOUT_READOUT_NOT_EVALUABLE": 0,
+        "D0P_PREEXISTING_HELDOUT_COMPETENCE": 0,
+        "D0A_EXPERIENCE_NOT_IDENTIFYING": 7,
+        "D0B_IDENTIFYING_EXPERIENCE_NO_LEARNING_WRITE": 0,
+        "D0C_IDENTIFYING_WRITE_NO_CAUSAL_HELDOUT_COMPETENCE": 1,
+        "D1_COMPETENCE_WITHOUT_COMPETENCE_LINKED_CARRIER": 0,
+        "D2_COMPETENCE_LINKED_CARRIER_READY_FOR_T": 0
+      }
+    },
+    "attempt_counts_by_source": {
+      "E": [
+        0,
+        0,
+        4,
+        0,
+        6,
+        3,
+        0,
+        1
+      ],
+      "F": [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "identifying_counts": {
+      "E": 2,
+      "F": 1
+    }
+  },
+  "selected_v4_source_scalar_structure": {
+    "E": {
+      "lineage_ordinals": [
+        4,
+        8,
+        52,
+        55,
+        69,
+        80,
+        82,
+        89
+      ],
+      "scalar_nonzero_node_counts": [
+        0,
+        3,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "scalar_structurally_zero_count": 3
+    },
+    "F": {
+      "lineage_ordinals": [
+        11,
+        47,
+        67,
+        129,
+        139,
+        150,
+        216,
+        217
+      ],
+      "scalar_nonzero_node_counts": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "scalar_structurally_zero_count": 5
+    }
+  },
+  "fixed972001_pool_probe": {
+    "schema": "se-cognition-structured-field-ef-v0985-scalar-pool-probe-v1",
+    "source": {
+      "parent_study": "studies/cognition_structured_field_donor_source_cue_geometry_preflight_v1",
+      "run_seed": 972001,
+      "lineages": 256,
+      "world_simulation_used": false,
+      "task_outcome_used": false,
+      "hidden_assignment_used": false,
+      "rebuild_script": "pool_probe.py",
+      "observed_elapsed_ms": 755076
+    },
+    "checkpoints": {
+      "1024": {
+        "E": {
+          "old_qualified": 2,
+          "old_ordinals": [
+            11,
+            245
+          ],
+          "scalar_any": 0,
+          "scalar_any_ordinals": [],
+          "scalar_local": 0,
+          "scalar_local_ordinals": []
+        },
+        "F": {
+          "old_qualified": 16,
+          "old_ordinals": [
+            11,
+            20,
+            47,
+            67,
+            106,
+            108,
+            129,
+            139,
+            150,
+            216,
+            217,
+            219,
+            223,
+            232,
+            239,
+            254
+          ],
+          "scalar_any": 6,
+          "scalar_any_ordinals": [
+            20,
+            67,
+            106,
+            139,
+            217,
+            219
+          ],
+          "scalar_local": 4,
+          "scalar_local_ordinals": [
+            67,
+            106,
+            139,
+            217
+          ]
+        }
+      },
+      "4096": {
+        "E": {
+          "old_qualified": 21,
+          "old_ordinals": [
+            4,
+            8,
+            52,
+            55,
+            69,
+            80,
+            82,
+            89,
+            93,
+            100,
+            117,
+            118,
+            136,
+            146,
+            155,
+            180,
+            195,
+            208,
+            234,
+            243,
+            247
+          ],
+          "scalar_any": 14,
+          "scalar_any_ordinals": [
+            8,
+            52,
+            69,
+            80,
+            89,
+            93,
+            118,
+            136,
+            146,
+            180,
+            195,
+            208,
+            234,
+            243
+          ],
+          "scalar_local": 12,
+          "scalar_local_ordinals": [
+            8,
+            52,
+            69,
+            80,
+            93,
+            136,
+            146,
+            180,
+            195,
+            208,
+            234,
+            243
+          ]
+        },
+        "F": {
+          "old_qualified": 59,
+          "old_ordinals": [
+            4,
+            5,
+            8,
+            9,
+            11,
+            14,
+            16,
+            18,
+            19,
+            21,
+            23,
+            25,
+            30,
+            34,
+            41,
+            52,
+            55,
+            57,
+            59,
+            65,
+            69,
+            72,
+            75,
+            81,
+            82,
+            87,
+            93,
+            101,
+            102,
+            108,
+            118,
+            121,
+            128,
+            133,
+            136,
+            139,
+            141,
+            146,
+            166,
+            172,
+            175,
+            178,
+            185,
+            188,
+            195,
+            202,
+            203,
+            207,
+            209,
+            212,
+            217,
+            223,
+            233,
+            239,
+            240,
+            243,
+            246,
+            247,
+            252
+          ],
+          "scalar_any": 33,
+          "scalar_any_ordinals": [
+            5,
+            8,
+            11,
+            14,
+            18,
+            23,
+            30,
+            41,
+            52,
+            59,
+            65,
+            69,
+            72,
+            75,
+            81,
+            87,
+            93,
+            102,
+            108,
+            118,
+            128,
+            136,
+            146,
+            166,
+            172,
+            188,
+            195,
+            203,
+            212,
+            217,
+            223,
+            240,
+            243
+          ],
+          "scalar_local": 29,
+          "scalar_local_ordinals": [
+            5,
+            8,
+            11,
+            14,
+            18,
+            23,
+            30,
+            41,
+            52,
+            59,
+            69,
+            72,
+            75,
+            81,
+            93,
+            102,
+            108,
+            128,
+            136,
+            146,
+            166,
+            188,
+            195,
+            203,
+            212,
+            217,
+            223,
+            240,
+            243
+          ]
+        }
+      }
+    }
+  },
+  "interpretation": {
+    "scalar_zero_is_structural_no_magnitude_channel_not_general_learning_negative": true,
+    "scalar_nonzero_is_necessary_not_sufficient_for_identifying_experience": true,
+    "negative_scalar_is_physically_valid_but_not_an_identifying_probe_in_positive_share_D": true,
+    "adding_negative_attempts_to_observer_would_confound_direction_failure_with_hidden_role_failure": true,
+    "direct_scalar_delayed_credit_requires_separate_continuous_credit_semantics": true
+  },
+  "decision": {
+    "selected": "REQUALIFY_COMPLETE_OPERATION_SOURCE_BEFORE_ANY_SCALAR_LEARNER",
+    "why": "v0.972 omitted the third production field from source qualification; the same fixed task-blind maturation envelope already supplies >=8 old-qualified+scalar-coupled sources per axis at g4096, while scalar delayed credit is explicitly unqualified and is not a one-line categorical eligibility extension.",
+    "reject_now": [
+      "COUNT_NEGATIVE_SHARE_AS_IDENTIFYING_ATTEMPT",
+      "FORCE_SCALAR_POSITIVE_IN_RUNTIME",
+      "ADD_SCALAR_DELAYED_CREDIT_WITHOUT_CONTINUOUS_CREDIT_QUALIFICATION",
+      "RERUN_V4_FAMILY",
+      "EXTEND_H128",
+      "SELECT_SOURCES_FROM_V4_OUTCOMES"
+    ]
+  },
+  "next": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_SUPPLY_AFTER_V4",
+  "source_sha256": {
+    "studies/cognition_structured_field_ef_identifying_supply_review_v1/pool_probe.json": "427c90fab13922eb3a5e19dc78ac037532d58f017542f80c67a8df1f4a2c027e",
+    "studies/cognition_structured_field_conditional_ef_v4_formal_result_v1/result.json": "f090522aea85ea15e888ca6903677b594eb7edef5c42a9e950e904012f127493",
+    "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/source_snapshot.npz": "10a17567f9f12a4a7c2d7deb1e364dc75a0deaf69249d525947fdde721c7955d",
+    "studies/cognition_structured_field_donor_source_cue_geometry_preflight_v1/preflight.py": "4ae0d0f50c0d057ca26e66bbae4f912d34715e2d26df600f3f9e46dbffd20f1a",
+    "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/run_panel.py": "bbd2bb1882682764bcf5f3fcc81828f190ae2941436301fcf7fc0d65320bc777",
+    "src/se/execution.py": "6e2dff1a697efefa44ed94b04f8a322bd63d67ad833fec26ecf6e3f9715d652c",
+    "src/se/runtime/subject_vm_activation.py": "486efaa2ca7d10731409cec2376e50f24da61a71c46a253eeaa8777475dcad30",
+    "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md": "99094cfb76411b9298721a05afa022fceb18ac94854ea109fe50f2ac93b8d4ef",
+    "docs/迭代/v0.970_structured_operation_field_readout工程实现.md": "c4745ec01de5baaa83cc21296230559a0b6cc564bf02ea4ffbd785fd27760bd9"
+  },
+  "claim_boundary": "Source-first attribution and route selection only. The fixed pool probe establishes structural supply, not positive scalar behavior, E/F competence, scalar Learning, transfer, G, fitness or Selection.",
+  "canonical_sha256": "eb47708d16df4d5717d763fca0030aeca3718de0a565877db213369e6e76139f"
+}
