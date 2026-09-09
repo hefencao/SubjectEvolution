@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY",
+  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL",
   "next_experiment_ids": [
-    "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL"
+    "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW"
   ],
   "experiments": [
     {
@@ -60263,45 +60263,125 @@
     {
       "id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL",
       "type": "PREREGISTRATION",
-      "status": "PLANNED_FROZEN_V16_EF_SOURCES_AND_FOUR_WAY_LIFECYCLE_CUE_DONOR_PANEL_PREREGISTRATION",
+      "status": "FROZEN_SOURCE_CONDITIONED_H128_PANEL_SINGLE_USE_RAW_EXECUTION_NEXT",
       "evidence_class": "SOURCE_CONDITIONED_PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze a fresh source-conditioned H128 E/F donor representation panel on the v0.972 hidden-blind v16 source snapshots, corrected E physical coordinates and four-way neutral lifecycle F cues while retaining learned-delta/heldout-carrier D typing.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY",
-      "source_doc": "docs/迭代/v0.972_structured_field_donor_source_and_reference_cue_geometry机械预检.md",
+      "source_doc": "docs/迭代/v0.973_structured_field_conditional_EF_donor_representation_panel预注册.md",
       "context_docs": [
+        "docs/迭代/v0.973_structured_field_conditional_EF_donor_representation_panel预注册.md",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v1/target.json",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v1/source_manifest.json",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v1/fresh_identity_audit.json",
         "docs/迭代/v0.972_structured_field_donor_source_and_reference_cue_geometry机械预检.md",
         "studies/cognition_structured_field_donor_source_cue_geometry_preflight_v1/preflight.json",
-        "studies/cognition_structured_field_donor_source_cue_geometry_preflight_v1/source_manifest.json",
-        "docs/迭代/v0.869_post86d_donor_representation_evidence_boundary_source-first审查.md",
         "docs/迭代/v0.875_conditional_EF_donor_representation_panel_v2预注册.md",
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
-        "Preregistration only; do not execute H128 in the same commit.",
-        "Use the frozen v0.972 E/F source snapshots exactly; no source replacement or hidden-assignment screening.",
-        "E hidden_x 0..3 maps to physical SHARE coordinates 1..4.",
-        "F keeps four roles, new identities and slot permutation using the frozen neutral lifecycle cue geometry; do not restore the old scalar-energy-only cue.",
-        "Retain full denominator and D0R→D2 learned-delta/ordinary24D carrier typing.",
-        "Do not change shared runtime, founder/mutation priors, transfer, G, fitness or Selection."
+        "Preregistration commit remains zero-H128: no formal task Simulation is constructed or stepped before the clean commit.",
+        "Use exactly the v0.972 hidden/outcome-blind E and F source snapshots; no source replacement, pool widening, hidden screening or result-conditioned selection.",
+        "E hidden_x 0..3 maps to physical SHARE coordinates 1..4; coordinate0 energy is not part of E raw responsibility.",
+        "F retains four roles, new identities and cyclic slot permutation using the frozen neutral lifecycle 6D geometry; do not restore old scalar-energy-only cues.",
+        "Task config reuses existing sampled-policy field causal eligibility -> existing feedback plasticity; founder initialization and field mutation remain off in task.",
+        "Retain full 8-source denominator per axis, D0R->D2 precedence, learned-delta intact/cut necessity and ordinary24D carrier requirement.",
+        "Formal execution is single-use at the frozen external result root with --max-workers 16; retry/resume/seed/source replacement/horizon extension are forbidden.",
+        "No transfer, G, fitness or Selection is authorized by preregistration or raw execution."
       ],
       "protocol": {
-        "source_snapshot": "studies/cognition_structured_field_donor_source_cue_geometry_preflight_v1/source_snapshot.npz",
-        "source_manifest": "studies/cognition_structured_field_donor_source_cue_geometry_preflight_v1/source_manifest.json",
-        "source_semantic_sha256": "e2cf28f29fa9720036d367a5845383ed7a74bb6fac833fa11702e2706a83a6d1",
+        "target_path": "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v1/target.json",
+        "target_canonical_sha256": "3cf1a5f9c58ccf3462f6b943c9ef5d3de791a9086c7688f103b85174a07f94e9",
+        "runner_sha256": "3c206213754e5a12ef351a26a111724ac92df66d2d86b490280732f7059465f9",
+        "assessor_sha256": "57976f419e537ec165fb558502f705f9296eeb8bb9841a65439c88ca168ed93f",
+        "source_snapshot_file_sha256": "8098fbfa6d4ed9ffce1bb498ab91bec62aa8a1bd7525c53ecb4ff1cce3ef856d",
+        "source_snapshot_semantic_sha256": "e2cf28f29fa9720036d367a5845383ed7a74bb6fac833fa11702e2706a83a6d1",
+        "source_count_per_axis": 8,
+        "task_units": 16,
         "E_source_generation": 4096,
         "F_source_generation": 1024,
-        "source_count_per_axis": 8,
-        "h128_execution_authorized": false,
-        "fresh_scientific_execution_authorized": false
+        "E_physical_raw_coordinates": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "F_role_count": 4,
+        "F_slot_permutation_count": 4,
+        "task_independent_warmup_steps_per_unit": 3,
+        "H": 128,
+        "warmup_step_calls": 48,
+        "training_step_calls": 2048,
+        "readout_step_calls": 120,
+        "total_logical_task_step_calls": 2216,
+        "E_readout_steps_per_source": 3,
+        "F_readout_steps_per_source": 12,
+        "max_workers": 16,
+        "founder_initialization_during_task": false,
+        "field_mutation_during_task": false,
+        "feedback_plasticity_eligibility_source": "sampled-policy-decision-v1",
+        "ordinary_input_width": 86,
+        "ordinary_carrier_width": 24,
+        "fresh_identity_audit_canonical_sha256": "74974e00b3bf98973b97438d9f87915a8be5b867feca1c67d65ef5f900c2503b",
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_structured_field_conditional_ef_donor_representation_v1",
+        "result_root_absent_at_freeze": true,
+        "preexec_checks": "25/25",
+        "preexec_Simulation_steps": 0,
+        "h128_executed_in_prereg": false,
+        "raw_execution_authorized_after_clean_prereg_commit": true,
+        "transfer_G_fitness_Selection": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-SOURCE-CUE-GEOMETRY-PREFLIGHT"
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-SOURCE-CUE-GEOMETRY-PREFLIGHT",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned preregistration only. Freeze fresh task identities, exact source binding, lifecycle-cue fixture, H128/readout budget and independent assessment before any donor training.",
+      "result_summary": "Fresh source-conditioned E/F donor panel is frozen without executing H128. Exact v0.972 E/F source snapshots are retained; E uses physical raw coordinates1..4; F uses four neutral lifecycle reference roles with four cyclic identity/slot permutations. Formal task config keeps founder/field mutation off and routes accepted typed-field causal marks through the existing sampled-policy eligibility consumer into existing feedback plasticity. Each unit has 3 task-independent pre-source warmup steps, H128, and E3/F12 heldout readout; total budget is 2216. Full 8-source denominators and D0R->D2 learned-delta/24D-carrier typing are frozen. Next is one single-use raw execution only.",
+      "next_experiment_ids": [
+        "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW"
+      ]
+    },
+    {
+      "id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
+      "type": "RAW_EXECUTION",
+      "status": "PLANNED_SINGLE_USE_FROZEN_PREREG_RAW_EXECUTION",
+      "evidence_class": "RAW_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Execute the exact v0.973 frozen 16-unit source-conditioned structured-field E/F H128 panel once, writing raw outcomes only and performing no D classification.",
+      "parent_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL",
+      "source_doc": "docs/迭代/v0.973_structured_field_conditional_EF_donor_representation_panel预注册.md",
+      "context_docs": [
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v1/target.json",
+        "docs/迭代/v0.973_structured_field_conditional_EF_donor_representation_panel预注册.md",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v1/preexec.py",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v1/source_manifest.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Run only from the clean canonical preregistration commit whose frozen source identities match target.json.",
+        "Create the external result root exactly once; root creation consumes the namespace even if execution becomes invalid.",
+        "Use --max-workers 16 exactly; no retry, resume, seed replacement, source replacement or horizon extension.",
+        "Raw runner must not perform D classification or inspect results to alter the panel.",
+        "Any worker/fixture/identity failure produces EXECUTION_INVALID_NO_RERUN; do not repair and rerun the consumed family.",
+        "Do not run transfer, G, fitness or Selection in the raw execution unit."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "3cf1a5f9c58ccf3462f6b943c9ef5d3de791a9086c7688f103b85174a07f94e9",
+        "runner_sha256": "3c206213754e5a12ef351a26a111724ac92df66d2d86b490280732f7059465f9",
+        "task_units": 16,
+        "total_logical_task_step_calls": 2216,
+        "max_workers": 16,
+        "single_use": true,
+        "assessment_in_runner": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned single-use execution only; no raw outcome exists at preregistration freeze.",
       "next_experiment_ids": []
     }
   ]

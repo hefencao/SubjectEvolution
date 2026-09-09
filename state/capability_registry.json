@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "V16_EF_SOURCE_AND_FOUR_WAY_REFERENCE_GEOMETRY_QUALIFIED_DONOR_PREREG_NEXT",
+      "status": "FROZEN_STRUCTURED_FIELD_EF_H128_DONOR_PANEL_RAW_EXECUTION_NEXT",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED_PARTIAL_CHAIN",
-      "claim": "The shared typed final-field owner remains FULL-accepted. v0.972 now mechanically qualifies frozen hidden-blind source-conditioned v16 donors for both retained science axes without a new runtime owner: F can preserve four identity/slot-permutation roles using four production working-set lifecycle descriptors that are 4/4 strict-reachable in the existing neutral 6D linear scorer; E uses the corrected physical raw coordinates1..4. With generic feedback/local eligibility and ordinary SHARE-output support also required, F first supplies 16/256 qualified sources at generation1024 and E 21/256 at4096. This is enough to preregister donor Learning but not evidence of natural small-world source prevalence.",
+      "claim": "The shared typed final-field owner, hidden-blind v16 donor sources and four-way neutral F reference geometry are mechanically qualified, and a fresh source-conditioned H128 E/F donor panel is now frozen. The task explicitly reuses existing sampled-policy causal eligibility -> existing feedback plasticity, keeps founder/mutation off, uses E physical coordinates1..4 and F four lifecycle roles with identity/slot permutation, and retains full-denominator learned-delta/24D-carrier typing. No H128 outcome exists yet.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1520,7 +1520,8 @@
         "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md",
         "docs/迭代/v0.970_structured_operation_field_readout工程实现.md",
         "docs/迭代/v0.971_structured_field_donor_reacquisition_boundary_source-first审查.md",
-        "docs/迭代/v0.972_structured_field_donor_source_and_reference_cue_geometry机械预检.md"
+        "docs/迭代/v0.972_structured_field_donor_source_and_reference_cue_geometry机械预检.md",
+        "docs/迭代/v0.973_structured_field_conditional_EF_donor_representation_panel预注册.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
@@ -1558,9 +1559,10 @@
         "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION",
         "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ENGINEERING",
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-REACQUISITION-BOUNDARY-REVIEW",
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-SOURCE-CUE-GEOMETRY-PREFLIGHT"
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-SOURCE-CUE-GEOMETRY-PREFLIGHT",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION"
       ],
-      "emergence_role": "D source/cue mechanics are now qualified for a fresh source-conditioned donor Learning test. Next preregister E/F H128 with frozen v16 sources, corrected E physical coordinates and four-way lifecycle F cues. Deep E structural maturation remains separate natural-emergence debt; transfer/G/Selection remain downstream.",
+      "emergence_role": "D donor representation has reached a clean single-use H128 raw execution boundary. Execute the frozen 16-unit panel once; only after independent assessment may donor competence or transfer readiness be discussed. Deep E generation4096 source maturation remains separate natural-emergence debt.",
       "limits": [
         "0.292.0 / storage v16 / runtime v32 default-off shared implementation passed fresh bounded FULL 63/63 over 299 core files / 5 shards with zero failure/timeout.",
         "Disabled coefficient storage is zero-width/zero-payload; enabled full semantic width costs 768 bytes/entity (~96 MiB at 131072 entities) until a later parity-proven optimization exists.",
@@ -1572,7 +1574,11 @@
         "v0.971 E-specific source counts based on ENUM slab0:4 are superseded by v0.972: old E hidden_x0..3 maps to physical SHARE coordinates1..4.",
         "The old F scalar-energy-only geometry remains obsolete, but no scorer expansion is needed: four existing neutral lifecycle reference roles form centered rank3 and are 4/4 strict-reachable under the current 6D scorer.",
         "Source-conditioned mechanical supply is deep for E: the full gate including ordinary SHARE output first reaches >=8/256 only at generation4096 (F at1024). This is explicit development/natural-prevalence debt, not a production-default or prior-retuning authority.",
-        "H128 actual donor Learning, learned-delta causal necessity and ordinary24D reusable carrier remain untested; transfer/G/fitness/Selection remain HOLD."
+        "H128 actual donor Learning, learned-delta causal necessity and ordinary24D reusable carrier remain untested; transfer/G/fitness/Selection remain HOLD.",
+        "v0.973 target canonical 3cf1a5f9c58ccf3462f6b943c9ef5d3de791a9086c7688f103b85174a07f94e9 freezes 16 source-conditioned units, 48 pre-source warmup + 2048 H128 + 120 readout = 2216 logical steps; prereg itself executed zero H128.",
+        "Task founder initialization and structured-field mutation are OFF; source structure is byte-exact v0.972 and acquired state is fresh-zero at task entry.",
+        "F sensory/working-set fixture is hidden-blind and controls only the neutral problem surface; it does not write field scores, sampled Action, target choice, reward or feedback.",
+        "A future D2 would remain source-conditioned donor evidence and would not establish natural source prevalence, horizontal transfer, G composition, fitness or Selection."
       ]
     },
     {

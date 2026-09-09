@@ -1,0 +1,43 @@
+{
+  "schema": "se-cognition-structured-field-donor-source-v16-snapshot-v1",
+  "source_conditioned": true,
+  "natural_prevalence_claim": false,
+  "acquired_state_included": false,
+  "E": {
+    "generation": 4096,
+    "qualified_pool": 21,
+    "selected_lineage_ordinals": [
+      4,
+      8,
+      52,
+      55,
+      69,
+      80,
+      82,
+      89
+    ],
+    "selection_rule": "first8-by-fixed-lineage-ordinal-after-hidden-blind-mechanical-qualification"
+  },
+  "F": {
+    "generation": 1024,
+    "qualified_pool": 16,
+    "selected_lineage_ordinals": [
+      11,
+      20,
+      47,
+      67,
+      106,
+      108,
+      129,
+      139
+    ],
+    "selection_rule": "first8-by-fixed-lineage-ordinal-after-hidden-blind-mechanical-qualification"
+  },
+  "semantic_sha256": "e2cf28f29fa9720036d367a5845383ed7a74bb6fac833fa11702e2706a83a6d1",
+  "file_sha256": "8098fbfa6d4ed9ffce1bb498ab91bec62aa8a1bd7525c53ecb4ff1cce3ef856d",
+  "structural_fields_per_axis": 42,
+  "E_F_different_donors_allowed": true,
+  "hidden_assignment_read_during_selection": false,
+  "task_outcome_read_during_selection": false,
+  "canonical_sha256": "8af167584992b7e7a4d524e9f3b70e2ccef30edbc8b1ac522b042f2fd9b8c2ea"
+}

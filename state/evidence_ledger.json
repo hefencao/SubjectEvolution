@@ -34478,6 +34478,81 @@
         "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ENGINEERING"
       ],
       "claim_boundary": "Zero-world source-conditioned mechanical qualification only. It establishes frozen v16 E/F source supply and four-way neutral F cue reachability, while correcting the old E observer slice. It does not establish H128 Learning, natural source prevalence, learned-delta causal competence, transfer, G, fitness or Selection."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL",
+      "evidence_class": "SOURCE_CONDITIONED_PREREGISTRATION",
+      "status": "FROZEN_ZERO_H128_SINGLE_USE_RAW_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.973_structured_field_conditional_EF_donor_representation_panel预注册.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "target_canonical_sha256": "3cf1a5f9c58ccf3462f6b943c9ef5d3de791a9086c7688f103b85174a07f94e9",
+        "runner_sha256": "3c206213754e5a12ef351a26a111724ac92df66d2d86b490280732f7059465f9",
+        "assessor_sha256": "57976f419e537ec165fb558502f705f9296eeb8bb9841a65439c88ca168ed93f",
+        "source_snapshot_file_sha256": "8098fbfa6d4ed9ffce1bb498ab91bec62aa8a1bd7525c53ecb4ff1cce3ef856d",
+        "source_snapshot_semantic_sha256": "e2cf28f29fa9720036d367a5845383ed7a74bb6fac833fa11702e2706a83a6d1",
+        "E_source_generation": 4096,
+        "E_source_ordinals": [
+          4,
+          8,
+          52,
+          55,
+          69,
+          80,
+          82,
+          89
+        ],
+        "F_source_generation": 1024,
+        "F_source_ordinals": [
+          11,
+          20,
+          47,
+          67,
+          106,
+          108,
+          129,
+          139
+        ],
+        "E_physical_raw_coordinates": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "F_role_count": 4,
+        "F_centered_rank": 3,
+        "F_slot_permutations": 4,
+        "task_units": 16,
+        "warmup_steps_per_unit": 3,
+        "H": 128,
+        "E_readout_per_source": 3,
+        "F_readout_per_source": 12,
+        "total_step_budget": 2216,
+        "founder_task_enabled": false,
+        "field_mutation_task_enabled": false,
+        "policy_decision_feedback_plasticity_consumer": true,
+        "ordinary_input_width": 86,
+        "ordinary_carrier_width": 24,
+        "preexec_checks": "25/25",
+        "H128_executed": false,
+        "single_use_result_root_absent": true
+      },
+      "artifacts": [
+        "docs/迭代/v0.973_structured_field_conditional_EF_donor_representation_panel预注册.md",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v1/target.json",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v1/contract.py",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v1/run_panel.py",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v1/assessor.py",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v1/preexec.py",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v1/fresh_identity_audit.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-SOURCE-CUE-GEOMETRY-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-H128 preregistration evidence only. It freezes source-conditioned donor structures, task identities, neutral E/F fixtures, accepted Learning credit composition, H128/readout budget and independent D assessment. It does not provide donor-learning outcomes, natural source prevalence, transfer, G, fitness or Selection evidence."
     }
   ]
 }

@@ -10863,6 +10863,18 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-SOURCE-CUE-GEOMETRY-PREFLIGHT"
       ],
       "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION",
+      "experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL",
+      "status": "FROZEN_SINGLE_USE_STRUCTURED_FIELD_EF_H128_RAW_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.973_structured_field_conditional_EF_donor_representation_panel预注册.md",
+      "decision": "Freeze one fresh source-conditioned H128 E/F donor representation panel on the exact v0.972 hidden-blind v16 source snapshots. Use corrected E physical coordinates1..4 and the existing-scorer four-way lifecycle F geometry with cyclic identity/slot permutation. In the task, keep founder initialization and field mutation off and route typed-field categorical credit through the already-qualified sampled-policy eligibility consumer into existing feedback plasticity. Preserve full 8-source denominators, learned-delta intact/cut necessity and ordinary24D carrier typing. Execute the frozen raw runner once next; do not expand runtime/scorer or start transfer/G/Selection.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-SOURCE-CUE-GEOMETRY-PREFLIGHT",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION"
+      ],
+      "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW"
     }
   ]
 }

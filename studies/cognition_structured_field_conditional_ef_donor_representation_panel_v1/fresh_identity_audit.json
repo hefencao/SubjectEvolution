@@ -1,0 +1,35 @@
+{
+  "schema": "se-cognition-structured-field-conditional-ef-fresh-identity-audit-v1",
+  "baseline_main": "6a07c9392f9719c069d0e4a614f0944da36a6161",
+  "E_task_seeds": [
+    973310001,
+    973310002,
+    973310003,
+    973310004,
+    973310005,
+    973310006,
+    973310007,
+    973310008
+  ],
+  "F_task_seeds": [
+    973320001,
+    973320002,
+    973320003,
+    973320004,
+    973320005,
+    973320006,
+    973320007,
+    973320008
+  ],
+  "baseline_tracked_repo_exact_seed_hits": 0,
+  "external_results_exact_seed_content_hits": 0,
+  "external_results_exact_seed_filename_hits": 0,
+  "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_structured_field_conditional_ef_donor_representation_v1",
+  "single_use_result_root_absent": true,
+  "audit_before_H128_execution": true,
+  "seed_choice_read_no_task_outcomes": true,
+  "source_choice_read_no_task_outcomes": true,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "canonical_sha256": "74974e00b3bf98973b97438d9f87915a8be5b867feca1c67d65ef5f900c2503b"
+}

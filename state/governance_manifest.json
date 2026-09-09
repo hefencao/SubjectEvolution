@@ -37,14 +37,14 @@
   ],
   "active_research_line": "SUBJECT-VM-GRAPH-OWNED-STRUCTURED-OPERATION-FIELD-READOUT",
   "active_task": {
-    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY",
-    "status": "COMPLETE_V16_EF_SOURCE_AND_FOUR_WAY_REFERENCE_GEOMETRY_QUALIFIED_DONOR_PREREG_NEXT",
-    "purpose": "Qualify frozen hidden-blind current-v16 E/F donor sources and a four-way neutral reference cue geometry without changing shared runtime or priors.",
-    "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL"
+    "id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL",
+    "status": "FROZEN_SOURCE_CONDITIONED_H128_PANEL_SINGLE_USE_RAW_EXECUTION_NEXT",
+    "purpose": "Freeze the exact v0.972 hidden-blind E/F sources, corrected E coordinates, four-way lifecycle F fixture, existing policy-credit Learning seam, H128/readout budget and independent D assessment without executing H128.",
+    "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW"
   },
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY",
+  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL",
   "next_experiment_ids": [
-    "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL"
+    "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW"
   ],
   "active_iteration_source": "docs/迭代/v0.971_structured_field_donor_reacquisition_boundary_source-first审查.md",
   "hard_blocks": [
@@ -296,13 +296,15 @@
       "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST",
       "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
       "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST",
-      "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY"
+      "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY",
+      "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL"
     ],
     "context_docs": [
-      "studies/cognition_structured_field_donor_source_cue_geometry_preflight_v1/preflight.json",
-      "studies/cognition_structured_field_donor_source_cue_geometry_preflight_v1/source_manifest.json",
+      "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v1/target.json",
+      "docs/迭代/v0.973_structured_field_conditional_EF_donor_representation_panel预注册.md",
+      "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v1/source_manifest.json",
+      "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v1/fresh_identity_audit.json",
       "docs/迭代/v0.972_structured_field_donor_source_and_reference_cue_geometry机械预检.md",
-      "docs/迭代/v0.971_structured_field_donor_reacquisition_boundary_source-first审查.md",
       "docs/迭代/v0.970_structured_operation_field_readout工程实现.md",
       "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
       "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
