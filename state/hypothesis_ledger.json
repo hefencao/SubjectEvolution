@@ -2286,14 +2286,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_HELDOUT_LIFECYCLE_QUALIFIED_FRESH_V3_PREREG_NEXT",
-      "question": "With the v0.976 frozen tick0 same-tick lifecycle apparatus and fresh-v2 identities, do E/F donors acquire heldout responsibility over H128 and leave learned-delta-causal ordinary24D carrier content?",
+      "status": "ACTIVE_FRESH_V3_DONOR_PANEL_FROZEN_SINGLE_USE_RAW_NEXT",
+      "question": "With fresh v3 now freezing the v0.975 source/task contract plus full128 task-blind heldout lifecycle preservation, can E/F donors acquire heldout responsibility over H128 and leave learned-delta-causal ordinary24D carrier content?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "APPARATUS_EXPOSURE_AND_HELDOUT_LIFECYCLE_MECHANICALLY_QUALIFIED_V3_NEXT",
-          "statement": "v2 reached and completed H128 in all16 units, so first-step exposure apparatus is no longer the blocker. Full scientific exposure/attempt classification remains unavailable because seven post-heldout identities died/remapped before full-denominator assessment.",
+          "status": "APPARATUS_EXPOSURE_LIFECYCLE_QUALIFIED_FORMAL_H128_NEXT",
+          "statement": "v0.979 freezes a fresh v3 panel after v3-owned full128 development exposure/lifecycle guard passes all16 units; exposure is now a formal H128 outcome question rather than an apparatus-entry blocker.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2392,7 +2392,7 @@
             "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW"
           ],
           "next_experiment_ids": [
-            "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3"
+            "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3_RAW"
           ]
         },
         {
@@ -2778,8 +2778,8 @@
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "HELDOUT_IDENTITY_LIFECYCLE_QUALIFIED_ZERO_LEAK_FULL128",
-          "statement": "Full128 development probe preserves all heldout stable entity/subject identities while recording zero donor partner, working-set or field leakage. The v2 post-readout identity-lifecycle confound is mechanically repaired for a fresh v3 prereg; E/F scientific outcome remains untested in v3.",
+          "status": "FULL128_HELDOUT_LIFECYCLE_IDENTIFIABILITY_GUARD_FROZEN_FORMAL_H128_NEXT",
+          "statement": "Same-tick F cue geometry, reliable observation, remote heldout survival and zero heldout training leakage are now jointly guarded across full128 development; formal full-denominator D typing remains to be executed.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2876,12 +2876,12 @@
             "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW"
           ],
           "next_experiment_ids": [
-            "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3"
+            "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3_RAW"
           ]
         }
       ],
       "next_experiment_ids": [
-        "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3"
+        "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3_RAW"
       ],
       "note": "v0.969 admits the generic default-off full-width final-field owner. Next is shared implementation/FULL, not another review and not E/F execution. Scalar direct delayed-credit remains explicitly outside the admitted Learning claim."
     },
@@ -6449,7 +6449,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3"
+    "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3_RAW"
   ],
   "note": "v0.969 admits the default-off full-width graph-owned structured operation-field readout. Next is implementation with v16/v32/0.292 and bounded FULL; H128/transfer/G/Selection and scalar-specific Learning remain HOLD."
 }

@@ -1,0 +1,50 @@
+{
+  "schema": "se-cognition-structured-field-ef-tick0-source-v2",
+  "E": {
+    "generation": 4096,
+    "qualified_pool": 21,
+    "selected_lineage_ordinals": [
+      4,
+      8,
+      52,
+      55,
+      69,
+      80,
+      82,
+      89
+    ],
+    "selection_rule": "first8-by-fixed-lineage-ordinal-after-hidden-blind-mechanical-qualification"
+  },
+  "F": {
+    "generation": 1024,
+    "qualified_pool": 12,
+    "selected_lineage_ordinals": [
+      11,
+      47,
+      67,
+      129,
+      139,
+      150,
+      216,
+      217
+    ],
+    "selection_rule": "first8-by-fixed-lineage-ordinal-after-hidden-blind-tick0-four-role-qualification"
+  },
+  "old_F_first8": [
+    11,
+    20,
+    47,
+    67,
+    106,
+    108,
+    129,
+    139
+  ],
+  "source_conditioned": true,
+  "acquired_state_included": false,
+  "hidden_assignment_read_during_selection": false,
+  "task_outcome_read_during_selection": false,
+  "semantic_sha256": "ea11d9239e248848315075ca0bcb80fe8ec1fc3f61459c1e26266709a827875c",
+  "file_sha256": "10a17567f9f12a4a7c2d7deb1e364dc75a0deaf69249d525947fdde721c7955d",
+  "canonical_sha256": "53acbd8a25f41ecbe8db622e1c2a795aa10084f0853873f3a6c30074465d76a3"
+}

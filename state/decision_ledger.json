@@ -10931,6 +10931,18 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW"
       ],
       "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V3",
+      "experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3",
+      "status": "FROZEN_FRESH_V3_SINGLE_USE_H128_RAW_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.979_structured_field_conditional_EF_donor_representation_panel_v3预注册.md",
+      "decision": "Freeze fresh v3 with the exact v0.975 source/task/Learning contract and the v0.978-qualified task-blind remote-heldout lifecycle preservation. Require the passed v3-owned 16x128 lifecycle preexec, fresh 979-series seeds/root, full 8-source denominators, D0R→D2 learned-delta necessity and ordinary24D carrier typing. Execute the raw runner once next; do not pool v2 partial raw or alter runtime/scorer/transfer/G/Selection.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V3"
+      ],
+      "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3_RAW"
     }
   ]
 }

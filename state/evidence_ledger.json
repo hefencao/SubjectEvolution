@@ -34760,6 +34760,70 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V2-RAW-EXECUTION-INVALID"
       ],
       "claim_boundary": "Development/mechanical fixture qualification only. It establishes heldout stable-identity preservation without donor training leakage; it does not classify E/F Learning or authorize pooling v2 partial raw."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V3",
+      "experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3",
+      "evidence_class": "SOURCE_CONDITIONED_PREREGISTRATION",
+      "status": "FROZEN_FRESH_V3_FULL128_LIFECYCLE_ZERO_FORMAL_H128_SINGLE_USE_RAW_NEXT",
+      "source_doc": "docs/迭代/v0.979_structured_field_conditional_EF_donor_representation_panel_v3预注册.md",
+      "simulation_runs": 16,
+      "simulation_step_calls": 2048,
+      "formal": false,
+      "findings": {
+        "target_canonical_sha256": "44cbb782047db62a133847fe026bda25e0974ef23e2bbdccb3a2a891e0f6e32e",
+        "runner_sha256": "9a5868f3f7fcee1c9cd0b93fe1f6813b6787cf2cbdc0af85eb927d9d92735ede",
+        "assessor_sha256": "d5bfcdb1926a34913036b2261b9ab027e1f5f7a58bbf1e04c1f5fec2b6fccf09",
+        "source_snapshot_file_sha256": "10a17567f9f12a4a7c2d7deb1e364dc75a0deaf69249d525947fdde721c7955d",
+        "source_snapshot_semantic_sha256": "ea11d9239e248848315075ca0bcb80fe8ec1fc3f61459c1e26266709a827875c",
+        "E_source_ordinals": [
+          4,
+          8,
+          52,
+          55,
+          69,
+          80,
+          82,
+          89
+        ],
+        "F_source_ordinals": [
+          11,
+          47,
+          67,
+          129,
+          139,
+          150,
+          216,
+          217
+        ],
+        "warmup_steps_per_unit": 0,
+        "H": 128,
+        "total_step_budget": 2168,
+        "full128_preexec_canonical_sha256": "942b632904018a4fddf09513e5fe3ad90c455422d5ec7f0f15958c38fa90f20a",
+        "development_units": 16,
+        "development_steps": 2048,
+        "heldout_identity_checks": 10240,
+        "heldout_partner_working_set_field_leaks": 0,
+        "static_preexec_checks": "36/36",
+        "fresh_identity_audit_canonical_sha256": "8c825ccd468093c10d871e044942424895d4d1ba36717cb6c34c79bfea64818d",
+        "formal_H128_steps": 0,
+        "v2_partial_raw_pooling": false,
+        "single_use_result_root_absent": true
+      },
+      "artifacts": [
+        "docs/迭代/v0.979_structured_field_conditional_EF_donor_representation_panel_v3预注册.md",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v3/target.json",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v3/contract.py",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v3/run_panel.py",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v3/assessor.py",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v3/preexec.py",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v3/preexec_lifecycle.json",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v3/fresh_identity_audit.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW"
+      ],
+      "claim_boundary": "Fresh-v3 preregistration/mechanical evidence only. Development full128 preexec validates the assay lifecycle but does not execute formal v3 H128 or establish E/F donor competence, natural prevalence, transfer, G, fitness or Selection."
     }
   ]
 }

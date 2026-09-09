@@ -37,16 +37,16 @@
   ],
   "active_research_line": "SUBJECT-VM-GRAPH-OWNED-STRUCTURED-OPERATION-FIELD-READOUT",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_HELDOUT_IDENTITY_LIFECYCLE_AFTER_V2_INVALID_SOURCE_FIRST",
-    "status": "COMPLETE_REMOTE_TASK_BLIND_HELDOUT_LIFECYCLE_QUALIFIED_FRESH_V3_PREREG_NEXT",
-    "purpose": "Qualify the minimal heldout stable-identity lifecycle fixture after v2 post-H128 invalid without changing shared runtime or exposing heldouts to training.",
-    "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3"
+    "id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3",
+    "status": "FROZEN_FRESH_V3_FULL128_LIFECYCLE_ZERO_FORMAL_H128_SINGLE_USE_RAW_NEXT",
+    "purpose": "Freeze fresh v3 donor panel with full128 heldout lifecycle guard and no formal H128 in preregistration.",
+    "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3_RAW"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_HELDOUT_IDENTITY_LIFECYCLE_AFTER_V2_INVALID_SOURCE_FIRST",
+  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3",
   "next_experiment_ids": [
-    "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3"
+    "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3_RAW"
   ],
-  "active_iteration_source": "docs/迭代/v0.978_structured_field_EF_heldout_identity_lifecycle_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.979_structured_field_conditional_EF_donor_representation_panel_v3预注册.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -122,7 +122,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW"
+    "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V3"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -159,7 +159,8 @@
     "DEC-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW",
     "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V2",
     "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V2-RAW-EXECUTION-INVALID",
-    "DEC-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW"
+    "DEC-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW",
+    "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V3"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -421,6 +422,6 @@
     "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V2-RAW-EXECUTION-INVALID",
     "DEC-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW"
   ],
-  "active_decision_id": "DEC-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW",
-  "active_experiment_source_doc": "docs/迭代/v0.978_structured_field_EF_heldout_identity_lifecycle_source-first审查.md"
+  "active_decision_id": "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V3",
+  "active_experiment_source_doc": "docs/迭代/v0.979_structured_field_conditional_EF_donor_representation_panel_v3预注册.md"
 }

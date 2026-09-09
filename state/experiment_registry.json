@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_HELDOUT_IDENTITY_LIFECYCLE_AFTER_V2_INVALID_SOURCE_FIRST",
+  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3",
   "next_experiment_ids": [
-    "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3"
+    "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3_RAW"
   ],
   "experiments": [
     {
@@ -60666,39 +60666,137 @@
     {
       "id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3",
       "type": "PREREGISTRATION",
-      "status": "PLANNED_FRESH_V3_FULL128_LIFECYCLE_GUARD_PREREGISTRATION",
+      "status": "FROZEN_FRESH_V3_FULL128_LIFECYCLE_ZERO_FORMAL_H128_SINGLE_USE_RAW_NEXT",
       "evidence_class": "SOURCE_CONDITIONED_PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze a fresh v3 E/F donor representation panel that retains v0.976 scientific contracts and adds task-blind remote heldout lifecycle preservation plus a full-128 preexec lifecycle guard.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_HELDOUT_IDENTITY_LIFECYCLE_AFTER_V2_INVALID_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.978_structured_field_EF_heldout_identity_lifecycle_source-first审查.md",
+      "source_doc": "docs/迭代/v0.979_structured_field_conditional_EF_donor_representation_panel_v3预注册.md",
       "context_docs": [
-        "docs/迭代/v0.978_structured_field_EF_heldout_identity_lifecycle_source-first审查.md",
-        "studies/cognition_structured_field_ef_heldout_identity_lifecycle_review_v1/review.json",
-        "docs/迭代/v0.976_structured_field_conditional_EF_donor_representation_panel_v2预注册.md"
+        "docs/迭代/v0.979_structured_field_conditional_EF_donor_representation_panel_v3预注册.md",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v3/target.json",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v3/preexec_lifecycle.json",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v3/fresh_identity_audit.json",
+        "docs/迭代/v0.978_structured_field_EF_heldout_identity_lifecycle_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
-        "Use fresh E/F formal seeds and a new single-use result root; never reuse v2 consumed family.",
-        "Reuse exact v0.975 combined source and existing Learning/scorer/runtime semantics.",
-        "Warmup remains0; same-tick F lifecycle and instance-local observation reliability retained.",
-        "Training fixture preserves remote heldout identities task-blind each episode while keeping them absent from donor observation/working-set/field.",
-        "Preexec must execute a full128 development lifecycle guard across all16 source units before target freeze.",
-        "No transfer/G/fitness/Selection."
+        "Preregistration is zero-formal-H128; execute only after the clean canonical prereg commit.",
+        "Use exact v0.975 E/F source set and body baseline; v2 partial raw/root/seeds are never pooled or reused.",
+        "Warmup remains0; same-tick F lifecycle and instance-local hidden-blind observation reliability are retained.",
+        "Every authoritative episode preserves remote heldout identities task-blind and fails closed on any heldout partner/working-set/field training leakage.",
+        "Formal execution is single-use at the frozen v3 result root with --max-workers 16; retry/resume/seed/source replacement/horizon extension forbidden.",
+        "Raw runner performs no D classification; transfer, G, fitness and Selection remain off."
       ],
       "protocol": {
-        "formal_H128_authorized_after_clean_prereg_only": true,
+        "target_path": "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v3/target.json",
+        "target_canonical_sha256": "44cbb782047db62a133847fe026bda25e0974ef23e2bbdccb3a2a891e0f6e32e",
+        "runner_sha256": "9a5868f3f7fcee1c9cd0b93fe1f6813b6787cf2cbdc0af85eb927d9d92735ede",
+        "assessor_sha256": "d5bfcdb1926a34913036b2261b9ab027e1f5f7a58bbf1e04c1f5fec2b6fccf09",
+        "source_snapshot_file_sha256": "10a17567f9f12a4a7c2d7deb1e364dc75a0deaf69249d525947fdde721c7955d",
+        "source_snapshot_semantic_sha256": "ea11d9239e248848315075ca0bcb80fe8ec1fc3f61459c1e26266709a827875c",
+        "source_count_per_axis": 8,
+        "E_source_generation": 4096,
+        "E_source_ordinals": [
+          4,
+          8,
+          52,
+          55,
+          69,
+          80,
+          82,
+          89
+        ],
+        "F_source_generation": 1024,
+        "F_source_ordinals": [
+          11,
+          47,
+          67,
+          129,
+          139,
+          150,
+          216,
+          217
+        ],
+        "F_tick0_qualified_pool": 12,
+        "task_units": 16,
+        "task_independent_warmup_steps_per_unit": 0,
+        "H": 128,
+        "warmup_step_calls": 0,
+        "training_step_calls": 2048,
+        "readout_step_calls": 120,
+        "total_logical_task_step_calls": 2168,
+        "max_workers": 16,
+        "same_tick_lifecycle": true,
+        "instance_local_observation_reliability_cut": true,
+        "remote_heldout_task_blind_lifecycle_preservation": true,
+        "heldout_training_leakage_fail_closed": true,
+        "full128_preexec_canonical_sha256": "942b632904018a4fddf09513e5fe3ad90c455422d5ec7f0f15958c38fa90f20a",
+        "full128_preexec": "13/13 facts; 16 units; 2048 development steps; 10240 heldout identity checks",
+        "static_preexec_checks": "36/36",
+        "fresh_identity_audit_canonical_sha256": "8c825ccd468093c10d871e044942424895d4d1ba36717cb6c34c79bfea64818d",
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_structured_field_conditional_ef_donor_representation_v3",
+        "result_root_absent_at_freeze": true,
+        "formal_H128_steps_in_prereg": 0,
         "v2_partial_raw_pooling": false,
-        "full128_lifecycle_preexec_required": true,
-        "fresh_seed_and_root_required": true,
-        "shared_runtime_change_authorized": false
+        "raw_execution_authorized_after_clean_prereg_commit": true,
+        "transfer_G_fitness_Selection": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW"
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V3"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned fresh-v3 preregistration only. No v3 formal H128 exists yet.",
+      "result_summary": "Fresh v3 source-conditioned panel is frozen without formal H128. It preserves the v0.975 source/task/Learning contracts and adds the v0.978-qualified task-blind remote-heldout lifecycle guard. v3-owned development preexec ran all16 source units through full128 (2048 steps, 10240 exact heldout identity checks) with zero training leakage; fresh 979-series seeds/root are unused and v2 partial raw is not pooled. Next is one single-use raw execution only.",
+      "next_experiment_ids": [
+        "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3_RAW"
+      ]
+    },
+    {
+      "id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3_RAW",
+      "type": "RAW_EXECUTION",
+      "status": "PLANNED_SINGLE_USE_AFTER_CLEAN_CANONICAL_V3_PREREG_COMMIT",
+      "evidence_class": "RAW_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Execute the exact frozen fresh-v3 16-unit structured-field E/F H128 panel once, writing raw outcomes only and performing no D classification.",
+      "parent_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3",
+      "source_doc": "docs/迭代/v0.979_structured_field_conditional_EF_donor_representation_panel_v3预注册.md",
+      "context_docs": [
+        "docs/迭代/v0.979_structured_field_conditional_EF_donor_representation_panel_v3预注册.md",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v3/target.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Run only from the clean canonical v0.979 preregistration commit whose frozen source identities match target.json.",
+        "Create the external v3 result root exactly once; root creation consumes the namespace even if execution becomes invalid.",
+        "Use --max-workers 16 exactly; no retry, resume, seed replacement, source replacement or horizon extension.",
+        "Raw runner must not perform D classification or inspect results to alter the panel.",
+        "Any worker/fixture/identity/leakage failure produces EXECUTION_INVALID_NO_RERUN.",
+        "Do not run transfer, G, fitness or Selection in the raw execution unit."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "44cbb782047db62a133847fe026bda25e0974ef23e2bbdccb3a2a891e0f6e32e",
+        "runner_sha256": "9a5868f3f7fcee1c9cd0b93fe1f6813b6787cf2cbdc0af85eb927d9d92735ede",
+        "task_units": 16,
+        "total_logical_task_step_calls": 2168,
+        "max_workers": 16,
+        "single_use": true,
+        "assessment_in_runner": false,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_structured_field_conditional_ef_donor_representation_v3",
+        "result_root_consumed": false,
+        "execution_authorized_before_canonical_prereg_commit": false,
+        "resume_retry_replacement_forbidden": true,
+        "remote_heldout_lifecycle_guard": true,
+        "v2_partial_raw_pooling": false,
+        "scientific_assessment_performed": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V3"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned single-use raw execution only. It is not authorized until v0.979 preregistration is canonical; no v3 formal H128 exists yet.",
       "next_experiment_ids": []
     }
   ]
