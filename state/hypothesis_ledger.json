@@ -6449,7 +6449,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_SOURCE_FIRST"
+    "DESIGN_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING"
   ],
-  "note": "v0.987 closes the dominant structured-field source/apparatus false negatives. Next review the delayed consequence ABI: output fields are factorized but raw SHARE feedback remains literal-coordinate addressed; fresh v5/scalar learner/transfer/G/Selection remain HOLD."
+  "note": "v0.988 identifies selected-argument local-frame loss at ObjectiveEvent→ordinary-feedback transport. Event-keyed delayed Action consumer remains hypothesis-only; next is zero-Simulation factoring design/cost/ABI review."
 }

@@ -37,16 +37,16 @@
   ],
   "active_research_line": "SUBJECT-VM-GRAPH-OWNED-STRUCTURED-OPERATION-FIELD-READOUT",
   "active_task": {
-    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_DEVELOPMENT_H128",
-    "status": "DEVELOPMENT_COMPLETE_FEEDBACK_FACTORING_REVIEW_NEXT",
-    "purpose": "Close source/apparatus attribution and isolate the remaining delayed consequence feedback representation boundary.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_SOURCE_FIRST"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_SOURCE_FIRST",
+    "status": "ZERO_SIM_REVIEW_COMPLETE_DESIGN_NEXT",
+    "purpose": "Localize structured-field delayed consequence representation gap without adding a learner or reopening event-keyed consumer.",
+    "next_p0": "DESIGN_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING"
   },
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_DEVELOPMENT_H128",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_SOURCE_FIRST"
+    "DESIGN_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING"
   ],
-  "active_iteration_source": "docs/迭代/v0.987_structured_field_complete_operation_source_development_H128_source-first收口.md",
+  "active_iteration_source": "docs/迭代/v0.988_selected_argument_consequence_feedback_factoring_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -123,7 +123,8 @@
   },
   "active_decision_ids": [
     "DEC-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-SOURCE-SUPPLY",
-    "DEC-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-DEVELOPMENT-H128-CLOSEOUT"
+    "DEC-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-DEVELOPMENT-H128-CLOSEOUT",
+    "DEC-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -169,7 +170,8 @@
     "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V4-FORMAL-RESULT",
     "DEC-SUBJECT-NN-STRUCTURED-FIELD-EF-TASK-IDENTIFYING-EXPERIENCE-SUPPLY-REVIEW",
     "DEC-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-SOURCE-SUPPLY",
-    "DEC-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-DEVELOPMENT-H128-CLOSEOUT"
+    "DEC-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-DEVELOPMENT-H128-CLOSEOUT",
+    "DEC-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-REVIEW"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -320,12 +322,13 @@
       "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_HELDOUT_IDENTITY_LIFECYCLE_AFTER_V2_INVALID_SOURCE_FIRST",
       "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_TASK_IDENTIFYING_EXPERIENCE_SUPPLY_AFTER_V4_FORMAL_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_SUPPLY_AFTER_V4",
-      "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_DEVELOPMENT_H128"
+      "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_DEVELOPMENT_H128",
+      "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.987_structured_field_complete_operation_source_development_H128_source-first收口.md",
-      "studies/cognition_structured_field_complete_operation_source_development_h128_v1/closeout.json",
-      "docs/迭代/v0.986_structured_field_complete_operation_source_supply机械预检.md"
+      "docs/迭代/v0.988_selected_argument_consequence_feedback_factoring_source-first审查.md",
+      "studies/cognition_structured_field_selected_argument_consequence_feedback_factoring_review_v1/review.json",
+      "docs/迭代/v0.987_structured_field_complete_operation_source_development_H128_source-first收口.md"
     ],
     "paused_nodes": [
       {
@@ -350,7 +353,7 @@
     "exploration_refs": [],
     "read_rule": "global roots -> active_path/context_docs -> active source; sibling exploration only when decision-relevant",
     "next_experiment_ids": [
-      "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_SOURCE_FIRST"
+      "DESIGN_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING"
     ]
   },
   "decision_lineage": [
@@ -435,8 +438,9 @@
     "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V2",
     "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V2-RAW-EXECUTION-INVALID",
     "DEC-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW",
-    "DEC-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-DEVELOPMENT-H128-CLOSEOUT"
+    "DEC-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-DEVELOPMENT-H128-CLOSEOUT",
+    "DEC-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-REVIEW"
   ],
-  "active_decision_id": "DEC-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-DEVELOPMENT-H128-CLOSEOUT",
-  "active_experiment_source_doc": "docs/迭代/v0.987_structured_field_complete_operation_source_development_H128_source-first收口.md"
+  "active_decision_id": "DEC-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-REVIEW",
+  "active_experiment_source_doc": "docs/迭代/v0.988_selected_argument_consequence_feedback_factoring_source-first审查.md"
 }

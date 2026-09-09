@@ -11032,6 +11032,17 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-DEVELOPMENT-H128-CLOSEOUT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_SOURCE_FIRST",
+      "status": "SELECTED_ARGUMENT_CONSEQUENCE_FACTORING_DESIGN_NEXT",
+      "source_doc": "docs/迭代/v0.988_selected_argument_consequence_feedback_factoring_source-first审查.md",
+      "decision": "Do not reopen the v0.301 event-keyed delayed Action consumer: v0.987 exposes selected-parameter frame loss, not historical event-identity ambiguity. Existing owners already contain all required information transiently, but no route preserves final argument identity into ordinary settled feedback. Select a generic stateless selected-argument consequence feedback factoring design review only; retain graph-owned modulation and the existing bounded learned-delta writer, and do not admit direct delta credit or scalar-specific learning.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-REVIEW"
+      ],
+      "next_p0": "DESIGN_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING"
     }
   ]
 }

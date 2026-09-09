@@ -35094,6 +35094,36 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-SOURCE-SUPPLY-PREFLIGHT"
       ],
       "claim_boundary": "Development/source-first evidence only. Nested >H128 prefixes are diagnostic, passive targets are assay controls, and no heldout D/fresh/transfer/G/fitness/Selection claim is authorized."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_SOURCE_FIRST",
+      "evidence_class": "ZERO_SIM_SOURCE_ABI_REVIEW",
+      "status": "SUPPORTED_SELECTED_ARGUMENT_CONSEQUENCE_FACTORING_DESIGN_NEXT",
+      "source_doc": "docs/迭代/v0.988_selected_argument_consequence_feedback_factoring_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "canonical_sha256": "656edec220aff8ac195bac3c11386cd8622106c577741856b769259426969226",
+        "facts": "32/32",
+        "objective_event_has_final_argument_and_settled_fact": true,
+        "latest_feedback_drops_argument_local_frame": true,
+        "trace_argument_history_absent": true,
+        "legacy_emission_credit_not_structured_final_field_route": true,
+        "canonical_ancestry_provenance_only": true,
+        "event_keyed_delayed_consumer_reopened": false,
+        "selected_route": "SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING",
+        "shared_runtime_change": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.988_selected_argument_consequence_feedback_factoring_source-first审查.md",
+        "studies/cognition_structured_field_selected_argument_consequence_feedback_factoring_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-DEVELOPMENT-H128-CLOSEOUT"
+      ],
+      "claim_boundary": "Zero-Simulation representation/owner review only; implementation and scientific capability remain unclaimed."
     }
   ]
 }

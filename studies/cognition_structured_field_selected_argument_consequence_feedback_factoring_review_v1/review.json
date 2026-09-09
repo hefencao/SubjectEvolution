@@ -1,0 +1,138 @@
+{
+  "schema": "se-cognition-structured-field-selected-argument-consequence-feedback-factoring-review-v1",
+  "status": "SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_DESIGN_REVIEW_NEXT",
+  "facts": {
+    "parent_v0987_exact": true,
+    "zero_simulation_world_steps": true,
+    "shared_runtime_change_false": true,
+    "objective_event_has_canonical_event_id": true,
+    "objective_event_has_final_argument_coordinates": true,
+    "objective_event_has_final_argument_values": true,
+    "objective_event_has_internal_resource_delta": true,
+    "objective_event_has_success_failure": true,
+    "objective_snapshot_copies_final_intent_arguments": true,
+    "structured_share_replaces_final_argument": true,
+    "structured_share_clears_legacy_candidate_route": true,
+    "latest_feedback_drops_argument_identity": true,
+    "latest_feedback_drops_success_failure": true,
+    "latest_feedback_keeps_flat_objective_facts": true,
+    "base_feedback_fact_width21": true,
+    "trace_does_not_allocate_argument_history": true,
+    "trace_does_not_append_argument_history": true,
+    "candidate_residual_only_pre_mask_four_facts": true,
+    "objective_item_can_present_candidate_argument_context": true,
+    "objective_item_world_feedback_only_success": true,
+    "objective_item_feedback_only_candidate_route": true,
+    "prediction_is_action_conditioned_flat21d": true,
+    "legacy_emission_binding_uses_candidate_argument": true,
+    "legacy_emission_binding_not_structured_final_intent": true,
+    "canonical_ancestry_has_event_and_policy_marks": true,
+    "canonical_ancestry_has_no_consequence": true,
+    "v299_provenance_only_admission": true,
+    "v301_old_event_consumer_stays_unadmitted": true,
+    "v970_policy_eligibility_adds_action_reference_enum": true,
+    "v970_scalar_delayed_credit_still_off": true,
+    "current_v4_canonical_ancestry_disabled": true,
+    "current_v4_feedback_plasticity_existing_writer": true
+  },
+  "owner_matrix": {
+    "ObjectiveEvent_transient": {
+      "selected_argument_identity": true,
+      "settled_world_consequence": true,
+      "exact_final_event_id": true,
+      "graph_learning_carrier": false,
+      "gap": "relation is lost before ordinary feedback ingress"
+    },
+    "latest_objective_feedback": {
+      "selected_argument_identity": false,
+      "settled_world_consequence": true,
+      "exact_final_event_id": true,
+      "graph_learning_carrier": true,
+      "gap": "flat facts require literal consequence-coordinate reader"
+    },
+    "trace_prediction_evidence": {
+      "selected_argument_identity": false,
+      "settled_world_consequence": true,
+      "exact_final_event_id": true,
+      "graph_learning_carrier": false,
+      "gap": "trace does not persist argument provenance"
+    },
+    "candidate_residual": {
+      "selected_argument_identity": true,
+      "settled_world_consequence": false,
+      "exact_final_event_id": false,
+      "graph_learning_carrier": true,
+      "gap": "pre-mask hypothetical candidate, not final structured settlement"
+    },
+    "objective_item_context": {
+      "selected_argument_identity": true,
+      "settled_world_consequence": "success_bit_only",
+      "exact_final_event_id": "candidate_parent_only",
+      "graph_learning_carrier": true,
+      "gap": "structured final SHARE clears legacy candidate route; no realized delta"
+    },
+    "prediction": {
+      "selected_argument_identity": false,
+      "settled_world_consequence": "predicted_flat21d",
+      "exact_final_event_id": "settlement_sidecar",
+      "graph_learning_carrier": true,
+      "gap": "Action-conditioned, not final argument-conditioned"
+    },
+    "legacy_emission_credit": {
+      "selected_argument_identity": true,
+      "settled_world_consequence": "legacy settlement sign",
+      "exact_final_event_id": false,
+      "graph_learning_carrier": "local eligibility",
+      "gap": "candidate/local carrier and old objective_delta[0] semantics; not structured final decision"
+    },
+    "canonical_decision_ancestry": {
+      "selected_argument_identity": "implicit in REFERENCE/ENUM policy marks",
+      "settled_world_consequence": false,
+      "exact_final_event_id": true,
+      "graph_learning_carrier": "provenance-only",
+      "gap": "default-off; no consequence consumer by admitted contract"
+    }
+  },
+  "route_review": {
+    "KEEP_FLAT_FACTS_AND_SELECT_HIDDEN_COMPATIBLE_SOURCE": {
+      "decision": "REJECT",
+      "reason": "E hidden coordinate is the responsibility to learn; hidden-conditioned feedback-port source selection would recreate answer-bearing literal vocabulary."
+    },
+    "ENABLE_LEGACY_EMISSION_CREDIT_BINDING": {
+      "decision": "REJECT",
+      "reason": "It binds hypothetical candidates and local eligibility, while structured final fields clear that candidate route; its settled scalar is not selected structured-argument consequence."
+    },
+    "REOPEN_EVENT_KEYED_DELAYED_ACTION_CONSUMER": {
+      "decision": "REJECT_CURRENTLY",
+      "reason": "v0.987 shows parameter-frame information loss, not historical event-identity ambiguity. v0.301 event-consumer admission trigger remains unmet."
+    },
+    "PROMOTE_OBJECTIVE_ITEM_SUCCESS_TO_TEACHER": {
+      "decision": "REJECT",
+      "reason": "ObjectiveItem feedback is candidate-parent scoped and only a success bit; promoting it to structured body decisions would broaden owner/lifecycle semantics and risk turning success into direct teacher authority."
+    },
+    "DIRECT_OBJECTIVE_DELTA_TIMES_POLICY_ANCESTRY": {
+      "decision": "REJECT",
+      "reason": "Would bypass graph-owned interpretation and reproduce v0.301 rejected direct terminal scalar authority."
+    },
+    "SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING": {
+      "decision": "SELECT_DESIGN_REVIEW",
+      "reason": "ObjectiveEvent already co-locates final argument provenance and ordinary settled facts before feedback flattening. A stateless, action-owned physical projection can preserve this local frame into ordinary feedback, while graph-owned modulation and the existing sampled-policy learned-delta writer remain the only interpretation/write owners."
+    }
+  },
+  "selected_route": "SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING",
+  "contracts": {
+    "mechanism_kind": "route/projection, not owner or learner",
+    "input_authority": "ordinary final ActionIntent/ObjectiveEvent argument provenance + already-settled physical resolution only",
+    "no_hidden_or_task_semantics": true,
+    "no_correct_choice_or_reward": true,
+    "graph_owned_modulation_retained": true,
+    "existing_learned_delta_writer_retained": true,
+    "canonical_ancestry_consumer_not_admitted_by_this_review": true,
+    "scalar_specific_learning_not_admitted": true,
+    "default_disabled_required": true,
+    "next_design_must_compare": "append generic selected-argument settled-fact ingress vs action-owned aligned settlement sidecar; quantify storage/runtime cost and backward ABI before implementation"
+  },
+  "next": "DESIGN_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING",
+  "claim_boundary": "Zero-Simulation source/ABI review only. It does not admit implementation, event-keyed delayed consumer, direct reward/value, scalar learner, fresh v5, transfer, G, fitness or Selection.",
+  "canonical_sha256": "656edec220aff8ac195bac3c11386cd8622106c577741856b769259426969226"
+}

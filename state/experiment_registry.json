@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_DEVELOPMENT_H128",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_SOURCE_FIRST"
+    "DESIGN_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING"
   ],
   "experiments": [
     {
@@ -61222,17 +61222,19 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PLANNED_ZERO_SIMULATION_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_REVIEW",
+      "status": "COMPLETE_ZERO_SIM_SELECTED_ARGUMENT_CONSEQUENCE_FACTORING_DESIGN_NEXT",
       "evidence_class": "ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Determine whether existing ObjectiveEvent argument identity, internal-resource consequence, candidate residual, objective-item feedback, prediction or other owned carriers already provide a generic selected-argument consequence projection for delayed credit before admitting any new mechanism.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_DEVELOPMENT_H128",
-      "source_doc": "docs/迭代/v0.987_structured_field_complete_operation_source_development_H128_source-first收口.md",
+      "source_doc": "docs/迭代/v0.988_selected_argument_consequence_feedback_factoring_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.988_selected_argument_consequence_feedback_factoring_source-first审查.md",
+        "studies/cognition_structured_field_selected_argument_consequence_feedback_factoring_review_v1/review.json",
         "docs/迭代/v0.987_structured_field_complete_operation_source_development_H128_source-first收口.md",
-        "studies/cognition_structured_field_complete_operation_source_development_h128_v1/closeout.json",
-        "docs/迭代/v0.967_graph_owned_structured_operation_field_readout设计.md",
-        "docs/迭代/v0.968_graph_owned_structured_operation_field_readout机械预检.md"
+        "docs/迭代/v0.301_delayed_evidence_consumer必要性source-first审查.md",
+        "docs/迭代/v0.300_canonical_decision_causal_ancestry_carrier实现.md",
+        "docs/迭代/v0.970_structured_operation_field_readout工程实现.md"
       ],
       "stop_conditions": [
         "Zero Simulation/world steps.",
@@ -61247,10 +61249,45 @@
         "new_mechanism_implementation_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-DEVELOPMENT-H128-CLOSEOUT"
+        "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned zero-Simulation ABI/source-first review.",
+      "result_summary": "Zero-Simulation owner/ABI review finds final ObjectiveEvent already co-locates final argument provenance and settled physical facts, but ordinary latest feedback drops the argument local frame and exposes only Action + flat21D facts. Existing candidate residual, ObjectiveItem, prediction, E6 emission credit and provenance-only canonical ancestry do not close this exact structured-final-field consequence route. Historical event-identity consumer remains unadmitted; selected-argument consequence feedback factoring is selected for design only.",
+      "next_experiment_ids": [
+        "DESIGN_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING"
+      ]
+    },
+    {
+      "id": "DESIGN_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING",
+      "type": "MECHANISM_DESIGN_REVIEW",
+      "status": "PLANNED_ZERO_SIM_SELECTED_ARGUMENT_CONSEQUENCE_FACTORING_DESIGN",
+      "evidence_class": "ARCHITECTURE_DESIGN",
+      "new_mechanism": false,
+      "purpose": "Design the lowest-debt generic route that preserves the final selected argument local frame into ordinary graph-owned consequence feedback, comparing action-owned aligned settlement sidecar and optional feedback-ingress segment without adding a learner/owner.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.988_selected_argument_consequence_feedback_factoring_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.988_selected_argument_consequence_feedback_factoring_source-first审查.md",
+        "studies/cognition_structured_field_selected_argument_consequence_feedback_factoring_review_v1/review.json"
+      ],
+      "stop_conditions": [
+        "Zero Simulation/world steps.",
+        "No shared-runtime implementation until mechanism/component admission is complete.",
+        "No hidden X/Y, E/F, correct-choice, reward/value, fitness or Selection semantics.",
+        "Do not reopen event-keyed delayed Action consumer without independent event-identity ambiguity evidence.",
+        "Retain graph-owned modulation and existing learned-delta writer."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "simulation_step_calls_authorized": 0,
+        "shared_runtime_change_authorized": false,
+        "implementation_authorized": false
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned generic design/cost/ABI review.",
       "next_experiment_ids": []
     }
   ]
