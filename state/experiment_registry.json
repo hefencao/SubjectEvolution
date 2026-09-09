@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST"
+    "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
   ],
   "experiments": [
     {
@@ -59783,17 +59783,19 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST",
       "type": "SOURCE_FIRST_ARCHITECTURE_REVIEW",
-      "status": "PLANNED_OPERATION_CODEBOOK_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_REVIEW",
-      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "status": "COMPLETE_GENERAL_FIXED_OPERATION_CODEBOOK_GAP_SUPPORTED_EXISTING_OWNERS_PARTIAL_STRUCTURED_OPERATION_FIELD_READOUT_DESIGN_ADMITTED",
+      "evidence_class": "SOURCE_FIRST_ARCHITECTURE_REVIEW",
       "new_mechanism": false,
       "purpose": "Revisit the pre-existing v0.605 Phase-B boundary using new v0.965 U0 search-geometry evidence: separate necessary final actuator discreteness from internal fixed operation-code semantics, audit existing latent/ThoughtEvent/working-set owners for dynamic parameter choice, and decide whether any general mechanism admission is independently justified.",
       "parent_experiment_id": "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION",
-      "source_doc": "docs/迭代/v0.965_split_axis_donor_vocabulary_supply设计.md",
+      "source_doc": "docs/迭代/v0.966_operation_codebook_dynamic_parameter_choice_representation_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.966_operation_codebook_dynamic_parameter_choice_representation_source-first审查.md",
         "docs/迭代/v0.965_split_axis_donor_vocabulary_supply设计.md",
         "docs/迭代/v0.604_generic_subject_vm_semantic_ingress_capacity_and_horizontal_knowledge_realign_source-first审查.md",
         "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
         "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md",
+        "docs/迭代/v0.522_role-neutral_current-observed_entity_targeted_move_social_owner_admission_source-first审查.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md"
       ],
@@ -59808,21 +59810,72 @@
       ],
       "protocol": {
         "simulation_runs_authorized": 0,
-        "source_first_only": true,
-        "parent_artifact_sha256": "4eda4f627d7c441329b35070a2aa8ce1467f29b0a83d5d42b062b51dadfa5df0",
-        "historical_phase_b_authority": "v0.605",
-        "new_mechanism_admitted": false,
-        "shared_runtime_change_authorized": false
+        "simulation_step_calls": 0,
+        "fresh_identity_runs": 0,
+        "shared_runtime_change": false,
+        "artifact_canonical_sha256": "704aabe30f215a054fc264199e9bebeea67e5ff0ec3939a7683253cb51ca0791",
+        "ordinary_action_continuous_graph_evidence_to_categorical_physical_choice": true,
+        "candidate_action_is_final_action_authority": false,
+        "candidate_action_pre_mask_hypothetical_identity_still_required": true,
+        "objective_item_candidate_context_graph_visible_current": false,
+        "existing_general_dynamic_structured_field_owner_complete": false,
+        "mechanism_admission": "DESIGN_ONLY",
+        "shared_runtime_change_authorized": false,
+        "H128_authorized": false,
+        "next_p0": "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
       },
       "development_seeds": [],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN",
         "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
         "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
-        "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
+        "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT",
+        "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned general operation-codebook/dynamic-parameter representation review; no mechanism or execution is authorized.",
+      "result_summary": "Current ordinary Action already demonstrates the accepted pattern continuous graph-owned evidence -> physical mask -> categorical discrete actuator choice, while parameterized candidate fields still require an exact-positive fixed operation codebook. ObjectiveItem, signal-target projection, subject-object scorer and fixed-first partner each cover only part of dynamic parameter choice and none is a valid unified replacement. A general graph-owned structured operation-field readout is admitted to design only; no decoder/runtime mechanism is yet admitted.",
+      "next_experiment_ids": [
+        "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
+      ]
+    },
+    {
+      "id": "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+      "type": "DESIGN",
+      "status": "PLANNED_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT_DESIGN",
+      "evidence_class": "DESIGN",
+      "new_mechanism": false,
+      "purpose": "Compare general SubjectGraph-owned structured operation-field readout architectures that separate internal representation from final physical target/argument discreteness while preserving existing Action authority, exploration, causal Learning credit, permutation equivariance and bounded execution cost.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.966_operation_codebook_dynamic_parameter_choice_representation_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.966_operation_codebook_dynamic_parameter_choice_representation_source-first审查.md",
+        "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
+        "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Design/source analysis only; no shared runtime implementation or fresh Simulation.",
+        "Compare dense per-field heads, low-rank latent-to-field readout, and option-conditioned shared scorer before selecting a design.",
+        "Ordinary sampled Action remains the existing policy authority; field readout cannot resample or override Action.",
+        "Runtime may own physical masks and categorical sampling identity but cannot rank semantic utility or use hidden X/Y, outcome or historical success.",
+        "Target choice must be equivariant to working-set slot permutation; raw channel identity is a physical field only, not a task label.",
+        "Forward readout, exploration, continuous value, causal eligibility/Learning credit, pre-mask hypothetical evaluation and Knowledge/ThoughtToken separation must be designed together.",
+        "Legacy exact codebook stays as control until a replacement is mechanically and scientifically qualified."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "source_first_only": true,
+        "parent_artifact_sha256": "704aabe30f215a054fc264199e9bebeea67e5ff0ec3939a7683253cb51ca0791",
+        "new_mechanism_admitted": false,
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned architecture design comparison only; no implementation or E/F execution is authorized.",
       "next_experiment_ids": []
     }
   ]

@@ -34085,6 +34085,41 @@
         "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation design/source evidence. It establishes practical source starvation for the current literal operation vocabulary in a deep frozen U0 history and in a favorable task-blind random-mixing reference. It neither proves impossibility nor a mathematical upper bound, and it does not qualify E/F Learning or admit any representation/runtime mechanism."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_ARCHITECTURE_REVIEW",
+      "status": "GENERAL_FIXED_OPERATION_CODEBOOK_GAP_SUPPORTED_STRUCTURED_FIELD_READOUT_DESIGN_ADMITTED",
+      "source_doc": "docs/迭代/v0.966_operation_codebook_dynamic_parameter_choice_representation_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "704aabe30f215a054fc264199e9bebeea67e5ff0ec3939a7683253cb51ca0791",
+        "source_facts": "36/36",
+        "review_contracts": "22/22",
+        "ordinary_action_uses_continuous_graph_evidence_plus_categorical_sampler": true,
+        "candidate_exact_positive_codebook_still_present": true,
+        "candidate_action_is_final_action_selector": false,
+        "candidate_action_needed_for_pre_mask_hypothetical_fact": true,
+        "objective_item_candidate_echo_currently_disabled": true,
+        "existing_owner_audit_complete_but_no_general_dynamic_field_owner": true,
+        "next_component": "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
+      },
+      "artifacts": [
+        "docs/迭代/v0.966_operation_codebook_dynamic_parameter_choice_representation_source-first审查.md",
+        "studies/cognition_operation_codebook_dynamic_parameter_choice_review_v1/review.json",
+        "studies/cognition_operation_codebook_dynamic_parameter_choice_review_v1/review.py",
+        "studies/cognition_operation_codebook_dynamic_parameter_choice_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN",
+        "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
+        "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
+        "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation source/architecture review. It supports a general output-representation gap and admits only a design comparison for a SubjectGraph-owned structured operation-field readout. It does not select an architecture, modify runtime, qualify E/F Learning, or authorize transfer/G/Selection."
     }
   ]
 }

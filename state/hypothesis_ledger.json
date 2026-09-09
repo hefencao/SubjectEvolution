@@ -2286,14 +2286,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_OPERATION_CODEBOOK_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_REVIEW_NEXT",
-      "question": "Does the current fixed operation-token codebook create an impractical hereditary precondition for learning discrete Action parameters, and can existing graph/ThoughtEvent/working-set owners support dynamic parameter choice while keeping final physical actuator addressing explicit and subject-owned?",
+      "status": "ACTIVE_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT_DESIGN_NEXT",
+      "question": "What is the minimal general SubjectGraph-owned readout that can turn role-neutral internal state into bounded physical target/argument field choices without requiring one literal operation-token channel per alternative, while preserving ordinary Action authority, exploration, causal Learning credit and permutation-safe addressing?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "SUPPORTED_LITERAL_VOCABULARY_SOURCE_STARVED_BEFORE_TASK_EXPOSURE",
-          "statement": "The exact deep U0 history reaches at most two raw and two external-entity alternatives over 262,144 births; axis-complete donor role supply is absent before E/F training.",
+          "status": "SUPPORTED_LITERAL_FIELD_VOCABULARY_PREEXPOSURE_STARVATION_GENERALIZED",
+          "statement": "Deep U0 source starvation is now linked to the fixed structured-field codebook rather than E/F-specific learning exposure: ordinary Action has a continuous evidence path, but target/argument alternatives require preformed literal candidate channels.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2377,17 +2377,18 @@
             "EVID-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN",
             "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
             "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
-            "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
+            "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT",
+            "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST"
+            "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "OPEN_GENERAL_OPERATION_REPRESENTATION_OWNER_NOT_YET_ADMITTED",
-          "statement": "The current candidate decoder still uses the v0.604 exact-positive fixed codebook. Existing latent/ThoughtEvent/working-set owners must be audited before any new dynamic parameter/readout owner is admitted.",
+          "status": "SUPPORTED_GENERAL_STRUCTURED_FIELD_READOUT_OWNER_GAP_DESIGN_ONLY",
+          "statement": "Existing owners provide Action logits, memory/provenance, sparse target scoring or side-policy scorers, but no unified SubjectGraph-owned dynamic target/argument field readout. A design comparison is admitted; implementation is not.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2542,17 +2543,18 @@
             "EVID-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN",
             "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
             "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
-            "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
+            "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT",
+            "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST"
+            "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
           ]
         },
         {
           "id": "HYP-SUBNNR0-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "NOT_APPLICABLE_TO_REPRESENTATION_BOUNDARY_REVIEW",
-          "statement": "The next unit concerns representation/actuator ownership, not scalar value. No reward/value channel is needed or admitted.",
+          "status": "NOT_APPLICABLE_TO_STRUCTURED_FIELD_READOUT_DESIGN",
+          "statement": "The design concerns representation, physical option masking/sampling, exploration and causal credit; no scalar reward/value owner is required or admitted.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-GOAL-PC1-DEVELOPMENT",
@@ -2591,17 +2593,18 @@
             "EVID-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN",
             "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
             "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
-            "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
+            "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT",
+            "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST"
+            "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
           ]
         },
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "NOT_APPLICABLE_UNTIL_REPRESENTATION_AND_DONOR_LEARNING_QUALIFY",
-          "statement": "Selection cannot repair pre-task parameter-vocabulary formation and remains downstream; C8e is unchanged.",
+          "status": "NOT_APPLICABLE_UNTIL_FIELD_READOUT_AND_DONOR_LEARNING_QUALIFY",
+          "statement": "Selection remains downstream and cannot repair pre-task literal field-vocabulary formation or substitute for a general readout owner.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2729,17 +2732,18 @@
             "EVID-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN",
             "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
             "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
-            "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
+            "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT",
+            "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST"
+            "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
           ]
         },
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "GENERAL_PARAMETER_CHOICE_BOUNDARY_IDENTIFIABLE_SOURCE_FIRST",
-          "statement": "The new evidence distinguishes same-source overconstraint from split-axis source starvation and reconnects the failure to an already-documented fixed operation-codebook debt rather than a hidden X/Y-specific deficiency.",
+          "status": "GENERAL_OUTPUT_BOUNDARY_IDENTIFIED_DESIGN_ALTERNATIVES_NEXT",
+          "statement": "v0.966 separates necessary physical field discreteness from the unnecessary assumption of internal exact-one codewords and identifies existing partial owners, making dense/low-rank/shared-scorer alternatives directly comparable without hidden X/Y.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2821,17 +2825,18 @@
             "EVID-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN",
             "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
             "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
-            "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
+            "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT",
+            "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST"
+            "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
           ]
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST"
+        "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
       ],
-      "note": "v0.965 stops same-geometry source search: exact v0.844 frozen U0 history has 0 axis-complete E/F role sets across 262,144 births, while a favorable unconditioned independent-locus mixing reference remains ~1e-11. Reopen the v0.605 Phase-B fixed-operation-codebook/dynamic-parameter-choice architecture question before any H128 or mechanism change."
+      "note": "v0.966 closes the source-first owner audit: ordinary Action already proves continuous graph evidence can cross a categorical physical boundary, while target/argument candidate fields still depend on exact-positive literal ports. Existing owners are partial; compare general structured-field readouts before any implementation or H128."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",

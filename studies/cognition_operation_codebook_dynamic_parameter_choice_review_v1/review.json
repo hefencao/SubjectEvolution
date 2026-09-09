@@ -1,0 +1,169 @@
+{
+  "schema": "se-cognition-operation-codebook-dynamic-parameter-choice-review-v1",
+  "status": "GENERAL_FIXED_OPERATION_CODEBOOK_GAP_SUPPORTED_EXISTING_OWNERS_PARTIAL_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT_DESIGN_ADMITTED",
+  "source_facts": {
+    "historical_artifacts_exact": true,
+    "source_hashes_exact": true,
+    "v0965_axis_supply_unqualified": true,
+    "v0965_reopens_representation_review": true,
+    "v0604_fixed_operation_codebook_debt": true,
+    "v0605_phase_b_open": true,
+    "current_input_fact_only_86d": true,
+    "current_trace_width24": true,
+    "current_candidate_action_ports8": true,
+    "current_candidate_argument_ports5": true,
+    "ordinary_graph_outputs_are_additive_continuous_potentials": true,
+    "ordinary_subject_vm_potentials_add_to_policy_logits": true,
+    "ordinary_action_uses_generic_categorical_sampler": true,
+    "ordinary_action_physical_mask_is_runtime_owned": true,
+    "candidate_action_requires_exact_one_positive": true,
+    "candidate_argument_multi_positive_drops": true,
+    "candidate_action_not_final_action_selector": true,
+    "candidate_route_requires_policy_action_match": true,
+    "candidate_action_still_needed_for_pre_mask_objective_fact": true,
+    "candidate_residual_is_value_neutral": true,
+    "objective_item_persists_action_and_arguments": true,
+    "objective_item_candidate_context_not_graph_visible_current": true,
+    "objective_item_feedback_is_graph_visible_current": true,
+    "objective_item_continuation_auto_carries_target_only": true,
+    "signal_target_projection_currently_disabled": true,
+    "signal_target_projection_is_sparse_port_score": true,
+    "signal_target_projection_uses_runtime_argmax": true,
+    "object_intent_has_shared_slot_categorical_scorer": true,
+    "object_intent_has_channel_categorical_scorer": true,
+    "object_intent_is_external_inherited_policy_owner": true,
+    "historical_owner_rule_rejects_duplicate_inherited_target_selector": true,
+    "legacy_partner_selector_is_fixed_first_not_evolvable": true,
+    "world_settlement_candidate_feedback_keeps_action_parameter_provenance": true,
+    "zero_simulation": true,
+    "zero_world_steps": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 36,
+  "source_fact_total": 36,
+  "review_contracts": {
+    "final_sampled_action_remains_existing_policy_authority": true,
+    "structured_field_readout_cannot_resample_or_override_action": true,
+    "physical_field_vocabulary_may_be_fixed_at_actuator_boundary": true,
+    "internal_thought_representation_must_not_require_one_literal_channel_per_physical_choice": true,
+    "runtime_may_mask_physically_invalid_options_but_not_rank_semantic_utility": true,
+    "field_choice_scores_must_be_graph_owned": true,
+    "categorical_draw_must_use_existing_counter_based_random_owner_or_equivalent_exact_identity": true,
+    "target_choice_must_be_equivariant_to_working_set_slot_permutation": true,
+    "raw_channel_choice_must_not_encode_hidden_X_or_historical_success": true,
+    "continuous_argument_value_requires_separate_explicit_contract": true,
+    "objective_item_and_relation_sidecars_remain_provenance_not_selector": true,
+    "pre_mask_hypothetical_candidate_evaluation_must_not_be_silently_broken": true,
+    "legacy_exact_codebook_must_remain_available_as_control_until_replacement_qualified": true,
+    "do_not_restore_candidate_context_derived_echo_to_86d_input": true,
+    "do_not_reuse_subject_object_policy_as_second_cognition_network": true,
+    "do_not_promote_signal_target_projection_as_general_owner": true,
+    "no_runtime_argmax_or_topk_can_supply_semantic_winner_without_graph_scores": true,
+    "first_design_must_compare_dense_field_heads_low_rank_latent_readout_and_option_conditioned_shared_scorer": true,
+    "first_design_must_include_learning_credit_and_exploration_not_only_forward_decode": true,
+    "knowledge_packet_semantics_must_be_reviewed_if_24d_trace_stops_being_operation_codebook": true,
+    "no_shared_runtime_implementation_in_this_review": true,
+    "H128_transfer_G_selection_remain_hold": true
+  },
+  "review_contract_passed": 22,
+  "review_contract_total": 22,
+  "owner_audit": {
+    "ORDINARY_ACTION_POLICY": {
+      "existing": true,
+      "graph_owned_continuous_evidence": true,
+      "generic_categorical_discretization": true,
+      "physical_mask": true,
+      "covers_structured_target_or_argument_fields": false,
+      "decision": "POSITIVE_ARCHITECTURE_PATTERN_NOT_DIRECT_FIELD_OWNER"
+    },
+    "CURRENT_EXACT_OPERATION_TOKEN": {
+      "existing": true,
+      "pre_mask_hypothetical_action_identity": true,
+      "final_action_authority": false,
+      "dynamic_parameter_choice_without_literal_ports": false,
+      "decision": "PRESERVE_AS_LEGACY_CONTROL_BUT_NOT_ACCEPT_AS_ONLY_LONG_TERM_REPRESENTATION"
+    },
+    "OBJECTIVE_ITEM": {
+      "existing": true,
+      "persists_action_target_argument_outcome": true,
+      "current_graph_reads_candidate_context": false,
+      "creates_first_parameter_exploration": false,
+      "solves_identity_permuted_target_role": false,
+      "decision": "REUSE_PROVENANCE_MEMORY_NOT_SELECTION_OWNER"
+    },
+    "SIGNAL_TARGET_PROJECTION": {
+      "existing": true,
+      "current_profile_enabled": false,
+      "graph_scores_slots": true,
+      "one_port_per_node_sparse_geometry": true,
+      "signal_specific": true,
+      "decision": "MECHANICAL_PATTERN_ONLY_NOT_GENERAL_ACTION_PARAMETER_OWNER"
+    },
+    "SUBJECT_OBJECT_INTENT_SCORER": {
+      "existing": true,
+      "shared_slot_and_channel_scorer": true,
+      "subject_graph_owner": false,
+      "lifetime_learning_owner": false,
+      "decision": "MECHANICAL_PATTERN_ONLY_REUSE_WOULD_DUPLICATE_COGNITION_OWNER"
+    },
+    "FIXED_FIRST_PARTNER": {
+      "existing": true,
+      "evolvable": false,
+      "graph_owned": false,
+      "decision": "NOT_SOLUTION"
+    }
+  },
+  "route_comparison": {
+    "R0_KEEP_LITERAL_CODEBOOK_AND_SEARCH_MORE": {
+      "decision": "REJECT",
+      "reason": "v0.965 deep U0 and favorable random mixing already make same-geometry source searching low information value"
+    },
+    "R1_DROP_CANDIDATE_ACTION_AND_BIND_ONLY_AFTER_POLICY_SAMPLE": {
+      "decision": "REJECT_AS_COMPLETE_SOLUTION",
+      "reason": "candidate Action is redundant for final arbitration but still carries pre-mask hypothetical objective-fact identity; removing it alone also leaves four-way argument/target choice unresolved"
+    },
+    "R2_REUSE_OBJECTIVE_ITEM_ARGUMENT_DIRECTLY": {
+      "decision": "PARTIAL_ONLY",
+      "reason": "the item already persists parameter provenance, but current 86D graph does not receive candidate-context echo, and item continuation cannot create first exploration or identity-permuted role selection"
+    },
+    "R3_GENERALIZE_SIGNAL_TARGET_SPARSE_PORT_PROJECTION": {
+      "decision": "REJECT_AS_COMPLETE_SOLUTION",
+      "reason": "it remains one-port-per-node and therefore retains the same preformed-alternative geometry; it is also a disabled SIGNAL-specific physical owner"
+    },
+    "R4_REUSE_SUBJECT_OBJECT_INHERITED_SCORER": {
+      "decision": "REJECT",
+      "reason": "it is a separate inherited policy owner without SubjectGraph lifetime Learning; prior architecture explicitly rejects duplicating target-selection cognition this way"
+    },
+    "R5_SCALAR_INDEX_QUANTIZATION": {
+      "decision": "REJECT",
+      "reason": "mapping one scalar to a categorical coordinate would impose arbitrary ordinal geometry and make nearby numeric values an unjustified semantic prior"
+    },
+    "R6_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT": {
+      "decision": "ADMIT_DESIGN_ONLY",
+      "reason": "a general final-actuator readout can reuse the accepted continuous-evidence-to-discrete-choice pattern while keeping physical field masks/addresses explicit, without requiring internal task-entry one-hot codewords; exact representation, learning/credit and cost remain to be designed"
+    }
+  },
+  "architecture_findings": {
+    "necessary_boundary": "final physical Action/target/argument addressing is discrete and may expose fixed actuator field identities/masks",
+    "unnecessary_assumption_under_review": "internal cognition must first express exact-positive fixed semantic token ports for every parameter alternative",
+    "ordinary_action_precedent": "SubjectGraph contributes continuous additive Action potentials; existing policy owns masked categorical physical Action sampling",
+    "candidate_action_duality": "candidate Action is not final Action authority but remains meaningful for optional pre-mask hypothetical objective-fact evaluation",
+    "memory_boundary": "ObjectiveItem stores action/target/argument/outcome provenance but current 86D input intentionally does not re-expose candidate-context echo",
+    "missing_owner": "no current unified-SubjectGraph owner converts a role-neutral internal state into dynamically selectable bounded target/argument field choices without literal per-choice trace/output ports"
+  },
+  "decision": {
+    "mechanism_admission": "DESIGN_ONLY",
+    "selected_next": "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+    "shared_runtime_change_authorized": false,
+    "fresh_simulation_authorized": false,
+    "legacy_codebook_removed": false,
+    "H128_authorized": false
+  },
+  "claim_boundary": "Zero-Simulation source/architecture review. It supports a general representation gap: current structured parameter choices depend on a fixed exact-positive operation codebook even though ordinary Action already uses graph-owned continuous evidence plus a generic discrete physical selector. Existing ObjectiveItem, signal-target projection, fixed-first partner and subject-object scorer each cover only part of the problem and do not provide a unified graph-owned dynamic field owner. This review admits only a design comparison for a general structured operation-field readout; it does not select a decoder architecture, alter runtime, qualify E/F Learning, or authorize transfer/G/Selection.",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+  "canonical_sha256": "704aabe30f215a054fc264199e9bebeea67e5ff0ec3939a7683253cb51ca0791"
+}
