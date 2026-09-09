@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST",
+  "active_experiment_id": "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
   "next_experiment_ids": [
-    "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
+    "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -60030,13 +60030,14 @@
     {
       "id": "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
       "type": "IMPLEMENTATION",
-      "status": "PLANNED_DEFAULT_OFF_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_IMPLEMENTATION",
+      "status": "COMPLETE_SHARED_IMPLEMENTATION_FULL_VALIDATED_DEFAULT_OFF_ACCEPTED",
       "evidence_class": "ENGINEERING",
       "new_mechanism": true,
       "purpose": "Implement the admitted default-off whole-node typed final-actuator structured operation-field readout with conditional full-width storage, structural reference sampling and additive categorical causal credit while preserving Action authority, legacy hypothetical candidate semantics and 86D/24D/Knowledge compatibility.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md",
+      "source_doc": "docs/迭代/v0.970_structured_operation_field_readout工程实现.md",
       "context_docs": [
+        "docs/迭代/v0.970_structured_operation_field_readout工程实现.md",
         "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md",
         "studies/cognition_structured_operation_field_readout_admission_review_v1/review.json",
         "docs/迭代/v0.968_graph_owned_structured_operation_field_readout机械预检.md",
@@ -60066,15 +60067,37 @@
         "storage_schema_after": "se-subject-vm-storage-v16",
         "runtime_schema_before": "se-subject-vm-runtime-v31",
         "runtime_schema_after": "se-subject-vm-runtime-v32",
-        "default_on_authorized": false
+        "default_on_authorized": false,
+        "focused_adjacent_tests_passed": 51,
+        "disabled_payload_bytes_per_entity": 0,
+        "enabled_payload_bytes_per_entity": 768,
+        "field_rng_stream_id": 97,
+        "reference_descriptor_width": 6,
+        "enum_width": 5,
+        "scalar_width": 1,
+        "categorical_credit_additive_existing_owner": true,
+        "direct_scalar_specific_credit_admitted": false,
+        "readout_usage_option_count_accounting": true,
+        "bounded_full_complete": true,
+        "bounded_full_passed": true,
+        "bounded_full_core_files": 299,
+        "bounded_full_shards": 5,
+        "bounded_full_batches": "63/63",
+        "bounded_full_failed_batches": 0,
+        "bounded_full_timeouts": 0,
+        "bounded_full_source_fingerprint": "ee7715068e8e93f55f16a13c4da46d2ff351c944155d5f31c29eeab86d36a959",
+        "shared_engineering_accepted": true
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION-REVIEW"
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION-REVIEW",
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ENGINEERING"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned shared implementation under the v0.969 frozen admission contract; no shared runtime changes have occurred yet.",
-      "next_experiment_ids": [],
+      "result_summary": "0.292.0 default-off graph-owned structured operation-field readout is shared-engineering accepted after fresh bounded FULL 63/63 over 299 core files / 5 shards with zero failure/timeout. The implementation keeps one conditional 0/12 whole-node structural slab, storage v16/runtime v32, stable-ID-blind 6D REFERENCE scoring with structural canonical sampling, physical-valid ENUM, bounded SCALAR output, isolated stream97, existing ActionIntent/world settlement, additive Action+REFERENCE+ENUM causal eligibility, and observer-only usage/option-count accounting. Direct scalar-specific delayed Learning and H128/transfer/G/Selection remain unqualified.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST"
+      ],
       "mechanism_admission": {
         "unexplained_observation_evidence_ids": [
           "EVID-SUBJECT-NN-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION-REVIEW",
@@ -60082,6 +60105,52 @@
         ],
         "existing_mechanisms_inadequate_reason": "Existing target/argument final parameter owners still require literal per-option operation-token/slot paths to exist before Learning can choose among alternatives. Ordinary Action already demonstrates that graph evidence can stay continuous until a final categorical physical boundary, and v0.968 mechanically qualifies a general typed field replacement without per-option graph execution or task labels. The missing shared final-field owner therefore cannot be supplied by the current literal target/argument codebook without retaining the identified representation/search-geometry debt."
       }
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PLANNED_POST_IMPLEMENTATION_DONOR_REACQUISITION_BOUNDARY_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Reconcile the pre-readout exact8 E/F donor/H128 science with the now FULL-accepted typed final-field owner, separating reusable scientific contracts from literal-codebook apparatus that must be rebuilt before any new donor training.",
+      "parent_experiment_id": "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+      "source_doc": "docs/迭代/v0.970_structured_operation_field_readout工程实现.md",
+      "context_docs": [
+        "docs/迭代/v0.970_structured_operation_field_readout工程实现.md",
+        "studies/cognition_structured_operation_field_readout_shared_implementation_v1/full_validation.json",
+        "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md",
+        "docs/迭代/v0.870_post86d_conditional_EF_donor_representation_apparatus机械预检.md",
+        "docs/迭代/v0.871_post86d_conditional_EF_donor_panel_prereg_route_source-first审查.md",
+        "docs/迭代/v0.872_post86d_conditional_EF_donor_representation_panel预注册.md",
+        "docs/迭代/v0.875_conditional_EF_donor_representation_panel_v2预注册.md",
+        "docs/迭代/v0.876_conditional_EF_donor_representation_v2结果收口.md",
+        "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation/world-step during the source-first bridge review; do not execute H128.",
+        "Do not treat the old literal target/argument operation vocabulary as valid apparatus merely because the E/F science contract predates the new final-field owner.",
+        "Preserve reusable outcome-blind body nuisance, E/F responsibility semantics, hidden-assignment balance, complete source denominator and D typing only where they remain representation-owner independent.",
+        "Do not modify the accepted readout mechanism, tune its coefficients/mutation probabilities, or add task-specific role cues to make old donor fixtures fit.",
+        "Do not start transfer, G, fitness or Selection from engineering acceptance alone."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "simulation_step_calls_authorized": 0,
+        "source_first_only": true,
+        "h128_execution_authorized": false,
+        "fresh_seed_selection_authorized": false,
+        "shared_runtime_change_authorized": false,
+        "review_old_exact8_science_contract": true,
+        "review_old_literal_codebook_apparatus": true
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ENGINEERING"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned source-first bridge review only. It will decide what remains reusable from the old exact8 E/F/H128 donor science under the new final-field owner; no H128 or fresh scientific execution is authorized.",
+      "next_experiment_ids": []
     }
   ]
 }

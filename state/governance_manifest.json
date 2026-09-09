@@ -37,16 +37,16 @@
   ],
   "active_research_line": "SUBJECT-VM-GRAPH-OWNED-STRUCTURED-OPERATION-FIELD-READOUT",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST",
-    "status": "COMPLETE_DEFAULT_OFF_FULL_WIDTH_SHARED_IMPLEMENTATION_ADMITTED_CATEGORICAL_CREDIT_ONLY",
-    "purpose": "Freeze shared storage/heredity/RNG/credit/compatibility ownership and admit only the generic default-off full-width final-field implementation.",
-    "next_p0": "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
+    "id": "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+    "status": "COMPLETE_SHARED_IMPLEMENTATION_FULL_VALIDATED_DEFAULT_OFF_ACCEPTED",
+    "purpose": "Record 0.292.0/storage-v16/runtime-v32 structured final-field shared engineering acceptance while keeping donor reacquisition and downstream transfer/Selection separate.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST",
+  "active_experiment_id": "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
   "next_experiment_ids": [
-    "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
+    "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.970_structured_operation_field_readout工程实现.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -122,7 +122,8 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION"
+    "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION",
+    "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-IMPLEMENTATION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -293,9 +294,12 @@
       "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST",
       "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
       "PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
-      "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST"
+      "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST",
+      "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
     ],
     "context_docs": [
+      "studies/cognition_structured_operation_field_readout_shared_implementation_v1/full_validation.json",
+      "docs/迭代/v0.970_structured_operation_field_readout工程实现.md",
       "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md",
       "studies/cognition_structured_operation_field_readout_admission_review_v1/review.json",
       "docs/迭代/v0.968_graph_owned_structured_operation_field_readout机械预检.md",

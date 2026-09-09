@@ -34,7 +34,10 @@ from se.subject_vm.config import (
     strip_disabled_subject_vm_section,
     validate_subject_vm_config,
 )
-from se.subject_vm.policy_decision_eligibility import commit_sampled_policy_eligibility
+from se.subject_vm.policy_decision_eligibility import (
+    commit_policy_node_state_adjoint_eligibility,
+    commit_sampled_policy_eligibility,
+)
 from se.intents import build_intents
 from se.policy import PolicyDecision
 from se.subjects.control import ControllerKind
@@ -725,3 +728,46 @@ def test_canonical_decision_ancestry_rejects_controller_replacement_fail_closed(
     carrier = runtime.last_canonical_decision_causal_ancestry_batch
     assert carrier is not None
     assert carrier.size == 0
+
+
+def test_node_state_adjoint_component_adds_to_existing_causal_policy_eligibility() -> None:
+    storage = _ancestry_storage()
+    result = execute_activation(
+        storage,
+        rows=np.asarray([0], dtype=np.int32),
+        input_values=np.zeros((1, 16), dtype=np.float32),
+        tick=0,
+        output_width=8,
+        feedback_values=np.zeros(
+            (1, subject_vm_feedback_event_width(storage.cfg.feedback_ingress)), dtype=np.float32
+        ),
+        feedback_event_ids=np.asarray([0], dtype=np.uint64),
+        feedback_event_ticks=np.asarray([-1], dtype=np.int64),
+    )
+    assert result.policy_causal_trace is not None
+    action_batch = commit_sampled_policy_eligibility(
+        storage,
+        rows=np.asarray([0], dtype=np.int32),
+        sampled_actions=np.asarray([1], dtype=np.int16),
+        logits=result.action_potentials.copy(),
+        action_mask=np.ones((1, 8), dtype=bool),
+        temperature=1.0,
+        tick=0,
+        causal_trace=result.policy_causal_trace,
+    )
+    after_action_node = storage.node_policy_eligibility_value.copy()
+    after_action_edge = storage.edge_policy_eligibility_value.copy()
+    component = np.zeros((1, storage.node_capacity), dtype=np.float32)
+    component[0, 1] = np.float32(0.35)
+    field_batch = commit_policy_node_state_adjoint_eligibility(
+        storage, rows=np.asarray([0], dtype=np.int32),
+        node_state_adjoint=component, tick=0, causal_trace=result.policy_causal_trace,
+    )
+    assert action_batch.marked_causal_nodes[0] >= 2
+    assert field_batch.marked_causal_nodes[0] >= 1
+    assert field_batch.marked_causal_edges[0] >= 1
+    assert not np.array_equal(storage.node_policy_eligibility_value, after_action_node)
+    assert not np.array_equal(storage.edge_policy_eligibility_value, after_action_edge)
+    # The component is additive: it does not clear or replace the ordinary Action trace.
+    assert np.any(after_action_node != 0.0)
+    assert np.any(after_action_edge != 0.0)

@@ -34,6 +34,7 @@ class SubjectVMFounderInitializationAccounting:
     feedback_path_initializations: int = 0
     node_eligibility_initializations: int = 0
     edge_eligibility_initializations: int = 0
+    structured_operation_field_initializations: int = 0
 
 
 def _founder_identity_seed(*, run_seed: int, entity_id: int, subject_id: int) -> int:
@@ -140,6 +141,9 @@ def initialize_founder_structures(
         feedback_path_initializations=int(feedback.port_mutations),
         node_eligibility_initializations=int(plasticity.node_eligibility_mutations),
         edge_eligibility_initializations=int(plasticity.edge_eligibility_mutations),
+        structured_operation_field_initializations=int(
+            topology.node_structured_operation_field_readout_mutations
+        ),
     )
 
 

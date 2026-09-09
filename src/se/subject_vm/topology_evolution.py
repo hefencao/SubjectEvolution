@@ -59,6 +59,7 @@ class SubjectVMTopologyEvolutionAccounting:
     node_trace_mutations: int = 0
     node_output_mutations: int = 0
     node_modulation_mutations: int = 0
+    node_structured_operation_field_readout_mutations: int = 0
     node_retention_mutations: int = 0
     edge_expression_mutations: int = 0
     edge_routing_mutations: int = 0

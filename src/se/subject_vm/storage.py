@@ -11,6 +11,7 @@ from .config import (
     SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
+    SUBJECT_VM_STRUCTURED_OPERATION_FIELD_COEFFICIENT_WIDTH,
     SUBJECT_VM_FEEDBACK_ACTION_WIDTH,
     subject_vm_feedback_event_width,
     SUBJECT_VM_MODULATION_FACT_WIDTH,
@@ -42,7 +43,8 @@ STORAGE_SCHEMA_V11 = "se-subject-vm-storage-v11"
 STORAGE_SCHEMA_V12 = "se-subject-vm-storage-v12"
 STORAGE_SCHEMA_V13 = "se-subject-vm-storage-v13"
 STORAGE_SCHEMA_V14 = "se-subject-vm-storage-v14"
-STORAGE_SCHEMA = "se-subject-vm-storage-v15"
+STORAGE_SCHEMA_V15 = "se-subject-vm-storage-v15"
+STORAGE_SCHEMA = "se-subject-vm-storage-v16"
 ACTIVATION_PHASE_MASK = np.uint8(1)
 LOCAL_ELIGIBILITY_FLAG = np.uint8(1)
 SUPPORTED_PLASTICITY_FLAGS = np.uint8(LOCAL_ELIGIBILITY_FLAG)
@@ -106,6 +108,14 @@ class SubjectVMStorage:
         # the node participates in ordinary computation but does not own the
         # explicit modulation readout.
         self.node_modulation_gate = np.zeros((e, n), dtype=np.float32)
+        structured_width = (
+            SUBJECT_VM_STRUCTURED_OPERATION_FIELD_COEFFICIENT_WIDTH
+            if cfg.structured_operation_field_readout.enabled
+            else 0
+        )
+        self.node_structured_operation_field_readout_coeff = np.zeros(
+            (e, n, structured_width), dtype=np.float32
+        )
         self.node_trace_port = np.full((e, n), -1, dtype=np.int16)
         self.node_trace_gate = np.zeros((e, n), dtype=np.float32)
         self.node_signal_port = np.full((e, n), -1, dtype=np.int16)
@@ -243,6 +253,7 @@ class SubjectVMStorage:
         self.node_output_port[rows] = -1
         self.node_output_gate[rows] = 0.0
         self.node_modulation_gate[rows] = 0.0
+        self.node_structured_operation_field_readout_coeff[rows] = 0.0
         self.node_trace_port[rows] = -1
         self.node_trace_gate[rows] = 0.0
         self.node_signal_port[rows] = -1
@@ -349,6 +360,7 @@ class SubjectVMStorage:
             "node_output_port",
             "node_output_gate",
             "node_modulation_gate",
+            "node_structured_operation_field_readout_coeff",
             "node_trace_port",
             "node_trace_gate",
             "node_signal_port",
@@ -485,6 +497,7 @@ class SubjectVMStorage:
         insertion = names.index("node_recall_port")
         return names[:insertion] + (
             "node_modulation_gate",
+            "node_structured_operation_field_readout_coeff",
             "node_epistemic_query_port",
             "node_epistemic_query_gate",
             "node_epistemic_request_gate",
@@ -533,11 +546,18 @@ class SubjectVMStorage:
     ) -> "SubjectVMStorage":
         schema = payload.get("schema")
         if schema not in {
-            STORAGE_SCHEMA, STORAGE_SCHEMA_V14, STORAGE_SCHEMA_V13, STORAGE_SCHEMA_V12, STORAGE_SCHEMA_V11, STORAGE_SCHEMA_V10, STORAGE_SCHEMA_V9, STORAGE_SCHEMA_V8, STORAGE_SCHEMA_V7, STORAGE_SCHEMA_V6, STORAGE_SCHEMA_V5, STORAGE_SCHEMA_V4, STORAGE_SCHEMA_V3, STORAGE_SCHEMA_V2, STORAGE_SCHEMA_V1
+            STORAGE_SCHEMA, STORAGE_SCHEMA_V15, STORAGE_SCHEMA_V14, STORAGE_SCHEMA_V13, STORAGE_SCHEMA_V12, STORAGE_SCHEMA_V11, STORAGE_SCHEMA_V10, STORAGE_SCHEMA_V9, STORAGE_SCHEMA_V8, STORAGE_SCHEMA_V7, STORAGE_SCHEMA_V6, STORAGE_SCHEMA_V5, STORAGE_SCHEMA_V4, STORAGE_SCHEMA_V3, STORAGE_SCHEMA_V2, STORAGE_SCHEMA_V1
         }:
             raise ValueError("unsupported subject_vm storage snapshot schema")
         if schema == STORAGE_SCHEMA_V1 and cfg.activation_enabled:
             raise ValueError("active subject_vm cannot restore a Stage-1 storage payload")
+        if (
+            schema != STORAGE_SCHEMA
+            and cfg.structured_operation_field_readout.enabled
+        ):
+            raise ValueError(
+                "enabled structured operation field readout requires a v16 checkpoint carrying hereditary coefficients"
+            )
         result = cls(cfg, entity_capacity)
         expected = (
             result.entity_capacity,
@@ -599,6 +619,12 @@ class SubjectVMStorage:
                 "edge_policy_eligibility_value", "edge_policy_eligibility_fast_value",
                 "edge_policy_eligibility_age",
             })
+        elif schema == STORAGE_SCHEMA_V15:
+            names = tuple(
+                name
+                for name in result.snapshot_array_names()
+                if name != "node_structured_operation_field_readout_coeff"
+            )
         elif schema == STORAGE_SCHEMA_V13:
             names = tuple(name for name in result.snapshot_array_names() if name not in {
                 "node_prediction_port", "node_prediction_gate",
@@ -610,10 +636,16 @@ class SubjectVMStorage:
             })
         else:
             names = result.snapshot_array_names()
-        if schema not in {STORAGE_SCHEMA, STORAGE_SCHEMA_V14, STORAGE_SCHEMA_V13}:
+        if schema not in {STORAGE_SCHEMA, STORAGE_SCHEMA_V15, STORAGE_SCHEMA_V14, STORAGE_SCHEMA_V13}:
             names = tuple(name for name in names if name != "node_modulation_gate")
-        if schema not in {STORAGE_SCHEMA, STORAGE_SCHEMA_V14}:
+        if schema not in {STORAGE_SCHEMA, STORAGE_SCHEMA_V15, STORAGE_SCHEMA_V14}:
             names = tuple(name for name in names if name not in {"node_prediction_port", "node_prediction_gate"})
+        if schema != STORAGE_SCHEMA:
+            names = tuple(
+                name
+                for name in names
+                if name != "node_structured_operation_field_readout_coeff"
+            )
         for name in names:
             if name not in arrays:
                 raise ValueError(f"subject_vm checkpoint is missing array {name}")
@@ -1092,6 +1124,19 @@ class SubjectVMStorage:
             raise ValueError("disabled subject_vm prediction cannot retain prediction readout structure")
 
     def validate_internal(self) -> None:
+        expected_structured_width = (
+            SUBJECT_VM_STRUCTURED_OPERATION_FIELD_COEFFICIENT_WIDTH
+            if self.cfg.structured_operation_field_readout.enabled
+            else 0
+        )
+        if self.node_structured_operation_field_readout_coeff.shape != (
+            self.entity_capacity,
+            self.node_capacity,
+            expected_structured_width,
+        ):
+            raise ValueError("subject_vm structured operation field coefficient shape drifted")
+        if np.any(~np.isfinite(self.node_structured_operation_field_readout_coeff)):
+            raise ValueError("subject_vm structured operation field coefficients must be finite")
         occupied = self.occupied
         if np.any(self.owner_entity_id[occupied] == 0) or np.any(
             self.owner_subject_id[occupied] == 0
@@ -1274,6 +1319,7 @@ __all__ = [
     "STORAGE_SCHEMA_V12",
     "STORAGE_SCHEMA_V13",
     "STORAGE_SCHEMA_V14",
+    "STORAGE_SCHEMA_V15",
     "SUPPORTED_OPERATOR_IDS",
     "SubjectVMRegionUsage",
     "SubjectVMStorage",

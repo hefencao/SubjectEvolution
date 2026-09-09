@@ -230,6 +230,7 @@ def test_disabled_founder_initialization_keeps_true_empty_u0() -> None:
         "feedback_path_initializations": 0,
         "node_eligibility_initializations": 0,
         "edge_eligibility_initializations": 0,
+        "structured_operation_field_initializations": 0,
     }
 
 

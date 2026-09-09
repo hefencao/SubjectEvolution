@@ -231,6 +231,7 @@ def _neutralize_node(storage: SubjectVMStorage, *, row: int, node: int) -> int:
     storage.node_learned_bias_delta[row, node] = np.float32(0.0)
     storage.node_retention[row, node] = np.float32(0.0)
     storage.node_modulation_gate[row, node] = np.float32(0.0)
+    storage.node_structured_operation_field_readout_coeff[row, node] = np.float32(0.0)
     for port_name, gate_name in (
         ("node_input_port", "node_input_gate"),
         ("node_output_port", "node_output_gate"),

@@ -198,6 +198,15 @@ SUBJECT_VM_SIGNAL_TARGET_PROJECTION_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_SIGNAL_TARGET_PROJECTION_EVOLUTION_SCHEMA = "bounded-heritable-signal-target-projection-v1"
 SUBJECT_VM_SIGNAL_TARGET_PROJECTION_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_SIGNAL_TARGET_PROJECTION_PHYSICAL_COST_SCHEMA = "signal-target-projection-physical-energy-v1"
+SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SCHEMA = "graph-owned-typed-descriptor-field-readout-v1"
+SUBJECT_VM_STRUCTURED_OPERATION_FIELD_ENUM_WIDTH = 5
+SUBJECT_VM_STRUCTURED_OPERATION_FIELD_REFERENCE_WIDTH = 6
+SUBJECT_VM_STRUCTURED_OPERATION_FIELD_COEFFICIENT_WIDTH = (
+    SUBJECT_VM_STRUCTURED_OPERATION_FIELD_ENUM_WIDTH
+    + SUBJECT_VM_STRUCTURED_OPERATION_FIELD_REFERENCE_WIDTH
+    + 1
+)
 SUBJECT_VM_PREDICTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_PREDICTION_SCHEMA = "objective-fact-fixed-topology-prediction-v1"
 SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA = "disabled"
@@ -1260,6 +1269,15 @@ class SubjectVMSignalTargetProjectionConfig:
 
 
 @dataclass(frozen=True)
+class SubjectVMStructuredOperationFieldReadoutConfig:
+    """Default-off typed final-actuator field readout owned by SubjectGraph nodes."""
+
+    schema: str = SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DISABLED_SCHEMA
+    enabled: bool = False
+    scalar_clip: float = 0.0
+
+
+@dataclass(frozen=True)
 class SubjectVMPredictionConfig:
     """P1/G0 value-free fixed-topology Objective-Fact prediction contract."""
 
@@ -1320,6 +1338,7 @@ class SubjectVMTopologyEvolutionConfig:
     node_trace_probability: float = 0.0
     node_output_probability: float = 0.0
     node_modulation_probability: float = 0.0
+    node_structured_operation_field_readout_probability: float = 0.0
     node_retention_probability: float = 0.0
     retention_mutation_std: float = 0.0
     retention_min: float = 0.0
@@ -1419,6 +1438,7 @@ class SubjectVMConfig:
     signal_projection: SubjectVMSignalProjectionConfig = SubjectVMSignalProjectionConfig()
     epistemic_readback: SubjectVMEpistemicReadbackConfig = SubjectVMEpistemicReadbackConfig()
     signal_target_projection: SubjectVMSignalTargetProjectionConfig = SubjectVMSignalTargetProjectionConfig()
+    structured_operation_field_readout: SubjectVMStructuredOperationFieldReadoutConfig = SubjectVMStructuredOperationFieldReadoutConfig()
     prediction: SubjectVMPredictionConfig = SubjectVMPredictionConfig()
 
     @property
@@ -2580,7 +2600,8 @@ def _load_topology_evolution_config(raw: Any) -> SubjectVMTopologyEvolutionConfi
         "bias_mutation_std", "bias_min", "bias_max",
         "node_input_probability", "node_input_address_mutation_schema", "node_input_disable_probability", "node_input_presence_probability",
         "node_trace_probability", "node_output_probability",
-        "node_modulation_probability", "node_retention_probability",
+        "node_modulation_probability", "node_structured_operation_field_readout_probability",
+        "node_retention_probability",
         "retention_mutation_std", "retention_min", "retention_max",
         "edge_expression_probability", "edge_routing_probability",
         "edge_parameter_probability", "gate_mutation_std", "gate_min", "gate_max",
@@ -2613,6 +2634,9 @@ def _load_topology_evolution_config(raw: Any) -> SubjectVMTopologyEvolutionConfi
         node_trace_probability=float(raw.get("node_trace_probability", 0.0)),
         node_output_probability=float(raw.get("node_output_probability", 0.0)),
         node_modulation_probability=float(raw.get("node_modulation_probability", 0.0)),
+        node_structured_operation_field_readout_probability=float(
+            raw.get("node_structured_operation_field_readout_probability", 0.0)
+        ),
         node_retention_probability=float(raw.get("node_retention_probability", 0.0)),
         retention_mutation_std=float(raw.get("retention_mutation_std", 0.0)),
         retention_min=float(raw.get("retention_min", 0.0)),
@@ -2633,6 +2657,30 @@ def _load_topology_evolution_config(raw: Any) -> SubjectVMTopologyEvolutionConfi
         birth_mutation_base_cost_units=int(raw.get("birth_mutation_base_cost_units", 0)),
         birth_mutation_per_field_cost_units=int(raw.get("birth_mutation_per_field_cost_units", 0)),
         physical_cost=_load_topology_physical_cost_config(raw.get("physical_cost")),
+    )
+
+
+def _load_structured_operation_field_readout_config(
+    raw: Any,
+) -> SubjectVMStructuredOperationFieldReadoutConfig:
+    if raw is None:
+        return SubjectVMStructuredOperationFieldReadoutConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.structured_operation_field_readout must be an object")
+    allowed = {"schema", "enabled", "scalar_clip"}
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(
+            f"unknown subject_vm.structured_operation_field_readout fields: {unknown}"
+        )
+    return SubjectVMStructuredOperationFieldReadoutConfig(
+        schema=str(
+            raw.get(
+                "schema", SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DISABLED_SCHEMA
+            )
+        ),
+        enabled=bool(raw.get("enabled", False)),
+        scalar_clip=float(raw.get("scalar_clip", 0.0)),
     )
 
 
@@ -2779,6 +2827,7 @@ def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
         "signal_projection",
         "epistemic_readback",
         "signal_target_projection",
+        "structured_operation_field_readout",
         "prediction",
     }
     unknown = sorted(set(raw) - allowed)
@@ -2837,6 +2886,9 @@ def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
         signal_projection=_load_signal_projection_config(raw.get("signal_projection")),
         epistemic_readback=_load_epistemic_readback_config(raw.get("epistemic_readback")),
         signal_target_projection=_load_signal_target_projection_config(raw.get("signal_target_projection")),
+        structured_operation_field_readout=_load_structured_operation_field_readout_config(
+            raw.get("structured_operation_field_readout")
+        ),
         prediction=_load_prediction_config(raw.get("prediction")),
     )
     validate_subject_vm_config(cfg)
@@ -3792,7 +3844,8 @@ def _validate_topology_evolution(cfg: SubjectVMTopologyEvolutionConfig, *, subje
         "mutation_probability", "node_expression_probability", "node_operator_probability",
         "node_phase_probability", "node_period_probability", "node_bias_probability",
         "node_input_probability", "node_input_presence_probability", "node_trace_probability", "node_output_probability",
-        "node_modulation_probability", "node_retention_probability",
+        "node_modulation_probability", "node_structured_operation_field_readout_probability",
+        "node_retention_probability",
         "edge_expression_probability", "edge_routing_probability", "edge_parameter_probability",
     ):
         value = float(getattr(cfg, name))
@@ -3821,6 +3874,11 @@ def _validate_topology_evolution(cfg: SubjectVMTopologyEvolutionConfig, *, subje
     if float(cfg.node_trace_probability) > 0.0:
         if not subject_vm.trace_enabled or int(subject_vm.trace.token_width) <= 0:
             raise ValueError("subject_vm topology node trace mutation requires an enabled trace token surface")
+    if float(cfg.node_structured_operation_field_readout_probability) > 0.0:
+        if not subject_vm.structured_operation_field_readout.enabled:
+            raise ValueError(
+                "subject_vm topology structured-field coefficient mutation requires enabled structured operation field readout"
+            )
     period_probability = float(cfg.node_period_probability)
     if period_probability > 0.0:
         if not 2 <= int(cfg.max_activation_period) <= 65535:
@@ -4270,6 +4328,44 @@ def _validate_disabled_signal_target_projection(cfg: SubjectVMSignalTargetProjec
         raise ValueError("disabled subject_vm signal target projection requires exact defaults")
 
 
+def _validate_structured_operation_field_readout(
+    cfg: SubjectVMStructuredOperationFieldReadoutConfig, *, subject_vm: SubjectVMConfig
+) -> None:
+    if (
+        cfg.schema != SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SCHEMA
+        or not cfg.enabled
+    ):
+        raise ValueError(
+            "enabled structured operation field readout requires the approved schema"
+        )
+    if not np.isfinite(cfg.scalar_clip) or not 0.0 < float(cfg.scalar_clip) <= 64.0:
+        raise ValueError("structured operation field scalar_clip must be in (0, 64]")
+    if not subject_vm.entity_relation_working_set_enabled:
+        raise ValueError(
+            "structured operation field readout requires entity/relation working-set facts"
+        )
+    if not 1 <= int(subject_vm.activation.entity_reference_capacity) <= 5:
+        raise ValueError(
+            "structured operation field readout entity reference capacity must be in [1, 5]"
+        )
+    if (
+        subject_vm.eligibility.policy_decision_schema
+        != SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA
+    ):
+        raise ValueError(
+            "structured operation field readout requires sampled-policy causal ancestry eligibility"
+        )
+
+
+def _validate_disabled_structured_operation_field_readout(
+    cfg: SubjectVMStructuredOperationFieldReadoutConfig,
+) -> None:
+    if cfg != SubjectVMStructuredOperationFieldReadoutConfig():
+        raise ValueError(
+            "disabled structured operation field readout requires exact defaults"
+        )
+
+
 def _validate_prediction(cfg: SubjectVMPredictionConfig) -> None:
     if cfg.schema != SUBJECT_VM_PREDICTION_SCHEMA or not cfg.enabled:
         raise ValueError("enabled subject_vm prediction requires the P1 prediction schema")
@@ -4405,6 +4501,14 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
                 raise ValueError("signal target projection requires active Subject VM graph execution")
         else:
             _validate_disabled_signal_target_projection(cfg.signal_target_projection)
+        if cfg.structured_operation_field_readout.enabled:
+            _validate_structured_operation_field_readout(
+                cfg.structured_operation_field_readout, subject_vm=cfg
+            )
+        else:
+            _validate_disabled_structured_operation_field_readout(
+                cfg.structured_operation_field_readout
+            )
         if cfg.prediction.enabled:
             _validate_prediction(cfg.prediction)
             if not cfg.activation_enabled:
@@ -4592,6 +4696,9 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
     _validate_disabled_signal_projection(cfg.signal_projection)
     _validate_disabled_epistemic_readback(cfg.epistemic_readback)
     _validate_disabled_signal_target_projection(cfg.signal_target_projection)
+    _validate_disabled_structured_operation_field_readout(
+        cfg.structured_operation_field_readout
+    )
     _validate_disabled_prediction(cfg.prediction)
 
 
@@ -4972,6 +5079,7 @@ def _disabled_topology_evolution_payload(value: Any) -> bool:
         and float(value.get("node_trace_probability", 0.0)) == 0.0
         and float(value.get("node_output_probability", 0.0)) == 0.0
         and float(value.get("node_modulation_probability", 0.0)) == 0.0
+        and float(value.get("node_structured_operation_field_readout_probability", 0.0)) == 0.0
         and float(value.get("node_retention_probability", 0.0)) == 0.0
         and float(value.get("retention_mutation_std", 0.0)) == 0.0
         and float(value.get("retention_min", 0.0)) == 0.0
@@ -5272,6 +5380,18 @@ def _disabled_signal_target_projection_payload(value: Any) -> bool:
         and int(value.get("max_active_paths", 0)) == 0
         and evolution_disabled
         and physical_disabled
+    )
+
+
+def _disabled_structured_operation_field_readout_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    return (
+        isinstance(value, Mapping)
+        and value.get("schema")
+        == SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DISABLED_SCHEMA
+        and value.get("enabled") is False
+        and float(value.get("scalar_clip", 0.0)) == 0.0
     )
 
 
@@ -5596,6 +5716,10 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
         section.get("signal_target_projection")
     ):
         section.pop("signal_target_projection", None)
+    if isinstance(section, dict) and _disabled_structured_operation_field_readout_payload(
+        section.get("structured_operation_field_readout")
+    ):
+        section.pop("structured_operation_field_readout", None)
     if isinstance(section, dict) and _disabled_prediction_payload(section.get("prediction")):
         section.pop("prediction", None)
     if (
@@ -5773,6 +5897,11 @@ __all__ = [
     "SUBJECT_VM_SIGNAL_TARGET_PROJECTION_EVOLUTION_SCHEMA",
     "SUBJECT_VM_SIGNAL_TARGET_PROJECTION_PHYSICAL_COST_DISABLED_SCHEMA",
     "SUBJECT_VM_SIGNAL_TARGET_PROJECTION_PHYSICAL_COST_SCHEMA",
+    "SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DISABLED_SCHEMA",
+    "SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SCHEMA",
+    "SUBJECT_VM_STRUCTURED_OPERATION_FIELD_ENUM_WIDTH",
+    "SUBJECT_VM_STRUCTURED_OPERATION_FIELD_REFERENCE_WIDTH",
+    "SUBJECT_VM_STRUCTURED_OPERATION_FIELD_COEFFICIENT_WIDTH",
     "SUBJECT_VM_PREDICTION_DISABLED_SCHEMA",
     "SUBJECT_VM_PREDICTION_SCHEMA",
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_CONTENT_MODES",
@@ -5786,6 +5915,7 @@ __all__ = [
     "SubjectVMGenomeOrganizationPlaneConfig",
     "SubjectVMGenomeOrganizationMutationConfig",
     "SubjectVMPredictionConfig",
+    "SubjectVMStructuredOperationFieldReadoutConfig",
     "SubjectVMModulationConfig",
     "SubjectVMEligibilityConfig",
     "SubjectVMRegionConfig",

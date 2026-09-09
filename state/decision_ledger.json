@@ -10827,6 +10827,18 @@
         "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION-REVIEW"
       ],
       "next_p0": "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-IMPLEMENTATION",
+      "experiment_id": "IMPLEMENT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+      "status": "SHARED_IMPLEMENTATION_FULL_VALIDATED_DEFAULT_OFF_ACCEPTED_DONOR_REACQUISITION_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.970_structured_operation_field_readout工程实现.md",
+      "decision": "Accept the 0.292.0 default-off structured operation-field readout as shared engineering after fresh bounded FULL 63/63 over 299 core files / 5 shards with zero failure/timeout. Preserve the v0.969 semantic contract: whole-node 0/12 slab, storage v16/runtime v32, stable-ID-blind REFERENCE score with structural canonical sampling, physical-valid ENUM, bounded SCALAR, existing Action/world authority and additive categorical causal credit. Keep direct scalar-specific delayed Learning unqualified. Next perform a zero-Simulation source-first bridge review before deciding whether any old exact8 E/F/H128 apparatus can be reused.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION",
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ENGINEERING"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST"
     }
   ]
 }

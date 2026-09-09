@@ -89,7 +89,13 @@ from .feedback_plasticity import (
 )
 from .policy_decision_eligibility import (
     SubjectVMPolicyDecisionEligibilityBatch,
+    SubjectVMPolicyNodeStateAdjointEligibilityBatch,
+    commit_policy_node_state_adjoint_eligibility,
     commit_sampled_policy_eligibility,
+)
+from .structured_operation_field_readout import (
+    SubjectVMStructuredOperationFieldReadoutAccounting,
+    SubjectVMStructuredOperationFieldReadoutBatch,
 )
 from .prediction import (
     SubjectVMPredictionAccounting,
@@ -208,7 +214,8 @@ RUNTIME_SCHEMA_V27 = "se-subject-vm-runtime-v27"
 RUNTIME_SCHEMA_V28 = "se-subject-vm-runtime-v28"
 RUNTIME_SCHEMA_V29 = "se-subject-vm-runtime-v29"
 RUNTIME_SCHEMA_V30 = "se-subject-vm-runtime-v30"
-RUNTIME_SCHEMA = "se-subject-vm-runtime-v31"
+RUNTIME_SCHEMA_V31 = "se-subject-vm-runtime-v31"
+RUNTIME_SCHEMA = "se-subject-vm-runtime-v32"
 
 _EMISSION_CREDIT_SCHEDULING_ACCOUNTING_DEFAULTS = {
     "matched": 0,
@@ -764,6 +771,7 @@ class SubjectVMRuntime:
         signal_projection_accounting: SubjectVMSignalProjectionAccounting | None = None,
         epistemic_readback_accounting: SubjectVMEpistemicReadbackAccounting | None = None,
         signal_target_projection_accounting: SubjectVMSignalTargetProjectionAccounting | None = None,
+        structured_operation_field_readout_accounting: SubjectVMStructuredOperationFieldReadoutAccounting | None = None,
         prediction_accounting: SubjectVMPredictionAccounting | None = None,
         staged_candidate_residuals: SubjectVMCandidateResidualBatch | None = None,
         last_staged_candidate_residuals: SubjectVMCandidateResidualBatch | None = None,
@@ -883,6 +891,10 @@ class SubjectVMRuntime:
         self.signal_target_projection_accounting = (
             signal_target_projection_accounting or SubjectVMSignalTargetProjectionAccounting()
         )
+        self.structured_operation_field_readout_accounting = (
+            structured_operation_field_readout_accounting
+            or SubjectVMStructuredOperationFieldReadoutAccounting()
+        )
         self.prediction_accounting = prediction_accounting or SubjectVMPredictionAccounting()
         self.last_signal_target_projection_batch: SubjectVMSignalTargetProjectionBatch | None = None
         self.last_prediction_settlement_batch: SubjectVMPredictionSettlementBatch | None = None
@@ -912,6 +924,18 @@ class SubjectVMRuntime:
         self.last_feedback_plasticity_batch: SubjectVMFeedbackPlasticityBatch | None = None
         self.last_policy_decision_eligibility_batch: (
             SubjectVMPolicyDecisionEligibilityBatch | None
+        ) = None
+        self.last_structured_operation_field_readout_batch: (
+            SubjectVMStructuredOperationFieldReadoutBatch | None
+        ) = None
+        self.last_structured_operation_field_target_eligibility_batch: (
+            SubjectVMPolicyNodeStateAdjointEligibilityBatch | None
+        ) = None
+        self.last_structured_operation_field_argument_eligibility_batch: (
+            SubjectVMPolicyNodeStateAdjointEligibilityBatch | None
+        ) = None
+        self.last_structured_operation_field_working_set: (
+            SubjectVMEntityRelationWorkingSetView | None
         ) = None
         self.last_canonical_decision_causal_ancestry_batch: (
             SubjectVMCanonicalDecisionCausalAncestryBatch | None
@@ -1778,6 +1802,10 @@ class SubjectVMRuntime:
                 SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
             }
         )
+
+    @property
+    def structured_operation_field_readout_enabled(self) -> bool:
+        return bool(self.cfg.structured_operation_field_readout.enabled)
 
     @property
     def interaction_event_reception_carrier_schema(self) -> str:
@@ -3460,6 +3488,7 @@ class SubjectVMRuntime:
         action_mask: np.ndarray,
         temperature: float,
         tick: int,
+        retain_causal_trace: bool = False,
     ) -> SubjectVMPolicyDecisionEligibilityBatch | None:
         """Commit post-sample causal eligibility for the ordinary policy event.
 
@@ -3482,8 +3511,31 @@ class SubjectVMRuntime:
             tick=int(tick),
             causal_trace=self._pending_policy_causal_trace,
         )
-        self._pending_policy_causal_trace = None
+        if not retain_causal_trace:
+            self._pending_policy_causal_trace = None
         self.last_policy_decision_eligibility_batch = batch
+        return batch
+
+    def commit_policy_node_state_adjoint_eligibility(
+        self,
+        *,
+        rows: np.ndarray,
+        node_state_adjoint: np.ndarray,
+        tick: int,
+        consume_causal_trace: bool,
+    ) -> SubjectVMPolicyNodeStateAdjointEligibilityBatch:
+        """Add one typed categorical field component to existing decision eligibility."""
+        if not self.structured_operation_field_readout_enabled or self.storage is None:
+            raise RuntimeError("structured operation field eligibility is not enabled")
+        batch = commit_policy_node_state_adjoint_eligibility(
+            self.storage,
+            rows=np.asarray(rows, dtype=np.int32),
+            node_state_adjoint=np.asarray(node_state_adjoint, dtype=np.float32),
+            tick=int(tick),
+            causal_trace=self._pending_policy_causal_trace,
+        )
+        if consume_causal_trace:
+            self._pending_policy_causal_trace = None
         return batch
 
     def _auto_bind_emission_credit(self, batch: SubjectVMObjectiveEventBatch) -> None:
@@ -4734,6 +4786,9 @@ class SubjectVMRuntime:
             "signal_projection_accounting": asdict(self.signal_projection_accounting),
             "epistemic_readback_accounting": asdict(self.epistemic_readback_accounting),
             "signal_target_projection_accounting": asdict(self.signal_target_projection_accounting),
+            "structured_operation_field_readout_accounting": asdict(
+                self.structured_operation_field_readout_accounting
+            ),
             "prediction_accounting": asdict(self.prediction_accounting),
             "carried_recall_request_pending": self.carried_recall_request is not None,
             "candidate_residual_pending": _candidate_residual_snapshot(
@@ -4827,6 +4882,7 @@ class SubjectVMRuntime:
         schema = payload.get("schema")
         if schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V31,
             RUNTIME_SCHEMA_V30,
             RUNTIME_SCHEMA_V29,
             RUNTIME_SCHEMA_V28,
@@ -4859,9 +4915,13 @@ class SubjectVMRuntime:
             RUNTIME_SCHEMA_V1,
         }:
             raise ValueError("unsupported subject_vm runtime checkpoint schema")
-        if cfg.genome_organization.enabled and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V30, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28}:
+        if cfg.genome_organization.enabled and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V31, RUNTIME_SCHEMA_V30, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28}:
             raise ValueError(
                 "enabled subject_vm genome organization requires a checkpoint carrying hereditary relation state"
+            )
+        if cfg.structured_operation_field_readout.enabled and schema != RUNTIME_SCHEMA:
+            raise ValueError(
+                "enabled structured operation field readout requires a v32 runtime checkpoint carrying hereditary field coefficients"
             )
         if schema == RUNTIME_SCHEMA_V1 and cfg.activation_enabled:
             raise ValueError("active subject_vm cannot restore Stage-1 runtime state")
@@ -4895,6 +4955,7 @@ class SubjectVMRuntime:
             cfg.thought_event_enabled
             and schema not in {
                 RUNTIME_SCHEMA,
+                RUNTIME_SCHEMA_V31,
                 RUNTIME_SCHEMA_V30,
                 RUNTIME_SCHEMA_V28,
                 RUNTIME_SCHEMA_V26,
@@ -4911,6 +4972,7 @@ class SubjectVMRuntime:
         )
         compatibility_empty_prediction = cfg.prediction.enabled and schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V31,
             RUNTIME_SCHEMA_V30,
             RUNTIME_SCHEMA_V29,
             RUNTIME_SCHEMA_V28,
@@ -4924,7 +4986,7 @@ class SubjectVMRuntime:
         }
         compatibility_empty_entity_relation_working_set = (
             cfg.entity_relation_working_set_enabled
-            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V30, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25, RUNTIME_SCHEMA_V24, RUNTIME_SCHEMA_V23}
+            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V31, RUNTIME_SCHEMA_V30, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25, RUNTIME_SCHEMA_V24, RUNTIME_SCHEMA_V23}
         )
         if schema == RUNTIME_SCHEMA_V1:
             expected_contract = STAGE1_DEVICE_CONTRACT.schema
@@ -5000,9 +5062,16 @@ class SubjectVMRuntime:
                 for key, default in asdict(SubjectVMActivationAccounting()).items()
             }
         )
-        if schema == RUNTIME_SCHEMA and "founder_initialization_accounting" not in payload:
+        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V31} and "founder_initialization_accounting" not in payload:
             raise ValueError(
                 "current subject_vm runtime checkpoint is missing founder_initialization_accounting"
+            )
+        if (
+            schema == RUNTIME_SCHEMA
+            and "structured_operation_field_readout_accounting" not in payload
+        ):
+            raise ValueError(
+                "current subject_vm runtime checkpoint is missing structured_operation_field_readout_accounting"
             )
         founder_initialization_raw = payload.get("founder_initialization_accounting", {})
         founder_initialization_accounting = SubjectVMFounderInitializationAccounting(
@@ -5078,7 +5147,7 @@ class SubjectVMRuntime:
         if (
             cfg.feedback_plasticity.emission_carrier_lifecycle_schema
             == SUBJECT_VM_EMISSION_CREDIT_LIFECYCLE_SCHEMA
-            and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V30, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25, RUNTIME_SCHEMA_V24}
+            and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V31, RUNTIME_SCHEMA_V30, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25, RUNTIME_SCHEMA_V24}
         ):
             pending_payload = payload.get("emission_carrier_lifecycle_pending")
             if pending_payload is not None:
@@ -5091,7 +5160,7 @@ class SubjectVMRuntime:
                 )
         staged_candidate_residuals = None
         last_staged_candidate_residuals = None
-        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V30, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25}:
+        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V31, RUNTIME_SCHEMA_V30, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26, RUNTIME_SCHEMA_V25}:
             for field_name in (
                 "candidate_residual_pending",
                 "candidate_residual_last_staged",
@@ -5112,7 +5181,7 @@ class SubjectVMRuntime:
         staged_emission_carriers = None
         emission_credit_scheduling_accounting = None
         emission_carrier_accounting = None
-        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V30, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26}:
+        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V31, RUNTIME_SCHEMA_V30, RUNTIME_SCHEMA_V29, RUNTIME_SCHEMA_V28, RUNTIME_SCHEMA_V26}:
             for field_name in (
                 "legacy_emission_carrier_pending",
                 "emission_credit_scheduling_accounting",
@@ -5146,7 +5215,7 @@ class SubjectVMRuntime:
                 for key, default in _EMISSION_CARRIER_ACCOUNTING_DEFAULTS.items()
             }
 
-        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V30} and "epistemic_readback_accounting" not in payload:
+        if schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V31, RUNTIME_SCHEMA_V30} and "epistemic_readback_accounting" not in payload:
             raise ValueError(
                 "current subject_vm runtime checkpoint is missing epistemic_readback_accounting"
             )
@@ -5182,6 +5251,19 @@ class SubjectVMRuntime:
                 )
                 for key, default in asdict(SubjectVMSignalTargetProjectionAccounting()).items()
             }
+        )
+        structured_operation_field_raw = payload.get(
+            "structured_operation_field_readout_accounting", {}
+        )
+        structured_operation_field_readout_accounting = (
+            SubjectVMStructuredOperationFieldReadoutAccounting(
+                **{
+                    key: int(structured_operation_field_raw.get(key, default))
+                    for key, default in asdict(
+                        SubjectVMStructuredOperationFieldReadoutAccounting()
+                    ).items()
+                }
+            )
         )
         prediction_raw = payload.get("prediction_accounting", {})
         prediction_accounting = SubjectVMPredictionAccounting(
@@ -5238,6 +5320,7 @@ class SubjectVMRuntime:
         thought_event_recall_accounting = SubjectVMThoughtEventRecallAccounting()
         if cfg.thought_event_recall_enabled and schema in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V31,
             RUNTIME_SCHEMA_V30,
             RUNTIME_SCHEMA_V29,
             RUNTIME_SCHEMA_V28,
@@ -5456,6 +5539,9 @@ class SubjectVMRuntime:
             signal_projection_accounting=signal_projection_accounting,
             epistemic_readback_accounting=epistemic_readback_accounting,
             signal_target_projection_accounting=signal_target_projection_accounting,
+            structured_operation_field_readout_accounting=(
+                structured_operation_field_readout_accounting
+            ),
             prediction_accounting=prediction_accounting,
             staged_candidate_residuals=staged_candidate_residuals,
             last_staged_candidate_residuals=last_staged_candidate_residuals,
@@ -5483,6 +5569,12 @@ class SubjectVMRuntime:
             "thought_event_enabled": self.thought_event_enabled,
             "thought_event_recall_enabled": self.thought_event_recall_enabled,
             "prediction_enabled": self.prediction_enabled,
+            "structured_operation_field_readout_enabled": (
+                self.structured_operation_field_readout_enabled
+            ),
+            "structured_operation_field_readout_accounting": asdict(
+                self.structured_operation_field_readout_accounting
+            ),
             "prediction_accounting": asdict(self.prediction_accounting),
             "signal_projection_enabled": self.signal_projection_enabled,
             "epistemic_readback_enabled": self.epistemic_readback_enabled,
@@ -5729,6 +5821,7 @@ __all__ = [
     "RUNTIME_SCHEMA_V28",
     "RUNTIME_SCHEMA_V29",
     "RUNTIME_SCHEMA_V30",
+    "RUNTIME_SCHEMA_V31",
     "STAGE1_DEVICE_CONTRACT",
     "STAGE2_DEVICE_CONTRACT",
     "STAGE3_DEVICE_CONTRACT",

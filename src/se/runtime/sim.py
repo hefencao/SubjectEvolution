@@ -143,6 +143,7 @@ from .state import EntityState, StepStats, _wrap_periodic_float32
 from .simulation_step_support import SimulationStepSupportMixin
 from .birth_runtime import commit_subject_vm_birth_runtime, initialize_birth_runtime, prepare_birth_requests, stage_birth_allocation
 from .subject_vm_activation import (
+    apply_subject_vm_structured_operation_fields_to_intents,
     bind_subject_vm_canonical_decision_causal_ancestry, commit_subject_vm_policy_decision_eligibility,
     commit_subject_vm_prediction, initialize_subject_vm_runtime, subject_vm_action_potentials,
 )
@@ -1218,6 +1219,7 @@ class Simulation(SimulationStepSupportMixin, SubjectObjectCustodyActionMixin, Su
             autonomy_control=arbitration.autonomy_applied,
             parameterized_candidates=self.subject_vm.last_emitted_action_candidates,
         )
+        intents = apply_subject_vm_structured_operation_fields_to_intents(self, intents)
         bind_subject_vm_canonical_decision_causal_ancestry(self, intents, pending_canonical_decision_ancestry)
         self._record_policy_observation_traces(active=active, entities=ent, intents=intents, decision=decision)
         active_raw_harvest_room = raw_harvest_room(

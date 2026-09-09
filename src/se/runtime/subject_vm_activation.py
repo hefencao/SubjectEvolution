@@ -1,6 +1,7 @@
 """Narrow Simulation adapter for Subject VM objective inputs and action outputs."""
 from __future__ import annotations
 
+from dataclasses import replace
 from typing import TYPE_CHECKING
 import time
 
@@ -32,6 +33,10 @@ from ..subject_vm import (
 )
 from ..subject_vm.activation_contribution import SubjectVMActivationContributionBatch
 from .subject_vm_epistemic_readback import prepare_epistemic_readback_transition
+from ..intents import ActionIntentBatch
+from ..subject_vm.structured_operation_field_readout import (
+    materialize_structured_operation_fields,
+)
 
 if TYPE_CHECKING:
     from ..information import InformationObservation
@@ -127,6 +132,10 @@ def subject_vm_action_potentials(
     # entity's parameterized proposal to the next ordinary policy intent.
     runtime.last_emitted_action_candidates = None
     runtime.last_emission_credit_snapshots = None
+    runtime.last_structured_operation_field_readout_batch = None
+    runtime.last_structured_operation_field_target_eligibility_batch = None
+    runtime.last_structured_operation_field_argument_eligibility_batch = None
+    runtime.last_structured_operation_field_working_set = None
     runtime.advance_interaction_event_reception(
         tick=simulation.tick,
         alive=simulation.entities.alive,
@@ -820,6 +829,10 @@ def subject_vm_action_potentials(
         # the complete SubjectVMRuntime world-batch ownership exact.
         if present or batch is not None:
             setattr(runtime, name, batch)
+    if bool(getattr(runtime, "structured_operation_field_readout_enabled", False)):
+        if entity_relation_working_set is None:
+            raise RuntimeError("structured operation field readout requires working-set view")
+        runtime.last_structured_operation_field_working_set = entity_relation_working_set
     simulation._stage_subject_vm_activation_contribution_trace(result_contribution)
     return full_action_potentials
 
@@ -1457,9 +1470,12 @@ def commit_subject_vm_policy_decision_eligibility(
     active: np.ndarray,
     decision: PolicyDecision,
 ) -> SubjectVMCanonicalDecisionCausalAncestryPendingBatch | None:
-    """Commit existing policy eligibility and optionally capture its net ancestry marks."""
+    """Commit Action then typed categorical fields into one existing causal carrier."""
     runtime = simulation.subject_vm
+    structured = runtime.structured_operation_field_readout_enabled
     if not runtime.policy_decision_eligibility_enabled:
+        if structured:
+            raise RuntimeError("structured field readout requires sampled-policy causal eligibility")
         return None
     if decision.action_mask is None:
         raise RuntimeError(
@@ -1469,6 +1485,7 @@ def commit_subject_vm_policy_decision_eligibility(
     logits = backend_from_array(decision.logits).to_numpy(decision.logits)
     action = backend_from_array(decision.action).to_numpy(decision.action)
     action_mask = backend_from_array(decision.action_mask).to_numpy(decision.action_mask)
+    sampled_actions = np.asarray(action, dtype=np.int16)
     capture = bool(runtime.cfg.canonical_decision_ancestry_carrier_enabled)
     if capture:
         if runtime.storage is None:
@@ -1480,12 +1497,59 @@ def commit_subject_vm_policy_decision_eligibility(
 
     runtime.commit_policy_decision_eligibility(
         rows=rows,
-        sampled_actions=np.asarray(action, dtype=np.int16),
+        sampled_actions=sampled_actions,
         logits=np.asarray(logits, dtype=np.float32),
         action_mask=np.asarray(action_mask, dtype=bool),
         temperature=float(simulation.cfg.policy.temperature),
         tick=int(simulation.tick),
+        retain_causal_trace=structured,
     )
+
+    if structured:
+        if runtime.storage is None:
+            raise RuntimeError("structured operation field readout requires Subject VM storage")
+        view = runtime.last_structured_operation_field_working_set
+        if view is None:
+            raise RuntimeError("structured operation field readout requires graph-seen working set")
+        requested = sampled_actions == int(Action.SHARE)
+        enum_valid = np.zeros((rows.size, 5), dtype=bool)
+        enum_valid[:, 0] = True
+        if (
+            simulation.cfg.social.share_schema
+            == "energy-and-raw-resource-need-balanced-v1"
+        ):
+            enum_valid[:, :] = True
+        field_batch = materialize_structured_operation_fields(
+            runtime.storage,
+            rows=rows,
+            working_set=view,
+            requested=requested,
+            enum_valid_mask=enum_valid,
+            subject_ids=runtime.storage.owner_subject_id[rows],
+            run_seed=int(simulation.cfg.run.seed),
+            tick=int(simulation.tick),
+            temperature=float(simulation.cfg.policy.temperature),
+        )
+        runtime.last_structured_operation_field_readout_batch = field_batch
+        runtime.structured_operation_field_readout_accounting.record(field_batch)
+        runtime.last_structured_operation_field_target_eligibility_batch = (
+            runtime.commit_policy_node_state_adjoint_eligibility(
+                rows=rows,
+                node_state_adjoint=field_batch.target_node_state_adjoint,
+                tick=int(simulation.tick),
+                consume_causal_trace=False,
+            )
+        )
+        runtime.last_structured_operation_field_argument_eligibility_batch = (
+            runtime.commit_policy_node_state_adjoint_eligibility(
+                rows=rows,
+                node_state_adjoint=field_batch.argument_node_state_adjoint,
+                tick=int(simulation.tick),
+                consume_causal_trace=True,
+            )
+        )
+        runtime.last_structured_operation_field_working_set = None
+
     if not capture:
         return None
     assert runtime.storage is not None
@@ -1494,7 +1558,7 @@ def commit_subject_vm_policy_decision_eligibility(
         rows=rows,
         owner_entity_ids=runtime.storage.owner_entity_id[rows],
         owner_subject_ids=runtime.storage.owner_subject_id[rows],
-        sampled_actions=np.asarray(action, dtype=np.int16),
+        sampled_actions=sampled_actions,
         before_node=before_node,
         after_node=runtime.storage.node_policy_eligibility_value[rows],
         before_node_fast=before_node_fast,
@@ -1503,6 +1567,73 @@ def commit_subject_vm_policy_decision_eligibility(
         after_edge=runtime.storage.edge_policy_eligibility_value[rows],
         before_edge_fast=before_edge_fast,
         after_edge_fast=runtime.storage.edge_policy_eligibility_fast_value[rows],
+    )
+
+
+def apply_subject_vm_structured_operation_fields_to_intents(
+    simulation: "Simulation", intents: ActionIntentBatch
+) -> ActionIntentBatch:
+    """Override only SHARE final fields; legacy hypothetical candidates remain separate."""
+    runtime = simulation.subject_vm
+    if not runtime.structured_operation_field_readout_enabled:
+        return intents
+    batch = runtime.last_structured_operation_field_readout_batch
+    if batch is None:
+        raise RuntimeError("structured operation field readout batch is missing")
+    rows = np.asarray(intents.carrier_index, dtype=np.int32)
+    if not np.array_equal(np.asarray(batch.rows, dtype=np.int32), rows):
+        raise RuntimeError("structured operation field rows do not match action intents")
+    share = np.asarray(batch.applied, dtype=bool)
+    if not np.array_equal(share, np.asarray(intents.action, dtype=np.int16) == int(Action.SHARE)):
+        raise RuntimeError("structured operation field Action mask drifted")
+    if not np.any(share):
+        return intents
+
+    count = rows.size
+    target_index = np.asarray(intents.target_index, dtype=np.int32).copy()
+    target_ids = (
+        np.zeros(count, dtype=np.uint64)
+        if intents.target_entity_id is None
+        else np.asarray(intents.target_entity_id, dtype=np.uint64).copy()
+    )
+    target_index[share] = -1
+    target_ids[share] = np.asarray(batch.target_entity_ids, dtype=np.uint64)[share]
+
+    existing_coordinates = getattr(intents, "argument_coordinates", None)
+    width = 1 if existing_coordinates is None else max(1, int(np.asarray(existing_coordinates).shape[1]))
+    coordinates = np.full((count, width), -1, dtype=np.int16)
+    values = np.zeros((count, width), dtype=np.float32)
+    if existing_coordinates is not None:
+        coordinates[:] = np.asarray(existing_coordinates, dtype=np.int16)
+        if intents.argument_values is not None:
+            values[:] = np.asarray(intents.argument_values, dtype=np.float32)
+    coordinates[share] = -1
+    values[share] = 0.0
+    coordinates[share, 0] = np.asarray(batch.argument_coordinates, dtype=np.int16)[share]
+    values[share, 0] = np.asarray(batch.scalar_values, dtype=np.float32)[share]
+
+    def cleared_optional(value, *, fill):
+        if value is None:
+            return None
+        out = np.asarray(value).copy()
+        out[share] = fill
+        return out
+
+    return replace(
+        intents,
+        target_index=target_index,
+        target_entity_id=target_ids,
+        argument_coordinates=coordinates,
+        argument_values=values,
+        cognition_ordinal=cleared_optional(intents.cognition_ordinal, fill=0),
+        candidate_action_id=cleared_optional(intents.candidate_action_id, fill=-1),
+        candidate_route=cleared_optional(intents.candidate_route, fill=False),
+        relation_reference_slots=cleared_optional(intents.relation_reference_slots, fill=-1),
+        relation_reference_event_ids=cleared_optional(intents.relation_reference_event_ids, fill=0),
+        relation_source_entity_ids=cleared_optional(intents.relation_source_entity_ids, fill=0),
+        relation_target_entity_ids=cleared_optional(intents.relation_target_entity_ids, fill=0),
+        relation_source_subject_ids=cleared_optional(intents.relation_source_subject_ids, fill=0),
+        relation_target_subject_ids=cleared_optional(intents.relation_target_subject_ids, fill=0),
     )
 
 

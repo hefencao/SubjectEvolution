@@ -36,6 +36,7 @@ class Stream(IntEnum):
     KNOWLEDGE_CHANNEL = 94
     SUBJECT_OBJECT_INTENT = 95
     SUBJECT_OBJECT_MOVEMENT = 96
+    SUBJECT_OPERATION_FIELD = 97
 
 
 @dataclass(frozen=True)

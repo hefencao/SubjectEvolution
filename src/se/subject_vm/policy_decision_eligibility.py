@@ -36,6 +36,20 @@ from .storage import LOCAL_ELIGIBILITY_FLAG, SubjectVMStorage
 
 
 @dataclass(frozen=True)
+class SubjectVMPolicyNodeStateAdjointEligibilityBatch:
+    """One additive categorical-field component projected through the causal tape."""
+
+    tick: int
+    rows: np.ndarray
+    eligible_causal_nodes: np.ndarray
+    marked_causal_nodes: np.ndarray
+    eligible_causal_edges: np.ndarray
+    marked_causal_edges: np.ndarray
+    node_state_adjoint_abs_sum: np.ndarray
+    mark_abs_sum: np.ndarray
+
+
+@dataclass(frozen=True)
 class SubjectVMPolicyDecisionEligibilityBatch:
     tick: int
     rows: np.ndarray
@@ -145,6 +159,126 @@ def _validate_causal_trace(
     ):
         raise ValueError("sampled-policy causal ancestry trace must be finite")
     return causal_trace
+
+
+def commit_policy_node_state_adjoint_eligibility(
+    storage: SubjectVMStorage,
+    *,
+    rows: np.ndarray,
+    node_state_adjoint: np.ndarray,
+    tick: int,
+    causal_trace: SubjectVMPolicyCausalTraceBatch | None,
+) -> SubjectVMPolicyNodeStateAdjointEligibilityBatch:
+    """Add one post-sample categorical field score component to existing eligibility.
+
+    ``node_state_adjoint`` is d(log p(field))/d(final node state).  The current
+    activation tape supplies the remaining chain rule through mutable node-bias
+    and edge-forward-gate parameters.  No outcome, reward, or new persistent
+    learner participates in this commit.
+    """
+    cfg = storage.cfg.eligibility
+    if cfg.policy_decision_schema != SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA:
+        raise ValueError("structured field eligibility requires sampled-policy causal ancestry")
+    normalized = storage._rows(rows)
+    initial = np.asarray(node_state_adjoint, dtype=np.float64)
+    if initial.shape != (normalized.size, storage.node_capacity):
+        raise ValueError("subject_vm node-state adjoint must align with rows/nodes")
+    if np.any(~np.isfinite(initial)):
+        raise ValueError("subject_vm node-state adjoint must be finite")
+    trace = _validate_causal_trace(
+        storage, normalized=normalized, tick=int(tick), causal_trace=causal_trace
+    )
+    nrows = normalized.size
+    eligible_node_counts = np.zeros(nrows, dtype=np.uint32)
+    marked_node_counts = np.zeros(nrows, dtype=np.uint32)
+    eligible_edge_counts = np.zeros(nrows, dtype=np.uint32)
+    marked_edge_counts = np.zeros(nrows, dtype=np.uint32)
+    adjoint_abs_sum = np.sum(np.abs(initial), axis=1, dtype=np.float64)
+    mark_abs_sum = np.zeros(nrows, dtype=np.float64)
+    clip = float(cfg.clip)
+    dual = cfg.temporal_basis_schema == SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA
+
+    for batch_index, row in enumerate(normalized.tolist()):
+        ranks = np.asarray(trace.node_execution_rank[batch_index], dtype=np.int16)
+        local = np.asarray(trace.node_local_derivative[batch_index], dtype=np.float64)
+        transmitted = np.asarray(trace.edge_transmitted[batch_index], dtype=bool)
+        edge_gate = np.asarray(trace.edge_gate_derivative[batch_index], dtype=np.float64)
+        edge_source = np.asarray(trace.edge_source_derivative[batch_index], dtype=np.float64)
+        eligible_nodes = (
+            storage.node_expressed[row]
+            & (ranks >= 0)
+            & ((storage.node_plasticity_flags[row] & LOCAL_ELIGIBILITY_FLAG) != 0)
+        )
+        eligible_edges = (
+            storage.edge_expressed[row]
+            & transmitted
+            & ((storage.plasticity_flags[row] & LOCAL_ELIGIBILITY_FLAG) != 0)
+        )
+        eligible_node_counts[batch_index] = np.uint32(np.count_nonzero(eligible_nodes))
+        eligible_edge_counts[batch_index] = np.uint32(np.count_nonzero(eligible_edges))
+
+        adjoint = initial[batch_index].copy()
+        ordered = sorted(
+            np.flatnonzero(ranks >= 0).tolist(),
+            key=lambda node: int(ranks[node]),
+            reverse=True,
+        )
+        for node in ordered:
+            adj_value = float(adjoint[node])
+            if adj_value == 0.0:
+                continue
+            adj_accumulator = adj_value * float(local[node])
+            if adj_accumulator == 0.0:
+                continue
+            if bool(eligible_nodes[node]):
+                node_mark = adj_accumulator * float(storage.node_eligibility_gate[row, node])
+                if _accumulate_policy_mark(
+                    storage.node_policy_eligibility_value[row],
+                    storage.node_policy_eligibility_fast_value[row],
+                    storage.node_policy_eligibility_age[row],
+                    node,
+                    mark=node_mark,
+                    clip=clip,
+                    dual=dual,
+                ):
+                    marked_node_counts[batch_index] += np.uint32(1)
+                    mark_abs_sum[batch_index] += abs(node_mark)
+            incoming = np.flatnonzero(
+                transmitted & (storage.edge_target[row] == node)
+            )
+            for edge in incoming.tolist():
+                if bool(eligible_edges[edge]):
+                    edge_mark = (
+                        adj_accumulator
+                        * float(edge_gate[edge])
+                        * float(storage.edge_eligibility_gate[row, edge])
+                    )
+                    if _accumulate_policy_mark(
+                        storage.edge_policy_eligibility_value[row],
+                        storage.edge_policy_eligibility_fast_value[row],
+                        storage.edge_policy_eligibility_age[row],
+                        edge,
+                        mark=edge_mark,
+                        clip=clip,
+                        dual=dual,
+                    ):
+                        marked_edge_counts[batch_index] += np.uint32(1)
+                        mark_abs_sum[batch_index] += abs(edge_mark)
+                source_derivative = float(edge_source[edge])
+                if source_derivative != 0.0:
+                    source = int(storage.edge_source[row, edge])
+                    adjoint[source] += adj_accumulator * source_derivative
+
+    return SubjectVMPolicyNodeStateAdjointEligibilityBatch(
+        tick=int(tick),
+        rows=normalized.copy(),
+        eligible_causal_nodes=eligible_node_counts,
+        marked_causal_nodes=marked_node_counts,
+        eligible_causal_edges=eligible_edge_counts,
+        marked_causal_edges=marked_edge_counts,
+        node_state_adjoint_abs_sum=adjoint_abs_sum,
+        mark_abs_sum=mark_abs_sum,
+    )
 
 
 def commit_sampled_policy_eligibility(
@@ -362,5 +496,7 @@ def commit_sampled_policy_eligibility(
 
 __all__ = [
     "SubjectVMPolicyDecisionEligibilityBatch",
+    "SubjectVMPolicyNodeStateAdjointEligibilityBatch",
+    "commit_policy_node_state_adjoint_eligibility",
     "commit_sampled_policy_eligibility",
 ]

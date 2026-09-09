@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "ACTIVE_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_IMPLEMENTATION_NEXT",
+      "status": "STRUCTURED_OPERATION_FIELD_READOUT_SHARED_IMPLEMENTATION_FULL_ACCEPTED_DONOR_REACQUISITION_REVIEW_NEXT",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED_PARTIAL_CHAIN",
-      "claim": "Typed structured final-field mechanics are qualified and the shared owner is now admitted for default-off implementation: one full-width whole-node structural slab, existing neutral 6D reference descriptors, stable-ID-blind canonical sampling, existing intent/world transport, isolated field RNG, and additive categorical causal credit. Shared runtime is not yet implemented; direct scalar-specific delayed credit remains unqualified.",
+      "claim": "The default-off shared typed final-field owner is FULL-accepted engineering: one full-width whole-node structural slab, existing neutral 6D REFERENCE facts with stable-ID structural canonical sampling, physical-valid ENUM exploration, bounded SCALAR projection, existing intent/world transport, isolated field RNG, additive categorical causal credit, and persistent usage/option-count observability. This closes the generic final-field owner gap only; direct scalar-specific delayed credit and donor E/F competence remain unqualified.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1517,7 +1517,8 @@
         "docs/迭代/v0.966_operation_codebook_dynamic_parameter_choice_representation_source-first审查.md",
         "docs/迭代/v0.967_graph_owned_structured_operation_field_readout设计.md",
         "docs/迭代/v0.968_graph_owned_structured_operation_field_readout机械预检.md",
-        "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md"
+        "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md",
+        "docs/迭代/v0.970_structured_operation_field_readout工程实现.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
@@ -1552,16 +1553,18 @@
         "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN",
         "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT",
         "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION-REVIEW",
-        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION"
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION",
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ENGINEERING"
       ],
-      "emergence_role": "D remains upstream. The representation owner gap has moved from design/admission to accepted shared implementation. Complete the default-off v16/v32/0.292 implementation and FULL before returning to donor E/F acquisition; T/P/R/C/Selection remain downstream.",
+      "emergence_role": "D representation-owner engineering gap is closed. Next source-first bridge review must separate reusable exact8 E/F donor science from obsolete literal-codebook apparatus before any new H128 acquisition; T/P/R/C/Selection remain downstream.",
       "limits": [
-        "v0.969 is zero-Simulation source-first admission; the shared implementation is authorized but not yet present or validated.",
-        "Disabled coefficient storage must be zero-width/zero-payload; enabled full semantic width costs 768 bytes/entity (~96 MiB at 131072 entities) until a later parity-proven optimization exists.",
-        "Stable IDs may only canonicalize dynamic-reference sampling order/identity; they remain forbidden from semantic descriptors/scores.",
-        "Categorical target/argument marks may reuse existing additive causal eligibility; direct scalar-specific delayed-credit Learning remains HOLD.",
+        "0.292.0 / storage v16 / runtime v32 default-off shared implementation passed fresh bounded FULL 63/63 over 299 core files / 5 shards with zero failure/timeout.",
+        "Disabled coefficient storage is zero-width/zero-payload; enabled full semantic width costs 768 bytes/entity (~96 MiB at 131072 entities) until a later parity-proven optimization exists.",
+        "Stable IDs only canonicalize dynamic-reference sampling order/identity and remain absent from semantic descriptors/scores.",
+        "Categorical target/argument marks reuse the existing additive causal eligibility; direct scalar-specific delayed-credit Learning remains HOLD.",
+        "Readout usage/option-count accounting is observer-only and does not yet assign an extra physical execution price.",
         "86D input, 24D ThoughtToken/packet and legacy pre-mask route remain controls; no retirement is authorized.",
-        "E/F H128, transfer, G and Selection remain HOLD until the admitted shared implementation is FULL accepted."
+        "Engineering acceptance does not authorize old H128 apparatus reuse, transfer, G, fitness or Selection; donor reacquisition requires an independent source-first bridge review."
       ]
     },
     {

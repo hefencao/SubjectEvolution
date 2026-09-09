@@ -594,6 +594,42 @@ class SubjectVMEntityRelationWorkingSetView:
         object.__setattr__(result, cache_name, result)
         return result
 
+    def entity_reference_neural_values(self) -> np.ndarray:
+        """Return the exact six neutral per-reference facts used by graph input."""
+
+        cached = getattr(self, "_entity_reference_neural_cache", None)
+        if cached is not None:
+            return cached
+        view = self.normalized()
+        present = view.entity_ids != 0
+        age = np.where(
+            present,
+            np.maximum(int(view.tick) - view.entity_last_seen_ticks, 0),
+            0,
+        )
+        age_fraction = np.clip(
+            age.astype(np.float32) / max(float(view.retention_ticks), 1.0),
+            0.0,
+            1.0,
+        )
+        result = np.stack(
+            (
+                present.astype(np.float32),
+                view.entity_observed.astype(np.float32),
+                view.entity_fact_present.astype(np.float32),
+                view.entity_energy_ratio,
+                (present & ~view.entity_observed).astype(np.float32),
+                age_fraction,
+            ),
+            axis=2,
+        )
+        if result.shape[2] != SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH:
+            raise RuntimeError("working-set entity feature contract drifted")
+        if np.any(~np.isfinite(result)):
+            raise ValueError("working-set entity reference features must be finite")
+        object.__setattr__(self, "_entity_reference_neural_cache", result)
+        return result
+
     def neural_input_values(
         self, *, include_candidate_results: bool = False
     ) -> np.ndarray:
@@ -609,30 +645,7 @@ class SubjectVMEntityRelationWorkingSetView:
         if cached is not None:
             return cached
         view = self.normalized()
-        present = view.entity_ids != 0
-        age = np.where(
-            present,
-            np.maximum(int(view.tick) - view.entity_last_seen_ticks, 0),
-            0,
-        )
-        age_fraction = np.clip(
-            age.astype(np.float32) / max(float(view.retention_ticks), 1.0),
-            0.0,
-            1.0,
-        )
-        entity_features = np.stack(
-            (
-                present.astype(np.float32),
-                view.entity_observed.astype(np.float32),
-                view.entity_fact_present.astype(np.float32),
-                view.entity_energy_ratio,
-                (present & ~view.entity_observed).astype(np.float32),
-                age_fraction,
-            ),
-            axis=2,
-        )
-        if entity_features.shape[2] != SUBJECT_VM_ENTITY_REFERENCE_FEATURE_WIDTH:
-            raise RuntimeError("working-set entity feature contract drifted")
+        entity_features = view.entity_reference_neural_values()
         relation_present = view.relation_event_ids != 0
         relation_age = np.where(
             relation_present,

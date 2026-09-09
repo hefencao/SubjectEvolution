@@ -162,11 +162,15 @@ def test_subject_vm_recombination_preserves_whole_alleles_and_resets_dynamic_sta
     for locus, origin in enumerate(result.node_origin_parent_index.tolist()):
         parent = canonical[int(origin)]
         for name in child.node_structural_array_names():
-            assert getattr(child, name)[0, locus] == getattr(parent, name)[0, locus]
+            np.testing.assert_array_equal(
+                getattr(child, name)[0, locus], getattr(parent, name)[0, locus]
+            )
     for locus, origin in enumerate(result.edge_origin_parent_index.tolist()):
         parent = canonical[int(origin)]
         for name in child.edge_structural_array_names():
-            assert getattr(child, name)[0, locus] == getattr(parent, name)[0, locus]
+            np.testing.assert_array_equal(
+                getattr(child, name)[0, locus], getattr(parent, name)[0, locus]
+            )
 
     # Dynamic/acquired state is never copied into the recombinant newborn.
     assert not np.any(child.node_state[0])

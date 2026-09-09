@@ -318,6 +318,7 @@ def _disable_node(storage: SubjectVMStorage, *, row: int, node: int) -> int:
     storage.node_learned_bias_delta[row, node] = np.float32(0.0)
     storage.node_retention[row, node] = np.float32(0.0)
     storage.node_modulation_gate[row, node] = np.float32(0.0)
+    storage.node_structured_operation_field_readout_coeff[row, node] = np.float32(0.0)
     for port_name, gate_name in (
         ("node_input_port", "node_input_gate"),
         ("node_output_port", "node_output_gate"),
@@ -645,6 +646,31 @@ def _mutate_topology_row(
             )
         )
         accounting.node_modulation_mutations += 1
+        changed_fields += 1
+
+    expressed = np.flatnonzero(storage.node_expressed[child_row])
+    coeff = storage.node_structured_operation_field_readout_coeff
+    if (
+        expressed.size
+        and coeff.shape[2] > 0
+        and _draw(seed, 620)
+        < float(cfg.node_structured_operation_field_readout_probability)
+    ):
+        node = (
+            int(linked_node_host)
+            if linked_node_host is not None
+            else int(expressed[int(_draw(seed, 621) * expressed.size) % expressed.size])
+        )
+        coordinate = int(_draw(seed, 622) * coeff.shape[2]) % coeff.shape[2]
+        coeff[child_row, node, coordinate] = np.float32(
+            _nonzero_gate(
+                cfg,
+                seed,
+                623,
+                float(coeff[child_row, node, coordinate]),
+            )
+        )
+        accounting.node_structured_operation_field_readout_mutations += 1
         changed_fields += 1
 
     # Neutralize now-invalid zero-delay edges after phase/node changes.
