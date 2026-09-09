@@ -11043,6 +11043,17 @@
         "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-REVIEW"
       ],
       "next_p0": "DESIGN_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-DESIGN",
+      "experiment_id": "DESIGN_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING",
+      "status": "SELECT_ACTION_OWNED_LOCAL_FRAME_PREFLIGHT_NEXT",
+      "source_doc": "docs/迭代/v0.989_selected_argument_consequence_feedback_factoring设计.md",
+      "decision": "Select the lowest-debt factoring design: keep physical argument->settlement mapping in the Action/world owner, produce a same-event [present, signed settled value] local-frame sidecar at ObjectiveEvent construction, and append two optional ports after all existing feedback segments. Reject ActionResolutionBatch widening, Graph-side coordinate indexing and reopening the v0.301 event-keyed consumer. Preserve sampled-policy eligibility, graph-owned modulation and the existing learned-delta writer; old v0.987 feedback ports must never be hand-rewritten.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-DESIGN"
+      ],
+      "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING"
     }
   ]
 }

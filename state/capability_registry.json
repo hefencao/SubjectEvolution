@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "FEEDBACK_SELECTED_ARGUMENT_FACTORING_DESIGN_NEXT",
+      "status": "SELECTED_ARGUMENT_LOCAL_FRAME_DESIGN_QUALIFIED_PREFLIGHT_NEXT",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED_PARTIAL_CHAIN",
-      "claim": "v0.988 source/ABI review localizes the post-v0.987 write gap to representation transport: final ObjectiveEvent has selected argument provenance plus settled physical consequence, but ordinary feedback flattens away the argument local frame. Existing owner/learner substrates are retained; only a generic selected-argument consequence factoring route enters design review.",
+      "claim": "v0.989 selects a generic, zero-Simulation delayed-feedback representation repair: Action/world maps the final selected physical argument and same-event settlement into a [present, signed settled value] local frame; SubjectGraph only receives an optional two-port segment appended after all existing feedback ports. Existing eligibility/modulation/writer owners remain unchanged.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1536,7 +1536,8 @@
         "docs/迭代/v0.985_structured_field_EF_task_identifying_experience_supply_source-first审查.md",
         "docs/迭代/v0.986_structured_field_complete_operation_source_supply机械预检.md",
         "docs/迭代/v0.987_structured_field_complete_operation_source_development_H128_source-first收口.md",
-        "docs/迭代/v0.988_selected_argument_consequence_feedback_factoring_source-first审查.md"
+        "docs/迭代/v0.988_selected_argument_consequence_feedback_factoring_source-first审查.md",
+        "docs/迭代/v0.989_selected_argument_consequence_feedback_factoring设计.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
@@ -1628,7 +1629,10 @@
         "Persistent no-write is dominated by absent relevant fact routing/modulation. Raw SHARE realized transfer lives in flat internal_resource_delta feedback ports24..27 while structured output arguments are already factorized; feedback-side literal-coordinate debt is now the active review target.",
         "v0.988 rejects reopening the historical event-keyed delayed Action consumer because no historical event-identity ambiguity has been demonstrated; the active ambiguity is selected-parameter frame loss.",
         "No existing candidate residual/ObjectiveItem/prediction/emission-credit route simultaneously represents structured final argument identity and its settled world consequence under the current owner contracts.",
-        "Any next mechanism may only be a stateless route/projection into graph-owned feedback; direct objective delta credit, new learner/critic/writer, hidden-conditioned source selection and scalar-specific delayed credit remain forbidden."
+        "Any next mechanism may only be a stateless route/projection into graph-owned feedback; direct objective delta credit, new learner/critic/writer, hidden-conditioned source selection and scalar-specific delayed credit remain forbidden.",
+        "v0.989 is design-only: current v4 feedback width33 would append new ports33/34 for width35; old port identities 0..32 must remain exact and old v0.987 sources may not be hand-retargeted.",
+        "Selected local-frame one-step storage is 5 bytes/entity when enabled (655360 bytes / 0.625 MiB at 131072 entities) and must be zero-payload when disabled; shared implementation/checkpoint schema changes are not yet admitted.",
+        "The new local-frame value is a neutral settled fact, not reward/value or direct scalar supervision. Event-keyed delayed Action consumer, direct ObjectiveEvent-delta credit and scalar-specific learner remain HOLD."
       ]
     },
     {

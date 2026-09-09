@@ -6438,6 +6438,22 @@
       ],
       "priority": "P0_DONOR_SOURCE_CUE_GEOMETRY_PREFLIGHT",
       "note": "Shared final-field engineering remains accepted unchanged. v0.971 shows positive task-blind v16 source coupling but rejects the old F one-dimensional four-level energy cue as a pure role-learning apparatus under the linear reference scorer. Next test hidden-blind source qualification and four-way reachability using existing neutral descriptors before considering any scorer extension or H128."
+    },
+    {
+      "id": "MECH-SUBJECT-VM-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING",
+      "status": "HYPOTHESIS_DESIGNED_MECHANICAL_PREFLIGHT_REQUIRED",
+      "mechanism_kind": "route",
+      "statement": "Optional stateless selected-argument consequence factoring: the Action/world owner projects one final parameterized Action settlement into a local [present, signed settled value] fact, which is appended to ordinary SubjectGraph feedback without changing existing port identities, eligibility ownership, modulation semantics or the learned-delta writer.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-DEVELOPMENT-H128-CLOSEOUT",
+        "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-REVIEW"
+      ],
+      "existing_mechanisms_inadequate_reason": "v0.987/988 show final ObjectiveEvent already co-locates selected argument provenance and settled facts, but ordinary latest feedback discards that local frame. Existing candidate residual, ObjectiveItem, prediction, E6 emission credit and canonical ancestry have different owner contracts and cannot expose this fact without either physical-coordinate leakage or new authority.",
+      "next_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-DESIGN"
+      ],
+      "note": "Design only. Mechanical preflight and a separate admission decision are required before shared implementation. Do not use this proposal to retarget frozen sources or rescue prior formal panels."
     }
   ],
   "mechanism_admission_rule": {
@@ -6449,7 +6465,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "DESIGN_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING"
+    "PREFLIGHT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING"
   ],
-  "note": "v0.988 identifies selected-argument local-frame loss at ObjectiveEvent→ordinary-feedback transport. Event-keyed delayed Action consumer remains hypothesis-only; next is zero-Simulation factoring design/cost/ABI review."
+  "note": "v0.989 selects an Action-owned [present, signed settled value] local-frame projection appended after existing feedback ports. It is design-only; zero-Simulation mechanical preflight is next. Event-keyed consumer/direct delta/scalar learner remain unadmitted."
 }

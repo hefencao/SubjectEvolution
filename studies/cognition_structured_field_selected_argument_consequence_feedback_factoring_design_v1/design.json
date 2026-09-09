@@ -1,0 +1,191 @@
+{
+  "schema": "se-cognition-selected-argument-consequence-feedback-factoring-design-v1",
+  "status": "ACTION_OWNED_SELECTED_ARGUMENT_LOCAL_FRAME_DESIGN_SELECTED_MECHANICAL_PREFLIGHT_NEXT",
+  "source_sha256": {
+    "src/se/intents.py": "8db61890cac3f04c37b835cb79569d7a3480a54c416aca398461929121dbfdfc",
+    "src/se/execution.py": "6e2dff1a697efefa44ed94b04f8a322bd63d67ad833fec26ecf6e3f9715d652c",
+    "src/se/runtime/share_settlement.py": "e98f7df1f8d9e04772244c43d55d64bcef20823cb19e61feb0f70e12298be0dd",
+    "src/se/runtime/subject_vm_trace.py": "b2402fce928a730089919f906225cff452b63e59ea54cf43bbe58e63a427829c",
+    "src/se/subject_vm/trace.py": "933d300d97c0fd431a7806e714fad6401ee9db50316c108be271b6f3a10bcb75",
+    "src/se/subject_vm/feedback_ingress.py": "f96943861585fe8b91bcc65e6f1d7c3b6bb8c9c2ed866ebdef2699d1e7e6874b",
+    "src/se/subject_vm/storage.py": "c3489cfe6a28b50f93c2d876bf96ad0d149289004dec7382fa3bdc39e78f80a9",
+    "src/se/subject_vm/config.py": "bbcdf8c384344817c20402d77526639acb3d44de7c436e0ac3eba3ac165cdbe8",
+    "src/se/subject_vm/structured_operation_field_readout.py": "6d8d014e60d4d5ff008a181c0f33a693292e349222e0f2555a34368b63f34257",
+    "src/se/subject_vm/canonical_decision_ancestry.py": "925cf5f1504ec3ad5ab930b8ca24361e62671c1da888eebedf8c1dfee0b9387c",
+    "src/se/subject_vm/settlement_credit_binding.py": "bef4ed950cb6cadb45134f8b59db7d662f28f9ab55f5fcf52dbd8998818dd45f",
+    "docs/迭代/v0.301_delayed_evidence_consumer必要性source-first审查.md": "ebc231806a1f31d7d5648855ec81f604adecc73f3dbbd34813876d3bb3a49d6e",
+    "docs/迭代/v0.970_structured_operation_field_readout工程实现.md": "c4745ec01de5baaa83cc21296230559a0b6cc564bf02ea4ffbd785fd27760bd9",
+    "docs/迭代/v0.987_structured_field_complete_operation_source_development_H128_source-first收口.md": "a7c24387317312d62f617a86d1650718f04adc126e210079e1874baba5262b59",
+    "docs/迭代/v0.988_selected_argument_consequence_feedback_factoring_source-first审查.md": "c21457604d46e8f6a45f74d9fcee8f5b3d2e764c0d8fa6ec8383184b547bb9bb"
+  },
+  "source_facts": {
+    "parent_review_exact": true,
+    "action_intent_has_argument_sidecars": true,
+    "resolution_has_settled_energy_and_raw_facts": true,
+    "parameterized_share_physically_maps_coordinate_zero_to_energy": true,
+    "parameterized_share_physically_maps_one_through_raw_channels": true,
+    "share_resolution_preserves_argument_coordinate": true,
+    "objective_snapshot_carries_argument_coordinates": true,
+    "objective_event_carries_argument_coordinates": true,
+    "objective_event_carries_internal_resource_delta": true,
+    "latest_feedback_storage_is_flat_fact_only": true,
+    "latest_feedback_commit_drops_argument_identity": true,
+    "current_v4_feedback_width_is_33": true,
+    "current_v4_uses_sampled_policy_eligibility": true,
+    "current_v4_canonical_ancestry_is_disabled": true,
+    "structured_field_has_single_final_enum_coordinate": true,
+    "old_e6_binding_is_candidate_specific": true,
+    "canonical_ancestry_is_provenance_only": true,
+    "v0301_event_consumer_still_requires_independent_event_ambiguity": true,
+    "v0970_field_credit_reuses_existing_policy_eligibility": true,
+    "v0987_identifies_flat_coordinate_feedback_debt": true,
+    "storage_has_zero_width_optional_slab_precedent": true,
+    "feedback_ports_are_heritable_numeric_identity": true,
+    "feedback_port_evolution_is_enabled_in_v4": true,
+    "zero_simulation": true,
+    "zero_world_steps": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 26,
+  "source_fact_total": 26,
+  "alternatives": {
+    "A_EXTEND_ACTION_RESOLUTION_BATCH": {
+      "form": "add generic argument-settlement sidecars to ActionResolutionBatch",
+      "physical_owner_correct": true,
+      "subject_graph_semantic_leak": false,
+      "impact": "widens the sole world-resolution ABI, reporting/checkpoint/replay touch points and all Action resolvers",
+      "persistent_cost": 0,
+      "decision": "REJECT_AS_UNNECESSARY_WIDE_ABI_CHANGE"
+    },
+    "B_GRAPH_INDEXES_FLAT_FACT_BY_ARGUMENT_COORDINATE": {
+      "form": "store final argument coordinate and let SubjectGraph map it into flat Objective-Fact coordinates",
+      "physical_owner_correct": false,
+      "subject_graph_semantic_leak": true,
+      "impact": "reintroduces physical SHARE coordinate semantics into cognition and costs at least int16+float32 per entity if retained",
+      "persistent_cost": "at_least_6_bytes_per_entity",
+      "decision": "REJECT_RESPONSIBILITY_BOUNDARY_AND_REFACTORIZATION_REGRESSION"
+    },
+    "C_ACTION_OWNED_LOCAL_FRAME_PROJECTION_TO_APPENDED_FEEDBACK_SEGMENT": {
+      "form": "Action/world pure projection maps final Action+argument+same-event resolution to [present, signed settled value]; ObjectiveEvent carries the transient local-frame sidecar; latest feedback stores it and appends two graph-visible coordinates after all existing segments",
+      "physical_owner_correct": true,
+      "subject_graph_semantic_leak": false,
+      "impact": "one stateless Action projection helper + optional ObjectiveEvent sidecar + conditional one-step feedback carrier + appended two-port ingress",
+      "persistent_cost": "5_bytes_per_entity_when_enabled_zero_payload_when_disabled",
+      "decision": "SELECT"
+    },
+    "D_EVENT_KEYED_CANONICAL_ANCESTRY_CONSUMER": {
+      "form": "join settled ObjectiveEvent to canonical decision ancestry and consume exact event credit",
+      "physical_owner_correct": true,
+      "subject_graph_semantic_leak": false,
+      "impact": "new delayed-event consumer authority",
+      "persistent_cost": "requires_additional_lifecycle_or_join_state",
+      "decision": "REJECT_CURRENTLY_V0301_EVENT_IDENTITY_GATE_NOT_MET"
+    }
+  },
+  "selected_design": {
+    "name": "ACTION_OWNED_SELECTED_ARGUMENT_CONSEQUENCE_LOCAL_FRAME_V1",
+    "world_projection": {
+      "owner": "Action/world execution layer, not SubjectGraph",
+      "input": "final action id + final argument coordinate sidecar + same-event ActionResolutionBatch",
+      "identity_guard": "resolution.intent_id must align exactly with the ObjectiveSnapshot canonical event ids in the same step; this is a same-event integrity check, not a delayed event consumer",
+      "supported_physical_rule_v1": "parameterized SHARE only because it is the only current Action consuming argument_coordinates",
+      "share_mapping": {
+        "coordinate_0": "proposer-relative resolution.resource_delta[:,0]",
+        "coordinates_1_to_4": "proposer-relative resolution.internal_resource_delta[:,coordinate-1]"
+      },
+      "output": "present bool + signed float32 settled value in the selected argument local frame",
+      "zero_settlement": "present=true,value=0 when a valid selected physical argument settles to zero; this remains distinct from no selected argument",
+      "unsupported_or_malformed": "present=false,value=0 fail-closed; no fallback coordinate inference",
+      "forbidden": "hidden X/Y, task/assessor labels, reward/value interpretation, target winner, semantic coordinate embedding"
+    },
+    "objective_event": {
+      "change": "add optional transient selected-argument consequence sidecar; do not widen ActionResolutionBatch",
+      "why": "the ObjectiveEvent construction seam already co-locates final argument provenance and ordinary settlement, so the factoring can happen without a new persistent owner",
+      "trace_history": "do not add this local-frame sidecar to the bounded historical trace ring in phase1; current need is latest-prior ordinary feedback only"
+    },
+    "feedback_ingress": {
+      "schema": "default-off optional selected-argument-consequence segment",
+      "segment_width": 2,
+      "coordinates": [
+        "present",
+        "signed_settled_value_clipped_by_existing_fact_clip"
+      ],
+      "placement": "append strictly after every existing dynamic feedback segment",
+      "current_v4_start": 33,
+      "current_v4_new_ports": [
+        33,
+        34
+      ],
+      "current_v4_new_total_width": 35,
+      "compatibility": "all pre-existing node_feedback_port integers keep exactly the same meaning when the feature is enabled; only new high ports expose the new carrier",
+      "flat_21d": "preserve unchanged as a control and for all non-local-frame facts",
+      "physical_cost": "reuse existing feedback active-path accounting; no free extra semantic scorer or learner"
+    },
+    "storage": {
+      "enabled_payload": "one conditional bool presence + one conditional float32 value per entity",
+      "bytes_per_entity": 5,
+      "reference_entity_capacity": 131072,
+      "reference_total_bytes": 655360,
+      "reference_total_mib": 0.625,
+      "disabled": "zero-width arrays, zero per-entity data payload, following the existing optional structured-readout slab pattern",
+      "checkpoint": "future storage schema bump; older checkpoint may restore only when the new ingress is disabled. Enabling it from an older checkpoint with missing latest-feedback local-frame state must fail closed rather than fabricate state",
+      "clear_move_clone": "new arrays participate in existing storage snapshot/move/clear/clone lifecycle only when present"
+    },
+    "learning": {
+      "eligibility_owner": "existing sampled-policy-decision eligibility, already additive over Action + structured REFERENCE + ENUM",
+      "modulation_owner": "existing graph-owned feedback routing/modulation",
+      "writer": "existing bounded feedback-plasticity learned-delta writer only",
+      "canonical_ancestry": "not required for this representation repair; v0.301 delayed event consumer remains closed",
+      "scalar_specific_credit": "still HOLD; local-frame settled consequence is feedback content, not a direct scalar target or regression loss"
+    },
+    "source_reacquisition": {
+      "old_source_rule": "never rewrite v0.987 source node_feedback_port values to the new ports",
+      "post_implementation": "task-blind generic source reacquisition may use the ordinary feedback-port mutation surface whose width now includes the two appended ports",
+      "qualification": "require a generic selected-argument feedback route plus existing structured operation/Learning surfaces without reading hidden E/F assignments or prior outcomes",
+      "why_general": "one local selected-argument carrier replaces per-physical-coordinate feedback vocabulary; it does not encode which coordinate is correct"
+    },
+    "scope_holds": [
+      "fresh_v5",
+      "transfer",
+      "G_composition",
+      "fitness",
+      "Selection",
+      "event_keyed_delayed_Action_consumer",
+      "direct_ObjectiveEvent_delta_times_policy_marks",
+      "scalar_specific_delayed_learner"
+    ]
+  },
+  "design_contracts": {
+    "compare_resolution_graph_localframe_and_event_consumer_options": true,
+    "selected_is_action_owned_stateless_projection": true,
+    "do_not_widen_action_resolution_batch": true,
+    "share_physical_mapping_stays_out_of_graph": true,
+    "same_event_identity_guard_not_delayed_consumer": true,
+    "zero_settlement_distinct_from_absence": true,
+    "segment_is_two_coordinates": true,
+    "segment_appended_after_all_existing_ports": true,
+    "existing_v4_ports_remain_identity_stable": true,
+    "flat_facts_preserved": true,
+    "enabled_memory_is_five_bytes_per_entity": true,
+    "reference_memory_is_0655360_bytes": true,
+    "disabled_payload_zero": true,
+    "old_checkpoint_enabled_restore_fails_closed": true,
+    "existing_sampled_policy_eligibility_reused": true,
+    "graph_owned_modulation_reused": true,
+    "existing_writer_only": true,
+    "canonical_event_consumer_not_reopened": true,
+    "scalar_specific_learning_stays_hold": true,
+    "old_sources_never_rewritten": true,
+    "future_source_search_hidden_blind": true,
+    "no_shared_runtime_implementation": true,
+    "zero_simulation": true,
+    "fresh_transfer_g_selection_hold": true
+  },
+  "design_contract_passed": 24,
+  "design_contract_total": 24,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREFLIGHT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING",
+  "canonical_sha256": "443ec5681123cb5722e4b82f53cccdce6fdc3ccb4c365e099b2f26dcc03b4b73"
+}

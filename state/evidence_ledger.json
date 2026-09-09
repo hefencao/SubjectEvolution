@@ -35124,6 +35124,41 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-DEVELOPMENT-H128-CLOSEOUT"
       ],
       "claim_boundary": "Zero-Simulation representation/owner review only; implementation and scientific capability remain unclaimed."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-DESIGN",
+      "experiment_id": "DESIGN_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING",
+      "evidence_class": "ARCHITECTURE_DESIGN",
+      "status": "SUPPORTED_ZERO_SIM_DESIGN",
+      "source_doc": "docs/迭代/v0.989_selected_argument_consequence_feedback_factoring设计.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "443ec5681123cb5722e4b82f53cccdce6fdc3ccb4c365e099b2f26dcc03b4b73",
+        "source_facts": "26/26",
+        "design_contracts": "24/24",
+        "selected_design": "ACTION_OWNED_SELECTED_ARGUMENT_CONSEQUENCE_LOCAL_FRAME_V1",
+        "current_v4_feedback_width": 33,
+        "appended_ports": [
+          33,
+          34
+        ],
+        "enabled_width": 35,
+        "enabled_storage_bytes_per_entity": 5,
+        "storage_bytes_at_131072": 655360,
+        "action_resolution_batch_widening": false,
+        "event_keyed_consumer_admitted": false,
+        "shared_runtime_change": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.989_selected_argument_consequence_feedback_factoring设计.md",
+        "studies/cognition_structured_field_selected_argument_consequence_feedback_factoring_design_v1/design.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-REVIEW"
+      ],
+      "claim_boundary": "Design evidence only. It selects a generic stateless transport shape and cost/ABI contract; it does not mechanically qualify or implement the component and does not upgrade E/F Learning, transfer, G, fitness or Selection."
     }
   ]
 }
