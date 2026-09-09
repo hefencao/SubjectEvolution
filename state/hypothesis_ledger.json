@@ -2286,14 +2286,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_TICK0_LIFECYCLE_APPARATUS_QUALIFIED_V2_PREREG_NEXT",
-      "question": "With the mechanically-qualified tick0 same-tick lifecycle apparatus and stricter hidden-blind F sources, can E/F donors acquire heldout responsibility over H128 and leave learned-delta-causal ordinary24D carrier content?",
+      "status": "ACTIVE_FRESH_V2_FROZEN_H128_RAW_EXECUTION_NEXT",
+      "question": "With the v0.976 frozen tick0 same-tick lifecycle apparatus and fresh-v2 identities, do E/F donors acquire heldout responsibility over H128 and leave learned-delta-causal ordinary24D carrier content?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "PRE_SOURCE_APPARATUS_INVALID_EXPOSURE_NOT_TESTED",
-          "statement": "v0.974 did not reach source installation or H128. The source-free warmup lacks activation causal trace under the accepted policy-decision eligibility contract, so exposure/attempt formation remains untested until lifecycle initialization is repaired without weakening runtime semantics.",
+          "status": "FIRST_POLICY_STEP_APPARATUS_QUALIFIED_H128_EXPOSURE_TEST_NEXT",
+          "statement": "v0.976 executes the exact repaired fixture through 40 development first-policy steps (E8/8, F32/32) with valid causal trace/reference surfaces. Apparatus exposure is qualified; sustained H128 attempt/exposure remains a formal outcome question.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2386,17 +2386,18 @@
             "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-SOURCE-CUE-GEOMETRY-PREFLIGHT",
             "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION",
             "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID",
-            "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW"
+            "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW",
+            "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V2"
           ],
           "next_experiment_ids": [
-            "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
+            "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "SHARED_FINAL_FIELD_AND_EXISTING_LEARNING_OWNER_FROZEN_NO_NEW_OWNER",
-          "statement": "The typed final-field owner is FULL-accepted and v0.973 composes its sampled-policy eligibility with the existing feedback-plasticity consumer; no new learner or founder/runtime owner is admitted for H128.",
+          "status": "SHARED_FINAL_FIELD_AND_EXISTING_LEARNING_OWNER_FROZEN_V2_NO_NEW_OWNER",
+          "statement": "Typed final-field readout and existing sampled-policy feedback-plasticity owner are frozen in v2; no new learner/runtime owner is admitted. Formal H128 now tests use rather than owner availability.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2558,16 +2559,17 @@
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION-REVIEW",
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION",
             "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-SOURCE-CUE-GEOMETRY-PREFLIGHT",
-            "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION"
+            "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION",
+            "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V2"
           ],
           "next_experiment_ids": [
-            "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW"
+            "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW"
           ]
         },
         {
           "id": "HYP-SUBNNR0-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "EXISTING_FEEDBACK_VALUE_PATH_FROZEN_H128_TEST_NEXT",
+          "status": "EXISTING_FEEDBACK_VALUE_PATH_FROZEN_V2_H128_TEST_NEXT",
           "statement": "The panel adds no designer value/reward. It uses existing ordinary success/consequence feedback; whether that feedback produces useful responsibility Learning is now an H128 outcome question.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2613,16 +2615,17 @@
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT",
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION-REVIEW",
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION",
-            "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION"
+            "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION",
+            "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V2"
           ],
           "next_experiment_ids": [
-            "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW"
+            "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW"
           ]
         },
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "NOT_APPLICABLE_UNTIL_DONOR_H128_QUALIFIES",
+          "status": "NOT_APPLICABLE_UNTIL_FRESH_V2_DONOR_H128_QUALIFIES",
           "statement": "Selection remains downstream and cannot explain the component-level H128 donor outcome.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
@@ -2757,17 +2760,18 @@
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT",
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION-REVIEW",
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION",
-            "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION"
+            "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION",
+            "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V2"
           ],
           "next_experiment_ids": [
-            "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW"
+            "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW"
           ]
         },
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "CUE_GEOMETRY_RETAINED_BUT_LIFECYCLE_INITIALIZATION_INVALID",
-          "statement": "The v0.972 four-role geometry remains mechanically valid at nonzero staleness, but the v0.973 source-free clock warmup is invalid. Tick0/staleness0 has no common four-role geometry for the frozen first8 F sources, so lifecycle initialization must be repaired before H128 identifiability can be tested.",
+          "status": "TICK0_LIFECYCLE_ACTUAL_SURFACE_IDENTIFIABILITY_QUALIFIED_H128_NEXT",
+          "statement": "v0.975/v0.976 replace staleness-dependent first8 F sources with tick0-qualified first8 and validate actual post-metabolism 6D surfaces under four permutations. E8/8 and F32/32 first-step surfaces are evaluable; H128 remains unexecuted.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2858,15 +2862,16 @@
             "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-SOURCE-CUE-GEOMETRY-PREFLIGHT",
             "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION",
             "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID",
-            "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW"
+            "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW",
+            "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V2"
           ],
           "next_experiment_ids": [
-            "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
+            "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW"
           ]
         }
       ],
       "next_experiment_ids": [
-        "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
+        "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW"
       ],
       "note": "v0.969 admits the generic default-off full-width final-field owner. Next is shared implementation/FULL, not another review and not E/F execution. Scalar direct delayed-credit remains explicitly outside the admitted Learning claim."
     },
@@ -6434,7 +6439,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
+    "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW"
   ],
   "note": "v0.969 admits the default-off full-width graph-owned structured operation-field readout. Next is implementation with v16/v32/0.292 and bounded FULL; H128/transfer/G/Selection and scalar-specific Learning remain HOLD."
 }

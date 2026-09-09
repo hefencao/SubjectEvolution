@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST",
+  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2",
   "next_experiment_ids": [
-    "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
+    "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW"
   ],
   "experiments": [
     {
@@ -60468,16 +60468,18 @@
     {
       "id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2",
       "type": "PREREGISTRATION",
-      "status": "PLANNED_FRESH_V2_TICK0_LIFECYCLE_PANEL_PREREGISTRATION",
+      "status": "FROZEN_FRESH_V2_ZERO_H128_SINGLE_USE_RAW_EXECUTION_NEXT",
       "evidence_class": "SOURCE_CONDITIONED_PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze a fresh v2 H128 E/F donor panel using the v0.975 tick0-qualified F sources and same-tick lifecycle fixture, with a nonfresh first-policy-step preexec smoke before any fresh execution.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.975_structured_field_lifecycle_initialization_source-first审查.md",
+      "source_doc": "docs/迭代/v0.976_structured_field_conditional_EF_donor_representation_panel_v2预注册.md",
       "context_docs": [
-        "docs/迭代/v0.975_structured_field_lifecycle_initialization_source-first审查.md",
-        "studies/cognition_structured_field_lifecycle_initialization_review_v1/review.json",
-        "studies/cognition_structured_field_lifecycle_initialization_review_v1/source_manifest.json"
+        "docs/迭代/v0.976_structured_field_conditional_EF_donor_representation_panel_v2预注册.md",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v2/target.json",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v2/preexec_integration.json",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v2/fresh_identity_audit.json",
+        "docs/迭代/v0.975_structured_field_lifecycle_initialization_source-first审查.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -60490,18 +60492,112 @@
         "No shared runtime/scorer/causal-trace change or transfer/G/Selection."
       ],
       "protocol": {
-        "source_snapshot": "studies/cognition_structured_field_lifecycle_initialization_review_v1/source_snapshot.npz",
-        "source_semantic_sha256": "ea11d9239e248848315075ca0bcb80fe8ec1fc3f61459c1e26266709a827875c",
-        "warmup_steps_per_unit": 0,
-        "fresh_execution_authorized": false,
-        "H128_execution_authorized": false
+        "target_path": "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v2/target.json",
+        "target_canonical_sha256": "310b9af94a147844a2f8abfe0ba82e69f4eb5db50e7ff2adea617bb7a6a36035",
+        "runner_sha256": "6705d68bd622af5d502206efa0af276e39bddb35298f542b01f49e2468ace9c6",
+        "assessor_sha256": "0579b8e23827b021fa62e6ae24748ea47467932a83746d38dc53b76ab3352cb5",
+        "source_snapshot_file_sha256": "10a17567f9f12a4a7c2d7deb1e364dc75a0deaf69249d525947fdde721c7955d",
+        "source_snapshot_semantic_sha256": "ea11d9239e248848315075ca0bcb80fe8ec1fc3f61459c1e26266709a827875c",
+        "source_count_per_axis": 8,
+        "E_source_generation": 4096,
+        "E_source_ordinals": [
+          4,
+          8,
+          52,
+          55,
+          69,
+          80,
+          82,
+          89
+        ],
+        "F_source_generation": 1024,
+        "F_source_ordinals": [
+          11,
+          47,
+          67,
+          129,
+          139,
+          150,
+          216,
+          217
+        ],
+        "F_tick0_qualified_pool": 12,
+        "task_units": 16,
+        "task_independent_warmup_steps_per_unit": 0,
+        "H": 128,
+        "warmup_step_calls": 0,
+        "training_step_calls": 2048,
+        "readout_step_calls": 120,
+        "total_logical_task_step_calls": 2168,
+        "max_workers": 16,
+        "founder_initialization_during_task": false,
+        "field_mutation_during_task": false,
+        "feedback_plasticity_eligibility_source": "sampled-policy-decision-v1",
+        "ordinary_input_width": 86,
+        "ordinary_carrier_width": 24,
+        "same_tick_lifecycle": true,
+        "instance_local_observation_reliability_cut": true,
+        "preexec_integration_canonical_sha256": "9f1598342b8929dcc70cc937d8c41e33b88b3d8b17a824bc131e604a432c6dec",
+        "preexec_integration": "10/10 facts; 40 first-policy steps; 56 development Simulation instances",
+        "preexec_checks": "39/39",
+        "fresh_identity_audit_canonical_sha256": "4e42fffa9d0f3611f4df10c6b2fbef4373c0512a8af9031de2c8f7f0ab1f9eca",
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_structured_field_conditional_ef_donor_representation_v2",
+        "result_root_absent_at_freeze": true,
+        "fresh_H128_steps_in_prereg": 0,
+        "raw_execution_authorized_after_clean_prereg_commit": true,
+        "transfer_G_fitness_Selection": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW"
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V2"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned fresh v2 preregistration only.",
+      "result_summary": "Fresh v2 source-conditioned panel is frozen. Warmup is removed; E keeps the fixed generation4096 first8 and F uses the v0.975 tick0-qualified generation1024 first8. Final v2 runner first-policy integration passed E 8/8 + F 32/32 using development identities, with 0 fresh H128. Fresh 976-series seeds/root are unused. Target, runner, assessor, full-denominator D typing, learned-delta cut and ordinary24D carrier are frozen; next is one single-use raw execution only.",
+      "next_experiment_ids": [
+        "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW"
+      ]
+    },
+    {
+      "id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW",
+      "type": "RAW_EXECUTION",
+      "status": "PLANNED_SINGLE_USE_FRESH_V2_FROZEN_RAW_EXECUTION",
+      "evidence_class": "RAW_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Execute the exact v0.976 frozen 16-unit fresh-v2 structured-field E/F H128 panel once, writing raw outcomes only and performing no D classification.",
+      "parent_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2",
+      "source_doc": "docs/迭代/v0.976_structured_field_conditional_EF_donor_representation_panel_v2预注册.md",
+      "context_docs": [
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v2/target.json",
+        "docs/迭代/v0.976_structured_field_conditional_EF_donor_representation_panel_v2预注册.md",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v2/preexec.py",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v2/fresh_identity_audit.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Run only from the clean canonical v0.976 preregistration commit whose frozen source identities match target.json.",
+        "Create the external v2 result root exactly once; root creation consumes the namespace even if execution becomes invalid.",
+        "Use --max-workers 16 exactly; no retry, resume, seed replacement, source replacement or horizon extension.",
+        "Raw runner must not perform D classification or inspect results to alter the panel.",
+        "Any worker/fixture/identity failure produces EXECUTION_INVALID_NO_RERUN.",
+        "Do not run transfer, G, fitness or Selection in the raw execution unit."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "310b9af94a147844a2f8abfe0ba82e69f4eb5db50e7ff2adea617bb7a6a36035",
+        "runner_sha256": "6705d68bd622af5d502206efa0af276e39bddb35298f542b01f49e2468ace9c6",
+        "task_units": 16,
+        "total_logical_task_step_calls": 2168,
+        "max_workers": 16,
+        "single_use": true,
+        "assessment_in_runner": false,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_structured_field_conditional_ef_donor_representation_v2"
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V2"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned single-use fresh-v2 raw execution only; no formal H128 raw outcome exists at preregistration freeze.",
       "next_experiment_ids": []
     }
   ]

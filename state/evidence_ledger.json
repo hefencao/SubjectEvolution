@@ -34631,6 +34631,70 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID"
       ],
       "claim_boundary": "Source-first/mechanical apparatus evidence only. Development Simulation steps verify the first policy-step surface but do not execute H128 or read scientific outcomes. No donor competence/transfer/Selection claim."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V2",
+      "experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2",
+      "evidence_class": "SOURCE_CONDITIONED_PREREGISTRATION",
+      "status": "FROZEN_FRESH_V2_ZERO_H128_SINGLE_USE_RAW_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.976_structured_field_conditional_EF_donor_representation_panel_v2预注册.md",
+      "simulation_runs": 56,
+      "simulation_step_calls": 40,
+      "formal": false,
+      "findings": {
+        "target_canonical_sha256": "310b9af94a147844a2f8abfe0ba82e69f4eb5db50e7ff2adea617bb7a6a36035",
+        "runner_sha256": "6705d68bd622af5d502206efa0af276e39bddb35298f542b01f49e2468ace9c6",
+        "assessor_sha256": "0579b8e23827b021fa62e6ae24748ea47467932a83746d38dc53b76ab3352cb5",
+        "source_snapshot_file_sha256": "10a17567f9f12a4a7c2d7deb1e364dc75a0deaf69249d525947fdde721c7955d",
+        "source_snapshot_semantic_sha256": "ea11d9239e248848315075ca0bcb80fe8ec1fc3f61459c1e26266709a827875c",
+        "E_source_ordinals": [
+          4,
+          8,
+          52,
+          55,
+          69,
+          80,
+          82,
+          89
+        ],
+        "F_source_ordinals": [
+          11,
+          47,
+          67,
+          129,
+          139,
+          150,
+          216,
+          217
+        ],
+        "F_tick0_qualified_pool": 12,
+        "warmup_steps_per_unit": 0,
+        "H": 128,
+        "total_step_budget": 2168,
+        "preexec_integration_canonical_sha256": "9f1598342b8929dcc70cc937d8c41e33b88b3d8b17a824bc131e604a432c6dec",
+        "preexec_integration_facts": "10/10",
+        "development_first_policy_steps": 40,
+        "development_simulation_instances": 56,
+        "preexec_checks": "39/39",
+        "fresh_identity_audit_canonical_sha256": "4e42fffa9d0f3611f4df10c6b2fbef4373c0512a8af9031de2c8f7f0ab1f9eca",
+        "fresh_H128_steps": 0,
+        "single_use_result_root_absent": true
+      },
+      "artifacts": [
+        "docs/迭代/v0.976_structured_field_conditional_EF_donor_representation_panel_v2预注册.md",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v2/target.json",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v2/contract.py",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v2/run_panel.py",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v2/assessor.py",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v2/preexec.py",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v2/preexec_integration.json",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v2/fresh_identity_audit.json",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v2/source_manifest.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW"
+      ],
+      "claim_boundary": "Fresh-v2 preregistration/mechanical evidence only. Development first-policy-step smoke validates apparatus but does not execute formal H128 or establish donor competence, natural prevalence, transfer, G, fitness or Selection."
     }
   ]
 }

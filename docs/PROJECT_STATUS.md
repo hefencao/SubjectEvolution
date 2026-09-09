@@ -4,20 +4,22 @@
 
 当前 machine state 唯一入口是 `state/governance_manifest.json` 与 canonical registries。跨迭代功能/价值导航见 `docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md`。
 
-v0.975 已完成 v0.974 invalid 后的 lifecycle apparatus source-first repair。没有修改shared runtime，也没有执行H128。
+v0.976 已完成 fresh v2 structured-field E/F donor representation preregistration；**尚未执行fresh H128**。
 
-选择方案：**去掉pre-source warmup，F source改用更严格的tick0四路资格，并在同一tick0通过existing working-set owner形成previously-observed/provenance-only neutral references。**
+v2 不复用v0.974 consumed family。E继续v0.972 generation4096 first8 `[4,8,52,55,69,80,82,89]`；F改用v0.975 tick0-qualified generation1024 first8 `[11,47,67,129,139,150,216,217]`。combined source semantic SHA `ea11d9239e248848315075ca0bcb80fe8ec1fc3f61459c1e26266709a827875c`。
 
-固定generation1024 F pool：12/256 qualified；first8 `[11,47,67,129,139,150,216,217]`。E继续v0.972 generation4096 first8 `[4,8,52,55,69,80,82,89]`。combined source semantic SHA `ea11d9239e248848315075ca0bcb80fe8ec1fc3f61459c1e26266709a827875c`。
+lifecycle apparatus现在为：**warmup=0、same-tick working-set lifecycle、instance-local hidden-blind observation reliability cut**。不改shared runtime/scorer/causal-trace/founder/mutation；current energy不再用pre-metabolism literal作role identity，而以actual neutral6D role结构+source-specific 4-way strict reachability为门。
 
-production mechanical smoke：E tick0 pre-readout **8/8**；F 8 sources × 4 permutations **32/32**，actual one-step neutral6D surfaces全部4/4 strict reachable、centered rank3。observation reliability作为instance-local hidden-blind nuisance cut固定，不改identity/role/Action/score/feedback。
+freeze前first-policy-step integration已真实跑过：E 8/8 + F 32/32 = **40 development steps**；16 base +40 branch =56 Simulation instances；F actual surface全部4-way reachable、rank3；formal seed未使用、world outcome未读取、fresh H128=0。artifact canonical `9f1598342b8929dcc70cc937d8c41e33b88b3d8b17a824bc131e604a432c6dec`。
 
-artifact `studies/cognition_structured_field_lifecycle_initialization_review_v1/review.json` canonical `707fc48e2cfad23b3277cd05a2f7a3d22ada0ec76f0f2ecd63cf56031b32b504`，12/12 facts、15/15 contracts。
+fresh audit：976-series 16 seeds在 `main@72d1b15c` tracked repo 0命中，external result content/filename均0命中，新root不存在；canonical `4e42fffa9d0f3611f4df10c6b2fbef4373c0512a8af9031de2c8f7f0ab1f9eca`。
 
-v0.974 consumed root/seeds永久禁止复用。H128 donor Learning仍未测试。
+frozen target：`310b9af94a147844a2f8abfe0ba82e69f4eb5db50e7ff2adea617bb7a6a36035`；runner `6705d68bd622af5d502206efa0af276e39bddb35298f542b01f49e2468ace9c6`；assessor `0579b8e23827b021fa62e6ae24748ea47467932a83746d38dc53b76ab3352cb5`。static+integration preexec **39/39 PASS**。
 
-active：`REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST`
+正式budget：16 units；warmup 0；H128 training 2048；readout 120；total **2168 logical task steps**；max-workers 16。D0R→D2 full-denominator typing、learned-delta intact/cut necessity与ordinary24D carrier合同保持不变。
 
-next：`PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2`
+active：`PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2`
 
-下一prereg必须使用fresh E/F seeds和新root，warmup=0；preexec必须真实执行development `source install -> same-tick lifecycle -> deterministic observation -> first eligible policy step` smoke，不能再次只做静态hash。transfer/G/fitness/Selection继续HOLD。
+next：`EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW`
+
+下一动作只允许从clean canonical v0.976 commit再次验证target/root后调用fresh v2 runner一次。任何失败都consume namespace；禁止retry/resume/seed/source replacement/horizon extension。transfer/G/fitness/Selection继续HOLD。

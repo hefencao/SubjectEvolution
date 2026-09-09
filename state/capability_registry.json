@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "TICK0_STRUCTURED_FIELD_EF_APPARATUS_QUALIFIED_FRESH_V2_PREREG_NEXT",
+      "status": "FROZEN_STRUCTURED_FIELD_EF_V2_H128_RAW_EXECUTION_NEXT",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED_PARTIAL_CHAIN",
-      "claim": "The typed field owner and E source remain qualified; the v0.974 invalid lifecycle apparatus has been repaired without runtime change by stricter tick0 F source qualification and same-tick working-set lifecycle initialization. Development smoke closes the first-policy-step seam; H128 donor Learning remains untested.",
+      "claim": "The typed field owner, v0.975 tick0-qualified E/F source set and repaired same-tick lifecycle apparatus are frozen in fresh v2. A real 40-step first-policy integration guard passes without shared runtime change; formal H128 donor Learning, learned-delta necessity and carrier competence remain untested until the single-use raw execution.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1523,7 +1523,8 @@
         "docs/迭代/v0.972_structured_field_donor_source_and_reference_cue_geometry机械预检.md",
         "docs/迭代/v0.973_structured_field_conditional_EF_donor_representation_panel预注册.md",
         "docs/迭代/v0.974_structured_field_conditional_EF_raw_execution_invalid收口.md",
-        "docs/迭代/v0.975_structured_field_lifecycle_initialization_source-first审查.md"
+        "docs/迭代/v0.975_structured_field_lifecycle_initialization_source-first审查.md",
+        "docs/迭代/v0.976_structured_field_conditional_EF_donor_representation_panel_v2预注册.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
@@ -1564,9 +1565,10 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-SOURCE-CUE-GEOMETRY-PREFLIGHT",
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION",
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID",
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW"
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V2"
       ],
-      "emergence_role": "Fresh v2 prereg is now mechanically justified; donor Learning remains unresolved and natural E source depth remains separate development debt.",
+      "emergence_role": "Fresh v2 is at the actual H128 execution boundary. Execute the fixed 16-unit panel once; only an independent post-raw assessment may classify donor competence. Deep E generation4096 source maturation remains separate emergence debt.",
       "limits": [
         "0.292.0 / storage v16 / runtime v32 default-off shared implementation passed fresh bounded FULL 63/63 over 299 core files / 5 shards with zero failure/timeout.",
         "Disabled coefficient storage is zero-width/zero-payload; enabled full semantic width costs 768 bytes/entity (~96 MiB at 131072 entities) until a later parity-proven optimization exists.",
@@ -1583,7 +1585,9 @@
         "Task founder initialization and structured-field mutation are OFF; source structure is byte-exact v0.972 and acquired state is fresh-zero at task entry.",
         "F sensory/working-set fixture is hidden-blind and controls only the neutral problem surface; it does not write field scores, sampled Action, target choice, reward or feedback.",
         "A future D2 would remain source-conditioned donor evidence and would not establish natural source prevalence, horizontal transfer, G composition, fitness or Selection.",
-        "v0.974 single-use family is permanently consumed and scientifically invalid: 16/16 first source-free warmup steps failed for missing activation causal trace; 0 source install/H128/readout/raw. Tick0 common four-role geometry for the frozen first8 F sources was not found."
+        "v0.974 single-use family is permanently consumed and scientifically invalid: 16/16 first source-free warmup steps failed for missing activation causal trace; 0 source install/H128/readout/raw. Tick0 common four-role geometry for the frozen first8 F sources was not found.",
+        "v0.976 target 310b9af94a147844a2f8abfe0ba82e69f4eb5db50e7ff2adea617bb7a6a36035 freezes warmup0 + 2048 H128 +120 readout =2168 logical steps; prereg used 56 development Simulation instances/40 first-policy steps only and executed zero fresh H128.",
+        "v0.976 observation reliability cut is study-local and instance-local; it only makes already task-blind selected partner observations reliable and does not alter identity, role, Action, field score, feedback, shared runtime or production defaults."
       ]
     },
     {

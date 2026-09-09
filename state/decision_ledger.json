@@ -10897,6 +10897,18 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW"
       ],
       "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V2",
+      "experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2",
+      "status": "FROZEN_FRESH_V2_SINGLE_USE_H128_RAW_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.976_structured_field_conditional_EF_donor_representation_panel_v2预注册.md",
+      "decision": "Freeze fresh v2 with the v0.975 combined source, warmup=0, same-tick F lifecycle and instance-local hidden-blind observation reliability cut. Require the already-passed 40-step first-policy integration guard, fresh 976-series seeds/root, full 8-source denominators, learned-delta intact/cut necessity and ordinary24D carrier typing. Execute the raw runner once next; no runtime/scorer repair, transfer, G or Selection.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V2"
+      ],
+      "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2_RAW"
     }
   ]
 }

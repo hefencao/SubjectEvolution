@@ -1,0 +1,403 @@
+{
+  "schema": "se-cognition-structured-field-conditional-ef-v2-preexec-integration-v1",
+  "facts": {
+    "E_8of8": true,
+    "F_8_sources": true,
+    "F_32_arms": true,
+    "F_all_surface4": true,
+    "F_all_tick0": true,
+    "F_all_rank3": true,
+    "F_all_reachable": true,
+    "no_world_outcome_read": true,
+    "base_sources_fresh_zero_before_after": true,
+    "formal_result_root_absent": true
+  },
+  "fact_passed": 10,
+  "fact_total": 10,
+  "development_simulation_bases": 16,
+  "development_simulation_instances_constructed": 56,
+  "development_first_policy_step_calls": 40,
+  "fresh_H128_steps": 0,
+  "formal_seeds_used": false,
+  "v1_consumed_namespace_used": false,
+  "shared_runtime_change": false,
+  "records": [
+    {
+      "task": "E",
+      "source": 0,
+      "arms": 1,
+      "surface_count": 1,
+      "tick": 0,
+      "world_outcome_read": false,
+      "base_fresh_before": true,
+      "base_fresh_after": true
+    },
+    {
+      "task": "F",
+      "source": 0,
+      "arms": 4,
+      "surface_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "ticks": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ranks": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "reachable": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "world_outcome_reads": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "base_fresh_before": true,
+      "base_fresh_after": true
+    },
+    {
+      "task": "E",
+      "source": 1,
+      "arms": 1,
+      "surface_count": 1,
+      "tick": 0,
+      "world_outcome_read": false,
+      "base_fresh_before": true,
+      "base_fresh_after": true
+    },
+    {
+      "task": "F",
+      "source": 1,
+      "arms": 4,
+      "surface_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "ticks": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ranks": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "reachable": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "world_outcome_reads": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "base_fresh_before": true,
+      "base_fresh_after": true
+    },
+    {
+      "task": "E",
+      "source": 2,
+      "arms": 1,
+      "surface_count": 1,
+      "tick": 0,
+      "world_outcome_read": false,
+      "base_fresh_before": true,
+      "base_fresh_after": true
+    },
+    {
+      "task": "F",
+      "source": 2,
+      "arms": 4,
+      "surface_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "ticks": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ranks": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "reachable": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "world_outcome_reads": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "base_fresh_before": true,
+      "base_fresh_after": true
+    },
+    {
+      "task": "E",
+      "source": 3,
+      "arms": 1,
+      "surface_count": 1,
+      "tick": 0,
+      "world_outcome_read": false,
+      "base_fresh_before": true,
+      "base_fresh_after": true
+    },
+    {
+      "task": "F",
+      "source": 3,
+      "arms": 4,
+      "surface_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "ticks": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ranks": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "reachable": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "world_outcome_reads": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "base_fresh_before": true,
+      "base_fresh_after": true
+    },
+    {
+      "task": "E",
+      "source": 4,
+      "arms": 1,
+      "surface_count": 1,
+      "tick": 0,
+      "world_outcome_read": false,
+      "base_fresh_before": true,
+      "base_fresh_after": true
+    },
+    {
+      "task": "F",
+      "source": 4,
+      "arms": 4,
+      "surface_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "ticks": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ranks": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "reachable": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "world_outcome_reads": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "base_fresh_before": true,
+      "base_fresh_after": true
+    },
+    {
+      "task": "E",
+      "source": 5,
+      "arms": 1,
+      "surface_count": 1,
+      "tick": 0,
+      "world_outcome_read": false,
+      "base_fresh_before": true,
+      "base_fresh_after": true
+    },
+    {
+      "task": "F",
+      "source": 5,
+      "arms": 4,
+      "surface_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "ticks": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ranks": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "reachable": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "world_outcome_reads": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "base_fresh_before": true,
+      "base_fresh_after": true
+    },
+    {
+      "task": "E",
+      "source": 6,
+      "arms": 1,
+      "surface_count": 1,
+      "tick": 0,
+      "world_outcome_read": false,
+      "base_fresh_before": true,
+      "base_fresh_after": true
+    },
+    {
+      "task": "F",
+      "source": 6,
+      "arms": 4,
+      "surface_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "ticks": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ranks": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "reachable": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "world_outcome_reads": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "base_fresh_before": true,
+      "base_fresh_after": true
+    },
+    {
+      "task": "E",
+      "source": 7,
+      "arms": 1,
+      "surface_count": 1,
+      "tick": 0,
+      "world_outcome_read": false,
+      "base_fresh_before": true,
+      "base_fresh_after": true
+    },
+    {
+      "task": "F",
+      "source": 7,
+      "arms": 4,
+      "surface_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "ticks": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ranks": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "reachable": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "world_outcome_reads": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "base_fresh_before": true,
+      "base_fresh_after": true
+    }
+  ],
+  "canonical_sha256": "9f1598342b8929dcc70cc937d8c41e33b88b3d8b17a824bc131e604a432c6dec"
+}
