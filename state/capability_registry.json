@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "FRESH_V3_DONOR_PANEL_FROZEN_SINGLE_USE_RAW_NEXT",
+      "status": "V3_POST_H128_REFERENCE_SURFACE_INVALID_SOURCE_FIRST_REVIEW_NEXT",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED_PARTIAL_CHAIN",
-      "claim": "v0.979 freezes the fresh-v3 E/F donor panel after a v3-owned full128 lifecycle preexec: all16 development units complete 2048 steps with 10240 exact heldout identity checks and zero training leakage. Formal v3 donor Learning remains unexecuted/unclassified.",
+      "claim": "v3 materially closes the heldout survival gap (15/16 complete raw; E8/F7), but the panel remains scientifically invalid because F4 loses the exact four-reference heldout surface only in the first post-H128 readout. No D classification is authorized.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1527,7 +1527,8 @@
         "docs/迭代/v0.976_structured_field_conditional_EF_donor_representation_panel_v2预注册.md",
         "docs/迭代/v0.977_structured_field_conditional_EF_v2_raw_execution_invalid收口.md",
         "docs/迭代/v0.978_structured_field_EF_heldout_identity_lifecycle_source-first审查.md",
-        "docs/迭代/v0.979_structured_field_conditional_EF_donor_representation_panel_v3预注册.md"
+        "docs/迭代/v0.979_structured_field_conditional_EF_donor_representation_panel_v3预注册.md",
+        "docs/迭代/v0.980_structured_field_conditional_EF_v3_raw_execution_invalid收口.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
@@ -1572,9 +1573,10 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V2",
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V2-RAW-EXECUTION-INVALID",
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW",
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V3"
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V3",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V3-RAW-EXECUTION-INVALID"
       ],
-      "emergence_role": "Donor H128 apparatus is frozen with both first-policy and full-lifecycle guards. Next is one fresh single-use raw execution; no additional shared mechanism change is justified before that result.",
+      "emergence_role": "The remaining donor blocker is now post-H128 readout/transient-reference capacity identifiability, not first-step/H128 entry or broad heldout survival. Source-first review precedes any fresh replacement.",
       "limits": [
         "0.292.0 / storage v16 / runtime v32 default-off shared implementation passed fresh bounded FULL 63/63 over 299 core files / 5 shards with zero failure/timeout.",
         "Disabled coefficient storage is zero-width/zero-payload; enabled full semantic width costs 768 bytes/entity (~96 MiB at 131072 entities) until a later parity-proven optimization exists.",
@@ -1597,7 +1599,8 @@
         "v0.977 consumed v2: all16 H128 loops completed, but only9 final raw (E7/F2); seven post-heldout reads failed on dead/remapped/stale fixed identities. No raw panel/assessment; partial D classification forbidden.",
         "v0.978 full128 development guard:16 units/2048 steps/10240 heldout identity checks, zero partner/working-set/field leakage; this is fixture qualification, not donor competence evidence.",
         "v0.979 target 44cbb782047db62a133847fe026bda25e0974ef23e2bbdccb3a2a891e0f6e32e freezes fresh 979-series E/F identities, warmup0 +2048 H128 +120 readout =2168 logical steps; prereg full128 preexec used development identities only and formal H128=0.",
-        "v3 formal runner fails closed if remote heldout stable identities drift or leak into donor partner observation/working-set/structured-field training surface; v2 partial raw remains permanently unpooled."
+        "v3 formal runner fails closed if remote heldout stable identities drift or leak into donor partner observation/working-set/structured-field training surface; v2 partial raw remains permanently unpooled.",
+        "v0.980 consumed v3:15 final raw (E8/F7), one F4 post-H128 p0 reference-surface invalid, no raw panel/assessment; partial D classification forbidden."
       ]
     },
     {

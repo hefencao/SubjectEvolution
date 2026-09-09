@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3",
+  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3_RAW",
   "next_experiment_ids": [
-    "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3_RAW"
+    "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_POST_H128_REFERENCE_CAPACITY_CONTENTION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -60756,14 +60756,15 @@
     {
       "id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3_RAW",
       "type": "RAW_EXECUTION",
-      "status": "PLANNED_SINGLE_USE_AFTER_CLEAN_CANONICAL_V3_PREREG_COMMIT",
+      "status": "EXECUTION_INVALID_POST_H128_F_REFERENCE_SURFACE_DRIFT_SINGLE_UNIT_NO_RERUN",
       "evidence_class": "RAW_EXECUTION",
       "new_mechanism": false,
       "purpose": "Execute the exact frozen fresh-v3 16-unit structured-field E/F H128 panel once, writing raw outcomes only and performing no D classification.",
       "parent_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3",
-      "source_doc": "docs/迭代/v0.979_structured_field_conditional_EF_donor_representation_panel_v3预注册.md",
+      "source_doc": "docs/迭代/v0.980_structured_field_conditional_EF_v3_raw_execution_invalid收口.md",
       "context_docs": [
-        "docs/迭代/v0.979_structured_field_conditional_EF_donor_representation_panel_v3预注册.md",
+        "docs/迭代/v0.980_structured_field_conditional_EF_v3_raw_execution_invalid收口.md",
+        "studies/cognition_structured_field_conditional_ef_v3_execution_invalid_closeout_v1/closeout.json",
         "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v3/target.json"
       ],
       "exploration_refs": [],
@@ -60784,19 +60785,67 @@
         "single_use": true,
         "assessment_in_runner": false,
         "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_structured_field_conditional_ef_donor_representation_v3",
-        "result_root_consumed": false,
+        "result_root_consumed": true,
         "execution_authorized_before_canonical_prereg_commit": false,
         "resume_retry_replacement_forbidden": true,
         "remote_heldout_lifecycle_guard": true,
         "v2_partial_raw_pooling": false,
-        "scientific_assessment_performed": false
+        "scientific_assessment_performed": false,
+        "invocation_return_code": 2,
+        "final_raw_count": 15,
+        "final_E_count": 8,
+        "final_F_count": 7,
+        "invalid_unit_count": 1,
+        "all16_authoritative_H128_reached_post_boundary": true,
+        "finalized_raw_logical_steps": 2028,
+        "raw_panel_complete": false,
+        "root_cause_class": "POST_H128_F_REFERENCE_SURFACE_DRIFT_SINGLE_UNIT",
+        "closeout_artifact_canonical_sha256": "f2497d9afcdd960fc31f6f82febda32e97ccbc847798ef691089318713a0a28e"
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V3"
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V3",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V3-RAW-EXECUTION-INVALID"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned single-use raw execution only. It is not authorized until v0.979 preregistration is canonical; no v3 formal H128 exists yet.",
+      "result_summary": "Fresh-v3 runner was invoked exactly once and the namespace is consumed. E8/8 and F7/8 completed raw; only F ordinal4 failed after H128 when the first post-heldout F readout lost the exact four-reference surface. No raw panel or assessor exists, and partial D classification/pooling is forbidden. This is execution-invalid, not an E/F Learning negative.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_POST_H128_REFERENCE_CAPACITY_CONTENTION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_POST_H128_REFERENCE_CAPACITY_CONTENTION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PLANNED_POST_H128_REFERENCE_CAPACITY_CONTENTION_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Determine whether the v3 F4 post-H128 surface drift is caused by ordinary transient ThoughtEvent provenance competing with the four heldout references in the existing four-external-slot working set, and choose a task-general readout episode boundary without widening the network or suppressing ordinary provenance.",
+      "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3_RAW",
+      "source_doc": "docs/迭代/v0.980_structured_field_conditional_EF_v3_raw_execution_invalid收口.md",
+      "context_docs": [
+        "docs/迭代/v0.980_structured_field_conditional_EF_v3_raw_execution_invalid收口.md",
+        "studies/cognition_structured_field_conditional_ef_v3_execution_invalid_closeout_v1/closeout.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Never rerun/resume/reuse the consumed v3 family.",
+        "Do not classify or pool the 15 complete v3 raw units.",
+        "Do not increase shared entity-reference capacity or suppress production provenance merely to satisfy the assay.",
+        "Review fresh transient-state versus lifetime learned-state responsibilities before any replacement preregistration.",
+        "No transfer/G/fitness/Selection."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "formal_H128_authorized": false,
+        "shared_runtime_change_authorized": false,
+        "v3_partial_raw_pooling": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V3-RAW-EXECUTION-INVALID"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned source-first attribution/review only.",
       "next_experiment_ids": []
     }
   ]

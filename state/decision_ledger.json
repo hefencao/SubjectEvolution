@@ -10943,6 +10943,17 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V3"
       ],
       "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3_RAW"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V3-RAW-EXECUTION-INVALID",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3_RAW",
+      "status": "FREEZE_V3_INVALID_NO_RERUN_REFERENCE_CAPACITY_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.980_structured_field_conditional_EF_v3_raw_execution_invalid收口.md",
+      "decision": "Freeze v3 as execution-invalid and do not assess/pool the 15 complete raw units. The v0.978 heldout survival repair substantially worked (E8/F7 complete), but F4 still fails only at the first post-H128 heldout reference surface. Next review the readout/transient-provenance capacity boundary; do not rerun, widen shared reference capacity, suppress production provenance, or start transfer/G/Selection.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V3-RAW-EXECUTION-INVALID"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_POST_H128_REFERENCE_CAPACITY_CONTENTION_SOURCE_FIRST"
     }
   ]
 }

@@ -34824,6 +34824,41 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW"
       ],
       "claim_boundary": "Fresh-v3 preregistration/mechanical evidence only. Development full128 preexec validates the assay lifecycle but does not execute formal v3 H128 or establish E/F donor competence, natural prevalence, transfer, G, fitness or Selection."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V3-RAW-EXECUTION-INVALID",
+      "experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V3_RAW",
+      "evidence_class": "EXECUTION_INVALID_CLOSEOUT",
+      "status": "POST_H128_F_REFERENCE_SURFACE_DRIFT_SINGLE_UNIT_NO_RERUN",
+      "source_doc": "docs/迭代/v0.980_structured_field_conditional_EF_v3_raw_execution_invalid收口.md",
+      "simulation_runs": 16,
+      "simulation_step_calls": 2161,
+      "formal": false,
+      "findings": {
+        "closeout_canonical_sha256": "f2497d9afcdd960fc31f6f82febda32e97ccbc847798ef691089318713a0a28e",
+        "single_use_root_consumed": true,
+        "runner_return_code": 2,
+        "final_raw_count": 15,
+        "final_E_count": 8,
+        "final_F_count": 7,
+        "invalid_units": 1,
+        "invalid_task": "F",
+        "invalid_source_ordinal": 4,
+        "invalid_seed": 979320005,
+        "invalid_error": "F controlled reference identity surface drifted",
+        "finalized_raw_logical_steps": 2028,
+        "raw_panel_complete": false,
+        "scientific_assessment_performed": false,
+        "partial_D_classification_forbidden": true
+      },
+      "artifacts": [
+        "docs/迭代/v0.980_structured_field_conditional_EF_v3_raw_execution_invalid收口.md",
+        "studies/cognition_structured_field_conditional_ef_v3_execution_invalid_closeout_v1/closeout.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V3"
+      ],
+      "claim_boundary": "Execution-invalid forensic evidence only. It establishes a single post-H128 F4 reference-surface apparatus failure after 15 complete raw units; it does not establish E/F donor competence or negative Learning evidence."
     }
   ]
 }

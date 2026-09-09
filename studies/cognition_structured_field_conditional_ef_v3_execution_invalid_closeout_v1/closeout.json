@@ -1,0 +1,49 @@
+{
+  "schema": "se-cognition-structured-field-conditional-ef-v3-execution-invalid-closeout-v1",
+  "status": "EXECUTION_INVALID_POST_H128_F_REFERENCE_SURFACE_DRIFT_SINGLE_UNIT_NO_RERUN",
+  "facts": {
+    "invocation_head_exact": true,
+    "target_exact": true,
+    "max_workers16": true,
+    "root_consumed": true,
+    "no_retry": true,
+    "assessment_not_performed": true,
+    "final_raw15": true,
+    "final_E8": true,
+    "final_F7": true,
+    "single_invalid_F4": true,
+    "all_final_raw_H128": true,
+    "all_final_raw_zero_leak": true,
+    "F4_all_pre_readouts_created": true,
+    "F4_post_p0_created_only": true,
+    "raw_panel_absent": true,
+    "assessment_absent": true
+  },
+  "formal_result": {
+    "invocation_sha256": "9d86614caae44de6f526f1499aea42a6d734251a10f2d334f4ba6a986b0efc82",
+    "invalid_sha256": "2c5dd95336b7652f02d3d4a496212e326239a9ac13be139f7ad09aa062a97114",
+    "final_raw_count": 15,
+    "final_E_count": 8,
+    "final_F_count": 7,
+    "invalid_unit_count": 1,
+    "invalid_unit": {
+      "source_ordinal": 4,
+      "task": "F",
+      "task_seed": 979320005,
+      "error_type": "RuntimeError",
+      "error": "F controlled reference identity surface drifted"
+    },
+    "finalized_raw_logical_steps": 2028,
+    "all15_final_raw_authoritative_H128": true,
+    "F4_control_flow_reached_post_readout_after_H128": true,
+    "F4_pre_readout_steps_completed": 4,
+    "F4_post_readout_steps_entered": 1,
+    "raw_panel_complete": false,
+    "scientific_assessment_performed": false,
+    "v3_root_consumed": true,
+    "rerun_resume_replacement_forbidden": true
+  },
+  "claim_boundary": "Execution-invalid forensic evidence only. No D classification or pooling of the 15 partial-complete units is authorized. The single F4 post-readout surface failure is not an E/F Learning negative.",
+  "next": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_POST_H128_REFERENCE_CAPACITY_CONTENTION_SOURCE_FIRST",
+  "canonical_sha256": "f2497d9afcdd960fc31f6f82febda32e97ccbc847798ef691089318713a0a28e"
+}
