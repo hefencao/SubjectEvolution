@@ -6441,7 +6441,7 @@
     },
     {
       "id": "MECH-SUBJECT-VM-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING",
-      "status": "MECHANICALLY_QUALIFIED_COMPONENT_ADMISSION_REVIEW_REQUIRED",
+      "status": "ADMITTED_DEFAULT_OFF_SHARED_IMPLEMENTATION_AUTHORIZED",
       "mechanism_kind": "route",
       "statement": "Optional stateless selected-argument consequence factoring: the Action/world owner projects one final parameterized Action settlement into a local [present, signed settled value] fact, which is appended to ordinary SubjectGraph feedback without changing existing port identities, eligibility ownership, modulation semantics or the learned-delta writer.",
       "unexplained_observation_evidence_ids": [
@@ -6449,12 +6449,13 @@
         "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-REVIEW"
       ],
       "existing_mechanisms_inadequate_reason": "v0.987/988 show final ObjectiveEvent already co-locates selected argument provenance and settled facts, but ordinary latest feedback discards that local frame. Existing candidate residual, ObjectiveItem, prediction, E6 emission credit and canonical ancestry have different owner contracts and cannot expose this fact without either physical-coordinate leakage or new authority.",
-      "next_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_COMPONENT_ADMISSION_SOURCE_FIRST",
+      "next_experiment_id": "IMPLEMENT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING",
       "evidence_ids": [
         "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-DESIGN",
-        "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-PREFLIGHT"
+        "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-PREFLIGHT",
+        "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-ADMISSION"
       ],
-      "note": "v0.990 mechanically qualifies the local-frame ABI and exposes one required neutral-modulation-seed hook. Shared implementation remains blocked on separate necessity/admission review."
+      "note": "v0.991 admission passes: independent generic ABI demand established; implement only same-event Action-owned local-frame route with existing modulation/writer. Event-keyed consumer/direct credit/scalar learner remain excluded."
     }
   ],
   "mechanism_admission_rule": {
@@ -6466,7 +6467,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_COMPONENT_ADMISSION_SOURCE_FIRST"
+    "IMPLEMENT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING"
   ],
-  "note": "v0.990 mechanically qualifies selected-argument local-frame factoring (35/35 facts,22/22 contracts) and identifies explicit neutral fact-causal seed classification as part of any implementation. Admission review is next; no shared runtime change yet."
+  "note": "v0.991 admits selected-argument local-frame factoring as a default-off shared route. Engineering implementation (project0.293/storage v17/runtime v32) is next; no fresh science yet."
 }

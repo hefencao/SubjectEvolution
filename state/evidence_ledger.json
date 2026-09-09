@@ -35192,6 +35192,38 @@
         "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-DESIGN"
       ],
       "claim_boundary": "Mechanical feasibility only; no shared implementation or E/F Learning/transfer/Selection upgrade."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-ADMISSION",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_COMPONENT_ADMISSION_SOURCE_FIRST",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "status": "SUPPORTED_SHARED_IMPLEMENTATION_ADMISSION",
+      "source_doc": "docs/迭代/v0.991_selected_argument_consequence_feedback_factoring_component_admission_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "4ad54f464285ba23af0349a4616787a382162c6f4f8205f02b6e32e0c3f6c3e6",
+        "facts": "28/28",
+        "contracts": "28/28",
+        "classification": "ADMIT_DEFAULT_OFF_SHARED_ROUTE_IMPLEMENTATION",
+        "project_version_next": "0.293.0",
+        "storage_schema_next": "se-subject-vm-storage-v17",
+        "runtime_schema_next": "se-subject-vm-runtime-v32",
+        "runtime_schema_bump_required": false,
+        "default_on": false,
+        "event_keyed_consumer_admitted": false,
+        "direct_delta_credit_admitted": false,
+        "scalar_learner_admitted": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.991_selected_argument_consequence_feedback_factoring_component_admission_source-first审查.md",
+        "studies/cognition_structured_field_selected_argument_consequence_feedback_factoring_admission_review_v1/review.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-PREFLIGHT"
+      ],
+      "claim_boundary": "Architecture admission only; shared implementation and validation are still pending and no E/F/fresh/transfer/G/Selection claim is upgraded."
     }
   ]
 }

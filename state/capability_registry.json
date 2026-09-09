@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "SELECTED_ARGUMENT_LOCAL_FRAME_MECHANICALLY_QUALIFIED_ADMISSION_REVIEW_NEXT",
+      "status": "SELECTED_ARGUMENT_LOCAL_FRAME_SHARED_IMPLEMENTATION_ADMITTED",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED_PARTIAL_CHAIN",
-      "claim": "v0.990 mechanically qualifies the v0.989 Action-owned selected-argument local-frame route without shared changes: same-event SHARE projection, append-only ports33/34, zero-vs-absence, zero-width disabled storage, bounded 5-byte/entity enabled storage and task-blind feedback-port mutation all pass. A neutral fact-causal modulation seed hook is an explicit required implementation seam.",
+      "claim": "v0.991 admits the v0.989/990 selected-argument local-frame mechanism as a default-off shared route, not a learner/owner: the Action/world layer projects same-event selected settlement into neutral latest feedback, preserving existing sampled-policy eligibility, graph-owned modulation and learned-delta writer.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1538,7 +1538,8 @@
         "docs/迭代/v0.987_structured_field_complete_operation_source_development_H128_source-first收口.md",
         "docs/迭代/v0.988_selected_argument_consequence_feedback_factoring_source-first审查.md",
         "docs/迭代/v0.989_selected_argument_consequence_feedback_factoring设计.md",
-        "docs/迭代/v0.990_selected_argument_consequence_feedback_factoring机械预检.md"
+        "docs/迭代/v0.990_selected_argument_consequence_feedback_factoring机械预检.md",
+        "docs/迭代/v0.991_selected_argument_consequence_feedback_factoring_component_admission_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
@@ -1635,7 +1636,10 @@
         "Selected local-frame one-step storage is 5 bytes/entity when enabled (655360 bytes / 0.625 MiB at 131072 entities) and must be zero-payload when disabled; shared implementation/checkpoint schema changes are not yet admitted.",
         "The new local-frame value is a neutral settled fact, not reward/value or direct scalar supervision. Event-keyed delayed Action consumer, direct ObjectiveEvent-delta credit and scalar-specific learner remain HOLD.",
         "v0.990 finds activation visibility is insufficient: shared implementation must explicitly include the appended selected-argument segment in fact-causal/graph-owned neutral modulation seed classification, without broadening unrelated dynamic segments.",
-        "Mechanical preflight does not itself admit shared implementation; a source-first mechanism-admission review is required next."
+        "Mechanical preflight does not itself admit shared implementation; a source-first mechanism-admission review is required next.",
+        "v0.991 admission is based on the generic typed-output/flat-feedback ABI asymmetry after identifying exposure saturates; it does not authorize E/F-specific source repair or semantic coordinate decoding.",
+        "Implementation must advance project to0.293 and storage to v17 but keep runtime v32 unless implementation discovers a genuine new runtime-owned persisted field; no ceremonial runtime schema bump.",
+        "Shared implementation is still pending and must pass focused compatibility tests plus bounded FULL before any scientific source reacquisition or fresh v5."
       ]
     },
     {

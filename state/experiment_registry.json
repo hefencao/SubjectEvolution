@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_COMPONENT_ADMISSION_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_COMPONENT_ADMISSION_SOURCE_FIRST"
+    "IMPLEMENT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING"
   ],
   "experiments": [
     {
@@ -61334,15 +61334,16 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_COMPONENT_ADMISSION_SOURCE_FIRST",
       "type": "MECHANISM_ADMISSION_REVIEW",
-      "status": "PLANNED_SOURCE_FIRST_COMPONENT_ADMISSION_REVIEW",
+      "status": "COMPLETE_DEFAULT_OFF_SHARED_ROUTE_IMPLEMENTATION_ADMITTED",
       "evidence_class": "ARCHITECTURE_REVIEW",
       "new_mechanism": true,
       "purpose": "Decide whether v0.987/988 provide an independent generic demand sufficient to admit the mechanically qualified selected-argument local-frame route into shared runtime implementation.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING",
-      "source_doc": "docs/迭代/v0.990_selected_argument_consequence_feedback_factoring机械预检.md",
+      "source_doc": "docs/迭代/v0.991_selected_argument_consequence_feedback_factoring_component_admission_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.991_selected_argument_consequence_feedback_factoring_component_admission_source-first审查.md",
+        "studies/cognition_structured_field_selected_argument_consequence_feedback_factoring_admission_review_v1/review.json",
         "docs/迭代/v0.990_selected_argument_consequence_feedback_factoring机械预检.md",
-        "studies/cognition_structured_field_selected_argument_consequence_feedback_factoring_preflight_v1/preflight.json",
         "docs/迭代/v0.301_delayed_evidence_consumer必要性source-first审查.md"
       ],
       "stop_conditions": [
@@ -61358,11 +61359,14 @@
         "implementation_authorized": false
       },
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-PREFLIGHT"
+        "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-PREFLIGHT",
+        "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-ADMISSION"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned source-first admission review only.",
-      "next_experiment_ids": [],
+      "result_summary": "Source-first admission passes 28/28 facts and 28/28 contracts. The independent demand is the stable v0.987 identifying/write split after source/apparatus repair; existing flat facts and specialized carriers cannot preserve the structured final selected-argument settlement local frame without physical-coordinate leakage or changed authority. Admit only a default-off same-event Action-owned route into existing graph-owned modulation/writer. Project0.293/storage v17 are required; runtime remains v32 because no new runtime-owned persistent state is added.",
+      "next_experiment_ids": [
+        "IMPLEMENT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING"
+      ],
       "mechanism_admission": {
         "unexplained_observation_evidence_ids": [
           "EVID-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-DEVELOPMENT-H128-CLOSEOUT",
@@ -61370,6 +61374,42 @@
         ],
         "existing_mechanisms_inadequate_reason": "v0.987/988 show repeated identifying experience can coexist with persistent no-write because final selected argument identity is lost when ordinary feedback is flattened; candidate residual, ObjectiveItem, prediction, E6 emission credit and canonical ancestry cannot expose the same structured-final-field settled local frame under their existing owner contracts without physical-coordinate leakage or new authority."
       }
+    },
+    {
+      "id": "IMPLEMENT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING",
+      "type": "ENGINEERING_IMPLEMENTATION",
+      "status": "PLANNED_DEFAULT_OFF_SHARED_ROUTE_IMPLEMENTATION",
+      "evidence_class": "ENGINEERING",
+      "new_mechanism": false,
+      "purpose": "Implement the admitted default-off selected-argument consequence local-frame route with append-only feedback ports, storage v17 migration and neutral fact-causal modulation seeding.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_COMPONENT_ADMISSION_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.991_selected_argument_consequence_feedback_factoring_component_admission_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.991_selected_argument_consequence_feedback_factoring_component_admission_source-first审查.md",
+        "studies/cognition_structured_field_selected_argument_consequence_feedback_factoring_admission_review_v1/review.json",
+        "docs/迭代/v0.990_selected_argument_consequence_feedback_factoring机械预检.md"
+      ],
+      "stop_conditions": [
+        "No scientific/fresh Simulation; engineering/component validation only.",
+        "Preserve old feedback ports0..32 and all disabled/default behavior.",
+        "No event-keyed consumer, direct settlement credit, scalar learner, new writer or source retargeting.",
+        "Storage v16 restore is allowed only when selected ingress disabled; selected-enabled old checkpoint must fail closed.",
+        "Run focused tests and bounded FULL before acceptance."
+      ],
+      "protocol": {
+        "shared_runtime_change_authorized": true,
+        "project_version_next": "0.293.0",
+        "storage_schema_next": "se-subject-vm-storage-v17",
+        "runtime_schema_next": "se-subject-vm-runtime-v32",
+        "bounded_full_required": true,
+        "fresh_scientific_runs_authorized": 0
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-ADMISSION"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned shared engineering implementation.",
+      "next_experiment_ids": []
     }
   ]
 }

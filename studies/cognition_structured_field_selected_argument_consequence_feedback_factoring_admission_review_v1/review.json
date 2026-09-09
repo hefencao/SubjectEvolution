@@ -1,0 +1,187 @@
+{
+  "schema": "se-cognition-selected-argument-consequence-feedback-factoring-admission-review-v1",
+  "status": "ADMITTED_DEFAULT_OFF_SHARED_SELECTED_ARGUMENT_LOCAL_FRAME_ROUTE_IMPLEMENTATION_NEXT",
+  "source_sha256": {
+    "src/se/intents.py": "8db61890cac3f04c37b835cb79569d7a3480a54c416aca398461929121dbfdfc",
+    "src/se/execution.py": "6e2dff1a697efefa44ed94b04f8a322bd63d67ad833fec26ecf6e3f9715d652c",
+    "src/se/runtime/share_settlement.py": "e98f7df1f8d9e04772244c43d55d64bcef20823cb19e61feb0f70e12298be0dd",
+    "src/se/runtime/subject_vm_trace.py": "b2402fce928a730089919f906225cff452b63e59ea54cf43bbe58e63a427829c",
+    "src/se/runtime/simulation_step_support.py": "9dbb326604247a90d17c59ded5b18596792013562b4e28ef85e52bd8f51e5348",
+    "src/se/subject_vm/trace.py": "933d300d97c0fd431a7806e714fad6401ee9db50316c108be271b6f3a10bcb75",
+    "src/se/subject_vm/feedback_ingress.py": "f96943861585fe8b91bcc65e6f1d7c3b6bb8c9c2ed866ebdef2699d1e7e6874b",
+    "src/se/subject_vm/feedback_plasticity.py": "b440d8318c357135c8d7567417435fca85ddd0a1d51f50d96a2a02c2556ccada",
+    "src/se/subject_vm/lifecycle.py": "6edd9c9623efaa7a2906e81d3947e201a8eb5c59bbf4f8499019c2ca9fc758e7",
+    "src/se/subject_vm/storage.py": "c3489cfe6a28b50f93c2d876bf96ad0d149289004dec7382fa3bdc39e78f80a9",
+    "src/se/subject_vm/config.py": "bbcdf8c384344817c20402d77526639acb3d44de7c436e0ac3eba3ac165cdbe8",
+    "src/se/subject_vm/canonical_decision_ancestry.py": "925cf5f1504ec3ad5ab930b8ca24361e62671c1da888eebedf8c1dfee0b9387c",
+    "src/se/subject_vm/settlement_credit_binding.py": "bef4ed950cb6cadb45134f8b59db7d662f28f9ab55f5fcf52dbd8998818dd45f",
+    "docs/迭代/v0.301_delayed_evidence_consumer必要性source-first审查.md": "ebc231806a1f31d7d5648855ec81f604adecc73f3dbbd34813876d3bb3a49d6e",
+    "docs/迭代/v0.970_structured_operation_field_readout工程实现.md": "c4745ec01de5baaa83cc21296230559a0b6cc564bf02ea4ffbd785fd27760bd9",
+    "docs/迭代/v0.987_structured_field_complete_operation_source_development_H128_source-first收口.md": "a7c24387317312d62f617a86d1650718f04adc126e210079e1874baba5262b59",
+    "docs/迭代/v0.988_selected_argument_consequence_feedback_factoring_source-first审查.md": "c21457604d46e8f6a45f74d9fcee8f5b3d2e764c0d8fa6ec8383184b547bb9bb",
+    "docs/迭代/v0.989_selected_argument_consequence_feedback_factoring设计.md": "73b4005500dd4c20aac5d86faf72de00c1b591dc08a1841334bc260c9342d62a",
+    "docs/迭代/v0.990_selected_argument_consequence_feedback_factoring机械预检.md": "70b1cd7d0e3a3896d89f7b97f7fd2c23f080cf37a75e151dad962cb5cb74a628"
+  },
+  "facts": {
+    "preflight_exact": true,
+    "development_closeout_exact": true,
+    "owner_review_exact": true,
+    "E_identifying_saturates_before_write": true,
+    "F_identifying_saturates_before_write": true,
+    "prefix_contradictions_zero": true,
+    "E_persistent_no_write_has_zero_routed_ticks": true,
+    "F_persistent_no_write_has_zero_modulation": true,
+    "current_feedback_is_flat_fact_storage": true,
+    "objective_event_has_argument_and_settlement": true,
+    "objective_bridge_colocates_argument_and_resolution": true,
+    "only_current_parameterized_world_consumer_is_share": true,
+    "physical_share_mapping_belongs_to_world": true,
+    "feedback_birth_mutation_uses_dynamic_width": true,
+    "fact_causal_modulation_has_explicit_neutral_ranges": true,
+    "candidate_residual_is_premask_not_settlement": true,
+    "E6_binding_is_candidate_typed": true,
+    "canonical_ancestry_is_provenance_only": true,
+    "v0301_requires_independent_event_identity_ambiguity": true,
+    "v0970_structured_output_already_factorizes_fields": true,
+    "current_project_0_292": true,
+    "current_storage_v16": true,
+    "current_runtime_v32": true,
+    "preflight_cost_0625_mib": true,
+    "preflight_append_ports_33_34": true,
+    "preflight_requires_neutral_seed_hook": true,
+    "zero_simulation": true,
+    "no_shared_runtime_change": true
+  },
+  "fact_passed": 28,
+  "fact_total": 28,
+  "alternatives": {
+    "A_KEEP_LITERAL_FLAT_COORDINATE_FEEDBACK": {
+      "authority_change": "NONE",
+      "mechanism_change": "NONE",
+      "problem": "requires a source to evolve/retain the exact physical consequence coordinate port for whichever parameter was selected; after typed final-actuator factorization this recreates per-physical-coordinate vocabulary on the feedback side",
+      "evidence": "v0.987 E256 and F512 reach 8/8 identifying while writes plateau at 6/8 and 4/8; persistent no-write is routed/modulation-starved",
+      "decision": "REJECT_AS_EXISTING_MECHANISM_INADEQUATE_FOR_FACTORIZED_SELECTED_ARGUMENT_FEEDBACK"
+    },
+    "B_REUSE_EXISTING_SPECIALIZED_CARRIERS": {
+      "authority_change": "WOULD_CHANGE_EXISTING_OWNER_CONTRACTS",
+      "mechanism_change": "MISUSE_EXISTING_CARRIERS",
+      "problem": "candidate residual is pre-mask; ObjectiveItem feedback is candidate-parent success context; prediction is Action-conditioned flat fact; E6 binds old candidates/local eligibility; canonical ancestry is provenance-only",
+      "decision": "REJECT_WRONG_OWNER_TIME_OR_EVIDENCE_SEMANTICS"
+    },
+    "C_EVENT_KEYED_DELAYED_ACTION_CONSUMER": {
+      "authority_change": "ADDS_DELAYED_EVENT_CONSUMER",
+      "problem": "v0.987 shows selected-parameter frame loss, not historical event identity ambiguity",
+      "decision": "REJECT_V0301_GATE_NOT_MET"
+    },
+    "D_ACTION_OWNED_SELECTED_ARGUMENT_LOCAL_FRAME_ROUTE": {
+      "authority_change": "NO_VALUE_OR_LEARNING_AUTHORITY",
+      "mechanism_kind": "route",
+      "problem_solved": "same-event physical owner projects already-existing final selected argument settlement into a generic local frame before latest feedback flattening",
+      "semantic_content": "present + proposer-relative signed settled value only; no coordinate identity, hidden role, reward, target winner or assessor truth reaches Graph",
+      "learning": "existing sampled-policy eligibility + graph-owned modulation + existing bounded learned-delta writer",
+      "decision": "ADMIT_DEFAULT_OFF_SHARED_IMPLEMENTATION"
+    }
+  },
+  "admission": {
+    "classification": "ADMIT_DEFAULT_OFF_SHARED_ROUTE_IMPLEMENTATION",
+    "mechanism_kind": "route",
+    "unexplained_observation": "after source/apparatus repair and enough experience for all sources, a stable subset still never writes because the ordinary feedback representation loses the final selected argument local frame and leaves causal modulation dependent on literal physical-coordinate ports",
+    "why_generic_not_EF_specific": [
+      "the asymmetry is between the generic typed final-actuator boundary and generic ordinary feedback ABI, not hidden X/Y or an assessor rule",
+      "the route maps only the Action physical ABI to a coordinate-free local settled fact; the Graph receives no E/F task identity",
+      "future parameterized Actions can define their own physical local-frame projection without changing SubjectGraph semantics"
+    ],
+    "existing_mechanisms_inadequate_reason": "flat Objective-Facts discard selected parameter identity; all existing alternative carriers either occur before settlement, retain only candidate context, are tied to the legacy candidate/local-eligibility path, or are provenance-only. Keeping literal per-coordinate feedback vocabulary defeats the already-admitted typed field factorization and is empirically incomplete after identifying exposure saturates.",
+    "authority_ceiling": [
+      "same-event stateless physical projection only",
+      "latest-prior ordinary feedback only; no historical event lifecycle",
+      "neutral fact-causal modulation seed classification only",
+      "no reward/value/good-bad interpretation",
+      "no direct settlement-to-parameter write",
+      "no scalar target/regression learner"
+    ]
+  },
+  "implementation_contract": {
+    "project_version_from": "0.292.0",
+    "project_version_to": "0.293.0",
+    "storage_schema_from": "se-subject-vm-storage-v16",
+    "storage_schema_to": "se-subject-vm-storage-v17",
+    "runtime_schema_from": "se-subject-vm-runtime-v32",
+    "runtime_schema_to": "se-subject-vm-runtime-v32",
+    "runtime_schema_bump_required": false,
+    "runtime_schema_reason": "no new runtime-owned persistent/accounting field is required; runtime snapshot already nests SubjectVMStorage and can preserve v32 while storage advances independently",
+    "default_on": false,
+    "bounded_full_required": true,
+    "fresh_science_before_implementation": false,
+    "implementation_surface": [
+      "world/action pure selected-argument consequence projector",
+      "optional ObjectiveEvent local-frame sidecars",
+      "feedback config schema/helpers with append-only segment after existing dynamic segments",
+      "conditional latest-feedback presence/value storage arrays and v17 migration",
+      "latest feedback commit/read transport",
+      "explicit neutral fact-causal modulation seed range for the appended segment",
+      "config serialization/validation/export and focused compatibility tests"
+    ],
+    "storage_migration": {
+      "v17_current": "requires conditional local-frame arrays exact to config",
+      "v16_when_selected_ingress_disabled": "allowed; restore zero-width new arrays while preserving existing v16 structured-field slab",
+      "v16_when_selected_ingress_enabled": "fail closed; do not fabricate latest local-frame state",
+      "v15_or_older_with_structured_field_enabled": "retain existing fail-closed hereditary structured-readout rule"
+    },
+    "port_contract": {
+      "old_width": 33,
+      "enabled_width": 35,
+      "new_ports": [
+        33,
+        34
+      ],
+      "old_ports_0_32": "semantic identity exact"
+    },
+    "storage_cost": {
+      "disabled_bytes_per_entity": 0,
+      "enabled_bytes_per_entity": 5,
+      "enabled_bytes_131072": 655360
+    },
+    "mutation": "reuse existing dynamic-width feedback-port mutation; no selected-argument-specific mutator",
+    "source_rule": "never rewrite frozen v0.987 feedback ports; post-implementation source reacquisition must be task-blind",
+    "trace_ring": "unchanged",
+    "feedback_physical_cost": "reuse existing feedback active-path cost; no new cost schema"
+  },
+  "contracts": {
+    "independent_observation_exists": true,
+    "observation_is_not_horizon_debt": true,
+    "observation_localizes_to_feedback_route_or_modulation": true,
+    "selected_route_repairs_representation_not_reward": true,
+    "flat_coordinate_status_quo_rejected_with_reason": true,
+    "existing_special_carriers_rejected_by_owner_contract": true,
+    "event_consumer_remains_closed": true,
+    "mechanism_is_route_not_owner": true,
+    "same_event_only": true,
+    "latest_feedback_only": true,
+    "graph_owned_modulation_remains": true,
+    "direct_write_forbidden": true,
+    "scalar_learner_forbidden": true,
+    "default_off": true,
+    "project_version_advances_for_engineering": true,
+    "storage_advances_to_v17": true,
+    "runtime_does_not_bump_without_state_need": true,
+    "v16_structured_disabled_selected_restore_allowed": true,
+    "v16_selected_enabled_fails_closed": true,
+    "old_ports_preserved": true,
+    "no_special_mutator": true,
+    "frozen_sources_not_retargeted": true,
+    "trace_ring_unchanged": true,
+    "existing_cost_owner_reused": true,
+    "bounded_full_required": true,
+    "no_simulation": true,
+    "no_shared_runtime_change_in_review": true,
+    "fresh_v5_transfer_g_selection_hold": true
+  },
+  "contract_passed": 28,
+  "contract_total": 28,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "next_component": "IMPLEMENT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING",
+  "canonical_sha256": "4ad54f464285ba23af0349a4616787a382162c6f4f8205f02b6e32e0c3f6c3e6"
+}

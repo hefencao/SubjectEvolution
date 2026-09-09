@@ -11065,6 +11065,17 @@
         "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-PREFLIGHT"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_COMPONENT_ADMISSION_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-ADMISSION",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_COMPONENT_ADMISSION_SOURCE_FIRST",
+      "status": "ADMIT_DEFAULT_OFF_SHARED_ROUTE_IMPLEMENTATION_NEXT",
+      "source_doc": "docs/迭代/v0.991_selected_argument_consequence_feedback_factoring_component_admission_source-first审查.md",
+      "decision": "Admit the mechanically-qualified selected-argument consequence factoring only as a default-off stateless route. The independent generic demand is the output/feedback ABI asymmetry demonstrated after v0.987 exposure saturation; existing specialized carriers have incompatible owners/timing, and v0.301 event-keyed consumer remains unnecessary. Implement with project0.293/storage v17 while keeping runtime v32, append-only ports33/34, explicit neutral fact-causal seed classification, zero-width disabled storage, existing mutation/modulation/writer and no frozen-source retargeting.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-ADMISSION"
+      ],
+      "next_p0": "IMPLEMENT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING"
     }
   ]
 }
