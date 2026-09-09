@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "SELECTED_ARGUMENT_LOCAL_FRAME_DESIGN_QUALIFIED_PREFLIGHT_NEXT",
+      "status": "SELECTED_ARGUMENT_LOCAL_FRAME_MECHANICALLY_QUALIFIED_ADMISSION_REVIEW_NEXT",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED_PARTIAL_CHAIN",
-      "claim": "v0.989 selects a generic, zero-Simulation delayed-feedback representation repair: Action/world maps the final selected physical argument and same-event settlement into a [present, signed settled value] local frame; SubjectGraph only receives an optional two-port segment appended after all existing feedback ports. Existing eligibility/modulation/writer owners remain unchanged.",
+      "claim": "v0.990 mechanically qualifies the v0.989 Action-owned selected-argument local-frame route without shared changes: same-event SHARE projection, append-only ports33/34, zero-vs-absence, zero-width disabled storage, bounded 5-byte/entity enabled storage and task-blind feedback-port mutation all pass. A neutral fact-causal modulation seed hook is an explicit required implementation seam.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1537,7 +1537,8 @@
         "docs/迭代/v0.986_structured_field_complete_operation_source_supply机械预检.md",
         "docs/迭代/v0.987_structured_field_complete_operation_source_development_H128_source-first收口.md",
         "docs/迭代/v0.988_selected_argument_consequence_feedback_factoring_source-first审查.md",
-        "docs/迭代/v0.989_selected_argument_consequence_feedback_factoring设计.md"
+        "docs/迭代/v0.989_selected_argument_consequence_feedback_factoring设计.md",
+        "docs/迭代/v0.990_selected_argument_consequence_feedback_factoring机械预检.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
@@ -1632,7 +1633,9 @@
         "Any next mechanism may only be a stateless route/projection into graph-owned feedback; direct objective delta credit, new learner/critic/writer, hidden-conditioned source selection and scalar-specific delayed credit remain forbidden.",
         "v0.989 is design-only: current v4 feedback width33 would append new ports33/34 for width35; old port identities 0..32 must remain exact and old v0.987 sources may not be hand-retargeted.",
         "Selected local-frame one-step storage is 5 bytes/entity when enabled (655360 bytes / 0.625 MiB at 131072 entities) and must be zero-payload when disabled; shared implementation/checkpoint schema changes are not yet admitted.",
-        "The new local-frame value is a neutral settled fact, not reward/value or direct scalar supervision. Event-keyed delayed Action consumer, direct ObjectiveEvent-delta credit and scalar-specific learner remain HOLD."
+        "The new local-frame value is a neutral settled fact, not reward/value or direct scalar supervision. Event-keyed delayed Action consumer, direct ObjectiveEvent-delta credit and scalar-specific learner remain HOLD.",
+        "v0.990 finds activation visibility is insufficient: shared implementation must explicitly include the appended selected-argument segment in fact-causal/graph-owned neutral modulation seed classification, without broadening unrelated dynamic segments.",
+        "Mechanical preflight does not itself admit shared implementation; a source-first mechanism-admission review is required next."
       ]
     },
     {

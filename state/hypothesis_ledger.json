@@ -6441,7 +6441,7 @@
     },
     {
       "id": "MECH-SUBJECT-VM-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING",
-      "status": "HYPOTHESIS_DESIGNED_MECHANICAL_PREFLIGHT_REQUIRED",
+      "status": "MECHANICALLY_QUALIFIED_COMPONENT_ADMISSION_REVIEW_REQUIRED",
       "mechanism_kind": "route",
       "statement": "Optional stateless selected-argument consequence factoring: the Action/world owner projects one final parameterized Action settlement into a local [present, signed settled value] fact, which is appended to ordinary SubjectGraph feedback without changing existing port identities, eligibility ownership, modulation semantics or the learned-delta writer.",
       "unexplained_observation_evidence_ids": [
@@ -6449,11 +6449,12 @@
         "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-REVIEW"
       ],
       "existing_mechanisms_inadequate_reason": "v0.987/988 show final ObjectiveEvent already co-locates selected argument provenance and settled facts, but ordinary latest feedback discards that local frame. Existing candidate residual, ObjectiveItem, prediction, E6 emission credit and canonical ancestry have different owner contracts and cannot expose this fact without either physical-coordinate leakage or new authority.",
-      "next_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING",
+      "next_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_COMPONENT_ADMISSION_SOURCE_FIRST",
       "evidence_ids": [
-        "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-DESIGN"
+        "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-DESIGN",
+        "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-PREFLIGHT"
       ],
-      "note": "Design only. Mechanical preflight and a separate admission decision are required before shared implementation. Do not use this proposal to retarget frozen sources or rescue prior formal panels."
+      "note": "v0.990 mechanically qualifies the local-frame ABI and exposes one required neutral-modulation-seed hook. Shared implementation remains blocked on separate necessity/admission review."
     }
   ],
   "mechanism_admission_rule": {
@@ -6465,7 +6466,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING"
+    "REVIEW_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_COMPONENT_ADMISSION_SOURCE_FIRST"
   ],
-  "note": "v0.989 selects an Action-owned [present, signed settled value] local-frame projection appended after existing feedback ports. It is design-only; zero-Simulation mechanical preflight is next. Event-keyed consumer/direct delta/scalar learner remain unadmitted."
+  "note": "v0.990 mechanically qualifies selected-argument local-frame factoring (35/35 facts,22/22 contracts) and identifies explicit neutral fact-causal seed classification as part of any implementation. Admission review is next; no shared runtime change yet."
 }

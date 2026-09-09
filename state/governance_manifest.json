@@ -37,16 +37,16 @@
   ],
   "active_research_line": "SUBJECT-VM-GRAPH-OWNED-STRUCTURED-OPERATION-FIELD-READOUT",
   "active_task": {
-    "id": "DESIGN_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING",
-    "status": "DESIGN_COMPLETE_ACTION_OWNED_LOCAL_FRAME_PREFLIGHT_NEXT",
-    "purpose": "Freeze the lowest-debt selected-argument consequence factoring ABI and cost contract without shared implementation.",
-    "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING"
+    "id": "PREFLIGHT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING",
+    "status": "MECHANICAL_PREFLIGHT_COMPLETE_ADMISSION_REVIEW_NEXT",
+    "purpose": "Qualify the selected local-frame ABI mechanically without shared implementation.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_COMPONENT_ADMISSION_SOURCE_FIRST"
   },
-  "active_experiment_id": "DESIGN_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING"
+    "REVIEW_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_COMPONENT_ADMISSION_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.989_selected_argument_consequence_feedback_factoring设计.md",
+  "active_iteration_source": "docs/迭代/v0.990_selected_argument_consequence_feedback_factoring机械预检.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -125,7 +125,8 @@
     "DEC-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-SOURCE-SUPPLY",
     "DEC-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-DEVELOPMENT-H128-CLOSEOUT",
     "DEC-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-REVIEW",
-    "DEC-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-DESIGN"
+    "DEC-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-DESIGN",
+    "DEC-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-PREFLIGHT"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -173,7 +174,8 @@
     "DEC-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-SOURCE-SUPPLY",
     "DEC-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-DEVELOPMENT-H128-CLOSEOUT",
     "DEC-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-REVIEW",
-    "DEC-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-DESIGN"
+    "DEC-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-DESIGN",
+    "DEC-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-PREFLIGHT"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -326,14 +328,17 @@
       "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_SUPPLY_AFTER_V4",
       "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_COMPLETE_OPERATION_SOURCE_DEVELOPMENT_H128",
       "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_SOURCE_FIRST",
-      "DESIGN_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING"
+      "DESIGN_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING",
+      "PREFLIGHT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING"
     ],
     "context_docs": [
       "docs/迭代/v0.988_selected_argument_consequence_feedback_factoring_source-first审查.md",
       "studies/cognition_structured_field_selected_argument_consequence_feedback_factoring_review_v1/review.json",
       "docs/迭代/v0.987_structured_field_complete_operation_source_development_H128_source-first收口.md",
       "docs/迭代/v0.989_selected_argument_consequence_feedback_factoring设计.md",
-      "studies/cognition_structured_field_selected_argument_consequence_feedback_factoring_design_v1/design.json"
+      "studies/cognition_structured_field_selected_argument_consequence_feedback_factoring_design_v1/design.json",
+      "docs/迭代/v0.990_selected_argument_consequence_feedback_factoring机械预检.md",
+      "studies/cognition_structured_field_selected_argument_consequence_feedback_factoring_preflight_v1/preflight.json"
     ],
     "paused_nodes": [
       {
@@ -358,7 +363,7 @@
     "exploration_refs": [],
     "read_rule": "global roots -> active_path/context_docs -> active source; sibling exploration only when decision-relevant",
     "next_experiment_ids": [
-      "PREFLIGHT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING"
+      "REVIEW_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_COMPONENT_ADMISSION_SOURCE_FIRST"
     ]
   },
   "decision_lineage": [
@@ -445,8 +450,9 @@
     "DEC-SUBJECT-NN-STRUCTURED-FIELD-EF-HELDOUT-IDENTITY-LIFECYCLE-REVIEW",
     "DEC-SUBJECT-NN-STRUCTURED-FIELD-COMPLETE-OPERATION-DEVELOPMENT-H128-CLOSEOUT",
     "DEC-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-REVIEW",
-    "DEC-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-DESIGN"
+    "DEC-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-DESIGN",
+    "DEC-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-PREFLIGHT"
   ],
-  "active_decision_id": "DEC-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-DESIGN",
-  "active_experiment_source_doc": "docs/迭代/v0.989_selected_argument_consequence_feedback_factoring设计.md"
+  "active_decision_id": "DEC-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-PREFLIGHT",
+  "active_experiment_source_doc": "docs/迭代/v0.990_selected_argument_consequence_feedback_factoring机械预检.md"
 }

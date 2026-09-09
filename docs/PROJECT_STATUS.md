@@ -4,12 +4,14 @@
 
 当前 machine state 唯一入口是 `state/governance_manifest.json` 与 canonical registries。跨迭代功能/价值导航见 `docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md`。
 
-v0.987 已关闭 structured-field D 的主要 source/apparatus 假阴性；v0.988 将 persistent no-write 定位为 ObjectiveEvent→ordinary feedback 的 selected-argument local-frame 丢失。v0.989 已完成 zero-Simulation 设计：不扩 ActionResolutionBatch，不让SubjectGraph解释physical coordinate，也不重开v0.301 event-keyed consumer；选择 Action/world-owned pure projection，在same-event边界生成 `[present, signed settled value]`。
+v0.987–v0.988 将 structured-field persistent no-write 定位为 selected-argument local-frame 在ObjectiveEvent→ordinary feedback边界丢失。v0.989选择Action/world-owned `[present, signed settled value]` append-only设计；v0.990 study-local机械预检已35/35 facts、22/22 contracts通过。
 
-新segment严格追加在所有existing feedback ports之后：current v4 width33 → ports33/34 → width35，旧0..32语义不变。enabled one-step storage为5 bytes/entity，131072 entity约0.625 MiB；disabled必须zero-width/zero payload。sampled-policy eligibility、graph-owned modulation和existing learned-delta writer保持不变。
+current v4 feedback width33可稳定追加ports33/34到width35，旧0..32不平移；zero settlement与absence可区分；same-event intent mismatch fail-closed；disabled storage zero payload，enabled 5 bytes/entity（131072约0.625 MiB）；普通feedback-port mutation按动态width自然可命中新port。
 
-active：`DESIGN_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING`
+preflight同时发现：实现不能只追加vector。`fact-causal/graph-owned` modulation还必须显式把新segment纳入neutral fact seed，否则会出现“能读但不能形成Learning modulation”。这仍是route分类，不是新learner。
 
-next：`PREFLIGHT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING`
+active：`PREFLIGHT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING`
 
-fresh v5、手工retarget旧source、direct objective-delta credit、scalar-specific learner、event-keyed consumer、transfer/G/fitness/Selection继续HOLD。
+next：`REVIEW_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_COMPONENT_ADMISSION_SOURCE_FIRST`
+
+fresh v5、shared implementation、手工retarget旧source、direct delta credit、scalar-specific learner、event-keyed consumer、transfer/G/fitness/Selection继续HOLD。

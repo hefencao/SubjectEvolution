@@ -35159,6 +35159,39 @@
         "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-REVIEW"
       ],
       "claim_boundary": "Design evidence only. It selects a generic stateless transport shape and cost/ABI contract; it does not mechanically qualify or implement the component and does not upgrade E/F Learning, transfer, G, fitness or Selection."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "SUPPORTED_ZERO_SIM_MECHANICAL_QUALIFICATION",
+      "source_doc": "docs/迭代/v0.990_selected_argument_consequence_feedback_factoring机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "5a2e5c4381f94153a938faad45054b9acf623da39336f8e8ef23c85ea109fa61",
+        "facts": "35/35",
+        "contracts": "22/22",
+        "old_feedback_width": 33,
+        "new_feedback_width": 35,
+        "new_ports": [
+          33,
+          34
+        ],
+        "enabled_storage_bytes_131072": 655360,
+        "disabled_storage_bytes_131072": 0,
+        "neutral_seed_shared_patch_required": true,
+        "shared_runtime_change": false
+      },
+      "artifacts": [
+        "docs/迭代/v0.990_selected_argument_consequence_feedback_factoring机械预检.md",
+        "studies/cognition_structured_field_selected_argument_consequence_feedback_factoring_preflight_v1/preflight.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-DESIGN"
+      ],
+      "claim_boundary": "Mechanical feasibility only; no shared implementation or E/F Learning/transfer/Selection upgrade."
     }
   ]
 }

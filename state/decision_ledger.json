@@ -11054,6 +11054,17 @@
         "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-DESIGN"
       ],
       "next_p0": "PREFLIGHT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING",
+      "status": "MECHANICALLY_QUALIFIED_ADMISSION_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.990_selected_argument_consequence_feedback_factoring机械预检.md",
+      "decision": "Accept the v0.989 local-frame design as mechanically feasible. Preserve append-only ports33/34, zero-vs-absence, same-event identity, zero-width disabled storage and width-driven task-blind mutation. Shared implementation must also explicitly classify the new segment as neutral fact-causal modulation seeds; activation visibility alone is insufficient. Do not implement yet: mechanism necessity/admission remains a separate source-first decision.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-SELECTED-ARGUMENT-CONSEQUENCE-FEEDBACK-FACTORING-PREFLIGHT"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_SELECTED_ARGUMENT_CONSEQUENCE_FEEDBACK_FACTORING_COMPONENT_ADMISSION_SOURCE_FIRST"
     }
   ]
 }
