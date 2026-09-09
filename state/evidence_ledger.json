@@ -34007,6 +34007,46 @@
         "EVID-SUBJECT-VM-SINGLE-PASS-FOUNDER-STRUCTURAL-INITIALIZATION-PREFLIGHT"
       ],
       "claim_boundary": "Zero-Simulation frozen-source design. Identifies absent alternative-role vocabulary in the planned all19 denominator and frozen shallow hereditary history; does not establish E/F Learning failure, hard schema impossibility, mechanism need, transfer/G/fitness/Selection, or authorize organization/rate/default changes."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "SAME_SOURCE_EF_OVERCONSTRAINT_REJECTED_SPLIT_AXIS_DONOR_SUPPLY_SELECTED",
+      "source_doc": "docs/迭代/v0.964_alternative_role_representation_boundary_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "82534eb748c7994853286118edc395803e38b1da466d93e170c073bc6b5bd9ee",
+        "source_facts": "28/28",
+        "review_contracts": "22/22",
+        "physical_node_capacity": 16,
+        "max_expressed_nodes": 8,
+        "E_axis_literal_basis_minimum": 6,
+        "F_axis_literal_basis_minimum": 6,
+        "same_source_dual_axis_literal_basis_minimum": 9,
+        "adjacent_fixed_founder_pairs": 2048,
+        "parent_union_multi_raw_pairs": 11,
+        "parent_union_multi_entity_pairs": 12,
+        "recombined_multi_raw_children": 2,
+        "recombined_multi_entity_children": 2,
+        "recombined_share_multi_role_children": 0,
+        "compiled_positive_recombination_load_total": 0,
+        "next_component": "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION"
+      },
+      "artifacts": [
+        "docs/迭代/v0.964_alternative_role_representation_boundary_source-first审查.md",
+        "studies/knowledge_alternative_role_representation_boundary_review_v1/review.json",
+        "studies/knowledge_alternative_role_representation_boundary_review_v1/review.py",
+        "studies/knowledge_alternative_role_representation_boundary_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-DONOR-VOCABULARY-REENTRY-DESIGN",
+        "EVID-SUBJECT-GENOME-ORGANIZATION-SHARED-IMPLEMENTATION-ENGINEERING",
+        "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION"
+      ],
+      "claim_boundary": "Zero-Simulation source/architecture review. It rejects same-source E/F as an unnecessary assay constraint and demonstrates bounded generic multi-role assembly reachability only. It does not qualify axis-complete donor supply, E/F Learning, natural two-parent prevalence, GenomeOrganization benefit, transfer, G, fitness or Selection."
     }
   ]
 }

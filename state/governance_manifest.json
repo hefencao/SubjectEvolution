@@ -35,18 +35,18 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-VM-ALTERNATIVE-ROLE-VOCABULARY-REPRESENTATION-DEVELOPMENT",
+  "active_research_line": "SUBJECT-VM-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY",
   "active_task": {
-    "id": "DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY",
-    "status": "COMPLETE_POST_AUTONOMOUS_EF_REENTRY_SUPERSEDED_FIXED_LITERAL_VOCABULARY_SHALLOW_HEREDITARY_MULTI_ROLE_ZERO_REPRESENTATION_REVIEW_NEXT",
-    "purpose": "Prevent a structurally precluded E/F H128 panel from being misread as Learning failure; use frozen source/history evidence to expose the upstream alternative-role vocabulary representation/development boundary.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST",
+    "status": "COMPLETE_SAME_SOURCE_EF_OVERCONSTRAINT_REJECTED_SPLIT_AXIS_DONOR_VOCABULARY_QUALIFICATION_SELECTED",
+    "purpose": "Correct the alternative-role boundary by separating original B/E/X and C/F/Y donor requirements, verify current representation/heredity has bounded multi-role reachability, and avoid unnecessary ABI/GenomeOrganization rescue.",
+    "next_p0": "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION"
   },
-  "active_experiment_id": "DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST"
+    "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION"
   ],
-  "active_iteration_source": "docs/迭代/v0.963_alternative_role_donor_vocabulary_reentry设计.md",
+  "active_iteration_source": "docs/迭代/v0.964_alternative_role_representation_boundary_source-first审查.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -122,7 +122,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-DONOR-VOCABULARY-REENTRY-DESIGN"
+    "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -135,7 +135,6 @@
     "minimum_han_characters": 80
   },
   "recent_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-LEARNED-CONTENT-ADDRESS-OVERLAP-MATURATION",
     "DEC-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-CONTENT-GATED-OPERATION-READBACK",
     "DEC-SUBJECT-VM-PACKET-SENDER-RECEIVER-RUN-IDENTITY-REPAIR",
     "DEC-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-AUDIT",
@@ -150,7 +149,8 @@
     "DEC-SUBJECT-VM-LEARNED-PACKET-RECEIVER-FUTURE-CONTENT-CAUSAL-USE-PREFLIGHT",
     "DEC-SUBJECT-VM-RECEIVER-FUTURE-CAUSAL-USE-INFORMATION-VALUE-REVIEW",
     "DEC-SUBJECT-VM-LEARNED-CONTENT-CAUSAL-DOSE-SELECTION-PRESSURE-REVIEW",
-    "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-DONOR-VOCABULARY-REENTRY-DESIGN"
+    "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-DONOR-VOCABULARY-REENTRY-DESIGN",
+    "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -283,14 +283,14 @@
       "PREFLIGHT_GENERIC_SUBJECT_VM_FOUNDER_ACTIVATED_LEARNED_PACKET_RECEIVER_FUTURE_CONTENT_CAUSAL_USE",
       "REVIEW_GENERIC_SUBJECT_VM_RECEIVER_FUTURE_CAUSAL_USE_EXECUTION_INFORMATION_VALUE_SOURCE_FIRST",
       "REVIEW_GENERIC_SUBJECT_VM_NATURAL_LEARNED_CONTENT_RECEIVER_CAUSAL_DOSE_SELECTION_PRESSURE_SOURCE_FIRST",
-      "DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY"
+      "DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY",
+      "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST"
     ],
     "context_docs": [
+      "docs/迭代/v0.964_alternative_role_representation_boundary_source-first审查.md",
+      "studies/knowledge_alternative_role_representation_boundary_review_v1/review.json",
+      "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md",
       "docs/迭代/v0.963_alternative_role_donor_vocabulary_reentry设计.md",
-      "studies/knowledge_alternative_role_donor_vocabulary_reentry_design_v1/design.json",
-      "docs/迭代/v0.897_autonomous_dual_parameter_role_native_writer机械预检.md",
-      "docs/迭代/v0.898_autonomous_dual_parameter_learned_heldout_identity_readback机械预检.md",
-      "docs/迭代/v0.951_hereditary_protocol_learning_joint_depth_accumulation执行结果.md",
       "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
       "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
       "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
@@ -392,8 +392,9 @@
     "DEC-SUBJECT-VM-NATURAL-PROTOCOL-LEARNING-CARRIER-COLOCATION-REVIEW",
     "DEC-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-FOUNDER-LEARNING-ATTRIBUTION-REVIEW",
     "DEC-SUBJECT-VM-PROTOCOL-JOINT-ROUTE-REASSESSMENT",
-    "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-DONOR-VOCABULARY-REENTRY-DESIGN"
+    "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-DONOR-VOCABULARY-REENTRY-DESIGN",
+    "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW"
   ],
-  "active_decision_id": "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-DONOR-VOCABULARY-REENTRY-DESIGN",
-  "active_experiment_source_doc": "docs/迭代/v0.963_alternative_role_donor_vocabulary_reentry设计.md"
+  "active_decision_id": "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW",
+  "active_experiment_source_doc": "docs/迭代/v0.964_alternative_role_representation_boundary_source-first审查.md"
 }

@@ -1,0 +1,324 @@
+{
+  "schema": "se-knowledge-alternative-role-representation-boundary-review-v1",
+  "status": "SAME_SOURCE_EF_OVERCONSTRAINT_REJECTED_SPLIT_AXIS_DONOR_VOCABULARY_QUALIFICATION_SELECTED",
+  "source_facts": {
+    "v0963_exact": true,
+    "original_capstone_separate_B_and_C": true,
+    "original_capstone_same_A_not_same_donor": true,
+    "E_is_raw_axis": true,
+    "F_is_target_axis": true,
+    "physical_node_capacity16": true,
+    "current_max_expressed_nodes8": true,
+    "E_axis_literal_basis6_fits": true,
+    "F_axis_literal_basis6_fits": true,
+    "same_source_dual_axis_literal_basis9_exceeds_limit": true,
+    "genome_organization_default_off_in_v0613": true,
+    "genome_organization_is_independent_sidecar": true,
+    "adjacent_pairs2048": true,
+    "adjacent_pair_rule_outcome_blind": true,
+    "parent_union_multi_raw11": true,
+    "parent_union_multi_entity12": true,
+    "projected_multi_raw2": true,
+    "projected_multi_entity2": true,
+    "projected_multi_both0": true,
+    "projected_share38": true,
+    "projected_share_multi_role0": true,
+    "all_projected_children_under_node_limit": true,
+    "compiled_positive_multi_raw2": true,
+    "compiled_positive_multi_entity2": true,
+    "compiled_positive_roles_survive": true,
+    "zero_simulation": true,
+    "zero_world_steps": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 28,
+  "source_fact_total": 28,
+  "review_contracts": {
+    "correct_v0963_physical_vs_expressed_capacity_distinction": true,
+    "do_not_require_one_donor_genotype_to_learn_both_E_and_F": true,
+    "preserve_same_A_dual_content_requirement": true,
+    "E_and_F_source_denominators_may_be_distinct": true,
+    "each_axis_source_must_cover_all_four_alternatives_before_hidden_assignment": true,
+    "source_selection_must_not_read_hidden_X_or_Y": true,
+    "source_selection_must_not_read_training_or_heldout_outcome": true,
+    "source_conditioned_capability_not_natural_prevalence": true,
+    "do_not_raise_node_capacity_for_current_D": true,
+    "do_not_add_multi_trace_node_for_current_D": true,
+    "do_not_add_coordinate_decoder_or_task_scaffold": true,
+    "do_not_enable_genome_organization_solely_for_EF": true,
+    "genome_organization_linkage_relevance_is_retention_not_role_creation": true,
+    "existing_two_parent_recombination_counts_as_generic_assembly_reachability_only": true,
+    "adjacent_pair_recombination_not_promoted_to_natural_mating_claim": true,
+    "no_founder_rate_or_depth_tuning": true,
+    "no_v0963_shallow_history_extension": true,
+    "no_v0898_six_winner_selection": true,
+    "no_transfer_G_selection_before_D": true,
+    "next_is_design_not_execution": true,
+    "zero_simulation": true,
+    "production_default_unchanged": true
+  },
+  "review_contract_passed": 22,
+  "review_contract_total": 22,
+  "capacity": {
+    "physical_node_capacity": 16,
+    "max_expressed_nodes": 8,
+    "E_axis_literal_basis_minimum": 6,
+    "F_axis_literal_basis_minimum": 6,
+    "same_source_dual_axis_literal_basis_minimum": 9
+  },
+  "generic_two_parent_role_assembly": {
+    "pairing": "adjacent fixed v0.913 founder ordinals: (0,1),(2,3),...",
+    "pair_count": 2048,
+    "run_seed": 964001,
+    "child_entity_base": 964300000,
+    "child_subject_base": 964400000,
+    "node_capacity": 16,
+    "max_expressed_nodes": 8,
+    "maximum_projected_expressed_nodes": 2,
+    "parent_union_multi_raw_pairs": 11,
+    "parent_union_multi_entity_pairs": 12,
+    "projected_children_multi_raw": 2,
+    "projected_children_multi_entity": 2,
+    "projected_children_multi_both": 0,
+    "projected_children_share": 38,
+    "projected_share_multi_raw": 0,
+    "projected_share_multi_entity": 0,
+    "projected_share_multi_both": 0,
+    "projected_children_over_node_limit": 0,
+    "projected_positive_records": [
+      {
+        "pair": 201,
+        "parent_ordinals": [
+          402,
+          403
+        ],
+        "parent_entity_ids": [
+          9913000402,
+          9913000403
+        ],
+        "projected_expressed_nodes": 2,
+        "projected_raw_ports": [],
+        "projected_entity_ports": [
+          0,
+          2
+        ],
+        "projected_share": false,
+        "node_origin_parent_index": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "pair": 532,
+        "parent_ordinals": [
+          1064,
+          1065
+        ],
+        "parent_entity_ids": [
+          9913001064,
+          9913001065
+        ],
+        "projected_expressed_nodes": 2,
+        "projected_raw_ports": [
+          17,
+          18
+        ],
+        "projected_entity_ports": [],
+        "projected_share": false,
+        "node_origin_parent_index": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "pair": 690,
+        "parent_ordinals": [
+          1380,
+          1381
+        ],
+        "parent_entity_ids": [
+          9913001380,
+          9913001381
+        ],
+        "projected_expressed_nodes": 2,
+        "projected_raw_ports": [],
+        "projected_entity_ports": [
+          0,
+          4
+        ],
+        "projected_share": false,
+        "node_origin_parent_index": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "pair": 962,
+        "parent_ordinals": [
+          1924,
+          1925
+        ],
+        "parent_entity_ids": [
+          9913001924,
+          9913001925
+        ],
+        "projected_expressed_nodes": 2,
+        "projected_raw_ports": [
+          18,
+          23
+        ],
+        "projected_entity_ports": [],
+        "projected_share": false,
+        "node_origin_parent_index": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "compiled_positive_records": [
+      {
+        "pair": 201,
+        "roles": {
+          "expressed_nodes": 2,
+          "raw_ports": [],
+          "entity_ports": [
+            0,
+            2
+          ],
+          "share": false
+        },
+        "recombination_load_total": 0
+      },
+      {
+        "pair": 532,
+        "roles": {
+          "expressed_nodes": 2,
+          "raw_ports": [
+            17,
+            18
+          ],
+          "entity_ports": [],
+          "share": false
+        },
+        "recombination_load_total": 0
+      },
+      {
+        "pair": 690,
+        "roles": {
+          "expressed_nodes": 2,
+          "raw_ports": [],
+          "entity_ports": [
+            0,
+            4
+          ],
+          "share": false
+        },
+        "recombination_load_total": 0
+      },
+      {
+        "pair": 962,
+        "roles": {
+          "expressed_nodes": 2,
+          "raw_ports": [
+            18,
+            23
+          ],
+          "entity_ports": [],
+          "share": false
+        },
+        "recombination_load_total": 0
+      }
+    ]
+  },
+  "route_comparison": {
+    "KEEP_SAME_SOURCE_EF_DENOMINATOR": {
+      "decision": "REJECT",
+      "reason": "it is an assay overconstraint rather than the v0.820 capstone requirement; a literal full dual-axis basis requires 9 trace roles while current max_expressed_nodes is 8"
+    },
+    "CHANGE_NODE_CAPACITY_OR_MULTI_TRACE_ABI_NOW": {
+      "decision": "REJECT_NOW",
+      "reason": "each original donor axis requires only six literal roles and fits current max_expressed_nodes=8; fixed-locus recombination already composes multi-role children, so no current hard representation-ABI necessity is established"
+    },
+    "ENABLE_GENOME_ORGANIZATION_FOR_EF": {
+      "decision": "REJECT_AS_BENCHMARK_RESCUE",
+      "reason": "the accepted sidecar organizes/links heritable loci but does not create missing structural trace alleles; scientific activation needs independent heredity value"
+    },
+    "SPLIT_E_AND_F_DONOR_SOURCE_QUALIFICATION": {
+      "decision": "SELECT",
+      "reason": "matches the original B-learns-X / C-learns-Y architecture, keeps same-A composition downstream, and lets each donor axis fit within the existing eight-expressed-node profile without hidden-answer source rotation"
+    }
+  },
+  "next_design": {
+    "id": "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION",
+    "E_source_precondition": "SHARE + all four raw-resource argument alternatives + at least one valid target-reference route + generic Learning-ready surface; no hidden-X conditioning",
+    "F_source_precondition": "SHARE + all four target alternatives under the F working-set role/permutation contract + at least one fixed raw-resource argument route + generic Learning-ready surface; no hidden-Y conditioning",
+    "source_families_may_differ": true,
+    "same_A_requirement_preserved_downstream": true,
+    "natural_prevalence_claim": false,
+    "execution_authorized": false
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_world_runs": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION",
+  "claim_boundary": "Zero-Simulation architecture/source review. It rejects the historical same-source E/F donor assay as an unnecessary overconstraint, not the E or F responsibility goals. It shows current fixed-locus recombination can mechanically assemble multiple alternative roles from fixed founder variation, so no node-capacity/multi-trace/decoder/GenomeOrganization rescue is admitted. It does not qualify axis-complete donor sources, E/F Learning, natural prevalence, transfer, G, fitness or Selection.",
+  "canonical_sha256": "82534eb748c7994853286118edc395803e38b1da466d93e170c073bc6b5bd9ee"
+}

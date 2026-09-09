@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST"
+    "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION"
   ],
   "experiments": [
     {
@@ -59655,43 +59655,106 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PLANNED_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_REVIEW",
+      "status": "COMPLETE_SAME_SOURCE_EF_OVERCONSTRAINT_REJECTED_SPLIT_AXIS_DONOR_VOCABULARY_QUALIFICATION_SELECTED",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Separate shallow developmental supply from one-port-per-node operation-vocabulary width cost and decide whether E/F should wait for generic organization or whether a general representation mechanism deserves independent admission.",
       "parent_experiment_id": "DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY",
-      "source_doc": "docs/迭代/v0.963_alternative_role_donor_vocabulary_reentry设计.md",
+      "source_doc": "docs/迭代/v0.964_alternative_role_representation_boundary_source-first审查.md",
       "context_docs": [
+        "docs/迭代/v0.964_alternative_role_representation_boundary_source-first审查.md",
         "docs/迭代/v0.963_alternative_role_donor_vocabulary_reentry设计.md",
+        "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md",
+        "docs/迭代/v0.613_shared_genome_organization_substrate工程实现.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
         "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
         "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
-        "docs/迭代/v0.613_shared_genome_organization_substrate工程实现.md",
-        "docs/迭代/v0.915_role_neutral_subjectvm_founder_structural_initialization工程实现.md"
+        "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
-        "Zero Simulation/source-first review first.",
-        "Do not treat E/F as failed Learning.",
-        "Do not enable GenomeOrganization/two-parent/lifetime retargeting merely to pass E/F.",
-        "Compare existing generic substrate, defer/park, and representation alternatives before mechanism admission.",
-        "No task-conditioned port scaffold or scalar answer decoder.",
-        "No founder/mutation rate or depth tuning.",
-        "No transfer/G/Selection."
+        "Zero Simulation/source-first only; do not reinterpret the review as E/F Learning evidence.",
+        "Do not require one donor genotype to carry both E and F vocabularies; preserve the original B-learns-X / C-learns-Y / same-A composition contract.",
+        "Do not use hidden X/Y, trace roles, fitness, lineage or outcome to select parent pairs or source cohorts.",
+        "Do not expand node capacity, add multi-trace nodes/decoder, enable GenomeOrganization, or tune founder/mutation/depth merely to pass E/F.",
+        "Do not start H128, transfer, G or Selection until split-axis source supply is mechanically qualified."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "simulation_step_calls": 0,
+        "fresh_world_runs": 0,
+        "shared_runtime_change": false,
+        "artifact_canonical_sha256": "82534eb748c7994853286118edc395803e38b1da466d93e170c073bc6b5bd9ee",
+        "physical_node_capacity": 16,
+        "max_expressed_nodes": 8,
+        "E_axis_literal_basis_minimum": 6,
+        "F_axis_literal_basis_minimum": 6,
+        "same_source_dual_axis_literal_basis_minimum": 9,
+        "original_capstone_separate_donors": true,
+        "same_A_dual_content_requirement_preserved": true,
+        "fixed_v0913_adjacent_parent_pairs": 2048,
+        "parent_union_multi_raw_pairs": 11,
+        "parent_union_multi_entity_pairs": 12,
+        "recombined_multi_raw_children": 2,
+        "recombined_multi_entity_children": 2,
+        "recombined_share_multi_role_children": 0,
+        "compiled_positive_children": 4,
+        "compiled_positive_recombination_load_zero": true,
+        "node_or_multi_trace_abi_change_authorized": false,
+        "genome_organization_activation_authorized": false,
+        "next_p0": "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION"
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-DONOR-VOCABULARY-REENTRY-DESIGN",
+        "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "The historical same-source E/F donor denominator is rejected as an assay overconstraint, not as a capability requirement. The original capstone uses separate B and C donors while preserving one receiver A. Each single-axis literal vocabulary fits max_expressed_nodes=8, and outcome-blind fixed-locus recombination mechanically assembles multi-raw and multi-entity children with zero compatibility load, so no representation-ABI expansion or GenomeOrganization rescue is admitted. Axis-complete SHARE+Learning-ready donor supply remains unqualified.",
+      "next_experiment_ids": [
+        "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION"
+      ]
+    },
+    {
+      "id": "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION",
+      "type": "DESIGN",
+      "status": "PLANNED_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION",
+      "evidence_class": "DESIGN",
+      "new_mechanism": false,
+      "purpose": "Design task-answer-blind E-source and F-source supply qualification separately, reusing existing generic founder/heredity/two-parent evidence before any H128 donor-learning execution.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.964_alternative_role_representation_boundary_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.964_alternative_role_representation_boundary_source-first审查.md",
+        "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md",
+        "docs/迭代/v0.897_autonomous_dual_parameter_role_native_writer机械预检.md",
+        "docs/迭代/v0.913_single_pass_role_neutral_founder_structural_initialization机械预检.md",
+        "docs/迭代/v0.951_hereditary_protocol_learning_joint_depth_accumulation执行结果.md",
+        "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Design/source audit before any fresh Simulation.",
+        "E-source qualification cannot read hidden X; F-source qualification cannot read hidden Y.",
+        "Source families may differ, but source criteria must be frozen before task assignment.",
+        "Do not tune founder/mutation/depth, enable GenomeOrganization, or add representation mechanisms to obtain supply.",
+        "No H128/transfer/G/Selection in this design unit."
       ],
       "protocol": {
         "simulation_runs_authorized": 0,
         "source_first_only": true,
-        "parent_artifact_sha256": "3202692f8ba2a2e22c08cd44e1ce50db4c53ddb5f51fe98891a77c778b421c71",
+        "parent_artifact_sha256": "82534eb748c7994853286118edc395803e38b1da466d93e170c073bc6b5bd9ee",
+        "E_and_F_source_families_may_differ": true,
+        "same_A_requirement_preserved_downstream": true,
         "new_mechanism_authorized": false,
         "production_default_change_authorized": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-DONOR-VOCABULARY-REENTRY-DESIGN"
+        "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned source-first architecture review; no new mechanism or execution is authorized.",
+      "result_summary": "Planned split-axis source-supply design; no execution or mechanism/default change is authorized.",
       "next_experiment_ids": []
     }
   ]

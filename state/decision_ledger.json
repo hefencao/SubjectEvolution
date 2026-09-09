@@ -10752,6 +10752,18 @@
         "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-DONOR-VOCABULARY-REENTRY-DESIGN"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST",
+      "status": "SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_DESIGN_NEXT",
+      "source_doc": "docs/迭代/v0.964_alternative_role_representation_boundary_source-first审查.md",
+      "decision": "Reject the historical same-source E/F donor denominator as an unnecessary assay overconstraint. Preserve separate B/E/X and C/F/Y donor qualification with the same downstream receiver A. Do not expand node/trace ABI or enable GenomeOrganization: each axis fits the current expressed-node bound and existing fixed-locus recombination already has generic multi-role assembly reachability. Next qualify answer-blind axis-complete donor source supply before H128.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-DONOR-VOCABULARY-REENTRY-DESIGN",
+        "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW"
+      ],
+      "next_p0": "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION"
     }
   ]
 }
