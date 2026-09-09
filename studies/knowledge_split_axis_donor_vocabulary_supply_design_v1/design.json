@@ -1,0 +1,254 @@
+{
+  "schema": "se-knowledge-split-axis-donor-vocabulary-supply-design-v1",
+  "status": "SPLIT_AXIS_LITERAL_VOCABULARY_SUPPLY_UNQUALIFIED_DEEP_U0_AND_FAVORABLE_RANDOM_MIXING_SPARSE_OPERATION_CODEBOOK_REPRESENTATION_REVIEW_NEXT",
+  "source_facts": {
+    "all_source_artifacts_exact": true,
+    "v0964_split_axis_selected": true,
+    "current_86d_fact_only_input": true,
+    "current_raw_ports_exact": true,
+    "current_external_entity_ports_exact": true,
+    "current_share_port12": true,
+    "current_trace_width24": true,
+    "action_candidate_decoder_source_unchanged_since_v0604": true,
+    "v0604_exact_positive_decoder_debt_recorded": true,
+    "v0605_phase_b_codebook_separation_left_open": true,
+    "v0605_full_fixed_consumer_codebook_after_phase_a": true,
+    "v0606_five_argument_coordinates_mechanically_qualified": true,
+    "deep_u0_exact1024x256": true,
+    "deep_u0_max_raw_only2": true,
+    "deep_u0_max_external_entity_only2": true,
+    "deep_u0_E_role_complete_zero": true,
+    "deep_u0_F_role_complete_zero": true,
+    "favorable_random_mixing_E_below_1e_10": true,
+    "favorable_random_mixing_F_below_1e_10": true,
+    "favorable_random_mixing_ignores_learning_ready": true,
+    "zero_new_simulation": true,
+    "zero_new_identity": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 23,
+  "source_fact_total": 23,
+  "design_contracts": {
+    "split_axis_scientific_requirement_retained": true,
+    "same_A_downstream_requirement_retained": true,
+    "do_not_run_H128_without_axis_source": true,
+    "do_not_extend_v0844_depth_or_replace_identity": true,
+    "do_not_start_random_two_parent_grid_after_favorable_reference_is_extremely_sparse": true,
+    "role_conditioned_parent_pairing_is_A1_only_not_U0_authority": true,
+    "do_not_enable_GenomeOrganization_for_EF": true,
+    "do_not_tune_founder_rate_mutation_rate_or_depth": true,
+    "do_not_expand_node_capacity": true,
+    "do_not_add_hidden_XY_semantic_decoder": true,
+    "do_not_treat_random_mixing_reference_as_formal_upper_bound": true,
+    "restore_v0605_phase_b_as_general_architecture_question": true,
+    "next_review_must_compare_final_actuator_discreteness_vs_internal_operation_codebook": true,
+    "next_review_must_prefer_existing_latent_ThoughtEvent_working_set_owners_before_new_mechanism": true,
+    "no_representation_mechanism_admitted_in_this_unit": true,
+    "transfer_G_selection_hold": true,
+    "zero_world_steps": true,
+    "production_default_unchanged": true
+  },
+  "design_contract_passed": 18,
+  "design_contract_total": 18,
+  "deep_u0_role_supply": {
+    "authority": "exact replay of already-frozen v0.844 identities and generic U0 owner history",
+    "lineages": 1024,
+    "generations": 256,
+    "births": 262144,
+    "owner_probability": 0.01,
+    "raw_ports": [
+      17,
+      18,
+      22,
+      23
+    ],
+    "external_entity_ports": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "share_port": 12,
+    "max_raw_roles_ever": 2,
+    "max_external_entity_roles_ever": 2,
+    "max_expressed_nodes_observed": 6,
+    "ever_all4_raw_lineages": 0,
+    "ever_all4_external_entity_lineages": 0,
+    "ever_E_role_complete_lineages": 0,
+    "ever_F_role_complete_lineages": 0,
+    "checkpoints": [
+      {
+        "generation": 1,
+        "max_raw_roles": 0,
+        "max_external_entity_roles": 1,
+        "share_rows": 0,
+        "E_role_complete_rows": 0,
+        "F_role_complete_rows": 0
+      },
+      {
+        "generation": 2,
+        "max_raw_roles": 1,
+        "max_external_entity_roles": 1,
+        "share_rows": 0,
+        "E_role_complete_rows": 0,
+        "F_role_complete_rows": 0
+      },
+      {
+        "generation": 4,
+        "max_raw_roles": 1,
+        "max_external_entity_roles": 1,
+        "share_rows": 1,
+        "E_role_complete_rows": 0,
+        "F_role_complete_rows": 0
+      },
+      {
+        "generation": 8,
+        "max_raw_roles": 1,
+        "max_external_entity_roles": 1,
+        "share_rows": 1,
+        "E_role_complete_rows": 0,
+        "F_role_complete_rows": 0
+      },
+      {
+        "generation": 16,
+        "max_raw_roles": 1,
+        "max_external_entity_roles": 1,
+        "share_rows": 1,
+        "E_role_complete_rows": 0,
+        "F_role_complete_rows": 0
+      },
+      {
+        "generation": 32,
+        "max_raw_roles": 1,
+        "max_external_entity_roles": 1,
+        "share_rows": 5,
+        "E_role_complete_rows": 0,
+        "F_role_complete_rows": 0
+      },
+      {
+        "generation": 64,
+        "max_raw_roles": 1,
+        "max_external_entity_roles": 1,
+        "share_rows": 12,
+        "E_role_complete_rows": 0,
+        "F_role_complete_rows": 0
+      },
+      {
+        "generation": 128,
+        "max_raw_roles": 2,
+        "max_external_entity_roles": 1,
+        "share_rows": 20,
+        "E_role_complete_rows": 0,
+        "F_role_complete_rows": 0
+      },
+      {
+        "generation": 192,
+        "max_raw_roles": 2,
+        "max_external_entity_roles": 2,
+        "share_rows": 28,
+        "E_role_complete_rows": 0,
+        "F_role_complete_rows": 0
+      },
+      {
+        "generation": 256,
+        "max_raw_roles": 2,
+        "max_external_entity_roles": 2,
+        "share_rows": 33,
+        "E_role_complete_rows": 0,
+        "F_role_complete_rows": 0
+      }
+    ]
+  },
+  "favorable_random_mixing_reference": {
+    "authority": "v0.913 fixed founder per-node-locus empirical marginals",
+    "model": "independent sampling of every fixed node locus from the whole founder allele pool; role-only; ignores compiler/max-node/edges/Learning-ready",
+    "is_mathematical_upper_bound": false,
+    "is_more_permissive_than_one_ordinary_two_parent_child": true,
+    "all4_raw_probability": 6.186057361177521e-08,
+    "all4_external_entity_probability": 4.8526919056320874e-08,
+    "E_role_complete_probability": 3.082579788843231e-11,
+    "F_role_complete_probability": 2.5590072146913505e-11,
+    "expected_E_per_4096": 1.2626246815101875e-07,
+    "expected_F_per_4096": 1.0481693551375772e-07,
+    "expected_E_per_million": 3.082579788843231e-05,
+    "expected_F_per_million": 2.5590072146913505e-05,
+    "mean_random_trials_per_E_role_complete": 32440360623.244728,
+    "mean_random_trials_per_F_role_complete": 39077654578.6571
+  },
+  "current_abi": {
+    "input_schema": "objective-entity-relation-objective-item-feedback-input-ports-v1",
+    "trace_width": 24,
+    "entity_reference_ports": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "action_ports": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "argument_ports": [
+      16,
+      17,
+      18,
+      22,
+      23
+    ],
+    "recall_query_ports": [
+      20
+    ],
+    "action_candidate_source_sha256": "d99a09e6537473bc9cc1a3f7219c1ba66226aca44f0650a68c51a226832227b5",
+    "decoder_semantics": "exactly-one positive Action; at-most-one positive argument; multi-positive rows fail closed"
+  },
+  "historical_architecture_link": {
+    "v0604_trace_reclassification": "CONTINUOUS_CARRIER_WITH_FIXED_OPERATION_CODEBOOK_NOT_GENERAL_SEMANTIC_FREE_LATENT",
+    "v0605_phase_b_open_question": "Whether ThoughtEvent latent memory should later be separated from the fully saturated physical/candidate operation codebook remains an independent architecture question. Phase A must not pre-answer it.",
+    "v0605_fixed_consumer_ports_after_phase_a": 24,
+    "new_evidence_added_by_v0965": "deep unassisted U0 axis-vocabulary formation remains <=2 roles over 262,144 frozen births; favorable random independent-locus mixing of fixed founder alleles still makes complete single-axis role sets ~1e-11"
+  },
+  "routes": {
+    "DEEPER_SAME_SINGLE_PARENT_U0_SEARCH": {
+      "decision": "REJECT_LOW_INFORMATION_VALUE",
+      "reason": "the already-frozen v0.844 262,144-birth U0 history never reaches four alternatives on either axis and tops out at two; another nearby depth extension would repeat the same search geometry"
+    },
+    "RANDOM_TWO_PARENT_MIXING_GRID": {
+      "decision": "REJECT_AS_NEXT_PRIMARY",
+      "reason": "fixed-locus recombination is mechanically useful, but an intentionally favorable independent-locus random-mixing reference gives only about 3e-11 E and 2.6e-11 F role-complete probability before compiler, edge, or Learning-ready constraints"
+    },
+    "ROLE_CONDITIONED_PARENT_ASSEMBLY": {
+      "decision": "A1_MECHANICAL_CONTROL_ONLY",
+      "reason": "choosing parents because they carry required raw/entity/SHARE ports would directly supply the benchmark vocabulary and cannot establish unassisted donor capability"
+    },
+    "GENOME_ORGANIZATION_RATE_DEPTH_NODE_CAPACITY_RESCUE": {
+      "decision": "REJECT_NOT_ADMITTED",
+      "reason": "GenomeOrganization does not create missing trace alleles; each split axis already fits max_expressed_nodes=8; rate/depth/capacity tuning would be result-first rescue"
+    },
+    "GENERAL_OPERATION_CODEBOOK_PARAMETER_CHOICE_REPRESENTATION_REVIEW": {
+      "decision": "SELECT",
+      "reason": "v0.604-v0.605 already identified exact-positive fixed operation codebook saturation as an open general representation debt; v0.965 now adds U0 and random-mixing evidence that literal preformed alternatives create impractical source search geometry"
+    }
+  },
+  "decision": {
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST",
+    "axis_complete_source_qualified": false,
+    "H128_authorized": false,
+    "new_mechanism_admitted": false,
+    "fresh_search_authorized": false,
+    "representation_review_reopened": true
+  },
+  "claim_boundary": "Zero-Simulation design/source audit. It establishes that the current literal operation vocabulary has not produced axis-complete E/F donor role sets in an already-frozen 262,144-birth U0 history and that task-blind random founder-locus mixing is still extremely sparse in a favorable role-only reference. It does not prove a mathematical impossibility, does not make the random-mixing reference a formal upper bound, does not qualify Learning, and does not authorize a decoder/ABI/GenomeOrganization/node/rate/depth change. It reopens the pre-existing v0.605 Phase-B operation-codebook/latent-carrier representation question for a general source-first review.",
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST",
+  "canonical_sha256": "4eda4f627d7c441329b35070a2aa8ce1467f29b0a83d5d42b062b51dadfa5df0"
+}

@@ -146,7 +146,7 @@ ordinary parameterized action
 - reusable carrier不是observer答案或固定semantic teacher；
 - recoding/cut/control能区分记题、固定路径与关系复用。
 
-当正交知识本来由不同 donor 通过不同经验获得时，donor qualification 不应额外要求一个 genotype 预装所有任务轴。每个 donor 只需在**不读取 hidden assignment**的前提下拥有本轴足够的 alternative operation vocabulary、ordinary consequence/Learning surface 与可复用 carrier；最终多知识组合仍必须在同一个 receiver 内成立。稀疏 multi-role supply 首先属于 development/search evidence，不能单独授权扩 node、semantic decoder、task scaffold 或 organization rescue。
+当正交知识本来由不同 donor 通过不同经验获得时，donor qualification 不应额外要求一个 genotype 预装所有任务轴。每个 donor 只需在**不读取 hidden assignment**的前提下拥有本轴足够的 alternative operation vocabulary、ordinary consequence/Learning surface 与可复用 carrier；最终多知识组合仍必须在同一个 receiver 内成立。稀疏 multi-role supply 首先属于 development/search evidence，不能单独授权扩 node、semantic decoder、task scaffold 或 organization rescue。 当一个可学习的离散参数只有在task entry预先形成一组literal operation channels后才可被Learning选择时，应把“物理actuator必须离散”与“internal cognition必须literal one-hot”分开审查；若深U0与task-blind random mixing均显示前置词表形成不现实，优先恢复一般representation/search-geometry review，而不是继续放大相同随机搜索。
 
 ## 12. Horizontal reuse 与组合
 

@@ -34047,6 +34047,44 @@
         "EVID-SUBJECT-NN-GENERIC-FIXED-LOCUS-TWO-PARENT-RECOMBINATION-IMPLEMENTATION"
       ],
       "claim_boundary": "Zero-Simulation source/architecture review. It rejects same-source E/F as an unnecessary assay constraint and demonstrates bounded generic multi-role assembly reachability only. It does not qualify axis-complete donor supply, E/F Learning, natural two-parent prevalence, GenomeOrganization benefit, transfer, G, fitness or Selection."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN",
+      "experiment_id": "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION",
+      "evidence_class": "SOURCE_FIRST_DESIGN",
+      "status": "DEEP_U0_AXIS_LITERAL_VOCABULARY_ZERO_FAVORABLE_RANDOM_MIXING_EXTREMELY_SPARSE_GENERAL_OPERATION_CODEBOOK_REVIEW_REOPENED",
+      "source_doc": "docs/迭代/v0.965_split_axis_donor_vocabulary_supply设计.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "4eda4f627d7c441329b35070a2aa8ce1467f29b0a83d5d42b062b51dadfa5df0",
+        "source_facts": "23/23",
+        "design_contracts": "18/18",
+        "deep_u0_births": 262144,
+        "deep_u0_max_raw_roles": 2,
+        "deep_u0_max_external_entity_roles": 2,
+        "deep_u0_E_role_complete_lineages": 0,
+        "deep_u0_F_role_complete_lineages": 0,
+        "favorable_random_mixing_E_role_complete_probability": 3.082579788843231e-11,
+        "favorable_random_mixing_F_role_complete_probability": 2.5590072146913505e-11,
+        "random_mixing_reference_is_mathematical_upper_bound": false,
+        "v0605_phase_b_reopened": true,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.965_split_axis_donor_vocabulary_supply设计.md",
+        "studies/knowledge_split_axis_donor_vocabulary_supply_design_v1/design.json",
+        "studies/knowledge_split_axis_donor_vocabulary_supply_design_v1/design.py",
+        "studies/knowledge_split_axis_donor_vocabulary_supply_design_v1/test_design.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW",
+        "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
+        "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
+        "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation design/source evidence. It establishes practical source starvation for the current literal operation vocabulary in a deep frozen U0 history and in a favorable task-blind random-mixing reference. It neither proves impossibility nor a mathematical upper bound, and it does not qualify E/F Learning or admit any representation/runtime mechanism."
     }
   ]
 }

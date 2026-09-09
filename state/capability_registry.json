@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "ACTIVE_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION",
+      "status": "ACTIVE_OPERATION_CODEBOOK_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_REVIEW",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED_PARTIAL_CHAIN",
-      "claim": "Component-positive dual-parameter Learning, same-slot heldout reuse, learned wire content and controlled physical receiver reuse remain intact. The current D-first boundary is donor-side structured responsibility supply: E and F should be qualified on separate task-answer-blind donor source families, matching the original B-learns-X / C-learns-Y design, rather than requiring one genotype to preload both discrete vocabularies.",
+      "claim": "Donor Learning/write and same-slot reuse remain component-positive, but split-axis E/F donor source supply is not available under the current literal operation vocabulary: a deep frozen U0 history never reaches four alternatives on either axis, and unconditioned random fixed-locus mixing is also extremely sparse in a favorable role-only reference. The active D boundary therefore returns to the pre-existing general question of how graph-owned dynamic parameter choice should cross the internal-operation/final-actuator boundary.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1510,7 +1510,10 @@
         "docs/迭代/v0.822_compositional_horizontal_knowledge_transfer_apparatus_result_source-first审查.md",
         "docs/迭代/v0.898_autonomous_dual_parameter_learned_heldout_identity_readback机械预检.md",
         "docs/迭代/v0.963_alternative_role_donor_vocabulary_reentry设计.md",
-        "docs/迭代/v0.964_alternative_role_representation_boundary_source-first审查.md"
+        "docs/迭代/v0.964_alternative_role_representation_boundary_source-first审查.md",
+        "docs/迭代/v0.965_split_axis_donor_vocabulary_supply设计.md",
+        "docs/迭代/v0.604_generic_subject_vm_semantic_ingress_capacity_and_horizontal_knowledge_realign_source-first审查.md",
+        "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
@@ -1536,15 +1539,20 @@
         "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-REVIEW",
         "EVID-SUBJECT-VM-LEARNED-CONTENT-CAUSAL-DOSE-SELECTION-PRESSURE-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-DONOR-VOCABULARY-REENTRY-DESIGN",
-        "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN",
+        "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
+        "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
+        "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
       ],
-      "emergence_role": "D remains the upstream Knowledge boundary. Current priority is to establish task-answer-blind axis-complete E-donor and F-donor source supply separately; the same receiver A requirement remains downstream for dual-content retention/reuse/composition. Transfer/P/R/C/Selection stay downstream.",
+      "emergence_role": "D remains upstream. The next question is general representation, not E/F execution: preserve discrete physical actuator identity while determining whether internal cognition must preform one literal trace channel per possible parameter or can use existing graph/ThoughtEvent/working-set owners for dynamic parameter choice. T/P/R/C/Selection remain downstream.",
       "limits": [
-        "The previous all19 same-source E/F design is superseded because same-source dual-axis vocabulary is not part of the original B/C donor requirement.",
-        "Current max_expressed_nodes is 8: an E-only or F-only literal basis needs about six trace roles and fits; a forced same-source full dual-axis basis needs nine and is an avoidable assay overconstraint.",
-        "Outcome-blind fixed-locus recombination over fixed founder variation can assemble multi-raw and multi-entity children, but axis-complete SHARE+Learning-ready supply is not yet qualified and natural prevalence is not claimed.",
-        "GenomeOrganization is a role-neutral organization/linkage substrate and is not authorized as an E/F benchmark rescue; no node-capacity, multi-trace, decoder, founder/rate/depth/default change is authorized.",
-        "v0.904/v0.906 controlled receiver reuse remains source-conditioned reachability, not natural prevalence; C8e directional communication Selection remains clean negative."
+        "v0.965 deep-U0 replay is existing frozen history, not a new fresh panel; it shows source starvation, not E/F Learning failure.",
+        "The favorable independent-locus mixing reference is intentionally permissive and task-blind but is not a mathematical upper bound under selected/linkage/future mechanisms.",
+        "Role-conditioned parent/source assembly can be an A1 reachability control only and cannot establish U0 donor capability.",
+        "v0.604-v0.605 already identified the 24D fixed operation codebook and explicitly left codebook-vs-latent separation open; v0.965 provides new practical U0 search evidence to revisit it.",
+        "No decoder, dynamic binder, multi-trace node, node-capacity increase, GenomeOrganization activation, founder/mutation/depth/default change is authorized yet.",
+        "Controlled receiver reuse v0.904/v0.906 remains bounded positive; C8e directional communication Selection remains clean negative."
       ]
     },
     {

@@ -2286,14 +2286,14 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_DESIGN_NEXT",
-      "question": "Can existing generic founder/heredity/recombination supply produce task-answer-blind E-donor and F-donor structures that each expose a complete alternative vocabulary plus SHARE and Learning-ready surface, without requiring one genotype to carry both axes or adding benchmark-specific representation machinery?",
+      "status": "ACTIVE_OPERATION_CODEBOOK_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_REVIEW_NEXT",
+      "question": "Does the current fixed operation-token codebook create an impractical hereditary precondition for learning discrete Action parameters, and can existing graph/ThoughtEvent/working-set owners support dynamic parameter choice while keeping final physical actuator addressing explicit and subject-owned?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "SUPPORTED_AS_AXIS_COMPLETE_SOURCE_SUPPLY_UNQUALIFIED",
-          "statement": "Single-role and sparse two-role structures exist, but no axis-complete SHARE+Learning-ready E/F source has yet been qualified. The immediate question is source supply before task exposure, not H128 outcome.",
+          "status": "SUPPORTED_LITERAL_VOCABULARY_SOURCE_STARVED_BEFORE_TASK_EXPOSURE",
+          "statement": "The exact deep U0 history reaches at most two raw and two external-entity alternatives over 262,144 births; axis-complete donor role supply is absent before E/F training.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2373,17 +2373,21 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-ASSESSMENT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-FIXED-ABI-ADDRESS-EMISSION-ATTRIBUTION",
             "EVID-SUBJECT-NN-OPERATION-TOKEN-TRACE-PROJECTION-SEARCH-GEOMETRY-REVIEW",
-            "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW"
+            "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW",
+            "EVID-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN",
+            "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
+            "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
+            "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
           ],
           "next_experiment_ids": [
-            "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION"
+            "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST"
           ]
         },
         {
           "id": "HYP-SUBNNR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "DISFAVORED_FOR_NEW_REPRESENTATION_OWNER_CURRENT_ABI_HAS_BOUNDED_MULTI_ROLE_REACHABILITY",
-          "statement": "Each single axis fits the current expressed-node bound and existing fixed-locus recombination can assemble multiple same-family roles. No new decoder, multi-trace node, semantic owner or GenomeOrganization activation is currently necessary.",
+          "status": "OPEN_GENERAL_OPERATION_REPRESENTATION_OWNER_NOT_YET_ADMITTED",
+          "statement": "The current candidate decoder still uses the v0.604 exact-positive fixed codebook. Existing latent/ThoughtEvent/working-set owners must be audited before any new dynamic parameter/readout owner is admitted.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
@@ -2534,17 +2538,21 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-BASIS-INVARIANT-WORLD-DIAGNOSTIC-ASSESSMENT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-FIXED-ABI-ADDRESS-EMISSION-ATTRIBUTION",
             "EVID-SUBJECT-NN-OPERATION-TOKEN-TRACE-PROJECTION-SEARCH-GEOMETRY-REVIEW",
-            "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW"
+            "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW",
+            "EVID-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN",
+            "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
+            "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
+            "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
           ],
           "next_experiment_ids": [
-            "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION"
+            "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST"
           ]
         },
         {
           "id": "HYP-SUBNNR0-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "NOT_APPLICABLE_TO_PRETASK_SOURCE_SUPPLY",
-          "statement": "The next unit is a pre-task structural supply design and does not require or test scalar value. Designer reward/value remains disallowed.",
+          "status": "NOT_APPLICABLE_TO_REPRESENTATION_BOUNDARY_REVIEW",
+          "statement": "The next unit concerns representation/actuator ownership, not scalar value. No reward/value channel is needed or admitted.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-GOAL-PC1-DEVELOPMENT",
@@ -2579,17 +2587,21 @@
             "EVID-SUBJECT-NN-CROSS-PARENT-RECOMBINATION-MINIMAL-ABI-PROBE-ANCESTRY-REVIEW",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNIFIED-TOPOLOGY-EVOLVABILITY-PROFILE-COMPOSITION",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-ECOLOGICAL-TOPOLOGY-SUPPLY-BUDGET-REVIEW",
-            "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW"
+            "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW",
+            "EVID-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN",
+            "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
+            "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
+            "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
           ],
           "next_experiment_ids": [
-            "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION"
+            "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST"
           ]
         },
         {
           "id": "HYP-SUBNNR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "NOT_APPLICABLE_TO_PRETASK_SOURCE_SUPPLY",
-          "statement": "Selection cannot explain whether a mechanically eligible donor vocabulary is present before E/F training; Selection remains downstream and C8e is unchanged.",
+          "status": "NOT_APPLICABLE_UNTIL_REPRESENTATION_AND_DONOR_LEARNING_QUALIFY",
+          "statement": "Selection cannot repair pre-task parameter-vocabulary formation and remains downstream; C8e is unchanged.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-PRED-PC0-DEVELOPMENT",
@@ -2713,17 +2725,21 @@
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-UNIFIED-TOPOLOGY-GENESIS-PREFLIGHT",
             "EVID-SUBJECT-GRAPH-CURRENT-OBSERVED-ENTITY-TARGETED-MOVE-SOCIAL-UNASSISTED-ECOLOGICAL-TOPOLOGY-SUPPLY-BUDGET-REVIEW",
             "EVID-SUBJECT-NN-GENERIC-INPUT-ADDRESS-SEARCH-GEOMETRY-REVIEW",
-            "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW"
+            "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW",
+            "EVID-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN",
+            "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
+            "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
+            "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
           ],
           "next_experiment_ids": [
-            "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION"
+            "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST"
           ]
         },
         {
           "id": "HYP-SUBNNR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "SAME_SOURCE_OVERCONSTRAINT_REJECTED_SPLIT_AXIS_IDENTIFIABILITY_SELECTED",
-          "statement": "The old paired same-source E/F denominator confounded task identifiability with an unnecessary nine-role genotype requirement. Separate answer-blind E and F source qualification restores the original capstone semantics while preserving same-A composition downstream.",
+          "status": "GENERAL_PARAMETER_CHOICE_BOUNDARY_IDENTIFIABLE_SOURCE_FIRST",
+          "statement": "The new evidence distinguishes same-source overconstraint from split-axis source starvation and reconnects the failure to an already-documented fixed operation-codebook debt rather than a hidden X/Y-specific deficiency.",
           "evidence_ids": [
             "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
             "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT",
@@ -2801,17 +2817,21 @@
             "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-DESIGN-REVIEW",
             "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-DIAGNOSTIC-RECORDER-PREFLIGHT",
             "EVID-SUBJECT-NN-OPERATION-TOKEN-CANDIDATE-TIME-COACTIVATION-FRESH-INFORMATION-VALUE-REVIEW",
-            "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW"
+            "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW",
+            "EVID-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN",
+            "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
+            "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
+            "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
           ],
           "next_experiment_ids": [
-            "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION"
+            "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST"
           ]
         }
       ],
       "next_experiment_ids": [
-        "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION"
+        "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST"
       ],
-      "note": "v0.964 corrects the physical-vs-expressed capacity reading and rejects same-source E/F as an assay overconstraint. Next design must qualify separate E/F source families before hidden assignment, without source rotation, mechanism activation, rate/depth tuning or H128."
+      "note": "v0.965 stops same-geometry source search: exact v0.844 frozen U0 history has 0 axis-complete E/F role sets across 262,144 births, while a favorable unconditioned independent-locus mixing reference remains ~1e-11. Reopen the v0.605 Phase-B fixed-operation-codebook/dynamic-parameter-choice architecture question before any H128 or mechanism change."
     },
     {
       "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",

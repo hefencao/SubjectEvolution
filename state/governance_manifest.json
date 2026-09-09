@@ -35,18 +35,18 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-VM-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY",
+  "active_research_line": "SUBJECT-VM-OPERATION-CODEBOOK-DYNAMIC-PARAMETER-CHOICE-REPRESENTATION",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST",
-    "status": "COMPLETE_SAME_SOURCE_EF_OVERCONSTRAINT_REJECTED_SPLIT_AXIS_DONOR_VOCABULARY_QUALIFICATION_SELECTED",
-    "purpose": "Correct the alternative-role boundary by separating original B/E/X and C/F/Y donor requirements, verify current representation/heredity has bounded multi-role reachability, and avoid unnecessary ABI/GenomeOrganization rescue.",
-    "next_p0": "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION"
+    "id": "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION",
+    "status": "COMPLETE_SPLIT_AXIS_LITERAL_VOCABULARY_SUPPLY_UNQUALIFIED_DEEP_U0_AND_FAVORABLE_RANDOM_MIXING_SPARSE_OPERATION_CODEBOOK_REPRESENTATION_REVIEW_NEXT",
+    "purpose": "Close low-value split-axis source searching with deep frozen U0 and favorable random-mixing evidence, then restore the pre-existing general operation-codebook/latent-carrier representation boundary without admitting a benchmark rescue.",
+    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST",
+  "active_experiment_id": "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION",
   "next_experiment_ids": [
-    "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION"
+    "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST"
   ],
-  "active_iteration_source": "docs/迭代/v0.964_alternative_role_representation_boundary_source-first审查.md",
+  "active_iteration_source": "docs/迭代/v0.965_split_axis_donor_vocabulary_supply设计.md",
   "hard_blocks": [
     "TOPO-T0",
     "IMPLEMENT_SUBJECT_VM_FACT_ONLY_ITEM_SOURCE_ADDRESSED_RECALL_MIGRATION",
@@ -122,7 +122,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW"
+    "DEC-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -135,7 +135,6 @@
     "minimum_han_characters": 80
   },
   "recent_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-CONTENT-GATED-OPERATION-READBACK",
     "DEC-SUBJECT-VM-PACKET-SENDER-RECEIVER-RUN-IDENTITY-REPAIR",
     "DEC-SUBJECT-VM-PACKET-SENDER-RECEIVER-HEREDITARY-PROTOCOL-AUDIT",
     "DEC-SUBJECT-VM-HEREDITARY-COMMUNICATION-PROTOCOL-FORMATION-REVIEW",
@@ -150,7 +149,8 @@
     "DEC-SUBJECT-VM-RECEIVER-FUTURE-CAUSAL-USE-INFORMATION-VALUE-REVIEW",
     "DEC-SUBJECT-VM-LEARNED-CONTENT-CAUSAL-DOSE-SELECTION-PRESSURE-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-DONOR-VOCABULARY-REENTRY-DESIGN",
-    "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW"
+    "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW",
+    "DEC-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -284,17 +284,18 @@
       "REVIEW_GENERIC_SUBJECT_VM_RECEIVER_FUTURE_CAUSAL_USE_EXECUTION_INFORMATION_VALUE_SOURCE_FIRST",
       "REVIEW_GENERIC_SUBJECT_VM_NATURAL_LEARNED_CONTENT_RECEIVER_CAUSAL_DOSE_SELECTION_PRESSURE_SOURCE_FIRST",
       "DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY",
-      "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST"
+      "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST",
+      "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION"
     ],
     "context_docs": [
+      "docs/迭代/v0.965_split_axis_donor_vocabulary_supply设计.md",
+      "studies/knowledge_split_axis_donor_vocabulary_supply_design_v1/design.json",
+      "docs/迭代/v0.604_generic_subject_vm_semantic_ingress_capacity_and_horizontal_knowledge_realign_source-first审查.md",
+      "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
+      "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md",
       "docs/迭代/v0.964_alternative_role_representation_boundary_source-first审查.md",
-      "studies/knowledge_alternative_role_representation_boundary_review_v1/review.json",
-      "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md",
-      "docs/迭代/v0.963_alternative_role_donor_vocabulary_reentry设计.md",
       "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
-      "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
-      "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
-      "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md"
+      "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md"
     ],
     "paused_nodes": [
       {
@@ -393,8 +394,9 @@
     "DEC-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-FOUNDER-LEARNING-ATTRIBUTION-REVIEW",
     "DEC-SUBJECT-VM-PROTOCOL-JOINT-ROUTE-REASSESSMENT",
     "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-DONOR-VOCABULARY-REENTRY-DESIGN",
-    "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW"
+    "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW",
+    "DEC-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN"
   ],
-  "active_decision_id": "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW",
-  "active_experiment_source_doc": "docs/迭代/v0.964_alternative_role_representation_boundary_source-first审查.md"
+  "active_decision_id": "DEC-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN",
+  "active_experiment_source_doc": "docs/迭代/v0.965_split_axis_donor_vocabulary_supply设计.md"
 }

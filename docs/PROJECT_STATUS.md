@@ -8,38 +8,41 @@
 
 ## 1. 当前任务
 
-v0.964 已完成 alternative-role representation boundary 审查。关键修正是：current physical node capacity 虽为16，但 `max_expressed_nodes=8`；强迫同一 donor 同时预装 E+F 的完整 literal basis 至少9 roles，确实超限，但这不是原始 capstone 要求。v0.820 明确是 B/E 学 X、C/F 学 Y，只有最终 receiver A 必须同时保留/组合 X/Y。
+v0.965 已完成 split-axis donor vocabulary supply 设计/审查。继续使用 v0.844 已冻结的1024×256 U0 hereditary history（262,144 births，zero world）只读重放后，任一graph的raw alternatives最多2个、external entity alternatives最多2个；all4 raw、all4 external entity、E/F role-complete source全部0。v0.951浅8代的0因此不能再主要解释为depth不足。
 
-固定 v0.913 founder pool 的 outcome-blind 相邻 two-parent 组合又证明现有 ABI 不是 multi-role hard impossible：2048 pair 中 parent union 有11对 multi-raw、12对 multi-entity，现有 fixed-locus recombination 实际得到2个 multi-raw child、2个 multi-entity child；4个 positive 经真实 compatibility compiler 均 load=0。当前没有理由扩node、加 multi-trace/decoder 或为了 E/F 启用 GenomeOrganization。
+同时，以 fixed v0.913 founder每个node locus empirical allele marginal构造一个故意偏有利、无task selector的independent-locus random-mixing reference；它忽略compiler/max-node/edge/Learning-ready，因此比普通单代two-parent更宽松，但不是数学上界。即便如此，E role-complete约`3.08e-11`、F约`2.56e-11`。继续开same-geometry depth/grid或无条件random two-parent search信息价值很低。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST`
+这项新U0 evidence重新满足了v0.604/v0.605留下的general representation恢复条件：current86D输入已移除大规模derived echo，但24D ThoughtToken/operation surface在Phase-A后24/24均属于fixed consumer codebook，candidate decoder仍要求exact-one Action、at-most-one argument。下一步回到一般 operation-codebook / dynamic parameter-choice representation review，而不是直接改decoder或为E/F造source。
 
-next：`DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION`
+active experiment：`DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION`
+
+next：`REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST`
 
 ## 2. 当前网络结构
 
-- 单一统一 Subject Graph；物理容量16 nodes / 16 edges，current topology `max_expressed_nodes=8`、`max_expressed_edges=8`。
-- 每个node有一个heritable `node_trace_port`；candidate ABI 的 discrete operation roles仍由现有 trace port family解释，lifetime Learning不retarget该结构字段。
-- E-only最低 literal vocabulary约6 roles，F-only约6 roles，均在8-node expressed上限内；same-source双轴9-role要求不再作为 donor qualification。
-- current fixed-locus two-parent recombination按whole-node/whole-edge allele组合，并有task-blind compatibility compiler；GenomeOrganization仍是独立default-off relation/organization substrate，不制造missing trace alleles。
+- unified Subject Graph production cognition input为既有86D fact-only schema；stable identity/provenance仍走working-set sidecar。
+- ThoughtEvent/trace token宽24；consumer codebook当前覆盖entity refs 5、relation 1、ObjectiveItem refs 4、Action 8、arguments 5、recall query 1，即24/24。
+- `derive_action_candidates()`仍要求exactly-one positive Action、argument最多一个positive；multi-positive argument直接ambiguous/drop。其source SHA与v0.604审查时相同。
+- current U0 topology source studies使用physical16-node storage、max expressed8；split-axis E/F各自容量上可容纳，但literal multi-alternative vocabulary形成几何极稀。
+- fixed-locus two-parent可机械组合whole-node alleles；GenomeOrganization可组织/连锁已有gene relation，但两者都不自动制造missing literal trace roles。
 
 ## 3. 当前能力边界
 
 | 层 | 当前判断 | 处置 |
 |---|---|---|
-| autonomous full operation + dual parameter local Learning | v0.897 target+argument dual write 19/19 | POSITIVE component |
-| donor same-slot heldout identity reuse | v0.898 learned-dependent full candidate 6/19 | POSITIVE bounded |
-| generic multi-role hereditary assembly | outcome-blind fixed-locus recombination可形成2个multi-raw + 2个multi-entity child，4/4 load=0 | POSITIVE mechanical reachability |
-| E-donor axis-complete vocabulary + SHARE + Learning-ready | 未资格 | **ACTIVE D supply** |
-| F-donor axis-complete vocabulary + SHARE + Learning-ready | 未资格 | **ACTIVE D supply** |
-| same-source E+F vocabulary | 非原capstone要求且9 roles > max8 | REJECT assay overconstraint |
-| controlled receiver learned-content use | v0.904/v0.906 addressed physical content causal reuse 7/7 | POSITIVE component |
-| ordinary directional communication Selection | C8e 4/8 positive，未达7/8 gate | CLEAN NEGATIVE / HOLD |
-| E/F/G transfer-composition apparatus | mechanical route已有，但必须等donor D | DOWNSTREAM |
+| autonomous full operation + dual parameter local Learning | v0.897 dual write19/19 | POSITIVE component |
+| same-slot learned heldout reuse | v0.898 full candidate6/19 | POSITIVE bounded |
+| two-role generic hereditary assembly | v0.964 multi-raw2 + multi-entity2，compiler load0 | POSITIVE mechanical reachability |
+| axis-complete literal donor vocabulary | deep U0 262,144 births：E/F complete均0，max alternatives=2 | UNQUALIFIED / stop same-geometry search |
+| random fixed-locus mixing as practical supply | favorable role-only reference E≈3.08e-11、F≈2.56e-11 | LOW VALUE as next primary |
+| internal operation codebook vs dynamic parameter choice | v0.605 Phase-B旧债 + v0.965 U0 practical-search evidence | **ACTIVE representation boundary** |
+| controlled receiver learned-content use | v0.904/v0.906 7/7 | POSITIVE component |
+| directional communication Selection | C8e 4/8 vs gate7/8 | CLEAN NEGATIVE / HOLD |
+| E/F H128, T/P/R/C/G | source/representation未关闭 | HOLD |
 
 ## 4. 下一动作
 
-设计 split-axis donor vocabulary supply qualification。E source与F source允许来自不同结构family，但资格条件必须在hidden X/Y assignment之前冻结：E需四个raw alternatives + SHARE + 至少一个合法target route + generic Learning-ready；F需四个target alternatives + SHARE + 至少一个fixed raw route + generic Learning-ready。优先复用已有 founder/heredity/two-parent frozen evidence，先判断现有历史是否已有足够source；不得按role/答案挑parent、旋转port、调founder/mutation/depth，也不得启GO、扩node或直接跑H128。
+做 general operation-codebook / dynamic parameter-choice representation source-first review。先审existing ThoughtEvent/recall/working-set/policy/candidate owners，明确 final physical Action/target/coordinate 的离散地址哪些必须固定，哪些 internal cognition representation 不应要求task-entry先长出一条literal port。不得用runtime argmax/top-k/semantic selector替主体做选择；不得新增X/Y-specific decoder、multi-trace node、扩node、启GO或调rate/depth。只有证明现有owner不足并得到一般机制独立准入后，才考虑shared implementation；在此之前H128/transfer/G/Selection不执行。
 
 ## 5. 类型化任务进度树
 

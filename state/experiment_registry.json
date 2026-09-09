@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST",
+  "active_experiment_id": "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION",
   "next_experiment_ids": [
-    "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION"
+    "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -59718,43 +59718,111 @@
     {
       "id": "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION",
       "type": "DESIGN",
-      "status": "PLANNED_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION",
-      "evidence_class": "DESIGN",
+      "status": "COMPLETE_SPLIT_AXIS_LITERAL_VOCABULARY_SUPPLY_UNQUALIFIED_DEEP_U0_AND_FAVORABLE_RANDOM_MIXING_SPARSE_OPERATION_CODEBOOK_REPRESENTATION_REVIEW_NEXT",
+      "evidence_class": "SOURCE_FIRST_DESIGN",
       "new_mechanism": false,
       "purpose": "Design task-answer-blind E-source and F-source supply qualification separately, reusing existing generic founder/heredity/two-parent evidence before any H128 donor-learning execution.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.964_alternative_role_representation_boundary_source-first审查.md",
+      "source_doc": "docs/迭代/v0.965_split_axis_donor_vocabulary_supply设计.md",
       "context_docs": [
+        "docs/迭代/v0.965_split_axis_donor_vocabulary_supply设计.md",
         "docs/迭代/v0.964_alternative_role_representation_boundary_source-first审查.md",
-        "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md",
-        "docs/迭代/v0.897_autonomous_dual_parameter_role_native_writer机械预检.md",
+        "docs/迭代/v0.604_generic_subject_vm_semantic_ingress_capacity_and_horizontal_knowledge_realign_source-first审查.md",
+        "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
+        "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md",
+        "docs/迭代/v0.844_post86d_parameterized_operation_post_triple_owner_opportunity_grid机械预检.md",
         "docs/迭代/v0.913_single_pass_role_neutral_founder_structural_initialization机械预检.md",
-        "docs/迭代/v0.951_hereditary_protocol_learning_joint_depth_accumulation执行结果.md",
+        "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero-Simulation design/source audit only; do not reinterpret role-supply absence as E/F Learning failure.",
+        "Do not extend the consumed v0.844 identity/depth or launch a same-geometry fresh replacement.",
+        "Do not promote favorable independent-locus random mixing to a mathematical upper bound.",
+        "Role-conditioned parent/source assembly may be A1 mechanical control only; it cannot qualify U0 donor supply.",
+        "Do not enable GenomeOrganization, tune founder/mutation/depth, expand node capacity, or add X/Y-specific decoder to rescue E/F.",
+        "Do not modify the operation codebook in this unit; reopen the pre-existing general v0.605 Phase-B question source-first.",
+        "H128, transfer, G and Selection remain HOLD."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "simulation_step_calls": 0,
+        "fresh_identity_runs": 0,
+        "shared_runtime_change": false,
+        "artifact_canonical_sha256": "4eda4f627d7c441329b35070a2aa8ce1467f29b0a83d5d42b062b51dadfa5df0",
+        "deep_u0_authority": "v0.844 exact frozen 1024x256 history",
+        "deep_u0_births": 262144,
+        "deep_u0_max_raw_roles": 2,
+        "deep_u0_max_external_entity_roles": 2,
+        "deep_u0_E_role_complete_lineages": 0,
+        "deep_u0_F_role_complete_lineages": 0,
+        "favorable_random_mixing_reference_is_upper_bound": false,
+        "favorable_random_mixing_E_role_complete_probability": 3.082579788843231e-11,
+        "favorable_random_mixing_F_role_complete_probability": 2.5590072146913505e-11,
+        "current_action_candidate_decoder_sha256": "d99a09e6537473bc9cc1a3f7219c1ba66226aca44f0650a68c51a226832227b5",
+        "v0605_phase_b_representation_question_reopened": true,
+        "new_representation_mechanism_admitted": false,
+        "H128_authorized": false,
+        "next_p0": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST"
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW",
+        "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
+        "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
+        "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Split-axis source supply remains unqualified before Learning: exact replay of the frozen v0.844 262,144-birth U0 history reaches at most two raw and two external-entity alternatives and never an E/F role-complete source. A deliberately favorable role-only independent-locus mixing reference over fixed v0.913 founder marginals still gives only ~3.08e-11 E and ~2.56e-11 F role-complete probability and is explicitly not a formal upper bound. Because v0.604-v0.605 already left the saturated exact-positive operation codebook as an open general representation debt, reopen that source-first architecture question rather than buying more same-geometry search or benchmark rescue.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_OPERATION_CODEBOOK_AND_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_ARCHITECTURE_REVIEW",
+      "status": "PLANNED_OPERATION_CODEBOOK_DYNAMIC_PARAMETER_CHOICE_REPRESENTATION_REVIEW",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Revisit the pre-existing v0.605 Phase-B boundary using new v0.965 U0 search-geometry evidence: separate necessary final actuator discreteness from internal fixed operation-code semantics, audit existing latent/ThoughtEvent/working-set owners for dynamic parameter choice, and decide whether any general mechanism admission is independently justified.",
+      "parent_experiment_id": "DESIGN_GENERIC_SUBJECT_VM_SPLIT_AXIS_DONOR_VOCABULARY_SUPPLY_QUALIFICATION",
+      "source_doc": "docs/迭代/v0.965_split_axis_donor_vocabulary_supply设计.md",
+      "context_docs": [
+        "docs/迭代/v0.965_split_axis_donor_vocabulary_supply设计.md",
+        "docs/迭代/v0.604_generic_subject_vm_semantic_ingress_capacity_and_horizontal_knowledge_realign_source-first审查.md",
+        "docs/迭代/v0.605_unified_information_boundary_migration_and_independent_evolution_baseline_source-first审查.md",
+        "docs/迭代/v0.606_fact_only_item_source_addressed_recall_migration机械预检.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
-        "Design/source audit before any fresh Simulation.",
-        "E-source qualification cannot read hidden X; F-source qualification cannot read hidden Y.",
-        "Source families may differ, but source criteria must be frozen before task assignment.",
-        "Do not tune founder/mutation/depth, enable GenomeOrganization, or add representation mechanisms to obtain supply.",
-        "No H128/transfer/G/Selection in this design unit."
+        "Zero Simulation/source-first only.",
+        "Final physical Action/target/coordinate addressing remains a legitimate boundary; do not conflate actuator discreteness with internal cognition codebook necessity.",
+        "Audit existing ThoughtEvent/recall/working-set/policy/candidate owners before admitting any new decoder/readout/binder.",
+        "No runtime argmax/top-k/semantic selector may substitute for subject-owned parameter choice.",
+        "No E/F-specific port, hidden X/Y mapping, node expansion, GenomeOrganization activation or fresh search.",
+        "No shared implementation until a general mechanism is independently admitted."
       ],
       "protocol": {
         "simulation_runs_authorized": 0,
         "source_first_only": true,
-        "parent_artifact_sha256": "82534eb748c7994853286118edc395803e38b1da466d93e170c073bc6b5bd9ee",
-        "E_and_F_source_families_may_differ": true,
-        "same_A_requirement_preserved_downstream": true,
-        "new_mechanism_authorized": false,
-        "production_default_change_authorized": false
+        "parent_artifact_sha256": "4eda4f627d7c441329b35070a2aa8ce1467f29b0a83d5d42b062b51dadfa5df0",
+        "historical_phase_b_authority": "v0.605",
+        "new_mechanism_admitted": false,
+        "shared_runtime_change_authorized": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN",
+        "EVID-SUBJECT-NN-INTERNAL-COMPOSITIONAL-REPRESENTATION-BOUNDARY-REVIEW",
+        "EVID-SUBJECT-NN-UNIFIED-INFORMATION-BOUNDARY-MIGRATION-REVIEW",
+        "EVID-SUBJECT-NN-FACT-ONLY-ITEM-SOURCE-ADDRESSED-RECALL-MIGRATION-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned split-axis source-supply design; no execution or mechanism/default change is authorized.",
+      "result_summary": "Planned general operation-codebook/dynamic-parameter representation review; no mechanism or execution is authorized.",
       "next_experiment_ids": []
     }
   ]
