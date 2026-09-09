@@ -4,42 +4,20 @@
 
 当前 machine state 唯一入口是 `state/governance_manifest.json` 与 canonical registries。跨迭代功能/价值导航见 `docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md`。
 
-稳定治理锚点：`SG-11G4 / 12b18282`。
+v0.975 已完成 v0.974 invalid 后的 lifecycle apparatus source-first repair。没有修改shared runtime，也没有执行H128。
 
-## 1. 当前任务
+选择方案：**去掉pre-source warmup，F source改用更严格的tick0四路资格，并在同一tick0通过existing working-set owner形成previously-observed/provenance-only neutral references。**
 
-v0.974 已执行 v0.973 冻结的 structured-field E/F H128 raw family，但执行在任何source安装/H128之前 **invalid**，不能作为科学negative。
+固定generation1024 F pool：12/256 qualified；first8 `[11,47,67,129,139,150,216,217]`。E继续v0.972 generation4096 first8 `[4,8,52,55,69,80,82,89]`。combined source semantic SHA `ea11d9239e248848315075ca0bcb80fe8ec1fc3f61459c1e26266709a827875c`。
 
-single-use root 已永久 consumed。16/16 units 都在第一个source-free warmup `Simulation.step()`内以同一异常停止：`sampled-policy causal ancestry eligibility requires activation causal trace`。
+production mechanical smoke：E tick0 pre-readout **8/8**；F 8 sources × 4 permutations **32/32**，actual one-step neutral6D surfaces全部4/4 strict reachable、centered rank3。observation reliability作为instance-local hidden-blind nuisance cut固定，不改identity/role/Action/score/feedback。
 
-冻结closeout：`studies/cognition_structured_field_conditional_ef_execution_invalid_closeout_v1/closeout.json`，canonical `68b56c22fcd86f8f782ce2f40defd59f1612025d1fec64de3c0e57ee254fb95e`，**15/15 facts**。
+artifact `studies/cognition_structured_field_lifecycle_initialization_review_v1/review.json` canonical `707fc48e2cfad23b3277cd05a2f7a3d22ada0ec76f0f2ecd63cf56031b32b504`，12/12 facts、15/15 contracts。
 
-精确边界：16个Simulation已构造并进入first-step；但 completed logical task steps=0、source installs=0、H128 training=0、readout=0、final raw=0，assessor未调用。因此D0R→D2全部未评估。
+v0.974 consumed root/seeds永久禁止复用。H128 donor Learning仍未测试。
 
-根因不是network：v0.973为F lifecycle staleness增加3步pre-source warmup；empty graph activation不产生causal trace，但已启用的sampled-policy eligibility按production合同必须有同tick causal trace，于是fail closed。该合同不应为实验放宽。
+active：`REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST`
 
-删除warmup也不是合法修补：对冻结first8 F sources做tick0/staleness0 neutral6D共同四路cue搜索，结果为 **0**。需要重新设计的是study lifecycle initialization，不是scorer或Learning owner。
+next：`PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2`
 
-active experiment：`EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW`
-
-next：`REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST`
-
-## 2. 当前能力边界
-
-- typed final-field shared owner：v0.970 FULL accepted；本轮无shared runtime/config变更。
-- E/F v16 source mechanics：v0.972 hidden/outcome-blind qualified，仍保留。
-- v0.973/v0.974 single-use family：**CONSUMED / NO RERUN / APPARATUS INVALID**。
-- E/F H128 donor Learning：0 training steps completed，**UNRESOLVED**。
-- F tick0 common four-role geometry on frozen first8：0 found，不能只删warmup。
-- causal-trace production contract：fail-closed as designed，**DO NOT WEAKEN**。
-- lifecycle fixture initialization：尚未资格化，**SOURCE-FIRST REVIEW NEXT**。
-- natural E source prevalence：generation4096仍是development debt。
-- transfer / G / fitness / Selection：继续HOLD。
-
-## 3. 下一动作
-
-`REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST`
-
-只比较既有production seams：working-set owner初始化、`snapshot_state()/from_snapshot()`、task fixture clock/history构造，以及能否在第一个policy step前形成合法neutral lifecycle state。禁止改scorer、Learning、causal-trace要求或shared runtime。
-
-若机械资格化，才创建fresh v2 prereg：fresh seeds、新root、新target，并在preexec中实际走“source安装 + lifecycle fixture + 第一个eligible policy step”的nonfresh smoke，避免同类apparatus错误再次穿透。
+下一prereg必须使用fresh E/F seeds和新root，warmup=0；preexec必须真实执行development `source install -> same-tick lifecycle -> deterministic observation -> first eligible policy step` smoke，不能再次只做静态hash。transfer/G/fitness/Selection继续HOLD。

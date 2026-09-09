@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST"
+    "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
   ],
   "experiments": [
     {
@@ -60405,17 +60405,17 @@
     {
       "id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST",
       "type": "SOURCE_FIRST_REVIEW",
-      "status": "PLANNED_INVALID_EXECUTION_LIFECYCLE_INITIALIZATION_REVIEW",
+      "status": "COMPLETE_TICK0_F_SOURCE_REQUALIFICATION_SAME_TICK_LIFECYCLE_SELECTED_FRESH_V2_PREREG_NEXT",
       "evidence_class": "SOURCE_FIRST_REVIEW",
       "new_mechanism": false,
       "purpose": "Determine whether the existing entity/relation working-set initialization/snapshot/restore seams can construct the required neutral four-way lifecycle reference history before the first eligible policy step, without weakening sampled-policy causal-trace contracts or changing shared runtime/scorer.",
       "parent_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
-      "source_doc": "docs/迭代/v0.974_structured_field_conditional_EF_raw_execution_invalid收口.md",
+      "source_doc": "docs/迭代/v0.975_structured_field_lifecycle_initialization_source-first审查.md",
       "context_docs": [
-        "docs/迭代/v0.974_structured_field_conditional_EF_raw_execution_invalid收口.md",
-        "studies/cognition_structured_field_conditional_ef_execution_invalid_closeout_v1/closeout.json",
-        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v1/target.json",
-        "docs/迭代/v0.972_structured_field_donor_source_and_reference_cue_geometry机械预检.md"
+        "docs/迭代/v0.975_structured_field_lifecycle_initialization_source-first审查.md",
+        "studies/cognition_structured_field_lifecycle_initialization_review_v1/review.json",
+        "studies/cognition_structured_field_lifecycle_initialization_review_v1/source_manifest.json",
+        "docs/迭代/v0.974_structured_field_conditional_EF_raw_execution_invalid收口.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -60431,14 +60431,77 @@
         "shared_runtime_change_authorized": false,
         "consumed_v1_result_root_reusable": false,
         "tick0_common_four_role_geometry_found_for_frozen_first8_F": 0,
-        "next_p0": "MECHANICALLY_QUALIFY_LIFECYCLE_INITIALIZATION_OR_STOP"
+        "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2",
+        "artifact_canonical_sha256": "707fc48e2cfad23b3277cd05a2f7a3d22ada0ec76f0f2ecd63cf56031b32b504",
+        "tick0_F_qualified_pool": 12,
+        "tick0_F_selected_ordinals": [
+          11,
+          47,
+          67,
+          129,
+          139,
+          150,
+          216,
+          217
+        ],
+        "E_source_reused_v0972": true,
+        "combined_source_semantic_sha256": "ea11d9239e248848315075ca0bcb80fe8ec1fc3f61459c1e26266709a827875c",
+        "same_tick_lifecycle_selected": true,
+        "pre_source_warmup_selected": false,
+        "direct_clock_origin_selected": false,
+        "source_present_warmup_reset_selected": false,
+        "E_tick0_pre_smoke": "8/8",
+        "F_tick0_production_surface_smoke": "32/32",
+        "observation_reliability_cut": "instance-local sensor_quality floor1; hidden-blind nuisance control"
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID"
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned source-first apparatus review only. No replacement family is authorized yet.",
+      "result_summary": "Source-first repair selects stricter tick0 F source qualification plus same-tick working-set lifecycle initialization. Generation1024 yields 12/256 tick0-qualified F sources; first8 [11,47,67,129,139,150,216,217]. E retains v0.972 first8. Development production smoke passes E 8/8 tick0 pre-readouts and F 32/32 source×permutation one-step surfaces, all four-way reachable/rank3, with no H128/outcome read or shared runtime change.",
+      "next_experiment_ids": [
+        "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
+      ]
+    },
+    {
+      "id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2",
+      "type": "PREREGISTRATION",
+      "status": "PLANNED_FRESH_V2_TICK0_LIFECYCLE_PANEL_PREREGISTRATION",
+      "evidence_class": "SOURCE_CONDITIONED_PREREGISTRATION",
+      "new_mechanism": false,
+      "purpose": "Freeze a fresh v2 H128 E/F donor panel using the v0.975 tick0-qualified F sources and same-tick lifecycle fixture, with a nonfresh first-policy-step preexec smoke before any fresh execution.",
+      "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST",
+      "source_doc": "docs/迭代/v0.975_structured_field_lifecycle_initialization_source-first审查.md",
+      "context_docs": [
+        "docs/迭代/v0.975_structured_field_lifecycle_initialization_source-first审查.md",
+        "studies/cognition_structured_field_lifecycle_initialization_review_v1/review.json",
+        "studies/cognition_structured_field_lifecycle_initialization_review_v1/source_manifest.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Preregistration only; no fresh H128 in the prereg commit.",
+        "Use v0.975 combined source exactly; no hidden/outcome screening.",
+        "No pre-source warmup; lifecycle state is formed at tick0 through existing working-set APIs.",
+        "Preexec must actually execute the first eligible policy-step seam on development identities before target freeze.",
+        "Observation reliability cut must remain hidden-blind and instance-local.",
+        "Fresh E/F seeds and new result root required; v1 seeds/root remain consumed.",
+        "No shared runtime/scorer/causal-trace change or transfer/G/Selection."
+      ],
+      "protocol": {
+        "source_snapshot": "studies/cognition_structured_field_lifecycle_initialization_review_v1/source_snapshot.npz",
+        "source_semantic_sha256": "ea11d9239e248848315075ca0bcb80fe8ec1fc3f61459c1e26266709a827875c",
+        "warmup_steps_per_unit": 0,
+        "fresh_execution_authorized": false,
+        "H128_execution_authorized": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned fresh v2 preregistration only.",
       "next_experiment_ids": []
     }
   ]

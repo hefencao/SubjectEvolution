@@ -34587,6 +34587,50 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION"
       ],
       "claim_boundary": "Execution-invalid forensic evidence only. It proves the consumed v1 family failed before source install/H128 because the source-free warmup lacked an activation causal trace. It gives no E/F donor Learning, competence, carrier, transfer, G, fitness or Selection result."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_MECHANICAL_REVIEW",
+      "status": "TICK0_SOURCE_REQUALIFICATION_SAME_TICK_LIFECYCLE_QUALIFIED_V2_PREREG_NEXT",
+      "source_doc": "docs/迭代/v0.975_structured_field_lifecycle_initialization_source-first审查.md",
+      "simulation_runs": 56,
+      "simulation_step_calls": 40,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "707fc48e2cfad23b3277cd05a2f7a3d22ada0ec76f0f2ecd63cf56031b32b504",
+        "facts": "12/12",
+        "contracts": "15/15",
+        "F_tick0_qualified_pool": 12,
+        "F_selected_ordinals": [
+          11,
+          47,
+          67,
+          129,
+          139,
+          150,
+          216,
+          217
+        ],
+        "E_tick0_pre": "8/8",
+        "F_actual_tick0_arms": "32/32",
+        "F_actual_all_four_reachable": true,
+        "F_actual_rank": 3,
+        "H128_steps": 0,
+        "scientific_outcomes_read": false,
+        "shared_runtime_change": false,
+        "next_component": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
+      },
+      "artifacts": [
+        "docs/迭代/v0.975_structured_field_lifecycle_initialization_source-first审查.md",
+        "studies/cognition_structured_field_lifecycle_initialization_review_v1/review.json",
+        "studies/cognition_structured_field_lifecycle_initialization_review_v1/source_manifest.json",
+        "studies/cognition_structured_field_lifecycle_initialization_review_v1/source_snapshot.npz"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID"
+      ],
+      "claim_boundary": "Source-first/mechanical apparatus evidence only. Development Simulation steps verify the first policy-step surface but do not execute H128 or read scientific outcomes. No donor competence/transfer/Selection claim."
     }
   ]
 }

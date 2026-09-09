@@ -2286,8 +2286,8 @@
     },
     {
       "issue_id": "ISSUE-SUBJECT-ENTITY-LOCAL-COGNITION",
-      "status": "ACTIVE_H128_UNRESOLVED_PRE_SOURCE_LIFECYCLE_APPARATUS_INVALID",
-      "question": "After repairing only the neutral lifecycle initialization apparatus, can frozen hidden-blind v16 E/F sources acquire heldout structured responsibility through ordinary H128 Learning and leave learned-delta-causal ordinary24D carrier content?",
+      "status": "ACTIVE_TICK0_LIFECYCLE_APPARATUS_QUALIFIED_V2_PREREG_NEXT",
+      "question": "With the mechanically-qualified tick0 same-tick lifecycle apparatus and stricter hidden-blind F sources, can E/F donors acquire heldout responsibility over H128 and leave learned-delta-causal ordinary24D carrier content?",
       "competing_explanations": [
         {
           "id": "HYP-SUBNNR0-A-EXPOSURE",
@@ -2385,10 +2385,11 @@
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION",
             "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-SOURCE-CUE-GEOMETRY-PREFLIGHT",
             "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION",
-            "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID"
+            "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID",
+            "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST"
+            "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
           ]
         },
         {
@@ -2856,15 +2857,16 @@
             "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION",
             "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-SOURCE-CUE-GEOMETRY-PREFLIGHT",
             "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION",
-            "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID"
+            "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID",
+            "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW"
           ],
           "next_experiment_ids": [
-            "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST"
+            "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
           ]
         }
       ],
       "next_experiment_ids": [
-        "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST"
+        "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
       ],
       "note": "v0.969 admits the generic default-off full-width final-field owner. Next is shared implementation/FULL, not another review and not E/F execution. Scalar direct delayed-credit remains explicitly outside the admitted Learning claim."
     },
@@ -6432,7 +6434,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST"
+    "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
   ],
   "note": "v0.969 admits the default-off full-width graph-owned structured operation-field readout. Next is implementation with v16/v32/0.292 and bounded FULL; H128/transfer/G/Selection and scalar-specific Learning remain HOLD."
 }

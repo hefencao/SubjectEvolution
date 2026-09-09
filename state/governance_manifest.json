@@ -37,14 +37,14 @@
   ],
   "active_research_line": "SUBJECT-VM-GRAPH-OWNED-STRUCTURED-OPERATION-FIELD-READOUT",
   "active_task": {
-    "id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
-    "status": "EXECUTION_INVALID_PRE_SOURCE_WARMUP_CAUSAL_TRACE_NO_RERUN",
-    "purpose": "Close the consumed single-use v0.974 family as apparatus-invalid before source install/H128; no scientific assessment is allowed.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST",
+    "status": "COMPLETE_TICK0_F_SOURCE_REQUALIFICATION_SAME_TICK_LIFECYCLE_SELECTED_FRESH_V2_PREREG_NEXT",
+    "purpose": "Repair only the consumed v1 lifecycle apparatus using existing owners and stricter hidden-blind tick0 source qualification.",
+    "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
   },
-  "active_experiment_id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST"
+    "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
   ],
   "active_iteration_source": "docs/迭代/v0.971_structured_field_donor_reacquisition_boundary_source-first审查.md",
   "hard_blocks": [
@@ -122,7 +122,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID"
+    "DEC-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -155,7 +155,8 @@
     "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN",
     "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT",
     "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION",
-    "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID"
+    "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID",
+    "DEC-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -299,13 +300,14 @@
       "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_DONOR_REACQUISITION_BOUNDARY_SOURCE_FIRST",
       "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_DONOR_SOURCE_AND_REFERENCE_CUE_GEOMETRY",
       "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL",
-      "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW"
+      "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_RAW",
+      "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST"
     ],
     "context_docs": [
-      "studies/cognition_structured_field_conditional_ef_execution_invalid_closeout_v1/closeout.json",
-      "docs/迭代/v0.974_structured_field_conditional_EF_raw_execution_invalid收口.md",
-      "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v1/target.json",
-      "docs/迭代/v0.973_structured_field_conditional_EF_donor_representation_panel预注册.md"
+      "docs/迭代/v0.975_structured_field_lifecycle_initialization_source-first审查.md",
+      "studies/cognition_structured_field_lifecycle_initialization_review_v1/review.json",
+      "studies/cognition_structured_field_lifecycle_initialization_review_v1/source_manifest.json",
+      "docs/迭代/v0.974_structured_field_conditional_EF_raw_execution_invalid收口.md"
     ],
     "paused_nodes": [
       {
@@ -407,8 +409,9 @@
     "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-REPRESENTATION-BOUNDARY-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-SPLIT-AXIS-DONOR-VOCABULARY-SUPPLY-DESIGN",
     "DEC-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-ADMISSION",
-    "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID"
+    "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID",
+    "DEC-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW"
   ],
-  "active_decision_id": "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID",
+  "active_decision_id": "DEC-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW",
   "active_experiment_source_doc": "docs/迭代/v0.969_structured_operation_field_readout_shared_mechanism_admission_source-first审查.md"
 }

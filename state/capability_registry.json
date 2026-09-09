@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "STRUCTURED_FIELD_EF_H128_UNRESOLVED_AFTER_PRE_SOURCE_APPARATUS_INVALID",
+      "status": "TICK0_STRUCTURED_FIELD_EF_APPARATUS_QUALIFIED_FRESH_V2_PREREG_NEXT",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED_PARTIAL_CHAIN",
-      "claim": "The shared typed final-field owner and v0.972 source/cue mechanics remain qualified, but the first frozen H128 family produced no scientific raw: all 16 units failed before source installation because source-free warmup cannot satisfy sampled-policy causal-trace eligibility. Donor Learning is unresolved; next is a source-first lifecycle-initialization apparatus review, not a network/scorer change.",
+      "claim": "The typed field owner and E source remain qualified; the v0.974 invalid lifecycle apparatus has been repaired without runtime change by stricter tick0 F source qualification and same-tick working-set lifecycle initialization. Development smoke closes the first-policy-step seam; H128 donor Learning remains untested.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1522,7 +1522,8 @@
         "docs/迭代/v0.971_structured_field_donor_reacquisition_boundary_source-first审查.md",
         "docs/迭代/v0.972_structured_field_donor_source_and_reference_cue_geometry机械预检.md",
         "docs/迭代/v0.973_structured_field_conditional_EF_donor_representation_panel预注册.md",
-        "docs/迭代/v0.974_structured_field_conditional_EF_raw_execution_invalid收口.md"
+        "docs/迭代/v0.974_structured_field_conditional_EF_raw_execution_invalid收口.md",
+        "docs/迭代/v0.975_structured_field_lifecycle_initialization_source-first审查.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
@@ -1562,9 +1563,10 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-REACQUISITION-BOUNDARY-REVIEW",
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-DONOR-SOURCE-CUE-GEOMETRY-PREFLIGHT",
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION",
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID"
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW"
       ],
-      "emergence_role": "Donor Learning remains unresolved. First repair only the study lifecycle initialization seam with existing owners, then fresh-preregister; deep E source maturation remains separate emergence debt.",
+      "emergence_role": "Fresh v2 prereg is now mechanically justified; donor Learning remains unresolved and natural E source depth remains separate development debt.",
       "limits": [
         "0.292.0 / storage v16 / runtime v32 default-off shared implementation passed fresh bounded FULL 63/63 over 299 core files / 5 shards with zero failure/timeout.",
         "Disabled coefficient storage is zero-width/zero-payload; enabled full semantic width costs 768 bytes/entity (~96 MiB at 131072 entities) until a later parity-proven optimization exists.",

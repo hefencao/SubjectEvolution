@@ -10886,6 +10886,17 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-RAW-EXECUTION-INVALID"
       ],
       "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_LIFECYCLE_INITIALIZATION_AFTER_INVALID_SOURCE_FIRST",
+      "status": "SELECT_TICK0_SOURCE_REQUALIFICATION_AND_SAME_TICK_LIFECYCLE_V2_PREREG_NEXT",
+      "source_doc": "docs/迭代/v0.975_structured_field_lifecycle_initialization_source-first审查.md",
+      "decision": "Do not repair the consumed v1 or weaken causal eligibility. Replace the staleness-dependent F source subset with the first8 from a stricter hidden/outcome-blind tick0 qualification, retain E first8, construct retained/provenance roles at the same tick through existing working-set APIs, and freeze observation reliability as an instance-local hidden-blind nuisance cut. Fresh v2 prereg must include a real nonfresh first-policy-step smoke.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-LIFECYCLE-INITIALIZATION-REVIEW"
+      ],
+      "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2"
     }
   ]
 }

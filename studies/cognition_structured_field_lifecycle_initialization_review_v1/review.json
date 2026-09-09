@@ -1,0 +1,1578 @@
+{
+  "schema": "se-cognition-structured-field-lifecycle-initialization-review-v1",
+  "status": "TICK0_SOURCE_REQUALIFICATION_AND_SAME_TICK_LIFECYCLE_SELECTED_FRESH_V2_PREREG_NEXT",
+  "parent_invalid_canonical_sha256": "68b56c22fcd86f8f782ce2f40defd59f1612025d1fec64de3c0e57ee254fb95e",
+  "options": {
+    "reuse_source_free_warmup": {
+      "decision": "REJECT_CONSUMED_INVALID",
+      "reason": "empty graph produces no activation causal trace while policy-decision eligibility correctly fails closed"
+    },
+    "direct_clock_origin_plus_old_sources": {
+      "decision": "REJECT_UNNECESSARY_COUPLED_FIXTURE",
+      "reason": "does not remove observation-quality/metabolism surface debt and retains old staleness-qualified source dependence"
+    },
+    "source_present_warmup_then_reset": {
+      "decision": "REJECT_STATE_RESET_DEBT",
+      "reason": "would require resetting graph/body/world/acquired state after real decisions"
+    },
+    "tick0_source_requalification_same_tick_lifecycle": {
+      "decision": "SELECT",
+      "reason": "existing neutral facts and working-set APIs give 12 qualified F sources at generation1024; first8 pass 32/32 production one-step surfaces without warmup or runtime change"
+    }
+  },
+  "tick0_descriptors": [
+    [
+      1.0,
+      1.0,
+      1.0,
+      0.2,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      0.8,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      1.0,
+      0.5,
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ]
+  ],
+  "source": {
+    "semantic_sha256": "ea11d9239e248848315075ca0bcb80fe8ec1fc3f61459c1e26266709a827875c",
+    "file_sha256": "10a17567f9f12a4a7c2d7deb1e364dc75a0deaf69249d525947fdde721c7955d",
+    "F_qualified_pool": 12,
+    "F_selected_ordinals": [
+      11,
+      47,
+      67,
+      129,
+      139,
+      150,
+      216,
+      217
+    ],
+    "old_F_first8": [
+      11,
+      20,
+      47,
+      67,
+      106,
+      108,
+      129,
+      139
+    ],
+    "E_reused_exact_v0972": true
+  },
+  "mechanical_smoke": {
+    "E_tick0_pre_pass": 8,
+    "E_tick0_pre_total": 8,
+    "F_actual_tick0_arms": 32,
+    "F_actual_tick0_all_four_reachable": true,
+    "F_actual_centered_ranks": [
+      3
+    ],
+    "development_simulations": 56,
+    "H128_steps": 0,
+    "scientific_outcomes_read": false,
+    "records": [
+      {
+        "source": 0,
+        "perm": 0,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 0,
+        "perm": 1,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 0,
+        "perm": 2,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 0,
+        "perm": 3,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 1,
+        "perm": 0,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 1,
+        "perm": 1,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 1,
+        "perm": 2,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 1,
+        "perm": 3,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 2,
+        "perm": 0,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 2,
+        "perm": 1,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 2,
+        "perm": 2,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 2,
+        "perm": 3,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 3,
+        "perm": 0,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 3,
+        "perm": 1,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 3,
+        "perm": 2,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 3,
+        "perm": 3,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 4,
+        "perm": 0,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 4,
+        "perm": 1,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 4,
+        "perm": 2,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 4,
+        "perm": 3,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 5,
+        "perm": 0,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 5,
+        "perm": 1,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 5,
+        "perm": 2,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 5,
+        "perm": 3,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 6,
+        "perm": 0,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 6,
+        "perm": 1,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 6,
+        "perm": 2,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 6,
+        "perm": 3,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 7,
+        "perm": 0,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 7,
+        "perm": 1,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 7,
+        "perm": 2,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "source": 7,
+        "perm": 3,
+        "rank": 3,
+        "reachable": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "descriptors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.800000011920929,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.5,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "facts": {
+    "parent_invalid_exact": true,
+    "consumed_family_not_reused": true,
+    "tick0_global_geometry_rank3": true,
+    "tick0_F_qualified_pool12": true,
+    "tick0_F_first8_exact": true,
+    "E_source_unchanged_from_v0972": true,
+    "E_tick0_pre_8of8": true,
+    "F_actual_tick0_32of32_reachable": true,
+    "F_actual_rank3": true,
+    "no_H128": true,
+    "no_scientific_outcome_read": true,
+    "no_shared_runtime_change": true
+  },
+  "fact_passed": 12,
+  "fact_total": 12,
+  "contracts": {
+    "fresh_replacement_seeds_required": true,
+    "fresh_replacement_root_required": true,
+    "new_prereg_required": true,
+    "warmup_removed": true,
+    "same_tick_working_set_lifecycle_only": true,
+    "sensor_reliability_cut_hidden_blind": true,
+    "stable_id_not_semantic_score": true,
+    "no_causal_trace_weakening": true,
+    "no_scorer_change": true,
+    "no_founder_or_mutation_retune": true,
+    "E_physical_coords1_4_retained": true,
+    "F_four_roles_and_slot_permutation_retained": true,
+    "full_denominator_retained": true,
+    "D_typing_retained": true,
+    "transfer_G_fitness_Selection_hold": true
+  },
+  "contract_passed": 15,
+  "contract_total": 15,
+  "scientific_simulation_runs": 0,
+  "H128_steps": 0,
+  "shared_runtime_change": false,
+  "next_component": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V2",
+  "claim_boundary": "Source-first/mechanical apparatus repair only. It replaces the invalid pre-source warmup with stricter hidden/outcome-blind tick0 F source qualification plus same-tick neutral working-set lifecycle initialization and deterministic observation reliability. It does not establish donor Learning or natural prevalence and does not authorize transfer/G/Selection.",
+  "canonical_sha256": "707fc48e2cfad23b3277cd05a2f7a3d22ada0ec76f0f2ecd63cf56031b32b504"
+}
